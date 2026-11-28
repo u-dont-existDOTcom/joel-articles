@@ -26,7 +26,7 @@
         },
         "current_state": {
           "path": "articles/romance/CURRENT-STATE.md",
-          "sha256": "3ab9694a0ea8da081e578bb3bf9ef2713867c836e67248bc0e7324e1c8933813"
+          "sha256": "37d8d01cb7b61dc4d152fed94968a75ed3fb85a33b039d3aeb98c07e2c480415"
         }
       },
       "review": {
@@ -7935,7 +7935,7 @@
         },
         {
           "path": "articles/romance/humanize/fix-20261107/r40/CARD-GAME.md",
-          "sha256": "601b28c12395e82821506da1c8911df5321d8e4f13d6db2cc3de2360564c5672",
+          "sha256": "033c2466d2251b6630ecb7b394d74e03d6483d26b26b2edb372e6fa29670ff1d",
           "role": "humanization_working_record"
         },
         {
@@ -9465,7 +9465,7 @@
         },
         {
           "path": "articles/romance/SECTION-LINKS.json",
-          "sha256": "93599922040f707d37461d207a2d11a1b29c4fb5fac287c095f0f8bfcdfac33f",
+          "sha256": "808a8d35a9752e4ed9a078428da9498ce65d421b1f314daff5d666580bf5382a",
           "role": "humanization_working_record"
         },
         {
@@ -9766,6 +9766,56 @@
         {
           "path": "articles/romance/experiments/toc-20261128/score_reads.py",
           "sha256": "e363fc77d6a128b3b1626559c5086da5624b9ebcc0c4c24df884050838e1d136",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/romance/experiments/toc-20261128/RULES-CHECK-LESSONS-2.md",
+          "sha256": "09410ce6c58280118848a219537b23b980842bf245efa38ad867ffa41fe0598c",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/romance/experiments/toc-20261128/answers/JOEL-20261128-1804.json",
+          "sha256": "def5f58ce3ee4a0b4c28d10958fb5a90282c42effe9ea715e712bf2d506815fa",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/romance/experiments/toc-20261128/apply/LIVE-BODY-20261128-1843.html",
+          "sha256": "bac3638c5da101474a1d524c87e0f5b1b6664cc7128a52aa7edb79a8eda28365",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/romance/experiments/toc-20261128/apply/LIVE-BODY-20261128-phase1.html",
+          "sha256": "2e5e100a86180d5960eaba1ae2be50d42b99bc4899b17807725993d7cbd22c6d",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/romance/experiments/toc-20261128/apply/PLAN.json",
+          "sha256": "a3334c92bc56b65d9803700dacd0fc70c48d8d985b142f0007a69da6b42a8a77",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/romance/experiments/toc-20261128/apply/REORDER-PROPOSAL.md",
+          "sha256": "efb78c17e57e1f2292a4bc058d673a1ef838e71f2dd9378c793e0dfb6f746953",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/romance/experiments/toc-20261128/apply/SECTION-LINKS-AFTER.json",
+          "sha256": "e5f5585a39916526de5b2554afc88533f3651d1742a49855eec8c64ce454c30f",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/romance/experiments/toc-20261128/apply/apply_contents.js",
+          "sha256": "56f4ffa05105eb67d59ef6ca101c2eb9be81bb72c33744babc156eb343c4797b",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/romance/experiments/toc-20261128/apply/make_plan.py",
+          "sha256": "a7a5235b9caafaeb97575e073c8f82bdfd984ba7516f32fc0d73a452afeb0433",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/romance/experiments/toc-20261128/apply/make_reorder.py",
+          "sha256": "69daf7476cbc6f0d5fca10ef8b1d86e976520f07ff3ee3ee48bf74879bbb8f13",
           "role": "humanization_working_record"
         }
       ]

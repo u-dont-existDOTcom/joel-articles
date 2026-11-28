@@ -33,6 +33,8 @@ few sentences after that and wasn't checked itself. He rewrote all of it. What i
   Your Whole World.";
 - and his own story, which is his to add (the first wife, the OKCupid profile).
 
+**1b. Romance, "Robes do nothing." (his edit of 2026-11-28, in the live post).** The sentence read Human, High, inside its section twice ([2026-11-07](https://www.pangram.com/history/8e351ac3-9991-4c6a-a94d-5446e7329aba), [2026-11-23](https://www.pangram.com/history/5491aa0f-687d-45bc-afe0-aa705c2e9ac3)). He made it "Robes are a cool disguise." What it lacked, in the romance lane's reading (entry `romance-robes`): it said what robes don't do, the "X does not Y" line his saved preference calls AI, where his says what they do in the story that follows (hide an abuser), in the exact word and his wry voice.
+
 **2. The places where an edit of his was put down to "what only he could add"** (27 in the lessons, the replay results
 and the old gate), re-tagged by a fresh reader: [RETAG-20261128.md](RETAG-20261128.md). 11 were faults the editor
 could have seen without him, 13 were really his (a fact, a story, a decision, an opinion), and 3 weren't about an edit.

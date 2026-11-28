@@ -510,3 +510,22 @@ chat: the fetch waited on an approval nobody answered. Asked him which guide he 
 - Recorded: innerself `DEPLOYMENT.md` (its pull request 7; rollback point `4f084198`, v0.9.3) and the sites registry
   (its pull request 5).
 - Still open: the other account's private page of the game is v0.9.1; his answer on the interactive guide (above).
+
+## His message of 2026-11-28 18:43 UTC: the layout in a wide window
+
+"also look at love honestly card game, the first screen is way to the left, then it's all way too big fitting the whole
+window", with two screenshots of the live game at about 1900 x 940 px. v0.10.1, built for his OK
+([love-honestly pull request 4](https://github.com/u-dont-existDOTcom/love-honestly/pull/4)): one CSS block from 800 px
+up, so every screen is one centred column (704 px of content, 604 px on the first screen) and the background still
+fills the window; phones and tablets unchanged; no card, label or rule changes. `public/index.html` is the build
+(`0b70de54...7d90`), v0.10.0's file kept as `versions/v0.10.0/index.html`. Checks: build --check, check.mjs --mutants
+(7 of 7), browser-check 208 PASS 0 FAIL with a new section at 1440 and 1900 px that fails on v0.10.0's file; before and
+after screenshots in `versions/v0.10.1/shots/`. Built by a Sonnet worker from a brief, then checked here (the edit, the
+build, the code checks, the screenshots, the browser check on the public file). The private page of this account
+([Love, Honestly v0.10.1 (candidate)](https://claude.ai/artifact/C39zmPyB5wikLLbxKs4eU9)) republished. Waits for his
+OK and go: merge, vendor into innerself beside v0.10.0, deploy, compare live with the build.
+
+The guide's headings changed the same day: one card that shows its "Article source" line (conflict-06) names two of
+them as they were ("Should you be in a relationship at all?; The Relationship As Crucible"). The next card version
+renames it ("Should You Date at All?; The Relationship as Crucible"); the other four cards with a shown source don't
+name a renamed heading.
