@@ -2,7 +2,7 @@
 
 Joel, 2026-11-26 22:44 UTC: "i also want to make an addition to the somatic.u-dont-exist.com article with the recs from gpt below (humanized)". The suggestions were ChatGPT's reply from the research lane ([PR 545](https://github.com/u-dont-existDOTcom/joel-articles/pull/545), [SOMATIC-INTEGRATION-PROPOSAL-20261126.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/research/somatic-edt-eaet-20261126/articles/somatic-therapies/experiments/SOMATIC-INTEGRATION-PROPOSAL-20261126.md)): experiential therapies after Brainspotting, imagery rescripting after EMDR, and a pain branch after Layer 5. His words to that lane: add only what fills a gap, say where it fits and who needs which.
 
-**Where it stands:** all four new sections and both pointers are live: "Can't Stay With a Feeling?" went in at 09:49 UTC on 28 November, his version ([Human High, one window](https://www.pangram.com/history/f8c3bc68-d6eb-4694-ba54-2671741ab8c6); [apply-c1128/README.md](apply-c1128/README.md)), after "Imagery Rescripting" and "Pain That Won't Quit?" in the [somatic guide](https://ibogaqueen.substack.com/p/somatic-modalities-strategic-sequencing) and the two pointers in the [inner child guide](https://ibogaqueen.substack.com/p/inner-child-self-love-tips-and-guided) on 27 November. Two slips the word-for-sense read found in yesterday's sections wait on his card ([the page](https://claude.ai/artifact/VS1Q5s8Co35FT5eagVYEUB)), untested: Pangram's monthly credits ran out at 10:09 UTC. The carry into the Self-Hypnosis guide he asked for is under way: `articles/inner-signal/experiments/carry-c1128/RESULTS.md`.
+**Where it stands (19:40 UTC):** all four new sections and both pointers are live, and so are the two fixes the word-for-sense read found in them (his approval of cards SR-A2 and SR-A3 at 19:24 UTC; live 19:30 UTC, no email; [apply-c1128/README.md](apply-c1128/README.md), its last part). "Can't Stay With a Feeling?" went in at 09:49 UTC on 28 November, his version ([Human High, one window](https://www.pangram.com/history/f8c3bc68-d6eb-4694-ba54-2671741ab8c6)), after "Imagery Rescripting" and "Pain That Won't Quit?" in the [somatic guide](https://ibogaqueen.substack.com/p/somatic-modalities-strategic-sequencing) and the two pointers in the [inner child guide](https://ibogaqueen.substack.com/p/inner-child-self-love-tips-and-guided) on 27 November. The carry into the Self-Hypnosis guide he asked for: one pointer live, two on his card, all three Human High ([the carry's record](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/inner-signal/experiments/carry-c1128/RESULTS.md)).
 
 | | Section | Words | Pangram on the card's version |
 |---|---|---|---|
@@ -217,3 +217,15 @@ carry changes into self hypnhosis guide also once we're done".
 2. His answers on the two pages: the somatic fixes (now untested, or wait), and SH1 for the Self-Hypnosis guide.
 3. Then, with credits: the two fixes checked (if he says wait), SH2's next try and SH3's first check, their cards; the
    Self-Hypnosis edit in one go (no email, the subtitle's date and version), the live checks.
+
+## Checkpoint, 2026-11-28 19:24 UTC (his answers on the sense cards; the fixes live)
+
+His answers ([answers/ANSWERS-SENSE-20261128-1924.json](answers/ANSWERS-SENSE-20261128-1924.json)): SR-A2 and SR-A3
+approved. Both had read Human High as the paragraph would read, checked once his Professional account's credits were
+there ([SR-A2](https://www.pangram.com/history/0a180b99-cd81-482a-9511-43076442c3d4), [SR-A3](https://www.pangram.com/history/e44b7799-c051-49fb-9bcd-0a511ac91399);
+the somatic ledger, #62 to #65). Live at 19:30 UTC, no email; the live post fetched again, its section list rebuilt, the
+depends check 0 changed ([apply-c1128/README.md](apply-c1128/README.md)). His "over age 60" stays (the guide's keep-as-is
+list, K1).
+
+Next: nothing open in the somatic guide from these additions. The carry into the Self-Hypnosis guide waits on his answers
+on SH2 and SH3 ([the carry's record](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/inner-signal/experiments/carry-c1128/RESULTS.md)).

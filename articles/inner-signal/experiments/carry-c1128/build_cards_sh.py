@@ -8,7 +8,9 @@ boxes, and three cards, each a new paragraph where it would go:
   SH3 (the therapies for explaining feelings away, A1) at the end of "Too Analytical?".
 Each is "approve" with an approve_label (lesson neuro-2026-11-27f); none asks for his experience (somatic-2026-11-27a).
 
-  python3 articles/inner-signal/experiments/carry-c1128/build_cards_sh.py DRAFT_N RESULTS.json
+  python3 articles/inner-signal/experiments/carry-c1128/build_cards_sh.py DRAFT_N RESULTS.json [PAGE]
+PAGE 1 (default) is the first page (SH1, turn of 09:44 UTC); PAGE 2 is the second (SH2 and SH3, turn of 19:24 UTC), over
+the guide as it is live after SH1 went in (LIVE-HYPNOSIS-20261128b.md), a card for each id in RESULTS.json.
 """
 import datetime
 import hashlib
@@ -30,6 +32,25 @@ import build_review as BR  # noqa: E402
 REL = 'articles/inner-signal/experiments/carry-c1128/'
 OUT = HERE / 'review'
 BLOB = 'https://github.com/u-dont-existDOTcom/joel-articles/blob/main/'
+PAGES = {
+    '1': dict(review_id='hypnosis-carry-cards-20261128', name='REVIEW-HYPNOSIS', cards='CARDS-HYPNOSIS.md',
+              article='ARTICLE-HYPNOSIS.md', whole='LIVE-HYPNOSIS-20261128.md',
+              intro=[('Your Self-Hypnosis guide as it is live (25 November), with what is ready of the paragraphs that '
+                      'carry what went into your somatic and inner child guides on 27 and 28 November, each where it would '
+                      'go. Long stretches with no card fold into a box that opens. Nothing here is in the post yet.'),
+                     ('One card now: the pointer to Imagery Rescripting, Human High. The other two, the pain therapies and '
+                      'the therapies for explaining feelings away, wait for Pangram: the account\'s monthly credits ran '
+                      'out this morning, with the pain pointer reading AI and the other not yet checked.')]),
+    '2': dict(review_id='hypnosis-carry-cards-20261128b', name='REVIEW-HYPNOSIS-2', cards='CARDS-HYPNOSIS-2.md',
+              article='ARTICLE-HYPNOSIS-2.md', whole='LIVE-HYPNOSIS-20261128b.md',
+              intro=[('Your Self-Hypnosis guide as it is live now (updated 19:33 UTC today, with the Imagery Rescripting '
+                      'pointer you approved in it, at the end of "Do These With a Clinician", and the subtitle\'s date '
+                      'moved to Nov 28), with the other two paragraphs that carry what went into your somatic and inner '
+                      'child guides, each where it would go. Long stretches with no card fold into a box that opens. '
+                      'These two are not in the post yet.'),
+                     ('Both read Human High, each in one window: the pointer to the two pain therapies, and the pointer '
+                      'to the therapies for staying with a feeling. Approve puts it in, in one edit of the post, no email.')]),
+}
 SHOW = [("What It's For, and Not For", 'Forget Left Brain/Right Brain'),
         ('Do These With a Clinician', 'Find a Hypnotist Who Fits'),
         ('Dissociating or Unreal?', 'Too Blissful or Diffuse?')]
@@ -116,8 +137,8 @@ CARD = {
         title="What It's For, and Not For: a pointer to the two pain therapies",
         what=('A paragraph of its own at the end of the section, after "Don\'t use self-hypnosis to: ... push symptoms down '
               'instead of getting medical attention ...": when the symptom is pain that has lasted months with no injury '
-              'or disease found, keep using self-hypnosis for it and look for one of the two talk therapies in your somatic '
-              'guide (linked), with your own sentence from the inner child guide on how they help. It carries "Pain That '
+              'or disease found, try one of the two talk therapies in your somatic guide (linked) besides self-hypnosis, '
+              'with your own sentence from the inner child guide on how they help. It carries "Pain That '
               'Won\'t Quit?" and the inner child guide\'s pointer to it.'),
         stays='Every paragraph of the section, and "Hypnosis Evidence" (that its evidence is strongest for pain).',
         deciding='Whether this section points to the two pain therapies, worded this way.',
@@ -128,8 +149,8 @@ CARD = {
         title='Too Analytical?: a pointer to Can\'t Stay With a Feeling?',
         what=('A paragraph of its own at the end of the section: analyzing a feeling instead of feeling it can follow you '
               'into therapy sessions, as explaining a feeling as soon as it comes up; if it keeps happening, ask whether '
-              'your therapist is trained in Intensive Short-Term Dynamic Psychotherapy, or look for someone who is; what '
-              'that therapist does, in your words from the somatic guide; and the section that has it and two other '
+              'your therapist is trained in Intensive Short-Term Dynamic Psychotherapy, or look for someone who is, because '
+              'of what that therapist does (as the somatic guide\'s section says it); and the section that has it and two other '
               'therapies (linked). It carries "Can\'t Stay With a Feeling?", live since this morning.'),
         stays='Every paragraph of the section and of "Dissociating or Unreal?" two headings up.',
         deciding='Whether this section points to the somatic guide\'s therapies for staying with feelings, worded this way.',
@@ -139,12 +160,13 @@ CARD = {
 
 def main():
     n, res_path = sys.argv[1], sys.argv[2]
+    pg = PAGES[sys.argv[3] if len(sys.argv) > 3 else '1']
     OUT.mkdir(exist_ok=True)
     drafts = json.loads((HERE / ('DRAFTS-%s.json' % n)).read_text(encoding='utf-8'))
     results = json.loads(pathlib.Path(res_path).read_text(encoding='utf-8'))
-    whole = (HERE / 'LIVE-HYPNOSIS-20261128.md').read_text(encoding='utf-8')
+    whole = (HERE / pg['whole']).read_text(encoding='utf-8')
     md = fold_show(whole, SHOW)
-    (OUT / 'ARTICLE-HYPNOSIS.md').write_text(md, encoding='utf-8')
+    (OUT / pg['article']).write_text(md, encoding='utf-8')
     bl = sr.blocks(md, whole=True)
     cards = []
     for d in drafts:
@@ -157,38 +179,36 @@ def main():
         card = {'id': d['id'], 'type': 'addition', 'advice': 'approve', 'approve_label': 'add it',
                 'title': c['title'], 'inserts': [{'before': before, 'kind': 'p', 'text': d['text'], 'seq': 0}],
                 'card_after': before - 1, 'what': c['what'],
-                'why': ('Four fresh readers read it against the ways you fix sentences, for need, fit and contradictions, '
-                        'and every mark was acted on before the check ([the reads](%s)). %s' % (
-                            BLOB + REL + 'reads/READ-4.md', r['why'])),
+                'why': (('Fresh readers read it against the ways you fix sentences, for need, fit and contradictions, '
+                         'and every mark was acted on before its check ([the last read](%s)). %s' % (
+                             BLOB + REL + 'reads/' + r['read'], r['why'])) if r.get('read') else
+                        ('Four fresh readers read it against the ways you fix sentences, for need, fit and contradictions, '
+                         'and every mark was acted on before the check ([the reads](%s)). %s' % (
+                             BLOB + REL + 'reads/READ-4.md', r['why']))),
                 'reading': r['reading'], 'tested': r['tested'], 'stays': c['stays'], 'deciding': c['deciding'],
                 'advice_note': r['advice'], 'ask_because': c['ask_because'],
                 'found_by': ('Fresh Fable reads against your fixes, for need, fit and contradictions; the check in your '
                              'Pangram account, 28 November'),
-                'receipt': [REL + 'receipts/v%s/%s-linked.receipt.json' % (n, d['id'])],
+                'receipt': [REL + 'receipts/v%s/%s-linked.receipt.json' % (r.get('v', n), d['id'])],
                 'after_quote': d['after']}
         if c.get('whose'):
             card['whose'] = c['whose']
         cards.append(card)
     review = {
-        'format': sr.FORMAT, 'review_id': 'hypnosis-carry-cards-20261128',
+        'format': sr.FORMAT, 'review_id': pg['review_id'],
         'title': 'Self-Hypnosis Guide, 28 November: the somatic and inner child additions, carried',
-        'intro': [('Your Self-Hypnosis guide as it is live (25 November), with what is ready of the paragraphs that carry '
-                   'what went into your somatic and inner child guides on 27 and 28 November, each where it would go. Long '
-                   'stretches with no card fold into a box that opens. Nothing here is in the post yet.'),
-                  ('One card now: the pointer to Imagery Rescripting, Human High. The other two, the pain therapies and '
-                   'the therapies for explaining feelings away, wait for Pangram: the account\'s monthly credits ran out '
-                   'this morning, with the pain pointer reading AI and the other not yet checked.')],
-        'git_file': REL + 'review/REVIEW-HYPNOSIS.html',
-        'article': {'file': REL + 'review/ARTICLE-HYPNOSIS.md', 'sha256': sha256(md)},
-        'whole': {'file': REL + 'LIVE-HYPNOSIS-20261128.md', 'sha256': sha256(whole)},
+        'intro': pg['intro'],
+        'git_file': REL + 'review/%s.html' % pg['name'],
+        'article': {'file': REL + 'review/' + pg['article'], 'sha256': sha256(md)},
+        'whole': {'file': REL + pg['whole'], 'sha256': sha256(whole)},
         'built': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),
         'links': {'guide': 'https://ibogaqueen.substack.com/p/guide-to-self-hypnosis-and-app-including',
-                  'guide_label': 'your live post', 'review': BLOB + REL + 'review/CARDS-HYPNOSIS.md'},
+                  'guide_label': 'your live post', 'review': BLOB + REL + 'review/' + pg['cards']},
         'types': {'addition': {'label': 'New paragraph', 'about': 'A paragraph the guide doesn\'t have yet, shown where it '
                                                                   'would go.'}},
         'suggestions': cards}
-    page(review, md, 'REVIEW-HYPNOSIS')
-    cards_md(review, OUT / 'CARDS-HYPNOSIS.md')
+    page(review, md, pg['name'])
+    cards_md(review, OUT / pg['cards'])
     print('ok')
     return 0
 
