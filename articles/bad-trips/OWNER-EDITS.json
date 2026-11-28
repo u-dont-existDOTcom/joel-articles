@@ -2126,11 +2126,11 @@
   {
    "id": "r63-teach-b173",
    "status": "applied",
-   "what": "his round-63 TEACH-B173 version of B173, whole (his check, Human High 84 in one window, 09e42ca2), with \"(the dried juice)\" from his comment where the extract paste is first named (Human High 87, bf3ae1f3) and \"Eating\" before \"a whole leaf\" after the section's second check (Human High 88, 9bae6cd1; humanize/h82-20261127/RESULTS.md)",
+   "what": "his round-63 TEACH-B173 version of B173, whole (his check, Human High 84 in one window, 09e42ca2), with \"(the dried juice)\" from his comment where the extract paste is first named (Human High 87, bf3ae1f3) and \"Eating\" before \"a whole leaf\" after the section's second check (Human High 88, 9bae6cd1; humanize/h82-20261127/RESULTS.md); then, turn 78, its first two sentences (mine, which he kept with his one word) joined with \", but\" (his way 8), every word of his version kept (Human High 89 by itself, 32220667; the section Human High 322 in one window, 1fcf0738; humanize/h84-20261128/apply_h84.py joins)",
    "joel": "2026-11-27 20:03 UTC: his round-63 export (articles/bad-trips/review/r63/ANSWERS-R63-20261127-2003.json), card TEACH-B173",
    "applied_by": "humanize/h82-20261127/apply_h82.py (and its \"fix\")",
    "must_contain_exact": [
-    "A tiny nibble can sometimes smooth psychedelic nausea and even smooth the trip without ending it.",
+    "but a tiny nibble can sometimes smooth psychedelic nausea and even smooth the trip without ending it.",
     "For nausea I'd try 200mg of leaf at a time, or 10mg of the extract paste (the dried juice).",
     "But it takes only a little more than a nibble to end the trip, so I use it for nausea only when the person is okay with their trip possibly ending."
    ],
@@ -2168,12 +2168,19 @@
   },
   {
    "id": "r63-no-sale",
-   "status": "pending",
-   "what": "his round-63 wish that the guide not say he sells the plant, still not applied in two places (found in turn 75): B212 \"I include it because most people don't have access to *Ipomoea pes-caprae*, although I supply it.\" and B171 \"... since none of the many relatives and cousins I tried worked the same way, though as far as I know nobody else sells it.\" Each clause comes out; r63-where-to-find's must_not_contain (\"I sell\", \"sold by me\") matched neither wording, a string test standing in for his meaning (lesson bad-trips-2026-11-27m)",
+   "status": "applied",
+   "what": "his round-63 wish that the guide not say he sells the plant, applied in turn 78 in the two places turn 75 found it still said so: B171 without \"though as far as I know nobody else sells it\" (and \"still\", which answered it), its last sentence in his words for where (\"People can find it growing in some places, under names like railroad vine.\"; try 5, Human High 59 by itself, 6d32671e), and B212 without \"although I supply it\" (B211 and B212 try 3, Human High 93 in one window, 6c29346c). r63-where-to-find's must_not_contain (\"I sell\", \"sold by me\") had matched neither wording, a string test standing in for his meaning (lesson bad-trips-2026-11-27m); these strings are the two clauses he meant",
    "joel": "2026-11-27 20:03 UTC: his round-63 export, card TEACH-B173's comment: \"i don't necessarily want to say i sell it in this guide since then it looks like a sales pitch, altho nobody is selling it other than me\"",
-   "applied_by": "",
-   "must_contain_exact": [],
-   "must_not_contain": []
+   "applied_by": "humanize/h84-20261128/apply_h84.py",
+   "must_contain_exact": [
+    "People can find it growing in some places, under names like railroad vine."
+   ],
+   "must_not_contain": [
+    "although I supply it",
+    "nobody else sells it",
+    "nobody is selling it",
+    "I supply it"
+   ]
   }
  ]
 }
