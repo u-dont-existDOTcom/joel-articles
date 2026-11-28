@@ -150,3 +150,25 @@ if __name__ == '__main__':
     for k, v in TESTS7.items():
         (HERE / ('TEST-%s.txt' % k)).write_text(v + '\n', encoding='utf-8')
         print(k, len(v.split()), 'words', v.count('\n\n') + 1, 'blocks')
+
+# After batch h85e: the Shungite section (7bd5b77e) read AI in most windows after B190, though each paragraph read High by
+# itself. Its paragraphs by his ways, the AI High windows first: B196's "I include that because it suggested ..." and B197's
+# "The mistake suggested that ..." (meta lines a model adds), B197's short statements joined, its warning said as what to
+# do; B192's definition of "aged" said plainly. Every fact and both warnings kept (don't inhale ozone; shungite only washed).
+B192_T1 = ('What I usually use is the water part: water ozonated with activated charcoal in it, or with ordinary rock charcoal, '
+           'then left to sit until the charcoal has settled to the bottom. By aged I mean the ozonating is over and the leftover '
+           'ozone has gone out of the water.')
+B196_T1 = ("I've even watched the water calm a crying baby through touch alone, with no ozone gas around, only the water, which "
+           "made me think the relaxing effect isn't only an adult's expectation or the psychedelic context.")
+B197_T1 = ('Earlier in my experiments, **I made the mistake of directly smelling ozone gas** while tripping, and it made the '
+           "trip more intense and mentally alarming. DMSO didn't help with that, but the aged ozonated-charcoal water helped "
+           "fast. So don't inhale ozone, and if DMSO doesn't help, try the water, or the other way around, since the two seem "
+           'to work on different kinds of overload.')
+SEC_SH2 = _page(_ids[_ids.index('B189'):_ids.index('B198') + 1], {'B192': B192_T1, 'B194': B194_T2, 'B195': B195_T1,
+                                                                  'B196': B196_T1, 'B197': B197_T1})
+TESTS8 = {'t1-sh-b192-b193': B192_T1 + '\n\n' + B['B193'], 't1-sh-b196-b197': B196_T1 + '\n\n' + B197_T1, 'sec2-shungite': SEC_SH2}
+
+if __name__ == '__main__':
+    for k, v in TESTS8.items():
+        (HERE / ('TEST-%s.txt' % k)).write_text(v + '\n', encoding='utf-8')
+        print(k, len(v.split()), 'words')
