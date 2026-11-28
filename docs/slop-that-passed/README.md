@@ -18,7 +18,8 @@ add" only for the fact or story itself; whatever else it fixed is a fault the ed
 High, in one window, three times: [2026-11-07](https://www.pangram.com/history/dd569cb2-3b4c-4f43-bebe-d9043481e166),
 [2026-11-23](https://www.pangram.com/history/ec654e49-002c-49c2-9390-b49bbc0a0af6) and
 [2026-11-24](https://www.pangram.com/history/8d300648-e283-4b37-842c-ff05f7caeaf5). The version he rewrote changed a
-few sentences after that and wasn't checked itself. He rewrote all of it. What it lacked, in our reading:
+few sentences after that and wasn't checked itself. He rewrote all of it. What it lacked, in our reading, which he
+confirmed (2026-11-28 18:52 UTC: "your reading of romance rewrite is right"):
 
 - **his point**: ask people you trust about a new partner, early, because it gets harder to hear them the longer you
   wait. The section never said it;
@@ -46,6 +47,21 @@ In 7 of the 13 his fact came with a wording fix that the tag hid. The faults tha
 - in cautions, a hedge the evidence doesn't back, the conditions before the consequence, "it's fine to" for an
   instruction, a risk with no reason given;
 - emphasis added to sound human ("or you just stop caring"), taken for his voice.
+
+**3. A gray area he named (2026-11-28 18:52 UTC).** "when i look at the inner child therapy guide i see a lot of stuff
+that looks like ai wrote it still, like it lacks character, it's in there to tick some boxes, handle edge cases, etc
+as a formality almost, which i don't like but i also don't necessarily know what to do about it". A kind of its own:
+**box-ticking**, a passage there to cover a case or a caveat as a formality, with nothing of the writer in it, which
+can read Human High. Passages of this kind go in the record as they are found, with the article and why each reads
+that way. His plan: "we can practice working on making generic prose sound more human without adding actual lived
+experiences at some point after you have collected enough samples (or i guess categorized the ones you have)".
+
+**How the edits he made before this record are found.** He asked (2026-11-28 18:52 UTC) whether the many sections he
+replaced after they read Human High can still be found. They can, wherever both versions are in Git: his versions on
+the marking pages (each answer holds the text he replaced), the masters he edited, and his published posts against
+the last version a lane gave him; for each, the Pangram records say whether the version he replaced had read Human
+High in every window. That search is promise 29 in the bad trips lane's
+[PROMISES.md](../../articles/bad-trips/PROMISES.md), after the bad trips guide.
 
 **What the record can't show yet.** Of the 111 fixes of his collected on 2026-11-12
 (`articles/bad-trips/humanize/h46-20261112/his-fixes/PAIRS.json`), only 6 had their version checked in Pangram as it
