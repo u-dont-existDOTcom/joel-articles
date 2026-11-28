@@ -3081,6 +3081,43 @@
     }
    ],
    "recorded_utc": "2026-11-28T18:52Z"
+  },
+  {
+   "turn": "2026-11-28T21:36Z",
+   "lines_of_work": [
+    "his second Pangram API key, for when the first runs out",
+    "the credits plan",
+    "bad trips guide"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "6 items in suggested-fixes/joel-articles/ (UDA at 3fce032, unchanged), all six in docs/suggested-fixes-ledger.md; none new"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "since turn 78's push: pull requests 587 (this lane's, merged), 588 (somatic) and 589 (romance), both merged, neither touching this lane's files; no new issues, comments or reviews; his replies on the rule tree's view: none (db_list of replies, empty)"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "HANDOFF-bad-trips.md, OWNER-QUESTIONS.md, PROMISES.md: last changed by this lane's turn 78; no edits by others"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "no queued notifications"
+    }
+   ],
+   "items": [
+    {
+     "item": "His message of 21:36 UTC: two Pangram API keys with credits; use the current one, then switch to the second when it runs out",
+     "outcome": "this turn: the API tool switches keys by itself on HTTP 402 (no credits), the second key's path kept on his laptop, not in the public repository; then the credits plan"
+    }
+   ],
+   "recorded_utc": "2026-11-28T21:38Z"
   }
  ]
 }
