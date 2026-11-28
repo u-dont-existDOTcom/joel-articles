@@ -41,3 +41,27 @@ his answer of 09:44 UTC).
 
 `articles/BUILT-ON.json`: the Self-Hypnosis guide is built on both guides; he asked to carry the five changes into it
 ("yes i want to carry changes into self hypnhosis guide also once we're done"), recorded under each edge.
+
+## The two slips, fixed (turn of 19:24 UTC)
+
+His answers on the sense cards ([../answers/ANSWERS-SENSE-20261128-1924.json](../answers/ANSWERS-SENSE-20261128-1924.json),
+exported 19:24 UTC): SR-A2 and SR-A3 **approved**, no comments. Both had been checked first, the paragraph as it would read
+([SR-A2, Human High, 86 words](https://www.pangram.com/history/0a180b99-cd81-482a-9511-43076442c3d4);
+[SR-A3, Human High, 70 words](https://www.pangram.com/history/e44b7799-c051-49fb-9bcd-0a511ac91399);
+[../pangram/RESULTS-add1128-1.json](../pangram/RESULTS-add1128-1.json)).
+
+| Card | Where | Before | After |
+|---|---|---|---|
+| SR-A2 | "Imagery Rescripting", paragraph 1 | "Instead of EMDR's mechanical approach. The Imagery Rescripting therapist is there with you ..." | "Instead of EMDR's mechanical approach, the Imagery Rescripting therapist is there with you ..." |
+| SR-A3 | "Pain That Won't Quit?", paragraph 5 | "I'd start with the second, and otherwise with the first." | "I'd start with EAET, and otherwise with PRT." |
+
+How: two text replacements in the post's editor (each found once, the paragraph's text checked against the card before
+dispatch), the title's date already "(Nov 28, 2026)", Update with the guarded update (a dry run first; the one box,
+"Schedule time to publish", unticked). No email went.
+
+The live post after it, fetched through his laptop ([LIVE-SOMATIC-POST-20261128b.json](LIVE-SOMATIC-POST-20261128b.json);
+as Markdown, [LIVE-SOMATIC-20261128b.md](LIVE-SOMATIC-20261128b.md), by [live_md.py](live_md.py) with the suffix "b"):
+updated on Substack 19:30:17 UTC, `email_sent_at` empty; the body differs from the morning's fetch by exactly these two
+changes, each the approved paragraph word for word. 37 sections (`articles/somatic-therapies/LIVE-SECTIONS.json`);
+`tools/humanization/depends.py check`: 0 changed. `articles/BUILT-ON.json`: nothing to carry into the Self-Hypnosis guide
+(its pointers quote neither sentence).
