@@ -46,24 +46,56 @@ with his words still lets one through.
 The protocol is pangram-humanization-lab's (`src/pangram_lab/pangram4.py`, proven 2026-08-12): x-api-key, an
 explicit model, a version check, no automatic POST retry, the task id checkpointed before polling, and a cache
 keyed on the text's bytes.
+
+Two keys (Joel, 2026-11-28 21:36 UTC: "i have two pangram api keys, both have credits, so use the one you have now and then
+when that runs out you switch to" the second). The key files are tried in order: --key-file PATH (repeatable), else the
+lines of --key-files-from FILE (blank lines and # comments skipped), else PANGRAM_KEY_FILES (paths joined by the system's
+path separator), else PANGRAM_KEY_FILE or the old default. A POST answered HTTP 402 (no credits; nothing was created)
+moves to the next key and sends the same text again with it, once per key; a task is polled with the key that posted it
+(its checkpoint names the key's number). Results say which key by number ("key": 2), never its file or its value. The
+second key's path stays on his laptop (a --key-files-from file there), since this repository is public.
 """
 import argparse, datetime, hashlib, json, os, pathlib, sys, time, urllib.error, urllib.request
 
 BASE = 'https://text.external-api.pangram.com'
 MODEL = 'pangram-4'
 KEY_FILE = os.environ.get('PANGRAM_KEY_FILE', '/mnt/hdd/storage/joel/SSD-offload/Documents/api keys/pangram.txt')
+KEY_FILES = [p for p in os.environ.get('PANGRAM_KEY_FILES', '').split(os.pathsep) if p.strip()] or [KEY_FILE]
+KEY_I = 0   # the key in use: an index into KEY_FILES
 
 
-def key():
-    k = pathlib.Path(KEY_FILE).read_text(encoding='utf-8').strip()
+def key_files_from(path):
+    """The key files listed in PATH, one a line, blank lines and # comments skipped."""
+    out = []
+    for line in pathlib.Path(path).expanduser().read_text(encoding='utf-8').splitlines():
+        line = line.strip()
+        if line and not line.startswith('#'):
+            out.append(line)
+    if not out:
+        sys.exit('%s lists no key files' % path)
+    return out
+
+
+def key(i=None):
+    k = pathlib.Path(KEY_FILES[KEY_I if i is None else i]).expanduser().read_text(encoding='utf-8').strip()
     if not k:
-        sys.exit('pangram key file is empty')
+        sys.exit('pangram key file %d of %d is empty' % ((KEY_I if i is None else i) + 1, len(KEY_FILES)))
     return k
 
 
-def request(method, url, body=None, timeout=60):
+def next_key(why):
+    """Move to the next key file, saying so on stderr; False when there is none."""
+    global KEY_I
+    if KEY_I + 1 >= len(KEY_FILES):
+        return False
+    KEY_I += 1
+    print('NOTE: key %d of %d %s; switching to key %d' % (KEY_I, len(KEY_FILES), why, KEY_I + 1), file=sys.stderr, flush=True)
+    return True
+
+
+def request(method, url, body=None, timeout=60, key_i=None):
     data = json.dumps(body, ensure_ascii=False).encode('utf-8') if body is not None else None
-    headers = {'x-api-key': key(), 'Accept': 'application/json'}
+    headers = {'x-api-key': key(key_i), 'Accept': 'application/json'}
     if body is not None:
         headers['Content-Type'] = 'application/json'
     req = urllib.request.Request(url, data=data, headers=headers, method=method)
@@ -80,18 +112,22 @@ def request(method, url, body=None, timeout=60):
 
 
 def probe():
-    status, obj = request('GET', BASE + '/task/00000000-0000-0000-0000-000000000000')
-    meaning = {200: 'key accepted', 403: 'key accepted (task not ours)', 404: 'key accepted (no such task)',
-               401: 'KEY REJECTED', 402: 'NO CREDITS'}.get(status, 'unexpected')
-    print(json.dumps({'probe_http': status, 'meaning': meaning}))
-    return status in (200, 403, 404)
+    """Each key in order: accepted, rejected or out of credits (a GET of no task, which costs nothing)."""
+    ok = True
+    for i in range(len(KEY_FILES)):
+        status, obj = request('GET', BASE + '/task/00000000-0000-0000-0000-000000000000', key_i=i)
+        meaning = {200: 'key accepted', 403: 'key accepted (task not ours)', 404: 'key accepted (no such task)',
+                   401: 'KEY REJECTED', 402: 'NO CREDITS'}.get(status, 'unexpected')
+        print(json.dumps({'key': i + 1, 'of': len(KEY_FILES), 'probe_http': status, 'meaning': meaning}))
+        ok = ok and status in (200, 403, 404)
+    return ok
 
 
-def poll(task_id, timeout=300):
+def poll(task_id, timeout=300, key_i=None):
     end = time.monotonic() + timeout
     delay = 1.0
     while True:
-        status, obj = request('GET', '%s/task/%s' % (BASE, task_id))
+        status, obj = request('GET', '%s/task/%s' % (BASE, task_id), key_i=key_i)
         if status in (429, 500, 502, 503, 504):
             time.sleep(delay); delay = min(8.0, delay * 2)
         elif status != 200:
@@ -164,39 +200,52 @@ def check(texts_path, outdir, names=None, expect=None, show_windows=False, publi
         sha = hashlib.sha256(text.encode('utf-8')).hexdigest()
         done, pending, ambiguous = cache / (sha + '.json'), cache / (sha + '.pending.json'), cache / (sha + '.ambiguous.json')
         source = 'cache'
+        used = None
         if done.exists():
-            result = json.loads(done.read_text(encoding='utf-8'))['result']
+            saved = json.loads(done.read_text(encoding='utf-8'))
+            result, used = saved['result'], (int(saved['key']) - 1 if saved.get('key') else None)
         else:
             if ambiguous.exists():
                 sys.exit('%s: an earlier POST for this text ended ambiguously (%s); check the account before any new POST' % (name, ambiguous))
             if pending.exists():
-                task_id = json.loads(pending.read_text(encoding='utf-8'))['task_id']; source = 'resumed'
+                pend = json.loads(pending.read_text(encoding='utf-8'))
+                task_id, used = pend['task_id'], int(pend.get('key', 1)) - 1; source = 'resumed'
             else:
-                try:
-                    status, obj = request('POST', BASE + '/task', {'text': text, 'public_dashboard_link': bool(public), 'model': MODEL})
-                except (OSError, urllib.error.URLError) as e:
-                    ambiguous.write_text(json.dumps({'name': name, 'error': str(e)}), encoding='utf-8')
-                    sys.exit('%s: POST failed ambiguously (%s); not retried' % (name, e))
+                while True:
+                    try:
+                        status, obj = request('POST', BASE + '/task', {'text': text, 'public_dashboard_link': bool(public), 'model': MODEL})
+                    except (OSError, urllib.error.URLError) as e:
+                        ambiguous.write_text(json.dumps({'name': name, 'error': str(e)}), encoding='utf-8')
+                        sys.exit('%s: POST failed ambiguously (%s); not retried' % (name, e))
+                    if status == 402 and next_key('has no credits left (HTTP 402, nothing created)'):
+                        continue   # 402 creates no task, so the same text goes again with the next key
+                    break
                 if status in (429, 500, 502, 503, 504):
                     ambiguous.write_text(json.dumps({'name': name, 'http': status, 'body': obj}), encoding='utf-8')
                     sys.exit('%s: POST HTTP %s; not retried' % (name, status))
+                if status == 402:
+                    sys.exit('%s: POST HTTP 402: no credits left on key %d of %d, the last one; nothing was created'
+                             % (name, KEY_I + 1, len(KEY_FILES)))
                 if status != 200 or not obj.get('task_id'):
                     sys.exit('%s: POST HTTP %s: %s' % (name, status, obj))
-                task_id = obj['task_id']; source = 'new'
-                pending.write_text(json.dumps({'name': name, 'task_id': task_id, 'model': MODEL,
+                task_id, used = obj['task_id'], KEY_I; source = 'new'
+                pending.write_text(json.dumps({'name': name, 'task_id': task_id, 'model': MODEL, 'key': used + 1,
                                                'dashboard_link': obj.get('dashboard_link')}), encoding='utf-8')
-            result = poll(task_id)
+            result = poll(task_id, key_i=used)
             if not result.get('dashboard_link'):  # the link may come with the POST's answer rather than the result
                 link = json.loads(pending.read_text(encoding='utf-8')).get('dashboard_link')
                 if link:
                     result['dashboard_link'] = link
-            done.write_text(json.dumps({'name': name, 'task_id': task_id, 'result': result}, ensure_ascii=False), encoding='utf-8')
+            done.write_text(json.dumps({'name': name, 'task_id': task_id, 'key': used + 1, 'result': result}, ensure_ascii=False),
+                            encoding='utf-8')
             pending.unlink()
         line = {'name': name, 'sha256': sha, 'words': len(text.split()), 'headline': result.get('headline'),
                 'prediction_short': result.get('prediction_short'), 'fraction_ai': result.get('fraction_ai'),
                 'fraction_ai_assisted': result.get('fraction_ai_assisted'), 'fraction_human': result.get('fraction_human'),
                 'version': result.get('version'), 'source': source, 'dashboard_link': result.get('dashboard_link'),
                 'utc': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')}
+        if used is not None:
+            line['key'] = used + 1
         with open(out / 'results.jsonl', 'a', encoding='utf-8') as f:
             f.write(json.dumps(line, ensure_ascii=False) + '\n')
         if show_windows:
@@ -211,7 +260,7 @@ def check(texts_path, outdir, names=None, expect=None, show_windows=False, publi
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest='cmd', required=True)
-    sub.add_parser('probe')
+    pr = sub.add_parser('probe')
     c = sub.add_parser('check'); c.add_argument('texts'); c.add_argument('outdir'); c.add_argument('--names')
     c.add_argument('--expect', help='stop after a result of another version (it is saved first)')
     c.add_argument('--windows', action='store_true', help="add each result's windows to its printed line")
@@ -221,7 +270,14 @@ def main():
                    "only warns")
     c.add_argument('--article-words', type=int, help="the article's length in words, so half an article can be told; "
                    "without it a text over 3,000 words is refused and one over six paragraphs or 1,200 words warns")
+    for sp in (pr, c):
+        sp.add_argument('--key-file', action='append', default=[], help='a key file to use, in order (repeatable); the next '
+                        'one is used when a POST is answered HTTP 402 (no credits)')
+        sp.add_argument('--key-files-from', help='a file listing the key files in order, one a line (kept on his laptop)')
     a = ap.parse_args()
+    global KEY_FILES, KEY_I
+    if a.key_file or a.key_files_from:
+        KEY_FILES, KEY_I = (list(a.key_file) or key_files_from(a.key_files_from)), 0
     if a.cmd == 'probe':
         sys.exit(0 if probe() else 1)
     check(a.texts, a.outdir, a.names.split(',') if a.names else None, a.expect, a.windows, a.public, a.paid_ok, a.article_words)
