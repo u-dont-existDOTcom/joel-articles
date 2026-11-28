@@ -124,11 +124,11 @@
         "how_found": "the deck itself; on 2026-11-24 a fresh reader read all 95 cards of v0.5.4 against the article (articles/romance/humanize/fix-20261107/r42/game-audit/AUDIT.json), and every card's section names were compared with the article's headings"
       },
       "last_brought_in_line": {
-        "what": "v0.9.1, built 2026-11-26 against the article as fixed through r41 (nothing in the article has changed since): the one-person label screen led by its question (r46), on top of v0.9.0, the game for one person (95 cards with one-person text), and v0.8.1 (\"Why this card?\" kept on 5 cards whose question needs it), v0.8.0 (27 Warm cards and 92 plainer lines), v0.7.x and v0.6.0; a candidate until he approves it (articles/romance/humanize/fix-20261107/r40/CARD-GAME.md, r45/README.md, r46/README.md)",
-        "live": "v0.5.4 is what his site serves until a version is approved, vendored into the innerself site and deployed"
+        "what": "v0.10.1 (2026-11-28: one centred column on a wide window), on top of v0.10.0 (players write, reword or hide cards) and v0.9.3; the cards were built against the article as fixed through r41 and read against it on 2026-11-24 (r42 game-audit). The article's headings changed on 2026-11-28 (his contents picks, live at 18:54 UTC): of the five cards that show their \"Article source\" line, one (conflict-06) names two headings as they were (articles/romance/humanize/fix-20261107/r40/CARD-GAME.md)",
+        "live": "v0.10.1 since 2026-11-28 19:45 UTC (innerself 85b3706, Coolify deployment rjgvplhybissh1ebnnwnergg), approved by him at 19:21 UTC (\"app looks good you can release it\"); the rollback point is innerself 6e345a9 (v0.10.0)"
       },
       "how_changes_carry": "it is a game, so Pangram's rules don't apply: when the article gains or changes a point, a renamed section or a cut line, the cards that draw on it are checked; new or changed card texts go to him to approve; a new version is then built by the love-honestly repository's rule (versions/<version>/) and deployed only with his OK",
-      "next": "his word on v0.9.1 and the evidence step; after that, each romance turn that changes the article checks the cards that name the changed section, and a new card gets one-person text or a reason to be left out for one person"
+      "next": "the next card version renames conflict-06's shown source (\"Should You Date at All?; The Relationship as Crucible\"); when the reordered contents go live (after his whole-post check), the shown source lines are checked again (the one renamed heading, \"Psychedelics & Other Tools\" to \"Psychedelics for Couples\", is named by no card); each romance turn that changes the article checks the cards that name the changed section, and a new card gets one-person text or a reason to be left out for one person"
     }
   ]
 }
