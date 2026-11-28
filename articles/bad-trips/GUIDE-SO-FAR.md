@@ -231,13 +231,13 @@ Those trips are what the remedies below are for, and the shadow work further dow
 
 ## Remedies Needing Caution
 
-[Humic acid](http://humicacid.u-dont-exist.com/) *when eaten*, can produce a hyperintelligent state for me. From the outside that may look manic, and it could destabilize somebody prone to mania or without meditation training. I wouldn't use it casually during a bad trip. Smelling it does not produce that hyperintelligent state but does feel relaxing and very beneficial for brain health, so I'd start with that.
+[Humic acid](http://humicacid.u-dont-exist.com/) *when eaten* can put me in a hyperintelligent state, which from the outside may look manic, and it could destabilize somebody prone to mania or without meditation training, so I wouldn't eat it casually during a bad trip. Smelling it doesn't make me hyperintelligent, though, and it feels relaxing and very good for brain health, so I'd start with that.
 
-[Cinnamon](http://cinnamon.u-dont-exist.com/) can produce an intense "brain surgery" or "brain scraping" effect, especially the first time it combines with an ayahuasca-like state. That may be therapeutic in the right context, but it is not a casual rescue tool.
+[Cinnamon](http://cinnamon.u-dont-exist.com/) can feel like intense "brain surgery" or "brain scraping", especially the first time you take it while on ayahuasca or something like it. That can be therapeutic in the right setting, but I wouldn't reach for it casually when a trip goes bad.
 
-I would also be extremely careful with *Acacia confusa* eaten with *Mimosa hostilis*. For me, that combination produced hellishly intense psychosis-like and autism-like states before transforming into a week of extraordinary creativity and joy. The later benefit did not make the crisis recommendable.
+I would also be extremely careful with *Acacia confusa* eaten with *Mimosa hostilis*. For me, that combination brought on hellishly intense psychosis-like and autism-like states before it turned into a week of extraordinary creativity and joy, but I still wouldn't recommend going through that crisis to get there.
 
-[Iboga](http://iboga.u-dont-exist.com/)--especially male iboga--potentiates many drugs and can be dangerous. A low amount combined well for me; doubling it became dangerously intense. I include that only as a warning.
+[Iboga](http://iboga.u-dont-exist.com/)--especially male iboga--makes many drugs stronger and can be dangerous. A low amount combined well for me, but doubling it got dangerously intense.
 
 ---
 
@@ -374,9 +374,9 @@ What I usually use is the water portion: water ozonated in contact with activate
 
 That water doesn't fix the gut the way zeolite does.
 
-Aged ozonated-charcoal water acts more on the crazy or excessively intense mental feeling: too much psychedelic energy, the wrong environment, anxiety, high EMF, or a generally overloaded mind. It can shift "too much" into calm release without necessarily aborting the trip.
+It acts more on the mind, for the crazy or overly intense feeling that comes from too much psychedelic energy, the wrong environment, anxiety, high EMF, or a mind that's just overloaded, and it can calm that feeling down without necessarily ending the trip.
 
-Zeolite usually feels subtle to sober people. Aged ozonated-charcoal water does not. Most people I have given it to find it relaxing even while sober, whether they smell it, touch it, or drink the water portion.
+Most sober people barely feel zeolite, but most people I have given this water to find it relaxing even while sober, whether they smell it, touch it, or drink the water portion.
 
 I have even watched the water calm a crying baby through touch alone. No ozone gas was present, only the water. I include that because it suggested the relaxing effect was not only adult expectation or psychedelic context.
 
