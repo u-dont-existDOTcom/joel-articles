@@ -406,13 +406,23 @@ Headings and the table of contents, read the way a reader scans them.
 - **Record:** 2026-11-28, audit card C16, approved; then 2026-11-28, his answers on the open questions (15:23 UTC): approved (reader tests only when he asks).
 
 #### R-text-under-link-heading | Text under a link heading gets a heading of its own in a contents proposal
-- **Rule:** In a contents run, read what sits under each heading that is a link. Where text does, the proposal gives that text a heading of its own, keeps the link as a heading above it or as a plain line, and the readers test it; the heading goes on his picks page like every other, since headings are his to pick.
-- **Checked by:** the readers' test of the contents.
+- **Rule:** In a contents run, read what sits under each heading that is a link. Where text does, the proposal gives that text a heading of its own, keeps the link as a heading above it or as a plain line, and the readers test it. On his picks page the new heading is a row of its own (or, while the page can't show a new row, a question with the outline shown), never a choice in the link heading's row: every choice in a row is a name for that same heading.
+- **Why:** Joel, 2026-11-28, typed into the card-game heading's own-words box: "why would you propose \"who this guide is for\" when it's the couple's card game link?"
+- **Checked by:** the readers' test of the contents; judgment on the page.
 - **Stages:** sense, show
 - **Links:** builds on R-headings-answer-reader; goes with R-contents-order
-- **Replaces:** lesson romance-2026-11-28a
+- **Replaces:** lessons romance-2026-11-28a and c
 - **Status:** active
-- **Record:** 2026-11-28, lesson romance-2026-11-28a: the romance lane's own lesson from its readers (0 of 10 found the opening under the card-game link heading; 12 of 12 with a heading of its own), not from his words; his were "fix the ToC". One post so far.
+- **Record:** 2026-11-28, lesson romance-2026-11-28a: the romance lane's own lesson from its readers (0 of 10 found the opening under the card-game link heading; 12 of 12 with a heading of its own), not from his words; his were "fix the ToC". One post so far. Then lesson romance-2026-11-28c, from his answer of 18:04 UTC: the page had offered the new heading as a choice in the link's row, which read as renaming his link.
+
+#### R-heading-known-phrase | Where readers find a heading vague or jargon, name the missing piece with a phrase they know
+- **Rule:** Where a reader marks a heading as jargon or as not saying what's under it, and the mark holds up when judged (a lead, R-flags-are-leads), the proposal offers a phrase readers already know that names the missing piece (an idiom, a stage people name, the section's own claim), in his playful register, beside his own coinage on the picks page; his coinage stays in his text, and stays the pick where it fits.
+- **Checked by:** judgment; the next contents run compares a namer's picks with his.
+- **Stages:** sense, show
+- **Links:** builds on R-headings-answer-reader; goes with R-text-under-link-heading; goes with R-flags-are-leads
+- **Replaces:** lesson romance-2026-11-28d
+- **Status:** open question
+- **Record:** 2026-11-28, lesson romance-2026-11-28d: the romance lane's reading of his heading picks (saved 18:04 UTC), not his words; he gave no reasons. Where readers had flagged a heading, he chose "Rose-Colored Glasses" over his "Anti-PTSD", "Twin Flames Demystified" over "De-ontologizing", "Begin at Puppy Love" over "The Missing Middle", "The Pre-Nut Clarity Window", "Confer With Friends First", "Fantasy Requires Safety" and "Settling for Monk Mode" over the proposal's flat names. Not yet tested. The rules check flagged that his reason isn't known (medium): asked him in the turn's reply whether that is why he picked them; until he answers, the rule only adds the known phrase as a choice and keeps his coinage where it fits.
 
 #### R-anchor-links | Links to sections are catalogued and fixed when a heading changes
 - **Rule:** Every link to a section of an article is catalogued, so a heading change fixes its links with no effort. A mention of a section links to it.

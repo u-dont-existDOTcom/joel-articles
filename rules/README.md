@@ -2,21 +2,19 @@
 
 Every rule the editor follows on Joel's articles, once, in a branch named for what it protects: the reader first, his words next, passing Pangram after those (hacks last), then working with Joel and how the lanes work. Where an older file says otherwise, this tree wins (AGENTS.md). Why this shape: [BRAINSTORM.md](BRAINSTORM.md).
 
-**The human view** (the tree, a map of the links, and what every term means): https://claude.ai/artifact/RPYerG1RZ1iNwECeaBTSZk
-
-The source is [TREE.md](TREE.md); `python3 rules/build_tree.py` checks it and writes this page, [tree.json](tree.json) and the view. Built 2026-11-28 15:41 UTC; checks: [CHECKS.md](CHECKS.md).
+The source is [TREE.md](TREE.md); `python3 rules/build_tree.py` checks it and writes this page, [tree.json](tree.json) and the view. Built 2026-11-28 19:05 UTC; checks: [CHECKS.md](CHECKS.md).
 
 ```mermaid
 flowchart LR
   T(("The rules"))
-  T --> B1["1 For the reader (73)"]
+  T --> B1["1 For the reader (74)"]
   B1 --> G1_1["1.1 Make sense (12)"]
   B1 --> G1_2["1.2 Say it once (4)"]
   B1 --> G1_3["1.3 Lists (3)"]
   B1 --> G1_4["1.4 Cautions and safety (4)"]
   B1 --> G1_5["1.5 Evidence and sources (5)"]
   B1 --> G1_6["1.6 Voice (6)"]
-  B1 --> G1_7["1.7 Headings and contents (5)"]
+  B1 --> G1_7["1.7 Headings and contents (6)"]
   B1 --> G1_8["1.8 How his fixes differ from my drafts (34)"]
   T --> B2["2 His words and meaning (13)"]
   B2 --> G2_1["2.1 Whose words (3)"]
@@ -102,6 +100,7 @@ Rules that make an article easy and worthwhile to read; they come before anythin
 - [No two headings say the same thing, and twins are a sign to look at their sections](TREE.md#r-no-twin-headings--no-two-headings-say-the-same-thing-and-twins-are-a-sign-to-look-at-their-sections)
 - [Sort the contents with his reasons, and show him the whole order once](TREE.md#r-contents-order--sort-the-contents-with-his-reasons-and-show-him-the-whole-order-once)
 - [Text under a link heading gets a heading of its own in a contents proposal](TREE.md#r-text-under-link-heading--text-under-a-link-heading-gets-a-heading-of-its-own-in-a-contents-proposal)
+- [Where readers find a heading vague or jargon, name the missing piece with a phrase they know](TREE.md#r-heading-known-phrase--where-readers-find-a-heading-vague-or-jargon-name-the-missing-piece-with-a-phrase-they-know) *(open question)*
 - [Links to sections are catalogued and fixed when a heading changes](TREE.md#r-anchor-links--links-to-sections-are-catalogued-and-fixed-when-a-heading-changes)
 
 ### 1.8 How his fixes differ from my drafts

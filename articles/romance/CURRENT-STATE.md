@@ -378,19 +378,37 @@ with his OK and no email.
   https://claude.ai/artifact/Fd4WAALfy9nJurVLZSBRS4 (database declared; `RESULTS.md` is its record). A test copy of the
   page sits in his artifacts (could not be opened signed in from here); his to delete.
 
+- 2026-11-28 (18:43 UTC, `experiments/toc-20261128/apply/`): his picks and answers (saved 18:04 UTC,
+  `experiments/toc-20261128/answers/JOEL-20261128-1804.json`). In the post at 18:54 UTC with no email (phase 1, no body
+  words changed): his 71 headings (his own words for 15, two of them fixed to his title-case rule: "Begin at Puppy
+  Love", "Babies Growing Up Again"), the levels raised (question 2), "Who This Guide Is For" over the opening (question
+  1 (a)) and "Exclusive or Poly?" (question 4), the 10 section links on their new anchors and one new link on his own
+  sentence in "Confer With Friends First" (to "Keep a Life of Your Own"), his curly quotes of today straightened. The
+  live post read back: 73 headings, 73 anchors, all 11 links land, no curly quote. His own edits of the day, found in the
+  capture: question 3 done by him (the casual-sex answer moved to the end of its section, the college-friend paragraph
+  into "Situationships"), his rewrite of "Things get tricky fast" (issue 584), "Robes are a cool disguise" (recorded in
+  `docs/slop-that-passed/`), "situationshit", "(like uh, their exes)", "a destined match like this:" with its embed, the
+  Loveyhuasca link. Phase 2 (moves and words) is in the two temporary drafts for his whole-post check: "Begin at Puppy
+  Love" first under "Starting on the Right Foot" (question 5), the crisis paragraph at the end of "Should You Leave?"
+  (question 6), "Slow & steady may win the race, but turtles have problems too!" as the first line of "What if the Sex
+  Is Bad?" (question 7), and the three sentences that name a renamed heading. Both drafts' secret links render the built
+  halves exactly (205 and 174 paragraphs). His question "do you see sections that should be moved?":
+  `experiments/toc-20261128/apply/REORDER-PROPOSAL.md`, five moves with reasons and picks. The game: v0.10.1 candidate
+  for his wide-window screenshots (love-honestly pull request 4).
+
 ## Next step
 
-His picks on the contents page (https://claude.ai/artifact/Fd4WAALfy9nJurVLZSBRS4). Then: each pick through
-`section_links.py rename SECTION-LINKS.json ... --write` (7 links follow the final proposal's renames, one with new
-words: the last sentence of "Different levels in different domains can be complementary"), his answers to the 7
-questions (levels, the casual-sex answer, "Exclusive or Poly?", where "The Missing Middle" sits, the crisis paragraph,
-his phrases), the sentence fixes a renamed heading needs, a Pangram check of any text that moves or changes (sections
-in the web app; a moved section in the whole post the free way), the post's "Updated" date, no email, then the sidebar
-read on the live post. He deletes the two temporary drafts (A 223926381 and B 223926513; B has the reel
-pasted at its end, from making its embed). The live post is now the fixed version: any later change to the article
-starts from a fresh copy of the live post (`live-check/`), not from `whole/LIVE-INDEX.txt`,
-`LIVE-POST-BLOCKS-20261123.jsonl` or `whole/REPLACEMENTS.json`, which describe the post before r51. The game is live at
-v0.10.0 (rollback point: innerself 4f084198, v0.9.3).
+His whole-post check of phase 2: his Pangram extension on the two drafts' secret links (made 18:56 UTC; given in chat,
+not kept in Git). If every window reads High, phase 2 goes into the post with `apply/apply_contents.js` (`phase2` on
+the post's editor document, dispatched there instead of a copy), no email, the date already today's; then the drafts
+are deleted (rule R-preview-link: the lane deletes them once the results are recorded, after asking him, since a
+deletion can't be undone). His answers on the five moves of `REORDER-PROPOSAL.md`. His OK and go on the game's
+v0.10.1 (love-honestly pull request 4, its private page https://claude.ai/artifact/C39zmPyB5wikLLbxKs4eU9): merge,
+vendor into innerself beside v0.10.0, deploy, check live. One game card shows an old heading in its "Article source"
+line (conflict-06: "Should you be in a relationship at all?; The Relationship As Crucible"): the next card version
+renames it. The live post is now the fixed version: any later change to the article starts from a fresh copy of the
+live post, not from `whole/LIVE-INDEX.txt`, `LIVE-POST-BLOCKS-20261123.jsonl` or `whole/REPLACEMENTS.json`, which
+describe the post before r51.
 
 From now on, a turn that changes the article checks the cards that name the changed section (`articles/BUILT-ON.json`).
 

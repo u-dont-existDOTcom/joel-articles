@@ -66,5 +66,44 @@
   ],
   "reading_by": "the editor and a fresh Fable reader, 2026-11-28; not his words until he confirms",
   "confirmed": false
+ },
+ {
+  "id": "romance-robes",
+  "article": "romance",
+  "section": "Spirituality to bypass intimacy (his \"Settling for Monk Mode\" since 2026-11-28 18:54 UTC)",
+  "his_edit_at": "2026-11-28, between 10:00 and 18:12 UTC, in the live post (found in the romance lane's capture of 18:43 UTC)",
+  "his_words": "",
+  "before": "Robes do nothing. I was mildly molested in public by the abbot of one of Thailand's largest Buddhist retreat centers. In Thailand, parents have very good reasons not to leave children alone with monks. Tibet is worse .",
+  "before_source": "the live post as captured 2026-11-28 09:58 UTC (articles/romance/experiments/toc-20261128/LIVE-BODY-20261128-after.html)",
+  "before_checks": [
+   {
+    "link": "https://www.pangram.com/history/8e351ac3-9991-4c6a-a94d-5446e7329aba",
+    "at": "2026-11-07",
+    "read": "Human, High, one window, 484 words (the whole section)"
+   },
+   {
+    "link": "https://www.pangram.com/history/5491aa0f-687d-45bc-afe0-aa705c2e9ac3",
+    "at": "2026-11-23",
+    "read": "Human, High, one window, 234 words (the section's second half)"
+   }
+  ],
+  "checks_note": "Ledger predictions romance-sec-bypass#117 and romance-e307-13#164; each checked text has the sentence \"Robes do nothing.\" as it stood before his edit.",
+  "his": "Robes are a cool disguise. I was mildly molested in public by the abbot of one of Thailand's largest Buddhist retreat centers. In Thailand, parents have very good reasons not to leave children alone with monks. Tibet is worse .",
+  "reading": [
+   [
+    "says what a thing doesn't do",
+    "\"Robes do nothing\" is the \"X does not Y\" kind of line his saved preference calls AI (\"X does not Y statements read as AI ... rework them\"); his says what robes do in the story that follows: they hide an abuser"
+   ],
+   [
+    "the exact word",
+    "\"a cool disguise\" names the point (rule R-accurate-word), where \"do nothing\" left the reader to work out that the robe was cover"
+   ],
+   [
+    "his voice",
+    "a wry understatement (\"cool\") about something grim, which the flat negation lacked"
+   ]
+  ],
+  "reading_by": "the romance lane, 2026-11-28; not his words until he confirms",
+  "confirmed": false
  }
 ]

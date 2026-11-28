@@ -1187,6 +1187,54 @@
     }
    ],
    "recorded_utc": "2026-11-28T09:51Z"
+  },
+  {
+   "turn": "2026-11-28T18:43Z",
+   "lines_of_work": [
+    "the romance article's contents",
+    "the card game"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "UDA main 3fce032 at this turn's start: unchanged since the last turn; suggested-fixes lanes as before, each item in its ledger"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "since 10:30 UTC: issue 584 (from the bad trips lane: his own rewrite of 'Things get tricky fast'), the bad trips lane's 583 and 585 (the rule tree; merged, read for the new shared rules); love-honestly, innerself, sites: nothing new; no comments"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "the laptop handoff note's last change was this lane's own write of the 09:50 turn"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "his message of 18:43 UTC with his picks page answers (saved 18:04 UTC), the game's two screenshots, and his reorganization question"
+    }
+   ],
+   "items": [
+    {
+     "item": "issue 584",
+     "outcome": "his version is in the live post (captured 18:43 UTC); its last sentence's section mention now links to his renamed 'Keep a Life of Your Own' (phase 1) and takes the new name in phase 2; the master stays as recorded (any later change starts from the live post); the issue stays open for him or its lane to close"
+    },
+    {
+     "item": "his contents picks and answers",
+     "outcome": "phase 1 in the post at 18:54 UTC (headings, levels, two new headings, link targets, one new link, quotes straightened), no email; phase 2 (moves, a new first line, three link words) in the two temporary drafts for his whole-post check"
+    },
+    {
+     "item": "the game in a wide window",
+     "outcome": "v0.10.1 candidate, love-honestly pull request 4, its private page republished; waits for his OK and go"
+    },
+    {
+     "item": "his reorganization question",
+     "outcome": "experiments/toc-20261128/apply/REORDER-PROPOSAL.md: five moves with reasons and picks, the whole order once (rule R-contents-order)"
+    }
+   ],
+   "recorded_utc": "2026-11-28T19:06Z"
   }
  ]
 }
