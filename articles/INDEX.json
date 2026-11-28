@@ -7935,7 +7935,7 @@
         },
         {
           "path": "articles/romance/humanize/fix-20261107/r40/CARD-GAME.md",
-          "sha256": "033c2466d2251b6630ecb7b394d74e03d6483d26b26b2edb372e6fa29670ff1d",
+          "sha256": "b922208d02a0ebbb87e38e7df3cf3e1eedfc6d0f979c03fa864e476a581dedc9",
           "role": "humanization_working_record"
         },
         {
@@ -9790,7 +9790,7 @@
         },
         {
           "path": "articles/romance/experiments/toc-20261128/apply/PLAN.json",
-          "sha256": "a3334c92bc56b65d9803700dacd0fc70c48d8d985b142f0007a69da6b42a8a77",
+          "sha256": "60ce3bb87e6277ccd34bd41d64967ae00ca4af520928b1e3ca755bd5e83ea3f7",
           "role": "humanization_working_record"
         },
         {
@@ -9805,7 +9805,7 @@
         },
         {
           "path": "articles/romance/experiments/toc-20261128/apply/apply_contents.js",
-          "sha256": "56f4ffa05105eb67d59ef6ca101c2eb9be81bb72c33744babc156eb343c4797b",
+          "sha256": "3287d7b451fdb41e4d1e0fb43f57a6ffc80cf5b76179012ee3587c0cd136a969",
           "role": "humanization_working_record"
         },
         {
@@ -9815,7 +9815,22 @@
         },
         {
           "path": "articles/romance/experiments/toc-20261128/apply/make_reorder.py",
-          "sha256": "69daf7476cbc6f0d5fca10ef8b1d86e976520f07ff3ee3ee48bf74879bbb8f13",
+          "sha256": "4fb4fd5da7a976f9876c9125663972b0584ef0c1abbb9b9c1dca9564ca574e62",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/romance/experiments/toc-20261128/apply/FLOW-READ.md",
+          "sha256": "e44592ed8e01e039896b5763120108a784f531cca7555b6eaf4a490e778a0ac1",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/romance/experiments/toc-20261128/apply/REORDER-OUTLINE.json",
+          "sha256": "6f161f33b241d7247a5a18b30a90c4d4e46517f21afca309d0b0ad968592d495",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/romance/experiments/toc-20261128/apply/add_moves.py",
+          "sha256": "3dde50a809a1c34b8e9fc0588a063d60c3e97deb617bce91205e3538990c9bd4",
           "role": "humanization_working_record"
         }
       ]
