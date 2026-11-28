@@ -1,8 +1,9 @@
 # Carrying the somatic additions into the Self-Hypnosis guide (2026-11-28, from the turn of 09:44 UTC)
 
-**Where it stands:** one pointer ready and on his card ([the page](https://claude.ai/artifact/6WeZPNq4uTeWqJYgJoGzvv),
-[the card in Git](review/CARDS-HYPNOSIS.md)); the other two wait for Pangram, whose monthly credits on the account ran
-out at 10:09 UTC ("Your monthly credits will refill in 22 days"). Nothing is in the post.
+**Where it stands (19:40 UTC):** all three pointers read Human High, each in one window. SH1 is live, at his
+approval ([apply/README.md](apply/README.md): updated 19:33 UTC, no email, the subtitle's date moved to Nov 28). SH2 and
+SH3 are on his second card page ([the page](https://claude.ai/artifact/LwKMTtD9G3NqedDwLsCbuW),
+[the cards in Git](review/CARDS-HYPNOSIS-2.md)), each a new paragraph of advice in his voice, so his call.
 
 His ask, 2026-11-28 09:44 UTC, on the report that said the Self-Hypnosis guide is built on both guides and nothing had been
 carried: "yes i want to carry changes into self hypnhosis guide also once we're done". The additions were done at 09:49 UTC
@@ -14,8 +15,8 @@ records, so nothing changed since 25 November):
 | Pointer | Carries | Where | Check |
 |---|---|---|---|
 | SH1 | the somatic guide's "Imagery Rescripting" and the inner child guide's pointer to it (IC1) | the end of "Do These With a Clinician", after "high-risk trauma work needs a bigger container than that" | [Human High, one window, 80 words](https://www.pangram.com/history/b9d9f322-ed55-4c92-9edd-e8cf68bbb526) |
-| SH2 | "Pain That Won't Quit?" and the inner child guide's pointer to it (IC2; its last sentence his own) | the end of "What It's For, and Not For", after "push symptoms down instead of getting medical attention" | [AI 100%](https://www.pangram.com/history/67e9140d-2ec6-4101-bdeb-c0d34c7096ba) |
-| SH3 | "Can't Stay With a Feeling?" | the end of "Too Analytical?" | not checked: the credits ran out |
+| SH2 | "Pain That Won't Quit?" and the inner child guide's pointer to it (IC2; its last sentence his own) | the end of "What It's For, and Not For", after "push symptoms down instead of getting medical attention" | draft 5 [AI 100%](https://www.pangram.com/history/67e9140d-2ec6-4101-bdeb-c0d34c7096ba); draft 7 [Human High, one window, 70 words](https://www.pangram.com/history/a9b1ef2b-270f-4baa-baed-e9be319656d4) |
+| SH3 | "Can't Stay With a Feeling?" | the end of "Too Analytical?" | drafts 5, 8, 9 Human with one Medium window ([da0080bd](https://www.pangram.com/history/da0080bd-1ab3-458c-a9fc-52159fbe0097), [6ad0dd03](https://www.pangram.com/history/6ad0dd03-3a28-4e12-9bc9-29eea5b6ca78), [38e85844](https://www.pangram.com/history/38e85844-70de-41bd-a533-3ae549bc98e0)); draft 10 [Human High, one window, 100 words](https://www.pangram.com/history/049a2639-c73c-4305-ae30-6d0daafa711b) |
 
 How: the live guide as Markdown ([live_md.py](live_md.py), each quote box opened so its picture stays in place,
 [LIVE-HYPNOSIS-20261128.md](LIVE-HYPNOSIS-20261128.md)); five drafts ([DRAFTS-1.json](DRAFTS-1.json) to
@@ -35,7 +36,7 @@ Joining read 3's five-word label into it made the recommendation-pitch shape his
 try, when there are credits: his IC2 shape, one condition and one instruction, with the self-hypnosis said in a sentence of
 its own.
 
-## Next, in order
+## Next, as it stood at 10:13 UTC (done since: see the checkpoint below)
 
 1. Pangram credits (his call: the account's monthly credits are used up until they refill; the paid API ran out on
    2026-11-04). Then SH2's next try and SH3's first check, each read fresh first, until both read Human High or their
@@ -43,5 +44,37 @@ its own.
 2. His answer on SH1 (the page above): Approve puts it in with the others, in one edit of the post (no email), its
    "Last update" date and version in the subtitle moved, the live post fetched, its section list and the depends check.
 3. The catch-up the TOC lane still owes this guide (its 12 smaller additions and 10 smaller differences, on its own second
+   marking page: [its promises list](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/work/toc-long-articles-20261122/PROMISES.md)) is separate from these three; the edits go in one at a
+   time against the live post, so they don't overwrite each other.
+
+## Checkpoint, 2026-11-28 19:24 to 19:40 UTC (his answers; his other Pangram account)
+
+His answers of 19:24 UTC: SH1 approved ([answers/ANSWERS-HYPNOSIS-CARRY-20261128-1924.json](answers/ANSWERS-HYPNOSIS-CARRY-20261128-1924.json));
+and "i switched pangram accounts it has tons of credits i didn't even realize, including api if that's faster". The checks
+below ran in the web app on that account (his Professional plan), in the desktop app's browser pane; predictions first in
+the Self-Hypnosis ledger (#311 to #315), all five right.
+
+- **SH2**, drafts 6 and 7 ([DRAFTS-7.json](DRAFTS-7.json); read 5, [reads/READ-5.md](reads/READ-5.md)): his IC2
+  sentence's shape, one condition and one instruction, "besides self-hypnosis" inside it so the self-hypnosis needs no
+  sentence of its own, then his own IC2 sentence. [Human High, one window](https://www.pangram.com/history/a9b1ef2b-270f-4baa-baed-e9be319656d4).
+- **SH3**, drafts 5, 8, 9 and 10 ([DRAFTS-10.json](DRAFTS-10.json); reads 6 to 8, [reads/READ-8.md](reads/READ-8.md)):
+  the sentence on what the therapist does read one Medium window each time it stood alone, whatever its frame (the
+  somatic guide's wording; "That kind of therapist"), as the same sentence did inside the somatic guide's own section
+  check. Joined to the instruction before it by the relation it has ("ask whether your therapist is trained in ...,
+  because that kind of therapist catches you ..."), the paragraph read one High window over all 100 words. The near-miss
+  rule held: each try changed that one sentence, and the reads found nothing else to fix. This is R-join-choppy and
+  R-connect at work (a sentence with a real relation to the one before, said as a separate sentence), not a new rule.
+- **SH1** in the post ([apply/README.md](apply/README.md)); the live post fetched again, its section list rebuilt and the
+  depends check run (0 changed).
+- The second card page: [build_cards_sh.py](build_cards_sh.py) with page "2" over the live guide after SH1
+  ([review/REVIEW-HYPNOSIS-2.json](review/REVIEW-HYPNOSIS-2.json), [review/CARDS-HYPNOSIS-2.md](review/CARDS-HYPNOSIS-2.md)),
+  published as the artifact above. SH2's card names whose its second sentence is (his, from IC2).
+
+## Next, in order
+
+1. His answers on SH2 and SH3. Approve puts each in, in one edit of the post (no email; the subtitle's date is already
+   Nov 28, so it moves only if the edit lands on a later day), then the live post fetched, its section list and the
+   depends check.
+2. The catch-up the TOC lane still owes this guide (its 12 smaller additions and 10 smaller differences, on its own second
    marking page: [its promises list](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/work/toc-long-articles-20261122/PROMISES.md)) is separate from these three; the edits go in one at a
    time against the live post, so they don't overwrite each other.

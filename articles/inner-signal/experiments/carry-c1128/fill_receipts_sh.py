@@ -59,12 +59,15 @@ ANN = {
     'If that keeps happening': (
         'they know what to ask their therapist, or whom to look for', 'it says what to do when the habit the sentence '
         'before named keeps happening', 'If that keeps happening'),
+    'That kind of therapist catches you': (
+        'they picture what that therapist does when they move away from a feeling', 'it says what the therapy just '
+        'named does', 'That kind of therapist'),
     'In that therapy, the therapist catches you': (
         'they picture what that therapist does when they move away from a feeling', 'it says what the therapy just '
         'named does', 'In that therapy'),
-    'I go into it in': (
+    'I go into': (
         'they know where to read about it and the two other therapies for staying with feelings',
-        'it says where the therapy just described is written up', 'I go into it'),
+        'it says where the therapy just described is written up', 'I go into this therapy'),
 }
 HIS = {'SH2': [{'said': ("They've helped people with long-lasting back, muscle and joint pain, by changing their "
                          "relationship to the pain without pretending it's not there."),

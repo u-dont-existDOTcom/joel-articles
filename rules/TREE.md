@@ -82,14 +82,15 @@ The reader always knows what is being said, why they are reading it, and how it 
 - **Record:** 2026-11-28, audit card C24, approved.
 
 #### R-join-choppy | Join sentences only where the stretch reads choppy
-- **Rule:** Sentences are joined where a stretch reads choppy and joining makes it flow; joining is not a step to perform on every passage, and a sentence may hold more than one step.
+- **Rule:** Sentences are joined where a stretch reads choppy and joining makes it flow; joining is not a step to perform on every passage, and a sentence may hold more than one step. A short sentence that reads below High in a window of its own right after a long one it answers is one place to try a join, where the two belong together and joined they read more naturally (his way 8); it is one try among the others, not an order.
 - **Why:** Joel, 2026-11-05: "i basically just joined sentences to make it read more flowy and natural"
+- **Example:** Bad trips, turn 78: B173's nibble and B176's rushing line each read Medium after a long sentence in the Beach Morning Glory section, and each read High joined to it with ", but" (the section Human High 322 in one window, 1fcf0738); the same day, Niacin's long sentence cut into three short statements read Low 42, and one sentence joined the way he talks read High 93, one case with other changes in it (lesson bad-trips-2026-11-28j).
 - **Checked by:** judgment.
 - **Stages:** humanize
 - **Links:** goes with R-counts-send-to-read
 - **Replaces:** audit card C14; "Short sentences that carry one thought are joined" in AGENTS.md; "One step a sentence" in MAKING-SENSE.md
 - **Status:** active
-- **Record:** 2026-11-28, audit card C14, approved.
+- **Record:** 2026-11-28, audit card C14, approved. Then 2026-11-28, turn 78: the short line after a long one (lesson bad-trips-2026-11-28j, the editor's reading of its own record).
 
 #### R-quote-what-is-said | Quotation marks where a "said" word wouldn't parse without them
 - **Rule:** Where what a person, a feeling or an inner voice "says" is a bare word or phrase, it goes in quotation marks, so the sentence parses for a reader.
@@ -328,8 +329,8 @@ What makes the prose sound like Joel and like a person.
 - **Stages:** humanize, show, record
 - **Links:** builds on R-human-tell; goes with R-humor-lesson; goes with R-no-invented-life; goes with R-marking-page
 - **Replaces:** audit card C15
-- **Status:** to build, and of the things still to build it stays the higher priority (card C15). His fixes teach the Pangram rules first (R-his-kept-words-teach-pangram); his words are used now wherever the editor knows them, and he is asked once when to start building the attempts.
-- **Record:** 2026-11-28, audit card C15, to revise, written as his note says.
+- **Status:** to build once the bad trips guide is finished (his answer, 2026-11-28 18:52 UTC: "yeah can try the human tell attempts after we finish the bad trips post"); of the things still to build it stays the higher priority (card C15). His fixes teach the Pangram rules first (R-his-kept-words-teach-pangram); his words are used now wherever the editor knows them.
+- **Record:** 2026-11-28, audit card C15, to revise, written as his note says. Then 2026-11-28 18:52 UTC, his answer on when to start: after the bad trips post is finished.
 
 #### R-humor-lesson | A lesson on writing more human jokes
 - **Rule:** Joel and the editor do a lesson on making jokes that sound human, in the author's voice.
@@ -588,14 +589,14 @@ What the editor does when Joel changes or corrects something.
 - **Record:** 2026-11-28, his message of 15:23 UTC.
 
 #### R-slop-that-passed | His edits of text that passed Pangram are kept and learned from
-- **Rule:** Whenever Joel edits a section because it doesn't get his points across, the edit is recorded with the version he fixed and how it read in Pangram (docs/slop-that-passed/), and the editor works out, in specific terms, what that version lacked or did: his point missing, a description where the reader needed what to do, abstract or empty words, a tidy closer, a hedge that dilutes the point, a vague pointer, and so on. Each reason is the editor's reading until he confirms it. Text that reads Human High can still be AI slop; from these records the editor learns to see it before he does. An edit is put down to "what only he could add" only for the fact or story itself; whatever else the edit fixed is recorded as a fault the editor could have seen.
+- **Rule:** Whenever Joel edits a section because it doesn't get his points across, the edit is recorded with the version he fixed and how it read in Pangram (docs/slop-that-passed/), and the editor works out, in specific terms, what that version lacked or did: his point missing, a description where the reader needed what to do, abstract or empty words, a tidy closer, a hedge that dilutes the point, a vague pointer, a passage there only to tick boxes or handle edge cases as a formality, with no character (his gray area), and so on. Each reason is the editor's reading until he confirms it. His edits of text that read High before this record began are found by comparing his versions (on the marking pages, in the masters, in his published posts) with the versions the Pangram records hold as read High. Text that reads Human High can still be AI slop; from these records the editor learns to see it before he does. An edit is put down to "what only he could add" only for the fact or story itself; whatever else the edit fixed is recorded as a fault the editor could have seen.
 - **Why:** Joel, 2026-11-28: "i also want you to keep track of whenever i edit a section because it doesn't get my points across, try to develop some understanding of which sections might be ai slop even if they pass pangram high conf. you surely already have many of my edits like this saved but probably you haven't been using them if they didn't directly help with pangram, you prob just tagged them as "only author could do this" but should have tagged as "pangram passed ai slop" or whatever else you can figure out more specifically about why i might have edited it."
 - **Checked by:** a fresh reader tags each edit; Joel confirms or corrects the reasons.
 - **Stages:** sense, record
 - **Links:** builds on R-learn-from-his-changes; goes with R-read-against-his-fixes; goes with R-fixes-searchable; goes with R-model-text-is-mine
 - **Replaces:** the "only he could have known" tag in the old gate and the lessons (re-tagged 2026-11-28)
 - **Status:** active
-- **Record:** 2026-11-28, his note on the open questions (15:23 UTC); the record starts with his edit of the romance guide's "Things get tricky fast" and the re-tag of 27 places.
+- **Record:** 2026-11-28, his note on the open questions (15:23 UTC); the record starts with his edit of the romance guide's "Things get tricky fast" and the re-tag of 27 places. Then 2026-11-28 18:52 UTC: he confirmed the reading of his romance rewrite ("your reading of romance rewrite is right"); he named a gray area, prose that "lacks character, it's in there to tick some boxes, handle edge cases, etc as a formality almost" (the inner child guide has a lot of it), now a kind in the record; the edits he made to text that already read High are to be found by comparing his versions and published posts with the High versions in the records; and practice at making generic prose sound human, without adding lived experience, comes "at some point after you have collected enough samples (or i guess categorized the ones you have)".
 
 #### R-approved-goes-in | What he approved or agreed to is made at once
 - **Rule:** A content change Joel approved goes into the article at once; humanizing the paragraph around it follows as its own work. A cut he agreed to is made.
@@ -660,14 +661,15 @@ How a Pangram result is read and what counts as done.
 - **Record:** 2026-11-28, audit cards C04 and OLD-GATE, approved. The card's "splits at "Dr." are left" (a bare approval) is read with his typed note on C28, which holds over it: the title may be dropped, as a hack, last. Then 2026-11-28, his answers on the open questions (15:23 UTC): approved (it stays out until High), with his note on headings, words and phrases.
 
 #### R-no-hiding-paragraphs | A paragraph that reads AI alone isn't hidden inside a section that passes
-- **Rule:** A paragraph that fails Pangram by itself doesn't count as passed because the section around it passes.
-- **Why:** Joel, saved preference: "i think we already have a rule that you can't hide AI paras inside other stuff to get it to pass right?"
-- **Checked by:** the record of Pangram checks, which holds each paragraph's own check.
+- **Rule:** A paragraph that fails Pangram by itself doesn't count as passed because the section around it passes. Nor is a fix checked only beside text that carries it: when a sentence reads below High beside one neighbour and High beside another, its fix is checked beside the neighbour it read weak with, then in its section.
+- **Why:** Joel, saved preference: "i think we already have a rule that you can't hide AI paras inside other stuff to get it to pass right?" The second half, where a fix is checked, is the editor's own reading of its record (lesson bad-trips-2026-11-28i), not his words; it adds no check, it says which neighbour the fix's check has.
+- **Example:** The bad trips guide's B176 line read High beside the paragraph after it in four checks of four, whatever its wording, and below High beside the paragraph before it in three of three; a fix checked beside the first was called done and read Medium again in the section; checked after the second and in the section, the next fix read High in both, one check each so far; a later check that reads it below High reopens it (lesson bad-trips-2026-11-28i).
+- **Checked by:** the record of Pangram checks, which holds each paragraph's own check, and which neighbours each check had.
 - **Stages:** check
 - **Links:** goes with R-every-window-high; goes with R-stuck-paragraph
 - **Replaces:** his saved preferences (first half)
 - **Status:** active
-- **Record:** his saved preference.
+- **Record:** his saved preference. Then 2026-11-28, turn 78: where a fix is checked (lesson bad-trips-2026-11-28i, the editor's reading of its own record).
 
 ### 3.3 Strategy
 
