@@ -1,0 +1,2808 @@
+{
+ "b-bad-trips-cbd-yours": {
+  "lineage": "slop sweep 2026-11-28: bad-trips, CBD-YOURS (The CBD paragraph, in your words), the version he replaced",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.3,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "I treat it as a plausible experimental adjunct rather than something to wait on",
+   "the evidence is mixed",
+   "has several neuroprotective mechanisms"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/bad-trips/review/r05/ANSWERS-R05-20261104-2214.json)"
+ },
+ "h-bad-trips-cbd-yours": {
+  "lineage": "slop sweep 2026-11-28: bad-trips, CBD-YOURS (The CBD paragraph, in your words), his version",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/bad-trips/review/r05/ANSWERS-R05-20261104-2214.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/bad-trips/review/r05/ANSWERS-R05-20261104-2214.json), checked as it stands"
+ },
+ "b-bad-trips-pfa-yours": {
+  "lineage": "slop sweep 2026-11-28: bad-trips, PFA-YOURS (The first five minutes: the dangers paragraph, in your words), the version he replaced",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "Move away from roads, balconies, water, weapons, crowds, and strangers.",
+   "Put away the car keys. Turn off the stove."
+  ],
+  "human": [
+   "\"publish the complete revelation of the universe or message an ex\" (a model writes \"send messages they may regret\")"
+  ],
+  "unchanged": "the version he replaced, as his answers file has it (articles/bad-trips/review/r05/ANSWERS-R05-20261104-2214.json)"
+ },
+ "h-bad-trips-pfa-yours": {
+  "lineage": "slop sweep 2026-11-28: bad-trips, PFA-YOURS (The first five minutes: the dangers paragraph, in your words), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/bad-trips/review/r05/ANSWERS-R05-20261104-2214.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/bad-trips/review/r05/ANSWERS-R05-20261104-2214.json), checked as it stands"
+ },
+ "b-bad-trips-cbd-trial": {
+  "lineage": "slop sweep 2026-11-28: bad-trips, CBD-TRIAL (The skin-gel trial: what it found, and the 7-OH-CBD point), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.85,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [],
+  "human": [
+   "\"There was a short 12-week trial done, where they used a CBD skin gel\" (a model writes \"In a 12-week trial, a CBD skin gel\")"
+  ],
+  "unchanged": "the version he replaced, as his answers file has it (articles/bad-trips/review/r06/ANSWERS-R06-20261105-1514.json)"
+ },
+ "h-bad-trips-cbd-trial": {
+  "lineage": "slop sweep 2026-11-28: bad-trips, CBD-TRIAL (The skin-gel trial: what it found, and the 7-OH-CBD point), his version",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/bad-trips/review/r06/ANSWERS-R06-20261105-1514.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/bad-trips/review/r06/ANSWERS-R06-20261105-1514.json), checked as it stands"
+ },
+ "b-bad-trips-room-yours": {
+  "lineage": "slop sweep 2026-11-28: bad-trips, ROOM-YOURS (The room, the music and the water, in your words), the version he replaced",
+  "scope": "stretch",
+  "call": "AI",
+  "chance": 0.25,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "Dim the lights. Lower the sound. Clear out the extra people.",
+   "is a frightened nervous system stuck in an annoying room",
+   "This is a bad time to defend the playlist."
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/bad-trips/review/r08/ANSWERS-R08-20261106-0027.json)"
+ },
+ "h-bad-trips-room-yours": {
+  "lineage": "slop sweep 2026-11-28: bad-trips, ROOM-YOURS (The room, the music and the water, in your words), his version",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/bad-trips/review/r08/ANSWERS-R08-20261106-0027.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/bad-trips/review/r08/ANSWERS-R08-20261106-0027.json), checked as it stands"
+ },
+ "b-bad-trips-teach-not-broken": {
+  "lineage": "slop sweep 2026-11-28: bad-trips, TEACH-NOT-BROKEN (What a bad trip is and isn't: a \"this is not X, it's Y\" correction with lists), the version he replaced",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.08,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "does not prove that you are broken, punished, unspiritual, impure, or permanently damaged",
+   "The response is care rather than blame.",
+   "nervous system, meaning-making system, body, environment, memories, dose, or relationships"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/bad-trips/review/r22/ANSWERS-R22-20261107-1538.json)"
+ },
+ "h-bad-trips-teach-not-broken": {
+  "lineage": "slop sweep 2026-11-28: bad-trips, TEACH-NOT-BROKEN (What a bad trip is and isn't: a \"this is not X, it's Y\" correction with lists), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/bad-trips/review/r22/ANSWERS-R22-20261107-1538.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/bad-trips/review/r22/ANSWERS-R22-20261107-1538.json), checked as it stands"
+ },
+ "b-bad-trips-teach-aftermath": {
+  "lineage": "slop sweep 2026-11-28: bad-trips, TEACH-AFTERMATH (The day after: a run of short commands and don'ts), the version he replaced",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.2,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "Sleep. Eat simple food. Drink water. Walk. Journal.",
+   "Let the system settle.",
+   "one grounded person, rather than twenty chaotic people"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/bad-trips/review/r22/ANSWERS-R22-20261107-1538.json)"
+ },
+ "h-bad-trips-teach-aftermath": {
+  "lineage": "slop sweep 2026-11-28: bad-trips, TEACH-AFTERMATH (The day after: a run of short commands and don'ts), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/bad-trips/review/r22/ANSWERS-R22-20261107-1538.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/bad-trips/review/r22/ANSWERS-R22-20261107-1538.json), checked as it stands"
+ },
+ "b-bad-trips-teach-donts": {
+  "lineage": "slop sweep 2026-11-28: bad-trips, TEACH-DONTS (No Rash Actions: a long list of don'ts), the version he replaced",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "decide that you are permanently enlightened or permanently damaged",
+   "confront anybody, accuse anybody, send the message, post the revelation"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/bad-trips/review/r23/ANSWERS-R23-20261107-2238.json)"
+ },
+ "h-bad-trips-teach-donts": {
+  "lineage": "slop sweep 2026-11-28: bad-trips, TEACH-DONTS (No Rash Actions: a long list of don'ts), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/bad-trips/review/r23/ANSWERS-R23-20261107-2238.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/bad-trips/review/r23/ANSWERS-R23-20261107-2238.json), checked as it stands"
+ },
+ "b-bad-trips-teach-firm": {
+  "lineage": "slop sweep 2026-11-28: bad-trips, TEACH-FIRM (For the Person Helping: don'ts that have to stay firm), the version he replaced",
+  "scope": "stretch",
+  "call": "AI",
+  "chance": 0.12,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "visions, entities, memories, or cosmic conclusions",
+   "redirect toward safety, non-harm, sleep, and ordinary reality",
+   "eye contact, touch, music, prayer, chanting, interpretation, confession, or insight"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/bad-trips/review/r24/ANSWERS-R24-20261108-1501.json)"
+ },
+ "h-bad-trips-teach-firm": {
+  "lineage": "slop sweep 2026-11-28: bad-trips, TEACH-FIRM (For the Person Helping: don'ts that have to stay firm), his version",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/bad-trips/review/r24/ANSWERS-R24-20261108-1501.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/bad-trips/review/r24/ANSWERS-R24-20261108-1501.json), checked as it stands"
+ },
+ "b-bad-trips-teach-labels": {
+  "lineage": "slop sweep 2026-11-28: bad-trips, TEACH-LABELS (Give the Session a Beginning and an End: a list of labelled bullets), the version he replaced",
+  "scope": "stretch",
+  "call": "AI",
+  "chance": 0.06,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "Intention without a script:",
+   "a particular revelation, memory, emotional arc, or spiritual result",
+   "let the body understand that the session has ended"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/bad-trips/review/r24/ANSWERS-R24-20261108-1501.json)"
+ },
+ "h-bad-trips-teach-labels": {
+  "lineage": "slop sweep 2026-11-28: bad-trips, TEACH-LABELS (Give the Session a Beginning and an End: a list of labelled bullets), his version",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/bad-trips/review/r24/ANSWERS-R24-20261108-1501.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/bad-trips/review/r24/ANSWERS-R24-20261108-1501.json), checked as it stands"
+ },
+ "b-bad-trips-teach-aftermathx": {
+  "lineage": "slop sweep 2026-11-28: bad-trips, TEACH-AFTERMATH (What Kind of Aftermath Is This?: what helps in the days after), the version he replaced",
+  "scope": "stretch",
+  "call": "AI",
+  "chance": 0.05,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "name the pattern rather than collapsing everything into",
+   "Different patterns need different support.",
+   "return to practical love before building a metaphysical system"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/bad-trips/review/r27/ANSWERS-R27-20261109-0124.json)"
+ },
+ "h-bad-trips-teach-aftermathx": {
+  "lineage": "slop sweep 2026-11-28: bad-trips, TEACH-AFTERMATH (What Kind of Aftermath Is This?: what helps in the days after), his version",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/bad-trips/review/r27/ANSWERS-R27-20261109-0124.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/bad-trips/review/r27/ANSWERS-R27-20261109-0124.json), checked as it stands"
+ },
+ "b-bad-trips-mw-alone": {
+  "lineage": "slop sweep 2026-11-28: bad-trips, MW-ALONE (Alone at 3 a.m.: your method for someone with no sitter), the version he replaced",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "I can love the part of me that feels it."
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/bad-trips/review/r31/ANSWERS-R31-20261109-1859.json)"
+ },
+ "h-bad-trips-mw-alone": {
+  "lineage": "slop sweep 2026-11-28: bad-trips, MW-ALONE (Alone at 3 a.m.: your method for someone with no sitter), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/bad-trips/review/r31/ANSWERS-R31-20261109-1859.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/bad-trips/review/r31/ANSWERS-R31-20261109-1859.json), checked as it stands"
+ },
+ "b-bad-trips-teach-oral": {
+  "lineage": "slop sweep 2026-11-28: bad-trips, TEACH-ORAL (2. Recent Oral Toxic Ingestion: what to do when someone swallowed too much), the version he replaced",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.2,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "what the body is actually doing",
+   "respiratory depression, stimulant toxicity, serotonin toxicity, seizure, dangerous overheating"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/bad-trips/review/r35/ANSWERS-R35-20261112-1337.json)"
+ },
+ "h-bad-trips-teach-oral": {
+  "lineage": "slop sweep 2026-11-28: bad-trips, TEACH-ORAL (2. Recent Oral Toxic Ingestion: what to do when someone swallowed too much), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/bad-trips/review/r35/ANSWERS-R35-20261112-1337.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/bad-trips/review/r35/ANSWERS-R35-20261112-1337.json), checked as it stands"
+ },
+ "b-bad-trips-teach-ss": {
+  "lineage": "slop sweep 2026-11-28: bad-trips, TEACH-SS (2. Suspected Serotonin Syndrome: how to recognize it), the version he replaced",
+  "scope": "stretch",
+  "call": "AI",
+  "chance": 0.08,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "This is a recognition aid rather than a command to wait for every criterion",
+   "involuntary rhythmic muscle contractions and relaxations occurring without stimulation",
+   "Dangerous heat, rigidity, clonus, confusion, or rapid worsening deserves medical help."
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/bad-trips/review/r36/ANSWERS-R36-20261112-1445.json)"
+ },
+ "h-bad-trips-teach-ss": {
+  "lineage": "slop sweep 2026-11-28: bad-trips, TEACH-SS (2. Suspected Serotonin Syndrome: how to recognize it), his version",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/bad-trips/review/r36/ANSWERS-R36-20261112-1445.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/bad-trips/review/r36/ANSWERS-R36-20261112-1445.json), checked as it stands"
+ },
+ "b-inner-child--s3": {
+  "lineage": "slop sweep 2026-11-28: inner-child-therapy, S3 (Before You Tell the Hardest Stuff: the danger lines back with the dream line), the version he replaced",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.8,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "That's a normal and expected question."
+  ],
+  "human": [
+   "\"Just because Mr. Boopaloopa was your name on WhatsApp\" (a model writes \"A username does not make you anonymous\")"
+  ],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-child-therapy/experiments/t111-answers/ANSWERS-20261025-2008.json)"
+ },
+ "h-inner-child--s3": {
+  "lineage": "slop sweep 2026-11-28: inner-child-therapy, S3 (Before You Tell the Hardest Stuff: the danger lines back with the dream line), his version",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-child-therapy/experiments/t111-answers/ANSWERS-20261025-2008.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-child-therapy/experiments/t111-answers/ANSWERS-20261025-2008.json), checked as it stands"
+ },
+ "b-inner-child--p6": {
+  "lineage": "slop sweep 2026-11-28: inner-child-therapy, P6 (Just Like Me: \"here\"), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "this is a gentler cousin, and normal breathing is fine"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-child-therapy/experiments/t111-answers/ANSWERS-20261025-2008.json)"
+ },
+ "h-inner-child--p6": {
+  "lineage": "slop sweep 2026-11-28: inner-child-therapy, P6 (Just Like Me: \"here\"), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-child-therapy/experiments/t111-answers/ANSWERS-20261025-2008.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-child-therapy/experiments/t111-answers/ANSWERS-20261025-2008.json), checked as it stands"
+ },
+ "b-inner-child--hw-1": {
+  "lineage": "slop sweep 2026-11-28: inner-child-therapy, HW-1 (Hearthwork's premise, as a list), the version he replaced",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "You speak. I listen. Then we switch.",
+   "Attention without interpretation, advice, or fixing.",
+   "because modern life rarely gives you anything like it"
+  ],
+  "human": [
+   "\"It's kind of a third type of relationship\" (a model writes \"It is a third kind of relationship\")"
+  ],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-child-therapy/experiments/t122-answers/ANSWERS-20261104-1344.json)"
+ },
+ "h-inner-child--hw-1": {
+  "lineage": "slop sweep 2026-11-28: inner-child-therapy, HW-1 (Hearthwork's premise, as a list), his version",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-child-therapy/experiments/t122-answers/ANSWERS-20261104-1344.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-child-therapy/experiments/t122-answers/ANSWERS-20261104-1344.json), checked as it stands"
+ },
+ "b-inner-child--m-a3": {
+  "lineage": "slop sweep 2026-11-28: inner-child-therapy, M-A3 (The Spiritual Side of the Question (1 word)), the version he replaced",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "like self-hatred or despair, shame or loneliness",
+   "What exactly do you expect your body's death to accomplish?"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-child-therapy/experiments/t122-answers/ANSWERS-20261104-1344.json)"
+ },
+ "h-inner-child--m-a3": {
+  "lineage": "slop sweep 2026-11-28: inner-child-therapy, M-A3 (The Spiritual Side of the Question (1 word)), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-child-therapy/experiments/t122-answers/ANSWERS-20261104-1344.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-child-therapy/experiments/t122-answers/ANSWERS-20261104-1344.json), checked as it stands"
+ },
+ "b-inner-child--m-a7": {
+  "lineage": "slop sweep 2026-11-28: inner-child-therapy, M-A7 (Show Up When Nothing's Wrong (5 words)), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "Watch how your love lands.",
+   "you're borrowing something you already know how to do"
+  ],
+  "human": [
+   "\"climb all over the uncle who's just sitting there\" (a model writes \"relax around the adult who gives them space\")"
+  ],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-child-therapy/experiments/t122-answers/ANSWERS-20261104-1344.json)"
+ },
+ "h-inner-child--m-a7": {
+  "lineage": "slop sweep 2026-11-28: inner-child-therapy, M-A7 (Show Up When Nothing's Wrong (5 words)), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-child-therapy/experiments/t122-answers/ANSWERS-20261104-1344.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-child-therapy/experiments/t122-answers/ANSWERS-20261104-1344.json), checked as it stands"
+ },
+ "b-inner-child--m-a9": {
+  "lineage": "slop sweep 2026-11-28: inner-child-therapy, M-A9 (A Smaller Doorway: Goodwill (23 words)), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "opens up a little warmth in your heart"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-child-therapy/experiments/t122-answers/ANSWERS-20261104-1344.json)"
+ },
+ "h-inner-child--m-a9": {
+  "lineage": "slop sweep 2026-11-28: inner-child-therapy, M-A9 (A Smaller Doorway: Goodwill (23 words)), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-child-therapy/experiments/t122-answers/ANSWERS-20261104-1344.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-child-therapy/experiments/t122-answers/ANSWERS-20261104-1344.json), checked as it stands"
+ },
+ "b-inner-child--m-a11": {
+  "lineage": "slop sweep 2026-11-28: inner-child-therapy, M-A11 (Ask God for a Loan (17 words)), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "The dog kind of love is real love.",
+   "don't shrink it down to a thought experiment about a friend"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-child-therapy/experiments/t122-answers/ANSWERS-20261104-1344.json)"
+ },
+ "h-inner-child--m-a11": {
+  "lineage": "slop sweep 2026-11-28: inner-child-therapy, M-A11 (Ask God for a Loan (17 words)), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-child-therapy/experiments/t122-answers/ANSWERS-20261104-1344.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-child-therapy/experiments/t122-answers/ANSWERS-20261104-1344.json), checked as it stands"
+ },
+ "b-inner-child--m-a13": {
+  "lineage": "slop sweep 2026-11-28: inner-child-therapy, M-A13 (When the Spiritual Relationship Hurts (48 words)), the version he replaced",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "Being the grown-up doesn't mean controlling everything yourself, though.",
+   "act where it's yours to act, and let go of outcomes and other people's choices"
+  ],
+  "human": [
+   "\"The Serenity Prayer is exactly to remember that.\" (a model writes \"That is what the Serenity Prayer is for.\")"
+  ],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-child-therapy/experiments/t122-answers/ANSWERS-20261104-1344.json)"
+ },
+ "h-inner-child--m-a13": {
+  "lineage": "slop sweep 2026-11-28: inner-child-therapy, M-A13 (When the Spiritual Relationship Hurts (48 words)), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-child-therapy/experiments/t122-answers/ANSWERS-20261104-1344.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-child-therapy/experiments/t122-answers/ANSWERS-20261104-1344.json), checked as it stands"
+ },
+ "b-inner-child--m-b2": {
+  "lineage": "slop sweep 2026-11-28: inner-child-therapy, M-B2 (What to Do With a Peak (4 words)), the version he replaced",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.45,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "Something's in the way, and getting to know it is your next job.",
+   "Hear it out first.",
+   "a protective part that's seen love come with strings before"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-child-therapy/experiments/t122-answers/ANSWERS-20261104-1344.json)"
+ },
+ "h-inner-child--m-b2": {
+  "lineage": "slop sweep 2026-11-28: inner-child-therapy, M-B2 (What to Do With a Peak (4 words)), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-child-therapy/experiments/t122-answers/ANSWERS-20261104-1344.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-child-therapy/experiments/t122-answers/ANSWERS-20261104-1344.json), checked as it stands"
+ },
+ "b-inner-child--m-b5": {
+  "lineage": "slop sweep 2026-11-28: inner-child-therapy, M-B5 (Untangling the Belonging Bargains (11 words)), the version he replaced",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "untangling yourself from whatever pulls you away from your own knowing in return for belonging",
+   "consistent positions and predictable reactions",
+   "But if going along means betraying yourself, that's the bargain."
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-child-therapy/experiments/t122-answers/ANSWERS-20261104-1344.json)"
+ },
+ "h-inner-child--m-b5": {
+  "lineage": "slop sweep 2026-11-28: inner-child-therapy, M-B5 (Untangling the Belonging Bargains (11 words)), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-child-therapy/experiments/t122-answers/ANSWERS-20261104-1344.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-child-therapy/experiments/t122-answers/ANSWERS-20261104-1344.json), checked as it stands"
+ },
+ "b-inner-child--m-b7": {
+  "lineage": "slop sweep 2026-11-28: inner-child-therapy, M-B7 (Untangling the Belonging Bargains (5 words)), the version he replaced",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.3,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "That wasn't your flaw.",
+   "praised what you did rather than your inherent worth",
+   "unhealthy self-valuation"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-child-therapy/experiments/t122-answers/ANSWERS-20261104-1344.json)"
+ },
+ "h-inner-child--m-b7": {
+  "lineage": "slop sweep 2026-11-28: inner-child-therapy, M-B7 (Untangling the Belonging Bargains (5 words)), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-child-therapy/experiments/t122-answers/ANSWERS-20261104-1344.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-child-therapy/experiments/t122-answers/ANSWERS-20261104-1344.json), checked as it stands"
+ },
+ "b-inner-child--m-b13": {
+  "lineage": "slop sweep 2026-11-28: inner-child-therapy, M-B13 (When Being Happy Feels Like Abandoning Someone (13 words)), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "I'd take that loss seriously",
+   "before deciding it's envy"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-child-therapy/experiments/t122-answers/ANSWERS-20261104-1344.json)"
+ },
+ "h-inner-child--m-b13": {
+  "lineage": "slop sweep 2026-11-28: inner-child-therapy, M-B13 (When Being Happy Feels Like Abandoning Someone (13 words)), his version",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-child-therapy/experiments/t122-answers/ANSWERS-20261104-1344.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-child-therapy/experiments/t122-answers/ANSWERS-20261104-1344.json), checked as it stands"
+ },
+ "b-inner-child--m-b28": {
+  "lineage": "slop sweep 2026-11-28: inner-child-therapy, M-B28 (Dating While You Heal (52 words)), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.7,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "It won't rescue you from the pain or reward you for healing",
+   "the steady people around you do their part"
+  ],
+  "human": [
+   "\"believe me, I know. I wrote a whole romance guide, mostly due to this.\" (a model writes \"I have learned this the hard way.\")"
+  ],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-child-therapy/experiments/t122-answers/ANSWERS-20261104-1344.json)"
+ },
+ "h-inner-child--m-b28": {
+  "lineage": "slop sweep 2026-11-28: inner-child-therapy, M-B28 (Dating While You Heal (52 words)), his version",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-child-therapy/experiments/t122-answers/ANSWERS-20261104-1344.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-child-therapy/experiments/t122-answers/ANSWERS-20261104-1344.json), checked as it stands"
+ },
+ "b-inner-child--m-b30": {
+  "lineage": "slop sweep 2026-11-28: inner-child-therapy, M-B30 (Write It. Don't Send It Yet. (1 word)), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.85,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "come back to it from a cooler place"
+  ],
+  "human": [
+   "\"There. That got it out. Ahh. Breathing easier.\" (a model writes \"Writing it can bring relief.\")"
+  ],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-child-therapy/experiments/t122-answers/ANSWERS-20261104-1344.json)"
+ },
+ "h-inner-child--m-b30": {
+  "lineage": "slop sweep 2026-11-28: inner-child-therapy, M-B30 (Write It. Don't Send It Yet. (1 word)), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-child-therapy/experiments/t122-answers/ANSWERS-20261104-1344.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-child-therapy/experiments/t122-answers/ANSWERS-20261104-1344.json), checked as it stands"
+ },
+ "b-inner-child--m-b32": {
+  "lineage": "slop sweep 2026-11-28: inner-child-therapy, M-B32 (Write It. Don't Send It Yet. (18 words)), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "Stuff I wrote while I was scared can sound like a threat to them."
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-child-therapy/experiments/t122-answers/ANSWERS-20261104-1344.json)"
+ },
+ "h-inner-child--m-b32": {
+  "lineage": "slop sweep 2026-11-28: inner-child-therapy, M-B32 (Write It. Don't Send It Yet. (18 words)), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-child-therapy/experiments/t122-answers/ANSWERS-20261104-1344.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-child-therapy/experiments/t122-answers/ANSWERS-20261104-1344.json), checked as it stands"
+ },
+ "b-inner-child--m-b36": {
+  "lineage": "slop sweep 2026-11-28: inner-child-therapy, M-B36 (If You Really Did Hurt Them (7 words)), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "nor does it prove they're manipulating you",
+   "Guilt may keep shouting at you."
+  ],
+  "human": [
+   "\"Maybe your first explanation sucked. Try again.\" (a model writes \"Your first explanation may not have landed.\")"
+  ],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-child-therapy/experiments/t122-answers/ANSWERS-20261104-1344.json)"
+ },
+ "h-inner-child--m-b36": {
+  "lineage": "slop sweep 2026-11-28: inner-child-therapy, M-B36 (If You Really Did Hurt Them (7 words)), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-child-therapy/experiments/t122-answers/ANSWERS-20261104-1344.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-child-therapy/experiments/t122-answers/ANSWERS-20261104-1344.json), checked as it stands"
+ },
+ "b-inner-child--sr-516": {
+  "lineage": "slop sweep 2026-11-28: inner-child-therapy, SR-516 (Very powerful meditations), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.9,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "I'd call that claim spiritual bypassing."
+  ],
+  "human": [
+   "\"Although, my friends already told me the same thing, quite sober.\" (a model writes \"My friends had seen it too.\")"
+  ],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-child-therapy/experiments/t125-answers/ANSWERS-20261104-1611.json)"
+ },
+ "h-inner-child--sr-516": {
+  "lineage": "slop sweep 2026-11-28: inner-child-therapy, SR-516 (Very powerful meditations), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-child-therapy/experiments/t125-answers/ANSWERS-20261104-1611.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-child-therapy/experiments/t125-answers/ANSWERS-20261104-1611.json), checked as it stands"
+ },
+ "b-inner-signal-em-q1": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, EM-Q1 (Quote marks Emulate put around words (85 places)), the version he replaced",
+  "scope": "stretch",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261025/emulate-check/ANSWERS-20261025-2300.json)"
+ },
+ "h-inner-signal-em-q1": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, EM-Q1 (Quote marks Emulate put around words (85 places)), his version",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261025/emulate-check/ANSWERS-20261025-2300.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261025/emulate-check/ANSWERS-20261025-2300.json), checked as it stands"
+ },
+ "b-inner-signal-em-16": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, EM-16 (The test for a response), the version he replaced",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.25,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "The useful question is whether this way of responding helps you",
+   "clearer, steadier, and less hooked"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261025/emulate-check/ANSWERS-20261025-2300.json)"
+ },
+ "h-inner-signal-em-16": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, EM-16 (The test for a response), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261025/emulate-check/ANSWERS-20261025-2300.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261025/emulate-check/ANSWERS-20261025-2300.json), checked as it stands"
+ },
+ "b-inner-signal-rr-2-1": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, RR-2.1 (Say whose age), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.85,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [],
+  "human": [
+   "\"it is his/her responsibility to believe your love for him/her\" (a model writes \"it is their job to believe you\")"
+  ],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261025/review/ANSWERS-20261025-1940.json)"
+ },
+ "h-inner-signal-rr-2-1": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, RR-2.1 (Say whose age), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261025/review/ANSWERS-20261025-1940.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261025/review/ANSWERS-20261025-1940.json), checked as it stands"
+ },
+ "b-inner-signal-rr-8-3": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, RR-8.3 (A reason, not an admission), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.8,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [],
+  "human": [
+   "\"(that would create urgency for them)\" (a model writes \"because rushing creates pressure\")"
+  ],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261025/review/ANSWERS-20261025-1940.json)"
+ },
+ "h-inner-signal-rr-8-3": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, RR-8.3 (A reason, not an admission), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261025/review/ANSWERS-20261025-1940.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261025/review/ANSWERS-20261025-1940.json), checked as it stands"
+ },
+ "b-inner-signal-cv-8-9": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, CV-8.9 (A disclaimer), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.85,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [],
+  "human": [
+   "\"a practical way of seeing for yourself how you are\" (a model writes \"a practical way to check your own experience\")"
+  ],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261025/review/ANSWERS-20261025-1940.json)"
+ },
+ "h-inner-signal-cv-8-9": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, CV-8.9 (A disclaimer), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261025/review/ANSWERS-20261025-1940.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261025/review/ANSWERS-20261025-1940.json), checked as it stands"
+ },
+ "b-inner-signal-ed-a1": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, ED-A1 (Just listen.), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "protect it, clarify what it is, reality test it, and then act on it"
+  ],
+  "human": [
+   "\"“How do I do this?” you ask. Just listen.\" (a model writes \"The method is simple: listen.\")"
+  ],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261028/ANSWERS-20261028-1519.json)"
+ },
+ "h-inner-signal-ed-a1": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, ED-A1 (Just listen.), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261028/ANSWERS-20261028-1519.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261028/ANSWERS-20261028-1519.json), checked as it stands"
+ },
+ "b-inner-signal-ed-a3": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, ED-A3 (Complete the return.), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.7,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "sensation, image, phrase, feeling, objection, silence"
+  ],
+  "human": [
+   "\"to be responsive & warm\" (a model writes \"to stay responsive and warm\")"
+  ],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261028/ANSWERS-20261028-1519.json)"
+ },
+ "h-inner-signal-ed-a3": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, ED-A3 (Complete the return.), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261028/ANSWERS-20261028-1519.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261028/ANSWERS-20261028-1519.json), checked as it stands"
+ },
+ "b-inner-signal-ed-a5": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, ED-A5 (“Not sure” is an answer.), the version he replaced",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "This isn't a diagnosis, just a way of finding what's useful.",
+   "You don’t have to decide that feelings always come first."
+  ],
+  "human": [
+   "\"\"Not sure\" is an answer.\" (a model writes \"Uncertainty is a valid answer.\")"
+  ],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261028/ANSWERS-20261028-1519.json)"
+ },
+ "h-inner-signal-ed-a5": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, ED-A5 (“Not sure” is an answer.), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261028/ANSWERS-20261028-1519.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261028/ANSWERS-20261028-1519.json), checked as it stands"
+ },
+ "b-inner-signal-hg-s15": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, HG-S15 (Four kinds of agreement), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "Conscious agreement, unconscious receptivity, emotional compliance, legal and ethical consent"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261028/ANSWERS-20261028-1519.json)"
+ },
+ "h-inner-signal-hg-s15": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, HG-S15 (Four kinds of agreement), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261028/ANSWERS-20261028-1519.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261028/ANSWERS-20261028-1519.json), checked as it stands"
+ },
+ "b-inner-signal-t1": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, T1 (“Then put the screen away. You’re learning …”), the version he replaced",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "so don’t keep reading along like it’s a checklist",
+   "Then put the screen away."
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json)"
+ },
+ "h-inner-signal-t1": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, T1 (“Then put the screen away. You’re learning …”), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json), checked as it stands"
+ },
+ "b-inner-signal-j5": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, J5 (“All of these (conscious agreement, unconscious receptivity, …”), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "are separate factors to consider"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json)"
+ },
+ "h-inner-signal-j5": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, J5 (“All of these (conscious agreement, unconscious receptivity, …”), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json), checked as it stands"
+ },
+ "b-inner-signal-n-65": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, N-65 (“I was sober at the session and …”), the version he replaced",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "The bigger issue was trust and precision.",
+   "I suspect that's not even the main reason"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json)"
+ },
+ "h-inner-signal-n-65": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, N-65 (“I was sober at the session and …”), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json), checked as it stands"
+ },
+ "b-inner-signal-r-96": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, R-96 (“For that starting point, I have developed …”), the version he replaced",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "a kind of provisional bridge",
+   "but I’m not suggesting that the whole sequence has been formally tested"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json)"
+ },
+ "h-inner-signal-r-96": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, R-96 (“For that starting point, I have developed …”), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json), checked as it stands"
+ },
+ "b-inner-signal-r-237": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, R-237 (“Keep it simple. One thing you're doing, …”), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "Keep it simple.",
+   "One thing you're doing, one anchor/image you're going with at first"
+  ],
+  "human": [
+   "\"whatever) for yourself\" (a model writes \"or another tone that suits you\")"
+  ],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json)"
+ },
+ "h-inner-signal-r-237": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, R-237 (“Keep it simple. One thing you're doing, …”), his version",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json), checked as it stands"
+ },
+ "b-inner-signal-r-238": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, R-238 (“Using metaphors and imagery is entirely optional. …”), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "Using metaphors and imagery is entirely optional.",
+   "but don't change who you are"
+  ],
+  "human": [
+   "\"lack of signal, whatever)\" (a model writes \"or no signal at all\")"
+  ],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json)"
+ },
+ "h-inner-signal-r-238": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, R-238 (“Using metaphors and imagery is entirely optional. …”), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json), checked as it stands"
+ },
+ "b-inner-signal-n-239": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, N-239 (“Long, elegant sentences don't read well when …”), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "Long, elegant sentences don't read well when you're being induced."
+  ],
+  "human": [
+   "\"It's all just soup.\" (a model writes \"They blur together.\")"
+  ],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json)"
+ },
+ "h-inner-signal-n-239": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, N-239 (“Long, elegant sentences don't read well when …”), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json), checked as it stands"
+ },
+ "b-inner-signal-n-243": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, N-243 (“(The part below called \"Already open? Contain …”), the version he replaced",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "You don't need to ask any parts for permission to stop",
+   "Make it spacious? Make it warm and held?"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json)"
+ },
+ "h-inner-signal-n-243": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, N-243 (“(The part below called \"Already open? Contain …”), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json), checked as it stands"
+ },
+ "b-inner-signal-n-276": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, N-276 (“Instead of getting more relaxed with the …”), the version he replaced",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "stop the movement and notice what remains",
+   "Don't escape inside yourself."
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json)"
+ },
+ "h-inner-signal-n-276": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, N-276 (“Instead of getting more relaxed with the …”), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json), checked as it stands"
+ },
+ "b-inner-signal-n-282": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, N-282 (“Love above, Child below, Adult present”), the version he replaced",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "You can tell your analytical mind to stand down, any revelations can wait."
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json)"
+ },
+ "h-inner-signal-n-282": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, N-282 (“Love above, Child below, Adult present”), his version",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json), checked as it stands"
+ },
+ "b-inner-signal-r-289": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, R-289 (“Fractionation means returning toward ordinary awareness and …”), the version he replaced",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.3,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "Used openly, it teaches that trance has a door in both directions.",
+   "so no answer can secretly mean “deeper.”"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json)"
+ },
+ "h-inner-signal-r-289": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, R-289 (“Fractionation means returning toward ordinary awareness and …”), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json), checked as it stands"
+ },
+ "b-inner-signal-t8": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, T8 (“You use the prompt to tell your …”), the version he replaced",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "Even so, that doesn’t mean whatever answer you get is automatically true."
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json)"
+ },
+ "h-inner-signal-t8": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, T8 (“You use the prompt to tell your …”), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json), checked as it stands"
+ },
+ "b-inner-signal-r-509": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, R-509 (“An embedded invitation places a small direction …”), the version he replaced",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.3,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "It should invite a modest inner movement, not hide a demand."
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json)"
+ },
+ "h-inner-signal-r-509": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, R-509 (“An embedded invitation places a small direction …”), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json), checked as it stands"
+ },
+ "b-inner-signal-r-561": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, R-561 (“Reframes are dishonest when they make the …”), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "Reframes are dishonest when they make the problem into something that was good all along."
+  ],
+  "human": [
+   "\"etc., etc.\" (a model writes nothing, ending the list at three)"
+  ],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json)"
+ },
+ "h-inner-signal-r-561": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, R-561 (“Reframes are dishonest when they make the …”), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json), checked as it stands"
+ },
+ "b-inner-signal-r-audit": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, R-audit (“Before accepting a recording or live suggestion …”), the version he replaced",
+  "scope": "stretch",
+  "call": "AI",
+  "chance": 0.15,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "Are roles, ownership, obedience, age, identity, or belonging being used to lower adult judgment?",
+   "Ask for the exact script, change the method, or leave.",
+   "ordinary identity, movement, orientation, and critical judgment"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json)"
+ },
+ "h-inner-signal-r-audit": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, R-audit (“Before accepting a recording or live suggestion …”), his version",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json), checked as it stands"
+ },
+ "b-inner-signal-r-630": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, R-630 (“Here is some inner child love. Put …”), the version he replaced",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "No warmth today? Then rest your hands there",
+   "You don’t have to fix it."
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json)"
+ },
+ "h-inner-signal-r-630": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, R-630 (“Here is some inner child love. Put …”), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json), checked as it stands"
+ },
+ "b-inner-signal-t16": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, T16 (“While you're building a way to reach …”), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "a protective part that’s seen love come with strings before. Hear it out first."
+  ],
+  "human": [
+   "\"have OPENED themselves up to love\" (a model writes \"have opened to love\")"
+  ],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json)"
+ },
+ "h-inner-signal-t16": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, T16 (“While you're building a way to reach …”), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json), checked as it stands"
+ },
+ "b-inner-signal-n-757": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, N-757 (“This combination is not a validated form …”), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "This combination is not a validated form of treatment at this time."
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json)"
+ },
+ "h-inner-signal-n-757": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, N-757 (“This combination is not a validated form …”), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261029/b483/review/ANSWERS-20261030-1435.json), checked as it stands"
+ },
+ "b-inner-signal-n-145": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, N-145 (“This is not the same as your …”), the version he replaced",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "and it doesn’t always sound like a voice",
+   "This is not the same as your inner adult"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261030/tries/review/ANSWERS-20261101-1850.json)"
+ },
+ "h-inner-signal-n-145": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, N-145 (“This is not the same as your …”), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261030/tries/review/ANSWERS-20261101-1850.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261030/tries/review/ANSWERS-20261101-1850.json), checked as it stands"
+ },
+ "b-inner-signal-r-162": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, R-162 (“How much of the grown-up you …”), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "pausing before you act, making a choice and following through on it"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261030/tries/review/ANSWERS-20261101-1850.json)"
+ },
+ "h-inner-signal-r-162": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, R-162 (“How much of the grown-up you …”), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261030/tries/review/ANSWERS-20261101-1850.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261030/tries/review/ANSWERS-20261101-1850.json), checked as it stands"
+ },
+ "b-inner-signal-n-238": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, N-238 (“Decide on a hypnotic tone (warm, indirect, …”), the version he replaced",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "Using metaphors and imagery is your call.",
+   "but don't change who you are"
+  ],
+  "human": [
+   "\"to the point where you don't even know if it worked or not\" (a model writes \"so complicated you cannot tell whether it worked\")"
+  ],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261030/tries/review/ANSWERS-20261101-1850.json)"
+ },
+ "h-inner-signal-n-238": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, N-238 (“Decide on a hypnotic tone (warm, indirect, …”), his version",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261030/tries/review/ANSWERS-20261101-1850.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261030/tries/review/ANSWERS-20261101-1850.json), checked as it stands"
+ },
+ "b-inner-signal-t-495": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, T-495 (“If nothing changes, notice that too …”), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "If nothing changes, notice that too",
+   "keep the instructions about how to stay safe and how to get out plain"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261030/tries/review/ANSWERS-20261101-1850.json)"
+ },
+ "h-inner-signal-t-495": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, T-495 (“If nothing changes, notice that too …”), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261030/tries/review/ANSWERS-20261101-1850.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261030/tries/review/ANSWERS-20261101-1850.json), checked as it stands"
+ },
+ "b-inner-signal-n-269": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, N-269 (“Say something like, \"Only what I can …”), the version he replaced",
+  "scope": "stretch",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "so my inner child doesn't have to carry this alone",
+   "If there's too much, it can wait."
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261030/tries/review/ANSWERS-20261101-1850.json)"
+ },
+ "h-inner-signal-n-269": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, N-269 (“Say something like, \"Only what I can …”), his version",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261030/tries/review/ANSWERS-20261101-1850.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261030/tries/review/ANSWERS-20261101-1850.json), checked as it stands"
+ },
+ "b-inner-signal-t-339": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, T-339 (“Sometimes the invitation just isn't right …”), the version he replaced",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "your doubt isn't automatically a guard, and silence doesn't mean a hidden process is working",
+   "with a feeling that's worth meeting"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261030/tries/review/ANSWERS-20261101-1850.json)"
+ },
+ "h-inner-signal-t-339": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, T-339 (“Sometimes the invitation just isn't right …”), his version",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261030/tries/review/ANSWERS-20261101-1850.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261030/tries/review/ANSWERS-20261101-1850.json), checked as it stands"
+ },
+ "b-inner-signal-r-381": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, R-381 (“Is there a way you could try this …”), the version he replaced",
+  "scope": "stretch",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "“Show me one body sensation.” “Show me one word.”"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261030/tries/review/ANSWERS-20261101-1850.json)"
+ },
+ "h-inner-signal-r-381": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, R-381 (“Is there a way you could try this …”), his version",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261030/tries/review/ANSWERS-20261101-1850.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261030/tries/review/ANSWERS-20261101-1850.json), checked as it stands"
+ },
+ "b-inner-signal-r-508": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, R-508 (“A better bridge claims a lot less …”), the version he replaced",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.7,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "A better bridge claims a lot less",
+   "we don't use these to hide commands, but to smooth them into nudges"
+  ],
+  "human": [
+   "\"it doesn’t mean that it’s true if it isn’t!\" (a model writes \"a gentle voice does not make the claim true\")"
+  ],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261030/tries/review/ANSWERS-20261101-1850.json)"
+ },
+ "h-inner-signal-r-508": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, R-508 (“A better bridge claims a lot less …”), his version",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261030/tries/review/ANSWERS-20261101-1850.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261030/tries/review/ANSWERS-20261101-1850.json), checked as it stands"
+ },
+ "b-inner-signal-n-580": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, N-580 (“I do not use NLP on people …”), the version he replaced",
+  "scope": "stretch",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "I do not use NLP to create urgency where time is needed.",
+   "I do not use covert commands in my language."
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261030/tries/review/ANSWERS-20261101-1850.json)"
+ },
+ "h-inner-signal-n-580": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, N-580 (“I do not use NLP on people …”), his version",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261030/tries/review/ANSWERS-20261101-1850.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261030/tries/review/ANSWERS-20261101-1850.json), checked as it stands"
+ },
+ "b-inner-signal-n-587": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, N-587 (“Here is a rough outline of the …”), the version he replaced",
+  "scope": "stretch",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "Nurturer to warm, Protector to make it safe, and Guide to point a direction",
+   "ask whether the new behavior is kind and doable"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261030/tries/review/ANSWERS-20261101-1850.json)"
+ },
+ "h-inner-signal-n-587": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, N-587 (“Here is a rough outline of the …”), his version",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261030/tries/review/ANSWERS-20261101-1850.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261030/tries/review/ANSWERS-20261101-1850.json), checked as it stands"
+ },
+ "b-inner-signal-e-107": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, E-107 (“That way you keep the good parts of feeling younger …”), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "having to obey, not being able to do much for yourself, getting scolded"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261102/ANSWERS-20261102-1643.json)"
+ },
+ "h-inner-signal-e-107": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, E-107 (“That way you keep the good parts of feeling younger …”), his version",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261102/ANSWERS-20261102-1643.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261102/ANSWERS-20261102-1643.json), checked as it stands"
+ },
+ "b-inner-signal-w-164": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, W-164 (“Can you pause before you act? …”), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "Check how much grown-up you is really in the room first"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261102/ANSWERS-20261102-1643.json)"
+ },
+ "h-inner-signal-w-164": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, W-164 (“Can you pause before you act? …”), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261102/ANSWERS-20261102-1643.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261102/ANSWERS-20261102-1643.json), checked as it stands"
+ },
+ "b-inner-signal-w-274": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, W-274 (“Only what I can integrate, please.”), the version he replaced",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.45,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "Patience pays, so if there's too much, let it simmer.",
+   "there's an adult here to carry the heavy stuff"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261102/ANSWERS-20261102-1643.json)"
+ },
+ "h-inner-signal-w-274": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, W-274 (“Only what I can integrate, please.”), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261102/ANSWERS-20261102-1643.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261102/ANSWERS-20261102-1643.json), checked as it stands"
+ },
+ "b-inner-signal-w-282": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, W-282 (“If being still tends to make you sleepy …”), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "gives the part of you that wants to escape somewhere to go, into your body"
+  ],
+  "human": [
+   "\"no worries, there's a trick for that\" (a model writes \"you can make the practice more active\")"
+  ],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261102/ANSWERS-20261102-1643.json)"
+ },
+ "h-inner-signal-w-282": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, W-282 (“If being still tends to make you sleepy …”), his version",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261102/ANSWERS-20261102-1643.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261102/ANSWERS-20261102-1643.json), checked as it stands"
+ },
+ "b-inner-signal-e-315": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, E-315 (“If your recording cuts out partway through …”), the version he replaced",
+  "scope": "stretch",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "you'd be walking around half under",
+   "A recording that's meant to wake you back up has to finish the job, though."
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261102/ANSWERS-20261102-1643.json)"
+ },
+ "h-inner-signal-e-315": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, E-315 (“If your recording cuts out partway through …”), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261102/ANSWERS-20261102-1643.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261102/ANSWERS-20261102-1643.json), checked as it stands"
+ },
+ "b-inner-signal-w-358": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, W-358 (“We’re going back to the life we’re building.”), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "put a boundary in place, get some rest, repair a relationship, keep a promise",
+   "We’re going back to the life we’re building."
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261102/ANSWERS-20261102-1643.json)"
+ },
+ "h-inner-signal-w-358": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, W-358 (“We’re going back to the life we’re building.”), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261102/ANSWERS-20261102-1643.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261102/ANSWERS-20261102-1643.json), checked as it stands"
+ },
+ "b-inner-signal-e-368": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, E-368 (“Once or twice a week …”), the version he replaced",
+  "scope": "stretch",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "one more beautiful inner meeting with the dishes still in the sink",
+   "It doesn’t need to be more intense than usual."
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261102/ANSWERS-20261102-1643.json)"
+ },
+ "h-inner-signal-e-368": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, E-368 (“Once or twice a week …”), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261102/ANSWERS-20261102-1643.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261102/ANSWERS-20261102-1643.json), checked as it stands"
+ },
+ "b-inner-signal-e-406": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, E-406 (“If the bliss spreads out into a big warm haze …”), the version he replaced",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "A task, a boundary, a meal, some rest, a repair, a conversation?",
+   "it can’t do much for you or anyone else yet"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261102/ANSWERS-20261102-1643.json)"
+ },
+ "h-inner-signal-e-406": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, E-406 (“If the bliss spreads out into a big warm haze …”), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261102/ANSWERS-20261102-1643.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261102/ANSWERS-20261102-1643.json), checked as it stands"
+ },
+ "b-inner-signal-w-579": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, W-579 (“As an example, I won’t tell anyone to override their fear …”), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.7,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "I won’t make anyone feel rushed when they want time to take it in"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261102/ANSWERS-20261102-1643.json)"
+ },
+ "h-inner-signal-w-579": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, W-579 (“As an example, I won’t tell anyone to override their fear …”), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261102/ANSWERS-20261102-1643.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261102/ANSWERS-20261102-1643.json), checked as it stands"
+ },
+ "b-inner-signal-w-589": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, W-589 (“Gently change an aspect of your pattern’s representation …”), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "Gently change one thing about how the pattern showed up"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261102/ANSWERS-20261102-1643.json)"
+ },
+ "h-inner-signal-w-589": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, W-589 (“Gently change an aspect of your pattern’s representation …”), his version",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261102/ANSWERS-20261102-1643.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261102/ANSWERS-20261102-1643.json), checked as it stands"
+ },
+ "b-inner-signal-w-596": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, W-596 (“I don’t even have to attack it.”), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.8,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "I don’t have to obey it. I don’t even have to attack it.",
+   "What would love do here? What would truth do here?"
+  ],
+  "human": [
+   "\"(person, ad, ideology, spiritual teaching, romantic attraction, internal voice, etc.)\" (a model writes \"whether a person, an ad, or an inner voice\")"
+  ],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261102/ANSWERS-20261102-1643.json)"
+ },
+ "h-inner-signal-w-596": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, W-596 (“I don’t even have to attack it.”), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261102/ANSWERS-20261102-1643.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261102/ANSWERS-20261102-1643.json), checked as it stands"
+ },
+ "b-inner-signal-w-685": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, W-685 (“Then you’re allowed to stop holding yourself hostage …”), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "Then you can stop holding yourself hostage, while you keep owning what you did.",
+   "until you understand it well enough that it changes how you feel"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261102/ANSWERS-20261102-1643.json)"
+ },
+ "h-inner-signal-w-685": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, W-685 (“Then you’re allowed to stop holding yourself hostage …”), his version",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261102/ANSWERS-20261102-1643.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261102/ANSWERS-20261102-1643.json), checked as it stands"
+ },
+ "b-inner-signal-w-687": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, W-687 (“Borrowing them is fine …”), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.7,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "with enough Nurturer and Protector in the room before you go deep",
+   "as long as they won’t try to run your trip for you"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261102/ANSWERS-20261102-1643.json)"
+ },
+ "h-inner-signal-w-687": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, W-687 (“Borrowing them is fine …”), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261102/ANSWERS-20261102-1643.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261102/ANSWERS-20261102-1643.json), checked as it stands"
+ },
+ "b-inner-signal-w-762": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, W-762 (“Now keep your sense of agency during the answer phase.”), the version he replaced",
+  "scope": "stretch",
+  "call": "AI",
+  "chance": 0.3,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "Sometimes there's no signal, just silence, itself a kind of signal.",
+   "It might be a word or sensation. An impulse or objection.",
+   "You didn't go into a trance, so there's nothing to come back out of."
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261102/ANSWERS-20261102-1643.json)"
+ },
+ "h-inner-signal-w-762": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, W-762 (“Now keep your sense of agency during the answer phase.”), his version",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261102/ANSWERS-20261102-1643.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261102/ANSWERS-20261102-1643.json), checked as it stands"
+ },
+ "b-inner-signal-c-384": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, C-384 (“… that one can sting …”), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "that one can sting, because there could be something to it",
+   "Maybe you've fooled yourself before, and that part remembers."
+  ],
+  "human": [
+   "\"which alleviates the instinct to argue back\" (a model writes \"which quiets the urge to argue back\")"
+  ],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261102/answers-w1102/ANSWERS-20261102-2038.json)"
+ },
+ "h-inner-signal-c-384": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, C-384 (“… that one can sting …”), his version",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261102/answers-w1102/ANSWERS-20261102-2038.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261102/answers-w1102/ANSWERS-20261102-2038.json), checked as it stands"
+ },
+ "b-inner-signal-e-119": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, E-119 (“Keep breathing gently through the whole practice.”), the version he replaced",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "Don't pretend to feel something you don't.",
+   "like a real conversation",
+   "That part's a gift from them, and they don't owe it to you"
+  ],
+  "human": [
+   "\"just meet that with love as well\" (a model writes \"meet that with love too\")"
+  ],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261103/answers-f1102/ANSWERS-20261103-0039.json)"
+ },
+ "h-inner-signal-e-119": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, E-119 (“Keep breathing gently through the whole practice.”), his version",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261103/answers-f1102/ANSWERS-20261103-0039.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261103/answers-f1102/ANSWERS-20261103-0039.json), checked as it stands"
+ },
+ "b-inner-signal-e-380": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, E-380 (“… “Show me whether today is for listening or resting.”” / “Well, what do you mean “it”…”), the version he replaced",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.8,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "Not having an inner voice or images doesn't mean you're resisting the work",
+   "The words, an image, what you are expecting to get from this, a role"
+  ],
+  "human": [
+   "\"After all, only like 15% of people are very suggestible.\" (a model writes \"Only about 15% of people are highly suggestible.\")"
+  ],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261103/answers-f1102/ANSWERS-20261103-0039.json)"
+ },
+ "h-inner-signal-e-380": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, E-380 (“… “Show me whether today is for listening or resting.”” / “Well, what do you mean “it”…”), his version",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261103/answers-f1102/ANSWERS-20261103-0039.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261103/answers-f1102/ANSWERS-20261103-0039.json), checked as it stands"
+ },
+ "b-inner-signal-e-762": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, E-762 (“The information on these techniques comes from these sources …”), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.8,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "but that doesn't mean they validate every NLP claim"
+  ],
+  "human": [
+   "\"such as pacing, utilizing, metaphor, and associational cues, etc, see\" (a model writes \"such as pacing, utilization, and metaphor, see\")"
+  ],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261103/answers-f1102/ANSWERS-20261103-0039.json)"
+ },
+ "h-inner-signal-e-762": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, E-762 (“The information on these techniques comes from these sources …”), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261103/answers-f1102/ANSWERS-20261103-0039.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261103/answers-f1102/ANSWERS-20261103-0039.json), checked as it stands"
+ },
+ "b-inner-signal-e-157": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, E-157 (“You don’t have to work to explain anything.”), the version he replaced",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.45,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "I'm not asking you to impress me with how fast you can get better.",
+   "You don’t have to work to explain anything."
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261103/c1103/ANSWERS-20261103-1218.json)"
+ },
+ "h-inner-signal-e-157": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, E-157 (“You don’t have to work to explain anything.”), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261103/c1103/ANSWERS-20261103-1218.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261103/c1103/ANSWERS-20261103-1218.json), checked as it stands"
+ },
+ "b-inner-signal-e-523": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, E-523 (“You need both to be ethical with people, so when something sounds true but vague, ask …”), the version he replaced",
+  "scope": "stretch",
+  "call": "AI",
+  "chance": 0.45,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "Milton Model language opens things up, and Meta Model questions ask what exactly someone means.",
+   "You need both to be ethical with people"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/inner-signal/humanize/fix-20261103/c1103b/ANSWERS-20261103-1346.json)"
+ },
+ "h-inner-signal-e-523": {
+  "lineage": "slop sweep 2026-11-28: inner-signal, E-523 (“You need both to be ethical with people, so when something sounds true but vague, ask …”), his version",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/inner-signal/humanize/fix-20261103/c1103b/ANSWERS-20261103-1346.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/inner-signal/humanize/fix-20261103/c1103b/ANSWERS-20261103-1346.json), checked as it stands"
+ },
+ "b-intentional--w-2": {
+  "lineage": "slop sweep 2026-11-28: intentional-communities, W-2 (“Otherwise, we’ve built a lovely refuge …”), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "to learn autonomy by living it",
+   "Otherwise, we’ve built a lovely refuge for whoever got there first."
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/intentional-communities/candidate/fullread-20261030/review/joel-20261101-2026/sections/review/ANSWERS-20261102-0029.json)"
+ },
+ "h-intentional--w-2": {
+  "lineage": "slop sweep 2026-11-28: intentional-communities, W-2 (“Otherwise, we’ve built a lovely refuge …”), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/intentional-communities/candidate/fullread-20261030/review/joel-20261101-2026/sections/review/ANSWERS-20261102-0029.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/intentional-communities/candidate/fullread-20261030/review/joel-20261101-2026/sections/review/ANSWERS-20261102-0029.json), checked as it stands"
+ },
+ "b-intentional--w-5": {
+  "lineage": "slop sweep 2026-11-28: intentional-communities, W-5 (“We evolved to live in small groups …”), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.7,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "What’s starving them is anomie.",
+   "the shared norms and close ties that held those groups together fall apart"
+  ],
+  "human": [
+   "\"(Yes, I’m always going on about this.)\" (a model writes \"I return to this theme often.\")"
+  ],
+  "unchanged": "the version he replaced, as his answers file has it (articles/intentional-communities/candidate/fullread-20261030/review/joel-20261101-2026/sections/review/ANSWERS-20261102-0029.json)"
+ },
+ "h-intentional--w-5": {
+  "lineage": "slop sweep 2026-11-28: intentional-communities, W-5 (“We evolved to live in small groups …”), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/intentional-communities/candidate/fullread-20261030/review/joel-20261101-2026/sections/review/ANSWERS-20261102-0029.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/intentional-communities/candidate/fullread-20261030/review/joel-20261101-2026/sections/review/ANSWERS-20261102-0029.json), checked as it stands"
+ },
+ "b-neuro-de-arm-x-26": {
+  "lineage": "slop sweep 2026-11-28: neuro-de-armoring, X-26 (“Neurological De-Armoring is underpinning (not redecorating) …”), the version he replaced",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.15,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "Neurological De-Armoring is underpinning (not redecorating).",
+   "softens the neural concrete of the brainstem",
+   "the psychological “software” updates upstairs will actually install"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/neuro-de-armoring/humanize/fix-20261103/examples/ANSWERS-20261103-1748.json)"
+ },
+ "h-neuro-de-arm-x-26": {
+  "lineage": "slop sweep 2026-11-28: neuro-de-armoring, X-26 (“Neurological De-Armoring is underpinning (not redecorating) …”), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/neuro-de-armoring/humanize/fix-20261103/examples/ANSWERS-20261103-1748.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/neuro-de-armoring/humanize/fix-20261103/examples/ANSWERS-20261103-1748.json), checked as it stands"
+ },
+ "b-neuro-de-arm-x-84": {
+  "lineage": "slop sweep 2026-11-28: neuro-de-armoring, X-84 (“Trial: UMP 150–300 mg in the morning with food for 3–7 days …”), the version he replaced",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.2,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "You are trying to see whether UMP itself changes the signal.",
+   "or any other major variable",
+   "or another tolerated choline source"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/neuro-de-armoring/humanize/fix-20261103/examples/ANSWERS-20261103-1748.json)"
+ },
+ "h-neuro-de-arm-x-84": {
+  "lineage": "slop sweep 2026-11-28: neuro-de-armoring, X-84 (“Trial: UMP 150–300 mg in the morning with food for 3–7 days …”), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/neuro-de-armoring/humanize/fix-20261103/examples/ANSWERS-20261103-1748.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/neuro-de-armoring/humanize/fix-20261103/examples/ANSWERS-20261103-1748.json), checked as it stands"
+ },
+ "b-neuro-de-arm-x-15": {
+  "lineage": "slop sweep 2026-11-28: neuro-de-armoring, X-15 (“Do not combine agmatine casually with opioids, kratom, …”), the version he replaced",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.1,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "complex psychiatric medication stacks without clinician review",
+   "be especially cautious with bipolar disorder, psychosis history, unstable panic",
+   "active substance relapse risk"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/neuro-de-armoring/humanize/fix-20261103/examples/ANSWERS-20261103-1748.json)"
+ },
+ "h-neuro-de-arm-x-15": {
+  "lineage": "slop sweep 2026-11-28: neuro-de-armoring, X-15 (“Do not combine agmatine casually with opioids, kratom, …”), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/neuro-de-armoring/humanize/fix-20261103/examples/ANSWERS-20261103-1748.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/neuro-de-armoring/humanize/fix-20261103/examples/ANSWERS-20261103-1748.json), checked as it stands"
+ },
+ "b-neuro-de-arm-y-83b": {
+  "lineage": "slop sweep 2026-11-28: neuro-de-armoring, Y-83b (\"You can't tell from this whether UMP rebuilt his D3 receptors overnight ...\"), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "You can't tell from this whether UMP rebuilt his D3 receptors overnight.",
+   "has been starved of building materials"
+  ],
+  "human": [
+   "\"fell hard\" (a model writes \"dropped sharply\")"
+  ],
+  "unchanged": "the version he replaced, as his answers file has it (articles/neuro-de-armoring/humanize/fix-20261104/cards/ANSWERS-20261104-1352.json)"
+ },
+ "h-neuro-de-arm-y-83b": {
+  "lineage": "slop sweep 2026-11-28: neuro-de-armoring, Y-83b (\"You can't tell from this whether UMP rebuilt his D3 receptors overnight ...\"), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/neuro-de-armoring/humanize/fix-20261104/cards/ANSWERS-20261104-1352.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/neuro-de-armoring/humanize/fix-20261104/cards/ANSWERS-20261104-1352.json), checked as it stands"
+ },
+ "b-neuro-de-arm-y-85": {
+  "lineage": "slop sweep 2026-11-28: neuro-de-armoring, Y-85 (\"Side effects / stop signs: In practice, the most common problem is the \"choline headache\" ...\"), the version he replaced",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.25,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "the system can feel under-supplied",
+   "Do not push through.",
+   "insomnia, jitteriness, racing thoughts, irritability, emotional flatness, nausea, stomach cramps, or loose stools"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/neuro-de-armoring/humanize/fix-20261104/cards/ANSWERS-20261104-1809.json)"
+ },
+ "h-neuro-de-arm-y-85": {
+  "lineage": "slop sweep 2026-11-28: neuro-de-armoring, Y-85 (\"Side effects / stop signs: In practice, the most common problem is the \"choline headache\" ...\"), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/neuro-de-armoring/humanize/fix-20261104/cards/ANSWERS-20261104-1809.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/neuro-de-armoring/humanize/fix-20261104/cards/ANSWERS-20261104-1809.json), checked as it stands"
+ },
+ "b-neuro-de-arm-y-86": {
+  "lineage": "slop sweep 2026-11-28: neuro-de-armoring, Y-86 (\"Psychedelic caution: If UMP makes dreams vivid or suddenly lowers psychedelic tolerance ...\"), the version he replaced",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.15,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "treat that as a safety signal",
+   "chasing the old visual threshold can overshoot"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/neuro-de-armoring/humanize/fix-20261104/cards/ANSWERS-20261104-1809.json)"
+ },
+ "h-neuro-de-arm-y-86": {
+  "lineage": "slop sweep 2026-11-28: neuro-de-armoring, Y-86 (\"Psychedelic caution: If UMP makes dreams vivid or suddenly lowers psychedelic tolerance ...\"), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/neuro-de-armoring/humanize/fix-20261104/cards/ANSWERS-20261104-1809.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/neuro-de-armoring/humanize/fix-20261104/cards/ANSWERS-20261104-1809.json), checked as it stands"
+ },
+ "b-neuro-de-arm-y-88": {
+  "lineage": "slop sweep 2026-11-28: neuro-de-armoring, Y-88 (\"It makes more sense if there's also a genetic or clinical reason ...\"), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "a low-serotonin-looking pattern",
+   "you shouldn't be casually experimenting with it"
+  ],
+  "human": [
+   "\"your mood is low, without much warmth to it\" (a model writes \"low mood with little emotional warmth\")"
+  ],
+  "unchanged": "the version he replaced, as his answers file has it (articles/neuro-de-armoring/humanize/fix-20261104/cards/ANSWERS-20261104-1809.json)"
+ },
+ "h-neuro-de-arm-y-88": {
+  "lineage": "slop sweep 2026-11-28: neuro-de-armoring, Y-88 (\"It makes more sense if there's also a genetic or clinical reason ...\"), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/neuro-de-armoring/humanize/fix-20261104/cards/ANSWERS-20261104-1809.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/neuro-de-armoring/humanize/fix-20261104/cards/ANSWERS-20261104-1809.json), checked as it stands"
+ },
+ "b-neuro-de-arm-y-89": {
+  "lineage": "slop sweep 2026-11-28: neuro-de-armoring, Y-89 (\"The tool:5-HTP bypasses the tryptophan-to-5-HTP step ...\"), the version he replaced",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.15,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "the mechanism is real enough that responders can feel it quickly",
+   "mood, anxiety, sleep, obesity, myoclonus, and serotonin-toxicity contexts",
+   "mixed and not as strong as people online imply"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/neuro-de-armoring/humanize/fix-20261104/cards/ANSWERS-20261104-1809.json)"
+ },
+ "h-neuro-de-arm-y-89": {
+  "lineage": "slop sweep 2026-11-28: neuro-de-armoring, Y-89 (\"The tool:5-HTP bypasses the tryptophan-to-5-HTP step ...\"), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/neuro-de-armoring/humanize/fix-20261104/cards/ANSWERS-20261104-1809.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/neuro-de-armoring/humanize/fix-20261104/cards/ANSWERS-20261104-1809.json), checked as it stands"
+ },
+ "b-neuro-de-arm-y-90": {
+  "lineage": "slop sweep 2026-11-28: neuro-de-armoring, Y-90 (\"Scott's version: 100 mg 5-HTP sublingually at night ...\"), the version he replaced",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.25,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "not as a stimulant",
+   "so the low dose matters. More is not better."
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/neuro-de-armoring/humanize/fix-20261104/cards/ANSWERS-20261104-1809.json)"
+ },
+ "h-neuro-de-arm-y-90": {
+  "lineage": "slop sweep 2026-11-28: neuro-de-armoring, Y-90 (\"Scott's version: 100 mg 5-HTP sublingually at night ...\"), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/neuro-de-armoring/humanize/fix-20261104/cards/ANSWERS-20261104-1809.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/neuro-de-armoring/humanize/fix-20261104/cards/ANSWERS-20261104-1809.json), checked as it stands"
+ },
+ "b-neuro-de-arm-y-91": {
+  "lineage": "slop sweep 2026-11-28: neuro-de-armoring, Y-91 (\"Trial: Start lower if you are sensitive: 50 mg 5-HTP at night ...\"), the version he replaced",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.15,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "sleep quality, dream tone, mood warmth, or reduced nighttime rumination",
+   "is clearly helpful and not activating",
+   "but is not converting cleanly"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/neuro-de-armoring/humanize/fix-20261104/cards/ANSWERS-20261104-1809.json)"
+ },
+ "h-neuro-de-arm-y-91": {
+  "lineage": "slop sweep 2026-11-28: neuro-de-armoring, Y-91 (\"Trial: Start lower if you are sensitive: 50 mg 5-HTP at night ...\"), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/neuro-de-armoring/humanize/fix-20261104/cards/ANSWERS-20261104-1809.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/neuro-de-armoring/humanize/fix-20261104/cards/ANSWERS-20261104-1809.json), checked as it stands"
+ },
+ "b-neuro-de-arm-y-92": {
+  "lineage": "slop sweep 2026-11-28: neuro-de-armoring, Y-92 (\"Side effects / stop signs: Nausea, stomach discomfort, loose stools ...\"), the version he replaced",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.15,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "That pattern can indicate serotonin toxicity, which can become dangerous.",
+   "or a too-bright / hypomanic feeling"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/neuro-de-armoring/humanize/fix-20261104/cards/ANSWERS-20261104-2234.json)"
+ },
+ "h-neuro-de-arm-y-92": {
+  "lineage": "slop sweep 2026-11-28: neuro-de-armoring, Y-92 (\"Side effects / stop signs: Nausea, stomach discomfort, loose stools ...\"), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/neuro-de-armoring/humanize/fix-20261104/cards/ANSWERS-20261104-2234.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/neuro-de-armoring/humanize/fix-20261104/cards/ANSWERS-20261104-2234.json), checked as it stands"
+ },
+ "b-neuro-de-arm-y-93": {
+  "lineage": "slop sweep 2026-11-28: neuro-de-armoring, Y-93 (\"Case reports and reviews keep warning about the risk with 5-HTP ...\"), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.75,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "be especially strict around ayahuasca's harmala MAOI chemistry",
+   "Case reports and reviews keep warning about the risk"
+  ],
+  "human": [
+   "\"with a whole pile of weight-loss and energy supplements\" (a model writes \"alongside multiple weight-loss and energy supplements\")"
+  ],
+  "unchanged": "the version he replaced, as his answers file has it (articles/neuro-de-armoring/humanize/fix-20261104/cards/ANSWERS-20261104-2234.json)"
+ },
+ "h-neuro-de-arm-y-93": {
+  "lineage": "slop sweep 2026-11-28: neuro-de-armoring, Y-93 (\"Case reports and reviews keep warning about the risk with 5-HTP ...\"), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/neuro-de-armoring/humanize/fix-20261104/cards/ANSWERS-20261104-2234.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/neuro-de-armoring/humanize/fix-20261104/cards/ANSWERS-20261104-2234.json), checked as it stands"
+ },
+ "b-neuro-de-arm-atp-2": {
+  "lineage": "slop sweep 2026-11-28: neuro-de-armoring, ATP-2 (\"So I'd trial 20mg of PQQ in the morning to boost ATP ...\"), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "That's only three people, but it's part of much broader research.",
+   "which your neurons can still burn for energy when they're struggling to burn sugar"
+  ],
+  "human": [
+   "\"So I'd trial 20mg of PQQ in the morning\" (a model writes \"Consider trialing 20 mg of PQQ\")"
+  ],
+  "unchanged": "the version he replaced, as his answers file has it (articles/neuro-de-armoring/humanize/fix-20261104/cards/ANSWERS-20261105-1555.json)"
+ },
+ "h-neuro-de-arm-atp-2": {
+  "lineage": "slop sweep 2026-11-28: neuro-de-armoring, ATP-2 (\"So I'd trial 20mg of PQQ in the morning to boost ATP ...\"), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/neuro-de-armoring/humanize/fix-20261104/cards/ANSWERS-20261105-1555.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/neuro-de-armoring/humanize/fix-20261104/cards/ANSWERS-20261105-1555.json), checked as it stands"
+ },
+ "b-neuro-de-arm-dfb-1": {
+  "lineage": "slop sweep 2026-11-28: neuro-de-armoring, DFB-1 (\"a protein switch that permanently alters gene expression ... (Vialou, et al, 2010)\"), the version he replaced",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.3,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "a protein switch that alters gene expression and holds the circuitry in place"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/neuro-de-armoring/humanize/fix-20261106/ANSWERS-X1105D-20261106-1635.json)"
+ },
+ "h-neuro-de-arm-dfb-1": {
+  "lineage": "slop sweep 2026-11-28: neuro-de-armoring, DFB-1 (\"a protein switch that permanently alters gene expression ... (Vialou, et al, 2010)\"), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/neuro-de-armoring/humanize/fix-20261106/ANSWERS-X1105D-20261106-1635.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/neuro-de-armoring/humanize/fix-20261106/ANSWERS-X1105D-20261106-1635.json), checked as it stands"
+ },
+ "b-neuro-de-arm-dfb-2": {
+  "lineage": "slop sweep 2026-11-28: neuro-de-armoring, DFB-2 (Dynorphin and DeltaFosB read as partners here, and they aren't), the version he replaced",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.3,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "a chemical blanket that suppresses dopamine",
+   "a state of apathy, grayness, and an inability to feel pleasure",
+   "The two aren't one mechanism, though"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/neuro-de-armoring/humanize/fix-20261106/ANSWERS-X1105D-20261106-1635.json)"
+ },
+ "h-neuro-de-arm-dfb-2": {
+  "lineage": "slop sweep 2026-11-28: neuro-de-armoring, DFB-2 (Dynorphin and DeltaFosB read as partners here, and they aren't), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/neuro-de-armoring/humanize/fix-20261106/ANSWERS-X1105D-20261106-1635.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/neuro-de-armoring/humanize/fix-20261106/ANSWERS-X1105D-20261106-1635.json), checked as it stands"
+ },
+ "b-neuro-de-arm-t-38": {
+  "lineage": "slop sweep 2026-11-28: neuro-de-armoring, T-38 (The Signal Dial: your version read Human, mine with the corrected science reads AI), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "a floor the signal can't drop below",
+   "so the synapse never gets quiet",
+   "What has been measured in people so far all points one way"
+  ],
+  "human": [
+   "\"Well according to a recent finding by Johns Hopkins researchers\" (a model writes \"A 2025 Johns Hopkins study found\")"
+  ],
+  "unchanged": "the version he replaced, as his answers file has it (articles/neuro-de-armoring/humanize/fix-20261108/ANSWERS-X1107C-20261108-0049.json)"
+ },
+ "h-neuro-de-arm-t-38": {
+  "lineage": "slop sweep 2026-11-28: neuro-de-armoring, T-38 (The Signal Dial: your version read Human, mine with the corrected science reads AI), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/neuro-de-armoring/humanize/fix-20261108/ANSWERS-X1107C-20261108-0049.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/neuro-de-armoring/humanize/fix-20261108/ANSWERS-X1107C-20261108-0049.json), checked as it stands"
+ },
+ "b-neuro-de-arm-sc-47": {
+  "lineage": "slop sweep 2026-11-28: neuro-de-armoring, SC-47 (Prozac in veterans: one small trial, and mixed results since), the version he replaced",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "you are not crazy",
+   "so they help some people, just not everyone"
+  ],
+  "human": [
+   "\"anhedonia, zombification, and sexual dysfunction\" (a model writes \"emotional blunting and sexual dysfunction\")"
+  ],
+  "unchanged": "the version he replaced, as his answers file has it (articles/neuro-de-armoring/humanize/fix-20261108/sci-cde/ANSWERS-X1108B-20261108-1508.json)"
+ },
+ "h-neuro-de-arm-sc-47": {
+  "lineage": "slop sweep 2026-11-28: neuro-de-armoring, SC-47 (Prozac in veterans: one small trial, and mixed results since), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/neuro-de-armoring/humanize/fix-20261108/sci-cde/ANSWERS-X1108B-20261108-1508.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/neuro-de-armoring/humanize/fix-20261108/sci-cde/ANSWERS-X1108B-20261108-1508.json), checked as it stands"
+ },
+ "b-neuro-de-arm-sc-48": {
+  "lineage": "slop sweep 2026-11-28: neuro-de-armoring, SC-48 (Why SSRIs fail some people: nobody knows; why ketones: a mouse finding), the version he replaced",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.45,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "Nobody knows for sure. This protocol tries something else.",
+   "Whether ketosis does that in people hasn't been tested."
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/neuro-de-armoring/humanize/fix-20261108/sci-cde/ANSWERS-X1108B-20261108-1508.json)"
+ },
+ "h-neuro-de-arm-sc-48": {
+  "lineage": "slop sweep 2026-11-28: neuro-de-armoring, SC-48 (Why SSRIs fail some people: nobody knows; why ketones: a mouse finding), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/neuro-de-armoring/humanize/fix-20261108/sci-cde/ANSWERS-X1108B-20261108-1508.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/neuro-de-armoring/humanize/fix-20261108/sci-cde/ANSWERS-X1108B-20261108-1508.json), checked as it stands"
+ },
+ "b-neuro-de-arm-sc-50": {
+  "lineage": "slop sweep 2026-11-28: neuro-de-armoring, SC-50 (DeltaFosB fades, slowly; what iboga and psilocybin were shown to do), the version he replaced",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.45,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "DeltaFosB does fade on its own, but slowly, and the same fears keep making more.",
+   "Whether either loosens DeltaFosB's hold hasn't been tested."
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/neuro-de-armoring/humanize/fix-20261108/sci-cde/ANSWERS-X1108B-20261108-1508.json)"
+ },
+ "h-neuro-de-arm-sc-50": {
+  "lineage": "slop sweep 2026-11-28: neuro-de-armoring, SC-50 (DeltaFosB fades, slowly; what iboga and psilocybin were shown to do), his version",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/neuro-de-armoring/humanize/fix-20261108/sci-cde/ANSWERS-X1108B-20261108-1508.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/neuro-de-armoring/humanize/fix-20261108/sci-cde/ANSWERS-X1108B-20261108-1508.json), checked as it stands"
+ },
+ "b-romance-teach-monastic-perks": {
+  "lineage": "slop sweep 2026-11-28: romance, TEACH-MONASTIC-PERKS (The practical reasons to become a monk: a general claim, two cases with a list, a balanced close), the version he replaced",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "People can want several things at once.",
+   "free food, a place to live, status, and escape from ordinary responsibilities"
+  ],
+  "human": [
+   "\"can become Venerable Somebody and suddenly people bow to him\" (a model writes \"can gain a title and instant deference\")"
+  ],
+  "unchanged": "the version he replaced, as his answers file has it (articles/romance/review/teach-20261107/ANSWERS-T1.json)"
+ },
+ "h-romance-teach-monastic-perks": {
+  "lineage": "slop sweep 2026-11-28: romance, TEACH-MONASTIC-PERKS (The practical reasons to become a monk: a general claim, two cases with a list, a balanced close), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/romance/review/teach-20261107/ANSWERS-T1.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/romance/review/teach-20261107/ANSWERS-T1.json), checked as it stands"
+ },
+ "b-romance-teach-kim-anami": {
+  "lineage": "slop sweep 2026-11-28: romance, TEACH-KIM-ANAMI (Kim Anami's view: someone else's teaching summed up, with a list), the version he replaced",
+  "scope": "stretch",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether the version he replaced already read Human High in every window, so his fix of it is slop that passed (promise 29); the call and tells are a fresh Fable reader's, blind, before the check",
+  "tells": [
+   "a path into healing, creativity, worldly action, and spiritual awakening",
+   "pelvic-floor strength, attention, and arousal without needing a partner",
+   "health, work, money, creativity, the rest of life"
+  ],
+  "human": [],
+  "unchanged": "the version he replaced, as his answers file has it (articles/romance/review/teach-20261107/ANSWERS-T1.json)"
+ },
+ "h-romance-teach-kim-anami": {
+  "lineage": "slop sweep 2026-11-28: romance, TEACH-KIM-ANAMI (Kim Anami's view: someone else's teaching summed up, with a list), his version",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his version reads beside the one he replaced (the pair's other half); the call is the sweep's uniform prior, not a read of this text",
+  "tells": [],
+  "human": [
+   "His writing: his version on his answers page (articles/romance/review/teach-20261107/ANSWERS-T1.json), his humanizing of a model's text"
+  ],
+  "unchanged": "his version of a model's text (his own humanizing), as his answers file has it (articles/romance/review/teach-20261107/ANSWERS-T1.json), checked as it stands"
+ }
+}
