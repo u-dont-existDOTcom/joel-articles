@@ -35,5 +35,5 @@ as they come.
   in `pangram_api.py`: on HTTP 402 it moves to the next key by itself. Key 1 ran out during the turn; the runs went on with
   key 2. Part 1: DMSO and Remedies Needing Caution done (Human High 678 and 189 in one window); Shungite, Holy Water reads AI
   as a section though each paragraph reads High alone. Part 2: the sweep of 109 pairs of his fixes is running on his laptop;
-  48 pairs back so far, 13 of the versions he replaced read Human High in every window
+  101 pairs back so far, 24 of the versions he replaced read Human High in every window
   ([FINDINGS.md](slop-that-passed/sweep-20261128/FINDINGS.md)).

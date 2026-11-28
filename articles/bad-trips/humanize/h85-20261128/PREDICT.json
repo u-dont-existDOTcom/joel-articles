@@ -165,5 +165,46 @@
   ],
   "human": [],
   "humanized": "its four paragraphs as they went in this turn (372016d4, High 110; 64519437, High 76); the heading as the guide has it"
+ },
+ "t1-sh-b192-b193": {
+  "lineage": "bad-trips Shungite, Holy Water, which water and what \"aged\" means (B192, B193), together (h85)",
+  "scope": "pair",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether B192 said plainly reads High with B193, where both read AI Low in the section (7bd5b77e)",
+  "tells": [
+   "That water doesn't fix the gut the way zeolite does."
+  ],
+  "human": [],
+  "humanized": "B192 by his ways: \"the water part\", the two ways to make it in one sentence, \"aged\" said as what he means; B193 as the guide has it",
+  "diagnosis": "in the section (7bd5b77e): B192 Human Low 33, its second sentence with B193 AI Low 25"
+ },
+ "t1-sh-b196-b197": {
+  "lineage": "bad-trips Shungite, Holy Water, the baby and the ozone mistake (B196, B197), together (h85)",
+  "scope": "pair",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether the baby line and the ozone mistake read High together with their meta lines said as his thought and his advice",
+  "tells": [
+   "since the two seem to work on different kinds of overload"
+  ],
+  "human": [],
+  "humanized": "B196 one sentence, \"which made me think\" for \"I include that because it suggested\"; B197's short statements joined, \"So don't inhale ozone\" and the advice as what to do, \"The mistake suggested that\" cut into \"since the two seem to\"",
+  "diagnosis": "in the section (7bd5b77e): B196 Human Low 13, AI Low 8, AI High 17 (\"I include that because it suggested ...\"); B197 AI Medium 25, AI Low 13, AI Medium 6, AI High 30 (\"The mistake suggested that ...\")"
+ },
+ "sec2-shungite": {
+  "lineage": "bad-trips Shungite, Holy Water, the whole section (B189 to B198) (h85)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether the section reads High in every window with B192, B196 and B197 reworked, so the section is done",
+  "tells": [
+   "Ocean water seems to reduce the intensity of the trip a bit more, while aged ozonated-charcoal water seems more peaceful",
+   "I include that because it suggested the relaxing effect was not only adult expectation or psychedelic context."
+  ],
+  "human": [],
+  "humanized": "B192, B196 and B197 by his ways (t1 texts of this batch), B194 and B195 as they went in; the rest as the guide has it",
+  "after_fix": "B192 as in TEST-t1-sh-b192-b193.txt, B196 and B197 as in TEST-t1-sh-b196-b197.txt",
+  "diagnosis": "sec1 (7bd5b77e): AI Detected, 15 windows, most below High after B190, though each paragraph reads High by itself"
  }
 }

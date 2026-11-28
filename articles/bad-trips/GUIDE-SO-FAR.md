@@ -370,7 +370,7 @@ It feels grounding and cooling, and there's something organizing about it too th
 
 I honestly can't say how different these are from ocean water, because I've only used them a handful of times, but I do believe they're different in certain ways. Ocean water seems to reduce the intensity of the trip a bit more, while aged ozonated-charcoal water seems more peaceful without necessarily reducing intensity, and ocean water seems more reliable for some reason. Aged ozonated-charcoal water is different from zeolite and from swallowing charcoal.
 
-What I usually use is the water portion: water ozonated in contact with activated charcoal and allowed to sit after the charcoal falls to the bottom, or water ozonated with ordinary rock charcoal. I mean the water after active ozonation has ended and residual ozone has dissipated.
+What I usually use is the water part: water ozonated with activated charcoal in it, or with ordinary rock charcoal, then left to sit until the charcoal has settled to the bottom. By aged I mean the ozonating is over and the leftover ozone has gone out of the water.
 
 That water doesn't fix the gut the way zeolite does.
 

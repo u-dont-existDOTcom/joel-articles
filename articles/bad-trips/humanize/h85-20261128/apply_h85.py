@@ -1,6 +1,7 @@
 """apply_h85.py - turn 79's checked texts into the guide, from the repo root:
 
-  python3 articles/bad-trips/humanize/h85-20261128/apply_h85.py
+  python3 articles/bad-trips/humanize/h85-20261128/apply_h85.py         B194, B195, B219 to B222 (done first)
+  python3 articles/bad-trips/humanize/h85-20261128/apply_h85.py b192    B192 said plainly: Human High 61 with B193 (5648ac7e)
 
 - B194 and B195, Shungite, Holy Water: try 2, Human High 77 in one window together (148800ec). In the section they read
   below High (7bd5b77e, AI Detected), with most of the section's other paragraphs, which read High by themselves: the
@@ -26,6 +27,8 @@ spec = importlib.util.spec_from_file_location('build_h85', HERE / 'build_h85.py'
 b = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(b)
 NEW = {'B194': b.B194_T2, 'B195': b.B195_T1, 'B219': b.B219_T3, 'B220': b.B220_T3, 'B221': b.B221_T1, 'B222': b.B222_T1}
+if sys.argv[1:] == ['b192']:
+    NEW = {'B192': b.B192_T1}
 apply_gate.require(ART / 'humanize' / 'pangram-ledger.jsonl', list(NEW.values()))
 blocks = json.loads((ART / 'GUIDE-SO-FAR-blocks.json').read_text(encoding='utf-8'))
 by = {x['id']: x for x in blocks}

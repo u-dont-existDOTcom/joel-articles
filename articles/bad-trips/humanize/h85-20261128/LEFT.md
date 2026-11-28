@@ -4,14 +4,14 @@
 
 | Block | Section | Words | Why | Latest reading | Lineage |
 |---|---|---|---|---|---|
-| B190 | Shungite, Holy Water | 73 | AI window | Human Written High 86; Human Written Low 33; AI-Generated Low 25; AI-Generated M | bad-trips Shungite, Holy Water, the whole section (B189 to B |
-| B192 | Shungite, Holy Water | 47 | AI window | Human Written High 86; Human Written Low 33; AI-Generated Low 25; AI-Generated M | bad-trips Shungite, Holy Water, the whole section (B189 to B |
-| B193 | Shungite, Holy Water | 10 | AI window | Human Written High 86; Human Written Low 33; AI-Generated Low 25; AI-Generated M | bad-trips Shungite, Holy Water, the whole section (B189 to B |
-| B194 | Shungite, Holy Water | 44 | AI window | Human Written High 86; Human Written Low 33; AI-Generated Low 25; AI-Generated M | bad-trips Shungite, Holy Water, the whole section (B189 to B |
-| B195 | Shungite, Holy Water | 32 | AI window | Human Written High 86; Human Written Low 33; AI-Generated Low 25; AI-Generated M | bad-trips Shungite, Holy Water, the whole section (B189 to B |
+| B190 | Shungite, Holy Water | 73 | AI window | Human Written High 118; Human Written Medium 18; Human Written Low 11; AI-Genera | bad-trips Shungite, Holy Water, the whole section (B189 to B |
+| B192 | Shungite, Holy Water | 50 | AI window | Human Written High 118; Human Written Medium 18; Human Written Low 11; AI-Genera | bad-trips Shungite, Holy Water, the whole section (B189 to B |
+| B193 | Shungite, Holy Water | 10 | AI window | Human Written High 118; Human Written Medium 18; Human Written Low 11; AI-Genera | bad-trips Shungite, Holy Water, the whole section (B189 to B |
+| B194 | Shungite, Holy Water | 44 | AI window | Human Written High 118; Human Written Medium 18; Human Written Low 11; AI-Genera | bad-trips Shungite, Holy Water, the whole section (B189 to B |
+| B195 | Shungite, Holy Water | 32 | AI window | Human Written High 118; Human Written Medium 18; Human Written Low 11; AI-Genera | bad-trips Shungite, Holy Water, the whole section (B189 to B |
 | B196 | Shungite, Holy Water | 38 | AI window | Human Written High 86; Human Written Low 33; AI-Generated Low 25; AI-Generated M | bad-trips Shungite, Holy Water, the whole section (B189 to B |
 | B197 | Shungite, Holy Water | 69 | AI window | Human Written High 86; Human Written Low 33; AI-Generated Low 25; AI-Generated M | bad-trips Shungite, Holy Water, the whole section (B189 to B |
-| B198 | Shungite, Holy Water | 50 | AI window | Human Written High 86; Human Written Low 33; AI-Generated Low 25; AI-Generated M | bad-trips Shungite, Holy Water, the whole section (B189 to B |
+| B198 | Shungite, Holy Water | 50 | AI window | Human Written High 118; Human Written Medium 18; Human Written Low 11; AI-Genera | bad-trips Shungite, Holy Water, the whole section (B189 to B |
 | B224 | --- | 32 | AI window | Human High 12; Human Medium 18; Human High 94; Human Medium 23; Human Low 6; Hum | bad-trips When the Goal Is to Stop a Psychedelic Trip (2 of  |
 | B252 | Grounding Menu | 23 | AI window | AI-Generated High 137; AI-Generated Medium 26; AI-Generated High 33 | bad-trips Grounding Menu: Choose One or Two Things (1 of 2)  |
 | B257 | Get One Human Anchor | 8 | AI window | AI-Generated High 50; AI-Generated Medium 8; AI-Generated High 104; AI-Generated | bad-trips Get One Human Anchor as it stands (h42) |

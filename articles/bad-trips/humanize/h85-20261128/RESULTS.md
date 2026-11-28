@@ -22,7 +22,7 @@ the folder he connected (`pangram-runs`).
 **Shungite, Holy Water as a section reads AI** ([AI Detected, 15 windows](https://www.pangram.com/history/7bd5b77e-f166-415c-a338-e371e640ee07)), though each of its paragraphs reads High by itself:
 B194 reads AI Medium 45 there, and the ozone-mistake paragraph and the baby line read AI High ("I include that because it
 suggested ...", "The mistake suggested that ..."). That section is the next work (R-no-hiding-paragraphs), so its eight
-blocks are on the list again. Calls this turn: 8 of 12 right; two misses on the caution pair were explained before its
+blocks are on the list again. A second try: B192 said plainly read [Human High 61](https://www.pangram.com/history/5648ac7e-7c0a-4ebd-bbd4-7f54f26ac492) with B193, and went in; my B196 and B197, joined into long sentences, read [AI](https://www.pangram.com/history/dae5f43d-853d-4f95-b962-fe13ea7908c7) even by themselves, so they stay as the guide has them; the section read [AI Detected again](https://www.pangram.com/history/436a91ce-ab88-43b1-bd3c-525255e64de5), with B194 AI Medium 45 in both checks. Next: only the two meta lines changed in B196 and B197 as they stand, and B194's list sentence. Calls this turn: 9 of 15 right; two misses on the caution pair were explained before its
 third try, as the ledger asks.
 
 
@@ -30,8 +30,8 @@ third try, as the ledger asks.
 
 109 of his 111 collected fixes (the other pair is over 1,200 words and goes the free way), each the version he replaced
 and his version: 218 texts, each predicted before its check, the versions he replaced blind by three fresh Fable readers.
-**So far 48 pairs are back: 13 of the versions he replaced already read Human High in every window**, and his versions
-read High in 35. The readers called 38 of 48 right. The rest is still running on his laptop and goes in next turn.
+**So far 101 pairs are back: 24 of the versions he replaced already read Human High in every window**, and his
+versions read High in 66. The readers called 81 of 102 right. The last few are still running on his laptop and go in next turn.
 
 ## What is left
 
