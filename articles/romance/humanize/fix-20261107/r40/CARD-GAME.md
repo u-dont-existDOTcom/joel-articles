@@ -529,3 +529,24 @@ The guide's headings changed the same day: one card that shows its "Article sour
 them as they were ("Should you be in a relationship at all?; The Relationship As Crucible"). The next card version
 renames it ("Should You Date at All?; The Relationship as Crucible"); the other four cards with a shown source don't
 name a renamed heading.
+
+## v0.10.1 released (his go, 2026-11-28 19:21 UTC)
+
+"app looks good you can release it."
+
+- love-honestly [pull request 4](https://github.com/u-dont-existDOTcom/love-honestly/pull/4) merged as `704f2fc`
+  (its change list now says approved).
+- innerself [pull request 9](https://github.com/u-dont-existDOTcom/innerself/pull/9) (`85b3706`): v0.10.1 vendored
+  beside v0.10.0, v0.9.3 and v0.5.4; npm test passes; the homepage and the Nibbana report build exactly as they were
+  live (the Nibbana change of innerself's pull request 8 had been deployed at 10:44 UTC by its own lane), so the deploy
+  changed only the game's page.
+- Deployed: Coolify deployment `rjgvplhybissh1ebnnwnergg` of `85b3706`, finished 19:45 UTC in 30 s, from the browser
+  pane through the SSH tunnel already open on the laptop.
+- Live: `https://innerself.love/love-honestly/` is the build byte for byte (SHA-256 `8b71dd07...d837`), with the game's
+  content policy; homepage and Nibbana unchanged. At 1900 x 940 the first screen's 604 px of content is centred (its
+  centre at 950 px, the window's at 950 px).
+- Recorded: innerself `DEPLOYMENT.md` ([pull request 10](https://github.com/u-dont-existDOTcom/innerself/pull/10);
+  rollback point `6e345a9`, deployment `6xgdqht4yxhzmjkssliknf2i`) and the sites registry
+  ([pull request 6](https://github.com/u-dont-existDOTcom/sites/pull/6)); `articles/BUILT-ON.json`.
+- Still open: conflict-06's shown source line (next card version); the other account's private page of the game is
+  v0.9.1.

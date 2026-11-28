@@ -395,20 +395,38 @@ with his OK and no email.
   halves exactly (205 and 174 paragraphs). His question "do you see sections that should be moved?":
   `experiments/toc-20261128/apply/REORDER-PROPOSAL.md`, five moves with reasons and picks. The game: v0.10.1 candidate
   for his wide-window screenshots (love-honestly pull request 4).
+- 2026-11-28 (19:21 UTC: "yes that was my reason, and yes you can make the moves, just make sure it still flows
+  correctly when you move things around obviously. app looks good you can release it. i won't check pangram til you do
+  the moves"). Rule R-heading-known-phrase is active with his words (lesson romance-2026-11-28d). The five moves are in
+  phase 2 (`apply/add_moves.py`, `PLAN.json`): the copy's outline is the one he approved (73 headings), all 11 section
+  links land, exactly five paragraphs differ from the post (each read), ten dividers, each before a part (the phase-2
+  drafts of 18:5x had carried "Begin at Puppy Love"'s divider along; fixed). Flow fixes with the moves: "I learned most
+  of this by screwing it up." went (the opening already says it; kept word for word in `apply/FLOW-READ.md`), and "Some
+  of it I just thought through, and I'm still not sure about all of it." follows the opening's sentence about where the
+  guide comes from. Every changed seam read, every pointer checked against the new order, and a fresh reader (Sonnet)
+  read the whole reordered text: no break in the sense; its one real mark, "this conversation" under "If Slow Isn't
+  Realistic" (so before the moves too), gets a link to "The Flaws Conversation" when the moves go in, unless he says no
+  (`apply/FLOW-READ.md`). Both drafts refilled, now split at "The Relationship as Crucible" (61,858 and 59,287
+  characters; split at "Primal Attraction & Polarity" the first half would have grown to 74,270), their new secret
+  links render the copy exactly (235 and 216 text blocks, 40 and 33 headings). The game: v0.10.1 released and live
+  (love-honestly pull request 4; innerself pull requests 9 and 10; sites pull request 6; deployment
+  `rjgvplhybissh1ebnnwnergg`, 19:45 UTC; the live page is the build byte for byte; `humanize/fix-20261107/r40/CARD-GAME.md`).
 
 ## Next step
 
-His whole-post check of phase 2: his Pangram extension on the two drafts' secret links (made 18:56 UTC; given in chat,
-not kept in Git). If every window reads High, phase 2 goes into the post with `apply/apply_contents.js` (`phase2` on
-the post's editor document, dispatched there instead of a copy), no email, the date already today's; then the drafts
-are deleted (rule R-preview-link: the lane deletes them once the results are recorded, after asking him, since a
-deletion can't be undone). His answers on the five moves of `REORDER-PROPOSAL.md`. His OK and go on the game's
-v0.10.1 (love-honestly pull request 4, its private page https://claude.ai/artifact/C39zmPyB5wikLLbxKs4eU9): merge,
-vendor into innerself beside v0.10.0, deploy, check live. One game card shows an old heading in its "Article source"
-line (conflict-06: "Should you be in a relationship at all?; The Relationship As Crucible"): the next card version
-renames it. The live post is now the fixed version: any later change to the article starts from a fresh copy of the
-live post, not from `whole/LIVE-INDEX.txt`, `LIVE-POST-BLOCKS-20261123.jsonl` or `whole/REPLACEMENTS.json`, which
-describe the post before r51.
+His whole-post check of phase 2 with the five moves: his Pangram extension on the two drafts' secret links (made 19:36
+UTC, cache keys `moves-20261128-1936a` and `-b`; given in chat, not kept in Git). If every window reads High (a Low or
+Medium window is work to do first), phase 2 goes into the post with `apply/apply_contents.js` (`phase2({dispatch:
+true})` on the post's editor, after setting the plan from `PLAN.json`; it refuses unless the outline is the approved
+one, every link lands and no curly quote is left; it adds the "this conversation" link unless he said no), then Update
+with no email; if the day has passed, the "Updated" date in the title and the social title first (R-update-date). Then:
+read the live post back, rebuild `SECTION-LINKS.json` (`tools/humanization/section_links.py`), update `ARCHITECTURE.md`
+to the new order, and delete the two drafts (rule R-preview-link: once the results are recorded, after asking him,
+since a deletion can't be undone). One game card shows an old heading in its "Article source" line (conflict-06:
+"Should you be in a relationship at all?; The Relationship As Crucible"): the next card version renames it. The live
+post is now the fixed version: any later change to the article starts from a fresh copy of the live post, not from
+`whole/LIVE-INDEX.txt`, `LIVE-POST-BLOCKS-20261123.jsonl` or `whole/REPLACEMENTS.json`, which describe the post before
+r51.
 
 From now on, a turn that changes the article checks the cards that name the changed section (`articles/BUILT-ON.json`).
 

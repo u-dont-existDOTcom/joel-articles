@@ -1235,6 +1235,50 @@
     }
    ],
    "recorded_utc": "2026-11-28T19:06Z"
+  },
+  {
+   "turn": "2026-11-28T19:21Z",
+   "lines_of_work": [
+    "the romance article's contents",
+    "the card game"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "UDA main 3fce032 at this turn's start: root AGENTS.md unchanged since the last turn; suggested-fixes lanes as before, each item in its ledger"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "since 19:05 UTC: only this lane's own pull request 586 (merged); love-honestly, innerself, sites: nothing new, no comments; innerself main had gained pull request 8 (another lane's Nibbana change, deployed by that lane at 10:44 UTC)"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "the laptop handoff note's last change was this lane's own write of the 18:43 turn (19:12 UTC)"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "his message of 19:21 UTC: his reason for his heading picks confirmed, the five moves approved with flow kept, the game's v0.10.1 approved for release; the fresh flow reader's report"
+    }
+   ],
+   "items": [
+    {
+     "item": "his reason for his heading picks",
+     "outcome": "confirmed; rule R-heading-known-phrase active with his words (lesson romance-2026-11-28d), the tree rebuilt and its view republished"
+    },
+    {
+     "item": "the five moves",
+     "outcome": "made with phase 2 in the two temporary drafts, flow fixed and read (apply/FLOW-READ.md), new secret links to him for his extension check; the post itself changes after his check"
+    },
+    {
+     "item": "the game's v0.10.1",
+     "outcome": "released: love-honestly pull request 4 merged, innerself pull requests 9 and 10, deployed 19:45 UTC (rjgvplhybissh1ebnnwnergg), live page = build byte for byte, sites pull request 6"
+    }
+   ],
+   "recorded_utc": "2026-11-28T19:50Z"
   }
  ]
 }

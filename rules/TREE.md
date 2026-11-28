@@ -417,12 +417,13 @@ Headings and the table of contents, read the way a reader scans them.
 
 #### R-heading-known-phrase | Where readers find a heading vague or jargon, name the missing piece with a phrase they know
 - **Rule:** Where a reader marks a heading as jargon or as not saying what's under it, and the mark holds up when judged (a lead, R-flags-are-leads), the proposal offers a phrase readers already know that names the missing piece (an idiom, a stage people name, the section's own claim), in his playful register, beside his own coinage on the picks page; his coinage stays in his text, and stays the pick where it fits.
+- **Why:** Joel, 2026-11-28 19:21 UTC, asked whether that was why he picked the known phrases (Rose-Colored Glasses, Begin at Puppy Love and the others) over his coinages and the flat names: "yes that was my reason"
 - **Checked by:** judgment; the next contents run compares a namer's picks with his.
 - **Stages:** sense, show
 - **Links:** builds on R-headings-answer-reader; goes with R-text-under-link-heading; goes with R-flags-are-leads
 - **Replaces:** lesson romance-2026-11-28d
-- **Status:** open question
-- **Record:** 2026-11-28, lesson romance-2026-11-28d: the romance lane's reading of his heading picks (saved 18:04 UTC), not his words; he gave no reasons. Where readers had flagged a heading, he chose "Rose-Colored Glasses" over his "Anti-PTSD", "Twin Flames Demystified" over "De-ontologizing", "Begin at Puppy Love" over "The Missing Middle", "The Pre-Nut Clarity Window", "Confer With Friends First", "Fantasy Requires Safety" and "Settling for Monk Mode" over the proposal's flat names. Not yet tested. The rules check flagged that his reason isn't known (medium): asked him in the turn's reply whether that is why he picked them; until he answers, the rule only adds the known phrase as a choice and keeps his coinage where it fits.
+- **Status:** active
+- **Record:** 2026-11-28, lesson romance-2026-11-28d, confirmed by Joel at 19:21 UTC ("yes that was my reason"). It began as the romance lane's reading of his heading picks (saved 18:04 UTC), when he had given no reasons. Where readers had flagged a heading, he chose "Rose-Colored Glasses" over his "Anti-PTSD", "Twin Flames Demystified" over "De-ontologizing", "Begin at Puppy Love" over "The Missing Middle", "The Pre-Nut Clarity Window", "Confer With Friends First", "Fantasy Requires Safety" and "Settling for Monk Mode" over the proposal's flat names. Not yet tested. The rules check had flagged that his reason wasn't known (medium), so he was asked; he said it was.
 
 #### R-anchor-links | Links to sections are catalogued and fixed when a heading changes
 - **Rule:** Every link to a section of an article is catalogued, so a heading change fixes its links with no effort. A mention of a section links to it.

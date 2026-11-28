@@ -130,6 +130,9 @@ def main():
            'Each "←" marks a move; everything else stays where it will be after your answers.', '',
            '## The order without them (after your answers)', '', '```', outline(after_phase2), '```', '']
     open(os.path.join(HERE, 'REORDER-PROPOSAL.md'), 'w', encoding='utf-8').write('\n'.join(md))
+    # the order he approved (2026-11-28 19:21 UTC: "yes you can make the moves"), for add_moves.py to check against
+    json.dump([[l, t] for l, t, _ in heads], open(os.path.join(HERE, 'REORDER-OUTLINE.json'), 'w', encoding='utf-8'),
+              ensure_ascii=False, indent=0)
     print('REORDER-PROPOSAL.md:', len(heads), 'headings')
 
 

@@ -2,7 +2,7 @@
 
 Every rule the editor follows on Joel's articles, once, in a branch named for what it protects: the reader first, his words next, passing Pangram after those (hacks last), then working with Joel and how the lanes work. Where an older file says otherwise, this tree wins (AGENTS.md). Why this shape: [BRAINSTORM.md](BRAINSTORM.md).
 
-The source is [TREE.md](TREE.md); `python3 rules/build_tree.py` checks it and writes this page, [tree.json](tree.json) and the view. Built 2026-11-28 19:05 UTC; checks: [CHECKS.md](CHECKS.md).
+The source is [TREE.md](TREE.md); `python3 rules/build_tree.py` checks it and writes this page, [tree.json](tree.json) and the view. Built 2026-11-28 19:39 UTC; checks: [CHECKS.md](CHECKS.md).
 
 ```mermaid
 flowchart LR
@@ -100,7 +100,7 @@ Rules that make an article easy and worthwhile to read; they come before anythin
 - [No two headings say the same thing, and twins are a sign to look at their sections](TREE.md#r-no-twin-headings--no-two-headings-say-the-same-thing-and-twins-are-a-sign-to-look-at-their-sections)
 - [Sort the contents with his reasons, and show him the whole order once](TREE.md#r-contents-order--sort-the-contents-with-his-reasons-and-show-him-the-whole-order-once)
 - [Text under a link heading gets a heading of its own in a contents proposal](TREE.md#r-text-under-link-heading--text-under-a-link-heading-gets-a-heading-of-its-own-in-a-contents-proposal)
-- [Where readers find a heading vague or jargon, name the missing piece with a phrase they know](TREE.md#r-heading-known-phrase--where-readers-find-a-heading-vague-or-jargon-name-the-missing-piece-with-a-phrase-they-know) *(open question)*
+- [Where readers find a heading vague or jargon, name the missing piece with a phrase they know](TREE.md#r-heading-known-phrase--where-readers-find-a-heading-vague-or-jargon-name-the-missing-piece-with-a-phrase-they-know)
 - [Links to sections are catalogued and fixed when a heading changes](TREE.md#r-anchor-links--links-to-sections-are-catalogued-and-fixed-when-a-heading-changes)
 
 ### 1.8 How his fixes differ from my drafts
