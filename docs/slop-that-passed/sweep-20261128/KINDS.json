@@ -1,0 +1,464 @@
+[
+ {
+  "pair": "inner-child--m-a13",
+  "kinds": [
+   "a vague pointer",
+   "abstract or empty words where a thing should be named",
+   "describes instead of telling the reader what to do"
+  ],
+  "evidence": [
+   {
+    "quote": "The Serenity Prayer is exactly to remember that.",
+    "his": "names Niebuhr and prints the prayer itself, with a 'universe' option"
+   },
+   {
+    "quote": "Spiritual support can help you act where it's yours to act",
+    "his": "cut; the prayer's own lines carry it"
+   }
+  ],
+  "only_his": false
+ },
+ {
+  "pair": "inner-child--m-b13",
+  "kinds": [
+   "compressed",
+   "abstract or empty words where a thing should be named",
+   "his point missing",
+   "his fact or story added"
+  ],
+  "evidence": [
+   {
+    "quote": "look at what they do and what you owe them",
+    "his": "plain reason: it could be something you did without noticing"
+   },
+   {
+    "quote": "Someone might pull away, or keep dragging you back",
+    "his": "splits into some/others, adds 'misery loves company'; new lead paragraph from his own experience that getting happier made him better at helping"
+   }
+  ],
+  "only_his": false
+ },
+ {
+  "pair": "inner-child--m-b28",
+  "kinds": [
+   "abstract or empty words where a thing should be named",
+   "describes instead of telling the reader what to do",
+   "compressed",
+   "missing step (what to do meanwhile)"
+  ],
+  "evidence": [
+   {
+    "quote": "dating can wait while your friends and the steady people around you",
+    "his": "names it 'co-dependency'; gives it as his suggestion, adds 'as you learn to support yourself more'"
+   },
+   {
+    "quote": "believe me, I know",
+    "his": "'I've been through it'; long paragraph split in two"
+   }
+  ],
+  "only_his": false
+ },
+ {
+  "pair": "inner-child--m-b32",
+  "kinds": [
+   "wrong or misleading content",
+   "invented scene detail not his"
+  ],
+  "evidence": [
+   {
+    "quote": "sitting there with my phone",
+    "his": "'in their shoes'"
+   },
+   {
+    "quote": "can sound like a threat to them",
+    "his": "'aggression'; adds 'hastily' and 'or hurt'"
+   }
+  ],
+  "only_his": false
+ },
+ {
+  "pair": "inner-child--m-b36",
+  "kinds": [
+   "wrong or misleading content",
+   "his point missing",
+   "unintelligible sentence (he could not follow it)"
+  ],
+  "evidence": [
+   {
+    "quote": "starting to take back the complaint too because they're still upset",
+    "his": "'just trying to feel sorry because they're upset'"
+   },
+   {
+    "quote": "Maybe your first explanation sucked. Try again.",
+    "his": "opposite advice: say what you really feel without justifying, then let it be; anger needs time to loosen"
+   }
+  ],
+  "only_his": false
+ },
+ {
+  "pair": "inner-signal-rr-2-1",
+  "kinds": [
+   "stray scare quotes (artifact of imitating his older text)"
+  ],
+  "evidence": [
+   {
+    "quote": "love the \"inner child\" no matter what",
+    "his": "quotes removed from the term"
+   }
+  ],
+  "only_his": false
+ },
+ {
+  "pair": "inner-signal-rr-8-3",
+  "kinds": [
+   "wrong or misleading content",
+   "inserted gloss that is not his"
+  ],
+  "evidence": [
+   {
+    "quote": "(that would create urgency for them)",
+    "his": "parenthesis deleted"
+   }
+  ],
+  "only_his": false
+ },
+ {
+  "pair": "inner-signal-cv-8-9",
+  "kinds": [
+   "mangled citation punctuation"
+  ],
+  "evidence": [
+   {
+    "quote": "inner voice , Nedergaard and Lupyan 2024, is not about",
+    "his": "citation put in parentheses"
+   }
+  ],
+  "only_his": false
+ },
+ {
+  "pair": "inner-signal-ed-a1",
+  "kinds": [
+   "his point missing"
+  ],
+  "evidence": [
+   {
+    "quote": "Just listen.",
+    "his": "'listen silently', plus: people skip or shorten listening, and it is the most important step"
+   }
+  ],
+  "only_his": false
+ },
+ {
+  "pair": "inner-signal-j5",
+  "kinds": [
+   "abstract or empty words where a thing should be named",
+   "compressed",
+   "his fact or story added"
+  ],
+  "evidence": [
+   {
+    "quote": "are separate factors to consider",
+    "his": "replaced by a concrete case: clicking Agree on TikTok and what followed"
+   },
+   {
+    "quote": "People have their minds influenced without the conscious agreement",
+    "his": "shown through people he knows instead of stated"
+   }
+  ],
+  "only_his": true
+ },
+ {
+  "pair": "inner-signal-r-238",
+  "kinds": [
+   "wrong or misleading content",
+   "compressed",
+   "abstract or empty words where a thing should be named"
+  ],
+  "evidence": [
+   {
+    "quote": "if you're using words, try to keep them related",
+    "his": "separates signal words from script language: keep the script's language tied to the chosen world"
+   },
+   {
+    "quote": "do it in a way that makes sense in your world",
+    "his": "example: count the raindrops already falling; 'come back the other way' spelled out; signal list unpacked from the parenthesis"
+   }
+  ],
+  "only_his": false
+ },
+ {
+  "pair": "inner-signal-n-239",
+  "kinds": [
+   "wrong or misleading content",
+   "abstract or empty words where a thing should be named",
+   "his point missing"
+  ],
+  "evidence": [
+   {
+    "quote": "decide what the verb you're using is",
+    "his": "one central verb to anchor the script, e.g. 'letting go'"
+   },
+   {
+    "quote": "what the sensory quality is",
+    "his": "gives examples (unified, disjoint, fluffy); adds a last line stating the target: soft, to the point, easy to say"
+   }
+  ],
+  "only_his": false
+ },
+ {
+  "pair": "inner-signal-n-282",
+  "kinds": [
+   "compressed",
+   "describes instead of telling the reader what to do",
+   "his point missing"
+  ],
+  "evidence": [
+   {
+    "quote": "“Love above, Child below, Adult present”",
+    "his": "turns the slogan into an instruction: imagine it, child in the solar plexus, hand massaging there, then 'Say:'"
+   }
+  ],
+  "only_his": false
+ },
+ {
+  "pair": "inner-signal-r-561",
+  "kinds": [
+   "wrong or misleading content",
+   "abstract or empty words where a thing should be named"
+  ],
+  "evidence": [
+   {
+    "quote": "make the problem into something that was good all along",
+    "his": "'declare', with an example of a dishonest reframe"
+   },
+   {
+    "quote": "How might my Guide reframe this? etc., etc.",
+    "his": "adds a worked honest reframe as the result"
+   }
+  ],
+  "only_his": false
+ },
+ {
+  "pair": "inner-signal-n-757",
+  "kinds": [
+   "box-ticking",
+   "stiff and wordy disclaimer"
+  ],
+  "evidence": [
+   {
+    "quote": "like the one I'm doing here where I am combining",
+    "his": "trimmed to 'like combining'"
+   },
+   {
+    "quote": "not a validated form of treatment at this time",
+    "his": "'scientifically validated', plus a Cochrane joke to loosen the formality; appendix heading added"
+   }
+  ],
+  "only_his": false
+ },
+ {
+  "pair": "inner-signal-t-495",
+  "kinds": [
+   "his fact or story added",
+   "box-ticking"
+  ],
+  "evidence": [
+   {
+    "quote": "don't talk yourself into believing it worked in some way",
+    "his": "replaced the caution with his father's saying: expect the best, be prepared to take what you get"
+   }
+  ],
+  "only_his": true
+ },
+ {
+  "pair": "inner-signal-n-580",
+  "kinds": [
+   "his point missing",
+   "box-ticking",
+   "compressed",
+   "disjoint list: items not grouped, relations and reasons missing"
+  ],
+  "evidence": [
+   {
+    "quote": "I do not use covert commands in my language.",
+    "his": "folded under consent, with his view of hypnotists' claim that hypnosis cannot violate consent"
+   },
+   {
+    "quote": "I do not use NLP to create urgency where time is needed.",
+    "his": "placed as an example of not overriding a real signal; adds heading, intro, and a new point on validating retrieved memories"
+   }
+  ],
+  "only_his": false
+ },
+ {
+  "pair": "inner-signal-w-589",
+  "kinds": [
+   "step given without the sequence it belongs to (pair is one step against his whole section)",
+   "his fact or story added"
+  ],
+  "evidence": [
+   {
+    "quote": "Gently change one thing about how the pattern showed up",
+    "his": "'change an aspect of your pattern's representation from the prior step', inside the full ten-step run, in separate paragraphs, not a list"
+   },
+   {
+    "quote": "move the image further away, turn the sound down",
+    "his": "examples dropped here; representation is explained in the step before; adds Captain Planet and bull references"
+   }
+  ],
+  "only_his": false
+ },
+ {
+  "pair": "inner-signal-w-596",
+  "kinds": [
+   "staccato parallel sentences"
+  ],
+  "evidence": [
+   {
+    "quote": "I don’t even have to attack it.",
+    "his": "merged: 'I don't have to obey it or attack it'"
+   }
+  ],
+  "only_his": false
+ },
+ {
+  "pair": "inner-signal-w-685",
+  "kinds": [
+   "redundant lines",
+   "abstract or empty words where a thing should be named",
+   "a tidy closer or summing-up line"
+  ],
+  "evidence": [
+   {
+    "quote": "Then you can stop holding yourself hostage, while you keep owning",
+    "his": "cut as repeating the paragraph before; 'or to keep it from happening again' cut too"
+   },
+   {
+    "quote": "until you understand it well enough that it changes how you feel",
+    "his": "'understand the pattern well enough that it can't drive you anymore'"
+   }
+  ],
+  "only_his": false
+ },
+ {
+  "pair": "inner-signal-w-687",
+  "kinds": [
+   "a hedge that dilutes the point",
+   "abstract or empty words where a thing should be named"
+  ],
+  "evidence": [
+   {
+    "quote": "it’s fine to borrow them from someone steady",
+    "his": "direct: 'borrow them'"
+   },
+   {
+    "quote": "as long as they won’t try to run your trip",
+    "his": "names the risk: 'take advantage of that to' run it; appendix heading added"
+   }
+  ],
+  "only_his": false
+ },
+ {
+  "pair": "inner-signal-e-762",
+  "kinds": [
+   "box-ticking",
+   "impersonal where he speaks for himself",
+   "his fact or story added"
+  ],
+  "evidence": [
+   {
+    "quote": "The information on these techniques comes from these sources",
+    "his": "'That's where I \"formally\" learned these techniques from (most recently)'"
+   },
+   {
+    "quote": "that doesn't mean they validate every NLP claim",
+    "his": "'don't blame them for every NLP claim here'; rest of the sources section rewritten the same way, with a caution on using a clinical book solo"
+   }
+  ],
+  "only_his": false
+ },
+ {
+  "pair": "intentional--w-2",
+  "kinds": [
+   "abstract or empty words where a thing should be named",
+   "a tidy closer or summing-up line",
+   "his point missing"
+  ],
+  "evidence": [
+   {
+    "quote": "to learn autonomy by living it",
+    "his": "concrete: stayed with Zapatista families, learned self-government through everyday life"
+   },
+   {
+    "quote": "we’ve built a lovely refuge for whoever got there first",
+    "his": "states the stake: a refuge for a lucky few does less than a retreat center for the planet"
+   }
+  ],
+  "only_his": false
+ },
+ {
+  "pair": "neuro-de-arm-atp-2",
+  "kinds": [
+   "wrong or misleading content"
+  ],
+  "evidence": [
+   {
+    "quote": "a result of reduced hippocampal ATP signaling",
+    "his": "precise finding: 'hippocampal astrocyte ATP release'"
+   }
+  ],
+  "only_his": false
+ },
+ {
+  "pair": "neuro-de-arm-dfb-2",
+  "kinds": [
+   "added correction that leaves the reader unsure what does what",
+   "abstract or empty words where a thing should be named"
+  ],
+  "evidence": [
+   {
+    "quote": "The two aren't one mechanism, though",
+    "his": "whole DeltaFosB aside cut; 'the two' had no clear referent and no use to the reader"
+   }
+  ],
+  "only_his": false
+ },
+ {
+  "pair": "neuro-de-arm-sc-47",
+  "kinds": [
+   "wrong or misleading content",
+   "a hedge that dilutes the point"
+  ],
+  "evidence": [
+   {
+    "quote": "so they help some people, just not everyone",
+    "his": "deleted: no evidence shown that they help; a VA recommendation is not evidence"
+   },
+   {
+    "quote": "and the VA still recommends sertraline and paroxetine",
+    "his": "'yet the VA still recommends', marking the contrast"
+   }
+  ],
+  "only_his": false
+ },
+ {
+  "pair": "romance-teach-kim-anami",
+  "kinds": [
+   "compressed",
+   "abstract or empty words where a thing should be named",
+   "his point missing",
+   "his fact or story added"
+  ],
+  "evidence": [
+   {
+    "quote": "a path into healing, creativity, worldly action, and spiritual awakening",
+    "his": "two things: heal you and wake you up, with your beloved, 'when used properly'"
+   },
+   {
+    "quote": "spill out of sex into health, work, money, creativity",
+    "his": "each made concrete; jade-egg run unpacked into sentences; adds a framing line and the Keene couple as his chosen example"
+   }
+  ],
+  "only_his": false
+ }
+]

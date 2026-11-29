@@ -63,6 +63,14 @@ the last version a lane gave him; for each, the Pangram records say whether the 
 High in every window. That search is promise 29 in the bad trips lane's
 [PROMISES.md](../../articles/bad-trips/PROMISES.md), after the bad trips guide.
 
+**4. The sweep of his collected fixes (2026-11-28 and 29; [FINDINGS.md](sweep-20261128/FINDINGS.md)).** Every pair of the 109
+collected on 2026-11-12 (the version he replaced and his version) checked through the API, the replaced versions
+predicted blind first by fresh Fable readers (85 of 109 headlines right). **27 of the 109 versions he replaced already
+read Human High in every window**; his own versions read so in 72. A fresh reader sorted the 27 by what each lacked
+(its reading, his to confirm): only 2 were mainly his own fact or story; the most common faults were abstract or empty
+words where a thing should be named (12), his point missing (8), wrong or misleading content (8) and compressed
+sentences (7); box-ticking came up in 4.
+
 **What the record can't show yet.** Of the 111 fixes of his collected on 2026-11-12
 (`articles/bad-trips/humanize/h46-20261112/his-fixes/PAIRS.json`), only 6 had their version checked in Pangram as it
 stood before his fix, and none of those had read Human High: the lanes checked text they meant to change, not text that

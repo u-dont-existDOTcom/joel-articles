@@ -374,7 +374,7 @@ What I usually use is the water part: water ozonated with activated charcoal in 
 
 That water doesn't fix the gut the way zeolite does.
 
-It acts more on the mind, for the crazy or overly intense feeling that comes from too much psychedelic energy, the wrong environment, anxiety, high EMF, or a mind that's just overloaded, and it can calm that feeling down without necessarily ending the trip.
+It works more on the mind: when a trip gets crazy or too intense, from too much psychedelic energy, being in the wrong place, anxiety, high EMF, or just an overloaded mind, it can calm that down without necessarily ending the trip.
 
 Most sober people barely feel zeolite, but most people I have given this water to find it relaxing even while sober, whether they smell it, touch it, or drink the water portion.
 

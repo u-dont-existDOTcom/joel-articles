@@ -37,3 +37,6 @@ as they come.
   as a section though each paragraph reads High alone. Part 2: the sweep of 109 pairs of his fixes is running on his laptop;
   101 pairs back so far, 24 of the versions he replaced read Human High in every window
   ([FINDINGS.md](slop-that-passed/sweep-20261128/FINDINGS.md)).
+- **2026-11-29, turn 80.** Part 2 done: all 109 pairs back, 27 replaced versions read Human High in every window, sorted by
+  what each lacked ([FINDINGS.md](slop-that-passed/sweep-20261128/FINDINGS.md)). Part 1: Shungite, Holy Water down to one
+  paragraph. Key 1 is out of credits; key 2 carries the rest.
