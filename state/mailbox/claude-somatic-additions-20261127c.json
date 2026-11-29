@@ -71,6 +71,111 @@
     }
    ],
    "recorded_utc": "2026-11-27T22:28Z"
+  },
+  {
+   "turn": "2026-11-28T09:44Z",
+   "lines_of_work": [
+    "the somatic additions: his answer on A1-TEACH-2 (Revise, his version of the whole section, his check f8c3bc68) and his two notes (leave his 'over age 60'; carry the changes into the Self-Hypnosis guide once the additions are done)"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "suggested-fixes/joel-articles/ on main (universal-dev-architecture unchanged at 3fce032): the same 6 items, all in docs/suggested-fixes-ledger.md; nothing new"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "issues and pull requests since 23:10 UTC yesterday: 574 (this lane's) merged; 575 to 579 (bad trips, neuro de-armoring with community, romance) merged, none addressed to this lane; no new issues, comments or reviews"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "~/claude-acceptance-transfer/handoffs/somatic-therapies.md: unchanged since my write of 23:15 UTC"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "no queued notifications"
+    }
+   ],
+   "items": [
+    {
+     "item": "main's merge of pull requests 575 to 579, merged in at the turn's start",
+     "outcome": "read: ways 31 and 32 of tools/humanization/his_fixes_brief.md (a word readers know in one sense used in another; an exact figure for a practice nobody could keep); sense receipts' his_answer now about what he means, not every word (lesson bad-trips-2026-11-27m); lessons bad-trips-2026-11-27l to n (n: a lesson's method is the reason he gave, in his words, and a new lesson is read with tools/humanization/rules_check_brief.md before it goes to main) and neuro-2026-11-27s to x; the rules audit of 2026-11-27 on his questions page; n and the brief apply to this turn's lessons from his A1 fixes"
+    }
+   ],
+   "recorded_utc": "2026-11-28T09:45Z"
+  },
+  {
+   "turn": "2026-11-28T19:24Z",
+   "lines_of_work": [
+    "the somatic additions: his answers on the two sense cards (SR-A2, SR-A3 approved) and on the Self-Hypnosis card (SH1 approved), and his note that the Pangram account he switched to has many credits, the API included"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "suggested-fixes/joel-articles/ on main (universal-dev-architecture unchanged at 3fce032): the same 6 items, all in docs/suggested-fixes-ledger.md; nothing new"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "issues and pull requests since 09:45 UTC: 580 and 581 (this lane's) merged; 582 to 587 (romance, bad trips) merged, none addressed to this lane; issue 584 (the romance lane's record of his version of a paragraph), not to this lane; no new comments or reviews"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "~/claude-acceptance-transfer/handoffs/somatic-therapies.md: unchanged since my write of 10:18 UTC (mtime 1795861087723)"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "no queued notifications"
+    }
+   ],
+   "items": [
+    {
+     "item": "main's merge of pull requests 582 to 587, merged in at the turn's start",
+     "outcome": "read: the rule tree (rules/TREE.md, version 1 of 2026-11-28), which now comes first among the rules; R-tested-change-goes-in, R-approved-goes-in, R-update-date, R-no-tabs and R-keep-working apply to this turn (SH1 in at his approval; SH2 and SH3 on a card since they add advice in his voice to a guide); docs/pangram-credits-2026-11-28.md (his Professional account: 15,000 GUI credits and $200 of API for the week, with the bad trips lane's plan for them); this lane's checks this turn used the web app on that account"
+    }
+   ],
+   "recorded_utc": "2026-11-28T19:39Z"
+  },
+  {
+   "turn": "2026-11-29T02:59Z",
+   "lines_of_work": [
+    "the somatic additions: his answers on the second Self-Hypnosis carry page (SH2 and SH3 approved)"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "suggested-fixes/joel-articles/ on main (universal-dev-architecture unchanged at 3fce032): the same 6 items, all in docs/suggested-fixes-ledger.md; nothing new"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "issues and pull requests since 19:40 UTC yesterday: 588 (this lane's) merged; 589 to 593 (romance, bad trips, the Pangram API tool's second key) merged, none addressed to this lane; no new issues, comments or reviews"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "~/claude-acceptance-transfer/handoffs/somatic-therapies.md: unchanged since my write of 19:45 UTC (20528 bytes)"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "no queued notifications"
+    }
+   ],
+   "items": [
+    {
+     "item": "main's merge of pull requests 589 to 593, merged in at the turn's start",
+     "outcome": "read: tools/humanization/pangram_api.py moves to his second API key on HTTP 402 (tests in tests/test_pangram_api_keys.py); docs/pangram-credits-2026-11-28.md's progress; the slop-that-passed sweep (docs/slop-that-passed/sweep-20261128/FINDINGS.md: 27 of his 109 replaced versions read Human High); small changes to the rule tree; none changes how this turn's approved texts go in"
+    }
+   ],
+   "recorded_utc": "2026-11-29T03:03Z"
   }
  ]
 }

@@ -1,0 +1,1023 @@
+{
+ "post": 197034035,
+ "answers": "answers/JOEL-20261128-1804.json",
+ "phase1": {
+  "headings": [
+   {
+    "id": "S001",
+    "old": "Interactive guide-based convo here.",
+    "old_level": 1,
+    "new": "Interactive Guide (AI Chat)",
+    "level": 1,
+    "link_words": "Interactive Guide (AI Chat)"
+   },
+   {
+    "id": "S002",
+    "old": "Try my Couples card game app based on the guide! (good for singles also!)",
+    "old_level": 1,
+    "new": "Try My Couples Card Game",
+    "level": 1,
+    "link_words": "Couples Card Game"
+   },
+   {
+    "id": "S003",
+    "old": "What we mean by \"love\" ❤️",
+    "old_level": 1,
+    "new": "What We Mean by \"Love\" ❤️",
+    "level": 1,
+    "link_words": null
+   },
+   {
+    "id": "S004",
+    "old": "Talk about making love before you do it",
+    "old_level": 1,
+    "new": "Talk Before You Make Love",
+    "level": 1,
+    "link_words": null
+   },
+   {
+    "id": "S005",
+    "old": "Affection and the simmer",
+    "old_level": 2,
+    "new": "Affection and the Simmer",
+    "level": 2,
+    "link_words": null
+   },
+   {
+    "id": "S006",
+    "old": "Can Casual Sex or a Situationship Actually Be Honest?",
+    "old_level": 2,
+    "new": "Is Casual Sex Honest?",
+    "level": 2,
+    "link_words": null
+   },
+   {
+    "id": "S007",
+    "old": "Situationships",
+    "old_level": 3,
+    "new": "Situationships",
+    "level": 3,
+    "link_words": null
+   },
+   {
+    "id": "S008",
+    "old": "Labels Are Descriptive, Not Prescriptive",
+    "old_level": 3,
+    "new": "Labels Only Describe",
+    "level": 3,
+    "link_words": null
+   },
+   {
+    "id": "S009",
+    "old": "Should you be in a relationship at all?",
+    "old_level": 1,
+    "new": "Should You Date at All?",
+    "level": 1,
+    "link_words": null
+   },
+   {
+    "id": "S010",
+    "old": "I wasn't ready, but I was lucky",
+    "old_level": 3,
+    "new": "I Was Lucky, Not Ready",
+    "level": 2,
+    "link_words": null
+   },
+   {
+    "id": "S011",
+    "old": "Spirituality to bypass intimacy",
+    "old_level": 3,
+    "new": "Settling for Monk Mode",
+    "level": 2,
+    "link_words": null
+   },
+   {
+    "id": "S012",
+    "old": "Practical partnerships",
+    "old_level": 3,
+    "new": "Practical Partnerships",
+    "level": 2,
+    "link_words": null
+   },
+   {
+    "id": "S013",
+    "old": "It always goes deeper",
+    "old_level": 4,
+    "new": "Loved, or Just Useful?",
+    "level": 3,
+    "link_words": null
+   },
+   {
+    "id": "S014",
+    "old": "And deeper is the point",
+    "old_level": 4,
+    "new": "Beyond Sex Appeal",
+    "level": 3,
+    "link_words": null
+   },
+   {
+    "id": "S015",
+    "old": "How to find a partner",
+    "old_level": 2,
+    "new": "How to Find a Partner",
+    "level": 2,
+    "link_words": null
+   },
+   {
+    "id": "S016",
+    "old": "Long distance",
+    "old_level": 3,
+    "new": "Long Distance",
+    "level": 3,
+    "link_words": null
+   },
+   {
+    "id": "S017",
+    "old": "Dating App Horror Show",
+    "old_level": 3,
+    "new": "Dating App Horror Show",
+    "level": 3,
+    "link_words": null
+   },
+   {
+    "id": "S018",
+    "old": "Community makes the match",
+    "old_level": 3,
+    "new": "Meet in Community",
+    "level": 3,
+    "link_words": null
+   },
+   {
+    "id": "S019",
+    "old": "The Missing Middle",
+    "old_level": 3,
+    "new": "Begin at Puppy Love",
+    "level": 3,
+    "link_words": null
+   },
+   {
+    "id": "S020",
+    "old": "Starting on the right foot",
+    "old_level": 1,
+    "new": "Starting on the Right Foot",
+    "level": 1,
+    "link_words": null
+   },
+   {
+    "id": "S021",
+    "old": "The window of clarity, and how it closes",
+    "old_level": 2,
+    "new": "The Pre-Nut Clarity Window",
+    "level": 2,
+    "link_words": null
+   },
+   {
+    "id": "S022",
+    "old": "Peeking thru the window",
+    "old_level": 3,
+    "new": "Are You Compatible?",
+    "level": 3,
+    "link_words": null
+   },
+   {
+    "id": "S023",
+    "old": "The conversation about flaws",
+    "old_level": 3,
+    "new": "The Flaws Conversation",
+    "level": 3,
+    "link_words": null
+   },
+   {
+    "id": "S024",
+    "old": "My flaws",
+    "old_level": 4,
+    "new": "My Flaws",
+    "level": 4,
+    "link_words": null
+   },
+   {
+    "id": "S025",
+    "old": "Things get tricky fast",
+    "old_level": 2,
+    "new": "Confer With Friends First",
+    "level": 2,
+    "link_words": null
+   },
+   {
+    "id": "S026",
+    "old": "Beware idealization in either direction",
+    "old_level": 2,
+    "new": "Beware Idealization",
+    "level": 2,
+    "link_words": null
+   },
+   {
+    "id": "S027",
+    "old": "Anti-PTSD Can Be Just As Dangerous As PTSD",
+    "old_level": 3,
+    "new": "Rose-Colored Glasses",
+    "level": 3,
+    "link_words": null
+   },
+   {
+    "id": "S028",
+    "old": "Seeing idealization right",
+    "old_level": 3,
+    "new": "Inspiring vs Idealizing",
+    "level": 3,
+    "link_words": null
+   },
+   {
+    "id": "S029",
+    "old": "If slow isn't realistic for you",
+    "old_level": 2,
+    "new": "If Slow Isn't Realistic",
+    "level": 2,
+    "link_words": null
+   },
+   {
+    "id": "S030",
+    "old": "Just in case",
+    "old_level": 3,
+    "new": "Birth Control for Men",
+    "level": 3,
+    "link_words": null
+   },
+   {
+    "id": "S031",
+    "old": "Holding up a leaky dam",
+    "old_level": 3,
+    "new": "Wait to Move In Together",
+    "level": 3,
+    "link_words": null
+   },
+   {
+    "id": "S032",
+    "old": "Slow & steady may win the race, but turtles have problems too!",
+    "old_level": 3,
+    "new": "What if the Sex Is Bad?",
+    "level": 3,
+    "link_words": null
+   },
+   {
+    "id": "S033",
+    "old": "Slow & steady isn't KO'd yet",
+    "old_level": 4,
+    "new": "Sexual Fit Can Grow",
+    "level": 4,
+    "link_words": null
+   },
+   {
+    "id": "S034",
+    "old": "The Relationship As Crucible",
+    "old_level": 1,
+    "new": "The Relationship as Crucible",
+    "level": 1,
+    "link_words": null
+   },
+   {
+    "id": "S035",
+    "old": "From flow to nitty gritty",
+    "old_level": 3,
+    "new": "From Flow to Nitty Gritty",
+    "level": 2,
+    "link_words": null
+   },
+   {
+    "id": "S036",
+    "old": "Reverting to babyhood",
+    "old_level": 3,
+    "new": "Reverting to Babyhood",
+    "level": 2,
+    "link_words": null
+   },
+   {
+    "id": "S037",
+    "old": "Don't make your partner your whole world",
+    "old_level": 3,
+    "new": "Keep a Life of Your Own",
+    "level": 2,
+    "link_words": null
+   },
+   {
+    "id": "S038",
+    "old": "Disconnect to connect",
+    "old_level": 4,
+    "new": "Disconnect to Connect",
+    "level": 3,
+    "link_words": null
+   },
+   {
+    "id": "S039",
+    "old": "Babies growing up again",
+    "old_level": 3,
+    "new": "Babies Growing Up Again",
+    "level": 2,
+    "link_words": null
+   },
+   {
+    "id": "S040",
+    "old": "Some babies grow up faster",
+    "old_level": 3,
+    "new": "Lover or Therapist?",
+    "level": 2,
+    "link_words": null
+   },
+   {
+    "id": "S041",
+    "old": "Different levels in different domains can be complementary",
+    "old_level": 3,
+    "new": "Take Turns Teaching",
+    "level": 2,
+    "link_words": null
+   },
+   {
+    "id": "S042",
+    "old": "Primal attraction: channeling the Divine Masculine & Feminine",
+    "old_level": 1,
+    "new": "Primal Attraction & Polarity",
+    "level": 1,
+    "link_words": null
+   },
+   {
+    "id": "S043",
+    "old": "Muses & Directors",
+    "old_level": 2,
+    "new": "Muses & Directors",
+    "level": 2,
+    "link_words": null
+   },
+   {
+    "id": "S044",
+    "old": "Desire is expressed differently for men & women",
+    "old_level": 2,
+    "new": "His Desire, Her Desire",
+    "level": 2,
+    "link_words": null
+   },
+   {
+    "id": "S045",
+    "old": "Romance Shouldn't Be Adjudicated",
+    "old_level": 2,
+    "new": "Invite Roles, Don't Demand",
+    "level": 2,
+    "link_words": null
+   },
+   {
+    "id": "S046",
+    "old": "Fantasy",
+    "old_level": 2,
+    "new": "Fantasy Requires Safety",
+    "level": 2,
+    "link_words": null
+   },
+   {
+    "id": "S047",
+    "old": "The Queen of Orgasms",
+    "old_level": 2,
+    "new": "Queen of the Orgasms",
+    "level": 2,
+    "link_words": null
+   },
+   {
+    "id": "S048",
+    "old": "Can making love be a spiritual practice?",
+    "old_level": 2,
+    "new": "Is Making Love Spiritual?",
+    "level": 2,
+    "link_words": null
+   },
+   {
+    "id": "S049",
+    "old": "Twin Flames?",
+    "old_level": 1,
+    "new": "Twin Flames: Beyond Ordinary",
+    "level": 1,
+    "link_words": null
+   },
+   {
+    "id": "S050",
+    "old": "What two Twin Flames taught me",
+    "old_level": 2,
+    "new": "A Second Twin Flame?",
+    "level": 2,
+    "link_words": null
+   },
+   {
+    "id": "S051",
+    "old": "De-ontologizing Twin Flames FTW 💗",
+    "old_level": 2,
+    "new": "Twin Flames Demystified💗",
+    "level": 2,
+    "link_words": null
+   },
+   {
+    "id": "S052",
+    "old": "Two Pillars Don't Hold The Roof Up",
+    "old_level": 1,
+    "new": "A Couple Needs a Village",
+    "level": 1,
+    "link_words": null
+   },
+   {
+    "id": "S053",
+    "old": "What are you actually choosing together?",
+    "old_level": 1,
+    "new": "What \"Together\" Means",
+    "level": 1,
+    "link_words": null
+   },
+   {
+    "id": "S054",
+    "old": "Which marriage vows are honest?",
+    "old_level": 2,
+    "new": "Which Vows Are Honest?",
+    "level": 2,
+    "link_words": null
+   },
+   {
+    "id": "S055",
+    "old": "Attraction and exclusivity",
+    "old_level": 3,
+    "new": "Attraction and Exclusivity",
+    "level": 3,
+    "link_words": null
+   },
+   {
+    "id": "S056",
+    "old": "Jealousy on trial",
+    "old_level": 3,
+    "new": "Jealousy on Trial",
+    "level": 3,
+    "link_words": null
+   },
+   {
+    "id": "S057",
+    "old": "Doing it consciously 🧭",
+    "old_level": 1,
+    "new": "Psychedelics & Other Tools",
+    "level": 1,
+    "link_words": null
+   },
+   {
+    "id": "S058",
+    "old": "Imagination as a discernment tool",
+    "old_level": 2,
+    "new": "Imagine the Hard Parts",
+    "level": 2,
+    "link_words": null
+   },
+   {
+    "id": "S059",
+    "old": "Psychedelic Timing",
+    "old_level": 2,
+    "new": "Psychedelic Timing",
+    "level": 2,
+    "link_words": null
+   },
+   {
+    "id": "S060",
+    "old": "Returning to the heart to get unstuck",
+    "old_level": 3,
+    "new": "Getting Unstuck",
+    "level": 3,
+    "link_words": null
+   },
+   {
+    "id": "S061",
+    "old": "Measuring the benefits",
+    "old_level": 3,
+    "new": "Did the Therapy Work?",
+    "level": 3,
+    "link_words": null
+   },
+   {
+    "id": "S062",
+    "old": "Why all of this sounds artificial",
+    "old_level": 2,
+    "new": "Why This Sounds Artificial",
+    "level": 2,
+    "link_words": null
+   },
+   {
+    "id": "S063",
+    "old": "If you're already in it",
+    "old_level": 1,
+    "new": "If You're Already Together",
+    "level": 1,
+    "link_words": null
+   },
+   {
+    "id": "S064",
+    "old": "Outside help can sometimes break the loop fast",
+    "old_level": 2,
+    "new": "Outside Help Breaks Loops",
+    "level": 2,
+    "link_words": null
+   },
+   {
+    "id": "S065",
+    "old": "What will honesty produce?",
+    "old_level": 2,
+    "new": "What Will Honesty Do?",
+    "level": 2,
+    "link_words": null
+   },
+   {
+    "id": "S066",
+    "old": "Children",
+    "old_level": 1,
+    "new": "Children",
+    "level": 1,
+    "link_words": null
+   },
+   {
+    "id": "S067",
+    "old": "Ending consciously",
+    "old_level": 1,
+    "new": "Should You Leave?",
+    "level": 1,
+    "link_words": null
+   },
+   {
+    "id": "S068",
+    "old": "Gaslighting in the dark",
+    "old_level": 3,
+    "new": "Gaslighting in the Dark",
+    "level": 2,
+    "link_words": null
+   },
+   {
+    "id": "S069",
+    "old": "After leaving",
+    "old_level": 2,
+    "new": "After Leaving",
+    "level": 2,
+    "link_words": null
+   },
+   {
+    "id": "S070",
+    "old": "What I gained from loss",
+    "old_level": 2,
+    "new": "What I Gained From Loss",
+    "level": 2,
+    "link_words": null
+   },
+   {
+    "id": "S071",
+    "old": "Tough Love",
+    "old_level": 1,
+    "new": "Tough Love",
+    "level": 1,
+    "link_words": null
+   }
+  ],
+  "insert_headings": [
+   {
+    "before": "I asked my dad about sex when I was five",
+    "level": 1,
+    "text": "Who This Guide Is For",
+    "why": "question 1 (a): the opening gets a heading of its own under the card-game link"
+   },
+   {
+    "before": "I do believe two people can choose sexual exclusivity honestly",
+    "level": 3,
+    "text": "Exclusive or Poly?",
+    "why": "question 4: yes"
+   }
+  ],
+  "href_map": {
+   "#§primal-attraction-channeling-the-divine-masculine-and-feminine": "#§primal-attraction-and-polarity",
+   "#§it-always-goes-deeper": "#§loved-or-just-useful",
+   "#§twin-flames": "#§twin-flames-beyond-ordinary",
+   "#§anti-ptsd-can-be-just-as-dangerous-as-ptsd": "#§rose-colored-glasses",
+   "#§two-pillars-dont-hold-the-roof-up": "#§a-couple-needs-a-village",
+   "#§seeing-idealization-right": "#§inspiring-vs-idealizing",
+   "#§labels-are-descriptive-not-prescriptive": "#§situationships"
+  },
+  "add_links": [
+   {
+    "in_paragraph": "I’ll expand on the topic of not closing down your outside world",
+    "words": "Don’t Make Your Partner Your Whole World",
+    "href": "#§keep-a-life-of-your-own"
+   }
+  ],
+  "typography": "straighten curly quotes and apostrophes in every text"
+ },
+ "phase2": {
+  "move_section": {
+   "heading": "Begin at Puppy Love",
+   "after_heading": "Starting on the Right Foot",
+   "level": 2,
+   "why": "question 5: yes",
+   "trailing_hr_stays": true
+  },
+  "move_paragraph": {
+   "starts": "If you've been there for someone, don't abandon them in a crisis",
+   "before_heading": "Gaslighting in the Dark",
+   "why": "question 6: \"move it to end of ending consciusly\""
+  },
+  "insert_paragraph": {
+   "after_heading": "What if the Sex Is Bad?",
+   "text": "Slow & steady may win the race, but turtles have problems too!",
+   "why": "question 7: \"move slow & steady to first line of waht if the sex is bad\""
+  },
+  "link_words": [
+   {
+    "old": "Two Pillars Don't Hold The Roof Up",
+    "new": "A Couple Needs a Village"
+   },
+   {
+    "old": "Seeing idealization right",
+    "new": "Inspiring vs Idealizing"
+   },
+   {
+    "old": "Don't Make Your Partner Your Whole World",
+    "new": "Keep a Life of Your Own"
+   }
+  ],
+  "split_at_heading": "The Relationship as Crucible",
+  "moves": [
+   {
+    "op": "move",
+    "heading": "Imagine the Hard Parts",
+    "scope": "own",
+    "level": 2,
+    "before_heading": "Confer With Friends First",
+    "why": "move 1"
+   },
+   {
+    "op": "move",
+    "heading": "Why This Sounds Artificial",
+    "scope": "own",
+    "level": 2,
+    "after_part": "A Couple Needs a Village",
+    "why": "move 2"
+   },
+   {
+    "op": "rename",
+    "heading": "Psychedelics & Other Tools",
+    "new": "Psychedelics for Couples",
+    "why": "move 3"
+   },
+   {
+    "op": "delete_paragraph",
+    "text": "I learned most of this by screwing it up. Some of it I just thought through, and I'm still not sure about all of it.",
+    "why": "move 3: the line leaves this part; its first sentence repeats the opening"
+   },
+   {
+    "op": "insert_text",
+    "paragraph_starts": "I asked my dad about sex when I was five",
+    "after": "(including influences I've had from friends & research).",
+    "text": " Some of it I just thought through, and I'm still not sure about all of it.",
+    "why": "move 3: the second sentence of the line, where its \"it\" is the guide"
+   },
+   {
+    "op": "move",
+    "heading": "What \"Together\" Means",
+    "scope": "tree",
+    "lead_hr": true,
+    "level": 1,
+    "before_heading": "The Relationship as Crucible",
+    "why": "move 4"
+   },
+   {
+    "op": "level",
+    "heading": "How to Find a Partner",
+    "level": 1,
+    "why": "move 5"
+   },
+   {
+    "op": "level",
+    "heading": "Long Distance",
+    "level": 2,
+    "why": "move 5"
+   },
+   {
+    "op": "level",
+    "heading": "Dating App Horror Show",
+    "level": 2,
+    "why": "move 5"
+   },
+   {
+    "op": "level",
+    "heading": "Meet in Community",
+    "level": 2,
+    "why": "move 5"
+   },
+   {
+    "op": "tidy_dividers",
+    "why": "no divider right under a heading, none twice in a row"
+   },
+   {
+    "op": "add_link",
+    "paragraph_starts": "I pretty much always intend to wait long enough to have this conversation",
+    "words": "this conversation",
+    "href": "#§the-flaws-conversation",
+    "why": "flow read: the words point back to The Flaws Conversation, five sections up; unless he says no"
+   },
+   {
+    "op": "replace_text",
+    "paragraph_starts": "It took me many decades to figure out what probably everyone else already knows",
+    "old": "and so on. Then it treats the predictable failure",
+    "new": "and so on, then treats the predictable failure",
+    "why": "r52: the paragraph by itself one window Human High (#355), the section Human High (#356)"
+   }
+  ],
+  "moves_answer": "2026-11-28 19:21 UTC: \"yes you can make the moves, just make sure it still flows correctly when you move things around obviously.\"",
+  "expect_outline": [
+   [
+    1,
+    "Interactive Guide (AI Chat)"
+   ],
+   [
+    1,
+    "Try My Couples Card Game"
+   ],
+   [
+    1,
+    "Who This Guide Is For"
+   ],
+   [
+    1,
+    "What We Mean by \"Love\" ❤️"
+   ],
+   [
+    1,
+    "Talk Before You Make Love"
+   ],
+   [
+    2,
+    "Affection and the Simmer"
+   ],
+   [
+    2,
+    "Is Casual Sex Honest?"
+   ],
+   [
+    3,
+    "Situationships"
+   ],
+   [
+    3,
+    "Labels Only Describe"
+   ],
+   [
+    1,
+    "Should You Date at All?"
+   ],
+   [
+    2,
+    "I Was Lucky, Not Ready"
+   ],
+   [
+    2,
+    "Settling for Monk Mode"
+   ],
+   [
+    2,
+    "Practical Partnerships"
+   ],
+   [
+    3,
+    "Loved, or Just Useful?"
+   ],
+   [
+    3,
+    "Beyond Sex Appeal"
+   ],
+   [
+    1,
+    "How to Find a Partner"
+   ],
+   [
+    2,
+    "Long Distance"
+   ],
+   [
+    2,
+    "Dating App Horror Show"
+   ],
+   [
+    2,
+    "Meet in Community"
+   ],
+   [
+    1,
+    "Starting on the Right Foot"
+   ],
+   [
+    2,
+    "Begin at Puppy Love"
+   ],
+   [
+    2,
+    "The Pre-Nut Clarity Window"
+   ],
+   [
+    3,
+    "Are You Compatible?"
+   ],
+   [
+    3,
+    "The Flaws Conversation"
+   ],
+   [
+    4,
+    "My Flaws"
+   ],
+   [
+    2,
+    "Imagine the Hard Parts"
+   ],
+   [
+    2,
+    "Confer With Friends First"
+   ],
+   [
+    2,
+    "Beware Idealization"
+   ],
+   [
+    3,
+    "Rose-Colored Glasses"
+   ],
+   [
+    3,
+    "Inspiring vs Idealizing"
+   ],
+   [
+    2,
+    "If Slow Isn't Realistic"
+   ],
+   [
+    3,
+    "Birth Control for Men"
+   ],
+   [
+    3,
+    "Wait to Move In Together"
+   ],
+   [
+    3,
+    "What if the Sex Is Bad?"
+   ],
+   [
+    4,
+    "Sexual Fit Can Grow"
+   ],
+   [
+    1,
+    "What \"Together\" Means"
+   ],
+   [
+    2,
+    "Which Vows Are Honest?"
+   ],
+   [
+    3,
+    "Attraction and Exclusivity"
+   ],
+   [
+    3,
+    "Jealousy on Trial"
+   ],
+   [
+    3,
+    "Exclusive or Poly?"
+   ],
+   [
+    1,
+    "The Relationship as Crucible"
+   ],
+   [
+    2,
+    "From Flow to Nitty Gritty"
+   ],
+   [
+    2,
+    "Reverting to Babyhood"
+   ],
+   [
+    2,
+    "Keep a Life of Your Own"
+   ],
+   [
+    3,
+    "Disconnect to Connect"
+   ],
+   [
+    2,
+    "Babies Growing Up Again"
+   ],
+   [
+    2,
+    "Lover or Therapist?"
+   ],
+   [
+    2,
+    "Take Turns Teaching"
+   ],
+   [
+    1,
+    "Primal Attraction & Polarity"
+   ],
+   [
+    2,
+    "Muses & Directors"
+   ],
+   [
+    2,
+    "His Desire, Her Desire"
+   ],
+   [
+    2,
+    "Invite Roles, Don't Demand"
+   ],
+   [
+    2,
+    "Fantasy Requires Safety"
+   ],
+   [
+    2,
+    "Queen of the Orgasms"
+   ],
+   [
+    2,
+    "Is Making Love Spiritual?"
+   ],
+   [
+    1,
+    "Twin Flames: Beyond Ordinary"
+   ],
+   [
+    2,
+    "A Second Twin Flame?"
+   ],
+   [
+    2,
+    "Twin Flames Demystified💗"
+   ],
+   [
+    1,
+    "A Couple Needs a Village"
+   ],
+   [
+    2,
+    "Why This Sounds Artificial"
+   ],
+   [
+    1,
+    "Psychedelics for Couples"
+   ],
+   [
+    2,
+    "Psychedelic Timing"
+   ],
+   [
+    3,
+    "Getting Unstuck"
+   ],
+   [
+    3,
+    "Did the Therapy Work?"
+   ],
+   [
+    1,
+    "If You're Already Together"
+   ],
+   [
+    2,
+    "Outside Help Breaks Loops"
+   ],
+   [
+    2,
+    "What Will Honesty Do?"
+   ],
+   [
+    1,
+    "Children"
+   ],
+   [
+    1,
+    "Should You Leave?"
+   ],
+   [
+    2,
+    "Gaslighting in the Dark"
+   ],
+   [
+    2,
+    "After Leaving"
+   ],
+   [
+    2,
+    "What I Gained From Loss"
+   ],
+   [
+    1,
+    "Tough Love"
+   ]
+  ]
+ }
+}

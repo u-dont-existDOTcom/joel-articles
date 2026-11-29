@@ -45,7 +45,13 @@
         {
           "when": "2026-11-27 22:46 UTC",
           "what": "the inner child guide gained two paragraphs pointing to those sections: the end of \"Re-do Trauma Memories\" (Imagery Rescripting) and the end of \"Physical Pain?\" (the two pain therapies) (same README)",
-          "fate": "nothing carried: the pointers add no point the Self-Hypnosis guide draws on; put to Joel in that turn's report, in case he wants them there too"
+          "fate": "nothing carried: the pointers add no point the Self-Hypnosis guide draws on; put to Joel in that turn's report, in case he wants them there too",
+          "his_answer": {
+            "when": "2026-11-28 09:44 UTC",
+            "words": "yes i want to carry changes into self hypnhosis guide also once we're done",
+            "fate_now": "to carry: the five changes go into the Self-Hypnosis guide, on a marking page, once the additions are done (the somatic additions lane, from the turn of 2026-11-28 09:44 UTC)",
+            "status": "done (2026-11-29 03:05 UTC): all three pointers live in the Self-Hypnosis guide at his approval, each Human High in one window: SH1 (Imagery Rescripting, end of \"Do These With a Clinician\") since 2026-11-28 19:33 UTC; SH2 (the pain therapies, end of \"What It's For, and Not For\") and SH3 (Can't Stay With a Feeling?, end of \"Too Analytical?\") since 2026-11-29 03:01 UTC; no email; articles/inner-signal/experiments/carry-c1128/apply/README.md"
+          }
         }
       ]
     },
@@ -84,7 +90,24 @@
         {
           "when": "2026-11-27 22:45 UTC",
           "what": "the somatic guide gained two sections, \"Imagery Rescripting\" (in Layer 4, after EMDR) and \"Pain That Won't Quit?\" (a branch after Layer 5), his versions from the cards of 27 November (articles/somatic-therapies/experiments/additions-20261126/apply-c1127/README.md)",
-          "fate": "nothing to carry: neither is among the sections listed here (body-first methods and inductions); put to Joel in that turn's report, in case he wants the Self-Hypnosis guide to point to either"
+          "fate": "nothing to carry: neither is among the sections listed here (body-first methods and inductions); put to Joel in that turn's report, in case he wants the Self-Hypnosis guide to point to either",
+          "his_answer": {
+            "when": "2026-11-28 09:44 UTC",
+            "words": "yes i want to carry changes into self hypnhosis guide also once we're done",
+            "fate_now": "to carry: the five changes go into the Self-Hypnosis guide, on a marking page, once the additions are done (the somatic additions lane, from the turn of 2026-11-28 09:44 UTC)",
+            "status": "done (2026-11-29 03:05 UTC): all three pointers live in the Self-Hypnosis guide at his approval, each Human High in one window: SH1 (Imagery Rescripting, end of \"Do These With a Clinician\") since 2026-11-28 19:33 UTC; SH2 (the pain therapies, end of \"What It's For, and Not For\") and SH3 (Can't Stay With a Feeling?, end of \"Too Analytical?\") since 2026-11-29 03:01 UTC; no email; articles/inner-signal/experiments/carry-c1128/apply/README.md"
+          }
+        },
+        {
+          "when": "2026-11-28 09:49 UTC",
+          "what": "the somatic guide gained \"Can't Stay With a Feeling?\" (in Layer 3, after Brainspotting), his version from card A1-TEACH-2 (articles/somatic-therapies/experiments/additions-20261126/apply-c1128/README.md); the additions are done",
+          "fate": "to carry, with the other four (his answer above)",
+          "status": "done (2026-11-29 03:05 UTC): all three pointers live in the Self-Hypnosis guide at his approval, each Human High in one window: SH1 (Imagery Rescripting, end of \"Do These With a Clinician\") since 2026-11-28 19:33 UTC; SH2 (the pain therapies, end of \"What It's For, and Not For\") and SH3 (Can't Stay With a Feeling?, end of \"Too Analytical?\") since 2026-11-29 03:01 UTC; no email; articles/inner-signal/experiments/carry-c1128/apply/README.md"
+        },
+        {
+          "when": "2026-11-28 19:30 UTC",
+          "what": "two slips fixed in the somatic guide's new sections, his approval of cards SR-A2 and SR-A3: in \"Imagery Rescripting\" \"Instead of EMDR's mechanical approach.\" joined to the next sentence with a comma; in \"Pain That Won't Quit?\" \"the second\" and \"the first\" named (EAET, PRT) (articles/somatic-therapies/experiments/additions-20261126/apply-c1128/README.md)",
+          "fate": "nothing to carry: SH1 says what Imagery Rescripting does in its own words and quotes neither sentence; SH2 names both pain therapies and says nothing about which to start with"
         }
       ]
     },
@@ -101,11 +124,11 @@
         "how_found": "the deck itself; on 2026-11-24 a fresh reader read all 95 cards of v0.5.4 against the article (articles/romance/humanize/fix-20261107/r42/game-audit/AUDIT.json), and every card's section names were compared with the article's headings"
       },
       "last_brought_in_line": {
-        "what": "v0.9.1, built 2026-11-26 against the article as fixed through r41 (nothing in the article has changed since): the one-person label screen led by its question (r46), on top of v0.9.0, the game for one person (95 cards with one-person text), and v0.8.1 (\"Why this card?\" kept on 5 cards whose question needs it), v0.8.0 (27 Warm cards and 92 plainer lines), v0.7.x and v0.6.0; a candidate until he approves it (articles/romance/humanize/fix-20261107/r40/CARD-GAME.md, r45/README.md, r46/README.md)",
-        "live": "v0.5.4 is what his site serves until a version is approved, vendored into the innerself site and deployed"
+        "what": "v0.10.1 (2026-11-28: one centred column on a wide window), on top of v0.10.0 (players write, reword or hide cards) and v0.9.3; the cards were built against the article as fixed through r41 and read against it on 2026-11-24 (r42 game-audit). The article's headings changed on 2026-11-28 (his contents picks, live at 18:54 UTC): of the five cards that show their \"Article source\" line, one (conflict-06) names two headings as they were (articles/romance/humanize/fix-20261107/r40/CARD-GAME.md)",
+        "live": "v0.10.1 since 2026-11-28 19:45 UTC (innerself 85b3706, Coolify deployment rjgvplhybissh1ebnnwnergg), approved by him at 19:21 UTC (\"app looks good you can release it\"); the rollback point is innerself 6e345a9 (v0.10.0)"
       },
       "how_changes_carry": "it is a game, so Pangram's rules don't apply: when the article gains or changes a point, a renamed section or a cut line, the cards that draw on it are checked; new or changed card texts go to him to approve; a new version is then built by the love-honestly repository's rule (versions/<version>/) and deployed only with his OK",
-      "next": "his word on v0.9.1 and the evidence step; after that, each romance turn that changes the article checks the cards that name the changed section, and a new card gets one-person text or a reason to be left out for one person"
+      "next": "the next card version renames conflict-06's shown source (\"Should You Date at All?; The Relationship as Crucible\"); the reordered contents went live on 2026-11-29 and the shown source lines were checked again (the one renamed heading, \"Psychedelics & Other Tools\" to \"Psychedelics for Couples\", is named by no card); each romance turn that changes the article checks the cards that name the changed section, and a new card gets one-person text or a reason to be left out for one person"
     }
   ]
 }

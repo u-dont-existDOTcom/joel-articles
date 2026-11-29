@@ -231,13 +231,13 @@ Those trips are what the remedies below are for, and the shadow work further dow
 
 ## Remedies Needing Caution
 
-[Humic acid](http://humicacid.u-dont-exist.com/) *when eaten*, can produce a hyperintelligent state for me. From the outside that may look manic, and it could destabilize somebody prone to mania or without meditation training. I wouldn't use it casually during a bad trip. Smelling it does not produce that hyperintelligent state but does feel relaxing and very beneficial for brain health, so I'd start with that.
+[Humic acid](http://humicacid.u-dont-exist.com/) *when eaten* can put me in a hyperintelligent state, which from the outside may look manic, and it could destabilize somebody prone to mania or without meditation training, so I wouldn't eat it casually during a bad trip. Smelling it doesn't make me hyperintelligent, though, and it feels relaxing and very good for brain health, so I'd start with that.
 
-[Cinnamon](http://cinnamon.u-dont-exist.com/) can produce an intense "brain surgery" or "brain scraping" effect, especially the first time it combines with an ayahuasca-like state. That may be therapeutic in the right context, but it is not a casual rescue tool.
+[Cinnamon](http://cinnamon.u-dont-exist.com/) can feel like intense "brain surgery" or "brain scraping", especially the first time you take it while on ayahuasca or something like it. That can be therapeutic in the right setting, but I wouldn't reach for it casually when a trip goes bad.
 
-I would also be extremely careful with *Acacia confusa* eaten with *Mimosa hostilis*. For me, that combination produced hellishly intense psychosis-like and autism-like states before transforming into a week of extraordinary creativity and joy. The later benefit did not make the crisis recommendable.
+I would also be extremely careful with *Acacia confusa* eaten with *Mimosa hostilis*. For me, that combination brought on hellishly intense psychosis-like and autism-like states before it turned into a week of extraordinary creativity and joy, but I still wouldn't recommend going through that crisis to get there.
 
-[Iboga](http://iboga.u-dont-exist.com/)--especially male iboga--potentiates many drugs and can be dangerous. A low amount combined well for me; doubling it became dangerously intense. I include that only as a warning.
+[Iboga](http://iboga.u-dont-exist.com/)--especially male iboga--makes many drugs stronger and can be dangerous. A low amount combined well for me, but doubling it got dangerously intense.
 
 ---
 
@@ -370,17 +370,17 @@ It feels grounding and cooling, and there's something organizing about it too th
 
 I honestly can't say how different these are from ocean water, because I've only used them a handful of times, but I do believe they're different in certain ways. Ocean water seems to reduce the intensity of the trip a bit more, while aged ozonated-charcoal water seems more peaceful without necessarily reducing intensity, and ocean water seems more reliable for some reason. Aged ozonated-charcoal water is different from zeolite and from swallowing charcoal.
 
-What I usually use is the water portion: water ozonated in contact with activated charcoal and allowed to sit after the charcoal falls to the bottom, or water ozonated with ordinary rock charcoal. I mean the water after active ozonation has ended and residual ozone has dissipated.
+What I usually use is the water part: water ozonated with activated charcoal in it, or with ordinary rock charcoal, then left to sit until the charcoal has settled to the bottom. By aged I mean the ozonating is over and the leftover ozone has gone out of the water.
 
 That water doesn't fix the gut the way zeolite does.
 
-Aged ozonated-charcoal water acts more on the crazy or excessively intense mental feeling: too much psychedelic energy, the wrong environment, anxiety, high EMF, or a generally overloaded mind. It can shift "too much" into calm release without necessarily aborting the trip.
+It works more on the mind: when a trip gets crazy or too intense, from too much psychedelic energy, being in the wrong place, anxiety, high EMF, or just an overloaded mind, it can calm that down without necessarily ending the trip.
 
-Zeolite usually feels subtle to sober people. Aged ozonated-charcoal water does not. Most people I have given it to find it relaxing even while sober, whether they smell it, touch it, or drink the water portion.
+Most sober people barely feel zeolite, but most people I have given this water to find it relaxing even while sober, whether they smell it, touch it, or drink the water portion.
 
-I have even watched the water calm a crying baby through touch alone. No ozone gas was present, only the water. I include that because it suggested the relaxing effect was not only adult expectation or psychedelic context.
+I have even watched the "holy water" (ozonated charcoal water, no ozone left) calm a crying baby instantly, through touch alone, so it's not just placebo or the trip doing it.
 
-Earlier in my experiments, **I made the mistake of directly smelling ozone gas** during a psychedelic state. It intensified the experience and became mentally alarming. DMSO didn't help that situation, while aged ozonated-charcoal water helped rapidly. I don't recommend inhaling ozone. The mistake suggested that DMSO and aged ozonated-charcoal water work on different kinds of overload, so if DMSO doesn't help, try the water, and the other way around.
+Earlier in my experiments, **I made the mistake of directly smelling ozone gas** during a psychedelic state. It made the experience much more intense, and I was becoming alarmed. I tried DMSO, but it didn't help. What helped immediately was the holy water. I don't recommend inhaling ozone, by the way! So if one doesn't work, try the other, since they help different kinds of overload.
 
 Without an ozone-water purifier--which can cost around $20 on Amazon--boiling water with charcoal gives some of the benefit. Touching or holding shungite can also feel similar to holding cleaned zeolite. Shungite pendants are sold on Amazon. Shungite should not be drunk unless it has been properly washed of heavy metals.
 
@@ -390,13 +390,13 @@ Without an ozone-water purifier--which can cost around $20 on Amazon--boiling wa
 
 ### Beach Morning Glory
 
-In my experience, beach morning glory is the ultimate sledgehammer for stopping a psychedelic trip cold and fast. By beach morning glory I mean *Ipomoea pes-caprae*, not morning glories in general, since none of the many relatives and cousins I tried worked the same way, though as far as I know nobody else sells it. People still find it growing in some places, under names like railroad vine.
+In my experience, beach morning glory is the ultimate sledgehammer for stopping a psychedelic trip cold and fast. By beach morning glory I mean *Ipomoea pes-caprae*, not morning glories in general, since none of the many relatives and cousins I tried worked the same way. People can find it growing in some places, under names like railroad vine.
 
-Eating a whole leaf can easily end the trip and, in my experience, may keep you from tripping for days afterward. A tiny nibble can sometimes smooth psychedelic nausea and even smooth the trip without ending it. For nausea I'd try 200mg of leaf at a time, or 10mg of the extract paste (the dried juice). But it takes only a little more than a nibble to end the trip, so I use it for nausea only when the person is okay with their trip possibly ending.
+Eating a whole leaf can easily end the trip and, in my experience, may keep you from tripping for days afterward, but a tiny nibble can sometimes smooth psychedelic nausea and even smooth the trip without ending it. For nausea I'd try 200mg of leaf at a time, or 10mg of the extract paste (the dried juice). But it takes only a little more than a nibble to end the trip, so I use it for nausea only when the person is okay with their trip possibly ending.
 
 The leaf is strong enough that even picking one can relax me if the juice from the broken part touches sensitive skin, especially under my fingernails, so I keep my skin away from the broken end. Its juice works through sensitive skin almost as well as eating the leaf does, so to give it on purpose, you can put it under the armpits, for example. I'd use about the same amounts as by mouth, or maybe a few drops of fresh juice if you have any.
 
-I've seen it work on someone else too: I once gave beach morning glory to a woman who was nauseous and miserable on a psychedelic, and within a couple of minutes she was very happy. I may have given her more than I would give now, though, since I was rushing to help her.
+I've seen it work on someone else too: I once gave beach morning glory to a woman who was nauseous and miserable on a psychedelic, and within a couple of minutes she was very happy, but I was rushing to help her, so I may have given her more than I would give now.
 
 The trips I've seen it stop were psychedelic ones, and I don't yet have data showing that pes-caprae aborts MDMA, so for MDMA, go to [MDMA: Magnesium Alarm](#§mdma-magnesium-alarm) instead.
 
@@ -404,9 +404,9 @@ The trips I've seen it stop were psychedelic ones, and I don't yet have data sho
 
 ### Niacin "Flushes" Trips Out
 
-Flushing niacin has effectively aborted trips for me and friends, although I dislike it compared with [beach morning glory](#§beach-morning-glory).
+Plain niacin, the kind that makes your skin flush, has aborted trips for me and friends, though I like it less than [beach morning glory](#§beach-morning-glory). I include it because most people can't get that plant.
 
-I include it because most people don't have access to *Ipomoea pes-caprae*, although I supply it. Niacin has been used for decades by orthomolecular doctors for psychotic conditions and seems to act both like a natural benzodiazepine and an antipsychotic. The clinical literature is discussed in *Niacin: The Real Story* by Abram Hoffer, M.D.
+Niacin seems to act both like a natural benzodiazepine and like an antipsychotic. Orthomolecular doctors, the ones who treat illness with high doses of vitamins, have been using it for psychotic conditions for decades, and if you want to read up on that, Abram Hoffer, M.D., goes through the clinical literature in *Niacin: The Real Story*.
 
 **Side effects:**
 

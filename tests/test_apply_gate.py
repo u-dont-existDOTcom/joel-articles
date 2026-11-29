@@ -36,6 +36,32 @@ class Gate(unittest.TestCase):
         ok, _ = G.check(recs(('paragraph', PARA, [('Human', 'High', 10), ('Human', 'Medium', 10)])), PARA)
         self.assertFalse(ok)
 
+    def test_a_medium_heading_word_or_phrase_doesnt_hold_it_out(self):
+        # Joel, 2026-11-28 15:23 UTC: "unless it's just a heading or a word or phrase, but a whole sentence at least yeah
+        # that's more important to fix"
+        def rec(win):
+            out = recs(('paragraph', PARA, [('Human', 'High', 20)]))
+            out[1]['windows'].append(win)
+            return out
+        ok, lines = G.check(rec({'label': 'Human', 'confidence': 'Medium', 'words': 4, 'text': 'Things get tricky fast'}), PARA)
+        self.assertTrue(ok, lines)
+        self.assertIn('only a heading, a word or a phrase', lines[0])
+        ok, _ = G.check(rec({'label': 'Human', 'confidence': 'Medium', 'words': 1, 'text': 'Why?'}), PARA)
+        self.assertTrue(ok)
+        ok, _ = G.check(rec({'label': 'Human', 'confidence': 'Medium', 'words': 2}), PARA)
+        self.assertTrue(ok)
+        # a whole sentence, or a window whose text isn't kept and is longer than a phrase, still holds it out
+        ok, _ = G.check(rec({'label': 'Human', 'confidence': 'Medium', 'words': 5, 'text': 'Call medics if they faint.'}), PARA)
+        self.assertFalse(ok)
+        ok, _ = G.check(rec({'label': 'Human', 'confidence': 'Medium', 'words': 9}), PARA)
+        self.assertFalse(ok)
+        # Low or AI is never minor
+        ok, _ = G.check(rec({'label': 'Human', 'confidence': 'Low', 'words': 2, 'text': 'For H.'}), PARA)
+        self.assertFalse(ok)
+        # and a paragraph whose only window is Medium has nothing High
+        ok, _ = G.check(recs(('paragraph', PARA, [('Human', 'Medium', 3)])), PARA)
+        self.assertFalse(ok)
+
     def test_ai_alone_fails_even_when_the_section_reads_high(self):
         r = recs(('paragraph', PARA, [('AI-Generated', 'High', 20)]),
                  ('section', 'Active Seizure\n\nTime it.\n\n' + PARA, [('Human', 'High', 30)]))
@@ -64,6 +90,33 @@ class Gate(unittest.TestCase):
             with self.assertRaises(SystemExit) as e:
                 G.require(str(led), [PARA])
             self.assertIn('not Human High', str(e.exception))
+
+    def test_a_content_change_he_approved_goes_in_without_the_check(self):
+        # rules audit 2026-11-28, card C04 (approved)
+        owner = {'card': 'C04', 'words': 'yes, put it in', 'where': 'ANSWERS.json, turn 3'}
+        ok, lines = G.check([], PARA, owner_approved=owner)
+        self.assertTrue(ok)
+        self.assertIn('C04', lines[0])
+        self.assertIn('yes, put it in', lines[0])
+        self.assertIn('ANSWERS.json, turn 3', lines[0])
+        self.assertIn('humanizing follows', lines[0])
+        self.assertFalse(G.check([], PARA)[0])                    # without it, nothing changes
+
+    def test_an_owner_claim_needs_the_card_his_words_and_where(self):
+        for gone in ('card', 'words', 'where'):
+            owner = {'card': 'C04', 'words': 'yes', 'where': 'x'}
+            owner[gone] = ''
+            with self.assertRaises(ValueError):
+                G.check([], PARA, owner_approved=owner)
+
+    def test_require_lets_an_approved_text_through_and_records_it(self):
+        with tempfile.TemporaryDirectory() as d:
+            led = pathlib.Path(d) / 'ledger.jsonl'
+            led.write_text('')
+            owner = {'card': 'C04', 'words': 'yes', 'where': 'ANSWERS.json'}
+            self.assertTrue(G.require(str(led), [PARA], owner_approved=owner))
+            with self.assertRaises(SystemExit):
+                G.require(str(led), [PARA])
 
 
 if __name__ == '__main__':

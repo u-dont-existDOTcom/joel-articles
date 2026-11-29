@@ -1,0 +1,210 @@
+{
+ "ns2-b171": {
+  "lineage": "bad-trips Beach Morning Glory, what it is for and which plant (B171 with B172 joined), by itself (h80)",
+  "call": "Human",
+  "chance": 0.7,
+  "decides": "whether the first paragraph reads High with the sale clause out (his round-63 wish), where to find the plant said (warm sandy beaches), and \"the other kinds\" for \"the many relatives and cousins\"",
+  "tells": [
+   "People can find it growing wild on warm sandy beaches, sometimes under the name railroad vine."
+  ],
+  "human": [
+   "In my experience, beach morning glory is the ultimate sledgehammer for stopping a psychedelic trip cold and fast."
+  ],
+  "humanized": "try 4 from try 3 (0e0bd36d, Human High 69): his no-sale cut, the place named, one phrase plainer",
+  "diagnosis": "not a fix of a reading (try 3 read High): his round-63 wish takes out \"though as far as I know nobody else sells it\", which leaves \"still\" answering nothing and \"some places\" naming nowhere (turn 75's fresh read)"
+ },
+ "ns2-b173": {
+  "lineage": "bad-trips Beach Morning Glory, how much does what, his round-63 version (B173), by itself (h82)",
+  "call": "Human",
+  "chance": 0.75,
+  "decides": "whether the amounts paragraph reads High with \"settle\" for the nausea's \"smooth\", so the sentence says \"smooth\" once, for the trip, as his fix did",
+  "tells": [
+   "A tiny nibble can sometimes settle psychedelic nausea and even smooth the trip without ending it."
+  ],
+  "human": [
+   "For nausea I'd try 200mg of leaf at a time, or 10mg of the extract paste (the dried juice)."
+  ],
+  "humanized": "try 3 from try 2 (9bae6cd1, Human High 88): one word, \"settle\" for the first \"smooth\"",
+  "diagnosis": "the section check read B173's first two sentences Medium 37 beside B171 (08dff6fa); the sentence says \"smooth\" twice, the first time for nausea, which settles rather than smooths"
+ },
+ "ns2-sec-bmg": {
+  "lineage": "bad-trips Beach Morning Glory, the whole section as it stands after turn 72 (B171, B174, B173, B176, B178) (h80)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether the section reads High in every window once B171 lost the sale clause and named where the plant grows, and B173 says \"smooth\" once",
+  "tells": [
+   "Eating a whole leaf can easily end the trip and, in my experience, may keep you from tripping for days afterward."
+  ],
+  "human": [
+   "I may have given her more than I would give now, though, since I was rushing to help her."
+  ],
+  "diagnosis": "the last check (08dff6fa) read Human, High 69, Medium 37, High 225: the Medium window was B173's first two sentences, beside B171; both changed (the nausea's \"smooth\" made \"settle\"; B171 without the sale clause)",
+  "after_fix": "B171 and B173 as in TEST-ns2-b171.txt and TEST-ns2-b173.txt"
+ },
+ "ns2-b211-b212": {
+  "lineage": "bad-trips Niacin's first two paragraphs (B211, B212), no sale and turn 75's fresh read (h84)",
+  "scope": "pair",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether niacin's first two paragraphs read High with the sale clause out and the fresh read's fixes in: \"Plain niacin, the kind that makes your skin flush\" for \"Flushing niacin\", \"that plant\" for the Latin name, what niacin seems to do first, who orthomolecular doctors are, and the book as where that work is written up",
+  "tells": [
+   "Orthomolecular doctors, who treat illness with high doses of vitamins, have used it for decades for psychotic conditions, and the psychiatrist Abram Hoffer wrote up that work in Niacin: The Real Story."
+  ],
+  "human": [
+   "I include it because most people can't get that plant."
+  ],
+  "humanized": "try 1: the guide's B211 and B212 with the no-sale cut and the fixes turn 75's fresh read named (h83 reads/READS-ns1.md)"
+ },
+ "ns3-b171-t5": {
+  "lineage": "bad-trips Beach Morning Glory, what it is for and which plant (B171 with B172 joined), by itself (h80)",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "minimal pair with t6, both from try 3 (0e0bd36d, High 69) without the sale clause: whether his own words for where (\"in some places\", \"railroad vine\"), without \"still\", read High",
+  "tells": [
+   "People can find it growing in some places, under names like railroad vine."
+  ],
+  "human": [
+   "the ultimate sledgehammer for stopping a psychedelic trip cold and fast"
+  ],
+  "humanized": "try 5 from try 3: the sale clause out, \"still\" out (it answered the cut clause); otherwise try 3",
+  "diagnosis": "try 4 (b0426828) read Medium 44 and Low 16: its new last sentence read Low, and \"the other kinds\" replaced words try 3 read High with; this pair separates the two"
+ },
+ "ns3-b171-t6": {
+  "lineage": "bad-trips Beach Morning Glory, what it is for and which plant (B171 with B172 joined), by itself (h80)",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "minimal pair with t5: whether saying where to look (\"warm sandy beaches\") in a plain instruction reads High",
+  "tells": [
+   "To find it, look on warm sandy beaches, where it also goes by railroad vine."
+  ],
+  "human": [
+   "the ultimate sledgehammer for stopping a psychedelic trip cold and fast"
+  ],
+  "humanized": "try 6 from try 3: the sale clause out, the last sentence an instruction that says where to look",
+  "diagnosis": "try 4's \"People can find it growing wild on warm sandy beaches, sometimes under the name railroad vine.\" read Low: a description; this says it as what the reader does"
+ },
+ "ns3-b211-b212": {
+  "lineage": "bad-trips Niacin's first two paragraphs (B211, B212), no sale and turn 75's fresh read (h84)",
+  "scope": "pair",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether splitting the orthomolecular sentence (a definition and two clauses) lifts its Medium window",
+  "tells": [
+   "Orthomolecular doctors, who use high doses of vitamins, have given it for psychosis for decades."
+  ],
+  "human": [
+   "The psychiatrist Abram Hoffer wrote about that in his book Niacin: The Real Story."
+  ],
+  "humanized": "try 2 from try 1 (ce28ef7b, High 49, Medium 32): the last sentence split in two, \"his book\"",
+  "diagnosis": "try 1's Medium 32 window was exactly the long orthomolecular sentence: a definition and two clauses packed in one"
+ },
+ "sec4-bmg": {
+  "lineage": "bad-trips Beach Morning Glory, the whole section as it stands after turn 72 (B171, B174, B173, B176, B178) (h80)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the section reads High in every window with B171's try 5 (6d32671e, High 59 by itself) in place, so B171 goes into the guide with the section, and whether his B173 still reads Medium beside it",
+  "tells": [
+   "Eating a whole leaf can easily end the trip and, in my experience, may keep you from tripping for days afterward."
+  ],
+  "human": [
+   "I may have given her more than I would give now, though, since I was rushing to help her."
+  ],
+  "diagnosis": "the last check (08dff6fa) read Human, High 69, Medium 37, High 225: the Medium window was B173's first two sentences, beside B171; B171 is now try 5 (no sale clause, his words for where it grows); B173 stays his round-63 version (High 88 by itself, 9bae6cd1; my \"settle\" read Medium 16, f48a19c7)",
+  "after_fix": "B171 as in TEST-ns3-b171-t5.txt; the rest of the section as the guide has it",
+  "humanized": "only B171 changed since 08dff6fa: try 5, whose pass took out the sale clause and the \"still\" that answered it and put back his own words for where it grows (\"ppl can find it in some places growing (railroad vine is one name used)\"); the rest is the guide's text, through earlier passes (B173 his round-63 version, B174 his round-65 amounts, B176 and B178 from h57 to h80)"
+ },
+ "ns4-b211-b212": {
+  "lineage": "bad-trips Niacin's first two paragraphs (B211, B212), no sale and turn 75's fresh read (h84)",
+  "scope": "pair",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether the orthomolecular sentence reads High when it stays one sentence, joined the way he talks, with the book in his words",
+  "tells": [
+   "Orthomolecular doctors, the ones who treat illness with high doses of vitamins, have been using it for psychotic conditions for decades"
+  ],
+  "human": [
+   "if you want to read up on that, Abram Hoffer, M.D., goes through the clinical literature in Niacin: The Real Story"
+  ],
+  "humanized": "try 3 from try 1 (ce28ef7b, High 49, Medium 32), not from try 2 (518caf2b, whose split read Low 42): try 1 to \"antipsychotic\" unchanged; the last sentence one sentence again, \"the ones who\" for the definition, \"have been using\", the reader brought in (\"if you want to read up on that\"), and his \"Abram Hoffer, M.D.\" and \"the clinical literature\"",
+  "diagnosis": "try 1's Medium 32 window was exactly the orthomolecular sentence; try 2 split it into short statements and the whole paragraph read Low 42"
+ },
+ "b173-j": {
+  "lineage": "bad-trips Beach Morning Glory, how much does what, his round-63 version (B173), by itself (h82)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether B173 with its first two sentences joined by \", but\" still reads High by itself, so it can be tried in the section, where those two sentences read Medium beside B171 in every check (08dff6fa, 90092966)",
+  "tells": [
+   "A tiny nibble can sometimes smooth psychedelic nausea and even smooth the trip without ending it."
+  ],
+  "human": [
+   "For nausea I'd try 200mg of leaf at a time, or 10mg of the extract paste (the dried juice)."
+  ],
+  "humanized": "his way 8 (his_fixes_brief): two sentences he would join with \", but\" joined, since the nibble is the other side of the whole leaf; nothing else changed, his \"smooth the trip\" and every amount as they were",
+  "diagnosis": "the section's Medium window (Medium 37 in 08dff6fa, Medium 50 in 90092966) is B173's first two sentences, mine, which he kept in round 63 with his one word; by itself B173 reads High 88 (9bae6cd1)"
+ },
+ "sec1-niacin": {
+  "lineage": "bad-trips Niacin \"Flushes\" Trips Out, the whole section as it stands after turn 78 (B210 to B215) (h84)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the section reads High in every window now that each of its paragraphs does by itself, so it is done",
+  "tells": [
+   "Other forms of vitamin B3 seem less reliable than niacin for relaxation."
+  ],
+  "human": [
+   "Drowsiness, usually with terrible sleep quality."
+  ],
+  "humanized": "each paragraph through its own pass: B211 and B212 in turn 78 (try 3, 6c29346c), the side effects (B213, B214) and forms (B215) in h57 (7ef96156, b6d71dcc, ab6e2637); the section is checked as the guide has it, nothing changed for this check",
+  "diagnosis": "last read as part of the 2026-11-11 check of the whole stop-a-trip part (523d93cd), before any of its paragraphs were changed"
+ },
+ "sec5-bmg": {
+  "lineage": "bad-trips Beach Morning Glory, the whole section as it stands after turn 72 (B171, B174, B173, B176, B178) (h80)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether the section reads High in every window with B173's first two sentences joined (High 89 by itself, 32220667), so B173's join goes in with it; and whether B176's last line, Medium 19 in sec4 but High in sec3, moves with it",
+  "tells": [
+   "Eating a whole leaf can easily end the trip and, in my experience, may keep you from tripping for days afterward."
+  ],
+  "human": [
+   "I may have given her more than I would give now, though, since I was rushing to help her."
+  ],
+  "diagnosis": "sec4 (90092966) read High 46, Medium 50 (B171's last sentence and B173's first two), High 174, Medium 19 (B176's last line), High 32",
+  "after_fix": "B173 as in TEST-b173-j.txt; the rest as the guide has it",
+  "humanized": "only B173 changed since sec4 (90092966): its first two sentences joined with \", but\" (his way 8), High 89 by itself (32220667); B171 is try 5, in the guide since apply_h84.py"
+ },
+ "b4-bmg-p3p4": {
+  "lineage": "bad-trips Beach Morning Glory, handling the leaf and the woman (B174, B176), together (h80)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether B176's last line read into the sentence before it (his way 8) still reads Medium after B174, where every wording of it read in a window of its own below High",
+  "tells": [
+   "I've seen it work on someone else too: I once gave beach morning glory to a woman who was nauseous and miserable on a psychedelic"
+  ],
+  "human": [
+   "but I was rushing to help her, so I may have given her more than I would give now."
+  ],
+  "humanized": "B176's two sentences one, joined with \", but\" (his way 8), the rushing line back in the order of his post and of round 62 (the reason, then \"so\"); B174 as the guide has it",
+  "diagnosis": "after B174, the line read Low 15 (60554a64), Medium 17 (e1ccdb68) and Medium 18 (64cb7a2a) in a window of its own; in the section, Medium 19 (90092966, 095d3a34)"
+ },
+ "sec6-bmg": {
+  "lineage": "bad-trips Beach Morning Glory, the whole section as it stands after turn 72 (B171, B174, B173, B176, B178) (h80)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether the section reads High in every window with B176 joined, so B173's and B176's joins go in with it and the section is done",
+  "tells": [
+   "Eating a whole leaf can easily end the trip and, in my experience, may keep you from tripping for days afterward."
+  ],
+  "human": [
+   "I may have given her more than I would give now, though, since I was rushing to help her."
+  ],
+  "diagnosis": "sec5 (095d3a34) read High 271, Medium 19 (B176's last line), High 32",
+  "after_fix": "B173 as in TEST-b173-j.txt, B176 as in TEST-b4-bmg-p3p4.txt; the rest as the guide has it",
+  "humanized": "only B176 changed since sec5 (095d3a34): its two sentences joined with \", but\", the rushing line in the order of his post; B173 joined as in sec5"
+ }
+}

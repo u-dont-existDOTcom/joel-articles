@@ -1,0 +1,210 @@
+{
+ "as-sh-b194-b195": {
+  "lineage": "bad-trips Shungite, Holy Water, what the water does and how it feels to sober people (B194, B195), as it stands (h85)",
+  "scope": "pair",
+  "call": "AI",
+  "chance": 0.25,
+  "decides": "whether B194 and B195 read High by themselves as the guide has them (both read AI in the 2026-11-11 section check), or which window is the near miss to start from",
+  "tells": [
+   "too much psychedelic energy, the wrong environment, anxiety, high EMF, or a generally overloaded mind",
+   "Zeolite usually feels subtle to sober people. Aged ozonated-charcoal water does not.",
+   "It can shift \"too much\" into calm release"
+  ],
+  "human": [],
+  "unchanged": "B194 and B195 as the guide has them, before any change (lesson bad-trips-2026-11-19b: the near miss to start from)"
+ },
+ "as-dmso-b200-b201": {
+  "lineage": "bad-trips DMSO, its opening three paragraphs (B200, R39B-DMSO-1, B201), as it stands (h85)",
+  "scope": "stretch",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether DMSO's first three paragraphs read High as the guide has them (B200 read AI in the 2026-11-11 section check; the other two were never checked), or which window to start from",
+  "tells": [
+   "acute neurological damage, altered consciousness, loss of bodily control, or severe drug-related brain dysfunction",
+   "Ozonated-charcoal water has what I consider a perfect safety profile, and DMSO is a close second."
+  ],
+  "human": [
+   "\"rather than try to figure out which for when\" (a model writes \"which to use when\")",
+   "\"super blissed out (much more bliss than other routes)\" (a model writes \"deeply blissful\")"
+  ],
+  "unchanged": "B200, R39B-DMSO-1 and B201 as the guide has them, before any change (lesson bad-trips-2026-11-19b)"
+ },
+ "as-caution-b219-b222": {
+  "lineage": "bad-trips Remedies Needing Caution, its four paragraphs (B219 to B222), as it stands (h85)",
+  "scope": "stretch",
+  "call": "AI",
+  "chance": 0.15,
+  "decides": "whether the four caution paragraphs read High as the guide has them (B220 and B222 read AI in the 2026-11-11 section check; B219 and B221 were never checked), or which windows to start from",
+  "tells": [
+   "That may be therapeutic in the right context, but it is not a casual rescue tool.",
+   "The later benefit did not make the crisis recommendable.",
+   "I include that only as a warning."
+  ],
+  "human": [],
+  "unchanged": "B219 to B222 as the guide has them, before any change (lesson bad-trips-2026-11-19b)"
+ },
+ "t1-sh-b194-b195": {
+  "lineage": "bad-trips Shungite, Holy Water, what the water does and how it feels to sober people (B194, B195), as it stands (h85)",
+  "scope": "pair",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether B194 and B195, said by his ways, read High in every window by themselves, so they go in",
+  "tells": [
+   "for the crazy or overly intense feeling that comes from too much psychedelic energy, the wrong environment, anxiety, high EMF"
+  ],
+  "human": [],
+  "diagnosis": "as it stands (80bfd42e): Human Medium 29 (the list sentence), AI Low 13 (\"shift 'too much' into calm release\"), Human Low 7 and Medium 30 (the zeolite contrast and what follows)",
+  "humanized": "try 1 by his ways: \"It\" for the water B193 names; the causes said as where the feeling comes from; \"calm that feeling down\" for \"shift 'too much' into calm release\"; the two short zeolite sentences joined to what follows with \", but\" (way 8)"
+ },
+ "t1-caution-b219-b220": {
+  "lineage": "bad-trips Remedies Needing Caution, humic acid and cinnamon (B219, B220), together (h85)",
+  "scope": "pair",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether the four caution paragraphs, said by his ways with every warning kept, read High in every window, so they go in",
+  "tells": [
+   "That can be therapeutic in the right setting"
+  ],
+  "human": [],
+  "diagnosis": "as it stands (b7b96806): eight windows, AI Medium 16 (the cinnamon closer), AI Low 13 and Medium 32 (the acacia paragraph and its closer), Human Low and Medium in the rest",
+  "humanized": "try 1 by his ways: each paragraph says what to do (eat humic acid only with care, smell it first; don't reach for cinnamon casually; don't go through the crisis for the week after); the closers that summed up cut or said as his recommendation; \"potentiates\" plain; clauses joined with \", but\"",
+  "narrowed": "from the stretch B219 to B222 (b7b96806, eight windows): its first two paragraphs, together since B220 is under 50 words"
+ },
+ "t1-caution-b221-b222": {
+  "lineage": "bad-trips Remedies Needing Caution, acacia with mimosa, and iboga (B221, B222), together (h85)",
+  "scope": "pair",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether the four caution paragraphs, said by his ways with every warning kept, read High in every window, so they go in",
+  "tells": [
+   "before it turned into a week of extraordinary creativity and joy"
+  ],
+  "human": [],
+  "diagnosis": "as it stands (b7b96806): eight windows, AI Medium 16 (the cinnamon closer), AI Low 13 and Medium 32 (the acacia paragraph and its closer), Human Low and Medium in the rest",
+  "humanized": "try 1 by his ways: each paragraph says what to do (eat humic acid only with care, smell it first; don't reach for cinnamon casually; don't go through the crisis for the week after); the closers that summed up cut or said as his recommendation; \"potentiates\" plain; clauses joined with \", but\"",
+  "narrowed": "from the stretch B219 to B222 (b7b96806, eight windows): its last two paragraphs, together since B222 is under 50 words"
+ },
+ "t2-sh-b194-b195": {
+  "lineage": "bad-trips Shungite, Holy Water, what the water does and how it feels to sober people (B194, B195), as it stands (h85)",
+  "scope": "pair",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether B194 with its short last sentence joined reads High with B195, so the pair goes in",
+  "tells": [
+   "for the crazy or overly intense feeling that comes from too much psychedelic energy, the wrong environment, anxiety, high EMF"
+  ],
+  "human": [],
+  "diagnosis": "try 1 (b3e1b7be): High 33, Medium 11 (\"It can calm that feeling down without necessarily ending the trip.\"), High 32",
+  "humanized": "try 2 from try 1: only the Medium 11 sentence joined to the one before with \", and\" (lesson bad-trips-2026-11-28j)"
+ },
+ "t2-caution-b219-b220": {
+  "lineage": "bad-trips Remedies Needing Caution, humic acid and cinnamon (B219, B220), together (h85)",
+  "scope": "pair",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether humic acid and cinnamon read High together with the contrast in B219 said as a reason and B220 led by what he would not do",
+  "tells": [
+   "and that effect can be therapeutic in the right setting"
+  ],
+  "human": [],
+  "diagnosis": "try 1 (7383df8b): High 41, Medium 25 (B219's \"that doesn't bring on ..., but it does ...\"), Low 22 and AI Low 21 (B220)",
+  "humanized": "try 2 from try 1: B219's second sentence as why he starts with smelling; B220 point first and one sentence",
+  "narrowed": "from the stretch B219 to B222 (b7b96806, eight windows): its first two paragraphs, together since B220 is under 50 words"
+ },
+ "t3-caution-b219-b220": {
+  "lineage": "bad-trips Remedies Needing Caution, humic acid and cinnamon (B219, B220), together (h85)",
+  "scope": "pair",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether B220 from try 1 with its first sentence said concretely, and B219 ending on his \"so I'd start with that\", read High together",
+  "tells": [
+   "That can be therapeutic in the right setting"
+  ],
+  "human": [],
+  "diagnosis": "try 2 (8cb5425b): High 41, Low 23 (B219's second sentence), AI-Assisted Medium 45 (B220 point first, worse than try 1's Low 22 and AI Low 21)",
+  "humanized": "try 3: B220 from try 1, its first sentence concrete (\"the first time you take it while on ayahuasca or something like it\"), its second ending \"when a trip goes bad\"; B219's second sentence with \"though\" and the post's ending \"so I'd start with that\"",
+  "narrowed": "from the stretch B219 to B222 (b7b96806, eight windows): its first two paragraphs, together since B220 is under 50 words"
+ },
+ "sec1-shungite": {
+  "lineage": "bad-trips Shungite, Holy Water, the whole section (B189 to B198) (h85)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the section reads High in every window with B194 and B195 as try 2 has them, so they go in with it and the section is done",
+  "tells": [
+   "Ocean water seems to reduce the intensity of the trip a bit more, while aged ozonated-charcoal water seems more peaceful",
+   "I include that because it suggested the relaxing effect was not only adult expectation or psychedelic context."
+  ],
+  "human": [],
+  "humanized": "B194 and B195 as try 2 has them (148800ec, Human High 77 in one window); the rest as the guide has it, each paragraph through earlier passes",
+  "after_fix": "B194 and B195 as in TEST-t2-sh-b194-b195.txt"
+ },
+ "sec1-dmso": {
+  "lineage": "bad-trips DMSO, the whole section (B199 to B207) (h85)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the DMSO section reads High in every window as the guide has it, now that its first three paragraphs read High as they stand (d62fa59f)",
+  "tells": [
+   "It may release histamine in some people. Use caution with MCAS.",
+   "Translating mouse research to humans isn't straightforward."
+  ],
+  "human": [
+   "\"rather than try to figure out which for when\" (a model writes \"which to use when\")"
+  ],
+  "unchanged": "the section as the guide has it, before any change"
+ },
+ "sec1-caution": {
+  "lineage": "bad-trips Remedies Needing Caution, the whole section (B217 to B222) (h85)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the section reads High in every window with its four paragraphs as they went in, so it is done",
+  "tells": [
+   "That can be therapeutic in the right setting"
+  ],
+  "human": [],
+  "humanized": "its four paragraphs as they went in this turn (372016d4, High 110; 64519437, High 76); the heading as the guide has it"
+ },
+ "t1-sh-b192-b193": {
+  "lineage": "bad-trips Shungite, Holy Water, which water and what \"aged\" means (B192, B193), together (h85)",
+  "scope": "pair",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether B192 said plainly reads High with B193, where both read AI Low in the section (7bd5b77e)",
+  "tells": [
+   "That water doesn't fix the gut the way zeolite does."
+  ],
+  "human": [],
+  "humanized": "B192 by his ways: \"the water part\", the two ways to make it in one sentence, \"aged\" said as what he means; B193 as the guide has it",
+  "diagnosis": "in the section (7bd5b77e): B192 Human Low 33, its second sentence with B193 AI Low 25"
+ },
+ "t1-sh-b196-b197": {
+  "lineage": "bad-trips Shungite, Holy Water, the baby and the ozone mistake (B196, B197), together (h85)",
+  "scope": "pair",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether the baby line and the ozone mistake read High together with their meta lines said as his thought and his advice",
+  "tells": [
+   "since the two seem to work on different kinds of overload"
+  ],
+  "human": [],
+  "humanized": "B196 one sentence, \"which made me think\" for \"I include that because it suggested\"; B197's short statements joined, \"So don't inhale ozone\" and the advice as what to do, \"The mistake suggested that\" cut into \"since the two seem to\"",
+  "diagnosis": "in the section (7bd5b77e): B196 Human Low 13, AI Low 8, AI High 17 (\"I include that because it suggested ...\"); B197 AI Medium 25, AI Low 13, AI Medium 6, AI High 30 (\"The mistake suggested that ...\")"
+ },
+ "sec2-shungite": {
+  "lineage": "bad-trips Shungite, Holy Water, the whole section (B189 to B198) (h85)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether the section reads High in every window with B192, B196 and B197 reworked, so the section is done",
+  "tells": [
+   "Ocean water seems to reduce the intensity of the trip a bit more, while aged ozonated-charcoal water seems more peaceful",
+   "I include that because it suggested the relaxing effect was not only adult expectation or psychedelic context."
+  ],
+  "human": [],
+  "humanized": "B192, B196 and B197 by his ways (t1 texts of this batch), B194 and B195 as they went in; the rest as the guide has it",
+  "after_fix": "B192 as in TEST-t1-sh-b192-b193.txt, B196 and B197 as in TEST-t1-sh-b196-b197.txt",
+  "diagnosis": "sec1 (7bd5b77e): AI Detected, 15 windows, most below High after B190, though each paragraph reads High by itself"
+ }
+}

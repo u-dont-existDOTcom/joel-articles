@@ -1,0 +1,54 @@
+{
+ "his-b196-b197": {
+  "lineage": "bad-trips Shungite, Holy Water, the baby and the ozone mistake, his version (B196, B197) (h88)",
+  "scope": "pair",
+  "call": "Human",
+  "chance": 0.85,
+  "decides": "our own record of his version by itself (his check, 59a06cec: 0% AI, \"hum high conf\"), with its windows",
+  "tells": [],
+  "human": [
+   "His writing: his version of B196 and B197 in his message of 2026-11-29 12:56 UTC"
+  ],
+  "unchanged": "his version as his message has it (HIS-MESSAGE-20261129-1256.md), plain, checked as it stands"
+ },
+ "sec6-shungite": {
+  "lineage": "bad-trips Shungite, Holy Water, the whole section (B189 to B198) (h85)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the section reads High in every window with his B196 and B197, so it is done",
+  "tells": [
+   "That water doesn't fix the gut the way zeolite does."
+  ],
+  "human": [
+   "His writing: his B196 and B197 (2026-11-29 12:56 UTC)"
+  ],
+  "diagnosis": "sec5 (0a1f7fbe): Human Written, every window Human but Low and Medium ones: B194 Low 42, Medium 11 and 49, Low 8, Medium 43",
+  "humanized": "his own version of B196 and B197 in; the rest as the guide has it",
+  "after_fix": "B196 and B197 as in TEST-his-b196-b197.txt (his version)"
+ },
+ "replay1-b196-b197": {
+  "lineage": "bad-trips Shungite, Holy Water, the baby and the ozone mistake, blind rewrite 1 from the lessons (h88)",
+  "scope": "pair",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "the lesson test (AGENTS.md; lesson romance-2026-11-22h): whether a writer that never saw his version, from his_fixes_brief.md with ways 33 to 35, writes B196 and B197 that read Human High and fix his five points",
+  "tells": [
+   "so it's not just placebo or the trip doing it"
+  ],
+  "human": [],
+  "humanized": "a fresh Fable writer's blind rewrite of my try 4 of B196 and B197 in its section, from tools/humanization/his_fixes_brief.md (BRIEF-REPLAY.md); the call and tells are its own"
+ },
+ "replay2-b196-b197": {
+  "lineage": "bad-trips Shungite, Holy Water, the baby and the ozone mistake, blind rewrite 2 from the lessons (h88)",
+  "scope": "pair",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "the lesson test (AGENTS.md; lesson romance-2026-11-22h): whether a writer that never saw his version, from his_fixes_brief.md with ways 33 to 35, writes B196 and B197 that read Human High and fix his five points",
+  "tells": [
+   "so I know it's not just placebo or the trip doing it"
+  ],
+  "human": [],
+  "humanized": "a fresh Fable writer's blind rewrite of my try 4 of B196 and B197 in its section, from tools/humanization/his_fixes_brief.md (BRIEF-REPLAY.md); the call and tells are its own"
+ }
+}

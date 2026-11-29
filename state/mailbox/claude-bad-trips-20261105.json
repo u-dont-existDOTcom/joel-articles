@@ -2958,6 +2958,273 @@
     }
    ],
    "recorded_utc": "2026-11-27T22:51Z"
+  },
+  {
+   "turn": "2026-11-28T10:25Z",
+   "lines_of_work": [
+    "rules audit answers",
+    "rule tree (his message of 10:25 UTC)",
+    "bad trips guide"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "6 items in suggested-fixes/joel-articles/ (UDA at 3fce032, unchanged), all six in docs/suggested-fixes-ledger.md; none new"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "since turn 75's push: pull requests 577 to 581 merged (neuro de-armoring, romance twice, somatic twice), 582 open (romance: section links, contents test); no issues, issue comments or review comments; main's shared changes: his_fixes_brief ways 31 and 32 and a clause case in way 10 (lessons neuro-2026-11-27s to x), linter O79 (a count spelled out, REVIEW), lessons neuro 2026-11-27 22:59 and somatic 2026-11-28 09:44; none touch this turn's work except the brief and the linter, which this turn edits on top of them"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "HANDOFF-bad-trips.md, OWNER-QUESTIONS.md, PROMISES.md: last changed by this lane's turn 75; no edits by others"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "no queued notifications"
+    }
+   ],
+   "items": [
+    {
+     "item": "Joel's rules-audit answers (export 2026-11-28 10:24 UTC): 33 approved, 4 to revise, with notes",
+     "outcome": "this turn: recorded (RESULTS.md); each fix in the rule tree, the tools changed"
+    },
+    {
+     "item": "Joel's message of 10:25 UTC: the rules overlap and aren't well organized; a rule tree, brainstormed, with a human view that makes sense, maybe with graphical links",
+     "outcome": "this turn: the brainstorm, then rule tree v1 with his approved fixes, and its human view"
+    }
+   ],
+   "recorded_utc": "2026-11-28T10:30Z"
+  },
+  {
+   "turn": "2026-11-28T15:23Z",
+   "lines_of_work": [
+    "rule tree: his answers on its 12 open questions",
+    "rule tree: his comments on six rules, replies on the view",
+    "pangram-passed AI slop (his romance edit)",
+    "bad trips guide"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "6 items in suggested-fixes/joel-articles/ (UDA at 3fce032, unchanged), all six in docs/suggested-fixes-ledger.md; none new"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "since turn 76's push: only pull request 583 (this lane's, merged at ade29e00); no new pull requests, issues, issue comments or reviews"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "HANDOFF-bad-trips.md, OWNER-QUESTIONS.md, PROMISES.md: last changed by this lane's turn 76; no edits by others"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "no queued notifications"
+    }
+   ],
+   "items": [
+    {
+     "item": "His answers on the rule tree's 12 open questions (export 2026-11-28 15:23 UTC): 12 approved, notes on two",
+     "outcome": "this turn: each decision in the tree, his two notes applied (rules, apply gate)"
+    },
+    {
+     "item": "His message of 15:23 UTC: replies on the tree; audience decides explanation; straight into; links to a post's part; headings; compressed lists; his kept words teach Pangram first; should the rules look more human?",
+     "outcome": "this turn: each in the tree; the view takes replies; the last answered in the reply with a test offered"
+    },
+    {
+     "item": "His romance edit of Things Get Tricky Fast, and keeping track of pangram-passed AI slop",
+     "outcome": "this turn: saved word for word, compared with the version he fixed, the slop record started; his text goes to the romance lane"
+    }
+   ],
+   "recorded_utc": "2026-11-28T15:25Z"
+  },
+  {
+   "turn": "2026-11-28T18:52Z",
+   "lines_of_work": [
+    "his answers: human tell attempts after the bad trips post; the romance reading confirmed; finding slop that passed; rules in his words later",
+    "bad trips guide"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "6 items in suggested-fixes/joel-articles/ (UDA at 3fce032, unchanged), all six in docs/suggested-fixes-ledger.md; none new"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "since turn 77's push: only pull request 585 (this lane's, merged at dd562d4c); issue 584 (this lane's note to the romance lane) has no comments; no other new pull requests, issues, comments or reviews; his replies on the rule tree's view: none (db_list of replies, empty)"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "HANDOFF-bad-trips.md, OWNER-QUESTIONS.md, PROMISES.md: last changed by this lane's turn 77; no edits by others"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "no queued notifications"
+    }
+   ],
+   "items": [
+    {
+     "item": "His message of 18:52 UTC: human tell attempts after the bad trips post; my reading of his romance rewrite is right; can the sections he replaced after they read High be found, or do I already know slop that passes; the box-ticking gray area; rules in his words after we humanize better",
+     "outcome": "this turn: decisions in the tree and promises; the romance entry confirmed; his questions answered with the way to find them; the guide's next steps"
+    }
+   ],
+   "recorded_utc": "2026-11-28T18:52Z"
+  },
+  {
+   "turn": "2026-11-28T21:36Z",
+   "lines_of_work": [
+    "his second Pangram API key, for when the first runs out",
+    "the credits plan",
+    "bad trips guide"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "6 items in suggested-fixes/joel-articles/ (UDA at 3fce032, unchanged), all six in docs/suggested-fixes-ledger.md; none new"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "since turn 78's push: pull requests 587 (this lane's, merged), 588 (somatic) and 589 (romance), both merged, neither touching this lane's files; no new issues, comments or reviews; his replies on the rule tree's view: none (db_list of replies, empty)"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "HANDOFF-bad-trips.md, OWNER-QUESTIONS.md, PROMISES.md: last changed by this lane's turn 78; no edits by others"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "no queued notifications"
+    }
+   ],
+   "items": [
+    {
+     "item": "His message of 21:36 UTC: two Pangram API keys with credits; use the current one, then switch to the second when it runs out",
+     "outcome": "this turn: the API tool switches keys by itself on HTTP 402 (no credits), the second key's path kept on his laptop, not in the public repository; then the credits plan"
+    }
+   ],
+   "recorded_utc": "2026-11-28T21:38Z"
+  },
+  {
+   "turn": "2026-11-29T02:28Z",
+   "lines_of_work": [
+    "continue: the sweep's last results, Shungite, Holy Water as a section, the guide's next sections, the credits plan"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "6 items in suggested-fixes/joel-articles/ (UDA at 3fce032, unchanged), all six in docs/suggested-fixes-ledger.md; none new"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "since turn 79's pushes: pull requests 591 and 592 (this lane's, merged); no other new pull requests, issues, comments or reviews; his replies on the rule tree's view: none (db_list of replies, empty)"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "HANDOFF-bad-trips.md, OWNER-QUESTIONS.md, PROMISES.md: last changed by this lane's turn 79; no edits by others"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "no queued notifications"
+    }
+   ],
+   "items": [
+    {
+     "item": "His message of 02:28 UTC: continue",
+     "outcome": "this turn: the sweep's last results in; Shungite, Holy Water's meta lines and list sentence; then the guide's next sections, through his second key"
+    }
+   ],
+   "recorded_utc": "2026-11-29T02:29Z"
+  },
+  {
+   "turn": "2026-11-29T02:54Z",
+   "lines_of_work": [
+    "his two questions: could I have predicted which of the 27 needed him; could I have fixed the other 25 myself",
+    "bad trips guide"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "6 items in suggested-fixes/joel-articles/ (UDA at 3fce032, unchanged), all six in docs/suggested-fixes-ledger.md; none new"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "since turn 80's push: pull request 593 (this lane's, merged); no other new pull requests, issues, comments or reviews; his replies on the rule tree's view: none (db_list of replies, empty)"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "HANDOFF-bad-trips.md, OWNER-QUESTIONS.md, PROMISES.md: last changed by this lane's turn 80; no edits by others"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "no queued notifications"
+    }
+   ],
+   "items": [
+    {
+     "item": "His message of 02:54 UTC: continue; could I have predicted which of the 27 needed him, and could I have fixed the 25 myself",
+     "outcome": "this turn: both tested blind (a fresh reader predicts which need him without seeing his versions; fresh writers rewrite the 25 from the lessons alone, each rewrite checked in Pangram and judged against his version)"
+    }
+   ],
+   "recorded_utc": "2026-11-29T02:55Z"
+  },
+  {
+   "turn": "2026-11-29T12:56Z",
+   "lines_of_work": [
+    "his version of Shungite's B196 and B197, with his check and what mine got wrong",
+    "bad trips guide"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "6 items in suggested-fixes/joel-articles/ (UDA at 3fce032, unchanged), all six in docs/suggested-fixes-ledger.md; none new"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "since turn 81's push: pull requests 594 (this lane's), 595 (somatic) and 596 (romance), merged, none touching this lane's files; no new issues, comments or reviews; his replies on the rule tree's view: none"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "HANDOFF-bad-trips.md, OWNER-QUESTIONS.md, PROMISES.md: last changed by this lane's turn 81; no edits by others"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "no queued notifications"
+    }
+   ],
+   "items": [
+    {
+     "item": "His message of 12:56 UTC: his version of B196 and B197 (Human High, his check 59a06cec), and five things my version got wrong (referents too far apart; passive voice for his own experience; an aside not marked as one; a last line not both ways; 'the water' vague)",
+     "outcome": "this turn: his version in whole; his five points as ways in the his-fixes brief and the rule tree, tested blind on the paragraphs he fixed"
+    }
+   ],
+   "recorded_utc": "2026-11-29T12:58Z"
   }
  ]
 }

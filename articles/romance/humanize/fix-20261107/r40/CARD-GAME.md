@@ -461,3 +461,92 @@ Put to him as v0.10.0 (an interface change: the design repository's skill first)
   answers only; the cards a player writes stay on their device.
 - Players' own cards are theirs, not the guide's: they carry no "why this card" from the article, and the official deck
   stays his to approve.
+
+## His answer of 2026-11-27 23:44 UTC: "yes" (v0.10.0, for his OK)
+
+Built as he approved it: love-honestly
+[pull request 3](https://github.com/u-dont-existDOTcom/love-honestly/pull/3) (branch `claude/v0.10.0-my-cards`, open,
+not merged until his OK), public/index.html SHA-256 `18fc9d32...096725`, built from v0.9.3 (kept as
+`versions/v0.9.3/index.html`) by `versions/v0.10.0/build.py`.
+[What changed](https://github.com/u-dont-existDOTcom/love-honestly/blob/claude/v0.10.0-my-cards/versions/v0.10.0/CHANGES.md).
+
+- Setup: "Your own cards" (what the phone has, "Deal my cards first", "Write, change or hide cards"); a screen "Make
+  the game yours" (cards you wrote, cards you changed, every card of the game by topic, a file to move them); on every
+  card "Change or hide this card", applied from the next game; "Your card" / "Your wording" by a card's topic.
+- A game keeps the part of the phone's changes it can deal ("deck"), saved with the game; a game without changes is
+  dealt and coded exactly as v0.9.3 (900 games compared). Two phones: the link carries the deck; the code typed alone is
+  refused and says to open the link.
+- Different from the 22:53 notes above: the follow-up is needed (the game asks it on its own step); the labels are
+  "Reword it" and "Never deal it (again)".
+- Checked: build.py --check; check.mjs --mutants (9 of 9 breakages caught); browser-check.mjs 198 PASS in Chrome under
+  the production content policy, with the new screens at six widths and 200% zoom. Not run: scripts/verify.sh (this
+  session has the docker command but no Docker daemon).
+- The private page of this account ([Love, Honestly v0.10.0 (candidate)](https://claude.ai/artifact/C39zmPyB5wikLLbxKs4eU9))
+  republished; there "Save them to a file" does nothing (the artifact viewer never grants downloads). The file went to
+  him in chat.
+
+## His message of 2026-11-27 23:51 UTC (mid-turn): "oh, can we also update the interactive romance guide artifact"
+
+Not found as a Claude page of this account: the artifact list searched for romance, guide, interactive, love, advice,
+ask and relationship has the review pages and the game only. Nothing in joel-articles, love-honestly or innerself, the
+laptop's handoff notes, or this project's chats names one. The only interactive guide tied to the article is its first
+line, "Interactive [GPT guide-based convo](https://chatgpt.com/share/6a90990a-7e6c-83ea-b830-921083cdea62) here.", a
+ChatGPT shared chat in his ChatGPT account; on 2026-11-24 he called it "the AI interactive guide" and asked whether to
+combine it with the game in a Claude artifact (he then kept the game a private app). This session could not open the
+chat: the fetch waited on an approval nobody answered. Asked him which guide he means and how to update it.
+
+## His message of 2026-11-28 09:10 UTC: "ok  deploy the game" (v0.10.0 live)
+
+- love-honestly [pull request 3](https://github.com/u-dont-existDOTcom/love-honestly/pull/3) merged on his OK (main
+  `392dd318`, public/index.html `18fc9d32...096725`).
+- innerself [pull request 6](https://github.com/u-dont-existDOTcom/innerself/pull/6) (`67ce3593`): v0.10.0 vendored
+  beside v0.9.3 and v0.5.4 (rollback); the transform, build, verifier and route inventory point at it; npm test passes.
+- Deployed: Coolify deployment `oovkaurzuzibqcvx6kc1hnwu` of innerself `67ce3593`, finished 09:14 UTC in 36 s, from the
+  browser pane (still signed in) through the SSH tunnel, which is closed again.
+- Live: `https://innerself.love/love-honestly/` is the build byte for byte (SHA-256 `4e1041cb...101721`), with the
+  game's content policy; the homepage unchanged (`c6bc88b4...`); the post's link (romancegame.loveyhuasca.info) still
+  reaches the game. On the live page: a card written, dealt first in a game for one with "Your card"; a game on two
+  phones sent as a link and joined from it, the same cards on both; the test data removed from the browser pane after.
+- Recorded: innerself `DEPLOYMENT.md` (its pull request 7; rollback point `4f084198`, v0.9.3) and the sites registry
+  (its pull request 5).
+- Still open: the other account's private page of the game is v0.9.1; his answer on the interactive guide (above).
+
+## His message of 2026-11-28 18:43 UTC: the layout in a wide window
+
+"also look at love honestly card game, the first screen is way to the left, then it's all way too big fitting the whole
+window", with two screenshots of the live game at about 1900 x 940 px. v0.10.1, built for his OK
+([love-honestly pull request 4](https://github.com/u-dont-existDOTcom/love-honestly/pull/4)): one CSS block from 800 px
+up, so every screen is one centred column (704 px of content, 604 px on the first screen) and the background still
+fills the window; phones and tablets unchanged; no card, label or rule changes. `public/index.html` is the build
+(`0b70de54...7d90`), v0.10.0's file kept as `versions/v0.10.0/index.html`. Checks: build --check, check.mjs --mutants
+(7 of 7), browser-check 208 PASS 0 FAIL with a new section at 1440 and 1900 px that fails on v0.10.0's file; before and
+after screenshots in `versions/v0.10.1/shots/`. Built by a Sonnet worker from a brief, then checked here (the edit, the
+build, the code checks, the screenshots, the browser check on the public file). The private page of this account
+([Love, Honestly v0.10.1 (candidate)](https://claude.ai/artifact/C39zmPyB5wikLLbxKs4eU9)) republished. Waits for his
+OK and go: merge, vendor into innerself beside v0.10.0, deploy, compare live with the build.
+
+The guide's headings changed the same day: one card that shows its "Article source" line (conflict-06) names two of
+them as they were ("Should you be in a relationship at all?; The Relationship As Crucible"). The next card version
+renames it ("Should You Date at All?; The Relationship as Crucible"); the other four cards with a shown source don't
+name a renamed heading.
+
+## v0.10.1 released (his go, 2026-11-28 19:21 UTC)
+
+"app looks good you can release it."
+
+- love-honestly [pull request 4](https://github.com/u-dont-existDOTcom/love-honestly/pull/4) merged as `704f2fc`
+  (its change list now says approved).
+- innerself [pull request 9](https://github.com/u-dont-existDOTcom/innerself/pull/9) (`85b3706`): v0.10.1 vendored
+  beside v0.10.0, v0.9.3 and v0.5.4; npm test passes; the homepage and the Nibbana report build exactly as they were
+  live (the Nibbana change of innerself's pull request 8 had been deployed at 10:44 UTC by its own lane), so the deploy
+  changed only the game's page.
+- Deployed: Coolify deployment `rjgvplhybissh1ebnnwnergg` of `85b3706`, finished 19:45 UTC in 30 s, from the browser
+  pane through the SSH tunnel already open on the laptop.
+- Live: `https://innerself.love/love-honestly/` is the build byte for byte (SHA-256 `8b71dd07...d837`), with the game's
+  content policy; homepage and Nibbana unchanged. At 1900 x 940 the first screen's 604 px of content is centred (its
+  centre at 950 px, the window's at 950 px).
+- Recorded: innerself `DEPLOYMENT.md` ([pull request 10](https://github.com/u-dont-existDOTcom/innerself/pull/10);
+  rollback point `6e345a9`, deployment `6xgdqht4yxhzmjkssliknf2i`) and the sites registry
+  ([pull request 6](https://github.com/u-dont-existDOTcom/sites/pull/6)); `articles/BUILT-ON.json`.
+- Still open: conflict-06's shown source line (next card version); the other account's private page of the game is
+  v0.9.1.

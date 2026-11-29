@@ -1,6 +1,6 @@
 # Romance current state
 
-Updated: 2026-11-27
+Updated: 2026-11-29
 
 ## Goal
 
@@ -356,14 +356,82 @@ with his OK and no email.
   `r51/UPDATE-PLAN.json` (219 changed paragraphs, the reel after 149, his opening's video, 366's link, the typography
   swap), title and social title "Updated Nov 27, 2026"; its 441 paragraphs equal the plan's. Lessons
   romance-2026-11-27d and e.
+- 2026-11-27 (22:53 and 23:44 UTC, `humanize/fix-20261107/r40/CARD-GAME.md`): his question whether players can edit,
+  add or delete cards; his "yes" to the proposal. The game's v0.10.0 is built for his OK (love-honestly pull request 3,
+  open): players write, change and delete cards, reword or hide the game's cards, move them in a file, and on two
+  phones the link carries them; a game without changes is dealt as v0.9.3. Mid-turn (23:51 UTC) he asked to update
+  "the interactive romance guide artifact": no Claude page of that name on this account; the article's only
+  interactive guide is its first line's ChatGPT shared chat, which this session could not open. Asked him which.
+- 2026-11-28 (09:10 UTC, `humanize/fix-20261107/r40/CARD-GAME.md`): "ok  deploy the game". v0.10.0 merged
+  (love-honestly 392dd318), vendored into innerself (67ce3593) and deployed (Coolify `oovkaurzuzibqcvx6kc1hnwu`,
+  09:14 UTC); `/love-honestly/` is the build byte for byte, a written card and a two-phone link played live; recorded
+  in innerself's DEPLOYMENT.md and the sites registry.
+- 2026-11-28 (09:50 UTC, `experiments/toc-20261128/`): "ok i fixed the chat link, oh, you didn't fix the ToC and do
+  anchor links for mentioned sections? do that". The interactive-guide question is settled (he fixed the link himself).
+  Section links: the 10 mentions of other sections now link to them (`#§slug`, a click scrolls; in the post at 09:58 UTC
+  with no email, title and social title "Updated Nov 28, 2026"); every heading, link and the 8 mentions left unlinked on
+  purpose, each with why, are in `SECTION-LINKS.json` beside this file. Contents: the procedure of
+  `docs/FIXING-AN-ARTICLE.md` section 3 (44 situations from the text without headings, a key review, fresh readers on
+  his contents, Fable's and three proposals); 31 of his 71 headings are cut off in the sidebar and 2 only just fit. The
+  final proposal: right first 43 and 43 of 44 (his 32, 36, and 38 whole; Fable's 39 and 40), none cut off, every
+  repeat and hard heading with a fate (`FATES-PICK3.json`). His picks page (headings and 7 structure questions):
+  https://claude.ai/artifact/Fd4WAALfy9nJurVLZSBRS4 (database declared; `RESULTS.md` is its record). A test copy of the
+  page sits in his artifacts (could not be opened signed in from here); his to delete.
+
+- 2026-11-28 (18:43 UTC, `experiments/toc-20261128/apply/`): his picks and answers (saved 18:04 UTC,
+  `experiments/toc-20261128/answers/JOEL-20261128-1804.json`). In the post at 18:54 UTC with no email (phase 1, no body
+  words changed): his 71 headings (his own words for 15, two of them fixed to his title-case rule: "Begin at Puppy
+  Love", "Babies Growing Up Again"), the levels raised (question 2), "Who This Guide Is For" over the opening (question
+  1 (a)) and "Exclusive or Poly?" (question 4), the 10 section links on their new anchors and one new link on his own
+  sentence in "Confer With Friends First" (to "Keep a Life of Your Own"), his curly quotes of today straightened. The
+  live post read back: 73 headings, 73 anchors, all 11 links land, no curly quote. His own edits of the day, found in the
+  capture: question 3 done by him (the casual-sex answer moved to the end of its section, the college-friend paragraph
+  into "Situationships"), his rewrite of "Things get tricky fast" (issue 584), "Robes are a cool disguise" (recorded in
+  `docs/slop-that-passed/`), "situationshit", "(like uh, their exes)", "a destined match like this:" with its embed, the
+  Loveyhuasca link. Phase 2 (moves and words) is in the two temporary drafts for his whole-post check: "Begin at Puppy
+  Love" first under "Starting on the Right Foot" (question 5), the crisis paragraph at the end of "Should You Leave?"
+  (question 6), "Slow & steady may win the race, but turtles have problems too!" as the first line of "What if the Sex
+  Is Bad?" (question 7), and the three sentences that name a renamed heading. Both drafts' secret links render the built
+  halves exactly (205 and 174 paragraphs). His question "do you see sections that should be moved?":
+  `experiments/toc-20261128/apply/REORDER-PROPOSAL.md`, five moves with reasons and picks. The game: v0.10.1 candidate
+  for his wide-window screenshots (love-honestly pull request 4).
+- 2026-11-28 (19:21 UTC: "yes that was my reason, and yes you can make the moves, just make sure it still flows
+  correctly when you move things around obviously. app looks good you can release it. i won't check pangram til you do
+  the moves"). Rule R-heading-known-phrase is active with his words (lesson romance-2026-11-28d). The five moves are in
+  phase 2 (`apply/add_moves.py`, `PLAN.json`): the copy's outline is the one he approved (73 headings), all 11 section
+  links land, exactly five paragraphs differ from the post (each read), ten dividers, each before a part (the phase-2
+  drafts of 18:5x had carried "Begin at Puppy Love"'s divider along; fixed). Flow fixes with the moves: "I learned most
+  of this by screwing it up." went (the opening already says it; kept word for word in `apply/FLOW-READ.md`), and "Some
+  of it I just thought through, and I'm still not sure about all of it." follows the opening's sentence about where the
+  guide comes from. Every changed seam read, every pointer checked against the new order, and a fresh reader (Sonnet)
+  read the whole reordered text: no break in the sense; its one real mark, "this conversation" under "If Slow Isn't
+  Realistic" (so before the moves too), gets a link to "The Flaws Conversation" when the moves go in, unless he says no
+  (`apply/FLOW-READ.md`). Both drafts refilled, now split at "The Relationship as Crucible" (61,858 and 59,287
+  characters; split at "Primal Attraction & Polarity" the first half would have grown to 74,270), their new secret
+  links render the copy exactly (235 and 216 text blocks, 40 and 33 headings). The game: v0.10.1 released and live
+  (love-honestly pull request 4; innerself pull requests 9 and 10; sites pull request 6; deployment
+  `rjgvplhybissh1ebnnwnergg`, 19:45 UTC; the live page is the build byte for byte; `humanize/fix-20261107/r40/CARD-GAME.md`).
+- 2026-11-29 (02:58 UTC, `humanize/fix-20261107/r52/`): his extension's whole-post check of the two drafts. A: 7
+  windows, all Human High. B: Human Written, High; 12 windows High and 7 Medium, each a sentence Pangram split off at a
+  segment edge. Each one's paragraph checked by itself through his API key (lesson romance-2026-11-27b): five read Human
+  High (window edges); the mold sentence in "Tough Love" read Medium by itself too, so it is joined to the sentence it
+  finishes (his way 8, no word changed): the paragraph and the section then read Human High. In his post at 03:07 UTC
+  with no email: phase 2, the five moves, the "this conversation" link and the join (`apply/PLAN.json`); title and
+  social title "Updated Nov 29, 2026". Read back as a reader: the approved outline (73 headings), all 12 section links
+  land, 10 dividers, no curly quote. `SECTION-LINKS.json` rebuilt, `ARCHITECTURE.md` in the new order. No card names
+  the renamed heading.
+
+- 2026-11-29 (12:57 UTC: "yes delete"): the two temporary drafts deleted (each checked first as unpublished with its
+  temporary title; each now answers 404). The live post is untouched: its body is the read-back of 03:08 UTC.
 
 ## Next step
 
-Nothing waits on me. He deletes the two temporary drafts (A 223926381 and B 223926513; B has the reel pasted at its
-end, from making its embed). The live post is now the fixed version: any later change to the article starts from a
-fresh copy of the live post (`live-check/`), not from `whole/LIVE-INDEX.txt`, `LIVE-POST-BLOCKS-20261123.jsonl` or
-`whole/REPLACEMENTS.json`, which describe the post before r51. The game is live at v0.9.3; a new version goes the
-same way (love-honestly pull request, his OK, innerself vendoring, his go, Coolify through the tunnel).
+Nothing waits on him for the contents and the moves: they are live and the drafts are gone. One game card shows an old
+heading in its "Article source" line (conflict-06: "Should you be in a relationship at all?; The Relationship As
+Crucible"): the next card version renames it. The live post is the fixed version: any later change to the article starts
+from a fresh copy of the live post (`experiments/toc-20261128/apply/LIVE-BODY-20261129-moves.html` is its body since
+03:07 UTC on 2026-11-29), not from `whole/LIVE-INDEX.txt`, `LIVE-POST-BLOCKS-20261123.jsonl` or `whole/REPLACEMENTS.json`,
+which describe the post before r51.
 
 From now on, a turn that changes the article checks the cards that name the changed section (`articles/BUILT-ON.json`).
 

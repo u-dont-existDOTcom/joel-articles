@@ -1,0 +1,297 @@
+{
+ "about": "His Pangram extension's whole-post check of the two temporary drafts with phase 2 and the five moves (secret links of 2026-11-28 19:36 UTC), read from the result pages' props on 2026-11-29. Each window: label (H Human, A AI), confidence, calibrated confidence, AI likelihood, words, start, end in the checked text.",
+ "A": {
+  "link": "https://www.pangram.com/feed/1345a101-5a2f-467b-92a6-ead065e450a2",
+  "created_at": "2026-11-28T21:57:38.771878-05:00",
+  "headline": "Human Written",
+  "version": "4.1",
+  "document_confidence": "High",
+  "word_count": 11443,
+  "text_sha256": "dbd692f2e9686f76220a078249da584488f9705af452c9069dca4c1fd0a90864",
+  "windows": [
+   [
+    "H",
+    "High",
+    0.9984137730706734,
+    3.100662292348016e-20,
+    1792,
+    0,
+    9909
+   ],
+   [
+    "H",
+    "High",
+    0.9984137730706734,
+    3.100662292348016e-20,
+    1722,
+    9909,
+    19660
+   ],
+   [
+    "H",
+    "High",
+    0.9984137730706734,
+    3.100662292348016e-20,
+    1765,
+    19660,
+    29270
+   ],
+   [
+    "H",
+    "High",
+    0.9984137730706734,
+    3.100662292348016e-20,
+    1761,
+    29270,
+    39266
+   ],
+   [
+    "H",
+    "High",
+    0.9984137730706734,
+    3.100662292348016e-20,
+    1769,
+    39266,
+    48974
+   ],
+   [
+    "H",
+    "High",
+    0.9984137730706734,
+    3.100662292348016e-20,
+    1761,
+    48974,
+    58926
+   ],
+   [
+    "H",
+    "High",
+    0.9984137730706734,
+    3.100662292348016e-20,
+    394,
+    58926,
+    61203
+   ]
+  ]
+ },
+ "B": {
+  "link": "https://www.pangram.com/feed/1c5c2fdc-5dde-456c-8869-c9b5d721ae61",
+  "created_at": "2026-11-28T21:57:38.390224-05:00",
+  "headline": "Human Written",
+  "version": "4.1",
+  "document_confidence": "High",
+  "word_count": 10704,
+  "text_sha256": "5d91f5372e8691803a29d13b5f6d38ec1e0eea7bd4e8698329be98737f9f4d39",
+  "windows": [
+   [
+    "H",
+    "High",
+    0.9986398898695082,
+    3.564890915514407e-20,
+    1747,
+    0,
+    9818
+   ],
+   [
+    "H",
+    "High",
+    0.9986398898695082,
+    3.564890915514407e-20,
+    1769,
+    9818,
+    19761
+   ],
+   [
+    "H",
+    "High",
+    0.9986398898695082,
+    3.564890915514407e-20,
+    396,
+    19761,
+    21963
+   ],
+   [
+    "H",
+    "Medium",
+    0.9713161933998465,
+    2.800802992308782e-12,
+    22,
+    21963,
+    22092
+   ],
+   [
+    "H",
+    "High",
+    0.9985385705651527,
+    3.6016975447161755e-20,
+    1762,
+    22092,
+    32075
+   ],
+   [
+    "H",
+    "High",
+    0.9985385705651527,
+    3.6016975447161755e-20,
+    1688,
+    32075,
+    41997
+   ],
+   [
+    "H",
+    "High",
+    0.9985385705651527,
+    3.6016975447161755e-20,
+    802,
+    41997,
+    46554
+   ],
+   [
+    "H",
+    "Medium",
+    0.9863589367308141,
+    1.3703151636947249e-14,
+    5,
+    46554,
+    46576
+   ],
+   [
+    "H",
+    "High",
+    0.9964514066040279,
+    5.083556029084263e-27,
+    45,
+    46576,
+    46826
+   ],
+   [
+    "H",
+    "Medium",
+    0.9863589367308142,
+    1.702526228992366e-14,
+    10,
+    46826,
+    46874
+   ],
+   [
+    "H",
+    "High",
+    0.9990737340412403,
+    0,
+    85,
+    46874,
+    47381
+   ],
+   [
+    "H",
+    "Medium",
+    0.9885824464565888,
+    1.9363069412697267e-15,
+    7,
+    47381,
+    47421
+   ],
+   [
+    "H",
+    "High",
+    0.9982626038872315,
+    8.957129786674435e-20,
+    870,
+    47421,
+    52114
+   ],
+   [
+    "H",
+    "Medium",
+    0.988752968588968,
+    1.1058422761010757e-15,
+    10,
+    52114,
+    52169
+   ],
+   [
+    "H",
+    "High",
+    0.9958767189518999,
+    1.9354283050599892e-18,
+    207,
+    52169,
+    53326
+   ],
+   [
+    "H",
+    "Medium",
+    0.9670296792723793,
+    5.056868552372196e-12,
+    2,
+    53326,
+    53338
+   ],
+   [
+    "H",
+    "High",
+    0.9976873198530575,
+    1.6215304265938257e-19,
+    751,
+    53338,
+    57555
+   ],
+   [
+    "H",
+    "Medium",
+    0.9885824464565888,
+    2.5808598388564388e-15,
+    18,
+    57555,
+    57660
+   ],
+   [
+    "H",
+    "High",
+    0.9971698232599598,
+    3.249810822681185e-22,
+    200,
+    57660,
+    58759
+   ]
+  ]
+ },
+ "medium": [
+  {
+   "window": "B 3",
+   "words": ". Then she can over-correct, pulling back into needing nobody, and make receiving care or letting her man lead feel like weakness",
+   "paragraph": "b-childish",
+   "section": "Invite Roles, Don't Demand (Primal Attraction & Polarity)"
+  },
+  {
+   "window": "B 7 and B 9",
+   "words": "me. It is its own rewa / ue. Then you have to decide what you can live wi",
+   "paragraph": "b-honesty",
+   "section": "What Will Honesty Do?"
+  },
+  {
+   "window": "B 11",
+   "words": "up. That's the actual long-term commitme",
+   "paragraph": "b-children (with the paragraph before it: 33 words alone)",
+   "section": "Children"
+  },
+  {
+   "window": "B 13",
+   "words": "ed. Look at what you contributed to how things turned o",
+   "paragraph": "b-contributed",
+   "section": "After Leaving"
+  },
+  {
+   "window": "B 15",
+   "words": "Mr. Rogers d",
+   "paragraph": "b-rogers",
+   "section": "After Leaving"
+  },
+  {
+   "window": "B 17",
+   "words": "on. Then it treats the predictable failure as privately caused as well, like mold that grows out of nowhe",
+   "paragraph": "b-mold",
+   "section": "Tough Love"
+  }
+ ]
+}

@@ -1,0 +1,478 @@
+{
+ "post": {
+  "base": "https://ibogaqueen.substack.com",
+  "id": "romance-advice-i-wish-my-parents"
+ },
+ "source": "Built 2026-11-29 from the live post after the five moves went in (03:07 UTC; experiments/toc-20261128/apply/, humanize/fix-20261107/r52/): headings and anchors as section_links.py makes them; the 8 mentions left unlinked on purpose carried over from the catalog of 2026-11-28",
+ "headings": [
+  {
+   "level": 1,
+   "text": "Interactive Guide (AI Chat)",
+   "anchor": "interactive-guide-ai-chat"
+  },
+  {
+   "level": 1,
+   "text": "Try My Couples Card Game",
+   "anchor": "try-my-couples-card-game"
+  },
+  {
+   "level": 1,
+   "text": "Who This Guide Is For",
+   "anchor": "who-this-guide-is-for"
+  },
+  {
+   "level": 1,
+   "text": "What We Mean by \"Love\" ❤️",
+   "anchor": "what-we-mean-by-love"
+  },
+  {
+   "level": 1,
+   "text": "Talk Before You Make Love",
+   "anchor": "talk-before-you-make-love"
+  },
+  {
+   "level": 2,
+   "text": "Affection and the Simmer",
+   "anchor": "affection-and-the-simmer"
+  },
+  {
+   "level": 2,
+   "text": "Is Casual Sex Honest?",
+   "anchor": "is-casual-sex-honest"
+  },
+  {
+   "level": 3,
+   "text": "Situationships",
+   "anchor": "situationships"
+  },
+  {
+   "level": 3,
+   "text": "Labels Only Describe",
+   "anchor": "labels-only-describe"
+  },
+  {
+   "level": 1,
+   "text": "Should You Date at All?",
+   "anchor": "should-you-date-at-all"
+  },
+  {
+   "level": 2,
+   "text": "I Was Lucky, Not Ready",
+   "anchor": "i-was-lucky-not-ready"
+  },
+  {
+   "level": 2,
+   "text": "Settling for Monk Mode",
+   "anchor": "settling-for-monk-mode"
+  },
+  {
+   "level": 2,
+   "text": "Practical Partnerships",
+   "anchor": "practical-partnerships"
+  },
+  {
+   "level": 3,
+   "text": "Loved, or Just Useful?",
+   "anchor": "loved-or-just-useful"
+  },
+  {
+   "level": 3,
+   "text": "Beyond Sex Appeal",
+   "anchor": "beyond-sex-appeal"
+  },
+  {
+   "level": 1,
+   "text": "How to Find a Partner",
+   "anchor": "how-to-find-a-partner"
+  },
+  {
+   "level": 2,
+   "text": "Long Distance",
+   "anchor": "long-distance"
+  },
+  {
+   "level": 2,
+   "text": "Dating App Horror Show",
+   "anchor": "dating-app-horror-show"
+  },
+  {
+   "level": 2,
+   "text": "Meet in Community",
+   "anchor": "meet-in-community"
+  },
+  {
+   "level": 1,
+   "text": "Starting on the Right Foot",
+   "anchor": "starting-on-the-right-foot"
+  },
+  {
+   "level": 2,
+   "text": "Begin at Puppy Love",
+   "anchor": "begin-at-puppy-love"
+  },
+  {
+   "level": 2,
+   "text": "The Pre-Nut Clarity Window",
+   "anchor": "the-pre-nut-clarity-window"
+  },
+  {
+   "level": 3,
+   "text": "Are You Compatible?",
+   "anchor": "are-you-compatible"
+  },
+  {
+   "level": 3,
+   "text": "The Flaws Conversation",
+   "anchor": "the-flaws-conversation"
+  },
+  {
+   "level": 4,
+   "text": "My Flaws",
+   "anchor": "my-flaws"
+  },
+  {
+   "level": 2,
+   "text": "Imagine the Hard Parts",
+   "anchor": "imagine-the-hard-parts"
+  },
+  {
+   "level": 2,
+   "text": "Confer With Friends First",
+   "anchor": "confer-with-friends-first"
+  },
+  {
+   "level": 2,
+   "text": "Beware Idealization",
+   "anchor": "beware-idealization"
+  },
+  {
+   "level": 3,
+   "text": "Rose-Colored Glasses",
+   "anchor": "rose-colored-glasses"
+  },
+  {
+   "level": 3,
+   "text": "Inspiring vs Idealizing",
+   "anchor": "inspiring-vs-idealizing"
+  },
+  {
+   "level": 2,
+   "text": "If Slow Isn't Realistic",
+   "anchor": "if-slow-isnt-realistic"
+  },
+  {
+   "level": 3,
+   "text": "Birth Control for Men",
+   "anchor": "birth-control-for-men"
+  },
+  {
+   "level": 3,
+   "text": "Wait to Move In Together",
+   "anchor": "wait-to-move-in-together"
+  },
+  {
+   "level": 3,
+   "text": "What if the Sex Is Bad?",
+   "anchor": "what-if-the-sex-is-bad"
+  },
+  {
+   "level": 4,
+   "text": "Sexual Fit Can Grow",
+   "anchor": "sexual-fit-can-grow"
+  },
+  {
+   "level": 1,
+   "text": "What \"Together\" Means",
+   "anchor": "what-together-means"
+  },
+  {
+   "level": 2,
+   "text": "Which Vows Are Honest?",
+   "anchor": "which-vows-are-honest"
+  },
+  {
+   "level": 3,
+   "text": "Attraction and Exclusivity",
+   "anchor": "attraction-and-exclusivity"
+  },
+  {
+   "level": 3,
+   "text": "Jealousy on Trial",
+   "anchor": "jealousy-on-trial"
+  },
+  {
+   "level": 3,
+   "text": "Exclusive or Poly?",
+   "anchor": "exclusive-or-poly"
+  },
+  {
+   "level": 1,
+   "text": "The Relationship as Crucible",
+   "anchor": "the-relationship-as-crucible"
+  },
+  {
+   "level": 2,
+   "text": "From Flow to Nitty Gritty",
+   "anchor": "from-flow-to-nitty-gritty"
+  },
+  {
+   "level": 2,
+   "text": "Reverting to Babyhood",
+   "anchor": "reverting-to-babyhood"
+  },
+  {
+   "level": 2,
+   "text": "Keep a Life of Your Own",
+   "anchor": "keep-a-life-of-your-own"
+  },
+  {
+   "level": 3,
+   "text": "Disconnect to Connect",
+   "anchor": "disconnect-to-connect"
+  },
+  {
+   "level": 2,
+   "text": "Babies Growing Up Again",
+   "anchor": "babies-growing-up-again"
+  },
+  {
+   "level": 2,
+   "text": "Lover or Therapist?",
+   "anchor": "lover-or-therapist"
+  },
+  {
+   "level": 2,
+   "text": "Take Turns Teaching",
+   "anchor": "take-turns-teaching"
+  },
+  {
+   "level": 1,
+   "text": "Primal Attraction & Polarity",
+   "anchor": "primal-attraction-and-polarity"
+  },
+  {
+   "level": 2,
+   "text": "Muses & Directors",
+   "anchor": "muses-and-directors"
+  },
+  {
+   "level": 2,
+   "text": "His Desire, Her Desire",
+   "anchor": "his-desire-her-desire"
+  },
+  {
+   "level": 2,
+   "text": "Invite Roles, Don't Demand",
+   "anchor": "invite-roles-dont-demand"
+  },
+  {
+   "level": 2,
+   "text": "Fantasy Requires Safety",
+   "anchor": "fantasy-requires-safety"
+  },
+  {
+   "level": 2,
+   "text": "Queen of the Orgasms",
+   "anchor": "queen-of-the-orgasms"
+  },
+  {
+   "level": 2,
+   "text": "Is Making Love Spiritual?",
+   "anchor": "is-making-love-spiritual"
+  },
+  {
+   "level": 1,
+   "text": "Twin Flames: Beyond Ordinary",
+   "anchor": "twin-flames-beyond-ordinary"
+  },
+  {
+   "level": 2,
+   "text": "A Second Twin Flame?",
+   "anchor": "a-second-twin-flame"
+  },
+  {
+   "level": 2,
+   "text": "Twin Flames Demystified💗",
+   "anchor": "twin-flames-demystified"
+  },
+  {
+   "level": 1,
+   "text": "A Couple Needs a Village",
+   "anchor": "a-couple-needs-a-village"
+  },
+  {
+   "level": 2,
+   "text": "Why This Sounds Artificial",
+   "anchor": "why-this-sounds-artificial"
+  },
+  {
+   "level": 1,
+   "text": "Psychedelics for Couples",
+   "anchor": "psychedelics-for-couples"
+  },
+  {
+   "level": 2,
+   "text": "Psychedelic Timing",
+   "anchor": "psychedelic-timing"
+  },
+  {
+   "level": 3,
+   "text": "Getting Unstuck",
+   "anchor": "getting-unstuck"
+  },
+  {
+   "level": 3,
+   "text": "Did the Therapy Work?",
+   "anchor": "did-the-therapy-work"
+  },
+  {
+   "level": 1,
+   "text": "If You're Already Together",
+   "anchor": "if-youre-already-together"
+  },
+  {
+   "level": 2,
+   "text": "Outside Help Breaks Loops",
+   "anchor": "outside-help-breaks-loops"
+  },
+  {
+   "level": 2,
+   "text": "What Will Honesty Do?",
+   "anchor": "what-will-honesty-do"
+  },
+  {
+   "level": 1,
+   "text": "Children",
+   "anchor": "children"
+  },
+  {
+   "level": 1,
+   "text": "Should You Leave?",
+   "anchor": "should-you-leave"
+  },
+  {
+   "level": 2,
+   "text": "Gaslighting in the Dark",
+   "anchor": "gaslighting-in-the-dark"
+  },
+  {
+   "level": 2,
+   "text": "After Leaving",
+   "anchor": "after-leaving"
+  },
+  {
+   "level": 2,
+   "text": "What I Gained From Loss",
+   "anchor": "what-i-gained-from-loss"
+  },
+  {
+   "level": 1,
+   "text": "Tough Love",
+   "anchor": "tough-love"
+  }
+ ],
+ "links": [
+  {
+   "in": "Who This Guide Is For",
+   "text": "Primal Attraction section",
+   "href": "#§primal-attraction-and-polarity"
+  },
+  {
+   "in": "Confer With Friends First",
+   "text": "Keep a Life of Your Own",
+   "href": "#§keep-a-life-of-your-own"
+  },
+  {
+   "in": "Rose-Colored Glasses",
+   "text": "forest-and-mansion line",
+   "href": "#§loved-or-just-useful"
+  },
+  {
+   "in": "Inspiring vs Idealizing",
+   "text": "Twin Flames section",
+   "href": "#§twin-flames-beyond-ordinary"
+  },
+  {
+   "in": "If Slow Isn't Realistic",
+   "text": "this conversation",
+   "href": "#§the-flaws-conversation"
+  },
+  {
+   "in": "Exclusive or Poly?",
+   "text": "college friend with four girlfriends",
+   "href": "#§situationships"
+  },
+  {
+   "in": "Reverting to Babyhood",
+   "text": "As mentioned with Bee",
+   "href": "#§rose-colored-glasses"
+  },
+  {
+   "in": "Take Turns Teaching",
+   "text": "masculine–feminine polarity",
+   "href": "#§primal-attraction-and-polarity"
+  },
+  {
+   "in": "Take Turns Teaching",
+   "text": "Twin Flames",
+   "href": "#§twin-flames-beyond-ordinary"
+  },
+  {
+   "in": "Take Turns Teaching",
+   "text": "A Couple Needs a Village",
+   "href": "#§a-couple-needs-a-village"
+  },
+  {
+   "in": "Twin Flames: Beyond Ordinary",
+   "text": "divine feminine and divine masculine energies",
+   "href": "#§primal-attraction-and-polarity"
+  },
+  {
+   "in": "Twin Flames Demystified💗",
+   "text": "Inspiring vs Idealizing",
+   "href": "#§inspiring-vs-idealizing"
+  }
+ ],
+ "unlinked_on_purpose": [
+  {
+   "in": "Is Casual Sex Honest?",
+   "text": "after leaving",
+   "why": "Martin Winiecki wrote about it after leaving Tamera: the words are not about the section \"After leaving\""
+  },
+  {
+   "in": "Begin at Puppy Love",
+   "text": "the missing middle",
+   "why": "said inside the section it names"
+  },
+  {
+   "in": "Beware Idealization",
+   "text": "\"We're twin flames!\"",
+   "why": "a line people say, quoted, not a pointer to the section"
+  },
+  {
+   "in": "Twin Flames: Beyond Ordinary",
+   "text": "Twin Flames (TFs)",
+   "why": "said inside the section it names"
+  },
+  {
+   "in": "A Second Twin Flame?",
+   "text": "de-ontologizing Twin Flames",
+   "why": "the next section's idea, named one paragraph before it starts"
+  },
+  {
+   "in": "Primal Attraction & Polarity",
+   "text": "this Red Pill \"man-o-sphere\" video above",
+   "why": "points to the video embedded above, not to a section"
+  },
+  {
+   "in": "Jealousy on Trial",
+   "text": "the above video I found on IG",
+   "why": "points to the video embedded above (already linked to Instagram), not to a section"
+  },
+  {
+   "in": "Psychedelic Timing",
+   "text": "This section",
+   "why": "the section itself"
+  }
+ ]
+}
