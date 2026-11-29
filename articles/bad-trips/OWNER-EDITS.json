@@ -1533,7 +1533,7 @@
   },
   {
    "id": "r43-dmso-water-his",
-   "status": "applied",
+   "status": "superseded",
    "what": "DMSO's third paragraph, beside the charcoal water, his version whole (round 43, TEACH-DMSO-WATER; his check 9dfa6b6d, Human High 63)",
    "joel": "card TEACH-DMSO-WATER revised, 2026-11-19 23:40 UTC, his check linked in his comment",
    "applied_by": "review/r43/ANSWERS-R43-20261120-0001.json (exported 2026-11-20 00:01:40 UTC), put in by review/r43/apply_r43.py",
@@ -1542,6 +1542,9 @@
    ],
    "must_not_contain": [
     "In my experience there is generally no harm in taking both or mixing them"
+   ],
+   "superseded": [
+    "2026-11-29 13:28 UTC: his \"1 yes 2 2nd one\": holy water named, and his reason (\"since they help different kinds of overload\") for \"I don't yet know why\" (t83-holy-water, t83-b201-reason)"
    ]
   },
   {
@@ -2191,17 +2194,62 @@
   {
    "id": "t82-his-b196-b197",
    "status": "applied",
-   "what": "his version of Shungite, Holy Water's B196 (the baby) and B197 (the ozone mistake), whole: his check Human High (59a06cec); ours Human High 101 in one window (43b8f0c5); the section Human High 375 in one window (f6cfb378)",
+   "what": "his version of Shungite, Holy Water's B196 (the baby) and B197 (the ozone mistake), whole: his check Human High (59a06cec); ours Human High 101 in one window (43b8f0c5); the section Human High 375 in one window (f6cfb378); 2026-11-29 13:28 UTC, his \"1 yes\": his definition moved to the section's first mention (B190, t83-holy-water), so B196 says \"the holy water\"",
    "joel": "2026-11-29 12:56 UTC (articles/bad-trips/humanize/h88-20261129/HIS-MESSAGE-20261129-1256.md): his two paragraphs and \"do you see how your version was less clear in first sentence (bc referents too far apart), and how you used passive voice too much in 3rd & 4th sentences for an experience I WAS HAVING. and your aside didn't note that it was an aside, so it looked like an island with no connection. adn your last sentence was not bidirectional. and you kept saying the water, which is vague.\"",
    "applied_by": "humanize/h88-20261129/apply_h88.py",
    "must_contain_exact": [
-    "I have even watched the \"holy water\" (ozonated charcoal water, no ozone left) calm a crying baby instantly, through touch alone, so it's not just placebo or the trip doing it.",
+    "I have even watched the holy water calm a crying baby instantly, through touch alone, so it's not just placebo or the trip doing it.",
     "It made the experience much more intense, and I was becoming alarmed. I tried DMSO, but it didn't help. What helped immediately was the holy water. I don't recommend inhaling ozone, by the way! So if one doesn't work, try the other, since they help different kinds of overload."
    ],
    "must_not_contain": [
     "I include that because it suggested",
     "The mistake suggested that"
    ]
+  },
+  {
+   "id": "t83-holy-water",
+   "status": "applied",
+   "what": "holy water named through Shungite, Holy Water and in DMSO's B201, his definition at its first mention in the section (B190); \"aged ozonated-charcoal water\" gone (B190 Human High 82, B192 and B193 58, B194 and B195 75; the section 371)",
+   "joel": "2026-11-29 13:28 UTC: \"1 yes 2 2nd one\" (turn 82's two questions: holy water through the section, defined at its first mention; B201's \"I don't yet know why\" beside his \"since they help different kinds of overload\")",
+   "applied_by": "humanize/h89-20261129/apply_h89.py",
+   "must_contain_exact": [
+    "while the \"holy water\" (ozonated charcoal water, no ozone left) seems more peaceful",
+    "The holy water doesn't fix the gut the way zeolite does.",
+    "It overlaps with [holy water](#§shungite-holy-water)"
+   ],
+   "must_not_contain": [
+    "aged ozonated-charcoal water",
+    "Aged ozonated-charcoal water",
+    "Ozonated-charcoal water has",
+    "By aged I mean"
+   ]
+  },
+  {
+   "id": "t83-b201-reason",
+   "status": "applied",
+   "what": "his \"2nd one\", read as: his new line stands and B201's \"I don't yet know why\" goes, his reason in its place (DMSO's opening Human High 179; the section 677); my reading, said to him in turn 83's reply",
+   "joel": "2026-11-29 13:28 UTC: \"1 yes 2 2nd one\" (turn 82's two questions: holy water through the section, defined at its first mention; B201's \"I don't yet know why\" beside his \"since they help different kinds of overload\")",
+   "applied_by": "humanize/h89-20261129/apply_h89.py",
+   "must_contain_exact": [
+    "Sometimes DMSO works better, and sometimes the holy water wins, since they help different kinds of overload, but you can also just use both"
+   ],
+   "must_not_contain": [
+    "I don't yet know why, but you can also just use both"
+   ]
+  },
+  {
+   "id": "t83-methyl-b12",
+   "status": "applied",
+   "what": "Methyl B12 for Clarity, a new entry after Creatine for Brain & Bliss, in his words, with his hesitation and his open question (Human High 130 with the creatine entry)",
+   "joel": "2026-11-29 13:28 UTC: \"i think the main thing i'd put in right now is the smell methyl B-12 (even if it's in the capsule you can smell the capsule) for instant mental clarity. my only hesitation was it was like almost overwhelming clarity, hard to explain, like suddenly my eyes are so wide open. i have to check if it's reducing the trip also.\"",
+   "applied_by": "humanize/h89-20261129/apply_h89.py",
+   "must_contain_exact": [
+    "### Methyl B12 for Clarity",
+    "even if it's in a capsule, you can smell the capsule",
+    "like suddenly my eyes are so wide open",
+    "I still have to check whether it's reducing the trip too"
+   ],
+   "must_not_contain": []
   }
  ]
 }

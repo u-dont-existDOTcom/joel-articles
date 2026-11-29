@@ -1,0 +1,110 @@
+{
+ "q1-b190": {
+  "lineage": "bad-trips Shungite, Holy Water, how it differs from ocean water (B190), holy water named (h89)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether B190 with his definition of holy water still reads High by itself",
+  "tells": [
+   "and ocean water seems more reliable for some reason"
+  ],
+  "human": [],
+  "humanized": "his answer of 2026-11-29 13:28 UTC, \"1 yes\": holy water named and defined at its first mention in the section, in B190; nothing else changed"
+ },
+ "q1-b192-b193": {
+  "lineage": "bad-trips Shungite, Holy Water, which water and what \"aged\" means (B192, B193), together (h85)",
+  "scope": "pair",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether B192 without \"By aged I mean\" and B193 with \"The holy water\" read High together",
+  "tells": [
+   "the ozonating is over and the leftover ozone has gone out of the water"
+  ],
+  "human": [],
+  "humanized": "his answer of 2026-11-29 13:28 UTC, \"1 yes\": holy water named and defined at its first mention in the section; \"aged\" gone, so its definition joined into the sentence before it",
+  "diagnosis": "try 1 (5648ac7e) read High 61"
+ },
+ "q1-b194-b195": {
+  "lineage": "bad-trips Shungite, Holy Water, what the water does and how it feels to sober people (B194, B195), as it stands (h85)",
+  "scope": "pair",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether B195 with \"the holy water\" for \"this water\" still reads High with B194",
+  "tells": [
+   "from too much psychedelic energy, being in the wrong place, anxiety, high EMF"
+  ],
+  "human": [],
+  "humanized": "his answer of 2026-11-29 13:28 UTC, \"1 yes\": holy water named and defined at its first mention in the section; \"the holy water\" for \"this water\" in B195",
+  "diagnosis": "try 3 (f0e46bc6) read High 74"
+ },
+ "q1-b196-b197": {
+  "lineage": "bad-trips Shungite, Holy Water, the baby and the ozone mistake, his version (B196, B197) (h88)",
+  "scope": "pair",
+  "call": "Human",
+  "chance": 0.7,
+  "decides": "whether his B196 without the definition (now in B190) still reads High with his B197",
+  "tells": [],
+  "human": [
+   "His writing: his B196 and B197 (2026-11-29 12:56 UTC), the definition moved to B190 at his yes"
+  ],
+  "humanized": "his answer of 2026-11-29 13:28 UTC, \"1 yes\": holy water named and defined at its first mention in the section; his definition moved from B196 to B190",
+  "diagnosis": "his version read High 101 (43b8f0c5)"
+ },
+ "q1-dmso-b200-b201": {
+  "lineage": "bad-trips DMSO, its opening three paragraphs (B200, R39B-DMSO-1, B201), as it stands (h85)",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether DMSO's opening reads High with B201 naming holy water and giving his reason",
+  "tells": [
+   "since they help different kinds of overload, but you can also just use both"
+  ],
+  "human": [
+   "\"rather than try to figure out which for when\" (a model writes \"which to use when\")"
+  ],
+  "humanized": "his answer of 2026-11-29 13:28 UTC, \"1 yes\": holy water named and defined at its first mention in the section in B201; and his \"2nd one\": his reason for \"I don't yet know why\"",
+  "diagnosis": "as it stood (d62fa59f) read High 180"
+ },
+ "sec7-shungite": {
+  "lineage": "bad-trips Shungite, Holy Water, the whole section (B189 to B198) (h85)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the section still reads High in every window with holy water named through it",
+  "tells": [
+   "The holy water doesn't fix the gut the way zeolite does."
+  ],
+  "human": [],
+  "humanized": "his answer of 2026-11-29 13:28 UTC, \"1 yes\": holy water named and defined at its first mention in the section",
+  "diagnosis": "sec6 (f6cfb378) read High 375",
+  "after_fix": "B190, B192, B193, B195 and B196 as in this batch's q1 texts"
+ },
+ "sec2-dmso": {
+  "lineage": "bad-trips DMSO, the whole section (B199 to B207) (h85)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the DMSO section still reads High in every window with B201 changed",
+  "tells": [
+   "It may release histamine in some people. Use caution with MCAS."
+  ],
+  "human": [],
+  "humanized": "B201 as in q1-dmso-b200-b201; the rest as the guide has it",
+  "diagnosis": "sec1 (73930f08) read High 678",
+  "after_fix": "B201 as in TEST-q1-dmso-b200-b201.txt"
+ },
+ "new-creatine-b12": {
+  "lineage": "bad-trips Methyl B12 for Clarity, his new entry, with Creatine before it (h89)",
+  "scope": "pair",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether his methyl B12 entry, in his words, reads High beside the creatine entry before it, so it goes in",
+  "tells": [
+   "The clarity can be almost overwhelming, though"
+  ],
+  "human": [
+   "\"like suddenly my eyes are so wide open\" (a model writes \"a sense of heightened alertness\")"
+  ],
+  "humanized": "his words of 2026-11-29 13:28 UTC made into the entry: his sentences joined, \"me\" for whose clarity, nothing added"
+ }
+}

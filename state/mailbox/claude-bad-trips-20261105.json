@@ -3225,6 +3225,43 @@
     }
    ],
    "recorded_utc": "2026-11-29T12:58Z"
+  },
+  {
+   "turn": "2026-11-29T13:28Z",
+   "lines_of_work": [
+    "his answers on holy water and B201",
+    "his new remedies: methyl B12 in now, the rest later",
+    "bad trips guide"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "6 items in suggested-fixes/joel-articles/ (UDA at 3fce032, unchanged), all six in docs/suggested-fixes-ledger.md; none new"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "since turn 82's push: pull request 598 (this lane's, merged); no other new pull requests, issues, comments or reviews touching this lane; his replies on the rule tree's view: none"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "HANDOFF-bad-trips.md, OWNER-QUESTIONS.md, PROMISES.md: last changed by this lane's turn 82; no edits by others"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "no queued notifications"
+    }
+   ],
+   "items": [
+    {
+     "item": "His message of 13:28 UTC: 1 yes (holy water through the section, defined at first mention); 2 '2nd one'; new remedies he found by smelling, methyl B12 to put in now, the rest after he has a hierarchy",
+     "outcome": "this turn: holy water named through the section and in B201, B201's 'I don't yet know why' replaced by his reason (my reading of '2nd one', said in the reply); methyl B12 in his words; the other remedies kept in UNINCORPORATED-IDEAS.md"
+    }
+   ],
+   "recorded_utc": "2026-11-29T13:29Z"
   }
  ]
 }

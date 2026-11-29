@@ -303,6 +303,12 @@ As mentioned in my [humic acid note](http://humicacid.u-dont-exist.com), I've fo
 
 I just discovered that smelling creatine (NOT snorting it, people keep thinking I mean snorting when I say smell) is incredible for brain health while high on psychedelics. Just hold the open container near your nose and breathe in gently: it's very blissful, and it fixes posture instantly. Like DMSO, it seems to strongly protect the brain from inflammation.
 
+### Methyl B12 for Clarity
+
+**[Tried by Me]**
+
+Smelling methyl B12 gives me instant mental clarity and dispels brain fog, and even if it's in a capsule, you can smell the capsule. The clarity can be almost overwhelming, though, hard to explain, like suddenly my eyes are so wide open, and I still have to check whether it's reducing the trip too.
+
 ### Mango Leaf Tea: Chill Bliss
 
 **[Tried by Me and Friends]**
@@ -319,7 +325,7 @@ DMSO is another stabilizer I use when a trip becomes too intense and I don't wan
 
 In my experience, DMSO makes me alert, smarter, happier, healthier, and more relaxed, and pretty much everyone I've heard from on forums and in real life says the same thing. It also is one of the only things that can instantly turn a bad psychedelic trip good. When I nebulize it, within a minute, my brain feels crystal clean and super blissed out (much more bliss than other routes).
 
-It overlaps with [aged ozonated-charcoal water](#§shungite-holy-water), but the two don't always work equally. Sometimes DMSO works better, and sometimes the water wins. I don't yet know why, but you can also just use both rather than try to figure out which for when. Ozonated-charcoal water has what I consider a perfect safety profile, and DMSO is a close second.
+It overlaps with [holy water](#§shungite-holy-water), but the two don't always work equally. Sometimes DMSO works better, and sometimes the holy water wins, since they help different kinds of overload, but you can also just use both rather than try to figure out which for when. Holy water has what I consider a perfect safety profile, and DMSO is a close second.
 
 One famous [1967 study by Ramirez & Luza](https://nyaspubs.onlinelibrary.wiley.com/doi/epdf/10.1111/j.1749-6632.1967.tb34937.x) found it more effective than the best antipsychotic drugs at the time, slashing mental patients' psych ward stays in half, and that included patients with severe anxiety, though it hasn't been tested (that I know of, yet) for PTSD. It's routinely used in humans who receive stem cell transplants, as it is the best cell preservative that we've found so far. There is evidence ([Kortleve, et al, 2023](https://assets-eu.researchsquare.com/files/rs-2624641/v1/45119f29-3464-4680-8468-490477ae59ae.pdf?c=1688109028)) that using too much DMSO (10% vs 5%) in stem cell transfusions increases mild side effects in adult humans.
 
@@ -368,17 +374,17 @@ It feels grounding and cooling, and there's something organizing about it too th
 
 **[Tried by Me and Friends]**
 
-I honestly can't say how different these are from ocean water, because I've only used them a handful of times, but I do believe they're different in certain ways. Ocean water seems to reduce the intensity of the trip a bit more, while aged ozonated-charcoal water seems more peaceful without necessarily reducing intensity, and ocean water seems more reliable for some reason. Aged ozonated-charcoal water is different from zeolite and from swallowing charcoal.
+I honestly can't say how different these are from ocean water, because I've only used them a handful of times, but I do believe they're different in certain ways. Ocean water seems to reduce the intensity of the trip a bit more, while the "holy water" (ozonated charcoal water, no ozone left) seems more peaceful without necessarily reducing intensity, and ocean water seems more reliable for some reason. The holy water is different from zeolite and from swallowing charcoal.
 
-What I usually use is the water part: water ozonated with activated charcoal in it, or with ordinary rock charcoal, then left to sit until the charcoal has settled to the bottom. By aged I mean the ozonating is over and the leftover ozone has gone out of the water.
+What I usually use is the water part: water ozonated with activated charcoal in it, or with ordinary rock charcoal, then left to sit until the charcoal has settled to the bottom, the ozonating is over and the leftover ozone has gone out of the water.
 
-That water doesn't fix the gut the way zeolite does.
+The holy water doesn't fix the gut the way zeolite does.
 
 It works more on the mind: when a trip gets crazy or too intense, from too much psychedelic energy, being in the wrong place, anxiety, high EMF, or just an overloaded mind, it can calm that down without necessarily ending the trip.
 
-Most sober people barely feel zeolite, but most people I have given this water to find it relaxing even while sober, whether they smell it, touch it, or drink the water portion.
+Most sober people barely feel zeolite, but most people I have given the holy water to find it relaxing even while sober, whether they smell it, touch it, or drink the water portion.
 
-I have even watched the "holy water" (ozonated charcoal water, no ozone left) calm a crying baby instantly, through touch alone, so it's not just placebo or the trip doing it.
+I have even watched the holy water calm a crying baby instantly, through touch alone, so it's not just placebo or the trip doing it.
 
 Earlier in my experiments, **I made the mistake of directly smelling ozone gas** during a psychedelic state. It made the experience much more intense, and I was becoming alarmed. I tried DMSO, but it didn't help. What helped immediately was the holy water. I don't recommend inhaling ozone, by the way! So if one doesn't work, try the other, since they help different kinds of overload.
 
