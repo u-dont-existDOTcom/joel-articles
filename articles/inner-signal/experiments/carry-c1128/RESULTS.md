@@ -1,9 +1,6 @@
 # Carrying the somatic additions into the Self-Hypnosis guide (2026-11-28, from the turn of 09:44 UTC)
 
-**Where it stands (19:40 UTC):** all three pointers read Human High, each in one window. SH1 is live, at his
-approval ([apply/README.md](apply/README.md): updated 19:33 UTC, no email, the subtitle's date moved to Nov 28). SH2 and
-SH3 are on his second card page ([the page](https://claude.ai/artifact/LwKMTtD9G3NqedDwLsCbuW),
-[the cards in Git](review/CARDS-HYPNOSIS-2.md)), each a new paragraph of advice in his voice, so his call.
+**Where it stands (2026-11-29 03:05 UTC): done.** All three pointers are live in the Self-Hypnosis guide, each Human High in one window and each approved by him: SH1 since 19:33 UTC on 28 November, SH2 and SH3 since 03:01 UTC on 29 November (no email; the subtitle's date now Nov 29; [apply/README.md](apply/README.md)).
 
 His ask, 2026-11-28 09:44 UTC, on the report that said the Self-Hypnosis guide is built on both guides and nothing had been
 carried: "yes i want to carry changes into self hypnhosis guide also once we're done". The additions were done at 09:49 UTC
@@ -70,7 +67,7 @@ the Self-Hypnosis ledger (#311 to #315), all five right.
   ([review/REVIEW-HYPNOSIS-2.json](review/REVIEW-HYPNOSIS-2.json), [review/CARDS-HYPNOSIS-2.md](review/CARDS-HYPNOSIS-2.md)),
   published as the artifact above. SH2's card names whose its second sentence is (his, from IC2).
 
-## Next, in order
+## Next, as it stood at 19:40 UTC (done since: see the checkpoint below)
 
 1. His answers on SH2 and SH3. Approve puts each in, in one edit of the post (no email; the subtitle's date is already
    Nov 28, so it moves only if the edit lands on a later day), then the live post fetched, its section list and the
@@ -78,3 +75,12 @@ the Self-Hypnosis ledger (#311 to #315), all five right.
 2. The catch-up the TOC lane still owes this guide (its 12 smaller additions and 10 smaller differences, on its own second
    marking page: [its promises list](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/work/toc-long-articles-20261122/PROMISES.md)) is separate from these three; the edits go in one at a
    time against the live post, so they don't overwrite each other.
+
+## Checkpoint, 2026-11-29 02:59 UTC (his answers on SH2 and SH3; both live)
+
+His answers ([answers/ANSWERS-HYPNOSIS-CARRY-20261129-0259.json](answers/ANSWERS-HYPNOSIS-CARRY-20261129-0259.json)):
+SH2 and SH3 approved. Both went in at 03:01 UTC in one edit of the post, no email, the subtitle's date moved to Nov 29;
+the live post fetched again, its section list rebuilt, the depends check 0 changed ([apply/README.md](apply/README.md)).
+
+Next: nothing open in this carry. The TOC lane's catch-up of this guide against its two sources (its promises list,
+[PROMISES.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/work/toc-long-articles-20261122/PROMISES.md)) is separate, and works against the live post as it now is.

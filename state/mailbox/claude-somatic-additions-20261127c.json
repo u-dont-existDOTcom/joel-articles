@@ -141,6 +141,41 @@
     }
    ],
    "recorded_utc": "2026-11-28T19:39Z"
+  },
+  {
+   "turn": "2026-11-29T02:59Z",
+   "lines_of_work": [
+    "the somatic additions: his answers on the second Self-Hypnosis carry page (SH2 and SH3 approved)"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "suggested-fixes/joel-articles/ on main (universal-dev-architecture unchanged at 3fce032): the same 6 items, all in docs/suggested-fixes-ledger.md; nothing new"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "issues and pull requests since 19:40 UTC yesterday: 588 (this lane's) merged; 589 to 593 (romance, bad trips, the Pangram API tool's second key) merged, none addressed to this lane; no new issues, comments or reviews"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "~/claude-acceptance-transfer/handoffs/somatic-therapies.md: unchanged since my write of 19:45 UTC (20528 bytes)"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "no queued notifications"
+    }
+   ],
+   "items": [
+    {
+     "item": "main's merge of pull requests 589 to 593, merged in at the turn's start",
+     "outcome": "read: tools/humanization/pangram_api.py moves to his second API key on HTTP 402 (tests in tests/test_pangram_api_keys.py); docs/pangram-credits-2026-11-28.md's progress; the slop-that-passed sweep (docs/slop-that-passed/sweep-20261128/FINDINGS.md: 27 of his 109 replaced versions read Human High); small changes to the rule tree; none changes how this turn's approved texts go in"
+    }
+   ],
+   "recorded_utc": "2026-11-29T03:03Z"
   }
  ]
 }
