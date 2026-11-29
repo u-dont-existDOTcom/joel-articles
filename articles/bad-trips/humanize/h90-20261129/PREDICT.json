@@ -1,0 +1,567 @@
+{
+ "b224-v1": {
+  "lineage": "bad-trips the bridge to Tripsitting Yourself or Others (B224), h90 tries",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether this try of the bridge line goes into the guide (only Human High in every window)",
+  "tells": [
+   "and the next part is about how to do either"
+  ],
+  "human": [],
+  "diagnosis": "as it stands it read AI High three times (523d93cd, fd6713de, 60f2bff5); this try names \"those tools\" (the remedies above), opens up the list, and says somebody both ways (way 35)",
+  "first_fix": "payoff: what is left said first after the body; join: the list as one colon list; plain: \"those tools\" to \"the remedies above\", \"stable\" to \"out of danger\"",
+  "humanized": "read in its place, between the niacin section and Tripsitting Yourself or Others: what is left leads after the body; \"those tools\" named; the list given as things that happen (an old memory coming back); the two ways said, since the next part covers both"
+ },
+ "b224-v2": {
+  "lineage": "bad-trips the bridge to Tripsitting Yourself or Others (B224), h90 second wording (in parallel with the h90 tries)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether this try of the bridge line goes into the guide (only Human High in every window)",
+  "tells": [
+   "the mind may still be full of whatever the trip opened up"
+  ],
+  "human": [],
+  "diagnosis": "a second try in the same batch, the list after \"whatever the trip opened up\", the two ways in its own sentence",
+  "first_fix": "payoff: the mind still full said first; join: two sentences; plain: \"those tools\" to \"the remedies above\"",
+  "humanized": "same read: the mind still full leads; the list after \"whatever the trip opened up\"; the two ways in their own sentence"
+ },
+ "b224-v3": {
+  "lineage": "bad-trips the bridge to Tripsitting Yourself or Others (B224), h90 least change (in parallel with the h90 tries)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether the bridge line can keep its list and only name the tools and the two ways",
+  "tells": [
+   "the fear, grief, memories, certainty or whatever else the trip opened up",
+   "and that somebody can be you"
+  ],
+  "human": [],
+  "diagnosis": "the smallest change from the line as it stands, to see what the list does",
+  "first_fix": "payoff: none; join: none; plain: \"those tools\" to \"the remedies above\", \"that somebody can be you\" added",
+  "humanized": "same read, the least change: the tools named, the two ways added at the end"
+ },
+ "sec-ground-asis": {
+  "lineage": "bad-trips Grounding Menu, the whole section as it stands (h90)",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.2,
+  "decides": "the near miss the fix starts from: which of its windows are below High now (the last whole check was h42, before Smell, Systema and the cuts)",
+  "tells": [
+   "Most people begin with meaning because the experience feels cosmic.",
+   "Don't process with the most reactive person in your life.",
+   "Put every big decision into tomorrow's notebook."
+  ],
+  "human": [
+   "Scratch & sniff a lime peel (a model writes \"smell a lime peel\")",
+   "It helps to watch a video on how to do it prior though (a model writes \"beforehand\")"
+  ],
+  "unchanged": "the Grounding Menu as the guide has it at 5c6e3aea, images left out"
+ },
+ "sec-ground-fix": {
+  "lineage": "bad-trips Grounding Menu, the whole section fixed (h90)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether the fixed Grounding Menu goes into the guide (Human High in every window, its stretches each by itself too)",
+  "tells": [
+   "since trying to do all of them would only add to the overwhelm"
+  ],
+  "human": [
+   "Scratch & sniff a lime peel (a model writes \"smell a lime peel\")",
+   "It helps to watch a video on how to do it prior though (a model writes \"beforehand\")"
+  ],
+  "diagnosis": "as it stands: see sec-ground-asis, same batch",
+  "after_fix": "B295, B252, B298, B302, B308, B310 and B312 as in build_h90.py",
+  "humanized": "B295 opens on his round-27 line and B252 on his round-32 order, both kept; what follows each is fixed (his rule: ask only if unsure it still says what he said)"
+ },
+ "p-ground-intro-asis": {
+  "lineage": "bad-trips Grounding Menu opening (B295, B252) as it stands (h90)",
+  "scope": "pair",
+  "call": "AI",
+  "chance": 0.25,
+  "decides": "whether his two opening lines read below High by themselves, or only in the old section around them",
+  "tells": [
+   "Choose one or two options rather than all of them.",
+   "Most people begin with meaning because the experience feels cosmic."
+  ],
+  "human": [],
+  "unchanged": "B295 and B252 as the guide has them"
+ },
+ "p-ground-intro-fix": {
+  "lineage": "bad-trips Grounding Menu opening (B295, B252) fixed (h90)",
+  "scope": "pair",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether the fixed opening goes in",
+  "tells": [
+   "since trying to do all of them would only add to the overwhelm"
+  ],
+  "human": [],
+  "diagnosis": "why one or two (way 13), the order's point said (meaning last, the room as in The First Five Minutes)",
+  "first_fix": "payoff: what to do with the order said right after it; join: the order and its point in one sentence; plain: \"options\" to \"things from this menu\"",
+  "humanized": "his first sentence and his order kept as he approved them"
+ },
+ "st-ground-breath-fix": {
+  "lineage": "bad-trips Grounding Menu Body, Smell and Breath (B297 to B302), fixed (h90)",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether the fixed Body, Smell and Breath stretch goes in",
+  "tells": [
+   "Exhale longer than you inhale for ten breaths."
+  ],
+  "human": [
+   "Scratch & sniff a lime peel (a model writes \"smell a lime peel\")",
+   "It helps to watch a video on how to do it prior though (a model writes \"beforehand\")"
+  ],
+  "diagnosis": "the last reading (t8-menu-smell-1) had Low, Medium and AI windows in it; this try fixes the hands, Buteyko and the breath-hold warning",
+  "first_fix": "payoff: the hold warning says when it applies first; join: the stop list as three ifs; plain: \"than desired\" to \"than you want\", \"faint air hunger\" to \"a slight hunger for air\"",
+  "humanized": "read in the menu: hands placed as in his Alone at 3 a.m. line; Buteyko in plain words (\"than you want\", \"a slight hunger for air\"); the hold warning says when it applies (a method that has you hold your breath) and what to stop for, as three ifs"
+ },
+ "p-ground-move-fix": {
+  "lineage": "bad-trips the Grounding Menu's food, walking and exercise list (B312), \"safe environment\" cut (h90)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether B312 stays High with \"in a safe environment\" cut",
+  "tells": [
+   "Eat simple healthy food, such as fruit, when you can."
+  ],
+  "human": [],
+  "diagnosis": "b12-move-list read High; only the vague \"safe\" goes (his rule on \"safe\")",
+  "first_fix": "payoff: none; join: none; plain: \"in a safe environment\" cut",
+  "humanized": "only \"in a safe environment\" cut, since the next line says where outside is fine"
+ },
+ "st-ground-human-time-fix": {
+  "lineage": "bad-trips Grounding Menu Human and Time (B307 to B310), fixed (h90)",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether the fixed Human and Time items go in",
+  "tells": [
+   "so what you're feeling now probably won't stay the same for long"
+  ],
+  "human": [],
+  "diagnosis": "as it stands B308 and B310 read Medium (h43); Human said as what to do (way 15), Time says why and what to do (ways 13, 21)",
+  "first_fix": "payoff: when you want to talk it through, said first; join: none; plain: \"process with\" to \"talk it over with\", \"tomorrow's notebook\" to \"write it down and leave it for tomorrow\"",
+  "humanized": "Human says what to do when you want to talk (someone calm, the anchor section linked) and why not the reactive person; Time says why to remember the wave (it won't stay the same) and what to do with a big decision"
+ },
+ "p-ground-intro-fix2": {
+  "lineage": "bad-trips Grounding Menu opening (B295, B252) fixed (h90)",
+  "scope": "pair",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether this opening goes in, the order said in words",
+  "tells": [
+   "People usually want to figure out what it all means right away, since it feels so cosmic"
+  ],
+  "human": [],
+  "diagnosis": "try 1 (8896868d) read AI High 92: its reason lines and its most-people-but contrast (ways 3, 6)",
+  "humanized": "his first line kept; the rest said the way he talks: the comma join (\"one or two things is plenty\"), the order in words with the room linked, \"that can wait till you've slept\" for the most-people-but line",
+  "first_fix": "payoff: none; join: \"You don't have to try everything on this menu, one or two things is plenty\"; plain: the order in words"
+ },
+ "p-ground-intro-arrows": {
+  "lineage": "bad-trips Grounding Menu opening (B295, B252) with the arrows kept (h90, in parallel)",
+  "scope": "pair",
+  "call": "AI",
+  "chance": 0.45,
+  "decides": "the minimal pair with p-ground-intro-fix2: whether the arrows by themselves read AI",
+  "tells": [
+   "A useful order is room → body → human → time → meaning."
+  ],
+  "human": [],
+  "humanized": "as p-ground-intro-fix2, with his arrows in place of the order in words",
+  "first_fix": "payoff: none; join: as fix2; plain: none"
+ },
+ "st-ground-breath-fix2": {
+  "lineage": "bad-trips Grounding Menu Body, Smell and Breath (B297 to B302), fixed (h90)",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the whisper reads High once it sits with the breath items, the hold warning last",
+  "tells": [
+   "Exhale longer than you inhale for ten breaths."
+  ],
+  "human": [
+   "Scratch & sniff a lime peel (a model writes \"smell a lime peel\")",
+   "It helps to watch a video on how to do it prior though (a model writes \"beforehand\")"
+  ],
+  "diagnosis": "try 1 (2f57ebfe) read High with the whisper Medium 15, after the hold warning (way 29)",
+  "humanized": "the whisper moved up to the breath items; the warning, which covers all of them, last",
+  "first_fix": "payoff: none; join: none; plain: none; order: the whisper before the hold warning"
+ },
+ "p-ground-music-fix": {
+  "lineage": "bad-trips the Grounding Menu's Music label and list (B303, B304), familiar said (h90)",
+  "scope": "heading",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether Music stays High with \"familiar music when possible\" said plainly (it read Medium in the section)",
+  "tells": [
+   "Try a steady drum rhythm for stabilization or grounding"
+  ],
+  "human": [
+   "like that of Chantress Seba and others on my music page (a model writes \"such as\")"
+  ],
+  "diagnosis": "\"Music / Use familiar music when possible.\" read AI Medium 9 and Human Medium 6 in the section checks of h90a",
+  "humanized": "\"familiar\" said as music the person already knows and likes, \"when possible\" as \"if you can\"",
+  "first_fix": "payoff: none; join: none; plain: \"familiar\" said, \"if you can\""
+ },
+ "sec-ground-fix2": {
+  "lineage": "bad-trips Grounding Menu, the whole section fixed (h90)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether the Grounding Menu goes in (High in every window, its parts each by themselves too)",
+  "tells": [
+   "People usually want to figure out what it all means right away"
+  ],
+  "human": [
+   "Scratch & sniff a lime peel (a model writes \"smell a lime peel\")",
+   "It helps to watch a video on how to do it prior though (a model writes \"beforehand\")"
+  ],
+  "diagnosis": "try 1 (b322543b): the opening, Human and Time AI, the whisper Low",
+  "after_fix": "as in build_h90.py, NEW2 with the opening in words",
+  "humanized": "his lines kept (love becoming practical, the lime peel, Systema, the whisper); the rest as in the h90b parts"
+ },
+ "sec-ground-fix2-arrows": {
+  "lineage": "bad-trips Grounding Menu, the whole section fixed, arrows kept (h90, in parallel)",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.45,
+  "decides": "the minimal pair with sec-ground-fix2, in the section",
+  "tells": [
+   "A useful order is room → body → human → time → meaning."
+  ],
+  "human": [
+   "Scratch & sniff a lime peel (a model writes \"smell a lime peel\")",
+   "It helps to watch a video on how to do it prior though (a model writes \"beforehand\")"
+  ],
+  "after_fix": "as sec-ground-fix2 with his arrows in the opening",
+  "humanized": "as sec-ground-fix2, the arrows kept"
+ },
+ "p-ground-human-fix2": {
+  "lineage": "bad-trips Grounding Menu Human (B307, B308), narrowed from the Human and Time stretch (h90)",
+  "scope": "heading",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether Human goes in",
+  "tells": [
+   "since the most reactive person in your life can get you even more worked up"
+  ],
+  "human": [],
+  "diagnosis": "the stretch (f590d214) read Human High 21 and Low 15 on its Human part",
+  "humanized": "Human says why not the reactive person in what it does to you, one sentence",
+  "first_fix": "payoff: when you want to talk said first; join: two sentences as one; plain: \"get you even more worked up\"",
+  "narrowed": "the stretch bad-trips Grounding Menu Human and Time (B307 to B310), fixed (h90), split into its Human and Time parts"
+ },
+ "p-ground-time-fix2": {
+  "lineage": "bad-trips Grounding Menu Time (B309, B310), narrowed from the Human and Time stretch (h90)",
+  "scope": "heading",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether Time goes in",
+  "tells": [
+   "these states usually rise, peak and then change"
+  ],
+  "human": [],
+  "diagnosis": "the stretch (f590d214) read AI Low 41 on its Time part",
+  "humanized": "Time opens on what to remember (it won't feel like this forever), the wave after it; the decision line opens on when it applies",
+  "first_fix": "payoff: \"it won't feel like this forever\" first; join: none; plain: \"write it down and leave it for tomorrow\"",
+  "narrowed": "the stretch bad-trips Grounding Menu Human and Time (B307 to B310), fixed (h90), split into its Human and Time parts"
+ },
+ "p-ground-intro-fix3": {
+  "lineage": "bad-trips Grounding Menu opening (B295, B252) fixed (h90)",
+  "scope": "pair",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether this opening goes in",
+  "tells": [
+   "You don't have to try everything on this menu"
+  ],
+  "human": [],
+  "diagnosis": "try 2 (0ac097bb) read AI: his love line Low 5 by itself (a label, way 21), the order's then-then-then list and its most-people-but line High 53 (ways 2, 3, 13)",
+  "humanized": "his love line made concrete with two things from the menu; the order said as his (\"I'd start with the room\"), the list shortened after \"then the body\"; the reason for meaning last taken from his own panic-loop paragraph (interpreting while panicking makes a panic loop), not \"it can wait\"",
+  "first_fix": "payoff: the reason for meaning last is now a reason; join: none; plain: \"how people end up in a panic loop\""
+ },
+ "p-ground-intro-fix3b": {
+  "lineage": "bad-trips Grounding Menu opening (B295, B252), his love line by itself (h90, in parallel)",
+  "scope": "pair",
+  "call": "AI",
+  "chance": 0.45,
+  "decides": "the minimal pair with fix3: whether his love line reads AI only as a label, with the same order paragraph after it",
+  "tells": [
+   "Grounding is love becoming practical."
+  ],
+  "human": [],
+  "humanized": "the order said as his (\"I'd start with the room\"), the list shortened after \"then the body\"; the reason for meaning last taken from his own panic-loop paragraph (interpreting while panicking makes a panic loop), not \"it can wait\"; his love line as he wrote it",
+  "first_fix": "payoff: as fix3; join: none; plain: as fix3"
+ },
+ "p-ground-breath-fix3": {
+  "lineage": "bad-trips Grounding Menu Breath (B301, B302), narrowed from the Body, Smell and Breath stretch (h90)",
+  "scope": "heading",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the Breath list reads High in every window with the whisper tied to the out-breath",
+  "tells": [
+   "Exhale longer than you inhale for ten breaths."
+  ],
+  "human": [
+   "It helps to watch a video on how to do it prior though (a model writes \"beforehand\")"
+  ],
+  "narrowed": "the stretch bad-trips Grounding Menu Body, Smell and Breath (B297 to B302), fixed (h90) read Human with the whisper Medium 15 in both tries; its Breath part by itself",
+  "diagnosis": "the whisper read Medium 15 in every check of h90: a short quote standing alone in the list, with nothing saying when to whisper it (ways 13, 18)",
+  "humanized": "\"As you breathe out, whisper:\" ties his whisper to the breath it is listed under",
+  "first_fix": "payoff: none; join: none; plain: when to whisper said"
+ },
+ "sec-ground-fix3": {
+  "lineage": "bad-trips Grounding Menu, the whole section after its parts were fixed (h90c)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether the Grounding Menu reads High in every window once the opening and the whisper are fixed",
+  "tells": [
+   "You don't have to try everything on this menu"
+  ],
+  "human": [
+   "Scratch & sniff a lime peel (a model writes \"smell a lime peel\")",
+   "It helps to watch a video on how to do it prior though (a model writes \"beforehand\")"
+  ],
+  "diagnosis": "sec-ground-fix2 (3ba973cb) read Human: Medium on the heading with his love line, the whisper, Time and the walking line",
+  "after_fix": "as in build_h90.py, NEW3 with OPEN3",
+  "humanized": "as in its parts of h90b and h90c"
+ },
+ "p-ground-intro-fix4": {
+  "lineage": "bad-trips Grounding Menu opening (B295, B252) fixed (h90)",
+  "scope": "pair",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether this opening goes in",
+  "tells": [
+   "What it all means can wait till last."
+  ],
+  "human": [],
+  "diagnosis": "try 3 (8dc80c70): the love line Human Low 18; the reassurance AI Low 16; the order paragraph AI High 60 (ways 3, 17)",
+  "humanized": "\"one or two things like that\" joined to his love line and its examples, no reassurance; the order given for when you're not sure which (so it no longer asks for four steps after \"one or two\"); meaning last as its own line, his panic loop as the reason, no most-people-but",
+  "first_fix": "payoff: when the order applies said first; join: the one-or-two line into his love line; plain: \"What it all means can wait till last\""
+ },
+ "p-ground-breath-fix4": {
+  "lineage": "bad-trips Grounding Menu Breath (B301, B302), narrowed from the Body, Smell and Breath stretch (h90)",
+  "scope": "heading",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether the Breath list reads High in every window with the whisper joined to the long exhale",
+  "tells": [
+   "If a breathing method has you hold your breath"
+  ],
+  "human": [
+   "It helps to watch a video on how to do it prior though (a model writes \"beforehand\")"
+  ],
+  "diagnosis": "try 1 (840f93c9): High 83, the whisper Medium 19, High 42",
+  "humanized": "the whisper joined to the long exhale it goes with, as one item",
+  "first_fix": "payoff: none; join: the whisper into the exhale item; plain: none"
+ },
+ "sec-ground-fix4": {
+  "lineage": "bad-trips Grounding Menu, the whole section after its parts were fixed (h90c)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether the Grounding Menu reads High in every window with the h90d opening and breath list",
+  "tells": [
+   "What it all means can wait till last."
+  ],
+  "human": [
+   "Scratch & sniff a lime peel (a model writes \"smell a lime peel\")",
+   "It helps to watch a video on how to do it prior though (a model writes \"beforehand\")"
+  ],
+  "diagnosis": "try 1 (5456e94b) read Human: Medium on the whisper, the stop line with Music, Time (Low), walking and exercise",
+  "after_fix": "as in build_h90.py, NEW4 with OPEN4",
+  "humanized": "as in its parts of h90b to h90d"
+ },
+ "p-ground-intro-fix5": {
+  "lineage": "bad-trips Grounding Menu opening (B295, B252) fixed (h90)",
+  "scope": "pair",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether this opening goes in",
+  "tells": [
+   "then settle the body, find a calm person and give it time"
+  ],
+  "human": [],
+  "diagnosis": "four wordings of the order read AI High (92, 53, 60, 62): it names categories, not acts (way 21)",
+  "humanized": "the order said as things to do (sort out the room, settle the body, find a calm person, give it time); \"Whatever you pick\" ties it to the one or two",
+  "first_fix": "payoff: none; join: none; plain: acts for the category words"
+ },
+ "p-ground-intro-ends": {
+  "lineage": "bad-trips Grounding Menu opening (B295, B252), only the order's two ends (h90, in parallel)",
+  "scope": "pair",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "the minimal pair with fix5: whether the middle of the order (body, person, time) is what reads AI; if only this passes, the question for him is whether the middle can go, since the menu itself goes body, person, time",
+  "tells": [
+   "Whatever you pick, sort out the room first"
+  ],
+  "human": [],
+  "humanized": "as fix5 without the middle of the order",
+  "first_fix": "payoff: none; join: none; plain: as fix5"
+ },
+ "p-ground-breath-fix5": {
+  "lineage": "bad-trips Grounding Menu Breath (B301, B302), narrowed from the Body, Smell and Breath stretch (h90)",
+  "scope": "heading",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether the Breath list reads High in every window with the whisper given as an example, one sentence",
+  "tells": [
+   "If a breathing method has you hold your breath"
+  ],
+  "human": [
+   "It helps to watch a video on how to do it prior though (a model writes \"beforehand\")"
+  ],
+  "diagnosis": "try 2 (c6000888): High 19, \"I can love the part of me that feels it.\" Medium 10, High 116",
+  "humanized": "\"something like\" and \", and\" make the whisper one sentence, given as an example",
+  "first_fix": "payoff: none; join: the whisper's two sentences; plain: \"something like\""
+ },
+ "p-ground-time-fix3": {
+  "lineage": "bad-trips Grounding Menu Time (B309, B310), narrowed from the Human and Time stretch (h90)",
+  "scope": "heading",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether Time stays High by itself and holds in the section (Low 35 there twice)",
+  "tells": [
+   "If you feel you have to make a big decision"
+  ],
+  "human": [],
+  "diagnosis": "try 1 (dbd7ee59) read High 35 by itself, Low 35 in both section checks: its three-part wave (way 19)",
+  "humanized": "the wave said as a build to a peak, with \"since\" giving why it won't feel like this forever",
+  "first_fix": "payoff: as try 1; join: the wave into the reminder with \"since\"; plain: \"build to a peak\""
+ },
+ "p-ground-move-fix2": {
+  "lineage": "bad-trips the Grounding Menu's food, walking and exercise list (B312), \"safe environment\" cut (h90)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether B312 stays High with walking and going outside as one item (the short walking line read Medium 7 in the sections)",
+  "tells": [
+   "Eat simple healthy food, such as fruit, when you can."
+  ],
+  "human": [],
+  "diagnosis": "try 1 (56f95b32) read High 81 by itself; in the sections \"Walk slowly with a clear-headed person.\" read Medium 7, a short line after its cut (way 18)",
+  "humanized": "walking and going outside joined as one item",
+  "first_fix": "payoff: none; join: the walking line and going outside; plain: none"
+ },
+ "n-ground-love": {
+  "lineage": "bad-trips Grounding Menu opening, its first sentence by itself (h90)",
+  "scope": "sentence",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether his love line with its examples and the one-or-two reads Human by itself",
+  "tells": [
+   "and one or two things like that from this menu are usually plenty"
+  ],
+  "human": [],
+  "narrowed": "the opening read AI in six wordings (h90a to h90e); narrowed to its sentences to find which one reads AI",
+  "humanized": "his love line with two things from the menu as examples, the one-or-two joined",
+  "first_fix": "payoff: none; join: none; plain: none"
+ },
+ "n-ground-order": {
+  "lineage": "bad-trips Grounding Menu opening, the order sentence by itself (h90)",
+  "scope": "sentence",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether the order said as acts reads Human by itself",
+  "tells": [
+   "and leave what it all means for last"
+  ],
+  "human": [],
+  "narrowed": "the opening read AI in six wordings (h90a to h90e); narrowed to its sentences to find which one reads AI",
+  "humanized": "the order said as things to do (sort out the room, settle the body, find a calm person, give it time), tied to the one or two with \"Whatever you pick\", meaning last",
+  "first_fix": "payoff: none; join: none; plain: none"
+ },
+ "p-ground-intro-fix6": {
+  "lineage": "bad-trips Grounding Menu opening (B295, B252) fixed (h90)",
+  "scope": "pair",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether the opening passes without the reason sentence",
+  "tells": [
+   "Whatever you pick, sort out the room first"
+  ],
+  "human": [],
+  "diagnosis": "six wordings AI; the reason sentence the common part since h90c",
+  "narrowed": "the opening read AI in six wordings (h90a to h90e); narrowed to its sentences to find which one reads AI",
+  "humanized": "the opening of fix5 without its reason sentence",
+  "first_fix": "payoff: none; join: none; plain: none; cut: the reason sentence, for this check only"
+ },
+ "n-ground-reason": {
+  "lineage": "bad-trips Grounding Menu opening, the reason for meaning last by itself (h90)",
+  "scope": "sentence",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether the panic-loop reason sentence is what reads AI",
+  "tells": [
+   "is how people end up in a panic loop"
+  ],
+  "human": [],
+  "narrowed": "the opening read AI in six wordings (h90a to h90e); narrowed to its sentences to find which one reads AI",
+  "humanized": "his panic-loop idea as the reason for meaning last",
+  "first_fix": "payoff: none; join: none; plain: none"
+ },
+ "p-ground-intro-fix7": {
+  "lineage": "bad-trips Grounding Menu opening (B295, B252) fixed (h90)",
+  "scope": "pair",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether the opening passes with the order chain broken up and its middle left to the menu (a question for him before it goes in: the middle of his order would no longer be said)",
+  "tells": [
+   "Sort out the room before any of it"
+  ],
+  "human": [],
+  "diagnosis": "narrowed in h90f: the order chain is what reads AI; the love line and the reason read Human High alone",
+  "humanized": "the chain broken up: the room in its own sentence, meaning last with its reason as one sentence starting \"And whatever you pick\"",
+  "first_fix": "payoff: none; join: meaning last and its reason; plain: \"before any of it\"; cut: the middle of the order, left to the menu"
+ },
+ "p-ground-intro-fix7b": {
+  "lineage": "bad-trips Grounding Menu opening (B295, B252), the order's middle in its own sentence (h90, in parallel)",
+  "scope": "pair",
+  "call": "AI",
+  "chance": 0.45,
+  "decides": "whether the middle of the order can stay in a sentence of its own",
+  "tells": [
+   "After that, the body comes first, then a calm person, then time."
+  ],
+  "human": [],
+  "humanized": "as fix7, with the middle of the order said in its own sentence",
+  "first_fix": "payoff: none; join: as fix7; plain: as fix7"
+ },
+ "sec-ground-applied": {
+  "lineage": "bad-trips Grounding Menu, the whole section as applied in turn 84 (h90)",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.3,
+  "decides": "how the section reads as the guide now has it: its opening (his lines, as they stand) read AI by itself; whether the applied parts hold High around it",
+  "tells": [
+   "Most people begin with meaning because the experience feels cosmic."
+  ],
+  "human": [
+   "Scratch & sniff a lime peel (a model writes \"smell a lime peel\")",
+   "It helps to watch a video on how to do it prior though (a model writes \"beforehand\")"
+  ],
+  "unchanged": "the Grounding Menu as the guide has it after apply_h90.py: the opening as it stands, the rest as applied (each part checked High by itself)"
+ },
+ "p-ground-intro-fix8": {
+  "lineage": "bad-trips Grounding Menu opening (B295, B252) fixed (h90)",
+  "scope": "pair",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether the opening goes in after the panel's points are fixed; if not, it goes to him (a writer of another family, the next step by the panel rule, was refused here)",
+  "tells": [
+   "then give it time"
+  ],
+  "human": [],
+  "panel": "panel-opening/PANEL.md",
+  "diagnosis": "seven wordings AI; the panel (Sonnet, Haiku) agreed on every sentence and on the whole: epigram, reassurance, parallel procedure, moral closer",
+  "humanized": "his line said as his view; no reassurance; the order in sentences of different shapes (the room in the first paragraph, the body and a person in one clause, time last); the panic loop moved inside and a plain act last (\"leave that until you've slept\")",
+  "first_fix": "payoff: the act last instead of the moral; join: none; plain: \"I think of grounding as\""
+ }
+}

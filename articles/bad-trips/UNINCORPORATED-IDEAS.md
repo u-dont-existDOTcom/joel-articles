@@ -11,3 +11,17 @@ His message of 13:28 UTC, word for word: "btw i'm finding a lot more remedies as
 - **In now:** methyl B12 only, his "main thing i'd put in right now" (Methyl B12 for Clarity; OWNER-EDITS t83-methyl-b12).
 - **Waiting for his hierarchy of the benefits:** d-chiro-inositol (blissful, maybe brain fog; better than IP-6; eating did nothing; waits on his try of regular myo-inositol, since d-chiro is expensive); liposomal dihydroberberine and BPC-157 (calming, clear brain fog); vitamin E and CBD isolate (calming); phosphatidylserine and sunflower lecithin (calming); beach morning glory juice or extract, smelled (very calming; the guide has the juice on the skin, B174, not smelling).
 - **What he wants from it:** a longer list, since people may have one or two of these on hand; most of them go in his next Metta sniffer formula.
+
+### His message of 2026-11-29 15:18 UTC, word for word (the same list, more of it)
+
+"also i find even tho maybe nobody has an ozone machine to make the holy water, what works just as well or even better is smelling shungite powder ( i have not tried smelling the crystal yet) shungite powder is available on amazon cheap. even smelling activated charcoal has some of this relaxing effect. i suspect it's from fullerenes because smelling C-60 has the same effect exactly for me (although there are different brands of C-60, i got the pure powder from a C-60 factory in china, but i suspect a lot of C-60 sold is fake.
+
+it's actually surprising how many things can be smelled that do help with bad trips, although some things make them more intense, like cinnamon, NAC
+
+i found out berberine works as well as dihydroberberine btw
+
+i also find that CBD isolate worked incredibly well last night for insomnia but i was smelling it as well as putting like 30-50mg subllingual so i'm not sure which one was what worked... previously eating it has not worked. i'll also add that to my sleep post when i figure it out. full spectrum CBD generally hasn't been good for my sleep altho i know it works well for some. gets me too altered. ecklonia cava helps a lot with deep sleep but it seems like it takes too long to kick in so it's not a good insomnia remedy, plus it also seems to block psychedelic effects for at least days after (altho i'm not 100% sure it was that)."
+
+- **Asked him (turn 84) whether it goes in now:** smelling shungite powder as the way for readers with no ozone machine (Shungite, Holy Water already has B198: boiling water with charcoal gives some of the benefit; shungite pendants on Amazon).
+- **Waiting:** activated charcoal and C-60 smelled (C-60: much sold may be fake); berberine as good as dihydroberberine; NAC makes trips more intense (cinnamon is already in Remedies Needing Caution); ecklonia cava may block psychedelic effects for days (he isn't sure).
+- **For his sleep post, not this guide:** CBD isolate for insomnia (smelled and 30-50mg under the tongue; not sure which did it), full spectrum CBD too altering for him, ecklonia cava for deep sleep but too slow for insomnia.

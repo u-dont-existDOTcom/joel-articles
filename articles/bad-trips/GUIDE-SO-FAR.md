@@ -477,7 +477,7 @@ A useful order is **room → body → human → time → meaning**. Most people 
 
 **Body**
 
-- Put one hand on the heart and one on the solar plexus.
+- Put one hand on your heart and the other on your solar plexus, just under your chest.
 
 **Smell**
 
@@ -485,32 +485,30 @@ A useful order is **room → body → human → time → meaning**. Most people 
 
 **Breath**
 
-- Exhale longer than you inhale for ten breaths.
-- Or try Buteyko reduced breathing: breathe softly and slowly through the nose, taking in slightly less air than desired until there is faint air hunger.
+- Exhale longer than you inhale for ten breaths, and as you breathe out, whisper something like "This is a wave, and I can love the part of me that feels it."
+- Or try Buteyko reduced breathing: breathe softly and slowly through the nose, taking in a little less air than you want, until you feel a slight hunger for air.
 - Systema continuous partial breathing in coordination with relaxed movement and muscular detensioning is excellent for entering a flow state. It helps to watch [a video](https://www.youtube.com/shorts/Nar2-nvomAk) on how to do it prior though, as it's a bit tricky to understand compared to simple reduced breathing.
-- Never force breath-holds while intoxicated or panicked. Stop for increased fear, dizziness, chest pain, or medical concern.
-- Whisper: "This is a wave. I can love the part of me that feels it."
+- If a breathing method has you hold your breath, don't push the holds while you're tripping or panicking. And stop if the fear gets worse, if you get dizzy or have chest pain, or if anything else worries you medically.
 
 **Music**
 
-- Use familiar music when possible. I wouldn't force a predesigned emotional arc or an unfamiliar therapeutic playlist on somebody who dislikes it.
+- Use music the person already knows and likes, if you can. I wouldn't force a predesigned emotional arc or an unfamiliar therapeutic playlist on somebody who dislikes it.
 - Try a steady drum rhythm for stabilization or grounding; try airy harp-like or meditative music when the person wants something gentler and spiritually uplifting.
 - Soothing meditative music, like that of Chantress Seba and others on my [music page](http://music.u-dont-exist.com/), can be very helpful.
 
 **Human**
 
-- Don't process with the most reactive person in your life.
+- If you want to talk it through, find someone calm (see [Get One Human Anchor](#§get-one-human-anchor) below), since the most reactive person in your life can get you even more worked up.
 
 **Time**
 
-- Remember that these states usually rise, peak, and change.
-- Put every big decision into tomorrow's notebook.
+- Remember it won't feel like this forever, since these states usually build to a peak and then change.
+- If you feel you have to make a big decision, write it down and leave it for tomorrow.
 
 **Ordinary world**
 
 - Eat simple healthy food, such as fruit, when you can.
-- Walk slowly with a clear-headed person in a safe environment.
-- Going outside can help too, if it's somewhere quiet with nothing high to fall from, away from roads and water.
+- Walk slowly with a clear-headed person. Going outside can help too, if it's somewhere quiet with nothing high to fall from, away from roads and water.
 - Avoid strenuous exercise if you're overheating or have chest pain, and hold off too if you feel faint or badly confused. Skip exercise too if you've taken a stimulant or an unknown mixture, or have any other medical concern.
 
 ## Get One Human Anchor
