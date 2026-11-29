@@ -378,9 +378,9 @@ It works more on the mind: when a trip gets crazy or too intense, from too much 
 
 Most sober people barely feel zeolite, but most people I have given this water to find it relaxing even while sober, whether they smell it, touch it, or drink the water portion.
 
-I have even watched the water calm a crying baby through touch alone. No ozone gas was present, only the water. I include that because it suggested the relaxing effect was not only adult expectation or psychedelic context.
+I have even watched the "holy water" (ozonated charcoal water, no ozone left) calm a crying baby instantly, through touch alone, so it's not just placebo or the trip doing it.
 
-Earlier in my experiments, **I made the mistake of directly smelling ozone gas** during a psychedelic state. It intensified the experience and became mentally alarming. DMSO didn't help that situation, while aged ozonated-charcoal water helped rapidly. I don't recommend inhaling ozone. The mistake suggested that DMSO and aged ozonated-charcoal water work on different kinds of overload, so if DMSO doesn't help, try the water, and the other way around.
+Earlier in my experiments, **I made the mistake of directly smelling ozone gas** during a psychedelic state. It made the experience much more intense, and I was becoming alarmed. I tried DMSO, but it didn't help. What helped immediately was the holy water. I don't recommend inhaling ozone, by the way! So if one doesn't work, try the other, since they help different kinds of overload.
 
 Without an ozone-water purifier--which can cost around $20 on Amazon--boiling water with charcoal gives some of the benefit. Touching or holding shungite can also feel similar to holding cleaned zeolite. Shungite pendants are sold on Amazon. Shungite should not be drunk unless it has been properly washed of heavy metals.
 

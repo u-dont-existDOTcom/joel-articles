@@ -1,5 +1,5 @@
 {
- "built": "2026-11-28 19:51 UTC",
+ "built": "2026-11-29 13:05 UTC",
  "source_sha256": "30e80001c69d01000e76bb9c4cc69b14a6db79fff1d401b98853be03b3803dc8",
  "stages": [
   {
@@ -1904,6 +1904,66 @@
        "links": [],
        "status": "active",
        "anchor": "r-way-32--an-exact-figure-for-a-practice-nobody-could-keep-exactly"
+      },
+      {
+       "id": "R-way-33",
+       "title": "His own experience told without him in it",
+       "fields": {
+        "Rule": "What happened to him said as if it happened to no one, the experience or a remedy the subject: \"It made the trip more intense and mentally alarming. DMSO didn't help with that, but the aged ozonated-charcoal water helped fast.\" became \"It made the experience much more intense, and I was becoming alarmed.",
+        "Why": "From his fixes: the read against his fixes, way 33, with his words and examples there.",
+        "Checked by": "judgment: a fresh reader with the read against his fixes marks it before a check",
+        "Stages": "sense, humanize",
+        "Replaces": "tools/humanization/his_fixes_brief.md, way 33",
+        "Status": "active",
+        "Record": "way 33 of the read against his fixes (the full text, his words and examples: https://github.com/u-dont-existDOTcom/joel-articles/blob/main/tools/humanization/his_fixes_brief.md)"
+       },
+       "stages": [
+        "sense",
+        "humanize"
+       ],
+       "links": [],
+       "status": "active",
+       "anchor": "r-way-33--his-own-experience-told-without-him-in-it"
+      },
+      {
+       "id": "R-way-34",
+       "title": "An aside with nothing to show it is one",
+       "fields": {
+        "Rule": "A line that steps out of what's around it, with no mark of a side remark and no tie to what comes before or after, reads as an island: \"I don't recommend inhaling ozone.\" between the story and the advice became \"I don't recommend inhaling ozone, by the way!\" (2026-11-29: \"your aside didn't note that it was an aside, so it looked like an island with no connection\"; lesson bad-trips-2026-11-29c). Mark it; say it is an aside (\"by the way\", brackets) or tie it in.",
+        "Why": "From his fixes: the read against his fixes, way 34, with his words and examples there.",
+        "Checked by": "judgment: a fresh reader with the read against his fixes marks it before a check",
+        "Stages": "sense, humanize",
+        "Replaces": "tools/humanization/his_fixes_brief.md, way 34",
+        "Status": "active",
+        "Record": "way 34 of the read against his fixes (the full text, his words and examples: https://github.com/u-dont-existDOTcom/joel-articles/blob/main/tools/humanization/his_fixes_brief.md)"
+       },
+       "stages": [
+        "sense",
+        "humanize"
+       ],
+       "links": [],
+       "status": "active",
+       "anchor": "r-way-34--an-aside-with-nothing-to-show-it-is-one"
+      },
+      {
+       "id": "R-way-35",
+       "title": "Advice that goes both ways, said one way",
+       "fields": {
+        "Rule": "Two choices that are equal, said for one direction with the other tacked on: \"So if DMSO doesn't help, try the water, and the other way around, since they seem to work on different kinds of overload.\" became \"So if one doesn't work, try the other, since they help different kinds of overload.\" (2026-11-29: \"your last sentence was not bidirectional\"; lesson bad-trips-2026-11-29d). Where two choices are equal, check that the sentence treats them equally from the start; a tag such as \"and the other way around\" is a lead to that check, not a ban, and naming both can be right where the reader needs ",
+        "Why": "From his fixes: the read against his fixes, way 35, with his words and examples there.",
+        "Checked by": "judgment: a fresh reader with the read against his fixes marks it before a check",
+        "Stages": "sense, humanize",
+        "Replaces": "tools/humanization/his_fixes_brief.md, way 35",
+        "Status": "active",
+        "Record": "way 35 of the read against his fixes (the full text, his words and examples: https://github.com/u-dont-existDOTcom/joel-articles/blob/main/tools/humanization/his_fixes_brief.md)"
+       },
+       "stages": [
+        "sense",
+        "humanize"
+       ],
+       "links": [],
+       "status": "active",
+       "anchor": "r-way-35--advice-that-goes-both-ways-said-one-way"
       },
       {
        "id": "R-read-against-his-fixes",
@@ -4395,7 +4455,7 @@
   }
  ],
  "counts": {
-  "B1": 74,
+  "B1": 77,
   "B2": 13,
   "B3": 26,
   "B4": 14,

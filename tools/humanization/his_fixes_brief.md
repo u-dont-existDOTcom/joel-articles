@@ -1,6 +1,8 @@
 # The read against his fixes: which of my sentences still read the way he fixes?
 
-Gate bad-trips-2026-11-12g (the eleventh way, lesson bad-trips-2026-11-20c; the twelfth, lesson bad-trips-2026-11-20h; the thirteenth to seventeenth, lesson bad-trips-2026-11-21e; the eighteenth to twenty-first, from his 59 versions on the romance article's Medium page, lesson romance-2026-11-22d; the twenty-fifth and twenty-sixth, from his naloxone fix, lessons bad-trips-2026-11-23c and e; the twenty-seventh, lesson bad-trips-2026-11-23h; the twenty-eighth, from his fix of the romance article's Two Pillars section, lesson romance-2026-11-24a; the twenty-ninth, from his fix of the bad trips guide's kidney paragraph, lesson bad-trips-2026-11-25b; the thirtieth, from his fix of its beach morning glory amounts, lesson bad-trips-2026-11-27j; the thirty-first and thirty-second, from his fixes of the neuro de-armoring protocol's Psychology section, lessons neuro-2026-11-27t and u; the clause a reader has to reread in the tenth, lesson neuro-2026-11-27s). Joel, 2026-11-12 14:45 UTC, after my carries of his fixes read AI in eight tries of eight:
+Gate bad-trips-2026-11-12g (the eleventh way, lesson bad-trips-2026-11-20c; the twelfth, lesson bad-trips-2026-11-20h; the thirteenth to seventeenth, lesson bad-trips-2026-11-21e; the eighteenth to twenty-first, from his 59 versions on the romance article's Medium page, lesson romance-2026-11-22d; the twenty-fifth and twenty-sixth, from his naloxone fix, lessons bad-trips-2026-11-23c and e; the twenty-seventh, lesson bad-trips-2026-11-23h; the twenty-eighth, from his fix of the romance article's Two Pillars section, lesson romance-2026-11-24a; the twenty-ninth, from his fix of the bad trips guide's kidney paragraph, lesson bad-trips-2026-11-25b; the thirtieth, from his fix of its beach morning glory amounts, lesson bad-trips-2026-11-27j; the thirty-first and thirty-second, from his fixes of the neuro de-armoring protocol's Psychology section, lessons neuro-2026-11-27t and u; the clause a reader has to reread in the tenth, lesson neuro-2026-11-27s; the thirty-third to thirty-fifth, and the examples
+added under the fourth and the tenth, from his fix of the bad trips guide's Shungite, Holy Water paragraphs, lessons
+bad-trips-2026-11-29a to e). Joel, 2026-11-12 14:45 UTC, after my carries of his fixes read AI in eight tries of eight:
 "have you systematically looked at all of the fixes i've shown you and what are the idfferences in how you write vs how
 i fix? because when i look at how you try to implement my fixes, it's laughable, like you're not really learning much.
 you still use a lot of ai patterns like "this is different. that's different, this other thing is also different" and
@@ -62,6 +64,10 @@ that still reads the first way.
    An act left generic is this way too: "where they should get help sooner" (what help, sooner than what?) became "where
    they should get to a hospital ASAP", then "where they should be taken to a hospital ASAP", since someone in that state
    has to be taken (2026-11-24: "changing the generic \"get help sooner\""; lesson bad-trips-2026-11-25c).
+   A plain noun for one specific preparation is this way too: "the water", four times in a paragraph about one kind of
+   water, became "the holy water", named and defined where the reader first needs it ("the \"holy water\" (ozonated
+   charcoal water, no ozone left)"; 2026-11-29: "you kept saying the water, which is vague. any water? idk if we
+   already defined holy water before so i defined it here"; lesson bad-trips-2026-11-29e).
 5. **Opening on a rule or an authority, with the reader outside it.** He fixed "Clinicians often use the Hunter criteria"
    into "We can use the same Hunter criteria that clinicians use", "Get urgent help when somebody may harm themselves"
    into "the moment you think they might hurt themselves or anybody else, get urgent help", "Dim the lights. Lower the
@@ -115,6 +121,11 @@ that still reads the first way.
    de-armoring, 2026-11-27, lesson neuro-2026-11-27s). For every such word, write what it could mean here, and mark it
    if a quick reader could take it either way; mark a clause a reader would have to reread to see what each of its
    verbs hangs from, and say each verb's subject, as he did.
+   A name kept far from what it stands for is this way too: "I've even watched the water calm a crying baby through touch
+   alone, with no ozone gas around, only the water" left the reader to carry which water from paragraphs back; his
+   "I have even watched the \"holy water\" (ozonated charcoal water, no ozone left) calm a crying baby instantly"
+   puts the thing and what it is together (2026-11-29: "your version was less clear in first sentence (bc referents
+   too far apart)"; lesson bad-trips-2026-11-29a).
 11. **The means before the payoff.** A sentence that opens on the tool, the source or the method, and only then says
    what the reader gets from it. He fixed "We can use the same Hunter criteria that clinicians use to diagnose
    serotonin syndrome." into "To diagnose serotonin syndrome, we can use the Hunter criteria, the same checklist
@@ -353,6 +364,26 @@ that still reads the first way.
    like" covers both, and a blind writer's "something like 30 seconds ..., about 20 times a day" read High as well, so
    this is saying a thing once, not a rule of his (lesson neuro-2026-11-27x). Never mark a dose, an amount of a
    substance, a limit, a timing that a warning rests on, or a figure from a study: those stay exact.
+
+33. **His own experience told without him in it.** What happened to him said as if it happened to no one, the experience
+   or a remedy the subject: "It made the trip more intense and mentally alarming. DMSO didn't help with that, but the aged
+   ozonated-charcoal water helped fast." became "It made the experience much more intense, and I was becoming alarmed. I
+   tried DMSO, but it didn't help. What helped immediately was the holy water." (2026-11-29: "you used passive voice too
+   much in 3rd & 4th sentences for an experience I WAS HAVING"; lesson bad-trips-2026-11-29b). Where a stretch about his
+   own experience mostly leaves him out, mark it and put him back in as the one feeling and doing; a sentence about the
+   thing itself is fine (his own fix keeps "What helped immediately was the holy water"), and "too much" was his word,
+   not "never".
+34. **An aside with nothing to show it is one.** A line that steps out of what's around it, with no mark of a side remark
+   and no tie to what comes before or after, reads as an island: "I don't recommend inhaling ozone." between the story and
+   the advice became "I don't recommend inhaling ozone, by the way!" (2026-11-29: "your aside didn't note that it was an
+   aside, so it looked like an island with no connection"; lesson bad-trips-2026-11-29c). Mark it; say it is an aside
+   ("by the way", brackets) or tie it in.
+35. **Advice that goes both ways, said one way.** Two choices that are equal, said for one direction with the other
+   tacked on: "So if DMSO doesn't help, try the water, and the other way around, since they seem to work on different
+   kinds of overload." became "So if one doesn't work, try the other, since they help different kinds of overload."
+   (2026-11-29: "your last sentence was not bidirectional"; lesson bad-trips-2026-11-29d). Where two choices are equal,
+   check that the sentence treats them equally from the start; a tag such as "and the other way around" is a lead to
+   that check, not a ban, and naming both can be right where the reader needs both names.
 
 When the text is a rewrite of another, also mark every detail, reason or line it adds that the text it rewrites and its
 section don't already hold (lesson romance-2026-11-22f: a blind rewrite added "my month with a bad knee", a month he never

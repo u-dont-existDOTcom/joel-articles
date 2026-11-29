@@ -1694,7 +1694,7 @@
   },
   {
    "id": "c3-ozone-suggested",
-   "status": "applied",
+   "status": "superseded",
    "what": "C3 (a), item 9: the ozone story says the mistake \"suggested\" what DMSO and the charcoal water each address, agreeing with his DMSO lines (\"I don't yet know why\")",
    "joel": "2026-11-20 22:40 UTC: \"C1 a C2a C3 a C4 a\"",
    "applied_by": "humanize/h62-20261120/apply_c.py",
@@ -1706,6 +1706,9 @@
    ],
    "changed": [
     "2026-11-20 (turn 55): the last line ends on what to do, read Human High by itself (f3-ozone-4, humanize/h63-20261120/apply_b197.py); \"suggested\" kept"
+   ],
+   "superseded": [
+    "2026-11-29 12:56 UTC: his own version of B197 (t82-his-b196-b197) ends \"So if one doesn't work, try the other, since they help different kinds of overload.\" without \"suggested\"; whether that sits with B201's \"I don't yet know why\" is put to him (OWNER-QUESTIONS, turn 82)"
    ]
   },
   {
@@ -1876,7 +1879,7 @@
   },
   {
    "id": "r50-ozone-repeat",
-   "status": "applied",
+   "status": "superseded",
    "what": "the crying baby paragraph says the ozone point once: \"No ozone gas was present, only the water.\"",
    "joel": "2026-11-23 19:13 UTC: REPEATS on round 50, \"yes agree\" (articles/bad-trips/review/r50/ANSWERS-R50-20261123-1913.json)",
    "applied_by": "review/r50/apply_r50.py",
@@ -1885,6 +1888,9 @@
    ],
    "must_not_contain": [
     "the residual ozone had dissipated"
+   ],
+   "superseded": [
+    "2026-11-29 12:56 UTC: his own version of B196 (t82-his-b196-b197) says the ozone point once, in \"(ozonated charcoal water, no ozone left)\""
    ]
   },
   {
@@ -2180,6 +2186,21 @@
     "nobody else sells it",
     "nobody is selling it",
     "I supply it"
+   ]
+  },
+  {
+   "id": "t82-his-b196-b197",
+   "status": "applied",
+   "what": "his version of Shungite, Holy Water's B196 (the baby) and B197 (the ozone mistake), whole: his check Human High (59a06cec); ours Human High 101 in one window (43b8f0c5); the section Human High 375 in one window (f6cfb378)",
+   "joel": "2026-11-29 12:56 UTC (articles/bad-trips/humanize/h88-20261129/HIS-MESSAGE-20261129-1256.md): his two paragraphs and \"do you see how your version was less clear in first sentence (bc referents too far apart), and how you used passive voice too much in 3rd & 4th sentences for an experience I WAS HAVING. and your aside didn't note that it was an aside, so it looked like an island with no connection. adn your last sentence was not bidirectional. and you kept saying the water, which is vague.\"",
+   "applied_by": "humanize/h88-20261129/apply_h88.py",
+   "must_contain_exact": [
+    "I have even watched the \"holy water\" (ozonated charcoal water, no ozone left) calm a crying baby instantly, through touch alone, so it's not just placebo or the trip doing it.",
+    "It made the experience much more intense, and I was becoming alarmed. I tried DMSO, but it didn't help. What helped immediately was the holy water. I don't recommend inhaling ozone, by the way! So if one doesn't work, try the other, since they help different kinds of overload."
+   ],
+   "must_not_contain": [
+    "I include that because it suggested",
+    "The mistake suggested that"
    ]
   }
  ]
