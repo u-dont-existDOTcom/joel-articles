@@ -1,0 +1,3 @@
+# The Modern "Role-Self" vs The Ancient "True-Self"
+
+Why does the brain build this armor? Psychologist Lindsay Gibson explains that Adult children of emotionally immature parents survive by creating a "Role-Self"--a defensive personality designed to please others and manage the parent's emotions. But we can't just blame our immature parents for this Role-Self, since it really is true what they say: "It takes a village to raise a child." In our modern large society, only one or two people care for the children, which is vastly insufficient. As Bruce Perry explains, our brains evolved in hunter-gatherer bands with a ratio of 4 developmentally mature adults to 1 child. Today, our "enriched" environments offer 1 immature adult to 4 children.

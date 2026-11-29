@@ -2241,6 +2241,41 @@
     }
    ],
    "recorded_utc": "2026-11-29T15:24Z"
+  },
+  {
+   "turn": "2026-11-29T15:57Z",
+   "lines_of_work": [
+    "neuro de-armoring"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "suggested-fixes/joel-articles/ in UDA main (3fce032, unchanged): six items, all in docs/suggested-fixes-ledger.md; nothing new"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "no one else changed articles/neuro-de-armoring/ on main since this lane's push of 2faaa2eb (pull request 601); main merged (bad trips turn 84 and its lessons f to j, none on a rule this lane uses differently)"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "no queued notifications"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "pull requests since 15:46 UTC: 602 (bad trips, merged); no issue, comment or review addressed to this lane (gh on his laptop at the push)"
+    }
+   ],
+   "items": [
+    {
+     "item": "his message of 2026-11-29 15:57 UTC: '80 i guess i wrote part of it. you can fix the vagueness except the quotes are not vague, those are scare quotes, mocking the word that's in them'",
+     "outcome": "applying this turn: the Gibson paragraph's vague sentences fixed in his words where possible, his scare quotes on \"enriched\" kept as they are and on the keep-as-is list; a lesson for the readers who flagged them"
+    }
+   ],
+   "recorded_utc": "2026-11-29T15:58Z"
   }
  ]
 }

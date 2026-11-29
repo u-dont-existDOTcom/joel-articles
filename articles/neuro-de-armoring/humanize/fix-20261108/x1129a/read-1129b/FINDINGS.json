@@ -1,0 +1,64 @@
+{
+ "summary": {
+  "readers_missing": [],
+  "totals": {
+   "1": {
+    "parsed": 1,
+    "total_line": 1
+   }
+  },
+  "findings": 1,
+  "by_severity": {
+   "1": 1
+  },
+  "by_kind": {
+   "vaguer": 1
+  },
+  "same_as_original": [],
+  "owner_words": [],
+  "not_found": [],
+  "paragraphs": 1,
+  "paragraphs_hit": {
+   "1": 1,
+   "2": 0,
+   "3": 0
+  }
+ },
+ "findings": [
+  {
+   "id": "F1.1",
+   "part": 1,
+   "now": "As Bruce Perry explains, our brains evolved in hunter-gatherer bands with a ratio of 4 developmentally mature adults to 1 child.",
+   "published": "As Dr. Bruce Perry explains, our brains evolved in hunter-gatherer bands with a ratio of 4 developmentally mature adults to 1 child.",
+   "kind": "vaguer",
+   "severity": 1,
+   "why": "Dropping \"Dr.\" leaves Perry as a bare name with no hint of who he is or why he is an authority, unlike Gibson, who keeps \"Psychologist\".",
+   "now_found": 1.0,
+   "now_blocks": [
+    1
+   ],
+   "where": [
+    "The Modern \"Role-Self\" vs The Ancient \"True-Self\", P1"
+   ],
+   "block_hashes": [
+    "0efacb695226b5a9"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    1
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null,
+   "changes": [
+    {
+     "sha": "d28441f0",
+     "date": "2026-11-02",
+     "subject": "Hypnosis guide live in his post; his Pangram history's lessons (E321, E322, O53 to O58); neuro de-armoring registered with its fidelity chec",
+     "first_seen": true,
+     "text": "Why does the brain build this armor? Psychologist Lindsay Gibson explains that *Adult children of emotionally immature parents* survive by creating a “Role-Self”—a defensive personality designed to please others and manage the parent’s emotions. But we can’t just blame our immature parents for this Role Self. It really is true what they say: “It takes a village to raise a child.” The modern large society with only one or two people caring for the children is vastly insufficient. As Dr. Bruce Perry explains, our brains evolved in hunter-gatherer bands with a ratio of 4 developmentally mature adults to 1 child. Today, our “enriched” environments offer 1 immature adult to 4 children."
+    }
+   ]
+  }
+ ]
+}

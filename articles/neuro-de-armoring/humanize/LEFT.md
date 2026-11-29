@@ -1,24 +1,14 @@
 # Neuro de-armoring: what is left to humanize
 
-Computed by [coverage.py](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/coverage.py) from the article as it stands ([HUMANIZED-SO-FAR.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/HUMANIZED-SO-FAR.md), 8a930251) and every recorded Pangram check ([the ledger](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/pangram-ledger.jsonl) and his own checks).
+Computed by [coverage.py](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/coverage.py) from the article as it stands ([HUMANIZED-SO-FAR.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/HUMANIZED-SO-FAR.md), 37412b93) and every recorded Pangram check ([the ledger](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/pangram-ledger.jsonl) and his own checks).
 
-141 paragraphs of 8 words or more. Human High by itself: 31; under 50 words and inside a text that read Human High: 1; 50 words or more and only checked inside a larger text: 0; latest check below Human High: 58; never checked as they stand: 51.
+141 paragraphs of 8 words or more. Human High by itself: 33; under 50 words and inside a text that read Human High: 3; 50 words or more and only checked inside a larger text: 0; latest check below Human High: 55; never checked as they stand: 50.
 
 A paragraph listed here has no check of its present words that read Human High in every window. Paragraph numbers count the paragraphs of 8 words or more, from the top.
 
-## Psychology is the Software; Biology is the Hardware. (3 left)
+## Psychology is the Software; Biology is the Hardware. (1 left)
 
-- P17 (44 words) "The "Underpinning" Principle: Bruce Perry compares treating trauma to …": inside a larger text: Human High, Human Medium, Human High, Human Medium, Human High ([the check](https://www.pangram.com/history/85991f56-54f1-4d71-a3e2-7bdab75f2e90))
 - P22 (75 words) "The Anti-Breakthrough (Micro-Dosing): A brain stuck in alarm can often…": by itself: Human High, Human Medium ([the check](https://www.pangram.com/history/6d65ae17-7542-4c20-b62b-0a12a7b7d7a6))
-- P23 (15 words) "In practice, I'd do something like 30 seconds of slow breathing, 20 ti…": inside a larger text: Human High, Human Medium, Human High, Human Medium, Human High ([the check](https://www.pangram.com/history/85991f56-54f1-4d71-a3e2-7bdab75f2e90))
-
-## Part 1: THE SCIENCE (Why We Do This) (1 left)
-
-- P24 (32 words) "To see what the tools in this protocol do, let's look first at what go…": inside a larger text: AI Medium, AI High, Human Medium ([the check](https://www.pangram.com/history/07fa6dcf-eef0-45d0-8de7-133568a045a3))
-
-## A. The Metabolic Red Line (1 left)
-
-- P26 (77 words) "So if you try to process trauma while you're above this red line, you'…": never checked as it stands
 
 ## B. The "Overheating" CPU: Glutamate Excitotoxicity (6 left)
 

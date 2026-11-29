@@ -1,7 +1,7 @@
 # Neuro de-armoring: what I need from Joel
 
-Last updated 2026-11-29, after your message of 2026-11-29 15:23 UTC ("79 ok ...", "i logged in").
-**Open questions: 1** (80). **For you to do**: nothing else.
+Last updated 2026-11-29, after your message of 2026-11-29 15:57 UTC ("80 i guess i wrote part of it ...").
+**Open questions: 0.** **For you to do**: nothing.
 
 Colours: 🟣 a question for you; 🟠 something for you to do; 🔵 next or in progress; 🟢 done or decided.
 
@@ -10,20 +10,31 @@ can read and update it. Every file it points to is a link.
 
 ## Open questions
 
-**🟣 80. Is the Gibson paragraph your own writing?** ("Why does the brain build this armor? ..." in "Psychology is the
-Software"). It reads like you ("It really is true what they say"), and only you know. It read High as it stands, but
-three fresh readers found sense problems: "The modern large society ... is vastly insufficient" says the society is too
-few, not the one or two carers; the proverb stands alone; and nothing says what the quote marks on "enriched" mock. My
-version, [one window, High](https://www.pangram.com/history/46029e72-4835-423b-91a5-d49855a4ff58):
-"Why does the brain build this armor? According to psychologist Lindsay Gibson, Adult children of emotionally immature parents survive by building a "Role-Self"--a defensive personality designed to please others and manage the parent's emotions. But we can't just blame our immature parents for this Role-Self, since it really is true what they say: "It takes a village to raise a child." One or two people caring for each child, as is common in modern society, is far too few. As Bruce Perry explains, our brains evolved in hunter-gatherer bands with 4 developmentally mature adults to each child. Today, for all our "enriched" environments, it's 1 immature adult to 4 children."
-
-- a) It isn't mine (or change it anyway): use your version (my pick if it isn't yours).
-- b) It's mine: keep it as it is.
-- c) Something else (say what).
+None right now.
 
 ## For you to do
 
-Nothing else this turn.
+Nothing.
+
+## Your message of 2026-11-29 15:57 UTC ("80 i guess i wrote part of it ..."), and what I did
+
+- 🟢 **The Gibson paragraph: only its vague parts fixed, your scare quotes kept**
+  ([one window, High](https://www.pangram.com/history/0aee33d8-2455-49b8-973c-fd12bf7d42c9)): "But we can't just blame our
+  immature parents for this Role-Self, since it really is true what they say: "It takes a village to raise a child." In
+  our modern large society, only one or two people care for the children, which is vastly insufficient." Your "explains
+  that", "creating", the ratios and "our "enriched" environments" stay as you wrote them; "Dr." came off Perry (the
+  split Pangram made there). Your scare quotes are on the keep-as-is list (K13), and the lesson says scare quotes that
+  mock their word aren't vague, whatever a reader marks
+  ([the lesson](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/docs/lessons/2026-11-29-1557-neuro.md)).
+- 🟢 **The whole Psychology section now reads [one window, Human High, 587 words](https://www.pangram.com/history/a7339802-17c6-4944-a3c4-03226643f908)**:
+  the two short Medium windows at "vs." and "Dr." are gone (the subheading now writes "vs", as your "Agmatine vs PS"
+  heading does).
+- 🟢 **Cut: Part 1's intro line**, as a repeat. Before: "To see what the tools in this protocol do, let's look first at
+  what goes wrong in the brain under trauma, withdrawal or chronic stress, since that's what they're built to fix."
+  After: nothing (Part 1's heading, then "A. The Metabolic Red Line"). The section's first paragraph already says the
+  protocol goes after the 5 problems of Part 1 (A to E, with the link), and the heading says "(Why We Do This)"; beside
+  the Red Line it read [Human Low](https://www.pangram.com/history/f93db5b9-4c8c-4afb-85f5-e6a9875b940b) and
+  [Medium](https://www.pangram.com/history/8064079f-de17-48da-9dfd-b79114af1e74). Say if you want it back.
 
 ## Your message of 2026-11-29 15:23 UTC ("79 ok ...", "i logged in"), and what I did
 

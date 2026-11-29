@@ -18,6 +18,22 @@ From an account with Desktop Commander connected to the laptop: "Continue my neu
 
 ## START HERE
 
+- **2026-11-29, after his message of 15:57 UTC ("80 i guess i wrote part of it. you can fix the vagueness except the
+  quotes are not vague, those are scare quotes, mocking the word that's in them"): the Gibson paragraph's vague parts
+  fixed, his scare quotes kept (K13, lesson neuro-2026-11-29d, checked before main: two flags, both taken); the
+  Psychology section reads one window High (#358, 587 words); Part 1's intro line cut as a repeat; no question open.**
+  HUMANIZED-SO-FAR.md is 37412b93. In: `x1129a/apply_x1129b.py` (P-SW18 #357 and the subheading's "vs" on #358),
+  `x1129a/apply_x1129c.py` (the cut, with its before in `APPLIED-X1129A.json` and on his page). Comparison read
+  `x1129a/read-1129b/` (one severity-1 snag, kept); the gate passes. **Why the cut**: beside the Red Line's first
+  paragraph the intro line read Human Low (#359) and Medium (#361) once that paragraph's close changed for 77; it says
+  again what the Psychology section's first paragraph says ("to go after 5 specific neuro-biological problems (A to E
+  below)") and the heading's "(Why We Do This)". **P032 stays #354** (one window High by itself): two other closes
+  (#350, #360) let Pangram split it, and the heart-rate sentence, kept by his 78 a, reads Medium whenever it stands as a
+  window of its own. **Left** (`humanize/LEFT.md`, recomputed): in the Psychology section only his Anti-Breakthrough
+  (P22, his version, High then Medium by itself, High in the section); then Part 1's B, "The "Overheating" CPU" (6
+  left: The Problem, the D-serine paragraph, NAC, Zinc/Magnesium, Agmatine, the agmatine conflict), C to E, Part 2.
+  **Next**: the mailbox, then B's sense pass (sense first, then Pangram; the agmatine conflict is a warning his words
+  keep, rule R-his-warnings-stay).
 - **2026-11-29, after his message of 15:23 UTC ("79 ok you can mention prefrontal cortex issue also, although the armor
   definitely drops IQ as well ..."; "i logged in"): the Red Line section done (77, 79 and his armor point in, the section
   one window High); the blind test 1 of 1; question 80 on the Gibson paragraph.** HUMANIZED-SO-FAR.md is 2e019241.

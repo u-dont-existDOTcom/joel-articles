@@ -1,0 +1,25 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "articles/neuro-de-armoring/humanize/fix-20261108/x1129a/read-1129b-REWRITE.md",
+ "coverage": [
+  "0efacb695226b5a9"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 1,
+   "kind": "vaguer",
+   "block_hashes": [
+    "0efacb695226b5a9"
+   ],
+   "now": "As Bruce Perry explains, our brains evolved in hunter-gatherer bands with a ratio of 4 developmentally mature adults to 1 child.",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "kept",
+   "severity 1: the section names him \"Bruce Perry\" two paragraphs before (\"Bruce Perry compares treating trauma to building a house\") and \"Perry\" after; \"Dr.\" came off for the split at \"As Dr.\" (SEC-PSYCH#332), as his 71 allowed for Epley"
+  ]
+ }
+}

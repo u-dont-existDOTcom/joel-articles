@@ -3,7 +3,7 @@
 Gate bad-trips-2026-11-12g (the eleventh way, lesson bad-trips-2026-11-20c; the twelfth, lesson bad-trips-2026-11-20h; the thirteenth to seventeenth, lesson bad-trips-2026-11-21e; the eighteenth to twenty-first, from his 59 versions on the romance article's Medium page, lesson romance-2026-11-22d; the twenty-fifth and twenty-sixth, from his naloxone fix, lessons bad-trips-2026-11-23c and e; the twenty-seventh, lesson bad-trips-2026-11-23h; the twenty-eighth, from his fix of the romance article's Two Pillars section, lesson romance-2026-11-24a; the twenty-ninth, from his fix of the bad trips guide's kidney paragraph, lesson bad-trips-2026-11-25b; the thirtieth, from his fix of its beach morning glory amounts, lesson bad-trips-2026-11-27j; the thirty-first and thirty-second, from his fixes of the neuro de-armoring protocol's Psychology section, lessons neuro-2026-11-27t and u; the clause a reader has to reread in the tenth, lesson neuro-2026-11-27s; the thirty-third to thirty-fifth, and the examples
 added under the fourth and the tenth, from his fix of the bad trips guide's Shungite, Holy Water paragraphs, lessons
 bad-trips-2026-11-29a to e; the thirty-sixth, and the examples added under the first and the twelfth, from his fix of the
-neuro de-armoring protocol's Red Line paragraph, lessons neuro-2026-11-29a to c). Joel, 2026-11-12 14:45 UTC, after my carries of his fixes read AI in eight tries of eight:
+neuro de-armoring protocol's Red Line paragraph, lessons neuro-2026-11-29a to c; the note under the fourth on scare quotes, from his answer on its Gibson paragraph, lesson neuro-2026-11-29d). Joel, 2026-11-12 14:45 UTC, after my carries of his fixes read AI in eight tries of eight:
 "have you systematically looked at all of the fixes i've shown you and what are the idfferences in how you write vs how
 i fix? because when i look at how you try to implement my fixes, it's laughable, like you're not really learning much.
 you still use a lot of ai patterns like "this is different. that's different, this other thing is also different" and
@@ -76,6 +76,11 @@ that still reads the first way.
    water, became "the holy water", named and defined where the reader first needs it ("the \"holy water\" (ozonated
    charcoal water, no ozone left)"; 2026-11-29: "you kept saying the water, which is vague. any water? idk if we
    already defined holy water before so i defined it here"; lesson bad-trips-2026-11-29e).
+   Not this way: scare quotes that mock the word in them. In "Today, our "enriched" environments offer 1 immature adult
+   to 4 children", two fresh readers marked the quotes as unexplained and my draft explained them ("for all our
+   "enriched" environments"); he said they aren't vague (2026-11-29: "the quotes are not vague, those are scare quotes,
+   mocking the word that's in them"; lesson neuro-2026-11-29d). Scare quotes mocking the word inside them are not
+   vagueness: don't explain, reword or ask about them, whatever a fresh reader marks.
 5. **Opening on a rule or an authority, with the reader outside it.** He fixed "Clinicians often use the Hunter criteria"
    into "We can use the same Hunter criteria that clinicians use", "Get urgent help when somebody may harm themselves"
    into "the moment you think they might hurt themselves or anybody else, get urgent help", "Dim the lights. Lower the

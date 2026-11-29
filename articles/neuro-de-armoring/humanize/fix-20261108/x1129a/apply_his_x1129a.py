@@ -43,7 +43,7 @@ OLD_P033 = ('So if you try to process trauma while you\'re above this red line, 
 V = CARDS['W-P033']['your_version']
 (C,) = [c for c in CHECKS if c['uuid'].startswith('b645beb4')]
 assert hashlib.sha256(V.encode('utf-8')).hexdigest() == C['sha256']
-assert [(w['label'], w['confidence']) for w in C['windows']] == [('Human', 'High')]
+assert [(w[0], w[1]) for w in C['windows']] == [('Human', 'High')]
 
 KEEP_NEW = [
     {'id': 'K12', 'kind': 'choice', 'quote': 'the protein that is implicated in armoring',
