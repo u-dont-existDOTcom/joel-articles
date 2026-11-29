@@ -1,0 +1,56 @@
+{
+ "t3-sh-b196-b197": {
+  "lineage": "bad-trips Shungite, Holy Water, the baby and the ozone mistake (B196, B197), together (h85)",
+  "scope": "pair",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether B196 as one sentence with \"placebo\" reads High beside B197 as it stands, so it can go in",
+  "tells": [
+   "so it's not just placebo or the trip doing it"
+  ],
+  "human": [],
+  "diagnosis": "try 2 (82e14f5f) read AI beside B197, the baby line's reasoning AI in both wordings; as it stands, its middle sentence read AI Low 8 in the section",
+  "humanized": "B196 one sentence: the middle sentence joined in (lesson bad-trips-2026-11-28j), \"placebo\" for \"adult expectation\", \"the trip\" for \"psychedelic context\"; B197 as the guide has it"
+ },
+ "sec4-shungite": {
+  "lineage": "bad-trips Shungite, Holy Water, the whole section (B189 to B198) (h85)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether the section reads High in every window with B196 as one sentence, so it is done",
+  "tells": [
+   "It intensified the experience and became mentally alarming."
+  ],
+  "human": [],
+  "diagnosis": "sec3 (8397c965): AI Detected, its AI only in B196 (AI Low 8, AI Medium 26); B194 Human Low 42, B197 Human Low 68",
+  "humanized": "B196 as in t3 of this batch; the rest as the guide has it (B192 and B194 as they went in)",
+  "after_fix": "B196 as in TEST-t3-sh-b196-b197.txt"
+ },
+ "t4-sh-b196-b197": {
+  "lineage": "bad-trips Shungite, Holy Water, the baby and the ozone mistake (B196, B197), together (h85)",
+  "scope": "pair",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether B196 as one sentence and B197 with its last line as what to do read High together",
+  "tells": [
+   "since they seem to work on different kinds of overload"
+  ],
+  "human": [],
+  "diagnosis": "try 3 (67bdc5bb): Human Low 70 (B196 and B197's start), AI Low 6 (\"I don't recommend inhaling ozone.\"), AI High 30 (B197's last line as it stands)",
+  "humanized": "B196 as try 3; B197's last line said as what to do, the reason after, hedged (\"seem\")"
+ },
+ "sec5-shungite": {
+  "lineage": "bad-trips Shungite, Holy Water, the whole section (B189 to B198) (h85)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether the section reads High in every window with B196 as one sentence and B197's last line as what to do",
+  "tells": [
+   "It intensified the experience and became mentally alarming."
+  ],
+  "human": [],
+  "diagnosis": "sec4 (2ea8c565): Mostly Human Written; AI Low 6 and AI Low 30 in B197, Low and Medium windows elsewhere",
+  "humanized": "B196 and B197 as in t4 of this batch; the rest as the guide has it",
+  "after_fix": "B196 and B197 as in TEST-t4-sh-b196-b197.txt"
+ }
+}
