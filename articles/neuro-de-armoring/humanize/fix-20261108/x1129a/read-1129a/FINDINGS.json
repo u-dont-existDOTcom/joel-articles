@@ -1,0 +1,130 @@
+{
+ "summary": {
+  "readers_missing": [],
+  "totals": {
+   "1": {
+    "parsed": 2,
+    "total_line": 2
+   }
+  },
+  "findings": 2,
+  "by_severity": {
+   "1": 2
+  },
+  "by_kind": {
+   "unclear": 1,
+   "lost": 1
+  },
+  "same_as_original": [],
+  "owner_words": [],
+  "not_found": [],
+  "paragraphs": 3,
+  "paragraphs_hit": {
+   "1": 2,
+   "2": 0,
+   "3": 0
+  }
+ },
+ "findings": [
+  {
+   "id": "F1.1",
+   "part": 1,
+   "now": "This protocol calls the point where that happens a \"Metabolic Red Line\" for the traumatized brain, and Perry calls the state past it \"Fear\".",
+   "published": "Dr. Perry identifies a “Metabolic Red Line” for the traumatized brain: when the resting heart rate is elevated or heart-rate-variability reduced (a state of “Fear”), the brain physically shunts blood flow away from the Cortex (Logic/Reason) and down to the Brainstem (Survival).",
+   "kind": "unclear",
+   "severity": 1,
+   "why": "\"This protocol\" isn't identified anywhere in the passage, and \"Perry\" now appears bare without the \"Dr.\" that told the reader who he is, so a reader may have to guess whose term the red line is and who Perry is.",
+   "now_found": 1.0,
+   "now_blocks": [
+    1
+   ],
+   "where": [
+    "A. The Metabolic Red Line, P1"
+   ],
+   "block_hashes": [
+    "5eeb5e09319a04cb"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    1
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null,
+   "changes": [
+    {
+     "sha": "af4623c2",
+     "date": "2026-11-27",
+     "subject": "Neuro de-armoring: Part 1's intro and the Red Line's first paragraph in at Human High; the second back to its old text for a card; the Psych",
+     "dropped": [
+      "If you've tried to talk yourself out of a trigger and couldn't, that's because anatomy overrides intellect.",
+      "Perry describes a \"Metabolic Red Line\" for the traumatized brain:",
+      "once your resting heart rate goes up or your heart-rate variability drops (a state of \"Fear\"), blood flow shifts away from the Cortex, which does logic and reasoning, and down to the Brainstem, which runs survival."
+     ],
+     "added": [
+      "If you've tried to talk yourself out of a trigger and couldn't, it's because blood flow in your brain shifts away from the Cortex, which handles logic and reasoning, toward the Brainstem, the part that keeps you alive.",
+      "That happens once your heart rate climbs above its usual resting rate, or the time between its beats varies less (a smartwatch shows both), and it lasts until you calm down.",
+      "Perry describes the point where that happens as a \"Metabolic Red Line\" for the traumatized brain, and calls the state past it \"Fear\"."
+     ]
+    },
+    {
+     "sha": "9cac7cc6",
+     "date": "2026-11-06",
+     "subject": "Neuro de-armoring round P1: Part 1's opening and section A in (Human in their stretch); six paragraphs of 'Psychology is the Software' read ",
+     "dropped": [
+      "We often assume we can \"think\" our way out of a trigger, but data proves that anatomy overrides intellect.",
+      "Perry identifies a \"Metabolic Red Line\" for the traumatized brain:",
+      "when the resting heart rate is elevated or heart-rate-variability reduced (a state of \"Fear\"), the brain physically shunts blood flow away from the Cortex (Logic/Reason) and down to the Brainstem (Survival)."
+     ],
+     "added": [
+      "If you've tried to talk yourself out of a trigger and couldn't, that's because anatomy overrides intellect.",
+      "Perry describes a \"Metabolic Red Line\" for the traumatized brain:",
+      "once your resting heart rate goes up or your heart-rate variability drops (a state of \"Fear\"), blood flow shifts away from the Cortex, which does logic and reasoning, and down to the Brainstem, which runs survival."
+     ]
+    },
+    {
+     "sha": "d28441f0",
+     "date": "2026-11-02",
+     "subject": "Hypnosis guide live in his post; his Pangram history's lessons (E321, E322, O53 to O58); neuro de-armoring registered with its fidelity chec",
+     "first_seen": true,
+     "text": "We often assume we can “think” our way out of a trigger, but data proves that anatomy overrides intellect. Dr. Perry identifies a “Metabolic Red Line” for the traumatized brain: when the resting heart rate is elevated or heart-rate-variability reduced (a state of “Fear”), the brain physically shunts blood flow away from the Cortex (Logic/Reason) and down to the Brainstem (Survival)."
+    }
+   ]
+  },
+  {
+   "id": "F1.2",
+   "part": 1,
+   "now": "That's because above it, stress chemicals called catecholamines flood the Nucleus Accumbens, a reward center deep in the brain, where they build up DeltaFosB, the protein that is implicated in armoring.",
+   "published": "DeltaFosB may be the master switch, but the research isn’t settled.",
+   "kind": "lost",
+   "severity": 1,
+   "why": "NOW drops the explicit caveat that the DeltaFosB research isn't settled, so only the soft \"implicated\" remains and the mechanism reads as more certain than PUBLISHED said.",
+   "now_found": 1.0,
+   "now_blocks": [
+    2
+   ],
+   "where": [
+    "A. The Metabolic Red Line, P2"
+   ],
+   "block_hashes": [
+    "4c16ffca82d4451b"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    3
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null,
+   "changes": [
+    {
+     "sha": "0670fb2f",
+     "date": "2026-11-29",
+     "subject": "Neuro de-armoring: his W-P033 version in; 78 a; 77 and question 79 waiting on checks; lessons neuro-2026-11-29a to c, checked before main; w",
+     "first_seen": true,
+     "text": "If you try to process trauma while you're above this red line, you're adding to the armor instead of taking it off. Above the line, your functional IQ drops a lot. That's because stress chemicals called catecholamines flood the Nucleus Accumbens, a reward center deep in the brain, where they build up DeltaFosB, the protein that is implicated in armoring. Only work on your trauma while you're under that line (what trauma therapists call your \"window of tolerance\")."
+    }
+   ]
+  }
+ ]
+}

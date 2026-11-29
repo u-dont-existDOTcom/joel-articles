@@ -10,10 +10,9 @@ Its rewrite ([OUT.md](OUT.md)):
 > DeltaFosB as a protein that may be the armor itself. So only work on your trauma while you're under that line (what
 > trauma therapists call your "window of tolerance").
 
-**Its Pangram check waits** (2026-11-29): the API's first key is out of credits, the session's check refused the second
-key's file, and the desktop app's browser pane is signed out of Pangram; it goes in the next check batch.
+**Its check** (#353, 2026-11-29 15:27 UTC, once he had signed in to the browser pane): [Human Written, one window, High, 92 words](https://www.pangram.com/history/1845f4e1-bd75-428b-a2b6-345ee0fb4511), where my version had read High, Low 47, High: 1 of 1.
 
-Read against his version before the check, what the lessons didn't carry:
+Read against his version, what the lessons didn't carry (for the reader, since Pangram read it High):
 - The IQ sentence stands alone ("Above the line your functional IQ drops a lot."), with no tie before or after it: the
   writer gave the "because" to the armor claim, which is the relation the sources support (question 79), and left the
   IQ drop with none.
@@ -21,3 +20,5 @@ Read against his version before the check, what the lessons didn't carry:
   itself."), where his says the claim plainly in the sentence that makes it ("the protein that is implicated in
   armoring"). The first brief's lesson 1 still told it where a hedge sits; the corrected lesson (after the rules check)
   says to judge by meaning.
+
+Neither becomes a new lesson: the corrected lesson a judges a caveat by meaning, not where it sits, and the draft gave the IQ drop no relation to say (lesson c asks for the relation the text supports, and his answer to 79 supplied the cause). The blind test ran with the first wording of the lessons; the rules check corrected them afterwards.

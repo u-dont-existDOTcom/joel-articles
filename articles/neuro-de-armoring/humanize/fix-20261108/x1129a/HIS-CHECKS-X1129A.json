@@ -19,6 +19,49 @@
     }
    ],
    "at": "2026-11-29T13:13:27Z"
+  },
+  {
+   "uuid": "39f96bb2-1f02-4c1b-b09c-0272016c1dec",
+   "link": "https://www.pangram.com/history/39f96bb2-1f02-4c1b-b09c-0272016c1dec",
+   "card": "W-P033",
+   "unlinked": true,
+   "what": "his first check: my version on the card, unchanged",
+   "headline": "Human Written",
+   "windows": [
+    {
+     "label": "Human",
+     "confidence": "High",
+     "words": 24
+    },
+    {
+     "label": "Human",
+     "confidence": "Low",
+     "words": 47
+    },
+    {
+     "label": "Human",
+     "confidence": "High",
+     "words": 19
+    }
+   ],
+   "at": "2026-11-29T12:58:39Z"
+  },
+  {
+   "uuid": "bf93ee24-8859-4a01-9318-af85b2d1161d",
+   "link": "https://www.pangram.com/history/bf93ee24-8859-4a01-9318-af85b2d1161d",
+   "card": "W-P033",
+   "unlinked": true,
+   "what": "his second check: all three changes at once (the caveat, the split, \"That's because\"), with \"it's like adding to the armor\" for \"you're adding to the armor\"",
+   "headline": "Human Written",
+   "windows": [
+    {
+     "label": "Human",
+     "confidence": "High",
+     "words": 83
+    }
+   ],
+   "at": "2026-11-29T13:11:46Z"
   }
- ]
+ ],
+ "note": "read again at 15:2x UTC with the pane signed in: his history from 2026-11-28 18:00 UTC holds two more checks of this paragraph, unlinked; the three changes went in together in one step, so no check shows which of them moved the Low window"
 }

@@ -1,7 +1,7 @@
 # Neuro de-armoring: what I need from Joel
 
-Last updated 2026-11-29, after your message of 2026-11-29 13:18 UTC (card W-P033, "77 it's gemini's term", "78 a").
-**Open questions: 1** (79). **For you to do**: sign in to Pangram in the desktop app's browser pane, so the checks can run.
+Last updated 2026-11-29, after your message of 2026-11-29 15:23 UTC ("79 ok ...", "i logged in").
+**Open questions: 1** (80). **For you to do**: nothing else.
 
 Colours: 🟣 a question for you; 🟠 something for you to do; 🔵 next or in progress; 🟢 done or decided.
 
@@ -10,26 +10,43 @@ can read and update it. Every file it points to is a link.
 
 ## Open questions
 
-**🟣 79. Does "That's because" give the IQ drop the right cause?** Your version, in the article now as you checked it,
-says "Above the line, your functional IQ drops a lot. That's because stress chemicals called catecholamines flood the
-Nucleus Accumbens, a reward center deep in the brain, where they build up DeltaFosB, the protein that is implicated in
-armoring." The sources I checked give the IQ drop another cause: the same chemicals acting in the prefrontal cortex,
-the thinking part, take it offline within minutes ([Arnsten 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2907136/)),
-which is what the paragraph before says too (blood flow leaves the Cortex). DeltaFosB builds up in the Nucleus
-Accumbens over repeated stress ([Perrotti et al. 2004](https://pmc.ncbi.nlm.nih.gov/articles/PMC6730117/)), so it
-explains why working above the line adds armor, not why your IQ drops right then. A fresh writer given only my
-lessons from your comment tied the "because" to the armor too, without knowing about this question.
+**🟣 80. Is the Gibson paragraph your own writing?** ("Why does the brain build this armor? ..." in "Psychology is the
+Software"). It reads like you ("It really is true what they say"), and only you know. It read High as it stands, but
+three fresh readers found sense problems: "The modern large society ... is vastly insufficient" says the society is too
+few, not the one or two carers; the proverb stands alone; and nothing says what the quote marks on "enriched" mock. My
+version, [one window, High](https://www.pangram.com/history/46029e72-4835-423b-91a5-d49855a4ff58):
+"Why does the brain build this armor? According to psychologist Lindsay Gibson, Adult children of emotionally immature parents survive by building a "Role-Self"--a defensive personality designed to please others and manage the parent's emotions. But we can't just blame our immature parents for this Role-Self, since it really is true what they say: "It takes a village to raise a child." One or two people caring for each child, as is common in modern society, is far too few. As Bruce Perry explains, our brains evolved in hunter-gatherer bands with 4 developmentally mature adults to each child. Today, for all our "enriched" environments, it's 1 immature adult to 4 children."
 
-- a) Tie the "because" to the armor, your sentences otherwise kept (my pick; checked before it goes in): "If you try to process trauma while you're above this red line, you're adding to the armor instead of taking it off. That's because above it, stress chemicals called catecholamines flood the Nucleus Accumbens, a reward center deep in the brain, where they build up DeltaFosB, the protein that is implicated in armoring. Your functional IQ drops a lot above the line too, so only work on your trauma while you're under it (what trauma therapists call your "window of tolerance")."
-- b) Keep yours as it is.
+- a) It isn't mine (or change it anyway): use your version (my pick if it isn't yours).
+- b) It's mine: keep it as it is.
 - c) Something else (say what).
 
 ## For you to do
 
-- 🟠 **Sign in to Pangram in the desktop app's browser pane.** Your first API key is out of credits, this session's
-  check refused to open your second key's file, and the pane has been signed out of Pangram (I can't type passwords).
-  In the Claude desktop app, press Ctrl+Shift+B to show the pane; it's on Pangram's login page. Until then my checks
-  wait: question 77's sentence, option a of 79, the blind test and the Gibson paragraph.
+Nothing else this turn.
+
+## Your message of 2026-11-29 15:23 UTC ("79 ok ...", "i logged in"), and what I did
+
+- 🟢 **Thanks for signing in**: the checks ran in the web app, on your account.
+- 🟢 **79 is in, with the prefrontal cortex and your point about the armor**
+  ([what went in](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/neuro-de-armoring/humanize/fix-20261108/x1129a/APPLIED-X1129A.json)):
+  the second paragraph now says "That's because above it, stress chemicals ... build up DeltaFosB, the protein that is
+  implicated in armoring. Your functional IQ drops a lot above the line too, since the same chemicals weaken your
+  prefrontal cortex, the front part of the Cortex that does your reasoning (Arnsten, 2009)." ([one window, High](https://www.pangram.com/history/37bdbd6a-f057-4b88-b87f-97549ff194af)),
+  and a new paragraph after it says the rest of your answer: "Even under the line, the armor itself lowers your IQ, since
+  thinking critically takes flexibility and armor makes you rigid. You could still function very well in a role that
+  works with rigid thinking, like a police officer, a soldier or a bureaucrat, maybe even better than without the armor.
+  But if the armor helps you perform that role, the role keeps reinforcing the armor."
+  ([one window, High](https://www.pangram.com/history/3e887ba7-30e1-4308-8a23-27b7f98b1bc7)).
+- 🟢 **77 is in**: "This protocol calls the point where that happens a "Metabolic Red Line" for the traumatized brain, and
+  Perry calls the state past it "Fear"." ([one window, High](https://www.pangram.com/history/05a5bc3c-3064-43f5-b696-fd3a53bf72c3);
+  a shorter close [left the heart-rate sentence Medium](https://www.pangram.com/history/0c71c4ed-f930-452a-b478-d33fd6153c29)).
+- 🟢 **The whole Red Line section**: [Human Written, one window, High, 267 words](https://www.pangram.com/history/6cfc3692-09f3-4a9c-9e00-99f429409522).
+  A fresh reader read it beside your post: two small snags, no stumble (one is your "implicated", which stays).
+- 🟢 **The blind test of the lessons from your W-P033 comment**: a fresh writer's rewrite of my version, from the lessons
+  alone, read [one window, High](https://www.pangram.com/history/1845f4e1-bd75-428b-a2b6-345ee0fb4511), where mine had a Low window.
+- 🟢 **Your two unlinked checks of W-P033 are recorded too** (your first look at my version, and a step with "it's like
+  adding"): all three of your changes went in in one step, so nothing shows which one moved the Low window.
 
 ## Your message of 2026-11-29 13:18 UTC (card W-P033, 77 and 78), and what I did
 
@@ -37,16 +54,14 @@ lessons from your comment tied the "because" to the armor too, without knowing a
   [what went in](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/neuro-de-armoring/humanize/fix-20261108/x1129a/APPLIED-X1129A.json)).
   "the protein that is implicated in armoring" is on the keep-as-is list (K12), so no pass adds the caveat back.
 - 🟢 **78 a: the red line's condition stays as it went in.**
-- 🔵 **77: the term is the protocol's now, not Perry's.** The first paragraph will end "This protocol calls that point
-  the "Metabolic Red Line", and Perry calls the state past it "Fear"." It goes in once it reads High; I kept Gemini's
-  term because the heading and a link in the heat section use it.
+- 🟢 **77: the term is the protocol's now, not Perry's** (in now: see your 15:23 UTC message above). I kept Gemini's term because the
+  heading and a link in the heat section use it.
 - 🟢 **Lessons from your comment** ([the lessons](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/docs/lessons/2026-11-29-1313-neuro.md)):
   no caveat tacked on about unsettled research, the claim said plainly at the strength it holds; a sentence too long to
   follow broken where a claim ends; where one idea explains the next, say so. **A fresh reader checked them before they
   went to main** and flagged five places where I'd gone past what you said (a test of where a hedge sits, a split at
   every claim, a source check on every connective); all five are fixed.
-- 🔵 **The blind test** of those lessons: a fresh writer rewrote my version from the lessons alone. Its Pangram check
-  waits for the sign-in.
+- 🟢 **The blind test** of those lessons: read High once you'd signed in (above).
 
 ## Your message of 2026-11-27 22:59 UTC (your versions on the two cards), and what I did
 

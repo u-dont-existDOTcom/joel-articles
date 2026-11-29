@@ -1,0 +1,41 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "articles/neuro-de-armoring/humanize/fix-20261108/x1129a/read-1129a/../read-1129a-REWRITE.md",
+ "coverage": [
+  "2b6f875bc0ac665c",
+  "4c16ffca82d4451b",
+  "5eeb5e09319a04cb"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "5eeb5e09319a04cb"
+   ],
+   "now": "This protocol calls the point where that happens a \"Metabolic Red Line\" for the traumatized brain, and Perry calls the state past it \"Fear\".",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.2",
+   "severity": 1,
+   "kind": "lost",
+   "block_hashes": [
+    "4c16ffca82d4451b"
+   ],
+   "now": "That's because above it, stress chemicals called catecholamines flood the Nucleus Accumbens, a reward center deep in the brain, where they build up DeltaFosB, the protein that is implicated in armoring.",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "kept",
+   "severity 1: in the article, \"this protocol\" is the article's own protocol and Bruce Perry is introduced in the Psychology section before Part 1 (\"Bruce Perry compares treating trauma to building a house\"); \"Perry\" alone is how the section names him since his 71"
+  ],
+  "F1.2": [
+   "his",
+   "\"the protein that is implicated in armoring\" is his own wording on card W-P033 (\"the ai hedging is annoying, you don't need to do it like that\"), on the keep-as-is list as K12"
+  ]
+ }
+}

@@ -15,6 +15,34 @@
    "his_checks": "x1129a/HIS-CHECKS-X1129A.json",
    "before_sha256": "8a930251aaad3ff4edb74d3c3037a32f18018adf59e9366f24aa4e7e5446e929",
    "after_sha256": "4f60fac9ebb80daf728f93f83021ebd78399c946161628bc554ab82fbf152f08"
+  },
+  {
+   "applied": [
+    {
+     "key": "P032",
+     "whose": "mine, for his answer to question 77",
+     "check": "https://www.pangram.com/history/05a5bc3c-3064-43f5-b696-fd3a53bf72c3 (#354, one window High)",
+     "old": "If you've tried to talk yourself out of a trigger and couldn't, it's because blood flow in your brain shifts away from the Cortex, which handles logic and reasoning, toward the Brainstem, the part that keeps you alive. That happens once your heart rate climbs above its usual resting rate, or the time between its beats varies less (a smartwatch shows both), and it lasts until you calm down. Perry describes the point where that happens as a \"Metabolic Red Line\" for the traumatized brain, and calls the state past it \"Fear\".",
+     "new": "If you've tried to talk yourself out of a trigger and couldn't, it's because blood flow in your brain shifts away from the Cortex, which handles logic and reasoning, toward the Brainstem, the part that keeps you alive. That happens once your heart rate climbs above its usual resting rate, or the time between its beats varies less (a smartwatch shows both), and it lasts until you calm down. This protocol calls the point where that happens a \"Metabolic Red Line\" for the traumatized brain, and Perry calls the state past it \"Fear\"."
+    },
+    {
+     "key": "P033",
+     "whose": "his W-P033 version, changed for his answer to question 79",
+     "check": "https://www.pangram.com/history/37bdbd6a-f057-4b88-b87f-97549ff194af (#351, one window High)",
+     "old": "If you try to process trauma while you're above this red line, you're adding to the armor instead of taking it off. Above the line, your functional IQ drops a lot. That's because stress chemicals called catecholamines flood the Nucleus Accumbens, a reward center deep in the brain, where they build up DeltaFosB, the protein that is implicated in armoring. Only work on your trauma while you're under that line (what trauma therapists call your \"window of tolerance\").",
+     "new": "If you try to process trauma while you're above this red line, you're adding to the armor instead of taking it off. That's because above it, stress chemicals called catecholamines flood the Nucleus Accumbens, a reward center deep in the brain, where they build up DeltaFosB, the protein that is implicated in armoring. Your functional IQ drops a lot above the line too, since the same chemicals weaken your prefrontal cortex, the front part of the Cortex that does your reasoning ([Arnsten, 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2907136/)). So only work on your trauma while you're under that line (what trauma therapists call your \"window of tolerance\")."
+    },
+    {
+     "key": "P033B",
+     "whose": "mine, his points of 15:23 UTC fitted to the article",
+     "check": "https://www.pangram.com/history/3e887ba7-30e1-4308-8a23-27b7f98b1bc7 (#352, one window High)",
+     "old": "",
+     "new": "Even under the line, the armor itself lowers your IQ, since thinking critically takes flexibility and armor makes you rigid. You could still function very well in a role that works with rigid thinking, like a police officer, a soldier or a bureaucrat, maybe even better than without the armor. But if the armor helps you perform that role, the role keeps reinforcing the armor."
+    }
+   ],
+   "section_check": "https://www.pangram.com/history/6cfc3692-09f3-4a9c-9e00-99f429409522 (#355, Human Written, one window High, 267 words)",
+   "before_sha256": "4f60fac9ebb80daf728f93f83021ebd78399c946161628bc554ab82fbf152f08",
+   "after_sha256": "2e019241888152275e923adb81ac3d94cf73520249ea1831e211fd8f7175cd85"
   }
  ]
 }
