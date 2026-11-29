@@ -1,7 +1,7 @@
 # Neuro de-armoring: what I need from Joel
 
-Last updated 2026-11-27, after your message of 2026-11-27 23:43 UTC ("push from laptop").
-**Open questions: 2** (77, 78). **For you to do**: one card on [the cards page](https://claude.ai/artifact/9nENpt9AEJCB43a9Wy5jqn), the Red Line's second paragraph.
+Last updated 2026-11-29, after your message of 2026-11-29 13:18 UTC (card W-P033, "77 it's gemini's term", "78 a").
+**Open questions: 1** (79). **For you to do**: sign in to Pangram in the desktop app's browser pane, so the checks can run.
 
 Colours: 🟣 a question for you; 🟠 something for you to do; 🔵 next or in progress; 🟢 done or decided.
 
@@ -10,35 +10,43 @@ can read and update it. Every file it points to is a link.
 
 ## Open questions
 
-**🟣 77. Is "Metabolic Red Line" Perry's own term?** Your post says "Dr. Perry identifies a "Metabolic Red Line" for the
-traumatized brain", and the Red Line's first paragraph keeps that ("Perry describes the point where that happens as a
-"Metabolic Red Line" for the traumatized brain, and calls the state past it "Fear""). One search found no use of the
-term by Perry: his own name for the idea is state-dependent functioning, where the brain shifts from the cortex toward
-the brainstem as you go from calm to alarm, fear and terror. One search isn't proof he never said it.
+**🟣 79. Does "That's because" give the IQ drop the right cause?** Your version, in the article now as you checked it,
+says "Above the line, your functional IQ drops a lot. That's because stress chemicals called catecholamines flood the
+Nucleus Accumbens, a reward center deep in the brain, where they build up DeltaFosB, the protein that is implicated in
+armoring." The sources I checked give the IQ drop another cause: the same chemicals acting in the prefrontal cortex,
+the thinking part, take it offline within minutes ([Arnsten 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2907136/)),
+which is what the paragraph before says too (blood flow leaves the Cortex). DeltaFosB builds up in the Nucleus
+Accumbens over repeated stress ([Perrotti et al. 2004](https://pmc.ncbi.nlm.nih.gov/articles/PMC6730117/)), so it
+explains why working above the line adds armor, not why your IQ drops right then. A fresh writer given only my
+lessons from your comment tied the "because" to the armor too, without knowing about this question.
 
-- a) Keep it as it is.
-- b) Make it the protocol's name for his idea: "This protocol calls that point the "Metabolic Red Line"; Perry calls the
-  state past it "Fear"." (my pick, unless you know where he says it)
-- c) Something else (say what).
-
-**🟣 78. The red line's condition in that paragraph.** It went in as "That happens once your heart rate climbs above its
-usual resting rate, or the time between its beats varies less (a smartwatch shows both), and it lasts until you calm down"
-([one window, High](https://www.pangram.com/history/ef537748-af2f-4cc0-92ee-80d4cb5bd35a)). A fresh reader beside your
-post says that reads as any rise, exercise included, where your post means a raised rate at rest ("when the resting
-heart rate is elevated"). It mirrors your 62a test ("back down to your usual resting rate, and under 90 BPM"). My
-clearer "stays above its usual resting rate even while you sit still, or the time between beats varies less than
-usual" read [AI Low over that sentence](https://www.pangram.com/history/7b799d18-507a-4e06-b96d-2d2e5f16f56e).
-
-- a) Keep it as it went in (my pick: it says what your own test says).
-- b) Say it the way the post does: "once your resting heart rate is higher than usual, or the time between beats varies
-  less than usual" (checked before it goes in, after the tell panel).
+- a) Tie the "because" to the armor, your sentences otherwise kept (my pick; checked before it goes in): "If you try to process trauma while you're above this red line, you're adding to the armor instead of taking it off. That's because above it, stress chemicals called catecholamines flood the Nucleus Accumbens, a reward center deep in the brain, where they build up DeltaFosB, the protein that is implicated in armoring. Your functional IQ drops a lot above the line too, so only work on your trauma while you're under it (what trauma therapists call your "window of tolerance")."
+- b) Keep yours as it is.
 - c) Something else (say what).
 
 ## For you to do
 
-- 🟠 **One card on [the cards page](https://claude.ai/artifact/9nENpt9AEJCB43a9Wy5jqn)**, the Red Line's second paragraph: my try that read High in one
-  window changed what it says (that DeltaFosB is the armor), and the one that keeps it reads High, Low over the DeltaFosB
-  sentence, High. Revise with your version, use my best anyway, or Reject.
+- 🟠 **Sign in to Pangram in the desktop app's browser pane.** Your first API key is out of credits, this session's
+  check refused to open your second key's file, and the pane has been signed out of Pangram (I can't type passwords).
+  In the Claude desktop app, press Ctrl+Shift+B to show the pane; it's on Pangram's login page. Until then my checks
+  wait: question 77's sentence, option a of 79, the blind test and the Gibson paragraph.
+
+## Your message of 2026-11-29 13:18 UTC (card W-P033, 77 and 78), and what I did
+
+- 🟢 **Your W-P033 version is in, exactly as you checked it** ([your check: one window, High](https://www.pangram.com/history/b645beb4-fe04-4b8f-8959-2fcd9eb92007),
+  [what went in](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/neuro-de-armoring/humanize/fix-20261108/x1129a/APPLIED-X1129A.json)).
+  "the protein that is implicated in armoring" is on the keep-as-is list (K12), so no pass adds the caveat back.
+- 🟢 **78 a: the red line's condition stays as it went in.**
+- 🔵 **77: the term is the protocol's now, not Perry's.** The first paragraph will end "This protocol calls that point
+  the "Metabolic Red Line", and Perry calls the state past it "Fear"." It goes in once it reads High; I kept Gemini's
+  term because the heading and a link in the heat section use it.
+- 🟢 **Lessons from your comment** ([the lessons](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/docs/lessons/2026-11-29-1313-neuro.md)):
+  no caveat tacked on about unsettled research, the claim said plainly at the strength it holds; a sentence too long to
+  follow broken where a claim ends; where one idea explains the next, say so. **A fresh reader checked them before they
+  went to main** and flagged five places where I'd gone past what you said (a test of where a hedge sits, a split at
+  every claim, a source check on every connective); all five are fixed.
+- 🔵 **The blind test** of those lessons: a fresh writer rewrote my version from the lessons alone. Its Pangram check
+  waits for the sign-in.
 
 ## Your message of 2026-11-27 22:59 UTC (your versions on the two cards), and what I did
 

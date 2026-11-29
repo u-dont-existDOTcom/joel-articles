@@ -1,0 +1,20 @@
+{
+ "about": "his answer on card W-P033 (2026-11-29 13:13 UTC), applied by apply_his_x1129a.py",
+ "runs": [
+  {
+   "applied": [
+    {
+     "key": "W-P033",
+     "whose": "his version on the card, as he checked it",
+     "check": "his check: https://www.pangram.com/history/b645beb4-fe04-4b8f-8959-2fcd9eb92007 (Human Written, one window, High, 82 words)",
+     "old": "So if you try to process trauma while you're above this red line, you're adding to the armor instead of taking it off. That's why many trauma therapies emphasize staying within a manageable \"window of tolerance\" rather than overwhelming activation. In that state your functional IQ drops a lot, and the Nucleus Accumbens gets flooded with the catecholamines that transcribe new DeltaFosB proteins, the \"armor\" itself (DeltaFosB may be the master switch, but the research isn't settled).",
+     "new": "If you try to process trauma while you're above this red line, you're adding to the armor instead of taking it off. Above the line, your functional IQ drops a lot. That's because stress chemicals called catecholamines flood the Nucleus Accumbens, a reward center deep in the brain, where they build up DeltaFosB, the protein that is implicated in armoring. Only work on your trauma while you're under that line (what trauma therapists call your \"window of tolerance\")."
+    }
+   ],
+   "answers": "x1129a/ANSWERS-X1127C-20261129-1313.json",
+   "his_checks": "x1129a/HIS-CHECKS-X1129A.json",
+   "before_sha256": "8a930251aaad3ff4edb74d3c3037a32f18018adf59e9366f24aa4e7e5446e929",
+   "after_sha256": "4f60fac9ebb80daf728f93f83021ebd78399c946161628bc554ab82fbf152f08"
+  }
+ ]
+}

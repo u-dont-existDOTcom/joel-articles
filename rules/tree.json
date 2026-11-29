@@ -1,5 +1,5 @@
 {
- "built": "2026-11-29 13:05 UTC",
+ "built": "2026-11-29 13:34 UTC",
  "source_sha256": "30e80001c69d01000e76bb9c4cc69b14a6db79fff1d401b98853be03b3803dc8",
  "stages": [
   {
@@ -1964,6 +1964,26 @@
        "links": [],
        "status": "active",
        "anchor": "r-way-35--advice-that-goes-both-ways-said-one-way"
+      },
+      {
+       "id": "R-way-36",
+       "title": "A caveat tacked on about unsettled research",
+       "fields": {
+        "Rule": "A model's caveat about what isn't settled, added to a claim it has just made (\"..., though research hasn't settled whether it is\"), where he says the claim plainly at the strength it holds: my \"DeltaFosB, the protein this protocol treats as the armor itself, though research hasn't settled whether it is\" became his \"DeltaFosB, the protein that is implicated in armoring\" (2026-11-29: \"the ai hedging is annoying, you don't need to do it like that\"; lesson neuro-2026-11-29a). His whole version, with this and two other changes (ways 1 and 12), read one window, High; no change was checked alone.",
+        "Why": "From his fixes: the read against his fixes, way 36, with his words and examples there.",
+        "Checked by": "judgment: a fresh reader with the read against his fixes marks it before a check",
+        "Stages": "sense, humanize",
+        "Replaces": "tools/humanization/his_fixes_brief.md, way 36",
+        "Status": "active",
+        "Record": "way 36 of the read against his fixes (the full text, his words and examples: https://github.com/u-dont-existDOTcom/joel-articles/blob/main/tools/humanization/his_fixes_brief.md)"
+       },
+       "stages": [
+        "sense",
+        "humanize"
+       ],
+       "links": [],
+       "status": "active",
+       "anchor": "r-way-36--a-caveat-tacked-on-about-unsettled-research"
       },
       {
        "id": "R-read-against-his-fixes",
@@ -4455,7 +4475,7 @@
   }
  ],
  "counts": {
-  "B1": 77,
+  "B1": 78,
   "B2": 13,
   "B3": 26,
   "B4": 14,

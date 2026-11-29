@@ -18,6 +18,32 @@ From an account with Desktop Commander connected to the laptop: "Continue my neu
 
 ## START HERE
 
+- **2026-11-29, after his cards-page export of 13:13 UTC (card W-P033 revised with his own version) and his "77 it's
+  gemini's term, if you have a better one you can use it / 78 a" of 13:18 UTC: his version in as he checked it; 78 a
+  recorded; lessons neuro-2026-11-29a to c, checked before main; question 79; Pangram blocked, so 77's sentence, 79's
+  option a, the blind test and the Gibson draft wait for checks.** HUMANIZED-SO-FAR.md is 4f60fac9. **Main merged first**
+  (8c212bdd): the rule tree (`rules/TREE.md`) is now the first rule file; lessons go into it the turn they're made (the
+  ways in `tools/humanization/his_fixes_brief.md` are included in branch 1.8, so way 36 and the examples under ways 1 and
+  12 are in it; `python3 rules/build_tree.py`, 0 problems). **His answer** (`fix-20261108/x1129a/`): the export, his check
+  read back from his link (`HIS-CHECKS-X1129A.json`: b645beb4, one window High, 82 words; his history list can't be read
+  while the pane is signed out), `apply_his_x1129a.py` (K12 for "the protein that is implicated in armoring"; an
+  owner_changes entry). **77**: the first paragraph's close becomes "This protocol calls that point the "Metabolic Red
+  Line", and Perry calls the state past it "Fear"." (`TEXTS-X1129A.json` p032_new), kept Gemini's term since the heading,
+  the heat section's label and its link (`.../a-the-metabolic-red-line`) use it; prediction #347 waits for its check,
+  then it goes in through the apply gate. **79** (`humanize/OWNER-QUESTIONS.md`): his "That's because" gives the IQ drop
+  the DeltaFosB build-up as its cause, where Arnsten 2009 gives catecholamines in the prefrontal cortex and Perrotti 2004
+  ties the build-up to repeated stress; option a (p033_optb) ties the "because" to the armor claim, prediction #349
+  waits; #348 is the Red Line section with his P033 (a second section try, sec-redline-optb, can only be predicted after
+  #348's result). **Lessons** `docs/lessons/2026-11-29-1313-neuro.md`, the rules check (`x1129a/rules-check/`, five flags,
+  all taken), the blind test (`x1129a/replay/`, rewrite in OUT.md, check waiting). **Pangram this turn**: API key 1 is out
+  of credits (HTTP 402); the session's check refused `--key-file` for his second key (don't retry it from this session;
+  he can add a `--key-files-from` list on his laptop, or the GUI route works once he signs in); the built-in browser pane
+  is signed out of Pangram, left on its login page, and he was asked to sign in there. **Next**: if he signed in, run
+  #347, #348, #349 and the replay in the GUI (`tools/humanization/pangram_page_helpers.js`), record them
+  (`pangram_ledger.py results`), put 77's sentence in if High; then the Gibson paragraph: its sense draft is
+  `TEXTS-X1129A.json` sw18_draft (from the three reads in `x1127c/v1/*/sw18`), but first settle whose words the
+  paragraph is (it reads like his: "It really is true what they say"); if his, the draft goes to him on a card; then the
+  Psychology section's recheck, then Part 1's B from LEFT.md.
 - **2026-11-27, after his cards-page export of 22:59 UTC (both cards revised with his own versions; "make sure you can
   load UDA and the repo rules") and his "push from laptop" of 23:43 UTC: his versions in as he checked them; lessons
   neuro-2026-11-27s to x, tested blind (2 of 2 at Human High); Part 1's intro and the Red Line's first paragraph in at
