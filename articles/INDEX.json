@@ -10047,7 +10047,7 @@
         },
         {
           "path": "articles/somatic-therapies/experiments/additions-20261126/RESULTS.md",
-          "sha256": "bab4ffc8120362799d33f9dbb63900dff8b17ffa3819181766acc14ea615a90b",
+          "sha256": "2c1c8559479c92dc516f827000ab92d324dcd4de364435391fb7dacc38114bfc",
           "role": "detector_experiment_result"
         },
         {
@@ -78438,7 +78438,7 @@
         },
         {
           "path": "articles/inner-signal/LIVE-SECTIONS.json",
-          "sha256": "8707dfa21a5a91fc733dd905d183b60f1df7c536e02b03c3f1733fe940873656",
+          "sha256": "b7f420bd048fd78f16fc89426ac6b92b372bb446a1a064fd4dab658808883856",
           "role": "humanization_working_record"
         },
         {
@@ -78713,7 +78713,7 @@
         },
         {
           "path": "articles/inner-signal/experiments/carry-c1128/RESULTS.md",
-          "sha256": "105f6687334b38b0f3a716eaa76ecc9b569bbf8e6cfba56fbc3bc8646e6c4b65",
+          "sha256": "d6f167c6aea94237e497530887a300bdaea448492e86c1733c57200448a3370b",
           "role": "detector_experiment_result"
         },
         {
@@ -78728,7 +78728,7 @@
         },
         {
           "path": "articles/inner-signal/experiments/carry-c1128/live_md.py",
-          "sha256": "677adc2c99266b6ce0f39f5c9edbbec1e43a9414fd31d1f9cb1f8412d5b9bd47",
+          "sha256": "04cc17bc42c7a35b929c1e9dc5a558735b3f2c89b9360be7d3d5dbad45ce5b1e",
           "role": "humanization_working_record"
         },
         {
@@ -78943,7 +78943,7 @@
         },
         {
           "path": "articles/inner-signal/experiments/carry-c1128/apply/README.md",
-          "sha256": "75f1f20b29f4531749e8ce0918418e8c3962db8af7e91a5e62a47141b4d7d8fb",
+          "sha256": "efee4d4e8decaf592b9f59788c7dff8ef03f03d01c3251d8551b6c5cc151b59a",
           "role": "humanization_working_record"
         },
         {
@@ -79274,6 +79274,26 @@
         {
           "path": "articles/inner-signal/experiments/carry-c1128/texts/v9/SH3.txt",
           "sha256": "b653d4fe9f8a9a2e0dcddd74dadefff5bcb6f82a028e3d54310b4b709d605bbf",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/inner-signal/experiments/carry-c1128/LIVE-HYPNOSIS-20261129.md",
+          "sha256": "be95720104ce77adcada30f9a223e10864ba9fc3becb49b1b6ca534bac1cc675",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/inner-signal/experiments/carry-c1128/LIVE-HYPNOSIS-POST-20261129.json",
+          "sha256": "6f34e3c3f96ff6dabdb8dcf7296776a1a1145d6d21f05819e4b66193f05a4253",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/inner-signal/experiments/carry-c1128/answers/ANSWERS-HYPNOSIS-CARRY-20261129-0259.json",
+          "sha256": "5b6451bee90dd64bb94c4569ad4c6759bae7bea33b21f20091b4e61d6c501235",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/inner-signal/experiments/carry-c1128/apply/PLAN-SH23.json",
+          "sha256": "e372b675e77beb8055a83fc9f529429dabc98c836807c87ec633bb8fa8fdf106",
           "role": "humanization_working_record"
         }
       ]
