@@ -4,9 +4,9 @@ Run by `build.py` and `run.py` (turn 79, 2026-11-28); each text predicted blind 
 he replaced) or as his writing (his versions) before its check, all through the API on his laptop. Rebuilt by
 `analyze.py` from this folder's ledger as results come in.
 
-**Pairs with both checks back: 101 of 109.** Of the versions he replaced, **24 read Human High in every window** (slop that passed, if his edit was for his points); his versions read Human High in every window in 66.
+**Pairs with both checks back: 109 of 109.** Of the versions he replaced, **27 read Human High in every window** (slop that passed, if his edit was for his points); his versions read Human High in every window in 72.
 
-The blind readers called 81 of 102 of the versions he replaced right (AI or Human, the headline).
+The blind readers called 85 of 109 of the versions he replaced right (AI or Human, the headline).
 
 | Pair | The version he replaced | His version |
 |---|---|---|
@@ -99,6 +99,12 @@ The blind readers called 81 of 102 of the versions he replaced right (AI or Huma
 | intentional--w-2 | **High, every window:** [Human High 91](https://www.pangram.com/history/e23c1081-87e4-4ee0-85ea-1cc4a4be906c) | [Human High 110](https://www.pangram.com/history/ba38a840-fdd9-47bb-ade3-f4a89e0c87a1) |
 | intentional--w-5 | [Human Medium 17, Human Low 48](https://www.pangram.com/history/aa0c252d-aed8-4489-9b24-0f2c6f680773) | below High: [Human High 73, Human Medium 8](https://www.pangram.com/history/8a59aad7-18b1-423f-b52d-dff334a0011a) |
 | neuro-de-arm-atp-2 | **High, every window:** [Human High 114](https://www.pangram.com/history/c66fbdf4-b2b7-4bef-a2fd-8d6000508d5d) | [Human High 115](https://www.pangram.com/history/85f2da44-490b-4d18-8b66-be0ee69e5372) |
+| neuro-de-arm-dfb-1 | [Human Low 31](https://www.pangram.com/history/fdb9a184-22c8-4ad3-8981-77addfda9087) | [Human High 60](https://www.pangram.com/history/795f7f77-4591-4f54-b59d-96e727b9f354) |
+| neuro-de-arm-dfb-2 | **High, every window:** [Human High 64](https://www.pangram.com/history/869deeca-ab7d-4434-b083-e3035a1851bc) | below High: [AI Medium 35](https://www.pangram.com/history/a33f549b-bda0-4b0e-9b53-96ddd7a052d2) |
+| neuro-de-arm-sc-47 | **High, every window:** [Human High 80](https://www.pangram.com/history/bd807121-12a2-4e96-b926-37b825b3354f) | [Human High 72](https://www.pangram.com/history/bd93676a-92b6-49c2-8137-fc821611d825) |
+| neuro-de-arm-sc-48 | [Human Low 8, Human Low 4, Human Low 45, AI Low 10](https://www.pangram.com/history/2526f06c-a17b-4d5d-9eaf-574b164781c0) | below High: [Human High 90, Human Medium 10](https://www.pangram.com/history/028bf162-76ca-43e4-b0ce-efbde18635f4) |
+| neuro-de-arm-sc-50 | [AI Medium 19, AI Low 7, AI Medium 35, AI Low 10](https://www.pangram.com/history/b2f4fa2c-ce88-4b74-a5c6-684097e992c6) | [Human High 335](https://www.pangram.com/history/5ca1e04c-26f7-4eb9-b0ca-a7b5148de887) |
+| neuro-de-arm-t-38 | [AI High 188](https://www.pangram.com/history/dd5995cc-fb7c-4f01-8ccb-5e0e1cad2d30) | [Human High 55](https://www.pangram.com/history/92dee4b5-e636-4e83-b84a-d92f20d67841) |
 | neuro-de-arm-x-15 | [AI High 54](https://www.pangram.com/history/0d2a4be7-5741-415e-9b78-de673bf62c55) | [Human High 88](https://www.pangram.com/history/b5e2008a-cf0f-412e-a8be-a05347c365ed) |
 | neuro-de-arm-x-26 | [AI Low 7, AI High 47](https://www.pangram.com/history/235b59ec-0d48-423b-91fb-b0973f26231d) | [Human High 60](https://www.pangram.com/history/7eb73f6b-82e7-46ea-bccf-ceebd5eed5ac) |
 | neuro-de-arm-x-84 | [AI High 74](https://www.pangram.com/history/5801e6e1-759f-4a72-8a63-d24823c7be43) | [Human High 100](https://www.pangram.com/history/ce055ab2-bdbb-487e-82a5-7611275208da) |
@@ -111,3 +117,35 @@ The blind readers called 81 of 102 of the versions he replaced right (AI or Huma
 | neuro-de-arm-y-91 | [AI High 88](https://www.pangram.com/history/bf8c74f1-4691-495b-ae2d-6f3da97730e9) | [Human High 145](https://www.pangram.com/history/fc127271-4498-4d22-a96e-d5f47fdf68ab) |
 | neuro-de-arm-y-92 | [AI High 56](https://www.pangram.com/history/4637d009-384d-49d6-99a9-0b39ad94d2d0) | [Human High 80](https://www.pangram.com/history/9d726bb6-429f-4001-9180-210147dd9bda) |
 | neuro-de-arm-y-93 | [Human High 16, Human Medium 34, Human Low 65, Human Medium 3, Human High 27](https://www.pangram.com/history/b5be7c84-be6e-4e6e-a216-9d21eff8993d) | below High: [Human High 82, Human Medium 3, Human High 27](https://www.pangram.com/history/dde38d4f-0c58-46b8-95fa-3d81e516b5c5) |
+| romance-teach-kim-anami | **High, every window:** [Human High 69](https://www.pangram.com/history/080cf3da-6232-467f-b5d7-a67f9a9b3f8b) | [Human High 173](https://www.pangram.com/history/62f88f82-70e6-4b4a-91ea-ffc8ba109a83) |
+| romance-teach-monastic-perks | [Human Low 28, Human Low 45](https://www.pangram.com/history/bdb1bd85-3957-49f7-8662-2cd3d225b6f8) | [Human High 131](https://www.pangram.com/history/bb7e1ab3-ef02-4f22-b377-c7e6dd248b21) |
+
+## What the 27 that passed lacked (a fresh Fable reader's reading, 2026-11-29; his to confirm)
+
+The reader saw each pair (the version he replaced, his version, his note) with `KINDS-BRIEF.md` and named what the
+replaced version lacked; [KINDS.json](KINDS.json) has each pair's kinds and evidence. **2 of 27 were mainly a fact, story or
+decision only he could add; the other 25 had faults the editor could have seen.** How often each kind came up:
+
+- abstract or empty words where a thing should be named: 12
+- his point missing: 8
+- wrong or misleading content: 8
+- compressed: 7
+- his fact or story added: 6
+- box-ticking: 4
+- describes instead of telling the reader what to do: 3
+- a tidy closer or summing-up line: 2
+- a hedge that dilutes the point: 2
+- a vague pointer: 1
+- missing step (what to do meanwhile): 1
+- invented scene detail not his: 1
+- unintelligible sentence (he could not follow it): 1
+- stray scare quotes (artifact of imitating his older text): 1
+- inserted gloss that is not his: 1
+- mangled citation punctuation: 1
+- stiff and wordy disclaimer: 1
+- disjoint list: items not grouped, relations and reasons missing: 1
+- step given without the sequence it belongs to (pair is one step against his whole section): 1
+- staccato parallel sentences: 1
+- redundant lines: 1
+- impersonal where he speaks for himself: 1
+- added correction that leaves the reader unsure what does what: 1
