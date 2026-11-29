@@ -50,7 +50,7 @@
       "additional_artifacts": [
         {
           "path": "articles/romance/ARCHITECTURE.md",
-          "sha256": "9599021e42d3459b879da2f0a1023a4a54f56bac4041731ed11ecd8db08e7421",
+          "sha256": "76b7334acd4abe17d76d60760fb69caf5ca48a17acc8e54878477ee04031a573",
           "role": "architecture_map"
         },
         {
@@ -245,7 +245,7 @@
         },
         {
           "path": "articles/romance/humanize/pangram-ledger.jsonl",
-          "sha256": "e3094777d02592a343e4b594acfa6b46d8bbdb10ae90d3feae8233ad0530207c",
+          "sha256": "0214af532f7975e7159329594a5b2e83468f6000e478cce01b11a7943ee1484e",
           "role": "humanization_working_record"
         },
         {
@@ -9465,7 +9465,7 @@
         },
         {
           "path": "articles/romance/SECTION-LINKS.json",
-          "sha256": "808a8d35a9752e4ed9a078428da9498ce65d421b1f314daff5d666580bf5382a",
+          "sha256": "0ff924b0396f942089dab964c74e38c3c9e1e8ee8a81f1f98c7045a79379e322",
           "role": "humanization_working_record"
         },
         {
@@ -9790,7 +9790,7 @@
         },
         {
           "path": "articles/romance/experiments/toc-20261128/apply/PLAN.json",
-          "sha256": "60ce3bb87e6277ccd34bd41d64967ae00ca4af520928b1e3ca755bd5e83ea3f7",
+          "sha256": "582db89f65e480d88a099eff66e91e0980a5d2d0295561b73233e2dae34e4fac",
           "role": "humanization_working_record"
         },
         {
@@ -9805,7 +9805,7 @@
         },
         {
           "path": "articles/romance/experiments/toc-20261128/apply/apply_contents.js",
-          "sha256": "3287d7b451fdb41e4d1e0fb43f57a6ffc80cf5b76179012ee3587c0cd136a969",
+          "sha256": "883609cd675f115e9f6f6aa45d3c4b4fe27b4fe0388f7cbce5ecc33c9af1790f",
           "role": "humanization_working_record"
         },
         {
@@ -9830,7 +9830,77 @@
         },
         {
           "path": "articles/romance/experiments/toc-20261128/apply/add_moves.py",
-          "sha256": "3dde50a809a1c34b8e9fc0588a063d60c3e97deb617bce91205e3538990c9bd4",
+          "sha256": "ba6badffb74cd35d46ad0d43632431104a43d9fadbc113fffc6fd5594ec37afe",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/romance/experiments/toc-20261128/apply/LIVE-BODY-20261129-moves.html",
+          "sha256": "5384f0b97f4d20dce31dc2076d115f46fe1aabe1ee31b991eb78299ebc907fb7",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/romance/humanize/fix-20261107/r52/README.md",
+          "sha256": "081e39b39be36df9f5c7a1334b97790e20fa551eb81640a685a094856e8295d3",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/romance/humanize/fix-20261107/r52/RESULTS-whole-moves.json",
+          "sha256": "d48a216e599990c973bdea8fda852b397f1b4f440dc3f82e95b327c38cdc2afa",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/romance/humanize/fix-20261107/r52/TEST-b-childish.txt",
+          "sha256": "2efb6901d13ff20d4a511d79142e67e6bb44c5a8c7951f24ce34b0b24d2f6bb2",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/romance/humanize/fix-20261107/r52/TEST-b-children.txt",
+          "sha256": "0f160328c3b4289dbfd47e8906c1dbf50ee8d3d45d2a3cf88f3d83fe4ec332c2",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/romance/humanize/fix-20261107/r52/TEST-b-contributed.txt",
+          "sha256": "1efe6844e0b2c99b4970747c2a6104e33ad1b30415e37bc7c661c3c4c60261f1",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/romance/humanize/fix-20261107/r52/TEST-b-honesty.txt",
+          "sha256": "72dead9fda59acaceb4375ab8a0ddc0ee6af9abdadb9884dbc43934c6dd57a12",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/romance/humanize/fix-20261107/r52/TEST-b-mold-j1.txt",
+          "sha256": "ebe72dd12b19a2615d93caf1c8a0a398bd6354a72f325bf3b3813222bdec9a4e",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/romance/humanize/fix-20261107/r52/TEST-b-mold-j2.txt",
+          "sha256": "c577b572598ecc9f6725874385a0a48dd0be2b4ac7d122b4f1d1bbe37c6ee5b7",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/romance/humanize/fix-20261107/r52/TEST-b-mold.txt",
+          "sha256": "5cd0bb2681b3f735f2956dea3c8557a4b88b9ccc16d04d10b74428fc6c358f85",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/romance/humanize/fix-20261107/r52/TEST-b-rogers.txt",
+          "sha256": "0648170e10b773a916bdfcf7646f018bf7553e715e0fcb5cc919ea30e6a3353f",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/romance/humanize/fix-20261107/r52/TEST-tough-love-j1.txt",
+          "sha256": "6b4c9c73eb082ff6046513f9422c296f3c974c327ad35035d32badd8c05d6c6a",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/romance/humanize/fix-20261107/r52/TEXTS-R52-SECTION.json",
+          "sha256": "de6f268d39c593b92065e13c9afb1cd26a5880be79187e600b58d6da8041846b",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/romance/humanize/fix-20261107/r52/TEXTS-R52.json",
+          "sha256": "9d8518bc297714b4c4aed57d4627ac84f385a59787f7804abf26d89a6cd7f54e",
           "role": "humanization_working_record"
         }
       ]
