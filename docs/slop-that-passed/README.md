@@ -71,6 +71,11 @@ read Human High in every window**; his own versions read so in 72. A fresh reade
 words where a thing should be named (12), his point missing (8), wrong or misleading content (8) and compressed
 sentences (7); box-ticking came up in 4.
 
+**5. Could the editor have done them itself? (2026-11-29, [replay-20261129](replay-20261129/RESULTS.md)).** A blind reader
+couldn't tell which of the 27 needed him (it missed both the sorter's). Blind writers working from the lessons kept
+16 of 25 Human High, but a judge found only 1 fixed what his version fixes and 4 partly: what they missed was mostly
+his names, examples, cuts and precise findings, so a visible fault often has a fix only he knows.
+
 **What the record can't show yet.** Of the 111 fixes of his collected on 2026-11-12
 (`articles/bad-trips/humanize/h46-20261112/his-fixes/PAIRS.json`), only 6 had their version checked in Pangram as it
 stood before his fix, and none of those had read Human High: the lanes checked text they meant to change, not text that
