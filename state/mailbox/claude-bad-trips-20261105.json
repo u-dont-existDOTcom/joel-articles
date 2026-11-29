@@ -3189,6 +3189,42 @@
     }
    ],
    "recorded_utc": "2026-11-29T02:55Z"
+  },
+  {
+   "turn": "2026-11-29T12:56Z",
+   "lines_of_work": [
+    "his version of Shungite's B196 and B197, with his check and what mine got wrong",
+    "bad trips guide"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "6 items in suggested-fixes/joel-articles/ (UDA at 3fce032, unchanged), all six in docs/suggested-fixes-ledger.md; none new"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "since turn 81's push: pull requests 594 (this lane's), 595 (somatic) and 596 (romance), merged, none touching this lane's files; no new issues, comments or reviews; his replies on the rule tree's view: none"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "HANDOFF-bad-trips.md, OWNER-QUESTIONS.md, PROMISES.md: last changed by this lane's turn 81; no edits by others"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "no queued notifications"
+    }
+   ],
+   "items": [
+    {
+     "item": "His message of 12:56 UTC: his version of B196 and B197 (Human High, his check 59a06cec), and five things my version got wrong (referents too far apart; passive voice for his own experience; an aside not marked as one; a last line not both ways; 'the water' vague)",
+     "outcome": "this turn: his version in whole; his five points as ways in the his-fixes brief and the rule tree, tested blind on the paragraphs he fixed"
+    }
+   ],
+   "recorded_utc": "2026-11-29T12:58Z"
   }
  ]
 }
