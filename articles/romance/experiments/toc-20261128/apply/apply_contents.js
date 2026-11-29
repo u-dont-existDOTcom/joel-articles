@@ -255,6 +255,18 @@ window.__contents = (() => {
         if (i < 0 || txt.indexOf(w, i + 1) >= 0) throw new Error('not once in the paragraph: ' + m.words);
         tr.addMark(posAt(node, pos, i), posAt(node, pos, i + w.length), S.marks.link.create({href: m.href, target: null, rel: null, class: null}));
         steps.push({op: m.op, words: m.words, href: m.href});
+      } else if (m.op === 'replace_text') {   // words inside one text node of a paragraph, its marks kept
+        const hits = all.filter((t) => t.node.type.name === 'paragraph' && norm(t.node.textContent).startsWith(norm(m.paragraph_starts)));
+        if (hits.length !== 1) throw new Error(hits.length + ' paragraphs starting ' + m.paragraph_starts);
+        const {node, pos} = hits[0];
+        const txt = straight(node.textContent), o = straight(m.old);
+        const i = txt.indexOf(o);
+        if (i < 0 || txt.indexOf(o, i + 1) >= 0) throw new Error('not once in the paragraph: ' + m.old);
+        const from = posAt(node, pos, i), to = posAt(node, pos, i + o.length);
+        const $f = tr.doc.resolve(from), tn = $f.parent.childAfter($f.parentOffset).node;
+        if (!tn || !tn.isText || $f.parentOffset - $f.textOffset + tn.nodeSize < to - pos - 1) throw new Error('the words cross a mark: ' + m.old);
+        tr.replaceWith(from, to, S.text(m.new, tn.marks));
+        steps.push({op: m.op, old: m.old, new: m.new});
       } else if (m.op === 'tidy_dividers') {
         const gone = [];
         for (let i = all.length - 1; i >= 0; i--) {
