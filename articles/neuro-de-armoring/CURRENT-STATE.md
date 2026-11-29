@@ -22,6 +22,8 @@ Every paragraph and every section reads Human in Pangram, with the meaning kept 
 
 ## Current checkpoint
 
+`humanize/HUMANIZED-SO-FAR.md` is 37412b93 after his message of 2026-11-29 15:57 UTC: the Gibson paragraph's vague parts fixed with his scare quotes kept; the Psychology section Human High in one window (#358); Part 1's intro line cut as a repeat; no question open; next, Part 1's B (`humanize/fix-20261108/x1129a/`, `humanize/HANDOFF-neuro-de-armoring.md`).
+
 `humanize/HUMANIZED-SO-FAR.md` is 2e019241 after his message of 2026-11-29 15:23 UTC: "A. The Metabolic Red Line" done (77's attribution, 79 with the prefrontal cortex, a new paragraph for his point that the armor itself lowers IQ; the section Human High in one window, #355); question 80 open on the Gibson paragraph (`humanize/fix-20261108/x1129a/`, `humanize/HANDOFF-neuro-de-armoring.md`).
 
 `humanize/HUMANIZED-SO-FAR.md` is 4f60fac9 after his cards-page export of 2026-11-29 13:13 UTC and his answers of 13:18 UTC: his version on card W-P033 in as he checked it (one window, High); 78 a kept; 77's close (the term is the protocol's, not Perry's) waits for a check; question 79 open; lessons neuro-2026-11-29a to c checked before main; Pangram checks blocked this turn (API key out of credits, the browser pane signed out) (`humanize/fix-20261108/x1129a/`, `humanize/HANDOFF-neuro-de-armoring.md`).
