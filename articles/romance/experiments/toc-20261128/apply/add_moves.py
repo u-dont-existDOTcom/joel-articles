@@ -45,6 +45,12 @@ MOVES = [
     {'op': 'add_link', 'paragraph_starts': 'I pretty much always intend to wait long enough to have this conversation',
      'words': 'this conversation', 'href': '#§the-flaws-conversation',
      'why': 'flow read: the words point back to The Flaws Conversation, five sections up; unless he says no'},
+    # From his whole-post check of the drafts (2026-11-29, humanize/fix-20261107/r52): of the seven Medium windows, six
+    # were window edges (their paragraphs read Human High by themselves); the mold sentence in "Tough Love" read Medium
+    # by itself too. Joined to the sentence it finishes (his way 8), the paragraph and the section read Human High.
+    {'op': 'replace_text', 'paragraph_starts': 'It took me many decades to figure out what probably everyone else already knows',
+     'old': 'and so on. Then it treats the predictable failure', 'new': 'and so on, then treats the predictable failure',
+     'why': 'r52: the paragraph by itself one window Human High (#355), the section Human High (#356)'},
 ]
 
 

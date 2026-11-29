@@ -10,26 +10,26 @@ This graph is a visual index over the registered working Romance authority. If i
 
 ```mermaid
 flowchart TD
-    opening["Opening — father's age-five sex talk; missing romance curriculum; scope"]
+    opening["Who This Guide Is For — father's age-five sex talk; missing romance curriculum; scope"]
     love["Love — agape + eros; vulnerability and reciprocal wanting"]
     sex["Talk before sex — honesty, affection/simmer, casual-sex responsibility"]
-    readiness["Readiness — inner adult, literal parenthood, practical motives, durable love"]
-    finding["Finding a partner — community observation and missing courtship middle"]
-    starting["Starting right — discernment before attachment; ordinary and sexual evidence"]
+    readiness["Should you date at all — inner adult, literal parenthood, practical motives, durable love"]
+    finding["How to find a partner — looking, distance, apps, community observation"]
+    starting["Starting right — puppy-love stage; discernment before attachment; imagining the hard parts; ordinary and sexual evidence"]
+    choosing["What together means — agreements, vows, exclusivity, jealousy"]
     crucible["Crucible — intimacy exposes growth edges; coercion exits mutual frame"]
     maturity["Maturity — role-play vs role capture; complementarity without permanent caregiving"]
     primal["Primal attraction — polarity inside safety; fantasy; sacred making love; muse/director"]
     twin["Twin Flames — de-ontologize sacred complementary connection"]
-    community["Two Pillars — the couple needs shared community"]
-    choosing["Choosing together — labels, agreements, vows, exclusivity"]
-    conscious["Doing consciously — imagination and psychedelic discernment/integration"]
+    community["A Couple Needs a Village — the couple needs shared community; why the advice sounds artificial"]
+    conscious["Psychedelics for couples — timing, getting unstuck, integration"]
     already["If already in it — trust, honesty, agape, outside help"]
     children["Children — obligations and stable bonds surviving adult romance"]
     ending["Ending consciously — leaving, aftermath, truth, learning from loss"]
     tough["Tough Love — relationship spirit, culture, community synthesis"]
     bear["Bear / Rumi close — return to opening and stop"]
 
-    opening --> love --> sex --> readiness --> finding --> starting --> crucible --> maturity --> primal --> twin --> community --> choosing --> conscious --> already --> children --> ending --> tough --> bear
+    opening --> love --> sex --> readiness --> finding --> starting --> choosing --> crucible --> maturity --> primal --> twin --> community --> conscious --> already --> children --> ending --> tough --> bear
 ```
 
 ## Important dependencies
@@ -45,6 +45,8 @@ flowchart LR
     primal -. "sacred complementarity" .-> twin["Twin Flames"]
     community["Shared community"] -. "outside help" .-> already["If already in it"]
     community -. "village around children" .-> children["Children"]
+    starting -. "the imagination session" .-> children
+    finding["Meet in Community"] -. "again, community" .-> choosing["What together means"]
     community -. "witnesses and support" .-> ending["Ending"]
     ending -. "lessons from loss" .-> tough["Tough Love"]
 ```
@@ -57,7 +59,7 @@ flowchart TD
     father --> bear2["Bear terminal callback"]
     agape["agape-eros-distinction"] --> love2["What we mean by love"]
     safety["coercion-exits-mutual-crucible"] --> crucible2["Crucible safety warning"]
-    village["community-around-dyad"] --> pillars2["Two Pillars"] --> child2["Children / Ending / Tough Love"]
+    village["community-around-dyad"] --> pillars2["A Couple Needs a Village (was Two Pillars)"] --> child2["Children / Ending / Tough Love"]
     kids["children-survive-romance"] --> child2
     polarity["primal-owner-argument"] --> primal2["Primal attraction"]
     gand["gandarussa-preserved"] --> slow["If slow isn't realistic for you"]
@@ -67,6 +69,7 @@ flowchart TD
 
 ## Authority / placement notes
 
+- 2026-11-29 03:07 UTC: the live post's section order is Joel's approved reorder (his answer of 2026-11-28 19:21 UTC to `experiments/toc-20261128/apply/REORDER-PROPOSAL.md`): "How to Find a Partner" its own part; "Begin at Puppy Love" and "Imagine the Hard Parts" under "Starting on the Right Foot"; "What \"Together\" Means" before the crucible; "Why This Sounds Artificial" under "A Couple Needs a Village"; "Psychedelics for Couples" with its three sections. Protected functions keep their places (the opening and Bear's close, the crucible's safety warning, the village before children and endings); the pointers that cross parts were checked (`apply/FLOW-READ.md`). The notes below describe the registered master of an earlier pass; the live post is the current text (`CURRENT-STATE.md`).
 - Current registered working master on PR #46: Romance r23r2, SHA-256 `f1c2b9a3f0f3d9e123c3870ca5d741af8ed99bbf6f138e68b845de04b1a12a2c`; 20,364 Markdown whitespace words.
 - Exact reader halves retain the established split topology: Part 1 SHA-256 `620972febec1957403d261c4426c8fbba58763df2c0b78eb87a79da368f1f50b`, 10,296 words; Part 2 SHA-256 `fbbcf64af313488b2ad8bb8969422f5bc85895eca908e41e9f796b2c0724e4eb`, 9,917 words.
 - r23r2 was materialized from exact r23 at `u-dont-existDOTcom/pangram-humanization-lab@f4f2d6404e7362441c9ac0969dfc79313bea6ba1` with one authorized local operation. r23 Part 1 remains byte-identical.

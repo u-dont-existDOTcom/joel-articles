@@ -1,6 +1,6 @@
 # Romance current state
 
-Updated: 2026-11-28
+Updated: 2026-11-29
 
 ## Goal
 
@@ -411,20 +411,23 @@ with his OK and no email.
   links render the copy exactly (235 and 216 text blocks, 40 and 33 headings). The game: v0.10.1 released and live
   (love-honestly pull request 4; innerself pull requests 9 and 10; sites pull request 6; deployment
   `rjgvplhybissh1ebnnwnergg`, 19:45 UTC; the live page is the build byte for byte; `humanize/fix-20261107/r40/CARD-GAME.md`).
+- 2026-11-29 (02:58 UTC, `humanize/fix-20261107/r52/`): his extension's whole-post check of the two drafts. A: 7
+  windows, all Human High. B: Human Written, High; 12 windows High and 7 Medium, each a sentence Pangram split off at a
+  segment edge. Each one's paragraph checked by itself through his API key (lesson romance-2026-11-27b): five read Human
+  High (window edges); the mold sentence in "Tough Love" read Medium by itself too, so it is joined to the sentence it
+  finishes (his way 8, no word changed): the paragraph and the section then read Human High. In his post at 03:07 UTC
+  with no email: phase 2, the five moves, the "this conversation" link and the join (`apply/PLAN.json`); title and
+  social title "Updated Nov 29, 2026". Read back as a reader: the approved outline (73 headings), all 12 section links
+  land, 10 dividers, no curly quote. `SECTION-LINKS.json` rebuilt, `ARCHITECTURE.md` in the new order. No card names
+  the renamed heading.
 
 ## Next step
 
-His whole-post check of phase 2 with the five moves: his Pangram extension on the two drafts' secret links (made 19:36
-UTC, cache keys `moves-20261128-1936a` and `-b`; given in chat, not kept in Git). If every window reads High (a Low or
-Medium window is work to do first), phase 2 goes into the post with `apply/apply_contents.js` (`phase2({dispatch:
-true})` on the post's editor, after setting the plan from `PLAN.json`; it refuses unless the outline is the approved
-one, every link lands and no curly quote is left; it adds the "this conversation" link unless he said no), then Update
-with no email; if the day has passed, the "Updated" date in the title and the social title first (R-update-date). Then:
-read the live post back, rebuild `SECTION-LINKS.json` (`tools/humanization/section_links.py`), update `ARCHITECTURE.md`
-to the new order, and delete the two drafts (rule R-preview-link: once the results are recorded, after asking him,
-since a deletion can't be undone). One game card shows an old heading in its "Article source" line (conflict-06:
-"Should you be in a relationship at all?; The Relationship As Crucible"): the next card version renames it. The live
-post is now the fixed version: any later change to the article starts from a fresh copy of the live post, not from
+His yes to deleting the two temporary drafts (A 223926381, B 223926513; rule R-preview-link, asked because a deletion
+can't be undone). One game card shows an old heading in its "Article source" line (conflict-06: "Should you be in a
+relationship at all?; The Relationship As Crucible"): the next card version renames it. The live post is the fixed
+version: any later change to the article starts from a fresh copy of the live post
+(`experiments/toc-20261128/apply/LIVE-BODY-20261129-moves.html` is its body at 03:08 UTC on 2026-11-29), not from
 `whole/LIVE-INDEX.txt`, `LIVE-POST-BLOCKS-20261123.jsonl` or `whole/REPLACEMENTS.json`, which describe the post before
 r51.
 

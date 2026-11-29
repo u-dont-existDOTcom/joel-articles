@@ -1,10 +1,9 @@
 {
  "post": {
   "base": "https://ibogaqueen.substack.com",
-  "id": "197034035",
-  "title": "Romance Advice I Wish My Parents Taught Me"
+  "id": "romance-advice-i-wish-my-parents"
  },
- "source": "Built 2026-11-28 from the live post after his contents picks went in (18:54 UTC; experiments/toc-20261128/apply/): headings and anchors as section_links.py makes them, checked against the rendered page's 73 anchors",
+ "source": "Built 2026-11-29 from the live post after the five moves went in (03:07 UTC; experiments/toc-20261128/apply/, humanize/fix-20261107/r52/): headings and anchors as section_links.py makes them; the 8 mentions left unlinked on purpose carried over from the catalog of 2026-11-28",
  "headings": [
   {
    "level": 1,
@@ -82,34 +81,34 @@
    "anchor": "beyond-sex-appeal"
   },
   {
-   "level": 2,
+   "level": 1,
    "text": "How to Find a Partner",
    "anchor": "how-to-find-a-partner"
   },
   {
-   "level": 3,
+   "level": 2,
    "text": "Long Distance",
    "anchor": "long-distance"
   },
   {
-   "level": 3,
+   "level": 2,
    "text": "Dating App Horror Show",
    "anchor": "dating-app-horror-show"
   },
   {
-   "level": 3,
+   "level": 2,
    "text": "Meet in Community",
    "anchor": "meet-in-community"
-  },
-  {
-   "level": 3,
-   "text": "Begin at Puppy Love",
-   "anchor": "begin-at-puppy-love"
   },
   {
    "level": 1,
    "text": "Starting on the Right Foot",
    "anchor": "starting-on-the-right-foot"
+  },
+  {
+   "level": 2,
+   "text": "Begin at Puppy Love",
+   "anchor": "begin-at-puppy-love"
   },
   {
    "level": 2,
@@ -130,6 +129,11 @@
    "level": 4,
    "text": "My Flaws",
    "anchor": "my-flaws"
+  },
+  {
+   "level": 2,
+   "text": "Imagine the Hard Parts",
+   "anchor": "imagine-the-hard-parts"
   },
   {
    "level": 2,
@@ -175,6 +179,31 @@
    "level": 4,
    "text": "Sexual Fit Can Grow",
    "anchor": "sexual-fit-can-grow"
+  },
+  {
+   "level": 1,
+   "text": "What \"Together\" Means",
+   "anchor": "what-together-means"
+  },
+  {
+   "level": 2,
+   "text": "Which Vows Are Honest?",
+   "anchor": "which-vows-are-honest"
+  },
+  {
+   "level": 3,
+   "text": "Attraction and Exclusivity",
+   "anchor": "attraction-and-exclusivity"
+  },
+  {
+   "level": 3,
+   "text": "Jealousy on Trial",
+   "anchor": "jealousy-on-trial"
+  },
+  {
+   "level": 3,
+   "text": "Exclusive or Poly?",
+   "anchor": "exclusive-or-poly"
   },
   {
    "level": 1,
@@ -272,39 +301,14 @@
    "anchor": "a-couple-needs-a-village"
   },
   {
-   "level": 1,
-   "text": "What \"Together\" Means",
-   "anchor": "what-together-means"
-  },
-  {
    "level": 2,
-   "text": "Which Vows Are Honest?",
-   "anchor": "which-vows-are-honest"
-  },
-  {
-   "level": 3,
-   "text": "Attraction and Exclusivity",
-   "anchor": "attraction-and-exclusivity"
-  },
-  {
-   "level": 3,
-   "text": "Jealousy on Trial",
-   "anchor": "jealousy-on-trial"
-  },
-  {
-   "level": 3,
-   "text": "Exclusive or Poly?",
-   "anchor": "exclusive-or-poly"
+   "text": "Why This Sounds Artificial",
+   "anchor": "why-this-sounds-artificial"
   },
   {
    "level": 1,
-   "text": "Psychedelics & Other Tools",
-   "anchor": "psychedelics-and-other-tools"
-  },
-  {
-   "level": 2,
-   "text": "Imagine the Hard Parts",
-   "anchor": "imagine-the-hard-parts"
+   "text": "Psychedelics for Couples",
+   "anchor": "psychedelics-for-couples"
   },
   {
    "level": 2,
@@ -320,11 +324,6 @@
    "level": 3,
    "text": "Did the Therapy Work?",
    "anchor": "did-the-therapy-work"
-  },
-  {
-   "level": 2,
-   "text": "Why This Sounds Artificial",
-   "anchor": "why-this-sounds-artificial"
   },
   {
    "level": 1,
@@ -380,7 +379,7 @@
   },
   {
    "in": "Confer With Friends First",
-   "text": "Don't Make Your Partner Your Whole World",
+   "text": "Keep a Life of Your Own",
    "href": "#§keep-a-life-of-your-own"
   },
   {
@@ -392,6 +391,16 @@
    "in": "Inspiring vs Idealizing",
    "text": "Twin Flames section",
    "href": "#§twin-flames-beyond-ordinary"
+  },
+  {
+   "in": "If Slow Isn't Realistic",
+   "text": "this conversation",
+   "href": "#§the-flaws-conversation"
+  },
+  {
+   "in": "Exclusive or Poly?",
+   "text": "college friend with four girlfriends",
+   "href": "#§situationships"
   },
   {
    "in": "Reverting to Babyhood",
@@ -410,7 +419,7 @@
   },
   {
    "in": "Take Turns Teaching",
-   "text": "Two Pillars Don't Hold The Roof Up",
+   "text": "A Couple Needs a Village",
    "href": "#§a-couple-needs-a-village"
   },
   {
@@ -420,13 +429,8 @@
   },
   {
    "in": "Twin Flames Demystified💗",
-   "text": "Seeing idealization right",
+   "text": "Inspiring vs Idealizing",
    "href": "#§inspiring-vs-idealizing"
-  },
-  {
-   "in": "Exclusive or Poly?",
-   "text": "college friend with four girlfriends",
-   "href": "#§situationships"
   }
  ],
  "unlinked_on_purpose": [
