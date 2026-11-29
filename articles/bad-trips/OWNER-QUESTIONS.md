@@ -6,7 +6,9 @@ Answer under an item's number in a message.
 
 ## Open
 
-Nothing open. Turn 82's two are answered (Decisions on record, 13:28 UTC).
+- **Smelling shungite powder in the guide now?** (turn 84) You found it works as well as the holy water or better, for anyone without an ozone machine, and the powder is cheap on Amazon. It would go in Shungite, Holy Water's last paragraph, beside "boiling water with charcoal gives some of the benefit". Now, or with the rest once you have your hierarchy?
+- **Cut the bridge line before Tripsitting Yourself or Others?** (turn 84) "Once the body is stable and those tools have done what they can, fear, grief, memory, certainty, and whatever else the altered mind has opened still need somebody to sit with them." It has read AI High in all six wordings since h42, three of them this turn ([v1](https://www.pangram.com/history/f4d68eb2-d33f-40f4-8bdd-90a1f18b7f2f), [v2](https://www.pangram.com/history/24bab1c7-64dc-4d20-bc47-e46c7599c7db), [v3](https://www.pangram.com/history/99bce8d1-5891-4988-9c55-0a8a6b249f7f)). It carries no fact or warning, and the heading right after it says the same move. After the cut: the niacin section ends, then the image, then "Tripsitting Yourself or Others".
+- **May a Codex reader and writer run on your laptop?** (turn 84) The Grounding Menu's opening (your lines) reads AI in nine wordings; my process's next step is a Codex reader and then a Codex rewrite, but this session's permission check refused sending the paragraph to Codex ("Unsanctioned Communication"). Say yes and I'll run it next turn (it sends the paragraph to OpenAI), or no and I'll go on with Sonnet and Haiku readers only.
 
 You can also reply under any rule in [the rule tree](https://claude.ai/artifact/RPYerG1RZ1iNwECeaBTSZk).
 

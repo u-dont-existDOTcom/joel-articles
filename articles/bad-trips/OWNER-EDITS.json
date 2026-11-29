@@ -897,7 +897,7 @@
    "what": "the guide stops assuming a drug where it speaks generally: 16 lines (humanize/h32-20261108/drug_fixes.py, the list in DRUG-READ.md); his humanized lines changed only after a check read Human",
    "joel": "2026-11-08 15:01 UTC, on TEACH-LABELS: \"also let's make sure this guide is not assuming people are taking a drug, since it's not called the bad drug trips guide.\"",
    "must_contain_exact": [
-    "Remember that these states usually rise, peak, and change.",
+    "Remember it won't feel like this forever, since these states usually build to a peak and then change.",
     "or how hard you pushed a practice.",
     "think through beforehand how it will start and end",
     "go back over it with one grounded person once your head is clear"
@@ -907,6 +907,9 @@
     "while peaking",
     "intoxicated certainty",
     "before you take anything"
+   ],
+   "changed": [
+    "2026-11-29 (turn 84): the Time reminder says why to remember it, still without a drug (\"Remember it won't feel like this forever, since these states usually build to a peak and then change.\"), Human High 38 by itself (p-ground-time-fix3, humanize/h90-20261129/apply_h90.py)"
    ]
   },
   {
@@ -1024,8 +1027,11 @@
    "joel": "2026-11-09 18:59 UTC (review/r31/ANSWERS-R31-20261109-1859.json): MW-ALONE revised with his version, MW-BREATH and MW-PREP approved, AFT-PLACE \"c\"",
    "must_contain": [
     "While you wait, put one hand on your heart and the other on your solar plexus just under your chest",
-    "Whisper: \"This is a wave. I can love the part of me that feels it.\"",
+    "whisper something like \"This is a wave, and I can love the part of me that feels it.\"",
     "And train before you need it, sending love to a frightening image"
+   ],
+   "changed": [
+    "2026-11-29 (turn 84): the breath line joined to the long exhale it goes with (\"Exhale longer than you inhale for ten breaths, and as you breathe out, whisper something like ...\"); it read Medium by itself in every check until then; the Breath list Human High 148 (p-ground-breath-fix5, humanize/h90-20261129/apply_h90.py)"
    ]
   },
   {

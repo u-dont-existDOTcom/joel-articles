@@ -1,0 +1,44 @@
+{
+ "readers": [
+  "NOTE",
+  "haiku",
+  "sonnet"
+ ],
+ "sentences": [
+  "Grounding is love becoming practical, like a hand on your heart or the smell of a lime peel, and one or two things like that from this menu are usually plenty.",
+  "Whatever you pick, sort out the room first, as in The First Five Minutes, then settle the body, find a calm person and give it time, and leave what it all means for last.",
+  "Trying to figure that out while you're still panicking, just because it all feels so cosmic, is how people end up in a panic loop."
+ ],
+ "flagged": {
+  "1": [
+   "haiku",
+   "sonnet"
+  ],
+  "2": [
+   "haiku",
+   "sonnet"
+  ],
+  "3": [
+   "haiku",
+   "sonnet"
+  ]
+ },
+ "agreed": [
+  1,
+  2,
+  3
+ ],
+ "whole": {
+  "NOTE": [],
+  "haiku": [
+   "The paragraph is built in a very even, polished way: an aphoristic opener, then a procedure, then a cautionary closer, with balanced clauses and a tidy arc that feels assembled to a template. The voice is warm and fluent but generic, and the clean symmetry is what most reads machine-made."
+  ],
+  "sonnet": [
+   "The paragraph is built as a compact, well-ordered unit: an aphoristic opening, a reassurance, an ordered checklist, then a warning that closes it. The rhythm is even and the voice is smooth, instructional and generically comforting, with little that is idiosyncratic or specific."
+  ]
+ },
+ "human_clean": [
+  "as in The First Five Minutes",
+  "as in The First Five Minutes"
+ ]
+}
