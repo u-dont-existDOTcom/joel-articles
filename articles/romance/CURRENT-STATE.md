@@ -421,15 +421,17 @@ with his OK and no email.
   land, 10 dividers, no curly quote. `SECTION-LINKS.json` rebuilt, `ARCHITECTURE.md` in the new order. No card names
   the renamed heading.
 
+- 2026-11-29 (12:57 UTC: "yes delete"): the two temporary drafts deleted (each checked first as unpublished with its
+  temporary title; each now answers 404). The live post is untouched: its body is the read-back of 03:08 UTC.
+
 ## Next step
 
-His yes to deleting the two temporary drafts (A 223926381, B 223926513; rule R-preview-link, asked because a deletion
-can't be undone). One game card shows an old heading in its "Article source" line (conflict-06: "Should you be in a
-relationship at all?; The Relationship As Crucible"): the next card version renames it. The live post is the fixed
-version: any later change to the article starts from a fresh copy of the live post
-(`experiments/toc-20261128/apply/LIVE-BODY-20261129-moves.html` is its body at 03:08 UTC on 2026-11-29), not from
-`whole/LIVE-INDEX.txt`, `LIVE-POST-BLOCKS-20261123.jsonl` or `whole/REPLACEMENTS.json`, which describe the post before
-r51.
+Nothing waits on him for the contents and the moves: they are live and the drafts are gone. One game card shows an old
+heading in its "Article source" line (conflict-06: "Should you be in a relationship at all?; The Relationship As
+Crucible"): the next card version renames it. The live post is the fixed version: any later change to the article starts
+from a fresh copy of the live post (`experiments/toc-20261128/apply/LIVE-BODY-20261129-moves.html` is its body since
+03:07 UTC on 2026-11-29), not from `whole/LIVE-INDEX.txt`, `LIVE-POST-BLOCKS-20261123.jsonl` or `whole/REPLACEMENTS.json`,
+which describe the post before r51.
 
 From now on, a turn that changes the article checks the cards that name the changed section (`articles/BUILT-ON.json`).
 

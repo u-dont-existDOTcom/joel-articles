@@ -56,4 +56,5 @@ The game: the five cards that show their "Article source" line were checked agai
 heading ("Psychedelics & Other Tools" to "Psychedelics for Couples") is named by no card, so nothing new for the game
 (conflict-06's old names were already noted for the next card version).
 
-Left: the two temporary drafts (A 223926381, B 223926513), deleted once he says yes (a deletion can't be undone).
+The two temporary drafts (A 223926381, B 223926513) were deleted on 2026-11-29 at 12:58 UTC on his yes ("yes delete"):
+each checked first as unpublished with its temporary title, each then answers 404; the live post untouched.
