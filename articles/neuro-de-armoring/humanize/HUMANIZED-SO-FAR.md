@@ -66,9 +66,11 @@ To see what the tools in this protocol do, let's look first at what goes wrong i
 
 #### A. The Metabolic Red Line
 
-If you've tried to talk yourself out of a trigger and couldn't, it's because blood flow in your brain shifts away from the Cortex, which handles logic and reasoning, toward the Brainstem, the part that keeps you alive. That happens once your heart rate climbs above its usual resting rate, or the time between its beats varies less (a smartwatch shows both), and it lasts until you calm down. Perry describes the point where that happens as a "Metabolic Red Line" for the traumatized brain, and calls the state past it "Fear".
+If you've tried to talk yourself out of a trigger and couldn't, it's because blood flow in your brain shifts away from the Cortex, which handles logic and reasoning, toward the Brainstem, the part that keeps you alive. That happens once your heart rate climbs above its usual resting rate, or the time between its beats varies less (a smartwatch shows both), and it lasts until you calm down. This protocol calls the point where that happens a "Metabolic Red Line" for the traumatized brain, and Perry calls the state past it "Fear".
 
-If you try to process trauma while you're above this red line, you're adding to the armor instead of taking it off. Above the line, your functional IQ drops a lot. That's because stress chemicals called catecholamines flood the Nucleus Accumbens, a reward center deep in the brain, where they build up DeltaFosB, the protein that is implicated in armoring. Only work on your trauma while you're under that line (what trauma therapists call your "window of tolerance").
+If you try to process trauma while you're above this red line, you're adding to the armor instead of taking it off. That's because above it, stress chemicals called catecholamines flood the Nucleus Accumbens, a reward center deep in the brain, where they build up DeltaFosB, the protein that is implicated in armoring. Your functional IQ drops a lot above the line too, since the same chemicals weaken your prefrontal cortex, the front part of the Cortex that does your reasoning ([Arnsten, 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2907136/)). So only work on your trauma while you're under that line (what trauma therapists call your "window of tolerance").
+
+Even under the line, the armor itself lowers your IQ, since thinking critically takes flexibility and armor makes you rigid. You could still function very well in a role that works with rigid thinking, like a police officer, a soldier or a bureaucrat, maybe even better than without the armor. But if the armor helps you perform that role, the role keeps reinforcing the armor.
 
 #### B. The "Overheating" CPU: Glutamate Excitotoxicity
 

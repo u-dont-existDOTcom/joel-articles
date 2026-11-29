@@ -18,6 +18,22 @@ From an account with Desktop Commander connected to the laptop: "Continue my neu
 
 ## START HERE
 
+- **2026-11-29, after his message of 15:23 UTC ("79 ok you can mention prefrontal cortex issue also, although the armor
+  definitely drops IQ as well ..."; "i logged in"): the Red Line section done (77, 79 and his armor point in, the section
+  one window High); the blind test 1 of 1; question 80 on the Gibson paragraph.** HUMANIZED-SO-FAR.md is 2e019241.
+  **Pangram**: he signed in to the browser pane, so the web app works again (14,987 credits at 15:2x UTC); the API's
+  first key is still out of credits. **In** (`fix-20261108/x1129a/apply_x1129a.py`, `APPLIED-X1129A.json`): P032 for 77
+  (#354, one window High: try 1's shorter close #350 had split it and left the heart-rate sentence Medium, so try 2 kept
+  #340's frame); P033 for 79 (#351: his "because" on the armor claim, the prefrontal cortex with Arnsten 2009 linked);
+  P033B, new, his armor-and-IQ point with his condition about rigid roles (#352); the section #355 (267 words, one window
+  High). The comparison read beside the post (`x1129a/read-1129a/`, a fresh Opus reader: the session's check refused my
+  own read as the record) found two severity-1 snags, both with fates; the gate passes. **His two unlinked W-P033 checks**
+  are in `HIS-CHECKS-X1129A.json` (39f96bb2, bf93ee24): his three changes went in together. **The blind test** (#353):
+  one window High, 1 of 1 (`x1129a/replay/RESULTS.md`; the lesson file's last section). **Question 80**
+  (`humanize/OWNER-QUESTIONS.md`): whether the Gibson paragraph is his; my sense version (`TEXTS-X1129A.json`
+  sw18_draft) read one window High (#356); with his a, it goes in (apply gate passes on #356), then "vs." in the
+  subheading (`x1127c/texts_x1127c.py` NEW['sub'], a Pangram hack, so last) and the Psychology section's recheck; then
+  Part 1's B from LEFT.md.
 - **2026-11-29, after his cards-page export of 13:13 UTC (card W-P033 revised with his own version) and his "77 it's
   gemini's term, if you have a better one you can use it / 78 a" of 13:18 UTC: his version in as he checked it; 78 a
   recorded; lessons neuro-2026-11-29a to c, checked before main; question 79; Pangram blocked, so 77's sentence, 79's
