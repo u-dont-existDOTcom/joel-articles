@@ -2163,6 +2163,45 @@
     }
    ],
    "recorded_utc": "2026-11-27T23:03Z"
+  },
+  {
+   "turn": "2026-11-29T13:18Z",
+   "lines_of_work": [
+    "neuro de-armoring"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "suggested-fixes/joel-articles/ in UDA main (3fce032, unchanged since the last turn): six items, all six already in docs/suggested-fixes-ledger.md; nothing new"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "no one else changed articles/neuro-de-armoring/ on main since this lane's push of 18e1d24c6 (pull request 577); main merged (8c212bdd: the rule tree, his rules-audit answers, the tools changed for them)"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "no queued notifications"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "read through gh on his laptop (13:2x UTC): since 2026-11-28 00:09 UTC one new issue, #584 (the romance lane's, his own version of 'Things get tricky fast'), not addressed to this lane; no issue, pull request or review comments; pull request 577 merged with no reviews"
+    }
+   ],
+   "items": [
+    {
+     "item": "his cards-page export of 2026-11-29 13:13 UTC (review neuro-de-armoring-cards-20261127-x1127c: W-P033 'revise', his version with a Pangram check and his comment 'the ai hedging is annoying, you don't need to do it like that, and you had a long run on sentence. also need to connect the ideas as i keep saying')",
+     "outcome": "applying this turn: his version in as he checked it, his check read back, lessons from his comment with their checks"
+    },
+    {
+     "item": "his answers in chat, 2026-11-29 13:18 UTC: '77 it's gemini's term, if you have a better one you can use it' and '78 a'",
+     "outcome": "applying this turn: the Red Line's first paragraph no longer gives Perry the term; 78a as chosen"
+    }
+   ],
+   "recorded_utc": "2026-11-29T13:20Z"
   }
  ]
 }

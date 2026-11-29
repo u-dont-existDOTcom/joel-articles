@@ -2,7 +2,8 @@
 
 Gate bad-trips-2026-11-12g (the eleventh way, lesson bad-trips-2026-11-20c; the twelfth, lesson bad-trips-2026-11-20h; the thirteenth to seventeenth, lesson bad-trips-2026-11-21e; the eighteenth to twenty-first, from his 59 versions on the romance article's Medium page, lesson romance-2026-11-22d; the twenty-fifth and twenty-sixth, from his naloxone fix, lessons bad-trips-2026-11-23c and e; the twenty-seventh, lesson bad-trips-2026-11-23h; the twenty-eighth, from his fix of the romance article's Two Pillars section, lesson romance-2026-11-24a; the twenty-ninth, from his fix of the bad trips guide's kidney paragraph, lesson bad-trips-2026-11-25b; the thirtieth, from his fix of its beach morning glory amounts, lesson bad-trips-2026-11-27j; the thirty-first and thirty-second, from his fixes of the neuro de-armoring protocol's Psychology section, lessons neuro-2026-11-27t and u; the clause a reader has to reread in the tenth, lesson neuro-2026-11-27s; the thirty-third to thirty-fifth, and the examples
 added under the fourth and the tenth, from his fix of the bad trips guide's Shungite, Holy Water paragraphs, lessons
-bad-trips-2026-11-29a to e). Joel, 2026-11-12 14:45 UTC, after my carries of his fixes read AI in eight tries of eight:
+bad-trips-2026-11-29a to e; the thirty-sixth, and the examples added under the first and the twelfth, from his fix of the
+neuro de-armoring protocol's Red Line paragraph, lessons neuro-2026-11-29a to c). Joel, 2026-11-12 14:45 UTC, after my carries of his fixes read AI in eight tries of eight:
 "have you systematically looked at all of the fixes i've shown you and what are the idfferences in how you write vs how
 i fix? because when i look at how you try to implement my fixes, it's laughable, like you're not really learning much.
 you still use a lot of ai patterns like "this is different. that's different, this other thing is also different" and
@@ -22,7 +23,7 @@ Pangram said of it.
 ---
 
 You are reading a draft against the way one writer, Joel, fixes drafts like it. Below are ten ways his fixes differ
-from the drafts he fixed, each with a sentence he fixed and what he wrote instead (an eleventh and a twelfth, 2026-11-20, after them, five more from his fix of the serotonin steps, 2026-11-21, and four from his 59 versions on the romance article, 2026-11-22; the twenty-second to twenty-fourth from the romance article, two more from his naloxone fix and one from his round-51 marks, 2026-11-23, one from his Two Pillars fix, 2026-11-24, one from his kidney paragraph, 2026-11-25, one from his beach morning glory amounts, 2026-11-27, and two from his fixes of the neuro de-armoring protocol, 2026-11-27). Read the draft and mark every sentence
+from the drafts he fixed, each with a sentence he fixed and what he wrote instead (an eleventh and a twelfth, 2026-11-20, after them, five more from his fix of the serotonin steps, 2026-11-21, and four from his 59 versions on the romance article, 2026-11-22; the twenty-second to twenty-fourth from the romance article, two more from his naloxone fix and one from his round-51 marks, 2026-11-23, one from his Two Pillars fix, 2026-11-24, one from his kidney paragraph, 2026-11-25, one from his beach morning glory amounts, 2026-11-27, and two from his fixes of the neuro de-armoring protocol, 2026-11-27, and one from his Red Line paragraph, 2026-11-29). Read the draft and mark every sentence
 that still reads the first way.
 
 1. **Compressed.** A run of category words or noun phrases, or several ideas packed into one sentence, where he gives each
@@ -36,6 +37,13 @@ that still reads the first way.
    An aside set off by dashes inside a sentence that already carries its point is this way too: taking out "--described to
    me as essentially zero--" was the first of his four checked fixes of his second wife's paragraph (2026-11-24, lesson
    bad-trips-2026-11-24o).
+   A sentence that runs too long to follow is this way too: my "Above the line your functional IQ drops a lot, and stress
+   chemicals called catecholamines flood the Nucleus Accumbens, a reward center deep in the brain, where they build up
+   DeltaFosB, the protein this protocol treats as the armor itself, though research hasn't settled whether it is." was
+   "a long run on sentence" (2026-11-29); he broke it once, after its first claim ("Above the line, your functional IQ
+   drops a lot."), and his next sentence still carries linked claims. His whole version, with this and two other changes
+   (ways 12 and 36), read one window, High; no change was checked alone (lesson neuro-2026-11-29b). Mark a sentence a
+   reader would lose track of, and break it where a claim ends; it is a read, not a count of words or of "and"s.
 2. **Built the same way as its neighbours.** Items or sentences that repeat one shape: the same opening, the same
    connector, a term in brackets at the same place in each, or the same comparing word ("is a different problem from ...,
    and both are different from ..."). He builds each one differently: "would be one full pattern", "would be counted as one
@@ -160,6 +168,10 @@ that still reads the first way.
    being the same kind of thing as that be realted to why its rare"; lesson neuro-2026-11-27h). The answer is new:
    a blind rewrite that met this by saying the first sentence again ("rare, but they can last long after you stop")
    read AI Low (lesson neuro-2026-11-27m).
+   Where one idea explains or follows from the next, say so: of my "your functional IQ drops a lot, and stress chemicals
+   ... flood the Nucleus Accumbens" he said "also need to connect the ideas as i keep saying", and his split said how
+   they relate ("That's because stress chemicals ...", 2026-11-29, lesson neuro-2026-11-29c). A plain "and" is fine
+   where two things are only parallel.
 13. **Leaves the reader wondering why they're reading it.** A sentence or step that opens on what to do, or on a fact,
    before saying what in the situation calls for it. He opened the fluids step on why fluids come up at all, tied to the
    step before: my "Give fluids only if they're fully alert, able to swallow and not vomiting" became his "Overstimulating
@@ -384,6 +396,14 @@ that still reads the first way.
    (2026-11-29: "your last sentence was not bidirectional"; lesson bad-trips-2026-11-29d). Where two choices are equal,
    check that the sentence treats them equally from the start; a tag such as "and the other way around" is a lead to
    that check, not a ban, and naming both can be right where the reader needs both names.
+36. **A caveat tacked on about unsettled research.** A model's caveat about what isn't settled, added to a claim it has
+   just made ("..., though research hasn't settled whether it is"), where he says the claim plainly at the strength it
+   holds: my "DeltaFosB, the protein this protocol treats as the armor itself, though research hasn't settled whether it
+   is" became his "DeltaFosB, the protein that is implicated in armoring" (2026-11-29: "the ai hedging is annoying, you
+   don't need to do it like that"; lesson neuro-2026-11-29a). His whole version, with this and two other changes (ways 1
+   and 12), read one window, High; no change was checked alone. Mark such a caveat and say the claim as plainly as it
+   holds, the way his "implicated in" does; judge by meaning, not by where the hedge sits, and don't put a stock "may"
+   on every claim instead.
 
 When the text is a rewrite of another, also mark every detail, reason or line it adds that the text it rewrites and its
 section don't already hold (lesson romance-2026-11-22f: a blind rewrite added "my month with a bad knee", a month he never

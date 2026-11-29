@@ -1,0 +1,24 @@
+{
+ "read_utc": "2026-11-29T13:3Z",
+ "how": "web.pangram.com/api/history/<uuid>/ in the built-in browser pane (his shared link; the pane is signed out of his account, so his history list could not be read for unlinked checks)",
+ "checks": [
+  {
+   "uuid": "b645beb4-fe04-4b8f-8959-2fcd9eb92007",
+   "link": "https://www.pangram.com/history/b645beb4-fe04-4b8f-8959-2fcd9eb92007",
+   "card": "W-P033",
+   "text_is_his_version": true,
+   "sha256": "0bc804b49b6329d98c0a199962fa9cb18bacc4db77baf2bc41f43c595528b9e9",
+   "headline": "Human Written",
+   "avg_ai_likelihood": 0,
+   "words": 82,
+   "windows": [
+    {
+     "label": "Human",
+     "confidence": "High",
+     "words": 82
+    }
+   ],
+   "at": "2026-11-29T13:13:27Z"
+  }
+ ]
+}

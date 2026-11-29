@@ -68,7 +68,7 @@ To see what the tools in this protocol do, let's look first at what goes wrong i
 
 If you've tried to talk yourself out of a trigger and couldn't, it's because blood flow in your brain shifts away from the Cortex, which handles logic and reasoning, toward the Brainstem, the part that keeps you alive. That happens once your heart rate climbs above its usual resting rate, or the time between its beats varies less (a smartwatch shows both), and it lasts until you calm down. Perry describes the point where that happens as a "Metabolic Red Line" for the traumatized brain, and calls the state past it "Fear".
 
-So if you try to process trauma while you're above this red line, you're adding to the armor instead of taking it off. That's why many trauma therapies emphasize staying within a manageable "window of tolerance" rather than overwhelming activation. In that state your functional IQ drops a lot, and the Nucleus Accumbens gets flooded with the catecholamines that transcribe new DeltaFosB proteins, the "armor" itself (DeltaFosB may be the master switch, but the research isn't settled).
+If you try to process trauma while you're above this red line, you're adding to the armor instead of taking it off. Above the line, your functional IQ drops a lot. That's because stress chemicals called catecholamines flood the Nucleus Accumbens, a reward center deep in the brain, where they build up DeltaFosB, the protein that is implicated in armoring. Only work on your trauma while you're under that line (what trauma therapists call your "window of tolerance").
 
 #### B. The "Overheating" CPU: Glutamate Excitotoxicity
 
