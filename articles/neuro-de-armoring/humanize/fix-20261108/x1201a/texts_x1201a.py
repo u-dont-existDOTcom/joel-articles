@@ -1,0 +1,192 @@
+"""Section B ("The "Overheating" CPU") of Part 1: the six paragraphs LEFT.md lists, as the article has them (OLD, read
+from HUMANIZED-SO-FAR.md at 37412b93 and kept in OLD-X1201A.json so they don't move once one goes in) and my sense-pass
+versions (NEW), with why each changed (WHY).
+
+  python3 articles/neuro-de-armoring/humanize/fix-20261108/x1201a/texts_x1201a.py   (writes OLD-X1201A.json the first time)
+"""
+import json
+import pathlib
+import re
+
+HERE = pathlib.Path(__file__).resolve().parent
+H = HERE.parents[1]
+OLDF = HERE / 'OLD-X1201A.json'
+STARTS = {'p27': 'The Problem: Glutamate is', 'p28': 'The Mechanism: When glutamate', 'p29': 'The Secondary Signal Dial',
+          'p30': 'D-serine may help therapy', 'p31': 'The Fix: The Brake (NAC)', 'p32': 'The Lock (Zinc/Magnesium)',
+          'p33': 'The Repair (L-Serine)', 'p34': 'The Governor (Agmatine)', 'p35': 'Important conflict: do not'}
+
+
+def _old():
+    if OLDF.exists():
+        return json.loads(OLDF.read_text(encoding='utf-8'))
+    blocks = (H / 'HUMANIZED-SO-FAR.md').read_text(encoding='utf-8').split('\n\n')
+    out = {}
+    for k, s in STARTS.items():
+        hit = [b for b in blocks if b.startswith(s)]
+        assert len(hit) == 1, k
+        out[k] = hit[0]
+    OLDF.write_text(json.dumps(out, indent=1, ensure_ascii=False) + '\n', encoding='utf-8')
+    return out
+
+
+OLD = _old()
+
+L_WOL = 'https://pmc.ncbi.nlm.nih.gov/articles/PMC23961'
+L_MAT = 'https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2599177'
+L_SMI = 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3747985'
+L_MOR = 'https://pmc.ncbi.nlm.nih.gov/articles/PMC1413952'
+L_JAL = 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6333211'
+L_AMI = 'https://pubmed.ncbi.nlm.nih.gov/21504727/'
+L_SHIELD = 'https://ibogaqueen.substack.com/i/181671197/2-the-glutamate-shield-anxiety'
+
+V1 = {   # the drafts the three fresh reads read (v1/)
+    'p27': ('The Problem: Glutamate is the brain\'s main excitatory neurotransmitter, the signal that tells neurons to '
+            'fire. Stress floods your brain with it and pushes your neurons to fire too much, kind of like a voltage '
+            'spike that makes a CPU overheat, and that\'s what this protocol means by a "Glutamate Storm".'),
+    'p30': ('D-serine may also help therapy work, since the NMDA receptor has a spot that D-serine (or glycine) has to '
+            'fill before it can open, and the learning a therapy session depends on runs through that receptor '
+            '([Wolosker, et al, 1999](' + L_WOL + ')). But the drug tested alongside exposure '
+            'therapy, where you face what you fear a little at a time, is a different one, D-cycloserine (DCS), which '
+            'works on that same spot. Across 21 trials with over 1,000 patients, it gave the therapy a small boost '
+            '([Mataix-Cols, et al, 2017](' + L_MAT + ')). What it boosts is whatever you learn in the session, good or '
+            'bad. So if you end the session with the fear down and some sense of mastery, DCS (and maybe D-serine) helps '
+            'that stick, but if you end it overwhelmed, it can lock in the fear instead ([Smits, et al, 2013](' + L_SMI
+            + ')).'),
+    'p31': ('The Fix: The Brake (NAC): NAC (N-acetylcysteine) gives your brain\'s support cells cystine, an amino acid '
+            'they take in by trading glutamate out for it. It sounds backwards to push out more glutamate to calm a '
+            'glutamate flood, but in rats that glutamate stays outside the synapse, where it switches on receptors that '
+            'cut how much glutamate gets released into the synapse ([Moran, et al, 2005](' + L_MOR + ')).'),
+    'p32': ('The Lock (Zinc/Magnesium): These two cut how much calcium gets in through the NMDA doors. Magnesium sits in '
+            'the doorway and blocks it while the cell is at rest ([Jalali-Yazdi, et al, 2018](' + L_JAL + ')), and zinc '
+            'mostly makes the door open less often ([Amico-Ruvio, et al, 2011](' + L_AMI + ')).'),
+    'p34': ('The Governor (Agmatine): Agmatine is the optional "voltage governor", for when the NMDA doors themselves are '
+            'overreacting, on top of the glutamate flooding in. That\'s the kind of Glutamate Storm that feels hot, itchy '
+            'and reactive, often with pain or rumination in it. The tools above are daily basics, but agmatine is only for '
+            'a stretch of storms like that, and then you stop.'),
+    'p35': ('Important conflict: agmatine and D-serine (or DCS) work against each other. Those two are there to help '
+            'the NMDA receptor do the learning that a session of exposure or EMDR work depends on, and agmatine partly '
+            'brakes that same receptor. So use agmatine to calm a storm, and keep it away from a D-serine or DCS session, '
+            'or any session where you\'re reopening a memory on purpose to change it ([its '
+            'timing rule](' + L_SHIELD + ') says how far away).'),
+}
+
+L_DSS = 'https://ibogaqueen.substack.com/i/181671197/d-serine-sessions'
+L_RED = 'https://ibogaqueen.substack.com/i/181671197/a-the-metabolic-red-line'
+
+NEW = {   # after the three fresh reads (v1/*/READ.md), each mark weighed (FATES below)
+    'p27': ('The Problem: Glutamate is the brain\'s main excitatory neurotransmitter, the signal that tells neurons to '
+            'fire. Stress floods your brain with it, and your neurons fire too much, kind of like a voltage spike that '
+            'makes a CPU overheat. This protocol calls a flood like that a "Glutamate Storm".'),
+    'p30': ('D-serine may also help therapy work, since the learning that therapy depends on needs the NMDA receptor, '
+            'and that receptor can only open once D-serine (or glycine) fills a spot on it ([Wolosker, et al, 1999]('
+            + L_WOL + ')). The drug that\'s been tested with therapy, though, is a different one, '
+            'D-cycloserine (DCS), which works on that same spot. Added to exposure therapy, where you face what you fear a little at a time, DCS '
+            'gave the therapy a small boost across 21 trials with over 1,000 patients ([Mataix-Cols, et al, 2017]('
+            + L_MAT + ')). Since DCS seems to strengthen whatever you learn in a session, ending the session with the fear down and '
+            'some sense of mastery lets it (and maybe D-serine) help that new learning stick, while a session that '
+            'overwhelms you or ends badly can lock in the fear instead ([Smits, et al, 2013](' + L_SMI + ')). That\'s why the '
+            '[D-Serine Sessions](' + L_DSS + ') below wait until you can stay under [the red line](' + L_RED + ') through '
+            'a session.'),
+    'p31': ('The Fix: The Brake (NAC): NAC (N-acetylcysteine) is meant to turn down how much glutamate gets released into '
+            'the synapse, in a way that sounds backwards. It gives your brain\'s support cells cystine, an amino acid they '
+            'take in by pushing glutamate out in exchange. In rats, that glutamate stays outside the synapse, where it '
+            'switches on receptors that brake glutamate release ([Moran, et al, 2005](' + L_MOR + ')).'),
+    'p32': ('The Lock (Zinc/Magnesium): These two cut how much calcium gets in through the NMDA doors. Magnesium sits in '
+            'the doorway and blocks it until the cell gets excited enough to push the magnesium out ([Jalali-Yazdi, et '
+            'al, 2018](' + L_JAL + ')), so it takes a harder push before calcium gets through. Zinc works differently, '
+            'mostly by making the door open less often ([Amico-Ruvio, et al, 2011](' + L_AMI + ')).'),
+    'p34': ('The Governor (Agmatine): Agmatine is the optional "voltage governor", since it partly brakes the NMDA doors '
+            'themselves. It may help when the trouble is more than too much glutamate, with the doors '
+            'overreacting to it. That\'s the kind of Glutamate Storm that feels hot, itchy and reactive, often with pain '
+            'or rumination in it. NAC, zinc, magnesium and L-serine are your daily basics, while agmatine is for when '
+            'you\'re going through storms like that, and [its cycle rule](' + L_SHIELD + ') in Part 3\'s Glutamate Shield '
+            'says when to stop.'),
+    'p35': ('Important conflict: agmatine and D-serine (or DCS) work against each other. D-serine and DCS are there to '
+            'help the NMDA receptor do the learning that exposure or EMDR work depends on, and agmatine partly brakes that '
+            'same receptor. So use agmatine to calm a storm, and keep it away from a D-serine or DCS session, or any '
+            'session where you\'re reopening a memory on purpose to change it ([the Glutamate Shield\'s timing rule]('
+            + L_SHIELD + ') says how far away).'),
+}
+
+COMPARE = {   # read-1201a's findings on the first NEW (the comparison read beside the post) and their fates
+    'F1.1': ('kept', 'severity 1: in the article "also" points back to the GluD paragraph right before it, which says D-serine opens those receptors; the read had only this pass\'s six paragraphs'),
+    'F1.2': ('kept', 'severity 1: D-serine\'s GluD role is in the paragraph before (The Secondary Signal Dial), which reads High'),
+    'F1.3': ('fixed', '"It strengthens" became "it seems to strengthen", the flat "helps" became "lets ... help"; "doesn\'t erase fear" stays out: "good or bad" and the locked-in fear say what it does'),
+    'F1.4': ('fixed', 'the "it" that read as DCS is gone: "ending it with the fear down ... lets DCS (and maybe D-serine) help that stick, while an overwhelming session can leave the fear locked in instead"'),
+    'F1.5': ('fixed', '"the red line" now links to section A, The Metabolic Red Line, just above'),
+    'F1.6': ('kept', 'severity 1: the Mechanism paragraph two before says calcium floods in and injures the neurons'),
+    'F1.7': ('fixed', 'the second "it" is "the magnesium"; the zinc clause is its own sentence ("Zinc works differently"); what the block does for the reader: "it takes a harder push before calcium gets through"'),
+    'F1.8': ('fixed', 'the contrast is back: "That helps when the trouble is more than too much glutamate, because the doors are overreacting to it", with "reactive" as the post and the Shield have it; GluN2B stays out (jargon used nowhere else, listed as a cut)'),
+    'F1.9': ('fixed', '"a stretch of storms" became "when you\'re going through storms like that"; L-serine is the paragraph just before (The Repair), so no gloss here'),
+}
+
+COMPARE_B = {   # read-1201b's findings on the three revised paragraphs and their fates
+    'F1.1': ('fixed', 'the name comes right after "a different one", then what it does'),
+    'F1.2': ('fixed', '"or ends badly" is back ("a session that overwhelms you or ends badly"), and DCS is what locks the fear in; "doesn\'t erase fear" stays out, as in read-1201a F1.3'),
+    'F1.3': ('fixed', 'one "it", for DCS, after "DCS seems to strengthen"; "that new learning" named'),
+    'F1.4': ('fixed', 'the contrast as the post has it, in two sentences: "It may help when the trouble is more than too much glutamate, with the doors themselves overreacting to it. That\'s the kind of Glutamate Storm that feels hot, itchy and reactive ..."'),
+    'F1.5': ('fixed', '"It may help", the post\'s hedge'),
+    'F1.6': ('fixed', '"in Part 3\'s Glutamate Shield", with the link'),
+}
+
+FATES = {   # each fresh-read mark on V1 and what I did (R-flags-are-leads)
+    'p27': 'his-fixes S2 (way 10, "that\'s what this protocol means by" could point at three things; four ideas in one '
+           'sentence): taken, the name in a sentence of its own naming "a flood like that"; needed read\'s "voltage for two '
+           'things": left, the governor limits the same spike',
+    'p30': 'needed S4 and his-fixes S4 (lead line said again): joined to S5; his-fixes S1 (two stacked reasons): one chain; '
+           'S2 (the limit late, the name held to the end): the tested drug said first; S3 (numbers before the claim): the '
+           'claim first; S5 (two "it"s): each named; fit S5 (can\'t tell before dosing how the session will end): a line '
+           'pointing to the D-Serine Sessions, which wait until a session can stay under the red line (my added link, '
+           'told to him); fit S2 (DCS read as what to take): left, S5 says "DCS (and maybe D-serine)" and the D-Serine '
+           'Sessions section is the protocol\'s use',
+    'p31': 'his-fixes S1 (mechanism before what NAC does for the reader): what it does first, "is meant to" since the '
+           'finding is in rats; S2 (glutamate three times, "in rats" inside): "In rats" first, one "glutamate" fewer; '
+           '"when to take NAC": left to P34\'s daily list and the timeline',
+    'p32': 'fit S2 and his-fixes S2 ("at rest" reads as if magnesium stops working in a storm): the block said as the '
+           'source review of 2026-11-07 has it (it lifts once the cell is excited enough), so the reader knows what it does',
+    'p34': 'his-fixes S1 (a label, nothing on what agmatine does) and needed S1 ("on top of" read as agmatine): what it does '
+           'said, the overreaction tied to the doors; fit S2 and his-fixes S2 ("reactive" is everyday, three of a kind): '
+           '"reactive" cut, "pain or rumination" kept as the Shield\'s best-fit line has them; needed S3, fit S3, his-fixes '
+           'S3 ("the tools above" takes in D-serine; no sign for stopping): the four daily tools named, the cycle rule '
+           'linked',
+    'p35': 'needed S2, fit S2, his-fixes S2 ("Those two" read as agmatine and D-serine): named; fit S3, his-fixes S3 (the '
+           'timing rule with no place): it names the Glutamate Shield; his-fixes S1 (label and lead line): left, the needed '
+           'read finds each sentence needed and the label is the warning\'s; EMDR gloss: left, the Psychology section opens '
+           'on "CBT or EMDR"',
+}
+
+WHY = {
+    'p27': 'three pictures for one thing (a voltage spike, an engine redlining, the heading\'s overheating CPU), and '
+           '"redlining" beside section A\'s Metabolic Red Line, which is a heart-rate line, not this; "excitatory '
+           'neurotransmitter" unexplained for his general readers (R-gauge-audience, R-gloss); "Glutamate Storm", the '
+           'protocol\'s name for this state, is first used two paragraphs on (the Governor) with nothing saying what it is',
+    'p30': '"switches on a spot ... that this kind of learning needs": which learning, and switching on isn\'t what D-serine '
+           'does (the receptor needs it, or glycine, bound before it opens); "in small, safe doses" for exposure steps '
+           'reads as drug doses beside DCS, and "safe" says nothing a reader can check (R-safe-word); "So what does it '
+           'actually do?" has two possible "it"s; "It doesn\'t erase fear" corrects a belief the text never raised; '
+           '"that spot" kept, since the L-Serine paragraph after it points back to "that spot on the NMDA receptor"',
+    'p31': '"NAC" never spelled out; "The Fix: The Brake (NAC)" then a mechanism with no reason it helps: NAC trades '
+           'glutamate OUT of the support cells, which a reader takes as the opposite of the fix until the brake is '
+           'explained, so the paradox is said and then answered; "released into it", whose "it" is the synapse, three '
+           'nouns back',
+    'p32': 'the payoff (less calcium in) came last; "plugs the channel" beside the Mechanism paragraph\'s NMDA "doors" is '
+           'a second picture, so it is the doorway; "physically" is emphasis the sentence doesn\'t need',
+    'p34': '"not just X but Y" frame (R-overused-words); "NMDA/GluN2B over-reactivity" unexplained for a general reader, '
+           'and GluN2B appears nowhere else in the article; a run of five adjectives; "It is not a daily foundation '
+           'nutrient. It is a state-dependent brake." two short labels that say in jargon what the Shield\'s cycle rule '
+           'says: take it for a stretch of storms, then stop',
+    'p35': 'his warning (R-his-warnings-stay: the facts stay, the words may change): the rule came before its reason, '
+           '"D-Serine/DCS-style exposure" is hard to parse, and "deliberate reconsolidation" is jargon; every fact '
+           'stays: not in the same session as D-serine or DCS exposure or EMDR work, D-serine and DCS support the '
+           'NMDA learning and agmatine partly brakes NMDA, agmatine for storm control, away from any memory-updating '
+           'session, and the timing rule\'s link',
+}
+
+
+def plain(md):
+    return re.sub(r'\[([^\]]+)\]\([^)]+\)', r'\1', md).replace('*', '')
+
+
+if __name__ == '__main__':
+    for k, v in NEW.items():
+        print(k, len(plain(OLD[k]).split()), '->', len(plain(v).split()))

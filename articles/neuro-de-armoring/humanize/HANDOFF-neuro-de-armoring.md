@@ -18,6 +18,38 @@ From an account with Desktop Commander connected to the laptop: "Continue my neu
 
 ## START HERE
 
+- **2026-12-01, after his resume line of 16:14 UTC (sent from his other account): section B's six left paragraphs
+  have had their sense pass and are typed up with predictions written, but none is checked: the desktop app's browser
+  pane is signed out of Pangram (it redirects to /signup) and Claude in Chrome isn't connected from this account; he was
+  asked in chat and on his page (version 1796143144-6f27, https://claude.ai/artifact/ByR6PgMNVAgYDTyGPeNa9N, slug
+  58dbe2b1-e3fe-4917-b586-b4837460b7a1, this account's) to sign in and say "logged in".** HUMANIZED-SO-FAR.md is
+  unchanged (37412b93). This session could push itself: add_repo with push access worked, the clone is at
+  /home/claude/joel-articles. Everything is in `fix-20261108/x1201a/`: `texts_x1201a.py` (OLD from 37412b93, kept in
+  `OLD-X1201A.json`; V1, the drafts the fresh readers read; NEW; WHY; FATES for the fresh reads; COMPARE and COMPARE_B
+  for the two comparison reads), the fresh Fable reads of V1 (`v1/needed`, `v1/fit`, `v1/his-fixes`, one brief per kind
+  for all six with B's done paragraphs as context, `make_briefs_x1201a.py`), two comparison reads beside the post by fresh
+  Opus readers (`read-1201a`: 9 findings, four at severity 2; `read-1201b`, the three revised paragraphs: 6 findings, one
+  at 2; every one with a fate), the batch `checks-1201a` (IN.json, ITEMS.js, `run_page_1201a.js` with the helpers and the
+  items, ready to paste; open predictions #362 PAIR-036-037, #363 B040, #366 B044, #369 B041, #371 B039, #372 B043;
+  #364, #365, #367, #368, #370 voided, never sent) and `apply_x1201a.py KEY ... [--write]` (the apply gate for each
+  paragraph, then the comparison gate and the fidelity check on the article as it would be written). B039's two old
+  misses (#166, #171) are explained in the ledger (shape), which its next try needed. **What changed, for sense**: P27
+  names the "Glutamate Storm" where it first comes and drops "the engine is redlining" (a third picture, beside the
+  heart-rate Red Line); P30 says the tested drug first, hedges as the post did, and ends on a line of mine (told to him
+  on his page): "That's why the D-Serine Sessions below wait until you can stay under the red line through a session.";
+  P31 says what NAC does before how, the backwards-sounding exchange said and answered; P32 keeps one door picture and
+  says the block lifts only with a harder push; P34 says what agmatine does, keeps the post's contrast, drops GluN2B and
+  the two label lines, names the four daily tools and links the cycle rule; P35 (his warning, R-his-warnings-stay) puts
+  its reason first, every fact kept, the timing rule placed in the Glutamate Shield. **Next**: once he says he's signed
+  in, run `checks-1201a/run_page_1201a.js` in the pane's Pangram dashboard tab (one javascript call; it logs to
+  `window.b1201a`), wait about 90 seconds, read back with `JSON.stringify(await window.__readIdx(window.ITEMS_1201a))`,
+  save with `python3 ../x1126a/save_gui.py checks-1201a '<json>'` and record with `python3 ../x1126a/checks_x1126a.py
+  record checks-1201a --title "..."` (run from `x1201a/`); each paragraph whose windows all read High goes in by
+  `apply_x1201a.py`; P30 and P34 changed after read-1201b (its six fixes, and a doubled "themselves"), so a short
+  comparison read of their final words comes before their apply; a paragraph below High gets its next try from the
+  windows (R-start-from-near-miss). Then section B's section check, then C (P38, P39) and D (P41, P42) from LEFT.md, one
+  paragraph's result before the next is drafted. **The mailbox** was read at 16:14 UTC (nothing new). **Not reached**:
+  his laptop's handoff folder (no folder connected to this session), so the GitHub note is the only one this turn.
 - **2026-11-29, after his message of 15:57 UTC ("80 i guess i wrote part of it. you can fix the vagueness except the
   quotes are not vague, those are scare quotes, mocking the word that's in them"): the Gibson paragraph's vague parts
   fixed, his scare quotes kept (K13, lesson neuro-2026-11-29d, checked before main: two flags, both taken); the
