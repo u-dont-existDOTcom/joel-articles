@@ -1,0 +1,112 @@
+{
+ "shungite-first": {
+  "lineage": "bad-trips Shungite, Holy Water: shungite first (h91)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether shungite goes first as drafted (only Human High in every window)",
+  "tells": [
+   "the long first sentence with two asides"
+  ],
+  "human": [],
+  "first_fix": "turn 85 draft from his 2026-12-01 16:14 UTC words, after a fresh Fable read against the his-fixes brief (its marks judged; FRESH-READ.md)",
+  "diagnosis": ""
+ },
+ "st-shungite-charcoal": {
+  "lineage": "bad-trips Shungite, Holy Water: shungite first (h91)",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether the charcoal paragraph (46 words, so checked with the shungite one) goes in",
+  "tells": [
+   "short second paragraph, three short sentences"
+  ],
+  "human": [],
+  "first_fix": "turn 85 draft from his 2026-12-01 16:14 UTC words, after a fresh Fable read against the his-fixes brief (its marks judged; FRESH-READ.md)",
+  "diagnosis": ""
+ },
+ "holy-aside": {
+  "lineage": "bad-trips Shungite, Holy Water: the holy water aside (h91)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether the aside opening goes in",
+  "tells": [
+   "B192 as it read High before, with a new first sentence"
+  ],
+  "human": [],
+  "first_fix": "turn 85 draft from his 2026-12-01 16:14 UTC words, after a fresh Fable read against the his-fixes brief (its marks judged; FRESH-READ.md)",
+  "diagnosis": ""
+ },
+ "b190-moved": {
+  "lineage": "bad-trips Shungite, Holy Water: B190 moved (h91)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether B190 with its definition moved up and \"these\" named still reads High",
+  "tells": [],
+  "human": [],
+  "first_fix": "turn 85 draft from his 2026-12-01 16:14 UTC words, after a fresh Fable read against the his-fixes brief (its marks judged; FRESH-READ.md)",
+  "diagnosis": ""
+ },
+ "st-cbd": {
+  "lineage": "bad-trips CBD Isolate: Simplest (h91)",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether the CBD entry goes in (both paragraphs; the second is 27 words)",
+  "tells": [
+   "the trial sentence after the dose"
+  ],
+  "human": [],
+  "first_fix": "turn 85 draft from his 2026-12-01 16:14 UTC words, after a fresh Fable read against the his-fixes brief (its marks judged; FRESH-READ.md)",
+  "diagnosis": ""
+ },
+ "prep-interactions": {
+  "lineage": "bad-trips Plan a Trip: meds, supplements, grapefruit (h91)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.45,
+  "decides": "whether the interactions paragraph goes in",
+  "tells": [
+   "three findings in a row built alike",
+   "study injections"
+  ],
+  "human": [],
+  "first_fix": "turn 85 draft from his 2026-12-01 16:14 UTC words, after a fresh Fable read against the his-fixes brief (its marks judged; FRESH-READ.md)",
+  "diagnosis": ""
+ },
+ "sec-shungite": {
+  "lineage": "bad-trips Shungite, Holy Water section (h91)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether the reordered section reads High in every window",
+  "tells": [],
+  "human": [],
+  "first_fix": "turn 85 draft from his 2026-12-01 16:14 UTC words, after a fresh Fable read against the his-fixes brief (its marks judged; FRESH-READ.md)",
+  "diagnosis": ""
+ },
+ "sec-stab-cbd": {
+  "lineage": "bad-trips Too Intense? Stabilizers opening with CBD (h91)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether the CBD entry reads High beside the Metta Sniffer entry",
+  "tells": [],
+  "human": [],
+  "first_fix": "turn 85 draft from his 2026-12-01 16:14 UTC words, after a fresh Fable read against the his-fixes brief (its marks judged; FRESH-READ.md)",
+  "diagnosis": ""
+ },
+ "sec-plan": {
+  "lineage": "bad-trips Plan a Trip or Ceremony with the interactions paragraph (h91)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether the section still reads High with the new paragraph",
+  "tells": [],
+  "human": [],
+  "first_fix": "turn 85 draft from his 2026-12-01 16:14 UTC words, after a fresh Fable read against the his-fixes brief (its marks judged; FRESH-READ.md)",
+  "diagnosis": ""
+ }
+}

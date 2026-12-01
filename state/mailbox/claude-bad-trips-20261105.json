@@ -3298,6 +3298,41 @@
     }
    ],
    "recorded_utc": "2026-11-29T15:20Z"
+  },
+  {
+   "turn": "2026-12-01T16:14Z",
+   "lines_of_work": [
+    "bad-trips"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "suggested-fixes/joel-articles/ on UDA's default branch: 6 items, all already in docs/suggested-fixes-ledger.md; nothing new"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "16 open issues and pull requests, newest #584 (2026-11-28, romance lane); none new since turn 84, none addressed to this lane"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "the laptop note was last written by turn 84 (2026-11-29 15:54 UTC) and OWNER-QUESTIONS.md is as turn 84 left it; no edits by others"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "no queued messages; his message of 16:14 UTC is the turn's input. The rule tree's replies (artifact RPYerG1RZ1iNwECeaBTSZk) are not found from this account; next turn from the account that published it, or his pasted export"
+    }
+   ],
+   "items": [
+    {
+     "item": "his message of 2026-12-01 16:14 UTC",
+     "outcome": "three answers recorded; B224 cut; shungite first, CBD isolate and the interactions paragraph drafted for checks; two questions on his page"
+    }
+   ],
+   "recorded_utc": "2026-12-01T16:47Z"
   }
  ]
 }

@@ -2256,6 +2256,55 @@
     "I still have to check whether it's reducing the trip too"
    ],
    "must_not_contain": []
+  },
+  {
+   "id": "t85-cut-b224",
+   "status": "applied",
+   "what": "the bridge line before Tripsitting Yourself or Others (B224) cut: it read AI High in all six wordings since h42, carried no fact or warning, and the heading after it says the same move; keep-as-is cut C22",
+   "joel": "2026-12-01 16:14 UTC (humanize/h91-20261201/HIS-MESSAGE-20261201-1614.md): \"1. cut if duplicate stuff yeah.\"",
+   "applied_by": "humanize/h91-20261201/apply_h91.py",
+   "must_contain_exact": [],
+   "must_not_contain": [
+    "still need somebody to sit with them"
+   ]
+  },
+  {
+   "id": "t85-shungite-first",
+   "status": "pending",
+   "what": "Shungite, Holy Water reordered: smelling shungite powder first (as well as the holy water or better; the crystal not tried; cheap on Amazon), then activated charcoal for those without shungite (smelled; boiled in water, not quite as well as ozonating it), then the holy water as a side note marked as one, since hardly anyone has an ozone-water purifier; B198's points moved into the first three paragraphs; the holy water's definition kept at its first mention, now the first paragraph (t83-holy-water's string moves with it). Drafts in humanize/h91-20261201/DRAFTS.md, waiting for their Pangram checks",
+   "joel": "2026-12-01 16:14 UTC (humanize/h91-20261201/HIS-MESSAGE-20261201-1614.md): \"2. yeah i'm thinking actually shungite should go first, we can mention holy water as an aside since nobody has an ozone machine. nobody has shungite either tho. boiling activated charcoal also works, not quite as well as ozonating it.\" With his 2026-11-29 15:18 UTC finding (UNINCORPORATED-IDEAS.md): \"what works just as well or even better is smelling shungite powder ( i have not tried smelling the crystal yet) shungite powder is available on amazon cheap. even smelling activated charcoal has some of this relaxing effect.\"",
+   "applied_by": "",
+   "must_contain_exact": [
+    "smelling shungite powder",
+    "I haven't tried smelling the crystal yet",
+    "not quite as well as the holy water"
+   ],
+   "must_not_contain": []
+  },
+  {
+   "id": "t85-cbd-isolate",
+   "status": "pending",
+   "what": "CBD Isolate: Simplest, a new entry first under Too Intense? Stabilizers, in his words: the simplest thing for a trip's intensity and body load; smelling helps and is instant; under the tongue works best, felt within a minute or so; 50-300mg generally enough; can't really use too much (the safety trial's single doses up to 6000mg, side effects mild or moderate); not eaten (hours to work, poor absorption unless in cream or something fatty; the trial's high-fat meal raised exposure about four to five times). Drafts in humanize/h91-20261201/DRAFTS.md, waiting for their Pangram checks",
+   "joel": "2026-12-01 16:14 UTC (humanize/h91-20261201/HIS-MESSAGE-20261201-1614.md): \"CBD isolate is actually probably the simplest thing to reduce trip intensity (and body load) ... smelling helps, sublingual works best IME, you can't really use too much, but i find 50-300mg generally sufficient depending on the trip intensity. i feel effects sublingually within a minute or so. smelling is instant. eating it can take hours so i don't recommend that, plus absorption is pretty bad unless mixed into cream or something.\"",
+   "applied_by": "",
+   "must_contain_exact": [
+    "50-300mg",
+    "within a minute or so",
+    "I don't recommend eating it"
+   ],
+   "must_not_contain": []
+  },
+  {
+   "id": "t85-prep-interactions",
+   "status": "pending",
+   "what": "Plan a Trip or Ceremony: a new paragraph after B366d on daily meds and supplements that slow the liver enzymes clearing drugs (berberine: three enzymes after two weeks, CYP2D6 among them, the one that breaks down ibogaine; grapefruit juice: about three times the oral ketamine in the blood). The berberine warning for a smelled berberine entry waits with that entry (UNINCORPORATED-IDEAS.md). Draft in humanize/h91-20261201/DRAFTS.md, waiting for its Pangram check",
+   "joel": "2026-12-01 16:14 UTC (humanize/h91-20261201/HIS-MESSAGE-20261201-1614.md): \"let's also warn people about not eating some of these things like esp berberine can inhibit liver enzymes\" and \"we shoudl also warn people about whatever supplements and meds they take and grapefruit and stuff like that in the preparation section, i guess we already mention interactions somewhere right\"",
+   "applied_by": "",
+   "must_contain_exact": [
+    "Berberine",
+    "Grapefruit juice"
+   ],
+   "must_not_contain": []
   }
  ]
 }
