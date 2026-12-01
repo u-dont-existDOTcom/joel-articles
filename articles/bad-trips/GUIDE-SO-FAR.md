@@ -425,8 +425,6 @@ Other forms of vitamin B3 seem less reliable than niacin for relaxation. Niacina
 
 ---
 
-Once the body is stable and those tools have done what they can, fear, grief, memory, certainty, and whatever else the altered mind has opened still need somebody to sit with them.
-
 ![](https://substack-post-media.s3.amazonaws.com/public/images/ce9cb88d-67d8-4e3f-8436-d3e2446de167_1122x1402.png)
 
 ---

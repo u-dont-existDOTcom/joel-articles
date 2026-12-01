@@ -25,3 +25,18 @@ i also find that CBD isolate worked incredibly well last night for insomnia but 
 - **Asked him (turn 84) whether it goes in now:** smelling shungite powder as the way for readers with no ozone machine (Shungite, Holy Water already has B198: boiling water with charcoal gives some of the benefit; shungite pendants on Amazon).
 - **Waiting:** activated charcoal and C-60 smelled (C-60: much sold may be fake); berberine as good as dihydroberberine; NAC makes trips more intense (cinnamon is already in Remedies Needing Caution); ecklonia cava may block psychedelic effects for days (he isn't sure).
 - **For his sleep post, not this guide:** CBD isolate for insomnia (smelled and 30-50mg under the tongue; not sure which did it), full spectrum CBD too altering for him, ecklonia cava for deep sleep but too slow for insomnia.
+
+## His message of 2026-12-01 16:14 UTC (turn 85; `humanize/h91-20261201/HIS-MESSAGE-20261201-1614.md`)
+
+- **Going in (drafted, waiting for their Pangram checks):** smelling shungite powder first in Shungite, Holy Water, then
+  activated charcoal (smelled, or boiled in water, "not quite as well as ozonating it"), then the holy water as a side note
+  (OWNER-EDITS t85-shungite-first); **CBD isolate** as its own entry, first under Too Intense? Stabilizers, in his words
+  of this message (t85-cbd-isolate; his 2026-11-29 "smelling vitamin E or CBD isolate also calming" and his sleep notes
+  stay out of it); daily meds, supplements and grapefruit in Plan a Trip or Ceremony, with berberine as the example
+  (t85-prep-interactions).
+- **Berberine smelled** (and liposomal dihydroberberine; "berberine works as well as dihydroberberine") still waits for
+  his hierarchy. When it goes in, its entry says to smell it, not eat it, since eaten day after day it slows liver
+  enzymes that clear drugs (his "warn people about not eating some of these things like esp berberine can inhibit liver
+  enzymes"; Guo et al. 2012 in the prep paragraph's draft).
+- **Still waiting, my call this turn:** C-60 smelled and his fullerene hunch stay out of the shungite paragraphs (he
+  suspects much C-60 sold is fake, and a reader mid-trip can't check which is real); asked on his questions page.
