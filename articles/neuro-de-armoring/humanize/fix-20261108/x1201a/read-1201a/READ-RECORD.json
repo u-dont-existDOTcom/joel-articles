@@ -1,0 +1,142 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "articles/neuro-de-armoring/humanize/fix-20261108/x1201a/read-1201a-REWRITE.md",
+ "coverage": [
+  "19ee94ecf69d6389",
+  "a4cdcda7d0f5f78c",
+  "b3e0a9faf34f2f21",
+  "db1dc6c8faf072b9",
+  "eb013e100a0a5ddb",
+  "fed73150ec38c6a5"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "fed73150ec38c6a5"
+   ],
+   "now": "D-serine may also help therapy work, since the learning that therapy depends on needs the NMDA receptor, and that receptor can only open once D-serine (or glycine) fills a spot on it (Wolosker, et al, 1999).",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.2",
+   "severity": 1,
+   "kind": "lost",
+   "block_hashes": [
+    "fed73150ec38c6a5"
+   ],
+   "now": "D-serine may also help therapy work, since the learning that therapy depends on needs the NMDA receptor, and that receptor can only open once D-serine (or glycine) fills a spot on it (Wolosker, et al, 1999).",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.3",
+   "severity": 1,
+   "kind": "lost",
+   "block_hashes": [
+    "fed73150ec38c6a5"
+   ],
+   "now": "It strengthens whatever you learn in the session, so if the session ends with the fear down and some sense of mastery, DCS (and maybe D-serine) helps that stick, but if it leaves you overwhelmed, DCS can lock in the fear instead (Smits, et al, 2013).",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.4",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "fed73150ec38c6a5"
+   ],
+   "now": "It strengthens whatever you learn in the session, so if the session ends with the fear down and some sense of mastery, DCS (and maybe D-serine) helps that stick, but if it leaves you overwhelmed, DCS can lock in the fear instead (Smits, et al, 2013).",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.5",
+   "severity": 2,
+   "kind": "unclear",
+   "block_hashes": [
+    "fed73150ec38c6a5"
+   ],
+   "now": "That's why the D-Serine Sessions below wait until you can stay under the red line through a session.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.6",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "eb013e100a0a5ddb"
+   ],
+   "now": "These two cut how much calcium gets in through the NMDA doors.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.7",
+   "severity": 2,
+   "kind": "unclear",
+   "block_hashes": [
+    "eb013e100a0a5ddb"
+   ],
+   "now": "Magnesium sits in the doorway and blocks it until the cell gets excited enough to push it out (Jalali-Yazdi, et al, 2018), so calcium only gets through once the cell is really firing, and zinc mostly makes the door open less often (Amico-Ruvio, et al, 2011).",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.8",
+   "severity": 2,
+   "kind": "lost",
+   "block_hashes": [
+    "a4cdcda7d0f5f78c"
+   ],
+   "now": "Agmatine is the optional \"voltage governor\", since it partly brakes the NMDA doors themselves, which helps when they're overreacting to the glutamate flooding in. That kind of storm feels hot and itchy, often with pain or rumination in it.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.9",
+   "severity": 2,
+   "kind": "unclear",
+   "block_hashes": [
+    "a4cdcda7d0f5f78c"
+   ],
+   "now": "NAC, zinc, magnesium and L-serine are daily basics, but agmatine is for a stretch of storms like that, and its cycle rule in the Glutamate Shield says when to stop.",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "kept",
+   "severity 1: in the article \"also\" points back to the GluD paragraph right before it, which says D-serine opens those receptors; the read had only this pass's six paragraphs"
+  ],
+  "F1.2": [
+   "kept",
+   "severity 1: D-serine's GluD role is in the paragraph before (The Secondary Signal Dial), which reads High"
+  ],
+  "F1.3": [
+   "fixed",
+   "\"It strengthens\" became \"it seems to strengthen\", the flat \"helps\" became \"lets ... help\"; \"doesn't erase fear\" stays out: \"good or bad\" and the locked-in fear say what it does"
+  ],
+  "F1.4": [
+   "fixed",
+   "the \"it\" that read as DCS is gone: \"ending it with the fear down ... lets DCS (and maybe D-serine) help that stick, while an overwhelming session can leave the fear locked in instead\""
+  ],
+  "F1.5": [
+   "fixed",
+   "\"the red line\" now links to section A, The Metabolic Red Line, just above"
+  ],
+  "F1.6": [
+   "kept",
+   "severity 1: the Mechanism paragraph two before says calcium floods in and injures the neurons"
+  ],
+  "F1.7": [
+   "fixed",
+   "the second \"it\" is \"the magnesium\"; the zinc clause is its own sentence (\"Zinc works differently\"); what the block does for the reader: \"it takes a harder push before calcium gets through\""
+  ],
+  "F1.8": [
+   "fixed",
+   "the contrast is back: \"That helps when the trouble is more than too much glutamate, because the doors are overreacting to it\", with \"reactive\" as the post and the Shield have it; GluN2B stays out (jargon used nowhere else, listed as a cut)"
+  ],
+  "F1.9": [
+   "fixed",
+   "\"a stretch of storms\" became \"when you're going through storms like that\"; L-serine is the paragraph just before (The Repair), so no gloss here"
+  ]
+ }
+}

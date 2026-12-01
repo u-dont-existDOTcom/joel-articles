@@ -16,7 +16,7 @@ Built by `tools/humanization/pangram_ledger.py build` from `articles/neuro-de-ar
 | web app, his account, run by the lane in the desktop app's browser pane (E356) | 38 | 34 (89%) | 87% | 13% | 8% | 0.183 (base 0.114, 38) |
 | pangram-4.1-substack | 1 | 1 (100%) | 100% | 0% | 0% | 0.000 (base 0.000, 1) |
 | Pangram 4.1 (web app) | 21 | 11 (52%) | 48% | 52% | 90% | 0.212 (base 0.249, 21) |
-| Pangram 4.1 (web app, his account, in the desktop app's browser pane) | 113 | 85 (75%) | 33% | 67% | 81% | 0.189 (base 0.220, 113) |
+| Pangram 4.1 (web app, his account, in the desktop app's browser pane) | 143 | 109 (76%) | 29% | 71% | 85% | 0.189 (base 0.207, 143) |
 | Pangram 4.1 (web app, his account, Claude in Chrome in his browser) | 29 | 22 (76%) | 52% | 48% | 45% | 0.179 (base 0.250, 29) |
 
 ## pangram 4.1, the API (Joel's key, run on his laptop; E218)
@@ -243,17 +243,17 @@ Calibration:
 
 | window | calls | right | always AI would be | always Human would be | I said Human | Brier (base-rate Brier, calls with a chance) |
 |---|---|---|---|---|---|---|
-| the latest 50 | 50 | 38 (76%) | 28% | 72% | 84% | 0.210 (base 0.202, 50) |
-| the latest 100 | 100 | 76 (76%) | 30% | 70% | 84% | 0.186 (base 0.210, 100) |
-| all | 113 | 85 (75%) | 33% | 67% | 81% | 0.189 (base 0.220, 113) |
+| the latest 50 | 50 | 39 (78%) | 24% | 76% | 82% | 0.201 (base 0.182, 50) |
+| the latest 100 | 100 | 76 (76%) | 25% | 75% | 91% | 0.192 (base 0.188, 100) |
+| all | 143 | 109 (76%) | 29% | 71% | 85% | 0.189 (base 0.207, 143) |
 
 The boundary mix (what was checked; accuracy differs a lot between a paragraph and a section):
 
 | scope or kind | calls | right | always AI would be | always Human would be | I said Human | Brier (base-rate Brier, calls with a chance) |
 |---|---|---|---|---|---|---|
-| paragraph | 85 | 66 (78%) | 35% | 65% | 78% | 0.181 (base 0.228, 85) |
-| pair | 20 | 14 (70%) | 20% | 80% | 90% | 0.205 (base 0.160, 20) |
-| section | 6 | 5 (83%) | 17% | 83% | 100% | 0.224 (base 0.139, 6) |
+| paragraph | 105 | 82 (78%) | 31% | 69% | 81% | 0.181 (base 0.216, 105) |
+| pair | 27 | 19 (70%) | 22% | 78% | 93% | 0.212 (base 0.173, 27) |
+| section | 9 | 8 (89%) | 11% | 89% | 100% | 0.187 (base 0.099, 9) |
 | stretch | 2 | 0 (0%) | 100% | 0% | 100% | 0.305 (base 0.000, 2) |
 
 Calibration:
@@ -261,8 +261,8 @@ Calibration:
 | my chance of a 100% Human result | calls | mean chance | read Human |
 |---|---|---|---|
 | 0.2 to 0.4 | 9 | 0.31 | 22% |
-| 0.4 to 0.6 | 69 | 0.53 | 61% |
-| 0.6 to 0.8 | 50 | 0.65 | 82% |
+| 0.4 to 0.6 | 85 | 0.53 | 65% |
+| 0.6 to 0.8 | 68 | 0.66 | 81% |
 | 0.8 to 1.0 | 6 | 0.81 | 100% |
 
 ## Pangram 4.1 (web app, his account, Claude in Chrome in his browser)
@@ -289,14 +289,15 @@ Calibration:
 | 0.6 to 0.8 | 6 | 0.65 | 100% |
 | 0.8 to 1.0 | 1 | 0.80 | 100% |
 
-## Misses since the ledger (58)
+## Misses since the ledger (64)
 
 | cause | misses |
 |---|---|
-| not explained yet | 21 |
-| shape | 17 |
+| not explained yet | 23 |
+| shape | 19 |
 | register | 4 |
 | context | 2 |
+| the fix outweighed the tells I named | 2 |
 | the panel's fixes worked better than I expected | 1 |
 | my changes to try 5's Medium and Low sentences read AI | 1 |
 | another family's writer changed the build | 1 |
@@ -308,20 +309,14 @@ Calibration:
 | two small changes weakened his first sentence | 1 |
 | his line alone still weakened his opening | 1 |
 | a tell I underweighted: a repeat | 1 |
-| the fix outweighed the tells I named | 1 |
 | the attached sentence changes the whole pair's reading | 1 |
 | an added clause split the near miss's window | 1 |
+| a tell the read named that I kept: the doubt said twice | 1 |
 
 The latest:
 
 | check | lineage, try | said | read | cause |
 |---|---|---|---|---|
-| [sw22-23](https://www.pangram.com/history/3ad85ece-63b0-4c1a-bad6-df492b74835b) | neuro-de-armoring/PAIR-SW22-23, 1 | Human | AI or mixed | shape |
-| [sw19b](https://www.pangram.com/history/cd2c9d6b-ada6-44c9-b29c-67292c104927) | neuro-de-armoring/P-SW19, 2 | Human | AI or mixed | shape |
-| [sw22-23b](https://www.pangram.com/history/d91d27ac-0519-4188-a9ab-5ff119d64467) | neuro-de-armoring/PAIR-SW22-23, 2 | Human | AI or mixed | shape |
-| [lma-73a](https://www.pangram.com/history/666f323c-0200-4f4f-a54e-be84150a350b) | neuro-de-armoring/W-LMA-73a, 1 | Human | AI or mixed | my additions made his rough paragraph tidy |
-| [lma-t2](https://www.pangram.com/history/f3417de9-5888-4720-adc1-66303c140dab) | neuro-de-armoring/W-LMA-73a, 2 | Human | AI or mixed | the stop sign echoed the first sentence; a declining opening |
-| [lma-t3](https://www.pangram.com/history/a4917d66-e42f-4533-8713-e72d039f379c) | neuro-de-armoring/W-LMA-73a, 3 | Human | AI or mixed | a crisp stop sign in place of his slack ending |
 | [lma-t4](https://www.pangram.com/history/35b9a7c1-f6cb-4de9-8424-82b918c1b4c9) | neuro-de-armoring/W-LMA-73a, 4 | Human | AI or mixed | the paragraph split into windows; four changes at once |
 | [lma-s1](https://www.pangram.com/history/d2357d72-aa6f-4a8c-9ff1-ab3e53ac084b) | neuro-de-armoring/W-LMA-his, 2 | Human | AI or mixed | two small changes weakened his first sentence |
 | [lma-s2](https://www.pangram.com/history/e48fb85c-ea18-48c5-b61a-7066b4069dec) | neuro-de-armoring/W-LMA-his, 3 | Human | AI or mixed | his line alone still weakened his opening |
@@ -331,6 +326,12 @@ The latest:
 | [pair2223-s2](https://www.pangram.com/history/beae5fbb-2ab5-4cda-a264-cf5017db761c) | neuro-de-armoring/PAIR-SW22-23, 5 | Human | AI or mixed | an added clause split the near miss's window |
 | [sw19-s5](https://www.pangram.com/history/84d12e88-4359-49bd-a3e8-ed6306e429f3) | neuro-de-armoring/P-SW19, 6 | AI | Human | **not explained yet** |
 | [sw21-s3](https://www.pangram.com/history/8a7cf54b-2112-41e5-94ab-b14087a373f1) | neuro-de-armoring/P-SW21, 4 | AI | Human | **not explained yet** |
+| [p033](https://www.pangram.com/history/58a89835-e138-4a23-b512-6369e1c9eda9) | neuro-de-armoring/P033, 1 | Human | AI or mixed | a tell the read named that I kept: the doubt said twice |
+| [p030-032b](https://www.pangram.com/history/34468ef6-941a-440d-ac18-5ec048a9f604) | neuro-de-armoring/PAIR-030-032, 2 | Human | AI or mixed | **not explained yet** |
+| [p032b](https://www.pangram.com/history/ed515fbb-e7ef-4f9a-8da5-982e87ea6b54) | neuro-de-armoring/P032, 3 | Human | AI or mixed | **not explained yet** |
+| [p033b](https://www.pangram.com/history/f55e9c83-ee35-48be-973e-ace0616ee952) | neuro-de-armoring/P033, 2 | AI | Human | the fix outweighed the tells I named |
+| [p030-032d](https://www.pangram.com/history/07fa6dcf-eef0-45d0-8de7-133568a045a3) | neuro-de-armoring/PAIR-030-032, 4 | Human | AI or mixed | **not explained yet** |
+| [p032d](https://www.pangram.com/history/7b799d18-507a-4e06-b96d-2d2e5f16f56e) | neuro-de-armoring/P032, 5 | Human | AI or mixed | **not explained yet** |
 
 ## Lineages still open (tries used of the cap)
 
@@ -373,54 +374,57 @@ The latest:
 | ND1103-S03b | stretch | 1 of 2 | Mixed |
 | ND1103-S06a | stretch | 1 of 2 | AI |
 | ND1103-S06b | stretch | 1 of 2 | AI |
-| ND1103-X15 | paragraph | 1 of 6 | Mixed |
+| ND1103-X15 | paragraph | 1 of 10 | Mixed |
 | ND1103-R2V1 | stretch | 2 of 2 | AI |
 | ND1103-R2V2 | stretch | 2 of 2 | AI |
 | ND1103-R2V3 | stretch | 2 of 2 | Mixed |
-| ND1103-P016 | paragraph | 1 of 6 | AI |
-| ND1103-P017 | paragraph | 2 of 6 | AI |
-| ND1103-P085 | paragraph | 1 of 6 | AI |
-| ND1104-B082 | paragraph | 6 of 6 | Mixed |
-| ND1104-B083b | paragraph | 2 of 6 | AI |
-| ND1104-B085 | paragraph | 3 of 6 | AI |
-| ND1104-B086 | paragraph | 3 of 6 | Mixed |
-| ND1104-B088 | paragraph | 3 of 6 | Mixed |
-| ND1104-B089 | paragraph | 3 of 6 | AI |
-| ND1104-B090 | paragraph | 2 of 6 | AI |
-| ND1104-B091 | paragraph | 3 of 6 | AI |
+| ND1103-P016 | paragraph | 1 of 10 | AI |
+| ND1103-P017 | paragraph | 2 of 10 | AI |
+| ND1103-P085 | paragraph | 1 of 10 | AI |
+| ND1104-B082 | paragraph | 6 of 10 | Mixed |
+| ND1104-B083b | paragraph | 2 of 10 | AI |
+| ND1104-B085 | paragraph | 3 of 10 | AI |
+| ND1104-B086 | paragraph | 3 of 10 | Mixed |
+| ND1104-B088 | paragraph | 3 of 10 | Mixed |
+| ND1104-B089 | paragraph | 3 of 10 | AI |
+| ND1104-B090 | paragraph | 2 of 10 | AI |
+| ND1104-B091 | paragraph | 3 of 10 | AI |
 | ND1104-whole | article | 1 of unlimited (Substack) | pending |
-| ND1104-B092 | paragraph | 5 of 6 | AI |
-| ND1105-B098-100 | paragraph | 3 of 6 | Mixed |
-| ND1105-B095-096 | paragraph | 3 of 6 | AI |
-| neuro-de-armoring/section-c-dynorphin | paragraph | 1 of 6 | AI |
+| ND1104-B092 | paragraph | 5 of 10 | AI |
+| ND1105-B098-100 | paragraph | 3 of 10 | Mixed |
+| ND1105-B095-096 | paragraph | 3 of 10 | AI |
+| neuro-de-armoring/section-c-dynorphin | paragraph | 1 of 10 | AI |
 | ND1106-whole | article | 1 of unlimited (Substack) | Mixed |
-| neuro-de-armoring/P025 | paragraph | 4 of 6 | AI |
-| neuro-de-armoring/P026 | paragraph | 5 of 6 | Mixed |
-| neuro-de-armoring/P027 | paragraph | 1 of 6 | AI |
-| neuro-de-armoring/PAIR-027-028 | pair | 5 of 6 | AI |
-| neuro-de-armoring/P020 | paragraph | 3 of 6 | AI |
-| neuro-de-armoring/PAIR-020-021 | pair | 2 of 6 | AI |
-| neuro-de-armoring/B038 | paragraph | 5 of 6 | AI |
-| neuro-de-armoring/B043 | paragraph | 3 of 6 | AI |
-| neuro-de-armoring/B044 | paragraph | 3 of 6 | AI |
-| neuro-de-armoring/B037 | paragraph | 2 of 6 | AI |
-| neuro-de-armoring/B039 | paragraph | 2 of 6 | Mixed |
-| neuro-de-armoring/PAIR-040-041 | pair | 2 of 6 | AI |
-| neuro-de-armoring/B048-his | paragraph | 1 of 6 | Mixed |
-| neuro-de-armoring/B054-sc54 | paragraph | 3 of 6 | Mixed |
-| neuro-de-armoring/W-LMA | paragraph | 5 of 6 | AI |
-| neuro-de-armoring/W-AGM | paragraph | 3 of 6 | AI |
-| neuro-de-armoring/W-LMA-blind (replay x1124b) | paragraph | 1 of 6 | AI |
-| neuro-de-armoring/W-AGM-blind (replay x1124b) | paragraph | 1 of 6 | Mixed |
-| neuro-de-armoring/W-ISO | paragraph | 3 of 6 | AI |
-| neuro-de-armoring/PAIR-ISO-RULE | pair | 2 of 6 | AI |
-| neuro-de-armoring/PAIR-COG-PROJ | pair | 4 of 6 | Mixed |
-| neuro-de-armoring/W-AGMINTRO | paragraph | 3 of 6 | AI |
-| neuro-de-armoring/W-HTPTOP | paragraph | 3 of 6 | AI |
-| neuro-de-armoring/W-ISO-blind (x1126a) | paragraph | 1 of 6 | AI |
-| neuro-de-armoring/W-AGMINTRO-blind (x1126a) | paragraph | 1 of 6 | AI |
-| neuro-de-armoring/W-HTPTOP-blind (x1126a) | paragraph | 1 of 6 | Mixed |
+| neuro-de-armoring/P025 | paragraph | 4 of 10 | AI |
+| neuro-de-armoring/P026 | paragraph | 5 of 10 | Mixed |
+| neuro-de-armoring/P027 | paragraph | 1 of 10 | AI |
+| neuro-de-armoring/PAIR-027-028 | pair | 5 of 10 | AI |
+| neuro-de-armoring/P020 | paragraph | 3 of 10 | AI |
+| neuro-de-armoring/PAIR-020-021 | pair | 2 of 10 | AI |
+| neuro-de-armoring/B038 | paragraph | 5 of 10 | AI |
+| neuro-de-armoring/B043 | paragraph | 4 of 10 | pending |
+| neuro-de-armoring/B044 | paragraph | 4 of 10 | pending |
+| neuro-de-armoring/B037 | paragraph | 2 of 10 | AI |
+| neuro-de-armoring/B039 | paragraph | 3 of 10 | pending |
+| neuro-de-armoring/PAIR-040-041 | pair | 2 of 10 | AI |
+| neuro-de-armoring/B048-his | paragraph | 1 of 10 | Mixed |
+| neuro-de-armoring/B054-sc54 | paragraph | 3 of 10 | Mixed |
+| neuro-de-armoring/W-LMA | paragraph | 5 of 10 | AI |
+| neuro-de-armoring/W-AGM | paragraph | 3 of 10 | AI |
+| neuro-de-armoring/W-LMA-blind (replay x1124b) | paragraph | 1 of 10 | AI |
+| neuro-de-armoring/W-AGM-blind (replay x1124b) | paragraph | 1 of 10 | Mixed |
+| neuro-de-armoring/W-ISO | paragraph | 3 of 10 | AI |
+| neuro-de-armoring/PAIR-ISO-RULE | pair | 2 of 10 | AI |
+| neuro-de-armoring/PAIR-COG-PROJ | pair | 4 of 10 | Mixed |
+| neuro-de-armoring/W-AGMINTRO | paragraph | 3 of 10 | AI |
+| neuro-de-armoring/W-HTPTOP | paragraph | 3 of 10 | AI |
+| neuro-de-armoring/W-ISO-blind (x1126a) | paragraph | 1 of 10 | AI |
+| neuro-de-armoring/W-AGMINTRO-blind (x1126a) | paragraph | 1 of 10 | AI |
+| neuro-de-armoring/W-HTPTOP-blind (x1126a) | paragraph | 1 of 10 | Mixed |
 | neuro-de-armoring/STRETCH-RULE-AGM | stretch | 2 of 2 | Mixed |
-| neuro-de-armoring/W-LMA-73a | paragraph | 4 of 6 | Mixed |
-| neuro-de-armoring/W-LMA-73A-blind (replay x1127a) | paragraph | 1 of 6 | Mixed |
+| neuro-de-armoring/W-LMA-73a | paragraph | 4 of 10 | Mixed |
+| neuro-de-armoring/W-LMA-73A-blind (replay x1127a) | paragraph | 1 of 10 | Mixed |
+| neuro-de-armoring/PAIR-036-037 | pair | 1 of 10 | pending |
+| neuro-de-armoring/B040 | paragraph | 1 of 10 | pending |
+| neuro-de-armoring/B041 | paragraph | 1 of 10 | pending |
 

@@ -1,0 +1,97 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "articles/neuro-de-armoring/humanize/fix-20261108/x1201a/read-1201b-REWRITE.md",
+ "coverage": [
+  "3a2762d23ef16300",
+  "b34dee961b7049aa",
+  "f43445e717cdc7f6"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "b34dee961b7049aa"
+   ],
+   "now": "The drug that's been tested with therapy, though, is a different one that works on that same spot, D-cycloserine (DCS).",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.2",
+   "severity": 1,
+   "kind": "lost",
+   "block_hashes": [
+    "b34dee961b7049aa"
+   ],
+   "now": "Since it seems to strengthen whatever you learn in the session, ending it with the fear down and some sense of mastery lets DCS (and maybe D-serine) help that stick, while an overwhelming session can leave the fear locked in instead (Smits, et al, 2013).",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.3",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "b34dee961b7049aa"
+   ],
+   "now": "Since it seems to strengthen whatever you learn in the session, ending it with the fear down and some sense of mastery lets DCS (and maybe D-serine) help that stick, while an overwhelming session can leave the fear locked in instead (Smits, et al, 2013).",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.4",
+   "severity": 2,
+   "kind": "unclear",
+   "block_hashes": [
+    "3a2762d23ef16300"
+   ],
+   "now": "That helps when the trouble is more than too much glutamate, because the doors are overreacting to it, the kind of storm that feels hot, itchy and reactive, often with pain or rumination in it.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.5",
+   "severity": 1,
+   "kind": "vaguer",
+   "block_hashes": [
+    "3a2762d23ef16300"
+   ],
+   "now": "That helps when the trouble is more than too much glutamate, because the doors are overreacting to it, the kind of storm that feels hot, itchy and reactive, often with pain or rumination in it.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.6",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "3a2762d23ef16300"
+   ],
+   "now": "NAC, zinc, magnesium and L-serine are your daily basics, while agmatine is for when you're going through storms like that, and its cycle rule in the Glutamate Shield says when to stop.",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "fixed",
+   "the name comes right after \"a different one\", then what it does"
+  ],
+  "F1.2": [
+   "fixed",
+   "\"or ends badly\" is back (\"a session that overwhelms you or ends badly\"), and DCS is what locks the fear in; \"doesn't erase fear\" stays out, as in read-1201a F1.3"
+  ],
+  "F1.3": [
+   "fixed",
+   "one \"it\", for DCS, after \"DCS seems to strengthen\"; \"that new learning\" named"
+  ],
+  "F1.4": [
+   "fixed",
+   "the contrast as the post has it, in two sentences: \"It may help when the trouble is more than too much glutamate, with the doors themselves overreacting to it. That's the kind of Glutamate Storm that feels hot, itchy and reactive ...\""
+  ],
+  "F1.5": [
+   "fixed",
+   "\"It may help\", the post's hedge"
+  ],
+  "F1.6": [
+   "fixed",
+   "\"in Part 3's Glutamate Shield\", with the link"
+  ]
+ }
+}

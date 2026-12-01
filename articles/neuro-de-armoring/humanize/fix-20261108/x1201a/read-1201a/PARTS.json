@@ -1,0 +1,25 @@
+{
+ "rewrite": "articles/neuro-de-armoring/humanize/fix-20261108/x1201a/read-1201a-REWRITE.md",
+ "original": "articles/neuro-de-armoring/humanize/fix-20261108/x1201a/read-1201a-ORIGINAL.md",
+ "parts": [
+  {
+   "part": 1,
+   "rewrite_words": 478,
+   "original_words": 257,
+   "first": "B. The \"Overheating\" CPU: Glutamate Excitotoxicity",
+   "last": "B. The \"Overheating\" CPU: Glutamate Excitotoxicity",
+   "rewrite_blocks": [
+    0,
+    6
+   ],
+   "coverage": [
+    "db1dc6c8faf072b9",
+    "fed73150ec38c6a5",
+    "b3e0a9faf34f2f21",
+    "eb013e100a0a5ddb",
+    "a4cdcda7d0f5f78c",
+    "19ee94ecf69d6389"
+   ]
+  }
+ ]
+}

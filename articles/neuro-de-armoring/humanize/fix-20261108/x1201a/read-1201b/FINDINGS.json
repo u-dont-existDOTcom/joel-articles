@@ -1,0 +1,188 @@
+{
+ "summary": {
+  "readers_missing": [],
+  "totals": {
+   "1": {
+    "parsed": 6,
+    "total_line": 6
+   }
+  },
+  "findings": 6,
+  "by_severity": {
+   "1": 5,
+   "2": 1
+  },
+  "by_kind": {
+   "unclear": 4,
+   "lost": 1,
+   "vaguer": 1
+  },
+  "same_as_original": [],
+  "owner_words": [],
+  "not_found": [],
+  "paragraphs": 3,
+  "paragraphs_hit": {
+   "1": 2,
+   "2": 1,
+   "3": 0
+  }
+ },
+ "findings": [
+  {
+   "id": "F1.1",
+   "part": 1,
+   "now": "The drug that's been tested with therapy, though, is a different one that works on that same spot, D-cycloserine (DCS).",
+   "published": "The specific drug form studied is D-cycloserine.",
+   "kind": "unclear",
+   "severity": 1,
+   "why": "The drug's name comes last, right after \"that same spot,\" so for a moment it reads as if the spot itself were called D-cycloserine.",
+   "now_found": 1.0,
+   "now_blocks": [
+    1
+   ],
+   "where": [
+    "B. The \"Overheating\" CPU: Glutamate Excitotoxicity, P1"
+   ],
+   "block_hashes": [
+    "b34dee961b7049aa"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    1
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.2",
+   "part": 1,
+   "now": "Since it seems to strengthen whatever you learn in the session, ending it with the fear down and some sense of mastery lets DCS (and maybe D-serine) help that stick, while an overwhelming session can leave the fear locked in instead (Smits, et al, 2013).",
+   "published": "It does not erase fear directly; it appears to strengthen whatever learning occurs during or after the exposure session. This is why session quality matters: if the exposure produces corrective learning and ends with reduced fear or mastery, DCS (and possibly D-serine also) may help consolidate that new memory; if the exposure is overwhelming or ends badly, it may consolidate the wrong association.",
+   "kind": "lost",
+   "severity": 1,
+   "why": "NOW drops the warning that DCS doesn't erase fear by itself, and drops \"or ends badly\", so a session that wasn't overwhelming but ended at peak fear isn't covered anymore; it also no longer says that DCS is what strengthens the wrong association.",
+   "now_found": 1.0,
+   "now_blocks": [
+    1
+   ],
+   "where": [
+    "B. The \"Overheating\" CPU: Glutamate Excitotoxicity, P1"
+   ],
+   "block_hashes": [
+    "b34dee961b7049aa"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    1
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.3",
+   "part": 1,
+   "now": "Since it seems to strengthen whatever you learn in the session, ending it with the fear down and some sense of mastery lets DCS (and maybe D-serine) help that stick, while an overwhelming session can leave the fear locked in instead (Smits, et al, 2013).",
+   "published": "This is why session quality matters: if the exposure produces corrective learning and ends with reduced fear or mastery, DCS (and possibly D-serine also) may help consolidate that new memory; if the exposure is overwhelming or ends badly, it may consolidate the wrong association.",
+   "kind": "unclear",
+   "severity": 1,
+   "why": "In one long sentence \"it\" means DCS, then \"it\" means the session, and then \"that\" points to the new learning, which never gets a noun of its own (PUBLISHED said \"that new memory\"), so the reader has to work out each reference.",
+   "now_found": 1.0,
+   "now_blocks": [
+    1
+   ],
+   "where": [
+    "B. The \"Overheating\" CPU: Glutamate Excitotoxicity, P1"
+   ],
+   "block_hashes": [
+    "b34dee961b7049aa"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    1
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.4",
+   "part": 1,
+   "now": "That helps when the trouble is more than too much glutamate, because the doors are overreacting to it, the kind of storm that feels hot, itchy and reactive, often with pain or rumination in it.",
+   "published": "It may help when the problem is not just excess glutamate in the synapse, but NMDA/GluN2B over-reactivity — the hot, itchy, reactive, pain-y, rumination-heavy version of the Glutamate Storm.",
+   "kind": "unclear",
+   "severity": 2,
+   "why": "\"because\" turns the \"not just excess glutamate, but over-reactive receptors\" contrast into an explanation that is hard to parse, and \"the kind of storm\" hangs loose after \"it,\" with no clear thing it describes, and it no longer names the Glutamate Storm.",
+   "now_found": 1.0,
+   "now_blocks": [
+    3
+   ],
+   "where": [
+    "B. The \"Overheating\" CPU: Glutamate Excitotoxicity, P3"
+   ],
+   "block_hashes": [
+    "3a2762d23ef16300"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    3
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.5",
+   "part": 1,
+   "now": "That helps when the trouble is more than too much glutamate, because the doors are overreacting to it, the kind of storm that feels hot, itchy and reactive, often with pain or rumination in it.",
+   "published": "It may help when the problem is not just excess glutamate in the synapse, but NMDA/GluN2B over-reactivity — the hot, itchy, reactive, pain-y, rumination-heavy version of the Glutamate Storm.",
+   "kind": "vaguer",
+   "severity": 1,
+   "why": "PUBLISHED's hedged \"It may help\" becomes a flat \"That helps\", which makes a tentative health claim sound certain.",
+   "now_found": 1.0,
+   "now_blocks": [
+    3
+   ],
+   "where": [
+    "B. The \"Overheating\" CPU: Glutamate Excitotoxicity, P3"
+   ],
+   "block_hashes": [
+    "3a2762d23ef16300"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    3
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.6",
+   "part": 1,
+   "now": "NAC, zinc, magnesium and L-serine are your daily basics, while agmatine is for when you're going through storms like that, and its cycle rule in the Glutamate Shield says when to stop.",
+   "published": "It is not a daily foundation nutrient. It is a state-dependent brake.",
+   "kind": "unclear",
+   "severity": 1,
+   "why": "\"its cycle rule in the Glutamate Shield\" refers to a rule and a named part that haven't been introduced and has no \"below\" to point the reader to it, so the reader has to guess what and where they are.",
+   "now_found": 1.0,
+   "now_blocks": [
+    3
+   ],
+   "where": [
+    "B. The \"Overheating\" CPU: Glutamate Excitotoxicity, P3"
+   ],
+   "block_hashes": [
+    "3a2762d23ef16300"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    3
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  }
+ ]
+}

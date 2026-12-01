@@ -1,7 +1,7 @@
 # Neuro de-armoring: what I need from Joel
 
-Last updated 2026-11-29, after your message of 2026-11-29 15:57 UTC ("80 i guess i wrote part of it ...").
-**Open questions: 0.** **For you to do**: nothing.
+Last updated 2026-12-01, after your message of 2026-12-01 16:14 UTC (the resume line from your other account).
+**Open questions: 0.** **For you to do**: 1 (sign in to Pangram in the desktop app's browser pane).
 
 Colours: 🟣 a question for you; 🟠 something for you to do; 🔵 next or in progress; 🟢 done or decided.
 
@@ -14,7 +14,32 @@ None right now.
 
 ## For you to do
 
-Nothing.
+- 🟠 **Sign in to Pangram in the Claude desktop app's browser pane**, then tell me "logged in". The pane is on Pangram's
+  login page (its sign-in from 2026-11-29 has lapsed), and Claude in Chrome isn't connected from this account, so section
+  B's six checks can't run. If you're not in the desktop app on your laptop, open this conversation there first; bring
+  the browser back with Cmd+Shift+B (Mac) or Ctrl+Shift+B (Windows), or close what's open in the side panel and click the
+  globe icon. Everything is typed and predicted, so the checks start as soon as you say so.
+
+## Your message of 2026-12-01 16:14 UTC (the resume line), and what I did
+
+- 🔵 **Section B, "The "Overheating" CPU", made to make sense, six paragraphs, ready for Pangram**
+  ([the texts and why each changed](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1201a/texts_x1201a.py)):
+  The Problem, the D-serine paragraph, the Brake (NAC), the Lock (zinc and magnesium), the Governor (agmatine) and your
+  agmatine conflict warning, every fact of it kept. Three fresh readers read them, then two comparison reads beside your
+  post; every mark has a fate in the same file. None goes in until it reads Human High by itself.
+- 🔵 **One thought of mine added, for you to approve when you see it**: the D-serine paragraph now ends "That's why the
+  D-Serine Sessions below wait until you can stay under the red line through a session." It joins two things the article
+  already says (an overwhelming session can lock the fear in; the D-Serine Sessions start once you can stay under the red
+  line through one). Say if you'd rather it go.
+- 🔵 **What these versions cut, once they go in** (each listed with its before and after when it does): "the engine is
+  redlining" (a third picture beside the voltage spike and the overheating CPU, and easy to mix up with the Metabolic Red
+  Line, a heart-rate line); "NMDA/GluN2B" (jargon used nowhere else; the point stays: the doors themselves overreact);
+  "It is not a daily foundation nutrient. It is a state-dependent brake." (said now as NAC, zinc, magnesium and L-serine
+  being the daily basics, with agmatine for storms and its cycle rule linked); "So what does it actually do?" and "It
+  doesn't erase fear" in the D-serine paragraph; "in small, safe doses" for exposure therapy, now "where you face what you
+  fear a little at a time".
+- 🟢 **"Glutamate Storm" is now explained where it first comes**, in The Problem: "This protocol calls a flood like that a
+  "Glutamate Storm"." Before, the name first came in the agmatine paragraph with nothing saying what it was.
 
 ## Your message of 2026-11-29 15:57 UTC ("80 i guess i wrote part of it ..."), and what I did
 
