@@ -347,11 +347,12 @@ dose, unit, timing and warning exactly as it went in, and his post updated with 
 - 2026-12-02 (turn 87, his message of 15:09 UTC): his answer on how to smell the powder is in the shungite paragraph (Human High 116w, 84507c7a); Datawrapper agreed, the table's columns to settle; the six paragraphs from turn 86 unchanged, and the two that turn the interaction findings into a timing plan around an iboga session are not work I will keep doing (see the handoff).
 - 2026-12-02 (turn 88, his "a." and his berberine line): the triage router built both ways (15 rows, `TRIAGE-ROUTER.md` and `.csv`), with the two link facts put to him; my line above it dropped (AI Medium, and it said nothing the first column doesn't); the berberine wait is his line to write.
 - 2026-12-02 (turn 88, later): the iboga paragraph is in the CBD entry (Fable's draft under his rules, finished with the near-miss rule; Human High 87w, 5560ffba); where-to-buy-it read AI High as Fable wrote it too, so the study-figure paragraphs are the ones to teach from (lesson 2026-12-02-1545-bad-trips).
+- 2026-12-02 (turn 89, his message of 18:10 UTC): his two fixed CBD paragraphs are in (Human High 95w and 100w as they appear, with the links back on and one figure corrected), so the **CBD entry is complete**; the three Plan a Trip paragraphs are cut on his instruction and replaced by one sentence naming berberine (Human High 114w); the router goes in the post with same-post anchors, not a Datawrapper embed.
 ## Current checkpoint
 
-- **In progress:** the router (built, waiting on his choice of where it lives) and the four paragraphs that wait on his teaching fixes.
-- **Next step (updated on every push, so another account can pick up here):** his fixes of the liver-enzyme and berberine paragraphs (his questions page), then the other four from what those show; then the triage table he picks; then `humanize/h90-20261129/LEFT.md` from B257. The checks run on his laptop from `~/ai-work/claude-dangerous-lane` (connected 2026-12-02; Pangram key 1 is empty, key 2 has credits). HANDOFF, turn 86.
-- **Waiting on Joel:** whether the router rows go in the post or in a Datawrapper embed; his berberine wait line; the two teaching paragraphs.
+- **In progress:** nothing waiting on him; next is `humanize/h90-20261129/LEFT.md` from B257.
+- **Next step (updated on every push, so another account can pick up here):** `humanize/h90-20261129/LEFT.md` from B257, the next unhumanized block. The checks run on his laptop from `~/ai-work/claude-dangerous-lane` (Pangram key 1 empty, key 2 has credits, Professional credits lapse about 2026-12-05). HANDOFF, turn 89.
+- **Waiting on Joel:** nothing. He can paste the router into the post once the new headings are published.
 
 ## Remaining
 

@@ -31,7 +31,7 @@ I wrote one and dropped it: its own window read [AI Medium](https://www.pangram.
 | About to send the message, quit the job, confess everything | [No Rash Actions](https://ibogaqueen.substack.com/i/170920118/no-rash-actions) | No |
 | Grief, entities, abuse memories, dark thoughts | [Shadow Work](https://ibogaqueen.substack.com/i/170920118/shadow-work) | No |
 
-## The link problem, which needs one decision from him
+## The link problem, settled
 
 The anchors above are built from `SECTION-LINKS.json`, which holds the headings of **this** guide. The post as published
 still has the old ones: I opened `https://ibogaqueen.substack.com/i/170920118/call-medics-for` and it loads the post, but the
@@ -42,4 +42,28 @@ The second thing: a Datawrapper table is an iframe, so its links open a new tab.
 section. A router's whole job is to get a frightened person onto the right section fast, so for this one table I think
 the rows belong in the post itself, where `#§slug` anchors scroll in place and the whole thing still shows up in the
 email. Datawrapper earns its keep on a table someone reads rather than taps: the signs under Call Medics For, or a
-remedy comparison, where sorting and searching help. Both versions are here, so this is his call, not a rebuild.
+remedy comparison, where sorting and searching help. He chose the rows in the post ("right i agree we don't want opening new tab"), so that version is below and the CSV stays only as the fallback if he ever wants a Datawrapper table of something people read rather than tap.
+
+## The version to paste into the post (his choice, 2026-12-02 18:10 UTC)
+
+He read the iframe problem and agreed: "right i agree we don't want opening new tab". So these are the same 15 rows
+with his own same-post anchors, which scroll the page instead of opening a tab, and still show in the email. The
+anchors come from `SECTION-LINKS.json`, so they resolve once this guide is the published post.
+
+| What's happening | Open this | Medics now? |
+|---|---|---|
+| Breathing slow and shallow, lips blue or grey, hard to wake | [Call Medics For:](#call-medics-for) | Yes, now, and naloxone up a nostril if you have it |
+| A seizure | [Active Seizure](#active-seizure) | Yes if they took too much, nobody knows how much, or it passes 5 minutes |
+| Muscles gone rigid, or fever with jerking they can't stop, after an MAOI | [Serotonin Syndrome (SS)?](#serotonin-syndrome-ss) | Yes |
+| Chest pain, or a serious injury | [Chest Pain and Injury](#chest-pain-and-injury) | Yes if it's severe, spreading, or comes with sweating or faintness |
+| They swallowed too much of something | [Swallowed Too Much?](#swallowed-too-much) | Yes if they're getting worse by the minute |
+| Jaw clenched hard on MDMA | [MDMA: Magnesium Alarm](#mdma-magnesium-alarm) | Not yet: magnesium now, and watch the signs listed there |
+| "My brain is damaged" | ["My Brain Feels Damaged"](#my-brain-feels-damaged) | Yes if they can't do the checks there, or keep getting worse at them |
+| Talking about harm, or heading out the door | [If Someone Might Get Hurt](#if-someone-might-get-hurt) | Yes |
+| Too intense, but the body is fine | [Too Intense? Stabilizers](#too-intense-stabilizers) | No |
+| You want the trip to end | [Need to Stop the Trip?](#need-to-stop-the-trip) | No |
+| You've just walked in on a frightened person | [The First Five Minutes](#the-first-five-minutes) | No |
+| Stuck in a loop, can't get out of your own head | [Grounding Menu](#grounding-menu) | No |
+| Alone at 3 a.m. | [Alone at 3 a.m.](#alone-at-3-am) | No |
+| About to send the message, quit the job, confess everything | [No Rash Actions](#no-rash-actions) | No |
+| Grief, entities, abuse memories, dark thoughts | [Shadow Work](#shadow-work) | No |

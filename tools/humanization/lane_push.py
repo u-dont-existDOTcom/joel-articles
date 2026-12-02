@@ -611,7 +611,8 @@ def merge_now(wait=600):
     while time.time() < end:
         r = run(['gh', 'api', 'repos/%s/%s/commits/%s/check-runs' % (owner, repo, head), '--jq',
                  '.check_runs[] | .name + "\t" + .status + "\t" + (.conclusion // "")'], check=False)
-        runs = [x.split('\t') for x in r.stdout.strip().split('\n') if x.strip()]
+        # pad each row to three fields: stripping the output drops the last row's empty conclusion (2026-12-02)
+        runs = [(x.split('\t') + ['', ''])[:3] for x in r.stdout.strip().split('\n') if x.strip()]
         if runs and all(x[1] == 'completed' for x in runs):
             break
         time.sleep(15)

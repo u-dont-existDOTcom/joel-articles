@@ -293,6 +293,10 @@ CBD isolate is the simplest thing I know for bringing a trip's intensity down, a
 
 Eating it is the one way I wouldn't bother with, since swallowed it can take hours to come on, plus absorption is pretty bad unless it's mixed into something fatty like cream.
 
+If I wanted to turn a bad trip good instantly, I'd reach for DMSO over CBD, since CBD reduces the intensity of the trip also. But hardly anybody has DMSO in the house. So I'm putting CBD isolate first, because you can pick it up at most dispensaries, and plenty of people already have some at home. Buy it somewhere real though (not a gas station), and ask them for the lab sheet, because when [202 CBD products got tested](https://www.frontiersin.org/articles/10.3389/fphar.2024.1335441/full), a quarter of them weren't even the product they claimed to be.
+
+If you take medications, check to see if they're safe with daily CBD, because it slows down some of the liver enzymes that clear other drugs out of you. One dose of CBD during an overly intense trip isn't as worrisome, as it tones the trip down long before clearance is the main problem, in my experience. The one study I found on this topic showed that when people were given [a big dose of CBD with a little THC in it](https://pmc.ncbi.nlm.nih.gov/articles/PMC11059946/), 4 liver enzymes slowed down metabolism of drugs, while the one that handles ibogaine didn't.
+
 The one trip where I don't know if CBD helps is an iboga trip gone bad. Iboga does something strange with cannabinoids, CBD among them, where some of the time it seems to kick them off their receptors, and then other times it's making them act more strongly instead, and I haven't worked out what decides which. The same person can get it one way in one session and the other way the next, so deep in an iboga trip CBD is a gamble.
 
 ### Metta Sniffer: Chill Love 🫶🏿
@@ -870,6 +874,8 @@ Set up the space you'll be in, and decide ahead of time what would make you call
 One woman I met in Kenya was going to take shrooms to fix her tobacco and marijuana addictions. Before she took the shrooms, she simply realized she was addicted to those substances because she was trying to escape anxiety. So instead, she let the anxiety come, and accepted the feeling until it left. Her addictions vanished, no shroom trip required.
 
 If you're taking a psychoactive drug, though, know what you're taking and roughly how much, and look up what it mixes badly with and any medical concerns. If you've taken this amount before, that's a good starting place to understand how it could affect you this time, although people's sensitivities can vary from one session to the next, sometimes quite dramatically. If you've never taken this dose or done this type of meditation this intensely before, make sure you're not jumping into the deep end all at once.
+
+Supplements count too: berberine, for one, [slows down some of the liver enzymes](https://link.springer.com/doi/10.1007/s00228-011-1108-2) that clear drugs out of you.
 
 During the experience, the sitter (the sober person with you, not literally someone sitting on your face!) keeps you safe and offers you choices if relevant.
 

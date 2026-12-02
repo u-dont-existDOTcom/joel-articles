@@ -75,37 +75,33 @@
   "lineage": "bad-trips CBD Isolate: availability and fakes (h91)",
   "scope": "paragraph",
   "call": "Human",
-  "chance": 0.7,
+  "chance": 0.85,
   "decides": "whether the DMSO-versus-CBD and buy-it-real paragraph goes in",
-  "tells": [
-   "the two label figures still in one sentence"
-  ],
+  "tells": [],
   "human": [
-   "\"so that's why it comes first here\" (a model leaves the reason for the order out)",
-   "\"how much CBD was in there\" (a model writes \"the stated CBD content\")"
+   "\"Buy it somewhere real though (not a gas station)\" (a model writes \"purchase from a reputable source\")",
+   "\"So I'm putting CBD isolate first\" (a model does not explain its own ordering to the reader)"
   ],
-  "humanized": "written by a Fable agent under his rules (the rule tree's branches 1 and 3), the writer the repository uses for lesson tests, after the credits lane's pilot of 2026-12-02 found Fable kept all 20 of 20 human paragraphs at Human High where Codex under the same rules kept 9 and a plain AI rewrite 3 (research/pangram-data-20261202/t2-slopify/RESULTS.md). My own four tries on each of these read below High, so this is a different writer, not another try of mine: brief and paragraph jobs in fable-t88/",
-  "first_fix": "the study moved inside the sentence that tells the reader to ask for the lab sheet, as its reason, instead of arriving after a colon as its own claim; the 10% is back; \"buy it somewhere real\" and the reason CBD comes first are back in",
-  "diagnosis": "the study numbers were what kept reading AI in my versions",
-  "after_fix": "my try 4 read Human Low then AI High (92b45bf0); this is the Fable version"
+  "humanized": "his own fixed version, from his message of 2026-12-02 18:10 UTC, checked again because two things changed in it: the study links are back on (his own rule that a claim carries its source), and one figure is corrected",
+  "first_fix": "his words, with the link to the label study added on \"202 CBD products got tested\", and \"weren't even CBD\" corrected to \"weren't even the product they claimed to be\": the study counted 26% that did not match the product type on the package, not products with no CBD in them",
+  "diagnosis": "his fix: he cut the run-on, dropped the 10% potency figure as something no reader would care about, and said why he would reach for DMSO",
+  "after_fix": "his version read Human in his own checks (e39934cd, then 6356f088 once he clarified why he would choose DMSO)"
  },
  "cbd-4": {
   "lineage": "bad-trips CBD Isolate: the liver enzymes (h91)",
   "scope": "paragraph",
   "call": "Human",
-  "chance": 0.5,
+  "chance": 0.85,
   "decides": "whether the enzyme caveat goes in",
-  "tells": [
-   "the three-part second sentence"
-  ],
+  "tells": [],
   "human": [
-   "\"I've never noticed it cause a problem anyway\" (a model would write \"no interaction has been observed in practice\")",
-   "\"before you start taking it day after day\" (a model would write \"with chronic use\")"
+   "\"isn't as worrisome\" (a model writes \"poses less concern\")",
+   "\"long before clearance is the main problem, in my experience\" (a model leaves the hedge out or makes it a caveat sentence)"
   ],
-  "humanized": "payoff: the fact first (\"CBD does slow down some of the liver enzymes that clear other drugs\"), then who it matters for, then why it hasn't mattered in his use; join: his three reassurances are one sentence in his order (never noticed a problem, probably not much at lower doses, tones the trip down first); plain: \"worth knowing about\", \"catches up with you\"; the enzyme point is tied back to the preparation section instead of explained twice",
-  "first_fix": "the colon announcement is gone: the sentence opens on the reader and the act (\"If you take medication every day, look it up against CBD\"), with the reason after it; the study is said as what it did to people, not as a result",
-  "diagnosis": "turn 86: the version that read right kept its sense and lost High, so this try keeps every sense fix and changes only what still reads like an explainer: the announcement openings, the definitional asides and the findings stated as findings",
-  "after_fix": "try 3 read AI High then AI Medium (9597683b)"
+  "humanized": "his own fixed version, from his message of 2026-12-02 18:10 UTC, checked again because two things changed in it: the study links are back on (his own rule that a claim carries its source), and one figure is corrected",
+  "first_fix": "his words, with the link to the CBD interaction study added on \"a big dose of CBD with a little THC in it\"",
+  "diagnosis": "his fix: he opened on the reader checking their own medications, named daily CBD as the case, and put the single trip dose second as the thing that is not as worrisome",
+  "after_fix": "his version read Human on his first try (b0a19756)"
  },
  "pair-cbd-45": {
   "lineage": "bad-trips CBD Isolate: iboga unknown (h91)",
@@ -287,5 +283,23 @@
   "first_fix": "written for this turn; one sentence for the act and one for the alternative, no label for the table itself",
   "after_fix": "",
   "diagnosis": "the line sits above a table, so it has to say what to do with the table without describing it"
+ },
+ "st-berberine": {
+  "lineage": "bad-trips Plan a Trip: berberine mentioned (h91)",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the one-sentence berberine mention goes in (19 words, so checked after his published paragraph)",
+  "tells": [
+   "a colon followed by an example"
+  ],
+  "human": [
+   "\"Supplements count too\" (a model writes \"It is also worth considering supplements\")",
+   "\"that clear drugs out of you\" (a model writes \"responsible for drug metabolism\")"
+  ],
+  "humanized": "one sentence, as he asked: berberine named among the things to watch out for, with no waiting time and no exposure figures, after his own paragraph on looking up what the drug mixes badly with",
+  "first_fix": "written to replace the three paragraphs he cut as off topic",
+  "after_fix": "the three paragraphs it replaces read AI in every version (31bb317e, 99835eba, 7a3d0679)",
+  "diagnosis": "his instruction: \"we don't need that paragraph. berberine is not in this guide. don't go off topic or else it will bloat it. i'd simply mention that berberine is among the things to watch out for.\""
  }
 }
