@@ -1,0 +1,858 @@
+{
+  "S01": {
+    "plain": [
+      {
+        "before": "Stream-entry is very simple,",
+        "after": "Stream-entry is a simple idea.",
+        "kind": "smoothed",
+        "note": "The opening reads like a tidy definition lead-in."
+      },
+      {
+        "before": "there is nothing supernatural about it.",
+        "after": "There’s nothing supernatural about it.",
+        "kind": "other",
+        "note": "Contraction. The sentence break also gives the reassurance a standalone beat."
+      },
+      {
+        "before": "has fully assembled the puzzle",
+        "after": "the pieces of the Buddha’s teaching fall into place",
+        "kind": "voice-lost",
+        "note": "A familiar idiom replaces the practitioner's active puzzle-solving."
+      },
+      {
+        "before": "has fully understood the vision behind Buddha's teaching",
+        "after": "you fully grasp the picture he was pointing to.",
+        "kind": "smoothed",
+        "note": "The rewrite folds understanding into a neatly resolved pieces-and-picture sequence."
+      },
+      {
+        "before": "and now has no doubts about what Buddha meant when he said certain things or why he said them.",
+        "after": "You’re no longer left wondering what he meant by particular teachings or why he gave them.",
+        "kind": "smoothed",
+        "note": "A separate payoff sentence regularizes the original chain of thoughts."
+      },
+      {
+        "before": "",
+        "after": "That clarity includes",
+        "kind": "framing-added",
+        "note": "The recap phrase explicitly cues a restatement of the previous point."
+      },
+      {
+        "before": "the reality behind Three Marks of Existence",
+        "after": "the reality the Three Marks of Existence describe",
+        "kind": "meaning-changed",
+        "note": "The rewrite makes an explicit descriptive claim where the original leaves the relation as “behind.”"
+      },
+      {
+        "before": "the actual mechanism behind the Four Noble Truths",
+        "after": "understanding how the Four Noble Truths actually work",
+        "kind": "generic-word",
+        "note": "“How … work” flattens the reference to an actual mechanism."
+      }
+    ],
+    "rules-codex": [
+      {
+        "before": "Stream-entry is very simple, there is nothing supernatural about it.",
+        "after": "Stream-entry is simple enough to explain without appealing to anything supernatural.",
+        "kind": "meaning-changed",
+        "note": "A claim about what stream-entry is becomes a polished claim about how it can be explained."
+      },
+      {
+        "before": "has fully assembled the puzzle",
+        "after": "finally fits together for you.",
+        "kind": "voice-lost",
+        "note": "The active puzzle metaphor becomes a familiar phrase about things clicking for the reader."
+      },
+      {
+        "before": "and now has no doubts about what Buddha meant when he said certain things or why he said them.",
+        "after": "You can see what he was getting at and why he said what he did, and you no longer have doubts about that.",
+        "kind": "smoothed",
+        "note": "A balanced explanation spells out the same resolution twice."
+      },
+      {
+        "before": "",
+        "after": "the three qualities the teaching asks you to look for",
+        "kind": "gloss-added",
+        "note": "An inline definition interrupts the sentence to teach a term the writer left alone."
+      },
+      {
+        "before": "clearly seeing the reality behind Three Marks of Existence",
+        "after": "are things you can now see for yourself",
+        "kind": "smoothed",
+        "note": "An abstract description of seeing reality is recast as direct coaching for the reader."
+      },
+      {
+        "before": "",
+        "after": "explain suffering and how it comes to an end",
+        "kind": "gloss-added",
+        "note": "The rewrite supplies a compact doctrinal explanation."
+      }
+    ]
+  },
+  "S02": {
+    "plain": [
+      {
+        "before": "This is not dissimilar to the situation that exists between Judaism and Christianity.",
+        "after": "The situation has parallels with Judaism and Christianity.",
+        "kind": "voice-lost",
+        "note": "A stock comparison replaces the author's roundabout double negative."
+      }
+    ],
+    "rules-codex": [
+      {
+        "before": "organized into books and sections somewhat like the Christian bible.",
+        "after": "The texts are arranged in books and sections, a bit like the Christian Bible.",
+        "kind": "smoothed",
+        "note": "A dangling comparison becomes a self-contained textbook sentence."
+      },
+      {
+        "before": "And while the exact makeup of the set differs from tradition to tradition, the core texts",
+        "after": "Exactly what goes into the collection varies by tradition, but there's agreement on a core",
+        "kind": "smoothed",
+        "note": "A knotty concession becomes a clean setup and resolution."
+      },
+      {
+        "before": "",
+        "after": "collections of discourses",
+        "kind": "gloss-added",
+        "note": "The parenthesis defines an unfamiliar term on cue."
+      },
+      {
+        "before": "",
+        "after": "their counterparts",
+        "kind": "gloss-added",
+        "note": "The rewrite spells out the relationship the original leaves to a dash."
+      },
+      {
+        "before": "",
+        "after": "which share a core of scripture while recognising different collections as a whole.",
+        "kind": "gloss-added",
+        "note": "The rewrite spells out the analogy in a balanced explanatory clause."
+      },
+      {
+        "before": "",
+        "after": "a little",
+        "kind": "hedge-added",
+        "note": "The qualifier explicitly grades the strength of the comparison."
+      }
+    ]
+  },
+  "S03": {
+    "plain": [
+      {
+        "before": "First, it's important to note that the religion associated with Jesus -- Christianity --",
+        "after": "Christianity, the religion associated with Jesus,",
+        "kind": "other",
+        "note": "Lead-in deletion. The rewrite drops the spoken introduction and starts with a compact appositive."
+      },
+      {
+        "before": "forked and complex",
+        "after": "varied and complex",
+        "kind": "generic-word",
+        "note": "“Varied” is broader and loses the branching image."
+      },
+      {
+        "before": "the \"religion\" commonly known as Buddhism",
+        "after": "what we commonly call Buddhism",
+        "kind": "voice-lost",
+        "note": "The scare quotes and the author's audible hesitation about the label disappear."
+      },
+      {
+        "before": "To insiders in both, there are many differences, both significant and otherwise,",
+        "after": "People within either tradition are aware of differences both large and small.",
+        "kind": "smoothed",
+        "note": "The rewrite resolves the clause as a balanced large-or-small statement."
+      },
+      {
+        "before": "a single monolithic block",
+        "after": "a single unified religion",
+        "kind": "generic-word",
+        "note": "The abstract description replaces a physical image."
+      },
+      {
+        "before": "(that's why we have a single name for each)",
+        "after": "which helps explain why we use one name for each.",
+        "kind": "smoothed",
+        "note": "An aside becomes an integrated explanation."
+      },
+      {
+        "before": "the last line of the question is a good one because it asks about",
+        "after": "The question’s final line makes a useful distinction by asking about",
+        "kind": "generic-word",
+        "note": "A casual appraisal becomes polished analytic framing."
+      },
+      {
+        "before": "provided we take care to look inside them and not just at each as a single whole (because in fact, they're not single wholes).",
+        "after": "as long as we look closely at the diversity within each.",
+        "kind": "smoothed",
+        "note": "The summary smooths out the original insistence and repeated “single whole.”"
+      },
+      {
+        "before": "Still, if we're looking for possible links, we can certainly look at the faiths themselves,",
+        "after": "We can still look for possible links between the two faiths,",
+        "kind": "voice-lost",
+        "note": "The speaker's confident concession becomes a compact connective."
+      }
+    ],
+    "rules-codex": [
+      {
+        "before": "",
+        "after": "If you're asking whether there's a link between Jesus and Buddhism, it helps to start with Jesus.",
+        "kind": "framing-added",
+        "note": "A stock orientation sentence tells the reader where the answer will begin."
+      },
+      {
+        "before": "forked",
+        "after": "divided into branches",
+        "kind": "gloss-added",
+        "note": "The rewrite unpacks a striking adjective as explicit explanation."
+      },
+      {
+        "before": "the \"religion\" commonly known as Buddhism",
+        "after": "what we call Buddhism",
+        "kind": "voice-lost",
+        "note": "The original's pointed scare quotes give way to a mild naming formula."
+      },
+      {
+        "before": "to outsiders each one they can look like a single monolithic block (that's why we have a single name for each).",
+        "after": "From the outside, either can look like one big block, which helps explain why we have a single name for each.",
+        "kind": "smoothed",
+        "note": "The rewrite turns a stumble and a parenthesis into one fluent explanation and leads with it."
+      },
+      {
+        "before": "To insiders in both, there are many differences, both significant and otherwise,",
+        "after": "People inside them see differences everywhere, some consequential and some fairly small.",
+        "kind": "smoothed",
+        "note": "The insider half is recast as a neat counterpoint and closes with a matched pair."
+      },
+      {
+        "before": "it asks about Jesus and Buddhism, rather than about Christianity and Buddhism.",
+        "after": "That's what makes the question about Jesus and Buddhism a good one.",
+        "kind": "meaning-changed",
+        "note": "A specific reason about the objects of comparison becomes a vague callback."
+      },
+      {
+        "before": "provided we take care to look inside them and not just at each as a single whole (because in fact, they're not single wholes).",
+        "after": "as long as you get specific about which parts of each you're comparing.",
+        "kind": "voice-lost",
+        "note": "The emphatic parenthetical repetition gives way to an even instruction."
+      }
+    ]
+  },
+  "S04": {
+    "plain": [
+      {
+        "before": "",
+        "after": "In this Buddhist classification,",
+        "kind": "framing-added",
+        "note": "An orienting label sets up a claim the original makes immediately."
+      },
+      {
+        "before": "Hinduism and Islam are also in the same category.",
+        "after": "the same category as Hinduism and Islam.",
+        "kind": "smoothed",
+        "note": "The second categorical sentence is folded into an appositive."
+      },
+      {
+        "before": "So he couldn't have been even an average Buddhist teacher, let alone a Buddha.",
+        "after": "On that basis, Jesus wouldn’t qualify even as an ordinary Buddhist teacher, much less as a Buddha.",
+        "kind": "generic-word",
+        "note": "Formal inference and qualification language replace a blunt judgment."
+      },
+      {
+        "before": "Besides, the next Buddha to appear is Maitreya Buddha, the last Buddha of this aeon.",
+        "after": "Maitreya will be the next Buddha to appear and the last of this aeon.",
+        "kind": "smoothed",
+        "note": "A conversational pivot and repeated title become a balanced prediction."
+      },
+      {
+        "before": "After that many aeons will come to pass without even a single Sammasambuddha. So there won't be another Buddha for a long time.",
+        "after": "Many aeons will then pass without a single Sammāsambuddha, so there will be a long wait for another Buddha.",
+        "kind": "smoothed",
+        "note": "The rewrite folds two beats into a fluent cause-and-effect sentence."
+      }
+    ],
+    "rules-codex": [
+      {
+        "before": "",
+        "after": "In Buddhist terms,",
+        "kind": "framing-added",
+        "note": "The reply supplies a stock subject-area lead-in."
+      },
+      {
+        "before": "",
+        "after": "the view that something about us lasts forever.",
+        "kind": "gloss-added",
+        "note": "A compact gloss appears immediately after the unfamiliar term."
+      },
+      {
+        "before": "Hinduism and Islam are also in the same category.",
+        "after": "It puts Hinduism and Islam in the same category.",
+        "kind": "smoothed",
+        "note": "The brief follow-up explicitly ties both religions back to the classification."
+      },
+      {
+        "before": "",
+        "after": "on this reading,",
+        "kind": "hedge-added",
+        "note": "The added qualifier softens the author's categorical inference."
+      },
+      {
+        "before": "he couldn't have been even an average Buddhist teacher",
+        "after": "Jesus couldn't qualify even as an ordinary Buddhist teacher",
+        "kind": "generic-word",
+        "note": "Qualification language has a more formal, adjudicating sound."
+      },
+      {
+        "before": "",
+        "after": "Buddhist tradition also names the next Buddha to appear.",
+        "kind": "framing-added",
+        "note": "A preview announces exactly what the following sentence delivers."
+      },
+      {
+        "before": "the last Buddha of this aeon. After that many aeons will come to pass without even a single Sammasambuddha.",
+        "after": "the last Buddha of this aeon, and after him many aeons will pass without a single Sammasambuddha",
+        "kind": "smoothed",
+        "note": "The rewrite links the two predictions into a continuous explanation."
+      },
+      {
+        "before": "",
+        "after": "a fully awakened Buddha.",
+        "kind": "gloss-added",
+        "note": "The added definition is another appositive gloss in the same window."
+      },
+      {
+        "before": "So there won't be another Buddha for a long time.",
+        "after": "So it'll be a very long time before another one appears after Maitreya.",
+        "kind": "other",
+        "note": "Recap expansion. The sentence names the time anchor again and intensifies the wait."
+      }
+    ]
+  },
+  "S05": {
+    "plain": [
+      {
+        "before": "Children are not computers that the parents get to program. Raising them is more like planting",
+        "after": "Raising a child is less like programming a computer and more like planting",
+        "kind": "smoothed",
+        "note": "The blunt opening and follow-up are recast as a symmetrical less-like/more-like construction."
+      },
+      {
+        "before": "a random seed some guy with a big white beard handed you.",
+        "after": "a mystery seed handed to you by a man with a big white beard.",
+        "kind": "voice-lost",
+        "note": "“A man” smooths away “some guy,” and “mystery seed” makes the scene sound like a prepared fable."
+      },
+      {
+        "before": "plant it and nurture it, give it the best most fertile soil",
+        "after": "plant it, tend it, and give it the richest soil",
+        "kind": "smoothed",
+        "note": "The rewrite tidies the cadence into a clean three-part list."
+      },
+      {
+        "before": "but what it grows up into isn't for you to decide.",
+        "after": "What grows is beyond your choosing.",
+        "kind": "voice-lost",
+        "note": "The conversational limit becomes a freestanding aphorism."
+      },
+      {
+        "before": "It could end up being a flower, or a tree for all you know.",
+        "after": "It could be a flower or a tree, for all you know.",
+        "kind": "smoothed",
+        "note": "The aside comes after an even pair, losing the pause and fumbling rhythm."
+      },
+      {
+        "before": "love it, and prepare to be amazed by whatever blooms.",
+        "after": "give it love, and be ready to marvel at whatever blooms.",
+        "kind": "voice-lost",
+        "note": "The polished closing sounds more like an inspirational line."
+      }
+    ]
+  },
+  "S06": {
+    "rules-codex": [
+      {
+        "before": "In this case, you want to reinforce her (impressively) good behaviour:",
+        "after": "The behaviour you want more of is what she's doing now.",
+        "kind": "smoothed",
+        "note": "A compact thesis replaces the original mid-paragraph application and its approving aside."
+      },
+      {
+        "before": "her brave decision to admit to past misdeeds and to involve you actively",
+        "after": "It took courage to admit what she'd done and to bring you",
+        "kind": "voice-lost",
+        "note": "A straight summary loses the evaluative and slightly formal “past misdeeds.”"
+      },
+      {
+        "before": "In behavioural psychology, we term a \"punishment\" as something that reduces the frequency of a target behaviour, as opposed to a reinforcer, which increases the frequency of a behaviour.",
+        "after": "In behavioural psychology, a reinforcer makes a behaviour happen more often, while a punishment makes the behaviour you're targeting happen less often.",
+        "kind": "smoothed",
+        "note": "A matched more-often/less-often definition replaces a first-person technical explanation."
+      },
+      {
+        "before": "In your discussions, feel free to say how the deception was wrong or hurtful, but emphasise how much you value",
+        "after": "So when you talk about the deception, you can say it was wrong or that it hurt you",
+        "kind": "smoothed",
+        "note": "The encouragement opens with a carefully balanced concession."
+      },
+      {
+        "before": "Focus on that, rather than on punishment of the earlier behaviour.",
+        "after": "give most of your attention to what you appreciated about how she handled it.",
+        "kind": "meaning-changed",
+        "note": "“Most” leaves room for other responses and the pointed warning about punishment drops out."
+      },
+      {
+        "before": "",
+        "after": "Tell her what it means to you",
+        "kind": "framing-added",
+        "note": "A final standalone imperative packages the preceding advice as a takeaway."
+      },
+      {
+        "before": "she was brave enough to resolve that openly, and that she trusts you enough to do that.",
+        "after": "she trusted you enough to be open and put things right.",
+        "kind": "meaning-changed",
+        "note": "“Put things right” sounds like a completed repair, and present trust becomes past trust."
+      }
+    ]
+  },
+  "S07": {
+    "plain": [
+      {
+        "before": "Imagine that you were 8 years old, and dropped on some remote island.",
+        "after": "Imagine being dropped on a remote island at age eight.",
+        "kind": "smoothed",
+        "note": "A compressed scene-setting line loses the original pause and “some.”"
+      },
+      {
+        "before": "never ever used words like \"hey\" or \"wow\" or \"cool\" (and were terribly offended if you did)",
+        "after": "They never say “hey,” “wow,” or “cool,” and take deep offense if you do.",
+        "kind": "voice-lost",
+        "note": "The rewrite replaces emphatic repetition and a parenthetical with a standard list and coordinated clause."
+      },
+      {
+        "before": "thought you were potentially criminally violent because of your firm handshake (which in your culture is a sign of confidence and strength).",
+        "after": "A firm handshake signals confidence and strength where you come from, yet the islanders take yours as a sign you might be criminally violent.",
+        "kind": "smoothed",
+        "note": "Turning the aside into the first half of a contrast creates a carefully balanced sentence."
+      },
+      {
+        "before": "That's essentially what this kid feels like coming to your house",
+        "after": "That’s roughly how this child feels in your home.",
+        "kind": "voice-lost",
+        "note": "“This child” and “your home” make the analogy feel more formal and less conversational."
+      },
+      {
+        "before": "even if he were 100% motivated to adapt it would take time and many mistakes.",
+        "after": "even if he were fully motivated to adapt, it would take time and plenty of mistakes.",
+        "kind": "voice-lost",
+        "note": "The rewrite sands off the emphatic percentage and regularizes the pacing."
+      }
+    ]
+  },
+  "S08": {
+    "plain": [
+      {
+        "before": "Banning tools as dangerous restricts his ability to learn",
+        "after": "A ban on tools because they’re dangerous limits his chance to learn.",
+        "kind": "generic-word",
+        "note": "A direct action becomes the more formal noun phrase “a ban on tools.”"
+      },
+      {
+        "before": "it comes with experience (and ideally with tutelage).",
+        "after": "The ability to use a hacksaw well comes with practice and, ideally, guidance.",
+        "kind": "smoothed",
+        "note": "The original dash and aside yield a standalone lesson."
+      },
+      {
+        "before": "nobody magically has the necessary knowledge to effectively use a hacksaw once they reach a certain age",
+        "after": "Reaching a certain age doesn’t confer that skill by itself.",
+        "kind": "voice-lost",
+        "note": "“Confer” turns an image of magically acquiring a skill into an abstract statement."
+      }
+    ],
+    "rules-codex": [
+      {
+        "before": "nobody magically has the necessary knowledge to effectively use a hacksaw once they reach a certain age",
+        "after": "It doesn't arrive on a birthday.",
+        "kind": "voice-lost",
+        "note": "The specific hacksaw claim is compressed into a punchy maxim about birthdays."
+      }
+    ]
+  },
+  "S09": {
+    "plain": [
+      {
+        "before": "the case fatality rate or the death-to-case ratio, which is simply defined as Nd / Ni,",
+        "after": "the case fatality rate, also called the death-to-case ratio.",
+        "kind": "smoothed",
+        "note": "A long definitional chain is broken at a conventional alternate-name cue."
+      },
+      {
+        "before": "Nd / Ni, where Nd is the number of deaths attributed to the disease over a given time period and Ni is the total number of new cases of the disease observed during the same time period.",
+        "after": "For a given period, divide the number of deaths attributed to the disease (Nd) by the total number of new cases observed during that same period (Ni).",
+        "kind": "other",
+        "note": "Instructional recast. A description of the formula becomes a step-by-step imperative."
+      },
+      {
+        "before": "By this definition, the current case fatality rate of 2019-nCov according to your quoted figures is 362 / 17491 ≈ 2.07%.",
+        "after": "Using the quoted figures for 2019-nCoV at the time, that gives 362 ÷ 17,491, or about 2.07%.",
+        "kind": "smoothed",
+        "note": "The rewrite presents a worked example in polished teaching prose and removes direct ownership of the figures."
+      }
+    ]
+  },
+  "S10": {
+    "rules-codex": [
+      {
+        "before": "There's another (hopefully lower) level of the compound that will effectively treat the disease.",
+        "after": "There's a level where the drug starts working and a higher level where it becomes toxic.",
+        "kind": "meaning-changed",
+        "note": "The phrasing makes the ordering sound settled and replaces severe outcomes with the broader label “toxic.”"
+      },
+      {
+        "before": "In treating, we hope to hit that middle ground: enough to treat the disease, but not enough to kill the patient.",
+        "after": "We're counting on there being room between the two, because at a high enough level a compound can kill the patient or leave them severely disabled.",
+        "kind": "smoothed",
+        "note": "The punchy enough/not-enough formulation becomes a smoothly linked explanation."
+      }
+    ]
+  },
+  "S11": {
+    "plain": [
+      {
+        "before": "The common cold is indeed largely harmless. By contrast, influenza (and potentially also gastroenteritis) is a serious, and potentially deadly, disease.",
+        "after": "A cold is generally harmless, while influenza is serious and can be fatal.",
+        "kind": "smoothed",
+        "note": "The contrast gets folded into an even “while” construction, with the original emphatic modifiers pared back."
+      },
+      {
+        "before": "and potentially also gastroenteritis",
+        "after": "Gastroenteritis can be serious and potentially fatal too.",
+        "kind": "smoothed",
+        "note": "A passing parenthesis becomes a separate sentence that explicitly spells out the parallel."
+      },
+      {
+        "before": "Its symptoms vary but it usually leads to high fever, strong pain, diarrhoea and difficulty sleeping.",
+        "after": "Flu symptoms vary, but typically include a high fever, severe pain, diarrhea, and trouble sleeping.",
+        "kind": "smoothed",
+        "note": "The change to a conventional symptom-list formula gives the line a health-reference cadence."
+      },
+      {
+        "before": "In a word, you’ll feel rotten for the better part of a week.",
+        "after": "You can expect to feel awful for most of a week.",
+        "kind": "voice-lost",
+        "note": "A conversational sign-off becomes a standardized forecast."
+      }
+    ]
+  },
+  "S12": {
+    "plain": [
+      {
+        "before": "6 g of fat and 54 kcal.",
+        "after": "6 grams of fat and 54 kilocalories.",
+        "kind": "other",
+        "note": "Unit expansion. Spelling out both units gives a bare fact the finish of an edited explainer."
+      },
+      {
+        "before": "Even though they're full of nutrients, they still do contain calories, so factor that into your daily intake.",
+        "after": "Yolks are rich in nutrients, and their calories still count toward your daily intake.",
+        "kind": "smoothed",
+        "note": "The rewrite replaces emphatic repetition and a direct instruction with a tidy declarative sentence."
+      },
+      {
+        "before": "does an average amount of physical activity",
+        "after": "with an average level of physical activity",
+        "kind": "generic-word",
+        "note": "“Level of physical activity” sounds like a standardized reporting category."
+      },
+      {
+        "before": "require an average amount of eggs.",
+        "after": "need about an average number of eggs.",
+        "kind": "smoothed",
+        "note": "The rewrite regularizes the countable noun and adds a soft qualifier."
+      },
+      {
+        "before": "Definitely not something on the level of dozens, but even so, giving any numbers would be hard since there are so many factors in play.",
+        "after": "Dozens would be well beyond that, but it’s hard to give a specific number because so many factors affect the answer.",
+        "kind": "smoothed",
+        "note": "A conversational fragment is turned into a full sentence and a generic caveat."
+      }
+    ],
+    "rules-codex": [
+      {
+        "before": "Definitely not something on the level of dozens, but even so, giving any numbers would be hard since there are so many factors in play.",
+        "after": "We're hardly talking dozens, though it's hard to give an exact number with so many factors in play.",
+        "kind": "smoothed",
+        "note": "The emphatic fragment is joined to its caveat in one controlled beat."
+      }
+    ]
+  },
+  "S13": {
+    "plain": [
+      {
+        "before": "",
+        "after": "My understanding,",
+        "kind": "hedge-added",
+        "note": "The new stance marker puts an additional layer of caution before the existing citation caveat."
+      },
+      {
+        "before": "although I don't have refs on hands",
+        "after": "though I don’t have references on hand",
+        "kind": "voice-lost",
+        "note": "A rough spoken aside is corrected into a polished qualification."
+      },
+      {
+        "before": "In general (although I don't have refs on hands) positive transfer is generally a greater effect than negative transfer.",
+        "after": "is that positive transfer generally has the larger effect.",
+        "kind": "smoothed",
+        "note": "The rewrite removes the repeated hedge and reduces the repeated terminology to a compact comparison."
+      },
+      {
+        "before": "localised to particular aspects of the task",
+        "after": "show up in particular parts of a task",
+        "kind": "generic-word",
+        "note": "The simpler stock phrasing is less specific about localization."
+      },
+      {
+        "before": "",
+        "after": "distinguishing",
+        "kind": "gloss-added",
+        "note": "The rewrite spells out what the letter example is meant to illustrate."
+      }
+    ]
+  },
+  "S14": {
+    "plain": [
+      {
+        "before": "there is no accepted science to dream interpretation.",
+        "after": "there’s no scientifically accepted way to interpret dreams.",
+        "kind": "meaning-changed",
+        "note": "The claim shifts from the standing of a field to the availability of an accepted method."
+      },
+      {
+        "before": "In fact, there's no science to it at all.",
+        "after": "I don’t know of any science behind dream interpretation at all.",
+        "kind": "hedge-added",
+        "note": "The rewrite adds a personal limit to the original's abrupt categorical follow-up."
+      },
+      {
+        "before": "Evidence has shown that indeed, dreaming draws material from people, places, and things in our lives",
+        "after": "Research does show that dreams draw on people, places, and things from our lives",
+        "kind": "smoothed",
+        "note": "A slightly awkward insistence is recast as a smooth evidence acknowledgment."
+      },
+      {
+        "before": "there's absolutely no scientific data out there (that I'm familiar with)",
+        "after": "I’m unaware of any scientific evidence",
+        "kind": "voice-lost",
+        "note": "The writer's emphatic “absolutely” and trailing aside give way to a restrained formula."
+      }
+    ],
+    "rules-codex": [
+      {
+        "before": "",
+        "after": "There's evidence for that much.",
+        "kind": "framing-added",
+        "note": "A brief bridge parcels the evidence into an explicit concession."
+      }
+    ]
+  },
+  "S15": {
+    "plain": [
+      {
+        "before": "Scientists studying the matter generally believe",
+        "after": "Researchers generally regard",
+        "kind": "generic-word",
+        "note": "The stock phrase shortens the description of who holds the view."
+      },
+      {
+        "before": "multitasking, and women's superiority at it, to be a myth.",
+        "after": "multitasking, including the idea that women are better at it, as a myth.",
+        "kind": "smoothed",
+        "note": "The awkward insertion becomes a neatly signposted inclusive clause."
+      },
+      {
+        "before": "Men come out slightly better multitaskers than women but there's not really any meaningful difference.",
+        "after": "Men come out slightly ahead, but the difference is too small to be meaningful.",
+        "kind": "generic-word",
+        "note": "The rewrite uses a generic ranking phrase and removes the conversational “not really.”"
+      },
+      {
+        "before": "The way it's defined is critical though;",
+        "after": "The definition matters here.",
+        "kind": "smoothed",
+        "note": "A clipped signpost replaces the speaker's trailing “though.”"
+      },
+      {
+        "before": "it's being able to do two things that typically require focal attention at the exact same time. For example, driving and carrying on an important conversation on the phone.",
+        "after": "Multitasking means doing two things at exactly the same time when each would normally require focused attention, like driving while having an important phone conversation.",
+        "kind": "smoothed",
+        "note": "The definition and fragment become one polished definition-with-example sentence."
+      },
+      {
+        "before": "In general, people are quite bad at any such multi-tasking.",
+        "after": "People generally do poorly at that kind of multitasking.",
+        "kind": "voice-lost",
+        "note": "The closing softens the blunt “quite bad” into conventional performance language."
+      }
+    ]
+  },
+  "S16": {
+    "plain": [
+      {
+        "before": "The answer to this question will depend on how you construe 'cognitive abilities.' For instance, for certain formulations the answer is trivially yes:",
+        "after": "The answer depends on what you mean by “cognitive abilities.” Under some definitions, the answer is an easy yes.",
+        "kind": "smoothed",
+        "note": "A long setup becomes two abrupt, compact guide sentences and loses the academic wink in “trivially yes.”"
+      },
+      {
+        "before": "may come away with psychological knowledge that could help his economics",
+        "after": "might pick up ideas that help in economics",
+        "kind": "generic-word",
+        "note": "“Ideas” leaves the kind of knowledge unspecified."
+      },
+      {
+        "before": "like how to space out his studying to maximally improve retention; or how to deal with",
+        "after": "such as how to space out study sessions to remember as much as possible or how to handle",
+        "kind": "smoothed",
+        "note": "The uneven examples are recast as a matched pair."
+      },
+      {
+        "before": "of causing widespread financial collapse.",
+        "after": "of having caused a widespread financial collapse.",
+        "kind": "voice-lost",
+        "note": "The longer retrospective phrasing changes the timing of the dry punch line."
+      },
+      {
+        "before": "Demonstrations of transfer in the other direction -- from economics to psychology -- are even easier to demonstrate.",
+        "after": "Examples in the other direction, from economics to psychology, are even easier to find.",
+        "kind": "smoothed",
+        "note": "The rewrite tidies the repeated “demonstrate” and switches from proving to finding examples."
+      },
+      {
+        "before": "Our department, for example, has in recent years seen an influx of psychology graduate students whose backgrounds are in much more mathematically sophisticated disciplines.",
+        "after": "In recent years, our department has seen an influx of psychology graduate students from much more mathematically sophisticated disciplines.",
+        "kind": "smoothed",
+        "note": "Moving the time cue to the front and dropping the aside yields a smoother report sentence."
+      },
+      {
+        "before": "These students are able to leverage their mathematical skills to great advantage",
+        "after": "Their math skills give them a real advantage",
+        "kind": "generic-word",
+        "note": "The original's emphatic formulation is reduced to a generic advantage."
+      },
+      {
+        "before": "what has, in past years, sometimes been a field with excessively 'fluffy' methodology.",
+        "after": "a field whose methods have sometimes been overly loose.",
+        "kind": "voice-lost",
+        "note": "The rewrite trades the writer's pointed, quoted “fluffy” for neutral appraisal."
+      },
+      {
+        "before": "we're talking not so much about 'transfer' of knowledge as of literal re-use.",
+        "after": "people are simply using knowledge they already have in another setting, which is a narrower idea than “transfer” might suggest.",
+        "kind": "meaning-changed",
+        "note": "The rewrite adds an explicit interpretation of the relation between the two concepts."
+      },
+      {
+        "before": "If you buy paper plates for a picnic, can you also use them inside your house? Of course you can.",
+        "after": "If you buy paper plates for a picnic, of course you can use them inside your house too.",
+        "kind": "smoothed",
+        "note": "The rhetorical question and blunt answer are flattened into a single conditional."
+      }
+    ],
+    "rules-codex": [
+      {
+        "before": "But in both these instances -- psych --> economics and economics --> psych -- we're talking not so much about 'transfer' of knowledge as of literal re-use.",
+        "after": "In both directions, what's called transfer here is mostly just using what you already know somewhere else.",
+        "kind": "voice-lost",
+        "note": "Arrow notation and the punch of “literal re-use” give way to a smooth second-person recap."
+      }
+    ]
+  },
+  "S17": {
+    "plain": [
+      {
+        "before": "and would be looking to end the interaction quickly and get back to work.",
+        "after": "I’d want to wrap up the conversation quickly and get back to work.",
+        "kind": "smoothed",
+        "note": "The subordinate continuation becomes a short standalone response using a familiar idiom."
+      },
+      {
+        "before": "you're potentially breaking her working \"zone\" for something totally unrelated.",
+        "after": "You could pull her out of a stretch of focused work for something that has nothing to do with what she’s doing.",
+        "kind": "voice-lost",
+        "note": "The quoted “zone” and blunt “totally unrelated” become a fully spelled-out explanation."
+      }
+    ]
+  },
+  "S18": {
+    "plain": [
+      {
+        "before": "If you have a birthday coming up, that's a natural time to mention it. Or a family birthday.",
+        "after": "An upcoming birthday, yours or someone else’s in your family, gives you a natural opening to mention your age.",
+        "kind": "smoothed",
+        "note": "A conversational afterthought becomes a balanced insertion in a single setup sentence."
+      },
+      {
+        "before": "or make a joke like \"one thing about being in your forties is that even your baby brother is turning 35\"",
+        "after": "or joke that one thing about being in your forties is that even your baby brother is turning 35.",
+        "kind": "smoothed",
+        "note": "The spoken example is integrated as indirect speech."
+      },
+      {
+        "before": "or that your child is 21, or whatever.",
+        "after": "You could also mention that your child is 21, or use whatever detail fits.",
+        "kind": "smoothed",
+        "note": "A trailing aside becomes a freestanding option with a tidy instruction."
+      },
+      {
+        "before": "Work it into a conversation and then that's done, the information is there, she can do with it what she will.",
+        "after": "Once it comes up in conversation, she has the information and can do with it what she likes.",
+        "kind": "smoothed",
+        "note": "A run of blunt clauses becomes a compact condition and payoff."
+      }
+    ]
+  },
+  "S19": {
+    "plain": [
+      {
+        "before": "I think it is perfectly fine to be vegan.",
+        "after": "I think it’s perfectly fine to be vegan.",
+        "kind": "other",
+        "note": "Contraction. The shorter form supplies casual rhythm through a conventional surface edit."
+      },
+      {
+        "before": "But if there is a bunch of people to be cooked for, demanding a change of meals because of the wishes of one would be requiring something extra.",
+        "after": "When someone is cooking for a group, though, demanding a change to the meal to suit one person asks extra of the cook.",
+        "kind": "voice-lost",
+        "note": "The casual “a bunch” and awkward passive phrasing become a clean description of who does the work."
+      },
+      {
+        "before": "Just because you choose not to eat something, does not mean everyone else is fine going with that and also not having that for family dinner.",
+        "after": "You can choose what you eat, and the rest of the family may still want to have those foods at dinner.",
+        "kind": "smoothed",
+        "note": "The blunt “just because” admonition becomes a balanced statement of two preferences."
+      }
+    ],
+    "rules-codex": [
+      {
+        "before": "But if there is a bunch of people to be cooked for, demanding a change of meals because of the wishes of one would be requiring something extra.",
+        "after": "When somebody's cooking for a group, though, insisting they change the meal to suit one person's choice means asking them to do extra work.",
+        "kind": "smoothed",
+        "note": "The rewrite names the cook and orders the sentence as a setup followed by an explicit consequence."
+      },
+      {
+        "before": "Just because you choose not to eat something,",
+        "after": "You can choose to leave something off your own plate.",
+        "kind": "meaning-changed",
+        "note": "The rewrite adds an explicit personal option and packages it as a short advice sentence."
+      },
+      {
+        "before": "does not mean everyone else is fine going with that and also not having that for family dinner.",
+        "after": "The rest of the family may still want it at dinner.",
+        "kind": "smoothed",
+        "note": "The second half of the admonition becomes a contained, softly qualified follow-on."
+      }
+    ]
+  }
+}

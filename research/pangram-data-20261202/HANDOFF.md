@@ -15,14 +15,17 @@
 - **2026-12-02, turn 1.**
   - [Human writing from before 2021](t1-human-baseline/RESULTS.md): 10 research paragraphs (five CC BY papers, 2014 to 2019) and 20 Stack Exchange answer paragraphs, each checked alone: **30 of 30 Human, every window High.** No human corpus is collected for the stand-in.
   - [Rewriting human writing](t2-slopify/RESULTS.md), the pilot of his idea, 20 of those paragraphs: a plain AI rewrite (Codex) kept every window High in 3 of 20 (10 with an AI window); Codex under his rules in 9 of 20 (5 with an AI window); Fable under his rules in 20 of 20, keeping more of the original's words (median 0.69, against 0.30 for Codex under his rules).
-  - Running at the end of the turn: a Codex reader sorting what each rewrite changed where Pangram stopped reading it as human (`t2-slopify/BRIEF-READER.md`), and the same rules arms told the paragraph "read as AI-generated", as a lane writer is told (`t2-slopify/BRIEF-RULES-TOLD-AI.md`).
-  - Spent: 90 API checks, about $5.75.
+  - The same two rules arms told each paragraph "read as AI-generated", as a lane writer is told: Codex kept every window High in 17 of 20 (keeping only 0.20 of the words), Fable in 20 of 20 (0.78).
+  - A Codex reader sorted what changed where windows dropped ([its report](t2-slopify/reader/READER.md)): the plain rewrites lost High mostly by smoothing (39 changes) and losing the writer's voice (19); Codex under his rules, not told the text read AI, mostly by smoothing (15), added glosses (8) and added framing sentences (5), for example "If you're asking whether there's a link between Jesus and Buddhism, it helps to start with Jesus."
+  - Spent: 130 API checks, about $8.15.
+  - Started at the end of the turn, on his laptop with no Claude in the loop: [the scaled test](t3-scale-1/run.py), 200 more pre-2021 paragraphs from ten Stack Exchange sites, each rewritten by Codex three ways (plain, his rules, his rules told it read AI) in batches of 20, every original and rewrite checked alone through the API (about 800 checks, about $50). It writes `DONE` when finished; running it again resumes.
 
 ## Next
 
-1. The reader's sorting and the told-it-reads-AI arms: check them, write what they show into `t2-slopify/RESULTS.md`.
-2. If the rules arms lose High under pressure, scale the test (100 to 200 paragraphs, Codex writing, Fable on a subset) and send its checks through the dashboard's CSV upload (test 20 rows first, then read the results back by tag): the pairs are the stand-in's training data.
-3. The stand-in itself (promise 23): train on the repository's recorded checks plus these pairs, test on checks it hasn't seen.
+1. When `scale-1/DONE` is on the laptop: bring the batches' rewrites and check logs into `t3-scale-1/`, build the table as for the pilot, and have a Codex reader sort the changes where windows dropped. Check a sample of the told-it-read-AI rewrites for meaning against their originals (R-check-rewrite-once): they kept only a fifth of the words.
+2. What the pilot suggests for his rules, to test at scale before any lesson: a gloss (R-gloss) or a payoff sentence (R-payoff-first) added where the text didn't need one is what read AI; the rules held up when the writer was also working to pass Pangram.
+3. The stand-in (promise 23): the pilot's 130 checks and the scale's 800 are its first training data beside the repository's recorded checks; train, test on checks it hasn't seen, report how well it predicts.
+4. The dashboard's 14,000 credits: the CSV upload (a tag column and a text column) for the next round, tested with 20 rows first.
 
 ## Where things are
 
@@ -36,4 +39,7 @@
 | Codex, GPT-6.2 Sol, medium | collect the Hearthwork post, its guides, 10 research and 20 forum paragraphs with licences ([brief](t1-human-baseline/CODEX-BRIEF.md)) | counts, licences and hashes against its report; texts read | done; both tiiny.site guides were 404 (the live post now links the innerself.love manuals); the Hearthwork part was then dropped at his word |
 | Codex, GPT-6.2 Sol, medium | rewrite arms (plain; his rules) | 20 rewrites each, read | done; the rules arm also searched the web to check facts, which the rules ask for |
 | Fable agent | rules arm | 20 rewrites, read | done |
-| Codex, GPT-6.2 Sol, medium | read what changed where windows dropped | quotes checked against the texts | running |
+| Codex, GPT-6.2 Sol, medium | read what changed where windows dropped | all 127 quoted rewrite passages found word for word | done |
+| Fable agent | told-it-read-AI rules arm | 20 rewrites | done |
+| Codex, GPT-6.2 Sol, medium | told-it-read-AI rules arm | 20 rewrites | done |
+| Codex, GPT-6.2 Sol, medium (run.py) | the scaled test: collect 200 paragraphs, three rewrite arms, API checks | to check when DONE | running |
