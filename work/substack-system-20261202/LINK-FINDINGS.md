@@ -2,6 +2,8 @@
 
 Made by [tools/substack/inventory.py](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/tools/substack/inventory.py) from the posts as Substack served them on 2026-12-02, with every short address opened in his browser. What to do about each is asked on [the questions page](OWNER-QUESTIONS.md).
 
+**Fixed 2026-12-02.** Every dead short address and the deleted post's link was changed or taken off in the live posts, as Joel answered (questions page Q3, Q5, Q6); mindset, vagalblitz and zholy2o were changed to nibbana, breathwork and zholy3o (Q7). Read back after 17:36 UTC: none of these addresses is left in any of the 102 posts. No new Porkbun subdomain was made. The table below is the state before. The details: [RELINK-LOG.md](RELINK-LOG.md).
+
 ## Short addresses with no DNS record (16 addresses, in 17 posts)
 
 Each of these names has no record at his DNS host (Porkbun), so a reader who clicks it gets an error page. Adding the missing name as a redirect there mends every post that links it at once, with no edit to any post.
