@@ -3403,6 +3403,41 @@
     }
    ],
    "recorded_utc": "2026-12-02T15:14Z"
+  },
+  {
+   "turn": "2026-12-02T15:19Z",
+   "lines_of_work": [
+    "bad-trips"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "suggested-fixes/joel-articles/ at 5b76e88: the same 6 items, all in the ledger; nothing new"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "main at 1bd84491 plus PR 608's merge, merged into this branch before the work; nothing new addressed to this lane"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "the laptop note is as turn 87 wrote it; his questions page as turn 87 left it"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "his message of 2026-12-02 15:19 UTC is the turn's input; the PR-608 notifications were its own merge"
+    }
+   ],
+   "items": [
+    {
+     "item": "his message of 2026-12-02 15:19 UTC",
+     "outcome": "router built both ways with the two link facts put to him; the lead-in dropped and explained in the ledger; the berberine wait recorded as his line to write"
+    }
+   ],
+   "recorded_utc": "2026-12-02T15:24Z"
   }
  ]
 }

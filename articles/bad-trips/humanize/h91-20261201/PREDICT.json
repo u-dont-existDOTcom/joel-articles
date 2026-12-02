@@ -269,5 +269,23 @@
   "first_fix": "it opens on the reason rather than the refusal, so it cannot read as a warning against the 6000mg trial in the sentence before it, and it names fat (\"something fatty like cream\")",
   "diagnosis": "turn 86: the entry cannot go in without the eating sentence, or a reader could swallow the 6000mg number",
   "after_fix": "its wording has not been checked yet; the pair lineage of the earlier wording spent its two tries"
+ },
+ "st-router-leadin": {
+  "lineage": "bad-trips the triage router lead-in (h91)",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the line above the router table goes in (34 words, so checked with a paragraph that already read Human High)",
+  "tells": [
+   "a two-sentence instruction with an alternative in the second"
+  ],
+  "human": [
+   "\"the triage app at the top of this page does that instead\" (a model writes \"an interactive version is available above\")",
+   "\"find the line that matches\" (a model writes \"locate the relevant row\")"
+  ],
+  "humanized": "payoff: the reader's moment first (\"If something is happening right now\"), then the act, then the other way to use it; plain: \"find the line that matches and open that section\"; it names his own triage app rather than describing it",
+  "first_fix": "written for this turn; one sentence for the act and one for the alternative, no label for the table itself",
+  "after_fix": "",
+  "diagnosis": "the line sits above a table, so it has to say what to do with the table without describing it"
  }
 }
