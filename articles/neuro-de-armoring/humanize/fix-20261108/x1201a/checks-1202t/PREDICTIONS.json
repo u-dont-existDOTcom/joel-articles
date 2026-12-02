@@ -1,0 +1,35 @@
+[
+ {
+  "key": "ex-v1",
+  "name": "Section E, the exercise as it would go in, version v1",
+  "lineage": "neuro-de-armoring/SEC-E-EX-V1",
+  "scope": "paragraph",
+  "words": 88,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "ebeeb730e88fcfa32dac7a8811574655a0047a0add5ace054a234ab9550e996e"
+ },
+ {
+  "key": "ex-v2",
+  "name": "Section E, the exercise as it would go in, version v2",
+  "lineage": "neuro-de-armoring/SEC-E-EX-V2",
+  "scope": "paragraph",
+  "words": 87,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "322a64865e33ba0504b524f21d61bbfe9e2dc2a8361b6ed63187e59bced236e6"
+ },
+ {
+  "key": "ex-v3",
+  "name": "Section E, the exercise as it would go in, version v3",
+  "lineage": "neuro-de-armoring/SEC-E-EX-V3",
+  "scope": "paragraph",
+  "words": 90,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "02620befa1954305b90a0777995dfb957c2071190509db1b9656ac41a9ac86bf"
+ }
+]

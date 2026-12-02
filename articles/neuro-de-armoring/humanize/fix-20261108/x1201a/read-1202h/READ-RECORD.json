@@ -1,0 +1,39 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "articles/neuro-de-armoring/humanize/fix-20261108/x1201a/read-1202h-REWRITE.md",
+ "coverage": [
+  "421ad9f4d0710415"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 2,
+   "kind": "lost",
+   "block_hashes": [
+    "421ad9f4d0710415"
+   ],
+   "now": "How to play: As soon as your heart rate is back down after a trigger (Scenario A's Steps 1 and 2), pick a color, say blue, and find every blue thing in the room.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.2",
+   "severity": 1,
+   "kind": "lost",
+   "block_hashes": [
+    "421ad9f4d0710415"
+   ],
+   "now": "Then draw a line between them in your head, from left to right, and once you've got them all, imagine them rotating, or picture each one changing shape (\"That blue chair is now a blue cube\").",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "kept",
+   "his answer 46a on the cards of 23 November (fix-20261108/x1123b/APPLIED-X1123B.json) moved the start from \"immediately after a trigger\" to \"as soon as your heart rate is back down after a trigger (Scenario A's Steps 1 and 2)\"; this pass kept it"
+  ],
+  "F1.2": [
+   "kept",
+   "severity 1: the rotating and reshaping still come as the next step, once the line is drawn; the label \"Add Complexity\" goes with the other step labels, since the four short blocks read AI in every version that kept them apart"
+  ]
+ }
+}

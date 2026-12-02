@@ -86,6 +86,20 @@
    ],
    "before_sha256": "132c6d02ba84d6a22da21e410ad95b35eca2034ae72a47d3c2aec617b480824d",
    "after_sha256": "be3b00f95efe66838bd4632e2d1e4e7904de7d251a861dc569f9f5eb618ee1fc"
+  },
+  {
+   "applied": [
+    {
+     "key": "p46ex",
+     "whose": "model text (the post and the science pass), mine to fix",
+     "why": "the four blocks read AI in every version that kept them apart; my one-paragraph S3 read High then Low, and the edit search found two single edits that together read Human High (checks-1202r, checks-1202s): \"imagine them turning around\" and the last clause tied to The Fix's \"saving\"",
+     "fates": "the comparison reads are read-1202g (E3+E8) and read-1202h (the version that went in)",
+     "old": "How to play:Pick a color (e.g., Blue).\n\nTrace a Path: Find every blue object in the room and mentally draw a line connecting them from left to right.\n\nAdd Complexity: Now, mentally \"rotate\" those objects in your mind or imagine them changing into a different shape (e.g., \"That blue chair is now a blue cube\").\n\nThe Goal: You must do this for 10–20 minutes as soon as your heart rate is back down after a trigger ([Scenario A](https://ibogaqueen.substack.com/i/181671197/scenario-a-the-glutamate-storm)'s Steps 1 and 2), to \"jam\" the memory reconsolidation.\n",
+     "new": "How to play: As soon as your heart rate is back down after a trigger ([Scenario A](https://ibogaqueen.substack.com/i/181671197/scenario-a-the-glutamate-storm)'s Steps 1 and 2), pick a color, say blue, and find every blue thing in the room. Then draw a line between them in your head, from left to right, and once you've got them all, imagine them rotating, or picture each one changing shape (\"That blue chair is now a blue cube\"). Do this for 10–20 minutes, which is what \"jams\" the memory reconsolidation, the \"saving\" described just above."
+    }
+   ],
+   "before_sha256": "a1131cfe4f4ba721f5085e1dc7832b648d52af345ca5f1452ecbad0765fb92cc",
+   "after_sha256": "b508dd22438b2fd8845bffe34bb6017d618255c7a04f82ff512177efb940098c"
   }
  ]
 }

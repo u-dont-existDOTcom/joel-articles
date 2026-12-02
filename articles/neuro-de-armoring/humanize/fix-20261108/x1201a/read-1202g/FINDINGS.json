@@ -1,0 +1,110 @@
+{
+ "summary": {
+  "readers_missing": [],
+  "totals": {
+   "1": {
+    "parsed": 3,
+    "total_line": 3
+   }
+  },
+  "findings": 3,
+  "by_severity": {
+   "1": 2,
+   "2": 1
+  },
+  "by_kind": {
+   "lost": 1,
+   "vaguer": 1,
+   "unclear": 1
+  },
+  "same_as_original": [],
+  "owner_words": [],
+  "not_found": [],
+  "paragraphs": 1,
+  "paragraphs_hit": {
+   "1": 1,
+   "2": 1,
+   "3": 0
+  }
+ },
+ "findings": [
+  {
+   "id": "F1.1",
+   "part": 1,
+   "now": "How to play: As soon as your heart rate is back down after a trigger (Scenario A's Steps 1 and 2), pick a color, say blue, and find every blue thing in the room.",
+   "published": "The Goal: You must do this for 10–20 minutes immediately after a trigger to “jam” the memory reconsolidation.",
+   "kind": "lost",
+   "severity": 1,
+   "why": "PUBLISHED starts the exercise \"immediately after a trigger\", but NOW starts it only once the heart rate is back down after other steps, so the timing condition is different (and it relies on \"Scenario A\", which this part doesn't explain).",
+   "now_found": 1.0,
+   "now_blocks": [
+    1
+   ],
+   "where": [
+    "E. The \"Save Button\": Memory Reconsolidation, P1"
+   ],
+   "block_hashes": [
+    "6b0d5ef27a171ad2"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    4
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.2",
+   "part": 1,
+   "now": "Then draw a line between them in your head, from left to right, and once you've got them all, imagine them turning around, or picture each one changing shape (\"That blue chair is now a blue cube\").",
+   "published": "Add Complexity: Now, mentally “rotate” those objects in your mind or imagine them changing into a different shape (e.g., “That blue chair is now a blue cube”).",
+   "kind": "vaguer",
+   "severity": 1,
+   "why": "\"turning around\" is looser than \"rotate\" and could be read as the objects just facing the other way, not being turned in space as a mental-rotation task.",
+   "now_found": 1.0,
+   "now_blocks": [
+    1
+   ],
+   "where": [
+    "E. The \"Save Button\": Memory Reconsolidation, P1"
+   ],
+   "block_hashes": [
+    "6b0d5ef27a171ad2"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    3
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.3",
+   "part": 1,
+   "now": "Do this for 10–20 minutes, which is what \"jams\" the memory reconsolidation, the \"saving\" The Fix talks about.",
+   "published": "The Goal: You must do this for 10–20 minutes immediately after a trigger to “jam” the memory reconsolidation.",
+   "kind": "unclear",
+   "severity": 2,
+   "why": "The tacked-on appositive \"the \"saving\" The Fix talks about\" runs a quoted word straight into a capitalized name with nothing marking \"The Fix\" as a section title, so readers have to reread to parse what is being referred to.",
+   "now_found": 1.0,
+   "now_blocks": [
+    1
+   ],
+   "where": [
+    "E. The \"Save Button\": Memory Reconsolidation, P1"
+   ],
+   "block_hashes": [
+    "6b0d5ef27a171ad2"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    4
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  }
+ ]
+}

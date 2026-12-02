@@ -1,0 +1,46 @@
+{
+ "es3-e3e8": {
+  "lineage": "neuro-de-armoring/SEC-E-STEPS-S3-E3E8",
+  "scope": "paragraph",
+  "name": "Section E, the exercise S3 with edits E3 and E8",
+  "text": "How to play: As soon as your heart rate is back down after a trigger (Scenario A's Steps 1 and 2), pick a color, say blue, and find every blue thing in the room. Then draw a line between them in your head, from left to right, and once you've got them all, imagine them turning around, or picture each one changing shape (\"That blue chair is now a blue cube\"). Do this for 10–20 minutes, which is what \"jams\" the memory reconsolidation, the \"saving\" The Fix talks about.",
+  "chance": 0.4,
+  "tells": "E3 read High (73) then Medium on its last 14 words (9cc35df6)",
+  "diagnosis": "the edit search's nearest, E3, with a second single edit from the same round, each of which read Medium rather than Low where it was",
+  "humanized": "E3 plus one more single edit",
+  "trail": "E3 moved the exercise to Human High 73 / Medium 14"
+ },
+ "es3-e3e6": {
+  "lineage": "neuro-de-armoring/SEC-E-STEPS-S3-E3E6",
+  "scope": "paragraph",
+  "name": "Section E, the exercise S3 with edits E3 and E6",
+  "text": "How to play: As soon as your heart rate is back down after a trigger (Scenario A's Steps 1 and 2), pick a color, say blue, and find every blue thing in the room. Then draw a line between them in your head, from left to right, and once you've got them all, imagine them turning around, or picture each one changing shape (\"That blue chair is now a blue cube\"). Keep doing this for 10–20 minutes, which is how you \"jam\" the memory reconsolidation.",
+  "chance": 0.4,
+  "tells": "E3 read High (73) then Medium on its last 14 words (9cc35df6)",
+  "diagnosis": "the edit search's nearest, E3, with a second single edit from the same round, each of which read Medium rather than Low where it was",
+  "humanized": "E3 plus one more single edit",
+  "trail": "E3 moved the exercise to Human High 73 / Medium 14"
+ },
+ "es3-e3e4": {
+  "lineage": "neuro-de-armoring/SEC-E-STEPS-S3-E3E4",
+  "scope": "paragraph",
+  "name": "Section E, the exercise S3 with edits E3 and E4",
+  "text": "How to play: As soon as your heart rate is back down after a trigger (Scenario A's Steps 1 and 2), pick a color, say blue, and find every blue thing in the room. Then draw a line between them in your head, from left to right, and once you've got them all, imagine them turning around, or picture each one changing shape (so that blue chair becomes a blue cube). Do this for 10–20 minutes, which is how you \"jam\" the memory reconsolidation.",
+  "chance": 0.4,
+  "tells": "E3 read High (73) then Medium on its last 14 words (9cc35df6)",
+  "diagnosis": "the edit search's nearest, E3, with a second single edit from the same round, each of which read Medium rather than Low where it was",
+  "humanized": "E3 plus one more single edit",
+  "trail": "E3 moved the exercise to Human High 73 / Medium 14"
+ },
+ "es3-e3e7": {
+  "lineage": "neuro-de-armoring/SEC-E-STEPS-S3-E3E7",
+  "scope": "paragraph",
+  "name": "Section E, the exercise S3 with edits E3 and E7",
+  "text": "How to play: As soon as your heart rate is back down after a trigger (Scenario A's Steps 1 and 2), pick a color, say blue, and find every blue thing in the room. Then draw a line between them in your head, from left to right, and once you've got them all, imagine them turning around, or picture each one turning into a different shape (\"That blue chair is now a blue cube\"). Do this for 10–20 minutes, which is how you \"jam\" the memory reconsolidation.",
+  "chance": 0.4,
+  "tells": "E3 read High (73) then Medium on its last 14 words (9cc35df6)",
+  "diagnosis": "the edit search's nearest, E3, with a second single edit from the same round, each of which read Medium rather than Low where it was",
+  "humanized": "E3 plus one more single edit",
+  "trail": "E3 moved the exercise to Human High 73 / Medium 14"
+ }
+}

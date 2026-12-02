@@ -317,6 +317,15 @@ WHY.update({
 })
 FATES.update({'p43': 'the comparison read is read-1202f', 'p45': 'the comparison read is read-1202f'})
 
+# Section E's exercise (2026-12-02): its four short blocks (How to play, Trace a Path, Add Complexity, The Goal) as one
+_E = json.loads((HERE / 'OLD-E.json').read_text(encoding='utf-8'))
+OLD['p46ex'] = '\n\n'.join([_E['p45b'], _E['p46'], _E['p47'], _E['p48']])
+NEW['p46ex'] = json.loads((HERE / 'NEW-E-EXERCISE.json').read_text(encoding='utf-8'))['p46']
+WHY['p46ex'] = ('the four blocks read AI in every version that kept them apart; my one-paragraph S3 read High then Low, and the '
+                'edit search found two single edits that together read Human High (checks-1202r, checks-1202s): "imagine '
+                'them turning around" and the last clause tied to The Fix\'s "saving"')
+FATES['p46ex'] = 'the comparison reads are read-1202g (E3+E8) and read-1202h (the version that went in)'
+
 
 def plain(md):
     return re.sub(r'\[([^\]]+)\]\([^)]+\)', r'\1', md).replace('*', '')

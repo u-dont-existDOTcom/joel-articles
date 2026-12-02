@@ -101,7 +101,7 @@ Why do these drugs so often fail on calcified PTSD? Because even if they did wor
 
 Double click to interact with video
 
-The Fix (The Unlock): DeltaFosB does fade on its own, but [slowly](https://pmc.ncbi.nlm.nih.gov/articles/PMC8879420), and the same fears keep making more. Along with therapy and the de-armoring supplements, we use "System Reformats" (Psychedelics and Iboga). Iboga raised GDNF, a growth factor that protects dopamine neurons, in rats ([He, et al, 2005](https://pmc.ncbi.nlm.nih.gov/articles/PMC1193648)), and one dose of psilocybin grew new connections in mouse brains that lasted a month ([Shao, et al, 2021](https://pubmed.ncbi.nlm.nih.gov/34228959/)). Whether either loosens DeltaFosB's hold hasn't been tested directly, although these have been shown to help with addictions, which DeltaFosB plays a role in.
+The Fix (The Unlock): DeltaFosB does fade on its own, but slowly, and the same fears keep making more, so along with therapy and the de-armoring supplements, we use "System Reformats" (Psychedelics and Iboga) which help new neurons, axons, and connections grow and regenerate. Iboga raised GDNF, a growth factor that protects dopamine neurons, in rats ([He, et al, 2005](https://pmc.ncbi.nlm.nih.gov/articles/PMC1193648)), and one dose of psilocybin grew new connections in mouse brains that lasted a month ([Shao, et al, 2021](https://pubmed.ncbi.nlm.nih.gov/34228959/)). Whether either of these psychedelics loosens DeltaFosB armoring hasn't been tested directly, although these have been shown to help with addictions, which DeltaFosB plays a role in.
 
 While the science is focused on some specific substances in certain psychedelics, like psilocybin and ibogaine, the reality is much more complicated. Each iboga tree and each mushroom strain (and phenotype) have different levels of different psychedelic alkaloids apart from the principal ones studied. You can learn more about the different types of iboga in [my iboga guide](http://iboga.u-dont-exist.com/). Aside from the different ibogas, I find [loveyhuasca](http://soma.u-dont-exist.com/) to be more clear-headed than shrooms and often more beneficial, although some shroom strains, like Orissa India, are much more therapeutic than others (like Golden Teacher, Penis Envy) in my experience. And part of the way these help, from my understanding, is their antiparasitic action. Each psychedelic, and even each mushroom strain seems to target a different subset of parasites, and there's an anecdote-based theory that physical parasites solidify mental and spiritual ones. I remember eating some B+ strain shrooms which people told me were very mild and gentle. For me it was the opposite, absolute hell, until a very large and strange parasite came out and then instantly I felt amazing. More recently, I've learned that the toxins released during the psychedelic parasite cleanse actually block a lot of the benefits that we can get from the experience. Binding those toxins or protecting the brain from them is crucial for max benefits. I explain my methods for doing so in my [Altered States Guide](http://badtrips.u-dont-exist.com/).
 
@@ -119,14 +119,7 @@ The Fix ("The Jammer"): Memories require visual processing power to be restored.
 
 Tetris needs a phone or an app, so when you don't have one, you can use the "Color-Path Connect" method instead. It hasn't been tested the way Tetris has, but it's built on the same idea, because it makes your brain map 3D space, which competes with the visual "saving" of a traumatic memory. Counting and word games are tempting since you can do them anywhere too, but skip those, because in the lab a verbal quiz game after a trauma film led to more flashbacks ([Holmes, et al, 2010](https://pubmed.ncbi.nlm.nih.gov/21085661/)).
 
-How to play:Pick a color (e.g., Blue).
-
-Trace a Path: Find every blue object in the room and mentally draw a line connecting them from left to right.
-
-Add Complexity: Now, mentally "rotate" those objects in your mind or imagine them changing into a different shape (e.g., "That blue chair is now a blue cube").
-
-The Goal: You must do this for 10–20 minutes as soon as your heart rate is back down after a trigger ([Scenario A](https://ibogaqueen.substack.com/i/181671197/scenario-a-the-glutamate-storm)'s Steps 1 and 2), to "jam" the memory reconsolidation.
-
+How to play: As soon as your heart rate is back down after a trigger ([Scenario A](https://ibogaqueen.substack.com/i/181671197/scenario-a-the-glutamate-storm)'s Steps 1 and 2), pick a color, say blue, and find every blue thing in the room. Then draw a line between them in your head, from left to right, and once you've got them all, imagine them rotating, or picture each one changing shape ("That blue chair is now a blue cube"). Do this for 10–20 minutes, which is what "jams" the memory reconsolidation, the "saving" described just above.
 +1
 
 ## Part 2: Reducing Anxiety & Depression

@@ -1,0 +1,41 @@
+{
+ "format": "joel-suggestion-review-answers-v1",
+ "review_id": "neuro-de-armoring-cards-20261202-x1202b",
+ "title": "Neuro De-Armoring Cards, 2 December (2): your Unlock paragraph",
+ "git_file": "articles/neuro-de-armoring/humanize/fix-20261108/x1201a/REVIEW-X1202B.html",
+ "article": {
+  "file": "articles/neuro-de-armoring/humanize/HUMANIZED-SO-FAR.md",
+  "sha256": "132c6d02ba84d6a22da21e410ad95b35eca2034ae72a47d3c2aec617b480824d"
+ },
+ "built": "2026-12-02T19:07:29Z",
+ "generator": "suggestion_review.py 1.15 (2026-11-28)",
+ "exported_at": "2026-12-02T20:32:35.258Z",
+ "counts": {
+  "approved": 0,
+  "rejected": 0,
+  "revise": 1,
+  "pending": 0
+ },
+ "items": [
+  {
+   "id": "W-P39",
+   "type": "teach",
+   "title": "Your Unlock paragraph: thirteen checks, none better than yours",
+   "where": "C. The \"Hardened\" Circuit: Dynorphin & DeltaFosB, P5",
+   "advice": "approve",
+   "status": "revise",
+   "your_version": "The Fix (The Unlock): DeltaFosB does fade on its own, but slowly, and the same fears keep making more, so along with therapy and the de-armoring supplements, we use \"System Reformats\" (Psychedelics and Iboga) which help new neurons, axons, and connections grow and regenerate. Iboga raised GDNF, a growth factor that protects dopamine neurons, in rats (He, et al, 2005), and one dose of psilocybin grew new connections in mouse brains that lasted a month (Shao, et al, 2021). Whether either of these psychedelics loosens DeltaFosB armoring hasn't been tested directly, although these have been shown to help with addictions, which DeltaFosB plays a role in.",
+   "comment": "https://www.pangram.com/history/9bd60089-3102-4332-81d2-b513c3691b3d?ucc=OtHTNRntBuc&utm_source=pangram_share&utm_medium=copy_link\n\ni clarified and connected, same as always now it's all high conf",
+   "my_version": "The Fix (The Unlock): DeltaFosB does fade on its own, but slowly, and the same fears keep making more, so along with therapy and the de-armoring supplements, we use \"System Reformats\" (Psychedelics and Iboga). Iboga raised GDNF, a growth factor that protects dopamine neurons, in rats (He, et al, 2005), and one dose of psilocybin grew new connections in mouse brains that lasted a month (Shao, et al, 2021). Whether either loosens DeltaFosB's hold hasn't been tested directly, although these have been shown to help with addictions, which DeltaFosB plays a role in.",
+   "before": "The Fix (The Unlock): DeltaFosB does fade on its own, but slowly, and the same fears keep making more. Along with therapy and the de-armoring supplements, we use \"System Reformats\" (Psychedelics and Iboga). Iboga raised GDNF, a growth factor that protects dopamine neurons, in rats (He, et al, 2005), and one dose of psilocybin grew new connections in mouse brains that lasted a month (Shao, et al, 2021). Whether either loosens DeltaFosB's hold hasn't been tested directly, although these have been shown to help with addictions, which DeltaFosB plays a role in.",
+   "history": [
+    {
+     "from": "pending",
+     "to": "revise",
+     "at": "2026-12-02T20:15:36.520Z"
+    }
+   ],
+   "updated": "2026-12-02T20:32:31.401Z"
+  }
+ ]
+}
