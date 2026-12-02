@@ -141912,7 +141912,7 @@
         },
         "current_state": {
           "path": "articles/bad-trips/CURRENT-STATE.md",
-          "sha256": "1078378b21abd097b21d6f9cc245675c1038470493ce7083ac249684960e31a0"
+          "sha256": "8238195aeaaf650fa5cf712388ddfe2735b386aa02bf38053e37b95fc471cc90"
         }
       },
       "review": {
@@ -168820,26 +168820,6 @@
           "role": "humanization_working_record"
         },
         {
-          "path": "articles/bad-trips/humanize/h91-20261201/TEST-cbd-eating.txt",
-          "sha256": "58bb1dd1453dd15c8ea67505cffbe45bfc10b0f5e9a063897c84baae9aefa224",
-          "role": "humanization_working_record"
-        },
-        {
-          "path": "articles/bad-trips/humanize/h91-20261201/TEST-cbd-use.txt",
-          "sha256": "a580198f896d9fd8c0b8bf3b1b33f5718ae05e055934894d3cd710c85d1bab76",
-          "role": "humanization_working_record"
-        },
-        {
-          "path": "articles/bad-trips/humanize/h91-20261201/TEST-charcoal-fallback.txt",
-          "sha256": "0c4f38a701ae08b8020909a4cae1d01ca2bcb478fa215bbc175b50c6cadf20a9",
-          "role": "humanization_working_record"
-        },
-        {
-          "path": "articles/bad-trips/humanize/h91-20261201/TEST-holy-aside.txt",
-          "sha256": "f54e8f1c27c83fdb94c7d2da43a063c951d9712db6de86841a8d788721518c6e",
-          "role": "humanization_working_record"
-        },
-        {
           "path": "articles/bad-trips/humanize/h91-20261201/TEST-prep-interactions.txt",
           "sha256": "12eadd5b1cfcda129c24634cc785616e52579aa4bcf5a420644d6a7c5b89f48c",
           "role": "humanization_working_record"
@@ -168867,11 +168847,6 @@
         {
           "path": "articles/bad-trips/humanize/h91-20261201/TEST-st-cbd.txt",
           "sha256": "805f13a37a983359485cd059cfe3cfdf77268feec96c22c9ca4b7fa94adf2911",
-          "role": "humanization_working_record"
-        },
-        {
-          "path": "articles/bad-trips/humanize/h91-20261201/TEST-st-shungite-charcoal.txt",
-          "sha256": "84f860b425744cee37b2f26c56d56136540c7c7ceb7fa97c9cda5389229f7235",
           "role": "humanization_working_record"
         },
         {
