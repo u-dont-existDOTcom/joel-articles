@@ -1,0 +1,150 @@
+{
+ "r2-30a": {
+  "lineage": "neuro-de-armoring/REPLAY2-P30-A",
+  "scope": "paragraph",
+  "name": "Blind replay 2 of his P30 fix, version A",
+  "text": "D-serine may help therapy update old memories, because it switches on a spot on the NMDA receptor which that kind of learning needs (Wolosker, et al, 1999). The evidence that switching on that spot helps people in therapy comes from D-cycloserine (DCS), a drug which works on the same spot and has been tested alongside exposure therapy (facing the feared thing in small, safe doses). Across 21 trials with over 1,000 patients, adding DCS gave the therapy a small boost (Mataix-Cols, et al, 2017). That boost goes to whatever you learn in the session though, whether it's good or bad for you. So if you end the session with the fear down and some sense of mastery, DCS (and maybe D-serine) helps that stick, but if you end it overwhelmed, the DCS can lock in the fear instead (Smits, et al, 2013).",
+  "chance": 0.4,
+  "tells": "the first blind replay read AI on all four (replay-1202)",
+  "diagnosis": "the lesson test run again (AGENTS.md, romance-2026-11-22h): lessons a to f and his P39 lesson, written without any of his three versions",
+  "humanized": "a fresh writer from the lessons alone (replay-1202b)"
+ },
+ "r2-30b": {
+  "lineage": "neuro-de-armoring/REPLAY2-P30-B",
+  "scope": "paragraph",
+  "name": "Blind replay 2 of his P30 fix, version B",
+  "text": "D-serine may help therapy update old memories. That's because this kind of learning needs a certain spot on the NMDA receptor to be switched on, and D-serine is what switches it on (Wolosker, et al, 1999). We know the most about how that plays out in therapy from D-cycloserine (DCS), which works on that same spot and is the drug that's been tested with exposure therapy, where you face the feared thing in small, safe doses. It gave the therapy a small boost across 21 trials with over 1,000 patients (Mataix-Cols, et al, 2017). And what does DCS actually boost? Whatever you learn in the session, good or bad, so the fear only gets erased if the session itself goes well. When people ended a session with their fear down and some sense of mastery, DCS helped that stick (and maybe D-serine would too), but when they ended it overwhelmed, the DCS could lock in the fear instead (Smits, et al, 2013).",
+  "chance": 0.4,
+  "tells": "the first blind replay read AI on all four (replay-1202)",
+  "diagnosis": "the lesson test run again (AGENTS.md, romance-2026-11-22h): lessons a to f and his P39 lesson, written without any of his three versions",
+  "humanized": "a fresh writer from the lessons alone (replay-1202b)"
+ },
+ "r2-35a": {
+  "lineage": "neuro-de-armoring/REPLAY2-P35-A",
+  "scope": "paragraph",
+  "name": "Blind replay 2 of his P35 fix, version A",
+  "text": "Important conflict: if you're taking D-serine or DCS for an exposure therapy or EMDR session, keep agmatine away from that session. Agmatine is for calming the storm, and it does that by partly braking the same NMDA receptor which D-serine and DCS are switching on, so it would hold back the learning you're taking them for. Its timing rule in the Glutamate Shield section says how many hours apart to keep them.",
+  "chance": 0.4,
+  "tells": "the first blind replay read AI on all four (replay-1202)",
+  "diagnosis": "the lesson test run again (AGENTS.md, romance-2026-11-22h): lessons a to f and his P39 lesson, written without any of his three versions",
+  "humanized": "a fresh writer from the lessons alone (replay-1202b)"
+ },
+ "r2-35b": {
+  "lineage": "neuro-de-armoring/REPLAY2-P35-B",
+  "scope": "paragraph",
+  "name": "Blind replay 2 of his P35 fix, version B",
+  "text": "Important conflict: agmatine and a D-serine or DCS session (exposure therapy or EMDR) don't go together. You take D-serine or DCS so that what you learn in the session sticks and the old memory gets updated, and agmatine partly brakes the receptor which that learning runs on. So use agmatine for storm control, and follow its timing rule in the Glutamate Shield section for how far to keep it from a session.",
+  "chance": 0.4,
+  "tells": "the first blind replay read AI on all four (replay-1202)",
+  "diagnosis": "the lesson test run again (AGENTS.md, romance-2026-11-22h): lessons a to f and his P39 lesson, written without any of his three versions",
+  "humanized": "a fresh writer from the lessons alone (replay-1202b)"
+ },
+ "r2-39a": {
+  "lineage": "neuro-de-armoring/REPLAY2-P39-A",
+  "scope": "paragraph",
+  "name": "Blind replay 2 of his P39 fix, version A",
+  "text": "The Fix (The Unlock): DeltaFosB does fade on its own, but slowly, and the same fears keep making more of it. That's the reason therapy and the de-armoring supplements aren't the whole plan, and along with them we use \"System Reformats\" (Psychedelics and Iboga). I think iboga and psilocybin can loosen DeltaFosB's hold because both have been shown to help with addictions, which DeltaFosB plays a role in, although nobody has tested that directly yet. What has been tested, in animals, is how they help the brain protect itself and grow. Iboga raised GDNF, a growth factor that protects dopamine neurons, in rats (He, et al, 2005), and one dose of psilocybin grew new connections in mouse brains that lasted a month (Shao, et al, 2021).",
+  "chance": 0.4,
+  "tells": "the first blind replay read AI on all four (replay-1202)",
+  "diagnosis": "the lesson test run again (AGENTS.md, romance-2026-11-22h): lessons a to f and his P39 lesson, written without any of his three versions",
+  "humanized": "a fresh writer from the lessons alone (replay-1202b)"
+ },
+ "r2-39b": {
+  "lineage": "neuro-de-armoring/REPLAY2-P39-B",
+  "scope": "paragraph",
+  "name": "Blind replay 2 of his P39 fix, version B",
+  "text": "The Fix (The Unlock): DeltaFosB does fade on its own, but slowly, and while we wait the same fears keep making more. So along with therapy and the de-armoring supplements, we use \"System Reformats\" (Psychedelics and Iboga). In animals, these have been shown to protect and grow the brain's wiring: iboga raised GDNF in rats, which is a growth factor that protects dopamine neurons (He, et al, 2005), and one dose of psilocybin grew new connections in mouse brains that lasted a month (Shao, et al, 2021). Whether iboga or psilocybin loosens DeltaFosB's hold hasn't been tested directly, but both have been shown to help with addictions, and DeltaFosB plays a role in those.",
+  "chance": 0.4,
+  "tells": "the first blind replay read AI on all four (replay-1202)",
+  "diagnosis": "the lesson test run again (AGENTS.md, romance-2026-11-22h): lessons a to f and his P39 lesson, written without any of his three versions",
+  "humanized": "a fresh writer from the lessons alone (replay-1202b)"
+ },
+ "es3-e1": {
+  "lineage": "neuro-de-armoring/SEC-E-STEPS-S3-E1",
+  "scope": "paragraph",
+  "name": "Section E, the exercise S3 with single edit E1",
+  "text": "How to play: As soon as your heart rate is back down after a trigger (Scenario A's Steps 1 and 2), pick a color, say blue, and find every blue thing in the room. Then connect them with a line in your head, from left to right, and once you've got them all, turn them around in your mind, or picture each one changing shape (\"That blue chair is now a blue cube\"). Do this for 10–20 minutes, which is how you \"jam\" the memory reconsolidation.",
+  "chance": 0.25,
+  "tells": "S3 read High on its first sentence and Low on the rest (6cb302a3)",
+  "diagnosis": "R-edit-search (on trial in this lane): one single edit in S3's Low second half; eight checked at once",
+  "humanized": "S3 with one edit: Then draw a line between them in your head -> Then connect them with a line in your head",
+  "trail": "S3 moved the exercise from AI High to Human High/Low"
+ },
+ "es3-e2": {
+  "lineage": "neuro-de-armoring/SEC-E-STEPS-S3-E2",
+  "scope": "paragraph",
+  "name": "Section E, the exercise S3 with single edit E2",
+  "text": "How to play: As soon as your heart rate is back down after a trigger (Scenario A's Steps 1 and 2), pick a color, say blue, and find every blue thing in the room. Then draw a line between them in your head, from left to right, and when you've connected them all, turn them around in your mind, or picture each one changing shape (\"That blue chair is now a blue cube\"). Do this for 10–20 minutes, which is how you \"jam\" the memory reconsolidation.",
+  "chance": 0.25,
+  "tells": "S3 read High on its first sentence and Low on the rest (6cb302a3)",
+  "diagnosis": "R-edit-search (on trial in this lane): one single edit in S3's Low second half; eight checked at once",
+  "humanized": "S3 with one edit: from left to right, and once you've got them all -> from left to right, and when you've connected them all",
+  "trail": "S3 moved the exercise from AI High to Human High/Low"
+ },
+ "es3-e3": {
+  "lineage": "neuro-de-armoring/SEC-E-STEPS-S3-E3",
+  "scope": "paragraph",
+  "name": "Section E, the exercise S3 with single edit E3",
+  "text": "How to play: As soon as your heart rate is back down after a trigger (Scenario A's Steps 1 and 2), pick a color, say blue, and find every blue thing in the room. Then draw a line between them in your head, from left to right, and once you've got them all, imagine them turning around, or picture each one changing shape (\"That blue chair is now a blue cube\"). Do this for 10–20 minutes, which is how you \"jam\" the memory reconsolidation.",
+  "chance": 0.25,
+  "tells": "S3 read High on its first sentence and Low on the rest (6cb302a3)",
+  "diagnosis": "R-edit-search (on trial in this lane): one single edit in S3's Low second half; eight checked at once",
+  "humanized": "S3 with one edit: turn them around in your mind -> imagine them turning around",
+  "trail": "S3 moved the exercise from AI High to Human High/Low"
+ },
+ "es3-e4": {
+  "lineage": "neuro-de-armoring/SEC-E-STEPS-S3-E4",
+  "scope": "paragraph",
+  "name": "Section E, the exercise S3 with single edit E4",
+  "text": "How to play: As soon as your heart rate is back down after a trigger (Scenario A's Steps 1 and 2), pick a color, say blue, and find every blue thing in the room. Then draw a line between them in your head, from left to right, and once you've got them all, turn them around in your mind, or picture each one changing shape (so that blue chair becomes a blue cube). Do this for 10–20 minutes, which is how you \"jam\" the memory reconsolidation.",
+  "chance": 0.25,
+  "tells": "S3 read High on its first sentence and Low on the rest (6cb302a3)",
+  "diagnosis": "R-edit-search (on trial in this lane): one single edit in S3's Low second half; eight checked at once",
+  "humanized": "S3 with one edit: (\"That blue chair is now a blue cube\") -> (so that blue chair becomes a blue cube)",
+  "trail": "S3 moved the exercise from AI High to Human High/Low"
+ },
+ "es3-e5": {
+  "lineage": "neuro-de-armoring/SEC-E-STEPS-S3-E5",
+  "scope": "paragraph",
+  "name": "Section E, the exercise S3 with single edit E5",
+  "text": "How to play: As soon as your heart rate is back down after a trigger (Scenario A's Steps 1 and 2), pick a color, say blue, and find every blue thing in the room. Then draw a line between them in your head, from left to right, and once you've got them all, turn them around in your mind, or picture each one changing shape (\"That blue chair is now a blue cube\"). Do this for 10–20 minutes, which is how you \"jam\" the flashback's memory before it gets \"saved\" again.",
+  "chance": 0.25,
+  "tells": "S3 read High on its first sentence and Low on the rest (6cb302a3)",
+  "diagnosis": "R-edit-search (on trial in this lane): one single edit in S3's Low second half; eight checked at once",
+  "humanized": "S3 with one edit: which is how you \"jam\" the memory reconsolidation. -> which is how you \"jam\" the flashback's memory before it gets \"saved\" again.",
+  "trail": "S3 moved the exercise from AI High to Human High/Low"
+ },
+ "es3-e6": {
+  "lineage": "neuro-de-armoring/SEC-E-STEPS-S3-E6",
+  "scope": "paragraph",
+  "name": "Section E, the exercise S3 with single edit E6",
+  "text": "How to play: As soon as your heart rate is back down after a trigger (Scenario A's Steps 1 and 2), pick a color, say blue, and find every blue thing in the room. Then draw a line between them in your head, from left to right, and once you've got them all, turn them around in your mind, or picture each one changing shape (\"That blue chair is now a blue cube\"). Keep doing this for 10–20 minutes, which is how you \"jam\" the memory reconsolidation.",
+  "chance": 0.25,
+  "tells": "S3 read High on its first sentence and Low on the rest (6cb302a3)",
+  "diagnosis": "R-edit-search (on trial in this lane): one single edit in S3's Low second half; eight checked at once",
+  "humanized": "S3 with one edit: Do this for 10–20 minutes -> Keep doing this for 10–20 minutes",
+  "trail": "S3 moved the exercise from AI High to Human High/Low"
+ },
+ "es3-e7": {
+  "lineage": "neuro-de-armoring/SEC-E-STEPS-S3-E7",
+  "scope": "paragraph",
+  "name": "Section E, the exercise S3 with single edit E7",
+  "text": "How to play: As soon as your heart rate is back down after a trigger (Scenario A's Steps 1 and 2), pick a color, say blue, and find every blue thing in the room. Then draw a line between them in your head, from left to right, and once you've got them all, turn them around in your mind, or picture each one turning into a different shape (\"That blue chair is now a blue cube\"). Do this for 10–20 minutes, which is how you \"jam\" the memory reconsolidation.",
+  "chance": 0.25,
+  "tells": "S3 read High on its first sentence and Low on the rest (6cb302a3)",
+  "diagnosis": "R-edit-search (on trial in this lane): one single edit in S3's Low second half; eight checked at once",
+  "humanized": "S3 with one edit: or picture each one changing shape -> or picture each one turning into a different shape",
+  "trail": "S3 moved the exercise from AI High to Human High/Low"
+ },
+ "es3-e8": {
+  "lineage": "neuro-de-armoring/SEC-E-STEPS-S3-E8",
+  "scope": "paragraph",
+  "name": "Section E, the exercise S3 with single edit E8",
+  "text": "How to play: As soon as your heart rate is back down after a trigger (Scenario A's Steps 1 and 2), pick a color, say blue, and find every blue thing in the room. Then draw a line between them in your head, from left to right, and once you've got them all, turn them around in your mind, or picture each one changing shape (\"That blue chair is now a blue cube\"). Do this for 10–20 minutes, which is what \"jams\" the memory reconsolidation, the \"saving\" The Fix talks about.",
+  "chance": 0.25,
+  "tells": "S3 read High on its first sentence and Low on the rest (6cb302a3)",
+  "diagnosis": "R-edit-search (on trial in this lane): one single edit in S3's Low second half; eight checked at once",
+  "humanized": "S3 with one edit: which is how you \"jam\" the memory reconsolidation. -> which is what \"jams\" the memory reconsolidation, the \"saving\" The Fix talks about.",
+  "trail": "S3 moved the exercise from AI High to Human High/Low"
+ }
+}

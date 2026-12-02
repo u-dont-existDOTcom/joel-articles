@@ -1,6 +1,6 @@
 {
- "built": "2026-12-02 20:41 UTC",
- "source_sha256": "56a7ad9f75e2e8a5c6bba8871b7a2ee8100d2d01408b5288528a28f4fe942ead",
+ "built": "2026-12-02 20:50 UTC",
+ "source_sha256": "0c6396c61cffe59ffad0eed72bf73871cf62c6f5c9aedc38255ac6ece4fea257",
  "stages": [
   {
    "id": "start",
@@ -112,13 +112,13 @@
        "id": "R-connect",
        "title": "Each sentence, paragraph and idea shows how it follows",
        "fields": {
-        "Rule": "The reader sees early how a sentence follows from the one before, and how paragraphs and ideas connect; this is judged by reading, not by where a link word sits. A sentence that starts \"In one trial on...\" out of nowhere is the failure he keeps finding. In his D-serine paragraph (2026-12-02), each sentence follows from the one before, most with a word that says how: \"Because ...\", \"And that receptor only opens once ...\", \"We only have therapy trials for D-cycloserine (DCS) though ...\", \"That's the reason ...\".",
+        "Rule": "The reader sees early how a sentence follows from the one before, and how paragraphs and ideas connect; this is judged by reading, not by where a link word sits. A sentence that starts \"In one trial on...\" out of nowhere is the failure he keeps finding. In his D-serine paragraph (2026-12-02), each sentence follows from the one before, most with a word that says how: \"Because ...\", \"And that receptor only opens once ...\", \"We only have therapy trials for D-cycloserine (DCS) though ...\", \"That's the reason ...\". In his Unlock paragraph (2026-12-02), the studies are tied to what they show before they come: \"we use \"System Reformats\" (Psychedelics and Iboga) which help new neurons, axons, and connections grow and regenerate.\"",
         "Why": "Joel, 2026-11-22: \"S2 doesn't follow from S1 ... what's connecting them? even \"So\" would connect\" Joel, 2026-11-28: \"one classic fail eexample you keep making for some reason is a sentence that begins, \"In one trial on..\" like out of nowhere, totally unexpected. whenever i read AI articles people publish it always takes like so long for me to understand anything becauuse of how disconnected it all is\"",
         "Also": "a connective that answers nothing is itself a tell, not a harmless word. Joel, 2026-12-02, cutting one word from a list entry: \"now almost all high conf after i removed \\\"though\\\" since that wasn't responding to anything\" (\"Their FAQ says they are U.S. only for now, though\" set up a contrast with nothing before it; f5d66763).",
         "Checked by": "judgment.",
         "Stages": "sense, humanize",
         "Links": "builds on R-payoff-first; goes with R-reads-well-first",
-        "Replaces": "audit cards C02, C03; the \"first five words\" test in the receipt tool; lessons bad-trips-2026-11-22 (ties), neuro-2026-12-02b (his ties in the D-serine paragraph)",
+        "Replaces": "audit cards C02, C03; the \"first five words\" test in the receipt tool; lessons bad-trips-2026-11-22 (ties), neuro-2026-12-02b (his ties in the D-serine paragraph), neuro-2026-12-02g (studies tied to what they show)",
         "Status": "active",
         "Record": "2026-11-28, audit card C03, approved, with his note (quoted above)."
        },
@@ -2053,6 +2053,26 @@
        "links": [],
        "status": "active",
        "anchor": "r-way-38--a-warning-that-says-its-reason-twice-and-adds-an-instruction"
+      },
+      {
+       "id": "R-way-39",
+       "title": "Studies cited with nothing that says what they are evidence for",
+       "fields": {
+        "Rule": "His own earlier version, \"... we use \"System Reformats\" (Psychedelics and Iboga). Iboga raised GDNF, ... in rats (...), and one dose of psilocybin grew new connections in mouse brains that lasted a month (...).",
+        "Why": "From his fixes: the read against his fixes, way 39, with his words and examples there.",
+        "Checked by": "judgment: a fresh reader with the read against his fixes marks it before a check",
+        "Stages": "sense, humanize",
+        "Replaces": "tools/humanization/his_fixes_brief.md, way 39",
+        "Status": "active",
+        "Record": "way 39 of the read against his fixes (the full text, his words and examples: https://github.com/u-dont-existDOTcom/joel-articles/blob/main/tools/humanization/his_fixes_brief.md)"
+       },
+       "stages": [
+        "sense",
+        "humanize"
+       ],
+       "links": [],
+       "status": "active",
+       "anchor": "r-way-39--studies-cited-with-nothing-that-says-what-they-are-evidence-for"
       },
       {
        "id": "R-read-against-his-fixes",
@@ -4603,7 +4623,7 @@
   }
  ],
  "counts": {
-  "B1": 81,
+  "B1": 82,
   "B2": 13,
   "B3": 28,
   "B4": 14,

@@ -429,6 +429,16 @@ that still reads the first way.
    if you are also taking agmatine, since they work in opposite ways on the NMDA receptor. For exact timing between them,
    see the Glutamate Shield section." (2026-12-02: "youurs was way bloated"; lesson neuro-2026-12-02d). As long as the
    reader needs to act: what can't go together, the reason at the level the reader acts on, and where the timing is.
+39. **Studies cited with nothing that says what they are evidence for.** His own earlier version, "... we use "System
+   Reformats" (Psychedelics and Iboga). Iboga raised GDNF, ... in rats (...), and one dose of psilocybin grew new
+   connections in mouse brains that lasted a month (...). Whether either loosens DeltaFosB's hold hasn't been tested
+   directly, although these have been shown to help with addictions ...", read Human with two Medium windows through
+   thirteen of my tries. His fix: "... we use "System Reformats" (Psychedelics and Iboga) which help new neurons, axons,
+   and connections grow and regenerate. ... Whether either of these psychedelics loosens DeltaFosB armoring hasn't been
+   tested directly ..." (2026-12-02: "i clarified and connected, same as always now it's all high conf"; lesson
+   neuro-2026-12-02g). The clause after the name says what the System Reformats do, so the studies that follow read as
+   evidence for it, and "either" is named ("either of these psychedelics"). When a read marks such a gap, write the tie
+   from the studies cited as your best try; put it to him only when the claim would be new or his to make.
 
 When the text is a rewrite of another, also mark every detail, reason or line it adds that the text it rewrites and its
 section don't already hold (lesson romance-2026-11-22f: a blind rewrite added "my month with a bad knee", a month he never

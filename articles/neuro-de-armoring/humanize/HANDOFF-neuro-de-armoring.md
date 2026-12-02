@@ -18,6 +18,26 @@ From an account with Desktop Commander connected to the laptop: "Continue my neu
 
 ## START HERE
 
+- **2026-12-02, after his message of 20:32 UTC ("if the writer saw my before and after, how is it a blind writer, how is
+  that a valid test? the point is the writer is supposed to be tested based on the lessons learned, not just copying
+  exactly how they are applied right?") and his answer on W-P39 (Revise, his version; `x1201a/ANSWERS-X1202B-20261202-2032.json`).**
+  He is right: the P34 writer saw his fixes and was a writer for the article, not a test; the records that set it
+  beside the blind test are corrected (the lesson file, this note, his page). HUMANIZED-SO-FAR.md be3b00f9 -> b508dd22: **his P39 is in** (`apply_answers_x1202b.py`, his two study links put back; his check 9bd60089 reads Human High
+  in one window), and **section E's exercise is in at Human High** as one paragraph (texts key p46ex, joining How to
+  play, Trace a Path, Add Complexity and The Goal; ex-v2, a09bc53a): the lane's first edit search (R-edit-search, on
+  trial here; no Codex in this session, so my own eight single edits, checks-1202r), then E3 with each other edit
+  (checks-1202s), then the passing E3+E8 with its last clause made readable after its comparison read (checks-1202t;
+  reads read-1202g, h, i; the "+1" paste mark after it stays, as everywhere, and the last read includes it so the gate
+  matches the block); `edit-search-log.md` has the line. Checked as the article has it, with the post's "+1" mark after it, the
+  exercise reads High (90 words) and the mark gets a 1-word Low window of its own (852102b3); the mark is left out at
+  publishing, so LEFT.md's "below High" for P46 is the mark only. **The blind test, run again** (`replay-1202b/`, his three
+  versions kept out of the brief, checked by code): all six AI. What both runs miss, as candidates (neuro-2026-12-02h,
+  i): the writers rebuild a near miss instead of starting from it, and keep the draft's jargon though told not to.
+  Lesson g (from his P39 fix) and the corrections went through a second rules check (four flags, all taken). Sections A
+  to E now read Human High but for his D-serine paragraph's opening question (his, left). **Next**: Part 2 section by
+  section (9 below High), edit searches first on near misses (sense read before Pangram, lesson
+  pangram-credits-2026-12-02b, which this turn's search ran before), writers on the rest; the next blind brief states h and i
+  and is tested on his P30, P35 and P39 again before a lesson goes into the tree.
 - **2026-12-02, after his answers of 18:50 UTC on the cards W-P30 and W-P35 (both Revise, his versions; his comments in
   `x1201a/ANSWERS-X1202A-20261202-1850.json`).** HUMANIZED-SO-FAR.md 2a062ead -> be3b00f9. **His P30 and P35 are in**
   (`apply_answers_x1202a.py`: his versions from the answers file, P30's study and section links put back, P35's double space
@@ -37,8 +57,8 @@ From an account with Desktop Commander connected to the laptop: "Continue my neu
   sentences read AI. **Lessons** neuro-2026-12-02a to f in `docs/lessons/2026-12-02-1850-neuro.md`, rules-checked (seven
   flags, all taken), examples added to R-payoff-first, R-connect, R-accurate-word and R-cut-repeats, his two fixes as ways
   37 and 38 of `tools/humanization/his_fixes_brief.md`. **The lesson test** (`replay-1202/`): a fresh writer given the
-  lessons without his versions wrote P30 and P35 twice each, all four AI; the writer given his before-and-after pairs did
-  far better (P34), so the next briefs carry his pairs. **Issue 616**: the music link in master.md and the article is now
+  lessons without his versions wrote P30 and P35 twice each, all four AI. (I first set the P34 writer beside it as if it
+  were a test; it wasn't, since it saw his fixes. Corrected after his message of 20:32 UTC.) **Issue 616**: the music link in master.md and the article is now
   https://ibogaqueen.substack.com/p/some-of-my-favorite-music. LEFT.md: 141 paragraphs, High by themselves 49, inside a High
   text 12, below High 77, never checked 3. **Next**: his answer on W-P39; the exercise in section E (one try left in its
   budget, then a card), with a writer that sees his pairs; then Part 2 section by section, writer and my tries in

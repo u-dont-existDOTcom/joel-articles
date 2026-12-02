@@ -1,6 +1,6 @@
 # Neuro de-armoring: what I need from Joel
 
-Last updated 2026-12-02, after your answers of 2026-12-02 18:50 UTC on the cards W-P30 and W-P35.
+Last updated 2026-12-02, after your message of 2026-12-02 20:32 UTC (the blind test, and your answer on W-P39).
 **Open questions: 0.** **For you to do**: 2 teaching cards on [the cards page](https://claude.ai/artifact/Fjp7rvxUptxhGUdHS1o3tX).
 
 Colours: 🟣 a question for you; 🟠 something for you to do; 🔵 next or in progress; 🟢 done or decided.
@@ -19,6 +19,36 @@ None right now.
   W-P30, the D-serine paragraph (its second half reads AI in all eleven builds), and W-P35, your agmatine conflict warning
   (all fourteen builds AI High). Revise with your version, or use my best try anyway. Your P35 version would also teach
   me the Governor paragraph above it, which reads AI the same way.
+
+## Your message of 2026-12-02 20:32 UTC ("if the writer saw my before and after, how is it a blind writer ..."), and what I did
+
+- 🟢 **You're right, and I've corrected it.** The writer that saw your before and after was writing the Governor
+  paragraph for the article; it wasn't a test of the lessons and shouldn't have been set beside one. The blind writer is
+  the test, and it failed. The lesson write-up, the handoff and this page now say so, and "the next briefs carry your
+  pairs" is gone: a failed blind test means my lessons need to get better, not that the writer should copy.
+- 🔵 **I ran the blind test again** with the lessons improved by what the first one missed and a new lesson from your
+  Unlock fix, and with none of your three versions anywhere in the brief (checked by code before it went). All six
+  versions read AI ([the results, with links](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/docs/lessons/2026-12-02-1850-neuro.md)).
+  Where they fall short of yours: they kept the old draft's phrases ("switches on a spot", "small, safe doses") although
+  told not to, and on your Unlock paragraph, which already read Human, both rebuilt the whole paragraph where you added
+  one clause and named one referent. Those are the next lessons to state and test; my lessons don't yet carry what your
+  fixes do.
+- 🟢 **Your Unlock paragraph is in** as you wrote it, with its two study links put back; it reads Human High in one
+  window ([your check](https://www.pangram.com/history/9bd60089-3102-4332-81d2-b513c3691b3d)). What it taught: the reader
+  knows why the studies are there before they come ("which help new neurons, axons, and connections grow and
+  regenerate"), and a pointing word is named ("either of these psychedelics"). A fresh read had marked both gaps; I put
+  them on your card instead of writing the tie, which I could have done from the studies cited.
+  One thing to know, not changed: the growth of new connections (neurites, synapses) is well shown in animals and
+  cultured neurons ([Shao 2021](https://pubmed.ncbi.nlm.nih.gov/34228959/); [Ly 2018, in the Beckley summary](https://www.beckleyfoundation.org/2018/06/13/psychedelics-promote-neural-plasticity/)),
+  but for new neurons the evidence on psilocybin and iboga is thin: a 2024 systematic review
+  ([link](https://link.springer.com/article/10.1186/s10020-024-01013-4)) lists one rodent psilocybin study where high doses
+  reduced new cells, and iboga work that measured growth factors rather than new neurons; neither study you cite is about
+  new neurons. If you want, "help new connections grow" would say what the two studies show.
+- 🟢 **Section E's exercise is in at Human High**, as one paragraph
+  ([check](https://www.pangram.com/history/a09bc53a-7a63-401d-acd0-28dc441d4479)). It was the first near miss under the
+  new edit search (rule R-edit-search, on trial here): eight single edits checked at once, then the best one combined with
+  each of the others; the one that read High had a clause a fresh reader found hard to parse, so it went in reworded and
+  checked again. With it, sections A to E are done but for your D-serine paragraph's opening question.
 
 ## Your answers of 2026-12-02 18:50 UTC on the cards W-P30 and W-P35, and what I did
 
@@ -52,8 +82,8 @@ None right now.
   rules ask, a fresh writer that hadn't seen your versions rewrote both paragraphs from those lessons alone: all four
   read AI. Where they fall short of yours: they kept the old draft's phrases ("a spot switched on", "the feared thing in
   small, safe doses") where you say each point in everyday words, and gave the warning's reason as each substance's
-  mechanism where yours says "they work in opposite ways on the NMDA receptor". The writer that saw your before and
-  after did far better than the one given my statement of the lessons, so the next briefs carry your own pairs.
+  mechanism where yours says "they work in opposite ways on the NMDA receptor". (I first set the Governor's writer beside
+  this test as if it were one; it wasn't, since it saw your fixes. See your message of 20:32 below.)
 - 🟢 **Section E (the Save Button): The Problem and the Tetris paragraph are in at Human High.** The Problem now opens
   "What's so bad about a flashback, besides how it feels?" and answers it
   ([with The Fix after it, one window](https://www.pangram.com/history/fe8a6fbf-2106-4fd5-a874-1be0aaf823f6)); the Tetris

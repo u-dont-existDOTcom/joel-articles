@@ -1,0 +1,156 @@
+[
+ {
+  "key": "r2-30a",
+  "name": "Blind replay 2 of his P30 fix, version A",
+  "lineage": "neuro-de-armoring/REPLAY2-P30-A",
+  "scope": "paragraph",
+  "words": 142,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "bb917681ec60c7784869960e983d08621983c53f9d33f0302164e259377da2bc"
+ },
+ {
+  "key": "r2-30b",
+  "name": "Blind replay 2 of his P30 fix, version B",
+  "lineage": "neuro-de-armoring/REPLAY2-P30-B",
+  "scope": "paragraph",
+  "words": 162,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "21a0697054e0a553aea9bb73c255ce06c2d0c94c3f1599e4147d7c5caa7077a2"
+ },
+ {
+  "key": "r2-35a",
+  "name": "Blind replay 2 of his P35 fix, version A",
+  "lineage": "neuro-de-armoring/REPLAY2-P35-A",
+  "scope": "paragraph",
+  "words": 72,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "56e3f332f600ff27e9920796c7a49a863fe3da9f3966b62b1bb027eaca3a05e1"
+ },
+ {
+  "key": "r2-35b",
+  "name": "Blind replay 2 of his P35 fix, version B",
+  "lineage": "neuro-de-armoring/REPLAY2-P35-B",
+  "scope": "paragraph",
+  "words": 72,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "7565102267e75d63360c04f99622274ac8965bdce9418fb3f16c99f3bd25a655"
+ },
+ {
+  "key": "r2-39a",
+  "name": "Blind replay 2 of his P39 fix, version A",
+  "lineage": "neuro-de-armoring/REPLAY2-P39-A",
+  "scope": "paragraph",
+  "words": 126,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "b486f739e1469827c0f891f55d2b7645a658b43a6f5ab4739661a0b145409a13"
+ },
+ {
+  "key": "r2-39b",
+  "name": "Blind replay 2 of his P39 fix, version B",
+  "lineage": "neuro-de-armoring/REPLAY2-P39-B",
+  "scope": "paragraph",
+  "words": 114,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "66a42edbcc71c8229f624bc64e440c1968566f625b32cca872a9b7dfc9479873"
+ },
+ {
+  "key": "es3-e1",
+  "name": "Section E, the exercise S3 with single edit E1",
+  "lineage": "neuro-de-armoring/SEC-E-STEPS-S3-E1",
+  "scope": "paragraph",
+  "words": 86,
+  "call": "AI",
+  "chance": 0.25,
+  "why": "see the ledger record",
+  "sha256": "d7b9577eced93117480aac5996b5bb3f663d4213561bbd8694588b446c934f8c"
+ },
+ {
+  "key": "es3-e2",
+  "name": "Section E, the exercise S3 with single edit E2",
+  "lineage": "neuro-de-armoring/SEC-E-STEPS-S3-E2",
+  "scope": "paragraph",
+  "words": 86,
+  "call": "AI",
+  "chance": 0.25,
+  "why": "see the ledger record",
+  "sha256": "b8c4f3a296bc65f1375c2f302cc208381da0cf99b12378d81e06af92b81c641b"
+ },
+ {
+  "key": "es3-e3",
+  "name": "Section E, the exercise S3 with single edit E3",
+  "lineage": "neuro-de-armoring/SEC-E-STEPS-S3-E3",
+  "scope": "paragraph",
+  "words": 84,
+  "call": "AI",
+  "chance": 0.25,
+  "why": "see the ledger record",
+  "sha256": "8e12f8ec2e70fce1b6fe77ef29c0fee59b5dee42233e05f900dd05ce6e7b14d9"
+ },
+ {
+  "key": "es3-e4",
+  "name": "Section E, the exercise S3 with single edit E4",
+  "lineage": "neuro-de-armoring/SEC-E-STEPS-S3-E4",
+  "scope": "paragraph",
+  "words": 86,
+  "call": "AI",
+  "chance": 0.25,
+  "why": "see the ledger record",
+  "sha256": "d3a9f61d33334a133e2c395f89f0344fee0c52531231f954fe36d05293c8db26"
+ },
+ {
+  "key": "es3-e5",
+  "name": "Section E, the exercise S3 with single edit E5",
+  "lineage": "neuro-de-armoring/SEC-E-STEPS-S3-E5",
+  "scope": "paragraph",
+  "words": 91,
+  "call": "AI",
+  "chance": 0.25,
+  "why": "see the ledger record",
+  "sha256": "3157776459dc44ffaf8148117dd8538fbc20a7b48091eb7b277d65e6e7977584"
+ },
+ {
+  "key": "es3-e6",
+  "name": "Section E, the exercise S3 with single edit E6",
+  "lineage": "neuro-de-armoring/SEC-E-STEPS-S3-E6",
+  "scope": "paragraph",
+  "words": 87,
+  "call": "AI",
+  "chance": 0.25,
+  "why": "see the ledger record",
+  "sha256": "c3843a45a8f0b1620d92dcd87954013f92c069c26b34630fbef5e0cdfac3fe76"
+ },
+ {
+  "key": "es3-e7",
+  "name": "Section E, the exercise S3 with single edit E7",
+  "lineage": "neuro-de-armoring/SEC-E-STEPS-S3-E7",
+  "scope": "paragraph",
+  "words": 89,
+  "call": "AI",
+  "chance": 0.25,
+  "why": "see the ledger record",
+  "sha256": "4bfb0b91ad65a60aa74dfacc4fee9d43cdb2e88f2c0b47cf7da02628fcbbe498"
+ },
+ {
+  "key": "es3-e8",
+  "name": "Section E, the exercise S3 with single edit E8",
+  "lineage": "neuro-de-armoring/SEC-E-STEPS-S3-E8",
+  "scope": "paragraph",
+  "words": 91,
+  "call": "AI",
+  "chance": 0.25,
+  "why": "see the ledger record",
+  "sha256": "adc6a9fac7487f895ee740f87a0ba8ac2aad2c81d43a5dc95d6595591914a3be"
+ }
+]

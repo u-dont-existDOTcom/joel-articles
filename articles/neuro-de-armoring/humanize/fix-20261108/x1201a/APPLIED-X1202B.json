@@ -1,0 +1,27 @@
+{
+ "answers": "ANSWERS-X1202B-20261202-2032.json",
+ "article_before": "be3b00f95efe66838bd4632e2d1e4e7904de7d251a861dc569f9f5eb618ee1fc",
+ "article_after": "a1131cfe4f4ba721f5085e1dc7832b648d52af345ca5f1452ecbad0765fb92cc",
+ "applied": [
+  {
+   "card": "W-P39",
+   "key": "p39",
+   "status": "revise",
+   "his_comment": "https://www.pangram.com/history/9bd60089-3102-4332-81d2-b513c3691b3d?ucc=OtHTNRntBuc&utm_source=pangram_share&utm_medium=copy_link\n\ni clarified and connected, same as always now it's all high conf",
+   "before": "The Fix (The Unlock): DeltaFosB does fade on its own, but [slowly](https://pmc.ncbi.nlm.nih.gov/articles/PMC8879420), and the same fears keep making more. Along with therapy and the de-armoring supplements, we use \"System Reformats\" (Psychedelics and Iboga). Iboga raised GDNF, a growth factor that protects dopamine neurons, in rats ([He, et al, 2005](https://pmc.ncbi.nlm.nih.gov/articles/PMC1193648)), and one dose of psilocybin grew new connections in mouse brains that lasted a month ([Shao, et al, 2021](https://pubmed.ncbi.nlm.nih.gov/34228959/)). Whether either loosens DeltaFosB's hold hasn't been tested directly, although these have been shown to help with addictions, which DeltaFosB plays a role in.",
+   "after": "The Fix (The Unlock): DeltaFosB does fade on its own, but slowly, and the same fears keep making more, so along with therapy and the de-armoring supplements, we use \"System Reformats\" (Psychedelics and Iboga) which help new neurons, axons, and connections grow and regenerate. Iboga raised GDNF, a growth factor that protects dopamine neurons, in rats ([He, et al, 2005](https://pmc.ncbi.nlm.nih.gov/articles/PMC1193648)), and one dose of psilocybin grew new connections in mouse brains that lasted a month ([Shao, et al, 2021](https://pubmed.ncbi.nlm.nih.gov/34228959/)). Whether either of these psychedelics loosens DeltaFosB armoring hasn't been tested directly, although these have been shown to help with addictions, which DeltaFosB plays a role in.",
+   "fixed_without_a_card": [
+    {
+     "from": "(He, et al, 2005)",
+     "to": "([He, et al, 2005](https://pmc.ncbi.nlm.nih.gov/articles/PMC1193648))",
+     "why": "the He 2005 link, as the article had it"
+    },
+    {
+     "from": "(Shao, et al, 2021)",
+     "to": "([Shao, et al, 2021](https://pubmed.ncbi.nlm.nih.gov/34228959/))",
+     "why": "the Shao 2021 link"
+    }
+   ]
+  }
+ ]
+}

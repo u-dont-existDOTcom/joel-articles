@@ -1,0 +1,353 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "es3-e8": {
+   "uuid": "10eb50b3-6203-4391-8af3-98622ead9ad8",
+   "at": "2026-12-02T20:39:56Z",
+   "headline": "Human Written",
+   "ai": 1.0982803208547942e-12,
+   "words": 94,
+   "windows": [
+    [
+     "Human",
+     "High",
+     35,
+     "How to play: As soon as your heart rate is back down after a trigger (Scenario A's Steps 1 and 2), pick a color, say blue, and find every blue thing in the room."
+    ],
+    [
+     "Human",
+     "Medium",
+     59,
+     "Then draw a line between them in your head, from left to right, and once you've got them all, turn them around in your mind, or picture each one changing shape (\"That blue chair is now a blue cube\"). Do this for 10–20 minutes, which is what \"jams\" the memory reconsolidation, the \"saving\" The Fix talks about."
+    ]
+   ]
+  },
+  "es3-e7": {
+   "uuid": "c30e80a5-13f0-4b6f-8aa7-2efc55427bee",
+   "at": "2026-12-02T20:39:44Z",
+   "headline": "Human Written",
+   "ai": 2.1548096640344738e-11,
+   "words": 92,
+   "windows": [
+    [
+     "Human",
+     "High",
+     35,
+     "How to play: As soon as your heart rate is back down after a trigger (Scenario A's Steps 1 and 2), pick a color, say blue, and find every blue thing in the room."
+    ],
+    [
+     "Human",
+     "Medium",
+     57,
+     "Then draw a line between them in your head, from left to right, and once you've got them all, turn them around in your mind, or picture each one turning into a different shape (\"That blue chair is now a blue cube\"). Do this for 10–20 minutes, which is how you \"jam\" the memory reconsolidation."
+    ]
+   ]
+  },
+  "es3-e6": {
+   "uuid": "17be320c-81e7-4946-8307-f2eed402a025",
+   "at": "2026-12-02T20:39:32Z",
+   "headline": "Human Written",
+   "ai": 1.904283089970704e-05,
+   "words": 90,
+   "windows": [
+    [
+     "Human",
+     "High",
+     35,
+     "How to play: As soon as your heart rate is back down after a trigger (Scenario A's Steps 1 and 2), pick a color, say blue, and find every blue thing in the room."
+    ],
+    [
+     "Human",
+     "Low",
+     55,
+     "Then draw a line between them in your head, from left to right, and once you've got them all, turn them around in your mind, or picture each one changing shape (\"That blue chair is now a blue cube\"). Keep doing this for 10–20 minutes, which is how you \"jam\" the memory reconsolidation."
+    ]
+   ]
+  },
+  "es3-e5": {
+   "uuid": "ffbff044-c487-4678-80b6-fd097a68ac0c",
+   "at": "2026-12-02T20:39:21Z",
+   "headline": "AI Detected",
+   "ai": 0.6530167460441589,
+   "words": 95,
+   "windows": [
+    [
+     "Human",
+     "Medium",
+     35,
+     "How to play: As soon as your heart rate is back down after a trigger (Scenario A's Steps 1 and 2), pick a color, say blue, and find every blue thing in the room."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     40,
+     "Then draw a line between them in your head, from left to right, and once you've got them all, turn them around in your mind, or picture each one changing shape (\"That blue chair is now a blue cube\")."
+    ],
+    [
+     "AI-Generated",
+     "Medium",
+     20,
+     "Do this for 10–20 minutes, which is how you \"jam\" the flashback's memory before it gets \"saved\" again."
+    ]
+   ]
+  },
+  "es3-e4": {
+   "uuid": "2839c702-886f-4a20-a69e-64d0645f9cd8",
+   "at": "2026-12-02T20:39:11Z",
+   "headline": "Human Written",
+   "ai": 1.2813215766183106e-11,
+   "words": 89,
+   "windows": [
+    [
+     "Human",
+     "High",
+     35,
+     "How to play: As soon as your heart rate is back down after a trigger (Scenario A's Steps 1 and 2), pick a color, say blue, and find every blue thing in the room."
+    ],
+    [
+     "Human",
+     "Medium",
+     54,
+     "Then draw a line between them in your head, from left to right, and once you've got them all, turn them around in your mind, or picture each one changing shape (so that blue chair becomes a blue cube). Do this for 10–20 minutes, which is how you \"jam\" the memory reconsolidation."
+    ]
+   ]
+  },
+  "es3-e3": {
+   "uuid": "9cc35df6-7005-4cc3-884d-fd9e0a9b564b",
+   "at": "2026-12-02T20:39:01Z",
+   "headline": "Human Written",
+   "ai": 5.6424976961567865e-15,
+   "words": 87,
+   "windows": [
+    [
+     "Human",
+     "High",
+     73,
+     "How to play: As soon as your heart rate is back down after a trigger (Scenario A's Steps 1 and 2), pick a color, say blue, and find every blue thing in the room. Then draw a line between them in your head, from left to right, and once you've got them all, imagine them turning around, or picture each one changing shape (\"That blue chair is now a blue cube\")."
+    ],
+    [
+     "Human",
+     "Medium",
+     14,
+     "Do this for 10–20 minutes, which is how you \"jam\" the memory reconsolidation."
+    ]
+   ]
+  },
+  "es3-e2": {
+   "uuid": "48a0044a-1036-45fe-a061-a9789887fe5c",
+   "at": "2026-12-02T20:38:27Z",
+   "headline": "Human Written",
+   "ai": 4.857974467142867e-09,
+   "words": 89,
+   "windows": [
+    [
+     "Human",
+     "High",
+     35,
+     "How to play: As soon as your heart rate is back down after a trigger (Scenario A's Steps 1 and 2), pick a color, say blue, and find every blue thing in the room."
+    ],
+    [
+     "Human",
+     "Medium",
+     40,
+     "Then draw a line between them in your head, from left to right, and when you've connected them all, turn them around in your mind, or picture each one changing shape (\"That blue chair is now a blue cube\")."
+    ],
+    [
+     "Human",
+     "Low",
+     14,
+     "Do this for 10–20 minutes, which is how you \"jam\" the memory reconsolidation."
+    ]
+   ]
+  },
+  "es3-e1": {
+   "uuid": "5d9edf8a-7efe-4072-9c52-371fe20ebdda",
+   "at": "2026-12-02T20:38:15Z",
+   "headline": "Human Written",
+   "ai": 1.0699023533788932e-07,
+   "words": 89,
+   "windows": [
+    [
+     "Human",
+     "High",
+     35,
+     "How to play: As soon as your heart rate is back down after a trigger (Scenario A's Steps 1 and 2), pick a color, say blue, and find every blue thing in the room."
+    ],
+    [
+     "Human",
+     "Medium",
+     40,
+     "Then connect them with a line in your head, from left to right, and once you've got them all, turn them around in your mind, or picture each one changing shape (\"That blue chair is now a blue cube\")."
+    ],
+    [
+     "Human",
+     "Low",
+     14,
+     "Do this for 10–20 minutes, which is how you \"jam\" the memory reconsolidation."
+    ]
+   ]
+  },
+  "r2-39b": {
+   "uuid": "d879f390-58cd-4ed5-b208-eae7874bc85c",
+   "at": "2026-12-02T20:38:03Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 118,
+   "windows": [
+    [
+     "AI-Generated",
+     "High",
+     22,
+     "The Fix (The Unlock): DeltaFosB does fade on its own, but slowly, and while we wait the same fears keep making more."
+    ],
+    [
+     "AI-Generated",
+     "Medium",
+     16,
+     "So along with therapy and the de-armoring supplements, we use \"System Reformats\" (Psychedelics and Iboga)."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     51,
+     "In animals, these have been shown to protect and grow the brain's wiring: iboga raised GDNF in rats, which is a growth factor that protects dopamine neurons (He, et al, 2005), and one dose of psilocybin grew new connections in mouse brains that lasted a month (Shao, et al, 2021)."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     29,
+     "Whether iboga or psilocybin loosens DeltaFosB's hold hasn't been tested directly, but both have been shown to help with addictions, and DeltaFosB plays a role in those."
+    ]
+   ]
+  },
+  "r2-39a": {
+   "uuid": "396fdf5e-d690-466f-9335-d536685ca4f2",
+   "at": "2026-12-02T20:37:50Z",
+   "headline": "AI Detected",
+   "ai": 0.7448239922523499,
+   "words": 130,
+   "windows": [
+    [
+     "AI-Generated",
+     "Medium",
+     21,
+     "The Fix (The Unlock): DeltaFosB does fade on its own, but slowly, and the same fears keep making more of it."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     26,
+     "That's the reason therapy and the de-armoring supplements aren't the whole plan, and along with them we use \"System Reformats\" (Psychedelics and Iboga)."
+    ],
+    [
+     "AI-Assisted",
+     "Low",
+     32,
+     "I think iboga and psilocybin can loosen DeltaFosB's hold because both have been shown to help with addictions, which DeltaFosB plays a role in, although nobody has tested that directly yet."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     16,
+     "What has been tested, in animals, is how they help the brain protect itself and grow."
+    ],
+    [
+     "AI-Assisted",
+     "Low",
+     35,
+     "Iboga raised GDNF, a growth factor that protects dopamine neurons, in rats (He, et al, 2005), and one dose of psilocybin grew new connections in mouse brains that lasted a month (Shao, et al, 2021)."
+    ]
+   ]
+  },
+  "r2-35b": {
+   "uuid": "f795d00b-dbf1-41b9-beb5-0a274631d80d",
+   "at": "2026-12-02T20:37:39Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 75,
+   "windows": [
+    [
+     "AI-Generated",
+     "High",
+     75,
+     "Important conflict: agmatine and a D-serine or DCS session (exposure therapy or EMDR) don't go together. You take D-serine or DCS so that what you learn in the session sticks and the old memory gets updated, and agmatine partly brakes the receptor which that learning runs on. So use agmatine for storm control, and follow its timing rule in the Glutamate Shield section for how far to keep it from a session."
+    ]
+   ]
+  },
+  "r2-35a": {
+   "uuid": "e3b5f31d-7485-49f6-b962-2c625fba98fc",
+   "at": "2026-12-02T20:37:28Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 76,
+   "windows": [
+    [
+     "AI-Generated",
+     "High",
+     76,
+     "Important conflict: if you're taking D-serine or DCS for an exposure therapy or EMDR session, keep agmatine away from that session. Agmatine is for calming the storm, and it does that by partly braking the same NMDA receptor which D-serine and DCS are switching on, so it would hold back the learning you're taking them for. Its timing rule in the Glutamate Shield section says how many hours apart to keep them."
+    ]
+   ]
+  },
+  "r2-30b": {
+   "uuid": "a75c229a-0bc7-4959-9bc6-b1226bbfa424",
+   "at": "2026-12-02T20:37:16Z",
+   "headline": "AI Generated",
+   "ai": 0.9976912140846252,
+   "words": 170,
+   "windows": [
+    [
+     "AI-Generated",
+     "Low",
+     8,
+     "D-serine may help therapy update old memories."
+    ],
+    [
+     "AI-Generated",
+     "Medium",
+     73,
+     "That's because this kind of learning needs a certain spot on the NMDA receptor to be switched on, and D-serine is what switches it on (Wolosker, et al, 1999). We know the most about how that plays out in therapy from D-cycloserine (DCS), which works on that same spot and is the drug that's been tested with exposure therapy, where you face the feared thing in small, safe doses."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     20,
+     "It gave the therapy a small boost across 21 trials with over 1,000 patients (Mataix-Cols, et al, 2017)."
+    ],
+    [
+     "AI-Generated",
+     "Medium",
+     6,
+     "And what does DCS actually boost?"
+    ],
+    [
+     "AI-Generated",
+     "High",
+     63,
+     "Whatever you learn in the session, good or bad, so the fear only gets erased if the session itself goes well. When people ended a session with their fear down and some sense of mastery, DCS helped that stick (and maybe D-serine would too), but when they ended it overwhelmed, the DCS could lock in the fear instead (Smits, et al, 2013)."
+    ]
+   ]
+  },
+  "r2-30a": {
+   "uuid": "b0c055e4-3b9c-4848-a968-f77ef3effc8d",
+   "at": "2026-12-02T20:37:06Z",
+   "headline": "AI Detected",
+   "ai": 0.8324471712112427,
+   "words": 148,
+   "windows": [
+    [
+     "Human",
+     "Low",
+     28,
+     "D-serine may help therapy update old memories, because it switches on a spot on the NMDA receptor which that kind of learning needs (Wolosker, et al, 1999)."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     120,
+     "The evidence that switching on that spot helps people in therapy comes from D-cycloserine (DCS), a drug which works on the same spot and has been tested alongside exposure therapy (facing the feared thing in small, safe doses). Across 21 trials with over 1,000 patients, adding DCS gave the therapy a small boost (Mataix-Cols, et al, 2017). That boost goes to whatever you learn in the session though, whether it's good or bad for you. So if you end the session with the fear down and some sense of mastery, DCS (and maybe D-serine) helps that stick, but if you end it overwhelmed, the DCS can lock in the fear instead (Smits, et al, 2013)."
+    ]
+   ]
+  }
+ }
+}

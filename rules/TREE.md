@@ -32,13 +32,13 @@ The reader always knows what is being said, why they are reading it, and how it 
 - **Record:** 2026-11-28, audit card C03, approved, with his note: "yes and this also has to do usually with connections between sentences, paragraphs, ideas."
 
 #### R-connect | Each sentence, paragraph and idea shows how it follows
-- **Rule:** The reader sees early how a sentence follows from the one before, and how paragraphs and ideas connect; this is judged by reading, not by where a link word sits. A sentence that starts "In one trial on..." out of nowhere is the failure he keeps finding. In his D-serine paragraph (2026-12-02), each sentence follows from the one before, most with a word that says how: "Because ...", "And that receptor only opens once ...", "We only have therapy trials for D-cycloserine (DCS) though ...", "That's the reason ...".
+- **Rule:** The reader sees early how a sentence follows from the one before, and how paragraphs and ideas connect; this is judged by reading, not by where a link word sits. A sentence that starts "In one trial on..." out of nowhere is the failure he keeps finding. In his D-serine paragraph (2026-12-02), each sentence follows from the one before, most with a word that says how: "Because ...", "And that receptor only opens once ...", "We only have therapy trials for D-cycloserine (DCS) though ...", "That's the reason ...". In his Unlock paragraph (2026-12-02), the studies are tied to what they show before they come: "we use "System Reformats" (Psychedelics and Iboga) which help new neurons, axons, and connections grow and regenerate."
 - **Why:** Joel, 2026-11-22: "S2 doesn't follow from S1 ... what's connecting them? even "So" would connect" Joel, 2026-11-28: "one classic fail eexample you keep making for some reason is a sentence that begins, "In one trial on.." like out of nowhere, totally unexpected. whenever i read AI articles people publish it always takes like so long for me to understand anything becauuse of how disconnected it all is"
 - **Also:** a connective that answers nothing is itself a tell, not a harmless word. Joel, 2026-12-02, cutting one word from a list entry: "now almost all high conf after i removed \"though\" since that wasn't responding to anything" ("Their FAQ says they are U.S. only for now, though" set up a contrast with nothing before it; f5d66763).
 - **Checked by:** judgment.
 - **Stages:** sense, humanize
 - **Links:** builds on R-payoff-first; goes with R-reads-well-first
-- **Replaces:** audit cards C02, C03; the "first five words" test in the receipt tool; lessons bad-trips-2026-11-22 (ties), neuro-2026-12-02b (his ties in the D-serine paragraph)
+- **Replaces:** audit cards C02, C03; the "first five words" test in the receipt tool; lessons bad-trips-2026-11-22 (ties), neuro-2026-12-02b (his ties in the D-serine paragraph), neuro-2026-12-02g (studies tied to what they show)
 - **Status:** active
 - **Record:** 2026-11-28, audit card C03, approved, with his note (quoted above).
 

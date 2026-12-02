@@ -1,0 +1,54 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "articles/neuro-de-armoring/humanize/fix-20261108/x1201a/read-1202i-REWRITE.md",
+ "coverage": [
+  "421ad9f4d0710415",
+  "6b86b273ff34fce1"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 1,
+   "kind": "lost",
+   "block_hashes": [
+    "421ad9f4d0710415"
+   ],
+   "now": "How to play: As soon as your heart rate is back down after a trigger (Scenario A's Steps 1 and 2), pick a color, say blue, and find every blue thing in the room.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.2",
+   "severity": 1,
+   "kind": "lost",
+   "block_hashes": [
+    "421ad9f4d0710415"
+   ],
+   "now": "Then draw a line between them in your head, from left to right, and once you've got them all, imagine them rotating, or picture each one changing shape (\"That blue chair is now a blue cube\").",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.3",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "421ad9f4d0710415"
+   ],
+   "now": "Do this for 10–20 minutes, which is what \"jams\" the memory reconsolidation, the \"saving\" described just above.",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "kept",
+   "severity 1: his answer 46a on the cards of 23 November (fix-20261108/x1123b/APPLIED-X1123B.json) set the start after the heart rate is down"
+  ],
+  "F1.2": [
+   "kept",
+   "severity 1: the rotating and reshaping still come as the next step; the step labels went with the four short blocks, which read AI in every version that kept them apart"
+  ],
+  "F1.3": [
+   "kept",
+   "severity 1: \"which is what\" follows \"Do this for 10–20 minutes\", and the appositive names the \"saving\" of The Fix just above it"
+  ]
+ }
+}
