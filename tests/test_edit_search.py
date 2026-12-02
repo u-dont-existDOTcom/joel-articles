@@ -32,3 +32,22 @@ class EditSearchTest(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+class LockedWords(unittest.TestCase):
+    """An edit that changes the author's locked words is dropped (bad trips, 2026-12-02)."""
+
+    def test_lock_dropped(self):
+        import json, os, tempfile
+        from tools.humanization import edit_search as es
+        with tempfile.TemporaryDirectory() as d:
+            para = "Put one hand on your heart and the other on your solar plexus just under your chest. Breathe out slowly."
+            json.dump({"P1": para}, open(os.path.join(d, "paragraphs.json"), "w"))
+            json.dump({"P1": [{"old": "and the other on", "new": "and your other hand on"},
+                              {"old": "Breathe out slowly.", "new": "Then breathe out slowly."}]},
+                      open(os.path.join(d, "edits.json"), "w"))
+            json.dump({"P1": ["the other on your solar plexus just under your chest"]}, open(os.path.join(d, "LOCKS.json"), "w"))
+            paras, cands, dropped = es.candidates(d)
+            self.assertEqual([c["new"] for c in cands], ["Then breathe out slowly."])
+            self.assertEqual(len(dropped), 1)
+            self.assertIn("locked words", dropped[0]["why"])
+

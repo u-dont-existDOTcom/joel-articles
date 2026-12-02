@@ -352,3 +352,20 @@ B316 now reads: "An intense altered state can make everything feel final, cosmic
 you have to act right now. But more likely the urgency is just part of the state. It isn't safe to act on the urgency."
 
 `LEFT.md`: **36 of 230 blocks left.**
+
+## Later in turn 95: the other 22 AI blocks and round 2 on the near misses, searched here
+
+Every single edit, read first by a fresh reader and checked only if kept; his locked words in `LOCKS.json` (the tool now
+drops any edit that changes them). Full detail in [the trial log](edit-search-log.md).
+
+| Paragraph | Path | Where it sits |
+|---|---|---|
+| B330b | round 2 from round 1's best partial: "only makes the experience heavier" | **in**, [High 110](https://www.pangram.com/history/b06b1c0b-20cc-497e-9e4f-adeef1c95386) |
+| B384 | AI Low → round 1 "that they come back" → round 2 "exiled parts of you" | **in**, [High 51](https://www.pangram.com/history/bbb233fb-e3cb-4d1c-87bc-d0d2ba46fc4a) |
+| R37-CHEST-2 | AI-Assisted Low → round 1 "Remember that" → round 2 "if you feel the pain fade" | **in**, [High 26](https://www.pangram.com/history/77cc8329-544b-4a0b-8758-8ee4361a883e) |
+| R31-ALONE | round 2 found "As you wait", it held ([High 41](https://www.pangram.com/history/6dd417d4-d14e-4818-bb75-e51f60427996)) | **reverted**: it is his own version (`r31-method-where`, a `must_contain` string the locks did not read). Fixed in `coverage.py` and the locks |
+| 19 more AI blocks | no single edit moved any of them | with the five above, for a different approach |
+| B337, B387, B437, B95, R37-CHEST-LIST | nothing reached High | as they were |
+
+**The pattern:** a single edit moves a paragraph that reads AI **Low** (three of four reached Human High in two rounds);
+one that reads AI **High** almost never moves (one of 24). `LEFT.md`: **32 of 230 left.**

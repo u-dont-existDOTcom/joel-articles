@@ -14,7 +14,8 @@ Evidence: research/pangram-data-20261202/t4-ablation (one small edit often decid
                               -C DIR -o DIR/last.md - < DIR/BRIEF.md
       An editor's own edits go in DIR/edits-editor.json in the same form as Codex's DIR/edits.json.
   python3 tools/humanization/edit_search.py sense DIR
-      Drops (and lists in DIR/DROPPED.json) any edit whose `old` isn't found exactly once or that changes a digit,
+      Drops (and lists in DIR/DROPPED.json) any edit whose `old` isn't found exactly once, that changes a digit, or
+      that changes the author's locked words listed in DIR/LOCKS.json ({id: [exact strings]}) when that file is there,
       a link or anything inside [...](...); writes the rest to DIR/CANDIDATES.json and DIR/BRIEF-SENSE.md for a
       fresh reader (Codex is enough, run the same way), who writes DIR/SENSE.json.
   python3 tools/humanization/edit_search.py build DIR
@@ -107,9 +108,21 @@ def cmd_brief(paras_file, d):
     print('wrote %s/BRIEF.md and paragraphs.json (%d paragraphs)' % (d, len(paras)))
 
 
+def _plain(s):
+    s = re.sub(r'\[([^\]]*)\]\([^)]*\)', r'\1', s).replace('*', '')
+    return s.replace('\u2019', "'").replace('\u201c', '"').replace('\u201d', '"')
+
+
 def candidates(d):
-    """Every proposed edit that keeps digits and links, and the ones dropped."""
+    """Every proposed edit that keeps digits, links and the author's locked words, and the ones dropped.
+
+    DIR/LOCKS.json, when present, maps a paragraph id to the author's own words in it that stay exactly as they are
+    (an applied owner edit's exact strings, a keep-as-is quote). An edit that leaves one of them changed is dropped
+    with the lock named (bad trips, 2026-12-02: a reader kept an edit that rewrote "the other on your solar plexus
+    just under your chest", his wording on the keep-as-is list, because nothing told the search it was his)."""
     paras = json.load(open(os.path.join(d, 'paragraphs.json'), encoding='utf-8'))
+    lf = os.path.join(d, 'LOCKS.json')
+    locks = json.load(open(lf, encoding='utf-8')) if os.path.exists(lf) else {}
     cands, dropped = [], []
     for fname, tag in PROPOSERS:
         f = os.path.join(d, fname)
@@ -120,6 +133,11 @@ def candidates(d):
                 continue
             for k, e in enumerate(lst, 1):
                 text, why = apply_edit(paras[pid], e.get('old', ''), e.get('new', ''))
+                if not why:
+                    for lock in locks.get(pid, []):
+                        if _plain(lock) in _plain(paras[pid]) and _plain(lock) not in _plain(text):
+                            why = 'changes the author\'s locked words: "%s"' % lock[:80]
+                            break
                 rec = {'id': '%s-%s%d' % (pid, tag, k), 'paragraph': pid, 'old': e.get('old', ''), 'new': e.get('new', '')}
                 if why:
                     dropped.append(dict(rec, why=why))

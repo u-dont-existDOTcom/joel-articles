@@ -1,13 +1,12 @@
 # What is left (as of the ledger's last result): the guide's blocks below Human High or with no check of their words
 
-230 blocks of 8 words or more; 36 left.
+230 blocks of 8 words or more; 32 left.
 
 | Block | Section | Words | Why | Latest reading | Lineage | Keeps his words |
 |---|---|---|---|---|---|---|
-| B144 | "My Brain Feels Damaged" | 113 | AI window | AI-Generated Low 1; AI-Generated Medium 2; AI-Generated High 28; AI-Generated Me | bad-trips "My Brain Feels Damaged": B144 as the guide has it | c4-humic-no-first |
-| B252 | Grounding Menu | 23 | AI window | AI-Generated High 9; AI-Generated Medium 10 | bad-trips Grounding Menu: B252 as the guide has it (h94) | K7 |
+| B144 | "My Brain Feels Damaged" | 113 | AI window | AI-Generated Low 1; AI-Generated Medium 2; AI-Generated High 28; AI-Generated Me | bad-trips "My Brain Feels Damaged": B144 as the guide has it | c4-humic-no-first, r39-humic |
 | B258 | Get One Human Anchor | 42 | AI window | AI-Generated High 43 | bad-trips Get One Human Anchor: B258 as the guide has it (h9 |  |
-| B272 | Alone at 3 a.m. | 38 | AI window | AI-Generated High 40 | bad-trips Alone at 3 a.m.: B272 as the guide has it (h94) |  |
+| B272 | Alone at 3 a.m. | 38 | AI window | AI-Generated High 40 | bad-trips Alone at 3 a.m.: B272 as the guide has it (h94) | q4-note-quote |
 | B278 | If Someone Might Get Hurt | 61 | AI window | AI-Generated High 63 | bad-trips If Someone Might Get Hurt: B278 as the guide has i |  |
 | B282 | What to Do and Say | 41 | AI window | AI-Generated High 10; AI-Generated Medium 4; AI-Generated High 22; AI-Generated  | bad-trips What to Do and Say: B282 as the guide has it (h94) | t16-room-cuts, t17-room-cut |
 | B289 | When Talk Turns to Harm | 27 | AI window | AI-Generated High 28 | bad-trips When Talk Turns to Harm: B289 as the guide has it  |  |
@@ -18,7 +17,6 @@
 | B327 | If the Trip Feels Amazing | 38 | AI window | AI-Generated Low 1; AI-Generated Medium 3; AI-Generated High 36 | bad-trips If the Trip Feels Amazing: B327 as the guide has i |  |
 | B336 | Spiritual ≠ "Ass-Kicking" | 25 | AI window | AI-Generated High 25 | bad-trips Spiritual ≠ "Ass-Kicking": B336 as the guide has i |  |
 | B337 | Spiritual ≠ "Ass-Kicking" | 10 | AI window | AI-Generated Low 10 | bad-trips Spiritual ≠ "Ass-Kicking": B337 as the guide has i |  |
-| B384 | Dealing With Sorrow | 47 | AI window | AI-Generated Low 36; AI-Generated Low 11 | bad-trips Dealing With Sorrow: B384 as the guide has it (h94 |  |
 | B399 | Demons, Jinn, and Entities | 32 | AI window | AI-Generated High 32 | bad-trips Demons, Jinn, and Entities: B399 as the guide has  |  |
 | B406 | Abuse Memories Surface? | 40 | AI window | AI-Generated High 43 | bad-trips Abuse Memories Surface?: B406 as the guide has it  |  |
 | B408 | Abuse Memories Surface? | 44 | AI window | AI-Generated High 46 | bad-trips Abuse Memories Surface?: B408 as the guide has it  |  |
@@ -30,18 +28,16 @@
 | B87 | My Acute Rescue Remedies | 28 | AI window | AI-Generated Medium 8; AI-Generated High 13; AI-Generated Medium 8 | bad-trips My Acute Rescue Remedies: B87 as the guide has it  |  |
 | B97 | Get Mental-Health Help If: | 32 | AI window | AI-Generated High 36 | bad-trips Get Mental-Health Help If:: B97 as the guide has i |  |
 | R27-PFA2 | The First Five Minutes | 54 | AI window | AI-Generated High 56 | bad-trips The First Five Minutes: R27-PFA2 as the guide has  | r24-his-versions, r27-his-versions |
-| R37-CHEST-2 | Chest Pain and Injury | 26 | AI window | AI-Assisted Low 26 | bad-trips Chest Pain and Injury: R37-CHEST-2 as the guide ha |  |
 | B387 | Hand on Heart, Gratitude | 61 | Low window | Human Written High 22; Human Written Low 39 | bad-trips Hand on Heart, Gratitude: B387 as the guide has it |  |
 | R37-CHEST-LIST | Chest Pain and Injury | 57 | Low window | Human Written Low 13; Human Written Medium 11; Human Written High 27; Human Writ | bad-trips Chest Pain and Injury: R37-CHEST-LIST as the guide | r37-teach-chest |
-| B136 | Act Now on SS | 1056 | Medium window | Human Written High 203; Human Written Medium 56; Human Written High 837 | bad-trips Act Now on SS: B136 as the guide has it (h94) | c1-ss-call-any, r48-teach-ss, r49-asked-answers, r49-his-steps, r50-ss-steps, r51-answers, r53-answers |
+| B136 | Act Now on SS | 1056 | Medium window | Human Written High 203; Human Written Medium 56; Human Written High 837 | bad-trips Act Now on SS: B136 as the guide has it (h94) | c1-ss-call-any, r41-cyp-his, r48-teach-ss, r49-asked-answers, r49-his-steps, r50-ss-steps, r51-answers, r53-answers |
 | B165 | Nausea Smoothers | 23 | Medium window | Human Written Medium 24 | bad-trips Nausea Smoothers: B165 as the guide has it (h94) |  |
-| B330b | (Re)defining "Bad Trip" | 106 | Medium window | Human Written High 90; Human Written Medium 18 | bad-trips (Re)defining "Bad Trip": B330b as the guide has it | r24-no-drug-assumed |
 | B395 | Demons, Jinn, and Entities | 27 | Medium window | Human Written High 25; Human Written Medium 3 | bad-trips Demons, Jinn, and Entities: B395 as the guide has  |  |
 | B437 | Appendix: More Resources | 16 | Medium window | Human Written High 11; Human Written Medium 5 | bad-trips Appendix: More Resources: B437 as the guide has it |  |
 | B95 | Call Medics For: | 10 | Medium window | Human Written Medium 10 | bad-trips Call Medics For:: B95 as the guide has it (h94) |  |
-| R31-ALONE | Alone at 3 a.m. | 41 | Medium window | Human Written High 31; Human Written Medium 10 | bad-trips Alone at 3 a.m.: R31-ALONE as the guide has it (h9 | K24 |
+| R31-ALONE | Alone at 3 a.m. | 41 | Medium window | Human Written High 31; Human Written Medium 10 | bad-trips Alone at 3 a.m.: R31-ALONE as the guide has it (h9 | K24, r31-method-where |
 
-## His own words, not work left (33 blocks)
+## His own words, not work left (35 blocks)
 
 Locked by an applied owner edit or the keep-as-is list: these stay as they are, whatever they read.
 
@@ -56,6 +52,7 @@ Locked by an applied owner edit or the keep-as-is list: these stay as they are, 
 | B236 | The First Five Minutes | 107 | r44-confront-his |
 | B240 | The First Five Minutes | 15 | t16-room-cuts |
 | B242 | The First Five Minutes | 34 | r24-his-versions |
+| B252 | Grounding Menu | 23 | r32-ground-order |
 | B257 | Get One Human Anchor | 8 | K33 |
 | B264b | Who to Contact | 16 | t93-contact-list-his |
 | B286 | When Talk Turns to Harm | 95 | r45-harm-his |
@@ -76,6 +73,7 @@ Locked by an applied owner edit or the keep-as-is list: these stay as they are, 
 | B425 | Lingering Symptoms? | 61 | r44-aftermath-his |
 | N-AN-Q1 | My Acute Rescue Remedies | 20 | K6 |
 | R27-HIER | My Acute Rescue Remedies | 16 | r27-his-versions |
+| R33-SMELL-L | Grounding Menu | 25 | r33-smell |
 | R34-HARM-2 | If Someone Might Get Hurt | 16 | r34-teach-harm |
 | R43-SHADOW-LIGHT | Shadow Thoughts | 54 | r43-shadow-his |
 | R43-SHADOW-PRESSURE | Shadow Thoughts | 68 | r43-shadow-his |

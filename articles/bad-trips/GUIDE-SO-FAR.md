@@ -174,7 +174,7 @@ For steady chest pain that's mild, I'd just use DMSO + magnesium chloride on the
 - Any of the stroke signs from the [brain checks](#§my-brain-feels-damaged) above show up, like slurred speech or a drooping face.
 - They feel faint, or they collapse.
 
-Keep in mind that DMSO can also block pain signals, so even if the pain fades, it could still be worth having a medical checkup later.
+Remember that DMSO can also block pain signals, so even if you feel the pain fade, it could still be worth having a medical checkup later.
 
 ## Swallowed Too Much?
 
@@ -617,10 +617,10 @@ The mistake people often make in love states is simply enjoying the love--or sen
 
 But the deepest utility is sending love to the places where love is missing.
 
-- Send love to the person you miss without demanding their return.
+- Send love to the person you miss without demanding that they come back.
 - Send love to the part of you still waiting for them.
 - Send love to the inner child who believed somebody else had to rescue him.
-- Send love to the ashamed, angry, lonely, terrified, and exiled parts.
+- Send love to the ashamed, angry, lonely, terrified, and exiled parts of you.
 
 ## Hand on Heart, Gratitude
 
@@ -781,7 +781,7 @@ So relax, unwind, unbind, and unweave the identity illusion, mind, and unified e
 
 A bad trip is one of those terms thrown around very loosely in the psychedelic space. It can refer to various things which may be intertwined.
 
-When too much hits you at once, your nervous system can become flooded, and nothing makes sense, even as the brain still tries to derive meanings that might create unhelpful feedback loops. Underlying those interpretations are factors like the dose of what drug(s) you took and how your body handles them, or how hard you pushed a practice. Old painful memories could have been triggered, or you may have gone in with a fearful or unloving mindset, or the setting or people around you could have fed into it. Be kind to yourself or to whoever's going through it, because blaming anyone only makes it heavier.
+When too much hits you at once, your nervous system can become flooded, and nothing makes sense, even as the brain still tries to derive meanings that could set off unhelpful feedback loops. Underlying those interpretations are factors like the dose of what drug(s) you took and how your body handles them, or how hard you pushed a practice. Old painful memories could have been triggered, or you may have gone in with a fearful or unloving mindset, or the setting or people around you could have fed into it. Be kind to yourself or to whoever's going through it, because blaming anyone only makes the experience heavier.
 
 Some say there's no such thing as a bad trip, because it's all a doorway to shadow work. But if you had no intention of doing shadow work today, you might feel unprepared and bewildered. And even though every difficult experience can be a learning or healing opportunity, it still makes sense to first reduce the trauma the trip itself is causing, so we can address what was already there underneath. It's like if someone throws a pile of garbage on some spot on the floor we forgot to clean... well, thanks for showing me that spot, but now I have to clean up the new mess first.
 
