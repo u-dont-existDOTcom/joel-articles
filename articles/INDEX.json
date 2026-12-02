@@ -145637,7 +145637,7 @@
         },
         "current_state": {
           "path": "articles/bad-trips/CURRENT-STATE.md",
-          "sha256": "9fb2a13623f70848eb5f9b1dea1c5763d6b06a2b57b5df37255cf8ec98ba2af1"
+          "sha256": "230251dd40e1ca8f7cb6459cc066084cea88fd5cf5fa0dd9ff11147756de6b66"
         }
       },
       "review": {
@@ -145666,7 +145666,7 @@
         },
         {
           "path": "articles/bad-trips/HANDOFF-bad-trips.md",
-          "sha256": "21eaf58a34683d4bb4702cc4109c57a7f8defd2d2b7ebac01c14c2045ee870a4",
+          "sha256": "1c27c75df7fb73a83d5c896a0756f497115357e897827a65bcfce208c9f15ece",
           "role": "humanization_working_record"
         },
         {
@@ -145726,7 +145726,7 @@
         },
         {
           "path": "articles/bad-trips/humanize/pangram-ledger.jsonl",
-          "sha256": "1036be52a70b3edf60f861dd1b7fd3dad1a46f084c96ff3ea1db8884037eb6e3",
+          "sha256": "5f03d827c55a01bc038fcffff956e5b44902688c2e2a05becd0ba041e051a994",
           "role": "humanization_working_record"
         },
         {
@@ -145796,7 +145796,7 @@
         },
         {
           "path": "articles/bad-trips/BAD-TRIPS-GUIDE-AS-IT-STANDS.html",
-          "sha256": "2be2d5f24c9d19438aacd922f6c2ca939e377733b8110e5d86e4c9b86e5724c2",
+          "sha256": "cbf2dd84cb8584a629d951ce4767234912d0f37bbb802799e300ad29901afc55",
           "role": "humanization_working_record"
         },
         {
@@ -145821,12 +145821,12 @@
         },
         {
           "path": "articles/bad-trips/GUIDE-SO-FAR-blocks.json",
-          "sha256": "9bfe511de341d998b80eb822dc9e28e6957a772690a19491de44b44dd21024dd",
+          "sha256": "91ca09c0c635cc1f7699560bc0017867f5d897f95e4166eedfaa05de7710695d",
           "role": "humanization_working_record"
         },
         {
           "path": "articles/bad-trips/GUIDE-SO-FAR.md",
-          "sha256": "5d1bedbbf31eeee31350826dbb9b10e9b6b92e2a19ae5cd536d431b9cafdb761",
+          "sha256": "53f3dde47c19e42aaf80f2070b7b1e4501b575c917ebbd591c797e8e9988b8f2",
           "role": "humanization_working_record"
         },
         {
@@ -168586,7 +168586,7 @@
         },
         {
           "path": "articles/bad-trips/PROMISES.md",
-          "sha256": "8239d9b5851daca7d5922de48dd4bc2bbb798c2c404a8bc3fab817be702f9388",
+          "sha256": "43df22ba0457895da0abfba6e546a280d7d0d094ef84383276d5b44be5a15678",
           "role": "humanization_working_record"
         },
         {
@@ -172531,12 +172531,12 @@
         },
         {
           "path": "articles/bad-trips/humanize/h91-20261201/PREDICT.json",
-          "sha256": "0427b6940faeee5d20ba9316d26d159ee67bcb57e585870e9205cd1efcc2acf7",
+          "sha256": "81bf7163cddb310d40cec8587702cf3934aa9572484bb1c0b7f55dc83cf2025e",
           "role": "humanization_working_record"
         },
         {
           "path": "articles/bad-trips/humanize/h91-20261201/RESULTS.md",
-          "sha256": "8d4e4439b1a697f6a341d950a6f5619a26269c8ca6e2cc3e27c33fae9a1fa44f",
+          "sha256": "482020075cb370bbb3cf4bdaa147799e921267e456b8404a59637e1015f350cc",
           "role": "humanization_working_record"
         },
         {
@@ -172886,7 +172886,7 @@
         },
         {
           "path": "articles/bad-trips/humanize/h91-20261201/LEFT.md",
-          "sha256": "01b4e188a648cb21cc7abd5ce3d663c862f62a8373bbfa6807e35d91cd0afe74",
+          "sha256": "ff7736c0dea5325ab2b7f79d4ba3a957d271b6ef5b9886c5d71d4d01a9c87bcc",
           "role": "humanization_working_record"
         },
         {
@@ -173811,7 +173811,7 @@
         },
         {
           "path": "articles/bad-trips/humanize/h91-20261201/edit-search-log.md",
-          "sha256": "deb113251a065c77794b3f028415e1fb094744588ca7cb98e50cea33d61f1740",
+          "sha256": "25d2be1f430a0ce8204bfec601e330ac9b40c04305b3fa7ca01f834b9ce5c275",
           "role": "humanization_working_record"
         },
         {
@@ -174157,6 +174157,121 @@
         {
           "path": "articles/bad-trips/humanize/h91-20261201/laptop-h97b.jsonl",
           "sha256": "ea0397253713820d9fbd028f65606154af53ff32242336e22944d3622f8ff951",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/bad-trips/humanize/h91-20261201/B136-NEW.md",
+          "sha256": "802fc2a7000f1d247ae5d67b9d44769a98155e1f398a6a2f3496c22ad76e841b",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/bad-trips/humanize/h91-20261201/RESULTS-h98a.json",
+          "sha256": "c4d976eefae55ebd7c366b9897a36462d8bb5621b3c77c0220ff4d6e788a9eba",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/bad-trips/humanize/h91-20261201/RESULTS-h98b.json",
+          "sha256": "bc92152551cd96a7e05a2721ad26c164fb2388866157ab6f9c59d6c644615991",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/bad-trips/humanize/h91-20261201/TEST-b136e.txt",
+          "sha256": "68b377ab01baf37c906858e9f38bc07717dc9919105971f0eca25c364552c655",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/bad-trips/humanize/h91-20261201/TEST-b165f.txt",
+          "sha256": "11a07cff633b4f2c7837a2c5ef13f719b15075edc7f873769822647a5aa7a974",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/bad-trips/humanize/h91-20261201/TEST-b437e.txt",
+          "sha256": "d0e80ab94100d10867ec3161ba07de5fb7b4940a42d61d436b6f152552b8c715",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/bad-trips/humanize/h91-20261201/TEST-r37le.txt",
+          "sha256": "9fc5c3176819842e7c78c804f6c1d27a1f0ce81bf5a303d24f23912a14dd6e47",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/bad-trips/humanize/h91-20261201/TEST-r37lf.txt",
+          "sha256": "22ca0c8056393d157cf66623710648099700df9ad5d6cebc51faa881df2b7e75",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/bad-trips/humanize/h91-20261201/TEXTS-h98a.json",
+          "sha256": "e1c0e3d43872cf47fe28191b1125816dd07a8fc33f8573eac816ce4d993b3795",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/bad-trips/humanize/h91-20261201/TEXTS-h98b.json",
+          "sha256": "2add78ccce76783b7accbf1d3e15096c52fa18499347bb14596dc14d845d1599",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/bad-trips/humanize/h91-20261201/apply_h98.py",
+          "sha256": "ddeefeecee2dcec693ff500a823714bd81e2b548c583a5369c534d8722f0a11d",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/bad-trips/humanize/h91-20261201/edit-search-h98/BRIEF-SENSE.md",
+          "sha256": "4e37fc864d3d828e29c57a87cac88ec6b1cdb4d3dc98b55a208bce9824143e0b",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/bad-trips/humanize/h91-20261201/edit-search-h98/BRIEF.md",
+          "sha256": "4252c926d3fb05ad6948fa37e61569944a732a7ce3de7a5856e0386f9902f4bb",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/bad-trips/humanize/h91-20261201/edit-search-h98/CANDIDATES.json",
+          "sha256": "cd8433f600a990b7e76bca51dd22e07ab268a24d08ebf3a351cb0b496d417fbb",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/bad-trips/humanize/h91-20261201/edit-search-h98/CHECK.log",
+          "sha256": "687b6af1c7c8161fcf695cb01e9a9183660a2882489704548255d42ab8b921d3",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/bad-trips/humanize/h91-20261201/edit-search-h98/DROPPED.json",
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/bad-trips/humanize/h91-20261201/edit-search-h98/LOCKS.json",
+          "sha256": "a7fb97d80b714f5c9e70a3fde0f4b6f7b81912a14cc0005f2b49f2f531b8d848",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/bad-trips/humanize/h91-20261201/edit-search-h98/SENSE.json",
+          "sha256": "d3197bb6ed1902d01caff69faf79afa86878f583e90c2b7a019c6d0cb481cbb7",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/bad-trips/humanize/h91-20261201/edit-search-h98/TEXTS.json",
+          "sha256": "7b691ad68125fc2e5ecb70dcd35315d71054a0281f825d8e19615a895eb92072",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/bad-trips/humanize/h91-20261201/edit-search-h98/edits.json",
+          "sha256": "1b0875fcd3433b7fb43ce12f49045d7840b2b5e9e41c7f67906281094f08dc9d",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/bad-trips/humanize/h91-20261201/edit-search-h98/paragraphs.json",
+          "sha256": "61801d89d2a4634df9fa3cdd687b2cc59b8792d1919dc04c446322f9401ae466",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/bad-trips/humanize/h91-20261201/laptop-h98a.jsonl",
+          "sha256": "a47d154915dd7a736b24352f98ef5dfb040ac853550d647282a855bc911774d9",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/bad-trips/humanize/h91-20261201/laptop-h98b.jsonl",
+          "sha256": "8d600ad3a896e244dc717817c73464af2c7226408078817be666c17de527f29d",
           "role": "humanization_working_record"
         }
       ]

@@ -369,3 +369,14 @@ drops any edit that changes them). Full detail in [the trial log](edit-search-lo
 
 **The pattern:** a single edit moves a paragraph that reads AI **Low** (three of four reached Human High in two rounds);
 one that reads AI **High** almost never moves (one of 24). `LEFT.md`: **32 of 230 left.**
+
+---
+
+# Turn 96 ("Continue from where you left off"): round 3 on the near misses
+
+**B437 and B165 in**, each held on a second check ([High 18](https://www.pangram.com/history/d5d7e02a-55bb-4bac-a851-cda1e012d173),
+[High 28](https://www.pangram.com/history/5b32f932-86dd-4eea-b81a-99d293e8285f)). R37-CHEST-LIST is down to one Medium
+window on its four-word first item; B136's Medium stretch reads High when its two steps are checked apart but not as
+one block. B387, B95 and B337 found nothing in three rounds. Details in [the trial log](edit-search-log.md).
+
+`LEFT.md`: **30 of 230 left.**

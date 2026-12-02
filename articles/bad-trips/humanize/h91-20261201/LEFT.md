@@ -1,6 +1,6 @@
 # What is left (as of the ledger's last result): the guide's blocks below Human High or with no check of their words
 
-230 blocks of 8 words or more; 32 left.
+230 blocks of 8 words or more; 30 left.
 
 | Block | Section | Words | Why | Latest reading | Lineage | Keeps his words |
 |---|---|---|---|---|---|---|
@@ -31,9 +31,7 @@
 | B387 | Hand on Heart, Gratitude | 61 | Low window | Human Written High 22; Human Written Low 39 | bad-trips Hand on Heart, Gratitude: B387 as the guide has it |  |
 | R37-CHEST-LIST | Chest Pain and Injury | 57 | Low window | Human Written Low 13; Human Written Medium 11; Human Written High 27; Human Writ | bad-trips Chest Pain and Injury: R37-CHEST-LIST as the guide | r37-teach-chest |
 | B136 | Act Now on SS | 1056 | Medium window | Human Written High 203; Human Written Medium 56; Human Written High 837 | bad-trips Act Now on SS: B136 as the guide has it (h94) | c1-ss-call-any, r41-cyp-his, r48-teach-ss, r49-asked-answers, r49-his-steps, r50-ss-steps, r51-answers, r53-answers |
-| B165 | Nausea Smoothers | 23 | Medium window | Human Written Medium 24 | bad-trips Nausea Smoothers: B165 as the guide has it (h94) |  |
 | B395 | Demons, Jinn, and Entities | 27 | Medium window | Human Written High 25; Human Written Medium 3 | bad-trips Demons, Jinn, and Entities: B395 as the guide has  |  |
-| B437 | Appendix: More Resources | 16 | Medium window | Human Written High 11; Human Written Medium 5 | bad-trips Appendix: More Resources: B437 as the guide has it |  |
 | B95 | Call Medics For: | 10 | Medium window | Human Written Medium 10 | bad-trips Call Medics For:: B95 as the guide has it (h94) |  |
 | R31-ALONE | Alone at 3 a.m. | 41 | Medium window | Human Written High 31; Human Written Medium 10 | bad-trips Alone at 3 a.m.: R31-ALONE as the guide has it (h9 | K24, r31-method-where |
 

@@ -1,0 +1,258 @@
+{
+  "B136-step2-C1": {
+    "verdict": "keep",
+    "why": "“Because it blocks” gives the same reason in plain speech."
+  },
+  "B136-step2-C2": {
+    "verdict": "doubtful",
+    "why": "“The case reports” echoes “only been case reports” in the same sentence."
+  },
+  "B136-step2-C3": {
+    "verdict": "keep",
+    "why": "“Show it works” drops an optional “that” and keeps “insufficient.”"
+  },
+  "B136-step2-C4": {
+    "verdict": "doubtful",
+    "why": "“Whether it works” echoes “show that it works” in the preceding sentence."
+  },
+  "B136-step2-C5": {
+    "verdict": "doubtful",
+    "why": "“A doctor you see by telehealth” makes an already long sentence more cumbersome to say."
+  },
+  "B136-step2-C6": {
+    "verdict": "doubtful",
+    "why": "“Might write a prescription” keeps the hedge but repeats “needs a prescription” a few words later."
+  },
+  "B136-step2-C7": {
+    "verdict": "keep",
+    "why": "“Without a prescription” clearly repeats the requirement for the country comparison."
+  },
+  "B136-step2-C8": {
+    "verdict": "keep",
+    "why": "“If you can get hold of it” keeps the same condition in idiomatic speech."
+  },
+  "B136-step3-C1": {
+    "verdict": "keep",
+    "why": "“Because the person can get worse fast” keeps the reason and the possibility in “can.”"
+  },
+  "B136-step3-C2": {
+    "verdict": "keep",
+    "why": "“Might seem quicker” keeps both the hedge and the sense of apparent speed."
+  },
+  "B136-step3-C3": {
+    "verdict": "keep",
+    "why": "“Start treatment right there” still gives the paramedics the same action at the same place."
+  },
+  "B136-step3-C4": {
+    "verdict": "keep",
+    "why": "“If they have a seizure in your car” reads naturally as a separate sentence and still supports “but don't.”"
+  },
+  "B136-step3-C5": {
+    "verdict": "keep",
+    "why": "“Can't drive and help them at the same time” keeps the same two simultaneous actions."
+  },
+  "B136-step3-C6": {
+    "verdict": "keep",
+    "why": "“Because they might be able to help you” keeps the reason for calling and the hedge."
+  },
+  "B136-step3-C7": {
+    "verdict": "keep",
+    "why": "“Figure that out” is equally conversational and still refers to “what was mixed.”"
+  },
+  "B136-step3-C8": {
+    "verdict": "reject",
+    "why": "“Might be able to help” and “aren't able to treat” create a clumsy echo in one sentence."
+  },
+  "B387-C1": {
+    "verdict": "keep",
+    "why": "“Your heart” makes the implied owner explicit and leaves the hand placement intact."
+  },
+  "B387-C2": {
+    "verdict": "keep",
+    "why": "“Rest the other on” naturally describes the same hand placement."
+  },
+  "B387-C3": {
+    "verdict": "doubtful",
+    "why": "“On the heart” followed by “just below your heart” creates a conspicuous echo."
+  },
+  "B387-C4": {
+    "verdict": "doubtful",
+    "why": "“And send love” can sound like a separate next step, while “sending love” ties it to the gesture."
+  },
+  "B387-C5": {
+    "verdict": "keep",
+    "why": "“That sometimes shifts” still makes the shift occasional and reads naturally aloud."
+  },
+  "B387-C6": {
+    "verdict": "reject",
+    "why": "“When the inner child feels that love” makes felt awareness the trigger in place of the love “reach[ing]” the inner child."
+  },
+  "B387-C7": {
+    "verdict": "doubtful",
+    "why": "“Once that love reaches” and “send that love” repeat the same phrase inside one sentence."
+  },
+  "B387-C8": {
+    "verdict": "keep",
+    "why": "“You're not the only one suffering” keeps the same recognition and fits the conversational voice."
+  },
+  "B437-C1": {
+    "verdict": "keep",
+    "why": "“If someone's” keeps the same condition and sounds natural in the direct instruction."
+  },
+  "B437-C2": {
+    "verdict": "doubtful",
+    "why": "“In trouble now” keeps the timing but softens the spoken urgency of “right now.”"
+  },
+  "B437-C3": {
+    "verdict": "reject",
+    "why": "“Go to the” only asks the reader to open the app. “Use the” asks them to engage with it."
+  },
+  "B437-C4": {
+    "verdict": "keep",
+    "why": "“First, then go to the resources below” keeps the same sequence under the urgent condition."
+  },
+  "B437-C5": {
+    "verdict": "keep",
+    "why": "“Turn to the resources below after that” makes the same order an instruction in a natural voice."
+  },
+  "B437-C6": {
+    "verdict": "keep",
+    "why": "“Resources further down” points to the same place in conversational language."
+  },
+  "B437-C7": {
+    "verdict": "doubtful",
+    "why": "“The resources below are for after that” keeps the order but reads a little awkwardly."
+  },
+  "B437-C8": {
+    "verdict": "doubtful",
+    "why": "“After you've used the app” needlessly echoes “use the triage app ... first” in the previous sentence."
+  },
+  "B95-C1": {
+    "verdict": "keep",
+    "why": "“Can begin” keeps the permission to start during the same period."
+  },
+  "B95-C2": {
+    "verdict": "doubtful",
+    "why": "“Can be started” next to “is being arranged” stacks two passives and makes the line stiffer."
+  },
+  "B95-C3": {
+    "verdict": "keep",
+    "why": "“Can start while” keeps the timing and makes the overlap explicit."
+  },
+  "B95-C4": {
+    "verdict": "keep",
+    "why": "“While someone arranges help” keeps the overlap without assigning the job to the reader."
+  },
+  "B95-C5": {
+    "verdict": "reject",
+    "why": "“Arrangements for help are underway” gives the plain instruction a bureaucratic tone."
+  },
+  "B95-C6": {
+    "verdict": "keep",
+    "why": "“While help is being lined up” keeps the overlap and uses a natural spoken phrase."
+  },
+  "B95-C7": {
+    "verdict": "keep",
+    "why": "“Being lined up” still describes help in the process of being arranged."
+  },
+  "B95-C8": {
+    "verdict": "doubtful",
+    "why": "“The remedies ... can get underway” sounds strained beside the plain “can start.”"
+  },
+  "R37-CHEST-LIST-C1": {
+    "verdict": "keep",
+    "why": "“Is getting worse” preserves the ongoing worsening in everyday language."
+  },
+  "R37-CHEST-LIST-C2": {
+    "verdict": "keep",
+    "why": "“Strenuous movement” names the same exertion illustrated by “dancing or climbing.”"
+  },
+  "R37-CHEST-LIST-C3": {
+    "verdict": "keep",
+    "why": "“Set off the pain” still makes the movement the trigger."
+  },
+  "R37-CHEST-LIST-C4": {
+    "verdict": "reject",
+    "why": "“Moves from the chest” can suggest the pain leaves the chest. “Spreads” allows it to be felt in both places."
+  },
+  "R37-CHEST-LIST-C5": {
+    "verdict": "keep",
+    "why": "“Spreads ... to an arm or the jaw” keeps both destinations and the idea of spreading."
+  },
+  "R37-CHEST-LIST-C6": {
+    "verdict": "keep",
+    "why": "“Signs listed in the brain checks” makes the existing reference explicit and keeps “any.”"
+  },
+  "R37-CHEST-LIST-C7": {
+    "verdict": "keep",
+    "why": "“Such as” reads naturally in the list and still introduces examples."
+  },
+  "R37-CHEST-LIST-C8": {
+    "verdict": "keep",
+    "why": "“Feel faint or collapse” keeps both alternatives with a shared subject."
+  },
+  "B337-C1": {
+    "verdict": "keep",
+    "why": "“Both” makes the existing pairing explicit and still sounds like speech."
+  },
+  "B337-C2": {
+    "verdict": "doubtful",
+    "why": "“What tripsitting and shadow work look like” can sound like a description of appearances where “That's tripsitting and shadow work” directly names the acts."
+  },
+  "B337-C3": {
+    "verdict": "doubtful",
+    "why": "“In action” repeats the idea of the next beat, “the path becoming practical.”"
+  },
+  "B337-C4": {
+    "verdict": "doubtful",
+    "why": "“Work, and it's” loses the pause that gives “It's the path becoming practical” its own beat."
+  },
+  "B337-C5": {
+    "verdict": "reject",
+    "why": "“Put into practice” describes applying the path. “Becoming practical” describes a change in the path itself."
+  },
+  "B337-C6": {
+    "verdict": "doubtful",
+    "why": "“The path getting practical” keeps the sense of change but sounds less natural said aloud."
+  },
+  "B337-C7": {
+    "verdict": "reject",
+    "why": "“How the path gets practical” turns the preceding action into a means of change. “The path becoming practical” names the change itself."
+  },
+  "B337-C8": {
+    "verdict": "doubtful",
+    "why": "“Here” could point to the passage itself, whereas “It's” directly picks up the action just named."
+  },
+  "B165-C1": {
+    "verdict": "doubtful",
+    "why": "“If” makes nonresponse sound more hypothetical than the recurring situation suggested by “When.”"
+  },
+  "B165-C2": {
+    "verdict": "reject",
+    "why": "“Aren't helping” can apply while the effects are still unfolding. “Don't help” describes a failed response."
+  },
+  "B165-C3": {
+    "verdict": "keep",
+    "why": "“I ask myself whether” keeps the first-person deliberation and uncertainty."
+  },
+  "B165-C4": {
+    "verdict": "keep",
+    "why": "“Whether the nausea comes from” keeps the proposed causal link and the hedge."
+  },
+  "B165-C5": {
+    "verdict": "doubtful",
+    "why": "“The psychedelic” suggests a specific drug has already been identified. “An excessive psychedelic dose” can stay generic."
+  },
+  "B165-C6": {
+    "verdict": "keep",
+    "why": "“That's acting on” spells out the same connection and leaves it under “whether.”"
+  },
+  "B165-C7": {
+    "verdict": "keep",
+    "why": "“The gut's serotonin receptors” keeps the receptor type and location in a natural phrase."
+  },
+  "B165-C8": {
+    "verdict": "keep",
+    "why": "“I wonder if” keeps the first-person consideration tentative and fits the conversational voice."
+  }
+}
