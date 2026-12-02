@@ -75,19 +75,19 @@
   "lineage": "bad-trips CBD Isolate: availability and fakes (h91)",
   "scope": "paragraph",
   "call": "Human",
-  "chance": 0.6,
+  "chance": 0.7,
   "decides": "whether the DMSO-versus-CBD and buy-it-real paragraph goes in",
   "tells": [
-   "two percentages in one sentence"
+   "the two label figures still in one sentence"
   ],
   "human": [
-   "\"hardly anybody has DMSO in the house\" (a model would write \"DMSO is not commonly available\")",
-   "\"Ask for the lab sheet when you buy it\" (a model would write \"request a certificate of analysis\")"
+   "\"so that's why it comes first here\" (a model leaves the reason for the order out)",
+   "\"how much CBD was in there\" (a model writes \"the stated CBD content\")"
   ],
-  "humanized": "payoff: the choice the reader faces first (DMSO if you had it, CBD because you can actually get it), then the warning to buy it somewhere real, then the numbers behind the warning; join: the dispensary and the jar people already have in one sentence; plain: \"pick up at any dispensary\", \"off their own label\", \"weren't even the type of product the package claimed\"; the study is the reason for an instruction already given, never its own topic",
-  "first_fix": "the two percentages become one outcome in plain words, behind the instruction that needs them (\"Ask for the lab sheet when you buy, because the labels are mostly wrong\")",
-  "diagnosis": "turn 86: the version that read right kept its sense and lost High, so this try keeps every sense fix and changes only what still reads like an explainer: the announcement openings, the definitional asides and the findings stated as findings",
-  "after_fix": "try 2 read Human High then Human Medium in its last 50 words (90526189)"
+  "humanized": "written by a Fable agent under his rules (the rule tree's branches 1 and 3), the writer the repository uses for lesson tests, after the credits lane's pilot of 2026-12-02 found Fable kept all 20 of 20 human paragraphs at Human High where Codex under the same rules kept 9 and a plain AI rewrite 3 (research/pangram-data-20261202/t2-slopify/RESULTS.md). My own four tries on each of these read below High, so this is a different writer, not another try of mine: brief and paragraph jobs in fable-t88/",
+  "first_fix": "the study moved inside the sentence that tells the reader to ask for the lab sheet, as its reason, instead of arriving after a colon as its own claim; the 10% is back; \"buy it somewhere real\" and the reason CBD comes first are back in",
+  "diagnosis": "the study numbers were what kept reading AI in my versions",
+  "after_fix": "my try 4 read Human Low then AI High (92b45bf0); this is the Fable version"
  },
  "cbd-4": {
   "lineage": "bad-trips CBD Isolate: the liver enzymes (h91)",
@@ -219,19 +219,19 @@
   "lineage": "bad-trips CBD Isolate: iboga, on its own (h91)",
   "scope": "paragraph",
   "call": "Human",
-  "chance": 0.5,
+  "chance": 0.6,
   "decides": "whether the iboga paragraph goes in (69 words, so it stands alone now)",
   "tells": [
-   "the two directions iboga takes cannabinoids in one sentence"
+   "the closing judgement after a two-clause run"
   ],
   "human": [
-   "\"Iboga is the one I can't promise you anything about\" (a model would write \"evidence for iboga is lacking\")",
-   "\"CBD is a gamble rather than a stabilizer\" (a model would write \"CBD's effects are unpredictable in this context\")"
+   "\"and then other times it's making them act more strongly instead\" (a model writes \"while in other cases it potentiates them\")",
+   "\"It doesn't even seem to go the same way twice\" (a model writes \"responses are highly variable\")"
   ],
-  "humanized": "cbd-4 as above, with the iboga paragraph after it, checked together because that one is 49 words: it opens on the honest answer (\"Whether it helps an iboga trip gone bad, I don't know\"), then the two directions iboga can take cannabinoids, and ends on what he can't tell the reader rather than on a rule",
-  "first_fix": "the one long sentence splits: the two directions iboga takes cannabinoids in one sentence, what he hasn't worked out in the next, and what it means for the reader last",
-  "diagnosis": "turn 86: the version that read right kept its sense and lost High, so this try keeps every sense fix and changes only what still reads like an explainer: the announcement openings, the definitional asides and the findings stated as findings",
-  "after_fix": "as part of the pair it read AI High (4fcfdff1); the pair lineage has spent its two tries, so this is the paragraph by itself"
+  "humanized": "written by a Fable agent under his rules (the rule tree's branches 1 and 3), the writer the repository uses for lesson tests, after the credits lane's pilot of 2026-12-02 found Fable kept all 20 of 20 human paragraphs at Human High where Codex under the same rules kept 9 and a plain AI rewrite 3 (research/pangram-data-20261202/t2-slopify/RESULTS.md). My own four tries on each of these read below High, so this is a different writer, not another try of mine: brief and paragraph jobs in fable-t88/",
+  "first_fix": "the first two sentences are the Fable wording that read High, unchanged; the failing tail is rebuilt: the standalone generalization (\"It doesn't even seem to go the same way twice\") becomes the concrete case inside the closing sentence (\"The same person can get it one way in one session and the other way the next\"), and \"more of a gamble than a stabilizer\" loses the comparison and ends on the judgement the reader needs (\"CBD is a gamble\")",
+  "diagnosis": "starting from the near miss: only the words in the failing windows changed (R-start-from-near-miss)",
+  "after_fix": "the Fable version read Human High across its first 60 words, then AI Low 21 and AI Medium 18 (fa244900): the tail failed, the opening held"
  },
  "b192-fix": {
   "lineage": "bad-trips Shungite, Holy Water: B192 with his purifier sentence after it (h91)",

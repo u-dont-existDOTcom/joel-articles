@@ -293,6 +293,8 @@ CBD isolate is the simplest thing I know for bringing a trip's intensity down, a
 
 Eating it is the one way I wouldn't bother with, since swallowed it can take hours to come on, plus absorption is pretty bad unless it's mixed into something fatty like cream.
 
+The one trip where I don't know if CBD helps is an iboga trip gone bad. Iboga does something strange with cannabinoids, CBD among them, where some of the time it seems to kick them off their receptors, and then other times it's making them act more strongly instead, and I haven't worked out what decides which. The same person can get it one way in one session and the other way the next, so deep in an iboga trip CBD is a gamble.
+
 ### Metta Sniffer: Chill Love 🫶🏿
 
 **[Tried by Me and Friends]**

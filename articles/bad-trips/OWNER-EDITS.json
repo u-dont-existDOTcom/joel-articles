@@ -2317,10 +2317,10 @@
   },
   {
    "id": "t86-cbd-iboga",
-   "status": "pending",
-   "what": "the iboga unknown in the CBD entry, his words: he doesn't know whether CBD helps an iboga trip gone bad, iboga sometimes kicks cannabinoids off their receptors and sometimes makes them act more strongly, and it isn't predictable person to person or session to session. Best try read AI High (c0ea0eec)",
+   "status": "applied",
+   "what": "the iboga unknown in the CBD entry, his words: he doesn't know whether CBD helps an iboga trip gone bad, iboga sometimes kicks cannabinoids off their receptors and sometimes makes them act more strongly, and it isn't predictable person to person or session to session. Best try read AI High (c0ea0eec). Applied 2026-12-02 (turn 88): written by a Fable agent under his rules, finished with the near-miss rule on its failing tail, Human High 87w (5560ffba)",
    "joel": "2026-12-02 00:45 UTC (humanize/h91-20261201/HIS-MESSAGE-20261202-0045.md): \"Although I do NOT know if it would help with an iboga trip gone bad, iboga is different from other psychedelics, and iboga kicks cannabinoids off receptors SOMETIMES, but sometimes makes them act more strongly also, hard to understand how it affects each person differently each time\"",
-   "applied_by": "",
+   "applied_by": "humanize/h91-20261201/apply_h91d.py",
    "must_contain_exact": [],
    "must_not_contain": []
   },
