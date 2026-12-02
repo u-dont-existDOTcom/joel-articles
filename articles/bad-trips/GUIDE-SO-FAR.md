@@ -609,7 +609,7 @@ I once found a pamphlet helpful on sorrow, although it was too "ultimate" and Ad
 
 This sounds almost embarrassingly obvious, but it took me months of daily loveyhuasca after my ex-wife Bee left to understand it.
 
-Missing someone is a contraction. There's hunger and ache in it, it keeps circling back to you, and there's the painful fantasy that loving them means needing them to come back. Sending love is different. Sending love is pleasure in itself, even when the person is gone. Love can bless without grabbing.
+Missing someone is a contraction. There's a hunger and an ache to it, it keeps circling back to you, and there's the painful fantasy that loving them means needing them to come back. Sending love is different. Sending love is pleasure in itself, even when the person is gone. Love can bless without grabbing.
 
 The difference is enormous.
 
@@ -791,7 +791,7 @@ And we could practice to see that spot on the floor without such a crude pointer
 
 ## Spiritual ≠ "Ass-Kicking"
 
-[The triage above](#§when-to-get-outside-help) is meant to make trips useful. Some people believe they deserve suffering because of karma or self-hatred. Suffering by itself fixes nobody. Suffering that yields insight requires enough clarity of mind and heart to learn from it.
+[The triage above](#§when-to-get-outside-help) is meant to make trips useful. Some people think they deserve to suffer because of karma or self-hatred. Suffering by itself fixes nobody. Suffering that yields insight requires enough clarity of mind and heart to learn from it.
 
 This is one side of the difference between [spiritual bypassing](http://goenka.u-dont-exist.com) and [spiritual practice](http://nibbana.u-dont-exist.com):
 

@@ -1765,5 +1765,71 @@
   ],
   "unchanged": "R37-CHEST-LIST exactly as the guide has it, checked by itself for the first time",
   "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b136n": {
+  "lineage": "bad-trips Act Now on SS: B136 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.8,
+  "decides": "whether B136's eight one-word windows are the list's numbers, which a reader of the post never sees as text",
+  "tells": [
+   "none in the words: every window of more than one word read Human High"
+  ],
+  "human": [
+   "his own numbered steps, read by Pangram as eight Human High windows of 91 to 264 words"
+  ],
+  "unchanged": "B136 exactly as the guide has it with only the list's numbers (\"1. \" to \"8. \") left out. On Substack the list is an <ol>, whose numbers are markers the browser draws, not text, so the Pangram extension reading the post doesn't see them; the as-is check did, and each number came back as its own one-word window (Low 1, then Medium 1 seven times) between Human High windows of 91 to 264 words (33abc7b6)",
+  "diagnosis": "a numbering artifact, not the words: checked once without the numbers to see what the post's reader gets"
+ },
+ "b333e": {
+  "lineage": "bad-trips Spiritual ≠ \"Ass-Kicking\": B333 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.75,
+  "decides": "whether the edit the search found holds on a second check before it goes in",
+  "tells": [
+   "one window below High as the guide has it"
+  ],
+  "human": [
+   "\"Some people think they deserve to suffer\" (a model writes \"Some people believe they deserve suffering\")"
+  ],
+  "humanized": "the edit search's winner (R-edit-search, round 1, B333-C2): one edit, \"Some people believe they deserve suffering\" to \"Some people think they deserve to suffer\", kept by the reader and read Human High in every window once (https://www.pangram.com/history/70815b02-27d6-40c8-9ea8-b7ea0de44d7f). Checked again here before it goes in, because two blocks read differently from one check to the next this turn (B165, B95)",
+  "diagnosis": "a near miss: Human with one window below High; one edit from the search fixed it",
+  "after_fix": "as the guide has it, Human with a window below High (the h94 as-is check)",
+  "first_fix": "the single edit the search found"
+ },
+ "b380e": {
+  "lineage": "bad-trips Dealing With Sorrow: B380 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.75,
+  "decides": "whether the edit the search found holds on a second check before it goes in",
+  "tells": [
+   "one window below High as the guide has it"
+  ],
+  "human": [
+   "\"There's a hunger and an ache to it\" (a model writes \"There's hunger and ache in it\")"
+  ],
+  "humanized": "the edit search's winner (R-edit-search, round 1, B380-C1): one edit, \"There's hunger and ache in it\" to \"There's a hunger and an ache to it\", kept by the reader and read Human High in every window once (https://www.pangram.com/history/8d4224fd-4bfb-4de1-86d3-5585cec4ecd6). Checked again here before it goes in, because two blocks read differently from one check to the next this turn (B165, B95)",
+  "diagnosis": "a near miss: Human with one window below High; one edit from the search fixed it",
+  "after_fix": "as the guide has it, Human with a window below High (the h94 as-is check)",
+  "first_fix": "the single edit the search found"
+ },
+ "b165e": {
+  "lineage": "bad-trips Nausea Smoothers: B165 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.75,
+  "decides": "whether B165 holds High with the search's plainest edit, since as it stands it read Medium 24 once and High 27 once",
+  "tells": [
+   "as the guide has it, it reads at the edge: Human Medium 24 in one check, Human High 27 in the next"
+  ],
+  "human": [
+   "\"nausea from\" (a model writes \"nausea caused by\")"
+  ],
+  "humanized": "the edit search's plainest winner (R-edit-search, round 1, B165-C7): \"nausea caused by\" to \"nausea from\", kept by the reader and read Human High 26 once (https://www.pangram.com/history/38dc8ec4-ee50-4140-a9f1-90fa78af0dae). Taken over the paragraph as it stands because that one sits on the edge between Medium and High",
+  "diagnosis": "a paragraph at the edge of High: one plainer word moves it off the edge",
+  "after_fix": "as the guide has it: Human Medium 24 (h94 as-is), then Human High 27 (the search's control)",
+  "first_fix": "the single plainer word the search found"
  }
 }

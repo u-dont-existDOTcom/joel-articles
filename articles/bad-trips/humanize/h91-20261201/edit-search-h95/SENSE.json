@@ -1,0 +1,290 @@
+{
+  "B95-C1": {
+    "verdict": "keep",
+    "why": "“Can start” keeps the same possibility and concurrent timing in plain language."
+  },
+  "B95-C2": {
+    "verdict": "doubtful",
+    "why": "“Arrangements for help are underway” keeps the timing but sounds a little administrative."
+  },
+  "B95-C3": {
+    "verdict": "reject",
+    "why": "“In the process of being arranged” bogs down the direct instruction."
+  },
+  "B95-C4": {
+    "verdict": "doubtful",
+    "why": "“Remedies … can get underway” is a less natural fit than “can begin.”"
+  },
+  "B95-C5": {
+    "verdict": "keep",
+    "why": "“As help is being arranged” still places the two actions at the same time."
+  },
+  "B95-C6": {
+    "verdict": "keep",
+    "why": "“Can be started” keeps the option to begin the same remedies while help is being arranged."
+  },
+  "B95-C7": {
+    "verdict": "doubtful",
+    "why": "“As arrangements for help are being made” keeps the timing but weighs down the sentence."
+  },
+  "B95-C8": {
+    "verdict": "doubtful",
+    "why": "“Arrangements are being made for help” keeps the timing but sounds more bureaucratic."
+  },
+  "B165-C1": {
+    "verdict": "doubtful",
+    "why": "“If” can make “I consider” sound hypothetical where “When” frames it as the writer’s usual response."
+  },
+  "B165-C2": {
+    "verdict": "doubtful",
+    "why": "“Do not help” keeps the condition but sounds slightly more formal than “don’t help.”"
+  },
+  "B165-C3": {
+    "verdict": "keep",
+    "why": "“Consider whether the nausea is from” makes the same possible cause explicit in the first person."
+  },
+  "B165-C4": {
+    "verdict": "doubtful",
+    "why": "In “dose of the psychedelic acting on,” the reader may attach “acting” directly to “the psychedelic.”"
+  },
+  "B165-C5": {
+    "verdict": "keep",
+    "why": "“The serotonin receptors in the gut” still names the same receptors and location."
+  },
+  "B165-C6": {
+    "verdict": "reject",
+    "why": "“Your gut” makes the writer’s general account of the mechanism a claim about the reader."
+  },
+  "B165-C7": {
+    "verdict": "keep",
+    "why": "“Nausea from” preserves the causal link and keeps “I consider” as the hedge."
+  },
+  "B165-C8": {
+    "verdict": "keep",
+    "why": "“That acts on serotonin receptors in the gut” keeps the same action attached to the dose."
+  },
+  "B330b-C1": {
+    "verdict": "keep",
+    "why": "“Can get flooded” preserves the possibility and fits the conversational opening."
+  },
+  "B330b-C2": {
+    "verdict": "reject",
+    "why": "“Nothing makes sense” echoes “make sense of it,” and “it that might create” leaves the feedback-loop clause dangling."
+  },
+  "B330b-C3": {
+    "verdict": "keep",
+    "why": "“Could set off” keeps both the causal link and the uncertainty in “might create.”"
+  },
+  "B330b-C4": {
+    "verdict": "keep",
+    "why": "“Shaped by things like” still introduces the same factors in the same conversational register."
+  },
+  "B330b-C5": {
+    "verdict": "keep",
+    "why": "“Whatever drug or drugs you took” preserves both the singular and plural and reads naturally aloud."
+  },
+  "B330b-C6": {
+    "verdict": "reject",
+    "why": "“It could have brought up” turns a possible contributing trigger into a consequence of an unclear “it.”"
+  },
+  "B330b-C7": {
+    "verdict": "keep",
+    "why": "“May have played a part” still makes the setting or people possible contributors."
+  },
+  "B330b-C8": {
+    "verdict": "keep",
+    "why": "“Just makes it heavier” keeps the same emphatic warning in the writer’s register."
+  },
+  "B333-C1": {
+    "verdict": "reject",
+    "why": "“Help make trips useful” weakens “make trips useful” to a contributing role."
+  },
+  "B333-C2": {
+    "verdict": "keep",
+    "why": "“Think they deserve to suffer” keeps the belief and uses the writer’s plain language."
+  },
+  "B333-C3": {
+    "verdict": "keep",
+    "why": "“Some people think” still presents the same belief as one held by only some people."
+  },
+  "B333-C4": {
+    "verdict": "keep",
+    "why": "“Suffering alone doesn’t fix anyone” preserves the blunt claim and the limit in “by itself.”"
+  },
+  "B333-C5": {
+    "verdict": "reject",
+    "why": "“Getting insight from suffering … to learn from it” restates the same act and makes the sentence sound circular."
+  },
+  "B333-C6": {
+    "verdict": "keep",
+    "why": "“Takes enough clarity” keeps the requirement and sounds natural in the surrounding prose."
+  },
+  "B333-C7": {
+    "verdict": "doubtful",
+    "why": "“Clarity in your mind and heart” keeps both kinds of clarity but shifts the general reflection into direct address."
+  },
+  "B333-C8": {
+    "verdict": "reject",
+    "why": "“From the suffering” adds a fourth “suffering” and repeats the word within the same sentence."
+  },
+  "B380-C1": {
+    "verdict": "keep",
+    "why": "“A hunger and an ache to it” retains both sensations and the conversational rhythm."
+  },
+  "B380-C2": {
+    "verdict": "keep",
+    "why": "“In it. It keeps circling” gives the first thought a clean stop while keeping the same referent."
+  },
+  "B380-C3": {
+    "verdict": "reject",
+    "why": "“Coming back around” creates a distracting echo with “come back” later in the sentence."
+  },
+  "B380-C4": {
+    "verdict": "doubtful",
+    "why": "“With it” could point to the ache, the circling, or the whole experience of missing someone."
+  },
+  "B380-C5": {
+    "verdict": "keep",
+    "why": "“You need them to come back” keeps the same need inside “the painful fantasy.”"
+  },
+  "B380-C6": {
+    "verdict": "doubtful",
+    "why": "“It’s different when you send love” could mean that sending love changes how missing someone feels."
+  },
+  "B380-C7": {
+    "verdict": "keep",
+    "why": "“Its own pleasure” still says sending love feels good in itself and keeps the reflective voice."
+  },
+  "B380-C8": {
+    "verdict": "reject",
+    "why": "“Without having to grab” removes the necessity of grabbing, where “without grabbing” describes its absence."
+  },
+  "B387-C1": {
+    "verdict": "keep",
+    "why": "“Place one hand” gives the same physical instruction in a natural register."
+  },
+  "B387-C2": {
+    "verdict": "keep",
+    "why": "“Just beneath it” keeps the same location and the proximity signaled by “just.”"
+  },
+  "B387-C3": {
+    "verdict": "reject",
+    "why": "“And send love” can read as a separate next step where “sending love” ties it to the hand placement."
+  },
+  "B387-C4": {
+    "verdict": "reject",
+    "why": "“That can shift” states a possibility, while “Sometimes that shifts” says it actually happens on some occasions."
+  },
+  "B387-C5": {
+    "verdict": "keep",
+    "why": "“Once the love reaches the inner child” keeps the same prerequisite and clearly refers to the love just sent."
+  },
+  "B387-C6": {
+    "verdict": "keep",
+    "why": "“Who are suffering now” keeps the same recipients and time limit."
+  },
+  "B387-C7": {
+    "verdict": "keep",
+    "why": "“You’re not” fits the direct address and retains the same realization."
+  },
+  "B387-C8": {
+    "verdict": "doubtful",
+    "why": "“Open up awareness” adds a slightly awkward “up” to an otherwise direct phrase."
+  },
+  "B437-C1": {
+    "verdict": "keep",
+    "why": "“If someone is” keeps the same conditional and sounds equally conversational."
+  },
+  "B437-C2": {
+    "verdict": "doubtful",
+    "why": "“Right now” stresses timing, while “actively in trouble” also suggests a situation already unfolding."
+  },
+  "B437-C3": {
+    "verdict": "keep",
+    "why": "“Turn to the triage app first” still tells the reader which resource to use first."
+  },
+  "B437-C4": {
+    "verdict": "reject",
+    "why": "“And turn to the resources below afterward” makes the follow-on resources part of the conditional command."
+  },
+  "B437-C5": {
+    "verdict": "reject",
+    "why": "“Turn to the resources” makes follow-up an instruction where “come afterward” states the order."
+  },
+  "B437-C6": {
+    "verdict": "reject",
+    "why": "“The resources that follow come afterward” repeats the same idea in adjacent phrases."
+  },
+  "B437-C7": {
+    "verdict": "keep",
+    "why": "“Come after that” points clearly to using the triage app first and preserves the order."
+  },
+  "B437-C8": {
+    "verdict": "doubtful",
+    "why": "“When somebody is actively in trouble” can make the emergency sound expected where “If” leaves it open."
+  },
+  "R31-ALONE-C1": {
+    "verdict": "keep",
+    "why": "“While you’re waiting” preserves the timing and sounds natural in direct address."
+  },
+  "R31-ALONE-C2": {
+    "verdict": "keep",
+    "why": "“Place one hand” gives the same instruction with the same calm tone."
+  },
+  "R31-ALONE-C3": {
+    "verdict": "keep",
+    "why": "“Over your heart” describes the same hand placement in ordinary speech."
+  },
+  "R31-ALONE-C4": {
+    "verdict": "keep",
+    "why": "“Your other hand” makes the second hand explicit and preserves the placement."
+  },
+  "R31-ALONE-C5": {
+    "verdict": "keep",
+    "why": "“Just below your chest” keeps the same location and the precision of “just.”"
+  },
+  "R31-ALONE-C6": {
+    "verdict": "keep",
+    "why": "The comma makes “just under your chest” a spoken aside while keeping the same location."
+  },
+  "R31-ALONE-C7": {
+    "verdict": "reject",
+    "why": "The separate “Say to yourself” sentence puts the spoken step outside the explicit scope of “While you wait.”"
+  },
+  "R31-ALONE-C8": {
+    "verdict": "reject",
+    "why": "“Then say” adds an explicit order that “and say” leaves open."
+  },
+  "R37-CHEST-LIST-C1": {
+    "verdict": "keep",
+    "why": "“Getting worse” describes the same ongoing change as “worsening.”"
+  },
+  "R37-CHEST-LIST-C2": {
+    "verdict": "doubtful",
+    "why": "“Strenuous” points specifically to exertion, while “hard movement” can also suggest forceful movement."
+  },
+  "R37-CHEST-LIST-C3": {
+    "verdict": "doubtful",
+    "why": "“Such as dancing or climbing” keeps both examples but sounds slightly more formal than the list’s “like.”"
+  },
+  "R37-CHEST-LIST-C4": {
+    "verdict": "keep",
+    "why": "“Brought on the pain” makes “it” explicit and keeps the causal warning."
+  },
+  "R37-CHEST-LIST-C5": {
+    "verdict": "keep",
+    "why": "“The pain spreads from the chest” clarifies the subject and keeps the same warning."
+  },
+  "R37-CHEST-LIST-C6": {
+    "verdict": "keep",
+    "why": "“Also shows up” keeps the additive cue and reads more naturally in this position."
+  },
+  "R37-CHEST-LIST-C7": {
+    "verdict": "keep",
+    "why": "“Such as slurred speech or a drooping face” keeps both examples and still reads naturally in the longer bullet."
+  },
+  "R37-CHEST-LIST-C8": {
+    "verdict": "keep",
+    "why": "“Feel faint or collapse” still gives the same two alternatives."
+  }
+}

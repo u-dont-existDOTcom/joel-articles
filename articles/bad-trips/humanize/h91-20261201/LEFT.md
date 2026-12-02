@@ -1,6 +1,6 @@
 # What is left (as of the ledger's last result): the guide's blocks below Human High or with no check of their words
 
-230 blocks of 8 words or more; 39 left.
+230 blocks of 8 words or more; 37 left.
 
 | Block | Section | Words | Why | Latest reading | Lineage | Keeps his words |
 |---|---|---|---|---|---|---|
@@ -32,13 +32,11 @@
 | B97 | Get Mental-Health Help If: | 32 | AI window | AI-Generated High 36 | bad-trips Get Mental-Health Help If:: B97 as the guide has i |  |
 | R27-PFA2 | The First Five Minutes | 54 | AI window | AI-Generated High 56 | bad-trips The First Five Minutes: R27-PFA2 as the guide has  | r24-his-versions, r27-his-versions |
 | R37-CHEST-2 | Chest Pain and Injury | 26 | AI window | AI-Assisted Low 26 | bad-trips Chest Pain and Injury: R37-CHEST-2 as the guide ha |  |
-| B136 | Act Now on SS | 1056 | Low window | Human Written Low 1; Human Written High 111; Human Written Medium 1; Human Writt | bad-trips Act Now on SS: B136 as the guide has it (h94) | c1-ss-call-any, r48-teach-ss, r49-asked-answers, r49-his-steps, r50-ss-steps, r51-answers, r53-answers |
 | B387 | Hand on Heart, Gratitude | 61 | Low window | Human Written High 22; Human Written Low 39 | bad-trips Hand on Heart, Gratitude: B387 as the guide has it |  |
 | R37-CHEST-LIST | Chest Pain and Injury | 57 | Low window | Human Written Low 13; Human Written Medium 11; Human Written High 27; Human Writ | bad-trips Chest Pain and Injury: R37-CHEST-LIST as the guide | r37-teach-chest |
+| B136 | Act Now on SS | 1056 | Medium window | Human Written High 203; Human Written Medium 56; Human Written High 837 | bad-trips Act Now on SS: B136 as the guide has it (h94) | c1-ss-call-any, r48-teach-ss, r49-asked-answers, r49-his-steps, r50-ss-steps, r51-answers, r53-answers |
 | B165 | Nausea Smoothers | 23 | Medium window | Human Written Medium 24 | bad-trips Nausea Smoothers: B165 as the guide has it (h94) |  |
 | B330b | (Re)defining "Bad Trip" | 106 | Medium window | Human Written High 90; Human Written Medium 18 | bad-trips (Re)defining "Bad Trip": B330b as the guide has it | r24-no-drug-assumed |
-| B333 | Spiritual ≠ "Ass-Kicking" | 40 | Medium window | Human Written High 26; Human Written Medium 15 | bad-trips Spiritual ≠ "Ass-Kicking": B333 as the guide has i |  |
-| B380 | Dealing With Sorrow | 52 | Medium window | Human Written Medium 5; Human Written High 44; Human Written Medium 5 | bad-trips Dealing With Sorrow: B380 as the guide has it (h94 | r19-sorrow-missing |
 | B395 | Demons, Jinn, and Entities | 27 | Medium window | Human Written High 25; Human Written Medium 3 | bad-trips Demons, Jinn, and Entities: B395 as the guide has  |  |
 | B437 | Appendix: More Resources | 16 | Medium window | Human Written High 11; Human Written Medium 5 | bad-trips Appendix: More Resources: B437 as the guide has it |  |
 | B95 | Call Medics For: | 10 | Medium window | Human Written Medium 10 | bad-trips Call Medics For:: B95 as the guide has it (h94) |  |
