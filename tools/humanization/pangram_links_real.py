@@ -13,7 +13,8 @@ it names.
 A link counts as real when the ledger has a result with that exact link, or a RESULTS-*.json beside it (the lanes'
 results files: {key: [headline, value, words, ..., "/<id>", ...]}) has its id, or the file itself says where it
 came from: his own checks are the links in his messages and answers (HIS-MESSAGE-*.md, JOEL-MESSAGE-*.md,
-ANSWERS-*.json) anywhere in the article's folder, and those files are not checked themselves. Prints each link that is none
+ANSWERS-*.json) anywhere in the article's folder, and those files are not checked themselves; the API's own output
+(an edit search's CHECK.log, the laptop runs' laptop-*.jsonl) counts too. Prints each link that is none
 of these, with the real link whose first 8 characters match when there is one (the usual way a link gets invented),
 and exits 1 if there are any.
 """
@@ -52,7 +53,8 @@ def main(argv):
     ids = known_ids(a.ledger, a.results or str(pathlib.Path(a.ledger).parent / '**' / 'RESULTS-*.json'))
     # his own checks: the links in his messages and answers, word for word, anywhere in the article's folder
     art = pathlib.Path(a.ledger).parent.parent
-    for pat in ('**/HIS-MESSAGE-*.md', '**/JOEL-MESSAGE-*.md', '**/ANSWERS-*.json', '**/his-*.md'):
+    # the API's own output: an edit search's CHECK.log and the laptop runs' logs hold each result's full link as it came back
+    for pat in ('**/HIS-MESSAGE-*.md', '**/JOEL-MESSAGE-*.md', '**/ANSWERS-*.json', '**/his-*.md', '**/CHECK.log', '**/laptop-*.jsonl'):
         for f in glob.glob(str(art / pat), recursive=True):
             ids.update(LINK.findall(pathlib.Path(f).read_text(encoding='utf-8', errors='ignore')))
     by8 = {}

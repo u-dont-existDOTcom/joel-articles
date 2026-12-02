@@ -1,3 +1,5 @@
+> **Not sent.** Joel, 2026-12-02 22:01 local: "is there a reason you want to send that to that lane instead of doing it here". There wasn't: the edit search is a shared tool this lane had already run on its near misses. The six are being searched here (`edit-search-h96/`), and what it finds goes to the credits lane as trial data, not as a request.
+
 # To the Pangram credits lane (the edit search): six paragraphs that read AI
 
 From the bad trips lane, turn 94, 2026-12-02. Joel asked to see this before it goes; it goes on his word.

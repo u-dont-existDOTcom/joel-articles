@@ -1,6 +1,6 @@
 # What is left (as of the ledger's last result): the guide's blocks below Human High or with no check of their words
 
-230 blocks of 8 words or more; 37 left.
+230 blocks of 8 words or more; 36 left.
 
 | Block | Section | Words | Why | Latest reading | Lineage | Keeps his words |
 |---|---|---|---|---|---|---|
@@ -13,7 +13,6 @@
 | B289 | When Talk Turns to Harm | 27 | AI window | AI-Generated High 28 | bad-trips When Talk Turns to Harm: B289 as the guide has it  |  |
 | B291 | When Talk Turns to Harm | 48 | AI window | AI-Generated Medium 10; AI-Generated High 39 | bad-trips When Talk Turns to Harm: B291 as the guide has it  |  |
 | B293 | When Talk Turns to Harm | 46 | AI window | AI-Generated High 51 | bad-trips When Talk Turns to Harm: B293 as the guide has it  |  |
-| B316 | No Rash Actions | 40 | AI window | AI-Generated High 41 | bad-trips No Rash Actions: B316 as the guide has it (h94) | h28-urgency-line |
 | B321 | No Rash Actions | 33 | AI window | AI-Generated High 35 | bad-trips No Rash Actions: B321 as the guide has it (h94) |  |
 | B324 | If the Trip Feels Amazing | 38 | AI window | AI-Generated Low 25; AI-Generated Medium 13 | bad-trips If the Trip Feels Amazing: B324 as the guide has i |  |
 | B327 | If the Trip Feels Amazing | 38 | AI window | AI-Generated Low 1; AI-Generated Medium 3; AI-Generated High 36 | bad-trips If the Trip Feels Amazing: B327 as the guide has i |  |

@@ -1831,5 +1831,39 @@
   "diagnosis": "a paragraph at the edge of High: one plainer word moves it off the edge",
   "after_fix": "as the guide has it: Human Medium 24 (h94 as-is), then Human High 27 (the search's control)",
   "first_fix": "the single plainer word the search found"
+ },
+ "b316f": {
+  "lineage": "bad-trips No Rash Actions: B316 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.7,
+  "decides": "whether the edit search's round-2 winner holds on a second check before it goes in",
+  "tells": [
+   "round 1's partial read Human Low 23 + Human Medium 20"
+  ],
+  "human": [
+   "\"It isn't safe to act on the urgency.\" (a model writes \"acting on it isn't safe\")"
+  ],
+  "humanized": "two single edits from the edit search, applied in order: round 1's \"state, and acting on it isn't safe.\" to \"state. It isn't safe to act on the urgency.\" (AI High 41 to Human Low 23 + Medium 20), then round 2's \"and it might feel like\" to \"and you might feel like\", which read Human High 43 once (https://www.pangram.com/history/9644db2f-e745-4985-a86f-0388c86cbf58)",
+  "diagnosis": "the edit search moved it off AI in two steps; a winner gets a second check before it goes in (lesson bad-trips-2026-12-02i)",
+  "after_fix": "round 1: Human Low 23 + Human Medium 20 (B316-C8); round 2: Human High 43",
+  "first_fix": "the two edits the search found, nothing else"
+ },
+ "b316g": {
+  "lineage": "bad-trips No Rash Actions: B316 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.7,
+  "decides": "whether the edit search's round-2 winner holds on a second check before it goes in",
+  "tells": [
+   "round 1's partial read Human Low 23 + Human Medium 20"
+  ],
+  "human": [
+   "\"It isn't safe to act on the urgency.\" (a model writes \"acting on it isn't safe\")"
+  ],
+  "humanized": "two single edits from the edit search, applied in order: round 1's \"state, and acting on it isn't safe.\" to \"state. It isn't safe to act on the urgency.\" (AI High 41 to Human Low 23 + Medium 20), then round 2's \"can make everything feel\" to \"can make it all feel\", which read Human High 44 once (https://www.pangram.com/history/566235de-f7e9-4432-8527-1d453e50e214)",
+  "diagnosis": "the edit search moved it off AI in two steps; a winner gets a second check before it goes in (lesson bad-trips-2026-12-02i)",
+  "after_fix": "round 1: Human Low 23 + Human Medium 20 (B316-C8); round 2: Human High 44",
+  "first_fix": "the two edits the search found, nothing else"
  }
 }

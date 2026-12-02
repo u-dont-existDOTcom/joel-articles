@@ -3729,6 +3729,54 @@
     }
    ],
    "recorded_utc": "2026-12-02T21:53Z"
+  },
+  {
+   "turn": "2026-12-02T22:01Z",
+   "lines_of_work": [
+    "bad-trips"
+   ],
+   "places": [
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "origin/main merged at the start (46de86b5): the neuro lesson of 18:50 updated, community lane PR 633; no shared tool change"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "his message of 22:01 local: is there a reason you want to send that to that lane instead of doing it here"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "two GitHub events on PR 632, both after its merge"
+    },
+    {
+     "place": "uda-lane",
+     "status": "unreachable",
+     "failed": "the suggested-fixes ledger page needs an approval that went unanswered in turn 92",
+     "retry": "next turn"
+    }
+   ],
+   "items": [
+    {
+     "item": "brief to the credits lane",
+     "outcome": "not sent: no reason to; searched here instead, results go there as trial data"
+    },
+    {
+     "item": "edit search on six AI paragraphs",
+     "outcome": "round 1: one moved (B316); round 2: B316 to Human High 43, in; B252 B272 B289 B291 B293 moved under no edit, to him"
+    },
+    {
+     "item": "pangram_links_real.py",
+     "outcome": "now counts the API output logs (CHECK.log, laptop-*.jsonl) as real"
+    },
+    {
+     "item": "LEFT.md",
+     "outcome": "36 of 230 left"
+    }
+   ],
+   "recorded_utc": "2026-12-02T22:18Z"
   }
  ]
 }
