@@ -1,5 +1,5 @@
 {
-  "about": "Posts built on other posts. When a source post changes, the posts built on it are brought in line with it: the lane that changes the source carries the change over, or puts it to Joel, in the same turn. A lane working on a built-on post first checks what changed in its sources since it was last brought in line, so the post is edited once. Each change goes through the humanization rules of the post it lands in: a changed paragraph is checked by itself and goes in only at Human High (tools/humanization/apply_gate.py); his own words go to him; the post on Substack is updated only with his yes (gate E323). A paragraph that reads Human High now and would only gain a fact may be better left with a link to the source than rewritten. docs/FIXING-AN-ARTICLE.md (section 1, item 6) gives the steps; tools/humanization/lane_push.py prints the entries for the article it pushes; ARTICLE-META-MAP.md draws them. This is the BUILT-ON list of the Substack-system lane's design (docs/proposals/2026-11-20-substack-system-HANDOFF.md): extend this file, don't start another.",
+  "about": "Posts built on other posts. When a source post changes, the posts built on it are brought in line with it: the lane that changes the source carries the change over, or puts it to Joel, in the same turn. A lane working on a built-on post first checks what changed in its sources since it was last brought in line, so the post is edited once. Each change goes through the humanization rules of the post it lands in: a changed paragraph is checked by itself and goes in only at Human High (tools/humanization/apply_gate.py); his own words go to him; the post on Substack is updated only with his yes (gate E323). A paragraph that reads Human High now and would only gain a fact may be better left with a link to the source than rewritten. docs/FIXING-AN-ARTICLE.md (section 1, item 6) gives the steps; tools/humanization/lane_push.py prints the entries for the article it pushes; ARTICLE-META-MAP.md draws them. This is the BUILT-ON list of the Substack-system lane's design (docs/proposals/2026-11-20-substack-system-HANDOFF.md): extend this file, don't start another. A source or a post built on it that isn't a registered article is named post-<Substack post id> (or a group name with its candidates) and marked source_registered or registered false.",
   "his_words": [
     {
       "when": "2026-11-20 23:40 UTC",
@@ -15,6 +15,11 @@
       "when": "2026-11-24 16:23 UTC",
       "where": "the romance lane (articles/romance/humanize/fix-20261107/r40/CARD-GAME.md)",
       "words": "i'd also like to update the romance card game, can you find that on the vps and update it based on anything it's missing from the article (esp sincei just added this part, and i had clarified some other thigns)?"
+    },
+    {
+      "when": "2026-12-02 about 15:38 UTC",
+      "where": "the Substack system lane's first questions (work/substack-system-20261202/OWNER-QUESTIONS.md), question 4",
+      "words": "[picked] Iboga Guidance 2 & 3 on part 1; Healing the Gut <-> gut posts; Haoma protocol on ZHoly3O + Loveyhuasca posts; [and wrote] inner child guide is core of hypnosis and heathwrok guides, hearthwrok is also inner child guide, somatic therapy guide is in inner child and hhypnosis and should be mentione d in hearthwork, my meditation posts are included in nibbana post, i have some from sleep post that's referenced in detox.u-dont-exist.com guide, forget what else"
     }
   ],
   "edges": [
@@ -129,6 +134,114 @@
       },
       "how_changes_carry": "it is a game, so Pangram's rules don't apply: when the article gains or changes a point, a renamed section or a cut line, the cards that draw on it are checked; new or changed card texts go to him to approve; a new version is then built by the love-honestly repository's rule (versions/<version>/) and deployed only with his OK",
       "next": "the next card version renames conflict-06's shown source (\"Should You Date at All?; The Relationship as Crucible\"); the reordered contents went live on 2026-11-29 and the shown source lines were checked again (the one renamed heading, \"Psychedelics & Other Tools\" to \"Psychedelics for Couples\", is named by no card); each romance turn that changes the article checks the cards that name the changed section, and a new card gets one-person text or a reason to be left out for one person"
+    },
+    {
+      "source": "post-170634283",
+      "source_registered": false,
+      "built_on_it": "post-172356722",
+      "registered": false,
+      "names": "Iboga Guidance part 1 (iboga.u-dont-exist.com, post 170634283) -> Iboga Guidance part 2, Safety & Effectiveness (post 172356722)",
+      "his_words": [
+        "2026-12-02 about 15:38 UTC"
+      ],
+      "last_brought_in_line": null,
+      "next": "a fresh reader pairs the sections (the Substack system lane, handoff step 5)"
+    },
+    {
+      "source": "post-170634283",
+      "source_registered": false,
+      "built_on_it": "post-172357028",
+      "registered": false,
+      "names": "Iboga Guidance part 1 (post 170634283) -> Iboga Guidance part 3, Usage, Integration, Providers, Alternatives, and Consults (post 172357028)",
+      "his_words": [
+        "2026-12-02 about 15:38 UTC"
+      ],
+      "last_brought_in_line": null,
+      "next": "a fresh reader pairs the sections (the Substack system lane, handoff step 5)"
+    },
+    {
+      "source": "post-169963829",
+      "source_registered": false,
+      "built_on_it": "post-169047070",
+      "registered": false,
+      "names": "ZHoly3O (zholy3o.u-dont-exist.com, post 169963829) -> Haoma, the Ultimate Psychedelic Protocol (soma.u-dont-exist.com, post 169047070)",
+      "his_words": [
+        "2026-12-02 about 15:38 UTC"
+      ],
+      "last_brought_in_line": null,
+      "next": "a fresh reader pairs the sections (the Substack system lane, handoff step 5)"
+    },
+    {
+      "source": "loveyhuasca-posts",
+      "source_registered": false,
+      "built_on_it": "post-169047070",
+      "registered": false,
+      "names": "his Loveyhuasca posts -> Haoma, the Ultimate Psychedelic Protocol (post 169047070)",
+      "candidates": "which Loveyhuasca posts is open; from titles and links: 203315489 (Finally Perfected Loveyhuasca), 198690194 (Coffee Cherry), 200942796 (Pine Bark), 172671406 (Chrunga), 171725573 (Precautions & Interactions), 168626693 (90 days); the pairing read says which the protocol takes from",
+      "his_words": [
+        "2026-12-02 about 15:38 UTC"
+      ],
+      "last_brought_in_line": null,
+      "next": "a fresh reader pairs the sections (the Substack system lane, handoff step 5)"
+    },
+    {
+      "source": "healing-the-gut",
+      "built_on_it": "gut-posts",
+      "registered": false,
+      "both_ways": true,
+      "names": "the gut guide (Healing the Gut Naturally, gut.u-dont-exist.com, post 176569317) <-> his smaller gut posts: SIBO Yogurt (177094735), AMD on DMSO (173025316), Constipation (171249964), Diarrhea (171247852)",
+      "note": "he picked 'Healing the Gut <-> gut posts': each way, so a change on either side is carried to the other",
+      "his_words": [
+        "2026-12-02 about 15:38 UTC"
+      ],
+      "last_brought_in_line": null,
+      "next": "a fresh reader pairs the sections (the Substack system lane, handoff step 5)"
+    },
+    {
+      "source": "somatic-therapies",
+      "built_on_it": "inner-child-therapy",
+      "names": "the somatic guide (somatic.u-dont-exist.com, post 201523223) -> the inner child guide (innerchild.u-dont-exist.com, post 189761959)",
+      "his_words": [
+        "2026-12-02 about 15:38 UTC"
+      ],
+      "last_brought_in_line": null,
+      "next": "a fresh reader pairs the sections (the Substack system lane, handoff step 5)"
+    },
+    {
+      "source": "somatic-therapies",
+      "built_on_it": "hearthwork",
+      "registered": false,
+      "names": "the somatic guide -> the Hearthwork guide (post 195715173): 'should be mentioned in hearthwork'",
+      "note": "the Hearthwork post doesn't link the somatic guide yet (its links on 2026-12-02: the community post, the inner child guide, Treasuring the Inner Child's Gift)",
+      "his_words": [
+        "2026-12-02 about 15:38 UTC"
+      ],
+      "last_brought_in_line": null,
+      "next": "a link or a short mention of the somatic guide where Hearthwork speaks of the body, put to him on a card"
+    },
+    {
+      "source": "meditation-posts",
+      "source_registered": false,
+      "built_on_it": "nibbana",
+      "names": "his meditation posts -> the Nibbana guide (What If Everything Is Already Perfect? v2.2, nibbana.u-dont-exist.com, post 209400477): 'my meditation posts are included in nibbana post'",
+      "candidates": "from titles and links: 169928087 (nibbana: a quick and effective new meditation technique), 207610141 (Emptiness/Sunyata guided meditation), 170916998 (What if everything is already perfect?, the first version), 171994047 (Lucid Dream & Astral Meditation), 171684063 (Stages of Awakening by Thusness), 170809139 (Nibbana book)",
+      "his_words": [
+        "2026-12-02 about 15:38 UTC"
+      ],
+      "last_brought_in_line": null,
+      "next": "a fresh reader pairs the sections (the Substack system lane, handoff step 5)"
+    },
+    {
+      "source": "post-170108380",
+      "source_registered": false,
+      "built_on_it": "post-172085398",
+      "registered": false,
+      "names": "the sleep guide (Best Sleep of Your Life!, sleep.u-dont-exist.com, post 170108380) -> the detox guide (detox.u-dont-exist.com, post 172085398)",
+      "his_words": [
+        "2026-12-02 about 15:38 UTC"
+      ],
+      "last_brought_in_line": null,
+      "next": "a fresh reader pairs the sections (the Substack system lane, handoff step 5)"
     }
   ]
 }
