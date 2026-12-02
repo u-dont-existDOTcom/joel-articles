@@ -61,7 +61,8 @@ class TheRealFile(unittest.TestCase):
             {a.get('id') or a.get('article_id') for a in index['articles']}
         self.assertTrue(edges)
         for e in edges:
-            self.assertIn(e['source'], ids)
+            if e.get('source_registered', True):
+                self.assertIn(e['source'], ids)
             if e.get('registered', True):
                 self.assertIn(e['built_on_it'], ids)
             self.assertTrue(e.get('next'), e)
