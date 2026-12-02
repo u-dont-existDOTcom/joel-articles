@@ -1,0 +1,25 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "read-1202r/p72-NEW.md",
+ "coverage": [
+  "7f5f4ee956da7e3b"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "7f5f4ee956da7e3b"
+   ],
+   "now": "Your energy has to come from somewhere once the carbs are gone, and for your liver to make ketones it has to be fat, so eat fat until you're full.",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "fixed",
+   "\"it\" named as \"that energy\" (P72-6, Human High e1f768e3)"
+  ]
+ }
+}

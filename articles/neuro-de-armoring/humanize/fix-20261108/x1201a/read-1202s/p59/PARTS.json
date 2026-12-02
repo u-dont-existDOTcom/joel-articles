@@ -1,0 +1,21 @@
+{
+ "rewrite": "read-1202s/p59-NEW.md",
+ "original": "read-1202s/p59-OLD.md",
+ "parts": [
+  {
+   "part": 1,
+   "rewrite_words": 154,
+   "original_words": 146,
+   "first": null,
+   "last": null,
+   "rewrite_blocks": [
+    0,
+    1
+   ],
+   "coverage": [
+    "c65b1f32d4124091",
+    "270aca72a768f177"
+   ]
+  }
+ ]
+}

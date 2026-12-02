@@ -1,0 +1,1 @@
+Either one means PS is the wrong tool for you *right now*. Don't raise the dose to push through--stop. If you want to know before you start, a 4-point salivary cortisol test tells you whether you're actually high.

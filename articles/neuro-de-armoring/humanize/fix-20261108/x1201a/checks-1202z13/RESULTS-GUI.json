@@ -1,0 +1,41 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "z13-p59s5": {
+   "uuid": "3f361d90-295e-4bc3-b31c-bf671c8e682d",
+   "at": "2026-12-02T23:11:13Z",
+   "headline": "Human Written",
+   "ai": 2.462126856561664e-12,
+   "words": 83,
+   "windows": [
+    [
+     "Human",
+     "High",
+     67,
+     "This burnout pattern comes up in the medical literature in dopamine agonist withdrawal syndrome (DAWS), which can follow tapering off dopamine agonist drugs (like pramipexole or ropinirole). People with DAWS present with anxiety, panic, dysphoria (a low, uneasy mood), depression, agitation, fatigue, autonomic symptoms, pain, and drug cravings. Scott's case looked like DAWS, with the D2/D3 dopamine receptors of his reward system turned down (downregulation)."
+    ],
+    [
+     "Human",
+     "Medium",
+     16,
+     "Frequent LSD microdosing made that worse, and so did trying to force dopamine hits with ketamine."
+    ]
+   ]
+  },
+  "z13-p59s4": {
+   "uuid": "ada5fb4b-25b6-45ee-9a84-3fdb1c4cd882",
+   "at": "2026-12-02T23:11:02Z",
+   "headline": "Human Written",
+   "ai": 9.816294212111471e-26,
+   "words": 84,
+   "windows": [
+    [
+     "Human",
+     "High",
+     84,
+     "In the medical literature, this burnout pattern is talked about with regard to dopamine agonist withdrawal syndrome (DAWS). After tapering off dopamine agonist drugs (like pramipexole or ropinirole), people with DAWS present with anxiety, panic, dysphoria (a low, uneasy mood), depression, agitation, fatigue, autonomic symptoms, pain, and drug cravings. Scott's case looked like DAWS, with the D2/D3 dopamine receptors of his reward system turned down (downregulation). Frequent LSD microdosing made that worse, and so did trying to force dopamine hits with ketamine."
+    ]
+   ]
+  }
+ }
+}

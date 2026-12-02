@@ -1,0 +1,25 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "read-1202s/p72-NEW.md",
+ "coverage": [
+  "36cd0034fb88ea02"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "36cd0034fb88ea02"
+   ],
+   "now": "A lot of people would rather fill up on lean protein like chicken breast, but don't: your body can only take so much of it, and past about a third of your calories, protein can make you sick (Bilsborough & Mann, 2006), which is why the rest has to be fat.",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "fixed",
+   "\"but you shouldn't:\" (P72-8, Human High 9f29d1fe)"
+  ]
+ }
+}

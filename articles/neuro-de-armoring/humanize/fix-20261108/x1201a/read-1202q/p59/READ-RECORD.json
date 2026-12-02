@@ -1,0 +1,40 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "read-1202q/p59-NEW.md",
+ "coverage": [
+  "3e2e6dffdd8a974f",
+  "c65b1f32d4124091"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 2,
+   "kind": "lost",
+   "block_hashes": [
+    "3e2e6dffdd8a974f"
+   ],
+   "now": "This burnout pattern has a name in the medical literature, dopamine agonist withdrawal syndrome (DAWS), from people who taper off dopamine agonist drugs (like pramipexole or ropinirole).",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.2",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "3e2e6dffdd8a974f"
+   ],
+   "now": "This burnout pattern has a name in the medical literature, dopamine agonist withdrawal syndrome (DAWS), from people who taper off dopamine agonist drugs (like pramipexole or ropinirole).",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "fixed",
+   "his DAWS sentence kept as he wrote it: the pattern is talked about with regard to DAWS (s4, Human High ada5fb4b)"
+  ],
+  "F1.2": [
+   "fixed",
+   "the same sentence: the taper now opens the next sentence (s4)"
+  ]
+ }
+}

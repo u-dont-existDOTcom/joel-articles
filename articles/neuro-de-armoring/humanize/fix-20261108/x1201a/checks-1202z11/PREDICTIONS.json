@@ -1,0 +1,46 @@
+[
+ {
+  "key": "z11-e4",
+  "name": "PS stop rule (either A + C3), its test sentence with the verb next to its object",
+  "lineage": "neuro-de-armoring/PS-EITHER-GA-E4",
+  "scope": "paragraph",
+  "words": 62,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "fdfcf9080409e67d9ee41026e6c95c87e417faac5cb64dce3a2d39c6e1fd4e28"
+ },
+ {
+  "key": "z11-e5",
+  "name": "PS stop rule (either A + C3), its test sentence with the test as the subject",
+  "lineage": "neuro-de-armoring/PS-EITHER-GA-E5",
+  "scope": "paragraph",
+  "words": 60,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "91b00a7b0d6ec13c95e3ccf033eba012a7e827bc3a7abb92e6d90ff10e40a6fd"
+ },
+ {
+  "key": "z11-p72-4",
+  "name": "Strategy B (writer B), the post's fat sentence back and 'Don't fill up ... though'",
+  "lineage": "neuro-de-armoring/P72-HB-4",
+  "scope": "paragraph",
+  "words": 123,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "aae39691d0c95592e10680e02fcfc63c13c12795fe183f89b30e376b70a66e16"
+ },
+ {
+  "key": "z11-p72-5",
+  "name": "Strategy B (writer B), the fat step tied to the liver's ketones and 'but don't:'",
+  "lineage": "neuro-de-armoring/P72-HB-5",
+  "scope": "paragraph",
+  "words": 145,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "bd34dd54f7bc5bde85128fef82a138350fd0803f62c015c3e97521cfb5404f8b"
+ }
+]

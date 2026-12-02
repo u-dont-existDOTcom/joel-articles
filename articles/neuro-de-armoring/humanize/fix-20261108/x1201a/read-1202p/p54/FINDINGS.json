@@ -1,0 +1,55 @@
+{
+ "summary": {
+  "readers_missing": [],
+  "totals": {
+   "1": {
+    "parsed": 1,
+    "total_line": 1
+   }
+  },
+  "findings": 1,
+  "by_severity": {
+   "1": 1
+  },
+  "by_kind": {
+   "unclear": 1
+  },
+  "same_as_original": [],
+  "owner_words": [],
+  "not_found": [],
+  "paragraphs": 1,
+  "paragraphs_hit": {
+   "1": 1,
+   "2": 0,
+   "3": 0
+  }
+ },
+ "findings": [
+  {
+   "id": "F1.1",
+   "part": 1,
+   "now": "You can also find out before you ever start, with a 4-point salivary cortisol test, whether your cortisol is actually high.",
+   "published": "If you want to know before you start, a 4-point salivary cortisol test tells you whether you're actually high.",
+   "kind": "unclear",
+   "severity": 1,
+   "why": "Two inserted phrases split \"find out\" from its object \"whether your cortisol is actually high\", so the reader has to hold the verb open across the sentence, where the published version reads straight through.",
+   "now_found": 1.0,
+   "now_blocks": [
+    0
+   ],
+   "where": [
+    "the opening, P1"
+   ],
+   "block_hashes": [
+    "2586d274e5c72a64"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    0
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  }
+ ]
+}

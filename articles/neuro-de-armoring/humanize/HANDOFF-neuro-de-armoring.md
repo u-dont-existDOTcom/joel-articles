@@ -18,6 +18,19 @@ From an account with Desktop Commander connected to the laptop: "Continue my neu
 
 ## START HERE
 
+- **2026-12-02, after his answers of 22:53 UTC (W-P66, W-P71 approved; `x1201a/ANSWERS-X1202C-20261202-2253.json`).**
+  Both in (`apply_answers_x1202c.py`, the Markdown from read-1202l/read-1202m pairs since the card's blocks drop
+  links). Then P55 (rule of thumb, writer-1202g's A, d0d6d75b, read-1202n) and P72 (Strategy B, writer-1202h's B with
+  five comparison-read marks fixed in turn, 53f0325c, reads read-1202o, r, s, t, u) in. **Cards W-P59 (his, message of
+  2026-11-04, split, both halves High: 72c30942, ada5fb4b), W-P61 and W-P69 (his, teaching)** out (REVIEW-X1202D).
+  `apply_x1201a.check_whose` now scans every version of his on record (card answers, `his_version` in apply records,
+  his saved messages), quotes made straight. **Still below High:** PS who/catch/tools/agm (8-9 tries; writer-1202g's
+  were AI too), the stop rule P54 (C3 read High 3b39e073 but its read marked the test sentence hard to parse; four
+  rewordings Medium/Low), the dose line (dose A "Why 400 mg?" High inside its pair, food's tuna sentence Medium in the
+  pair: b11d2a47, 4cec87ee, 3ac6f9a3), P75 (writer-1202h: second halves near, first halves AI). **Next:** P54 another
+  wording that keeps the verb by its object; P75's first half; the PS who/catch/tools/agm with the "show every failed
+  try" writer again or a teaching card once tries are spent (they're at 8-9 of ~10); then P63/P64 (his) and the sweep's
+  other paragraphs from Part 3 on.
 - **2026-12-02, after his message of 21:07 UTC ("BDNF andf GDNF do help new neurons grow ... iboga does a lot of
   pruning also ... we can leave that as it is. why did you stop").** His Unlock line stays. HUMANIZED-SO-FAR.md
   b508dd22 -> 3349ee8d: **P47 (the PS opening) and P50 (food) in at Human High** (writer-1202f's A with "deal with",

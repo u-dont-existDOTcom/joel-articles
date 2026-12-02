@@ -1,0 +1,82 @@
+{
+ "summary": {
+  "readers_missing": [],
+  "totals": {
+   "1": {
+    "parsed": 2,
+    "total_line": 2
+   }
+  },
+  "findings": 2,
+  "by_severity": {
+   "1": 2
+  },
+  "by_kind": {
+   "lost": 1,
+   "vaguer": 1
+  },
+  "same_as_original": [],
+  "owner_words": [],
+  "not_found": [],
+  "paragraphs": 1,
+  "paragraphs_hit": {
+   "1": 1,
+   "2": 0,
+   "3": 0
+  }
+ },
+ "findings": [
+  {
+   "id": "F1.1",
+   "part": 1,
+   "now": "Your energy has to come from somewhere once the carbs are gone, and it has to be fat, so eat fat until you're full.",
+   "published": "That only works if fat becomes your fuel, so eat fat until you're full.",
+   "kind": "lost",
+   "severity": 1,
+   "why": "PUBLISHED ties eating fat to the strategy itself (the liver making ketones only works if fat becomes the fuel), while NOW gives only the general reason that energy must come from somewhere and asserts \"it has to be fat\" without saying why at that point.",
+   "now_found": 1.0,
+   "now_blocks": [
+    0
+   ],
+   "where": [
+    "the opening, P1"
+   ],
+   "block_hashes": [
+    "85147831cf7c1f72"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    0
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.2",
+   "part": 1,
+   "now": "A lot of people would rather fill up on lean protein like chicken breast, but your body can only take so much of it: past about a third of your calories, protein can make you sick (Bilsborough & Mann, 2006), and that's why the rest has to be fat.",
+   "published": "Don't fill up on lean protein like chicken breast instead, since your body can only take so much protein: past about a third of your calories it can make you sick (Bilsborough & Mann, 2006), so the rest of your energy has to come from fat.",
+   "kind": "vaguer",
+   "severity": 1,
+   "why": "The direct instruction \"Don't fill up on lean protein\" becomes a remark about what a lot of people would rather do, so the reader has to infer the rule instead of being told it.",
+   "now_found": 1.0,
+   "now_blocks": [
+    0
+   ],
+   "where": [
+    "the opening, P1"
+   ],
+   "block_hashes": [
+    "85147831cf7c1f72"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    0
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  }
+ ]
+}

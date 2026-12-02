@@ -1,0 +1,1 @@
+If either of those happens to you, stop taking PS, because it's the wrong tool for you *right now*. Raising the dose to push through would only lower your cortisol further, when too little cortisol is already what's causing the problem. You can also find out before you ever start, with a 4-point salivary cortisol test, whether your cortisol is actually high.

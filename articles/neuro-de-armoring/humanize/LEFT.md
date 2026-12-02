@@ -1,8 +1,8 @@
 # Neuro de-armoring: what is left to humanize
 
-Computed by [coverage.py](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/coverage.py) from the article as it stands ([HUMANIZED-SO-FAR.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/HUMANIZED-SO-FAR.md), 3349ee8d) and every recorded Pangram check ([the ledger](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/pangram-ledger.jsonl) and his own checks).
+Computed by [coverage.py](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/coverage.py) from the article as it stands ([HUMANIZED-SO-FAR.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/HUMANIZED-SO-FAR.md), e8db36dd) and every recorded Pangram check ([the ledger](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/pangram-ledger.jsonl) and his own checks).
 
-139 paragraphs of 8 words or more. Human High by itself: 54; under 50 words and inside a text that read Human High: 12; 50 words or more and only checked inside a larger text: 0; latest check below Human High: 73; never checked as they stand: 0.
+139 paragraphs of 8 words or more. Human High by itself: 58; under 50 words and inside a text that read Human High: 12; 50 words or more and only checked inside a larger text: 0; latest check below Human High: 69; never checked as they stand: 0.
 
 A paragraph listed here has no check of its present words that read Human High in every window. Paragraph numbers count the paragraphs of 8 words or more, from the top.
 
@@ -18,7 +18,7 @@ A paragraph listed here has no check of its present words that read Human High i
 
 - P46 (88 words) "How to play: As soon as your heart rate is back down after a trigger (…": by itself: Human High, Human Low ([the check](https://www.pangram.com/history/852102b3-71c6-4eef-9c2c-5ac78d9455a3))
 
-## Part 2: Reducing Anxiety & Depression (7 left)
+## Part 2: Reducing Anxiety & Depression (6 left)
 
 - P48 (86 words) "Who it's for: People running high or reactive cortisol--the "wired and…": by itself: AI High, AI Medium, AI High, AI Low, AI High ([the check](https://www.pangram.com/history/c2a8eee0-4a3d-4c99-ae97-80d62dddc05c))
 - P49 (36 words) "Dose: about 400 mg/day, taken earlier in the day. In the stress studie…": inside a larger text: AI Medium, AI High, AI Medium, AI High ([the check](https://www.pangram.com/history/6565c76b-d049-4ab5-97f7-ae2e1aac7b62))
@@ -26,7 +26,6 @@ A paragraph listed here has no check of its present words that read Human High i
 - P52 (9 words) "Flat / numb / no drive--you've over-suppressed. Classic too-little-cor…": inside a larger text: AI Medium, AI High ([the check](https://www.pangram.com/history/57feb2d3-4d50-4da6-8c93-8bb8981c50c3))
 - P53 (40 words) "More wired, not less--racing thoughts, 3 a.m. waking, irritability, vi…": inside a larger text: AI High ([the check](https://www.pangram.com/history/9d382683-b86b-469a-9c4e-f4515c168f97))
 - P54 (38 words) "Either one means PS is the wrong tool for you right now. Don't raise t…": inside a larger text: AI High, AI Medium ([the check](https://www.pangram.com/history/c3063b96-a593-438d-a97a-44ea510eca2c))
-- P55 (42 words) "The rule of thumb if you can't test: Wired, tired, can't switch off, 3…": inside a larger text: AI High, AI Medium ([the check](https://www.pangram.com/history/c3063b96-a593-438d-a97a-44ea510eca2c))
 
 ## Agmatine vs PS vs Phosphatidylcholine (3 left)
 
@@ -41,15 +40,9 @@ A paragraph listed here has no check of its present words that read Human High i
 - P63 (77 words) "Side effects / stop signs: In practice, the most common problem is the…": inside a larger text: AI Low, AI Medium, AI High ([the check](https://www.pangram.com/feed/f481f824-5b0b-462f-96e4-237f0b2c057d))
 - P64 (38 words) "Vivid dreams and increased sensitivity to psychedelics are the hoped-f…": inside a larger text: AI Low, AI Medium, AI High ([the check](https://www.pangram.com/feed/f481f824-5b0b-462f-96e4-237f0b2c057d))
 
-## Serotonin Bottleneck Pattern: 5-HTP + Low-Dose P5P (2 left)
+## Serotonin Bottleneck Pattern: 5-HTP + Low-Dose P5P (1 left)
 
-- P66 (53 words) "Scott took 100 mg 5-HTP sublingually at night, with 10–20 mg P5P subli…": by itself: Human High, Human Medium ([the check](https://www.pangram.com/history/e26a3831-27a8-4447-9cbc-09cf5a7c58b2))
 - P69 (216 words) "Serotonin syndrome usually comes from mixing 5-HTP casually with anyth…": by itself: Human Low, Human Medium, Human High, Human Medium, Human Low, Human Medium ([the check](https://www.pangram.com/history/0a7a0a92-edd9-4a3b-b4b8-35c957f7080a))
-
-## Fixing ATP Signaling if Cortisol Isn't High (2 left)
-
-- P71 (92 words) "Your ketone strategy decides how you handle salt, since the salts brin…": by itself: AI High, Human Medium, Human High, Human Low ([the check](https://www.pangram.com/history/bb22a6d6-c95a-4ae2-ab77-129dfac94f32))
-- P72 (118 words) "For the repair weeks (Weeks 3–7 of the timeline) there's Strategy B, t…": by itself: AI High, AI Low ([the check](https://www.pangram.com/history/a40e1a23-ae74-4e31-836c-36413c7024b5))
 
 ## Part 3: THE SHIELD (Flu-Proofing & Voltage Control) (1 left)
 

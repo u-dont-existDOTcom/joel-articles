@@ -1,0 +1,35 @@
+{
+ "z10-dose-alone": {
+  "lineage": "neuro-de-armoring/PS-DOSE-ALONE",
+  "scope": "paragraph",
+  "name": "PS dose (dose A with 'Why 400 mg?') by itself, two words longer so Pangram reads it alone",
+  "text": "Dose: take about 400 mg a day, earlier in the day. Why 400 mg? Because in the stress studies, which used a PS complex, that was the amount that blunted the cortisol response. They also tried 200, 600 and 800 mg, and none of those three amounts blunted it.",
+  "chance": 0.4,
+  "tells": "dose A with food read Human High 127 / Medium 12, the Medium on the food paragraph's tuna sentence (b11d2a47), which by itself read High",
+  "diagnosis": "the dose line now reads High; what's left is the tuna sentence's window in the pair, or the dose line read by itself",
+  "humanized": "the tuna sentence said a third way, and the dose line two words longer to be read alone",
+  "trail": "checks-1202z8"
+ },
+ "z10-food-3": {
+  "lineage": "neuro-de-armoring/PS-FOOD-B3",
+  "scope": "paragraph",
+  "name": "PS food, its tuna sentence as 'since it carries mercury'",
+  "text": "Food instead of capsules: If you'd rather not take capsules, this is one of the few supplements you can get enough of from eating fish. Atlantic mackerel has the most (~480 mg/100g), then herring (~360 mg), with tuna lower (~194 mg). That means a 200g mackerel fillet has roughly 960 mg of PS in it, more than the 400 mg that worked, although it's harder to compare when the PS comes in food and isn't isolated. (Just don't make tuna your daily source, since it carries mercury.)",
+  "chance": 0.4,
+  "tells": "dose A with food read Human High 127 / Medium 12, the Medium on the food paragraph's tuna sentence (b11d2a47), which by itself read High",
+  "diagnosis": "the dose line now reads High; what's left is the tuna sentence's window in the pair, or the dose line read by itself",
+  "humanized": "the tuna sentence said a third way, and the dose line two words longer to be read alone",
+  "trail": "checks-1202z8"
+ },
+ "z10-dosefood-3": {
+  "lineage": "neuro-de-armoring/PS-DOSE-GA-D3",
+  "scope": "stretch",
+  "name": "PS dose A ('Why 400 mg?') with the food paragraph ending 'since it carries mercury'",
+  "text": "Dose: take about 400 mg a day, earlier in the day. Why 400 mg? Because in the stress studies, which used a PS complex, that was the amount that blunted the cortisol response. They also tried 200, 600 and 800 mg, and none of those blunted it.\n\nFood instead of capsules: If you'd rather not take capsules, this is one of the few supplements you can get enough of from eating fish. Atlantic mackerel has the most (~480 mg/100g), then herring (~360 mg), with tuna lower (~194 mg). That means a 200g mackerel fillet has roughly 960 mg of PS in it, more than the 400 mg that worked, although it's harder to compare when the PS comes in food and isn't isolated. (Just don't make tuna your daily source, since it carries mercury.)",
+  "chance": 0.4,
+  "tells": "dose A with food read Human High 127 / Medium 12, the Medium on the food paragraph's tuna sentence (b11d2a47), which by itself read High",
+  "diagnosis": "the dose line now reads High; what's left is the tuna sentence's window in the pair, or the dose line read by itself",
+  "humanized": "the tuna sentence said a third way, and the dose line two words longer to be read alone",
+  "trail": "checks-1202z8"
+ }
+}

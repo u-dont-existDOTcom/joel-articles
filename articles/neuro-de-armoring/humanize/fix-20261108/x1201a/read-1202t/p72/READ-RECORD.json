@@ -1,0 +1,25 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "read-1202t/p72-NEW.md",
+ "coverage": [
+  "31514e8573c7b8c8"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 1,
+   "kind": "vaguer",
+   "block_hashes": [
+    "31514e8573c7b8c8"
+   ],
+   "now": "For the repair weeks (Weeks 3–7 of the timeline) you switch to Strategy B, the \"Resilience Mode\", where your liver makes the ketones itself because you're on a keto diet with carbs under 20g/day.",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "fixed",
+   "the diet said as the step: \"the Resilience Mode: a keto diet with carbs under 20g/day, so your liver makes the ketones itself\" (P72-9, Human High 53f0325c)"
+  ]
+ }
+}

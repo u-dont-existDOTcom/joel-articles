@@ -1,0 +1,55 @@
+{
+ "summary": {
+  "readers_missing": [],
+  "totals": {
+   "1": {
+    "parsed": 1,
+    "total_line": 1
+   }
+  },
+  "findings": 1,
+  "by_severity": {
+   "1": 1
+  },
+  "by_kind": {
+   "unclear": 1
+  },
+  "same_as_original": [],
+  "owner_words": [],
+  "not_found": [],
+  "paragraphs": 1,
+  "paragraphs_hit": {
+   "1": 1,
+   "2": 0,
+   "3": 0
+  }
+ },
+ "findings": [
+  {
+   "id": "F1.1",
+   "part": 1,
+   "now": "A lot of people would rather fill up on lean protein like chicken breast, but don't: your body can only take so much of it, and past about a third of your calories, protein can make you sick (Bilsborough & Mann, 2006), which is why the rest has to be fat.",
+   "published": "Don't fill up on lean protein like chicken breast instead, since your body can only take so much protein: past about a third of your calories it can make you sick (Bilsborough & Mann, 2006), so the rest of your energy has to come from fat.",
+   "kind": "unclear",
+   "severity": 1,
+   "why": "After \"A lot of people would rather fill up on...\", the words \"but don't\" first read as \"but they don't\" before the colon shows it is an order to the reader, where the published text opened plainly with \"Don't\".",
+   "now_found": 1.0,
+   "now_blocks": [
+    0
+   ],
+   "where": [
+    "the opening, P1"
+   ],
+   "block_hashes": [
+    "36cd0034fb88ea02"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    0
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  }
+ ]
+}

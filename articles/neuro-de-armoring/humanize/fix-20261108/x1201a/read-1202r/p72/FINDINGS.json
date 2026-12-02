@@ -1,0 +1,55 @@
+{
+ "summary": {
+  "readers_missing": [],
+  "totals": {
+   "1": {
+    "parsed": 1,
+    "total_line": 1
+   }
+  },
+  "findings": 1,
+  "by_severity": {
+   "1": 1
+  },
+  "by_kind": {
+   "unclear": 1
+  },
+  "same_as_original": [],
+  "owner_words": [],
+  "not_found": [],
+  "paragraphs": 1,
+  "paragraphs_hit": {
+   "1": 1,
+   "2": 0,
+   "3": 0
+  }
+ },
+ "findings": [
+  {
+   "id": "F1.1",
+   "part": 1,
+   "now": "Your energy has to come from somewhere once the carbs are gone, and for your liver to make ketones it has to be fat, so eat fat until you're full.",
+   "published": "That only works if fat becomes your fuel, so eat fat until you're full.",
+   "kind": "unclear",
+   "severity": 1,
+   "why": "\"it has to be fat\" comes right after \"your liver\" and \"ketones\", so a reader has to look back to the first clause to see that \"it\" means \"your energy\".",
+   "now_found": 1.0,
+   "now_blocks": [
+    0
+   ],
+   "where": [
+    "the opening, P1"
+   ],
+   "block_hashes": [
+    "7f5f4ee956da7e3b"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    0
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  }
+ ]
+}

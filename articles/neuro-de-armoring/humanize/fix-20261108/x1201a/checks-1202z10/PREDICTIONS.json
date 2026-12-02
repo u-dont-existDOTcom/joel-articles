@@ -1,0 +1,24 @@
+[
+ {
+  "key": "z10-food-3",
+  "name": "PS food, its tuna sentence as 'since it carries mercury'",
+  "lineage": "neuro-de-armoring/PS-FOOD-B3",
+  "scope": "paragraph",
+  "words": 87,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "64bb9e741b4fc612966b4748ae9d675be3c7f140224af4124e463af451b9ba78"
+ },
+ {
+  "key": "z10-dosefood-3",
+  "name": "PS dose A ('Why 400 mg?') with the food paragraph ending 'since it carries mercury'",
+  "lineage": "neuro-de-armoring/PS-DOSE-GA-D3",
+  "scope": "stretch",
+  "words": 134,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "25feef06b5775110ff8cde5928a3333ba355ac7ca0591368ce6154ddde14704c"
+ }
+]

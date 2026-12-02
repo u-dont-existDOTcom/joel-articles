@@ -1,0 +1,648 @@
+You are rewriting part of one section of Joel's protocol article, "The Biological Resilience Protocol" (a long guide on his Substack about calming a nervous system stuck in trauma states with supplements, therapy and psychedelics, for readers who are not scientists). The section is the opening of Part 2, on phosphatidylserine (PS) and cortisol, with its short sub-section "Agmatine vs PS vs Phosphatidylcholine", given whole below as it stands now. Two of its paragraphs already read Human to an AI detector (Pangram): the opening ("Before ketones and before D-Serine, deal with cortisol directly ...") and "Food instead of capsules". Leave those two as they are. Every other paragraph has read AI, usually at High confidence, in six or seven rewrites each, all listed below with what Pangram said. Write so a reader who doesn't know the science follows every step and knows what to do, and so it reads like Joel wrote it.
+
+WHAT TO REWRITE: "Who it's for:", "Dose:", the catch and its two signs ("The catch, again", "Flat / numb / no drive", "More wired, not less"), "Either one means ...", "The rule of thumb if you can't test:", and the sub-section's four paragraphs ("Do not confuse these three tools:", the PS, PC and agmatine paragraphs). You may join or split paragraphs and drop a label that no longer helps; each paragraph you send will be checked by itself, or with the next one when it's under 50 words.
+
+KEEP: every fact, number, dose, unit and timing exactly (about 400 mg a day, earlier in the day; that 200, 600 and 800 mg didn't blunt it in the stress studies, which used a PS complex; the 4-point salivary cortisol test); every warning and stop sign with all its conditions (stop rather than raise the dose; what each of the two signs looks like; skip it or test first when flat); the friend Scott and what PS did for him; that slow COMT (the Val158Met variant) clears stress hormones slowly and that the slow-COMT link is Joel's mechanism and observation, not a controlled finding; that the cortisol effect is best shown in chronically stressed people; that PC is a membrane and choline nutrient and not a targeted way to lower cortisol or brake glutamate; that agmatine is optional, belongs in the Shield section, isn't a replacement for PS or PC, and can overcorrect (PS can flatten people whose cortisol isn't high; agmatine can blunt already-numb people more). Don't add facts, studies or numbers. The Shield section calls agmatine the "voltage regulator".
+
+WHAT IS DIFFERENT THIS TIME: you can see every rewrite that has already read AI (below). Don't write another of the same kind. Look at what they share and do something different in kind, not a rewording. Two things learned tonight in another of his guides, from his own fix of a list that kept reading AI: the point comes first inside each clause, not only in each paragraph ("if you want to speak on the phone with someone", not "if speaking with someone by voice is what you want to do"); one person per passage (an "I" aside in a passage addressed to "you" read AI); a connective that answers nothing ("though" with nothing before it to contrast) is cut; a word the reader has to complete is completed ("Pacific time", not "Pacific").
+
+HOW JOEL FIXES PARAGRAPHS LIKE THESE: his ways from earlier fixes are below. In short: the reader knows from the first words why they're reading; each sentence follows from the one before; each point in everyday words, at the level the reader acts on; jargon a reader wouldn't say back is said plainly or explained where it's needed; a paragraph is as short as its point allows (on a warning of mine he said "yours was way bloated", and his own was half its length).
+
+# The read against his fixes: which of my sentences still read the way he fixes?
+
+Gate bad-trips-2026-11-12g (the eleventh way, lesson bad-trips-2026-11-20c; the twelfth, lesson bad-trips-2026-11-20h; the thirteenth to seventeenth, lesson bad-trips-2026-11-21e; the eighteenth to twenty-first, from his 59 versions on the romance article's Medium page, lesson romance-2026-11-22d; the twenty-fifth and twenty-sixth, from his naloxone fix, lessons bad-trips-2026-11-23c and e; the twenty-seventh, lesson bad-trips-2026-11-23h; the twenty-eighth, from his fix of the romance article's Two Pillars section, lesson romance-2026-11-24a; the twenty-ninth, from his fix of the bad trips guide's kidney paragraph, lesson bad-trips-2026-11-25b; the thirtieth, from his fix of its beach morning glory amounts, lesson bad-trips-2026-11-27j; the thirty-first and thirty-second, from his fixes of the neuro de-armoring protocol's Psychology section, lessons neuro-2026-11-27t and u; the clause a reader has to reread in the tenth, lesson neuro-2026-11-27s; the thirty-third to thirty-fifth, and the examples
+added under the fourth and the tenth, from his fix of the bad trips guide's Shungite, Holy Water paragraphs, lessons
+bad-trips-2026-11-29a to e; the thirty-sixth, and the examples added under the first and the twelfth, from his fix of the
+neuro de-armoring protocol's Red Line paragraph, lessons neuro-2026-11-29a to c; the note under the fourth on scare quotes, from his answer on its Gibson paragraph, lesson neuro-2026-11-29d). Joel, 2026-11-12 14:45 UTC, after my carries of his fixes read AI in eight tries of eight:
+"have you systematically looked at all of the fixes i've shown you and what are the idfferences in how you write vs how
+i fix? because when i look at how you try to implement my fixes, it's laughable, like you're not really learning much.
+you still use a lot of ai patterns like "this is different. that's different, this other thing is also different" and
+"x but not y" and so forth, like you're not even trying". The eight differences below come from reading 112 of his fixes
+against the texts they replaced (`articles/bad-trips/humanize/h46-20261112/his-fixes/HOW-HE-FIXES.md`).
+
+Give this brief to a fresh reader (a new agent that has seen nothing else) with the text, one sentence a line, before the
+needed read and before any Pangram check of a text of mine. Their answer goes in the receipt's `his_fixes` field
+(`tools/humanization/sense_receipt.py`) when there is one. Their marks are leads: each is judged, and the ones that
+hold are changed before the check (rules audit 2026-11-28, card C17; rules R-read-against-his-fixes and R-flags-are-leads
+in `rules/TREE.md`); a reader is not rerun on every version, and no receipt is required.
+
+Text that already reads Human High in Pangram can still be what he fixes: his edits of such text, and what each
+version lacked, are in `docs/slop-that-passed/` (rule R-slop-that-passed). Read a passage for those faults too, whatever
+Pangram said of it.
+
+---
+
+You are reading a draft against the way one writer, Joel, fixes drafts like it. Below are ten ways his fixes differ
+from the drafts he fixed, each with a sentence he fixed and what he wrote instead (an eleventh and a twelfth, 2026-11-20, after them, five more from his fix of the serotonin steps, 2026-11-21, and four from his 59 versions on the romance article, 2026-11-22; the twenty-second to twenty-fourth from the romance article, two more from his naloxone fix and one from his round-51 marks, 2026-11-23, one from his Two Pillars fix, 2026-11-24, one from his kidney paragraph, 2026-11-25, one from his beach morning glory amounts, 2026-11-27, and two from his fixes of the neuro de-armoring protocol, 2026-11-27, and one from his Red Line paragraph, 2026-11-29). Read the draft and mark every sentence
+that still reads the first way.
+
+1. **Compressed.** A run of category words or noun phrases, or several ideas packed into one sentence, where he gives each
+   its own clause with what happens or what to do. He fixed "respiratory depression, stimulant toxicity, serotonin
+   toxicity, seizure, dangerous overheating, cardiovascular symptoms, ..." into "are they suffering from slow and shallow
+   breathing (respiratory depression, from opioids, benzos and alcohol)? Or is it rapid breathing, heart rate, and
+   agitation, signs of stimulant toxicity?" Whether a run needs unpacking depends on the audience: mark it where the
+   reader has to act on each item or may not know what an item means, not where they only need the names (Joel,
+   2026-11-28: "it depends on the audience. does the audience need to know how to act on each item? then you can't just
+   use a compressed list. do they know what the items mean?"; rules R-gauge-audience and R-unpack-lists).
+   An aside set off by dashes inside a sentence that already carries its point is this way too: taking out "--described to
+   me as essentially zero--" was the first of his four checked fixes of his second wife's paragraph (2026-11-24, lesson
+   bad-trips-2026-11-24o).
+   A sentence that runs too long to follow is this way too: my "Above the line your functional IQ drops a lot, and stress
+   chemicals called catecholamines flood the Nucleus Accumbens, a reward center deep in the brain, where they build up
+   DeltaFosB, the protein this protocol treats as the armor itself, though research hasn't settled whether it is." was
+   "a long run on sentence" (2026-11-29); he broke it once, after its first claim ("Above the line, your functional IQ
+   drops a lot."), and his next sentence still carries linked claims. His whole version, with this and two other changes
+   (ways 12 and 36), read one window, High; no change was checked alone (lesson neuro-2026-11-29b). Mark a sentence a
+   reader would lose track of, and break it where a claim ends; it is a read, not a count of words or of "and"s.
+2. **Built the same way as its neighbours.** Items or sentences that repeat one shape: the same opening, the same
+   connector, a term in brackets at the same place in each, or the same comparing word ("is a different problem from ...,
+   and both are different from ..."). He builds each one differently: "would be one full pattern", "would be counted as one
+   pattern altogether", "another pattern together", "Another is ... along with ...", "Lastly, ... as well as ...".
+   A sentence whose two halves mirror each other is this way too: "One person may mainly think of bonding while the
+   other thinks of play" (a Medium window) became "One person may mainly think of bonding while for the other, it's
+   play" (romance, 2026-11-23, lesson romance-2026-11-23i).
+3. **Correcting or contrasting.** "X does not mean Y; it means Z", "a Y rather than a Z", "not X but Y", "X but not Y",
+   "isn't X, it's Y", or a pair set against each other ("severely altered but physically stable"), where the sentence
+   could say the thing itself. He fixed "This is a recognition aid rather than a command to wait for every criterion
+   before acting." into "So if you see any of these patterns, call medics." Mark it unless the contrast answers a worry
+   the reader really has ("Just because it's unplanned doesn't mean it will be more shocking" is his).
+   A contrast word stronger than the relation it marks is this way too. He changed "even though" to "although" in "a
+   broader electrolyte emergency, although magnesium is still the first and most useful supplement to give", since "even
+   though implies a stronger contrast than a subset of a broader treatment implies" (2026-11-24, lesson bad-trips-2026-11-24o).
+4. **Vague about who, what, or what counts.** He fixed "whatever could hurt somebody" into "Anything that could let
+   someone hurt themselves", "water" into "pools of water", "adjunct" into "adjunct remedy", and spelled out that each
+   combination "would be counted as one pattern altogether".
+   A dose or amount said as the case it came from is this way too: "since at the doses used to end a trip it can cause
+   flushing and low blood pressure", in a sentence that had already said "which this guide uses for ending a trip", left
+   the reader with no amount; "at that dose" took the step's two Medium windows at once (bad trips, 2026-11-24, lesson
+   bad-trips-2026-11-24g).
+   "the first and most useful early intervention" became "the first and most useful supplement to give", and "the other
+   complications I have seen" became "the MDMA toxicity symptoms they get otherwise" (2026-11-24: "i changed intervention
+   which is vague to more clear"; lessons bad-trips-2026-11-24o and p).
+   An act left generic is this way too: "where they should get help sooner" (what help, sooner than what?) became "where
+   they should get to a hospital ASAP", then "where they should be taken to a hospital ASAP", since someone in that state
+   has to be taken (2026-11-24: "changing the generic \"get help sooner\""; lesson bad-trips-2026-11-25c).
+   A plain noun for one specific preparation is this way too: "the water", four times in a paragraph about one kind of
+   water, became "the holy water", named and defined where the reader first needs it ("the \"holy water\" (ozonated
+   charcoal water, no ozone left)"; 2026-11-29: "you kept saying the water, which is vague. any water? idk if we
+   already defined holy water before so i defined it here"; lesson bad-trips-2026-11-29e).
+   Not this way: scare quotes that mock the word in them. In "Today, our "enriched" environments offer 1 immature adult
+   to 4 children", two fresh readers marked the quotes as unexplained and my draft explained them ("for all our
+   "enriched" environments"); he said they aren't vague (2026-11-29: "the quotes are not vague, those are scare quotes,
+   mocking the word that's in them"; lesson neuro-2026-11-29d). Scare quotes mocking the word inside them are not
+   vagueness: don't explain, reword or ask about them, whatever a fresh reader marks.
+5. **Opening on a rule or an authority, with the reader outside it.** He fixed "Clinicians often use the Hunter criteria"
+   into "We can use the same Hunter criteria that clinicians use", "Get urgent help when somebody may harm themselves"
+   into "the moment you think they might hurt themselves or anybody else, get urgent help", "Dim the lights. Lower the
+   sound." into "They're feeling overwhelmed, so dim the lights".
+6. **Ending on a summing-up or a line that sounds wise.** "If all of that's true, calming and stabilizing the trip may be
+   enough."; "An emergency means act now."; "The response is care rather than blame." He ends on what to do ("call
+   medics", "reach out") or cuts the line ("you were overcompleting, repeating yourself on the last line").
+7. **True but no use to the reader**, or missing what the reader needs to act. He cut a study detail with "there's NO
+   PAYOFF" and added "Slow breathing is normal with iboga, but if cardiac irregularities come along with it, that's an
+   extra danger sign."
+8. **Joined and worded the way a model joins and words.** Two short sentences he would join with ", but" or "so"; a comma
+   pair he writes with "and" ("Slow and shallow", not "Slow, shallow"); "one" where "a" would do. A piece of advice
+   added after the line it follows from, "Of course everyone does change over time as well. If our libidos later diverge,
+   it's better to talk about what we'd do before either person is already hurt." (a Medium window), became one sentence:
+   "Of course everyone does change over time as well, so that's one more reason to think about the relationship
+   together before anyone gets their feelings hurt." "It's important to talk about X ..." became "So talk about X ...",
+   tied to the paragraph before (lesson romance-2026-11-23i).
+9. **The findings before whether they bear on the reader's case.** He says first what decides whether what follows applies
+   to the reader, and puts the limit there, never in a clause hung on a finding. My "When they gave DMSO to rats for three
+   days before a heart attack, those rats lost ... though that study didn't try giving it after the attack had started"
+   became his "So far, the heart research on DMSO has only been in animals and lab dishes, and only as a prophylactic
+   (preventative treatment)." first ("i flipped it high conf human by moving the payoff earlier about whether they are
+   about to read something relevant or not", 2026-11-19). He writes a study's finding in the simple past ("started", not
+   "had started"), and doesn't name the same thing in three sentences in a row.
+   His mark on a rave study's numbers dropped into a paragraph (2026-11-23: "sounds like an ai study finding
+   injection"): his way says the claim, then what it rests on, in plain words ("Women are most at risk of this, based on
+   results we have from one study done at raves, where ...").
+10. **Could be read two ways.** A pointer word ("it", "this", "that", "they") that could point at two things, a word that
+   could describe two things, a statement that is really an instruction, a sign with nobody's name on it. He fixed "the
+   evidence for it" (the drug, or the review just named?) into "the evidence for this med", "too weak to show that it
+   works" (a weak drug, or weak evidence?) into "insufficient to show that it works", "that's their last dose" into "that
+   should be their last dose", "If confusion or headache worsens" into "If their confusion or headache worsens", and
+   added "it means" to say what a sign means; each one, checked alone, made Pangram read more of the paragraph human
+   (2026-11-19). A stock phrase whose "it" names nothing is this way too: he fixed "Asking the question out loud is
+   usually where it starts" into "Asking that question out loud is the first step in figuring it out", "If the other
+   person won't look, you can't make it mutual" into "if the other person won't look at the truth, you can't make
+   honesty a mutual value", and "Temporary separation helped Bee and I. It also became more permanent" (the separation,
+   or honesty?) into one sentence, "although it became less temporary as time went on"; he named exactly what each one
+   stood for, and added nothing else (romance, 2026-11-23, lesson romance-2026-11-23h; that the names were words the
+   passage already had is not the method: the exact name is, lesson bad-trips-2026-11-27l). A run of "maybe ..."
+   possibilities just before "that question" is the question, with or without a question mark ("i don't think the
+   question is so hard to understand after maybe this or maybe that"); saying it again as "whether ..." says it twice,
+   which is what the blind rewrite of that passage did. A feeling the reader projects can read as a real one: "you
+   project the threat you feel onto others" leaves open whether the threat is there, and his one word, "the nonsensical
+   threat you feel", took that window from Human Medium to one window High (neuro de-armoring, 2026-11-27: "one word to
+   clarify fixes it all"; lesson neuro-2026-11-27k). A clause can leave the reader working out what a verb hangs from:
+   of "So gather a tribe of people you're close to and see most days" he said "who you're close to and see most days was
+   hard to parse", without saying why (after "you're", "and see" has no subject of its own; after the order "gather", it
+   can read as a second order), and wrote "people you're close to and who you hang with on most days", the subject said
+   again and the plain verb; the paragraph went from a Medium window over that sentence to one window, High (neuro
+   de-armoring, 2026-11-27, lesson neuro-2026-11-27s). For every such word, write what it could mean here, and mark it
+   if a quick reader could take it either way; mark a clause a reader would have to reread to see what each of its
+   verbs hangs from, and say each verb's subject, as he did.
+   A name kept far from what it stands for is this way too: "I've even watched the water calm a crying baby through touch
+   alone, with no ozone gas around, only the water" left the reader to carry which water from paragraphs back; his
+   "I have even watched the \"holy water\" (ozonated charcoal water, no ozone left) calm a crying baby instantly"
+   puts the thing and what it is together (2026-11-29: "your version was less clear in first sentence (bc referents
+   too far apart)"; lesson bad-trips-2026-11-29a).
+11. **The means before the payoff.** A sentence that opens on the tool, the source or the method, and only then says
+   what the reader gets from it. He fixed "We can use the same Hunter criteria that clinicians use to diagnose
+   serotonin syndrome." into "To diagnose serotonin syndrome, we can use the Hunter criteria, the same checklist
+   clinicians use.", and the sentence after it, "One or more of these patterns makes the diagnosis more likely:",
+   into "Using Hunter, one or more of these patterns makes the diagnosis more likely:", so it says how the first leads to
+   it; the two changes took the stretch from AI to Human High (2026-11-20: "can't believe you still don't understand
+   what i'm talking about when i say payoff first"). For each sentence, write what the reader gets from it, and mark it
+   if that comes after the means, or if nothing in it says how it follows from the sentence before.
+12. **Not connected to the sentence before.** A sentence that gives another option, the other mistake, or the next case,
+   standing on its own as if it were a new point. He fixed "Arguing can make them dig in to prove they're God, so don't
+   tell them ..." into "If instead you argue, that can make them dig in ...", and "If you nod along, they might think
+   ..." into "And the other failing alternative, just nodding along, might let them think ..." (Human Low to Human High
+   100: "fixed the connectivity issue"); and a second paragraph that opened "Stop as soon as they say stop." after a
+   paragraph about asking into "If they did permit touch, stop as soon as they say stop." (Medium to High; it "didn't
+   follow from the first section"). For each sentence, write how it follows from the one before (the next step, the
+   other way, the case where the answer was yes), and mark it if nothing in it says so.
+   A "So" has to follow: after "Their potassium could be running low or high", my "So I'd stick to food like the potato
+   broth for potassium" was "a non-sequitir" (2026-11-23): if it may be high, why give any? Say what the "So" rests on.
+   His "At the hospital, they figured out what caused that: her potassium was found to be critically low" tied a story's
+   second sentence to its first, which "flipped 2 human" (2026-11-24, lesson bad-trips-2026-11-24o); "And magnesium chloride
+   is less likely to cause diarrhea ..." after his line about his own diarrhea took the last Medium window of that
+   paragraph (lesson bad-trips-2026-11-24q).
+   A turn to a bigger worry is tied by what the two sentences share: after a sentence on magnesium and impaired kidneys,
+   "But they should be far more worried about the MDMA." stood alone through five rewordings of mine; his "But they should
+   be far more worried about taking the MDMA which depletes it" says what the MDMA has to do with the magnesium, and it
+   was the first change that moved the reading ("nothing helped pangram until i tied the 2nd sentence to the first";
+   lesson bad-trips-2026-11-25a). When the text holds nothing that joins the two, mark the turn and say what is missing.
+   A "but" answers what it turns from: after "Post-ashwa and post-lion's mane syndrome are rare", my "but it's the same
+   kind of thing SSRIs and finasteride can do" didn't say what the likeness does to the rarity; his "but we know about
+   this phenomenon already from SSRIs and finasteride users" (rare, and known to be real) took the paragraph from High
+   and Medium to one window High, with my stop sign after it unchanged (neuro de-armoring, 2026-11-27: "why would this
+   being the same kind of thing as that be realted to why its rare"; lesson neuro-2026-11-27h). The answer is new:
+   a blind rewrite that met this by saying the first sentence again ("rare, but they can last long after you stop")
+   read AI Low (lesson neuro-2026-11-27m).
+   Where one idea explains or follows from the next, say so: of my "your functional IQ drops a lot, and stress chemicals
+   ... flood the Nucleus Accumbens" he said "also need to connect the ideas as i keep saying", and his split said how
+   they relate ("That's because stress chemicals ...", 2026-11-29, lesson neuro-2026-11-29c). A plain "and" is fine
+   where two things are only parallel.
+13. **Leaves the reader wondering why they're reading it.** A sentence or step that opens on what to do, or on a fact,
+   before saying what in the situation calls for it. He opened the fluids step on why fluids come up at all, tied to the
+   step before: my "Give fluids only if they're fully alert, able to swallow and not vomiting" became his "Overstimulating
+   also dehydrates them, but we can't give fluids unless they're fully alert, able to swallow and not vomiting"
+   (2026-11-21: "my goal is to make it read well and lead on so i'm not wondering all the time why i am reading this").
+   For each sentence, write what in the reader's situation it answers, and mark it if they only find out later, or never.
+   A doubt about the whole paragraph's premise is answered in its first sentence, in the reader's own terms: my naloxone
+   paragraph said what to spray before why an opioid could be in an MDMA night; his version answers it first ("which
+   wouldn't seem to make sense if they think they took MDMA, but in fact, opioids like fentanyl have turned up in pills
+   sold as MDMA"), then gives the act with its reason (2026-11-23: "i would move the logic back so it's right up front").
+14. **A rule against what someone would naturally do, said flatly.** He says first why a person would want to, then the
+   problem: my "Pacing or exercising to "burn it off" only makes more heat" became "While it's natural for people who are
+   overstimulated to start pacing or exercising to "burn it off," the problem is that creates more body heat". Mark a
+   don't, a "won't help" or an "only makes it worse" that doesn't say why somebody would want to do it.
+15. **A don't with nothing to do instead, or advice nobody could carry out.** My "If they feel a strong urge to keep
+   moving (akathisia), I'd stay with them and talk them into keeping still anyway" (an urge nobody can be talked out of)
+   became "I'd have them do some fidgeting (especially of the calf muscle, flexing the feet), which can soothe that urge
+   without the over-activity risk." Mark each instruction the reader couldn't do, and each don't that leaves them
+   nothing to do.
+   And advice a person will actually take: "magnesium chloride tastes terrible, so maybe a lot of people would rather
+   die than eat it", "nobody wants to eat epsom salt either"; his fix put it on the skin, and chips for a broth nobody
+   has time to cook (2026-11-23).
+16. **Said twice: a lead line the rest says again, or a rule said again the other way round.** He cut my opener "Keep
+   them still in a calm room." (the sentences after it say how) and my "But if they're confused, vomiting or sleepy, I
+   wouldn't push anything into them ..." after "Give fluids only if they're fully alert, able to swallow and not
+   vomiting" (the same condition turned inside out). Cutting the opener was one of the two changes that took the steps
+   from AI to Human High ("it still was AI until i removed the redundant first sentence"). Mark a first sentence that the
+   rest repeats, and a sentence that turns a condition just given around.
+   One subject split across places is the same fault: magnesium came up in step 6, in step 8 and in his MDMA section
+   ("is that the 3rd or 4th time?", "is there no way to keep it with the previous mention?"); everything about it goes
+   with its first mention (2026-11-23).
+   A limit said, then said again as what the evidence is: "Nobody has tested this in a trial that I know of, so it's from
+   what I've seen myself" became his "I don't have studies to back this up, but everyone I know who ..." ("your versions
+   were redundant", 2026-11-24, lesson bad-trips-2026-11-24p).
+17. **Advice that isn't right here.** Advice carried over from another case, or that another part contradicts. My "not
+   even pills or charcoal" in the fluids step went: the step before it gives a pill (cyproheptadine) to anyone fully
+   alert and able to swallow, and charcoal isn't part of serotonin syndrome care (2026-11-21: "the advice i think was not
+   quite correct medically altho pangram wouldn't know that part"). Read each instruction against the rest of the text
+   and the reader's situation, and mark it if something else in the text contradicts it, it doesn't fit this case, or a
+   reader without training couldn't do it safely.
+   Guidance from another case carried over unchecked counts: my "bloated but not thirsty" came from the guidelines for
+   hikers, and "the exercise guidance doesn't fully apply to mdma because people on mdma can feel thirsty even when they
+   need salt" (2026-11-23).
+18. **A short line standing alone.** A sentence of two to six words that sums up, labels or turns, between longer ones:
+   "It's philosophical.", "That was my mistake.", "I like that idea.", "Based on what?", "That wasn't the whole story.",
+   "Everything." He joins it to the sentence it belongs to, or gives it what only this writer would say there: "It's
+   philosophical, and it bites."; "But could I explain that to an objective friend?"; "But that wasn't even really 1% of
+   the whole story." (2026-11-22: "the ai tell is the short plain statements. feels robotic"; "pangram hates those short
+   lines, they are becoming Ai territory sadly"). A line of speech, or a question in a story, isn't this way ("Then what?
+   You block her?"). (In its section that pair read Medium, 2026-11-24; whether it runs on is his call, card M-07 of the
+   romance article's seventh page.) A one-word sentence, an interjection ("Woops...") or an initial that opens a sentence
+   ("H. taught me"), is a window of its own in Pangram; inside the sentence it belongs to, it read High (lesson
+   romance-2026-11-23j). A plain line that ends a paragraph is this way too, even at nine or ten words: "It doesn't have to
+   mean the same thing every time." (a Medium window) went on, in his version, with what only he would say ("nor score
+   over 10 on a woman's magazine sex quiz consistently") and then the point the paragraph is for, which the next one
+   acts on ("But it's important for partners to be on the same page about how the sex is helping their relationship
+   overall."; lesson romance-2026-11-23i).
+
+19. **Three of a kind, or a question inside another.** A list of three items, clauses or short sentences ("We're twin
+   flames. She knows my motives. I'm Lord Krishna."), a list of category words ("share a home, raise children, support
+   each other financially, take care of each other, maybe have sex"), or a run of questions where one is part of another
+   or two overlap ("how much you say, and to whom, and how publicly"; "How dependable are we?" after questions that
+   already ask it). He keeps the items that carry the point, gives one a case from life ("why you spend hours playing
+   with your cat"), and turns a question into its real options ("Is that a pattern, or just life getting in the way
+   normally?"). His words: "too much of a listicle", "we don't need 3". A fix that keeps all three items in one sentence
+   still reads this way: the blind test of 2026-11-22 kept three items in three of four lists (lesson romance-2026-11-22f),
+   and a list of five said as three clauses built alike in one sentence ("covering the housing and the money, looking
+   after the children and handling whatever health or emotional crisis comes up") read AI there (lesson
+   romance-2026-11-23j).
+   A list of concrete things from life is not this way ("nature, music, poetry, art, flowers, food"): he kept it whole,
+   and cutting it to two read Human (Low) where keeping it read High; an item goes only where it overlaps another or is
+   part of it, and the point it carries stays ("coerced" in "abused, coerced, or seriously deceived" is a kind of harm,
+   not a repeat) (lesson romance-2026-11-23a).
+
+20. **A sentence about the text itself that isn't true where it stands.** A summing-up of what the article or the
+   section has said so far ("Everything I've been putting forward so far has leaned toward honesty, closeness, and
+   equal dignity"). Read it against what comes before it in the draft; he changed it to what is true ("Much of this
+   article so far has leaned toward ...": "it's not true ... not everything has been that at this point").
+
+21. **A label for the thing instead of the thing.** A sentence that names a concept for what happened ("'she lied' only
+   named the momentary behavior"), an abstract noun that acts ("safety gives the space for desire"; "her jealousy was not
+   simply tracking what I was doing"), a body part doing what the person does ("your armored brain projects the threat
+   it feels onto neutral faces"; he gave the act to the person, "when your brain is armored up, you project the threat
+   you feel onto others", and its window went from Human Low to Human Medium: "pangram doesn't like when things (brain)
+   are doing things that people should be doing, it sees it like our abstract concept agency rule", neuro de-armoring,
+   2026-11-27, lesson neuro-2026-11-27i; a brain that fires, releases or adapts is physiology, not this), or a question
+   about categories ("What counts as betrayal, and what's just a sign
+   we need a serious talk?"). He says the thing itself: "Non-strategic lying is literally diagnosed as 'pathological
+   lying'", "her jealousy wasn't about what I was doing then and there", "Is that, in and of itself, a betrayal, since
+   it's not under our control?" (2026-11-22: "sort of vagued and weird, didn't really understand like what was it trying
+   to actuually say"). "Announcing" is one of these words ("another ai tell"), and so is "honestly" where a specific
+   word would say how: in a blind rewrite of the paragraph he fixed, "can we sit down and honestly rethink what we agreed
+   to?" read 67% AI and the same text with his word, "compassionately", read 0% (romance, 2026-11-23, lesson
+   romance-2026-11-23e). That word fit that sentence; "honestly" is overused, not banned: where it is one too many, a
+   real synonym ("genuinely", "authentically") or the word for what the sentence means, and where it is the exact word
+   and the only one nearby, it stays (Joel, 2026-11-23: "honestly is also ok sometimes just it's overused"; lesson
+   romance-2026-11-23g). A question the reader couldn't answer as asked is this way too: mark it, and say what the real
+   question is. So is a caveat said as what a study couldn't show: "The lab also dosed everyone by their weight, though,
+   so it couldn't show how much harder the same pill hits a smaller body." ended a paragraph as its only AI window, and
+   the case itself, "at a festival a small woman takes the same pill as a big guy, so she's getting a lot more for her
+   size", read High (bad trips, 2026-11-24, lesson bad-trips-2026-11-24c).
+
+22. **A pivot that points back without naming what.** "But none of that by itself explains why two people still want to
+   tear each other's clothes off" points back at a list of values; he named it ("that liberal modern philosophy fails to
+   explain why"). In the blind test the pivot left as "none of that" read AI (High); named ("those three don't by
+   themselves explain") it read Human with the turn after it kept whole ("feeling safe doesn't spark desire, but it makes
+   space for it") (lessons romance-2026-11-23a and d).
+
+23. **A run of questions.** Three or more questions in a row, or a paragraph that is almost all questions, reads like
+   a worksheet; in the romance article's flaws section it read AI at the end of nine questions in four paragraphs, though
+   the same paragraphs read Human by themselves. He kept almost every word and changed their order and frame: the
+   example went beside the question it belongs with ("If conflict makes you shut down, does it mean you stop talking to
+   your partner for days, leaving them feeling abandoned?" next to "What did you do to the other person, and how did you
+   repair the damage afterward?"), the long-view question went last as its own paragraph, one plain statement between
+   them says why the next question matters ("Not doing can be just as bad as overdoing."), the example is asked in the
+   paragraph's own frame (the reader's own record, not "if you tell me"), and its consequence is folded into the same
+   question. Turning the questions into reported ones ("Then ask whether your judgment has gotten better ...") read AI
+   every time it was tried (lessons romance-2026-11-23b, c and d).
+
+24. **A point after the story that interrupts it.** A general point that answers a list or a question, put after a
+   personal story told in between, so it reads as if it followed from the story. He moved "If the other person won't
+   look ..." up next to the list of outcomes it answers, and the story (his separation from Bee) after it, last; the
+   readers who had found the point didn't follow found it did (romance, 2026-11-23, lesson romance-2026-11-23h). For
+   each point, write what it follows from, and mark it if a story or an aside stands between them.
+
+25. **An act that needs a state the text never said.** "call medics even if they wake up" after "Slow, shallow
+   breathing": nothing said they were out (2026-11-23: "you didn't say that they'd be asleep or unconscious"). His version
+   says the state first ("Slow, shallow breathing and losing consciousness"). The same with a wait: "while you wait" with
+   nothing named to wait for ("clarify what youu're waiting for (an ambulance)"). Mark each act whose state, or each wait
+   whose end, the text hasn't said before it (lesson bad-trips-2026-11-23c).
+
+26. **One brand for something several brands sell.** "(the Narcan nasal spray)": "remove the narcan reference since
+   there are also other brand names even in US". Name the medicine or the thing (naloxone), not one product of it
+   (lesson bad-trips-2026-11-23e).
+
+27. **What not to do before what to do.** A step that opens on the remedy to leave out, then gives the one to use:
+   "i'd give them the things TO DO first, then the things not to do after, doesn't that make more sense? so DMSO
+   before niacin" (2026-11-23). Mark a don't that comes before the do it sits beside (lesson bad-trips-2026-11-23h).
+
+28. **Points out of their natural order, and lines the section doesn't need.** When a section's Medium windows survive
+   every rewording, map its points and what each answers, then put each where it belongs, and read each sentence for
+   whether the section's argument needs it. His fix of "Two Pillars Don't Hold The Roof Up" (2026-11-24, after three
+   word-only tries read worse): the exception went up next to the claim it qualifies, with the reason it holds ("There's
+   almost always going to be some points in a relationship when understanding between partners breaks down"); an
+   announcing lead-in ("Here's how this looks for me:") went; the advice came right where the story puts us ("we each
+   run to our own friends for support. Separate/non-mutual confidants can be helpful and harmful."); a label ("the
+   conversation can turn into an echo chamber") and a rule said again ("remember they will automatically be biased toward
+   you") went, the condition joined to its reasons ("But if your confidant doesn't have a good connection with your
+   partner, they're only hearing your side ..."); the story ended on what it shows, in place of a line pointing back
+   and a list of what else falls on one partner ("So then at that point when we actually need the most help, we suddenly
+   become the most isolated."); the friend who knows both went next to the shared confidant's downside; the limit went
+   last. Blind writers given this as the order got the section from AI to Human but not to High: they kept a list and a
+   label, and couldn't add what only he could, the reason and the point from his experience (lesson romance-2026-11-24a).
+   That is no reason to ask him for his experience to get past Pangram: Pangram doesn't need it, and the tries come first
+   (lesson somatic-2026-11-27a; Joel, 2026-11-27: "there's no need for me to give you some kind of human experience,
+   that's not what pangram requires").
+
+29. **A list item away from what it belongs with.** An item at the end of a list that is really about the thing before
+   the list, or a word like "other" with nothing nearby that it is other than. His "not to mention potential muscle
+   breakdown, overheating, and other dangerous electrolyte shifts", after "the MDMA which depletes it", read as if the
+   shifts were one more thing on the list; beside the depletion, "the MDMA which depletes it (and shifts other
+   electrolytes dangerously)", it read High: "so the reader sees everything together rather than split up"
+   (2026-11-24). In a list of substances, "other MAOIs" four items after "ayahuasca and other MAOI brews", and "some
+   opioids" apart from the opioid already named, read AI Low; "(or any other MAOI)" beside the brews and "the painkiller
+   tramadol and some other opioids" took the whole paragraph to High (lesson bad-trips-2026-11-25b). For each item, write
+   what it belongs with, and mark it if something stands between them.
+30. **A vague word for what a thing does, which the reader fills in with its usual sense.** A verb that judges or says
+   only that something happens, where the reader needs to know what the thing actually does, and its everyday sense can
+   point the wrong way: of a remedy that lowers a trip's intensity without ending it, "can even improve the trip" reads
+   as "boost the trip", beside a paragraph about ending trips. He changed "improve" to "smooth" ("how can something which
+   ends a trip also 'improve' the trip? that sounds opposite perhaps. smooth the trip makes more sense, and is more
+   accurate also"). His reason is accuracy, for the reader, not reuse (2026-11-27 22:48 UTC: "it's not about using the
+   same word. it's about using a word that's accurate ... "change" doesn't mean much. "improves" is not what smoothes
+   means, it's more vague. if we are talking about something that reduces intensity, then "improves" sounds a bit
+   strange when usaully ppl would think that means boosts for the trip"; lessons bad-trips-2026-11-27j, l). Mark such a
+   word where a reader could take it the wrong way or needs to know what the thing does (words like "improve", "help",
+   "affect" and "change" are examples, not suspects: a plain "help" that is clear stays), and use the word that says
+   exactly what the thing does, whether or not the passage has it already. What it does comes from what the passage or
+   he says; when neither says it, it is a question for him or a source, never an inference (he knew the nibble lowers
+   the intensity; a reader of the paragraph can't). For Pangram: his "smooth" took the paragraph from a Medium window to
+   Human High in one window, but "soften", as accurate, read Medium 16 like "improve" (h83 replay); why is not known, so
+   accuracy is the reader's reason, not a Pangram rule. In the blind tests, one writer who found "improve" wrote
+   "change", vaguer still (h82), and two found it and asked for the author's word instead of guessing, which is right
+   (h83).
+31. **A word readers know in one sense, used for something else.** A word the reader brings a sense to (micro-dosing:
+   small doses of a substance), used here for something else (doses of a few seconds of healing work), with "what I mean
+   by X here" to claim it. He tied the new use to the one readers know: "this protocol works in doses of a few seconds,
+   which is another dimension of micro-dosing" for my "which is what I mean by micro-dosing here" ("it was unclear
+   since i'm not usually talking about time when talking about microdosing (nor are ppl usually talking about it that
+   way"), and the paragraph read one High window where my clause had sat under a Medium one (lesson
+   neuro-2026-11-27t). Three readers had marked my clause as a gloss of an obvious word; the word wasn't obvious, it was
+   used in a new sense. For each word the text defines, labels or claims for itself, write the sense a reader brings to
+   it, and mark it if the text uses it otherwise without saying how the two connect ("another kind of", "the same idea
+   applied to", what the two share).
+32. **An exact figure for a practice nobody could keep exactly.** A length of time or a number of times a day that no
+   reader could hold to exactly, said as if they would: "In practice, I'd do 30 seconds of slow breathing, 20 times a
+   day." read Medium; his "I'd do something like 30 seconds of slow breathing, 20 times a day." read one High window
+   ("nobody could actually do exactly 30 seconds 20 times, that's unreasonable"; lesson neuro-2026-11-27u). Mark a
+   figure for the reader's own practice when nobody could keep it exactly, and put a hedge such as "something like"
+   beside the figures; a figure a reader could keep isn't marked, and a hedge never stands in for a figure ("a few" for
+   "20" drops what he kept). When one hedge plainly covers the line's figures, don't hedge twice: his one "something
+   like" covers both, and a blind writer's "something like 30 seconds ..., about 20 times a day" read High as well, so
+   this is saying a thing once, not a rule of his (lesson neuro-2026-11-27x). Never mark a dose, an amount of a
+   substance, a limit, a timing that a warning rests on, or a figure from a study: those stay exact.
+
+33. **His own experience told without him in it.** What happened to him said as if it happened to no one, the experience
+   or a remedy the subject: "It made the trip more intense and mentally alarming. DMSO didn't help with that, but the aged
+   ozonated-charcoal water helped fast." became "It made the experience much more intense, and I was becoming alarmed. I
+   tried DMSO, but it didn't help. What helped immediately was the holy water." (2026-11-29: "you used passive voice too
+   much in 3rd & 4th sentences for an experience I WAS HAVING"; lesson bad-trips-2026-11-29b). Where a stretch about his
+   own experience mostly leaves him out, mark it and put him back in as the one feeling and doing; a sentence about the
+   thing itself is fine (his own fix keeps "What helped immediately was the holy water"), and "too much" was his word,
+   not "never".
+34. **An aside with nothing to show it is one.** A line that steps out of what's around it, with no mark of a side remark
+   and no tie to what comes before or after, reads as an island: "I don't recommend inhaling ozone." between the story and
+   the advice became "I don't recommend inhaling ozone, by the way!" (2026-11-29: "your aside didn't note that it was an
+   aside, so it looked like an island with no connection"; lesson bad-trips-2026-11-29c). Mark it; say it is an aside
+   ("by the way", brackets) or tie it in.
+35. **Advice that goes both ways, said one way.** Two choices that are equal, said for one direction with the other
+   tacked on: "So if DMSO doesn't help, try the water, and the other way around, since they seem to work on different
+   kinds of overload." became "So if one doesn't work, try the other, since they help different kinds of overload."
+   (2026-11-29: "your last sentence was not bidirectional"; lesson bad-trips-2026-11-29d). Where two choices are equal,
+   check that the sentence treats them equally from the start; a tag such as "and the other way around" is a lead to
+   that check, not a ban, and naming both can be right where the reader needs both names.
+36. **A caveat tacked on about unsettled research.** A model's caveat about what isn't settled, added to a claim it has
+   just made ("..., though research hasn't settled whether it is"), where he says the claim plainly at the strength it
+   holds: my "DeltaFosB, the protein this protocol treats as the armor itself, though research hasn't settled whether it
+   is" became his "DeltaFosB, the protein that is implicated in armoring" (2026-11-29: "the ai hedging is annoying, you
+   don't need to do it like that"; lesson neuro-2026-11-29a). His whole version, with this and two other changes (ways 1
+   and 12), read one window, High; no change was checked alone. Mark such a caveat and say the claim as plainly as it
+   holds, the way his "implicated in" does; judge by meaning, not by where the hedge sits, and don't put a stock "may"
+   on every claim instead.
+37. **A paragraph about why a tool helps, opened on the mechanism, with its steps untied.** My "Why would D-serine matter
+   for therapy? The NMDA receptor only opens once D-serine (or glycine) fills a spot on it (...), and the learning that
+   therapy depends on needs that receptor, so D-serine may help therapy work as well. We only have therapy trials for
+   D-cycloserine (DCS) though, which is a different drug that works on the same spot." became his "Why would D-serine
+   make therapy work better? Because the learning that therapy depends on needs the NMDA receptor open to work. And that
+   receptor only opens once D-serine (or glycine) fills a spot on it (...). We only have therapy trials for D-cycloserine
+   (DCS) though, which is a similar drug that works on the same spot." (2026-12-02: "you made the same mistakes as
+   always, not connecting ideas and bringing the payoff first, not being clear, even contradictory (different instead of
+   similar!)"; lessons neuro-2026-12-02a to c). The question is answered in the next sentence, each sentence follows from
+   the one before, each point is said in everyday words, and nothing calls the stand-in drug "different" when its
+   likeness is why it's there. By itself his version read High but for its 8-word question, which he leaves (his
+   check); beside the paragraph before it, its DCS sentence read Medium too.
+38. **A warning that says its reason twice and adds an instruction.** My "Important conflict: keep agmatine away from
+   D-serine or DCS sessions of exposure or EMDR work, and from any session where you're reopening a memory on purpose to
+   change it (the Glutamate Shield's timing rule says how far away). D-serine and DCS help the NMDA receptor do the
+   learning those sessions depend on, and agmatine partly brakes that same receptor, so it's better kept for calming
+   storms." became his "Important conflict: Serine can't help learning happen during an exposure therapy or EMDR session
+   if you are also taking agmatine, since they work in opposite ways on the NMDA receptor. For exact timing between them,
+   see the Glutamate Shield section." (2026-12-02: "youurs was way bloated"; lesson neuro-2026-12-02d). As long as the
+   reader needs to act: what can't go together, the reason at the level the reader acts on, and where the timing is.
+39. **Studies cited with nothing that says what they are evidence for.** His own earlier version, "... we use "System
+   Reformats" (Psychedelics and Iboga). Iboga raised GDNF, ... in rats (...), and one dose of psilocybin grew new
+   connections in mouse brains that lasted a month (...). Whether either loosens DeltaFosB's hold hasn't been tested
+   directly, although these have been shown to help with addictions ...", read Human with two Medium windows through
+   thirteen of my tries. His fix: "... we use "System Reformats" (Psychedelics and Iboga) which help new neurons, axons,
+   and connections grow and regenerate. ... Whether either of these psychedelics loosens DeltaFosB armoring hasn't been
+   tested directly ..." (2026-12-02: "i clarified and connected, same as always now it's all high conf"; lesson
+   neuro-2026-12-02g). The clause after the name says what the System Reformats do, so the studies that follow read as
+   evidence for it, and "either" is named ("either of these psychedelics"). When a read marks such a gap, write the tie
+   from the studies cited as your best try; put it to him only when the claim would be new or his to make.
+
+When the text is a rewrite of another, also mark every detail, reason or line it adds that the text it rewrites and its
+section don't already hold (lesson romance-2026-11-22f: a blind rewrite added "my month with a bad knee", a month he never
+gave; his rule: "don't confabulate things about my life").
+
+THE DRAFT (what it is for: [one line: what the reader is about to do with it]):
+[the text, one sentence a line, numbered S1, S2, ...]
+
+Answer in this shape:
+
+MARKED:
+- S3: 2 — [one line: what in the sentence is the first way, and what his way would do instead]
+- S5: 3 — ...
+- (or "none")
+
+Mark only what the draft shows; don't stretch a difference to fit. A sentence can have more than one number.
+
+
+WHAT HAS ALREADY BEEN TRIED, WITH WHAT PANGRAM SAID OF EACH (windows in order, with their word counts):
+
+## WHO
+
+- (AI High 61 / AI Medium 22 / AI High 42)
+Who it's for: PS is for people whose cortisol runs high or is reactive, which is the "wired and tired" type who can't downshift and wakes up at 3 a.m. Many people with slow COMT are that type, because their Val158Met variant clears stress chemicals (catecholamines) slowly, so the stress hormones linger and you stay on high alert. My friend Scott has exactly this profile, and he got more out of PS than out of anything else in this protocol. As for how strong the evidence is, the cortisol-lowering effect is best documented in chronically stressed people, while the slow-COMT link is my own reasoning from the mechanism plus what I've observed, and no controlled study has shown it.
+
+- (AI High 137)
+Who it's for: If your cortisol is high or reactive, you're the "wired and tired" type who can't downshift and keeps waking at 3 a.m., and PS is meant for you. A lot of people with slow COMT end up there too, since they carry the Val158Met variant, which is slow at clearing the stress chemicals called catecholamines, so those hormones hang around and keep you on high alert. One friend of mine, Scott, fits this profile exactly, and PS did more for him than anything else in this protocol. I should be honest about the evidence though: where the cortisol-lowering effect is best documented is in chronically stressed people, and the slow-COMT part comes from the mechanism and from what I've seen myself, without a controlled study behind it.
+
+- (AI High 108)
+Who it's for: People whose cortisol runs high or spikes easily, the "wired and tired" type who can't downshift and keeps waking at 3 a.m. That includes a lot of people with slow COMT, the Val158Met variant that breaks down adrenaline and noradrenaline slowly, so those stress hormones linger and keep you on high alert. One friend, Scott, has exactly this profile, and PS did more for him than anything else in this protocol. The cortisol-lowering effect has mostly been shown in chronically stressed people, though, and the slow-COMT part is the mechanism plus what I've seen myself, not a controlled finding.
+
+- (Human Low 33 / AI High 26 / AI Low 19 / AI High 29)
+Who it's for: Is your cortisol running high? If you're "wired and tired", can't downshift and keep waking at 3 a.m., it probably is, and PS is for you. That's common with slow COMT, a gene variant (Val158Met) that clears adrenaline and noradrenaline slowly, so they hang around and keep you on high alert. My friend Scott has exactly this profile, and nothing else in this protocol helped him as much as PS. The cortisol-lowering effect is mostly shown in chronically stressed people though, and the slow-COMT link is the mechanism plus what I've seen, not a controlled finding.
+
+- (AI High 92)
+Who it's for: The "wired and tired" people whose cortisol runs high or spikes easily, who can't downshift and wake at 3 a.m. Many people with slow COMT (the Val158Met variant, which clears adrenaline and noradrenaline slowly) are like this, and so is my friend Scott, who got more out of PS than anything else in this protocol. But PS lowering cortisol is best shown in chronically stressed people, and the slow-COMT link is my reasoning from the mechanism and what I've seen, not a controlled finding.
+
+- (AI High 55 / AI Medium 22 / AI High 33)
+Who it's for: People whose cortisol runs high or spikes easily, the "wired and tired" type who can't downshift and wakes at 3 a.m. Many people with slow COMT are like that, since the Val158Met variant clears adrenaline and noradrenaline slowly, and the stress hormones linger and keep them on high alert. Scott, a friend of mine with exactly this profile, got more out of PS than out of anything else in this protocol. The cortisol-lowering effect has been shown mostly in chronically stressed people, though, and the slow-COMT link comes from the mechanism and from what I've seen, not from a controlled study.
+
+## CATCH (the catch and its two signs)
+
+- (AI High 63 / AI Medium 8)
+⚠️ The catch, again: PS is only for cortisol that's genuinely high, and if you guessed wrong about yours, there are two ways you'll find out. PS works by blunting cortisol, so if yours isn't actually elevated, lowering it pushes you down the other side of the curve, where the symptoms look almost identical to the ones high cortisol gives you. So watch for either of these two signals:
+
+- (AI Medium 25 / AI High 48)
+⚠️ The catch, again: you should only take PS if your cortisol is genuinely high, and there are two ways to find out you guessed wrong. Since PS works by blunting cortisol, taking it when your cortisol isn't actually elevated lowers it too far and pushes you down the other side of the curve. The symptoms over there look almost identical to high cortisol, so here are the two signals to watch for:
+
+- (AI High 79)
+Flat / numb / no drive: this means you've over-suppressed your cortisol, and it's the classic picture of too little cortisol.
+More wired, not less: racing thoughts, 3 a.m. waking, irritability, and vivid or stressful dreams. That sounds backwards for something that lowers a stress hormone, but it's real, because when cortisol drops too far, the body leans on adrenaline to hold up your blood pressure and alertness, and the adrenaline makes you feel more stressed.
+
+- (AI High 82)
+Flat / numb / no drive: if you start feeling like this on PS, you've over-suppressed, since these are the classic signs of too little cortisol.
+More wired, not less: you get racing thoughts, 3 a.m. waking, irritability, or vivid or stressful dreams. It's counterintuitive but real that lowering cortisol can do this. Once cortisol drops too far, your body leans on adrenaline to keep your blood pressure and alertness up, so you end up feeling more stressed than before.
+
+- (AI Medium 19 / AI High 108)
+⚠️ The catch, again: PS only helps if your cortisol really is high, since all PS does is blunt it. If yours wasn't high to begin with, PS pushes it too low, and too little cortisol can feel almost the same as too much. So once you start, watch for two signs that you guessed wrong.
+One is going flat and numb, with no drive, which is the classic picture of too little cortisol. The other is feeling more wired, not less, with racing thoughts, 3 a.m. waking, irritability, or vivid, stressful dreams. That one sounds backwards, but when cortisol drops too far, your body leans on adrenaline to keep up your blood pressure and alertness, and the adrenaline is what makes you feel more stressed.
+
+- (Human Low 36 / AI High 72)
+⚠️ The catch, again: what if your cortisol isn't actually high? PS only blunts cortisol, so if yours wasn't high, it pushes it too low, and too little feels almost the same as too much. You'll know you guessed wrong if you go flat and numb with no drive, the classic sign of too little cortisol. Or you might feel more wired instead of less, with racing thoughts, 3 a.m. waking, irritability, or vivid, stressful dreams. That sounds backwards, but when cortisol drops too far your body props up your blood pressure and alertness with adrenaline, and that's what makes you feel more stressed.
+
+- (AI Medium 19 / AI High 80)
+⚠️ The catch, again: PS only works for cortisol that's really high, because blunting it is all PS does. If yours wasn't high, PS pushes it too low, and you'll feel that one of two ways. You might go flat and numb, with no drive, which is classic too-little cortisol. Or you might feel more wired, not less: racing thoughts, 3 a.m. waking, irritability, vivid or stressful dreams. It sounds backwards, but when cortisol drops too far, your body uses adrenaline to keep your blood pressure and alertness up, so you end up more stressed.
+
+- (AI Medium 12 / AI High 29 / AI Medium 7 / AI High 68)
+⚠️ The catch, again: PS is only for cortisol that's really high. All PS does is blunt cortisol, so if yours was normal or low, PS pushes it too low, and too little cortisol feels almost the same as too much. There are two signs you guessed wrong. One is going flat and numb, with no drive: that's classic too-little cortisol. The other is feeling more wired, not less, with racing thoughts, 3 a.m. waking, irritability, or vivid, stressful dreams. That one sounds backwards, but it's real: when cortisol drops too far, your body holds up your blood pressure and alertness with adrenaline, and the adrenaline is what makes you more stressed.
+
+## EITHER and RULE
+
+- (AI Low 12 / AI Medium 56)
+Either signal means PS is the wrong tool for you right now. It's natural to think the dose is just too low and to raise it to push through, but the problem is that your cortisol is already too low, so stop taking it. And if you'd rather know before you start, a 4-point salivary cortisol test tells you whether your cortisol is actually high.
+
+- (Human Low 19 / AI High 26 / AI Medium 22)
+If you get either one of those signals, it means PS is the wrong tool for you right now. You might be tempted to raise the dose and push through, especially when you feel more wired, but that's the wrong direction, so stop instead. If you want to know before you start whether you're actually high, you can do a 4-point salivary cortisol test.
+
+- (AI High 72)
+The rule of thumb if you can't test: go by which set of symptoms you have before you start. If you're wired, tired, can't switch off and wake at 3 a.m., your cortisol is probably high and PS is worth a trial. If you're numb, low-drive and flat, it's probably not high and PS will likely make that worse, so skip it or test first.
+
+- (AI High 60)
+The rule of thumb if you can't test: your symptoms can stand in for the test. Wired, tired, can't switch off, 3 a.m. waking → your cortisol is probably high, and PS is worth a trial. Numb, low-drive, flat → it's probably not high, and since PS will likely make that worse, skip it or test first.
+
+- (AI High 26 / AI Medium 22 / AI High 66)
+If you notice either one, PS is the wrong tool for you right now, so stop taking it rather than raising the dose to push through. To know before you start, you can do a 4-point salivary cortisol test, which tells you whether yours is actually high.
+The rule of thumb if you can't test: go by how you feel before you start. Wired and tired, can't switch off and waking at 3 a.m. means your cortisol is probably high, and PS is worth a try. Numb, flat and low on drive means it probably isn't, and PS will likely make that worse, so skip it or test first.
+
+- (AI High 105)
+Either way, stop taking it, and don't raise the dose to push through, since PS is the wrong tool for you right now. If you'd like to know before you start, a 4-point salivary cortisol test will show whether yours is actually high. If you can't test, go by this rule of thumb: wired, tired, can't switch off and up at 3 a.m. means it's probably high and PS is worth a try, while numb, flat and low on drive means it probably isn't, and PS will likely make that worse, so skip it or test first.
+
+- (AI High 97)
+Either sign means PS is the wrong tool for you right now, so stop it rather than raising the dose to push through. A 4-point salivary cortisol test tells you before you start whether yours is actually high.
+The rule of thumb if you can't test: wired, tired, can't switch off and awake at 3 a.m. means your cortisol is probably high, so PS is worth a trial. Numb, flat and low on drive means it probably isn't high, and PS will likely make that worse, so skip it or test first.
+
+## THE THREE TOOLS (confuse, PS, PC)
+
+- (AI High 103)
+Do not confuse these three tools, since PS and PC sound almost alike and agmatine can look like a substitute for either:
+Phosphatidylserine (PS) is the cortisol-floor tool from the section above, so use it only if you have the high-cortisol "wired and tired" profile.
+Phosphatidylcholine (PC) is a nutrient your cells use for their membranes and as a source of choline. It may support general cell-membrane biology and acetylcholine (a brain chemical made from choline), but it won't lower cortisol or put a brake on glutamate in any targeted way, so it can't stand in for PS.
+
+- (AI High 98)
+Do not confuse these three tools, which are easy to mix up because two of the names are nearly the same:
+Phosphatidylserine (PS) is the one that lowers the cortisol floor, and you'd use it only for the high-cortisol "wired and tired" profile.
+Phosphatidylcholine (PC) sounds like PS, but what it gives you is material for cell membranes and choline. So it may support your cell membranes and your acetylcholine (the brain chemical that's made from choline) in a general way, and it isn't a targeted tool for lowering cortisol or for braking glutamate.
+
+- (AI Medium 16 / AI High 76)
+Don't confuse these three tools, especially PS and PC, whose names are almost the same.
+Phosphatidylserine (PS) is the cortisol tool from the section above, and it's only for the high-cortisol, "wired and tired" profile.
+Phosphatidylcholine (PC) is a nutrient your cells use to build their membranes, and it supplies the choline your brain makes acetylcholine from. So it may support your membranes and acetylcholine in a general way, but it isn't a targeted way to lower cortisol, as PS is, or to brake glutamate, as agmatine is.
+
+- (AI Medium 6 / AI High 56)
+Don't confuse these three tools. Phosphatidylserine (PS) is the cortisol one above, and it's only for the high-cortisol "wired and tired" profile. Phosphatidylcholine (PC) sounds almost the same, but it's a membrane and choline nutrient: it may support your cell membranes and acetylcholine in general, but it won't lower cortisol or brake glutamate in any targeted way.
+
+- (AI High 58)
+Don't confuse these three tools:
+Phosphatidylserine (PS) is the cortisol-floor tool above, only for the high-cortisol "wired and tired" profile.
+Phosphatidylcholine (PC) feeds your cell membranes and gives your brain the choline it makes acetylcholine from. That may help both in general, but PC doesn't lower cortisol or brake glutamate in any targeted way.
+
+## AGM
+
+- (AI Low 11 / AI High 63)
+Agmatine works differently from both of those, and it's optional. It's the "voltage regulator" from the Shield section, which acts on glutamate, nitric oxide (NO) and imidazoline receptors, and it belongs there, since it doesn't replace PS or PC. What it shares with PS is that it can overcorrect: just as PS can push low-cortisol people into flatness, agmatine can push people who are already numb into more emotional blunting.
+
+- (AI Low 8 / AI High 72)
+Agmatine is different from both PS and PC. It's the optional "voltage regulator" that works on glutamate (and on nitric oxide and imidazoline receptors), so you'll find it in the Shield section, and it isn't a replacement for either of the other two. Like PS, though, agmatine can overcorrect your system. PS can push people with low cortisol into flatness, and in the same way agmatine can push people who are already numb into more emotional blunting.
+
+- (AI Low 5 / AI High 60)
+Agmatine is different from both. It's the optional "voltage regulator" that acts on glutamate, nitric oxide (NO) and imidazoline receptors, and it belongs in the Shield section, not in place of PS or PC. Like PS, though, it can overcorrect: PS can push people whose cortisol isn't high into flatness, and agmatine can push people who are already numb into more emotional blunting.
+
+- (AI High 59)
+Agmatine is different from both: it's the optional "voltage regulator" that works on glutamate, nitric oxide and imidazoline receptors, and it goes in the Shield section, not in place of PS or PC. It can overcorrect too, though. PS can flatten people whose cortisol isn't high, and agmatine can blunt people who are already numb even more.
+
+- (AI Medium 5 / AI High 54)
+Agmatine is different from both. It's an optional "voltage regulator" that acts on glutamate, nitric oxide and imidazoline receptors, and it belongs in the Shield section, not in place of PS or PC. Like PS, it can overcorrect: PS can flatten someone whose cortisol isn't high, and agmatine can blunt someone who's already numb even further.
+
+## DOSE (checked with the food paragraph after it)
+
+- (AI Low 10 / AI High 130)
+Dose: about 400 mg/day, taken earlier in the day. I say 400 mg because that's the amount that blunted the cortisol response in the stress studies, which used a PS complex, while 200 mg did nothing and neither did 600 or 800 mg, so don't go higher hoping for a stronger effect.
+Food instead of capsules: PS is one of the few supplements you can actually eat your way to. The richest fish are Atlantic mackerel (~480 mg/100g) and herring (~360 mg), and tuna has less (~194 mg). So a 200g mackerel fillet gives you about 960 mg of PS, which is above the 400 mg that worked, although when the PS isn't isolated, it's harder to compare the two amounts. (I wouldn't lean on tuna every day though, because of the mercury.)
+
+- (Human Medium 12 / Human Low 35 / Human High 26 / Human Medium 17 / AI Medium 37 / AI Low 12)
+Dose: about 400 mg/day, and take it earlier in the day. That number comes from the stress studies, which used a PS complex: the cortisol response was blunted at 400 mg, but 200 mg did nothing, and 600 and 800 mg didn't do anything either.
+Food instead of capsules: If you'd rather not take capsules, this is one of the few supplements you can get enough of from eating fish. Atlantic mackerel has the most (~480 mg/100g), then herring (~360 mg), with tuna lower (~194 mg). That means a 200g mackerel fillet has roughly 960 mg of PS in it, more than the 400 mg that worked, although it's harder to compare when the PS comes in food and isn't isolated. (And don't make tuna your daily source, since it carries mercury.)
+
+- (Human Low 11 / AI Low 33 / Human Medium 43 / AI Medium 37 / AI Low 12)
+Dose: about 400 mg a day, taken earlier in the day. That's the amount that worked in the stress studies, which used a PS complex: 400 mg blunted the cortisol response, while 200 mg did nothing, and neither did 600 or 800 mg.
+Food instead of capsules: If you'd rather not take capsules, this is one of the few supplements you can get enough of from eating fish. Atlantic mackerel has the most (~480 mg/100g), then herring (~360 mg), with tuna lower (~194 mg). That means a 200g mackerel fillet has roughly 960 mg of PS in it, more than the 400 mg that worked, although it's harder to compare when the PS comes in food and isn't isolated. (Just don't make tuna your daily source, because of the mercury.)
+
+- (Human High 69 / Human Medium 17 / AI Low 49)
+Dose: about 400 mg a day, earlier in the day. Oddly, 400 mg was the only dose that worked in the stress studies (which used a PS complex): 200 mg did nothing to the cortisol response, and neither did 600 or 800 mg.
+Food instead of capsules: If you'd rather not take capsules, this is one of the few supplements you can get enough of from eating fish. Atlantic mackerel has the most (~480 mg/100g), then herring (~360 mg), with tuna lower (~194 mg). That means a 200g mackerel fillet has roughly 960 mg of PS in it, more than the 400 mg that worked, although it's harder to compare when the PS comes in food and isn't isolated. (Just don't make tuna your daily source, because of the mercury.)
+
+- (Human High 81 / Human Medium 49)
+Dose: about 400 mg a day, taken earlier in the day. In the stress studies, which used a PS complex, 400 mg blunted the cortisol response, but 200 mg didn't, and neither did 600 or 800 mg.
+Food instead of capsules: If you'd rather not take capsules, this is one of the few supplements you can get enough of from eating fish. Atlantic mackerel has the most (~480 mg/100g), then herring (~360 mg), with tuna lower (~194 mg). That means a 200g mackerel fillet has roughly 960 mg of PS in it, more than the 400 mg that worked, although it's harder to compare when the PS comes in food and isn't isolated. (Just don't make tuna your daily source, because of the mercury.)
+
+- (Human High 81 / AI Low 49)
+Dose: about 400 mg a day, earlier in the day, since that's what blunted the cortisol response in the stress studies (which used a PS complex); 200 mg didn't, and neither did 600 or 800 mg.
+Food instead of capsules: If you'd rather not take capsules, this is one of the few supplements you can get enough of from eating fish. Atlantic mackerel has the most (~480 mg/100g), then herring (~360 mg), with tuna lower (~194 mg). That means a 200g mackerel fillet has roughly 960 mg of PS in it, more than the 400 mg that worked, although it's harder to compare when the PS comes in food and isn't isolated. (Just don't make tuna your daily source, because of the mercury.)
+
+THE SECTION AS IT STANDS NOW:
+
+## Part 2: Reducing Anxiety & Depression
+
+Lower the Cortisol Floor (Phosphatidylserine)
+
+Before ketones and before D-Serine, deal with cortisol directly, because cortisol is what sensitizes the brain to Glutamate and locks the armor in place (see the Isolation Trap above). The most useful nutrient I've found for that is Phosphatidylserine (PS), a kind of fat (a phospholipid) that blunts how much cortisol your body's stress-hormone system puts out when you're under stress.
+
+Who it's for: People running high or *reactive* cortisol--the "wired and tired," can't-downshift, waking-at-3-a.m. type. This includes many people with slow COMT (the Val158Met variant that clears catecholamines slowly, so stress hormones linger and you stay on high alert). One friend, Scott, with exactly this profile got more out of PS than anything else in this protocol. Be honest about the evidence, though: the cortisol-lowering effect is best documented in *chronically stressed* people; the slow-COMT angle is mechanism plus my own observation, not a controlled finding.
+
+Dose: about 400 mg/day, taken earlier in the day. In the stress studies, which used a PS complex, 400 mg blunted the cortisol response, while 200 mg did nothing and 600 or 800 mg didn't either.
+
+Food instead of capsules: If you'd rather not take capsules, this is one of the few supplements you can get enough of from eating fish. Atlantic mackerel has the most (~480 mg/100g), then herring (~360 mg), with tuna lower (~194 mg). That means a 200g mackerel fillet has roughly 960 mg of PS in it, more than the 400 mg that worked, although it's harder to compare when the PS comes in food and isn't isolated. (Just don't make tuna your daily source, because of the mercury.)
+
+⚠️ The catch, again: PS is only for genuinely high cortisol--and there are two ways to find out you guessed wrong. PS works by *blunting* cortisol. If yours isn't actually elevated, lowering it pushes you down the other side of the curve, where the symptoms look almost identical to high cortisol. Watch for either signal:
+
+Flat / numb / no drive--you've over-suppressed. Classic too-little-cortisol.
+
+More wired, not less--racing thoughts, 3 a.m. waking, irritability, vivid or stressful dreams. Counterintuitive but real: when cortisol drops too far, the body leans on adrenaline to hold up blood pressure and alertness, and you feel *more* stressed, not less.
+
+Either one means PS is the wrong tool for you *right now*. Don't raise the dose to push through--stop. If you want to know before you start, a 4-point salivary cortisol test tells you whether you're actually high.
+
+The rule of thumb if you can't test: Wired, tired, can't switch off, 3 a.m. waking → probably high, PS is worth a trial. Numb, low-drive, flat → probably *not* high; PS will likely make it worse. Skip it or test first.
+
+### Agmatine vs PS vs Phosphatidylcholine
+
+Do not confuse these three tools:
+
+Phosphatidylserine (PS) is the cortisol-floor tool. Use it only for the high-cortisol "wired and tired" profile.
+
+Phosphatidylcholine (PC) is a membrane/choline nutrient. It may support general cell-membrane and acetylcholine biology, but it is not a targeted cortisol-lowering or glutamate-braking intervention.
+
+Agmatine is different from both. It is an optional glutamate/NO/imidazoline "voltage governor." It belongs in the Shield section, not as a replacement for PS or PC. Like PS, it can overcorrect the system: PS can push low-cortisol people into flatness; agmatine can push already-numb people into more emotional blunting.
+
+WHAT TO SEND BACK: two versions of each paragraph you rewrite, labelled with the paragraph's label and A or B ("WHO A", "WHO B", "DOSE A", "DOSE B", "CATCH A", "CATCH B", "EITHER A", "EITHER B", "RULE A", "RULE B", "TOOLS A", "TOOLS B" (the sub-section's first three paragraphs, as one or as you like), "AGM A", "AGM B"; if you join or split, label what you send by what it covers), each label on its own line followed by the text on the next line(s). Then, under "NOTES", one line per label saying what you did differently in kind from the tries above. Nothing else. Answer briefly.

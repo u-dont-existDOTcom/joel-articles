@@ -1,0 +1,24 @@
+[
+ {
+  "key": "z16-p72-9",
+  "name": "Strategy B (P72-8) with its first sentence saying the diet as the step: p72-9",
+  "lineage": "neuro-de-armoring/P72-HB-9",
+  "scope": "paragraph",
+  "words": 144,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "8102324d45a87b0e61d9e9e074155c65d591fabe1ad008ee8f1d8e460c98eabd"
+ },
+ {
+  "key": "z16-p72-10",
+  "name": "Strategy B (P72-8) with its first sentence saying the diet as the step: p72-10",
+  "lineage": "neuro-de-armoring/P72-HB-10",
+  "scope": "paragraph",
+  "words": 147,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "605eec0f7bea36dd564d8e9228916023e049b9ef6ddedf97aa25ef826d0b86f3"
+ }
+]

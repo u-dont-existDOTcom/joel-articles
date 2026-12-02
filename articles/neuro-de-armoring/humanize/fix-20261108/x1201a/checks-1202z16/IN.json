@@ -1,0 +1,24 @@
+{
+ "z16-p72-9": {
+  "lineage": "neuro-de-armoring/P72-HB-9",
+  "scope": "paragraph",
+  "name": "Strategy B (P72-8) with its first sentence saying the diet as the step: p72-9",
+  "text": "For the repair weeks (Weeks 3–7 of the timeline) you switch to Strategy B, the \"Resilience Mode\": a keto diet with carbs under 20g/day, so your liver makes the ketones itself. Your energy has to come from somewhere once the carbs are gone, and for your liver to make ketones, that energy has to be fat, so eat fat until you're full. A lot of people would rather fill up on lean protein like chicken breast, but you shouldn't: your body can only take so much of it, and past about a third of your calories, protein can make you sick (Bilsborough & Mann, 2006), which is why the rest has to be fat. The switch often brings on the keto flu, so to avoid it, refer to my Keto Adaptation Guide. After the repair weeks (Week 8+), it's low carb, with keto seasons.",
+  "chance": 0.5,
+  "tells": "P72-8 read Human High in one window (9f29d1fe); its comparison read (read-1202t/p72) marked the diet tucked into a 'because you're on' clause as if the reader were already on it",
+  "diagnosis": "the step said as background",
+  "humanized": "a fresh writer's version B (writer-1202h), then four comparison-read marks fixed one by one; now the keto diet said as what Strategy B asks you to do",
+  "trail": "checks-1202z7, z11, z14, z15"
+ },
+ "z16-p72-10": {
+  "lineage": "neuro-de-armoring/P72-HB-10",
+  "scope": "paragraph",
+  "name": "Strategy B (P72-8) with its first sentence saying the diet as the step: p72-10",
+  "text": "For the repair weeks (Weeks 3–7 of the timeline) you switch to Strategy B, the \"Resilience Mode\", and go on a keto diet with carbs under 20g/day so your liver makes the ketones itself. Your energy has to come from somewhere once the carbs are gone, and for your liver to make ketones, that energy has to be fat, so eat fat until you're full. A lot of people would rather fill up on lean protein like chicken breast, but you shouldn't: your body can only take so much of it, and past about a third of your calories, protein can make you sick (Bilsborough & Mann, 2006), which is why the rest has to be fat. The switch often brings on the keto flu, so to avoid it, refer to my Keto Adaptation Guide. After the repair weeks (Week 8+), it's low carb, with keto seasons.",
+  "chance": 0.5,
+  "tells": "P72-8 read Human High in one window (9f29d1fe); its comparison read (read-1202t/p72) marked the diet tucked into a 'because you're on' clause as if the reader were already on it",
+  "diagnosis": "the step said as background",
+  "humanized": "a fresh writer's version B (writer-1202h), then four comparison-read marks fixed one by one; now the keto diet said as what Strategy B asks you to do",
+  "trail": "checks-1202z7, z11, z14, z15"
+ }
+}

@@ -155,6 +155,34 @@
    ],
    "before_sha256": "714704d46f9a371f7a05aa22bf206f8c1480e5339bc9f3b832a82a91959c3e5d",
    "after_sha256": "3349ee8d05e2e7c968969487da9d4c739d8b9fafee5298de33ae73c7843e4a55"
+  },
+  {
+   "applied": [
+    {
+     "key": "p55",
+     "whose": "model text (the post), mine to fix",
+     "why": "the rule of thumb read AI with the section in seven tries; the writer, shown every one with its windows, led with \"go by how you already feel\" and built the two cases differently, and that read Human High in one window (d0d6d75b)",
+     "fates": "the comparison read is read-1202n/p55",
+     "old": "The rule of thumb if you can't test: Wired, tired, can't switch off, 3 a.m. waking → probably high, PS is worth a trial. Numb, low-drive, flat → probably *not* high; PS will likely make it worse. Skip it or test first.",
+     "new": "The rule of thumb if you can't test: go by how you already feel. If you're wired and tired, can't switch off and wake at 3 a.m., then your cortisol is probably high and PS is worth a trial. It's the other way round if you already feel numb, flat and low on drive: your cortisol probably *isn't* high and PS will likely make you feel worse, so skip it, or test first."
+    }
+   ],
+   "before_sha256": "b92089074a17f2961c5526852e5e2c025701e2608e9efb8f17019c3f26782665",
+   "after_sha256": "16e9f4778c671fc4ac3938830798aecf84fa8c6861d9d6952cb493d77e0b28b9"
+  },
+  {
+   "applied": [
+    {
+     "key": "p72",
+     "whose": "model text (the post), mine to fix",
+     "why": "Strategy B read AI High and Low; the writer's version B (writer-1202h) opens on the repair weeks as the next stage after Strategy A and read Human High (1b50cce4); its comparison reads marked the fat step's tie lost, the protein line made a remark, an \"it\" to look back for, a \"but don't\" that reads as \"they don't\" and the diet said as background, each fixed and checked again: Human High in one window (53f0325c)",
+     "fates": "the comparison reads are read-1202o, read-1202r, read-1202s, read-1202t and read-1202u (the version that goes in), each mark fixed",
+     "old": "For the repair weeks (Weeks 3–7 of [the timeline](https://ibogaqueen.substack.com/i/181671197/part-5-the-timeline-the-8-week-path)) there's Strategy B, the \"Resilience Mode\", a keto diet with carbs under 20g/day so your liver makes the ketones itself. That only works if fat becomes your fuel, so eat fat until you're full. Don't fill up on lean protein like chicken breast instead, since your body can only take so much protein: past about a third of your calories it can make you sick ([Bilsborough & Mann, 2006](https://pubmed.ncbi.nlm.nih.gov/16779921/)), so the rest of your energy has to come from fat. Switching over often brings on the keto flu, and to avoid it, refer to my [Keto Adaptation Guide](http://ketoflu.u-dont-exist.com/). Low carb, with keto seasons, is for after them (Week 8+).",
+     "new": "For the repair weeks (Weeks 3–7 of [the timeline](https://ibogaqueen.substack.com/i/181671197/part-5-the-timeline-the-8-week-path)) you switch to Strategy B, the \"Resilience Mode\": a keto diet with carbs under 20g/day, so your liver makes the ketones itself. Your energy has to come from somewhere once the carbs are gone, and for your liver to make ketones, that energy has to be fat, so eat fat until you're full. A lot of people would rather fill up on lean protein like chicken breast, but you shouldn't: your body can only take so much of it, and past about a third of your calories, protein can make you sick ([Bilsborough & Mann, 2006](https://pubmed.ncbi.nlm.nih.gov/16779921/)), which is why the rest has to be fat. The switch often brings on the keto flu, so to avoid it, refer to my [Keto Adaptation Guide](http://ketoflu.u-dont-exist.com/). After the repair weeks (Week 8+), it's low carb, with keto seasons."
+    }
+   ],
+   "before_sha256": "16e9f4778c671fc4ac3938830798aecf84fa8c6861d9d6952cb493d77e0b28b9",
+   "after_sha256": "e8db36dd001e52effc8f0b0288b773abb4b28d08b83cc208fc9e5a69bcf76f81"
   }
  ]
 }
