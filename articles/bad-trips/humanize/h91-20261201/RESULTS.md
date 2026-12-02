@@ -58,3 +58,29 @@ Professional credits lapse around 2026-12-05.
 - Berberine and the CYP enzymes: https://link.springer.com/doi/10.1007/s00228-011-1108-2
 - Grapefruit, how long it lasts: https://pubmed.ncbi.nlm.nih.gov/12891222/
 - CYP2D6 and ibogaine (about twice the active moiety with paroxetine): https://doi.org/10.1002/jcph.471
+
+## Turn 88 (2026-12-02 15:19 UTC): the iboga paragraph is in, and a different writer only half worked
+
+His "a." chose the router; his "i will say wait a few days after berberine" took that line off me for good.
+
+Then, since my own four tries on each of the remaining paragraphs had failed, I gave two of them to a **Fable agent
+writing under your rules**, the writer this repository uses for lesson tests. The credits lane had just found Fable kept
+all 20 of 20 human paragraphs at Human High under the same rules, where Codex kept 9 and a plain AI rewrite 3.
+
+| | Fable's draft | after one targeted fix |
+|---|---|---|
+| **Iboga** | [Human High 60w, then AI Low 21, AI Medium 18](https://www.pangram.com/history/fa244900-fd29-4a35-81a2-912214cb9c37) | [**Human High 87w, now in the guide**](https://www.pangram.com/history/5560ffba-cb25-4114-93af-04581f0e2995) |
+| **Where to buy it** | [AI High 98w](https://www.pangram.com/history/16f7aab4-29f7-4366-8704-da151631d1bf) | not attempted; five tries spent on this one |
+
+What that says, and it is now a lesson ([2026-12-02-1545-bad-trips](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/docs/lessons/2026-12-02-1545-bad-trips.md)):
+the pilot's 20 were rewrites of human paragraphs, with human writing underneath to keep (Fable kept 0.69 of the words).
+These are new paragraphs built from facts, with nothing human underneath, and that is the case a different writer does
+not rescue on its own. What finished the iboga one was Fable's opening, which read High where none of mine did, plus the
+near-miss rule on the tail alone: its standalone generalization became the concrete case inside the closing sentence, and
+"more of a gamble than a stabilizer" lost the comparison.
+
+**The CBD entry now reads:** what it does and how you take it, then not eating it, then iboga. The two that belong
+between them, the liver enzymes and where to buy it, are still below Human High. Every version of the paragraphs that
+exist to carry a study's figures has read AI, mine and Fable's alike, which is why those are the ones to teach me from.
+
+**The router** is built both ways in [TRIAGE-ROUTER.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/TRIAGE-ROUTER.md).

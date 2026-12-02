@@ -1,0 +1,35 @@
+{
+ "p39o": {
+  "lineage": "neuro-de-armoring/B050-o",
+  "scope": "paragraph",
+  "name": "P39 version o",
+  "text": "The Fix (The Unlock): DeltaFosB does fade on its own, but slowly, and the same fears keep making more, so along with therapy and the de-armoring supplements, we use \"System Reformats\" (Psychedelics and Iboga). Iboga raised GDNF, a growth factor that protects dopamine neurons, in rats (He, et al, 2005), and one dose of psilocybin grew new connections in mouse brains that lasted a month (Shao, et al, 2021). These have been shown to help with addictions, which DeltaFosB plays a role in, but whether either one loosens DeltaFosB's hold hasn't been tested directly.",
+  "chance": 0.5,
+  "tells": "the last sentence read Low in p39m (and Medium in his version); reworded, the joined first sentence kept",
+  "diagnosis": "p39m (checks-1202h) joined his first two sentences and its first window went from Medium to High; the middle read Medium and his last sentence Low",
+  "humanized": "p39m as it stands with only the last sentence changed (R-start-from-near-miss)",
+  "trail": "p39m moved the first window from Medium to High"
+ },
+ "p39p": {
+  "lineage": "neuro-de-armoring/B050-p",
+  "scope": "paragraph",
+  "name": "P39 version p",
+  "text": "The Fix (The Unlock): DeltaFosB does fade on its own, but slowly, and the same fears keep making more, so along with therapy and the de-armoring supplements, we use \"System Reformats\" (Psychedelics and Iboga). Iboga raised GDNF, a growth factor that protects dopamine neurons, in rats (He, et al, 2005), and one dose of psilocybin grew new connections in mouse brains that lasted a month (Shao, et al, 2021). Whether either loosens DeltaFosB's hold hasn't been tested directly, although iboga and psilocybin have both been shown to help with addictions, which DeltaFosB plays a role in.",
+  "chance": 0.5,
+  "tells": "the last sentence read Low in p39m (and Medium in his version); reworded, the joined first sentence kept",
+  "diagnosis": "p39m (checks-1202h) joined his first two sentences and its first window went from Medium to High; the middle read Medium and his last sentence Low",
+  "humanized": "p39m as it stands with only the last sentence changed (R-start-from-near-miss)",
+  "trail": "p39m moved the first window from Medium to High"
+ },
+ "p39r": {
+  "lineage": "neuro-de-armoring/B050-r",
+  "scope": "paragraph",
+  "name": "P39 version r",
+  "text": "The Fix (The Unlock): DeltaFosB does fade on its own, but slowly, and the same fears keep making more, so along with therapy and the de-armoring supplements, we use \"System Reformats\" (Psychedelics and Iboga). Iboga raised GDNF, a growth factor that protects dopamine neurons, in rats (He, et al, 2005), and one dose of psilocybin grew new connections in mouse brains that lasted a month (Shao, et al, 2021). Whether either loosens DeltaFosB's hold hasn't been tested directly. But they've been shown to help with addictions, which DeltaFosB plays a role in.",
+  "chance": 0.5,
+  "tells": "the last sentence read Low in p39m (and Medium in his version); reworded, the joined first sentence kept",
+  "diagnosis": "p39m (checks-1202h) joined his first two sentences and its first window went from Medium to High; the middle read Medium and his last sentence Low",
+  "humanized": "p39m as it stands with only the last sentence changed (R-start-from-near-miss)",
+  "trail": "p39m moved the first window from Medium to High"
+ }
+}

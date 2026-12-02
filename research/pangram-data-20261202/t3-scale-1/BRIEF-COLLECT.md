@@ -1,0 +1,9 @@
+# Collect 200 paragraphs of pre-2021 human writing from Stack Exchange (data collection only)
+
+Work in this folder only; write outputs under `out/`. Don't call Pangram or any paid API. Python 3 standard library plus `curl`.
+
+From these ten sites, 20 paragraphs each: `buddhism`, `parenting`, `medicalsciences`, `psychology`, `interpersonal`, `philosophy`, `cooking`, `workplace`, `outdoors`, `pets`. Use the public API (`https://api.stackexchange.com/2.3/answers?site=SITE&sort=votes&order=desc&todate=1609459200&filter=withbody&pagesize=100&page=N`; no key is needed at this volume; obey `backoff` when a response has it, and wait 1 second between requests). Take answers created before 2021-01-01 with a score of 5 or more, one paragraph per answer, 20 different answers per site, by as many different authors as you can (at least 15 per site), and none of the answer ids in `EXCLUDE-ANSWER-IDS.json`.
+
+A paragraph is one `<p>` of 60 to 200 words of the answerer's own prose: skip quotes (`<blockquote>`), code, lists, paragraphs that are mostly links, paragraphs that quote the question, and paragraphs that only make sense with the one before them (no opening "This", "That", "It", "So", "Also", "But" pointing back). Plain text: tags removed, entities decoded, whitespace collapsed, words and punctuation exactly as the source has them.
+
+Write `out/se-paragraphs.json`: a list of `{"id": "S021"..."S220", "text": ..., "words": n, "site": ..., "answer_id": ..., "link": "https://SITE.stackexchange.com/a/ANSWER_ID", "author": display name, "created": ISO date, "score": n, "license": "CC BY-SA 4.0" (answers from 2018-05-02 on) or "CC BY-SA 3.0" (earlier)}`, ids numbered from S021 in site order. Write `out/REPORT.md` with counts per site, authors per site, total words, anything you couldn't get and why, and the file's SHA-256. Reply with one line of counts.

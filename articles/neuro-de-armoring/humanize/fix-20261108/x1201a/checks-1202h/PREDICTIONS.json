@@ -1,0 +1,57 @@
+[
+ {
+  "key": "p41d-pair",
+  "name": "P41 version d with P42 after it",
+  "lineage": "neuro-de-armoring/PAIR-41-42-d",
+  "scope": "pair",
+  "words": 189,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "see the ledger record",
+  "sha256": "6c0541d0e26164ffb126a3a51ca219defeebe31c486db357cb693bade971ba25"
+ },
+ {
+  "key": "p41e-pair",
+  "name": "P41 version e with P42 after it",
+  "lineage": "neuro-de-armoring/PAIR-41-42-e",
+  "scope": "pair",
+  "words": 190,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "see the ledger record",
+  "sha256": "a9bcfa1482a67a91ffb8824386a24d10e6c2e7509389cc335c6e475711e20fa1"
+ },
+ {
+  "key": "p41f-pair",
+  "name": "P41 version f with P42 after it",
+  "lineage": "neuro-de-armoring/PAIR-41-42-f",
+  "scope": "pair",
+  "words": 189,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "see the ledger record",
+  "sha256": "3a7ed32dbf72567a9c5a077084ca2fa08a97b736e56bf18e335a10fc8e823993"
+ },
+ {
+  "key": "p39m",
+  "name": "P39 version m",
+  "lineage": "neuro-de-armoring/B050-m",
+  "scope": "paragraph",
+  "words": 93,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "see the ledger record",
+  "sha256": "6ab4f7e521945e997d1e293d76db09fb086279a93ee0db2199bbd7ac6730b896"
+ },
+ {
+  "key": "p39n",
+  "name": "P39 version n",
+  "lineage": "neuro-de-armoring/B050-n",
+  "scope": "paragraph",
+  "words": 94,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "see the ledger record",
+  "sha256": "8bb8ea3cd51b1d4b08a60c8ce901b1f90029db2e7f9869fbdba381b37fa7d002"
+ }
+]

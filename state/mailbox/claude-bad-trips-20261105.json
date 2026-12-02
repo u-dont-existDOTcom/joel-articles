@@ -3368,6 +3368,76 @@
     }
    ],
    "recorded_utc": "2026-12-02T14:43Z"
+  },
+  {
+   "turn": "2026-12-02T15:09Z",
+   "lines_of_work": [
+    "bad-trips"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "suggested-fixes/joel-articles/ at 5b76e88: the same 6 items, all in the ledger; nothing new"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "main at 1bd84491 (PR 606 merged itself, plus the community lane's 607), merged into this branch before the work"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "the laptop note is as turn 86 wrote it; his questions page as turn 86 left it"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "his message of 2026-12-02 15:09 UTC is the turn's input; no queued messages, nothing open on PR 606"
+    }
+   ],
+   "items": [
+    {
+     "item": "his message of 2026-12-02 15:09 UTC",
+     "outcome": "his smelling answer applied; Datawrapper agreed and the table's columns put to him; the two timing paragraphs stopped, with why, on his page and in the handoff"
+    }
+   ],
+   "recorded_utc": "2026-12-02T15:14Z"
+  },
+  {
+   "turn": "2026-12-02T15:19Z",
+   "lines_of_work": [
+    "bad-trips"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "suggested-fixes/joel-articles/ at 5b76e88: nothing new since the first check this turn"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "main at 85c6cbdc (the credits lane's 609) merged before the work; PR 610 merged itself at 15:27 UTC"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "the laptop note is as turn 87 wrote it; being updated at the end of this turn"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "the Fable writer's hand-back is this half-turn's input; no queued messages"
+    }
+   ],
+   "items": [
+    {
+     "item": "the credits lane's Fable finding on main",
+     "outcome": "tried on two of my stuck paragraphs: the iboga one is in, where-to-buy-it still AI; written up as lesson 2026-12-02-1545-bad-trips"
+    }
+   ],
+   "recorded_utc": "2026-12-02T15:33Z"
   }
  ]
 }

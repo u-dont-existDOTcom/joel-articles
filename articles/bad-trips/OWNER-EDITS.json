@@ -2317,10 +2317,10 @@
   },
   {
    "id": "t86-cbd-iboga",
-   "status": "pending",
-   "what": "the iboga unknown in the CBD entry, his words: he doesn't know whether CBD helps an iboga trip gone bad, iboga sometimes kicks cannabinoids off their receptors and sometimes makes them act more strongly, and it isn't predictable person to person or session to session. Best try read AI High (c0ea0eec)",
+   "status": "applied",
+   "what": "the iboga unknown in the CBD entry, his words: he doesn't know whether CBD helps an iboga trip gone bad, iboga sometimes kicks cannabinoids off their receptors and sometimes makes them act more strongly, and it isn't predictable person to person or session to session. Best try read AI High (c0ea0eec). Applied 2026-12-02 (turn 88): written by a Fable agent under his rules, finished with the near-miss rule on its failing tail, Human High 87w (5560ffba)",
    "joel": "2026-12-02 00:45 UTC (humanize/h91-20261201/HIS-MESSAGE-20261202-0045.md): \"Although I do NOT know if it would help with an iboga trip gone bad, iboga is different from other psychedelics, and iboga kicks cannabinoids off receptors SOMETIMES, but sometimes makes them act more strongly also, hard to understand how it affects each person differently each time\"",
-   "applied_by": "",
+   "applied_by": "humanize/h91-20261201/apply_h91d.py",
    "must_contain_exact": [],
    "must_not_contain": []
   },
@@ -2340,6 +2340,35 @@
    "status": "pending",
    "what": "how long to leave between these supplements and a session, from the research he pasted: grapefruit three days (Greenblatt 2003, recovery largely complete within three days), berberine longer because nobody has measured it in people. Part of the Plan a Trip paragraphs, all below Human High after four tries",
    "joel": "2026-12-02 00:45 UTC (humanize/h91-20261201/HIS-MESSAGE-20261202-0045.md): \"berberine and cbd info let me paste the reserach\", with the pasted table and its bottom line (\"Separating them from an interacting medication by a few hours is not a reliable way to avoid interactions\")",
+   "applied_by": "",
+   "must_contain_exact": [],
+   "must_not_contain": []
+  },
+  {
+   "id": "t87-smell-gently",
+   "status": "applied",
+   "what": "how to smell the powder, in his words, inside the shungite paragraph at the act: smell it gently a few inches away, since people get up close and sniff hard and then wonder why they have powder in their nose, and he never gets any in his. The whole paragraph read Human High 116w (84507c7a)",
+   "joel": "2026-12-02 15:09 UTC (humanize/h91-20261201/HIS-MESSAGE-20261202-1509.md): \"just smell it gently a few inches away. i never get any powder in my nose.\"",
+   "applied_by": "humanize/h91-20261201/apply_h91c.py",
+   "must_contain_exact": [
+    "Smell it gently, a few inches away"
+   ],
+   "must_not_contain": []
+  },
+  {
+   "id": "t87-datawrapper",
+   "status": "built, waiting on him",
+   "what": "the triage router for the top of the post, his choice (a): what's happening, which section to open, and whether this one needs medics now, 15 rows built from the guide as it stands. `TRIAGE-ROUTER.csv` for Datawrapper and `TRIAGE-ROUTER.md` as the same rows to paste into the post. Two things need him: the live post still has the old headings, so every link lands at the top until the new ones are published, and a Datawrapper table is an iframe, so its links open a new tab instead of scrolling his post, which is why I recommend the rows go in the post itself and Datawrapper keeps the tables people read rather than tap. No line above the table: mine read AI Medium and said nothing the first column doesn't",
+   "joel": "2026-12-02 15:09 UTC (humanize/h91-20261201/HIS-MESSAGE-20261202-1509.md): \"i agree with your suggestion for datawwrapper\"",
+   "applied_by": "",
+   "must_contain_exact": [],
+   "must_not_contain": []
+  },
+  {
+   "id": "t88-berberine-wait-is-his",
+   "status": "his to write",
+   "what": "the waiting time after berberine before a session is his line, not mine. He is writing it himself; when he gives it, it goes in his words and stays intact, and nothing of mine replaces it. I don't write the days to wait or how much the exposure changes (see the handoff, turn 87)",
+   "joel": "2026-12-02 15:19 UTC (humanize/h91-20261201/HIS-MESSAGE-20261202-1519.md): \"ok well i will say wait a few days after berberine, you don't have to writing anything yourself\"",
    "applied_by": "",
    "must_contain_exact": [],
    "must_not_contain": []

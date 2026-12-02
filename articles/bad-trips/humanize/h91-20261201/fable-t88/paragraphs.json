@@ -1,0 +1,24 @@
+{
+ "C1": {
+  "job": "The third paragraph of a new entry called \"CBD Isolate: Simplest\", the first entry under the heading \"Too Intense? Stabilizers\" in a harm-reduction guide for someone whose psychedelic trip has gone bad. The two paragraphs before it (already published) say what CBD isolate does for a trip's intensity, that it is a white powder, that he smells the open jar or puts a scoop under his tongue, that he finds 50-300mg enough, that a safety trial gave healthy people single doses up to 6000mg with nothing worse than mild or moderate side effects, and that he doesn't recommend eating it. This paragraph's job: why CBD leads the list rather than DMSO, and how to buy a real one.",
+  "must_carry": [
+   "Given the choice he'd still reach for DMSO over CBD himself (DMSO has its own section in the guide, linked as (#§dmso))",
+   "but hardly anybody has DMSO in the house, while isolate can be picked up at most dispensaries and plenty of people already have some",
+   "so buy it somewhere real and ask for the lab sheet",
+   "because in one test of 202 CBD products, three quarters were off their own label by at least 10% on how much CBD was in them, and a quarter weren't even the kind of product the package claimed (link: https://www.frontiersin.org/articles/10.3389/fphar.2024.1335441/full)"
+  ],
+  "my_best": "Given the choice I'd still reach for [DMSO](#§dmso) over CBD, but hardly anybody has DMSO in the house, while isolate you can pick up at most dispensaries and plenty of people have some already. Ask for the lab sheet when you buy, because the labels are mostly wrong: of 202 products one lab tested, [three quarters had a different amount of CBD in them](https://www.frontiersin.org/articles/10.3389/fphar.2024.1335441/full) than the package said, and a quarter weren't even the kind of product they claimed to be.",
+  "what_failed": "Four tries. The first read Human High then Human Medium; later ones read AI once the two percentages were compressed into one outcome. The study numbers are what keeps reading AI."
+ },
+ "C2": {
+  "job": "The last paragraph of that same CBD entry, after the one above. Its job: iboga is the one case he can't promise anything about.",
+  "must_carry": [
+   "he doesn't know whether CBD helps an iboga trip gone bad",
+   "iboga does something strange with cannabinoids, CBD among them: sometimes it seems to kick them off their receptors, and other times it makes them act more strongly",
+   "he hasn't worked out what decides which, and it doesn't seem to go the same way twice, even in the same person from one session to the next",
+   "so deep in an iboga trip, CBD is a gamble rather than a stabilizer"
+  ],
+  "my_best": "Iboga is the one I can't promise you anything about. It does something strange with cannabinoids, CBD included: sometimes it seems to kick them off their receptors, and other times it makes them act more strongly. I haven't worked out what decides which, and it doesn't seem to go the same way twice. So deep in an iboga trip, CBD is a gamble rather than a stabilizer.",
+  "what_failed": "Two tries, both AI High. The two directions iboga can take cannabinoids keep reading as a matched pair, however I arrange them."
+ }
+}

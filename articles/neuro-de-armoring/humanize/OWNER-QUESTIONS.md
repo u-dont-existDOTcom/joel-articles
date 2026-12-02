@@ -1,6 +1,6 @@
 # Neuro de-armoring: what I need from Joel
 
-Last updated 2026-12-02, after your message of 2026-12-02 14:23 UTC ("logged in ...").
+Last updated 2026-12-02, after your message of 2026-12-02 15:09 UTC ("ok the rules should tell you the tries are flexible ...").
 **Open questions: 0.** **For you to do**: 2 teaching cards on [the cards page](https://claude.ai/artifact/Fjp7rvxUptxhGUdHS1o3tX).
 
 Colours: 🟣 a question for you; 🟠 something for you to do; 🔵 next or in progress; 🟢 done or decided.
@@ -19,6 +19,28 @@ None right now.
   W-P30, the D-serine paragraph (its second half reads AI in all eleven builds), and W-P35, your agmatine conflict warning
   (all fourteen builds AI High). Revise with your version, or use my best try anyway. Your P35 version would also teach
   me the Governor paragraph above it, which reads AI the same way.
+
+## Your message of 2026-12-02 15:09 UTC ("ok the rules should tell you the tries are flexible ..."), and what I did
+
+- 🟢 **Yes, that's the rule** (R-budget): about ten tries a paragraph, more while a change keeps moving the windows, and
+  none spent when I have no idea what to change. I answered in chat and kept going on that basis.
+- 🟢 **The Problem of section D (P41) is in at Human High**: "The Problem: Part of "Brain Fog" may be a fuel problem."
+  and "the worse their symptoms are" (the sentence had no verb). One Human High window over it and The Fix after it
+  ([check](https://www.pangram.com/history/03fdb716-6574-481b-96eb-7572c2ec855f)), on the fifth version; the comparison
+  read's three findings each have a fate (the insulin-resistance cut is your science card SC-52 of 8 November).
+- 🔵 **Your Unlock paragraph (P39) stays as you wrote it for now**: it reads all Human
+  ([check](https://www.pangram.com/history/c93a5329-1a0e-4bd0-8348-b41f151cd825)), with its short first and last sentences
+  at Medium. Eight tries didn't beat it: joining your first two sentences made the first window High
+  ([check](https://www.pangram.com/history/c9496cdf-271e-4fb6-ab2e-ff9b759d8fc1)), but every change to the last
+  sentence then read Low or AI, and the same untouched sentences flipped between High and AI from one try to the next. I
+  had no next idea, so I stopped; I'll come back to it with what your answers on the two cards teach.
+- 🟢 **Already Human High as they stand**, found by checking the 41 paragraphs nobody had checked yet: section C's
+  Hardened Circuit paragraph (P38, your version of 12 November,
+  [check](https://www.pangram.com/history/ea3bb5e2-458a-4c26-ae1f-7cca5ecad63f)), The Fix of section D (P42,
+  [check](https://www.pangram.com/history/f95963ce-71a4-4432-80da-9880cd9ea209)), and fourteen paragraphs further on
+  ([every result](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1201a/checks-1202f/RESULTS.md)).
+  The rest go on the list for the next turns
+  ([LEFT.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/LEFT.md)).
 
 ## Your message of 2026-12-02 14:23 UTC ("logged in ..."), and what I did
 
