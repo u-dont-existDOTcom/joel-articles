@@ -301,5 +301,59 @@
   "first_fix": "written to replace the three paragraphs he cut as off topic",
   "after_fix": "the three paragraphs it replaces read AI in every version (31bb317e, 99835eba, 7a3d0679)",
   "diagnosis": "his instruction: \"we don't need that paragraph. berberine is not in this guide. don't go off topic or else it will bloat it. i'd simply mention that berberine is among the things to watch out for.\""
+ },
+ "b254": {
+  "lineage": "bad-trips Get One Human Anchor: B254 (h92)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether the paragraph that opens Get One Human Anchor goes in",
+  "tells": [
+   "the alone-versus-crowd pair, which is where the old version read AI"
+  ],
+  "human": [
+   "\"just circles the same thought\" (a model writes \"becomes caught in rumination\")",
+   "\"while somebody else panics along with you\" (a model writes \"while others mirror the distress\")"
+  ],
+  "humanized": "payoff: the answer first (\"One person in the room is what works\"), where the old version made the reader wait through two failure modes to reach it; the pair is no longer symmetrical, since a crowd is said to be worse than alone rather than equally bad; plain and concrete: circling the same thought, somebody explaining, somebody panicking. what his own fixes of 2026-12-02 showed: decide which detail the reader needs and drop the rest, open on the reader's act, name the thing in a few plain words, say the reason outright",
+  "first_fix": "try 1 of this wording",
+  "after_fix": "the section as it stands reads AI High 50, AI Medium 8, AI High 104 (its h42 lineage)",
+  "diagnosis": "the old paragraph was two abstractions in a matched pair with no act for the reader"
+ },
+ "b255": {
+  "lineage": "bad-trips Get One Human Anchor: B255 (h92)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the anchor paragraph goes in",
+  "tells": [
+   "three jobs in a row after the colon"
+  ],
+  "human": [
+   "\"they decide about the window and the music\" (a model writes \"manages environmental factors\")",
+   "\"before the first one is running on empty\" (a model writes \"before fatigue sets in\")"
+  ],
+  "humanized": "cut: \"One person can only handle so much, though\", which told the reader nothing; the conditions are now what they actually look like, one of them concrete; the urgent case is its own sentence at the end, where the reader needs it, and ends on when to call rather than on who to call. what his own fixes of 2026-12-02 showed: decide which detail the reader needs and drop the rest, open on the reader's act, name the thing in a few plain words, say the reason outright",
+  "first_fix": "the anchor is no longer a bolded label with a role attached: the word is kept, because the guide uses it later, and it is defined by what the person actually does (the talking, the door, the window and the music), which is the guide's own vocabulary from What to Do and Say; the bold is gone, since it was marking a protocol rather than a point",
+  "after_fix": "try 2 read AI Medium across its first 11 words and AI High across the other 48 (5a5e7669)",
+  "diagnosis": "the two failing tries both opened on a bolded role noun and then hung conditions off it; this one opens on an act and spends its first sentence on what the job is"
+ },
+ "b264": {
+  "lineage": "bad-trips Who to Contact: the during-or-soon-after list (h92)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether a resource list rewritten in his register can read Human at all",
+  "tells": [
+   "a two-item catalogue with a link, a description and hours in each, which is the shape of every directory entry"
+  ],
+  "human": [
+   "\"the one I'd call first if there's a voice you want\" (a model writes \"offers peer support by phone or text\")",
+   "\"opens in your browser, no phone call\" (a model writes \"a browser-based chat service\")"
+  ],
+  "humanized": "each entry now leads on what it is for the reader rather than on what it is: his own judgement first on Fireside, then the number and hours; and for TripSit the thing that decides it for a reader who cannot speak, that it needs no phone call. The hours lose their bold, which was marking data rather than a point",
+  "first_fix": "try 1 of this wording",
+  "after_fix": "the section reads AI Medium 11, AI High 12, AI Medium 38 and on across its lists (its h42 lineage)",
+  "diagnosis": "a resource directory is catalogue prose, so this is a test of whether his register can carry a list at all, or whether these four list blocks are where the guide accepts an AI reading"
  }
 }

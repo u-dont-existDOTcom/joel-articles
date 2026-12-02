@@ -1,6 +1,6 @@
 {
- "built": "2026-12-02 19:18 UTC",
- "source_sha256": "d88bc3bd0b7327bef8814ec1668984f3c52218087139ef13eacfb897dca5f3c0",
+ "built": "2026-12-02 19:25 UTC",
+ "source_sha256": "a3533091d36dec56829134f22f620451d4dd6b6aee54184faaa8ff113903bd48",
  "stages": [
   {
    "id": "start",
@@ -2743,6 +2743,35 @@
      "intro": "How to choose the next try when a text still reads AI.",
      "rules": [
       {
+       "id": "R-check-block-not-section",
+       "title": "Check the block's own last reading before rewriting it",
+       "fields": {
+        "Rule": "Before writing a word for a block, regenerate the article's coverage list in the turn you are working in and check that the block is on it, then grep the block's words against `OWNER-EDITS.json`. A section's reading, or a lineage's last result, says nothing about the block's current words. A block whose own last check is Human High in every window is done; a block whose words are his approved wording is not mine to rewrite whatever Pangram says about it.",
+        "Why": "2026-12-02, turn 92: I rewrote B255 of the bad trips guide twice from a stale coverage list and the section's h42 lineage reading, and tripped the two-miss stop. The paragraph was already Human High 70w by itself (36cf33c5, turn 57) and its first two sentences are his round-13 approved wording (OWNER-EDITS r13-anchor-backup).",
+        "Checked by": "`articles/<article>/humanize/h73-20261124/coverage.py --md LEFT.md` in the working turn, then `grep` of the block's words in `OWNER-EDITS.json`.",
+        "Stages": "humanize",
+        "Links": "comes before R-start-from-near-miss; goes with R-keep-strategy",
+        "Replaces": "nothing",
+        "Status": "active",
+        "Record": "2026-12-02, lesson bad-trips-2026-12-02-1930, my own error; on his questions page for turn 92."
+       },
+       "stages": [
+        "humanize"
+       ],
+       "links": [
+        {
+         "rel": "comes before",
+         "to": "R-start-from-near-miss"
+        },
+        {
+         "rel": "goes with",
+         "to": "R-keep-strategy"
+        }
+       ],
+       "status": "active",
+       "anchor": "r-check-block-not-section--check-the-blocks-own-last-reading-before-rewriting-it"
+      },
+      {
        "id": "R-start-from-near-miss",
        "title": "After a near miss, start from it and clear up everything unclear",
        "fields": {
@@ -4519,7 +4548,7 @@
  "counts": {
   "B1": 80,
   "B2": 13,
-  "B3": 26,
+  "B3": 27,
   "B4": 14,
   "B5": 18
  },

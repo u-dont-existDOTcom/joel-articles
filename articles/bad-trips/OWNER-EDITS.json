@@ -483,10 +483,11 @@
   {
    "id": "r13-anchor-opposite",
    "status": "applied",
-   "what": "Get One Human Anchor's first paragraph: \"Others get worse because\" said as \"Other times it's the opposite:\" (round 13, card ANCHOR-OPPOSITE; review/r13/apply_r13.py) | superseded by the humanize pass's fix anchor-a1 (2026-11-11, turn 34; humanize/h43-20261111/apply_h43.py), which read Human after 38 tries of earlier wordings (https://www.pangram.com/history/3a3fd073-98e1-46ea-9e5d-342bd7c7ee67): the mirrored pair stays gone, said as what makes a trip worse",
+   "what": "Get One Human Anchor's first paragraph: \"Others get worse because\" said as \"Other times it's the opposite:\" (round 13, card ANCHOR-OPPOSITE; review/r13/apply_r13.py) | superseded by the humanize pass's fix anchor-a1 (2026-11-11, turn 34; humanize/h43-20261111/apply_h43.py), which read Human after 38 tries of earlier wordings (https://www.pangram.com/history/3a3fd073-98e1-46ea-9e5d-342bd7c7ee67): the mirrored pair stays gone, said as what makes a trip worse | superseded again 2026-12-02 (turn 92; humanize/h91-20261201/apply_h92.py), which read Human High first try (https://www.pangram.com/history/e61e8087-5b9d-4d5a-bb65-e25c609fe0cf): the mirrored pair still gone, still said as what makes a trip worse - alone, and a crowd with somebody explaining while somebody else panics",
    "joel": "2026-11-07 00:01 UTC: round 13's export, ANCHOR-OPPOSITE approved (review/r13/ANSWERS-R13-20261107-0001.json)",
    "must_contain_exact": [
-    "Being alone with a frightened or over-certain mind can make a bad trip worse. So can a crowd of people telling them what it all means, or panicking right along with them."
+    "Alone, a frightened or dead-certain mind just circles the same thought",
+    "a crowd can be worse than alone, with somebody explaining what it all means while somebody else panics along with you"
    ],
    "must_not_contain": [
     "Others get worse because too many people crowd in",
@@ -2215,11 +2216,11 @@
   {
    "id": "t83-holy-water",
    "status": "applied",
-   "what": "holy water named through Shungite, Holy Water and in DMSO's B201, his definition at its first mention in the section (B190); \"aged ozonated-charcoal water\" gone (B190 Human High 82, B192 and B193 58, B194 and B195 75; the section 371)",
+   "what": "holy water named through Shungite, Holy Water and in DMSO's B201, his definition at its first mention in the section (B190); \"aged ozonated-charcoal water\" gone (B190 Human High 82, B192 and B193 58, B194 and B195 75; the section 371) | 2026-12-02 (turn 92): the gloss moved with the first mention when shungite went first (t85-shungite-first), so it now reads \"which is charcoal water ozonated and then left until the ozone has gone out of it\" in the opening paragraph, and B190 lost the duplicate parenthetical; the string here follows it",
    "joel": "2026-11-29 13:28 UTC: \"1 yes 2 2nd one\" (turn 82's two questions: holy water through the section, defined at its first mention; B201's \"I don't yet know why\" beside his \"since they help different kinds of overload\")",
    "applied_by": "humanize/h89-20261129/apply_h89.py",
    "must_contain_exact": [
-    "while the \"holy water\" (ozonated charcoal water, no ozone left) seems more peaceful",
+    "which is charcoal water ozonated and then left until the ozone has gone out of it",
     "The holy water doesn't fix the gut the way zeolite does.",
     "It overlaps with [holy water](#§shungite-holy-water)"
    ],
@@ -2271,40 +2272,46 @@
   {
    "id": "t85-shungite-first",
    "status": "applied",
-   "what": "Shungite, Holy Water reordered: smelling shungite powder first (as well as the holy water or better; the crystal not tried; cheap on Amazon), then activated charcoal for those without shungite (smelled; boiled in water, not quite as well as ozonating it), then the holy water as a side note marked as one, since hardly anyone has an ozone-water purifier; B198's points moved into the first three paragraphs; the holy water's definition kept at its first mention, now the first paragraph (t83-holy-water's string moves with it). Drafts in humanize/h91-20261201/DRAFTS.md, waiting for their Pangram checks. Applied 2026-12-02: the new first paragraph (Human High a9e65aed), his B198 split so its purifier-and-boiling sentence sits with the recipe and the rest stays as the second paragraph, B192 opening on what it makes (Human High 90ee585e), B190 without the duplicate gloss (Human High 7de32617)",
+   "what": "Shungite, Holy Water reordered: smelling shungite powder first (as well as the holy water or better; the crystal not tried; cheap on Amazon), then activated charcoal for those without shungite (smelled; boiled in water, not quite as well as ozonating it), then the holy water as a side note marked as one, since hardly anyone has an ozone-water purifier; B198's points moved into the first three paragraphs; the holy water's definition kept at its first mention, now the first paragraph (t83-holy-water's string moves with it). Drafts in humanize/h91-20261201/DRAFTS.md, waiting for their Pangram checks. Applied 2026-12-02: the new first paragraph (Human High a9e65aed), his B198 split so its purifier-and-boiling sentence sits with the recipe and the rest stays as the second paragraph, B192 opening on what it makes (Human High 90ee585e), B190 without the duplicate gloss (Human High 7de32617) | 2026-12-02 (turn 92): the strings here follow the wording that passed - \"as well as or better than the holy water\" for the comparison, and his boiling point as \"boiling water with charcoal gives some of the benefit\" (I had recorded \"not quite as well as the holy water\", which is not what went in)",
    "joel": "2026-12-01 16:14 UTC (humanize/h91-20261201/HIS-MESSAGE-20261201-1614.md): \"2. yeah i'm thinking actually shungite should go first, we can mention holy water as an aside since nobody has an ozone machine. nobody has shungite either tho. boiling activated charcoal also works, not quite as well as ozonating it.\" With his 2026-11-29 15:18 UTC finding (UNINCORPORATED-IDEAS.md): \"what works just as well or even better is smelling shungite powder ( i have not tried smelling the crystal yet) shungite powder is available on amazon cheap. even smelling activated charcoal has some of this relaxing effect.\"",
    "applied_by": "humanize/h91-20261201/apply_h91b.py",
    "must_contain_exact": [
     "smelling shungite powder",
     "I haven't tried smelling the crystal yet",
-    "not quite as well as the holy water"
+    "as well as or better than the holy water",
+    "boiling water with charcoal gives some of the benefit"
    ],
    "must_not_contain": []
   },
   {
    "id": "t85-cbd-isolate",
-   "status": "partly applied",
-   "what": "CBD Isolate: Simplest, a new entry first under Too Intense? Stabilizers, in his words: the simplest thing for a trip's intensity and body load; smelling helps and is instant; under the tongue works best, felt within a minute or so; 50-300mg generally enough; can't really use too much (the safety trial's single doses up to 6000mg, side effects mild or moderate); not eaten (hours to work, poor absorption unless in cream or something fatty; the trial's high-fat meal raised exposure about four to five times). Drafts in humanize/h91-20261201/DRAFTS.md, waiting for their Pangram checks. Applied 2026-12-02: the entry heading and its first two paragraphs (cbd-1 Human High 4b3e0572, the pair Human High 43d130c9). Not in: where to buy it with the DMSO comparison, the liver enzymes, and iboga, all below Human High after four tries",
+   "status": "applied",
+   "what": "CBD Isolate: Simplest, a new entry first under Too Intense? Stabilizers, in his words: the simplest thing for a trip's intensity and body load; smelling helps and is instant; under the tongue works best, felt within a minute or so; 50-300mg generally enough; can't really use too much (the safety trial's single doses up to 6000mg, side effects mild or moderate); not eaten (hours to work, poor absorption unless in cream or something fatty; the trial's high-fat meal raised exposure about four to five times). Drafts in humanize/h91-20261201/DRAFTS.md, waiting for their Pangram checks. Applied 2026-12-02: the entry heading and its first two paragraphs (cbd-1 Human High 4b3e0572, the pair Human High 43d130c9). All in 2026-12-02 (turn 91): where to buy it and the liver enzymes in his own fixed wording (HIS-MESSAGE-20261202-1810.md, his checks), the iboga paragraph from a Fable draft with the near-miss rule (Human High), applied by humanize/h91-20261201/apply_h91e.py",
    "joel": "2026-12-01 16:14 UTC (humanize/h91-20261201/HIS-MESSAGE-20261201-1614.md): \"CBD isolate is actually probably the simplest thing to reduce trip intensity (and body load) ... smelling helps, sublingual works best IME, you can't really use too much, but i find 50-300mg generally sufficient depending on the trip intensity. i feel effects sublingually within a minute or so. smelling is instant. eating it can take hours so i don't recommend that, plus absorption is pretty bad unless mixed into cream or something.\"",
-   "applied_by": "humanize/h91-20261201/apply_h91b.py",
+   "applied_by": "humanize/h91-20261201/apply_h91b.py, apply_h91c.py, apply_h91d.py, apply_h91e.py",
    "must_contain_exact": [
     "50-300mg",
     "within a minute or so",
-    "I don't recommend eating it"
+    "Eating it is the one way I wouldn't bother with",
+    "(not a gas station)",
+    "an iboga trip gone bad"
    ],
    "must_not_contain": []
   },
   {
    "id": "t85-prep-interactions",
-   "status": "cut by him, one sentence instead",
+   "status": "applied",
    "what": "Plan a Trip or Ceremony: a new paragraph after B366d on daily meds and supplements that slow the liver enzymes clearing drugs (berberine: three enzymes after two weeks, CYP2D6 among them, the one that breaks down ibogaine; grapefruit juice: about three times the oral ketamine in the blood). The berberine warning for a smelled berberine entry waits with that entry (UNINCORPORATED-IDEAS.md). Draft in humanize/h91-20261201/DRAFTS.md, waiting for its Pangram check. 2026-12-02: he cut the paragraphs as off topic and asked for a mention only; one sentence is in after B366d",
    "joel": "2026-12-01 16:14 UTC (humanize/h91-20261201/HIS-MESSAGE-20261201-1614.md): \"let's also warn people about not eating some of these things like esp berberine can inhibit liver enzymes\" and \"we shoudl also warn people about whatever supplements and meds they take and grapefruit and stuff like that in the preparation section, i guess we already mention interactions somewhere right\"",
-   "applied_by": "",
+   "applied_by": "humanize/h91-20261201/apply_h91e.py",
    "must_contain_exact": [
-    "Berberine",
-    "Grapefruit juice"
+    "Supplements count too: berberine, for one,"
    ],
-   "must_not_contain": []
+   "must_not_contain": [
+    "Grapefruit juice",
+    "CYP2D6",
+    "two weeks"
+   ]
   },
   {
    "id": "t86-cbd-enzymes",
@@ -2337,12 +2344,16 @@
   },
   {
    "id": "t86-washout",
-   "status": "cut by him",
+   "status": "claim",
    "what": "the waiting times after berberine and grapefruit: cut. He wants no such paragraph (\"berberine is not in this guide. don't go off topic or else it will bloat it\"), only berberine mentioned among the things to watch out for, which is now one sentence after his own look-up paragraph in Plan a Trip (Human High 114w with it, e96a6423). Nothing about days to wait or exposure figures goes in",
    "joel": "2026-12-02 00:45 UTC (humanize/h91-20261201/HIS-MESSAGE-20261202-0045.md): \"berberine and cbd info let me paste the reserach\", with the pasted table and its bottom line (\"Separating them from an interacting medication by a few hours is not a reliable way to avoid interactions\") Then 2026-12-02 18:10 UTC (humanize/h91-20261201/HIS-MESSAGE-20261202-1810.md): \"as for berberine we don't need that paragraph ... i'd simply mention that berberine is among the things to watch out for.\"",
    "applied_by": "",
    "must_contain_exact": [],
-   "must_not_contain": []
+   "must_not_contain": [
+    "wait a few days after berberine",
+    "days before a session",
+    "washout"
+   ]
   },
   {
    "id": "t87-smell-gently",
@@ -2357,30 +2368,36 @@
   },
   {
    "id": "t87-datawrapper",
-   "status": "his choice made, ready to paste",
+   "status": "pending",
    "what": "the triage router at the top of the post, 15 rows, **in the post itself** rather than a Datawrapper embed: he agreed the iframe's new tab is wrong for a router (\"right i agree we don't want opening new tab\"). TRIAGE-ROUTER.md holds both the absolute-link version and the same-post-anchor version to paste; the CSV stays as the fallback for a table people read rather than tap. The anchors resolve once this guide is the published post",
    "joel": "2026-12-02 15:09 UTC (humanize/h91-20261201/HIS-MESSAGE-20261202-1509.md): \"i agree with your suggestion for datawwrapper\"",
    "applied_by": "",
    "must_contain_exact": [],
-   "must_not_contain": []
+   "must_not_contain": [],
+   "waits_for": "the post: the 15 router rows go at the top of the guide when it is published, from articles/bad-trips/TRIAGE-ROUTER.md (the same-post-anchor version), and the anchors only resolve there (gate E323)"
   },
   {
    "id": "t88-berberine-wait-is-his",
-   "status": "his to write",
+   "status": "pending",
    "what": "the waiting time after berberine before a session is his line, not mine. He is writing it himself; when he gives it, it goes in his words and stays intact, and nothing of mine replaces it. I don't write the days to wait or how much the exposure changes (see the handoff, turn 87)",
    "joel": "2026-12-02 15:19 UTC (humanize/h91-20261201/HIS-MESSAGE-20261202-1519.md): \"ok well i will say wait a few days after berberine, you don't have to writing anything yourself\"",
    "applied_by": "",
    "must_contain_exact": [],
-   "must_not_contain": []
+   "must_not_contain": [],
+   "waits_for": "his line for how long to wait after berberine, in his words; nothing of mine goes in its place"
   },
   {
    "id": "t89-no-waiting-times",
-   "status": "standing",
+   "status": "claim",
    "what": "no paragraph in this guide gives waiting times after berberine or grapefruit, or how much a blocked enzyme changes a drug's level. He cut that content as off topic and bloat, and I don't write it. Berberine is mentioned once, as one of the things to watch out for",
    "joel": "2026-12-02 18:10 UTC (humanize/h91-20261201/HIS-MESSAGE-20261202-1810.md): \"as for berberine we don't need that paragraph. berberine is not in this guide. don't go off topic or else it will bloat it.\"",
    "applied_by": "humanize/h91-20261201/apply_h91e.py",
    "must_contain_exact": [],
-   "must_not_contain": []
+   "must_not_contain": [
+    "wait a few days after berberine",
+    "three times the oral ketamine",
+    "about four to five times"
+   ]
   }
  ]
 }
