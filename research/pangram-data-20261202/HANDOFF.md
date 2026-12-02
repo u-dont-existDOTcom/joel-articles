@@ -29,11 +29,13 @@
 - **2026-12-02, turn 3 (his message of 17:39 UTC: "hm ok i guess i'm not sure how to use the credits then in a way that would improve the system").**
   - [The larger Codex test](t3-scale-1/RESULTS.md) finished: originals 193 of 200 Human High; every window stayed High in 59 plain rewrites, 93 under his rules and 88 under his rules told it read AI. Cost $46.40.
   - Started: [which edits flipped Pangram](t4-ablation/README.md), the 51 one-try fixes in the lane ledgers taken apart one change at a time, 352 checks (about $24), running on his laptop at the end of the turn (`ablate/` in the laptop folder; it writes `CHECK.exit` when done).
+  - [Which edits flipped Pangram](t4-ablation/README.md) finished ($23.60): 46 of 49 pairs read as before when rechecked; of 127 change units in the stable pairs, 51 were enough alone to make the failing version High, 55 were needed, 31 both. A fix often turns on one small edit ("did not" → "didn't", "is. That" → "is, because that").
   - The Opus scale-up asked about in turn 2 is dropped in my recommendation: the pilot answers its question, and his Claude allowance is better spent on the articles.
 
 ## Next
 
-1. When `ablate/CHECK.exit` is on the laptop: bring `ablate/CHECK.log` into `t4-ablation/`, score each unit (enough by itself, needed, neither), sort the units that mattered by kind, and write the evidence-backed lesson candidates; then test the best one once on fresh paragraphs that read below High, with Opus as the writer.
+1. Sort the one-change units that mattered by kind (a Codex reader), and write each kind as a lesson candidate with its evidence; then test them once on fresh paragraphs that read below High, with Opus as the writer.
+1b. Proposed to him (turn 3): for a paragraph just below High, check several single-edit candidates at once instead of one rewrite per try, since one small edit often decides it; his answer decides whether the lanes try it.
 2. If the units sort into clear kinds: the same test on his own fixes (the sweep's 109 pairs), through the dashboard's CSV upload (14,000 credits left; test 20 rows first).
 3. What the pilot suggests for his rules, to test before any lesson: a gloss (R-gloss) or a payoff sentence (R-payoff-first) added where the text didn't need one is what read AI in Codex's rewrites; Opus and Fable under his rules kept High.
 4. The stand-in (promise 23): the pilot's 170 checks, the scale's 800 and the ablation's 352 are its first training data beside the repository's recorded checks; train, test on checks it hasn't seen, report how well it predicts.
