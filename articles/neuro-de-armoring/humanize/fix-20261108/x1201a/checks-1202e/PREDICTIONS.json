@@ -1,0 +1,35 @@
+[
+ {
+  "key": "p38",
+  "name": "P38 (section C) as it stands, his revised version of 2026-11-12 (SC-48b)",
+  "lineage": "neuro-de-armoring/P38-now",
+  "scope": "paragraph",
+  "words": 241,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "04ffbb6e6cc410248285cf883cf47e18febe14eaa1a6ab7488983e7f5e2df4fb"
+ },
+ {
+  "key": "p42",
+  "name": "P42 (section D, The Fix) as it stands",
+  "lineage": "neuro-de-armoring/P42-now",
+  "scope": "paragraph",
+  "words": 152,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "0583444b92a2cead60784ac893953615a3b01ae4ab76bae645ba508ccc87448e"
+ },
+ {
+  "key": "pair-41-42",
+  "name": "P41 (section D, The Problem, 36 words) with P42 after it, as they stand",
+  "lineage": "neuro-de-armoring/PAIR-41-42-now",
+  "scope": "pair",
+  "words": 188,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "b21698d28a8f61fe3f9a015522d2eeb4846e76711b3aaa92b08f56693b44f4ea"
+ }
+]

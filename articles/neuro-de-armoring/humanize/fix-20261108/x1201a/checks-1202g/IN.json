@@ -1,0 +1,52 @@
+{
+ "p39a": {
+  "lineage": "neuro-de-armoring/B050-a",
+  "scope": "paragraph",
+  "name": "P39 version a",
+  "text": "The Fix (The Unlock): DeltaFosB does fade on its own, but slowly, and the same fears keep making more of it. Along with therapy and the de-armoring supplements, we use \"System Reformats\" (Psychedelics and Iboga). Iboga raised GDNF, a growth factor that protects dopamine neurons, in rats (He, et al, 2005), and one dose of psilocybin grew new connections in mouse brains that lasted a month (Shao, et al, 2021). Whether either loosens DeltaFosB's hold hasn't been tested directly, although both have been shown to help with addictions, which DeltaFosB plays a role in.",
+  "chance": 0.55,
+  "tells": "the sentence changed from the Medium window",
+  "diagnosis": "his version (B050-his #180) read Human Medium (first sentence, 19 words), High, Medium (last sentence, 26 words); a small change to the Medium sentences, the rest his words as they stand",
+  "humanized": "small changes to the Medium sentences only (R-start-from-near-miss), the rest as it stands"
+ },
+ "p39b": {
+  "lineage": "neuro-de-armoring/B050-b",
+  "scope": "paragraph",
+  "name": "P39 version b",
+  "text": "The Fix (The Unlock): DeltaFosB does fade on its own, but slowly, and as long as the same fears keep firing, they keep making more of it. Along with therapy and the de-armoring supplements, we use \"System Reformats\" (Psychedelics and Iboga). Iboga raised GDNF, a growth factor that protects dopamine neurons, in rats (He, et al, 2005), and one dose of psilocybin grew new connections in mouse brains that lasted a month (Shao, et al, 2021). Whether either loosens DeltaFosB's hold hasn't been tested directly, although these have been shown to help with addictions, which DeltaFosB plays a role in.",
+  "chance": 0.55,
+  "tells": "the sentence changed from the Medium window",
+  "diagnosis": "his version (B050-his #180) read Human Medium (first sentence, 19 words), High, Medium (last sentence, 26 words); a small change to the Medium sentences, the rest his words as they stand",
+  "humanized": "small changes to the Medium sentences only (R-start-from-near-miss), the rest as it stands"
+ },
+ "p39c": {
+  "lineage": "neuro-de-armoring/B050-c",
+  "scope": "paragraph",
+  "name": "P39 version c",
+  "text": "The Fix (The Unlock): DeltaFosB does fade on its own, but slowly, and the same fears keep making more of it. Along with therapy and the de-armoring supplements, we use \"System Reformats\" (Psychedelics and Iboga). Iboga raised GDNF, a growth factor that protects dopamine neurons, in rats (He, et al, 2005), and one dose of psilocybin grew new connections in mouse brains that lasted a month (Shao, et al, 2021). Nobody has tested directly whether either one loosens DeltaFosB's hold, although they've been shown to help with addictions, which DeltaFosB plays a role in.",
+  "chance": 0.55,
+  "tells": "the sentence changed from the Medium window",
+  "diagnosis": "his version (B050-his #180) read Human Medium (first sentence, 19 words), High, Medium (last sentence, 26 words); a small change to the Medium sentences, the rest his words as they stand",
+  "humanized": "small changes to the Medium sentences only (R-start-from-near-miss), the rest as it stands"
+ },
+ "p41a-pair": {
+  "lineage": "neuro-de-armoring/PAIR-41-42-a",
+  "scope": "pair",
+  "name": "P41 version a with P42 after it",
+  "text": "The Problem: \"Brain Fog\" may partly be a fuel problem. Brain scans of people with PTSD show some regions burning less glucose (sugar), and the less they burn, the worse the symptoms tend to be (Jeong, et al, 2019).\n\nThe Fix: If your brain is burning less sugar, give it ketones, which it can consume instead. Ketones work even when the brain isn't able to burn glucose efficiently, as in early Alzheimer's (Cunnane, et al, 2016). And one man's Alzheimer's improved markedly on coconut oil, and later on a ketone drink (Newport, et al, 2015). We've also got an early Parkinson's study with 5 people (no control group) who improved a lot after a month on a ketogenic diet (VanItallie, et al, 2005). In a bigger randomized Parkinson's trial, people on keto got more relief from fatigue, thinking difficulty, and daytime sleepiness than those on a low-fat diet. Movement improved about the same on both (Phillips, et al, 2018). And as for PQQ, it made mouse cells build more mitochondria, the parts of a cell that burn fuel (Chowanadisai, et al, 2010), but that hasn't been shown in the human brain.",
+  "chance": 0.55,
+  "tells": "the sentence changed from the Medium window",
+  "diagnosis": "P41 read Human Medium over its 36 words with P42 (#427); a small change to its second sentence",
+  "humanized": "small changes to the Medium sentences only (R-start-from-near-miss), the rest as it stands"
+ },
+ "p41c-pair": {
+  "lineage": "neuro-de-armoring/PAIR-41-42-c",
+  "scope": "pair",
+  "name": "P41 version c with P42 after it",
+  "text": "The Problem: \"Brain Fog\" may partly be a fuel problem. In brain scans of people with PTSD, some regions burn less glucose (sugar), and the less they burn, the worse their symptoms are (Jeong, et al, 2019).\n\nThe Fix: If your brain is burning less sugar, give it ketones, which it can consume instead. Ketones work even when the brain isn't able to burn glucose efficiently, as in early Alzheimer's (Cunnane, et al, 2016). And one man's Alzheimer's improved markedly on coconut oil, and later on a ketone drink (Newport, et al, 2015). We've also got an early Parkinson's study with 5 people (no control group) who improved a lot after a month on a ketogenic diet (VanItallie, et al, 2005). In a bigger randomized Parkinson's trial, people on keto got more relief from fatigue, thinking difficulty, and daytime sleepiness than those on a low-fat diet. Movement improved about the same on both (Phillips, et al, 2018). And as for PQQ, it made mouse cells build more mitochondria, the parts of a cell that burn fuel (Chowanadisai, et al, 2010), but that hasn't been shown in the human brain.",
+  "chance": 0.55,
+  "tells": "the sentence changed from the Medium window",
+  "diagnosis": "P41 read Human Medium over its 36 words with P42 (#427); a small change to its second sentence",
+  "humanized": "small changes to the Medium sentences only (R-start-from-near-miss), the rest as it stands"
+ }
+}

@@ -1,0 +1,35 @@
+[
+ {
+  "key": "p39o",
+  "name": "P39 version o",
+  "lineage": "neuro-de-armoring/B050-o",
+  "scope": "paragraph",
+  "words": 94,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "6b3dd7fda4d59a7d667cd97f2fbc5db3fc2a8808f4b4a1201eb4ac37834cee12"
+ },
+ {
+  "key": "p39p",
+  "name": "P39 version p",
+  "lineage": "neuro-de-armoring/B050-p",
+  "scope": "paragraph",
+  "words": 96,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "52c325b8a10fcb3e8d2205936d760dbf608cfe5f9966e01b5709333f791ed1b1"
+ },
+ {
+  "key": "p39r",
+  "name": "P39 version r",
+  "lineage": "neuro-de-armoring/B050-r",
+  "scope": "paragraph",
+  "words": 92,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "32724c5b6861af3a2918ec41c61741a1e0a3c3c767ecf420879e12c62843f82a"
+ }
+]

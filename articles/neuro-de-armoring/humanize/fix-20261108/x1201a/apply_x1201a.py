@@ -28,7 +28,7 @@ REC = HERE / 'APPLIED-X1201A.json'
 WHOSE = {'p27': 'model text (the post), mine to fix', 'p30': 'mine (the science pass of 2026-11-07/08 on the post\'s '
          'paragraph)', 'p31': 'mine (his approved SB-40b, the Brake)', 'p32': 'mine (the science pass)',
          'p34': 'model text (the post), mine to fix', 'p35': 'his warning as published (R-his-warnings-stay: the facts '
-         'stay, the words may change)'}
+         'stay, the words may change)', 'p41': 'mine (science card SC-52, which he approved on 2026-11-08)'}
 
 
 def main(keys, write):
