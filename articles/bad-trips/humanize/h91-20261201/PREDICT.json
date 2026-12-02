@@ -355,5 +355,195 @@
   "first_fix": "try 1 of this wording",
   "after_fix": "the section reads AI Medium 11, AI High 12, AI Medium 38 and on across its lists (its h42 lineage)",
   "diagnosis": "a resource directory is catalogue prose, so this is a test of whether his register can carry a list at all, or whether these four list blocks are where the guide accepts an AI reading"
+ },
+ "b266": {
+  "lineage": "bad-trips Who to Contact: the directories list (h93)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether his four moves carry the rest of the section's lists",
+  "tells": [
+   "a directory entry built as name, what it is, how to reach it, which is what read AI in every earlier check of this section"
+  ],
+  "human": [
+   "\"they will get a person talking with you fast\" (a model writes \"connects you with a trained responder promptly\")",
+   "\"if you want somebody on the line wherever in the world you are\" (a model writes \"for international users seeking immediate support\")"
+  ],
+  "humanized": "his four moves from 2026-12-02 applied to the entry I had not touched: the clause opens on what the reader wants (payoff first by syntax, R-payoff-first), the entry stays in the second person throughout (R-one-person), the \"It is not psychedelic-specific, but\" contrast goes, since the contrast was with nothing the reader had been told (R-connect), and \"helplines\" is said as what you reach them by rather than left as a category",
+  "diagnosis": "the section's lists read AI in every window of their h42 lineage, and my own rewrite of the first list read AI in all five windows (131ea317). He then got that same list to all-high-confidence Human in six checks by changing construction only, so this tries his moves on the three lists left"
+ },
+ "b268": {
+  "lineage": "bad-trips Who to Contact: the U.S. crisis list (h93)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether his four moves carry the rest of the section's lists",
+  "tells": [
+   "two entries of the same shape, each a service name and the ways to reach it"
+  ],
+  "human": [
+   "\"if you would rather type than talk\" (a model writes \"for those who prefer text-based support\")",
+   "\"if somebody is suicidal or in a mental-health crisis\" (a model writes \"for individuals experiencing suicidal ideation or mental health crises\")"
+  ],
+  "humanized": "each entry opens on what the reader does or wants (call or text 988; if you would rather type than talk), both stay in the second person, and the facts are the ones the guide already had, with 988's own number said rather than left in the name",
+  "diagnosis": "as b266: his moves tried on the list I had not touched"
+ },
+ "b270": {
+  "lineage": "bad-trips Who to Contact: the integration list (h93)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether his four moves carry the rest of the section's lists",
+  "tells": [
+   "three entries of the same shape, each a service name and what it offers"
+  ],
+  "human": [
+   "\"go here instead\" (a model writes \"this resource may be more appropriate\")",
+   "\"if a group suits you better than one person\" (a model writes \"for those who prefer group-based support formats\")"
+  ],
+  "humanized": "each of the three entries opens on the case that picks it - going through it with somebody, a group instead of one person, trouble that started in meditation - and the offerings follow; same facts as the guide had",
+  "diagnosis": "as b266: his moves tried on the list I had not touched"
+ },
+ "b266b": {
+  "lineage": "bad-trips Who to Contact: the directories list (h93)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the entry goes in",
+  "tells": [
+   "a directory entry: the name, what it is, how to reach it"
+  ],
+  "human": [
+   "\"they get somebody talking with you quickly\" (a model writes \"connects you with a trained responder promptly\")",
+   "\"if you want a helpline in your own country\" (a model writes \"for users seeking region-specific support services\")"
+  ],
+  "humanized": "try 1 read Human Low in both windows (6d0179db), so this clears up what was unclear in it, per the near-miss rule: the opening said two things at once (somebody on the line, wherever in the world you are) and now says the one thing the reader wants, a helpline in their own country; \"a directory of free helplines you can reach by\" becomes what the directory does for them, lists the free ones; and the vague \"get a person talking with you fast\" is said as who and how fast the old entry said, quickly",
+  "diagnosis": "both windows read Human but Low: nothing in it reads AI, so the fix is clarity, not register",
+  "after_fix": "try 1: Human Low 39 and Human Low 21 (6d0179db)",
+  "first_fix": "the opening clause carries one idea, and the two vague phrases name what they stand for"
+ },
+ "b268b": {
+  "lineage": "bad-trips Who to Contact: the U.S. crisis list (h93)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.85,
+  "decides": "whether the two entries go in",
+  "tells": [
+   "two entries of the same shape"
+  ],
+  "human": [
+   "\"if you would rather type than talk\" (a model writes \"for those who prefer text-based support\")",
+   "\"use the chat on their site\" (a model writes \"access their online chat platform\")"
+  ],
+  "humanized": "the same words as try 1, checked without the bold label above them: try 1 read Human High across 61 of its 64 words, and the only other window was the two characters \"U.S.\" split off the label, at Medium. The label is its own block (B267), so this checks the list as the block stands",
+  "diagnosis": "try 1 passed but for a 2-word window cut from the label above it, which is not part of this block",
+  "after_fix": "try 1: Human Medium 2 (the label's \"U.S.\") and Human High 61 (b41f9a63)",
+  "first_fix": "the label dropped from the checked text, since it is a block of its own"
+ },
+ "b270b": {
+  "lineage": "bad-trips Who to Contact: the integration list (h93)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether the three entries go in",
+  "tells": [
+   "three entries of the same shape, each a service and what it offers"
+  ],
+  "human": [
+   "\"if you want to talk it through with somebody afterwards\" (a model writes \"for post-experience integration support\")",
+   "\"if you would rather sit with other people who have been through it\" (a model writes \"for individuals seeking peer group support\")",
+   "\"this is the one\" (a model writes \"this organization specializes in\")"
+  ],
+  "humanized": "try 1 read AI Low 29 and AI High 54 (6cecf5c9), so all three entries change: the offerings lose the catalogue phrasing (\"free confidential monthly group for people dealing with a hard psychedelic experience\" becomes what the reader would be doing, sitting with other people who have been through it, and the group meeting once a month), and each entry's opening clause names the case that picks it rather than describing the service",
+  "diagnosis": "try 1's failing window held the two entries whose text was closest to the catalogue original: a condition clause bolted onto a description, with the description still written for a reader scanning a list rather than for somebody choosing",
+  "after_fix": "try 1: AI Low 29 and AI High 54 (6cecf5c9)",
+  "first_fix": "all three entries said as what the reader does, with the offerings in the words they would use"
+ },
+ "b270c": {
+  "lineage": "bad-trips Who to Contact: the integration list (h93)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the three entries go in",
+  "tells": [
+   "three entries of the same shape"
+  ],
+  "human": [
+   "\"this is the one for trouble that started in meditation rather than on a drug\" (a model writes \"specializes in meditation-related difficulties\")",
+   "\"to go through what happened with somebody\" (a model writes \"for processing your experience with a facilitator\")"
+  ],
+  "humanized": "try 2 read AI Low across all 72 words (35f40c8d), a near miss from try 1's AI High 54, and what was left was the shape: all three entries opened \"if <case>, <description>\", so the parallelism itself became the pattern. His own passing list varies it - one entry states the thing then the case, the other opens on the case - so these three now vary too, and each says what the reader gets rather than what the service is",
+  "diagnosis": "nothing in try 2 reads as a catalogue phrase any more; what is left is three identical constructions in a row",
+  "after_fix": "try 2: AI Low 72 (35f40c8d); try 1: AI Low 29 and AI High 54 (6cecf5c9)",
+  "first_fix": "the three openings varied, and the offerings said as what the reader gets"
+ },
+ "b270d": {
+  "lineage": "bad-trips Who to Contact: the integration list (h93)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether the three entries go in",
+  "tells": [
+   "three entries of the same shape"
+  ],
+  "human": [
+   "\"this is the one for trouble that started in meditation rather than on a drug\" (a model writes \"specializes in meditation-related difficulties\")",
+   "\"to go over what happened\" (a model writes \"to process your experience\")"
+  ],
+  "humanized": "try 3 read Human Low in both windows (f3f00e5b), no AI window left, so this is the clarity near miss, the same place B266 was before it passed: \"with somebody\" said who vaguely, \"other people who have been through it\" used an \"it\" the entry had not named, and the comparison clause ran long before its point. Each entry now says one thing, with the three constructions still varied: what you get, what it is, and the case that picks it",
+  "diagnosis": "nothing reads AI; what is left is three sentences the reader has to hold open while they finish",
+  "after_fix": "try 3: Human Low 50 and Human Low 25 (f3f00e5b)",
+  "first_fix": "every vague referent named or dropped, and each entry down to one clause plus its offerings"
+ },
+ "b262": {
+  "lineage": "bad-trips Who to Contact: the opening, as the guide has it (h93)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether the section's opening needs anything, now that all three of its lists read Human High",
+  "tells": [
+   "a two-sentence instruction, the second sentence a list of caveats"
+  ],
+  "human": [
+   "\"some only work in one country\" (a model writes \"availability varies by region\")"
+  ],
+  "unchanged": "the section's opening as the guide has it (B262). Its second sentence is his own approved wording (OWNER-EDITS r14-contact-plain, round 14), so only the first sentence would be mine to change",
+  "diagnosis": "never checked as it stands; its section's h42 lineage read AI, which says nothing about these 23 words"
+ },
+ "b262b": {
+  "lineage": "bad-trips Who to Contact: the opening, as the guide has it (h93)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the section's opening goes in, which would finish the section",
+  "tells": [
+   "a two-sentence instruction, the second sentence a list of caveats"
+  ],
+  "human": [
+   "\"not when somebody needs them\" (a model writes \"rather than during an emergency\")",
+   "\"some only work in one country\" (a model writes \"availability varies by region\") - his own words, the High window"
+  ],
+  "humanized": "try 1 read Human Medium 11 (my first sentence) and Human High 12 (his second, OWNER-EDITS r14-contact-plain), so only my sentence changes: the payoff moves to the front of the clause (save them now), \"the relevant links\" becomes the links the reader is looking at, and \"before you need them\" with its italics becomes the case it is really about, not when somebody needs them. His sentence is untouched",
+  "diagnosis": "the Medium window is exactly my sentence, and his is High: the fix is mine alone to make",
+  "after_fix": "try 1: Human Medium 11 and Human High 12 (d9ca34ea)",
+  "first_fix": "my sentence said payoff first, with the vague \"relevant\" gone"
+ },
+ "b262c": {
+  "lineage": "bad-trips Who to Contact: the opening, as the guide has it (h93)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the section's opening goes in, which would finish the section",
+  "tells": [
+   "a two-sentence instruction, the second sentence a list of caveats"
+  ],
+  "human": [
+   "\"while nothing is happening\" (a model writes \"in advance of an emergency\")",
+   "\"the night somebody needs them is not the night to go searching\" (a model writes \"searching during a crisis is not advisable\")"
+  ],
+  "humanized": "try 2 read Human Low across all 25 words and took his sentence down with it, where try 1 had his sentence High in a window of its own. So try 2 is dropped and this starts again from try 1: his sentence untouched, and my first sentence long enough to hold its own window, with the when said as the case the reader can picture - while nothing is happening, rather than the night somebody needs them",
+  "diagnosis": "my 11-word sentence read Medium alone, and shortening it further merged the two windows and cost his sentence its High: a short window gives the detector little to go on, so the fix is a sentence with enough in it, not a terser one",
+  "after_fix": "try 2: Human Low 25 (993852a9); try 1: Human Medium 11 and Human High 12 (d9ca34ea)",
+  "first_fix": "back to try 1's shape, with my sentence longer and its timing concrete"
  }
 }

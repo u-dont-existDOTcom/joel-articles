@@ -3525,6 +3525,62 @@
     }
    ],
    "recorded_utc": "2026-12-02T19:27Z"
+  },
+  {
+   "turn": "2026-12-02T20:07Z",
+   "lines_of_work": [
+    "bad-trips"
+   ],
+   "places": [
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "origin/main merged at turn 92; nothing new since"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "his message of 20:07 local with six Pangram links, saved as HIS-MESSAGE-20261202-2007.md"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "no queued notifications"
+    },
+    {
+     "place": "uda-lane",
+     "status": "unreachable",
+     "failed": "the suggested-fixes ledger page needs a permission approval that went unanswered in turn 92 (he is away from the approval prompt)",
+     "retry": "next turn"
+    }
+   ],
+   "items": [
+    {
+     "item": "his contact list",
+     "outcome": "in word for word, links and bold restored (e4fe68b1, 83w one window), plus his new volunteers sentence as B264b"
+    },
+    {
+     "item": "Who to Contact",
+     "outcome": "finished: B262 (37), B266 (46), B268 (57), B270 (60) all Human High by themselves, 11 tries of mine"
+    },
+    {
+     "item": "rules",
+     "outcome": "his four moves in: R-payoff-first, R-connect, R-clear-it got his examples, R-one-person is new (153 rules, 0 problems)"
+    },
+    {
+     "item": "my turn-92 recommendation",
+     "outcome": "wrong on both halves and recorded as such (lesson 2026-12-02-2030)"
+    },
+    {
+     "item": "flag for him",
+     "outcome": "the word \"trained\" for TripSit, and the dropped clause about whoever is looking after the person (questions page item 1)"
+    },
+    {
+     "item": "LEFT.md",
+     "outcome": "regenerated: 99 of 230 blocks left, from B189a"
+    }
+   ],
+   "recorded_utc": "2026-12-02T20:30Z"
   }
  ]
 }

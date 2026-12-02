@@ -21,18 +21,20 @@ The reader always knows what is being said, why they are reading it, and how it 
 
 #### R-payoff-first | The reader knows early why they are reading this
 - **Rule:** At each sentence and paragraph, ask whether the reader knows early why they are reading it, without having to reach the end. The ways he has done it (opening on the reader's own case, the deciding limit first, the purpose before the means) are examples to consider, not forms to require. He is not asked again what "payoff first" means.
-- **Why:** Joel, 2026-11-04: "the fix was to give the reader payoff sooner so they understand why they should read ... we have to read all the way to the end of the sentence before we understand why we were reading the sentence ... how come i keep explaining this and you keep forgetting?" Joel, 2026-11-21: "my goal is to make it read well and lead on so i'm not wondering all the time why i am reading this" Joel, 2026-12-02: "you made the same mistakes as always, not connecting ideas and bringing the payoff first"
+- **Why:** Joel, 2026-11-04: "the fix was to give the reader payoff sooner so they understand why they should read ... we have to read all the way to the end of the sentence before we understand why we were reading the sentence ... how come i keep explaining this and you keep forgetting?" Joel, 2026-11-21: "my goal is to make it read well and lead on so i'm not wondering all the time why i am reading this" Joel, 2026-12-02: "you made the same mistakes as always, not connecting ideas and bringing the payoff first" Joel, 2026-12-02, on a resource entry: "i changed the syntax to bring the payoff quicker" and that it "flipped that part human" - the change being from a predicate-last clause to one that opens on you want to (humanize/h91-20261201/HIS-MESSAGE-20261202-2007.md)
 - **Example:** before (mine, already a question) "Why would D-serine matter for therapy? The NMDA receptor only opens once D-serine (or glycine) fills a spot on it, and the learning that therapy depends on needs that receptor, so D-serine may help therapy work as well." / after (his) "Why would D-serine make therapy work better? Because the learning that therapy depends on needs the NMDA receptor open to work." In mine the answer comes at the end of a long sentence; in his it comes next.
+- **Example (his, at the level of the clause):** before (mine) "the line I'd call first if speaking with someone by voice is what you want to do" / after (his) "the line to call first if you want to speak on the phone with someone". Same facts, same order; the predicate-last construction holds the point to the end of the clause and read AI, his read Human (04227742). Payoff first is a syntax move too, not only an order-of-ideas move.
 - **Checked by:** judgment; the linter only points at candidates.
 - **Stages:** sense, humanize
 - **Links:** goes with R-connect; comes before R-reads-well-first
-- **Replaces:** audit card C03; gates E357, E368, E369, E374; lesson neuro-2026-12-02a (his question-then-answer opening); the receipt's "opens" refusal; lesson bad-trips-2026-11-19 (limit first); "The means before the payoff" in the fixes brief; AGENTS.md "The point comes first in every sentence and paragraph"; his saved preferences
+- **Replaces:** audit card C03; gates E357, E368, E369, E374; lessons neuro-2026-12-02a (his question-then-answer opening), bad-trips-2026-12-02-2030 (his syntax flip); the receipt's "opens" refusal; lesson bad-trips-2026-11-19 (limit first); "The means before the payoff" in the fixes brief; AGENTS.md "The point comes first in every sentence and paragraph"; his saved preferences
 - **Status:** active
 - **Record:** 2026-11-28, audit card C03, approved, with his note: "yes and this also has to do usually with connections between sentences, paragraphs, ideas."
 
 #### R-connect | Each sentence, paragraph and idea shows how it follows
 - **Rule:** The reader sees early how a sentence follows from the one before, and how paragraphs and ideas connect; this is judged by reading, not by where a link word sits. A sentence that starts "In one trial on..." out of nowhere is the failure he keeps finding. In his D-serine paragraph (2026-12-02), each sentence follows from the one before, most with a word that says how: "Because ...", "And that receptor only opens once ...", "We only have therapy trials for D-cycloserine (DCS) though ...", "That's the reason ...".
 - **Why:** Joel, 2026-11-22: "S2 doesn't follow from S1 ... what's connecting them? even "So" would connect" Joel, 2026-11-28: "one classic fail eexample you keep making for some reason is a sentence that begins, "In one trial on.." like out of nowhere, totally unexpected. whenever i read AI articles people publish it always takes like so long for me to understand anything becauuse of how disconnected it all is"
+- **Also:** a connective that answers nothing is itself a tell, not a harmless word. Joel, 2026-12-02, cutting one word from a list entry: "now almost all high conf after i removed \"though\" since that wasn't responding to anything" ("Their FAQ says they are U.S. only for now, though" set up a contrast with nothing before it; f5d66763).
 - **Checked by:** judgment.
 - **Stages:** sense, humanize
 - **Links:** builds on R-payoff-first; goes with R-reads-well-first
@@ -61,10 +63,20 @@ The reader always knows what is being said, why they are reading it, and how it 
 - **Status:** active
 - **Record:** 2026-11-28, audit cards S1 and C14, approved; 2026-12-02, his fix of the D-serine paragraph (card W-P30) added its example.
 
+#### R-one-person | One person per passage: no switching between I and you
+- **Rule:** A passage stays in one person. Advice written to the reader as "you" does not also carry an "I" in the same sentence or entry, and a passage in his own voice stays in it. Where both are wanted, they go in separate sentences with the change visible.
+- **Why:** Joel, 2026-12-02, cutting the first person from a resource entry: "i removed first person since it's siwtchin from 1st to 2nd which does read a bit awkward, that brought human part high conf" (the Fireside entry had carried an I in a sentence addressed to you; dropping it left the entry entirely in the second person; 611e7b9a, and every wording step by step in articles/bad-trips/humanize/h91-20261201/HIS-MESSAGE-20261202-2007.md). I had put the I there on purpose, as a human tell, and it was the thing holding the reading down.
+- **Checked by:** judgment; reading the passage for who is speaking and who is addressed.
+- **Stages:** sense, humanize
+- **Links:** goes with R-payoff-first; narrows the use of a first-person aside as a human tell (tools/humanization/human_tells.md)
+- **Replaces:** nothing
+- **Status:** active
+- **Record:** 2026-12-02, his message of 20:07 local, lesson bad-trips-2026-12-02-2030.
+
 #### R-clear-it | "It" where it is clear, the name where it isn't
 - **Rule:** Whether to keep "it" or name what it stands for depends on the context. Name it when the thing it stands for is too far back, or when something in between could be taken for it; otherwise "it" is fine.
 - **Why:** Joel, 2026-11-28: "it's not that we always want to name what it stands for, it depends on the context. sometimes you want "it" and sometimes it's unclear what exactly it stands for either bc it was too late after the rferent or there were other things between the referent and it that it could stand for"
-- **Example:** before "it" / after "honesty"; before "won't look" / after "won't look at the truth"
+- **Example:** before "it" / after "honesty"; before "won't look" / after "won't look at the truth"; before "11 a.m. to 11 p.m. Pacific, every day" / after (his) "11 a.m. to 11 p.m. Pacific time, every day" - the unit the reader would otherwise supply themselves, and the last window to go high confidence (Joel, 2026-12-02: "all high conf human after i specified \"time\" for Pacific"; e4fe68b1)
 - **Checked by:** judgment.
 - **Stages:** sense, humanize
 - **Links:** builds on R-accurate-word
