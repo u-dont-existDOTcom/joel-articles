@@ -18,11 +18,11 @@ My guess where I have one: innersignal could go to the app's own page, if it has
 
 ## Answered
 
-**Q1. Where the movable copy lives** (2026-12-02, first round, about 15:38 UTC): a new private GitHub repository. Made the same turn: [substack-archive](https://github.com/u-dont-existDOTcom/substack-archive) (private, since 38 posts are paid-only). The subscriber list goes on your VPS, never in a repository.
+**Q1. Where the movable copy lives** (2026-12-02, first round): a new private GitHub repository. Made the same turn: [substack-archive](https://github.com/u-dont-existDOTcom/substack-archive) (private, since 38 posts are paid-only). The subscriber list goes on your VPS, never in a repository.
 
 **Q2. Substack's export** (first round): I run it in the built-in browser. Started at 15:31 UTC (Settings, then "New export", without email stats); Substack emails you when it is ready, and I then download it and put the posts (not the subscriber list) in the archive.
 
-**Q3. The dead short addresses** (first round, then the second, about 16:25 UTC): first "Add redirects at Porkbun", then, when I asked to OK the 11 targets: "no don't add any of them, just change the links to the right urls they are already there". Also: "porkbun had a limit of 100 subdomains and make sure not to use wildcard forwarding" (83 of the 100 are used). So the links in the posts are changed to addresses that already work; no new subdomain, no wildcard forwarding.
+**Q3. The dead short addresses** (first round, then the second): first "Add redirects at Porkbun", then, when I asked to OK the 11 targets: "no don't add any of them, just change the links to the right urls they are already there". Also: "porkbun had a limit of 100 subdomains and make sure not to use wildcard forwarding" (83 of the 100 are used). So the links in the posts are changed to addresses that already work; no new subdomain, no wildcard forwarding.
 
 **Q4. Which posts are built on another** (first round): Iboga Guidance 2 and 3 on part 1; the gut guide and the smaller gut posts, each way; the Haoma protocol on ZHoly3O and the Loveyhuasca posts; and in your words: "inner child guide is core of hypnosis and heathwrok guides, hearthwrok is also inner child guide, somatic therapy guide is in inner child and hhypnosis and should be mentione d in hearthwork, my meditation posts are included in nibbana post, i have some from sleep post that's referenced in detox.u-dont-exist.com guide, forget what else". All of it is in [BUILT-ON.json](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/BUILT-ON.json) now; which Loveyhuasca and meditation posts, and which sections, a fresh reader pairs next.
 
