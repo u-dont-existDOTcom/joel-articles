@@ -697,6 +697,16 @@ How to choose the next try when a text still reads AI.
 - **Status:** active
 - **Record:** 2026-11-28, audit card C01, approved.
 
+#### R-edit-search | On trial: a near miss gets an edit search first, many single edits checked at once
+- **Rule:** On trial in the bad trips and neuro de-armoring lanes: when a paragraph reads Human with some window below High, the first try is an edit search. Codex proposes about eight single edits (one place each, a word to about eight words, of the kinds that turned such paragraphs High), the editor may add its own, every candidate is checked by itself in one round, a fresh reader judges whether each that reads Human High keeps the meaning and reads right, and the editor takes one that does. When none passes both, the next try starts from the near miss (R-start-from-near-miss). A paragraph that reads AI, and his own words, are outside it. Each search is recorded (paragraph, checks spent, found or not) so that the trial can be compared with the usual way before it becomes the default in every lane. `tools/humanization/edit_search.py` runs it.
+- **Why:** Joel, 2026-12-02: "yes try the faster way", answering whether the two articles he is on should check several single edits at once instead of one rewrite per try. Replayed on 20 past near misses, one round found an edit reading Human High that a reader kept for 11, among them 10 that the lanes had needed 2 to 4 more tries to fix (research/pangram-data-20261202/t5-fast-loop).
+- **Checked by:** tools/humanization/edit_search.py (digits and links by code; the sense by a fresh reader).
+- **Stages:** humanize, check
+- **Links:** comes before R-start-from-near-miss; builds on R-reads-well-first
+- **Replaces:** nothing.
+- **Status:** active (on trial in two lanes)
+- **Record:** 2026-12-02, lesson pangram-credits-2026-12-02a; a fresh reader's flag (made the default before the live trial) answered by scoping it to the trial he approved.
+
 #### R-keep-strategy | Make the next obvious fix, and keep a strategy that is good for the reader
 - **Rule:** After an AI read, make the next obvious fix while one exists, whatever the count of reads; nothing forces a panel of readers after a set number of reads. When a fix was clearly good for the reader and Pangram reads worse, keep the same strategy and look for what else is tripping Pangram up. Change strategy when unsure the fix really was good for the reader, or when nothing else tripping Pangram can be found. When no strategy worth a try is left, the paragraph goes to him (R-stuck-paragraph).
 - **Why:** Joel, 2026-11-05: "I do what i know works, and if it doesn't fix it, I just try to find the next obvious thing that shoudl work, and nearly every single time, that leads to passing pangram." Joel, 2026-11-28: "occasionally as you see in how i do it, pangram gets worse, but i only change strategy if i feel unsure that my fix was realyl good for the reader. if i'm sure it wa sgood, i keep going on that same strategy and try to find other things that are tripping pangram up before  i re-assess if i should change strat"

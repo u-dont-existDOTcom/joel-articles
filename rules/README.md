@@ -2,7 +2,7 @@
 
 Every rule the editor follows on Joel's articles, once, in a branch named for what it protects: the reader first, his words next, passing Pangram after those (hacks last), then working with Joel and how the lanes work. Where an older file says otherwise, this tree wins (AGENTS.md). Why this shape: [BRAINSTORM.md](BRAINSTORM.md).
 
-The source is [TREE.md](TREE.md); `python3 rules/build_tree.py` checks it and writes this page, [tree.json](tree.json) and the view. Built 2026-12-02 19:25 UTC; checks: [CHECKS.md](CHECKS.md).
+The source is [TREE.md](TREE.md); `python3 rules/build_tree.py` checks it and writes this page, [tree.json](tree.json) and the view. Built 2026-12-02 20:06 UTC; checks: [CHECKS.md](CHECKS.md).
 
 ```mermaid
 flowchart LR
@@ -20,10 +20,10 @@ flowchart LR
   B2 --> G2_1["2.1 Whose words (3)"]
   B2 --> G2_2["2.2 Keep the meaning (6)"]
   B2 --> G2_3["2.3 His changes and corrections (4)"]
-  T --> B3["3 Passing Pangram (27)"]
+  T --> B3["3 Passing Pangram (28)"]
   B3 --> G3_1["3.1 Order of work (2)"]
   B3 --> G3_2["3.2 Windows and confidence (3)"]
-  B3 --> G3_3["3.3 Strategy (8)"]
+  B3 --> G3_3["3.3 Strategy (9)"]
   B3 --> G3_4["3.4 AI tells (9)"]
   B3 --> G3_5["3.5 Budget and routes (4)"]
   B3 --> G3_6["3.6 Hacks, last (1)"]
@@ -191,6 +191,7 @@ Rules for getting the editor's text to read Human, after it reads well.
 
 - [Check the block's own last reading before rewriting it](TREE.md#r-check-block-not-section--check-the-blocks-own-last-reading-before-rewriting-it)
 - [After a near miss, start from it and clear up everything unclear](TREE.md#r-start-from-near-miss--after-a-near-miss-start-from-it-and-clear-up-everything-unclear)
+- [On trial: a near miss gets an edit search first, many single edits checked at once](TREE.md#r-edit-search--on-trial-a-near-miss-gets-an-edit-search-first-many-single-edits-checked-at-once)
 - [Make the next obvious fix, and keep a strategy that is good for the reader](TREE.md#r-keep-strategy--make-the-next-obvious-fix-and-keep-a-strategy-that-is-good-for-the-reader)
 - [A reader's flag is a lead to weigh](TREE.md#r-flags-are-leads--a-readers-flag-is-a-lead-to-weigh)
 - [Try a new strategy on one paragraph](TREE.md#r-one-paragraph-for-strategy--try-a-new-strategy-on-one-paragraph)
