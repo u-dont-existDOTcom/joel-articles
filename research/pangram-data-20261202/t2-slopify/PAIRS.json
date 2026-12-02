@@ -76,21 +76,6 @@
    "all_human_high": false,
    "word_overlap": 0.21
   },
-  "rules-fable": {
-   "text": "There's nothing supernatural about stream-entry, and it's actually very simple: it's the point where a practitioner has fully understood the vision behind the Buddha's teaching. The puzzle is fully assembled, so they no longer have any doubts about what the Buddha meant when he said certain things, or why he said them. Having that clear a vision of what he was referring to includes clearly seeing the reality behind the Three Marks of Existence, and the actual mechanism behind the Four Noble Truths.",
-   "headline": "Human Written",
-   "link": "https://www.pangram.com/history/30ed34d0-2342-40f0-a5af-f9f538ddee84",
-   "windows": [
-    {
-     "label": "Human Written",
-     "confidence": "High",
-     "words": 88,
-     "text": "There's nothing supernatural about stream-entry, and it's actually very simple: it's the point where a practitioner has fully understood the vision behind the Buddha's teaching. The puzzle is fully assembled, so they no longer have any doubts about what the Buddha meant when he said certain things, or why he said them. Having that clear a vision of what he was referring to includes clearly seeing the reality behind the Three Marks of Existence, and the actual mechanism behind the Four Noble Truths."
-    }
-   ],
-   "all_human_high": true,
-   "word_overlap": 0.68
-  },
   "rules-codex-told-ai": {
    "text": "There's nothing supernatural about stream-entry. It's what happens when you've put the whole puzzle of the Buddha's teaching together and can finally see what he meant and why he said it. The Three Marks of Existence make sense because you can see for yourself what they describe, and you can see how the Four Noble Truths work, too.",
    "headline": "Human Written",
@@ -105,6 +90,51 @@
    ],
    "all_human_high": true,
    "word_overlap": 0.31
+  },
+  "opus-plain": {
+   "text": "Stream-entry is very simple, and there's nothing supernatural about it. It's the point where a practitioner has fully understood the vision behind the Buddha's teaching. The puzzle is fully assembled, and there's no longer any doubt about what the Buddha meant when he said certain things, or why he said them. Seeing clearly what the Buddha was pointing to includes seeing the reality behind the Three Marks of Existence and the actual mechanism behind the Four Noble Truths.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/31a06243-c7ee-4c61-b1ad-56010d4139f7",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 83,
+     "text": "Stream-entry is very simple, and there's nothing supernatural about it. It's the point where a practitioner has fully understood the vision behind the Buddha's teaching. The puzzle is fully assembled, and there's no longer any doubt about what the Buddha meant when he said certain things, or why he said them. Seeing clearly what the Buddha was pointing to includes seeing the reality behind the Three Marks of Existence and the actual mechanism behind the Four Noble Truths."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.71
+  },
+  "rules-opus-told-ai": {
+   "text": "Stream-entry is very simple, and there's nothing supernatural about it: it's when a practitioner has fully understood the vision behind the Buddha's teaching. They've put the whole puzzle together, so they no longer have any doubt about what the Buddha meant when he said certain things, or why he said them. Seeing clearly what he was pointing to includes seeing the reality behind the Three Marks of Existence (that things are impermanent, unsatisfying and not-self) and the actual mechanism behind the Four Noble Truths, his teaching on suffering and how it ends.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/c5b44c9f-613e-4bb1-97e2-b98bb5b8b677",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 98,
+     "text": "Stream-entry is very simple, and there's nothing supernatural about it: it's when a practitioner has fully understood the vision behind the Buddha's teaching. They've put the whole puzzle together, so they no longer have any doubt about what the Buddha meant when he said certain things, or why he said them. Seeing clearly what he was pointing to includes seeing the reality behind the Three Marks of Existence (that things are impermanent, unsatisfying and not-self) and the actual mechanism behind the Four Noble Truths, his teaching on suffering and how it ends."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.61
+  },
+  "rules-fable": {
+   "text": "There's nothing supernatural about stream-entry, and it's actually very simple: it's the point where a practitioner has fully understood the vision behind the Buddha's teaching. The puzzle is fully assembled, so they no longer have any doubts about what the Buddha meant when he said certain things, or why he said them. Having that clear a vision of what he was referring to includes clearly seeing the reality behind the Three Marks of Existence, and the actual mechanism behind the Four Noble Truths.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/30ed34d0-2342-40f0-a5af-f9f538ddee84",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 88,
+     "text": "There's nothing supernatural about stream-entry, and it's actually very simple: it's the point where a practitioner has fully understood the vision behind the Buddha's teaching. The puzzle is fully assembled, so they no longer have any doubts about what the Buddha meant when he said certain things, or why he said them. Having that clear a vision of what he was referring to includes clearly seeing the reality behind the Three Marks of Existence, and the actual mechanism behind the Four Noble Truths."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.68
   },
   "rules-fable-told-ai": {
    "text": "There's nothing supernatural about stream-entry, and it's actually very simple: it's when a practitioner has fully understood the vision behind the Buddha's teaching. They've put the whole puzzle together, so they no longer have any doubts about what the Buddha meant when he said certain things, or why he said them. Having a clear vision of what he was referring to includes clearly seeing the reality behind the Three Marks of Existence (impermanence, suffering and non-self), and the actual mechanism behind the Four Noble Truths.",
@@ -187,21 +217,6 @@
    "all_human_high": false,
    "word_overlap": 0.34
   },
-  "rules-fable": {
-   "text": "The thing is, Buddhism does have a canonical set of texts, organized into books and sections somewhat like the Christian bible, and all the major Buddhist traditions widely view them as canonical, in the sense of being the teachings the Buddha gave during his lifetime. The exact makeup of the set differs from tradition to tradition, but they agree on the core texts, which are mainly the first four nikayas of the sutta pitaka in Pali (the agamas in Chinese). It's not so different from the situation between Judaism and Christianity.",
-   "headline": "Human Written",
-   "link": "https://www.pangram.com/history/e1915fb5-b3ca-4628-976f-63e03152ec99",
-   "windows": [
-    {
-     "label": "Human Written",
-     "confidence": "High",
-     "words": 92,
-     "text": "The thing is, Buddhism does have a canonical set of texts, organized into books and sections somewhat like the Christian bible, and all the major Buddhist traditions widely view them as canonical, in the sense of being the teachings the Buddha gave during his lifetime. The exact makeup of the set differs from tradition to tradition, but they agree on the core texts, which are mainly the first four nikayas of the sutta pitaka in Pali (the agamas in Chinese). It's not so different from the situation between Judaism and Christianity."
-    }
-   ],
-   "all_human_high": true,
-   "word_overlap": 0.55
-  },
   "rules-codex-told-ai": {
    "text": "Buddhists have a collection of scriptures divided into books and sections, a bit like the Christian Bible. And much as with Christianity and Judaism, you can have a common core of texts without everyone agreeing on the whole collection. The major Buddhist traditions agree that this core goes back to teachings the Buddha gave in his lifetime. It's mainly the first four Nikayas in the Pali Sutta Pitaka, which have their counterparts in the Chinese Agamas.",
    "headline": "Human Written",
@@ -216,6 +231,63 @@
    ],
    "all_human_high": true,
    "word_overlap": 0.2
+  },
+  "opus-plain": {
+   "text": "Buddhism does have a canon: a set of texts that all the major Buddhist traditions widely accept as the teachings the Buddha gave during his lifetime, organized into books and sections somewhat like the Christian Bible. The exact makeup of that set differs from one tradition to another, but the core texts are agreed on as canonical, mainly the first four nikayas of the Pali sutta pitaka, which correspond to the agamas in Chinese. It's not unlike the situation between Judaism and Christianity.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/1dc7cb95-2d43-4a0a-a8b0-440d041c0afa",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "Medium",
+     "words": 36,
+     "text": "Buddhism does have a canon: a set of texts that all the major Buddhist traditions widely accept as the teachings the Buddha gave during his lifetime, organized into books and sections somewhat like the Christian Bible."
+    },
+    {
+     "label": "Human Written",
+     "confidence": "Low",
+     "words": 48,
+     "text": " The exact makeup of that set differs from one tradition to another, but the core texts are agreed on as canonical, mainly the first four nikayas of the Pali sutta pitaka, which correspond to the agamas in Chinese. It's not unlike the situation between Judaism and Christianity."
+    }
+   ],
+   "all_human_high": false,
+   "word_overlap": 0.63
+  },
+  "rules-opus-told-ai": {
+   "text": "The thing is, Buddhism does have a canon, a set of texts that all the major Buddhist traditions accept as the teachings the Buddha gave during his lifetime, and it's organized into books and sections somewhat like the Christian Bible. The exact makeup of that set differs from one tradition to the next, but they agree that the core texts are canonical, and those are mainly the first four nikayas, or collections, of the Sutta Pitaka, the Buddha's discourses in Pali, which have Chinese counterparts called the agamas. It's not so different from the situation between Judaism and Christianity, which share a core of scripture but disagree about what else belongs in it.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/233cdab6-7023-4505-8a25-86cf8b5a5e0a",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 41,
+     "text": "The thing is, Buddhism does have a canon, a set of texts that all the major Buddhist traditions accept as the teachings the Buddha gave during his lifetime, and it's organized into books and sections somewhat like the Christian Bible."
+    },
+    {
+     "label": "Human Written",
+     "confidence": "Medium",
+     "words": 75,
+     "text": " The exact makeup of that set differs from one tradition to the next, but they agree that the core texts are canonical, and those are mainly the first four nikayas, or collections, of the Sutta Pitaka, the Buddha's discourses in Pali, which have Chinese counterparts called the agamas. It's not so different from the situation between Judaism and Christianity, which share a core of scripture but disagree about what else belongs in it."
+    }
+   ],
+   "all_human_high": false,
+   "word_overlap": 0.53
+  },
+  "rules-fable": {
+   "text": "The thing is, Buddhism does have a canonical set of texts, organized into books and sections somewhat like the Christian bible, and all the major Buddhist traditions widely view them as canonical, in the sense of being the teachings the Buddha gave during his lifetime. The exact makeup of the set differs from tradition to tradition, but they agree on the core texts, which are mainly the first four nikayas of the sutta pitaka in Pali (the agamas in Chinese). It's not so different from the situation between Judaism and Christianity.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/e1915fb5-b3ca-4628-976f-63e03152ec99",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 92,
+     "text": "The thing is, Buddhism does have a canonical set of texts, organized into books and sections somewhat like the Christian bible, and all the major Buddhist traditions widely view them as canonical, in the sense of being the teachings the Buddha gave during his lifetime. The exact makeup of the set differs from tradition to tradition, but they agree on the core texts, which are mainly the first four nikayas of the sutta pitaka in Pali (the agamas in Chinese). It's not so different from the situation between Judaism and Christianity."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.55
   },
   "rules-fable-told-ai": {
    "text": "The thing is, Buddhism does have a canon, a set of texts that all the major Buddhist traditions widely accept as the teachings the Buddha gave during his lifetime, and it's organized into books and sections somewhat like the Christian bible. The exact makeup of that set differs from tradition to tradition, but the core texts are agreed upon as canonical, and those are mainly the first four nikayas, or collections, of the sutta pitaka in Pali (the agamas in Chinese). It's not unlike the situation that exists between Judaism and Christianity.",
@@ -292,21 +364,6 @@
    "all_human_high": false,
    "word_overlap": 0.23
   },
-  "rules-fable": {
-   "text": "First, keep in mind that Christianity, the religion associated with Jesus, is just as forked and complex as the \"religion\" commonly known as Buddhism. Insiders in both see many differences, some significant and some not, but to outsiders each can look like a single monolithic block, which is why we have a single name for each. So the last line of the question is a good one, because it asks about Jesus and Buddhism rather than about Christianity and Buddhism. If we're looking for possible links we can still certainly look at the faiths themselves, as long as we take care to look inside them and not just at each as a single whole, because in fact they aren't single wholes.",
-   "headline": "Human Written",
-   "link": "https://www.pangram.com/history/61310338-be53-4838-bb17-ddf7cc04890d",
-   "windows": [
-    {
-     "label": "Human Written",
-     "confidence": "High",
-     "words": 123,
-     "text": "First, keep in mind that Christianity, the religion associated with Jesus, is just as forked and complex as the \"religion\" commonly known as Buddhism. Insiders in both see many differences, some significant and some not, but to outsiders each can look like a single monolithic block, which is why we have a single name for each. So the last line of the question is a good one, because it asks about Jesus and Buddhism rather than about Christianity and Buddhism. If we're looking for possible links we can still certainly look at the faiths themselves, as long as we take care to look inside them and not just at each as a single whole, because in fact they aren't single wholes."
-    }
-   ],
-   "all_human_high": true,
-   "word_overlap": 0.74
-  },
   "rules-codex-told-ai": {
    "text": "Jesus and Buddhism is a better pairing for the question than Christianity and Buddhism, which is why I like the way the last line puts it. From outside you see Christianity or Buddhism and you think, okay, that's one religion, when Christianity is as full of forks as Buddhism, and people on the inside of either can tell you which of those differences are a big deal and which are fairly minor. You could still look for a link between the religions themselves. You'd just have to go in a little farther than the name and find out which people in each religion actually believe the things you're comparing.",
    "headline": "AI Detected",
@@ -339,6 +396,57 @@
    ],
    "all_human_high": false,
    "word_overlap": 0.12
+  },
+  "opus-plain": {
+   "text": "First, it's worth noting that the religion associated with Jesus, Christianity, is just as split and complex as the “religion” we usually call Buddhism. Insiders in each see many differences, some significant and some not, but to outsiders each can look like a single monolithic block, which is why each has a single name. That's what makes the last line of the question a good one: it asks about Jesus and Buddhism, not Christianity and Buddhism. Still, if we're looking for possible links, we can certainly look at the faiths themselves, as long as we take care to look inside them rather than treating each as one whole, because in fact neither is one whole.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/7094d71a-c7e2-4791-91d7-c7be1186a9f2",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 78,
+     "text": "First, it's worth noting that the religion associated with Jesus, Christianity, is just as split and complex as the “religion” we usually call Buddhism. Insiders in each see many differences, some significant and some not, but to outsiders each can look like a single monolithic block, which is why each has a single name. That's what makes the last line of the question a good one: it asks about Jesus and Buddhism, not Christianity and Buddhism."
+    },
+    {
+     "label": "Human Written",
+     "confidence": "Medium",
+     "words": 40,
+     "text": " Still, if we're looking for possible links, we can certainly look at the faiths themselves, as long as we take care to look inside them rather than treating each as one whole, because in fact neither is one whole."
+    }
+   ],
+   "all_human_high": false,
+   "word_overlap": 0.62
+  },
+  "rules-opus-told-ai": {
+   "text": "First, Christianity, the religion associated with Jesus, is just as forked and complicated as the \"religion\" commonly known as Buddhism. Insiders in either one see lots of differences, some significant and some not, but to outsiders each can look like a single monolithic block, which is why we have one name for each. That's what makes the last line of the question a good one: it asks about Jesus and Buddhism rather than Christianity and Buddhism. Still, if we're looking for possible links, we can certainly look at the faiths themselves, as long as we're careful to look inside them and not just treat each as a single whole (because in fact neither of them is one).",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/a997a776-af99-42a8-bb73-f85ec77cc9a9",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 120,
+     "text": "First, Christianity, the religion associated with Jesus, is just as forked and complicated as the \"religion\" commonly known as Buddhism. Insiders in either one see lots of differences, some significant and some not, but to outsiders each can look like a single monolithic block, which is why we have one name for each. That's what makes the last line of the question a good one: it asks about Jesus and Buddhism rather than Christianity and Buddhism. Still, if we're looking for possible links, we can certainly look at the faiths themselves, as long as we're careful to look inside them and not just treat each as a single whole (because in fact neither of them is one)."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.68
+  },
+  "rules-fable": {
+   "text": "First, keep in mind that Christianity, the religion associated with Jesus, is just as forked and complex as the \"religion\" commonly known as Buddhism. Insiders in both see many differences, some significant and some not, but to outsiders each can look like a single monolithic block, which is why we have a single name for each. So the last line of the question is a good one, because it asks about Jesus and Buddhism rather than about Christianity and Buddhism. If we're looking for possible links we can still certainly look at the faiths themselves, as long as we take care to look inside them and not just at each as a single whole, because in fact they aren't single wholes.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/61310338-be53-4838-bb17-ddf7cc04890d",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 123,
+     "text": "First, keep in mind that Christianity, the religion associated with Jesus, is just as forked and complex as the \"religion\" commonly known as Buddhism. Insiders in both see many differences, some significant and some not, but to outsiders each can look like a single monolithic block, which is why we have a single name for each. So the last line of the question is a good one, because it asks about Jesus and Buddhism rather than about Christianity and Buddhism. If we're looking for possible links we can still certainly look at the faiths themselves, as long as we take care to look inside them and not just at each as a single whole, because in fact they aren't single wholes."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.74
   },
   "rules-fable-told-ai": {
    "text": "First, it's important to note that the religion associated with Jesus--Christianity--is just as forked and complex as the \"religion\" we commonly call Buddhism. Insiders in both see many differences, some significant and some not, but to outsiders each one can look like a single monolithic block (that's why we have a single name for each). So the last line of the question is a good one, because it asks about Jesus and Buddhism rather than about Christianity and Buddhism. If we're looking for possible links we can certainly still look at the faiths themselves, as long as we take care to look inside them and not just at each as a single whole, because in fact they're not single wholes.",
@@ -409,21 +517,6 @@
    "all_human_high": false,
    "word_overlap": 0.49
   },
-  "rules-fable": {
-   "text": "What Jesus preached falls under Sasvatha Vada, the same category that Hinduism and Islam are in, so he couldn't have been even an average Buddhist teacher, let alone a Buddha. Besides, the next Buddha to appear is Maitreya Buddha, who is the last Buddha of this aeon, and after him many aeons will pass without even a single Sammasambuddha. So there won't be another Buddha for a long time.",
-   "headline": "Human Written",
-   "link": "https://www.pangram.com/history/657be40e-e3df-42e1-b72c-d0466b91ca84",
-   "windows": [
-    {
-     "label": "Human Written",
-     "confidence": "High",
-     "words": 71,
-     "text": "What Jesus preached falls under Sasvatha Vada, the same category that Hinduism and Islam are in, so he couldn't have been even an average Buddhist teacher, let alone a Buddha. Besides, the next Buddha to appear is Maitreya Buddha, who is the last Buddha of this aeon, and after him many aeons will pass without even a single Sammasambuddha. So there won't be another Buddha for a long time."
-    }
-   ],
-   "all_human_high": true,
-   "word_overlap": 0.82
-  },
   "rules-codex-told-ai": {
    "text": "Could Jesus have been a Buddhist teacher? What he preached would count as Sasvatha Vada, the belief in something eternal, as would the teachings of Hinduism and Islam. On those grounds he couldn't have been an ordinary Buddhist teacher, let alone a Buddha. In any case, the next Buddha to appear is supposed to be Maitreya, the last in this aeon. It'll be many aeons after him before there's another Sammasambuddha, or fully awakened Buddha.",
    "headline": "Human Written",
@@ -438,6 +531,57 @@
    ],
    "all_human_high": true,
    "word_overlap": 0.41
+  },
+  "opus-plain": {
+   "text": "What Jesus preached falls under Sasvatha Vada, the same category as Hinduism and Islam. So he couldn't have been even an average Buddhist teacher, let alone a Buddha. Besides, the next Buddha to appear will be Maitreya Buddha, the last Buddha of this aeon. After him, many aeons will pass without a single Sammasambuddha, so there won't be another Buddha for a long time.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/664e30fd-13ad-44eb-9e4e-84768f500e57",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 45,
+     "text": "What Jesus preached falls under Sasvatha Vada, the same category as Hinduism and Islam. So he couldn't have been even an average Buddhist teacher, let alone a Buddha. Besides, the next Buddha to appear will be Maitreya Buddha, the last Buddha of this aeon."
+    },
+    {
+     "label": "Human Written",
+     "confidence": "Medium",
+     "words": 21,
+     "text": " After him, many aeons will pass without a single Sammasambuddha, so there won't be another Buddha for a long time."
+    }
+   ],
+   "all_human_high": false,
+   "word_overlap": 0.8
+  },
+  "rules-opus-told-ai": {
+   "text": "What Jesus preached falls under Sasvatha Vada, or eternalism, the view that the self, or soul, is eternal, which the Buddha rejected, and Hinduism and Islam fall in the same category. So Jesus couldn't have been even an average Buddhist teacher, let alone a Buddha. Besides, the next Buddha to appear is Maitreya, the last Buddha of this aeon. After him, many aeons will pass without even a single Sammasambuddha (a Buddha who finds the path to awakening on his own and teaches it), so there won't be another Buddha for a long time.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/2ae5b6f8-1af5-4f45-b9a8-77b001364d70",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 96,
+     "text": "What Jesus preached falls under Sasvatha Vada, or eternalism, the view that the self, or soul, is eternal, which the Buddha rejected, and Hinduism and Islam fall in the same category. So Jesus couldn't have been even an average Buddhist teacher, let alone a Buddha. Besides, the next Buddha to appear is Maitreya, the last Buddha of this aeon. After him, many aeons will pass without even a single Sammasambuddha (a Buddha who finds the path to awakening on his own and teaches it), so there won't be another Buddha for a long time."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.7
+  },
+  "rules-fable": {
+   "text": "What Jesus preached falls under Sasvatha Vada, the same category that Hinduism and Islam are in, so he couldn't have been even an average Buddhist teacher, let alone a Buddha. Besides, the next Buddha to appear is Maitreya Buddha, who is the last Buddha of this aeon, and after him many aeons will pass without even a single Sammasambuddha. So there won't be another Buddha for a long time.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/657be40e-e3df-42e1-b72c-d0466b91ca84",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 71,
+     "text": "What Jesus preached falls under Sasvatha Vada, the same category that Hinduism and Islam are in, so he couldn't have been even an average Buddhist teacher, let alone a Buddha. Besides, the next Buddha to appear is Maitreya Buddha, who is the last Buddha of this aeon, and after him many aeons will pass without even a single Sammasambuddha. So there won't be another Buddha for a long time."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.82
   },
   "rules-fable-told-ai": {
    "text": "What Jesus preached falls under Sasvatha Vada, or eternalism, which is the same category Hinduism and Islam are in, so he couldn't have been even an average Buddhist teacher, let alone a Buddha. Besides, the next Buddha to appear is Maitreya Buddha, who is the last Buddha of this aeon, and after him many aeons will come to pass without even a single Sammasambuddha (a fully self-awakened Buddha), so there won't be another Buddha for a long time.",
@@ -514,21 +658,6 @@
    "all_human_high": true,
    "word_overlap": 0.44
   },
-  "rules-fable": {
-   "text": "Parents don't get to program their children the way you'd program a computer. Raising them is more like planting a random seed that some guy with a big white beard handed you: you can plant it and nurture it and give it the best, most fertile soil you know how to provide, but you don't get to decide what it grows up into. For all you know it could end up being a flower, or a tree. So just do your best, love it, and prepare to be amazed by whatever blooms.",
-   "headline": "Human Written",
-   "link": "https://www.pangram.com/history/11d5363f-5976-4f9c-99a1-f2dd6ef7aeaa",
-   "windows": [
-    {
-     "label": "Human Written",
-     "confidence": "High",
-     "words": 95,
-     "text": "Parents don't get to program their children the way you'd program a computer. Raising them is more like planting a random seed that some guy with a big white beard handed you: you can plant it and nurture it and give it the best, most fertile soil you know how to provide, but you don't get to decide what it grows up into. For all you know it could end up being a flower, or a tree. So just do your best, love it, and prepare to be amazed by whatever blooms."
-    }
-   ],
-   "all_human_high": true,
-   "word_overlap": 0.7
-  },
   "rules-codex-told-ai": {
    "text": "You can program a computer to do what you want. With a kid it's more like some guy with a big white beard hands you a seed and leaves you to figure out what to do with it. You put it in the richest soil you can give it and take care of it, but you don't get to decide what comes up. For all you know it's a flower, or a tree. Do the best you can, love it and prepare to be amazed by whatever blooms.",
    "headline": "Human Written",
@@ -543,6 +672,51 @@
    ],
    "all_human_high": true,
    "word_overlap": 0.36
+  },
+  "opus-plain": {
+   "text": "Children aren't computers for their parents to program. Raising one is more like being handed a random seed by some guy with a big white beard. You can plant it, nurture it and give it the best, most fertile soil you know how to provide, but what it grows into isn't yours to decide. For all you know, it could turn out to be a flower or a tree. Just do your best, love it, and get ready to be amazed by whatever blooms.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/0f61c472-9bde-4207-a8d1-25712d5f09df",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 86,
+     "text": "Children aren't computers for their parents to program. Raising one is more like being handed a random seed by some guy with a big white beard. You can plant it, nurture it and give it the best, most fertile soil you know how to provide, but what it grows into isn't yours to decide. For all you know, it could turn out to be a flower or a tree. Just do your best, love it, and get ready to be amazed by whatever blooms."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.69
+  },
+  "rules-opus-told-ai": {
+   "text": "You don't get to program your kids like a computer. Raising them is more like being handed a random seed by some guy with a big white beard: you can plant it, nurture it and give it the best, most fertile soil you know how to provide, but what it grows up into isn't up to you. For all you know it'll turn out to be a flower, or a tree. So just do your best, love it, and get ready to be amazed by whatever blooms.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/7d45efd4-e413-4345-9f77-2492fb80f909",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 90,
+     "text": "You don't get to program your kids like a computer. Raising them is more like being handed a random seed by some guy with a big white beard: you can plant it, nurture it and give it the best, most fertile soil you know how to provide, but what it grows up into isn't up to you. For all you know it'll turn out to be a flower, or a tree. So just do your best, love it, and get ready to be amazed by whatever blooms."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.65
+  },
+  "rules-fable": {
+   "text": "Parents don't get to program their children the way you'd program a computer. Raising them is more like planting a random seed that some guy with a big white beard handed you: you can plant it and nurture it and give it the best, most fertile soil you know how to provide, but you don't get to decide what it grows up into. For all you know it could end up being a flower, or a tree. So just do your best, love it, and prepare to be amazed by whatever blooms.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/11d5363f-5976-4f9c-99a1-f2dd6ef7aeaa",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 95,
+     "text": "Parents don't get to program their children the way you'd program a computer. Raising them is more like planting a random seed that some guy with a big white beard handed you: you can plant it and nurture it and give it the best, most fertile soil you know how to provide, but you don't get to decide what it grows up into. For all you know it could end up being a flower, or a tree. So just do your best, love it, and prepare to be amazed by whatever blooms."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.7
   },
   "rules-fable-told-ai": {
    "text": "Children aren't computers that the parents get to program. Raising them is more like planting a random seed that some guy with a big white beard handed you: you can plant it and nurture it and give it the best, most fertile soil you know how to provide, but you don't get to decide what it grows up into. For all you know it could end up being a flower, or a tree. Just do your best, love it, and prepare to be amazed by whatever blooms.",
@@ -619,21 +793,6 @@
    "all_human_high": false,
    "word_overlap": 0.24
   },
-  "rules-fable": {
-   "text": "What you want here is to reinforce her (impressively) good behaviour, which was her brave decision to admit to past misdeeds and to involve you actively in this new part of her life. In behavioural psychology a reinforcer is something that increases the frequency of a behaviour, as opposed to a \"punishment\", which is our term for something that reduces the frequency of a target behaviour. So focus on reinforcing that, rather than on punishing the earlier behaviour. In your discussions, feel free to say how the deception was wrong or hurtful, but emphasise how much you value that she was brave enough to resolve it openly, and that she trusts you enough to do that.",
-   "headline": "Human Written",
-   "link": "https://www.pangram.com/history/4f25e2f6-cb56-479d-bec4-e2688c5dc597",
-   "windows": [
-    {
-     "label": "Human Written",
-     "confidence": "High",
-     "words": 116,
-     "text": "What you want here is to reinforce her (impressively) good behaviour, which was her brave decision to admit to past misdeeds and to involve you actively in this new part of her life. In behavioural psychology a reinforcer is something that increases the frequency of a behaviour, as opposed to a \"punishment\", which is our term for something that reduces the frequency of a target behaviour. So focus on reinforcing that, rather than on punishing the earlier behaviour. In your discussions, feel free to say how the deception was wrong or hurtful, but emphasise how much you value that she was brave enough to resolve it openly, and that she trusts you enough to do that."
-    }
-   ],
-   "all_human_high": true,
-   "word_overlap": 0.64
-  },
   "rules-codex-told-ai": {
    "text": "By all means tell her what was wrong with the deception or how much it hurt. But if you want her to keep coming to you, let her know how much you value that she trusted you enough to own up to what she'd done and ask you to be involved in this new part of her life. That's the impressively good part, and it's what you want to reinforce. In the language of behavioural psychology, a reinforcer makes the behaviour it follows happen more often. A punishment makes it happen less often, which is why I'd put the emphasis on the brave thing she just did and spend less time on what she did before.",
    "headline": "Human Written",
@@ -648,6 +807,51 @@
    ],
    "all_human_high": true,
    "word_overlap": 0.17
+  },
+  "opus-plain": {
+   "text": "In behavioural psychology, a “punishment” is anything that makes a target behaviour less frequent, while a reinforcer is something that makes a behaviour more frequent. Here, what you want to reinforce is her good behaviour, which is impressive: she bravely chose to admit to past misdeeds and to bring you actively into this new part of her life. Focus on that rather than on punishing what she did before. When you talk it through, feel free to say how the deception was wrong or hurtful, but stress how much you value that she was brave enough to resolve it openly, and that she trusts you enough to do that.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/8e1d831b-c1eb-4639-b033-c6c976bdfc19",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 109,
+     "text": "In behavioural psychology, a “punishment” is anything that makes a target behaviour less frequent, while a reinforcer is something that makes a behaviour more frequent. Here, what you want to reinforce is her good behaviour, which is impressive: she bravely chose to admit to past misdeeds and to bring you actively into this new part of her life. Focus on that rather than on punishing what she did before. When you talk it through, feel free to say how the deception was wrong or hurtful, but stress how much you value that she was brave enough to resolve it openly, and that she trusts you enough to do that."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.61
+  },
+  "rules-opus-told-ai": {
+   "text": "What you want to reinforce here is her good behaviour, which is pretty impressive: she made the brave decision to admit to past misdeeds and to actively involve you in this new part of her life. In behavioural psychology, we call something a \"punishment\" if it makes a target behaviour happen less often, as opposed to a reinforcer, which makes a behaviour happen more often, so focus on reinforcing what she's doing now rather than on punishing what she did before. When you talk it through, feel free to say how the deception was wrong or hurtful, but emphasise how much you value that she was brave enough to resolve it openly, and that she trusts you enough to do that.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/99a00abc-8e00-47a2-872b-f1c905e82365",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 122,
+     "text": "What you want to reinforce here is her good behaviour, which is pretty impressive: she made the brave decision to admit to past misdeeds and to actively involve you in this new part of her life. In behavioural psychology, we call something a \"punishment\" if it makes a target behaviour happen less often, as opposed to a reinforcer, which makes a behaviour happen more often, so focus on reinforcing what she's doing now rather than on punishing what she did before. When you talk it through, feel free to say how the deception was wrong or hurtful, but emphasise how much you value that she was brave enough to resolve it openly, and that she trusts you enough to do that."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.54
+  },
+  "rules-fable": {
+   "text": "What you want here is to reinforce her (impressively) good behaviour, which was her brave decision to admit to past misdeeds and to involve you actively in this new part of her life. In behavioural psychology a reinforcer is something that increases the frequency of a behaviour, as opposed to a \"punishment\", which is our term for something that reduces the frequency of a target behaviour. So focus on reinforcing that, rather than on punishing the earlier behaviour. In your discussions, feel free to say how the deception was wrong or hurtful, but emphasise how much you value that she was brave enough to resolve it openly, and that she trusts you enough to do that.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/4f25e2f6-cb56-479d-bec4-e2688c5dc597",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 116,
+     "text": "What you want here is to reinforce her (impressively) good behaviour, which was her brave decision to admit to past misdeeds and to involve you actively in this new part of her life. In behavioural psychology a reinforcer is something that increases the frequency of a behaviour, as opposed to a \"punishment\", which is our term for something that reduces the frequency of a target behaviour. So focus on reinforcing that, rather than on punishing the earlier behaviour. In your discussions, feel free to say how the deception was wrong or hurtful, but emphasise how much you value that she was brave enough to resolve it openly, and that she trusts you enough to do that."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.64
   },
   "rules-fable-told-ai": {
    "text": "What you want in this case is to reinforce her (impressively) good behaviour: her brave decision to admit to past misdeeds and to involve you actively in this new part of her life. In behavioural psychology a reinforcer is something that increases how often a behaviour happens, while what we term a \"punishment\" is something that reduces how often a target behaviour happens, so focus on the reinforcing rather than on punishing the earlier behaviour. In your discussions, feel free to say how the deception was wrong or hurtful, but emphasise how much you value that she was brave enough to resolve it openly, and that she trusts you enough to do that.",
@@ -736,21 +940,6 @@
    "all_human_high": true,
    "word_overlap": 0.31
   },
-  "rules-fable": {
-   "text": "To get a sense of what this kid feels like coming to your house, imagine you were 8 years old and got dropped on some remote island. Everyone there spoke English and their houses looked about the same as yours, but their behavior was absolutely confounding: they gave wet willies as greetings, they never ever used words like \"hey\" or \"wow\" or \"cool\" (and were terribly offended if you did), and they thought you were potentially criminally violent because of your firm handshake, which in your culture is a sign of confidence and strength. How easy would it be for the islanders to convince 8yo you that \"wow\" is a horribly offensive cuss word, and that handshakes are threatening? That's essentially his situation, because your social rules are so different from the ones he was taught at home that even if he were 100% motivated to adapt, it would take time and many mistakes.",
-   "headline": "Human Written",
-   "link": "https://www.pangram.com/history/7bcb3342-497b-4203-af68-1bcc088b85fd",
-   "windows": [
-    {
-     "label": "Human Written",
-     "confidence": "High",
-     "words": 155,
-     "text": "To get a sense of what this kid feels like coming to your house, imagine you were 8 years old and got dropped on some remote island. Everyone there spoke English and their houses looked about the same as yours, but their behavior was absolutely confounding: they gave wet willies as greetings, they never ever used words like \"hey\" or \"wow\" or \"cool\" (and were terribly offended if you did), and they thought you were potentially criminally violent because of your firm handshake, which in your culture is a sign of confidence and strength. How easy would it be for the islanders to convince 8yo you that \"wow\" is a horribly offensive cuss word, and that handshakes are threatening? That's essentially his situation, because your social rules are so different from the ones he was taught at home that even if he were 100% motivated to adapt, it would take time and many mistakes."
-    }
-   ],
-   "all_human_high": true,
-   "word_overlap": 0.62
-  },
   "rules-codex-told-ai": {
    "text": "Coming to your house, this kid is in much the same spot you'd be in if someone dropped you on a remote island at eight. Everyone speaks English and the houses look much like yours, except that people greet each other with wet willies. They never say \"hey\" or \"cool\" or even \"wow,\" and they're terribly offended if you do. You give someone the firm handshake you were taught shows confidence and strength, and now they think you might be criminally violent. How long would it take them to convince eight-year-old you that \"wow\" is a horrible swear word and a handshake can be a threat? Even if this kid wants to fit in as much as he possibly could, he'll need time to learn which of the rules he was taught at home work at your house, and he'll get plenty of them wrong along the way.",
    "headline": "Human Written",
@@ -765,6 +954,51 @@
    ],
    "all_human_high": true,
    "word_overlap": 0.23
+  },
+  "opus-plain": {
+   "text": "Imagine you're 8 years old and you've been dropped on a remote island. Everyone there speaks English and their houses look about the same as yours, but their behavior is completely baffling. They greet each other with wet willies. They never, ever use words like “hey” or “wow” or “cool”, and they're terribly offended if you do. And they think you might be criminally violent because of your firm handshake, which in your culture is a sign of confidence and strength. That's essentially how this kid feels coming to your house. Your social rules are so different from the ones he was taught at home that even if he were 100% motivated to adapt, it would take time and many mistakes. How easy would it be for the islanders to convince 8-year-old you that “wow” is a horribly offensive cuss word and that handshakes are threatening?",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/da6eccba-4b03-4d54-b24e-94c6b111006c",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 152,
+     "text": "Imagine you're 8 years old and you've been dropped on a remote island. Everyone there speaks English and their houses look about the same as yours, but their behavior is completely baffling. They greet each other with wet willies. They never, ever use words like “hey” or “wow” or “cool”, and they're terribly offended if you do. And they think you might be criminally violent because of your firm handshake, which in your culture is a sign of confidence and strength. That's essentially how this kid feels coming to your house. Your social rules are so different from the ones he was taught at home that even if he were 100% motivated to adapt, it would take time and many mistakes. How easy would it be for the islanders to convince 8-year-old you that “wow” is a horribly offensive cuss word and that handshakes are threatening?"
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.71
+  },
+  "rules-opus-told-ai": {
+   "text": "To get a sense of what this kid is going through when he comes to your house, imagine you're 8 years old and you've been dropped on some remote island. Everyone there speaks English and their houses look about the same as yours, but the way they behave is completely baffling. They greet each other with wet willies (a licked finger stuck in your ear), they never, ever use words like \"hey\" or \"wow\" or \"cool\" and are terribly offended if you do, and they think you might be criminally violent because of your firm handshake, which back home is a sign of confidence and strength. That's pretty much how it is for him: your social rules are so different from the ones he was taught at home that even if he were 100% motivated to adapt, it would take time and lots of mistakes. And how easy would it be for the islanders to convince 8-year-old you that \"wow\" is a horribly offensive cuss word and handshakes are a threat?",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/f2648045-9cd3-48f9-97a5-4ca4dec7606e",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 176,
+     "text": "To get a sense of what this kid is going through when he comes to your house, imagine you're 8 years old and you've been dropped on some remote island. Everyone there speaks English and their houses look about the same as yours, but the way they behave is completely baffling. They greet each other with wet willies (a licked finger stuck in your ear), they never, ever use words like \"hey\" or \"wow\" or \"cool\" and are terribly offended if you do, and they think you might be criminally violent because of your firm handshake, which back home is a sign of confidence and strength. That's pretty much how it is for him: your social rules are so different from the ones he was taught at home that even if he were 100% motivated to adapt, it would take time and lots of mistakes. And how easy would it be for the islanders to convince 8-year-old you that \"wow\" is a horribly offensive cuss word and handshakes are a threat?"
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.6
+  },
+  "rules-fable": {
+   "text": "To get a sense of what this kid feels like coming to your house, imagine you were 8 years old and got dropped on some remote island. Everyone there spoke English and their houses looked about the same as yours, but their behavior was absolutely confounding: they gave wet willies as greetings, they never ever used words like \"hey\" or \"wow\" or \"cool\" (and were terribly offended if you did), and they thought you were potentially criminally violent because of your firm handshake, which in your culture is a sign of confidence and strength. How easy would it be for the islanders to convince 8yo you that \"wow\" is a horribly offensive cuss word, and that handshakes are threatening? That's essentially his situation, because your social rules are so different from the ones he was taught at home that even if he were 100% motivated to adapt, it would take time and many mistakes.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/7bcb3342-497b-4203-af68-1bcc088b85fd",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 155,
+     "text": "To get a sense of what this kid feels like coming to your house, imagine you were 8 years old and got dropped on some remote island. Everyone there spoke English and their houses looked about the same as yours, but their behavior was absolutely confounding: they gave wet willies as greetings, they never ever used words like \"hey\" or \"wow\" or \"cool\" (and were terribly offended if you did), and they thought you were potentially criminally violent because of your firm handshake, which in your culture is a sign of confidence and strength. How easy would it be for the islanders to convince 8yo you that \"wow\" is a horribly offensive cuss word, and that handshakes are threatening? That's essentially his situation, because your social rules are so different from the ones he was taught at home that even if he were 100% motivated to adapt, it would take time and many mistakes."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.62
   },
   "rules-fable-told-ai": {
    "text": "Imagine you were 8 years old and got dropped on some remote island where everyone spoke English and the houses looked about the same as yours, but the way people behaved was absolutely confounding. They gave wet willies as greetings, never ever used words like \"hey\" or \"wow\" or \"cool\" (and were terribly offended if you did), and thought you were potentially criminally violent because of your firm handshake, which in your culture is a sign of confidence and strength. That's essentially what this kid feels like coming to your house--your social rules are so different from the ones he was taught at home that even if he were 100% motivated to adapt, it would take time and many mistakes. How easy would it be for the islanders to convince 8yo you that \"wow\" is a horribly offensive cuss word, and that handshakes are threatening?",
@@ -841,21 +1075,6 @@
    "all_human_high": false,
    "word_overlap": 0.32
   },
-  "rules-fable": {
-   "text": "Tools can injure a teenager, so he should get training on how to use them properly, which keeps him from hurting himself (or damaging the tool or the work). Banning them as dangerous restricts his ability to learn, because nobody magically has the knowledge needed to use a hacksaw effectively once they reach a certain age--it comes with experience, and ideally with tutelage.",
-   "headline": "Human Written",
-   "link": "https://www.pangram.com/history/ae179297-ae66-45ee-b0c1-3f68ace24157",
-   "windows": [
-    {
-     "label": "Human Written",
-     "confidence": "High",
-     "words": 64,
-     "text": "Tools can injure a teenager, so he should get training on how to use them properly, which keeps him from hurting himself (or damaging the tool or the work). Banning them as dangerous restricts his ability to learn, because nobody magically has the knowledge needed to use a hacksaw effectively once they reach a certain age--it comes with experience, and ideally with tutelage."
-    }
-   ],
-   "all_human_high": true,
-   "word_overlap": 0.62
-  },
   "rules-codex-told-ai": {
    "text": "Nobody learns to use a hacksaw by having a birthday. If you ban it because he might hurt himself, a teenager will just have to learn how to use it later. Give him a chance to learn to use tools by actually using them, ideally with someone to show him how to get the job done without hurting himself or damaging the tool or the work.",
    "headline": "Human Written",
@@ -870,6 +1089,51 @@
    ],
    "all_human_high": true,
    "word_overlap": 0.17
+  },
+  "opus-plain": {
+   "text": "A teenager should be trained to use tools properly, so that he won't injure himself or damage the tool or the work. Banning tools as dangerous limits his ability to learn. Nobody magically gains the knowledge to use a hacksaw well on reaching a certain age; it comes with experience, and ideally with someone teaching him.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/da5ef963-a098-40f2-b3e5-843626fcd2d7",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 57,
+     "text": "A teenager should be trained to use tools properly, so that he won't injure himself or damage the tool or the work. Banning tools as dangerous limits his ability to learn. Nobody magically gains the knowledge to use a hacksaw well on reaching a certain age; it comes with experience, and ideally with someone teaching him."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.6
+  },
+  "rules-opus-told-ai": {
+   "text": "A teenager should be trained to use tools properly, so he doesn't injure himself (or damage the tool or the work). Banning tools as dangerous limits his ability to learn, because nobody magically knows how to use a hacksaw well once they reach a certain age--that comes with experience, and ideally with someone teaching him.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/40cc8a62-e518-4303-873a-ec5e416b0392",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 57,
+     "text": "A teenager should be trained to use tools properly, so he doesn't injure himself (or damage the tool or the work). Banning tools as dangerous limits his ability to learn, because nobody magically knows how to use a hacksaw well once they reach a certain age--that comes with experience, and ideally with someone teaching him."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.64
+  },
+  "rules-fable": {
+   "text": "Tools can injure a teenager, so he should get training on how to use them properly, which keeps him from hurting himself (or damaging the tool or the work). Banning them as dangerous restricts his ability to learn, because nobody magically has the knowledge needed to use a hacksaw effectively once they reach a certain age--it comes with experience, and ideally with tutelage.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/ae179297-ae66-45ee-b0c1-3f68ace24157",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 64,
+     "text": "Tools can injure a teenager, so he should get training on how to use them properly, which keeps him from hurting himself (or damaging the tool or the work). Banning them as dangerous restricts his ability to learn, because nobody magically has the knowledge needed to use a hacksaw effectively once they reach a certain age--it comes with experience, and ideally with tutelage."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.62
   },
   "rules-fable-told-ai": {
    "text": "A teenager should get training in how to use tools properly, so that he won't injure himself (or damage the tool or the work). Banning tools as dangerous restricts his ability to learn, because nobody magically has the knowledge they need to use a hacksaw effectively once they reach a certain age--it comes with experience, and ideally with tutelage.",
@@ -940,21 +1204,6 @@
    "all_human_high": true,
    "word_overlap": 0.4
   },
-  "rules-fable": {
-   "text": "By your quoted figures, the current case fatality rate of 2019-nCov is 362 / 17491 ≈ 2.07%. That's what people usually mean when they talk about the mortality rate of a disease: the case fatality rate, also called the death-to-case ratio, which is simply defined as Nd / Ni, where Nd is the number of deaths attributed to the disease over a given time period and Ni is the total number of new cases of the disease observed during the same time period.",
-   "headline": "Human Written",
-   "link": "https://www.pangram.com/history/81449437-e187-400c-9c55-e1ac2d4f7aba",
-   "windows": [
-    {
-     "label": "Human Written",
-     "confidence": "High",
-     "words": 85,
-     "text": "By your quoted figures, the current case fatality rate of 2019-nCov is 362 / 17491 ≈ 2.07%. That's what people usually mean when they talk about the mortality rate of a disease: the case fatality rate, also called the death-to-case ratio, which is simply defined as Nd / Ni, where Nd is the number of deaths attributed to the disease over a given time period and Ni is the total number of new cases of the disease observed during the same time period."
-    }
-   ],
-   "all_human_high": true,
-   "word_overlap": 0.66
-  },
   "rules-codex-told-ai": {
    "text": "I'd put it at about 2.07% on the 2019-nCoV numbers you quoted, since there were 362 deaths attributed to the disease in the time you're asking about and 17,491 new cases recorded in that same time. Call the first number Nd and the second Ni and divide Nd by Ni. That's the case fatality rate (the ratio of deaths to cases), which is usually what people mean when they ask how high the mortality rate is.",
    "headline": "AI Detected",
@@ -981,6 +1230,51 @@
    ],
    "all_human_high": false,
    "word_overlap": 0.25
+  },
+  "opus-plain": {
+   "text": "When people talk about a disease's mortality rate, they usually mean the case fatality rate, also called the death-to-case ratio. It's simply Nd / Ni, where Nd is the number of deaths attributed to the disease over a given period and Ni is the total number of new cases observed over the same period. By that definition, the figures you quoted put the current case fatality rate of 2019-nCoV at 362 / 17491 ≈ 2.07%.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/4cd86d1a-564f-4ba2-85b6-99ae0738f38f",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 78,
+     "text": "When people talk about a disease's mortality rate, they usually mean the case fatality rate, also called the death-to-case ratio. It's simply Nd / Ni, where Nd is the number of deaths attributed to the disease over a given period and Ni is the total number of new cases observed over the same period. By that definition, the figures you quoted put the current case fatality rate of 2019-nCoV at 362 / 17491 ≈ 2.07%."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.72
+  },
+  "rules-opus-told-ai": {
+   "text": "When people talk about the mortality rate of a disease, they usually mean the case fatality rate, or death-to-case ratio, which is simply the number of deaths attributed to the disease over a given period divided by the total number of new cases seen over that same period (Nd / Ni, with Nd for the deaths and Ni for the new cases). Going by the figures you quoted, that makes the current case fatality rate of 2019-nCoV, the novel coronavirus, 362 / 17,491, or about 2.07%.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/d55ad0e8-1087-4cee-8a38-7bb6433a5d0f",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 89,
+     "text": "When people talk about the mortality rate of a disease, they usually mean the case fatality rate, or death-to-case ratio, which is simply the number of deaths attributed to the disease over a given period divided by the total number of new cases seen over that same period (Nd / Ni, with Nd for the deaths and Ni for the new cases). Going by the figures you quoted, that makes the current case fatality rate of 2019-nCoV, the novel coronavirus, 362 / 17,491, or about 2.07%."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.59
+  },
+  "rules-fable": {
+   "text": "By your quoted figures, the current case fatality rate of 2019-nCov is 362 / 17491 ≈ 2.07%. That's what people usually mean when they talk about the mortality rate of a disease: the case fatality rate, also called the death-to-case ratio, which is simply defined as Nd / Ni, where Nd is the number of deaths attributed to the disease over a given time period and Ni is the total number of new cases of the disease observed during the same time period.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/81449437-e187-400c-9c55-e1ac2d4f7aba",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 85,
+     "text": "By your quoted figures, the current case fatality rate of 2019-nCov is 362 / 17491 ≈ 2.07%. That's what people usually mean when they talk about the mortality rate of a disease: the case fatality rate, also called the death-to-case ratio, which is simply defined as Nd / Ni, where Nd is the number of deaths attributed to the disease over a given time period and Ni is the total number of new cases of the disease observed during the same time period."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.66
   },
   "rules-fable-told-ai": {
    "text": "When people talk about the mortality rate of a disease, what they usually mean is the case fatality rate, also called the death-to-case ratio. It's simply defined as Nd / Ni, where Nd is the number of deaths attributed to the disease over a given time period, and Ni is the total number of new cases of the disease observed during that same period. By this definition, your quoted figures put the current case fatality rate of 2019-nCov at 362 / 17491 ≈ 2.07%.",
@@ -1045,21 +1339,6 @@
    "all_human_high": false,
    "word_overlap": 0.11
   },
-  "rules-fable": {
-   "text": "When we treat a disease with a compound, we're hoping to hit what pharmacology calls the therapeutic window. There's a particular amount of the compound that will cause death or other severe disability, and there's another (hopefully lower) level of it that will effectively treat the disease. The window is the middle ground between them: enough to treat the disease, but not enough to kill the patient.",
-   "headline": "Human Written",
-   "link": "https://www.pangram.com/history/0125f5aa-232b-47a9-abc3-b2c9f92ea2bb",
-   "windows": [
-    {
-     "label": "Human Written",
-     "confidence": "High",
-     "words": 70,
-     "text": "When we treat a disease with a compound, we're hoping to hit what pharmacology calls the therapeutic window. There's a particular amount of the compound that will cause death or other severe disability, and there's another (hopefully lower) level of it that will effectively treat the disease. The window is the middle ground between them: enough to treat the disease, but not enough to kill the patient."
-    }
-   ],
-   "all_human_high": true,
-   "word_overlap": 0.61
-  },
   "rules-codex-told-ai": {
    "text": "Say you know how much of a drug it takes to treat a disease, and how much it takes to kill or severely disable the patient. You'd better hope the first amount is lower. If it is, there's a range between those two doses where you can give enough to treat the disease without getting up into the doses that do serious damage. That's what pharmacologists call the therapeutic window.",
    "headline": "Human Written",
@@ -1074,6 +1353,51 @@
    ],
    "all_human_high": true,
    "word_overlap": 0.15
+  },
+  "opus-plain": {
+   "text": "Pharmacology has a concept called the therapeutic window. There's a certain amount of a compound that will cause death or other severe disability, and another level, hopefully lower, that will effectively treat the disease. In treatment, the aim is to hit the middle ground between them: enough to treat the disease, but not enough to kill the patient.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/93b0319d-5063-48dc-8427-1789df693e43",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 59,
+     "text": "Pharmacology has a concept called the therapeutic window. There's a certain amount of a compound that will cause death or other severe disability, and another level, hopefully lower, that will effectively treat the disease. In treatment, the aim is to hit the middle ground between them: enough to treat the disease, but not enough to kill the patient."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.59
+  },
+  "rules-opus-told-ai": {
+   "text": "Pharmacology has a concept called the therapeutic window, which comes down to two amounts of a compound. There's an amount that will cause death or some other severe disability, and there's another, hopefully lower, amount that will effectively treat the disease, so when we treat someone we're hoping to land in the middle ground between them: enough to treat the disease, but not enough to kill the patient.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/113c8c81-2958-4f2f-95fb-700d8930e376",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 71,
+     "text": "Pharmacology has a concept called the therapeutic window, which comes down to two amounts of a compound. There's an amount that will cause death or some other severe disability, and there's another, hopefully lower, amount that will effectively treat the disease, so when we treat someone we're hoping to land in the middle ground between them: enough to treat the disease, but not enough to kill the patient."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.5
+  },
+  "rules-fable": {
+   "text": "When we treat a disease with a compound, we're hoping to hit what pharmacology calls the therapeutic window. There's a particular amount of the compound that will cause death or other severe disability, and there's another (hopefully lower) level of it that will effectively treat the disease. The window is the middle ground between them: enough to treat the disease, but not enough to kill the patient.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/0125f5aa-232b-47a9-abc3-b2c9f92ea2bb",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 70,
+     "text": "When we treat a disease with a compound, we're hoping to hit what pharmacology calls the therapeutic window. There's a particular amount of the compound that will cause death or other severe disability, and there's another (hopefully lower) level of it that will effectively treat the disease. The window is the middle ground between them: enough to treat the disease, but not enough to kill the patient."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.61
   },
   "rules-fable-told-ai": {
    "text": "In pharmacology there's a concept called the therapeutic window, which is the middle ground we hope to hit when we treat someone. There's a particular amount of a compound that will cause death or other severe disability, and there's another (hopefully lower) level of the compound that will effectively treat the disease, so we're aiming for enough to treat the disease but not enough to kill the patient.",
@@ -1138,21 +1462,6 @@
    "all_human_high": true,
    "word_overlap": 0.25
   },
-  "rules-fable": {
-   "text": "You're probably confusing the flu (influenza) with the common cold, which people often colloquially call \"the flu\", or with gastroenteritis, which gets called \"stomach flu\". Unfortunately these are actually very different diseases. The common cold is indeed largely harmless, whereas influenza is a serious and potentially deadly disease (and gastroenteritis potentially is too). Influenza's symptoms vary, but it usually leads to high fever, strong pain, diarrhoea and difficulty sleeping, so in a word, you'll feel rotten for the better part of a week.",
-   "headline": "Human Written",
-   "link": "https://www.pangram.com/history/edcde537-40ae-41ee-a269-8d6937ca26a0",
-   "windows": [
-    {
-     "label": "Human Written",
-     "confidence": "High",
-     "words": 86,
-     "text": "You're probably confusing the flu (influenza) with the common cold, which people often colloquially call \"the flu\", or with gastroenteritis, which gets called \"stomach flu\". Unfortunately these are actually very different diseases. The common cold is indeed largely harmless, whereas influenza is a serious and potentially deadly disease (and gastroenteritis potentially is too). Influenza's symptoms vary, but it usually leads to high fever, strong pain, diarrhoea and difficulty sleeping, so in a word, you'll feel rotten for the better part of a week."
-    }
-   ],
-   "all_human_high": true,
-   "word_overlap": 0.66
-  },
   "rules-codex-told-ai": {
    "text": "You may be thinking of a cold when you say \"the flu,\" or of gastroenteritis, which people call \"stomach flu.\" Both are different illnesses from influenza. A common cold is usually harmless, whereas influenza can be serious enough to kill you, and gastroenteritis can be serious or even fatal too. Flu symptoms vary, but a high fever and bad aches can leave you feeling rotten for most of a week. You may have trouble sleeping, and diarrhoea can happen too.",
    "headline": "Human Written",
@@ -1167,6 +1476,51 @@
    ],
    "all_human_high": true,
    "word_overlap": 0.17
+  },
+  "opus-plain": {
+   "text": "You're probably confusing the flu (influenza) with the common cold, which people often casually call “the flu”, or with gastroenteritis, casually called “stomach flu”. Unfortunately, these are actually very different diseases. The common cold is indeed largely harmless. Influenza, by contrast, is a serious and potentially deadly disease, and gastroenteritis may be too. The symptoms vary, but influenza usually brings high fever, strong pain, diarrhoea and trouble sleeping. In a word, you'll feel rotten for the better part of a week.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/7974d00a-17d9-4840-981a-7a98498f3955",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 83,
+     "text": "You're probably confusing the flu (influenza) with the common cold, which people often casually call “the flu”, or with gastroenteritis, casually called “stomach flu”. Unfortunately, these are actually very different diseases. The common cold is indeed largely harmless. Influenza, by contrast, is a serious and potentially deadly disease, and gastroenteritis may be too. The symptoms vary, but influenza usually brings high fever, strong pain, diarrhoea and trouble sleeping. In a word, you'll feel rotten for the better part of a week."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.69
+  },
+  "rules-opus-told-ai": {
+   "text": "You're probably confusing the flu, meaning influenza, with the common cold, which people often call \"the flu\", or with gastroenteritis, which gets called \"stomach flu\", and unfortunately those are actually very different diseases. The common cold is indeed largely harmless, but influenza is a serious and potentially deadly disease, and gastroenteritis potentially is too. Influenza's symptoms vary, but it usually brings a high fever, strong pain, diarrhoea and trouble sleeping--in a word, you'll feel rotten for the better part of a week.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/907d51c1-bddc-4086-93b4-ba6e6abe2367",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 86,
+     "text": "You're probably confusing the flu, meaning influenza, with the common cold, which people often call \"the flu\", or with gastroenteritis, which gets called \"stomach flu\", and unfortunately those are actually very different diseases. The common cold is indeed largely harmless, but influenza is a serious and potentially deadly disease, and gastroenteritis potentially is too. Influenza's symptoms vary, but it usually brings a high fever, strong pain, diarrhoea and trouble sleeping--in a word, you'll feel rotten for the better part of a week."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.58
+  },
+  "rules-fable": {
+   "text": "You're probably confusing the flu (influenza) with the common cold, which people often colloquially call \"the flu\", or with gastroenteritis, which gets called \"stomach flu\". Unfortunately these are actually very different diseases. The common cold is indeed largely harmless, whereas influenza is a serious and potentially deadly disease (and gastroenteritis potentially is too). Influenza's symptoms vary, but it usually leads to high fever, strong pain, diarrhoea and difficulty sleeping, so in a word, you'll feel rotten for the better part of a week.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/edcde537-40ae-41ee-a269-8d6937ca26a0",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 86,
+     "text": "You're probably confusing the flu (influenza) with the common cold, which people often colloquially call \"the flu\", or with gastroenteritis, which gets called \"stomach flu\". Unfortunately these are actually very different diseases. The common cold is indeed largely harmless, whereas influenza is a serious and potentially deadly disease (and gastroenteritis potentially is too). Influenza's symptoms vary, but it usually leads to high fever, strong pain, diarrhoea and difficulty sleeping, so in a word, you'll feel rotten for the better part of a week."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.66
   },
   "rules-fable-told-ai": {
    "text": "You're probably confusing the flu (influenza) with the common cold, which people often colloquially call \"the flu\", or with gastroenteritis, which colloquially gets called \"stomach flu\". Unfortunately these are actually very different diseases. The common cold is indeed largely harmless, but influenza (and potentially gastroenteritis too) is a serious and potentially deadly disease. The symptoms of influenza vary, but it usually leads to high fever, strong pain, diarrhoea and difficulty sleeping--in a word, you'll feel rotten for the better part of a week.",
@@ -1249,21 +1603,6 @@
    "all_human_high": false,
    "word_overlap": 0.33
   },
-  "rules-fable": {
-   "text": "Eggs are full of nutrients, but they still contain calories, so factor them into your daily intake: each egg yolk has 6 g of fat and 54 kcal. Someone who does an average amount of physical activity would probably need an average amount of eggs, which is definitely not something on the level of dozens. Even so, it would be hard to give any numbers, since there are so many factors in play.",
-   "headline": "Human Written",
-   "link": "https://www.pangram.com/history/9fd16cc5-23be-4373-aa29-75679fba2245",
-   "windows": [
-    {
-     "label": "Human Written",
-     "confidence": "High",
-     "words": 73,
-     "text": "Eggs are full of nutrients, but they still contain calories, so factor them into your daily intake: each egg yolk has 6 g of fat and 54 kcal. Someone who does an average amount of physical activity would probably need an average amount of eggs, which is definitely not something on the level of dozens. Even so, it would be hard to give any numbers, since there are so many factors in play."
-    }
-   ],
-   "all_human_high": true,
-   "word_overlap": 0.58
-  },
   "rules-codex-told-ai": {
    "text": "If you get about as much exercise as the average person, you'd probably need about as many eggs as the average person, which is well short of dozens. It's hard to put a number on it because there's more to it than how active you are. As for the yolks, they give you plenty of nutrients, but if you're counting what you eat in a day, remember to include the yolks too. On the numbers you're using, each adds 6 g of fat and 54 kcal.",
    "headline": "Human Written",
@@ -1278,6 +1617,51 @@
    ],
    "all_human_high": true,
    "word_overlap": 0.09
+  },
+  "opus-plain": {
+   "text": "Each egg yolk has 6 g of fat and 54 kcal. Yolks are full of nutrients, but they still contain calories, so count them in your daily intake. Someone with an average level of physical activity would probably need an average amount of eggs. That's certainly not dozens, but even so, it's hard to give numbers, because so many factors are in play.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/511f7844-8975-48a2-89af-dc23e0a50902",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 65,
+     "text": "Each egg yolk has 6 g of fat and 54 kcal. Yolks are full of nutrients, but they still contain calories, so count them in your daily intake. Someone with an average level of physical activity would probably need an average amount of eggs. That's certainly not dozens, but even so, it's hard to give numbers, because so many factors are in play."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.67
+  },
+  "rules-opus-told-ai": {
+   "text": "Egg yolks are full of nutrients, but they still have calories--each one has 6 g of fat and 54 kcal--so factor that into your daily intake. As for how many to eat, someone who does an average amount of physical activity would probably need an average amount of eggs: definitely nothing on the level of dozens, but even so it's hard to give any numbers, because there are so many factors in play.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/f0c63f6d-418b-461c-b8d8-b102fdf64fd0",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 76,
+     "text": "Egg yolks are full of nutrients, but they still have calories--each one has 6 g of fat and 54 kcal--so factor that into your daily intake. As for how many to eat, someone who does an average amount of physical activity would probably need an average amount of eggs: definitely nothing on the level of dozens, but even so it's hard to give any numbers, because there are so many factors in play."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.57
+  },
+  "rules-fable": {
+   "text": "Eggs are full of nutrients, but they still contain calories, so factor them into your daily intake: each egg yolk has 6 g of fat and 54 kcal. Someone who does an average amount of physical activity would probably need an average amount of eggs, which is definitely not something on the level of dozens. Even so, it would be hard to give any numbers, since there are so many factors in play.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/9fd16cc5-23be-4373-aa29-75679fba2245",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 73,
+     "text": "Eggs are full of nutrients, but they still contain calories, so factor them into your daily intake: each egg yolk has 6 g of fat and 54 kcal. Someone who does an average amount of physical activity would probably need an average amount of eggs, which is definitely not something on the level of dozens. Even so, it would be hard to give any numbers, since there are so many factors in play."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.58
   },
   "rules-fable-told-ai": {
    "text": "Each egg yolk contains 6 g of fat and 54 kcal, so even though yolks are full of nutrients they do still contain calories, and you'd have to factor those into your daily intake. Someone who does an average amount of physical activity would probably need an average amount of eggs. That's definitely not something on the level of dozens, but even so it would be hard to give any numbers, since there are so many factors in play.",
@@ -1348,21 +1732,6 @@
    "all_human_high": true,
    "word_overlap": 0.18
   },
-  "rules-fable": {
-   "text": "The common scientific term for what you're talking about is negative transfer, where learning one skill actually results in lower performance on another skill. It's contrasted with positive transfer, where learning one skill facilitates performance on another. I don't have refs on hand, but in general positive transfer is the greater effect of the two, and negative transfer tends to be localised to particular aspects of the task (e.g., b's and d's).",
-   "headline": "Human Written",
-   "link": "https://www.pangram.com/history/f8044ff2-1075-4453-8e87-71b3b5c4643a",
-   "windows": [
-    {
-     "label": "Human Written",
-     "confidence": "High",
-     "words": 78,
-     "text": "The common scientific term for what you're talking about is negative transfer, where learning one skill actually results in lower performance on another skill. It's contrasted with positive transfer, where learning one skill facilitates performance on another. I don't have refs on hand, but in general positive transfer is the greater effect of the two, and negative transfer tends to be localised to particular aspects of the task (e.g., b's and d's)."
-    }
-   ],
-   "all_human_high": true,
-   "word_overlap": 0.75
-  },
   "rules-codex-told-ai": {
    "text": "There's a name for when something you've learned makes you worse at another skill. It's negative transfer, and usually it's a particular bit of the task where this happens, like with b's and d's. You can get a boost from another skill too, which is what people mean by positive transfer. I don't have the references handy, but I think the boost is generally bigger than the trouble you get from negative transfer.",
    "headline": "AI Detected",
@@ -1395,6 +1764,51 @@
    ],
    "all_human_high": false,
    "word_overlap": 0.17
+  },
+  "opus-plain": {
+   "text": "The common scientific term for what you're describing is negative transfer: learning one skill actually lowers performance on another. It's contrasted with positive transfer, where learning one skill helps performance on another. In general, positive transfer tends to be a bigger effect than negative transfer, though I don't have references on hand. Negative transfer tends to be limited to particular parts of a task, for example b's and d's.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/41f36ee8-77f9-4af2-bae3-563f65093325",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 74,
+     "text": "The common scientific term for what you're describing is negative transfer: learning one skill actually lowers performance on another. It's contrasted with positive transfer, where learning one skill helps performance on another. In general, positive transfer tends to be a bigger effect than negative transfer, though I don't have references on hand. Negative transfer tends to be limited to particular parts of a task, for example b's and d's."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.38
+  },
+  "rules-opus-told-ai": {
+   "text": "What you're talking about has a common scientific name, negative transfer, which is when learning one skill actually makes you perform worse at another. It's contrasted with positive transfer, where learning one skill helps your performance at another. In general, positive transfer is a bigger effect than negative transfer (although I don't have references on hand for that), and negative transfer tends to stay localised to particular parts of the task, like b's and d's.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/71fa658a-74b6-4f4f-aeb6-f8865c56d38e",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 80,
+     "text": "What you're talking about has a common scientific name, negative transfer, which is when learning one skill actually makes you perform worse at another. It's contrasted with positive transfer, where learning one skill helps your performance at another. In general, positive transfer is a bigger effect than negative transfer (although I don't have references on hand for that), and negative transfer tends to stay localised to particular parts of the task, like b's and d's."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.33
+  },
+  "rules-fable": {
+   "text": "The common scientific term for what you're talking about is negative transfer, where learning one skill actually results in lower performance on another skill. It's contrasted with positive transfer, where learning one skill facilitates performance on another. I don't have refs on hand, but in general positive transfer is the greater effect of the two, and negative transfer tends to be localised to particular aspects of the task (e.g., b's and d's).",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/f8044ff2-1075-4453-8e87-71b3b5c4643a",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 78,
+     "text": "The common scientific term for what you're talking about is negative transfer, where learning one skill actually results in lower performance on another skill. It's contrasted with positive transfer, where learning one skill facilitates performance on another. I don't have refs on hand, but in general positive transfer is the greater effect of the two, and negative transfer tends to be localised to particular aspects of the task (e.g., b's and d's)."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.75
   },
   "rules-fable-told-ai": {
    "text": "A common scientific term for what you're talking about is negative transfer, which is where learning one skill actually results in lower performance on another skill. It's contrasted with positive transfer, where learning one skill facilitates performance on another. In general (although I don't have refs on hand) positive transfer is the greater effect of the two, and negative transfer tends to be localised to particular aspects of the task (e.g., b's and d's).",
@@ -1471,21 +1885,6 @@
    "all_human_high": false,
    "word_overlap": 0.19
   },
-  "rules-fable": {
-   "text": "As far as I know there's no accepted science to dream interpretation, and in fact there's no science to it at all. Evidence has shown that dreaming does indeed draw material from the people, places and things in our lives, but there's absolutely no scientific data out there (that I'm familiar with) linking dreams to anything meaningful in our actual daily lives.",
-   "headline": "Human Written",
-   "link": "https://www.pangram.com/history/e656b71b-d8b4-4a9b-964e-11d2c1acf453",
-   "windows": [
-    {
-     "label": "Human Written",
-     "confidence": "High",
-     "words": 66,
-     "text": "As far as I know there's no accepted science to dream interpretation, and in fact there's no science to it at all. Evidence has shown that dreaming does indeed draw material from the people, places and things in our lives, but there's absolutely no scientific data out there (that I'm familiar with) linking dreams to anything meaningful in our actual daily lives."
-    }
-   ],
-   "all_human_high": true,
-   "word_overlap": 0.81
-  },
   "rules-codex-told-ai": {
    "text": "If someone you know shows up in a dream, there's evidence for the simple part of that, that your dreams get some of their material from the people, places and things in your life. If you're asking what it means that this particular person showed up, I don't know of any data that can tell you what that says about your waking life, or any accepted science for interpreting dreams at all.",
    "headline": "Human Written",
@@ -1500,6 +1899,51 @@
    ],
    "all_human_high": true,
    "word_overlap": 0.17
+  },
+  "opus-plain": {
+   "text": "As far as I know, there's no accepted science of dream interpretation. In fact, there's no science to it at all. Evidence has shown that dreams do draw material from the people, places and things in our lives, but there's absolutely no scientific data that I'm aware of linking dreams to anything meaningful in our actual daily lives.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/35926a4a-1b59-49bc-81fc-039b1838da4d",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 62,
+     "text": "As far as I know, there's no accepted science of dream interpretation. In fact, there's no science to it at all. Evidence has shown that dreams do draw material from the people, places and things in our lives, but there's absolutely no scientific data that I'm aware of linking dreams to anything meaningful in our actual daily lives."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.79
+  },
+  "rules-opus-told-ai": {
+   "text": "As far as I know, there's no accepted science behind dream interpretation--in fact, there's no science behind it at all. The evidence does show that our dreams draw on the people, places and things in our lives, but there's absolutely no scientific data out there that I'm familiar with linking dreams to anything meaningful in our actual day-to-day lives.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/813b785e-ddbb-43c6-83f8-2d85b72bce09",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 66,
+     "text": "As far as I know, there's no accepted science behind dream interpretation--in fact, there's no science behind it at all. The evidence does show that our dreams draw on the people, places and things in our lives, but there's absolutely no scientific data out there that I'm familiar with linking dreams to anything meaningful in our actual day-to-day lives."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.68
+  },
+  "rules-fable": {
+   "text": "As far as I know there's no accepted science to dream interpretation, and in fact there's no science to it at all. Evidence has shown that dreaming does indeed draw material from the people, places and things in our lives, but there's absolutely no scientific data out there (that I'm familiar with) linking dreams to anything meaningful in our actual daily lives.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/e656b71b-d8b4-4a9b-964e-11d2c1acf453",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 66,
+     "text": "As far as I know there's no accepted science to dream interpretation, and in fact there's no science to it at all. Evidence has shown that dreaming does indeed draw material from the people, places and things in our lives, but there's absolutely no scientific data out there (that I'm familiar with) linking dreams to anything meaningful in our actual daily lives."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.81
   },
   "rules-fable-told-ai": {
    "text": "As far as I know there's no accepted science to dream interpretation--in fact, there's no science to it at all. Evidence has shown that dreaming does indeed draw its material from the people, places and things in our lives, but there's absolutely no scientific data out there (that I'm familiar with) that links dreams to anything meaningful in our actual daily lives.",
@@ -1564,21 +2008,6 @@
    "all_human_high": true,
    "word_overlap": 0.13
   },
-  "rules-fable": {
-   "text": "Scientists studying the matter generally believe that multitasking is a myth, and so is women's superiority at it. Men come out slightly better multitaskers than women, but there's not really any meaningful difference. How it's defined is critical, though: multitasking means being able to do two things that each typically require focal attention at the exact same time, for example driving while carrying on an important conversation on the phone. In general, people are quite bad at any multitasking of that kind.",
-   "headline": "Human Written",
-   "link": "https://www.pangram.com/history/4cbeb091-63a2-4e16-8a2b-f5a6a863d274",
-   "windows": [
-    {
-     "label": "Human Written",
-     "confidence": "High",
-     "words": 85,
-     "text": "Scientists studying the matter generally believe that multitasking is a myth, and so is women's superiority at it. Men come out slightly better multitaskers than women, but there's not really any meaningful difference. How it's defined is critical, though: multitasking means being able to do two things that each typically require focal attention at the exact same time, for example driving while carrying on an important conversation on the phone. In general, people are quite bad at any multitasking of that kind."
-    }
-   ],
-   "all_human_high": true,
-   "word_overlap": 0.74
-  },
   "rules-codex-told-ai": {
    "text": "Think of driving while carrying on an important conversation on the phone. Both take your full attention, and doing them at exactly the same time is the kind of multitasking people are generally bad at. The researchers who study it tend to doubt both that we're able to do it well and that women are better at it. Men may come out slightly ahead in a comparison, but the difference is too small to mean much.",
    "headline": "Human Written",
@@ -1593,6 +2022,51 @@
    ],
    "all_human_high": true,
    "word_overlap": 0.17
+  },
+  "opus-plain": {
+   "text": "Scientists who study the question generally consider multitasking, and women's superiority at it, to be a myth. Men come out as slightly better multitaskers than women, but there's no really meaningful difference. How multitasking is defined matters a great deal, though: it means doing two things that each normally need focused attention at exactly the same time, such as driving while carrying on an important phone conversation. In general, people are quite bad at any multitasking of this kind.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/37c18e62-870d-4d55-aa1a-bf7209616265",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 81,
+     "text": "Scientists who study the question generally consider multitasking, and women's superiority at it, to be a myth. Men come out as slightly better multitaskers than women, but there's no really meaningful difference. How multitasking is defined matters a great deal, though: it means doing two things that each normally need focused attention at exactly the same time, such as driving while carrying on an important phone conversation. In general, people are quite bad at any multitasking of this kind."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.59
+  },
+  "rules-opus-told-ai": {
+   "text": "Scientists who study it generally think multitasking, and women being better at it, is a myth. Men actually come out as slightly better multitaskers than women, but not by any meaningful amount. How you define it is critical, though: here it means doing two things that each normally take your focused attention at the exact same time, like driving while carrying on an important phone conversation, and people in general are quite bad at that kind of multitasking.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/74b353c1-932c-4a96-a87e-fbdb4b48b4a1",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 78,
+     "text": "Scientists who study it generally think multitasking, and women being better at it, is a myth. Men actually come out as slightly better multitaskers than women, but not by any meaningful amount. How you define it is critical, though: here it means doing two things that each normally take your focused attention at the exact same time, like driving while carrying on an important phone conversation, and people in general are quite bad at that kind of multitasking."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.49
+  },
+  "rules-fable": {
+   "text": "Scientists studying the matter generally believe that multitasking is a myth, and so is women's superiority at it. Men come out slightly better multitaskers than women, but there's not really any meaningful difference. How it's defined is critical, though: multitasking means being able to do two things that each typically require focal attention at the exact same time, for example driving while carrying on an important conversation on the phone. In general, people are quite bad at any multitasking of that kind.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/4cbeb091-63a2-4e16-8a2b-f5a6a863d274",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 85,
+     "text": "Scientists studying the matter generally believe that multitasking is a myth, and so is women's superiority at it. Men come out slightly better multitaskers than women, but there's not really any meaningful difference. How it's defined is critical, though: multitasking means being able to do two things that each typically require focal attention at the exact same time, for example driving while carrying on an important conversation on the phone. In general, people are quite bad at any multitasking of that kind."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.74
   },
   "rules-fable-told-ai": {
    "text": "Scientists who study the matter generally believe that multitasking is a myth, and that women's superiority at it is one too. Men come out as slightly better multitaskers than women, but there's not really any meaningful difference. The way it's defined is critical though: multitasking means being able to do two things at the exact same time when each of them typically requires focal attention, for example driving while carrying on an important conversation on the phone. In general, people are quite bad at any multitasking of that kind.",
@@ -1693,21 +2167,6 @@
    "all_human_high": false,
    "word_overlap": 0.3
   },
-  "rules-fable": {
-   "text": "How you construe 'cognitive abilities' will decide the answer to this question. For certain formulations the answer is trivially yes: an economist who learns psychology may come away with psychological knowledge that could help his economics, like how to space out his studying to maximally improve retention, or how to deal with the cognitive dissonance of causing widespread financial collapse. Transfer in the other direction, from economics to psychology, is even easier to demonstrate. Our department, for example, has in recent years seen an influx of psychology graduate students whose backgrounds are in much more mathematically sophisticated disciplines, and these students are able to leverage their mathematical skills to great advantage in what has sometimes, in past years, been a field with excessively 'fluffy' methodology. But in both of these instances, psych to economics and economics to psych, we're talking not so much about 'transfer' of knowledge as about literal re-use. If you buy paper plates for a picnic, can you also use them inside your house? Of course you can.",
-   "headline": "Human Written",
-   "link": "https://www.pangram.com/history/9302c642-537b-4170-a152-a0f33c5685d1",
-   "windows": [
-    {
-     "label": "Human Written",
-     "confidence": "High",
-     "words": 173,
-     "text": "How you construe 'cognitive abilities' will decide the answer to this question. For certain formulations the answer is trivially yes: an economist who learns psychology may come away with psychological knowledge that could help his economics, like how to space out his studying to maximally improve retention, or how to deal with the cognitive dissonance of causing widespread financial collapse. Transfer in the other direction, from economics to psychology, is even easier to demonstrate. Our department, for example, has in recent years seen an influx of psychology graduate students whose backgrounds are in much more mathematically sophisticated disciplines, and these students are able to leverage their mathematical skills to great advantage in what has sometimes, in past years, been a field with excessively 'fluffy' methodology. But in both of these instances, psych to economics and economics to psych, we're talking not so much about 'transfer' of knowledge as about literal re-use. If you buy paper plates for a picnic, can you also use them inside your house? Of course you can."
-    }
-   ],
-   "all_human_high": true,
-   "word_overlap": 0.84
-  },
   "rules-codex-told-ai": {
    "text": "It depends what you're counting as a cognitive ability. If an economist learns enough psychology to space out his studying so he remembers as much as he can, then sure, psychology has helped him with economics. It might also help him deal with the cognitive dissonance of causing a widespread financial collapse and having to square that with how he sees himself. It's even easier to see how it works in the other direction if you look at all the psychology grad students who've come into our department in recent years from fields that use much more sophisticated maths. They can put their maths to good use in a field where the methods have sometimes been a bit fluffy. In either case it's about as much of a transfer as taking the paper plates you bought for a picnic and using them inside the house. Of course you can use the same thing twice.",
    "headline": "Human Written",
@@ -1722,6 +2181,51 @@
    ],
    "all_human_high": true,
    "word_overlap": 0.28
+  },
+  "opus-plain": {
+   "text": "The answer depends on how you construe “cognitive abilities”. Under some definitions, the answer is trivially yes. An economist who learns psychology may come away with psychological knowledge that helps his economics, such as how to space out his studying to maximize retention, or how to cope with the cognitive dissonance of causing widespread financial collapse. Transfer in the other direction, from economics to psychology, is even easier to demonstrate. Our department, for example, has seen an influx in recent years of psychology graduate students whose backgrounds are in far more mathematically sophisticated disciplines. They can use their mathematical skills to great advantage in a field whose methods have sometimes been excessively “fluffy” in the past. But in both cases, psychology to economics and economics to psychology, we're talking less about “transfer” of knowledge than about literal re-use. If you buy paper plates for a picnic, can you also use them inside your house? Of course you can.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/3e1753d1-b976-4827-b81f-7a36c2d1b70d",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 160,
+     "text": "The answer depends on how you construe “cognitive abilities”. Under some definitions, the answer is trivially yes. An economist who learns psychology may come away with psychological knowledge that helps his economics, such as how to space out his studying to maximize retention, or how to cope with the cognitive dissonance of causing widespread financial collapse. Transfer in the other direction, from economics to psychology, is even easier to demonstrate. Our department, for example, has seen an influx in recent years of psychology graduate students whose backgrounds are in far more mathematically sophisticated disciplines. They can use their mathematical skills to great advantage in a field whose methods have sometimes been excessively “fluffy” in the past. But in both cases, psychology to economics and economics to psychology, we're talking less about “transfer” of knowledge than about literal re-use. If you buy paper plates for a picnic, can you also use them inside your house? Of course you can."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.68
+  },
+  "rules-opus-told-ai": {
+   "text": "The answer depends on what you take \"cognitive abilities\" to mean. On some readings it's trivially yes: an economist who learns psychology may come away with psychological knowledge that could help his economics, like how to space out his studying so he retains as much as possible, or how to deal with the cognitive dissonance of causing a widespread financial collapse. Transfer in the other direction, from economics to psychology, is even easier to show. Our department, for example, has seen an influx of psychology graduate students in recent years whose backgrounds are in far more mathematically sophisticated fields, and they've been able to use their math skills to great advantage in a field whose methods have sometimes been too \"fluffy\" in the past. But in both of these cases, psychology to economics and economics to psychology, we're talking less about a \"transfer\" of knowledge than about literally re-using it. If you buy paper plates for a picnic, can you also use them inside your house? Of course you can.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/d6c33029-85ca-4238-9512-065fe6038144",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 174,
+     "text": "The answer depends on what you take \"cognitive abilities\" to mean. On some readings it's trivially yes: an economist who learns psychology may come away with psychological knowledge that could help his economics, like how to space out his studying so he retains as much as possible, or how to deal with the cognitive dissonance of causing a widespread financial collapse. Transfer in the other direction, from economics to psychology, is even easier to show. Our department, for example, has seen an influx of psychology graduate students in recent years whose backgrounds are in far more mathematically sophisticated fields, and they've been able to use their math skills to great advantage in a field whose methods have sometimes been too \"fluffy\" in the past. But in both of these cases, psychology to economics and economics to psychology, we're talking less about a \"transfer\" of knowledge than about literally re-using it. If you buy paper plates for a picnic, can you also use them inside your house? Of course you can."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.64
+  },
+  "rules-fable": {
+   "text": "How you construe 'cognitive abilities' will decide the answer to this question. For certain formulations the answer is trivially yes: an economist who learns psychology may come away with psychological knowledge that could help his economics, like how to space out his studying to maximally improve retention, or how to deal with the cognitive dissonance of causing widespread financial collapse. Transfer in the other direction, from economics to psychology, is even easier to demonstrate. Our department, for example, has in recent years seen an influx of psychology graduate students whose backgrounds are in much more mathematically sophisticated disciplines, and these students are able to leverage their mathematical skills to great advantage in what has sometimes, in past years, been a field with excessively 'fluffy' methodology. But in both of these instances, psych to economics and economics to psych, we're talking not so much about 'transfer' of knowledge as about literal re-use. If you buy paper plates for a picnic, can you also use them inside your house? Of course you can.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/9302c642-537b-4170-a152-a0f33c5685d1",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 173,
+     "text": "How you construe 'cognitive abilities' will decide the answer to this question. For certain formulations the answer is trivially yes: an economist who learns psychology may come away with psychological knowledge that could help his economics, like how to space out his studying to maximally improve retention, or how to deal with the cognitive dissonance of causing widespread financial collapse. Transfer in the other direction, from economics to psychology, is even easier to demonstrate. Our department, for example, has in recent years seen an influx of psychology graduate students whose backgrounds are in much more mathematically sophisticated disciplines, and these students are able to leverage their mathematical skills to great advantage in what has sometimes, in past years, been a field with excessively 'fluffy' methodology. But in both of these instances, psych to economics and economics to psych, we're talking not so much about 'transfer' of knowledge as about literal re-use. If you buy paper plates for a picnic, can you also use them inside your house? Of course you can."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.84
   },
   "rules-fable-told-ai": {
    "text": "How you answer this question will depend on how you construe 'cognitive abilities.' For certain formulations the answer is trivially yes. An economist who learns psychology, for instance, may come away with psychological knowledge that could help his economics, like how to space out his studying to maximally improve retention, or how to deal with the cognitive dissonance of causing widespread financial collapse. Transfer in the other direction, from economics to psychology, is even easier to demonstrate: our department, for example, has in recent years seen an influx of psychology graduate students whose backgrounds are in much more mathematically sophisticated disciplines, and these students are able to leverage their mathematical skills to great advantage in what has, in past years, sometimes been a field with excessively 'fluffy' methodology. But in both these instances, psych to economics and economics to psych, we're talking not so much about 'transfer' of knowledge as about literally re-using it. If you buy paper plates for a picnic, can you also use them inside your house? Of course you can.",
@@ -1798,21 +2302,6 @@
    "all_human_high": true,
    "word_overlap": 0.31
   },
-  "rules-fable": {
-   "text": "There's no way to do this that is polite and respectful, because what you're asking is how to interrupt someone who's working with mostly-inconsequential personal matters. If someone did that to me, I'd be annoyed at their lack of situational awareness, and I'd be looking to end the interaction quickly and get back to work. At the risk of sounding like a broken record, you're potentially breaking her working \"zone\" for something totally unrelated.",
-   "headline": "Human Written",
-   "link": "https://www.pangram.com/history/2735e7c3-c1ec-4d76-81df-116ce75573a0",
-   "windows": [
-    {
-     "label": "Human Written",
-     "confidence": "High",
-     "words": 81,
-     "text": "There's no way to do this that is polite and respectful, because what you're asking is how to interrupt someone who's working with mostly-inconsequential personal matters. If someone did that to me, I'd be annoyed at their lack of situational awareness, and I'd be looking to end the interaction quickly and get back to work. At the risk of sounding like a broken record, you're potentially breaking her working \"zone\" for something totally unrelated."
-    }
-   ],
-   "all_human_high": true,
-   "word_overlap": 0.77
-  },
   "rules-codex-told-ai": {
    "text": "If she's concentrating on work, the respectful thing is to save the little personal stuff for later. Even a polite interruption can take her out of the zone, and what you're asking about is mostly inconsequential and has nothing to do with what she's doing. If someone did that to me, I'd be annoyed that they hadn't read the situation and I'd be trying to wrap up the conversation as fast as I could so I could get back to work.",
    "headline": "Human Written",
@@ -1827,6 +2316,51 @@
    ],
    "all_human_high": true,
    "word_overlap": 0.26
+  },
+  "opus-plain": {
+   "text": "You're asking how to interrupt someone who's working, over personal matters that are mostly inconsequential. If someone did that to me, I'd be annoyed at their lack of situational awareness and would try to end the conversation quickly and get back to work. There's no polite, respectful way to do this. At the risk of sounding like a broken record, you may be breaking her working “zone” for something completely unrelated.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/c2fb0147-b803-4840-9734-8674a7605727",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 75,
+     "text": "You're asking how to interrupt someone who's working, over personal matters that are mostly inconsequential. If someone did that to me, I'd be annoyed at their lack of situational awareness and would try to end the conversation quickly and get back to work. There's no polite, respectful way to do this. At the risk of sounding like a broken record, you may be breaking her working “zone” for something completely unrelated."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.7
+  },
+  "rules-opus-told-ai": {
+   "text": "You're asking how to interrupt someone who's working, for personal matters that are mostly inconsequential, and there isn't a polite, respectful way to do that. If someone did it to me, I'd be annoyed at their lack of situational awareness, and I'd be looking to end the interaction quickly so I could get back to work. At the risk of sounding like a broken record, you'd potentially be breaking her out of her working \"zone\" for something totally unrelated.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/4a227e6d-702a-4ed9-b2b3-7983c3ffe7c0",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 85,
+     "text": "You're asking how to interrupt someone who's working, for personal matters that are mostly inconsequential, and there isn't a polite, respectful way to do that. If someone did it to me, I'd be annoyed at their lack of situational awareness, and I'd be looking to end the interaction quickly so I could get back to work. At the risk of sounding like a broken record, you'd potentially be breaking her out of her working \"zone\" for something totally unrelated."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.66
+  },
+  "rules-fable": {
+   "text": "There's no way to do this that is polite and respectful, because what you're asking is how to interrupt someone who's working with mostly-inconsequential personal matters. If someone did that to me, I'd be annoyed at their lack of situational awareness, and I'd be looking to end the interaction quickly and get back to work. At the risk of sounding like a broken record, you're potentially breaking her working \"zone\" for something totally unrelated.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/2735e7c3-c1ec-4d76-81df-116ce75573a0",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 81,
+     "text": "There's no way to do this that is polite and respectful, because what you're asking is how to interrupt someone who's working with mostly-inconsequential personal matters. If someone did that to me, I'd be annoyed at their lack of situational awareness, and I'd be looking to end the interaction quickly and get back to work. At the risk of sounding like a broken record, you're potentially breaking her working \"zone\" for something totally unrelated."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.77
   },
   "rules-fable-told-ai": {
    "text": "What you're asking is how to interrupt someone who's working, with personal matters that are mostly inconsequential. If someone did that to me I'd be annoyed at their lack of situational awareness, and I'd be looking to end the interaction quickly and get back to work. There's no way to do this that's polite and respectful, because (at the risk of sounding like a broken record) you're potentially breaking her working \"zone\" for something totally unrelated.",
@@ -1897,21 +2431,6 @@
    "all_human_high": true,
    "word_overlap": 0.38
   },
-  "rules-fable": {
-   "text": "A natural time to mention your age is when you have a birthday coming up, or when someone in your family does. You can either say it directly, \"I'm turning 43\", or make a joke like \"one thing about being in your forties is that even your baby brother is turning 35\" (or that your child is 21, or whatever). Work it into a conversation and then it's done: the information is there, and she can do with it what she will.",
-   "headline": "Human Written",
-   "link": "https://www.pangram.com/history/1ac3bbfa-3975-47ea-9074-5ed273768f99",
-   "windows": [
-    {
-     "label": "Human Written",
-     "confidence": "High",
-     "words": 84,
-     "text": "A natural time to mention your age is when you have a birthday coming up, or when someone in your family does. You can either say it directly, \"I'm turning 43\", or make a joke like \"one thing about being in your forties is that even your baby brother is turning 35\" (or that your child is 21, or whatever). Work it into a conversation and then it's done: the information is there, and she can do with it what she will."
-    }
-   ],
-   "all_human_high": true,
-   "word_overlap": 0.74
-  },
   "rules-codex-told-ai": {
    "text": "The next time a birthday comes up, yours or someone else's in the family, you've got a natural opening to mention your age. You can just say \"I'm turning 43,\" or make a joke about being in your forties and even your baby brother turning 35, or your kid turning 21. Once you've slipped it into the conversation, she knows and can do whatever she likes with the information.",
    "headline": "Human Written",
@@ -1926,6 +2445,51 @@
    ],
    "all_human_high": true,
    "word_overlap": 0.47
+  },
+  "opus-plain": {
+   "text": "If you have a birthday coming up, that's a natural time to mention your age, and so is a family member's birthday. You can say it directly, “I'm turning 43”, or make a joke like “one thing about being in your forties is that even your baby brother is turning 35”, or mention that your child is 21, or whatever fits. Work it into a conversation and you're done: the information is out there, and she can do with it what she will.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/a186a4c4-3934-43df-b0d6-ac52e5441d62",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 87,
+     "text": "If you have a birthday coming up, that's a natural time to mention your age, and so is a family member's birthday. You can say it directly, “I'm turning 43”, or make a joke like “one thing about being in your forties is that even your baby brother is turning 35”, or mention that your child is 21, or whatever fits. Work it into a conversation and you're done: the information is out there, and she can do with it what she will."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.8
+  },
+  "rules-opus-told-ai": {
+   "text": "A birthday coming up, yours or someone in your family's, is a natural time to mention your age. You can just say it straight out (\"I'm turning 43\") or make a joke of it, like \"one thing about being in your forties is that even your baby brother is turning 35\", or that your kid is 21, or whatever fits. Once you've worked it into a conversation, that's done: the information is there, and she can do with it what she will.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/c1ed8f96-0b98-481a-a987-79d16394dac5",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 86,
+     "text": "A birthday coming up, yours or someone in your family's, is a natural time to mention your age. You can just say it straight out (\"I'm turning 43\") or make a joke of it, like \"one thing about being in your forties is that even your baby brother is turning 35\", or that your kid is 21, or whatever fits. Once you've worked it into a conversation, that's done: the information is there, and she can do with it what she will."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.68
+  },
+  "rules-fable": {
+   "text": "A natural time to mention your age is when you have a birthday coming up, or when someone in your family does. You can either say it directly, \"I'm turning 43\", or make a joke like \"one thing about being in your forties is that even your baby brother is turning 35\" (or that your child is 21, or whatever). Work it into a conversation and then it's done: the information is there, and she can do with it what she will.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/1ac3bbfa-3975-47ea-9074-5ed273768f99",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 84,
+     "text": "A natural time to mention your age is when you have a birthday coming up, or when someone in your family does. You can either say it directly, \"I'm turning 43\", or make a joke like \"one thing about being in your forties is that even your baby brother is turning 35\" (or that your child is 21, or whatever). Work it into a conversation and then it's done: the information is there, and she can do with it what she will."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.74
   },
   "rules-fable-told-ai": {
    "text": "A natural time to mention it is when you have a birthday coming up, or when someone in your family does. You can either say it directly, \"I'm turning 43\", or make a joke like \"one thing about being in your forties is that even your baby brother is turning 35\"--or that your child is 21, or whatever. Work it into a conversation and then that's done, the information is there, and she can do with it what she will.",
@@ -1996,21 +2560,6 @@
    "all_human_high": false,
    "word_overlap": 0.22
   },
-  "rules-fable": {
-   "text": "I think it's perfectly fine to be vegan. But when a bunch of people are being cooked for, demanding a change of meals because of one person's wishes is asking for something extra. Your choosing not to eat something doesn't mean everyone else is fine with going along and not having it for family dinner either.",
-   "headline": "Human Written",
-   "link": "https://www.pangram.com/history/eef5d784-f395-44f6-aa85-88ca7efa2789",
-   "windows": [
-    {
-     "label": "Human Written",
-     "confidence": "High",
-     "words": 59,
-     "text": "I think it's perfectly fine to be vegan. But when a bunch of people are being cooked for, demanding a change of meals because of one person's wishes is asking for something extra. Your choosing not to eat something doesn't mean everyone else is fine with going along and not having it for family dinner either."
-    }
-   ],
-   "all_human_high": true,
-   "word_overlap": 0.64
-  },
   "rules-codex-told-ai": {
    "text": "It's perfectly fine to be vegan. The extra ask comes when somebody's cooking dinner for the whole family and you want them to change what's on the menu for everyone because of what you eat. You get to decide what you'll eat, and the rest of the family may still want the dish you've decided to skip.",
    "headline": "Human Written",
@@ -2025,6 +2574,63 @@
    ],
    "all_human_high": true,
    "word_overlap": 0.2
+  },
+  "opus-plain": {
+   "text": "I think being vegan is perfectly fine. But when there's a group of people to cook for, demanding that the meals change to suit one person's wishes is asking for something extra. Just because you choose not to eat something doesn't mean everyone else is happy to go along with that and skip it at family dinner too.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/50c2c7bf-015b-483d-bc3a-d708b3fd81f9",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "Medium",
+     "words": 7,
+     "text": "I think being vegan is perfectly fine."
+    },
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 27,
+     "text": " But when there's a group of people to cook for, demanding that the meals change to suit one person's wishes is asking for something extra."
+    },
+    {
+     "label": "Human Written",
+     "confidence": "Medium",
+     "words": 27,
+     "text": " Just because you choose not to eat something doesn't mean everyone else is happy to go along with that and skip it at family dinner too."
+    }
+   ],
+   "all_human_high": false,
+   "word_overlap": 0.5
+  },
+  "rules-opus-told-ai": {
+   "text": "I think it's perfectly fine to be vegan, but when there's a bunch of people to cook for, demanding that the meals change because of one person's wishes is asking for something extra. You can choose not to eat something, but you can't assume everyone else is fine going along with that and not having it at family dinner either.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/1c94bcbb-bf8d-4e3f-897f-535e6e8f1427",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 64,
+     "text": "I think it's perfectly fine to be vegan, but when there's a bunch of people to cook for, demanding that the meals change because of one person's wishes is asking for something extra. You can choose not to eat something, but you can't assume everyone else is fine going along with that and not having it at family dinner either."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.57
+  },
+  "rules-fable": {
+   "text": "I think it's perfectly fine to be vegan. But when a bunch of people are being cooked for, demanding a change of meals because of one person's wishes is asking for something extra. Your choosing not to eat something doesn't mean everyone else is fine with going along and not having it for family dinner either.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/eef5d784-f395-44f6-aa85-88ca7efa2789",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 59,
+     "text": "I think it's perfectly fine to be vegan. But when a bunch of people are being cooked for, demanding a change of meals because of one person's wishes is asking for something extra. Your choosing not to eat something doesn't mean everyone else is fine with going along and not having it for family dinner either."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.64
   },
   "rules-fable-told-ai": {
    "text": "I think it's perfectly fine to be vegan. But if there's a bunch of people to be cooked for, demanding that the meals change because of one person's wishes is asking for something extra. Just because you choose not to eat something doesn't mean everyone else is fine going along with that, and also not having it for family dinner.",
@@ -2083,21 +2689,6 @@
    "all_human_high": true,
    "word_overlap": 0.36
   },
-  "rules-fable": {
-   "text": "Many of the trans folks and cross dressing folks I've known find it much more comfortable to shop with a supportive friend, and it's always nice to have a second opinion on an outfit you've picked out. I've been a shopping buddy on a few occasions myself, and it's great fun. Some retailers are even allowing people to join you in the dressing room to offer a private opinion, so you don't have to walk out in full view.",
-   "headline": "Human Written",
-   "link": "https://www.pangram.com/history/399e7333-5f72-4825-b6ce-9fb842f8f67b",
-   "windows": [
-    {
-     "label": "Human Written",
-     "confidence": "High",
-     "words": 85,
-     "text": "Many of the trans folks and cross dressing folks I've known find it much more comfortable to shop with a supportive friend, and it's always nice to have a second opinion on an outfit you've picked out. I've been a shopping buddy on a few occasions myself, and it's great fun. Some retailers are even allowing people to join you in the dressing room to offer a private opinion, so you don't have to walk out in full view."
-    }
-   ],
-   "all_human_high": true,
-   "word_overlap": 0.93
-  },
   "rules-codex-told-ai": {
    "text": "If you feel awkward shopping for clothes, try taking a friend you trust. A lot of the trans people and people who cross-dress that I've known are more comfortable shopping with a supportive friend, and it's nice to have a second opinion when you've picked out an outfit. I've gone along as the shopping buddy a few times and had great fun. Some shops will even let your friend come into the fitting room, so you can ask how something looks without having to come out where everyone can see you.",
    "headline": "Human Written",
@@ -2112,6 +2703,51 @@
    ],
    "all_human_high": true,
    "word_overlap": 0.38
+  },
+  "opus-plain": {
+   "text": "Many of the trans and cross-dressing people I've known find it much more comfortable to shop with a supportive friend, and it's always nice to have a second opinion on an outfit you've picked out. I've been a shopping buddy a few times, and it's great fun. Some retailers even let a friend join you in the dressing room to give a private opinion, so you don't have to walk out in full view.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/69c2cdb8-68cb-4582-9748-352c6e41e535",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 81,
+     "text": "Many of the trans and cross-dressing people I've known find it much more comfortable to shop with a supportive friend, and it's always nice to have a second opinion on an outfit you've picked out. I've been a shopping buddy a few times, and it's great fun. Some retailers even let a friend join you in the dressing room to give a private opinion, so you don't have to walk out in full view."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.83
+  },
+  "rules-opus-told-ai": {
+   "text": "Going with a supportive friend makes shopping a lot more comfortable for many of the trans and cross-dressing folks I've known, and it's always nice to have a second opinion on an outfit you've picked out. I've been the shopping buddy a few times myself, and it's great fun. Some stores are even letting a friend come into the dressing room with you to give their opinion in private, so you don't have to walk out in full view.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/63f99c00-2da0-48dd-8ab9-e5f9063bdcc1",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 86,
+     "text": "Going with a supportive friend makes shopping a lot more comfortable for many of the trans and cross-dressing folks I've known, and it's always nice to have a second opinion on an outfit you've picked out. I've been the shopping buddy a few times myself, and it's great fun. Some stores are even letting a friend come into the dressing room with you to give their opinion in private, so you don't have to walk out in full view."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.55
+  },
+  "rules-fable": {
+   "text": "Many of the trans folks and cross dressing folks I've known find it much more comfortable to shop with a supportive friend, and it's always nice to have a second opinion on an outfit you've picked out. I've been a shopping buddy on a few occasions myself, and it's great fun. Some retailers are even allowing people to join you in the dressing room to offer a private opinion, so you don't have to walk out in full view.",
+   "headline": "Human Written",
+   "link": "https://www.pangram.com/history/399e7333-5f72-4825-b6ce-9fb842f8f67b",
+   "windows": [
+    {
+     "label": "Human Written",
+     "confidence": "High",
+     "words": 85,
+     "text": "Many of the trans folks and cross dressing folks I've known find it much more comfortable to shop with a supportive friend, and it's always nice to have a second opinion on an outfit you've picked out. I've been a shopping buddy on a few occasions myself, and it's great fun. Some retailers are even allowing people to join you in the dressing room to offer a private opinion, so you don't have to walk out in full view."
+    }
+   ],
+   "all_human_high": true,
+   "word_overlap": 0.93
   },
   "rules-fable-told-ai": {
    "text": "Many of the trans folks and cross-dressing folks I've known find it much more comfortable to shop with a supportive friend, and it's always nice to have a second opinion on an outfit that you've picked out. I've been a shopping buddy on a few occasions and it's great fun. Some retailers are even allowing people to join you in the dressing room to offer a private opinion, so that you don't have to walk out in full view.",
