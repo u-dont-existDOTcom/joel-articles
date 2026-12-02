@@ -36,6 +36,36 @@
    ],
    "items": [],
    "recorded_utc": "2026-12-02T16:01Z"
+  },
+  {
+   "turn": "2026-12-02T16:10Z",
+   "lines_of_work": [
+    "substack-system"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "suggested-fixes/joel-articles/: no change since this lane's first check"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "since 15:07 UTC: pull requests 608-615 merged (615 this lane's); issue 616 (this lane's, to the four lanes whose masters still carry old links), no comments yet"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "this lane's handoff note and questions page: no edits by others"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "Joel's upload of the export zip (this turn's message); the relinking helper still running"
+    }
+   ],
+   "items": [],
+   "recorded_utc": "2026-12-02T16:12Z"
   }
  ]
 }
