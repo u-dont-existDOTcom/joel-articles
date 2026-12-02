@@ -1,0 +1,1 @@
+Food instead of capsules: One of the few supplements you can actually eat your way to. Atlantic mackerel (~480 mg/100g) and herring (~360 mg) are richest; tuna is lower (~194 mg). A 200g mackerel fillet ≈ 960 mg PS--above the 400 mg that worked, although when it's not isolated, it's harder to compare. (Don't lean on tuna daily--mercury.)

@@ -1,0 +1,123 @@
+[
+ {
+  "key": "es-p61-c2",
+  "name": "P61 with single edit C2 (had choline covered with eggs -> got choline from eggs)",
+  "lineage": "neuro-de-armoring/P61",
+  "scope": "paragraph",
+  "words": 92,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "9920b216e7bcf025a3109fc1084870de41ad3d915b616769142ae05a7eab8ff8"
+ },
+ {
+  "key": "es-p61-c3",
+  "name": "P61 with single edit C3 (seemed to drop too -> seemed to drop as well)",
+  "lineage": "neuro-de-armoring/P61-ES-C3",
+  "scope": "paragraph",
+  "words": 94,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "3e620695e450d4defd70de5b82b77cfb388ffaf54c9a3461cbb9d68afd406c4d"
+ },
+ {
+  "key": "es-p61-c4",
+  "name": "P61 with single edit C4 (You can't prove from this whether -> This can't prove whether)",
+  "lineage": "neuro-de-armoring/P61-ES-C4",
+  "scope": "paragraph",
+  "words": 91,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "1ebc96eb5c8eae86a2d09a12cbe28dacd2d3d5642d873600922f31721bc995d7"
+ },
+ {
+  "key": "es-p61-c8",
+  "name": "P61 with single edit C8 (very clearly -> clearly)",
+  "lineage": "neuro-de-armoring/P61-ES-C8",
+  "scope": "paragraph",
+  "words": 92,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "a73367830072a2d9647e005c2c40ff3acc5224fb3c1577aa40d602ee2d902515"
+ },
+ {
+  "key": "es-p66-c1",
+  "name": "P66 with single edit C1 (at night, with 10 -> at night and 10)",
+  "lineage": "neuro-de-armoring/P66",
+  "scope": "paragraph",
+  "words": 53,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "a3151b28975ad1960c0b44c1f1c8d1ae9c60fddcf4d4c9d84eb74a331ef6442f"
+ },
+ {
+  "key": "es-p66-c2",
+  "name": "P66 with single edit C2 (stimulant, but as -> stimulant but as)",
+  "lineage": "neuro-de-armoring/P66-ES-C2",
+  "scope": "paragraph",
+  "words": 53,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "29876409b28e73103ecc89647df0370029c91c9ace82e7042e5b9aeb2986c41d"
+ },
+ {
+  "key": "es-p66-c3",
+  "name": "P66 with single edit C3 (turns 5-HTP into serotonin -> converts 5-HTP to serotonin)",
+  "lineage": "neuro-de-armoring/P66-ES-C3",
+  "scope": "paragraph",
+  "words": 53,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "7d5833bc353902a636be80b353cced270b75ad4cf65aa37c671e87361807c51c"
+ },
+ {
+  "key": "es-p66-c4",
+  "name": "P66 with single edit C4 (slow-COMT, making him sensitive to -> slow-COMT, so he's sensitive to)",
+  "lineage": "neuro-de-armoring/P66-ES-C4",
+  "scope": "paragraph",
+  "words": 53,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "a3172f352f9a152f7fa17841a01c94ad1e5a9756fc378e1b20efc785d089ed7e"
+ },
+ {
+  "key": "es-p66-c5",
+  "name": "P66 with single edit C5 (sensitive to too much P5P -> sensitive to excess P5P)",
+  "lineage": "neuro-de-armoring/P66-ES-C5",
+  "scope": "paragraph",
+  "words": 52,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "2296723c950e552eefe2f7b2704aea0117760ab975a590c313ebc21f33c54403"
+ },
+ {
+  "key": "es-p66-c6",
+  "name": "P66 with single edit C6 (100 mg 5-HTP -> 100 mg of 5-HTP)",
+  "lineage": "neuro-de-armoring/P66-ES-C6",
+  "scope": "paragraph",
+  "words": 54,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "9dd6c178e4fd03c65ee97de1375c557306092ce0c8f545576186c26b100c9644"
+ },
+ {
+  "key": "es-p66-c7",
+  "name": "P66 with single edit C7 (The P5P isn't there -> The P5P isn't taken)",
+  "lineage": "neuro-de-armoring/P66-ES-C7",
+  "scope": "paragraph",
+  "words": 53,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "85653ea6c81ecd8b6c6e5d5aed4cc73f0b859eabeceb8fe9e358f33abf855537"
+ }
+]

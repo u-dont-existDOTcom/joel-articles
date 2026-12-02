@@ -1,0 +1,179 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "ps-food-c2": {
+   "uuid": "a2ca60f4-d7db-4132-b7dd-6470dfe12d94",
+   "at": "2026-12-02T21:41:07Z",
+   "headline": "Human Written",
+   "ai": 1.9177998454355654e-18,
+   "words": 91,
+   "windows": [
+    [
+     "Human",
+     "High",
+     91,
+     "Food instead of capsules: If you'd rather not take capsules, this is one of the few supplements you can get enough of from eating fish. Atlantic mackerel has the most (~480 mg/100g), then herring (~360 mg), with tuna lower (~194 mg). That means a 200g mackerel fillet has roughly 960 mg of PS in it, more than the 400 mg that worked, although it's harder to compare when the PS comes in food and isn't isolated. (Tuna carries mercury, though, so don't eat it every day.)"
+    ]
+   ]
+  },
+  "ps-food-c1": {
+   "uuid": "cd88f4f3-36a7-4162-abe0-63f3ca899067",
+   "at": "2026-12-02T21:40:56Z",
+   "headline": "Human Written",
+   "ai": 7.184688271642236e-23,
+   "words": 92,
+   "windows": [
+    [
+     "Human",
+     "High",
+     92,
+     "Food instead of capsules: If you'd rather not take capsules, this is one of the few supplements you can get enough of from eating fish. Atlantic mackerel has the most (~480 mg/100g), then herring (~360 mg), with tuna lower (~194 mg). That means a 200g mackerel fillet has roughly 960 mg of PS in it, more than the 400 mg that worked, although it's harder to compare when the PS comes in food and isn't isolated. (Just don't make tuna your daily source, because of the mercury.)"
+    ]
+   ]
+  },
+  "ps-dosefood-c": {
+   "uuid": "e26f8873-35f6-4241-a564-2dd643b26279",
+   "at": "2026-12-02T21:40:39Z",
+   "headline": "AI Detected",
+   "ai": 0.5940209031105042,
+   "words": 136,
+   "windows": [
+    [
+     "Human",
+     "Low",
+     11,
+     "Dose: about 400 mg a day, taken earlier in the day."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     33,
+     "That's the amount that worked in the stress studies, which used a PS complex: 400 mg blunted the cortisol response, while 200 mg did nothing, and neither did 600 or 800 mg."
+    ],
+    [
+     "Human",
+     "Medium",
+     43,
+     "Food instead of capsules: If you'd rather not take capsules, this is one of the few supplements you can get enough of from eating fish. Atlantic mackerel has the most (~480 mg/100g), then herring (~360 mg), with tuna lower (~194 mg)."
+    ],
+    [
+     "AI-Generated",
+     "Medium",
+     37,
+     "That means a 200g mackerel fillet has roughly 960 mg of PS in it, more than the 400 mg that worked, although it's harder to compare when the PS comes in food and isn't isolated."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     12,
+     "(Just don't make tuna your daily source, because of the mercury.)"
+    ]
+   ]
+  },
+  "ps-agm-c": {
+   "uuid": "3936cd61-40ce-4681-a284-f419b537a2b3",
+   "at": "2026-12-02T21:40:28Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 65,
+   "windows": [
+    [
+     "AI-Generated",
+     "Low",
+     5,
+     "Agmatine is different from both."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     60,
+     "It's the optional \"voltage regulator\" that acts on glutamate, nitric oxide (NO) and imidazoline receptors, and it belongs in the Shield section, not in place of PS or PC. Like PS, though, it can overcorrect: PS can push people whose cortisol isn't high into flatness, and agmatine can push people who are already numb into more emotional blunting."
+    ]
+   ]
+  },
+  "ps-tools-c": {
+   "uuid": "46825fe6-4d8e-443d-821a-a6952f788beb",
+   "at": "2026-12-02T21:40:20Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 92,
+   "windows": [
+    [
+     "AI-Generated",
+     "Medium",
+     16,
+     "Don't confuse these three tools, especially PS and PC, whose names are almost the same."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     76,
+     "Phosphatidylserine (PS) is the cortisol tool from the section above, and it's only for the high-cortisol, \"wired and tired\" profile.\nPhosphatidylcholine (PC) is a nutrient your cells use to build their membranes, and it supplies the choline your brain makes acetylcholine from. So it may support your membranes and acetylcholine in a general way, but it isn't a targeted way to lower cortisol, as PS is, or to brake glutamate, as agmatine is."
+    ]
+   ]
+  },
+  "ps-either-c": {
+   "uuid": "9ef8ea0d-231b-442d-8bcb-680a48314034",
+   "at": "2026-12-02T21:40:08Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 114,
+   "windows": [
+    [
+     "AI-Generated",
+     "High",
+     26,
+     "If you notice either one, PS is the wrong tool for you right now, so stop taking it rather than raising the dose to push through."
+    ],
+    [
+     "AI-Generated",
+     "Medium",
+     22,
+     "To know before you start, you can do a 4-point salivary cortisol test, which tells you whether yours is actually high."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     66,
+     "The rule of thumb if you can't test: go by how you feel before you start. Wired and tired, can't switch off and waking at 3 a.m. means your cortisol is probably high, and PS is worth a try. Numb, flat and low on drive means it probably isn't, and PS will likely make that worse, so skip it or test first."
+    ]
+   ]
+  },
+  "ps-catch-c": {
+   "uuid": "cfab67d7-9231-4884-86ab-e22a1357ee07",
+   "at": "2026-12-02T21:39:57Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 127,
+   "windows": [
+    [
+     "AI-Generated",
+     "Medium",
+     19,
+     "⚠️ The catch, again: PS only helps if your cortisol really is high, since all PS does is blunt it"
+    ],
+    [
+     "AI-Generated",
+     "High",
+     108,
+     ". If yours wasn't high to begin with, PS pushes it too low, and too little cortisol can feel almost the same as too much. So once you start, watch for two signs that you guessed wrong.\nOne is going flat and numb, with no drive, which is the classic picture of too little cortisol. The other is feeling more wired, not less, with racing thoughts, 3 a.m. waking, irritability, or vivid, stressful dreams. That one sounds backwards, but when cortisol drops too far, your body leans on adrenaline to keep up your blood pressure and alertness, and the adrenaline is what makes you feel more stressed"
+    ]
+   ]
+  },
+  "ps-who-c": {
+   "uuid": "38d4284a-a9b7-43f4-9198-fd7f6a132e2d",
+   "at": "2026-12-02T21:39:46Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 108,
+   "windows": [
+    [
+     "AI-Generated",
+     "High",
+     108,
+     "Who it's for: People whose cortisol runs high or spikes easily, the \"wired and tired\" type who can't downshift and keeps waking at 3 a.m. That includes a lot of people with slow COMT, the Val158Met variant that breaks down adrenaline and noradrenaline slowly, so those stress hormones linger and keep you on high alert. One friend, Scott, has exactly this profile, and PS did more for him than anything else in this protocol. The cortisol-lowering effect has mostly been shown in chronically stressed people, though, and the slow-COMT part is the mechanism plus what I've seen myself, not a controlled finding."
+    ]
+   ]
+  }
+ }
+}

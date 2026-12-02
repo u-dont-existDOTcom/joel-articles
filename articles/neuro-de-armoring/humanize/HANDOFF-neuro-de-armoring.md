@@ -18,6 +18,23 @@ From an account with Desktop Commander connected to the laptop: "Continue my neu
 
 ## START HERE
 
+- **2026-12-02, after his message of 21:07 UTC ("BDNF andf GDNF do help new neurons grow ... iboga does a lot of
+  pruning also ... we can leave that as it is. why did you stop").** His Unlock line stays. HUMANIZED-SO-FAR.md
+  b508dd22 -> 3349ee8d: **P47 (the PS opening) and P50 (food) in at Human High** (writer-1202f's A with "deal with",
+  71d4ed2c; B with its tuna sentence redone, cd88f4f3; reads read-1202k/a, read-1202l), **P60 in** (edit search round 2,
+  149e67f2, read-1202m/p60). **P66 went in by mistake and came out** (his Y-90 words): `apply_x1201a.py` now refuses
+  a paragraph whose old text is in any of his card versions (check_whose). **Cards W-P66 and W-P71 out** (REVIEW-X1202C,
+  the cards page): his P66 with "converts" (27d18fce, e9bf6ac2), his P71 opening as the two strategies (7a189a71).
+  **Blind test 3 failed** (0/6; three runs 0/16; lesson file section "The third blind test", candidate j); the next
+  blind test is in edit form. **Still AI**: the PS section's who/catch/either+rule/tools/agm/dose after 5 tries each
+  (checks-1202x, z, z3: the writer's A and B, then mine); P61 and P69 (his: Y-83b, Y-93) after 2 edit rounds, best
+  P61-r3 High 39 / Medium 55 (03cc7b4f), P69 split1+C1 High 82 / Medium 3 (baaf6d75); the sweep's other AI paragraphs.
+  **Next:** the PS pieces with a causally different approach (cuts of what repeats the profile, which as cautions go to
+  him on a card; or one teaching card for the catch stretch once tries are spent); P61/P69 edit rounds aimed at their
+  Medium windows (results go on cards, his words); then p073 onward from the sweep. **Ledger note:** my void at 21:32 by
+  hash also voided the P61/P66 predictions of checks-1202y (texts without links); their results are in
+  checks-1202y/VOIDED-BY-MISTAKE.json and RESULTS-GUI.json, not the ledger (editing the ledger to undo it was refused,
+  rightly; P66 C3 was re-predicted and checked again).
 - **2026-12-02, after his message of 20:32 UTC ("if the writer saw my before and after, how is it a blind writer, how is
   that a valid test? the point is the writer is supposed to be tested based on the lessons learned, not just copying
   exactly how they are applied right?") and his answer on W-P39 (Revise, his version; `x1201a/ANSWERS-X1202B-20261202-2032.json`).**

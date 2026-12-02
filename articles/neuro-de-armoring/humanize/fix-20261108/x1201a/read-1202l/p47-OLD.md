@@ -1,0 +1,1 @@
+Before ketones, before D-Serine, address cortisol directly--because cortisol is what sensitizes the brain to Glutamate and locks the armor in place (see the Isolation Trap above). The single most useful nutrient I've found for this is Phosphatidylserine (PS), a phospholipid that blunts the HPA-axis cortisol response to stress.

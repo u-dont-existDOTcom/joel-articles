@@ -1,0 +1,134 @@
+{
+ "y2-p60-r1": {
+  "lineage": "neuro-de-armoring/P60-ES2-R1",
+  "scope": "paragraph",
+  "name": "P60, edits C1 and the rats sentence made 'made their neurons release ... and grow'",
+  "text": "The tool: Uridine monophosphate (UMP). No study shows that \"UMP cures DAWS\", only more basic research on what uridine, choline, and DHA do in the brain. All three get carried in the blood to the brain, which uses them to make the fatty membranes at its synapses (circulating precursors for brain phosphatide / synaptic membrane synthesis). Wurtman's research group found that giving the three together can increase synaptic membrane components and synaptic proteins, and that in animals, adding UMP to DHA made the neurons grow more new connection points (DHA-induced dendritic spine formation). And in old rats, UMP in their food made their neurons release more dopamine when stimulated with potassium, and grow more nerve fibers. So it's plausible that it works on the synapses this way, but using it for DAWS in people means carefully extrapolating from those studies and from anecdotes like Scott's.",
+  "chance": 0.3,
+  "tells": "single edits of round 1 left the same window below High (checks-1202y)",
+  "diagnosis": "the rats sentence reads Medium or Low by itself in every edit",
+  "humanized": "round 2 of the edit search: edits aimed at the window round 1 left",
+  "trail": "R-edit-search round 2 (round 1: checks-1202y)"
+ },
+ "y2-p60-r2": {
+  "lineage": "neuro-de-armoring/P60-ES2-R2",
+  "scope": "paragraph",
+  "name": "P60, edits C1 and the rats sentence made 'old rats that got UMP ... had neurons that'",
+  "text": "The tool: Uridine monophosphate (UMP). No study shows that \"UMP cures DAWS\", only more basic research on what uridine, choline, and DHA do in the brain. All three get carried in the blood to the brain, which uses them to make the fatty membranes at its synapses (circulating precursors for brain phosphatide / synaptic membrane synthesis). Wurtman's research group found that giving the three together can increase synaptic membrane components and synaptic proteins, and that in animals, adding UMP to DHA made the neurons grow more new connection points (DHA-induced dendritic spine formation). And old rats that got UMP in their food had neurons that put out more dopamine when stimulated with potassium, and grew more nerve fibers. So it's plausible that it works on the synapses this way, but using it for DAWS in people means carefully extrapolating from those studies and from anecdotes like Scott's.",
+  "chance": 0.3,
+  "tells": "single edits of round 1 left the same window below High (checks-1202y)",
+  "diagnosis": "the rats sentence reads Medium or Low by itself in every edit",
+  "humanized": "round 2 of the edit search: edits aimed at the window round 1 left",
+  "trail": "R-edit-search round 2 (round 1: checks-1202y)"
+ },
+ "y2-p60-r3": {
+  "lineage": "neuro-de-armoring/P60-ES2-R3",
+  "scope": "paragraph",
+  "name": "P60, edit C1 and the rats sentence joined to the one before",
+  "text": "The tool: Uridine monophosphate (UMP). No study shows that \"UMP cures DAWS\", only more basic research on what uridine, choline, and DHA do in the brain. All three get carried in the blood to the brain, which uses them to make the fatty membranes at its synapses (circulating precursors for brain phosphatide / synaptic membrane synthesis). Wurtman's research group found that giving the three together can increase synaptic membrane components and synaptic proteins, and that in animals, adding UMP to DHA made the neurons grow more new connection points (DHA-induced dendritic spine formation), and in old rats, UMP in their food meant their neurons put out more dopamine when stimulated with potassium, and grew more nerve fibers. So it's plausible that it works on the synapses this way, but using it for DAWS in people means carefully extrapolating from those studies and from anecdotes like Scott's.",
+  "chance": 0.3,
+  "tells": "single edits of round 1 left the same window below High (checks-1202y)",
+  "diagnosis": "the rats sentence reads Medium or Low by itself in every edit",
+  "humanized": "round 2 of the edit search: edits aimed at the window round 1 left",
+  "trail": "R-edit-search round 2 (round 1: checks-1202y)"
+ },
+ "y2-p61-r1": {
+  "lineage": "neuro-de-armoring/P61-ES2-R1",
+  "scope": "paragraph",
+  "name": "P61, the tolerance sentence joined to the cravings one",
+  "text": "Scott added a standard dose of UMP, and within a day his ketamine/LSD cravings fell hard and his psychedelic tolerance seemed to drop too. He already had choline covered with eggs, and took fish oil for DHA/EPA. You can't prove from this whether UMP rebuilt his D3 receptors overnight, but it does suggest that in the right person, UMP can show you very clearly when the brain's system for rebuilding synaptic membranes and recovering dopamine receptors has been starved of building materials. Scott was having vivid dreams again too, with real childhood memories surfacing.",
+  "chance": 0.3,
+  "tells": "single edits of round 1 left the same window below High (checks-1202y)",
+  "diagnosis": "the short tolerance sentence reads Medium by itself",
+  "humanized": "round 2 of the edit search: edits aimed at the window round 1 left",
+  "trail": "R-edit-search round 2 (round 1: checks-1202y)"
+ },
+ "y2-p61-r2": {
+  "lineage": "neuro-de-armoring/P61-ES2-R2",
+  "scope": "paragraph",
+  "name": "P61, the tolerance sentence joined, and 'This can't prove' (C4)",
+  "text": "Scott added a standard dose of UMP, and within a day his ketamine/LSD cravings fell hard and his psychedelic tolerance seemed to drop too. He already had choline covered with eggs, and took fish oil for DHA/EPA. This can't prove whether UMP rebuilt his D3 receptors overnight, but it does suggest that in the right person, UMP can show you very clearly when the brain's system for rebuilding synaptic membranes and recovering dopamine receptors has been starved of building materials. Scott was having vivid dreams again too, with real childhood memories surfacing.",
+  "chance": 0.3,
+  "tells": "single edits of round 1 left the same window below High (checks-1202y)",
+  "diagnosis": "the short tolerance sentence reads Medium by itself",
+  "humanized": "round 2 of the edit search: edits aimed at the window round 1 left",
+  "trail": "R-edit-search round 2 (round 1: checks-1202y)"
+ },
+ "y2-p61-r3": {
+  "lineage": "neuro-de-armoring/P61-ES2-R3",
+  "scope": "paragraph",
+  "name": "P61, the tolerance sentence joined, and the long suggestion said plainly",
+  "text": "Scott added a standard dose of UMP, and within a day his ketamine/LSD cravings fell hard and his psychedelic tolerance seemed to drop too. He already had choline covered with eggs, and took fish oil for DHA/EPA. You can't prove from this whether UMP rebuilt his D3 receptors overnight, but it does suggest that in the right person, UMP shows very clearly when the brain has been starved of what it needs to rebuild synaptic membranes and dopamine receptors. Scott was having vivid dreams again too, with real childhood memories surfacing.",
+  "chance": 0.3,
+  "tells": "single edits of round 1 left the same window below High (checks-1202y)",
+  "diagnosis": "the short tolerance sentence reads Medium by itself",
+  "humanized": "round 2 of the edit search: edits aimed at the window round 1 left",
+  "trail": "R-edit-search round 2 (round 1: checks-1202y)"
+ },
+ "y2-p66-c3-again": {
+  "lineage": "neuro-de-armoring/P66-ES2-C3-AGAIN",
+  "scope": "paragraph",
+  "name": "P66 with single edit C3 ('converts 5-HTP to serotonin'), checked again: its first prediction was voided by my mistake",
+  "text": "Scott took 100 mg 5-HTP sublingually at night, with 10–20 mg P5P sublingually in the morning. The P5P isn't there as a stimulant, but as the active form of vitamin B6, which the enzyme that converts 5-HTP to serotonin (aromatic amino-acid decarboxylase) needs. He's genetically slow-COMT, making him sensitive to too much P5P.",
+  "chance": 0.75,
+  "tells": "single edits of round 1 left the same window below High (checks-1202y)",
+  "diagnosis": "C3 read Human High 60 in one window (27d18fce); its prediction was voided by my mistake, so it is checked again",
+  "humanized": "round 2 of the edit search: edits aimed at the window round 1 left",
+  "trail": "R-edit-search round 2 (round 1: checks-1202y)"
+ },
+ "y2-p69-split1": {
+  "lineage": "neuro-de-armoring/P69-ES2-SPLIT1",
+  "scope": "paragraph",
+  "name": "P69 split in two, first part (the warning and the case report)",
+  "text": "Serotonin syndrome usually comes from mixing 5-HTP casually with anything else that raises serotonin, like antidepressants or MAOIs. Reviews keep warning about the risk with 5-HTP, like this case report, where a young guy on sertraline (an antidepressant) took 5-HTP with a whole pile of weight-loss and energy supplements before a workout, and ended up with serotonin syndrome so bad that surgeons had to cut open both of his legs and his forearm to relieve the pressure! Luckily he recovered.",
+  "chance": 0.3,
+  "tells": "single edits of round 1 left the same window below High (checks-1202y)",
+  "diagnosis": "a 216-word paragraph of nine sentences, windows Low across it; split at its two beats",
+  "humanized": "round 2 of the edit search: edits aimed at the window round 1 left",
+  "trail": "R-edit-search round 2 (round 1: checks-1202y)"
+ },
+ "y2-p69-split2": {
+  "lineage": "neuro-de-armoring/P69-ES2-SPLIT2",
+  "scope": "paragraph",
+  "name": "P69 split in two, second part (the psychedelics timing)",
+  "text": "If you're doing psychedelics, be especially strict around ayahuasca's harmala MAOI chemistry and around iboga or ibogaine: never take 5-HTP on the same day as ayahuasca or iboga, though it's fine the day before either one, or the day after ayahuasca. After a low dose of iboga, wait a day, and after a bigger dose usually a few days. After a flood dose (one big dose), people often wait weeks before taking anything psychoactive, mainly so they don't block the after-effects they took iboga for. While you're microdosing iboga, leave 5-HTP out altogether. Mushrooms and LSD act on serotonin receptors rather than raising serotonin, so whether you take 5-HTP on the same day as a trip with them is up to you, and I don't think it should be a problem with this protocol's mushroom microdoses.",
+  "chance": 0.3,
+  "tells": "single edits of round 1 left the same window below High (checks-1202y)",
+  "diagnosis": "a 216-word paragraph of nine sentences, windows Low across it; split at its two beats",
+  "humanized": "round 2 of the edit search: edits aimed at the window round 1 left",
+  "trail": "R-edit-search round 2 (round 1: checks-1202y)"
+ },
+ "y2-p69-split1-c1": {
+  "lineage": "neuro-de-armoring/P69-ES2-SPLIT1-C1",
+  "scope": "paragraph",
+  "name": "P69 split, first part with C1 ('such as this case report')",
+  "text": "Serotonin syndrome usually comes from mixing 5-HTP casually with anything else that raises serotonin, like antidepressants or MAOIs. Reviews keep warning about the risk with 5-HTP, such as this case report, where a young guy on sertraline (an antidepressant) took 5-HTP with a whole pile of weight-loss and energy supplements before a workout, and ended up with serotonin syndrome so bad that surgeons had to cut open both of his legs and his forearm to relieve the pressure! Luckily he recovered.",
+  "chance": 0.3,
+  "tells": "single edits of round 1 left the same window below High (checks-1202y)",
+  "diagnosis": "a 216-word paragraph of nine sentences, windows Low across it; split at its two beats",
+  "humanized": "round 2 of the edit search: edits aimed at the window round 1 left",
+  "trail": "R-edit-search round 2 (round 1: checks-1202y)"
+ },
+ "y2-p71-v1": {
+  "lineage": "neuro-de-armoring/P71-ES2-V1",
+  "scope": "paragraph",
+  "name": "P71, its AI High opening rewritten: two strategies, each named with what it does to salt",
+  "text": "There are two ketone strategies, and the one you use decides how you handle salt, since Strategy A's BHB (beta-hydroxybutyrate) salts bring their own sodium, while Strategy B's keto diet drains it. Strategy A, the \"Crisis Mode\", is for when you're in a crisis and need the fog to lift fast: you drink the BHB salts and keep eating a standard low-sugar diet. In trials, ketone esters, salts and MCT oil improved thinking a little against a placebo, from a single dose as well as over two weeks or more (Bonnechère, et al, 2026). Amazon reviews do show many folks noting increased mental clarity, though.",
+  "chance": 0.3,
+  "tells": "the opening two sentences read AI High in every round-1 edit (checks-1202y)",
+  "diagnosis": "the opening says salt before the reader knows what the salts are",
+  "humanized": "round 2 of the edit search: edits aimed at the window round 1 left",
+  "trail": "R-edit-search round 2 (round 1: checks-1202y)"
+ },
+ "y2-p71-v2": {
+  "lineage": "neuro-de-armoring/P71-ES2-V2",
+  "scope": "paragraph",
+  "name": "P71, its AI High opening rewritten: the two ways to get ketones, then Strategy A",
+  "text": "You can get ketones two ways, and the one you pick decides how you handle salt, since BHB (beta-hydroxybutyrate) salts bring their own sodium while a keto diet drains it. If you're in a crisis and need the fog to lift fast, there's Strategy A, the \"Crisis Mode\": you drink the BHB salts and keep eating a standard low-sugar diet. In trials, ketone esters, salts and MCT oil improved thinking a little against a placebo, from a single dose as well as over two weeks or more (Bonnechère, et al, 2026). Amazon reviews do show many folks noting increased mental clarity, though.",
+  "chance": 0.3,
+  "tells": "the opening two sentences read AI High in every round-1 edit (checks-1202y)",
+  "diagnosis": "the opening says salt before the reader knows what the salts are",
+  "humanized": "round 2 of the edit search: edits aimed at the window round 1 left",
+  "trail": "R-edit-search round 2 (round 1: checks-1202y)"
+ }
+}

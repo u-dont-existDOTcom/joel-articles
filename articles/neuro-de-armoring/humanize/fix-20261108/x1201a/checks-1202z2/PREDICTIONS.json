@@ -1,0 +1,35 @@
+[
+ {
+  "key": "ps-intro-a2",
+  "name": "PS intro, version A with both of the comparison read's marks fixed",
+  "lineage": "neuro-de-armoring/PS-INTRO-A2",
+  "scope": "paragraph",
+  "words": 64,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "8ba5c3fb2a64f9ea9941cfedb8fe7541a59715ae786804d7d3b22983c8fb630b"
+ },
+ {
+  "key": "ps-intro-a3",
+  "name": "PS intro, version A with the HPA axis named back in",
+  "lineage": "neuro-de-armoring/PS-INTRO-A3",
+  "scope": "paragraph",
+  "words": 65,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "37e7029d777cb59fd11fca7cac0d27d047badb589b853614347a089951469e13"
+ },
+ {
+  "key": "ps-intro-a4",
+  "name": "PS intro, version A as an instruction again",
+  "lineage": "neuro-de-armoring/PS-INTRO-A4",
+  "scope": "paragraph",
+  "words": 61,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "cf8610bfde4ebf957a9580087974efd4048dad1cb3302a34c30186b29028865f"
+ }
+]

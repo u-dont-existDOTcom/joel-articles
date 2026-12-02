@@ -100,6 +100,61 @@
    ],
    "before_sha256": "a1131cfe4f4ba721f5085e1dc7832b648d52af345ca5f1452ecbad0765fb92cc",
    "after_sha256": "b508dd22438b2fd8845bffe34bb6017d618255c7a04f82ff512177efb940098c"
+  },
+  {
+   "applied": [
+    {
+     "key": "p47",
+     "whose": "model text (the post), mine to fix",
+     "why": "the opening read AI with the section; the fresh writer's version A (writer-1202f) read Human High (cfcc34f3); its comparison read (read-1202k/a) marked the instruction made a preference (\"I'd deal with\"), fixed back to \"deal with\" (ps-intro-a4, 71d4ed2c)",
+     "fates": "the comparison reads are read-1202k/a (version A) and read-1202l/p47 (the version that goes in); read-1202k/a's second mark, the HPA axis named, stays out: the article names it nowhere else and \"your body's stress-hormone system\" says what it is, while naming it back read Low or Medium (7c4755a5, ccb29266)",
+     "old": "Before ketones, before D-Serine, address cortisol directly--because cortisol is what sensitizes the brain to Glutamate and locks the armor in place (see the Isolation Trap above). The single most useful nutrient I've found for this is Phosphatidylserine (PS), a phospholipid that blunts the HPA-axis cortisol response to stress.",
+     "new": "Before ketones and before D-Serine, deal with cortisol directly, because cortisol is what sensitizes the brain to Glutamate and locks the armor in place (see the Isolation Trap above). The most useful nutrient I've found for that is Phosphatidylserine (PS), a kind of fat (a phospholipid) that blunts how much cortisol your body's stress-hormone system puts out when you're under stress."
+    },
+    {
+     "key": "p50",
+     "whose": "model text (the post), mine to fix",
+     "why": "the paragraph read AI; the writer's version B read Human High with its last sentence Medium (db6c10fe); that sentence edited (\"Just don't make tuna your daily source, because of the mercury.\") read Human High (cd88f4f3)",
+     "fates": "the comparison read is read-1202l/p50",
+     "old": "Food instead of capsules: One of the few supplements you can actually eat your way to. Atlantic mackerel (~480 mg/100g) and herring (~360 mg) are richest; tuna is lower (~194 mg). A 200g mackerel fillet ≈ 960 mg PS--above the 400 mg that worked, although when it's not isolated, it's harder to compare. (Don't lean on tuna daily--mercury.)",
+     "new": "Food instead of capsules: If you'd rather not take capsules, this is one of the few supplements you can get enough of from eating fish. Atlantic mackerel has the most (~480 mg/100g), then herring (~360 mg), with tuna lower (~194 mg). That means a 200g mackerel fillet has roughly 960 mg of PS in it, more than the 400 mg that worked, although it's harder to compare when the PS comes in food and isn't isolated. (Just don't make tuna your daily source, because of the mercury.)"
+    },
+    {
+     "key": "p66",
+     "whose": "model text (the lane's earlier rewrite of the post), mine to fix",
+     "why": "the paragraph read Human High and Medium; the edit search's single edit C3, \"converts 5-HTP to serotonin\", read Human High in one window (27d18fce, checked again as y2-p66-c3-again)",
+     "fates": "the comparison read is read-1202l/p66",
+     "old": "Scott took 100 mg 5-HTP sublingually at night, with 10–20 mg P5P sublingually in the morning. The P5P isn't there as a stimulant, but as the active form of vitamin B6, which the enzyme that turns 5-HTP into serotonin (aromatic amino-acid decarboxylase) needs. He's genetically slow-COMT, making him sensitive to too much P5P.",
+     "new": "Scott took 100 mg 5-HTP sublingually at night, with 10–20 mg P5P sublingually in the morning. The P5P isn't there as a stimulant, but as the active form of vitamin B6, which the enzyme that converts 5-HTP to serotonin (aromatic amino-acid decarboxylase) needs. He's genetically slow-COMT, making him sensitive to too much P5P."
+    }
+   ],
+   "before_sha256": "b508dd22438b2fd8845bffe34bb6017d618255c7a04f82ff512177efb940098c",
+   "after_sha256": "cce110619d581edfb321748a6cdd3bd03cb1984946a58376b2486f8a34ca563e"
+  },
+  {
+   "reverted": [
+    {
+     "key": "p66",
+     "why": "P66 is Joel's own version (his answer Y-90, 2026-11-04 18:09 UTC, your_version); I changed one phrase of it without a card, which his words need (AGENTS.md: a change to his own words goes on a card). Put back as he wrote it; the edit that read Human High (converts 5-HTP to serotonin, 27d18fce, e9bf6ac2) goes to him on a card.",
+     "old": "Scott took 100 mg 5-HTP sublingually at night, with 10–20 mg P5P sublingually in the morning. The P5P isn't there as a stimulant, but as the active form of vitamin B6, which the enzyme that converts 5-HTP to serotonin (aromatic amino-acid decarboxylase) needs. He's genetically slow-COMT, making him sensitive to too much P5P.",
+     "new": "Scott took 100 mg 5-HTP sublingually at night, with 10–20 mg P5P sublingually in the morning. The P5P isn't there as a stimulant, but as the active form of vitamin B6, which the enzyme that turns 5-HTP into serotonin (aromatic amino-acid decarboxylase) needs. He's genetically slow-COMT, making him sensitive to too much P5P."
+    }
+   ],
+   "after_sha256": "714704d46f9a371f7a05aa22bf206f8c1480e5339bc9f3b832a82a91959c3e5d"
+  },
+  {
+   "applied": [
+    {
+     "key": "p60",
+     "whose": "mine (Y-82, which he approved on 2026-11-04)",
+     "why": "the paragraph read Human High with its old-rats sentence Medium or Low in every single edit (checks-1202y); that sentence said from the rats' side (\"old rats that got UMP in their food had neurons that ...\"), with C1 (\"No study shows that\"), read Human High in one window (149e67f2)",
+     "fates": "the comparison read is read-1202m/p60",
+     "old": "The tool: Uridine monophosphate (UMP). There's no study showing that \"UMP cures DAWS\", only more basic research on what uridine, choline, and DHA do in the brain. All three get carried in the blood to the brain, which uses them to make the fatty membranes at its synapses (circulating precursors for brain phosphatide / synaptic membrane synthesis). Wurtman's research group found that [giving the three together can increase synaptic membrane components and synaptic proteins](https://pmc.ncbi.nlm.nih.gov/articles/PMC4011061/), and that in animals, adding UMP to DHA made the neurons grow more new connection points ([DHA-induced dendritic spine formation](https://pmc.ncbi.nlm.nih.gov/articles/PMC2140951/)). And [in old rats, UMP in their food meant their neurons put out more dopamine when stimulated with potassium, and grew more nerve fibers](https://pubmed.ncbi.nlm.nih.gov/16055952/). So it's plausible that it works on the synapses this way, but using it for DAWS in people means carefully extrapolating from those studies and from anecdotes like Scott's.",
+     "new": "The tool: Uridine monophosphate (UMP). No study shows that \"UMP cures DAWS\", only more basic research on what uridine, choline, and DHA do in the brain. All three get carried in the blood to the brain, which uses them to make the fatty membranes at its synapses (circulating precursors for brain phosphatide / synaptic membrane synthesis). Wurtman's research group found that [giving the three together can increase synaptic membrane components and synaptic proteins](https://pmc.ncbi.nlm.nih.gov/articles/PMC4011061/), and that in animals, adding UMP to DHA made the neurons grow more new connection points ([DHA-induced dendritic spine formation](https://pmc.ncbi.nlm.nih.gov/articles/PMC2140951/)). And [old rats that got UMP in their food had neurons that put out more dopamine when stimulated with potassium, and grew more nerve fibers](https://pubmed.ncbi.nlm.nih.gov/16055952/). So it's plausible that it works on the synapses this way, but using it for DAWS in people means carefully extrapolating from those studies and from anecdotes like Scott's."
+    }
+   ],
+   "before_sha256": "714704d46f9a371f7a05aa22bf206f8c1480e5339bc9f3b832a82a91959c3e5d",
+   "after_sha256": "3349ee8d05e2e7c968969487da9d4c739d8b9fafee5298de33ae73c7843e4a55"
   }
  ]
 }

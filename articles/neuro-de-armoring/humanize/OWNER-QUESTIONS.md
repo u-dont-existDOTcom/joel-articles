@@ -1,7 +1,7 @@
 # Neuro de-armoring: what I need from Joel
 
-Last updated 2026-12-02, after your message of 2026-12-02 20:32 UTC (the blind test, and your answer on W-P39).
-**Open questions: 0.** **For you to do**: 2 teaching cards on [the cards page](https://claude.ai/artifact/Fjp7rvxUptxhGUdHS1o3tX).
+Last updated 2026-12-02, after your message of 2026-12-02 21:07 UTC ("we can leave that as it is. why did you stop").
+**Open questions: 0.** **For you to do**: 2 cards on [the cards page](https://claude.ai/artifact/Fjp7rvxUptxhGUdHS1o3tX).
 
 Colours: 🟣 a question for you; 🟠 something for you to do; 🔵 next or in progress; 🟢 done or decided.
 
@@ -14,11 +14,36 @@ None right now.
 
 ## For you to do
 
-- 🟠 **Two teaching cards** on [the cards page](https://claude.ai/artifact/Fjp7rvxUptxhGUdHS1o3tX) (the same cards in
-  Git: [REVIEW-X1202A.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1201a/REVIEW-X1202A.md)):
-  W-P30, the D-serine paragraph (its second half reads AI in all eleven builds), and W-P35, your agmatine conflict warning
-  (all fourteen builds AI High). Revise with your version, or use my best try anyway. Your P35 version would also teach
-  me the Governor paragraph above it, which reads AI the same way.
+- 🟠 **Two cards** on [the cards page](https://claude.ai/artifact/Fjp7rvxUptxhGUdHS1o3tX) (the same cards in Git:
+  [REVIEW-X1202C.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1201a/REVIEW-X1202C.md)):
+  W-P66, one phrase of your 5-HTP dosing line ("converts 5-HTP to serotonin" reads Human High where yours now reads
+  High and Medium), and W-P71, the opening of your Strategy A paragraph (it reads AI High; said as the two strategies
+  first, the paragraph reads Human High). Both are your words, so they're yours to approve.
+
+## Your message of 2026-12-02 21:07 UTC ("BDNF andf GDNF do help new neurons grow ... we can leave that as it is. why did you stop"), and what I did
+
+- 🟢 **Your Unlock line stays as it is.**
+- 🟢 **Why I stopped:** I stopped at a point I chose myself (your answer and a rerun of the blind test), not at one the
+  rules give. Nothing in the rules said to stop there, so I went on.
+- 🔵 **The third blind test failed too** (0 of 6; three runs, 0 of 16). This time it had the two candidate lessons from
+  the second run. It kept your Unlock paragraph's first sentence but then added a sentence about why the studies come
+  ("We use them because of what they've done in animal brains:"), where you put what the findings do into the sentence.
+  So the next blind test changes its form, not its wording: the writer proposes single edits to the paragraph as it
+  stood, so it can't rebuild ([the write-up](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/docs/lessons/2026-12-02-1850-neuro.md)).
+- 🟢 **Part 2's PS section, two paragraphs in at Human High:** the opening
+  ([check](https://www.pangram.com/history/71d4ed2c-8ac0-4281-9770-5762bbb769e0), the fresh writer's version A with a
+  comparison read's mark fixed: "deal with cortisol directly" stays an instruction) and the food paragraph
+  ([check](https://www.pangram.com/history/cd88f4f3-36a7-4162-abe0-63f3ca899067), the writer's version B with its last
+  sentence redone). One thing to know: the opening no longer names the HPA axis; it says "your body's stress-hormone
+  system", the article names the HPA axis nowhere else, and naming it back read Low or Medium.
+- 🔵 **The rest of the PS section still reads AI** (who it's for, the catch and its two signs, the rule of thumb, the
+  three tools, agmatine, and the dose line), in five tries each: the writer's two, then three of mine using moves from
+  your fixes (your question first, the act first, fewer words). It's model text, so it's mine to keep at.
+- 🟢 **The UMP paragraph is in at Human High** ([check](https://www.pangram.com/history/149e67f2-5c30-44d5-8b92-1af7009e098e)):
+  the edit search's second round said the old-rats sentence from the rats' side.
+- 🟢 **My mistake, fixed:** I put the P66 change in as if it were model text; it's your version from card Y-90. I took it
+  out the same turn, it's on card W-P66 now, and the apply script now refuses a paragraph whose old text is in one of
+  your card versions.
 
 ## Your message of 2026-12-02 20:32 UTC ("if the writer saw my before and after, how is it a blind writer ..."), and what I did
 

@@ -1,0 +1,20 @@
+{
+ "rewrite": "read-1202k/INTRO-A.md",
+ "original": "read-1202k/INTRO-OLD.md",
+ "parts": [
+  {
+   "part": 1,
+   "rewrite_words": 62,
+   "original_words": 48,
+   "first": null,
+   "last": null,
+   "rewrite_blocks": [
+    0,
+    0
+   ],
+   "coverage": [
+    "c52f9b5365248e33"
+   ]
+  }
+ ]
+}

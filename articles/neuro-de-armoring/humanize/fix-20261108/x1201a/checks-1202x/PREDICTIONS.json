@@ -1,0 +1,222 @@
+[
+ {
+  "key": "ps-introa",
+  "name": "PS section, intro version A",
+  "lineage": "neuro-de-armoring/PS-INTRO-A",
+  "scope": "paragraph",
+  "words": 62,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "fb7db129885bd87910cdcc98a8f6abfef7885e8fab5bcdc283e3764d6a2afc0e"
+ },
+ {
+  "key": "ps-whoa",
+  "name": "PS section, who version A",
+  "lineage": "neuro-de-armoring/PS-WHO-A",
+  "scope": "paragraph",
+  "words": 119,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "42e1838c0428356068c88528c1559aa085495f47e5bd49611f2575749ff38be2"
+ },
+ {
+  "key": "ps-fooda",
+  "name": "PS section, food version A",
+  "lineage": "neuro-de-armoring/PS-FOOD-A",
+  "scope": "paragraph",
+  "words": 81,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "0e8a12474b08e821f3f8412eddb6f348643018dc7c917873abfa67d18693d6e6"
+ },
+ {
+  "key": "ps-catcha",
+  "name": "PS section, catch version A",
+  "lineage": "neuro-de-armoring/PS-CATCH-A",
+  "scope": "paragraph",
+  "words": 69,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "2f68fd276fc40634ba16c0e018df921ae828568c369b660ba0f0f7573ddb5ee6"
+ },
+ {
+  "key": "ps-eithera",
+  "name": "PS section, either version A",
+  "lineage": "neuro-de-armoring/PS-EITHER-A",
+  "scope": "paragraph",
+  "words": 65,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "5eb80e338f0456ed363c5d2a350571df91b62f71dc5734c3dd39c13357c65ee8"
+ },
+ {
+  "key": "ps-rulea",
+  "name": "PS section, rule version A",
+  "lineage": "neuro-de-armoring/PS-RULE-A",
+  "scope": "paragraph",
+  "words": 65,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "6473483f0d3914d916a0254c9cd76514bc891a9bd80610ac541a546c8c7b32d3"
+ },
+ {
+  "key": "ps-agma",
+  "name": "PS section, agm version A",
+  "lineage": "neuro-de-armoring/PS-AGM-A",
+  "scope": "paragraph",
+  "words": 70,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "0dc11592429e5c5878f44626696b3095aa86406d6362fbef1b7a0da4221c6e7f"
+ },
+ {
+  "key": "ps-dosefooda",
+  "name": "PS section, dose and food version A",
+  "lineage": "neuro-de-armoring/PS-DOSEFOOD-A",
+  "scope": "paragraph",
+  "words": 133,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "5dbfd7e0a63a85783ff490d4623ea119e8fd04a54c464943f1fea459f6c66051"
+ },
+ {
+  "key": "ps-flatwireda",
+  "name": "PS section, the two signals version A",
+  "lineage": "neuro-de-armoring/PS-FLATWIRED-A",
+  "scope": "paragraph",
+  "words": 76,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "a92b25476f76ab55682ecb46702f0ed7abb673810c2cd16603b13c538d7a93ed"
+ },
+ {
+  "key": "ps-toolsa",
+  "name": "Agmatine vs PS vs PC, the intro line, PS and PC, version A",
+  "lineage": "neuro-de-armoring/PS-TOOLS-A",
+  "scope": "paragraph",
+  "words": 98,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "d6f7ca84e7d8d05ccb4ca846e3e1bb4e4a249029ef1cb2a93a19fc6c2fb4f11a"
+ },
+ {
+  "key": "ps-introb",
+  "name": "PS section, intro version B",
+  "lineage": "neuro-de-armoring/PS-INTRO-B",
+  "scope": "paragraph",
+  "words": 71,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "398b3f0ae1dd8a9016dde0d1acbf2ff5331a3d6e9d0adad90778107c04f7e523"
+ },
+ {
+  "key": "ps-whob",
+  "name": "PS section, who version B",
+  "lineage": "neuro-de-armoring/PS-WHO-B",
+  "scope": "paragraph",
+  "words": 130,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "16cd0b3b55e54562c257530c7e36009b17cd47c8aa7f386bd58c632d834e62c7"
+ },
+ {
+  "key": "ps-foodb",
+  "name": "PS section, food version B",
+  "lineage": "neuro-de-armoring/PS-FOOD-B",
+  "scope": "paragraph",
+  "words": 87,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "2d735a1254b6ab2ebe89a602490eaadbd23bf67fb72a1d79bdf5bb0c7add7d65"
+ },
+ {
+  "key": "ps-catchb",
+  "name": "PS section, catch version B",
+  "lineage": "neuro-de-armoring/PS-CATCH-B",
+  "scope": "paragraph",
+  "words": 73,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "2aee622c9460d8299ab769dc0353b3ef48074dba5f0b4f2195d637bdeec1859a"
+ },
+ {
+  "key": "ps-eitherb",
+  "name": "PS section, either version B",
+  "lineage": "neuro-de-armoring/PS-EITHER-B",
+  "scope": "paragraph",
+  "words": 64,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "a2a48ab841bd23a0884853cf2d169d34c878cc7108074ca4868f86c0068eefdc"
+ },
+ {
+  "key": "ps-ruleb",
+  "name": "PS section, rule version B",
+  "lineage": "neuro-de-armoring/PS-RULE-B",
+  "scope": "paragraph",
+  "words": 57,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "d6901ad25d27b2ac31fc0e3e7104ebdd3e53bb6c4728bfbbca89447a3db73cee"
+ },
+ {
+  "key": "ps-agmb",
+  "name": "PS section, agm version B",
+  "lineage": "neuro-de-armoring/PS-AGM-B",
+  "scope": "paragraph",
+  "words": 77,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "7819647c2d1d88891f84282a5f8b7ad709003f9c79435236cff142b4cd7ff227"
+ },
+ {
+  "key": "ps-dosefoodb",
+  "name": "PS section, dose and food version B",
+  "lineage": "neuro-de-armoring/PS-DOSEFOOD-B",
+  "scope": "paragraph",
+  "words": 132,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "19f175dfae34fd036e5bc99fd49c43ecd66f42e4323441ff9a4908be6ab1f9f6"
+ },
+ {
+  "key": "ps-flatwiredb",
+  "name": "PS section, the two signals version B",
+  "lineage": "neuro-de-armoring/PS-FLATWIRED-B",
+  "scope": "paragraph",
+  "words": 80,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "c670d1279de91ab4846a0bb7ef5b69df244d0417fa9cf99b65749e13115558c8"
+ },
+ {
+  "key": "ps-toolsb",
+  "name": "Agmatine vs PS vs PC, the intro line, PS and PC, version B",
+  "lineage": "neuro-de-armoring/PS-TOOLS-B",
+  "scope": "paragraph",
+  "words": 94,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "5511ef8add4c7a3fb9367cedd6e668dbeb0aaf3e2de5efe447d49899198c1c6a"
+ }
+]

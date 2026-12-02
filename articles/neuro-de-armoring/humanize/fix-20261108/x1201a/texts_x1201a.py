@@ -327,6 +327,39 @@ WHY['p46ex'] = ('the four blocks read AI in every version that kept them apart; 
 FATES['p46ex'] = 'the comparison reads are read-1202g (E3+E8) and read-1202h (the version that went in)'
 
 
+# Part 2 (2026-12-02, after his message of 21:07 UTC): the PS section's opening and food paragraphs, and P66 (the
+# serotonin pattern's dosing line). OLD is frozen from the article as it stood (read-1202l/PAIRS.json).
+_L = json.loads((HERE / 'read-1202l' / 'PAIRS.json').read_text(encoding='utf-8'))
+OLD.update(_L['old'])
+NEW.update(_L['new'])
+WHY.update({
+    'p47': 'the opening read AI with the section; the fresh writer\'s version A (writer-1202f) read Human High (cfcc34f3); '
+           'its comparison read (read-1202k/a) marked the instruction made a preference ("I\'d deal with"), fixed back to '
+           '"deal with" (ps-intro-a4, 71d4ed2c)',
+    'p50': 'the paragraph read AI; the writer\'s version B read Human High with its last sentence Medium (db6c10fe); that '
+           'sentence edited ("Just don\'t make tuna your daily source, because of the mercury.") read Human High (cd88f4f3)',
+    'p66': 'the paragraph read Human High and Medium; the edit search\'s single edit C3, "converts 5-HTP to serotonin", read '
+           'Human High in one window (27d18fce, checked again as y2-p66-c3-again)',
+})
+FATES.update({
+    'p47': 'the comparison reads are read-1202k/a (version A) and read-1202l/p47 (the version that goes in); read-1202k/a\'s '
+           'second mark, the HPA axis named, stays out: the article names it nowhere else and "your body\'s stress-hormone '
+           'system" says what it is, while naming it back read Low or Medium (7c4755a5, ccb29266)',
+    'p50': 'the comparison read is read-1202l/p50',
+    'p66': 'the comparison read is read-1202l/p66',
+})
+
+
+# P60 (2026-12-02): my UMP paragraph, approved by him as Y-82 (2026-11-04); the edit search's round 2 (checks-1202y2).
+_M = json.loads((HERE / 'read-1202m' / 'PAIRS.json').read_text(encoding='utf-8'))
+OLD['p60'] = _M['old']['p60']
+NEW['p60'] = _M['new']['p60']
+WHY['p60'] = ('the paragraph read Human High with its old-rats sentence Medium or Low in every single edit (checks-1202y); '
+              'that sentence said from the rats\' side ("old rats that got UMP in their food had neurons that ..."), with '
+              'C1 ("No study shows that"), read Human High in one window (149e67f2)')
+FATES['p60'] = 'the comparison read is read-1202m/p60'
+
+
 def plain(md):
     return re.sub(r'\[([^\]]+)\]\([^)]+\)', r'\1', md).replace('*', '')
 

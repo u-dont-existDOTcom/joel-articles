@@ -1,0 +1,91 @@
+{
+ "ps-who-d": {
+  "lineage": "neuro-de-armoring/PS-WHO",
+  "scope": "paragraph",
+  "name": "PS section, Who it's for, opening on the reader's question (his P30 move), try 4",
+  "text": "Who it's for: Is your cortisol running high? If you're \"wired and tired\", can't downshift and keep waking at 3 a.m., it probably is, and PS is for you. That's common with slow COMT, a gene variant (Val158Met) that clears adrenaline and noradrenaline slowly, so they hang around and keep you on high alert. My friend Scott has exactly this profile, and nothing else in this protocol helped him as much as PS. The cortisol-lowering effect is mostly shown in chronically stressed people though, and the slow-COMT link is the mechanism plus what I've seen, not a controlled finding.",
+  "chance": 0.25,
+  "tells": "three versions read AI High throughout (checks-1202x, checks-1202z)",
+  "diagnosis": "each version explained step by step in smooth balanced sentences; none opened on what the reader is asking or acting on",
+  "humanized": "my version using a move from his fixes: the reader's question first (P30), the act first and the reason at the reader's level (P35), or fewer words",
+  "trail": "tries 1 and 2: the fresh writer's A and B (checks-1202x); try 3: mine (checks-1202z)"
+ },
+ "ps-who-e": {
+  "lineage": "neuro-de-armoring/PS-WHO-E",
+  "scope": "paragraph",
+  "name": "PS section, Who it's for, shorter, Scott joined to the slow-COMT sentence, try 5",
+  "text": "Who it's for: The \"wired and tired\" people whose cortisol runs high or spikes easily, who can't downshift and wake at 3 a.m. Many people with slow COMT (the Val158Met variant, which clears adrenaline and noradrenaline slowly) are like this, and so is my friend Scott, who got more out of PS than anything else in this protocol. But PS lowering cortisol is best shown in chronically stressed people, and the slow-COMT link is my reasoning from the mechanism and what I've seen, not a controlled finding.",
+  "chance": 0.25,
+  "tells": "three versions read AI High throughout (checks-1202x, checks-1202z)",
+  "diagnosis": "each version explained step by step in smooth balanced sentences; none opened on what the reader is asking or acting on",
+  "humanized": "my version using a move from his fixes: the reader's question first (P30), the act first and the reason at the reader's level (P35), or fewer words",
+  "trail": "tries 1 and 2: the fresh writer's A and B (checks-1202x); try 3: mine (checks-1202z)"
+ },
+ "ps-catch-d": {
+  "lineage": "neuro-de-armoring/PS-CATCH",
+  "scope": "paragraph",
+  "name": "PS section, The catch and the two signals as one paragraph opening on the reader's question, try 4",
+  "text": "⚠️ The catch, again: what if your cortisol isn't actually high? PS only blunts cortisol, so if yours wasn't high, it pushes it too low, and too little feels almost the same as too much. You'll know you guessed wrong if you go flat and numb with no drive, the classic sign of too little cortisol. Or you might feel more wired instead of less, with racing thoughts, 3 a.m. waking, irritability, or vivid, stressful dreams. That sounds backwards, but when cortisol drops too far your body props up your blood pressure and alertness with adrenaline, and that's what makes you feel more stressed.",
+  "chance": 0.25,
+  "tells": "three versions read AI High throughout (checks-1202x, checks-1202z)",
+  "diagnosis": "each version explained step by step in smooth balanced sentences; none opened on what the reader is asking or acting on",
+  "humanized": "my version using a move from his fixes: the reader's question first (P30), the act first and the reason at the reader's level (P35), or fewer words",
+  "trail": "tries 1 and 2: the fresh writer's A and B (checks-1202x); try 3: mine (checks-1202z)"
+ },
+ "ps-catch-e": {
+  "lineage": "neuro-de-armoring/PS-CATCH-E",
+  "scope": "paragraph",
+  "name": "PS section, The catch and the two signals as one paragraph, the signals as what you'd feel, try 5",
+  "text": "⚠️ The catch, again: PS only works for cortisol that's really high, because blunting it is all PS does. If yours wasn't high, PS pushes it too low, and you'll feel that one of two ways. You might go flat and numb, with no drive, which is classic too-little cortisol. Or you might feel more wired, not less: racing thoughts, 3 a.m. waking, irritability, vivid or stressful dreams. It sounds backwards, but when cortisol drops too far, your body uses adrenaline to keep your blood pressure and alertness up, so you end up more stressed.",
+  "chance": 0.25,
+  "tells": "three versions read AI High throughout (checks-1202x, checks-1202z)",
+  "diagnosis": "each version explained step by step in smooth balanced sentences; none opened on what the reader is asking or acting on",
+  "humanized": "my version using a move from his fixes: the reader's question first (P30), the act first and the reason at the reader's level (P35), or fewer words",
+  "trail": "tries 1 and 2: the fresh writer's A and B (checks-1202x); try 3: mine (checks-1202z)"
+ },
+ "ps-either-d": {
+  "lineage": "neuro-de-armoring/PS-EITHER",
+  "scope": "paragraph",
+  "name": "PS section, Either signal and the rule of thumb as one paragraph, the act first (his P35 move), try 4",
+  "text": "Either way, stop taking it, and don't raise the dose to push through, since PS is the wrong tool for you right now. If you'd like to know before you start, a 4-point salivary cortisol test will show whether yours is actually high. If you can't test, go by this rule of thumb: wired, tired, can't switch off and up at 3 a.m. means it's probably high and PS is worth a try, while numb, flat and low on drive means it probably isn't, and PS will likely make that worse, so skip it or test first.",
+  "chance": 0.25,
+  "tells": "three versions read AI High throughout (checks-1202x, checks-1202z)",
+  "diagnosis": "each version explained step by step in smooth balanced sentences; none opened on what the reader is asking or acting on",
+  "humanized": "my version using a move from his fixes: the reader's question first (P30), the act first and the reason at the reader's level (P35), or fewer words",
+  "trail": "tries 1 and 2: the fresh writer's A and B (checks-1202x); try 3: mine (checks-1202z)"
+ },
+ "ps-tools-d": {
+  "lineage": "neuro-de-armoring/PS-TOOLS",
+  "scope": "paragraph",
+  "name": "PS section, The three tools as one short paragraph, try 4",
+  "text": "Don't confuse these three tools. Phosphatidylserine (PS) is the cortisol one above, and it's only for the high-cortisol \"wired and tired\" profile. Phosphatidylcholine (PC) sounds almost the same, but it's a membrane and choline nutrient: it may support your cell membranes and acetylcholine in general, but it won't lower cortisol or brake glutamate in any targeted way.",
+  "chance": 0.25,
+  "tells": "three versions read AI High throughout (checks-1202x, checks-1202z)",
+  "diagnosis": "each version explained step by step in smooth balanced sentences; none opened on what the reader is asking or acting on",
+  "humanized": "my version using a move from his fixes: the reader's question first (P30), the act first and the reason at the reader's level (P35), or fewer words",
+  "trail": "tries 1 and 2: the fresh writer's A and B (checks-1202x); try 3: mine (checks-1202z)"
+ },
+ "ps-agm-d": {
+  "lineage": "neuro-de-armoring/PS-AGM",
+  "scope": "paragraph",
+  "name": "PS section, Agmatine, shorter, the overcorrection said as what it does to the reader, try 4",
+  "text": "Agmatine is different from both: it's the optional \"voltage regulator\" that works on glutamate, nitric oxide and imidazoline receptors, and it goes in the Shield section, not in place of PS or PC. It can overcorrect too, though. PS can flatten people whose cortisol isn't high, and agmatine can blunt people who are already numb even more.",
+  "chance": 0.25,
+  "tells": "three versions read AI High throughout (checks-1202x, checks-1202z)",
+  "diagnosis": "each version explained step by step in smooth balanced sentences; none opened on what the reader is asking or acting on",
+  "humanized": "my version using a move from his fixes: the reader's question first (P30), the act first and the reason at the reader's level (P35), or fewer words",
+  "trail": "tries 1 and 2: the fresh writer's A and B (checks-1202x); try 3: mine (checks-1202z)"
+ },
+ "ps-dosefood-d": {
+  "lineage": "neuro-de-armoring/PS-DOSEFOOD",
+  "scope": "stretch",
+  "name": "PS section, Dose said with what's odd about the studies, and the food paragraph that read Human High (cd88f4f3), try 4",
+  "text": "Dose: about 400 mg a day, earlier in the day. Oddly, 400 mg was the only dose that worked in the stress studies (which used a PS complex): 200 mg did nothing to the cortisol response, and neither did 600 or 800 mg.\n\nFood instead of capsules: If you'd rather not take capsules, this is one of the few supplements you can get enough of from eating fish. Atlantic mackerel has the most (~480 mg/100g), then herring (~360 mg), with tuna lower (~194 mg). That means a 200g mackerel fillet has roughly 960 mg of PS in it, more than the 400 mg that worked, although it's harder to compare when the PS comes in food and isn't isolated. (Just don't make tuna your daily source, because of the mercury.)",
+  "chance": 0.25,
+  "tells": "three versions read AI High throughout (checks-1202x, checks-1202z)",
+  "diagnosis": "each version explained step by step in smooth balanced sentences; none opened on what the reader is asking or acting on",
+  "humanized": "my version using a move from his fixes: the reader's question first (P30), the act first and the reason at the reader's level (P35), or fewer words",
+  "trail": "tries 1 and 2: the fresh writer's A and B (checks-1202x); try 3: mine (checks-1202z)",
+  "narrowed": "neuro-de-armoring/PS-FOOD-B: the food paragraph by itself read Human High in one window (cd88f4f3); the dose paragraph is 36 words, under Pangram's 50, so it can only be checked inside a text, and this checks it with the food paragraph that passed"
+ }
+}

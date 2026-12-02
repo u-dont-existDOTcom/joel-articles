@@ -1,0 +1,173 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "ps-dosefood-d": {
+   "uuid": "071e6848-d479-453a-b7a8-cd419821e429",
+   "at": "2026-12-02T21:49:44Z",
+   "headline": "AI Detected",
+   "ai": 0.35259541869163513,
+   "words": 135,
+   "windows": [
+    [
+     "Human",
+     "High",
+     69,
+     "Dose: about 400 mg a day, earlier in the day. Oddly, 400 mg was the only dose that worked in the stress studies (which used a PS complex): 200 mg did nothing to the cortisol response, and neither did 600 or 800 mg.\nFood instead of capsules: If you'd rather not take capsules, this is one of the few supplements you can get enough of from eating fish."
+    ],
+    [
+     "Human",
+     "Medium",
+     17,
+     "Atlantic mackerel has the most (~480 mg/100g), then herring (~360 mg), with tuna lower (~194 mg)."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     49,
+     "That means a 200g mackerel fillet has roughly 960 mg of PS in it, more than the 400 mg that worked, although it's harder to compare when the PS comes in food and isn't isolated. (Just don't make tuna your daily source, because of the mercury.)"
+    ]
+   ]
+  },
+  "ps-agm-d": {
+   "uuid": "954c6b8a-de30-47c6-9722-2354e00134e9",
+   "at": "2026-12-02T21:49:32Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 59,
+   "windows": [
+    [
+     "AI-Generated",
+     "High",
+     59,
+     "Agmatine is different from both: it's the optional \"voltage regulator\" that works on glutamate, nitric oxide and imidazoline receptors, and it goes in the Shield section, not in place of PS or PC. It can overcorrect too, though. PS can flatten people whose cortisol isn't high, and agmatine can blunt people who are already numb even more."
+    ]
+   ]
+  },
+  "ps-tools-d": {
+   "uuid": "356ffaf4-68dd-462a-86f8-918a4d30e9e2",
+   "at": "2026-12-02T21:49:21Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 62,
+   "windows": [
+    [
+     "AI-Generated",
+     "Medium",
+     6,
+     "Don't confuse these three tools."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     56,
+     "Phosphatidylserine (PS) is the cortisol one above, and it's only for the high-cortisol \"wired and tired\" profile. Phosphatidylcholine (PC) sounds almost the same, but it's a membrane and choline nutrient: it may support your cell membranes and acetylcholine in general, but it won't lower cortisol or brake glutamate in any targeted way."
+    ]
+   ]
+  },
+  "ps-either-d": {
+   "uuid": "c7458da3-5e90-496d-bc78-64f5add70129",
+   "at": "2026-12-02T21:49:10Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 105,
+   "windows": [
+    [
+     "AI-Generated",
+     "High",
+     105,
+     "Either way, stop taking it, and don't raise the dose to push through, since PS is the wrong tool for you right now. If you'd like to know before you start, a 4-point salivary cortisol test will show whether yours is actually high. If you can't test, go by this rule of thumb: wired, tired, can't switch off and up at 3 a.m. means it's probably high and PS is worth a try, while numb, flat and low on drive means it probably isn't, and PS will likely make that worse, so skip it or test first."
+    ]
+   ]
+  },
+  "ps-catch-e": {
+   "uuid": "fff5a4a0-2ad3-4b7a-a81f-348fecf8b0d9",
+   "at": "2026-12-02T21:49:01Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 99,
+   "windows": [
+    [
+     "AI-Generated",
+     "Medium",
+     19,
+     "⚠️ The catch, again: PS only works for cortisol that's really high, because blunting it is all PS does"
+    ],
+    [
+     "AI-Generated",
+     "High",
+     80,
+     ". If yours wasn't high, PS pushes it too low, and you'll feel that one of two ways. You might go flat and numb, with no drive, which is classic too-little cortisol. Or you might feel more wired, not less: racing thoughts, 3 a.m. waking, irritability, vivid or stressful dreams. It sounds backwards, but when cortisol drops too far, your body uses adrenaline to keep your blood pressure and alertness up, so you end up more stressed"
+    ]
+   ]
+  },
+  "ps-catch-d": {
+   "uuid": "14957289-8df1-40b1-9676-f57037bf8df3",
+   "at": "2026-12-02T21:48:49Z",
+   "headline": "AI Detected",
+   "ai": 0.6881358623504639,
+   "words": 108,
+   "windows": [
+    [
+     "Human",
+     "Low",
+     36,
+     "⚠️ The catch, again: what if your cortisol isn't actually high? PS only blunts cortisol, so if yours wasn't high, it pushes it too low, and too little feels almost the same as too much"
+    ],
+    [
+     "AI-Generated",
+     "High",
+     72,
+     ". You'll know you guessed wrong if you go flat and numb with no drive, the classic sign of too little cortisol. Or you might feel more wired instead of less, with racing thoughts, 3 a.m. waking, irritability, or vivid, stressful dreams. That sounds backwards, but when cortisol drops too far your body props up your blood pressure and alertness with adrenaline, and that's what makes you feel more stressed"
+    ]
+   ]
+  },
+  "ps-who-e": {
+   "uuid": "6c3ae7e7-401a-4b0a-84fc-60cebb97df27",
+   "at": "2026-12-02T21:48:38Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 92,
+   "windows": [
+    [
+     "AI-Generated",
+     "High",
+     92,
+     "Who it's for: The \"wired and tired\" people whose cortisol runs high or spikes easily, who can't downshift and wake at 3 a.m. Many people with slow COMT (the Val158Met variant, which clears adrenaline and noradrenaline slowly) are like this, and so is my friend Scott, who got more out of PS than anything else in this protocol. But PS lowering cortisol is best shown in chronically stressed people, and the slow-COMT link is my reasoning from the mechanism and what I've seen, not a controlled finding."
+    ]
+   ]
+  },
+  "ps-who-d": {
+   "uuid": "8df086e9-ff41-4770-a3b9-36029b35a691",
+   "at": "2026-12-02T21:48:28Z",
+   "headline": "AI Detected",
+   "ai": 0.7387558817863464,
+   "words": 107,
+   "windows": [
+    [
+     "Human",
+     "Low",
+     33,
+     "Who it's for: Is your cortisol running high? If you're \"wired and tired\", can't downshift and keep waking at 3 a.m., it probably is, and PS is for you."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     26,
+     "That's common with slow COMT, a gene variant (Val158Met) that clears adrenaline and noradrenaline slowly, so they hang around and keep you on high alert."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     19,
+     "My friend Scott has exactly this profile, and nothing else in this protocol helped him as much as PS."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     29,
+     "The cortisol-lowering effect is mostly shown in chronically stressed people though, and the slow-COMT link is the mechanism plus what I've seen, not a controlled finding."
+    ]
+   ]
+  }
+ }
+}
