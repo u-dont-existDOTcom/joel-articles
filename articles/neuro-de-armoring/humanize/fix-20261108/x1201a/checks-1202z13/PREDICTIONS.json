@@ -1,0 +1,24 @@
+[
+ {
+  "key": "z13-p59s4",
+  "name": "P59's second half (his words, his message of 2026-11-04), the DAWS sentence kept to what he said: the pattern is discussed with regard to DAWS, not named DAWS (s4)",
+  "lineage": "neuro-de-armoring/P59-SPLIT2-S4",
+  "scope": "paragraph",
+  "words": 82,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "b71c6fddd46acdd1ebf67377b94dbbab9babcd0d8e49ee380f4032819ee205c7"
+ },
+ {
+  "key": "z13-p59s5",
+  "name": "P59's second half (his words, his message of 2026-11-04), the DAWS sentence kept to what he said: the pattern is discussed with regard to DAWS, not named DAWS (s5)",
+  "lineage": "neuro-de-armoring/P59-SPLIT2-S5",
+  "scope": "paragraph",
+  "words": 81,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "f9228d40891641d5c3efca099bb3bff0ba1f722d8586961b2d645aa2997b9f3c"
+ }
+]

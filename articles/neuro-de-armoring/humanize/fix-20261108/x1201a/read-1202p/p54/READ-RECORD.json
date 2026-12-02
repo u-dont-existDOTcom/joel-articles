@@ -1,0 +1,25 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "read-1202p/p54-NEW.md",
+ "coverage": [
+  "2586d274e5c72a64"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "2586d274e5c72a64"
+   ],
+   "now": "You can also find out before you ever start, with a 4-point salivary cortisol test, whether your cortisol is actually high.",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "kept",
+   "not put in: four rewordings that keep the verb beside its object read Medium or Low (b512b4f1, b862c768, fe853728, 1986e671), so the stop rule waits for another try"
+  ]
+ }
+}

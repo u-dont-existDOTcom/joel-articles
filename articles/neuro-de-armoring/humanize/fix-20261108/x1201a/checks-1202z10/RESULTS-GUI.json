@@ -1,0 +1,59 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "z10-dosefood-3": {
+   "uuid": "3ac6f9a3-7df8-4eea-a1e8-25694fa0068e",
+   "at": "2026-12-02T23:09:34Z",
+   "headline": "Human Written",
+   "ai": 9.187725580339645e-10,
+   "words": 139,
+   "windows": [
+    [
+     "Human",
+     "High",
+     11,
+     "Dose: take about 400 mg a day, earlier in the day."
+    ],
+    [
+     "Human",
+     "Medium",
+     3,
+     "Why 400 mg?"
+    ],
+    [
+     "Human",
+     "High",
+     113,
+     "Because in the stress studies, which used a PS complex, that was the amount that blunted the cortisol response. They also tried 200, 600 and 800 mg, and none of those blunted it.\nFood instead of capsules: If you'd rather not take capsules, this is one of the few supplements you can get enough of from eating fish. Atlantic mackerel has the most (~480 mg/100g), then herring (~360 mg), with tuna lower (~194 mg). That means a 200g mackerel fillet has roughly 960 mg of PS in it, more than the 400 mg that worked, although it's harder to compare when the PS comes in food and isn't isolated."
+    ],
+    [
+     "Human",
+     "Low",
+     12,
+     "(Just don't make tuna your daily source, since it carries mercury.)"
+    ]
+   ]
+  },
+  "z10-food-3": {
+   "uuid": "fc9516bb-35e8-4639-878d-3ae6cbd1afeb",
+   "at": "2026-12-02T23:09:21Z",
+   "headline": "Human Written",
+   "ai": 1.6316055451159883e-10,
+   "words": 92,
+   "windows": [
+    [
+     "Human",
+     "High",
+     80,
+     "Food instead of capsules: If you'd rather not take capsules, this is one of the few supplements you can get enough of from eating fish. Atlantic mackerel has the most (~480 mg/100g), then herring (~360 mg), with tuna lower (~194 mg). That means a 200g mackerel fillet has roughly 960 mg of PS in it, more than the 400 mg that worked, although it's harder to compare when the PS comes in food and isn't isolated."
+    ],
+    [
+     "Human",
+     "Medium",
+     12,
+     "(Just don't make tuna your daily source, since it carries mercury.)"
+    ]
+   ]
+  }
+ }
+}

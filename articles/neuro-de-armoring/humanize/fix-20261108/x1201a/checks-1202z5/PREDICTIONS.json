@@ -1,0 +1,68 @@
+[
+ {
+  "key": "z5-p69-r1",
+  "name": "P69 (his words: Y-93), \"Luckily he did recover\" (a three-word window read Medium)",
+  "lineage": "neuro-de-armoring/P69-ES3-R1",
+  "scope": "paragraph",
+  "words": 217,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "73dae2d08c5082e1ea93be383f4a0b9ff3a002799da30b3433e6136db33988c1"
+ },
+ {
+  "key": "z5-p69-r2",
+  "name": "P69 (his words: Y-93), the flood-dose sentence with its point first (its window read Low)",
+  "lineage": "neuro-de-armoring/P69-ES3-R2",
+  "scope": "paragraph",
+  "words": 216,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "403a134e1a0092bce32c3bf8a7e8d5422662cc58b5a0872bcf015134665d00ed"
+ },
+ {
+  "key": "z5-p69-r3",
+  "name": "P69 (his words: Y-93), R1 and R2",
+  "lineage": "neuro-de-armoring/P69-ES3-R3",
+  "scope": "paragraph",
+  "words": 217,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "470b7fbbfc217d5cae41c0c7460d8fa3876ebedbac2f7b90df5522cf32686738"
+ },
+ {
+  "key": "z5-p69-r4",
+  "name": "P69 (his words: Y-93), R1, R2 and the first sentence said to the reader (its window read Medium)",
+  "lineage": "neuro-de-armoring/P69-ES3-R4",
+  "scope": "paragraph",
+  "words": 218,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "b62ce90b3448c338cfa868d91b29f948d4ee84c74b44498d5cf87903085e21ce"
+ },
+ {
+  "key": "z5-p61-r9",
+  "name": "P61 (his words: Y-83b), R6 with the sense read's marks fixed: \"can\" and \"recover\" kept",
+  "lineage": "neuro-de-armoring/P61-ES3-R9",
+  "scope": "paragraph",
+  "words": 93,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "1af4b3973a6492869670c1a49f467d52494e18e75b796f121a5032e85e69265d"
+ },
+ {
+  "key": "z5-p61-r10",
+  "name": "P61 (his words: Y-83b), the long suggestion said plainly, \"can\" and \"recover\" kept, nothing else changed",
+  "lineage": "neuro-de-armoring/P61-ES3-R10",
+  "scope": "paragraph",
+  "words": 92,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "8aec6e1b8c57285384b393d51fb7320bf336d96e28758b96cb970313051bcf8c"
+ }
+]

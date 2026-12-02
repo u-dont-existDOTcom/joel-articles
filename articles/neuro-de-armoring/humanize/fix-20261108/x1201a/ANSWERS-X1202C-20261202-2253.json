@@ -1,0 +1,61 @@
+{
+ "format": "joel-suggestion-review-answers-v1",
+ "review_id": "neuro-de-armoring-cards-20261202-x1202c",
+ "title": "Neuro De-Armoring Cards, 2 December (3): two of your paragraphs",
+ "git_file": "articles/neuro-de-armoring/humanize/fix-20261108/x1201a/REVIEW-X1202C.html",
+ "article": {
+  "file": "articles/neuro-de-armoring/humanize/HUMANIZED-SO-FAR.md",
+  "sha256": "3349ee8d05e2e7c968969487da9d4c739d8b9fafee5298de33ae73c7843e4a55"
+ },
+ "built": "2026-12-02T21:52:27Z",
+ "generator": "suggestion_review.py 1.15 (2026-11-28)",
+ "exported_at": "2026-12-02T22:53:36.672Z",
+ "counts": {
+  "approved": 2,
+  "rejected": 0,
+  "revise": 0,
+  "pending": 0
+ },
+ "items": [
+  {
+   "id": "W-P66",
+   "type": "yours",
+   "title": "Your 5-HTP dosing line: one phrase changed",
+   "where": "Serotonin Bottleneck Pattern: 5-HTP + Low-Dose P5P, P2",
+   "advice": "approve",
+   "status": "approved",
+   "your_version": "",
+   "comment": "",
+   "my_version": "Scott took 100 mg 5-HTP sublingually at night, with 10–20 mg P5P sublingually in the morning. The P5P isn't there as a stimulant, but as the active form of vitamin B6, which the enzyme that converts 5-HTP to serotonin (aromatic amino-acid decarboxylase) needs. He's genetically slow-COMT, making him sensitive to too much P5P.",
+   "before": "Scott took 100 mg 5-HTP sublingually at night, with 10–20 mg P5P sublingually in the morning. The P5P isn't there as a stimulant, but as the active form of vitamin B6, which the enzyme that turns 5-HTP into serotonin (aromatic amino-acid decarboxylase) needs. He's genetically slow-COMT, making him sensitive to too much P5P.",
+   "history": [
+    {
+     "from": "pending",
+     "to": "approved",
+     "at": "2026-12-02T22:52:52.777Z"
+    }
+   ],
+   "updated": "2026-12-02T22:52:52.777Z"
+  },
+  {
+   "id": "W-P71",
+   "type": "yours",
+   "title": "Your Strategy A paragraph: its first two sentences",
+   "where": "Fixing ATP Signaling if Cortisol Isn't High, P2",
+   "advice": "approve",
+   "status": "approved",
+   "your_version": "",
+   "comment": "",
+   "my_version": "There are two ketone strategies, and the one you use decides how you handle salt, since Strategy A's BHB (beta-hydroxybutyrate) salts bring their own sodium, while Strategy B's keto diet drains it. Strategy A, the \"Crisis Mode\", is for when you're in a crisis and need the fog to lift fast: you drink the BHB salts and keep eating a standard low-sugar diet. In trials, ketone esters, salts and MCT oil improved thinking a little against a placebo, from a single dose as well as over two weeks or more (Bonnechère, et al, 2026). Amazon reviews do show many folks noting increased mental clarity, though.",
+   "before": "Your ketone strategy decides how you handle salt, since the salts bring their own sodium while the diet drains it. If you're in a crisis and need the fog to lift fast, there's Strategy A, the \"Crisis Mode\". You drink BHB (beta-hydroxybutyrate) salts and keep eating a standard low-sugar diet. In trials, ketone esters, salts and MCT oil improved thinking a little against a placebo, from a single dose as well as over two weeks or more (Bonnechère, et al, 2026). Amazon reviews do show many folks noting increased mental clarity, though.",
+   "history": [
+    {
+     "from": "pending",
+     "to": "approved",
+     "at": "2026-12-02T22:53:33.079Z"
+    }
+   ],
+   "updated": "2026-12-02T22:53:33.079Z"
+  }
+ ]
+}

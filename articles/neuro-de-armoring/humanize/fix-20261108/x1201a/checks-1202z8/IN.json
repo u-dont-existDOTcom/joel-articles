@@ -1,0 +1,57 @@
+{
+ "z8-e1": {
+  "lineage": "neuro-de-armoring/PS-EITHER-GA-E1",
+  "scope": "paragraph",
+  "name": "PS section, either A with its first sentence joined by 'since'",
+  "text": "If either of those happens to you, stop taking PS, since it's the wrong tool for you right now. Raising the dose to push through would only lower your cortisol further, when too little cortisol is already what's causing the problem. You can also find out before you ever start: a 4-point salivary cortisol test will tell you whether your cortisol is actually high.",
+  "chance": 0.35,
+  "tells": "near miss: either A read Human Medium 20 / Low 47 (60db9e37); dose A with food read Human High / Medium 2 ('Why 400?') / High / Medium 12 (38962616)",
+  "diagnosis": "single edits aimed at the windows below High; 'Why 400?' leaves the unit for the reader to supply (bad-trips-2026-12-02d)",
+  "humanized": "edit search on the writer's near miss",
+  "trail": "writer-1202g's A versions, checks-1202z6"
+ },
+ "z8-e2": {
+  "lineage": "neuro-de-armoring/PS-EITHER-GA-E2",
+  "scope": "paragraph",
+  "name": "PS section, either A with the dose sentence said shorter",
+  "text": "If either of those happens to you, stop taking PS, because it's the wrong tool for you right now. Raising the dose to push through would only push your cortisol lower, and too little is already the problem. You can also find out before you ever start: a 4-point salivary cortisol test will tell you whether your cortisol is actually high.",
+  "chance": 0.35,
+  "tells": "near miss: either A read Human Medium 20 / Low 47 (60db9e37); dose A with food read Human High / Medium 2 ('Why 400?') / High / Medium 12 (38962616)",
+  "diagnosis": "single edits aimed at the windows below High; 'Why 400?' leaves the unit for the reader to supply (bad-trips-2026-12-02d)",
+  "humanized": "edit search on the writer's near miss",
+  "trail": "writer-1202g's A versions, checks-1202z6"
+ },
+ "z8-e3": {
+  "lineage": "neuro-de-armoring/PS-EITHER-GA-E3",
+  "scope": "paragraph",
+  "name": "PS section, either A with the test sentence as one clause",
+  "text": "If either of those happens to you, stop taking PS, because it's the wrong tool for you right now. Raising the dose to push through would only lower your cortisol further, when too little cortisol is already what's causing the problem. You can also find out before you ever start, with a 4-point salivary cortisol test, whether your cortisol is actually high.",
+  "chance": 0.35,
+  "tells": "near miss: either A read Human Medium 20 / Low 47 (60db9e37); dose A with food read Human High / Medium 2 ('Why 400?') / High / Medium 12 (38962616)",
+  "diagnosis": "single edits aimed at the windows below High; 'Why 400?' leaves the unit for the reader to supply (bad-trips-2026-12-02d)",
+  "humanized": "edit search on the writer's near miss",
+  "trail": "writer-1202g's A versions, checks-1202z6"
+ },
+ "z8-d1": {
+  "lineage": "neuro-de-armoring/PS-DOSE-GA-D1",
+  "scope": "stretch",
+  "name": "PS section, dose A with the unit named ('Why 400 mg?'), food as it read High",
+  "text": "Dose: take about 400 mg a day, earlier in the day. Why 400 mg? Because in the stress studies, which used a PS complex, that was the amount that blunted the cortisol response. They also tried 200, 600 and 800 mg, and none of those blunted it.\n\nFood instead of capsules: If you'd rather not take capsules, this is one of the few supplements you can get enough of from eating fish. Atlantic mackerel has the most (~480 mg/100g), then herring (~360 mg), with tuna lower (~194 mg). That means a 200g mackerel fillet has roughly 960 mg of PS in it, more than the 400 mg that worked, although it's harder to compare when the PS comes in food and isn't isolated. (Just don't make tuna your daily source, because of the mercury.)",
+  "chance": 0.35,
+  "tells": "near miss: either A read Human Medium 20 / Low 47 (60db9e37); dose A with food read Human High / Medium 2 ('Why 400?') / High / Medium 12 (38962616)",
+  "diagnosis": "single edits aimed at the windows below High; 'Why 400?' leaves the unit for the reader to supply (bad-trips-2026-12-02d)",
+  "humanized": "edit search on the writer's near miss",
+  "trail": "writer-1202g's A versions, checks-1202z6"
+ },
+ "z8-d2": {
+  "lineage": "neuro-de-armoring/PS-DOSE-GA-D2",
+  "scope": "stretch",
+  "name": "PS section, dose A with the unit named, and food's other passing ending",
+  "text": "Dose: take about 400 mg a day, earlier in the day. Why 400 mg? Because in the stress studies, which used a PS complex, that was the amount that blunted the cortisol response. They also tried 200, 600 and 800 mg, and none of those blunted it.\n\nFood instead of capsules: If you'd rather not take capsules, this is one of the few supplements you can get enough of from eating fish. Atlantic mackerel has the most (~480 mg/100g), then herring (~360 mg), with tuna lower (~194 mg). That means a 200g mackerel fillet has roughly 960 mg of PS in it, more than the 400 mg that worked, although it's harder to compare when the PS comes in food and isn't isolated. (Tuna carries mercury, though, so don't eat it every day.)",
+  "chance": 0.35,
+  "tells": "near miss: either A read Human Medium 20 / Low 47 (60db9e37); dose A with food read Human High / Medium 2 ('Why 400?') / High / Medium 12 (38962616)",
+  "diagnosis": "single edits aimed at the windows below High; 'Why 400?' leaves the unit for the reader to supply (bad-trips-2026-12-02d)",
+  "humanized": "edit search on the writer's near miss",
+  "trail": "writer-1202g's A versions, checks-1202z6"
+ }
+}

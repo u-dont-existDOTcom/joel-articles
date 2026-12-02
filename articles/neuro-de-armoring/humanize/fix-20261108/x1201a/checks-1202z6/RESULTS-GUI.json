@@ -1,0 +1,305 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "g-agm-b": {
+   "uuid": "8f910f40-3e28-461a-a9f5-52a152173769",
+   "at": "2026-12-02T23:01:31Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 71,
+   "windows": [
+    [
+     "AI-Generated",
+     "Medium",
+     8,
+     "Agmatine can overcorrect you just like PS can."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     63,
+     "PS can flatten you if your cortisol isn't high, and agmatine can make you more emotionally blunted if you're numb already. Otherwise agmatine is different from both PS and PC: it's the optional \"voltage regulator\" for glutamate (it also acts on nitric oxide and imidazoline receptors), so it belongs in the Shield section and can't replace either of them."
+    ]
+   ]
+  },
+  "g-agm-a": {
+   "uuid": "164a5b2e-0fa5-407c-b36c-1fbfd09731db",
+   "at": "2026-12-02T23:01:21Z",
+   "headline": "AI Generated",
+   "ai": 0.999988317489624,
+   "words": 76,
+   "windows": [
+    [
+     "AI-Generated",
+     "Low",
+     9,
+     "Agmatine is the third tool, and it's optional."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     67,
+     "It's covered in the Shield section as the \"voltage regulator\" (it works on glutamate, nitric oxide and imidazoline receptors), and that's where it belongs, so don't take it in place of PS or PC. And be careful with it if you're already numb, because agmatine can blunt your emotions even more, the same way PS can flatten people whose cortisol isn't high."
+    ]
+   ]
+  },
+  "g-tools-b": {
+   "uuid": "34298e42-9953-4e5f-9f64-4ee1e2aecdce",
+   "at": "2026-12-02T23:01:10Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 100,
+   "windows": [
+    [
+     "AI-Generated",
+     "High",
+     100,
+     "Do not confuse these three tools, because only one of them is for cortisol. That one is phosphatidylserine (PS), the cortisol-floor tool from the section above, which you'd use only for the high-cortisol \"wired and tired\" profile.\nPhosphatidylcholine (PC) is easy to mistake for PS by its name. What you get from PC is a membrane and choline nutrient, which may support the general biology of your cell membranes and of acetylcholine. So if you take PC hoping to lower cortisol or to brake glutamate, you've picked a nutrient that isn't targeted at either one."
+    ]
+   ]
+  },
+  "g-tools-a": {
+   "uuid": "89bf2ba2-8ba0-46cb-b4d2-83d68a9b9508",
+   "at": "2026-12-02T23:01:00Z",
+   "headline": "AI Generated",
+   "ai": 0.9999999403953552,
+   "words": 86,
+   "windows": [
+    [
+     "AI-Generated",
+     "Low",
+     6,
+     "Do not confuse these three tools."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     80,
+     "If you want to lower cortisol, the one you need is phosphatidylserine (PS), and only if you have the high-cortisol \"wired and tired\" profile. Phosphatidylcholine (PC) has nearly the same name, but taking it won't do that job. PC is a nutrient for your cell membranes and a source of choline, so it may support your cell membranes and your acetylcholine in a general way, but it doesn't specifically lower cortisol or put a brake on glutamate."
+    ]
+   ]
+  },
+  "g-rule-b": {
+   "uuid": "764f813e-a796-4309-9f6c-e59edc11fa44",
+   "at": "2026-12-02T23:00:49Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 66,
+   "windows": [
+    [
+     "AI-Generated",
+     "High",
+     66,
+     "The rule of thumb if you can't test: PS is worth a trial when you're wired and tired, can't switch off and keep waking at 3 a.m., since that probably means high cortisol. When you're numb and flat with low drive instead, your cortisol probably isn't high, and PS will likely make that worse, so skip it or test first."
+    ]
+   ]
+  },
+  "g-rule-a": {
+   "uuid": "d0d6d75b-e3d5-4144-a914-1597f9643c0c",
+   "at": "2026-12-02T23:00:39Z",
+   "headline": "Human Written",
+   "ai": 1.2256203718282288e-22,
+   "words": 79,
+   "windows": [
+    [
+     "Human",
+     "High",
+     79,
+     "The rule of thumb if you can't test: go by how you already feel. If you're wired and tired, can't switch off and wake at 3 a.m., then your cortisol is probably high and PS is worth a trial. It's the other way round if you already feel numb, flat and low on drive: your cortisol probably isn't high and PS will likely make you feel worse, so skip it, or test first."
+    ]
+   ]
+  },
+  "g-either-b": {
+   "uuid": "34d365db-a06f-4e15-ae53-3a63e63cec50",
+   "at": "2026-12-02T23:00:29Z",
+   "headline": "AI Generated",
+   "ai": 0.9999186992645264,
+   "words": 62,
+   "windows": [
+    [
+     "AI-Generated",
+     "Low",
+     36,
+     "Either of those changes means your cortisol is too low for PS right now, so the fix is to stop taking it, and raising the dose to push through would take you further the wrong way."
+    ],
+    [
+     "AI-Generated",
+     "Medium",
+     26,
+     "To avoid guessing in the first place, get a 4-point salivary cortisol test before you start, which tells you whether your cortisol is actually high."
+    ]
+   ]
+  },
+  "g-either-a": {
+   "uuid": "60db9e37-51d5-4f22-984f-068849f114ee",
+   "at": "2026-12-02T23:00:19Z",
+   "headline": "AI Detected",
+   "ai": 0.1410669982433319,
+   "words": 67,
+   "windows": [
+    [
+     "Human",
+     "Medium",
+     20,
+     "If either of those happens to you, stop taking PS, because it's the wrong tool for you right now."
+    ],
+    [
+     "Human",
+     "Low",
+     47,
+     "Raising the dose to push through would only lower your cortisol further, when too little cortisol is already what's causing the problem. You can also find out before you ever start: a 4-point salivary cortisol test will tell you whether your cortisol is actually high."
+    ]
+   ]
+  },
+  "g-catch-b": {
+   "uuid": "98f58ded-3a87-4087-ad1c-9a39c277aa07",
+   "at": "2026-12-02T23:00:08Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 149,
+   "windows": [
+    [
+     "AI-Generated",
+     "Medium",
+     20,
+     "⚠️ The catch, again: PS can only help if your cortisol really is high, because blunting cortisol is how it works"
+    ],
+    [
+     "AI-Generated",
+     "High",
+     129,
+     ". If yours wasn't high and you take PS anyway, you'll end up with too little, and too little cortisol can look almost identical to too much. So after you start PS, check yourself for these two changes:\nFlat / numb / no drive: if you start feeling like this, PS has pushed your cortisol too low, since these are the classic signs of too little.\nMore wired than before you started: your thoughts race, you wake at 3 a.m., you get irritable, or your dreams turn vivid or stressful. You'd expect the opposite from lowering a stress hormone, but once cortisol drops too far, your body has to use adrenaline to hold up your blood pressure and alertness, and the adrenaline is what's stressing you now"
+    ]
+   ]
+  },
+  "g-catch-a": {
+   "uuid": "b8ae446c-019a-4813-9266-0c38f8d78744",
+   "at": "2026-12-02T22:59:55Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 137,
+   "windows": [
+    [
+     "AI-Generated",
+     "Low",
+     15,
+     "⚠️ The catch, again: PS lowers cortisol whether or not yours was high to begin with"
+    ],
+    [
+     "AI-Generated",
+     "High",
+     122,
+     ". So if you guessed wrong and yours wasn't actually high, PS will take it too low, and your body will tell you in one of two ways.\nThe first way is that you go flat and numb and lose your drive, which is the classic feeling of too little cortisol.\nThe second way is confusing, because it feels almost identical to high cortisol, only worse than before: your thoughts race, you wake at 3 a.m., you're irritable, and your dreams get vivid or stressful. What's happening is that your cortisol has dropped too far, so your body leans on adrenaline to hold up your blood pressure and keep you alert, and the adrenaline makes you feel more stressed"
+    ]
+   ]
+  },
+  "g-dose-b": {
+   "uuid": "207b6fb5-023c-4f60-b2f1-eeb52c2cbed3",
+   "at": "2026-12-02T22:59:42Z",
+   "headline": "Human Written",
+   "ai": 1.4082461759212794e-11,
+   "words": 138,
+   "windows": [
+    [
+     "Human",
+     "High",
+     89,
+     "Dose: about 400 mg a day, earlier in the day. That's the only amount that blunted the cortisol response in the stress studies, which used a PS complex. At 200 mg it wasn't blunted, and it wasn't at 600 or 800 mg either.\nFood instead of capsules: If you'd rather not take capsules, this is one of the few supplements you can get enough of from eating fish. Atlantic mackerel has the most (~480 mg/100g), then herring (~360 mg), with tuna lower (~194 mg)."
+    ],
+    [
+     "Human",
+     "Medium",
+     49,
+     "That means a 200g mackerel fillet has roughly 960 mg of PS in it, more than the 400 mg that worked, although it's harder to compare when the PS comes in food and isn't isolated. (Just don't make tuna your daily source, because of the mercury.)"
+    ]
+   ]
+  },
+  "g-dose-a": {
+   "uuid": "38962616-e927-4773-874d-e5acb1fb8627",
+   "at": "2026-12-02T22:59:31Z",
+   "headline": "Human Written",
+   "ai": 2.0602119332631555e-17,
+   "words": 138,
+   "windows": [
+    [
+     "Human",
+     "High",
+     11,
+     "Dose: take about 400 mg a day, earlier in the day."
+    ],
+    [
+     "Human",
+     "Medium",
+     2,
+     "Why 400?"
+    ],
+    [
+     "Human",
+     "High",
+     113,
+     "Because in the stress studies, which used a PS complex, that was the amount that blunted the cortisol response. They also tried 200, 600 and 800 mg, and none of those blunted it.\nFood instead of capsules: If you'd rather not take capsules, this is one of the few supplements you can get enough of from eating fish. Atlantic mackerel has the most (~480 mg/100g), then herring (~360 mg), with tuna lower (~194 mg). That means a 200g mackerel fillet has roughly 960 mg of PS in it, more than the 400 mg that worked, although it's harder to compare when the PS comes in food and isn't isolated."
+    ],
+    [
+     "Human",
+     "Medium",
+     12,
+     "(Just don't make tuna your daily source, because of the mercury.)"
+    ]
+   ]
+  },
+  "g-who-b": {
+   "uuid": "4a7ac5d5-25dd-43ac-802d-68165a38ae37",
+   "at": "2026-12-02T22:59:21Z",
+   "headline": "AI Detected",
+   "ai": 0.7987897396087646,
+   "words": 122,
+   "windows": [
+    [
+     "Human",
+     "Low",
+     29,
+     "Who it's for: My friend Scott got more out of PS than out of anything else in this protocol, and he has exactly the profile it's for."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     93,
+     "That profile is high or reactive cortisol, which feels \"wired and tired\": you can't downshift and you keep waking at 3 a.m. Slow COMT often comes with it, because that variant (Val158Met) clears stress hormones (catecholamines) slowly, so they linger and keep you on high alert. Keep in mind that the studies showing PS lowers cortisol were mostly done in chronically stressed people, and that for the slow-COMT link I only have the mechanism and what I've observed in people like Scott, since no controlled study has found it."
+    ]
+   ]
+  },
+  "g-who-a": {
+   "uuid": "c7a67af4-4042-40d9-836f-172034fc742b",
+   "at": "2026-12-02T22:59:11Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 129,
+   "windows": [
+    [
+     "AI-Generated",
+     "Medium",
+     18,
+     "Who it's for: PS helps most if your cortisol runs high or shoots up easily (reactive cortisol)."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     53,
+     "You'd know that as being \"wired and tired\": you can't downshift, and you wake up at 3 a.m. If you have slow COMT (the Val158Met variant), you're likely to be this type, because your body clears stress hormones (catecholamines) slowly, so they linger and you stay on high alert."
+    ],
+    [
+     "AI-Generated",
+     "Medium",
+     19,
+     "That's my friend Scott's profile exactly, and PS helped him more than anything else in this protocol."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     39,
+     "As for studies, they've shown PS lowering cortisol best in chronically stressed people. I don't have a controlled study to back up the slow-COMT link, but the mechanism fits and it's what I've observed."
+    ]
+   ]
+  }
+ }
+}

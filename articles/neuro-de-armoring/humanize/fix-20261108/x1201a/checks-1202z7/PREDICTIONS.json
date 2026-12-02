@@ -1,0 +1,112 @@
+[
+ {
+  "key": "h-p59-a1",
+  "name": "P59, a fresh writer's version A1 (writer-1202h)",
+  "lineage": "neuro-de-armoring/P59-HA1",
+  "scope": "paragraph",
+  "words": 72,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "3a3f6e3ec211b4ddf309f1503882c65b10e2ed6cb91ae6379663d28d309510dd"
+ },
+ {
+  "key": "h-p59-a2",
+  "name": "P59, a fresh writer's version A2 (writer-1202h)",
+  "lineage": "neuro-de-armoring/P59-HA2",
+  "scope": "paragraph",
+  "words": 95,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "21409749dedb6bc9bc3c860ded19aef9e7e29fb014b6c9b544f9cbf4b549ae31"
+ },
+ {
+  "key": "h-p59-b1",
+  "name": "P59, a fresh writer's version B1 (writer-1202h)",
+  "lineage": "neuro-de-armoring/P59-HB1",
+  "scope": "paragraph",
+  "words": 66,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "538aec92fc00aad6c5e28592381048aa62f1774d204fbde91d81c5724dcded2a"
+ },
+ {
+  "key": "h-p59-b2",
+  "name": "P59, a fresh writer's version B2 (writer-1202h)",
+  "lineage": "neuro-de-armoring/P59-HB2",
+  "scope": "paragraph",
+  "words": 84,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "c5290c5b43903fcb88d8df5736b783cb7561b2f647486310d976071f799b32e2"
+ },
+ {
+  "key": "h-p72-a",
+  "name": "P72, a fresh writer's version A (writer-1202h)",
+  "lineage": "neuro-de-armoring/P72-HA",
+  "scope": "paragraph",
+  "words": 138,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "01b890e72e35d2e22472df9d85c266885999fc0c95150d9b48f6135a1f700a0d"
+ },
+ {
+  "key": "h-p72-b",
+  "name": "P72, a fresh writer's version B (writer-1202h)",
+  "lineage": "neuro-de-armoring/P72-HB",
+  "scope": "paragraph",
+  "words": 137,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "670a6639e0d10189a64f3b368844930cc7012e4dde41070aec681cfb127ca13b"
+ },
+ {
+  "key": "h-p75-a1",
+  "name": "P75, a fresh writer's version A1 (writer-1202h)",
+  "lineage": "neuro-de-armoring/P75-HA1",
+  "scope": "paragraph",
+  "words": 162,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "6a90e3031ebd5016ed900b1a16e4f8ffb2680963a4e9ec83cd531f4df27b8e2f"
+ },
+ {
+  "key": "h-p75-a2",
+  "name": "P75, a fresh writer's version A2 (writer-1202h)",
+  "lineage": "neuro-de-armoring/P75-HA2",
+  "scope": "paragraph",
+  "words": 147,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "e4ad07ed34f952fe28d4c034a4c0053af58f4f0e38bb8363d7ad6f4d967f8c9d"
+ },
+ {
+  "key": "h-p75-b1",
+  "name": "P75, a fresh writer's version B1 (writer-1202h)",
+  "lineage": "neuro-de-armoring/P75-HB1",
+  "scope": "paragraph",
+  "words": 174,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "18e5953f039a2354c6333d3c826825f66304d06e58547860d650d664c7a3e6e3"
+ },
+ {
+  "key": "h-p75-b2",
+  "name": "P75, a fresh writer's version B2 (writer-1202h)",
+  "lineage": "neuro-de-armoring/P75-HB2",
+  "scope": "paragraph",
+  "words": 147,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "987d68ad9855f71b0d7d04c2a66083f854e3308d2020054a2dcda3632a8af3b8"
+ }
+]

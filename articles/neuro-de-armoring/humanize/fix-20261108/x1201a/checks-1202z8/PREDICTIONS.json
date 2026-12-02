@@ -1,0 +1,57 @@
+[
+ {
+  "key": "z8-e1",
+  "name": "PS section, either A with its first sentence joined by 'since'",
+  "lineage": "neuro-de-armoring/PS-EITHER-GA-E1",
+  "scope": "paragraph",
+  "words": 64,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "183014d3ad49e8e9278aa76d970c81b3e3de2f4ddb243463ee072e4c09abd3dc"
+ },
+ {
+  "key": "z8-e2",
+  "name": "PS section, either A with the dose sentence said shorter",
+  "lineage": "neuro-de-armoring/PS-EITHER-GA-E2",
+  "scope": "paragraph",
+  "words": 61,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "96f88c04c98fcc4dd1e7e71bc1ff7c4908336a66ac153a8719d2bee8a6aaffbf"
+ },
+ {
+  "key": "z8-e3",
+  "name": "PS section, either A with the test sentence as one clause",
+  "lineage": "neuro-de-armoring/PS-EITHER-GA-E3",
+  "scope": "paragraph",
+  "words": 62,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "b878af061a04f149e76c2a5f428d9246dbd89db8a365ae1905f44f0b8a24a39e"
+ },
+ {
+  "key": "z8-d1",
+  "name": "PS section, dose A with the unit named ('Why 400 mg?'), food as it read High",
+  "lineage": "neuro-de-armoring/PS-DOSE-GA-D1",
+  "scope": "stretch",
+  "words": 134,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "1fec878c1ef9938f7aa4ff6b000cfcb71a16222cc968241b279c95592d0523b5"
+ },
+ {
+  "key": "z8-d2",
+  "name": "PS section, dose A with the unit named, and food's other passing ending",
+  "lineage": "neuro-de-armoring/PS-DOSE-GA-D2",
+  "scope": "stretch",
+  "words": 133,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "d7077a5840e9c0f4e2d814914c73f4cdcfa8631d8a7ee2694f04d7d2e73b1069"
+ }
+]

@@ -1,7 +1,7 @@
 # Neuro de-armoring: what I need from Joel
 
-Last updated 2026-12-02, after your message of 2026-12-02 21:07 UTC ("we can leave that as it is. why did you stop").
-**Open questions: 0.** **For you to do**: 2 cards on [the cards page](https://claude.ai/artifact/Fjp7rvxUptxhGUdHS1o3tX).
+Last updated 2026-12-02, after your answers of 2026-12-02 22:53 UTC (W-P66 and W-P71 approved).
+**Open questions: 0.** **For you to do**: 3 cards on [the cards page](https://claude.ai/artifact/Fjp7rvxUptxhGUdHS1o3tX).
 
 Colours: 🟣 a question for you; 🟠 something for you to do; 🔵 next or in progress; 🟢 done or decided.
 
@@ -14,11 +14,32 @@ None right now.
 
 ## For you to do
 
-- 🟠 **Two cards** on [the cards page](https://claude.ai/artifact/Fjp7rvxUptxhGUdHS1o3tX) (the same cards in Git:
-  [REVIEW-X1202C.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1201a/REVIEW-X1202C.md)):
-  W-P66, one phrase of your 5-HTP dosing line ("converts 5-HTP to serotonin" reads Human High where yours now reads
-  High and Medium), and W-P71, the opening of your Strategy A paragraph (it reads AI High; said as the two strategies
-  first, the paragraph reads Human High). Both are your words, so they're yours to approve.
+- 🟠 **Three cards** on [the cards page](https://claude.ai/artifact/Fjp7rvxUptxhGUdHS1o3tX) (the same cards in Git:
+  [REVIEW-X1202D.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1201a/REVIEW-X1202D.md)),
+  all on your own words in Part 2: W-P59, your UMP "Who this is for" split at its two beats, both halves Human High
+  with your DAWS sentence kept; W-P61, your Scott UMP paragraph, whose one short tolerance sentence stays Medium in
+  every try (for you to teach me); W-P69, your serotonin syndrome paragraph, where one word ("did") takes both Low
+  windows to Medium and three Medium are left (for you to teach me, or take the word).
+
+## Your answers of 2026-12-02 22:53 UTC (W-P66 and W-P71 approved), and what I did
+
+- 🟢 **Both are in**: "converts 5-HTP to serotonin" in your dosing line, and your Strategy A paragraph opening on the two
+  strategies.
+- 🟢 **More of Part 2 in at Human High**, each with a comparison read beside your post:
+  the PS section's rule of thumb ([check](https://www.pangram.com/history/d0d6d75b-e3d5-4144-a914-1597f9643c0c)) and
+  Strategy B ([check](https://www.pangram.com/history/53f0325c-c647-426f-88c8-2b4bfceca9c9)). The rule of thumb came
+  from a fresh writer I showed every try that had read AI, with what Pangram said of each; it led with "go by how you
+  already feel" and built the two cases differently. Strategy B passed as the writer gave it, but four comparison reads
+  in a row each caught something (the fat step's reason lost, "don't fill up on lean protein" turned into a remark, an
+  unclear "it", a "but don't" that first reads as "they don't", the diet said as background); each was fixed and
+  checked again.
+- 🔵 **Still below High in the PS section**: who it's for, the catch and its two signs, the three tools and agmatine
+  (eight or nine tries each now), the stop rule (one edit read High, but its last sentence became hard to parse, and
+  four clearer wordings read Medium or Low), and the dose line (High with the food paragraph after it, whose tuna
+  sentence then reads Medium).
+- 🟢 **A second check of my own mistake from last turn:** your UMP "Who this is for" (P59) is yours too, from your
+  message of 4 November, though it was never on a card. The script that puts changes in now checks every version of
+  yours on record, messages included, and it caught P59 before anything went in; it's on card W-P59 instead.
 
 ## Your message of 2026-12-02 21:07 UTC ("BDNF andf GDNF do help new neurons grow ... we can leave that as it is. why did you stop"), and what I did
 

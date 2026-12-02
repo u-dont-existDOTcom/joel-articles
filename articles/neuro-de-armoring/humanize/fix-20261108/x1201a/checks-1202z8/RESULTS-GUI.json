@@ -1,0 +1,104 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "z8-d2": {
+   "uuid": "4cec87ee-ba73-4e2f-92b2-78e1e8bf8a55",
+   "at": "2026-12-02T23:04:16Z",
+   "headline": "Human Written",
+   "ai": 2.627187882390039e-15,
+   "words": 138,
+   "windows": [
+    [
+     "Human",
+     "High",
+     127,
+     "Dose: take about 400 mg a day, earlier in the day. Why 400 mg? Because in the stress studies, which used a PS complex, that was the amount that blunted the cortisol response. They also tried 200, 600 and 800 mg, and none of those blunted it.\nFood instead of capsules: If you'd rather not take capsules, this is one of the few supplements you can get enough of from eating fish. Atlantic mackerel has the most (~480 mg/100g), then herring (~360 mg), with tuna lower (~194 mg). That means a 200g mackerel fillet has roughly 960 mg of PS in it, more than the 400 mg that worked, although it's harder to compare when the PS comes in food and isn't isolated."
+    ],
+    [
+     "Human",
+     "Medium",
+     11,
+     "(Tuna carries mercury, though, so don't eat it every day.)"
+    ]
+   ]
+  },
+  "z8-d1": {
+   "uuid": "b11d2a47-a2df-47e3-8ddf-361ba2b171ac",
+   "at": "2026-12-02T23:04:04Z",
+   "headline": "Human Written",
+   "ai": 3.615265526708014e-16,
+   "words": 139,
+   "windows": [
+    [
+     "Human",
+     "High",
+     127,
+     "Dose: take about 400 mg a day, earlier in the day. Why 400 mg? Because in the stress studies, which used a PS complex, that was the amount that blunted the cortisol response. They also tried 200, 600 and 800 mg, and none of those blunted it.\nFood instead of capsules: If you'd rather not take capsules, this is one of the few supplements you can get enough of from eating fish. Atlantic mackerel has the most (~480 mg/100g), then herring (~360 mg), with tuna lower (~194 mg). That means a 200g mackerel fillet has roughly 960 mg of PS in it, more than the 400 mg that worked, although it's harder to compare when the PS comes in food and isn't isolated."
+    ],
+    [
+     "Human",
+     "Medium",
+     12,
+     "(Just don't make tuna your daily source, because of the mercury.)"
+    ]
+   ]
+  },
+  "z8-e3": {
+   "uuid": "3b39e073-b7e2-4600-b9db-92da45dbf09d",
+   "at": "2026-12-02T23:03:54Z",
+   "headline": "Human Written",
+   "ai": 6.011505617263935e-21,
+   "words": 65,
+   "windows": [
+    [
+     "Human",
+     "High",
+     65,
+     "If either of those happens to you, stop taking PS, because it's the wrong tool for you right now. Raising the dose to push through would only lower your cortisol further, when too little cortisol is already what's causing the problem. You can also find out before you ever start, with a 4-point salivary cortisol test, whether your cortisol is actually high."
+    ]
+   ]
+  },
+  "z8-e2": {
+   "uuid": "ec2a7feb-9934-4138-a5e2-b5258e37e85c",
+   "at": "2026-12-02T23:03:43Z",
+   "headline": "AI Detected",
+   "ai": 0.7129853367805481,
+   "words": 63,
+   "windows": [
+    [
+     "Human",
+     "Medium",
+     20,
+     "If either of those happens to you, stop taking PS, because it's the wrong tool for you right now."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     43,
+     "Raising the dose to push through would only push your cortisol lower, and too little is already the problem. You can also find out before you ever start: a 4-point salivary cortisol test will tell you whether your cortisol is actually high."
+    ]
+   ]
+  },
+  "z8-e1": {
+   "uuid": "b332113b-3fd0-4323-8760-875e2006d130",
+   "at": "2026-12-02T23:03:33Z",
+   "headline": "Human Written",
+   "ai": 7.675546309648951e-10,
+   "words": 67,
+   "windows": [
+    [
+     "Human",
+     "High",
+     20,
+     "If either of those happens to you, stop taking PS, since it's the wrong tool for you right now."
+    ],
+    [
+     "Human",
+     "Medium",
+     47,
+     "Raising the dose to push through would only lower your cortisol further, when too little cortisol is already what's causing the problem. You can also find out before you ever start: a 4-point salivary cortisol test will tell you whether your cortisol is actually high."
+    ]
+   ]
+  }
+ }
+}

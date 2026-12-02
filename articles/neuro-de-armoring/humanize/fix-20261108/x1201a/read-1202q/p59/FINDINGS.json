@@ -1,0 +1,83 @@
+{
+ "summary": {
+  "readers_missing": [],
+  "totals": {
+   "1": {
+    "parsed": 2,
+    "total_line": 2
+   }
+  },
+  "findings": 2,
+  "by_severity": {
+   "2": 1,
+   "1": 1
+  },
+  "by_kind": {
+   "lost": 1,
+   "unclear": 1
+  },
+  "same_as_original": [],
+  "owner_words": [],
+  "not_found": [],
+  "paragraphs": 2,
+  "paragraphs_hit": {
+   "1": 1,
+   "2": 1,
+   "3": 0
+  }
+ },
+ "findings": [
+  {
+   "id": "F1.1",
+   "part": 1,
+   "now": "This burnout pattern has a name in the medical literature, dopamine agonist withdrawal syndrome (DAWS), from people who taper off dopamine agonist drugs (like pramipexole or ropinirole).",
+   "published": "In the medical literature, this burnout pattern is talked about with regard to dopamine agonist withdrawal syndrome (DAWS).",
+   "kind": "lost",
+   "severity": 2,
+   "why": "PUBLISHED only says the literature discusses this pattern in connection with DAWS, while NOW says DAWS is the pattern's name, so a reader who never took a dopamine agonist is told their burnout simply is DAWS.",
+   "now_found": 1.0,
+   "now_blocks": [
+    1
+   ],
+   "where": [
+    "the opening, P2"
+   ],
+   "block_hashes": [
+    "3e2e6dffdd8a974f"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    0
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.2",
+   "part": 1,
+   "now": "This burnout pattern has a name in the medical literature, dopamine agonist withdrawal syndrome (DAWS), from people who taper off dopamine agonist drugs (like pramipexole or ropinirole).",
+   "published": "People with DAWS, after tapering off dopamine agonist drugs (like pramipexole or ropinirole), present with symptoms of anxiety, panic, dysphoria, depression, agitation, fatigue, autonomic symptoms, pain, and drug cravings.",
+   "kind": "unclear",
+   "severity": 1,
+   "why": "The tacked-on \"from people who taper off...\" doesn't say how it connects (\"a name ... from people\"), so a reader has to guess that it means the syndrome was described in, or happens to, people coming off these drugs.",
+   "now_found": 1.0,
+   "now_blocks": [
+    1
+   ],
+   "where": [
+    "the opening, P2"
+   ],
+   "block_hashes": [
+    "3e2e6dffdd8a974f"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    0
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  }
+ ]
+}

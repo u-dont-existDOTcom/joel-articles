@@ -33,21 +33,41 @@ WHOSE = {'p27': 'model text (the post), mine to fix', 'p30': 'mine (the science 
          'p46ex': 'model text (the post and the science pass), mine to fix',
          'p47': 'model text (the post), mine to fix', 'p50': 'model text (the post), mine to fix',
          'p66': 'HIS version (Y-90, 2026-11-04): put in by mistake, then reverted; it goes on a card',
-         'p60': 'mine (Y-82, which he approved on 2026-11-04)'}
+         'p60': 'mine (Y-82, which he approved on 2026-11-04)',
+         'p55': 'model text (the post), mine to fix', 'p72': 'model text (the post), mine to fix'}
+
+
+def _norm(t):
+    return T.plain(t).replace('\u201c', '"').replace('\u201d', '"').replace('\u2019', "'").replace('\u2018', "'")
 
 
 def his_versions():
-    """Every version he wrote on a card in this lane (the "your_version" of each ANSWERS file), as plain text."""
+    """Every version of his on record in this lane: the "your_version" of each card answer and the "his_version" (or
+    "his", "his_words", "his_text") of any record, such as the versions he sent in a message (2026-12-02: P59 was his
+    version from his message of 2026-11-04 10:01 UTC, recorded in fix-20261104/b081/APPLIED-B081.json, not on a card)."""
     out = []
-    for f in H.glob('fix-*/**/ANSWERS*.json'):
+    for f in H.glob('fix-*/**/*.json'):
+        if '/checks' in str(f) or f.name.startswith(('TEXTS', 'PREDICTIONS', 'RESULTS')):
+            continue
         try:
             d = json.loads(f.read_text(encoding='utf-8'))
         except (ValueError, OSError):
             continue
-        for a in (d.get('items') or []) if isinstance(d, dict) else []:
-            v = (a.get('your_version') or '').strip()
-            if v:
-                out.append((f.name, a.get('id'), T.plain(v)))
+        stack = [d]
+        while stack:
+            x = stack.pop()
+            if isinstance(x, dict):
+                for k, v in x.items():
+                    if k in ('your_version', 'his_version', 'his', 'his_words', 'his_text') and isinstance(v, str) \
+                            and len(v) > 40:
+                        out.append((f.name, x.get('id') or x.get('card') or k, _norm(v)))
+                    else:
+                        stack.append(v)
+            elif isinstance(x, list):
+                stack.extend(x)
+    for pat in ('fix-*/**/HIS-MESSAGE*.md', 'fix-*/**/JOEL-MESSAGE*.md', 'fix-*/**/joel-*message*.txt'):
+        for f in H.glob(pat):
+            out.append((f.name, 'his message', _norm(f.read_text(encoding='utf-8', errors='ignore'))))
     return out
 
 
@@ -58,10 +78,10 @@ def check_whose(keys):
     his = his_versions()
     bad = []
     for k in keys:
-        old = T.plain(T.OLD[k])
-        sents = [s.strip() for s in old.replace('!', '.').split('. ') if len(s.split()) >= 8]
+        old = _norm(T.OLD[k])
+        sents = [s.strip() for s in old.replace('!', '.').split('. ') if len(s.split()) >= 6]
         for name, cid, v in his:
-            hit = [s for s in sents if s[:60] in v]
+            hit = [s for s in sents if s[:50] in v]
             if hit and not WHOSE[k].startswith('HIS, approved'):
                 bad.append('%s: "%s..." is in his version on card %s (%s); it goes on a card, not in'
                            % (k, hit[0][:60], cid, name))

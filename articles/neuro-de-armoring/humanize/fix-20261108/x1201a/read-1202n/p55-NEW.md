@@ -1,0 +1,1 @@
+The rule of thumb if you can't test: go by how you already feel. If you're wired and tired, can't switch off and wake at 3 a.m., then your cortisol is probably high and PS is worth a trial. It's the other way round if you already feel numb, flat and low on drive: your cortisol probably *isn't* high and PS will likely make you feel worse, so skip it, or test first.

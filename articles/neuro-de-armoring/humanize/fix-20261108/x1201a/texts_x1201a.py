@@ -360,6 +360,24 @@ WHY['p60'] = ('the paragraph read Human High with its old-rats sentence Medium o
 FATES['p60'] = 'the comparison read is read-1202m/p60'
 
 
+# 2026-12-02, after his answers of 22:53 UTC: the PS section's rule of thumb (P55) from a fresh writer shown every try
+# that had read AI (writer-1202g), and Strategy B (P72) from a fresh writer (writer-1202h).
+_N = json.loads((HERE / 'read-1202n' / 'PAIRS.json').read_text(encoding='utf-8'))
+OLD['p55'], NEW['p55'] = _N['old']['p55'], _N['new']['p55']
+WHY['p55'] = ('the rule of thumb read AI with the section in seven tries; the writer, shown every one with its windows, '
+              'led with "go by how you already feel" and built the two cases differently, and that read Human High in one '
+              'window (d0d6d75b)')
+FATES['p55'] = 'the comparison read is read-1202n/p55'
+_O = json.loads((HERE / 'read-1202u' / 'PAIRS.json').read_text(encoding='utf-8'))
+OLD['p72'], NEW['p72'] = _O['old']['p72'], _O['new']['p72']
+WHY['p72'] = ('Strategy B read AI High and Low; the writer\'s version B (writer-1202h) opens on the repair weeks as the '
+              'next stage after Strategy A and read Human High (1b50cce4); its comparison reads marked the fat step\'s tie '
+              'lost, the protein line made a remark, an "it" to look back for, a "but don\'t" that reads as "they '
+              'don\'t" and the diet said as background, each fixed and checked again: Human High in one window (53f0325c)')
+FATES['p72'] = ('the comparison reads are read-1202o, read-1202r, read-1202s, read-1202t and read-1202u (the version that goes in), each '
+                'mark fixed')
+
+
 def plain(md):
     return re.sub(r'\[([^\]]+)\]\([^)]+\)', r'\1', md).replace('*', '')
 

@@ -1,0 +1,47 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "z12-e7": {
+   "uuid": "1986e671-55a4-4c85-b3c1-195a09878c89",
+   "at": "2026-12-02T23:10:44Z",
+   "headline": "Human Written",
+   "ai": 0.0032140761613845825,
+   "words": 65,
+   "windows": [
+    [
+     "Human",
+     "High",
+     20,
+     "If either of those happens to you, stop taking PS, because it's the wrong tool for you right now."
+    ],
+    [
+     "Human",
+     "Low",
+     45,
+     "Raising the dose to push through would only lower your cortisol further, when too little cortisol is already what's causing the problem. Before you ever start, you can also find out whether your cortisol is actually high with a 4-point salivary cortisol test."
+    ]
+   ]
+  },
+  "z12-e6": {
+   "uuid": "fe853728-f741-4a49-ae80-f294ec4dedfc",
+   "at": "2026-12-02T23:10:32Z",
+   "headline": "Human Written",
+   "ai": 1.1398139376783689e-10,
+   "words": 66,
+   "windows": [
+    [
+     "Human",
+     "High",
+     20,
+     "If either of those happens to you, stop taking PS, because it's the wrong tool for you right now."
+    ],
+    [
+     "Human",
+     "Medium",
+     46,
+     "Raising the dose to push through would only lower your cortisol further, when too little cortisol is already what's causing the problem. You can also do a 4-point salivary cortisol test before you ever start, to find out whether your cortisol is actually high."
+    ]
+   ]
+  }
+ }
+}

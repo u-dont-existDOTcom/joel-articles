@@ -1,0 +1,156 @@
+[
+ {
+  "key": "g-who-a",
+  "name": "PS section, WHO version A of a fresh writer shown every try that read AI (writer-1202g)",
+  "lineage": "neuro-de-armoring/PS-WHO-GA",
+  "scope": "stretch",
+  "words": 117,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "02decfadf926280a74166b185e5d049608819b041d5a313b82c7558e09d7c4b4"
+ },
+ {
+  "key": "g-who-b",
+  "name": "PS section, WHO version B of a fresh writer shown every try that read AI (writer-1202g)",
+  "lineage": "neuro-de-armoring/PS-WHO-GB",
+  "scope": "paragraph",
+  "words": 116,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "b8808a75dbcdd6aa83ac81c49fb0081ef2b027e7c7044a0a91581bab9cfb72ef"
+ },
+ {
+  "key": "g-dose-a",
+  "name": "PS section, DOSE version A of a fresh writer shown every try that read AI (writer-1202g), with the food paragraph that read High after it",
+  "lineage": "neuro-de-armoring/PS-DOSE-GA",
+  "scope": "stretch",
+  "words": 133,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "89abe751ce849e6f4f7cc3d20042f3790ce264a388f501cdf944a381d78f3a1d"
+ },
+ {
+  "key": "g-dose-b",
+  "name": "PS section, DOSE version B of a fresh writer shown every try that read AI (writer-1202g), with the food paragraph that read High after it",
+  "lineage": "neuro-de-armoring/PS-DOSE-GB",
+  "scope": "stretch",
+  "words": 130,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "a75732d2badfd0e73e883a029a16fab9bc3cb80072a701609347ecbb828b9be4"
+ },
+ {
+  "key": "g-catch-a",
+  "name": "PS section, CATCH version A of a fresh writer shown every try that read AI (writer-1202g)",
+  "lineage": "neuro-de-armoring/PS-CATCH-GA",
+  "scope": "stretch",
+  "words": 134,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "a109011f6aad7dc38fcf202508a22b107026fed9c895c325a3e322f53b5076c0"
+ },
+ {
+  "key": "g-catch-b",
+  "name": "PS section, CATCH version B of a fresh writer shown every try that read AI (writer-1202g)",
+  "lineage": "neuro-de-armoring/PS-CATCH-GB",
+  "scope": "stretch",
+  "words": 147,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "faebf13287eadcd382aa7a24bbaca2bbac958eb3e36bb51f774c51fe4a3eede0"
+ },
+ {
+  "key": "g-either-a",
+  "name": "PS section, EITHER version A of a fresh writer shown every try that read AI (writer-1202g)",
+  "lineage": "neuro-de-armoring/PS-EITHER-GA",
+  "scope": "paragraph",
+  "words": 64,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "4ce982125022f0c9a77c86581a193ed16a51ba6fd9d518b537463c872fb01e1b"
+ },
+ {
+  "key": "g-either-b",
+  "name": "PS section, EITHER version B of a fresh writer shown every try that read AI (writer-1202g)",
+  "lineage": "neuro-de-armoring/PS-EITHER-GB",
+  "scope": "paragraph",
+  "words": 61,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "fd7fa6c6cb89a3bb4b77b8155dcc305e6da60537d77a5471ad8c9ea8e86fdd1e"
+ },
+ {
+  "key": "g-rule-a",
+  "name": "PS section, RULE version A of a fresh writer shown every try that read AI (writer-1202g)",
+  "lineage": "neuro-de-armoring/PS-RULE-GA",
+  "scope": "paragraph",
+  "words": 73,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "d5a0b14810cb65f51c1ac2f38d4f75be1ba53bfc03065d90590ba356c2bd7d1b"
+ },
+ {
+  "key": "g-rule-b",
+  "name": "PS section, RULE version B of a fresh writer shown every try that read AI (writer-1202g)",
+  "lineage": "neuro-de-armoring/PS-RULE-GB",
+  "scope": "paragraph",
+  "words": 60,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "57f0aaf2b7b75aba9b67a14122eb4c2deb21d10fe0d6159bf31f81c97474c7b7"
+ },
+ {
+  "key": "g-tools-a",
+  "name": "PS section, TOOLS version A of a fresh writer shown every try that read AI (writer-1202g)",
+  "lineage": "neuro-de-armoring/PS-TOOLS-GA",
+  "scope": "paragraph",
+  "words": 83,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "6fefe896c3e58058ec02ebbe9016354d443e084705f6743b2d52409f3d3ab64b"
+ },
+ {
+  "key": "g-tools-b",
+  "name": "PS section, TOOLS version B of a fresh writer shown every try that read AI (writer-1202g)",
+  "lineage": "neuro-de-armoring/PS-TOOLS-GB",
+  "scope": "stretch",
+  "words": 95,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "cc452558ddbc83686d26b6ceff4350baa4d26f9f8452c6ebd08a6f1d67081066"
+ },
+ {
+  "key": "g-agm-a",
+  "name": "PS section, AGM version A of a fresh writer shown every try that read AI (writer-1202g)",
+  "lineage": "neuro-de-armoring/PS-AGM-GA",
+  "scope": "paragraph",
+  "words": 70,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "4e46133ab9b4dd4140fda326b33172aa252403a2e9360394ab9c867a0933662f"
+ },
+ {
+  "key": "g-agm-b",
+  "name": "PS section, AGM version B of a fresh writer shown every try that read AI (writer-1202g)",
+  "lineage": "neuro-de-armoring/PS-AGM-GB",
+  "scope": "paragraph",
+  "words": 67,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "c9397cc1a47755fa63a492a3ff29abbca364692fa2cc918c14b2600cf257da73"
+ }
+]

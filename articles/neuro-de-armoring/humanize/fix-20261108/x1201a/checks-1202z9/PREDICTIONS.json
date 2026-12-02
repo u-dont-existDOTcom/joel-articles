@@ -1,0 +1,90 @@
+[
+ {
+  "key": "z9-p59s-1",
+  "name": "P59's second half (writer B2), its first sentence with the name first",
+  "lineage": "neuro-de-armoring/P59-SPLIT2-1",
+  "scope": "paragraph",
+  "words": 84,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "d5fec8e33a40f7f43e80cb4279b80da50d31660a38e226a669dd2d1c1ea591c8"
+ },
+ {
+  "key": "z9-p59s-2",
+  "name": "P59's second half (writer B2), its last two sentences joined",
+  "lineage": "neuro-de-armoring/P59-SPLIT2-2",
+  "scope": "paragraph",
+  "words": 83,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "1671b5b89cbef3252df7989e5c985323f00f9fb491a2aafa5a101f9125b035e5"
+ },
+ {
+  "key": "z9-p59s-3",
+  "name": "P59's second half (writer B2), both edits",
+  "lineage": "neuro-de-armoring/P59-SPLIT2-3",
+  "scope": "paragraph",
+  "words": 83,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "944a72c3e676aff218b59ae4776169b1d191e0fec00ac72f4bcbd297653499bf"
+ },
+ {
+  "key": "z9-p75s-1",
+  "name": "P75's second half (writer B2), the doctor warning with the act at the end of its condition",
+  "lineage": "neuro-de-armoring/P75-SPLIT2-1",
+  "scope": "paragraph",
+  "words": 149,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "4654cc473a588f19172567caa29dd44cfb4d9ed0afca4019d5803249cea5e3ab"
+ },
+ {
+  "key": "z9-p75s-2",
+  "name": "P75's second half (writer B2), the doctor warning joined to the potatoes as its exception",
+  "lineage": "neuro-de-armoring/P75-SPLIT2-2",
+  "scope": "paragraph",
+  "words": 148,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "ccf908f57236c610b7f92ae01d58cb2e4be2db1f952a716f43d0e2b3184f1d00"
+ },
+ {
+  "key": "z9-p75s-3",
+  "name": "P75's second half (writer B2), the doctor warning said from the risk",
+  "lineage": "neuro-de-armoring/P75-SPLIT2-3",
+  "scope": "paragraph",
+  "words": 151,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "8c1586c9fc2d836110290444abc8519ff58784c708258b5aea21750cb7d93dec"
+ },
+ {
+  "key": "z9-p72b-2",
+  "name": "Strategy B (writer B) with both comparison-read marks fixed",
+  "lineage": "neuro-de-armoring/P72-HB-2",
+  "scope": "paragraph",
+  "words": 128,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "8ce8248ac66fa93a26ba7026fdf3daa22ca75902ec18484f70b4733f8b5d639c"
+ },
+ {
+  "key": "z9-p72b-3",
+  "name": "Strategy B (writer B), the fat tie put back and \"but don't\" for the protein",
+  "lineage": "neuro-de-armoring/P72-HB-3",
+  "scope": "paragraph",
+  "words": 134,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "1930ae65a3ef2eb3fd6fbe7addfc3161f1548231e1f9ed3d1b89581edcd1e036"
+ }
+]

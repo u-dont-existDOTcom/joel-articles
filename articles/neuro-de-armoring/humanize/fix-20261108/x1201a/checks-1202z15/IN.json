@@ -1,0 +1,24 @@
+{
+ "z15-p72-7": {
+  "lineage": "neuro-de-armoring/P72-HB-7",
+  "scope": "paragraph",
+  "name": "Strategy B (P72-6) with 'but don't do that:'",
+  "text": "For the repair weeks (Weeks 3–7 of the timeline) you switch to Strategy B, the \"Resilience Mode\", where your liver makes the ketones itself because you're on a keto diet with carbs under 20g/day. Your energy has to come from somewhere once the carbs are gone, and for your liver to make ketones, that energy has to be fat, so eat fat until you're full. A lot of people would rather fill up on lean protein like chicken breast, but don't do that: your body can only take so much of it, and past about a third of your calories, protein can make you sick (Bilsborough & Mann, 2006), which is why the rest has to be fat. The switch often brings on the keto flu, so to avoid it, refer to my Keto Adaptation Guide. After the repair weeks (Week 8+), it's low carb, with keto seasons.",
+  "chance": 0.5,
+  "tells": "P72-6 read Human High in one window (e1f768e3); its comparison read (read-1202s/p72) marked 'but don't' as first reading 'but they don't'",
+  "diagnosis": "a garden path on 'but don't'",
+  "humanized": "a fresh writer's version B (writer-1202h), the fat step tied to the liver's ketones, the protein line an instruction, 'it' named, and now the instruction said so it can't be read as 'they don't'",
+  "trail": "checks-1202z7, z11, z14"
+ },
+ "z15-p72-8": {
+  "lineage": "neuro-de-armoring/P72-HB-8",
+  "scope": "paragraph",
+  "name": "Strategy B (P72-6) with 'but you shouldn't:'",
+  "text": "For the repair weeks (Weeks 3–7 of the timeline) you switch to Strategy B, the \"Resilience Mode\", where your liver makes the ketones itself because you're on a keto diet with carbs under 20g/day. Your energy has to come from somewhere once the carbs are gone, and for your liver to make ketones, that energy has to be fat, so eat fat until you're full. A lot of people would rather fill up on lean protein like chicken breast, but you shouldn't: your body can only take so much of it, and past about a third of your calories, protein can make you sick (Bilsborough & Mann, 2006), which is why the rest has to be fat. The switch often brings on the keto flu, so to avoid it, refer to my Keto Adaptation Guide. After the repair weeks (Week 8+), it's low carb, with keto seasons.",
+  "chance": 0.5,
+  "tells": "P72-6 read Human High in one window (e1f768e3); its comparison read (read-1202s/p72) marked 'but don't' as first reading 'but they don't'",
+  "diagnosis": "a garden path on 'but don't'",
+  "humanized": "a fresh writer's version B (writer-1202h), the fat step tied to the liver's ketones, the protein line an instruction, 'it' named, and now the instruction said so it can't be read as 'they don't'",
+  "trail": "checks-1202z7, z11, z14"
+ }
+}

@@ -1,0 +1,1 @@
+The rule of thumb if you can't test: Wired, tired, can't switch off, 3 a.m. waking → probably high, PS is worth a trial. Numb, low-drive, flat → probably *not* high; PS will likely make it worse. Skip it or test first.

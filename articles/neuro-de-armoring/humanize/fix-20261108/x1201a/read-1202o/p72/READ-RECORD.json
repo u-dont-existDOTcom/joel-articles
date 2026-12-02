@@ -1,0 +1,39 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "read-1202o/p72-NEW.md",
+ "coverage": [
+  "85147831cf7c1f72"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 1,
+   "kind": "lost",
+   "block_hashes": [
+    "85147831cf7c1f72"
+   ],
+   "now": "Your energy has to come from somewhere once the carbs are gone, and it has to be fat, so eat fat until you're full.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.2",
+   "severity": 1,
+   "kind": "vaguer",
+   "block_hashes": [
+    "85147831cf7c1f72"
+   ],
+   "now": "A lot of people would rather fill up on lean protein like chicken breast, but your body can only take so much of it: past about a third of your calories, protein can make you sick (Bilsborough & Mann, 2006), and that's why the rest has to be fat.",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "fixed",
+   "the fat step tied to the liver making ketones (P72-5, then P72-6)"
+  ],
+  "F1.2": [
+   "fixed",
+   "the protein line an instruction again: \"but don't\" (P72-5, P72-6)"
+  ]
+ }
+}

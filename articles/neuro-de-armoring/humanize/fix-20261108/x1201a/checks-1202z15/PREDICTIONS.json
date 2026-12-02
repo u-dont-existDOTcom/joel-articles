@@ -1,0 +1,24 @@
+[
+ {
+  "key": "z15-p72-7",
+  "name": "Strategy B (P72-6) with 'but don't do that:'",
+  "lineage": "neuro-de-armoring/P72-HB-7",
+  "scope": "paragraph",
+  "words": 148,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "a84d27249c3854454c4322cefce35cc9ac0d3c0e0466d975d73ff08d9fb226bc"
+ },
+ {
+  "key": "z15-p72-8",
+  "name": "Strategy B (P72-6) with 'but you shouldn't:'",
+  "lineage": "neuro-de-armoring/P72-HB-8",
+  "scope": "paragraph",
+  "words": 147,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "49d6ff2e13e7fef65f1ec36959ea657adb8d3da3353c5fd7f713b734bf58e2b9"
+ }
+]
