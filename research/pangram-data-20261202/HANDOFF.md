@@ -19,10 +19,16 @@
   - A Codex reader sorted what changed where windows dropped ([its report](t2-slopify/reader/READER.md)): the plain rewrites lost High mostly by smoothing (39 changes) and losing the writer's voice (19); Codex under his rules, not told the text read AI, mostly by smoothing (15), added glosses (8) and added framing sentences (5), for example "If you're asking whether there's a link between Jesus and Buddhism, it helps to start with Jesus."
   - Spent: 130 API checks, about $8.15.
   - Started at the end of the turn, on his laptop with no Claude in the loop: [the scaled test](t3-scale-1/run.py), 200 more pre-2021 paragraphs from ten Stack Exchange sites, each rewritten by Codex three ways (plain, his rules, his rules told it read AI) in batches of 20, every original and rewrite checked alone through the API (about 800 checks, about $50). It writes `DONE` when finished; running it again resumes.
-  - At the turn's end, 2 of its 10 batches were checked (40 paragraphs from Buddhism and parenting answers): all 40 originals Human High again; every window stayed High in 14 of 40 plain rewrites, 16 of 40 under his rules and 14 of 40 under his rules told it read AI, with an AI window in 13, 16 and 16. So the pilot's 17 of 20 for the told arm doesn't hold so far: wait for all ten batches before reading anything into the arms.
+- **2026-12-02, turn 2 (his message of 16:01 UTC: "does it make sense to use codex tho if it isn't working as well for following the humanizing rules? what about opus").**
+  - Opus on the same 20 paragraphs ([the pilot, now seven arms](t2-slopify/RESULTS.md)): under his rules, told each paragraph read AI, every window stayed High in 19 of 20 (one Medium window, no AI); with the plain brief, 16 of 20 (four with a Medium or Low window, no AI). Fable under his rules: 20 of 20 both ways. Codex: 3 plain, 9 rules, 17 rules told.
+  - The larger test (Codex only), 6 of 10 batches checked: originals 115 of 120 Human High (5 had a window below High); every window stayed High in 40 of 120 plain rewrites, 52 under his rules and 48 under his rules told it read AI.
+  - So Codex's rewrites mostly measure Codex: with his rules it barely beats its own plain rewrite, while Opus keeps High in 16 of 20 even without the rules. The rules arms should be written by Opus, the lanes' writer; Codex stays on the easy work (collecting, scripts, the checks).
+  - Cost of the Opus arms in his Claude allowance: about 146,000 tokens for 20 paragraphs under the rules (the brief is about 16,000 words) and about 91,000 with the plain brief.
+  - Spent so far on Pangram: 170 checks in the pilot and baseline (about $10.60), plus the larger test's.
 
 ## Next
 
+0. His answer on scaling the Opus arms (asked in turn 2's reply; my recommendation: 60 more paragraphs, Opus plain and Opus rules told it read AI, about 0.7 million tokens of his Claude allowance).
 1. When `scale-1/DONE` is on the laptop: bring the batches' rewrites and check logs into `t3-scale-1/`, build the table as for the pilot, and have a Codex reader sort the changes where windows dropped. Check a sample of the told-it-read-AI rewrites for meaning against their originals (R-check-rewrite-once): they kept only a fifth of the words.
 2. What the pilot suggests for his rules, to test at scale before any lesson: a gloss (R-gloss) or a payoff sentence (R-payoff-first) added where the text didn't need one is what read AI; the rules held up when the writer was also working to pass Pangram.
 3. The stand-in (promise 23): the pilot's 130 checks and the scale's 800 are its first training data beside the repository's recorded checks; train, test on checks it hasn't seen, report how well it predicts.
@@ -43,4 +49,5 @@
 | Codex, GPT-6.2 Sol, medium | read what changed where windows dropped | all 127 quoted rewrite passages found word for word | done |
 | Fable agent | told-it-read-AI rules arm | 20 rewrites | done |
 | Codex, GPT-6.2 Sol, medium | told-it-read-AI rules arm | 20 rewrites | done |
+| Opus agents | the plain and rules-told-AI arms on the pilot's 20 | 20 rewrites each, read | done (91k and 146k tokens) |
 | Codex, GPT-6.2 Sol, medium (run.py) | the scaled test: collect 200 paragraphs, three rewrite arms, API checks | collection: 200 paragraphs, 20 authors a site (its report); the rest when DONE | running |
