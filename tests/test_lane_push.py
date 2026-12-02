@@ -296,6 +296,18 @@ class MergeLessons(unittest.TestCase):
         with mock.patch.object(P, 'run', run):
             self.assertIn('no open pull request', P.merge_now(wait=1))
 
+    def test_no_check_after_five_minutes_starts_content_integrity_once(self):
+        # GitHub never started the pull_request run for three pushes on 2026-12-02 (pull request 620)
+        run, calls = self.fake([])
+        clock = iter([0, 0, 400, 400, 400, 400] + [700] * 50)
+        with mock.patch.object(P, 'run', run), mock.patch.object(P.time, 'time', lambda: next(clock)), \
+                mock.patch.object(P.time, 'sleep', lambda s: None):
+            msg = P.merge_now(wait=600)
+        dispatches = [c for c in calls if c[:4] == ['gh', 'api', '-X', 'POST'] and c[4].endswith('/dispatches')]
+        self.assertEqual(len(dispatches), 1)
+        self.assertIn('ref=claude/bad-trips-20261105', dispatches[0])
+        self.assertIn('NOT MERGED: no checks ran', msg)
+
     def test_github_refusing_the_merge_is_reported_not_hidden(self):
         run, _ = self.fake([('content-integrity', 'completed', 'success')], merged=False)
         with mock.patch.object(P, 'run', run):
