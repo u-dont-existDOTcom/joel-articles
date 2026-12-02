@@ -150,3 +150,49 @@ No waiting times and no exposure figures, now a standing entry in OWNER-EDITS (t
 
 **The router** goes in the post, not a Datawrapper embed: he agreed the new tab is wrong for it. The rows with his
 same-post anchors are at the bottom of [TRIAGE-ROUTER.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/TRIAGE-ROUTER.md), ready to paste.
+
+---
+
+# Turn 92 (2026-12-02, his "ok fine continue"): one block in, one left alone, and the directory tested
+
+## In the guide now
+
+| What | Check |
+|---|---|
+| **B254**, Get One Human Anchor's opening: one person in the room is what works; alone the mind circles, and a crowd can be worse than alone | [Human High 42w, first try](https://www.pangram.com/history/e61e8087-5b9d-4d5a-bb65-e25c609fe0cf) |
+
+## Left alone, and why (the turn's lesson)
+
+**B255 needed no rewrite.** Two tries read AI ([AI High 67w](https://www.pangram.com/history/bf77730f-3843-4ab6-ba4b-9b77c9fa1e49),
+[AI Medium 11 + AI High 48](https://www.pangram.com/history/5a5e7669-b5ff-4f4c-8e3c-9cf3dd60e48d)) before the
+regenerated coverage list showed the paragraph was never on it: as the guide has it, B255 read
+[Human High 70w by itself](https://www.pangram.com/history/36cf33c5-55a8-4a4f-942f-4f9bea7d145d) in turn 57, and its
+first two sentences are his own round-13 approved wording (`OWNER-EDITS.json` r13-anchor-backup). I had read the
+section's old lineage result as the paragraph's. His wording stands untouched, both tries are dropped, and the lineage
+is closed in the ledger with the reason. New rule: **R-check-block-not-section** (`rules/TREE.md`, branch 3) - regenerate
+coverage in the turn you work in, check the block is on the list, and grep its words against `OWNER-EDITS.json`, before
+writing a word. Lesson: `docs/lessons/2026-12-02-1930-bad-trips.md`.
+
+**B257** is only his bolded label, "**Script for the person in the altered state:**" - his text, not mine to write.
+
+## Who to Contact: tested, and it is his call
+
+| Try | Text | Prediction | Result |
+|---|---|---|---|
+| 1 | the during-or-soon-after group (Fireside Project, TripSit) rewritten in his register, without the uniform entry shape | AI, 0.4 | [AI in all five windows](https://www.pangram.com/history/131ea317-889c-41bc-a8b4-e86e26c126e2) - prediction right |
+
+Nine services in five labelled groups, each entry the same shape: name, what it is, how to reach it. The information is
+names, hours and phone numbers, and there is no way to say a phone number in his voice. The three options and my
+recommendation (his own prose for the two he has a view on, the seven directory entries left as a list) are on his
+questions page, item 1.
+
+## Records
+
+`check_owner_edits.py` was failing nine entries; it now passes 154 with 0 failed
+(`fix_owner_edits_h92.py`). Three were strings that moved with this turn's applies: the holy-water gloss moved with the
+section's reorder, the shungite comparison went in as "as well as or better than the holy water", and B254's rewrite
+superseded the round-13 string (recorded in that entry, as anchor-a1 was). Six had statuses the checker does not
+accept - it takes `applied`, `claim`, `pending`, `superseded`, and I had written "partly applied", "cut by him",
+"standing", "his to write". A record I invent a status for is a record the gate cannot read.
+
+`LEFT.md` regenerated: **104 of 229 blocks left**, worst first, starting at B189a.

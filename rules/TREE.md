@@ -677,6 +677,16 @@ How a Pangram result is read and what counts as done.
 
 How to choose the next try when a text still reads AI.
 
+#### R-check-block-not-section | Check the block's own last reading before rewriting it
+- **Rule:** Before writing a word for a block, regenerate the article's coverage list in the turn you are working in and check that the block is on it, then grep the block's words against `OWNER-EDITS.json`. A section's reading, or a lineage's last result, says nothing about the block's current words. A block whose own last check is Human High in every window is done; a block whose words are his approved wording is not mine to rewrite whatever Pangram says about it.
+- **Why:** 2026-12-02, turn 92: I rewrote B255 of the bad trips guide twice from a stale coverage list and the section's h42 lineage reading, and tripped the two-miss stop. The paragraph was already Human High 70w by itself (36cf33c5, turn 57) and its first two sentences are his round-13 approved wording (OWNER-EDITS r13-anchor-backup).
+- **Checked by:** `articles/<article>/humanize/h73-20261124/coverage.py --md LEFT.md` in the working turn, then `grep` of the block's words in `OWNER-EDITS.json`.
+- **Stages:** humanize
+- **Links:** comes before R-start-from-near-miss; goes with R-keep-strategy
+- **Replaces:** nothing
+- **Status:** active
+- **Record:** 2026-12-02, lesson bad-trips-2026-12-02-1930, my own error; on his questions page for turn 92.
+
 #### R-start-from-near-miss | After a near miss, start from it and clear up everything unclear
 - **Rule:** After a near miss, the next try starts from it and fixes everything in it that a reader could take two ways, however many words that takes. Checking one change at a time is a useful habit for seeing which change moved the reading; no limit on changed words applies.
 - **Why:** Joel, 2026-11-19: "i made 2 changes, and i checked each one. each was necessary to get to fully high conf human. first i clarified what "it" was referring to, then i clarified what "too weak" meant" and "i keep giving you the same lessons each time: clarify and make sure everything is explained as soon as possible so that reading more makes sense to do"
