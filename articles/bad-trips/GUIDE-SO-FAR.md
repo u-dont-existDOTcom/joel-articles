@@ -572,7 +572,7 @@ Be brief and specific with emergency services: "Someone is in an altered-state o
 
 ## No Rash Actions
 
-An intense altered state can make everything feel final, cosmic, and urgent, and it might feel like you have to act right now. But more likely the urgency is just part of the state, and acting on it isn't safe.
+An intense altered state can make everything feel final, cosmic, and urgent, and you might feel like you have to act right now. But more likely the urgency is just part of the state. It isn't safe to act on the urgency.
 
 **Put yourself on an action lock: nothing life-changing for 24–72 hours.**
 

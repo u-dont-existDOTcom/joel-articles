@@ -796,13 +796,13 @@
   {
    "id": "h28-urgency-line",
    "status": "applied",
-   "what": "No Rash Actions: Visions Are Not Commands, the urgency line: his round-22 move carried (\"Urgency does not make action safe.\" said as how the urgency feels, then \"But more likely\"; read Human, its window Low, after the Human base (3ea94994; 38% before)); no card, the meaning kept (gate bad-trips-2026-11-07a); humanize/h28-20261107/apply_h28b.py",
+   "what": "No Rash Actions: Visions Are Not Commands, the urgency line: his round-22 move carried (\"Urgency does not make action safe.\" said as how the urgency feels, then \"But more likely\"; read Human, its window Low, after the Human base (3ea94994; 38% before)); no card, the meaning kept (gate bad-trips-2026-11-07a); humanize/h28-20261107/apply_h28b.py | 2026-12-02 (turn 95): this was my own fix carrying his move, not his words, and B316 read AI High by itself (3f185d05). The edit search moved it with two single edits - \"you might feel like\" for \"it might feel like\", and the last clause as its own sentence, \"It isn't safe to act on the urgency.\" - Human High 43 on a second check (fc03d206). His move is still there: how the urgency feels, then \"But more likely\"",
    "joel": "2026-11-07 12:08 UTC: \"you're asking me to approve things that are clearly good\"",
    "must_not_contain": [
     "Urgency does not make action safe."
    ],
    "must_contain_exact": [
-    "it might feel like you have to act right now. But more likely the urgency is just part of the state"
+    "you might feel like you have to act right now. But more likely the urgency is just part of the state"
    ]
   },
   {

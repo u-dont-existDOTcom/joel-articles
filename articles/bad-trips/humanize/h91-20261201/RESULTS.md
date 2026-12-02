@@ -335,3 +335,20 @@ Pangram extension reads), it read [Human High 203, Human Medium 56, Human High 8
 the numbers were most of it, but one 56-word stretch reads Medium on its own account. That stretch is the next fix there.
 
 `LEFT.md`: **37 of 230 blocks left.**
+
+---
+
+# Turn 95 (his message of 22:01 local: "is there a reason you want to send that to that lane instead of doing it here")
+
+There wasn't, so the six AI paragraphs were searched here, not sent ([the trial log](edit-search-log.md)). The brief to
+the credits lane is marked not sent; what the search found goes there as trial data.
+
+| Paragraph | Round 1 (8 single edits each, sense first) | Round 2 | Where it sits |
+|---|---|---|---|
+| B316 | one edit moved it, AI High 41 → Human Low 23 + Medium 20 | two edits read Human High; the first held on a second check, [High 43](https://www.pangram.com/history/fc03d206-41d8-4016-b175-f36d105f3276) | **in** |
+| B252, B272, B289, B291, B293 | every kept edit stayed AI, nearly all High | nothing to start from | to him (questions page, item 2) |
+
+B316 now reads: "An intense altered state can make everything feel final, cosmic, and urgent, and you might feel like
+you have to act right now. But more likely the urgency is just part of the state. It isn't safe to act on the urgency."
+
+`LEFT.md`: **36 of 230 blocks left.**
