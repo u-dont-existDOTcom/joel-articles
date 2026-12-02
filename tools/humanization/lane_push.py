@@ -606,9 +606,19 @@ def merge_now(wait=600):
                '--jq', '.[0].number // empty'], check=False).stdout.strip()
     if not num:
         return 'NOT MERGED: no open pull request for %s (open one with --pr)' % branch
-    end = time.time() + wait
-    runs = []
+    start = time.time()
+    end = start + wait
+    runs, dispatched = [], False
     while time.time() < end:
+        if not runs and not dispatched and time.time() - start > 300:
+            # GitHub sometimes never starts the pull_request run for a push (the Substack system lane, 2026-12-02: no
+            # run for three pushes to pull request 620 in an hour, while other lanes' runs went). Content integrity
+            # also runs on workflow_dispatch; its run on the same commit is a check this wait reads, so start it once.
+            d = run(['gh', 'api', '-X', 'POST', 'repos/%s/%s/actions/workflows/content-integrity.yml/dispatches' % (owner, repo),
+                     '-f', 'ref=' + branch], check=False)
+            dispatched = True
+            print('no check had started on %s after 5 minutes: started Content integrity by hand (%s)' % (
+                head[:8], 'ok' if not d.returncode else (d.stderr or d.stdout).strip()[-120:]))
         r = run(['gh', 'api', 'repos/%s/%s/commits/%s/check-runs' % (owner, repo, head), '--jq',
                  '.check_runs[] | .name + "\t" + .status + "\t" + (.conclusion // "")'], check=False)
         # pad each row to three fields: stripping the output drops the last row's empty conclusion (2026-12-02)
