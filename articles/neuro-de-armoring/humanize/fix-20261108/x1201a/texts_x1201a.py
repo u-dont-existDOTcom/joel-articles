@@ -73,7 +73,7 @@ V1 = {   # the drafts the three fresh reads read (v1/)
 L_DSS = 'https://ibogaqueen.substack.com/i/181671197/d-serine-sessions'
 L_RED = 'https://ibogaqueen.substack.com/i/181671197/a-the-metabolic-red-line'
 
-NEW = {   # after the three fresh reads (v1/*/READ.md), each mark weighed (FATES below)
+TRY1 = {   # after the three fresh reads (v1/*/READ.md) and the two comparison reads; checked 2026-12-02 (checks-1201a)
     'p27': ('The Problem: Glutamate is the brain\'s main excitatory neurotransmitter, the signal that tells neurons to '
             'fire. Stress floods your brain with it, and your neurons fire too much, kind of like a voltage spike that '
             'makes a CPU overheat. This protocol calls a flood like that a "Glutamate Storm".'),
@@ -107,6 +107,98 @@ NEW = {   # after the three fresh reads (v1/*/READ.md), each mark weighed (FATES
             'session where you\'re reopening a memory on purpose to change it ([the Glutamate Shield\'s timing rule]('
             + L_SHIELD + ') says how far away).'),
 }
+
+
+NEW = dict(TRY1)   # the latest version of each; tries after the first replace their key below
+NEW.update({   # try 2 (checks-1201b), from the windows of try 1 and the way his fixes in this article read
+    'p27': ('The Problem: Glutamate is the brain\'s main excitatory neurotransmitter, the signal that tells neurons to '
+            'fire. Stress floods your brain with it, and your neurons fire too much, kind of like a voltage spike that '
+            'makes a CPU overheat. In this protocol I call that a "Glutamate Storm".'),
+    'p30': ('D-serine may also help therapy work, since the learning that therapy depends on needs the NMDA receptor, '
+            'and that receptor only opens once D-serine (or glycine) fills a spot on it ([Wolosker, et al, 1999]('
+            + L_WOL + ')). The drug that\'s actually been tested with therapy is a different one, though, '
+            'D-cycloserine (DCS), which works on that same spot. In 21 trials with over 1,000 patients, adding DCS to '
+            'exposure therapy (where you face what you fear a little at a time) gave it a small boost ([Mataix-Cols, et '
+            'al, 2017](' + L_MAT + ')). But DCS (and maybe D-serine) seems to make whatever you learn in a session '
+            'stick, good or bad. If you end the session calmer and feeling like you got a handle on it, that\'s what '
+            'sticks, and if you end it overwhelmed, the fear can get locked in instead ([Smits, et al, 2013](' + L_SMI
+            + ')). That\'s why I have the [D-Serine Sessions](' + L_DSS + ') below wait until you can stay under [the '
+            'red line](' + L_RED + ') through a whole session.'),
+    'p31': ('The Fix: The Brake (NAC): NAC (N-acetylcysteine) is supposed to turn down how much glutamate gets released '
+            'into the synapse, though how it does that sounds backwards at first. It gives your brain\'s support cells '
+            'cystine, an amino acid they swap glutamate out for. But in rats, that glutamate ends up outside the '
+            'synapse, where it switches on receptors that put the brakes on releasing more of it ([Moran, et al, 2005]('
+            + L_MOR + ')).'),
+    'p32': ('The Lock (Zinc/Magnesium): Both of these cut down on how much calcium gets in through the NMDA doors. '
+            'Magnesium basically sits in the doorway and plugs it, and the cell has to get pretty excited before it can '
+            'push the magnesium out ([Jalali-Yazdi, et al, 2018](' + L_JAL + ')), so calcium has a harder time getting '
+            'through. Zinc does it another way, by making the door open less often ([Amico-Ruvio, et al, 2011](' + L_AMI
+            + ')).'),
+    'p34': ('The Governor (Agmatine): Agmatine is the optional "voltage governor", since it partly brakes the NMDA doors '
+            'themselves. So it may help most when your storms feel hot, itchy and reactive, often with some pain or '
+            'rumination mixed in, which can mean the doors are overreacting to the glutamate rather than just getting '
+            'too much of it. I\'d treat NAC, zinc, magnesium and L-serine as your daily basics and agmatine as something '
+            'for when you\'re going through storms like that, and [its cycle rule](' + L_SHIELD + ') in Part 3\'s '
+            'Glutamate Shield says when to stop.'),
+    'p35': ('Important conflict: agmatine and D-serine (or DCS) pull in opposite directions. D-serine and DCS help the '
+            'NMDA receptor do the learning that exposure or EMDR work depends on, and agmatine partly brakes that same '
+            'receptor, so taking them together kind of defeats the purpose. Use agmatine to calm a storm, but keep it '
+            'away from a D-serine or DCS session, or any session where you\'re reopening a memory on purpose to change it '
+            '([the Glutamate Shield\'s timing rule](' + L_SHIELD + ') says how far away).'),
+})
+
+NEW.update({   # try 3 (checks-1201c), short and plain like the two paragraphs of this section that read High (P29, P33)
+    'p30': ('D-serine may also help therapy work, since the learning that therapy depends on needs the NMDA receptor, '
+            'and that receptor only opens once D-serine (or glycine) fills a spot on it ([Wolosker, et al, 1999]('
+            + L_WOL + ')). But what\'s actually been tested with therapy is D-cycloserine (DCS), a different drug that '
+            'works on that same spot. Across 21 trials with over 1,000 patients it gave exposure therapy (facing what '
+            'you fear a little at a time) a small boost ([Mataix-Cols, et al, 2017](' + L_MAT + ')). It seems to '
+            'strengthen whatever you learn in a session, good or bad, so if a session ends with the fear down, that\'s '
+            'what DCS (and maybe D-serine) helps lock in, but if it ends with you overwhelmed, the fear is what gets '
+            'locked in ([Smits, et al, 2013](' + L_SMI + ')). That\'s why the [D-Serine Sessions](' + L_DSS + ') below '
+            'wait until you can stay under [the red line](' + L_RED + ') through a whole session.'),
+    'p31': ('The Fix: The Brake (NAC): NAC (N-acetylcysteine) is supposed to turn down how much glutamate gets released '
+            'into the synapse, though how it does that sounds backwards at first. It gives your brain\'s support cells '
+            'cystine, which they take in by pushing glutamate out. In rats that glutamate stays outside the synapse '
+            'though, and out there it switches on receptors on the neuron that tell it to release less ([Moran, et al, '
+            '2005](' + L_MOR + ')).'),
+    'p32': ('The Lock (Zinc/Magnesium): Magnesium and zinc both lower how much calcium gets in through the NMDA doors. '
+            'Magnesium plugs the doorway until the cell gets excited enough to push it out ([Jalali-Yazdi, et al, 2018]('
+            + L_JAL + ')), so calcium can only get in when the cell is really firing. Zinc works on the door itself, '
+            'making it open less often ([Amico-Ruvio, et al, 2011](' + L_AMI + ')).'),
+    'p34': ('The Governor (Agmatine): Agmatine partly brakes the NMDA doors themselves, which is why I call it the '
+            'optional "voltage governor". It may help most when your storms feel hot, itchy and reactive, often with '
+            'pain or rumination in them, since that can mean the doors are overreacting to the glutamate rather than '
+            'just getting too much of it. It isn\'t one of the daily basics like NAC, zinc, magnesium and L-serine '
+            'though, so you\'d take it while you\'re having storms like that and stop when [its cycle rule](' + L_SHIELD
+            + ') in Part 3\'s Glutamate Shield says to.'),
+    'p35': ('Important conflict: keep agmatine away from D-serine or DCS sessions of exposure or EMDR work, and from any '
+            'session where you\'re reopening a memory on purpose to change it ([the Glutamate Shield\'s timing rule]('
+            + L_SHIELD + ') says how far away). D-serine and DCS help the NMDA receptor do the learning those sessions '
+            'depend on, and agmatine partly brakes that same receptor, so it\'s better kept for calming storms.'),
+})
+
+NEW.update({   # from the fresh writer's versions (writer-1202/VARIANTS.json) that read Human High by themselves (checks-1202a)
+    'p32': ('The Lock (Zinc/Magnesium): Magnesium and zinc are the two minerals here that lower how much calcium gets in '
+            'through the NMDA doors. Zinc does it by working on the door itself, so that it opens less often '
+            '([Amico-Ruvio, et al, 2011](' + L_AMI + ')), while magnesium plugs the doorway. The cell has to get excited '
+            'enough to push that magnesium plug out ([Jalali-Yazdi, et al, 2018](' + L_JAL + ')), and so calcium can only '
+            'get in when the cell is really firing.'),
+})
+
+NEW.update({   # the writer's second round (writer-1202b) and P32 C with the comparison read's fix, each Human High by itself (checks-1202b)
+    'p31': ('The Fix: The Brake (NAC): If you want less glutamate released into the synapse, NAC (N-acetylcysteine) is '
+            'supposed to do that, although the way it works sounds backwards when you first hear it. That\'s because NAC '
+            'feeds cystine to the support cells in your brain, and those cells take that cystine in by trading it for '
+            'glutamate which they push out. That pushed-out glutamate stays outside the synapse though (in rats, at '
+            'least), and out there it switches on receptors on the neuron which tell it to release less ([Moran, et al, '
+            '2005](' + L_MOR + ')).'),
+    'p32': ('The Lock (Zinc/Magnesium): Magnesium and zinc are the two minerals here that lower how much calcium gets in '
+            'through the NMDA doors. Zinc does it by working on the door itself, so that it opens less often '
+            '([Amico-Ruvio, et al, 2011](' + L_AMI + ')), while magnesium plugs the doorway. The cell has to get excited '
+            'enough to push that magnesium plug out ([Jalali-Yazdi, et al, 2018](' + L_JAL + ')), so it takes a lot of '
+            'firing before any calcium gets in that way.'),
+})
 
 COMPARE = {   # read-1201a's findings on the first NEW (the comparison read beside the post) and their fates
     'F1.1': ('kept', 'severity 1: in the article "also" points back to the GluD paragraph right before it, which says D-serine opens those receptors; the read had only this pass\'s six paragraphs'),

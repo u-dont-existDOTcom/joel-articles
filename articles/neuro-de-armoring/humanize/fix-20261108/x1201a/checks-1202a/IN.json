@@ -1,0 +1,178 @@
+{
+ "p30a": {
+  "lineage": "neuro-de-armoring/B039",
+  "scope": "paragraph",
+  "name": "P30 version A (writer-1202)",
+  "text": "D-serine may also help therapy work. That's because the learning that therapy depends on needs the NMDA receptor, and that receptor only opens once D-serine (or glycine) fills a spot on it (Wolosker, et al, 1999). What's actually been tested with therapy, though, is a different drug that works on that same spot, D-cycloserine (DCS), and across 21 trials with over 1,000 patients it gave exposure therapy (facing what you fear a little at a time) a small boost (Mataix-Cols, et al, 2017). The catch is that DCS seems to strengthen whatever you learn in a session, good or bad. So if your session ends with the fear down, that's what DCS (and maybe D-serine) helps lock in, but if it ends with you overwhelmed, then the fear is what gets locked in (Smits, et al, 2013). That's why the D-Serine Sessions below wait until you can stay under the red line through a whole session.",
+  "chance": 0.35,
+  "tells": "the writer's structure (order, joins) for this paragraph; see texts in writer-1202/VARIANTS.json",
+  "diagnosis": "after my tries 1-3 (AI each time, the mechanism and the good-or-bad sentences AI High), a different build of the same facts, three at once to learn which build reads human",
+  "humanized": "a fresh Fable writer's three versions of each paragraph (writer-1202/BRIEF.txt: his fixes' ways, the section, my tries and their windows), read by me for sense; P31 M is mine",
+  "trail": "three versions of the same facts at once, to learn which build of the paragraph reads human (minimal pairs across versions A, B and C), credits Joel offered on 2026-12-02 (\"feel free to do whatever makes sense\")"
+ },
+ "p30b": {
+  "lineage": "neuro-de-armoring/B039-wB",
+  "scope": "paragraph",
+  "name": "P30 version B (writer-1202)",
+  "text": "The D-Serine Sessions below wait until you can stay under the red line through a whole session, because what D-serine may do for therapy can cut either way. The learning that therapy depends on needs the NMDA receptor, which only opens once D-serine (or glycine) fills a spot on it (Wolosker, et al, 1999), so more D-serine may help therapy work. The drug that's actually been tested with therapy is a different one working on that same spot, called D-cycloserine (DCS). It gave exposure therapy (facing what you fear a little at a time) a small boost across 21 trials with over 1,000 patients (Mataix-Cols, et al, 2017), but it seems to strengthen whatever you learn in a session, whether that's good or bad. If the session ends with the fear down, DCS (and maybe D-serine) helps lock that in, and if it ends with you overwhelmed, it's the fear that gets locked in (Smits, et al, 2013).",
+  "chance": 0.35,
+  "tells": "the writer's structure (order, joins) for this paragraph; see texts in writer-1202/VARIANTS.json",
+  "diagnosis": "after my tries 1-3 (AI each time, the mechanism and the good-or-bad sentences AI High), a different build of the same facts, three at once to learn which build reads human",
+  "humanized": "a fresh Fable writer's three versions of each paragraph (writer-1202/BRIEF.txt: his fixes' ways, the section, my tries and their windows), read by me for sense; P31 M is mine",
+  "trail": "three versions of the same facts at once, to learn which build of the paragraph reads human (minimal pairs across versions A, B and C), credits Joel offered on 2026-12-02 (\"feel free to do whatever makes sense\")"
+ },
+ "p30c": {
+  "lineage": "neuro-de-armoring/B039-wC",
+  "scope": "paragraph",
+  "name": "P30 version C (writer-1202)",
+  "text": "Why would D-serine matter for therapy? The NMDA receptor only opens once D-serine (or glycine) fills a spot on it (Wolosker, et al, 1999), and the learning that therapy depends on needs that receptor, so D-serine may help therapy work as well. We only have therapy trials for D-cycloserine (DCS) though, which is a different drug that works on the same spot. In 21 of those trials, with over 1,000 patients, DCS gave a small boost to exposure therapy, where you face what you fear a little at a time (Mataix-Cols, et al, 2017). It also seems that DCS strengthens whatever you learn in a session, good or bad, so if you end a session overwhelmed, the fear is what gets locked in, and if you end it with the fear down, then that's what DCS (and maybe D-serine) helps lock in (Smits, et al, 2013). That's the reason the D-Serine Sessions below wait until you can stay under the red line through a whole session.",
+  "chance": 0.35,
+  "tells": "the writer's structure (order, joins) for this paragraph; see texts in writer-1202/VARIANTS.json",
+  "diagnosis": "after my tries 1-3 (AI each time, the mechanism and the good-or-bad sentences AI High), a different build of the same facts, three at once to learn which build reads human",
+  "humanized": "a fresh Fable writer's three versions of each paragraph (writer-1202/BRIEF.txt: his fixes' ways, the section, my tries and their windows), read by me for sense; P31 M is mine",
+  "trail": "three versions of the same facts at once, to learn which build of the paragraph reads human (minimal pairs across versions A, B and C), credits Joel offered on 2026-12-02 (\"feel free to do whatever makes sense\")"
+ },
+ "p31a": {
+  "lineage": "neuro-de-armoring/B040",
+  "scope": "paragraph",
+  "name": "P31 version A (writer-1202)",
+  "text": "The Fix: The Brake (NAC): NAC (N-acetylcysteine) is supposed to turn down how much glutamate your neurons release into the synapse. How it does that sounds backwards at first, because NAC gives your brain's support cells cystine, and they take the cystine in by pushing glutamate out. But in rats, the glutamate they push out stays outside the synapse, where it switches on receptors on the neuron that tell that neuron to release less (Moran, et al, 2005).",
+  "chance": 0.45,
+  "tells": "the writer's structure (order, joins) for this paragraph; see texts in writer-1202/VARIANTS.json",
+  "diagnosis": "after my tries 1-3 (nearest miss: S1 Human Medium, S2-S3 AI Low), a different build of the same facts, three at once to learn which build reads human",
+  "humanized": "a fresh Fable writer's three versions of each paragraph (writer-1202/BRIEF.txt: his fixes' ways, the section, my tries and their windows), read by me for sense; P31 M is mine",
+  "trail": "three versions of the same facts at once, to learn which build of the paragraph reads human (minimal pairs across versions A, B and C), credits Joel offered on 2026-12-02 (\"feel free to do whatever makes sense\")"
+ },
+ "p31b": {
+  "lineage": "neuro-de-armoring/B040-wB",
+  "scope": "paragraph",
+  "name": "P31 version B (writer-1202)",
+  "text": "The Fix: The Brake (NAC): If you want less glutamate released into the synapse, NAC (N-acetylcysteine) is supposed to do that, although the way it works sounds backwards when you first hear it. It gives your brain's support cells cystine, and they take that cystine in by pushing glutamate out. That pushed-out glutamate stays outside the synapse though (in rats, at least), and out there it switches on receptors on the neuron which tell it to release less (Moran, et al, 2005).",
+  "chance": 0.45,
+  "tells": "the writer's structure (order, joins) for this paragraph; see texts in writer-1202/VARIANTS.json",
+  "diagnosis": "after my tries 1-3 (nearest miss: S1 Human Medium, S2-S3 AI Low), a different build of the same facts, three at once to learn which build reads human",
+  "humanized": "a fresh Fable writer's three versions of each paragraph (writer-1202/BRIEF.txt: his fixes' ways, the section, my tries and their windows), read by me for sense; P31 M is mine",
+  "trail": "three versions of the same facts at once, to learn which build of the paragraph reads human (minimal pairs across versions A, B and C), credits Joel offered on 2026-12-02 (\"feel free to do whatever makes sense\")"
+ },
+ "p31c": {
+  "lineage": "neuro-de-armoring/B040-wC",
+  "scope": "paragraph",
+  "name": "P31 version C (writer-1202)",
+  "text": "The Fix: The Brake (NAC): NAC (N-acetylcysteine) is supposed to make your neurons release less glutamate into the synapse, and it gets there in a way that sounds backwards at first. What NAC does is give your brain's support cells cystine, which they take in by pushing some glutamate out. In rats though, that glutamate stays outside the synapse, and the receptors it switches on out there are ones that tell the neuron to release less (Moran, et al, 2005).",
+  "chance": 0.45,
+  "tells": "the writer's structure (order, joins) for this paragraph; see texts in writer-1202/VARIANTS.json",
+  "diagnosis": "after my tries 1-3 (nearest miss: S1 Human Medium, S2-S3 AI Low), a different build of the same facts, three at once to learn which build reads human",
+  "humanized": "a fresh Fable writer's three versions of each paragraph (writer-1202/BRIEF.txt: his fixes' ways, the section, my tries and their windows), read by me for sense; P31 M is mine",
+  "trail": "three versions of the same facts at once, to learn which build of the paragraph reads human (minimal pairs across versions A, B and C), credits Joel offered on 2026-12-02 (\"feel free to do whatever makes sense\")"
+ },
+ "p32a": {
+  "lineage": "neuro-de-armoring/B041",
+  "scope": "paragraph",
+  "name": "P32 version A (writer-1202)",
+  "text": "The Lock (Zinc/Magnesium): Since too much calcium coming in through the NMDA doors can injure the neurons, magnesium and zinc both lower how much of it gets in, each in its own way. Magnesium sits in the doorway like a plug until the cell gets excited enough to push it out (Jalali-Yazdi, et al, 2018), which means calcium can only get in when the cell is really firing. Zinc works on the door itself and makes it open less often (Amico-Ruvio, et al, 2011).",
+  "chance": 0.35,
+  "tells": "the writer's structure (order, joins) for this paragraph; see texts in writer-1202/VARIANTS.json",
+  "diagnosis": "after my tries 1-3 (AI each time, the magnesium sentence AI High), a different build of the same facts, three at once to learn which build reads human",
+  "humanized": "a fresh Fable writer's three versions of each paragraph (writer-1202/BRIEF.txt: his fixes' ways, the section, my tries and their windows), read by me for sense; P31 M is mine",
+  "trail": "three versions of the same facts at once, to learn which build of the paragraph reads human (minimal pairs across versions A, B and C), credits Joel offered on 2026-12-02 (\"feel free to do whatever makes sense\")"
+ },
+ "p32b": {
+  "lineage": "neuro-de-armoring/B041-wB",
+  "scope": "paragraph",
+  "name": "P32 version B (writer-1202)",
+  "text": "The Lock (Zinc/Magnesium): Zinc and magnesium both lower how much calcium gets in through the NMDA doors. With zinc, the door itself opens less often (Amico-Ruvio, et al, 2011). Magnesium plugs the doorway instead, and it stays there until the cell gets excited enough to push it out (Jalali-Yazdi, et al, 2018), so the only time calcium can get in is when the cell is really firing.",
+  "chance": 0.35,
+  "tells": "the writer's structure (order, joins) for this paragraph; see texts in writer-1202/VARIANTS.json",
+  "diagnosis": "after my tries 1-3 (AI each time, the magnesium sentence AI High), a different build of the same facts, three at once to learn which build reads human",
+  "humanized": "a fresh Fable writer's three versions of each paragraph (writer-1202/BRIEF.txt: his fixes' ways, the section, my tries and their windows), read by me for sense; P31 M is mine",
+  "trail": "three versions of the same facts at once, to learn which build of the paragraph reads human (minimal pairs across versions A, B and C), credits Joel offered on 2026-12-02 (\"feel free to do whatever makes sense\")"
+ },
+ "p32c": {
+  "lineage": "neuro-de-armoring/B041-wC",
+  "scope": "paragraph",
+  "name": "P32 version C (writer-1202)",
+  "text": "The Lock (Zinc/Magnesium): Magnesium and zinc are the two minerals here that lower how much calcium gets in through the NMDA doors. Zinc does it by working on the door itself, so that it opens less often (Amico-Ruvio, et al, 2011), while magnesium plugs the doorway. The cell has to get excited enough to push that magnesium plug out (Jalali-Yazdi, et al, 2018), and so calcium can only get in when the cell is really firing.",
+  "chance": 0.35,
+  "tells": "the writer's structure (order, joins) for this paragraph; see texts in writer-1202/VARIANTS.json",
+  "diagnosis": "after my tries 1-3 (AI each time, the magnesium sentence AI High), a different build of the same facts, three at once to learn which build reads human",
+  "humanized": "a fresh Fable writer's three versions of each paragraph (writer-1202/BRIEF.txt: his fixes' ways, the section, my tries and their windows), read by me for sense; P31 M is mine",
+  "trail": "three versions of the same facts at once, to learn which build of the paragraph reads human (minimal pairs across versions A, B and C), credits Joel offered on 2026-12-02 (\"feel free to do whatever makes sense\")"
+ },
+ "p34a": {
+  "lineage": "neuro-de-armoring/B043",
+  "scope": "paragraph",
+  "name": "P34 version A (writer-1202)",
+  "text": "The Governor (Agmatine): I call agmatine the optional \"voltage governor\" because it partly brakes the NMDA doors themselves. It may help most when your storms feel hot, itchy and reactive, often with pain or rumination in them. Storms like that can mean the doors are overreacting to the glutamate, which is a different problem from just getting too much of it. Agmatine isn't one of the daily basics like NAC, zinc, magnesium and L-serine though, so you'd take it while you're having those storms, and stop when its cycle rule in Part 3's Glutamate Shield says to.",
+  "chance": 0.3,
+  "tells": "the writer's structure (order, joins) for this paragraph; see texts in writer-1202/VARIANTS.json",
+  "diagnosis": "after my tries 1-3 (AI High throughout six tries), a different build of the same facts, three at once to learn which build reads human",
+  "humanized": "a fresh Fable writer's three versions of each paragraph (writer-1202/BRIEF.txt: his fixes' ways, the section, my tries and their windows), read by me for sense; P31 M is mine",
+  "trail": "three versions of the same facts at once, to learn which build of the paragraph reads human (minimal pairs across versions A, B and C), credits Joel offered on 2026-12-02 (\"feel free to do whatever makes sense\")"
+ },
+ "p34b": {
+  "lineage": "neuro-de-armoring/B043-wB",
+  "scope": "paragraph",
+  "name": "P34 version B (writer-1202)",
+  "text": "The Governor (Agmatine): If your storms feel hot, itchy and reactive, often with pain or rumination in them, that can mean the NMDA doors are overreacting to the glutamate instead of just getting too much of it. That's when agmatine may help most, since it partly brakes those doors themselves, which is why I call it the optional \"voltage governor\". You'd take it while you're having storms like that and stop when its cycle rule in Part 3's Glutamate Shield says to, because it isn't one of the daily basics like NAC, zinc, magnesium and L-serine.",
+  "chance": 0.3,
+  "tells": "the writer's structure (order, joins) for this paragraph; see texts in writer-1202/VARIANTS.json",
+  "diagnosis": "after my tries 1-3 (AI High throughout six tries), a different build of the same facts, three at once to learn which build reads human",
+  "humanized": "a fresh Fable writer's three versions of each paragraph (writer-1202/BRIEF.txt: his fixes' ways, the section, my tries and their windows), read by me for sense; P31 M is mine",
+  "trail": "three versions of the same facts at once, to learn which build of the paragraph reads human (minimal pairs across versions A, B and C), credits Joel offered on 2026-12-02 (\"feel free to do whatever makes sense\")"
+ },
+ "p34c": {
+  "lineage": "neuro-de-armoring/B043-wC",
+  "scope": "paragraph",
+  "name": "P34 version C (writer-1202)",
+  "text": "The Governor (Agmatine): Agmatine is optional, unlike the daily basics (NAC, zinc, magnesium and L-serine), and I call it the \"voltage governor\" because it partly brakes the NMDA doors themselves. Sometimes the doors are overreacting to the glutamate they get, and the trouble isn't just that there's too much of it. Storms that feel hot, itchy and reactive, often with pain or rumination in them, can mean that's what is going on, so those are the storms agmatine may help most with. You'd take it while you're having storms like that, and then stop when its cycle rule in Part 3's Glutamate Shield says to.",
+  "chance": 0.3,
+  "tells": "the writer's structure (order, joins) for this paragraph; see texts in writer-1202/VARIANTS.json",
+  "diagnosis": "after my tries 1-3 (AI High throughout six tries), a different build of the same facts, three at once to learn which build reads human",
+  "humanized": "a fresh Fable writer's three versions of each paragraph (writer-1202/BRIEF.txt: his fixes' ways, the section, my tries and their windows), read by me for sense; P31 M is mine",
+  "trail": "three versions of the same facts at once, to learn which build of the paragraph reads human (minimal pairs across versions A, B and C), credits Joel offered on 2026-12-02 (\"feel free to do whatever makes sense\")"
+ },
+ "p35a": {
+  "lineage": "neuro-de-armoring/B044",
+  "scope": "paragraph",
+  "name": "P35 version A (writer-1202)",
+  "text": "Important conflict: Agmatine partly brakes the NMDA receptor, and that's the same receptor D-serine and DCS are helping to do the learning that a therapy session depends on. So keep agmatine away from D-serine or DCS sessions of exposure or EMDR work, and from any session where you're reopening a memory on purpose to change it (the Glutamate Shield's timing rule says how far away). Agmatine is better kept for calming storms.",
+  "chance": 0.3,
+  "tells": "the writer's structure (order, joins) for this paragraph; see texts in writer-1202/VARIANTS.json",
+  "diagnosis": "after my tries 1-3 (AI High throughout six tries), a different build of the same facts, three at once to learn which build reads human",
+  "humanized": "a fresh Fable writer's three versions of each paragraph (writer-1202/BRIEF.txt: his fixes' ways, the section, my tries and their windows), read by me for sense; P31 M is mine",
+  "trail": "three versions of the same facts at once, to learn which build of the paragraph reads human (minimal pairs across versions A, B and C), credits Joel offered on 2026-12-02 (\"feel free to do whatever makes sense\")"
+ },
+ "p35b": {
+  "lineage": "neuro-de-armoring/B044-wB",
+  "scope": "paragraph",
+  "name": "P35 version B (writer-1202)",
+  "text": "Important conflict: keep agmatine for calming storms, and keep it away from D-serine or DCS sessions of exposure or EMDR work, as well as any session where you're reopening a memory on purpose to change it (the Glutamate Shield's timing rule says how far away). Those sessions depend on learning that the NMDA receptor does, which D-serine and DCS help it do, and agmatine partly brakes that same receptor.",
+  "chance": 0.3,
+  "tells": "the writer's structure (order, joins) for this paragraph; see texts in writer-1202/VARIANTS.json",
+  "diagnosis": "after my tries 1-3 (AI High throughout six tries), a different build of the same facts, three at once to learn which build reads human",
+  "humanized": "a fresh Fable writer's three versions of each paragraph (writer-1202/BRIEF.txt: his fixes' ways, the section, my tries and their windows), read by me for sense; P31 M is mine",
+  "trail": "three versions of the same facts at once, to learn which build of the paragraph reads human (minimal pairs across versions A, B and C), credits Joel offered on 2026-12-02 (\"feel free to do whatever makes sense\")"
+ },
+ "p35c": {
+  "lineage": "neuro-de-armoring/B044-wC",
+  "scope": "paragraph",
+  "name": "P35 version C (writer-1202)",
+  "text": "Important conflict: exposure or EMDR sessions with D-serine or DCS, and any session where you're reopening a memory on purpose to change it, depend on learning that the NMDA receptor has to do. D-serine and DCS help the receptor do that learning, while agmatine partly brakes that same receptor. So agmatine is better kept for calming storms, and kept away from those sessions (the Glutamate Shield's timing rule says how far away).",
+  "chance": 0.3,
+  "tells": "the writer's structure (order, joins) for this paragraph; see texts in writer-1202/VARIANTS.json",
+  "diagnosis": "after my tries 1-3 (AI High throughout six tries), a different build of the same facts, three at once to learn which build reads human",
+  "humanized": "a fresh Fable writer's three versions of each paragraph (writer-1202/BRIEF.txt: his fixes' ways, the section, my tries and their windows), read by me for sense; P31 M is mine",
+  "trail": "three versions of the same facts at once, to learn which build of the paragraph reads human (minimal pairs across versions A, B and C), credits Joel offered on 2026-12-02 (\"feel free to do whatever makes sense\")"
+ },
+ "p31m": {
+  "lineage": "neuro-de-armoring/B040-m",
+  "scope": "paragraph",
+  "name": "P31, my try 4 (a question as the turn)",
+  "text": "The Fix: The Brake (NAC): NAC (N-acetylcysteine) is supposed to turn down how much glutamate gets released into the synapse, though how it does that sounds backwards at first. Your brain's support cells take in cystine from it, and to get it they have to push glutamate out. So how does more glutamate help? In rats, that glutamate stays outside the synapse, and out there it switches on receptors that tell the neuron to release less (Moran, et al, 2005).",
+  "chance": 0.45,
+  "tells": "the writer's structure (order, joins) for this paragraph; see texts in writer-1202/VARIANTS.json",
+  "diagnosis": "after my tries 1-3 (nearest miss: S1 Human Medium, S2-S3 AI Low), a different build of the same facts, three at once to learn which build reads human",
+  "humanized": "a fresh Fable writer's three versions of each paragraph (writer-1202/BRIEF.txt: his fixes' ways, the section, my tries and their windows), read by me for sense; P31 M is mine",
+  "trail": "three versions of the same facts at once, to learn which build of the paragraph reads human (minimal pairs across versions A, B and C), credits Joel offered on 2026-12-02 (\"feel free to do whatever makes sense\")"
+ }
+}

@@ -1,8 +1,8 @@
 # Neuro de-armoring: what is left to humanize
 
-Computed by [coverage.py](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/coverage.py) from the article as it stands ([HUMANIZED-SO-FAR.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/HUMANIZED-SO-FAR.md), 37412b93) and every recorded Pangram check ([the ledger](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/pangram-ledger.jsonl) and his own checks).
+Computed by [coverage.py](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/coverage.py) from the article as it stands ([HUMANIZED-SO-FAR.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/HUMANIZED-SO-FAR.md), e4f88b5b) and every recorded Pangram check ([the ledger](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/pangram-ledger.jsonl) and his own checks).
 
-141 paragraphs of 8 words or more. Human High by itself: 33; under 50 words and inside a text that read Human High: 3; 50 words or more and only checked inside a larger text: 0; latest check below Human High: 55; never checked as they stand: 50.
+141 paragraphs of 8 words or more. Human High by itself: 35; under 50 words and inside a text that read Human High: 4; 50 words or more and only checked inside a larger text: 0; latest check below Human High: 53; never checked as they stand: 49.
 
 A paragraph listed here has no check of its present words that read Human High in every window. Paragraph numbers count the paragraphs of 8 words or more, from the top.
 
@@ -10,12 +10,9 @@ A paragraph listed here has no check of its present words that read Human High i
 
 - P22 (75 words) "The Anti-Breakthrough (Micro-Dosing): A brain stuck in alarm can often…": by itself: Human High, Human Medium ([the check](https://www.pangram.com/history/6d65ae17-7542-4c20-b62b-0a12a7b7d7a6))
 
-## B. The "Overheating" CPU: Glutamate Excitotoxicity (6 left)
+## B. The "Overheating" CPU: Glutamate Excitotoxicity (3 left)
 
-- P27 (26 words) "The Problem: Glutamate is the brain's primary excitatory neurotransmit…": inside a larger text: AI Low, AI Medium, AI High ([the check](https://www.pangram.com/feed/f481f824-5b0b-462f-96e4-237f0b2c057d))
 - P30 (132 words) "D-serine may help therapy update old memories, since it switches on a …": by itself: AI Low, AI High, AI Medium, AI High ([the check](https://www.pangram.com/history/7768cb2f-aa9a-4ab2-b99e-7e14ac8379f9))
-- P31 (46 words) "The Fix: The Brake (NAC): NAC gives the brain's support cells cystine …": never checked as it stands
-- P32 (38 words) "The Lock (Zinc/Magnesium): Magnesium physically plugs the NMDA recepto…": inside a larger text: AI High ([the check](https://www.pangram.com/history/ca20c43c-e69b-4360-a7e9-fb4941bbb23f))
 - P34 (48 words) "The Governor (Agmatine): Agmatine is the optional "voltage governor." …": inside a larger text: AI Low, AI Medium, AI High ([the check](https://www.pangram.com/feed/f481f824-5b0b-462f-96e4-237f0b2c057d))
 - P35 (56 words) "Important conflict: do not use agmatine as a same-session companion to…": never checked as it stands
 

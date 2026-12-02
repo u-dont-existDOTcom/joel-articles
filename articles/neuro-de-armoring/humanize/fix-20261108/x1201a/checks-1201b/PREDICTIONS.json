@@ -1,0 +1,79 @@
+[
+ {
+  "key": "pair-036-037",
+  "name": "P27 The Problem (try 2) with the Mechanism after it",
+  "lineage": "neuro-de-armoring/PAIR-036-037",
+  "scope": "pair",
+  "words": 194,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "470797936f24e258861427c9490f94289810ea625416029c6ddf651a1a3b67c5"
+ },
+ {
+  "key": "pair-035-036",
+  "name": "Section A's last paragraph with P27 The Problem (try 2) after it (the heading between)",
+  "lineage": "neuro-de-armoring/PAIR-035-036",
+  "scope": "pair",
+  "words": 150,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "da984f2af420aca8fc16d486519e2641118300f1dcf9d4291b702c606ea97a1f"
+ },
+ {
+  "key": "b039",
+  "name": "P30 the D-serine paragraph (try 2)",
+  "lineage": "neuro-de-armoring/B039",
+  "scope": "paragraph",
+  "words": 162,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "61f416a585fa52be777e713a9b9ee663cf1ece0310e0bf2ac3ecba050bad6b1c"
+ },
+ {
+  "key": "b040",
+  "name": "P31 The Brake (NAC) (try 2)",
+  "lineage": "neuro-de-armoring/B040",
+  "scope": "paragraph",
+  "words": 72,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "9a93ee3481c1c3694da5932fb2a8c9b7cecc58aaf48a80b5e69402febf964f9b"
+ },
+ {
+  "key": "b041",
+  "name": "P32 The Lock (Zinc/Magnesium) (try 2)",
+  "lineage": "neuro-de-armoring/B041",
+  "scope": "paragraph",
+  "words": 70,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "2f563ae0124499ae0d8b300307986ffecf5d85905261022b04d43a4b943fd313"
+ },
+ {
+  "key": "b043",
+  "name": "P34 The Governor (Agmatine) (try 2)",
+  "lineage": "neuro-de-armoring/B043",
+  "scope": "paragraph",
+  "words": 92,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "a7896023f13dbffb7d760b65e60d6fef57c228fdcd8e1a6d98bf17cc1b4a4eea"
+ },
+ {
+  "key": "b044",
+  "name": "P35 the agmatine conflict (try 2, his warning)",
+  "lineage": "neuro-de-armoring/B044",
+  "scope": "paragraph",
+  "words": 82,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "748cd7982b598be478ff4e7884680efa6ddba1f0cc7d3097ca506c3d50fcaf7e"
+ }
+]

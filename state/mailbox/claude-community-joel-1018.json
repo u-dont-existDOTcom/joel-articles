@@ -2311,6 +2311,41 @@
     }
    ],
    "recorded_utc": "2026-12-01T16:17Z"
+  },
+  {
+   "turn": "2026-12-02T14:23Z",
+   "lines_of_work": [
+    "neuro de-armoring"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "no new items: the six files in suggested-fixes/joel-articles/ are all in docs/suggested-fixes-ledger.md; UDA main 5b76e88 (2026-12-01 16:19 UTC) changed only the last-lines rule: one GH handoff line, a resume line before it only for a local note"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "since 2026-12-01 16:40 UTC: this lane's pull request 604 merged (16:42); the bad trips lane's pull request merged into main; no new issues; no comments or reviews on this lane's pull requests (gh api REST)"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "no edits by anyone else to the neuro handoff note or OWNER-QUESTIONS.md since this lane's push be22261d"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "no queued notifications"
+    }
+   ],
+   "items": [
+    {
+     "item": "Joel's message of 2026-12-02 14:23 UTC: logged in; $180 of API credits and many GUI credits on this account to use within a week",
+     "outcome": "run section B's six checks in the pane now, and use the credits where they help (no API refusal to keep to)"
+    }
+   ],
+   "recorded_utc": "2026-12-02T14:23Z"
   }
  ]
 }

@@ -1,0 +1,83 @@
+{
+ "summary": {
+  "readers_missing": [],
+  "totals": {
+   "1": {
+    "parsed": 2,
+    "total_line": 2
+   }
+  },
+  "findings": 2,
+  "by_severity": {
+   "1": 1,
+   "2": 1
+  },
+  "by_kind": {
+   "lost": 1,
+   "unclear": 1
+  },
+  "same_as_original": [],
+  "owner_words": [],
+  "not_found": [],
+  "paragraphs": 2,
+  "paragraphs_hit": {
+   "1": 2,
+   "2": 1,
+   "3": 0
+  }
+ },
+ "findings": [
+  {
+   "id": "F1.1",
+   "part": 1,
+   "now": "Stress floods your brain with it, and your neurons fire too much, kind of like a voltage spike that makes a CPU overheat.",
+   "published": "In states of stress, the brain floods with Glutamate. This is the “voltage spike”—the engine is redlining.",
+   "kind": "lost",
+   "severity": 1,
+   "why": "The \"engine is redlining\" image, which ties this opening of section B back to section A's \"Metabolic Red Line\" just before it, is gone, so the link between the two sections is no longer made.",
+   "now_found": 1.0,
+   "now_blocks": [
+    1
+   ],
+   "where": [
+    "B. The \"Overheating\" CPU: Glutamate Excitotoxicity, P1"
+   ],
+   "block_hashes": [
+    "d56146d1ab39022f"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    1
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.2",
+   "part": 1,
+   "now": "The cell has to get excited enough to push that magnesium plug out (Jalali-Yazdi, et al, 2018), and so calcium can only get in when the cell is really firing.",
+   "published": "Physically blocks the receptor channel to stop the voltage.",
+   "kind": "unclear",
+   "severity": 2,
+   "why": "The Problem just said that in a Glutamate Storm neurons fire too much, so \"calcium can only get in when the cell is really firing\" reads as if the plug gives way in exactly the storm it is meant to guard against, and the passage never says how magnesium protects then (PUBLISHED said plainly that the lock stops the voltage).",
+   "now_found": 1.0,
+   "now_blocks": [
+    2
+   ],
+   "where": [
+    "B. The \"Overheating\" CPU: Glutamate Excitotoxicity, P2"
+   ],
+   "block_hashes": [
+    "740a8b87369391a1"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    2
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  }
+ ]
+}

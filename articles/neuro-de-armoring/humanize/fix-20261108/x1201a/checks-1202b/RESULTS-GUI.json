@@ -1,0 +1,359 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "p34b": {
+   "uuid": "5bc4269f-f07a-4281-82ed-ecb0182146c4",
+   "at": "2026-12-02T14:46:44Z",
+   "headline": "AI Generated",
+   "ai": 0.9999749064445496,
+   "words": 110,
+   "windows": [
+    [
+     "AI-Generated",
+     "Low",
+     9,
+     "The Governor (Agmatine): Do you need agmatine as well?"
+    ],
+    [
+     "AI-Generated",
+     "Medium",
+     25,
+     "You don't have to take it, since the daily basics are NAC, zinc, magnesium and L-serine and agmatine isn't one of them."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     76,
+     "Where it may help most is when your storms feel hot, itchy and reactive, often with pain or rumination, because that can mean the NMDA doors are overreacting to the glutamate and aren't only flooded with it. Agmatine partly brakes those doors themselves, which is why it's called the \"voltage governor\", so take it during storms like that and then stop when its cycle rule in Part 3's Glutamate Shield tells you to."
+    ]
+   ]
+  },
+  "p34a": {
+   "uuid": "e7215ea1-7648-4492-88c8-0e6ab29a4a0d",
+   "at": "2026-12-02T14:46:34Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 121,
+   "windows": [
+    [
+     "AI-Generated",
+     "High",
+     121,
+     "The Governor (Agmatine): Agmatine is optional, and it's for folks whose storms feel hot, itchy and reactive, often with pain or rumination along with them. Storms like that can mean your NMDA doors are overreacting to the glutamate and aren't only flooded with it, so that's when agmatine may help most, because it partly brakes the doors themselves (which is why it's called the \"voltage governor\"). I wouldn't take it every day the way you take NAC, zinc, magnesium and L-serine, since those four are the daily basics and agmatine isn't one of them. Take it during storms like that, and stop when its cycle rule in Part 3's Glutamate Shield says to."
+    ]
+   ]
+  },
+  "p30c": {
+   "uuid": "448b681a-d868-4899-99a9-07febfad21d0",
+   "at": "2026-12-02T14:46:20Z",
+   "headline": "AI Detected",
+   "ai": 0.7402126789093018,
+   "words": 175,
+   "windows": [
+    [
+     "Human",
+     "Low",
+     45,
+     "Why would D-serine matter for therapy? The NMDA receptor only opens once D-serine (or glycine) fills a spot on it (Wolosker, et al, 1999), and the learning that therapy depends on needs that receptor, so D-serine may help therapy work as well."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     26,
+     "We only have therapy trials for D-cycloserine (DCS) though, which is a different drug that works on the same spot. How much did DCS help?"
+    ],
+    [
+     "AI-Generated",
+     "High",
+     85,
+     "Across 21 trials with over 1,000 patients, it gave exposure therapy (facing what you fear a little at a time) a small boost (Mataix-Cols, et al, 2017), although how your session ends matters a lot here, because DCS seems to strengthen whatever you learn in that session, good or bad. If you end with the fear down, DCS (and maybe D-serine) helps lock in that calmer ending, and if you end overwhelmed, it can lock the fear in (Smits, et al, 2013)."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     19,
+     "So the D-Serine Sessions below wait until you can stay under the red line through a whole session."
+    ]
+   ]
+  },
+  "p30b": {
+   "uuid": "5ad79021-3ede-426e-bbfa-285ed31ef3ea",
+   "at": "2026-12-02T14:46:09Z",
+   "headline": "AI Detected",
+   "ai": 0.7379037737846375,
+   "words": 176,
+   "windows": [
+    [
+     "Human",
+     "Low",
+     45,
+     "Why would D-serine matter for therapy? The NMDA receptor only opens once D-serine (or glycine) fills a spot on it (Wolosker, et al, 1999), and the learning that therapy depends on needs that receptor, so D-serine may help therapy work as well."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     21,
+     "We only have therapy trials for D-cycloserine (DCS) though, which is a different drug that works on the same spot."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     33,
+     "You'll see that the D-Serine Sessions below wait until you can stay under the red line through a whole session, and the reason for that wait comes from the DCS trials."
+    ],
+    [
+     "AI-Generated",
+     "Medium",
+     31,
+     "Across 21 of those trials with over 1,000 patients, DCS gave exposure therapy (facing what you fear a little at a time) a small boost (Mataix-Cols, et al, 2017)."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     46,
+     "But DCS seems to strengthen whatever you learn in a session, good or bad, which means that if you end with the fear down then DCS (and maybe D-serine) helps lock that in, while ending overwhelmed can lock the fear in (Smits, et al, 2013)."
+    ]
+   ]
+  },
+  "p30a": {
+   "uuid": "b173535a-0592-4b75-82f6-09e870e9dc23",
+   "at": "2026-12-02T14:45:56Z",
+   "headline": "AI Detected",
+   "ai": 0.8770850896835327,
+   "words": 184,
+   "windows": [
+    [
+     "AI-Assisted",
+     "Low",
+     7,
+     "Why would D-serine matter for therapy?"
+    ],
+    [
+     "AI-Assisted",
+     "Low",
+     38,
+     "The NMDA receptor only opens once D-serine (or glycine) fills a spot on it (Wolosker, et al, 1999), and the learning that therapy depends on needs that receptor, so D-serine may help therapy work as well."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     21,
+     "We only have therapy trials for D-cycloserine (DCS) though, which is a different drug that works on the same spot."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     118,
+     "When DCS was added to exposure therapy (facing what you fear a little at a time), it gave that therapy a small boost across 21 trials with over 1,000 patients (Mataix-Cols, et al, 2017). The catch for us is that DCS seems to strengthen whatever you learn in a session, whether that's good or bad. So if you end a session with the fear down, that's what DCS (and maybe D-serine) helps lock in, but if you end it overwhelmed, the fear can get locked in instead (Smits, et al, 2013), and that's why the D-Serine Sessions below wait until you can stay under the red line through a whole session."
+    ]
+   ]
+  },
+  "p31c": {
+   "uuid": "1a22945f-90dc-4808-9815-3429ab6e1a0d",
+   "at": "2026-12-02T14:45:45Z",
+   "headline": "AI Detected",
+   "ai": 0.6345335245132446,
+   "words": 98,
+   "windows": [
+    [
+     "Human",
+     "High",
+     34,
+     "The Fix: The Brake (NAC): If you want less glutamate released into the synapse, NAC (N-acetylcysteine) is supposed to do that, although the way it works sounds backwards when you first hear it."
+    ],
+    [
+     "AI-Generated",
+     "Medium",
+     31,
+     "You'd expect it to take glutamate away, but when NAC gives cystine to your brain's support cells, those cells actually push glutamate out as they take the cystine in."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     33,
+     "That pushed-out glutamate stays outside the synapse though (in rats, at least), and out there it switches on receptors on the neuron which tell it to release less (Moran, et al, 2005)."
+    ]
+   ]
+  },
+  "p31b": {
+   "uuid": "32db11e8-15ef-46e1-b576-40b8a0924dda",
+   "at": "2026-12-02T14:45:35Z",
+   "headline": "Human Written",
+   "ai": 1.8685130083790003e-37,
+   "words": 96,
+   "windows": [
+    [
+     "Human",
+     "High",
+     96,
+     "The Fix: The Brake (NAC): If you want less glutamate released into the synapse, NAC (N-acetylcysteine) is supposed to do that, although the way it works sounds backwards when you first hear it. That's because NAC feeds cystine to the support cells in your brain, and those cells take that cystine in by trading it for glutamate which they push out. That pushed-out glutamate stays outside the synapse though (in rats, at least), and out there it switches on receptors on the neuron which tell it to release less (Moran, et al, 2005)."
+    ]
+   ]
+  },
+  "p31a": {
+   "uuid": "9bf0b53e-b181-47ce-a64d-86acf3548247",
+   "at": "2026-12-02T14:45:23Z",
+   "headline": "Mostly Human Written",
+   "ai": 0.03318941965699196,
+   "words": 97,
+   "windows": [
+    [
+     "Human",
+     "High",
+     34,
+     "The Fix: The Brake (NAC): If you want less glutamate released into the synapse, NAC (N-acetylcysteine) is supposed to do that, although the way it works sounds backwards when you first hear it."
+    ],
+    [
+     "Human",
+     "Low",
+     30,
+     "What NAC does is hand cystine to your brain's support cells, and the way those cells pull the cystine in is by pushing glutamate out in trade for it."
+    ],
+    [
+     "Human",
+     "High",
+     33,
+     "That pushed-out glutamate stays outside the synapse though (in rats, at least), and out there it switches on receptors on the neuron which tell it to release less (Moran, et al, 2005)."
+    ]
+   ]
+  },
+  "p34d": {
+   "uuid": "4077fef9-5237-465a-99c9-e87784487943",
+   "at": "2026-12-02T14:47:38Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 106,
+   "windows": [
+    [
+     "AI-Generated",
+     "High",
+     38,
+     "The Governor (Agmatine): Agmatine is called the \"voltage governor\" because it partly brakes the NMDA doors themselves, which makes it different from the daily basics (NAC, zinc, magnesium and L-serine), and it isn't one of them."
+    ],
+    [
+     "AI-Generated",
+     "Medium",
+     3,
+     "It's optional."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     65,
+     "You'd take it during storms that feel hot, itchy and reactive, often with pain or rumination, since those can mean the doors are overreacting to the glutamate as well as being flooded with it, and that's where agmatine may help most. Once you've started it for storms like that, stop when its cycle rule in Part 3's Glutamate Shield says to."
+    ]
+   ]
+  },
+  "p35a": {
+   "uuid": "92082b40-c5a7-4d8d-b64d-da67a7c25e3a",
+   "at": "2026-12-02T14:47:48Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 91,
+   "windows": [
+    [
+     "AI-Generated",
+     "High",
+     91,
+     "Important conflict: If you're doing D-serine or DCS sessions of exposure or EMDR work, or any session where you're reopening a memory on purpose to change it, keep agmatine away from those sessions. Those sessions depend on the NMDA receptor doing the learning, and D-serine and DCS help it do that, while agmatine partly brakes that same receptor. So I'd save agmatine for calming storms, and I'd check the Glutamate Shield's timing rule for how far away from a session it has to be."
+    ]
+   ]
+  },
+  "p35b": {
+   "uuid": "c328cff4-4f51-430c-b085-405649803c3e",
+   "at": "2026-12-02T14:47:59Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 95,
+   "windows": [
+    [
+     "AI-Generated",
+     "High",
+     95,
+     "Important conflict: Can you take agmatine around a D-serine or DCS session? Keep it away from those sessions of exposure or EMDR work, and from any session where you're reopening a memory on purpose to change it, because agmatine partly brakes the NMDA receptor, which is the same receptor D-serine and DCS are helping to do the learning that those sessions depend on. Agmatine is for calming storms, so use it for that, and follow the Glutamate Shield's timing rule, which says how far away from a session to keep it."
+    ]
+   ]
+  },
+  "p35c": {
+   "uuid": "a4c9503e-27d9-4c26-97b3-0d4f9479b6b9",
+   "at": "2026-12-02T14:48:10Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 94,
+   "windows": [
+    [
+     "AI-Generated",
+     "High",
+     94,
+     "Important conflict: On a day when you've got a D-serine or DCS session of exposure or EMDR work planned, or any session where you'll be reopening a memory on purpose to change it, keep agmatine away from that session. The learning which those sessions depend on is done by the NMDA receptor, with D-serine and DCS helping it, and agmatine partly brakes that same receptor. Agmatine is for calming storms, and how far away from your session you need to keep it is in the Glutamate Shield's timing rule."
+    ]
+   ]
+  },
+  "p35d": {
+   "uuid": "ec2d0a57-d781-4206-b6ae-63cb51487785",
+   "at": "2026-12-02T14:48:20Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 78,
+   "windows": [
+    [
+     "AI-Generated",
+     "High",
+     78,
+     "Important conflict: Agmatine is for calming storms, so keep it away from D-serine or DCS sessions of exposure or EMDR work, and also away from any session where you're reopening a memory on purpose to change it. I say that because D-serine and DCS help the NMDA receptor do the learning those sessions depend on, and agmatine partly brakes that same receptor. The Glutamate Shield's timing rule says how far away to keep it."
+    ]
+   ]
+  },
+  "p32f": {
+   "uuid": "e2d2e8d2-7dbe-4d50-95e1-1da2e5869b1b",
+   "at": "2026-12-02T14:48:31Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 80,
+   "windows": [
+    [
+     "Human",
+     "High",
+     80,
+     "The Lock (Zinc/Magnesium): Magnesium and zinc are the two minerals here that lower how much calcium gets in through the NMDA doors. Zinc does it by working on the door itself, so that it opens less often (Amico-Ruvio, et al, 2011), while magnesium plugs the doorway. The cell has to get excited enough to push that magnesium plug out (Jalali-Yazdi, et al, 2018), so it takes a lot of firing before any calcium gets in that way."
+    ]
+   ]
+  },
+  "p34x": {
+   "uuid": "ff995b6b-39e1-450f-a20d-f1cbbd1382fc",
+   "at": "2026-12-02T14:48:41Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 97,
+   "windows": [
+    [
+     "AI-Generated",
+     "Medium",
+     17,
+     "Agmatine partly brakes the NMDA doors themselves, which is why I call it the optional \"voltage governor\"."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     80,
+     "It may help most when your storms feel hot, itchy and reactive, often with pain or rumination in them, since that can mean the doors are overreacting to the glutamate rather than just getting too much of it. It isn't one of the daily basics like NAC, zinc, magnesium and L-serine though, so you'd take it while you're having storms like that and stop when its cycle rule in Part 3's Glutamate Shield says to."
+    ]
+   ]
+  },
+  "p35x": {
+   "uuid": "ba7d0b98-1fbc-4377-ba6b-983f5c0c15f8",
+   "at": "2026-12-02T14:48:53Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 69,
+   "windows": [
+    [
+     "AI-Generated",
+     "High",
+     69,
+     "Keep agmatine away from D-serine or DCS sessions of exposure or EMDR work, and from any session where you're reopening a memory on purpose to change it (the Glutamate Shield's timing rule says how far away). D-serine and DCS help the NMDA receptor do the learning those sessions depend on, and agmatine partly brakes that same receptor, so it's better kept for calming storms."
+    ]
+   ]
+  }
+ }
+}

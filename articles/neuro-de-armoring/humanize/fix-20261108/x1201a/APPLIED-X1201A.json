@@ -1,0 +1,41 @@
+{
+ "about": "Put this turn's section B paragraphs (texts_x1201a.NEW) into HUMANIZED-SO-FAR.md, each through the apply gate\n(tools/humanization/apply_gate.py: a check of the paragraph by itself, or with its neighbour when under 50 words, read\nHuman High in every window), after the comparison read beside the post (read-1201a, compare_read.py gate run on the\narticle as it would be written; lesson neuro-2026-11-25h: the comparison read comes before the checks put text in).",
+ "runs": [
+  {
+   "applied": [
+    {
+     "key": "p27",
+     "whose": "model text (the post), mine to fix",
+     "why": "three pictures for one thing (a voltage spike, an engine redlining, the heading's overheating CPU), and \"redlining\" beside section A's Metabolic Red Line, which is a heart-rate line, not this; \"excitatory neurotransmitter\" unexplained for his general readers (R-gauge-audience, R-gloss); \"Glutamate Storm\", the protocol's name for this state, is first used two paragraphs on (the Governor) with nothing saying what it is",
+     "fates": "his-fixes S2 (way 10, \"that's what this protocol means by\" could point at three things; four ideas in one sentence): taken, the name in a sentence of its own naming \"a flood like that\"; needed read's \"voltage for two things\": left, the governor limits the same spike",
+     "old": "The Problem: Glutamate is the brain's primary excitatory neurotransmitter. In states of stress, the brain floods with Glutamate. This is the \"voltage spike\"--the engine is redlining.",
+     "new": "The Problem: Glutamate is the brain's main excitatory neurotransmitter, the signal that tells neurons to fire. Stress floods your brain with it, and your neurons fire too much, kind of like a voltage spike that makes a CPU overheat. In this protocol I call that a \"Glutamate Storm\"."
+    }
+   ],
+   "before_sha256": "37412b933cb610254943b43622dc9da6747df20a8325caf6268ee2a2d7638b84",
+   "after_sha256": "1ae86a112b41931312a28928a8914d69b6ece35aa239a793683d94006753e002"
+  },
+  {
+   "applied": [
+    {
+     "key": "p31",
+     "whose": "mine (his approved SB-40b, the Brake)",
+     "why": "\"NAC\" never spelled out; \"The Fix: The Brake (NAC)\" then a mechanism with no reason it helps: NAC trades glutamate OUT of the support cells, which a reader takes as the opposite of the fix until the brake is explained, so the paradox is said and then answered; \"released into it\", whose \"it\" is the synapse, three nouns back",
+     "fates": "his-fixes S1 (mechanism before what NAC does for the reader): what it does first, \"is meant to\" since the finding is in rats; S2 (glutamate three times, \"in rats\" inside): \"In rats\" first, one \"glutamate\" fewer; \"when to take NAC\": left to P34's daily list and the timeline",
+     "old": "The Fix: The Brake (NAC): NAC gives the brain's support cells cystine (an amino acid), which they trade for glutamate, and in rats that glutamate sitting outside the synapse turns on a brake that cuts how much glutamate gets released into it ([Moran, et al, 2005](https://pmc.ncbi.nlm.nih.gov/articles/PMC1413952)).",
+     "new": "The Fix: The Brake (NAC): If you want less glutamate released into the synapse, NAC (N-acetylcysteine) is supposed to do that, although the way it works sounds backwards when you first hear it. That's because NAC feeds cystine to the support cells in your brain, and those cells take that cystine in by trading it for glutamate which they push out. That pushed-out glutamate stays outside the synapse though (in rats, at least), and out there it switches on receptors on the neuron which tell it to release less ([Moran, et al, 2005](https://pmc.ncbi.nlm.nih.gov/articles/PMC1413952))."
+    },
+    {
+     "key": "p32",
+     "whose": "mine (the science pass)",
+     "why": "the payoff (less calcium in) came last; \"plugs the channel\" beside the Mechanism paragraph's NMDA \"doors\" is a second picture, so it is the doorway; \"physically\" is emphasis the sentence doesn't need",
+     "fates": "fit S2 and his-fixes S2 (\"at rest\" reads as if magnesium stops working in a storm): the block said as the source review of 2026-11-07 has it (it lifts once the cell is excited enough), so the reader knows what it does",
+     "old": "The Lock (Zinc/Magnesium): Magnesium physically plugs the NMDA receptor's channel while the cell is at rest ([Jalali-Yazdi, et al, 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6333211)), and zinc mostly makes the channel open less often ([Amico-Ruvio, et al, 2011](https://pubmed.ncbi.nlm.nih.gov/21504727/)), so less calcium gets in.",
+     "new": "The Lock (Zinc/Magnesium): Magnesium and zinc are the two minerals here that lower how much calcium gets in through the NMDA doors. Zinc does it by working on the door itself, so that it opens less often ([Amico-Ruvio, et al, 2011](https://pubmed.ncbi.nlm.nih.gov/21504727/)), while magnesium plugs the doorway. The cell has to get excited enough to push that magnesium plug out ([Jalali-Yazdi, et al, 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6333211)), so it takes a lot of firing before any calcium gets in that way."
+    }
+   ],
+   "before_sha256": "1ae86a112b41931312a28928a8914d69b6ece35aa239a793683d94006753e002",
+   "after_sha256": "e4f88b5b938392349457ddddae761ab117938eb9ec90115eded6bc7c2bb0dc73"
+  }
+ ]
+}

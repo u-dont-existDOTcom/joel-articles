@@ -1,0 +1,178 @@
+[
+ {
+  "key": "p31a",
+  "name": "P31 version A of the writer's second round (writer-1202b)",
+  "lineage": "neuro-de-armoring/B040-w2A",
+  "scope": "paragraph",
+  "words": 94,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "64e4a7283a4f5237c567846359251d23b56adabb4f290eafc62f281a80613465"
+ },
+ {
+  "key": "p31b",
+  "name": "P31 version B of the writer's second round (writer-1202b)",
+  "lineage": "neuro-de-armoring/B040-w2B",
+  "scope": "paragraph",
+  "words": 93,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "923079932a07046ce62f9a80e64e1ef83c110e1ff8b2b00ce635084ce5996bf6"
+ },
+ {
+  "key": "p31c",
+  "name": "P31 version C of the writer's second round (writer-1202b)",
+  "lineage": "neuro-de-armoring/B040-w2C",
+  "scope": "paragraph",
+  "words": 94,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "0a2ead413ae2f606bf2d9c438f24e31e4c5c1c80d8626ae303fa9138548194ba"
+ },
+ {
+  "key": "p30a",
+  "name": "P30 version A of the writer's second round (writer-1202b)",
+  "lineage": "neuro-de-armoring/B039-w2A",
+  "scope": "paragraph",
+  "words": 173,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "d746b99aaedb615c1515c659e80dcd4768384f6fce83917f38b1eb35de6f9adc"
+ },
+ {
+  "key": "p30b",
+  "name": "P30 version B of the writer's second round (writer-1202b)",
+  "lineage": "neuro-de-armoring/B039-w2B",
+  "scope": "paragraph",
+  "words": 167,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "b20eb479e8eba77617da07300b3d861cb01c58d376ef26431de031d7ef28b216"
+ },
+ {
+  "key": "p30c",
+  "name": "P30 version C of the writer's second round (writer-1202b)",
+  "lineage": "neuro-de-armoring/B039-w2C",
+  "scope": "paragraph",
+  "words": 167,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "a698ec440f22075431b27638400657eb2c66677028d3d2e457c84d98d6c00dd7"
+ },
+ {
+  "key": "p34a",
+  "name": "P34 version A of the writer's second round (writer-1202b)",
+  "lineage": "neuro-de-armoring/B043-w2A",
+  "scope": "paragraph",
+  "words": 113,
+  "call": "AI",
+  "chance": 0.25,
+  "why": "see the ledger record",
+  "sha256": "5d082c2ef9c543806bd006144b0b58a517498fb1255281dabe2c0dcee7e569e0"
+ },
+ {
+  "key": "p34b",
+  "name": "P34 version B of the writer's second round (writer-1202b)",
+  "lineage": "neuro-de-armoring/B043-w2B",
+  "scope": "paragraph",
+  "words": 104,
+  "call": "AI",
+  "chance": 0.25,
+  "why": "see the ledger record",
+  "sha256": "5b4b7d81e4d94e6c3c9712e98f5eac7cb16ed05eeda319fe26732ee1e441e130"
+ },
+ {
+  "key": "p34d",
+  "name": "P34 version D of the writer's second round (writer-1202b)",
+  "lineage": "neuro-de-armoring/B043-w2D",
+  "scope": "paragraph",
+  "words": 99,
+  "call": "AI",
+  "chance": 0.25,
+  "why": "see the ledger record",
+  "sha256": "d2db79d1cd3e9009ec76fab960c0eccd6c8a4f9a31aa662eab2abe19d68fe33a"
+ },
+ {
+  "key": "p35a",
+  "name": "P35 version A of the writer's second round (writer-1202b)",
+  "lineage": "neuro-de-armoring/B044-w2A",
+  "scope": "paragraph",
+  "words": 84,
+  "call": "AI",
+  "chance": 0.25,
+  "why": "see the ledger record",
+  "sha256": "f610bf5e67048faaf088db1c6fb5f26e361189f90417f2f4b22dcd4204493649"
+ },
+ {
+  "key": "p35b",
+  "name": "P35 version B of the writer's second round (writer-1202b)",
+  "lineage": "neuro-de-armoring/B044-w2B",
+  "scope": "paragraph",
+  "words": 91,
+  "call": "AI",
+  "chance": 0.25,
+  "why": "see the ledger record",
+  "sha256": "1ff1317b7f902f52fd681c9668b9e18dea3f30b971d36685c9b49e326f6a1bc2"
+ },
+ {
+  "key": "p35c",
+  "name": "P35 version C of the writer's second round (writer-1202b)",
+  "lineage": "neuro-de-armoring/B044-w2C",
+  "scope": "paragraph",
+  "words": 89,
+  "call": "AI",
+  "chance": 0.25,
+  "why": "see the ledger record",
+  "sha256": "85bb1965fd37275ce4008a189e4fe3ecbd386a4b4db04aa9ad20b93b0f344fde"
+ },
+ {
+  "key": "p35d",
+  "name": "P35 version D of the writer's second round (writer-1202b)",
+  "lineage": "neuro-de-armoring/B044-w2D",
+  "scope": "paragraph",
+  "words": 74,
+  "call": "AI",
+  "chance": 0.25,
+  "why": "see the ledger record",
+  "sha256": "7bf09c682ac0adb5173cec40d63f6c55bf0aa17bd7166a5a7cb54dfe99323619"
+ },
+ {
+  "key": "p32f",
+  "name": "P32 C with the comparison read's fix (read-1202a F1.2)",
+  "lineage": "neuro-de-armoring/B041-wC",
+  "scope": "paragraph",
+  "words": 77,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "61bcf18ec75a3e0134b1c18ea4cf47de0a5567212750cdbd34baf69416b1b484"
+ },
+ {
+  "key": "p34x",
+  "name": "P34 try 3 without its label (a diagnostic: does the label read AI?)",
+  "lineage": "neuro-de-armoring/B043-diag",
+  "scope": "paragraph",
+  "words": 92,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "7cad792205d7e7edac8855c6b8d2e22fe01cc84a5e19ad773c91a16116d0b3bb"
+ },
+ {
+  "key": "p35x",
+  "name": "P35 try 3 without its label (a diagnostic: does the label read AI?)",
+  "lineage": "neuro-de-armoring/B044-diag",
+  "scope": "paragraph",
+  "words": 64,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "3552b570a2193cdd868643583f350bab72913c90af7e15162def12dcc0ea5e96"
+ }
+]

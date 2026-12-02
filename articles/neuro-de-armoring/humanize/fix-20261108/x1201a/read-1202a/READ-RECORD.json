@@ -1,0 +1,40 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "articles/neuro-de-armoring/humanize/fix-20261108/x1201a/read-1202a-REWRITE.md",
+ "coverage": [
+  "740a8b87369391a1",
+  "d56146d1ab39022f"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 1,
+   "kind": "lost",
+   "block_hashes": [
+    "d56146d1ab39022f"
+   ],
+   "now": "Stress floods your brain with it, and your neurons fire too much, kind of like a voltage spike that makes a CPU overheat.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.2",
+   "severity": 2,
+   "kind": "unclear",
+   "block_hashes": [
+    "740a8b87369391a1"
+   ],
+   "now": "The cell has to get excited enough to push that magnesium plug out (Jalali-Yazdi, et al, 2018), and so calcium can only get in when the cell is really firing.",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "kept",
+   "the cut is on purpose: \"the engine is redlining\" pictured glutamate's voltage spike, while section A's Metabolic Red Line is a heart-rate line, so the shared word made two different things sound like one; told to Joel on his page"
+  ],
+  "F1.2": [
+   "fixed",
+   "the clause now says the plug raises the bar (\"so it takes a lot of firing before any calcium gets in that way\"), checked as p32f in checks-1202b"
+  ]
+ }
+}
