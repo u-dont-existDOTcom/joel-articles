@@ -84,3 +84,69 @@ between them, the liver enzymes and where to buy it, are still below Human High.
 exist to carry a study's figures has read AI, mine and Fable's alike, which is why those are the ones to teach me from.
 
 **The router** is built both ways in [TRIAGE-ROUTER.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/TRIAGE-ROUTER.md).
+
+## Turn 89 (2026-12-02 18:10 UTC): his own fixes finish the CBD entry
+
+He fixed the two paragraphs I was stuck on and sent the checks ([word for word, with both paragraphs and what his fixes
+teach](HIS-MESSAGE-20261202-1810.md)). Both are in, as he wrote them, with the study links back on and one figure
+corrected:
+
+| | His check | As it goes in |
+|---|---|---|
+| Where to buy it, and why not DMSO | [Human](https://www.pangram.com/history/6356f088-39d8-4695-98ad-ed6c3f8ffa5e) | [Human High 95w](https://www.pangram.com/history/472f3669-9b39-44d2-b412-53a2dca51de1) |
+| CBD and the liver enzymes | [Human, first try](https://www.pangram.com/history/b0a19756-5fd3-4eef-9d3a-3d68187ce207) | [Human High 100w](https://www.pangram.com/history/e9b9653f-2101-4f47-a843-6a4f65f85a02) |
+
+**The one figure I corrected in his sentence:** he wrote "a quarter of them weren't even CBD"; the study counted 26% that
+did not match the **product type** on the package, so it reads "weren't even the product they claimed to be". The rest
+is his.
+
+**What his fixes show, against my four failed tries at each:** he cut the figure a reader wouldn't care about (the 10%
+label-potency one) instead of trying to fit both; he named the thing to avoid in three words, "(not a gas station)";
+and he said outright why he'd still pick DMSO, which is what took that paragraph to all High. In the interactions
+paragraph he opened on the reader's own act, named daily CBD as the case that matters, put the trip dose second as the
+thing that "isn't as worrisome", carried "in my experience" inside the sentence, and wrote "4 liver enzymes slowed down
+metabolism of drugs" where I had been naming enzymes. In both, what I was doing was fitting the findings in; what he
+does is decide which finding the reader needs and drop the rest.
+
+**The three Plan a Trip paragraphs are cut**, on his instruction: berberine isn't in this guide and the paragraphs were
+off topic and bloat. One sentence goes in after his own look-up paragraph instead, naming berberine as one to watch
+([Human High 114w with his paragraph above it](https://www.pangram.com/history/e96a6423-8e0c-40f9-bd91-77dce7c48e1a)).
+No waiting times and no exposure figures, now a standing entry in OWNER-EDITS (t89-no-waiting-times).
+
+**The CBD entry is complete:** what it does and how you take it, not eating it, where to buy it, the liver enzymes, iboga.
+
+**The router** goes in the post, not a Datawrapper embed: he agreed the new tab is wrong for it. The rows with his
+same-post anchors are at the bottom of [TRIAGE-ROUTER.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/TRIAGE-ROUTER.md), ready to paste.
+
+## Turn 89 (2026-12-02 18:10 UTC): his own fixes finish the CBD entry
+
+He fixed the two paragraphs I was stuck on and sent the checks ([word for word, with both paragraphs and what his fixes
+teach](HIS-MESSAGE-20261202-1810.md)). Both are in, as he wrote them, with the study links back on and one figure
+corrected:
+
+| | His check | As it goes in |
+|---|---|---|
+| Where to buy it, and why not DMSO | [Human](https://www.pangram.com/history/6356f088-39d8-4695-98ad-ed6c3f8ffa5e) | [Human High 95w](https://www.pangram.com/history/472f3669-9b39-44d2-b412-53a2dca51de1) |
+| CBD and the liver enzymes | [Human, first try](https://www.pangram.com/history/b0a19756-5fd3-4eef-9d3a-3d68187ce207) | [Human High 100w](https://www.pangram.com/history/e9b9653f-2101-4f47-a843-6a4f65f85a02) |
+
+**The one figure I corrected in his sentence:** he wrote "a quarter of them weren't even CBD"; the study counted 26% that
+did not match the **product type** on the package, so it reads "weren't even the product they claimed to be". The rest
+is his.
+
+**What his fixes show, against my four failed tries at each:** he cut the figure a reader wouldn't care about (the 10%
+label-potency one) instead of trying to fit both; he named the thing to avoid in three words, "(not a gas station)";
+and he said outright why he'd still pick DMSO, which is what took that paragraph to all High. In the interactions
+paragraph he opened on the reader's own act, named daily CBD as the case that matters, put the trip dose second as the
+thing that "isn't as worrisome", carried "in my experience" inside the sentence, and wrote "4 liver enzymes slowed down
+metabolism of drugs" where I had been naming enzymes. In both, what I was doing was fitting the findings in; what he
+does is decide which finding the reader needs and drop the rest.
+
+**The three Plan a Trip paragraphs are cut**, on his instruction: berberine isn't in this guide and the paragraphs were
+off topic and bloat. One sentence goes in after his own look-up paragraph instead, naming berberine as one to watch
+([Human High 114w with his paragraph above it](https://www.pangram.com/history/e96a6423-8e0c-40f9-bd91-77dce7c48e1a)).
+No waiting times and no exposure figures, now a standing entry in OWNER-EDITS (t89-no-waiting-times).
+
+**The CBD entry is complete:** what it does and how you take it, not eating it, where to buy it, the liver enzymes, iboga.
+
+**The router** goes in the post, not a Datawrapper embed: he agreed the new tab is wrong for it. The rows with his
+same-post anchors are at the bottom of [TRIAGE-ROUTER.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/TRIAGE-ROUTER.md), ready to paste.
