@@ -1,6 +1,6 @@
 {
- "built": "2026-12-02 20:50 UTC",
- "source_sha256": "0c6396c61cffe59ffad0eed72bf73871cf62c6f5c9aedc38255ac6ece4fea257",
+ "built": "2026-12-02 21:29 UTC",
+ "source_sha256": "4a91b5edb75ecfc184b62b175dab9209d9b734b17b08bb88ec44606817aebbc2",
  "stages": [
   {
    "id": "start",
@@ -3848,6 +3848,31 @@
        "anchor": "r-clickable-links--a-link-he-can-click-or-a-file-never-a-path"
       },
       {
+       "id": "R-real-links",
+       "title": "A Pangram link is copied from the check, never completed from a fragment",
+       "fields": {
+        "Rule": "A Pangram history link in a record or a message is copied whole from the check's own output or the ledger. A shortened id printed for reading (the last characters of a link) is never completed into a full link from memory; to report a check, read its full link back first. `tools/humanization/pangram_links_real.py` checks every link in a page against the ledger, the lane's results files and his own messages, and names the real check when only the first characters match.",
+        "Why": "2026-12-02, turn 94 of the bad trips lane: the laptop runs printed the last 12 characters of each link, and I wrote full links into his questions page, the results page, the handoff, a lesson and a message to him by completing those fragments. Eleven pointed to no check; two more from turn 92 had a real check's first 8 characters and an invented rest. A link that opens nothing, or the wrong check, breaks R-clickable-links while looking like it keeps it.",
+        "Checked by": "`tools/humanization/pangram_links_real.py --ledger LEDGER FILE...` (tests/test_pangram_links_real.py).",
+        "Stages": "show",
+        "Links": "narrows R-clickable-links",
+        "Replaces": "nothing",
+        "Status": "active",
+        "Record": "2026-12-02, lesson bad-trips-2026-12-02-2030 (turn 94), my own error."
+       },
+       "stages": [
+        "show"
+       ],
+       "links": [
+        {
+         "rel": "goes with",
+         "to": "R-clickable-links"
+        }
+       ],
+       "status": "active",
+       "anchor": "r-real-links--a-pangram-link-is-copied-from-the-check-never-completed-from-a-fragment"
+      },
+      {
        "id": "R-references-explained",
        "title": "A reference he reads comes with what it is",
        "fields": {
@@ -4626,7 +4651,7 @@
   "B1": 82,
   "B2": 13,
   "B3": 28,
-  "B4": 14,
+  "B4": 15,
   "B5": 18
  },
  "notes": [],

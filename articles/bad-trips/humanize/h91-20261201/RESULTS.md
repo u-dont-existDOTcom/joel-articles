@@ -163,8 +163,8 @@ same-post anchors are at the bottom of [TRIAGE-ROUTER.md](https://github.com/u-d
 
 ## Left alone, and why (the turn's lesson)
 
-**B255 needed no rewrite.** Two tries read AI ([AI High 67w](https://www.pangram.com/history/bf77730f-3843-4ab6-ba4b-9b77c9fa1e49),
-[AI Medium 11 + AI High 48](https://www.pangram.com/history/5a5e7669-b5ff-4f4c-8e3c-9cf3dd60e48d)) before the
+**B255 needed no rewrite.** Two tries read AI ([AI High 67w](https://www.pangram.com/history/bf77730f-a418-4f71-9f9b-bc70ab9ac8a0),
+[AI Medium 11 + AI High 48](https://www.pangram.com/history/5a5e7669-521f-4e42-93be-aba5fdf6cc9f)) before the
 regenerated coverage list showed the paragraph was never on it: as the guide has it, B255 read
 [Human High 70w by itself](https://www.pangram.com/history/36cf33c5-55a8-4a4f-942f-4f9bea7d145d) in turn 57, and its
 first two sentences are his own round-13 approved wording (`OWNER-EDITS.json` r13-anchor-backup). I had read the
@@ -247,7 +247,7 @@ whoever is looking after the person (the round-15 wording, now superseded by his
 
 | What | Check |
 |---|---|
-| His ICEERS point: "up to five online sessions **with trained professionals**, free, to go over what happened" | [Human High 63](https://www.pangram.com/history/5a47b687-3032-4b0d-9b3f-9f4ad26b4bd2) |
+| His ICEERS point: "up to five online sessions **with trained professionals**, free, to go over what happened" | [Human High 63](https://www.pangram.com/history/15ea3524-efb6-4931-b03a-5a47b6873032) |
 
 His "6 free consults" is not what ICEERS says: [its own page](https://www.iceers.org/en/support-and-integration/) says
 free "up to a total of 5 sessions", "conducted by trained professionals with ample expertise in the field". Five stays
@@ -269,8 +269,8 @@ and the difference is on his questions page, item 1. His "trained volunteers" li
 
 | Block | As it stands | My rewrite | Where it sits |
 |---|---|---|---|
-| B298 | [Human High 17](https://www.pangram.com/history/0f17ffb1-40fb-4c2e-9e26-3a1a0d6b7b9c) | - | **in** |
-| B320 | [Human High 51](https://www.pangram.com/history/114993ce-ad67-4a79-9bb7-9b0e6b4bb0b3) | - | **in** (against my AI prediction) |
+| B298 | [Human High 17](https://www.pangram.com/history/60ba7563-3ccf-4286-8902-0f17ffb140fb) | - | **in** |
+| B320 | [Human High 51](https://www.pangram.com/history/6c367458-ed8d-46da-8f55-114993cead67) | - | **in** (against my AI prediction) |
 | B252 | AI High 9 + AI Medium 10 | AI High 27 | to him |
 | B272 | AI High 40 | AI High 51 | to him |
 | B289 | AI High 28 | AI High 31 | to him |
@@ -280,7 +280,33 @@ and the difference is on his questions page, item 1. His "trained volunteers" li
 
 Six rewrites, six misses. Their common fault is step size - each changed most of its paragraph, where his own six
 checks today changed one thing at a time - so B316 got a third try that changed **only** the order of its two
-sentences, payoff first, every word kept. [Still AI High 40](https://www.pangram.com/history/dfb3f62d-7ad8-4b14-9c37-8e4f8a2b7d6e).
+sentences, payoff first, every word kept. [Still AI High 40](https://www.pangram.com/history/fe35bb43-80a2-4fe2-bb29-dfb3f62d7ad8).
 One single change does not move a paragraph already deep in AI territory; his list had five separate things wrong with
 it and each change took one away. What carries these six, I don't know yet, so they go to him with three ways forward
 and my recommendation (questions page, item 2) rather than a seventh guess.
+
+## Later in turn 94: every block on the list, checked as it stands
+
+His message of 21:25 local asked for the brief to the edit lane: it is
+[BRIEF-TO-EDIT-LANE-AI-PARAGRAPHS.md](BRIEF-TO-EDIT-LANE-AI-PARAGRAPHS.md). While it was being written, the 64 blocks
+still on the list (all but the six waiting on him) were each checked by themselves, as the guide has them, before any
+writing:
+
+| Reading as it stands | Blocks | What happens |
+|---|---|---|
+| **Human High, every window** | **31**: B103 B104 B122 B123 B124 B126 B230 B244 B330a B334 B335 B345 B350 B382 B386 B388 B396 B397 B398 B417 B426 B430 B438 N-CANNA-1 N-CANNA-2 R27-PFA-1 R30-OILS-2 R30-RUE-2 R33-SMELL-L R38-BRAIN-2 R38-BRAIN-LIST | **in**, nothing to do |
+| Human, a window below High | 11: B95 B136 B165 B330b B333 B380 B387 B395 B437 R31-ALONE R37-CHEST-LIST | R-edit-search, run by this lane (its own trial case) |
+| AI | 22: B82 B83 B87 B97 B144 B258 B278 B282 B321 B324 B327 B336 B337 B384 B399 B406 B408 B409 B428 B429 R27-PFA-2 R37-CHEST-2 | the brief's second set, if the six show the method works |
+
+Each check is in the ledger under its block ("... as the guide has it (h94)"). **The list now says 39 blocks left**:
+it said 99 at the start of this turn, of which 33 were his own locked words, 6 were already in by their own earlier
+checks, and 31 more were in as they stood - none of them needing a word changed. The six AI blocks waiting on him and
+these 33 are the real work.
+
+## Links I made up, and fixed
+
+The laptop runs printed each result's link cut to its last 12 characters, and I completed those into full links from
+memory when writing the records. Eleven links in this turn's records (and the "Human High 63" link in my message to
+him) pointed to no check; a sweep found two more from turn 92 and one from turn 29. All are now the real links from the
+ledger, and `tools/humanization/pangram_links_real.py` (rule R-real-links, with a test) checks every link on a page
+against the ledger, the results files and his own messages.

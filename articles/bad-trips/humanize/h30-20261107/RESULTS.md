@@ -29,7 +29,7 @@ mind the next day"). Each try first had a fresh reader's sense read and the lint
 | stretch | before | this try | reading |
 |---|---|---|---|
 | the questions paragraph with Minimum Viable Integration's facts merged in (QF) | | [82%](https://www.pangram.com/history/b9142e56-744b-4da7-a3f1-b64c48d7f117) | the merged paragraph AI, High |
-| Dealing With Shadow Thoughts: during a trip (SH3) | [100%](https://www.pangram.com/history/d6661bf9-2bb8-4a7f-a6e5-f38fa4cdfbf1) | [99%](https://www.pangram.com/history/5e5902d7-c676-496c-bdaf-847b4a98df9b) | no gain |
+| Dealing With Shadow Thoughts: during a trip (SH3) | [100%](https://www.pangram.com/history/d6661bf9-fcb3-41d7-8e68-414d96a4ed2f) | [99%](https://www.pangram.com/history/5e5902d7-c676-496c-bdaf-847b4a98df9b) | no gain |
 | Abuse Memories: don't confront tonight (AB3) | 58% | [68%](https://www.pangram.com/history/39ebd4d5-0d14-47eb-8a81-947ebd5b8e48) | no gain |
 | After the Storm: no "another ceremony" (AF3) | | not run | the ledger wants a tell panel after two AI reads on that stretch |
 

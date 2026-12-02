@@ -33,7 +33,7 @@ None read Human, so every paragraph stays as the guide has it:
 |---|---|---|---|
 | After the Storm: no "another ceremony" | [72%](https://www.pangram.com/history/d62790bc-8063-4370-b624-ca70630d8503) | [69%](https://www.pangram.com/history/df5355b3-dc90-43fd-9f91-c61a1e443e09) | [81%](https://www.pangram.com/history/340f8cfd-5238-4c19-9839-4c7c61a08252) |
 | Alone at 3 a.m.: the movement paragraph | 50% (the section) | [68%](https://www.pangram.com/history/7cf63d5d-ba6c-47da-bd7b-3b61dec81eab) | [67%](https://www.pangram.com/history/d6d29932-67c5-486a-a638-76bf5ece0688) |
-| Dealing With Shadow Thoughts: during a trip | [100%](https://www.pangram.com/history/d6661bf9-2bb8-4a7f-a6e5-f38fa4cdfbf1) | [100%](https://www.pangram.com/history/3e699434-1ac1-40fc-9c95-66faab278247) | |
+| Dealing With Shadow Thoughts: during a trip | [100%](https://www.pangram.com/history/d6661bf9-fcb3-41d7-8e68-414d96a4ed2f) | [100%](https://www.pangram.com/history/3e699434-1ac1-40fc-9c95-66faab278247) | |
 | No Rash Actions: the don't list | [100%](https://www.pangram.com/history/173cdc51-97bf-4765-ba5a-87b141a65ca8) | [100%](https://www.pangram.com/history/f59db310-a21b-42a9-9964-8c6cc58f9439) | |
 | Abuse Memories: don't confront tonight | 58% | [88%](https://www.pangram.com/history/f9886de7-b770-4419-be77-7eca2fab4116) | |
 | Stillness or Movement? | AI | [69%](https://www.pangram.com/history/991eb212-e300-4a17-8846-6f50db2c47f3) | |
