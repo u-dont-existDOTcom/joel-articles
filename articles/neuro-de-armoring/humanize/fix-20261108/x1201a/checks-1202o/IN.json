@@ -1,0 +1,32 @@
+{
+ "estepss1": {
+  "lineage": "neuro-de-armoring/SEC-E-STEPS-S1",
+  "scope": "section",
+  "name": "Section E, the exercise, my version S1",
+  "text": "Here's how to play, once your heart rate is back down after a trigger (Scenario A's Steps 1 and 2). Pick a color, say blue, and find every blue thing in the room, then draw a line between them in your head, from left to right. When you've got them all, turn them around in your mind, or picture each one changing shape (\"That blue chair is now a blue cube\"). Keep it up for 10–20 minutes, so the flashback's memory doesn't get \"saved\" again as strongly.",
+  "chance": 0.45,
+  "tells": "the writer's two versions of the steps read AI High (1f92c08e, 743f9bd7), labels and \"Then\", \"Once\" ties included",
+  "diagnosis": "the exercise read AI High in every version; this one says each step in plain words, joined where it reads choppy, with the start condition first",
+  "humanized": "his ways 37-38: everyday words, each step following from the one before, nothing longer than the reader needs"
+ },
+ "estepss2": {
+  "lineage": "neuro-de-armoring/SEC-E-STEPS-S2",
+  "scope": "section",
+  "name": "Section E, the exercise, my version S2",
+  "text": "How to play: Wait until your heart rate is back down after a trigger (Scenario A's Steps 1 and 2), then pick a color, say blue.\n\nTrace a Path: Find every blue thing in the room and draw a line between them in your head, from left to right.\n\nAdd Complexity: Once you've got them all, turn them around in your mind, or picture each one changing shape (\"That blue chair is now a blue cube\").\n\nThe Goal: Keep it up for 10–20 minutes. That's what \"jams\" the memory reconsolidation, so the flashback gets saved less strongly.",
+  "chance": 0.45,
+  "tells": "the writer's two versions of the steps read AI High (1f92c08e, 743f9bd7), labels and \"Then\", \"Once\" ties included",
+  "diagnosis": "the exercise read AI High in every version; this one says each step in plain words, joined where it reads choppy, with the start condition first",
+  "humanized": "his ways 37-38: everyday words, each step following from the one before, nothing longer than the reader needs"
+ },
+ "estepss3": {
+  "lineage": "neuro-de-armoring/SEC-E-STEPS-S3",
+  "scope": "section",
+  "name": "Section E, the exercise, my version S3",
+  "text": "How to play: As soon as your heart rate is back down after a trigger (Scenario A's Steps 1 and 2), pick a color, say blue, and find every blue thing in the room. Then draw a line between them in your head, from left to right, and once you've got them all, turn them around in your mind, or picture each one changing shape (\"That blue chair is now a blue cube\"). Do this for 10–20 minutes, which is how you \"jam\" the memory reconsolidation.",
+  "chance": 0.45,
+  "tells": "the writer's two versions of the steps read AI High (1f92c08e, 743f9bd7), labels and \"Then\", \"Once\" ties included",
+  "diagnosis": "the exercise read AI High in every version; this one says each step in plain words, joined where it reads choppy, with the start condition first",
+  "humanized": "his ways 37-38: everyday words, each step following from the one before, nothing longer than the reader needs"
+ }
+}

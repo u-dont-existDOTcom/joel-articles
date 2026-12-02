@@ -1,0 +1,22 @@
+{
+ "p34a": {
+  "lineage": "neuro-de-armoring/B043-w3a",
+  "scope": "paragraph",
+  "name": "The Governor, the writer's version A, by itself",
+  "text": "The Governor (Agmatine): Why would you need another brake if NAC already lowers glutamate? Because sometimes the problem is more than just too much glutamate in the synapse, and the NMDA receptor itself is overreacting. That's the kind of Glutamate Storm that feels hot, itchy, reactive and painful, with a lot of ruminating. Agmatine may help with that kind, since it works as a brake on that receptor. It's optional though, and it isn't one of the daily foundation nutrients, so save it for when that state shows up.",
+  "chance": 0.6,
+  "tells": "its pair with his P35 read Human High in one window",
+  "diagnosis": "checks-1202k: version A with his P35 after it read Human High in one window; the apply gate needs it by itself (over 50 words)",
+  "humanized": "his fixes of 2 December (question then answer, tied sentences)"
+ },
+ "p34c": {
+  "lineage": "neuro-de-armoring/B043-w3c",
+  "scope": "paragraph",
+  "name": "The Governor, the writer's version C, by itself",
+  "text": "The Governor (Agmatine): What if your Glutamate Storm is the hot, itchy, reactive and painful kind, where you keep ruminating as well? That may mean the NMDA receptor itself is overreacting, on top of there being too much glutamate in the synapse. For that there's agmatine, which works as a brake on that receptor (I call it the \"voltage governor\"). It's optional, and since it's only for that state, take it when the state shows up and not every day as with the foundation nutrients.",
+  "chance": 0.6,
+  "tells": "its pair with his P35 read Human High in one window",
+  "diagnosis": "checks-1202k: version C with his P35 after it read Human High in one window; the apply gate needs it by itself (over 50 words)",
+  "humanized": "his fixes of 2 December (question then answer, tied sentences)"
+ }
+}

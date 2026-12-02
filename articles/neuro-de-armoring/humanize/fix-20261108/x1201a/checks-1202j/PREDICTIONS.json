@@ -1,0 +1,24 @@
+[
+ {
+  "key": "p29-p30his",
+  "name": "The GluD paragraph (P29) as it stands, then his P30 (card W-P30)",
+  "lineage": "neuro-de-armoring/PAIR-29-30-his",
+  "scope": "pair",
+  "words": 216,
+  "call": "Human",
+  "chance": 0.7,
+  "why": "see the ledger record",
+  "sha256": "773f901ff8db6114bdb1acdb24e70b9f659fedbfcf57136a2c6547ef1a8e7b8d"
+ },
+ {
+  "key": "p34now-p35his",
+  "name": "The Governor (P34) as it stands, then his P35 (card W-P35)",
+  "lineage": "neuro-de-armoring/PAIR-34-35-his",
+  "scope": "pair",
+  "words": 88,
+  "call": "AI",
+  "chance": 0.2,
+  "why": "see the ledger record",
+  "sha256": "bcee8dd017e06d0e1853cdd00858cd7d7e73c77dda0ef47138ba882b827f76b2"
+ }
+]

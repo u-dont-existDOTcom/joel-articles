@@ -78,7 +78,7 @@ The Mechanism: When glutamate floods into the neuron, it jams open the NMDA "doo
 
 The Secondary Signal Dial (GluD Receptors): While NMDA receptors are the main door calcium comes in through when glutamate fires, another door was recently discovered in the GluD receptors. What opens them is D-serine (one of the tools below) and GABA, the neurotransmitter that usually quiets down communication, not glutamate ([Wang, et al, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12520249/)).
 
-D-serine may help therapy update old memories, since it switches on a spot on the NMDA receptor that this kind of learning needs ([Wolosker, et al, 1999](https://pmc.ncbi.nlm.nih.gov/articles/PMC23961)). But the drug that's actually been tested alongside exposure therapy (facing the feared thing in small, safe doses) is a different one, D-cycloserine (DCS), which works on that same spot, and across 21 trials with over 1,000 patients it gave the therapy a small boost ([Mataix-Cols, et al, 2017](https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2599177)). So what does it actually do? It doesn't erase fear, it strengthens whatever you learn in the session, good or bad. End the session with the fear down and some sense of mastery, and DCS (and maybe D-serine) helps that stick; end it overwhelmed, and it can lock in the fear instead ([Smits, et al, 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3747985)).
+Why would D-serine make therapy work better? Because the learning that therapy depends on needs the NMDA receptor open to work. And that receptor only opens once D-serine (or glycine) fills a spot on it ([Wolosker, et al, 1999](https://pmc.ncbi.nlm.nih.gov/articles/PMC23961)). We only have therapy trials for D-cycloserine (DCS) though, which is a similar drug that works on the same spot. In 21 of those trials, with over 1,000 patients, DCS slightly improved outcomes to exposure therapy, where you face what you fear a little at a time ([Mataix-Cols, et al, 2017](https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2599177)). It also seems that DCS strengthens whatever you learn in a session, good or bad, so if you end a session overwhelmed, the fear is what gets locked in, and if you end it with the fear down, then that's what DCS (and maybe D-serine) helps lock in ([Smits, et al, 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3747985)). That's the reason the [D-Serine Sessions](https://ibogaqueen.substack.com/i/181671197/d-serine-sessions) below wait until you can stay under [the red line](https://ibogaqueen.substack.com/i/181671197/a-the-metabolic-red-line) through a whole session.
 
 The Fix: The Brake (NAC): If you want less glutamate released into the synapse, NAC (N-acetylcysteine) is supposed to do that, although the way it works sounds backwards when you first hear it. That's because NAC feeds cystine to the support cells in your brain, and those cells take that cystine in by trading it for glutamate which they push out. That pushed-out glutamate stays outside the synapse though (in rats, at least), and out there it switches on receptors on the neuron which tell it to release less ([Moran, et al, 2005](https://pmc.ncbi.nlm.nih.gov/articles/PMC1413952)).
 
@@ -86,9 +86,9 @@ The Lock (Zinc/Magnesium): Magnesium and zinc are the two minerals here that low
 
 The Repair (L-Serine): Your brain makes D-Serine out of L-Serine ([Wolosker, et al, 1999](https://pmc.ncbi.nlm.nih.gov/articles/PMC23961)). So taking L-Serine gives you more D-serine for that spot on the NMDA receptor, which means a session that ends with the fear down and a sense of mastery has a better chance of sticking. The conversion isn't very efficient though, so some people take D-serine itself instead (more risk, but also more benefit).
 
-The Governor (Agmatine): Agmatine is the optional "voltage governor." It may help when the problem is not just excess glutamate in the synapse, but NMDA/GluN2B over-reactivity--the hot, itchy, reactive, pain-y, rumination-heavy version of the Glutamate Storm. It is not a daily foundation nutrient. It is a state-dependent brake.
+The Governor (Agmatine): Why would you need another brake if NAC already lowers glutamate? Because sometimes the problem is more than just too much glutamate in the synapse, and the NMDA receptor itself is overreacting. That's the kind of Glutamate Storm that feels hot, itchy, reactive and painful, with a lot of ruminating. Agmatine may help with that kind, since it works as a brake on that receptor. It's optional though, and it isn't one of the daily foundation nutrients, so save it for when that state shows up.
 
-Important conflict: do not use agmatine as a same-session companion to D-Serine/DCS-style exposure or EMDR work. D-Serine/DCS-style tools are meant to support NMDA-dependent learning and memory updating; agmatine partially brakes NMDA activity. Use agmatine for storm control, and keep it away from a session where the goal is deliberate reconsolidation ([its timing rule](https://ibogaqueen.substack.com/i/181671197/2-the-glutamate-shield-anxiety) says how far).
+Important conflict: Serine can't help learning happen during an exposure therapy or EMDR session if you are also taking agmatine, since they work in opposite ways on the NMDA receptor. For exact timing between them, see [the Glutamate Shield section](#2-the-glutamate-shield-anxiety).
 
 #### C. The "Hardened" Circuit: Dynorphin & DeltaFosB
 
@@ -113,11 +113,11 @@ The Fix: If your brain is burning less sugar, give it ketones, which it can cons
 
 #### E. The "Save Button": Memory Reconsolidation
 
-The Problem: Every time you have a flashback, your brain attempts to "save" the memory again, often reinforcing the emotional trauma loop.
+The Problem: What's so bad about a flashback, besides how it feels? Every time you have one, your brain attempts to "save" the memory again, so each flashback often reinforces the emotional trauma loop.
 
 The Fix ("The Jammer"): Memories require visual processing power to be restored. If you occupy the Visual-Spatial Working Memory (e.g., playing Tetris) during the critical window *after* a flashback, the brain fails to "save" the visual details as strongly, and the memory flashes back less often. In the lab, a reminder of a day-old memory followed by Tetris cut its flashbacks, and neither one alone did ([James, et al, 2015](https://pubmed.ncbi.nlm.nih.gov/26133572/)).
 
-Instead of Tetris (which requires app/phone), you can use the "Color-Path Connect" method. It hasn't been tested the way Tetris has, but it is built on the same idea: it makes your brain map 3D space, which competes with the visual "saving" of a traumatic memory. Skip counting and word games, though: in the lab, a verbal quiz game after a trauma film led to more flashbacks, not fewer ([Holmes, et al, 2010](https://pubmed.ncbi.nlm.nih.gov/21085661/)).
+Tetris needs a phone or an app, so when you don't have one, you can use the "Color-Path Connect" method instead. It hasn't been tested the way Tetris has, but it's built on the same idea, because it makes your brain map 3D space, which competes with the visual "saving" of a traumatic memory. Counting and word games are tempting since you can do them anywhere too, but skip those, because in the lab a verbal quiz game after a trauma film led to more flashbacks ([Holmes, et al, 2010](https://pubmed.ncbi.nlm.nih.gov/21085661/)).
 
 How to play:Pick a color (e.g., Blue).
 
@@ -357,7 +357,7 @@ If PS leaves you flat OR more wired, you're not a high-cortisol responder--drop 
 
 Fuel: BHB Salts (Strategy A) manage the initial fog. If you're the high-cortisol type, start PS first and add the salts once you know how PS sits; if not, take PQQ with the salts from the start.
 
-Rescue: "The Fire" + [Chantress Seba](https://www.youtube.com/channel/UCM9H6pHyg-J2eEZdX6wU_Dw) or other [music ](http://music.u-dont-exist.com/)+ Tetris/Color Path for acute attacks.
+Rescue: "The Fire" + [Chantress Seba](https://www.youtube.com/channel/UCM9H6pHyg-J2eEZdX6wU_Dw) or other [music ](https://ibogaqueen.substack.com/p/some-of-my-favorite-music)+ Tetris/Color Path for acute attacks.
 
 Weeks 3–7: The Void (Depression Phase)State: The anxiety mostly stops, but the world turns gray/boring.
 

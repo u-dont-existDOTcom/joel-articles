@@ -1,0 +1,65 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "estepss3c": {
+   "uuid": "27c06713-14bc-478e-9189-c653a58ef292",
+   "at": "2026-12-02T19:15:41Z",
+   "headline": "AI Detected",
+   "ai": 0.6574276089668274,
+   "words": 95,
+   "windows": [
+    [
+     "Human",
+     "Low",
+     35,
+     "How to play: As soon as your heart rate is back down after a trigger (Scenario A's Steps 1 and 2), pick a color, say blue, and find every blue thing in the room."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     13,
+     "Then draw a line between them in your head, from left to right."
+    ],
+    [
+     "AI-Generated",
+     "Medium",
+     29,
+     "Once you've connected them all, imagine turning each one around, or changing its shape, so that blue chair becomes a blue cube. Keep going for 10–20 minutes."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     18,
+     "That's the \"jam\": your brain is too busy mapping blue things to \"save\" the flashback as strongly."
+    ]
+   ]
+  },
+  "estepss3b": {
+   "uuid": "d735f7e8-a183-45a0-a6fb-702ec7e241ac",
+   "at": "2026-12-02T19:15:29Z",
+   "headline": "AI Detected",
+   "ai": 0.7217577695846558,
+   "words": 89,
+   "windows": [
+    [
+     "Human",
+     "Low",
+     35,
+     "How to play: As soon as your heart rate is back down after a trigger (Scenario A's Steps 1 and 2), pick a color, say blue, and find every blue thing in the room."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     13,
+     "Then draw a line between them in your head, from left to right."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     41,
+     "Once you've connected them all, imagine turning each one around, or changing its shape, so that blue chair becomes a blue cube. Keep going for 10–20 minutes, so your brain is too busy to \"save\" the memory as strongly."
+    ]
+   ]
+  }
+ }
+}

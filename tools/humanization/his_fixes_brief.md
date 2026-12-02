@@ -409,6 +409,26 @@ that still reads the first way.
    and 12), read one window, High; no change was checked alone. Mark such a caveat and say the claim as plainly as it
    holds, the way his "implicated in" does; judge by meaning, not by where the hedge sits, and don't put a stock "may"
    on every claim instead.
+37. **A paragraph about why a tool helps, opened on the mechanism, with its steps untied.** My "Why would D-serine matter
+   for therapy? The NMDA receptor only opens once D-serine (or glycine) fills a spot on it (...), and the learning that
+   therapy depends on needs that receptor, so D-serine may help therapy work as well. We only have therapy trials for
+   D-cycloserine (DCS) though, which is a different drug that works on the same spot." became his "Why would D-serine
+   make therapy work better? Because the learning that therapy depends on needs the NMDA receptor open to work. And that
+   receptor only opens once D-serine (or glycine) fills a spot on it (...). We only have therapy trials for D-cycloserine
+   (DCS) though, which is a similar drug that works on the same spot." (2026-12-02: "you made the same mistakes as
+   always, not connecting ideas and bringing the payoff first, not being clear, even contradictory (different instead of
+   similar!)"; lessons neuro-2026-12-02a to c). The question is answered in the next sentence, each sentence follows from
+   the one before, each point is said in everyday words, and nothing calls the stand-in drug "different" when its
+   likeness is why it's there. By itself his version read High but for its 8-word question, which he leaves (his
+   check); beside the paragraph before it, its DCS sentence read Medium too.
+38. **A warning that says its reason twice and adds an instruction.** My "Important conflict: keep agmatine away from
+   D-serine or DCS sessions of exposure or EMDR work, and from any session where you're reopening a memory on purpose to
+   change it (the Glutamate Shield's timing rule says how far away). D-serine and DCS help the NMDA receptor do the
+   learning those sessions depend on, and agmatine partly brakes that same receptor, so it's better kept for calming
+   storms." became his "Important conflict: Serine can't help learning happen during an exposure therapy or EMDR session
+   if you are also taking agmatine, since they work in opposite ways on the NMDA receptor. For exact timing between them,
+   see the Glutamate Shield section." (2026-12-02: "youurs was way bloated"; lesson neuro-2026-12-02d). As long as the
+   reader needs to act: what can't go together, the reason at the level the reader acts on, and where the timing is.
 
 When the text is a rewrite of another, also mark every detail, reason or line it adds that the text it rewrites and its
 section don't already hold (lesson romance-2026-11-22f: a blind rewrite added "my month with a bad knee", a month he never

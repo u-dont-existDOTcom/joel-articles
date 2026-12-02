@@ -1,0 +1,35 @@
+[
+ {
+  "key": "estepss1",
+  "name": "Section E, the exercise, my version S1",
+  "lineage": "neuro-de-armoring/SEC-E-STEPS-S1",
+  "scope": "section",
+  "words": 87,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "1a4d748f8ea2418b891c3c4b5b7a386375b651f37c407c5e12b76ca6a733f26b"
+ },
+ {
+  "key": "estepss2",
+  "name": "Section E, the exercise, my version S2",
+  "lineage": "neuro-de-armoring/SEC-E-STEPS-S2",
+  "scope": "section",
+  "words": 97,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "43e49e6978b0a8b3e03c717ff49f3006bc611f76e08f78c0f2e7a6a1396f32e8"
+ },
+ {
+  "key": "estepss3",
+  "name": "Section E, the exercise, my version S3",
+  "lineage": "neuro-de-armoring/SEC-E-STEPS-S3",
+  "scope": "section",
+  "words": 86,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "2f5ed706f966cf220821d661c9a03d41f7d15c3ee6e29ce26030da77c35ea1f8"
+ }
+]

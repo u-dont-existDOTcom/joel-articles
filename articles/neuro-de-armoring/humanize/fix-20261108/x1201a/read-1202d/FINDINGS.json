@@ -1,0 +1,109 @@
+{
+ "summary": {
+  "readers_missing": [],
+  "totals": {
+   "1": {
+    "parsed": 3,
+    "total_line": 3
+   }
+  },
+  "findings": 3,
+  "by_severity": {
+   "1": 2,
+   "2": 1
+  },
+  "by_kind": {
+   "vaguer": 2,
+   "unclear": 1
+  },
+  "same_as_original": [],
+  "owner_words": [],
+  "not_found": [],
+  "paragraphs": 1,
+  "paragraphs_hit": {
+   "1": 1,
+   "2": 1,
+   "3": 0
+  }
+ },
+ "findings": [
+  {
+   "id": "F1.1",
+   "part": 1,
+   "now": "That may mean the NMDA receptor itself is overreacting, on top of there being too much glutamate in the synapse.",
+   "published": "It may help when the problem is not just excess glutamate in the synapse, but NMDA/GluN2B over-reactivity — the hot, itchy, reactive, pain-y, rumination-heavy version of the Glutamate Storm.",
+   "kind": "vaguer",
+   "severity": 1,
+   "why": "The GluN2B subunit that PUBLISHED names as the over-reactive target is dropped, so NOW points only at \"the NMDA receptor\" in general.",
+   "now_found": 1.0,
+   "now_blocks": [
+    1
+   ],
+   "where": [
+    "B. The \"Overheating\" CPU: Glutamate Excitotoxicity, P1"
+   ],
+   "block_hashes": [
+    "13dacd1c740189d3"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    1
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.2",
+   "part": 1,
+   "now": "That may mean the NMDA receptor itself is overreacting, on top of there being too much glutamate in the synapse. For that there's agmatine, which works as a brake on that receptor (I call it the \"voltage governor\").",
+   "published": "It may help when the problem is not just excess glutamate in the synapse, but NMDA/GluN2B over-reactivity — the hot, itchy, reactive, pain-y, rumination-heavy version of the Glutamate Storm.",
+   "kind": "vaguer",
+   "severity": 2,
+   "why": "The hedge has moved: PUBLISHED says agmatine \"may help\" for this state, while NOW hedges the diagnosis but flatly says agmatine \"works as a brake,\" which makes a hedged claim about its effect sound certain.",
+   "now_found": 1.0,
+   "now_blocks": [
+    1
+   ],
+   "where": [
+    "B. The \"Overheating\" CPU: Glutamate Excitotoxicity, P1"
+   ],
+   "block_hashes": [
+    "13dacd1c740189d3"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    1
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.3",
+   "part": 1,
+   "now": "It's optional, and since it's only for that state, take it when the state shows up and not every day as with the foundation nutrients.",
+   "published": "It is not a daily foundation nutrient. It is a state-dependent brake.",
+   "kind": "unclear",
+   "severity": 1,
+   "why": "\"not every day as with the foundation nutrients\" can be read as saying the foundation nutrients aren't taken every day either, so a reader may have to reread it to see that the contrast is with them.",
+   "now_found": 1.0,
+   "now_blocks": [
+    1
+   ],
+   "where": [
+    "B. The \"Overheating\" CPU: Glutamate Excitotoxicity, P1"
+   ],
+   "block_hashes": [
+    "13dacd1c740189d3"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    1
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  }
+ ]
+}

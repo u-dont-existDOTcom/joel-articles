@@ -1,0 +1,22 @@
+{
+ "p30his": {
+  "lineage": "neuro-de-armoring/B039-his",
+  "scope": "paragraph",
+  "name": "His D-serine paragraph (P30) as it stands in the article",
+  "text": "Why would D-serine make therapy work better? Because the learning that therapy depends on needs the NMDA receptor open to work. And that receptor only opens once D-serine (or glycine) fills a spot on it (Wolosker, et al, 1999). We only have therapy trials for D-cycloserine (DCS) though, which is a similar drug that works on the same spot. In 21 of those trials, with over 1,000 patients, DCS slightly improved outcomes to exposure therapy, where you face what you fear a little at a time (Mataix-Cols, et al, 2017). It also seems that DCS strengthens whatever you learn in a session, good or bad, so if you end a session overwhelmed, the fear is what gets locked in, and if you end it with the fear down, then that's what DCS (and maybe D-serine) helps lock in (Smits, et al, 2013). That's the reason the D-Serine Sessions below wait until you can stay under the red line through a whole session.",
+  "chance": 0.7,
+  "tells": "his own check read Medium on the 8-word opening question only",
+  "diagnosis": "his version, now in the article with its links put back; this records it by itself in the ledger (his own check was 69456bfa)",
+  "humanized": "his own version from card W-P30, written by him: the question answered in the next sentence (lesson neuro-2026-12-02a), each sentence following from the one before, DCS called a similar drug; only its citation links were put back"
+ },
+ "p34-p35": {
+  "lineage": "neuro-de-armoring/PAIR-34-35-now",
+  "scope": "pair",
+  "name": "The Governor and his conflict warning as they stand in the article",
+  "text": "The Governor (Agmatine): Why would you need another brake if NAC already lowers glutamate? Because sometimes the problem is more than just too much glutamate in the synapse, and the NMDA receptor itself is overreacting. That's the kind of Glutamate Storm that feels hot, itchy, reactive and painful, with a lot of ruminating. Agmatine may help with that kind, since it works as a brake on that receptor. It's optional though, and it isn't one of the daily foundation nutrients, so save it for when that state shows up.\n\nImportant conflict: Serine can't help learning happen during an exposure therapy or EMDR session if you are also taking agmatine, since they work in opposite ways on the NMDA receptor. For exact timing between them, see the Glutamate Shield section.",
+  "chance": 0.8,
+  "tells": "the same two paragraphs read Human High in one window (0fb8fe9d)",
+  "diagnosis": "the pair as it stands, checked again so the record's latest check of his P35 is the one beside the Governor that went in",
+  "humanized": "the writer's version A, then his words"
+ }
+}

@@ -1,0 +1,24 @@
+[
+ {
+  "key": "p34a",
+  "name": "The Governor, the writer's version A, by itself",
+  "lineage": "neuro-de-armoring/B043-w3a",
+  "scope": "paragraph",
+  "words": 89,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "fe0415bf80a3befb1e7a95e9b16ab2424493232b935c6b189b2137a14ac20a43"
+ },
+ {
+  "key": "p34c",
+  "name": "The Governor, the writer's version C, by itself",
+  "lineage": "neuro-de-armoring/B043-w3c",
+  "scope": "paragraph",
+  "words": 85,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "664abdbc24e0b6c0f821a854b0b7d39824becc49fe061b21a63dce1d4e2e7212"
+ }
+]

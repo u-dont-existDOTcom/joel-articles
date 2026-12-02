@@ -1,6 +1,6 @@
 # Neuro de-armoring: what I need from Joel
 
-Last updated 2026-12-02, after your message of 2026-12-02 15:09 UTC ("ok the rules should tell you the tries are flexible ...").
+Last updated 2026-12-02, after your answers of 2026-12-02 18:50 UTC on the cards W-P30 and W-P35.
 **Open questions: 0.** **For you to do**: 2 teaching cards on [the cards page](https://claude.ai/artifact/Fjp7rvxUptxhGUdHS1o3tX).
 
 Colours: 🟣 a question for you; 🟠 something for you to do; 🔵 next or in progress; 🟢 done or decided.
@@ -19,6 +19,51 @@ None right now.
   W-P30, the D-serine paragraph (its second half reads AI in all eleven builds), and W-P35, your agmatine conflict warning
   (all fourteen builds AI High). Revise with your version, or use my best try anyway. Your P35 version would also teach
   me the Governor paragraph above it, which reads AI the same way.
+
+## Your answers of 2026-12-02 18:50 UTC on the cards W-P30 and W-P35, and what I did
+
+- 🟢 **Both your versions are in.** The D-serine paragraph as you wrote it, with its study links and the links to the
+  D-Serine Sessions and the red line put back; your conflict warning as you wrote it, with one double space taken out.
+  Your "#2-the-glutamate-shield-anxiety" link stays a same-post link, and "Serine" stays (it covers the L-Serine of the
+  Repair paragraph too).
+- 🟢 **The Governor paragraph is in at Human High**, by itself
+  ([check](https://www.pangram.com/history/b4471789-dfb2-40fc-a0a0-a0f754c17b86)) and with your warning after it, in one
+  window ([check](https://www.pangram.com/history/a1fd42f6-6a24-44e2-95f3-b14a648b874e)), so your warning reads Human High
+  where it sits. After sixteen versions that all read AI, a fresh writer given your two fixes (my draft, your version,
+  your words) wrote three: two read Human High. It now reads "The Governor (Agmatine): Why would you need another brake if
+  NAC already lowers glutamate? Because sometimes the problem is more than just too much glutamate in the synapse, and
+  the NMDA receptor itself is overreacting. ..." GluN2B is out (the article never explains it), and so is "voltage
+  governor", since your intro now calls agmatine the "voltage regulator".
+- 🔵 **Your D-serine paragraph** reads Human High but for its opening question, as you said. Beside the GluD paragraph
+  before it, the question still read Medium, and so did "We only have therapy trials for D-cycloserine (DCS) though,
+  which is a similar drug that works on the same spot." ([check](https://www.pangram.com/history/537e581c-ee8a-4e95-90b8-d593a798de30)).
+  It stays as you wrote it. One thing I noticed and didn't change: "DCS slightly improved outcomes to exposure therapy"
+  ("of exposure therapy"?).
+- 🟣 **One card for you**: [W-P39, your Unlock paragraph](https://claude.ai/artifact/Fjp7rvxUptxhGUdHS1o3tX)
+  ([the same card in Git](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1201a/REVIEW-X1202B.md)).
+  It reads all Human with its first and last sentences at Medium; thirteen checks, none better (my join of your first
+  two sentences made the first High but the last Low; your question-first way, and a fresh writer's three versions with
+  your fixes in the brief, read worse). A fresh read also found three things you may want while you're in it, listed on
+  the card. If you'd rather keep it as it is, Reject keeps it.
+- 🟢 **What your fixes taught me**, written up as lessons and checked against your words
+  ([the lessons](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/docs/lessons/2026-12-02-1850-neuro.md)):
+  the answer the reader waits for comes next; each sentence follows from the one before; no word that works against
+  why a thing is mentioned (your "similar", not "different"); a warning as long as the reader needs to act. As the
+  rules ask, a fresh writer that hadn't seen your versions rewrote both paragraphs from those lessons alone: all four
+  read AI. Where they fall short of yours: they kept the old draft's phrases ("a spot switched on", "the feared thing in
+  small, safe doses") where you say each point in everyday words, and gave the warning's reason as each substance's
+  mechanism where yours says "they work in opposite ways on the NMDA receptor". The writer that saw your before and
+  after did far better than the one given my statement of the lessons, so the next briefs carry your own pairs.
+- 🟢 **Section E (the Save Button): The Problem and the Tetris paragraph are in at Human High.** The Problem now opens
+  "What's so bad about a flashback, besides how it feels?" and answers it
+  ([with The Fix after it, one window](https://www.pangram.com/history/fe8a6fbf-2106-4fd5-a874-1be0aaf823f6)); the Tetris
+  paragraph says first why you'd need another way (no phone for Tetris)
+  ([check](https://www.pangram.com/history/044aa3ad-735f-44ec-8380-43a0f7b6f8ac)), both the writer's second versions.
+  The Color-Path exercise isn't yet: nine versions, the closest one sentence of mine joining the steps, High on its first
+  sentence and Low after ([check](https://www.pangram.com/history/6cb302a3-96da-4d26-b232-74f831b5e03e)); splitting it back
+  into short sentences read AI. It goes on next turn, with a writer that sees your before-and-after pairs.
+- 🟢 **Issue 616** (from the Substack lane): your music link in the post's master is now
+  https://ibogaqueen.substack.com/p/some-of-my-favorite-music, as on the live post.
 
 ## Your message of 2026-12-02 15:09 UTC ("ok the rules should tell you the tries are flexible ..."), and what I did
 

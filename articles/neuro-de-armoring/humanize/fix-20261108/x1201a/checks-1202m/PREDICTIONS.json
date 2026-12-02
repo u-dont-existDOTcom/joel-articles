@@ -1,0 +1,24 @@
+[
+ {
+  "key": "p30his",
+  "name": "His D-serine paragraph (P30) as it stands in the article",
+  "lineage": "neuro-de-armoring/B039-his",
+  "scope": "paragraph",
+  "words": 162,
+  "call": "Human",
+  "chance": 0.7,
+  "why": "see the ledger record",
+  "sha256": "512bdd0f463b4a61ec2474673093df29ad6fa4bd7c60ca2d6950958873c4249e"
+ },
+ {
+  "key": "p34-p35",
+  "name": "The Governor and his conflict warning as they stand in the article",
+  "lineage": "neuro-de-armoring/PAIR-34-35-now",
+  "scope": "pair",
+  "words": 129,
+  "call": "Human",
+  "chance": 0.8,
+  "why": "see the ledger record",
+  "sha256": "0b0b9aae7275cbf4be385ffe61a12262fab583aa0a08f759acfe0653a4a0ce08"
+ }
+]

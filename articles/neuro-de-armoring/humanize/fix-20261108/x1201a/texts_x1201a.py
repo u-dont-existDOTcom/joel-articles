@@ -290,6 +290,33 @@ WHY.update({
 })
 FATES.update({'p41': 'no fresh-read marks: a two-word change and a finished sentence; the comparison read is read-1202c'})
 
+NEW.update({   # p34: the fresh writer's version A (writer-1202c), Human High by itself and with his P35 after it
+    'p34': "The Governor (Agmatine): Why would you need another brake if NAC already lowers glutamate? Because sometimes the problem is more than just too much glutamate in the synapse, and the NMDA receptor itself is overreacting. That's the kind of Glutamate Storm that feels hot, itchy, reactive and painful, with a lot of ruminating. Agmatine may help with that kind, since it works as a brake on that receptor. It's optional though, and it isn't one of the daily foundation nutrients, so save it for when that state shows up.",
+})
+WHY.update({
+    'p34': 'sixteen versions read AI High; with his two fixes of 2 December in its brief (question then answer, tied '
+           'sentences), the fresh writer opened on the question the section\'s other brakes raise (why another brake, if NAC '
+           'already lowers glutamate) and answered it; GluN2B, which the article never explains, is out, and so is the '
+           'post\'s "voltage governor", since his intro now calls agmatine the "voltage regulator" (version C kept it, and '
+           'its comparison read, read-1202d, found it dropped the "may" on whether agmatine helps)',
+})
+FATES.update({'p34': 'the comparison read is read-1202e'})
+
+# Section E (2026-12-02): OLD from OLD-E.json, the article as it stood before this
+OLD.update({k: v for k, v in json.loads((HERE / 'OLD-E.json').read_text(encoding='utf-8')).items() if k in ('p43', 'p45')})
+NEW.update({   # the fresh writer's versions B (writer-1202e): p43 Human High with The Fix after it, p45 by itself
+    'p43': 'The Problem: What\'s so bad about a flashback, besides how it feels? Every time you have one, your brain attempts to "save" the memory again, so each flashback often reinforces the emotional trauma loop.',
+    'p45': 'Tetris needs a phone or an app, so when you don\'t have one, you can use the "Color-Path Connect" method instead. It hasn\'t been tested the way Tetris has, but it\'s built on the same idea, because it makes your brain map 3D space, which competes with the visual "saving" of a traumatic memory. Counting and word games are tempting since you can do them anywhere too, but skip those, because in the lab a verbal quiz game after a trauma film led to more flashbacks ([Holmes, et al, 2010](https://pubmed.ncbi.nlm.nih.gov/21085661/)).',
+})
+WHY.update({
+    'p43': 'The Problem read AI with The Fix after it; the writer opened on the reader\'s question (what\'s so bad about a '
+           'flashback, besides how it feels?) and answered it next, with "so" tying the resave to the loop',
+    'p45': 'the paragraph read Human High, Low and Medium; the writer says first why the reader needs another way (no phone '
+           'for Tetris), keeps the untested limit and the idea beside the name, and says why counting and word games tempt '
+           'before the study that says skip them',
+})
+FATES.update({'p43': 'the comparison read is read-1202f', 'p45': 'the comparison read is read-1202f'})
+
 
 def plain(md):
     return re.sub(r'\[([^\]]+)\]\([^)]+\)', r'\1', md).replace('*', '')

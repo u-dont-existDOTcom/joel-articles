@@ -1,0 +1,57 @@
+{
+ "answers": "ANSWERS-X1202A-20261202-1850.json",
+ "article_before": "437be93fb1ddc40a3b3308a37d1593269ed066978dba806302d029f3d00c2376",
+ "article_after": "588a95854624fee7a8c946cfa59cc7b71d629dee75f7662628273ebdce25b158",
+ "applied": [
+  {
+   "card": "W-P30",
+   "key": "p30",
+   "status": "revise",
+   "his_comment": "mine i high conf except first sentence, which i wouldn' texpect to be high conf because it references something pangram can't see. \n\nhttps://www.pangram.com/history/69456bfa-a2b1-4367-845a-7ab468d344ff?ucc=OtHTNRntBuc&utm_source=pangram_share&utm_medium=copy_link\n\nyou made the same mistakes as always, not connecting ideas and bringing the payoff first, not being clear, even contradictory (different instead of similar!) ",
+   "before": "D-serine may help therapy update old memories, since it switches on a spot on the NMDA receptor that this kind of learning needs ([Wolosker, et al, 1999](https://pmc.ncbi.nlm.nih.gov/articles/PMC23961)). But the drug that's actually been tested alongside exposure therapy (facing the feared thing in small, safe doses) is a different one, D-cycloserine (DCS), which works on that same spot, and across 21 trials with over 1,000 patients it gave the therapy a small boost ([Mataix-Cols, et al, 2017](https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2599177)). So what does it actually do? It doesn't erase fear, it strengthens whatever you learn in the session, good or bad. End the session with the fear down and some sense of mastery, and DCS (and maybe D-serine) helps that stick; end it overwhelmed, and it can lock in the fear instead ([Smits, et al, 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3747985)).",
+   "after": "Why would D-serine make therapy work better? Because the learning that therapy depends on needs the NMDA receptor open to work. And that receptor only opens once D-serine (or glycine) fills a spot on it ([Wolosker, et al, 1999](https://pmc.ncbi.nlm.nih.gov/articles/PMC23961)). We only have therapy trials for D-cycloserine (DCS) though, which is a similar drug that works on the same spot. In 21 of those trials, with over 1,000 patients, DCS slightly improved outcomes to exposure therapy, where you face what you fear a little at a time ([Mataix-Cols, et al, 2017](https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2599177)). It also seems that DCS strengthens whatever you learn in a session, good or bad, so if you end a session overwhelmed, the fear is what gets locked in, and if you end it with the fear down, then that's what DCS (and maybe D-serine) helps lock in ([Smits, et al, 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3747985)). That's the reason the [D-Serine Sessions](https://ibogaqueen.substack.com/i/181671197/d-serine-sessions) below wait until you can stay under [the red line](https://ibogaqueen.substack.com/i/181671197/a-the-metabolic-red-line) through a whole session.",
+   "fixed_without_a_card": [
+    {
+     "from": "(Wolosker, et al, 1999)",
+     "to": "([Wolosker, et al, 1999](https://pmc.ncbi.nlm.nih.gov/articles/PMC23961))",
+     "why": "the Wolosker 1999 link, as on my card"
+    },
+    {
+     "from": "(Mataix-Cols, et al, 2017)",
+     "to": "([Mataix-Cols, et al, 2017](https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2599177))",
+     "why": "the Mataix-Cols 2017 link"
+    },
+    {
+     "from": "(Smits, et al, 2013)",
+     "to": "([Smits, et al, 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3747985))",
+     "why": "the Smits 2013 link"
+    },
+    {
+     "from": "the D-Serine Sessions below",
+     "to": "the [D-Serine Sessions](https://ibogaqueen.substack.com/i/181671197/d-serine-sessions) below",
+     "why": "the D-Serine Sessions link"
+    },
+    {
+     "from": "under the red line",
+     "to": "under [the red line](https://ibogaqueen.substack.com/i/181671197/a-the-metabolic-red-line)",
+     "why": "the red line link"
+    }
+   ]
+  },
+  {
+   "card": "W-P35",
+   "key": "p35",
+   "status": "revise",
+   "his_comment": "i couldn't test it as it wasn't long enough, but youurs was way bloated",
+   "before": "Important conflict: do not use agmatine as a same-session companion to D-Serine/DCS-style exposure or EMDR work. D-Serine/DCS-style tools are meant to support NMDA-dependent learning and memory updating; agmatine partially brakes NMDA activity. Use agmatine for storm control, and keep it away from a session where the goal is deliberate reconsolidation ([its timing rule](https://ibogaqueen.substack.com/i/181671197/2-the-glutamate-shield-anxiety) says how far).",
+   "after": "Important conflict: Serine can't help learning happen during an exposure therapy or EMDR session if you are also taking agmatine, since they work in opposite ways on the NMDA receptor. For exact timing between them, see [the Glutamate Shield section](#2-the-glutamate-shield-anxiety).",
+   "fixed_without_a_card": [
+    {
+     "from": "therapy  or",
+     "to": "therapy or",
+     "why": "a double space"
+    }
+   ]
+  }
+ ]
+}

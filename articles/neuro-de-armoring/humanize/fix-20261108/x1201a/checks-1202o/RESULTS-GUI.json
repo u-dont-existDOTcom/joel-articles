@@ -1,0 +1,68 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "estepss3": {
+   "uuid": "6cb302a3-96da-4d26-b232-74f831b5e03e",
+   "at": "2026-12-02T19:14:35Z",
+   "headline": "Human Written",
+   "ai": 2.788428616895544e-07,
+   "words": 89,
+   "windows": [
+    [
+     "Human",
+     "High",
+     35,
+     "How to play: As soon as your heart rate is back down after a trigger (Scenario A's Steps 1 and 2), pick a color, say blue, and find every blue thing in the room."
+    ],
+    [
+     "Human",
+     "Low",
+     54,
+     "Then draw a line between them in your head, from left to right, and once you've got them all, turn them around in your mind, or picture each one changing shape (\"That blue chair is now a blue cube\"). Do this for 10–20 minutes, which is how you \"jam\" the memory reconsolidation."
+    ]
+   ]
+  },
+  "estepss2": {
+   "uuid": "96df4e62-00a6-484e-ac01-991d064f9d26",
+   "at": "2026-12-02T19:14:26Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 101,
+   "windows": [
+    [
+     "AI-Generated",
+     "Medium",
+     27,
+     "How to play: Wait until your heart rate is back down after a trigger (Scenario A's Steps 1 and 2), then pick a color, say blue."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     74,
+     "Trace a Path: Find every blue thing in the room and draw a line between them in your head, from left to right.\nAdd Complexity: Once you've got them all, turn them around in your mind, or picture each one changing shape (\"That blue chair is now a blue cube\").\nThe Goal: Keep it up for 10–20 minutes. That's what \"jams\" the memory reconsolidation, so the flashback gets saved less strongly."
+    ]
+   ]
+  },
+  "estepss1": {
+   "uuid": "a5220f6e-605a-4cd5-8c52-d7ba27b9a6cf",
+   "at": "2026-12-02T19:14:14Z",
+   "headline": "AI Detected",
+   "ai": 0.5014103651046753,
+   "words": 93,
+   "windows": [
+    [
+     "Human",
+     "Low",
+     48,
+     "Here's how to play, once your heart rate is back down after a trigger (Scenario A's Steps 1 and 2). Pick a color, say blue, and find every blue thing in the room, then draw a line between them in your head, from left to right."
+    ],
+    [
+     "AI-Generated",
+     "Medium",
+     45,
+     "When you've got them all, turn them around in your mind, or picture each one changing shape (\"That blue chair is now a blue cube\"). Keep it up for 10–20 minutes, so the flashback's memory doesn't get \"saved\" again as strongly."
+    ]
+   ]
+  }
+ }
+}

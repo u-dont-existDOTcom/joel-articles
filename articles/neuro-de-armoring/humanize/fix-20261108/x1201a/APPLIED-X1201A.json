@@ -50,6 +50,42 @@
    ],
    "before_sha256": "e4f88b5b938392349457ddddae761ab117938eb9ec90115eded6bc7c2bb0dc73",
    "after_sha256": "2a062ead443c1b8263c807b124c56706b09dcc8aaea202385aedb559600c97a0"
+  },
+  {
+   "applied": [
+    {
+     "key": "p34",
+     "whose": "model text (the post), mine to fix",
+     "why": "sixteen versions read AI High; with his two fixes of 2 December in its brief (question then answer, tied sentences), the fresh writer opened on the question the section's other brakes raise (why another brake, if NAC already lowers glutamate) and answered it; GluN2B, which the article never explains, is out, and so is the post's \"voltage governor\", since his intro now calls agmatine the \"voltage regulator\" (version C kept it, and its comparison read, read-1202d, found it dropped the \"may\" on whether agmatine helps)",
+     "fates": "the comparison read is read-1202e",
+     "old": "The Governor (Agmatine): Agmatine is the optional \"voltage governor.\" It may help when the problem is not just excess glutamate in the synapse, but NMDA/GluN2B over-reactivity--the hot, itchy, reactive, pain-y, rumination-heavy version of the Glutamate Storm. It is not a daily foundation nutrient. It is a state-dependent brake.",
+     "new": "The Governor (Agmatine): Why would you need another brake if NAC already lowers glutamate? Because sometimes the problem is more than just too much glutamate in the synapse, and the NMDA receptor itself is overreacting. That's the kind of Glutamate Storm that feels hot, itchy, reactive and painful, with a lot of ruminating. Agmatine may help with that kind, since it works as a brake on that receptor. It's optional though, and it isn't one of the daily foundation nutrients, so save it for when that state shows up."
+    }
+   ],
+   "before_sha256": "588a95854624fee7a8c946cfa59cc7b71d629dee75f7662628273ebdce25b158",
+   "after_sha256": "132c6d02ba84d6a22da21e410ad95b35eca2034ae72a47d3c2aec617b480824d"
+  },
+  {
+   "applied": [
+    {
+     "key": "p43",
+     "whose": "model text (the post), mine to fix",
+     "why": "The Problem read AI with The Fix after it; the writer opened on the reader's question (what's so bad about a flashback, besides how it feels?) and answered it next, with \"so\" tying the resave to the loop",
+     "fates": "the comparison read is read-1202f",
+     "old": "The Problem: Every time you have a flashback, your brain attempts to \"save\" the memory again, often reinforcing the emotional trauma loop.",
+     "new": "The Problem: What's so bad about a flashback, besides how it feels? Every time you have one, your brain attempts to \"save\" the memory again, so each flashback often reinforces the emotional trauma loop."
+    },
+    {
+     "key": "p45",
+     "whose": "model text (the post and the science pass), mine to fix",
+     "why": "the paragraph read Human High, Low and Medium; the writer says first why the reader needs another way (no phone for Tetris), keeps the untested limit and the idea beside the name, and says why counting and word games tempt before the study that says skip them",
+     "fates": "the comparison read is read-1202f",
+     "old": "Instead of Tetris (which requires app/phone), you can use the \"Color-Path Connect\" method. It hasn't been tested the way Tetris has, but it is built on the same idea: it makes your brain map 3D space, which competes with the visual \"saving\" of a traumatic memory. Skip counting and word games, though: in the lab, a verbal quiz game after a trauma film led to more flashbacks, not fewer ([Holmes, et al, 2010](https://pubmed.ncbi.nlm.nih.gov/21085661/)).",
+     "new": "Tetris needs a phone or an app, so when you don't have one, you can use the \"Color-Path Connect\" method instead. It hasn't been tested the way Tetris has, but it's built on the same idea, because it makes your brain map 3D space, which competes with the visual \"saving\" of a traumatic memory. Counting and word games are tempting since you can do them anywhere too, but skip those, because in the lab a verbal quiz game after a trauma film led to more flashbacks ([Holmes, et al, 2010](https://pubmed.ncbi.nlm.nih.gov/21085661/))."
+    }
+   ],
+   "before_sha256": "132c6d02ba84d6a22da21e410ad95b35eca2034ae72a47d3c2aec617b480824d",
+   "after_sha256": "be3b00f95efe66838bd4632e2d1e4e7904de7d251a861dc569f9f5eb618ee1fc"
   }
  ]
 }
