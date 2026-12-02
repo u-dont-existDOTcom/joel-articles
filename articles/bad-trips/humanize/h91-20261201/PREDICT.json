@@ -1933,5 +1933,90 @@
   "diagnosis": "an AI Low paragraph: round 1 moved it to Human below High, round 2 to Human High",
   "after_fix": "as the guide has it: AI Low (h94 as-is and the search's control)",
   "first_fix": "the edit search's two edits, nothing else"
+ },
+ "b136e": {
+  "lineage": "bad-trips Act Now on SS: B136 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.7,
+  "decides": "whether the edit search's round-3 winner holds on a second check before it goes in, checked as the whole block",
+  "tells": [
+   "a window below High as the guide has it"
+  ],
+  "human": [
+   "\"If you can get hold of it,\" (a model writes \"If you can get it,\")"
+  ],
+  "humanized": "the edit search's last edit \"If you can get it,\" to \"If you can get hold of it,\" (B136-step2-C8, read Human High once: https://www.pangram.com/history/cb3bd40c-108a-4f28-a4a2-47de51ffdd88), on top of the earlier rounds' kept edits where there were any",
+  "diagnosis": "a near miss; earlier rounds' edits moved it, round 3 found one that read High",
+  "after_fix": "as the guide has it, Human with a window below High",
+  "first_fix": "the edit search's edits only; his locked words untouched (LOCKS.json)"
+ },
+ "b437e": {
+  "lineage": "bad-trips Appendix: More Resources: B437 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.7,
+  "decides": "whether the edit search's round-3 winner holds on a second check before it goes in",
+  "tells": [
+   "a window below High as the guide has it"
+  ],
+  "human": [
+   "\"first, then go to the resources below.\" (a model writes \"first. The resources below come after that.\")"
+  ],
+  "humanized": "the edit search's last edit \"first. The resources below come after that.\" to \"first, then go to the resources below.\" (B437-C4, read Human High once: https://www.pangram.com/history/0586d748-f2bc-491a-a88a-c15254a71623), on top of the earlier rounds' kept edits where there were any",
+  "diagnosis": "a near miss; earlier rounds' edits moved it, round 3 found one that read High",
+  "after_fix": "as the guide has it, Human with a window below High",
+  "first_fix": "the edit search's edits only; his locked words untouched (LOCKS.json)"
+ },
+ "r37le": {
+  "lineage": "bad-trips Chest Pain and Injury: R37-CHEST-LIST as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.7,
+  "decides": "whether the edit search's round-3 winner holds on a second check before it goes in",
+  "tells": [
+   "a window below High as the guide has it"
+  ],
+  "human": [
+   "\"Strenuous movement\" (a model writes \"Hard movement\")"
+  ],
+  "humanized": "the edit search's last edit \"Hard movement\" to \"Strenuous movement\" (R37-CHEST-LIST-C2, read Human High once: https://www.pangram.com/history/4c4113dc-0048-4fd1-a9b8-67435a41aae0), on top of the earlier rounds' kept edits where there were any",
+  "diagnosis": "a near miss; earlier rounds' edits moved it, round 3 found one that read High",
+  "after_fix": "as the guide has it, Human with a window below High",
+  "first_fix": "the edit search's edits only; his locked words untouched (LOCKS.json)"
+ },
+ "b165f": {
+  "lineage": "bad-trips Nausea Smoothers: B165 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.7,
+  "decides": "whether the edit search's round-3 winner holds on a second check before it goes in",
+  "tells": [
+   "a window below High as the guide has it"
+  ],
+  "human": [
+   "\"that's acting on\" (a model writes \"acting on\")"
+  ],
+  "humanized": "the edit search's last edit \"acting on\" to \"that's acting on\" (B165-C6, read Human High once: https://www.pangram.com/history/33974b53-da8a-4383-b111-d56141fee28a), on top of the earlier rounds' kept edits where there were any",
+  "diagnosis": "a near miss; earlier rounds' edits moved it, round 3 found one that read High",
+  "after_fix": "as the guide has it, Human with a window below High",
+  "first_fix": "the edit search's edits only; his locked words untouched (LOCKS.json)"
+ },
+ "r37lf": {
+  "lineage": "bad-trips Chest Pain and Injury: R37-CHEST-LIST as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the list's first item stops being the one Medium window",
+  "tells": [
+   "\"The pain is worsening.\" read Medium by itself as a four-word window"
+  ],
+  "human": [
+   "\"The pain is getting worse.\" (a model writes \"The pain is worsening.\")"
+  ],
+  "humanized": "try 2 (the edit search's round 3: \"Hard movement\" to \"Strenuous movement\" on top of round 2's \"brought on the pain\") read Human High 55 with one Medium window of four words, the first item, \"- The pain is worsening.\" (7569ab0c). That item says it in everyday words now; nothing else changes",
+  "diagnosis": "one four-word item at Medium; the plainer phrase is the next obvious fix",
+  "after_fix": "try 2: Human Medium 4 + Human High 55 (7569ab0c)",
+  "first_fix": "\"worsening\" said as \"getting worse\""
  }
 }

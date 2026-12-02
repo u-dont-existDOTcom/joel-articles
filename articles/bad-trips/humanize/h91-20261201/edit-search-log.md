@@ -62,3 +62,15 @@ So a single edit can move an AI Low paragraph to Human; an AI High one almost ne
 - B337 stayed at Human Medium 12 in round 2 (a ten-word line); not taken.
 
 **Tally for the trial, AI paragraphs, both searches:** 28 searched; 4 started at AI Low and 3 of those reached Human High in two rounds (B384, R37-CHEST-2; B337 stuck at Medium); 24 started at AI High and 1 reached Human High (B316). Checks: about 165 for the 28.
+
+## Round 3 on the near misses, and B136's step 2 (turn 96, `edit-search-h98/`)
+
+64 proposed, 37 kept, 45 checks; locks in `LOCKS.json` (none dropped). Winners each got a second check:
+
+| Paragraph | Taken | Second check | Where it sits |
+|---|---|---|---|
+| B437 | "first. The resources below come after that." → "first, then go to the resources below." (on top of rounds 1-2) | [Human High 18](https://www.pangram.com/history/d5d7e02a-55bb-4bac-a851-cda1e012d173) | **in** |
+| B165 | "acting on" → "that's acting on" (on top of round 1's "whether the nausea is from") | [Human High 28](https://www.pangram.com/history/5b32f932-86dd-4eea-b81a-99d293e8285f) | **in** |
+| R37-CHEST-LIST | "Hard movement" → "Strenuous movement" | [Medium 4 + High 55](https://www.pangram.com/history/7569ab0c-439a-45e7-a9a4-b52530bfc979); then "worsening" → "getting worse", [Medium 5 + High 55](https://www.pangram.com/history/486d8078-6763-44a0-a696-ed5e5c1134ab) | not in: the first item, four words, reads Medium alone |
+| B136 | step 2 alone read High with "If you can get hold of it," | the whole block: [Medium 58](https://www.pangram.com/history/bbb237e6-7bac-4e84-a8b9-ef629b7b48a2) in the same place, across steps 2 and 3 | not in: the block segments differently from its steps; both steps read High alone |
+| B387, B95, B337 | nothing reached High | - | as they are |

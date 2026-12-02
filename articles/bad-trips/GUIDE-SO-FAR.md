@@ -275,7 +275,7 @@ Medicines bind to charcoal too, so I'd think twice before giving it to someone w
 
 ## Nausea Smoothers
 
-When [ozonated zeolite and ferment](#§zeocharge-and-ferment) don't help, I consider nausea caused by an excessive psychedelic dose acting on serotonin receptors in the gut.
+When [ozonated zeolite and ferment](#§zeocharge-and-ferment) don't help, I consider whether the nausea is from an excessive psychedelic dose that's acting on serotonin receptors in the gut.
 
 ### [Coffee Cherry](http://coffeecherry.u-dont-exist.com/), Brain Too
 
@@ -891,7 +891,7 @@ Use this sequence for planned sessions. Once somebody is already in trouble, ret
 
 # Appendix: More Resources
 
-If somebody is actively in trouble, use the [triage app](https://ibogaqueen.com/1625-2/) first. The resources below come afterward.
+If somebody is in trouble right now, use the [triage app](https://ibogaqueen.com/1625-2/) first, then go to the resources below.
 
 - Other alternatives to standard mental-health care are listed at [alternativementalhealth.com](http://alternativementalhealth.com/).
 - UC Berkeley offers a [free class](https://www.edx.org/course/the-science-of-happiness-0?source=aw&awc=6798_1552495277_34b3e4407505841b179970d2ed02f5c8&utm_source=aw&utm_medium=affiliate_partner&utm_content=text-link&utm_term=78888_Skimlinks), based partly on experimentally validated Buddhist teachings, about learning to be happy and helping others become happy.
