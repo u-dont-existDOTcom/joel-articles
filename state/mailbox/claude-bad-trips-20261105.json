@@ -3413,31 +3413,31 @@
     {
      "place": "uda-lane",
      "status": "read",
-     "found": "suggested-fixes/joel-articles/ at 5b76e88: the same 6 items, all in the ledger; nothing new"
+     "found": "suggested-fixes/joel-articles/ at 5b76e88: nothing new since the first check this turn"
     },
     {
      "place": "repo",
      "status": "read",
-     "found": "main at 1bd84491 plus PR 608's merge, merged into this branch before the work; nothing new addressed to this lane"
+     "found": "main at 85c6cbdc (the credits lane's 609) merged before the work; PR 610 merged itself at 15:27 UTC"
     },
     {
      "place": "notes",
      "status": "read",
-     "found": "the laptop note is as turn 87 wrote it; his questions page as turn 87 left it"
+     "found": "the laptop note is as turn 87 wrote it; being updated at the end of this turn"
     },
     {
      "place": "runtime",
      "status": "read",
-     "found": "his message of 2026-12-02 15:19 UTC is the turn's input; the PR-608 notifications were its own merge"
+     "found": "the Fable writer's hand-back is this half-turn's input; no queued messages"
     }
    ],
    "items": [
     {
-     "item": "his message of 2026-12-02 15:19 UTC",
-     "outcome": "router built both ways with the two link facts put to him; the lead-in dropped and explained in the ledger; the berberine wait recorded as his line to write"
+     "item": "the credits lane's Fable finding on main",
+     "outcome": "tried on two of my stuck paragraphs: the iboga one is in, where-to-buy-it still AI; written up as lesson 2026-12-02-1545-bad-trips"
     }
    ],
-   "recorded_utc": "2026-12-02T15:24Z"
+   "recorded_utc": "2026-12-02T15:33Z"
   }
  ]
 }
