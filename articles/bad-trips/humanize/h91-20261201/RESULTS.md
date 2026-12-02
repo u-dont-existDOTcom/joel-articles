@@ -196,3 +196,45 @@ accept - it takes `applied`, `claim`, `pending`, `superseded`, and I had written
 "standing", "his to write". A record I invent a status for is a record the gate cannot read.
 
 `LEFT.md` regenerated: **104 of 229 blocks left**, worst first, starting at B189a.
+
+---
+
+# Turn 93 (2026-12-02, his message of 20:07 local): Who to Contact is finished
+
+## His own version of the first list, and what it teaches
+
+He answered turn 92's question by doing the thing I recommended against: he ground the list to all-high-confidence
+Human in six checks ([his message and the six pages](HIS-MESSAGE-20261202-2007.md)). Both halves of my recommendation
+were wrong - I had said a list like that could not pass, and that grinding it would make it worse to use in a crisis.
+It passed with every fact in place and fewer words per entry. His four moves: the payoff first **by syntax** ("if you
+want to speak on the phone with someone" for "if speaking with someone by voice is what you want to do"), one person
+per passage (the "I" out of an entry addressed to "you"), no connective that answers nothing ("though" cut), and the
+unit named ("Pacific time" for "Pacific"). They are now in the rule tree: R-payoff-first and R-connect and R-clear-it
+have his examples, and **R-one-person** is new.
+
+## The section, block by block
+
+| Block | What | Tries | Last check |
+|---|---|---|---|
+| B262 | the opening; his second sentence untouched | 3 | [Human High 37](https://www.pangram.com/history/b809abfb-7192-45d7-b62a-77588ccfdf94) |
+| B264 + B264b | Fireside and TripSit, **his words**, with the links and the number's bold back on | his 6 | [Human, one window, 83w](https://www.pangram.com/history/e4fe68b1-18e8-4526-87e6-773478e6c8f5) |
+| B266 | Find A Helpline | 2 | [Human High 46](https://www.pangram.com/history/1148a048-0d2e-4dcc-b818-3fcd1572d06b) |
+| B268 | 988 and Crisis Text Line | 2 | [Human High 57](https://www.pangram.com/history/a57bf296-8369-4f12-b00b-6c5601886838) |
+| B270 | ICEERS, CPEP, Cheetah House | 4 | [Human High 60](https://www.pangram.com/history/9c20f1f4-2e43-475a-88bb-21da23fd470e) |
+
+**Who to Contact is done.** Every block of it reads Human High by itself. `LEFT.md`: **99 of 230 blocks left**.
+
+## What the eleven tries of mine added
+
+- The integration list's try 2 fixed every catalogue phrase and still read AI, because all three entries then opened
+  the same way, "if <case>, <description>". His own list varies the construction between its two entries. Varying the
+  three openings moved it AI to Human; clearing the vague referents moved it Human Low to Human High.
+- The opening's try 2 made my sentence terser, merged the two windows and cost **his** sentence its High. Back to two
+  sentences with mine longer and its timing concrete: Human High across all 37 words.
+
+## One flag for him
+
+His closing sentence says both groups are staffed by trained volunteers. Exact for Fireside; TripSit says of itself
+that its helpers are unpaid volunteers and not trained professionals. His words are in as he wrote them, with the
+sources and the smallest exact-making change on his questions page, item 1. His version also drops that TripSit is for
+whoever is looking after the person (the round-15 wording, now superseded by his own); it goes back at his word.

@@ -1,16 +1,12 @@
 # What is left (as of the ledger's last result): the guide's blocks below Human High or with no check of their words
 
-229 blocks of 8 words or more; 104 left.
+230 blocks of 8 words or more; 99 left.
 
 | Block | Section | Words | Why | Latest reading | Lineage |
 |---|---|---|---|---|---|
 | B189a | Shungite, Holy Water | 115 | AI window | AI-Generated Medium 35; Human Written High 71; Human Written Medium 6; Human Wri | bad-trips the triage router lead-in (h91) |
 | B252 | Grounding Menu | 23 | AI window | AI-Generated Low 7; AI-Generated Medium 19; AI-Generated Low 10; Human Written H | bad-trips Grounding Menu, the whole section as applied in tu |
 | B257 | Get One Human Anchor | 8 | AI window | AI-Generated High 50; AI-Generated Medium 8; AI-Generated High 104; AI-Generated | bad-trips Get One Human Anchor as it stands (h42) |
-| B264 | Who to Contact | 46 | AI window | AI-Generated Medium 11; AI-Generated High 12; AI-Generated Medium 38; AI-Generat | bad-trips Who to Contact, and When: B262, B263, B264 (76 wor |
-| B266 | Who to Contact | 32 | AI window | AI-Generated High 39; AI-Generated Low 2; AI-Generated Medium 20; AI-Generated L | bad-trips Who to Contact, and When: B265, B266, B267, B268,  |
-| B268 | Who to Contact | 35 | AI window | AI-Generated High 39; AI-Generated Low 2; AI-Generated Medium 20; AI-Generated L | bad-trips Who to Contact, and When: B265, B266, B267, B268,  |
-| B270 | Who to Contact | 39 | AI window | AI-Generated High 39; AI-Generated Low 2; AI-Generated Medium 20; AI-Generated L | bad-trips Who to Contact, and When: B265, B266, B267, B268,  |
 | B272 | Alone at 3 a.m. | 38 | AI window | AI-Generated High 86 | bad-trips Alone at 3 a.m.: B272, B273, R31-ALONE (83 words), |
 | B289 | When Talk Turns to Harm | 27 | AI window | AI-Generated High 70 | bad-trips When What They Say Turns Toward Harm: B287, B288,  |
 | B291 | When Talk Turns to Harm | 48 | AI window | AI-Generated High 100 | bad-trips When What They Say Turns Toward Harm: B291, B293 ( |
@@ -86,7 +82,6 @@
 | B230 | Tripsitting Yourself or Others | 14 | no check of these words | never checked as it stands |  |
 | B236 | The First Five Minutes | 107 | no check of these words | never checked as it stands |  |
 | B258 | Get One Human Anchor | 42 | no check of these words | never checked as it stands |  |
-| B262 | Who to Contact | 23 | no check of these words | never checked as it stands |  |
 | B278 | If Someone Might Get Hurt | 61 | no check of these words | never checked as it stands |  |
 | B282 | What to Do and Say | 41 | no check of these words | never checked as it stands |  |
 | B286 | When Talk Turns to Harm | 95 | no check of these words | never checked as it stands |  |

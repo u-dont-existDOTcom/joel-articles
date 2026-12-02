@@ -8,6 +8,24 @@
  ],
  "entries": [
   {
+   "id": "t93-contact-list-his",
+   "status": "applied",
+   "what": "Who to Contact's during-or-soon-after list (B264) in his own words, with his new sentence about the volunteers as the paragraph after it (B264b). He answered turn 92's question by grinding the list himself to all-high-confidence Human in six checks, against my recommendation and my prediction that a directory cannot read Human at all. The text applied is his last check (https://www.pangram.com/history/e4fe68b1-18e8-4526-87e6-773478e6c8f5, 0% AI, one window, 83 words), word for word, with the two links and the phone number's bold restored. What his six steps teach is in humanize/h91-20261201/HIS-MESSAGE-20261202-2007.md and docs/lessons/2026-12-02-2030-bad-trips.md",
+   "joel": "2026-12-02 20:07 local (humanize/h91-20261201/HIS-MESSAGE-20261202-2007.md): \"i changed the syntax to bring the payoff quicker\", \"i removed first person since it's siwtchin from 1st to 2nd\", \"i removed \\\"though\\\" since that wasn't responding to anything\", \"all high conf human after i specified \\\"time\\\" for Pacific\"",
+   "applied_by": "humanize/h91-20261201/apply_h93.py",
+   "must_contain_exact": [
+    "this is the line to call first if you want to speak on the phone with someone, although they also have texting",
+    "11 a.m. to 11 p.m. Pacific time, every day. Their FAQ says they are U.S. only, for now.",
+    "If you prefer typing or you're not in the US, open up TripSit in your browser.",
+    "Both groups are staffed by volunteers who are trained in talking with folks during difficult trips."
+   ],
+   "must_not_contain": [
+    "U.S.-only according to its current FAQ",
+    "a harm-reduction chat you open in your browser",
+    "only for now, though"
+   ]
+  },
+  {
    "id": "rp4-gut-line",
    "status": "applied",
    "what": "RP-4 his way: the hierarchy's last paragraph goes, his line stays in his words",
@@ -469,14 +487,14 @@
   {
    "id": "t19-contact-repeats",
    "status": "applied",
-   "what": "Who to Contact, and When's \"Psychedelic peer support does not replace emergency, medical, psychiatric, or suicide-crisis care.\" cut (the call-for-help part, When Peer Support Isn't Enough, says it), and Alone at 3 a.m.'s list of services again (\"When nobody is available, use Fireside ...\") cut (the section just above names them) (experiments/t19-anchor/apply_t19d.py)",
+   "what": "Who to Contact, and When's \"Psychedelic peer support does not replace emergency, medical, psychiatric, or suicide-crisis care.\" cut (the call-for-help part, When Peer Support Isn't Enough, says it), and Alone at 3 a.m.'s list of services again (\"When nobody is available, use Fireside ...\") cut (the section just above names them) (experiments/t19-anchor/apply_t19d.py) | 2026-12-02 (turn 93): the string here is now his sentence alone. My first sentence of that opening read Human Medium by itself (d9ca34ea) and is rewritten (Human High 37 with his, b809abfb); his sentence stays word for word, as r14-contact-plain requires, and the cut this entry records is unaffected",
    "joel": "2026-11-06 19:43 UTC: \"i'd say make the cuts regardless of pangram if it makes the guide read better, that was what we were supposed to do already prior\"; 2026-11-03 15:45 UTC: \"too much safety language spread everywhere rather than in one spot\"",
    "must_not_contain": [
     "Psychedelic peer support does not replace emergency, medical, psychiatric, or suicide-crisis care.",
     "When nobody is available, use Fireside during its coverage hours"
    ],
    "must_contain_exact": [
-    "Save the relevant links and local numbers *before* you need them. Their hours and services change, and some only work in one country.",
+    "Their hours and services change, and some only work in one country.",
     "Send the human-anchor script."
    ]
   },
@@ -561,8 +579,8 @@
   },
   {
    "id": "r15-contact-tripsit",
-   "status": "applied",
-   "what": "r15 card CONTACT-TRIPSIT approved, put in by review/apply-20261107/apply_rounds.py (answers: articles/bad-trips/review/r15/ANSWERS-R15-20261107-db.json)",
+   "status": "superseded",
+   "what": "r15 card CONTACT-TRIPSIT approved, put in by review/apply-20261107/apply_rounds.py (answers: articles/bad-trips/review/r15/ANSWERS-R15-20261107-db.json) | superseded 2026-12-02 (turn 93) by his own later words: t93-contact-list-his, the TripSit entry as he rewrote and checked it himself (\"If you prefer typing or you're not in the US, open up TripSit in your browser.\"). What his version drops from this round-15 wording is that TripSit is also for whoever is looking after the person; flagged for him on his questions page, and it goes back at his word",
    "joel": "2026-11-07 12:08 UTC: \"in this case i approved every single suggestion you had from all those rounds\"",
    "must_not_contain": [
     "browser-based harm-reduction chat"

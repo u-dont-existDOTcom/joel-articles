@@ -92,8 +92,8 @@
  {
   "id": "B262",
   "kind": "p",
-  "md": "Save the relevant links and local numbers *before* you need them. Their hours and services change, and some only work in one country.",
-  "text": null
+  "md": "Save the links below, with your own local numbers, while nothing is happening: the night somebody needs them is not the night to go searching. Their hours and services change, and some only work in one country.",
+  "text": "Save the links below, with your own local numbers, while nothing is happening: the night somebody needs them is not the night to go searching. Their hours and services change, and some only work in one country."
  },
  {
   "id": "B263",
@@ -104,8 +104,14 @@
  {
   "id": "B264",
   "kind": "ul",
-  "md": "- [Fireside Project](https://firesideproject.org/support-line): U.S.-only according to its current FAQ; phone or text psychedelic peer support at **623-473-7433**, daily from **11 a.m. to 11 p.m. Pacific Time**.\n- [TripSit live chat](https://tripsit.me/webchat): a harm-reduction chat you open in your browser, for people using drugs and for whoever's looking after them.",
-  "text": null
+  "md": "- [Fireside Project](https://firesideproject.org/support-line): this is the line to call first if you want to speak on the phone with someone, although they also have texting. The number is **623-473-7433**, 11 a.m. to 11 p.m. Pacific time, every day. Their FAQ says they are U.S. only, for now.\n- [TripSit live chat](https://tripsit.me/webchat): If you prefer typing or you're not in the US, open up TripSit in your browser.",
+  "text": "- Fireside Project: this is the line to call first if you want to speak on the phone with someone, although they also have texting. The number is 623-473-7433, 11 a.m. to 11 p.m. Pacific time, every day. Their FAQ says they are U.S. only, for now.\n- TripSit live chat: If you prefer typing or you're not in the US, open up TripSit in your browser."
+ },
+ {
+  "id": "B264b",
+  "kind": "p",
+  "md": "Both groups are staffed by volunteers who are trained in talking with folks during difficult trips.",
+  "text": "Both groups are staffed by volunteers who are trained in talking with folks during difficult trips."
  },
  {
   "id": "B265",
@@ -116,8 +122,8 @@
  {
   "id": "B266",
   "kind": "ul",
-  "md": "- [Find A Helpline](https://findahelpline.com/): a global directory of free helplines, many offering phone, text, online chat, or WhatsApp. It is not psychedelic-specific, but it can put a human on the other end quickly.",
-  "text": null
+  "md": "- [Find A Helpline](https://findahelpline.com/): if you want a helpline in your own country, this directory lists the free ones, most of them reachable by phone, text, online chat or WhatsApp. They are general crisis lines rather than psychedelic ones, and they get somebody talking with you quickly.",
+  "text": "- Find A Helpline: if you want a helpline in your own country, this directory lists the free ones, most of them reachable by phone, text, online chat or WhatsApp. They are general crisis lines rather than psychedelic ones, and they get somebody talking with you quickly."
  },
  {
   "id": "B267",
@@ -128,8 +134,8 @@
  {
   "id": "B268",
   "kind": "ul",
-  "md": "- [988 Suicide & Crisis Lifeline](https://988lifeline.org/): U.S. call, text, and chat for suicidal or mental-health crises.\n- [Crisis Text Line](https://www.crisistextline.org/): U.S. text, chat, and WhatsApp support, with partner text lines listed for Canada, the UK, and Ireland.",
-  "text": null
+  "md": "- [988 Suicide & Crisis Lifeline](https://988lifeline.org/): in the US, call or text 988, or use the chat on their site, if somebody is suicidal or in a mental-health crisis.\n- [Crisis Text Line](https://www.crisistextline.org/): if you would rather type than talk, this one is text, chat and WhatsApp, and it lists partner text lines for Canada, the UK and Ireland.",
+  "text": "- 988 Suicide & Crisis Lifeline: in the US, call or text 988, or use the chat on their site, if somebody is suicidal or in a mental-health crisis.\n- Crisis Text Line: if you would rather type than talk, this one is text, chat and WhatsApp, and it lists partner text lines for Canada, the UK and Ireland."
  },
  {
   "id": "B269",
@@ -140,8 +146,8 @@
  {
   "id": "B270",
   "kind": "ul",
-  "md": "- [ICEERS Support Center](https://www.iceers.org/en/support-and-integration/): up to five free online integration sessions for challenging experiences.\n- [CPEP online peer group](https://challengingpsychedelicexperiences.com/online-support-group/): a free confidential monthly group for post-psychedelic difficulties.\n- [Cheetah House](https://www.cheetahhouse.org/cheetah-house-resources): resources, consultations, and support groups for meditation-related difficulties, including chat-based peer support.",
-  "text": null
+  "md": "- [ICEERS Support Center](https://www.iceers.org/en/support-and-integration/): up to five online sessions, free, to go over what happened.\n- [CPEP online peer group](https://challengingpsychedelicexperiences.com/online-support-group/): a free, confidential group for people dealing with a hard psychedelic experience, meeting once a month.\n- [Cheetah House](https://www.cheetahhouse.org/cheetah-house-resources): this is the one for trouble that started in meditation rather than on a drug, with consultations, support groups, and peer support by chat.",
+  "text": "- ICEERS Support Center: up to five online sessions, free, to go over what happened.\n- CPEP online peer group: a free, confidential group for people dealing with a hard psychedelic experience, meeting once a month.\n- Cheetah House: this is the one for trouble that started in meditation rather than on a drug, with consultations, support groups, and peer support by chat."
  },
  {
   "id": "B98",
