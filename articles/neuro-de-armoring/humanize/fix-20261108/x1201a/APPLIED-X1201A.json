@@ -36,6 +36,20 @@
    ],
    "before_sha256": "1ae86a112b41931312a28928a8914d69b6ece35aa239a793683d94006753e002",
    "after_sha256": "e4f88b5b938392349457ddddae761ab117938eb9ec90115eded6bc7c2bb0dc73"
+  },
+  {
+   "applied": [
+    {
+     "key": "p41",
+     "whose": "mine (science card SC-52, which he approved on 2026-11-08)",
+     "why": "his short first sentence read Human Medium by itself in every pair check (#427, a, c), and the second sentence ended on \"the worse the symptoms\", with no verb; \"Part of\" puts the hedge on the fog, not on the fuel, and \"their symptoms are\" finishes the sentence",
+     "fates": "no fresh-read marks: a two-word change and a finished sentence; the comparison read is read-1202c",
+     "old": "The Problem: \"Brain Fog\" may partly be a fuel problem. In brain scans of people with PTSD, some regions burn less glucose (sugar), and the less they burn, the worse the symptoms ([Jeong, et al, 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6820768)).",
+     "new": "The Problem: Part of \"Brain Fog\" may be a fuel problem. In brain scans of people with PTSD, some regions burn less glucose (sugar), and the less they burn, the worse their symptoms are ([Jeong, et al, 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6820768))."
+    }
+   ],
+   "before_sha256": "e4f88b5b938392349457ddddae761ab117938eb9ec90115eded6bc7c2bb0dc73",
+   "after_sha256": "2a062ead443c1b8263c807b124c56706b09dcc8aaea202385aedb559600c97a0"
   }
  ]
 }

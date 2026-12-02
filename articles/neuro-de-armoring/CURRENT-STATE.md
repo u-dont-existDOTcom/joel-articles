@@ -22,7 +22,7 @@ Every paragraph and every section reads Human in Pangram, with the meaning kept 
 
 ## Current checkpoint
 
-`humanize/HUMANIZED-SO-FAR.md` is e4f88b5b after his message of 2026-12-02 14:23 UTC: section B's The Problem, The Brake and The Lock went in at Human High; the D-serine paragraph and his agmatine conflict warning are on teaching cards (`humanize/fix-20261108/x1201a/REVIEW-X1202A.md`), the Governor waits for them (`humanize/HANDOFF-neuro-de-armoring.md`).
+`humanize/HUMANIZED-SO-FAR.md` is 2a062ead after his messages of 2026-12-02 14:23 and 15:09 UTC: section B's The Problem, The Brake and The Lock, and section D's The Problem (P41), went in at Human High; section C's P38 and D's P42 read High as they stand; his Unlock paragraph (P39) stays as he wrote it (all Human, two Medium windows, eight tries spent); the D-serine paragraph and his agmatine conflict warning are on teaching cards (`humanize/fix-20261108/x1201a/REVIEW-X1202A.md`), the Governor waits for them (`humanize/HANDOFF-neuro-de-armoring.md`).
 
 `humanize/HUMANIZED-SO-FAR.md` is 37412b93, unchanged, after his resume line of 2026-12-01 16:14 UTC: section B's six left paragraphs have had their sense pass (three fresh reads, two comparison reads beside the post) and wait for their Pangram checks, predictions written; the browser pane is signed out of Pangram and he was asked to sign in (`humanize/fix-20261108/x1201a/`, `humanize/HANDOFF-neuro-de-armoring.md`).
 

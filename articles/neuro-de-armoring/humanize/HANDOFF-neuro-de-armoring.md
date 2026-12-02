@@ -18,6 +18,24 @@ From an account with Desktop Commander connected to the laptop: "Continue my neu
 
 ## START HERE
 
+- **2026-12-02, later the same turn, after his message of 15:09 UTC ("ok the rules should tell you the tries are
+  flexible if you think you're making progress, if you have no idea then you should give up, right?"; answered yes, by
+  R-budget, in chat): section D's The Problem (P41) is in at Human High, his Unlock paragraph (P39) is stopped, and the
+  41 never-checked paragraphs are checked.** HUMANIZED-SO-FAR.md e4f88b5b -> 2a062ead: **P41** "The Problem: Part of
+  "Brain Fog" may be a fuel problem. ... the worse their symptoms are", version e of checks-1202h, one Human High window
+  with P42 after it (https://www.pangram.com/history/03fdb716-6574-481b-96eb-7572c2ec855f), comparison read read-1202c
+  (3 findings with fates; the insulin-resistance cut is his approved SC-52), put in by `apply_x1201a.py p41 --write`.
+  **P39** (his version B050-his: Medium 19 words / High / Medium 26 words): eight tries (checks-1202g a, b, c;
+  checks-1202h m, n; checks-1202i o, p, r) and none beat it. Joining his first two sentences ("..., so along with
+  therapy ...", p39m) made the first window High, but every change to his last sentence then read Low or AI, and the
+  untouched first sentence flipped from High to AI Low between tries, so I had no next idea and stopped (R-budget); it
+  stays as he wrote it, and it isn't on a card (two are out). **Sweep** (checks-1202e: P38 and P42 High as they stand;
+  checks-1202f, `sweep_x1202f.py`: 41 paragraphs never checked as they stand): High as they stand p044, p069, p070, p095,
+  p100, p101-pair, p107, p112, p118, p120-pair, p121, p122, p123-pair, p135-pair; near (one Medium or Low window) p045,
+  p071, p090, p094, p117, p129-pair. LEFT.md now counts 141 paragraphs: High by themselves 47, inside a High text 10,
+  below High 81, never checked 3. **Next**: his answers on W-P30 and W-P35 (cards page below), then P34 and P39 from what
+  they teach; meanwhile the near ones above (start from their Medium or Low window), then the AI ones section by
+  section, my tries and the fresh writer's in parallel, the writer briefed as `writer-1202/BRIEF.txt` was.
 - **2026-12-02, after his message of 14:23 UTC ("logged in. we have $180 in api credits and tons of gui credits to use
   up on this account within a week so you can feel free to do whatever makes sense"): section B is half in, and two of
   its paragraphs went to him as teaching cards.** HUMANIZED-SO-FAR.md 37412b93 -> e4f88b5b: **In at Human High**: The

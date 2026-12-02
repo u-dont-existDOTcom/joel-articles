@@ -274,6 +274,22 @@ WHY = {
            'session, and the timing rule\'s link',
 }
 
+# Sections C and D (2026-12-02): OLD from OLD-CD.json, the article as it stood at e4f88b5b
+OLD.update({k: v for k, v in json.loads((HERE / 'OLD-CD.json').read_text(encoding='utf-8')).items()
+            if k in ('p39', 'p41')})
+L_JEO = 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6820768'
+NEW.update({   # p41: version e of checks-1202h, Human High in one window with P42 after it
+    'p41': ('The Problem: Part of "Brain Fog" may be a fuel problem. In brain scans of people with PTSD, some regions '
+            'burn less glucose (sugar), and the less they burn, the worse their symptoms are ([Jeong, et al, 2019](' +
+            L_JEO + ')).'),
+})
+WHY.update({
+    'p41': 'his short first sentence read Human Medium by itself in every pair check (#427, a, c), and the second sentence '
+           'ended on "the worse the symptoms", with no verb; "Part of" puts the hedge on the fog, not on the fuel, and '
+           '"their symptoms are" finishes the sentence',
+})
+FATES.update({'p41': 'no fresh-read marks: a two-word change and a finished sentence; the comparison read is read-1202c'})
+
 
 def plain(md):
     return re.sub(r'\[([^\]]+)\]\([^)]+\)', r'\1', md).replace('*', '')

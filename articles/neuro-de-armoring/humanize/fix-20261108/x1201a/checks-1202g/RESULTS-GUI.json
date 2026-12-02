@@ -1,0 +1,152 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "p41c-pair": {
+   "uuid": "41fc3347-0dab-4c86-9417-37eedd4095fb",
+   "at": "2026-12-02T15:14:45Z",
+   "headline": "Human Written",
+   "ai": 1.6131590014527644e-15,
+   "words": 198,
+   "windows": [
+    [
+     "Human",
+     "Medium",
+     10,
+     "The Problem: \"Brain Fog\" may partly be a fuel problem."
+    ],
+    [
+     "Human",
+     "High",
+     188,
+     "In brain scans of people with PTSD, some regions burn less glucose (sugar), and the less they burn, the worse their symptoms are (Jeong, et al, 2019).\nThe Fix: If your brain is burning less sugar, give it ketones, which it can consume instead. Ketones work even when the brain isn't able to burn glucose efficiently, as in early Alzheimer's (Cunnane, et al, 2016). And one man's Alzheimer's improved markedly on coconut oil, and later on a ketone drink (Newport, et al, 2015). We've also got an early Parkinson's study with 5 people (no control group) who improved a lot after a month on a ketogenic diet (VanItallie, et al, 2005). In a bigger randomized Parkinson's trial, people on keto got more relief from fatigue, thinking difficulty, and daytime sleepiness than those on a low-fat diet. Movement improved about the same on both (Phillips, et al, 2018). And as for PQQ, it made mouse cells build more mitochondria, the parts of a cell that burn fuel (Chowanadisai, et al, 2010), but that hasn't been shown in the human brain."
+    ]
+   ]
+  },
+  "p41a-pair": {
+   "uuid": "6b691eab-3bcf-431f-a114-ff2ee25a5530",
+   "at": "2026-12-02T15:14:33Z",
+   "headline": "Human Written",
+   "ai": 4.18450518679947e-08,
+   "words": 200,
+   "windows": [
+    [
+     "Human",
+     "Low",
+     39,
+     "The Problem: \"Brain Fog\" may partly be a fuel problem. Brain scans of people with PTSD show some regions burning less glucose (sugar), and the less they burn, the worse the symptoms tend to be (Jeong, et al, 2019)."
+    ],
+    [
+     "Human",
+     "Medium",
+     17,
+     "The Fix: If your brain is burning less sugar, give it ketones, which it can consume instead."
+    ],
+    [
+     "Human",
+     "High",
+     73,
+     "Ketones work even when the brain isn't able to burn glucose efficiently, as in early Alzheimer's (Cunnane, et al, 2016). And one man's Alzheimer's improved markedly on coconut oil, and later on a ketone drink (Newport, et al, 2015). We've also got an early Parkinson's study with 5 people (no control group) who improved a lot after a month on a ketogenic diet (VanItallie, et al, 2005)."
+    ],
+    [
+     "Human",
+     "Medium",
+     27,
+     "In a bigger randomized Parkinson's trial, people on keto got more relief from fatigue, thinking difficulty, and daytime sleepiness than those on a low-fat diet."
+    ],
+    [
+     "Human",
+     "High",
+     44,
+     "Movement improved about the same on both (Phillips, et al, 2018). And as for PQQ, it made mouse cells build more mitochondria, the parts of a cell that burn fuel (Chowanadisai, et al, 2010), but that hasn't been shown in the human brain."
+    ]
+   ]
+  },
+  "p39c": {
+   "uuid": "998df707-e5dc-42a3-b35a-7ad0bff756cd",
+   "at": "2026-12-02T15:14:22Z",
+   "headline": "AI Detected",
+   "ai": 0.3316796123981476,
+   "words": 97,
+   "windows": [
+    [
+     "Human",
+     "Low",
+     36,
+     "The Fix (The Unlock): DeltaFosB does fade on its own, but slowly, and the same fears keep making more of it. Along with therapy and the de-armoring supplements, we use \"System Reformats\" (Psychedelics and Iboga)."
+    ],
+    [
+     "AI-Assisted",
+     "Low",
+     35,
+     "Iboga raised GDNF, a growth factor that protects dopamine neurons, in rats (He, et al, 2005), and one dose of psilocybin grew new connections in mouse brains that lasted a month (Shao, et al, 2021)."
+    ],
+    [
+     "AI-Assisted",
+     "Low",
+     26,
+     "Nobody has tested directly whether either one loosens DeltaFosB's hold, although they've been shown to help with addictions, which DeltaFosB plays a role in."
+    ]
+   ]
+  },
+  "p39b": {
+   "uuid": "2fb6a59b-7852-42e1-b598-f01951f5a2d6",
+   "at": "2026-12-02T15:14:12Z",
+   "headline": "Mostly Human Written",
+   "ai": 0.042698267847299576,
+   "words": 103,
+   "windows": [
+    [
+     "Human",
+     "Low",
+     27,
+     "The Fix (The Unlock): DeltaFosB does fade on its own, but slowly, and as long as the same fears keep firing, they keep making more of it."
+    ],
+    [
+     "Human",
+     "High",
+     15,
+     "Along with therapy and the de-armoring supplements, we use \"System Reformats\" (Psychedelics and Iboga)."
+    ],
+    [
+     "Human",
+     "Medium",
+     35,
+     "Iboga raised GDNF, a growth factor that protects dopamine neurons, in rats (He, et al, 2005), and one dose of psilocybin grew new connections in mouse brains that lasted a month (Shao, et al, 2021)."
+    ],
+    [
+     "Human",
+     "Low",
+     26,
+     "Whether either loosens DeltaFosB's hold hasn't been tested directly, although these have been shown to help with addictions, which DeltaFosB plays a role in."
+    ]
+   ]
+  },
+  "p39a": {
+   "uuid": "3f1f488c-50f1-41df-892d-573a78a6ba01",
+   "at": "2026-12-02T15:14:01Z",
+   "headline": "AI Assisted",
+   "ai": 0.2792770266532898,
+   "words": 97,
+   "windows": [
+    [
+     "Human",
+     "Medium",
+     36,
+     "The Fix (The Unlock): DeltaFosB does fade on its own, but slowly, and the same fears keep making more of it. Along with therapy and the de-armoring supplements, we use \"System Reformats\" (Psychedelics and Iboga)."
+    ],
+    [
+     "AI-Assisted",
+     "Low",
+     35,
+     "Iboga raised GDNF, a growth factor that protects dopamine neurons, in rats (He, et al, 2005), and one dose of psilocybin grew new connections in mouse brains that lasted a month (Shao, et al, 2021)."
+    ],
+    [
+     "AI-Assisted",
+     "Low",
+     26,
+     "Whether either loosens DeltaFosB's hold hasn't been tested directly, although both have been shown to help with addictions, which DeltaFosB plays a role in."
+    ]
+   ]
+  }
+ }
+}
