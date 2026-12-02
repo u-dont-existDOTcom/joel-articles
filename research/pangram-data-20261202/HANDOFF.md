@@ -5,7 +5,7 @@
 **His decisions (2026-12-02, 14:52 and 15:07 UTC), word for word:**
 - "i get free whole article scans anyway and you don't need to check community, hyppnosis or other already humanized articles"
 - "yes i want to get training data for pangram"
-- "yes use codex for the stuff it can do, avoid using my claude credits for easy work, that should be a uda rule" (done: universal-dev-architecture pull request 512, `patterns/delegate-easy-work-to-cheaper-models.md`, auto-merge on)
+- "yes use codex for the stuff it can do, avoid using my claude credits for easy work, that should be a uda rule" (done: universal-dev-architecture pull request 512, merged, `patterns/delegate-easy-work-to-cheaper-models.md`)
 - "i don't have a collection of other people's pre-ai writing. but i'm also not sure how useful that will be, i have never seen pangram flag human writing, except for some very polished research papers. you could check like 10 example paragraphs in a suspect genre to see if it's worth collecting more."
 - "what i was thinking that might help is taking human writing and then rewriting it with my humanization rules to see how it might still be slopifying human writing"
 - "actually no you don't need to check the hearthwork paragraphs, that doesn't make sense, we already know they all score ai high"
@@ -19,6 +19,7 @@
   - A Codex reader sorted what changed where windows dropped ([its report](t2-slopify/reader/READER.md)): the plain rewrites lost High mostly by smoothing (39 changes) and losing the writer's voice (19); Codex under his rules, not told the text read AI, mostly by smoothing (15), added glosses (8) and added framing sentences (5), for example "If you're asking whether there's a link between Jesus and Buddhism, it helps to start with Jesus."
   - Spent: 130 API checks, about $8.15.
   - Started at the end of the turn, on his laptop with no Claude in the loop: [the scaled test](t3-scale-1/run.py), 200 more pre-2021 paragraphs from ten Stack Exchange sites, each rewritten by Codex three ways (plain, his rules, his rules told it read AI) in batches of 20, every original and rewrite checked alone through the API (about 800 checks, about $50). It writes `DONE` when finished; running it again resumes.
+  - At the turn's end, 2 of its 10 batches were checked (40 paragraphs from Buddhism and parenting answers): all 40 originals Human High again; every window stayed High in 14 of 40 plain rewrites, 16 of 40 under his rules and 14 of 40 under his rules told it read AI, with an AI window in 13, 16 and 16. So the pilot's 17 of 20 for the told arm doesn't hold so far: wait for all ten batches before reading anything into the arms.
 
 ## Next
 
@@ -42,4 +43,4 @@
 | Codex, GPT-6.2 Sol, medium | read what changed where windows dropped | all 127 quoted rewrite passages found word for word | done |
 | Fable agent | told-it-read-AI rules arm | 20 rewrites | done |
 | Codex, GPT-6.2 Sol, medium | told-it-read-AI rules arm | 20 rewrites | done |
-| Codex, GPT-6.2 Sol, medium (run.py) | the scaled test: collect 200 paragraphs, three rewrite arms, API checks | to check when DONE | running |
+| Codex, GPT-6.2 Sol, medium (run.py) | the scaled test: collect 200 paragraphs, three rewrite arms, API checks | collection: 200 paragraphs, 20 authors a site (its report); the rest when DONE | running |
