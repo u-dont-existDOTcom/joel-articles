@@ -67,7 +67,7 @@ Both groups are staffed by volunteers who are trained in talking with folks duri
 
 **Integration and post-experience support**
 
-- [ICEERS Support Center](https://www.iceers.org/en/support-and-integration/): up to five online sessions, free, to go over what happened.
+- [ICEERS Support Center](https://www.iceers.org/en/support-and-integration/): up to five online sessions with trained professionals, free, to go over what happened.
 - [CPEP online peer group](https://challengingpsychedelicexperiences.com/online-support-group/): a free, confidential group for people dealing with a hard psychedelic experience, meeting once a month.
 - [Cheetah House](https://www.cheetahhouse.org/cheetah-house-resources): this is the one for trouble that started in meditation rather than on a drug, with consultations, support groups, and peer support by chat.
 

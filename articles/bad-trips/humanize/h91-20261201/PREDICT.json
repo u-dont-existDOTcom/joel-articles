@@ -545,5 +545,265 @@
   "diagnosis": "my 11-word sentence read Medium alone, and shortening it further merged the two windows and cost his sentence its High: a short window gives the detector little to go on, so the fix is a sentence with enough in it, not a terser one",
   "after_fix": "try 2: Human Low 25 (993852a9); try 1: Human Medium 11 and Human High 12 (d9ca34ea)",
   "first_fix": "back to try 1's shape, with my sentence longer and its timing concrete"
+ },
+ "b252": {
+  "lineage": "bad-trips Grounding Menu: B252 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether B252 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of the whole section, not of these words"
+  ],
+  "human": [
+   "none yet: this is the block as it stands, read before any rewrite of mine"
+  ],
+  "unchanged": "B252 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "the section's check read AI in windows that may or may not be these words; turn 92's rule (R-check-block-not-section) says to read the block's own check before writing anything, and it has none"
+ },
+ "b272": {
+  "lineage": "bad-trips Alone at 3 a.m.: B272 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.3,
+  "decides": "whether B272 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of the whole section, not of these words"
+  ],
+  "human": [
+   "none yet: this is the block as it stands, read before any rewrite of mine"
+  ],
+  "unchanged": "B272 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "the section's check read AI in windows that may or may not be these words; turn 92's rule (R-check-block-not-section) says to read the block's own check before writing anything, and it has none"
+ },
+ "b289": {
+  "lineage": "bad-trips When Talk Turns to Harm: B289 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.3,
+  "decides": "whether B289 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of the whole section, not of these words"
+  ],
+  "human": [
+   "none yet: this is the block as it stands, read before any rewrite of mine"
+  ],
+  "unchanged": "B289 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "the section's check read AI in windows that may or may not be these words; turn 92's rule (R-check-block-not-section) says to read the block's own check before writing anything, and it has none"
+ },
+ "b291": {
+  "lineage": "bad-trips When Talk Turns to Harm: B291 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.25,
+  "decides": "whether B291 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of the whole section, not of these words"
+  ],
+  "human": [
+   "none yet: this is the block as it stands, read before any rewrite of mine"
+  ],
+  "unchanged": "B291 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "the section's check read AI in windows that may or may not be these words; turn 92's rule (R-check-block-not-section) says to read the block's own check before writing anything, and it has none"
+ },
+ "b293": {
+  "lineage": "bad-trips When Talk Turns to Harm: B293 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.2,
+  "decides": "whether B293 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of the whole section, not of these words"
+  ],
+  "human": [
+   "none yet: this is the block as it stands, read before any rewrite of mine"
+  ],
+  "unchanged": "B293 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "the section's check read AI in windows that may or may not be these words; turn 92's rule (R-check-block-not-section) says to read the block's own check before writing anything, and it has none"
+ },
+ "b298": {
+  "lineage": "bad-trips Grounding Menu: B298 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether B298 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of the whole section, not of these words"
+  ],
+  "human": [
+   "none yet: this is the block as it stands, read before any rewrite of mine"
+  ],
+  "unchanged": "B298 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "the section's check read AI in windows that may or may not be these words; turn 92's rule (R-check-block-not-section) says to read the block's own check before writing anything, and it has none"
+ },
+ "b316": {
+  "lineage": "bad-trips No Rash Actions: B316 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.3,
+  "decides": "whether B316 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of the whole section, not of these words"
+  ],
+  "human": [
+   "none yet: this is the block as it stands, read before any rewrite of mine"
+  ],
+  "unchanged": "B316 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "the section's check read AI in windows that may or may not be these words; turn 92's rule (R-check-block-not-section) says to read the block's own check before writing anything, and it has none"
+ },
+ "b320": {
+  "lineage": "bad-trips No Rash Actions: B320 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.25,
+  "decides": "whether B320 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of the whole section, not of these words"
+  ],
+  "human": [
+   "none yet: this is the block as it stands, read before any rewrite of mine"
+  ],
+  "unchanged": "B320 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "the section's check read AI in windows that may or may not be these words; turn 92's rule (R-check-block-not-section) says to read the block's own check before writing anything, and it has none"
+ },
+ "b270e": {
+  "lineage": "bad-trips Who to Contact: the integration list (h93)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.85,
+  "decides": "whether his ICEERS point goes in",
+  "tells": [
+   "three entries of the same shape"
+  ],
+  "human": [
+   "\"to go over what happened\" (a model writes \"to process your experience\")"
+  ],
+  "humanized": "his point of 2026-12-02 21:02 local, \"ICEERS has trained professionals, we can mention them\", added to the entry that already passed: four words inside the clause that read Human High 60 (9c20f1f4). His \"6 free consults\" is not what ICEERS says - its own page says up to five, by trained professionals - so the number stays five and the difference goes to him",
+  "diagnosis": "a four-word addition to a paragraph that reads Human High; checked again because the words changed",
+  "after_fix": "the same three entries at Human High 60 (9c20f1f4) before this addition",
+  "first_fix": "with trained professionals added to the ICEERS entry"
+ },
+ "b252b": {
+  "lineage": "bad-trips Grounding Menu: B252 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the block goes in",
+  "tells": [
+   "the frame named the thing (\"A useful order is\") instead of telling the reader where to start"
+  ],
+  "human": [
+   "\"Most people start at the far end, with meaning\" (a model writes \"Many individuals begin with meaning-making\")"
+  ],
+  "humanized": "try 1 as it stands read AI High 9 and AI Medium 10 (84b27010): the AI High window was the first nine words, \"A useful order is room -> body -> human -> time\", so the frame goes and the instruction opens on what the reader does. His order stays word for word (keep-as-is K7)",
+  "diagnosis": "the frame named the thing (\"A useful order is\") instead of telling the reader where to start",
+  "after_fix": "try 1, the block as the guide has it, read AI (the link is in the humanized note)",
+  "first_fix": "the frame and the abstractions said as what the reader does; every fact and instruction kept"
+ },
+ "b272b": {
+  "lineage": "bad-trips Alone at 3 a.m.: B272 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether the block goes in",
+  "tells": [
+   "a conditional stack ending in an instruction, which is the shape his own fixes take apart"
+  ],
+  "human": [
+   "\"the phone is for one thing only\" (a model writes \"limit phone use to\")",
+   "\"is somewhere you can see it\" (a model writes \"remains visible\")"
+  ],
+  "humanized": "try 1 as it stands read AI High across all 40 words (975958d2): three conditions were bolted onto an instruction with \"Once ... and ... and ..., use the phone only to\", so the sentence now ends on the one thing the phone is for",
+  "diagnosis": "a conditional stack ending in an instruction, which is the shape his own fixes take apart",
+  "after_fix": "try 1, the block as the guide has it, read AI (the link is in the humanized note)",
+  "first_fix": "the frame and the abstractions said as what the reader does; every fact and instruction kept"
+ },
+ "b289b": {
+  "lineage": "bad-trips When Talk Turns to Harm: B289 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the block goes in",
+  "tells": [
+   "a list frame (\"Other useful lines:\") in front of quoted scripts"
+  ],
+  "human": [
+   "\"Two more lines that have worked\" (a model writes \"Additional helpful phrases include\")"
+  ],
+  "humanized": "try 1 as it stands read AI High across all 28 words (855bf7ca). The two lines inside it are the content and stay word for word; the only words of mine are the frame, \"Other useful lines:\", which named a category instead of saying what they are",
+  "diagnosis": "a list frame (\"Other useful lines:\") in front of quoted scripts",
+  "after_fix": "try 1, the block as the guide has it, read AI (the link is in the humanized note)",
+  "first_fix": "the frame and the abstractions said as what the reader does; every fact and instruction kept"
+ },
+ "b291b": {
+  "lineage": "bad-trips When Talk Turns to Harm: B291 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether the block goes in",
+  "tells": [
+   "four abstractions in a row (shift from philosophy to safety, create distance from potential targets, remove means) where the reader needs the act"
+  ],
+  "human": [
+   "\"stop answering the philosophy and start on safety\" (a model writes \"transition from philosophical discussion to safety management\")",
+   "\"keep a way out for yourself\" (a model writes \"maintain your own egress\")"
+  ],
+  "humanized": "try 1 as it stands read AI Medium 10 and AI High 39 (01a9715e). Every instruction stays, said as the reader would do it: \"Create distance from potential targets\" becomes who that is, \"physically wrestle away a weapon\" becomes wrestle anything out of their hands, and \"Quietly remove means\" becomes move what could be used out of reach. No method detail goes in, as the standing rule says",
+  "diagnosis": "four abstractions in a row (shift from philosophy to safety, create distance from potential targets, remove means) where the reader needs the act",
+  "after_fix": "try 1, the block as the guide has it, read AI (the link is in the humanized note)",
+  "first_fix": "the frame and the abstractions said as what the reader does; every fact and instruction kept"
+ },
+ "b293b": {
+  "lineage": "bad-trips When Talk Turns to Harm: B293 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether the block goes in",
+  "tells": [
+   "a script written as a request form rather than as something a frightened person says on the phone"
+  ],
+  "human": [
+   "\"say the things that decide who they send\" (a model writes \"provide the following information\")",
+   "\"or EMS if that is what you have\" (a model writes \"or emergency medical services if available\")"
+  ],
+  "humanized": "try 1 as it stands read AI High across all 51 words (234a86c9). The script keeps every element that decides who is sent - the altered state, the threat, what they have access to, a crisis response with de-escalation, EMS - and loses the form-filling register (\"needs a medical or mental-health crisis response with de-escalation support. Please send crisis-trained responders or EMS if available\")",
+  "diagnosis": "a script written as a request form rather than as something a frightened person says on the phone",
+  "after_fix": "try 1, the block as the guide has it, read AI (the link is in the humanized note)",
+  "first_fix": "the frame and the abstractions said as what the reader does; every fact and instruction kept"
+ },
+ "b316b": {
+  "lineage": "bad-trips No Rash Actions: B316 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the block goes in",
+  "tells": [
+   "a tricolon of adjectives followed by a hedged correction (\"But more likely the urgency is just part of the state\")"
+  ],
+  "human": [
+   "\"as though you have to act on it right now\" (a model writes \"creating a sense of imperative urgency\")"
+  ],
+  "humanized": "try 1 as it stands read AI High across all 41 words (7b62f694): it was a three-adjective list and then a \"But more likely ...\" hedge. The urgency and the reason not to act on it are now one thought, and the hedge goes",
+  "diagnosis": "a tricolon of adjectives followed by a hedged correction (\"But more likely the urgency is just part of the state\")",
+  "after_fix": "try 1, the block as the guide has it, read AI (the link is in the humanized note)",
+  "first_fix": "the frame and the abstractions said as what the reader does; every fact and instruction kept"
+ },
+ "b316c": {
+  "lineage": "bad-trips No Rash Actions: B316 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether one single change can move an AI paragraph, the way his single changes moved his list",
+  "tells": [
+   "the same two sentences as the guide has them, in the other order"
+  ],
+  "human": [
+   "\"not a sign that something has to be done tonight\" (a model writes \"does not indicate a need for immediate action\")"
+  ],
+  "unchanged": "the guide's own two sentences, with nothing rewritten: only their order swapped, so the payoff comes first",
+  "humanized": "one change and nothing else, which is the step size his own six checks used: the paragraph's point - the urgency is part of the state - moves from the end to the front, and both sentences keep their words. Try 2 (a full rewrite) read AI High 40, and all six rewrites of that batch did the same",
+  "diagnosis": "the explained cause of the last miss: step size, not wording",
+  "after_fix": "try 1 as it stands: AI High 41 (7b62f694); try 2, a full rewrite: AI High 40 (38766b77)",
+  "first_fix": "the two sentences swapped, nothing else"
  }
 }
