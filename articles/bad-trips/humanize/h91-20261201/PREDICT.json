@@ -3,15 +3,19 @@
   "lineage": "bad-trips Shungite, Holy Water: shungite first (h91)",
   "scope": "paragraph",
   "call": "Human",
-  "chance": 0.6,
-  "decides": "whether the new first paragraph goes in, with his B198 moved up behind it",
+  "chance": 0.7,
+  "decides": "whether his answer on how to smell the powder goes into the paragraph that is already in the guide",
   "tells": [
-   "the long first sentence carrying the comparison and the gloss"
+   "the long first sentence, unchanged from the version that read High"
   ],
-  "human": [],
-  "humanized": "payoff: the sentence opens on the reader's moment and the act (\"When a trip gets too intense, smelling shungite powder calms it down for me\"), with the comparison after it, not a claim about remedies first; gloss: the holy water is explained in the clause that first names it (\"which is charcoal water ozonated and then left until the ozone has gone out of it\"), so his own gloss comes out of B190 below; join: the price and the untried crystal are one sentence; plain: \"calms it down\", \"cheap on Amazon\", \"a jar of it in the house\"; end: on what the reader already owns, not a summing-up",
-  "first_fix": "turn 85-86 draft from his 2026-12-01 16:14 UTC and 2026-12-02 00:45 UTC words, after a fresh Fable read against the his-fixes brief (FRESH-READ.md) and the pass described under humanized",
-  "diagnosis": ""
+  "human": [
+   "\"people get right up close and sniff hard, and then wonder why they have powder up their nose\" (a model writes \"avoid inhaling the powder directly\")",
+   "\"I never get any in mine\" (a model leaves the personal check out)"
+  ],
+  "humanized": "his own words for the how, placed at the act rather than as a caution at the end; the rest is the wording that already read Human High",
+  "first_fix": "his two sentences go in where the act is, right after the sentence that says to smell it: the reason people get it wrong first, in his words, then his own check; nothing else in the paragraph changes",
+  "diagnosis": "the fresh reader asked how to smell a fine powder without breathing it in and I asked him rather than guessing; this is his answer",
+  "after_fix": "try 1 of this paragraph read Human High 82w (a9e65aed) and is in the guide; this adds his answer of 2026-12-02 15:09 UTC on how to smell it"
  },
  "b190-moved": {
   "lineage": "bad-trips Shungite, Holy Water: B190 with the duplicate gloss out (h91)",
