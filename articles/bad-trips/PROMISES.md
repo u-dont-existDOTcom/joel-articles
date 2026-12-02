@@ -5,13 +5,13 @@ to finish". This is that list for this lane, kept the way [the contents lane kee
 a promise goes on it the turn it is made, by him or by me, in the words it was made in. Every turn, before the reply, each
 open one is read again: done (with where to see it), still open (with the next step), or dropped (only on his word).
 
-Last read through: 2026-12-02, at the end of turn 93.
+Last read through: 2026-12-02, at the end of turn 94.
 
 ## Open
 
 | # | Promise | Made | Where it stands | Next step |
 |---|---|---|---|---|
-| 3 | **Every paragraph and section of the guide reads Human High in Pangram.** | his, 2026-11-03 15:45: "start working on humanizing my badtrips guide" | [99 of 230 blocks left](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/humanize/h82-20261127/LEFT.md). Beach Morning Glory has both rounds of his answers in, every paragraph Human High by itself or with a neighbour; as a section it reads High but for one window, B173's first two sentences, Medium 37 (08dff6fa). | That window, then the section once more; then Niacin "Flushes" Trips Out and down the list. |
+| 3 | **Every paragraph and section of the guide reads Human High in Pangram.** | his, 2026-11-03 15:45: "start working on humanizing my badtrips guide" | [70 of 230 blocks left](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/humanize/h82-20261127/LEFT.md). Beach Morning Glory has both rounds of his answers in, every paragraph Human High by itself or with a neighbour; as a section it reads High but for one window, B173's first two sentences, Medium 37 (08dff6fa). | That window, then the section once more; then Niacin "Flushes" Trips Out and down the list. |
 | 4 | **The Psychological First Aid section**, which reads AI in place, both halves too. | mine, CURRENT-STATE's Remaining | Not started. | In its turn on the list of what is left. |
 | 5 | **The whole guide checked in Pangram once its parts are done.** | mine, CURRENT-STATE's Remaining | Not run. | After promise 3. |
 | 6 | **An overcompletion read and the word-for-sense read of the finished guide** (gates E328, E331). | mine, CURRENT-STATE's Remaining | The overcompletion read ran once on 2026-11-08, before the humanize pass. | After promise 3, on the guide as it then stands. |

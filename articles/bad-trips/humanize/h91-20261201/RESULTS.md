@@ -238,3 +238,49 @@ His closing sentence says both groups are staffed by trained volunteers. Exact f
 that its helpers are unpaid volunteers and not trained professionals. His words are in as he wrote them, with the
 sources and the smallest exact-making change on his questions page, item 1. His version also drops that TripSit is for
 whoever is looking after the person (the round-15 wording, now superseded by his own); it goes back at his word.
+
+---
+
+# Turn 94 (2026-12-02, his message of 21:02 local): his ICEERS point, and the list was wrong about itself
+
+## In the guide now
+
+| What | Check |
+|---|---|
+| His ICEERS point: "up to five online sessions **with trained professionals**, free, to go over what happened" | [Human High 63](https://www.pangram.com/history/5a47b687-3032-4b0d-9b3f-9f4ad26b4bd2) |
+
+His "6 free consults" is not what ICEERS says: [its own page](https://www.iceers.org/en/support-and-integration/) says
+free "up to a total of 5 sessions", "conducted by trained professionals with ample expertise in the field". Five stays
+and the difference is on his questions page, item 1. His "trained volunteers" line stands as he wrote it, on his answer.
+
+## What the list was getting wrong (no writing, 29 blocks off it)
+
+`coverage.py` now knows two things it did not:
+
+1. **A check holding a block's words with every window Human High means the block is in**, whatever a later check of a
+   longer stretch containing it read. Six blocks had their own passing checks and were listed because a stretch check
+   including them read worse in words that were not theirs.
+2. **His own words are not work left.** 33 blocks are locked by an applied owner edit or the keep-as-is list; they now
+   have their own table in `LEFT.md` with what locks each one. B255, which I rewrote twice in turn 92, was one of them.
+
+**99 blocks left → 70.** His label above the anchor script (B257) is now on the keep-as-is list as K33.
+
+## The eight checked as they stand, before a word was written
+
+| Block | As it stands | My rewrite | Where it sits |
+|---|---|---|---|
+| B298 | [Human High 17](https://www.pangram.com/history/0f17ffb1-40fb-4c2e-9e26-3a1a0d6b7b9c) | - | **in** |
+| B320 | [Human High 51](https://www.pangram.com/history/114993ce-ad67-4a79-9bb7-9b0e6b4bb0b3) | - | **in** (against my AI prediction) |
+| B252 | AI High 9 + AI Medium 10 | AI High 27 | to him |
+| B272 | AI High 40 | AI High 51 | to him |
+| B289 | AI High 28 | AI High 31 | to him |
+| B291 | AI Medium 10 + AI High 39 | AI High 75 | to him |
+| B293 | AI High 51 | AI High 58 | to him |
+| B316 | AI High 41 | AI High 40, then AI High 40 again on a single change | to him |
+
+Six rewrites, six misses. Their common fault is step size - each changed most of its paragraph, where his own six
+checks today changed one thing at a time - so B316 got a third try that changed **only** the order of its two
+sentences, payoff first, every word kept. [Still AI High 40](https://www.pangram.com/history/dfb3f62d-7ad8-4b14-9c37-8e4f8a2b7d6e).
+One single change does not move a paragraph already deep in AI territory; his list had five separate things wrong with
+it and each change took one away. What carries these six, I don't know yet, so they go to him with three ways forward
+and my recommendation (questions page, item 2) rather than a seventh guess.

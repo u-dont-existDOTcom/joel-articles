@@ -24,6 +24,22 @@ def main():
     ap.add_argument('--md', default='')
     a = ap.parse_args()
     blocks = json.loads((ART / 'GUIDE-SO-FAR-blocks.json').read_text(encoding='utf-8'))
+    # (turn 94) his own words are not work left, however they read: a block whose words are locked by an applied owner
+    # edit or by the keep-as-is list is his, and rewriting it is the error turn 92 made with B255. Those blocks are
+    # listed on their own below, with what locks them, instead of counting as what is left.
+    locked = []
+    p = ART / 'OWNER-EDITS.json'
+    if p.exists():
+        for e in json.loads(p.read_text(encoding='utf-8'))['entries']:
+            if e.get('status') in ('applied', 'claim'):
+                for s in (e.get('must_contain_exact') or []):
+                    if len(norm(s).split()) >= 5:
+                        locked.append((norm(s), e['id']))
+    p = ART / 'KEEP-AS-IS.json'
+    if p.exists():
+        for k in json.loads(p.read_text(encoding='utf-8')).get('keep', []):
+            if k.get('quote') and len(norm(k['quote']).split()) >= 5:
+                locked.append((norm(k['quote']), k['id']))
     recs = [json.loads(l) for l in (ART / 'humanize' / 'pangram-ledger.jsonl').read_text(encoding='utf-8').splitlines() if l.strip()]
     preds = {r['id']: r for r in recs if r.get('type') == 'prediction'}
     voided = {r.get('prediction') for r in recs if r.get('type') == 'void'}
@@ -40,7 +56,7 @@ def main():
                     at = p.get('at') or ''
                 checked.append((at, norm(p['text']), r, p))
     checked.sort(key=lambda x: x[0])
-    heading, rows = '', []
+    heading, rows, hands = '', [], []
     for b in blocks:
         if b['kind'].startswith('h'):
             heading = norm(b['md']).lstrip('# ').strip()
@@ -48,12 +64,29 @@ def main():
         t = norm(b['md'])
         if len(t.split()) < 8:
             continue
+        his = [(s, i) for s, i in locked if s in t and len(s.split()) >= 0.8 * len(t.split())]
+        if his:
+            hands.append((b['id'], heading, len(t.split()), his[0][1]))
+            continue
+        keeps = sorted({i for s, i in locked if s in t})
         hit = None
+        # (turn 94) any check holding the block's words with every window Human High means the block is in, whatever a later
+        # check of a longer stretch containing it read: that is the rule the apply gate uses (gate bad-trips-2026-11-12l).
+        # Without this, four blocks with their own passing paragraph check sat on this list because a stretch check that
+        # included them read worse in words that were not theirs (B189a, B240, B395, B396).
+        for at, ct, r, p in checked:
+            if t in ct:
+                ws = [w for w in (r.get('windows') or []) if isinstance(w, dict)]
+                if ws and all(str(w.get('label', '')).startswith('Human') and w.get('confidence') == 'High' for w in ws):
+                    hit = 'done'
+                    break
+        if hit == 'done':
+            continue
         for at, ct, r, p in checked:
             if t in ct:
                 hit = (at, ct, r, p)
         if not hit:
-            rows.append((0, b['id'], heading, len(t.split()), 'never checked as it stands', '', ''))
+            rows.append((0, b['id'], heading, len(t.split()), 'never checked as it stands', '', '', keeps))
             continue
         at, ct, r, p = hit
         ws = [w for w in (r.get('windows') or []) if isinstance(w, dict)]
@@ -62,14 +95,22 @@ def main():
             continue
         worst = 3 if any(str(w.get('label', '')).startswith('AI') for w in bad) else 2 if any(w.get('confidence') == 'Low' for w in bad) else 1
         shown = '; '.join('%s %s %s' % (w.get('label'), w.get('confidence'), w.get('words', '')) for w in ws) or r.get('verdict', '')
-        rows.append((worst, b['id'], heading, len(t.split()), shown, p.get('lineage', ''), (r.get('link') or '')))
+        rows.append((worst, b['id'], heading, len(t.split()), shown, p.get('lineage', ''), (r.get('link') or ''), keeps))
     rows.sort(key=lambda x: (-x[0], x[1]))
     kinds = {3: 'AI window', 2: 'Low window', 1: 'Medium window', 0: 'no check of these words'}
     out = ['# What is left (as of the ledger\'s last result): the guide\'s blocks below Human High or with no check of their words', '',
            '%d blocks of 8 words or more; %d left.' % (sum(1 for b in blocks if not b['kind'].startswith('h') and len(norm(b['md']).split()) >= 8), len(rows)), '',
-           '| Block | Section | Words | Why | Latest reading | Lineage |', '|---|---|---|---|---|---|']
-    for w, bid, h, n, shown, lin, link in rows:
-        out.append('| %s | %s | %d | %s | %s | %s |' % (bid, h[:40], n, kinds[w], shown[:80], lin[:60]))
+           '| Block | Section | Words | Why | Latest reading | Lineage | Keeps his words |',
+           '|---|---|---|---|---|---|---|']
+    for w, bid, h, n, shown, lin, link, keeps in rows:
+        out.append('| %s | %s | %d | %s | %s | %s | %s |' % (bid, h[:40], n, kinds[w], shown[:80], lin[:60],
+                                                            ', '.join(keeps)))
+    if hands:
+        out += ['', '## His own words, not work left (%d blocks)' % len(hands), '',
+                'Locked by an applied owner edit or the keep-as-is list: these stay as they are, whatever they read.',
+                '', '| Block | Section | Words | Locked by |', '|---|---|---|---|']
+        for bid, h, n, i in sorted(hands):
+            out.append('| %s | %s | %d | %s |' % (bid, h[:40], n, i))
     text = '\n'.join(out) + '\n'
     if a.md:
         pathlib.Path(a.md).write_text(text, encoding='utf-8')
