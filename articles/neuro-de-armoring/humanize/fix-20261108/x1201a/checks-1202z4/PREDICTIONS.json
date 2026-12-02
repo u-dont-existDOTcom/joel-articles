@@ -1,0 +1,90 @@
+[
+ {
+  "key": "ps-who-f",
+  "name": "PS section, Who it's for, one person throughout (no \"you\" beside \"I\"), try 6",
+  "lineage": "neuro-de-armoring/PS-WHO-F",
+  "scope": "paragraph",
+  "words": 104,
+  "call": "AI",
+  "chance": 0.25,
+  "why": "see the ledger record",
+  "sha256": "0e21c189c7ccb9e01f21ce891c916d5c6f2322106ea05d2595556e75e87b1c7e"
+ },
+ {
+  "key": "ps-catch-f",
+  "name": "PS section, The catch and its two signs, each clause's point first, try 6",
+  "lineage": "neuro-de-armoring/PS-CATCH-F",
+  "scope": "paragraph",
+  "words": 112,
+  "call": "AI",
+  "chance": 0.25,
+  "why": "see the ledger record",
+  "sha256": "07f010bf5ae7db2d007511bd65b73d1a5aa9e0beb2ca551ac74299bed078effc"
+ },
+ {
+  "key": "ps-either-f",
+  "name": "PS section, Either sign and the rule of thumb, each clause's point first, try 6",
+  "lineage": "neuro-de-armoring/PS-EITHER-F",
+  "scope": "stretch",
+  "words": 92,
+  "call": "AI",
+  "chance": 0.25,
+  "why": "see the ledger record",
+  "sha256": "1842bd763e46cc0568757b3dcf74d5038fb716b8687e8693771124f1e7cdf6bf"
+ },
+ {
+  "key": "ps-tools-f",
+  "name": "PS section, The three tools, the three paragraphs kept, PC said by what it feeds, try 6",
+  "lineage": "neuro-de-armoring/PS-TOOLS-F",
+  "scope": "stretch",
+  "words": 54,
+  "call": "AI",
+  "chance": 0.25,
+  "why": "see the ledger record",
+  "sha256": "ad99fbcde008550b5a697c129057f7df5172e5014e8ffbb4f0425f9ff6cd35a0"
+ },
+ {
+  "key": "ps-agm-f",
+  "name": "PS section, Agmatine, one person throughout, try 6",
+  "lineage": "neuro-de-armoring/PS-AGM-F",
+  "scope": "paragraph",
+  "words": 56,
+  "call": "AI",
+  "chance": 0.25,
+  "why": "see the ledger record",
+  "sha256": "0bd169195bd27fc87007652d5e3230f4238b134f1198cfaf095da2bdd0a2ef62"
+ },
+ {
+  "key": "ps-dosefood-f",
+  "name": "PS section, Dose close to the post's words, with the food paragraph that read High (cd88f4f3), try 6",
+  "lineage": "neuro-de-armoring/PS-DOSEFOOD-F",
+  "scope": "stretch",
+  "words": 124,
+  "call": "AI",
+  "chance": 0.25,
+  "why": "see the ledger record",
+  "sha256": "ede510f8e54bb7aca92cd2522f0bc160e63997c8fdd5624afd8851f126badd8b"
+ },
+ {
+  "key": "ps-dosefood-g",
+  "name": "PS section, Dose with its reason in the same sentence, with the food paragraph that read High (cd88f4f3), try 7",
+  "lineage": "neuro-de-armoring/PS-DOSEFOOD-G",
+  "scope": "stretch",
+  "words": 123,
+  "call": "AI",
+  "chance": 0.25,
+  "why": "see the ledger record",
+  "sha256": "e7fd08b8343a35bae11d0d1004893e84b83eb8581cf8181dd0c5ad299756979f"
+ },
+ {
+  "key": "p61-r4",
+  "name": "P61 (his words, Y-83b) with only its long suggestion said plainly",
+  "lineage": "neuro-de-armoring/P61-ES3-R4",
+  "scope": "paragraph",
+  "words": 90,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "22c32a40105f6683482436a1d74fc6f9dd4bb180fbc3c86e3f9cd3de3e99cdca"
+ }
+]

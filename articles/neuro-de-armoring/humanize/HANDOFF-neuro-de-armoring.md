@@ -29,6 +29,10 @@ From an account with Desktop Commander connected to the laptop: "Continue my neu
   blind test is in edit form. **Still AI**: the PS section's who/catch/either+rule/tools/agm/dose after 5 tries each
   (checks-1202x, z, z3: the writer's A and B, then mine); P61 and P69 (his: Y-83b, Y-93) after 2 edit rounds, best
   P61-r3 High 39 / Medium 55 (03cc7b4f), P69 split1+C1 High 82 / Medium 3 (baaf6d75); the sweep's other AI paragraphs.
+  After the mid-turn push (#633): one more round (checks-1202z4) with the bad trips lesson of 20:30 UTC (payoff first
+  inside the clause, one person per passage): who/catch/either/tools/agm AI again (tries 6-7); the dose line read Human
+  High 81 with food's end Medium 49 (805211dd, ps-dosefood-f), a near miss for the pair; P61 with only its suggestion
+  said plainly High 31 / Medium 7 / High 55 (f31d7ff4), the tolerance sentence the Medium.
   **Next:** the PS pieces with a causally different approach (cuts of what repeats the profile, which as cautions go to
   him on a card; or one teaching card for the catch stretch once tries are spent); P61/P69 edit rounds aimed at their
   Medium windows (results go on cards, his words); then p073 onward from the sweep. **Ledger note:** my void at 21:32 by

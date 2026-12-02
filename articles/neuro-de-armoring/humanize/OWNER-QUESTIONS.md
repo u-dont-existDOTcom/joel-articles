@@ -37,8 +37,11 @@ None right now.
   sentence redone). One thing to know: the opening no longer names the HPA axis; it says "your body's stress-hormone
   system", the article names the HPA axis nowhere else, and naming it back read Low or Medium.
 - 🔵 **The rest of the PS section still reads AI** (who it's for, the catch and its two signs, the rule of thumb, the
-  three tools, agmatine, and the dose line), in five tries each: the writer's two, then three of mine using moves from
-  your fixes (your question first, the act first, fewer words). It's model text, so it's mine to keep at.
+  three tools, agmatine), in six or seven tries each: the writer's two, then mine using moves from your fixes (your
+  question first, the act first, fewer words) and from the bad trips lane's lesson of tonight on your Who to Contact
+  grind (the point first inside each clause, one person per passage). The dose line now reads Human High with the food
+  paragraph after it, whose last sentences then read Medium ([check](https://www.pangram.com/history/805211dd-1201-4396-bb25-fbe577f1d219)).
+  It's model text, so it's mine to keep at.
 - 🟢 **The UMP paragraph is in at Human High** ([check](https://www.pangram.com/history/149e67f2-5c30-44d5-8b92-1af7009e098e)):
   the edit search's second round said the old-rats sentence from the rats' side.
 - 🟢 **My mistake, fixed:** I put the P66 change in as if it were model text; it's your version from card Y-90. I took it

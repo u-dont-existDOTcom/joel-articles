@@ -1,0 +1,101 @@
+{
+ "ps-who-f": {
+  "lineage": "neuro-de-armoring/PS-WHO-F",
+  "scope": "paragraph",
+  "name": "PS section, Who it's for, one person throughout (no \"you\" beside \"I\"), try 6",
+  "text": "Who it's for: People whose cortisol runs high or spikes easily, the \"wired and tired\" type who can't downshift and wakes at 3 a.m. Many people with slow COMT are like that, since the Val158Met variant clears adrenaline and noradrenaline slowly, and the stress hormones linger and keep them on high alert. Scott, a friend of mine with exactly this profile, got more out of PS than out of anything else in this protocol. The cortisol-lowering effect has been shown mostly in chronically stressed people, though, and the slow-COMT link comes from the mechanism and from what I've seen, not from a controlled study.",
+  "chance": 0.25,
+  "tells": "five versions read AI High throughout (checks-1202x, z, z3)",
+  "diagnosis": "the bad trips lesson of 20:30 UTC (merged from main this turn): payoff first inside the clause, one person per passage, no connective that answers nothing",
+  "humanized": "my version with those three moves",
+  "trail": "tries 1 to 5 in checks-1202x, z and z3"
+ },
+ "ps-catch-f": {
+  "lineage": "neuro-de-armoring/PS-CATCH-F",
+  "scope": "paragraph",
+  "name": "PS section, The catch and its two signs, each clause's point first, try 6",
+  "text": "⚠️ The catch, again: PS is only for cortisol that's really high. All PS does is blunt cortisol, so if yours was normal or low, PS pushes it too low, and too little cortisol feels almost the same as too much. There are two signs you guessed wrong. One is going flat and numb, with no drive: that's classic too-little cortisol. The other is feeling more wired, not less, with racing thoughts, 3 a.m. waking, irritability, or vivid, stressful dreams. That one sounds backwards, but it's real: when cortisol drops too far, your body holds up your blood pressure and alertness with adrenaline, and the adrenaline is what makes you more stressed.",
+  "chance": 0.25,
+  "tells": "five versions read AI High throughout (checks-1202x, z, z3)",
+  "diagnosis": "the bad trips lesson of 20:30 UTC (merged from main this turn): payoff first inside the clause, one person per passage, no connective that answers nothing",
+  "humanized": "my version with those three moves",
+  "trail": "tries 1 to 5 in checks-1202x, z and z3"
+ },
+ "ps-either-f": {
+  "lineage": "neuro-de-armoring/PS-EITHER-F",
+  "scope": "stretch",
+  "name": "PS section, Either sign and the rule of thumb, each clause's point first, try 6",
+  "text": "Either sign means PS is the wrong tool for you right now, so stop it rather than raising the dose to push through. A 4-point salivary cortisol test tells you before you start whether yours is actually high.\n\nThe rule of thumb if you can't test: wired, tired, can't switch off and awake at 3 a.m. means your cortisol is probably high, so PS is worth a trial. Numb, flat and low on drive means it probably isn't high, and PS will likely make that worse, so skip it or test first.",
+  "chance": 0.25,
+  "tells": "five versions read AI High throughout (checks-1202x, z, z3)",
+  "diagnosis": "the bad trips lesson of 20:30 UTC (merged from main this turn): payoff first inside the clause, one person per passage, no connective that answers nothing",
+  "humanized": "my version with those three moves",
+  "trail": "tries 1 to 5 in checks-1202x, z and z3"
+ },
+ "ps-tools-f": {
+  "lineage": "neuro-de-armoring/PS-TOOLS-F",
+  "scope": "stretch",
+  "name": "PS section, The three tools, the three paragraphs kept, PC said by what it feeds, try 6",
+  "text": "Don't confuse these three tools:\n\nPhosphatidylserine (PS) is the cortisol-floor tool above, only for the high-cortisol \"wired and tired\" profile.\n\nPhosphatidylcholine (PC) feeds your cell membranes and gives your brain the choline it makes acetylcholine from. That may help both in general, but PC doesn't lower cortisol or brake glutamate in any targeted way.",
+  "chance": 0.25,
+  "tells": "five versions read AI High throughout (checks-1202x, z, z3)",
+  "diagnosis": "the bad trips lesson of 20:30 UTC (merged from main this turn): payoff first inside the clause, one person per passage, no connective that answers nothing",
+  "humanized": "my version with those three moves",
+  "trail": "tries 1 to 5 in checks-1202x, z and z3"
+ },
+ "ps-agm-f": {
+  "lineage": "neuro-de-armoring/PS-AGM-F",
+  "scope": "paragraph",
+  "name": "PS section, Agmatine, one person throughout, try 6",
+  "text": "Agmatine is different from both. It's an optional \"voltage regulator\" that acts on glutamate, nitric oxide and imidazoline receptors, and it belongs in the Shield section, not in place of PS or PC. Like PS, it can overcorrect: PS can flatten someone whose cortisol isn't high, and agmatine can blunt someone who's already numb even further.",
+  "chance": 0.25,
+  "tells": "five versions read AI High throughout (checks-1202x, z, z3)",
+  "diagnosis": "the bad trips lesson of 20:30 UTC (merged from main this turn): payoff first inside the clause, one person per passage, no connective that answers nothing",
+  "humanized": "my version with those three moves",
+  "trail": "tries 1 to 5 in checks-1202x, z and z3"
+ },
+ "ps-dosefood-f": {
+  "lineage": "neuro-de-armoring/PS-DOSEFOOD-F",
+  "scope": "stretch",
+  "name": "PS section, Dose close to the post's words, with the food paragraph that read High (cd88f4f3), try 6",
+  "text": "Dose: about 400 mg a day, taken earlier in the day. In the stress studies, which used a PS complex, 400 mg blunted the cortisol response, but 200 mg didn't, and neither did 600 or 800 mg.\n\nFood instead of capsules: If you'd rather not take capsules, this is one of the few supplements you can get enough of from eating fish. Atlantic mackerel has the most (~480 mg/100g), then herring (~360 mg), with tuna lower (~194 mg). That means a 200g mackerel fillet has roughly 960 mg of PS in it, more than the 400 mg that worked, although it's harder to compare when the PS comes in food and isn't isolated. (Just don't make tuna your daily source, because of the mercury.)",
+  "chance": 0.25,
+  "tells": "five versions read AI High throughout (checks-1202x, z, z3)",
+  "diagnosis": "the bad trips lesson of 20:30 UTC (merged from main this turn): payoff first inside the clause, one person per passage, no connective that answers nothing",
+  "humanized": "my version with those three moves",
+  "trail": "tries 1 to 5 in checks-1202x, z and z3"
+ },
+ "ps-dosefood-g": {
+  "lineage": "neuro-de-armoring/PS-DOSEFOOD-G",
+  "scope": "stretch",
+  "name": "PS section, Dose with its reason in the same sentence, with the food paragraph that read High (cd88f4f3), try 7",
+  "text": "Dose: about 400 mg a day, earlier in the day, since that's what blunted the cortisol response in the stress studies (which used a PS complex); 200 mg didn't, and neither did 600 or 800 mg.\n\nFood instead of capsules: If you'd rather not take capsules, this is one of the few supplements you can get enough of from eating fish. Atlantic mackerel has the most (~480 mg/100g), then herring (~360 mg), with tuna lower (~194 mg). That means a 200g mackerel fillet has roughly 960 mg of PS in it, more than the 400 mg that worked, although it's harder to compare when the PS comes in food and isn't isolated. (Just don't make tuna your daily source, because of the mercury.)",
+  "chance": 0.25,
+  "tells": "five versions read AI High throughout (checks-1202x, z, z3)",
+  "diagnosis": "the bad trips lesson of 20:30 UTC (merged from main this turn): payoff first inside the clause, one person per passage, no connective that answers nothing",
+  "humanized": "my version with those three moves",
+  "trail": "tries 1 to 5 in checks-1202x, z and z3"
+ },
+ "p61-r4": {
+  "lineage": "neuro-de-armoring/P61-ES3-R4",
+  "scope": "paragraph",
+  "name": "P61 (his words, Y-83b) with only its long suggestion said plainly",
+  "text": "Scott added a standard dose of UMP, and within a day his ketamine/LSD cravings fell hard. He already had choline covered with eggs, and took fish oil for DHA/EPA. His psychedelic tolerance seemed to drop too. You can't prove from this whether UMP rebuilt his D3 receptors overnight, but it does suggest that in the right person, UMP shows very clearly when the brain has been starved of what it needs to rebuild synaptic membranes and dopamine receptors. Scott was having vivid dreams again too, with real childhood memories surfacing.",
+  "chance": 0.4,
+  "tells": "round 2's best (P61-r3) read High 39 / Medium 55, the Medium window on the long suggestion (03cc7b4f)",
+  "diagnosis": "the long suggestion sentence holds its point to the end of the clause (bad-trips-2026-12-02a)",
+  "humanized": "the suggestion said with its point first",
+  "trail": "edit search round 3 (rounds 1 and 2: checks-1202y, y2)"
+ },
+ "p61-r5": {
+  "lineage": "neuro-de-armoring/P61-ES3-R5",
+  "scope": "paragraph",
+  "name": "P61 (his words) with the long suggestion said plainly and his tolerance sentence joined to the cravings one (the post says all came within a day)",
+  "text": "Scott added a standard dose of UMP, and within a day his ketamine/LSD cravings fell hard and his psychedelic tolerance seemed to drop too. He already had choline covered with eggs, and took fish oil for DHA/EPA. You can't prove from this whether UMP rebuilt his D3 receptors overnight, but it does suggest that in the right person, UMP shows very clearly when the brain has been starved of what it needs to rebuild synaptic membranes and dopamine receptors. Scott was having vivid dreams again too, with real childhood memories surfacing.",
+  "chance": 0.4,
+  "tells": "round 2's best (P61-r3) read High 39 / Medium 55, the Medium window on the long suggestion (03cc7b4f)",
+  "diagnosis": "the long suggestion sentence holds its point to the end of the clause (bad-trips-2026-12-02a)",
+  "humanized": "the suggestion said with its point first",
+  "trail": "edit search round 3 (rounds 1 and 2: checks-1202y, y2)"
+ }
+}
