@@ -805,5 +805,965 @@
   "diagnosis": "the explained cause of the last miss: step size, not wording",
   "after_fix": "try 1 as it stands: AI High 41 (7b62f694); try 2, a full rewrite: AI High 40 (38766b77)",
   "first_fix": "the two sentences swapped, nothing else"
+ },
+ "b321": {
+  "lineage": "bad-trips No Rash Actions: B321 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether B321 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (AI-Generated High 106), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B321 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b327": {
+  "lineage": "bad-trips If the Trip Feels Amazing: B327 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether B327 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (AI-Generated High 80), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B327 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b335": {
+  "lineage": "bad-trips Spiritual ≠ \"Ass-Kicking\": B335 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether B335 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (AI-Generated High 64), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B335 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b336": {
+  "lineage": "bad-trips Spiritual ≠ \"Ass-Kicking\": B336 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether B336 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (AI-Generated High 64), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B336 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b337": {
+  "lineage": "bad-trips Spiritual ≠ \"Ass-Kicking\": B337 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether B337 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (AI-Generated High 64), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B337 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b397": {
+  "lineage": "bad-trips Demons, Jinn, and Entities: B397 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether B397 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (AI-Generated High 65), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B397 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b398": {
+  "lineage": "bad-trips Demons, Jinn, and Entities: B398 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether B398 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (AI-Generated High 65), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B398 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b399": {
+  "lineage": "bad-trips Demons, Jinn, and Entities: B399 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether B399 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (AI-Generated High 65), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B399 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b406": {
+  "lineage": "bad-trips Abuse Memories Surface?: B406 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether B406 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (AI-Generated High 126), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B406 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b408": {
+  "lineage": "bad-trips Abuse Memories Surface?: B408 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether B408 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (AI-Generated High 126), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B408 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b409": {
+  "lineage": "bad-trips Abuse Memories Surface?: B409 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether B409 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (AI-Generated High 126), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B409 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b428": {
+  "lineage": "bad-trips After the Storm: B428 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether B428 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (AI-Generated High 114), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B428 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b429": {
+  "lineage": "bad-trips After the Storm: B429 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether B429 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (AI-Generated High 114), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B429 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b430": {
+  "lineage": "bad-trips After the Storm: B430 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether B430 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (AI-Generated High 114), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B430 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b82": {
+  "lineage": "bad-trips Helping? Anchor, Not Guru: B82 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether B82 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (AI-Generated High 34; AI-Generated Medium 2; AI-Generated Hi), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B82 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b87": {
+  "lineage": "bad-trips My Acute Rescue Remedies: B87 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether B87 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (Human High 39; AI-Generated Low 9; AI-Generated High 49; AI-), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B87 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b95": {
+  "lineage": "bad-trips Call Medics For:: B95 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether B95 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (AI-Generated High 187), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B95 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b97": {
+  "lineage": "bad-trips Get Mental-Health Help If:: B97 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether B97 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (AI-Generated High 12; AI-Generated Low 24; Human High 29; AI), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B97 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "ncanna1": {
+  "lineage": "bad-trips Seizure: What Else Helps: N-CANNA-1 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether N-CANNA-1 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (AI-Generated Low 5; AI-Generated High 54; AI-Generated Mediu), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "N-CANNA-1 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "ncanna2": {
+  "lineage": "bad-trips Seizure: What Else Helps: N-CANNA-2 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether N-CANNA-2 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (Human High 62; Human Medium 10; Human High 136; AI-Generated), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "N-CANNA-2 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "r30oils2": {
+  "lineage": "bad-trips Lime or EOs for Calm: R30-OILS2 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether R30-OILS2 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (Human High 91; AI-Generated Medium 27; AI-Generated High 15;), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "R30-OILS2 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "r31alone": {
+  "lineage": "bad-trips Alone at 3 a.m.: R31-ALONE as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether R31-ALONE needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (AI-Generated High 86), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "R31-ALONE exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "r33smelll": {
+  "lineage": "bad-trips Grounding Menu: R33-SMELL-L as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether R33-SMELL-L needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (AI-Generated Low 7; AI-Generated Medium 19; AI-Generated Low), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "R33-SMELL-L exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b382": {
+  "lineage": "bad-trips Dealing With Sorrow: B382 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether B382 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (Human Medium 4; Human High 30; Human Medium 14; Human Low 11), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B382 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b384": {
+  "lineage": "bad-trips Dealing With Sorrow: B384 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether B384 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (Human Medium 4; Human High 30; Human Medium 14; Human Low 11), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B384 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b104": {
+  "lineage": "bad-trips \"My Brain Feels Damaged\": B104 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether B104 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (Human High 243; Human Medium 6; Human High 39), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B104 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b122": {
+  "lineage": "bad-trips Chest Pain and Injury: B122 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether B122 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (Human High 38; Human Medium 31), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B122 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b165": {
+  "lineage": "bad-trips Nausea Smoothers: B165 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether B165 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (Human High 76; Human Medium 6; Human High 27), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B165 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b244": {
+  "lineage": "bad-trips The First Five Minutes: B244 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether B244 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (Human High 78; Human Medium 11; Human High 240), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B244 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b330a": {
+  "lineage": "bad-trips (Re)defining \"Bad Trip\": B330a as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether B330a needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (Human High 158; Human Medium 17; Human High 16; Human Medium), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B330a exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b330b": {
+  "lineage": "bad-trips (Re)defining \"Bad Trip\": B330b as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether B330b needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (Human High 158; Human Medium 17; Human High 16; Human Medium), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B330b exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b333": {
+  "lineage": "bad-trips Spiritual ≠ \"Ass-Kicking\": B333 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether B333 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (Human Medium 9; Human High 45), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B333 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b334": {
+  "lineage": "bad-trips Spiritual ≠ \"Ass-Kicking\": B334 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether B334 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (Human Medium 9; Human High 45), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B334 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b345": {
+  "lineage": "bad-trips Shadow Work: B345 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether B345 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (Human High 32; Human Medium 5; Human High 52), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B345 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b380": {
+  "lineage": "bad-trips Dealing With Sorrow: B380 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether B380 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (Human Medium 5; Human High 44; Human Medium 5), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B380 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b386": {
+  "lineage": "bad-trips Hand on Heart, Gratitude: B386 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether B386 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (Human High 65; Human Medium 19; Human High 49; Human Medium ), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B386 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b387": {
+  "lineage": "bad-trips Hand on Heart, Gratitude: B387 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether B387 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (Human High 65; Human Medium 19; Human High 49; Human Medium ), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B387 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b388": {
+  "lineage": "bad-trips Hand on Heart, Gratitude: B388 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether B388 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (Human High 65; Human Medium 19; Human High 49; Human Medium ), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B388 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b395": {
+  "lineage": "bad-trips Demons, Jinn, and Entities: B395 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether B395 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (Human High 25; Human Medium 3; Human High 60), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B395 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b396": {
+  "lineage": "bad-trips Demons, Jinn, and Entities: B396 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether B396 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (Human High 25; Human Medium 3; Human High 60), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B396 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b426": {
+  "lineage": "bad-trips Lingering Symptoms?: B426 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether B426 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (Human Medium 6; Human High 584), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B426 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b437": {
+  "lineage": "bad-trips Appendix: More Resources: B437 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether B437 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (Human High 31; Human Medium 2; Human High 239), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B437 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "r27pfa1": {
+  "lineage": "bad-trips The First Five Minutes: R27-PFA1 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether R27-PFA1 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (Human High 78; Human Medium 11; Human High 240), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "R27-PFA1 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "r27pfa2": {
+  "lineage": "bad-trips The First Five Minutes: R27-PFA2 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether R27-PFA2 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (Human High 78; Human Medium 11; Human High 240), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "R27-PFA2 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "r38brain2": {
+  "lineage": "bad-trips \"My Brain Feels Damaged\": R38-BRAIN-2 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether R38-BRAIN-2 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (Human High 243; Human Medium 6; Human High 39), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "R38-BRAIN-2 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "r38brainlist": {
+  "lineage": "bad-trips \"My Brain Feels Damaged\": R38-BRAIN-LIST as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether R38-BRAIN-LIST needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (Human High 243; Human Medium 6; Human High 39), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "R38-BRAIN-LIST exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b103": {
+  "lineage": "bad-trips \"My Brain Feels Damaged\": B103 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether B103 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (never checked as it stands), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B103 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b123": {
+  "lineage": "bad-trips Chest Pain and Injury: B123 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether B123 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (never checked as it stands), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B123 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b124": {
+  "lineage": "bad-trips Chest Pain and Injury: B124 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether B124 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (never checked as it stands), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B124 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b126": {
+  "lineage": "bad-trips Swallowed Too Much?: B126 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether B126 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (never checked as it stands), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B126 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b136": {
+  "lineage": "bad-trips Act Now on SS: B136 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether B136 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (never checked as it stands), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B136 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b144": {
+  "lineage": "bad-trips \"My Brain Feels Damaged\": B144 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether B144 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (never checked as it stands), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B144 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b230": {
+  "lineage": "bad-trips Tripsitting Yourself or Others: B230 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether B230 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (never checked as it stands), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B230 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b258": {
+  "lineage": "bad-trips Get One Human Anchor: B258 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether B258 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (never checked as it stands), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B258 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b278": {
+  "lineage": "bad-trips If Someone Might Get Hurt: B278 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether B278 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (never checked as it stands), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B278 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b282": {
+  "lineage": "bad-trips What to Do and Say: B282 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether B282 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (never checked as it stands), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B282 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b324": {
+  "lineage": "bad-trips If the Trip Feels Amazing: B324 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether B324 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (never checked as it stands), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B324 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b350": {
+  "lineage": "bad-trips Off the Healing Treadmill: B350 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether B350 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (never checked as it stands), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B350 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b417": {
+  "lineage": "bad-trips The Joker Poem: B417 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether B417 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (never checked as it stands), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B417 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b438": {
+  "lineage": "bad-trips Appendix: More Resources: B438 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether B438 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (never checked as it stands), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B438 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "b83": {
+  "lineage": "bad-trips Helping? Anchor, Not Guru: B83 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether B83 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (never checked as it stands), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "B83 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "r30rue2": {
+  "lineage": "bad-trips Syrian Rue Oil: Gentler: R30-RUE2 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether R30-RUE2 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (never checked as it stands), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "R30-RUE2 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "r37chest2": {
+  "lineage": "bad-trips Chest Pain and Injury: R37-CHEST-2 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether R37-CHEST-2 needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (never checked as it stands), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "R37-CHEST-2 exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
+ },
+ "r37chestlist": {
+  "lineage": "bad-trips Chest Pain and Injury: R37-CHEST-LIST as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether R37-CHEST-LIST needs any work at all, before a word of it is rewritten",
+  "tells": [
+   "its only reading so far comes from a check of a longer stretch (never checked as it stands), not of these words"
+  ],
+  "human": [
+   "none yet: the block as the guide has it, read before any rewrite of mine"
+  ],
+  "unchanged": "R37-CHEST-LIST exactly as the guide has it, checked by itself for the first time",
+  "diagnosis": "R-check-block-not-section: a section's reading is not a block's. This turn two blocks read that way (B298, B320) turned out to be in already, and six blocks of 85 on the list were in before that"
  }
 }

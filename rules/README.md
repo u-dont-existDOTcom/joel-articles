@@ -2,7 +2,7 @@
 
 Every rule the editor follows on Joel's articles, once, in a branch named for what it protects: the reader first, his words next, passing Pangram after those (hacks last), then working with Joel and how the lanes work. Where an older file says otherwise, this tree wins (AGENTS.md). Why this shape: [BRAINSTORM.md](BRAINSTORM.md).
 
-The source is [TREE.md](TREE.md); `python3 rules/build_tree.py` checks it and writes this page, [tree.json](tree.json) and the view. Built 2026-12-02 20:50 UTC; checks: [CHECKS.md](CHECKS.md).
+The source is [TREE.md](TREE.md); `python3 rules/build_tree.py` checks it and writes this page, [tree.json](tree.json) and the view. Built 2026-12-02 21:29 UTC; checks: [CHECKS.md](CHECKS.md).
 
 ```mermaid
 flowchart LR
@@ -27,10 +27,10 @@ flowchart LR
   B3 --> G3_4["3.4 AI tells (9)"]
   B3 --> G3_5["3.5 Budget and routes (4)"]
   B3 --> G3_6["3.6 Hacks, last (1)"]
-  T --> B4["4 Working with Joel (14)"]
+  T --> B4["4 Working with Joel (15)"]
   B4 --> G4_1["4.1 When to ask (5)"]
   B4 --> G4_2["4.2 Cards and pages (5)"]
-  B4 --> G4_3["4.3 Links and reports (4)"]
+  B4 --> G4_3["4.3 Links and reports (5)"]
   T --> B5["5 How the lanes work (18)"]
   B5 --> G5_1["5.1 Lanes and the repository (7)"]
   B5 --> G5_2["5.2 Lessons and this tree (8)"]
@@ -247,6 +247,7 @@ Rules for what goes to Joel, how, and when.
 ### 4.3 Links and reports
 
 - [A link he can click or a file, never a path](TREE.md#r-clickable-links--a-link-he-can-click-or-a-file-never-a-path)
+- [A Pangram link is copied from the check, never completed from a fragment](TREE.md#r-real-links--a-pangram-link-is-copied-from-the-check-never-completed-from-a-fragment)
 - [A reference he reads comes with what it is](TREE.md#r-references-explained--a-reference-he-reads-comes-with-what-it-is)
 - [Give him links; don't open tabs in his browser](TREE.md#r-no-tabs--give-him-links-dont-open-tabs-in-his-browser)
 - [Updating a post updates its date](TREE.md#r-update-date--updating-a-post-updates-its-date)

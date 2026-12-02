@@ -6,7 +6,7 @@ for integration." The mention is in. The number is not six: ICEERS's own page sa
 5 sessions, "conducted by trained professionals with ample expertise in the field"
 (https://www.iceers.org/en/support-and-integration/), so five stays and the difference goes to him.
 
-  Human High 63w (https://www.pangram.com/history/5a47b687-3032-...), checked because the words changed.
+  Human High 63w (https://www.pangram.com/history/15ea3524-efb6-4931-b03a-5a47b6873032), checked because the words changed.
 """
 import json, pathlib, re
 

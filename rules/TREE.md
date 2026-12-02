@@ -1056,6 +1056,16 @@ How Joel is pointed to things.
 - **Status:** active
 - **Record:** his saved preferences.
 
+#### R-real-links | A Pangram link is copied from the check, never completed from a fragment
+- **Rule:** A Pangram history link in a record or a message is copied whole from the check's own output or the ledger. A shortened id printed for reading (the last characters of a link) is never completed into a full link from memory; to report a check, read its full link back first. `tools/humanization/pangram_links_real.py` checks every link in a page against the ledger, the lane's results files and his own messages, and names the real check when only the first characters match.
+- **Why:** 2026-12-02, turn 94 of the bad trips lane: the laptop runs printed the last 12 characters of each link, and I wrote full links into his questions page, the results page, the handoff, a lesson and a message to him by completing those fragments. Eleven pointed to no check; two more from turn 92 had a real check's first 8 characters and an invented rest. A link that opens nothing, or the wrong check, breaks R-clickable-links while looking like it keeps it.
+- **Checked by:** `tools/humanization/pangram_links_real.py --ledger LEDGER FILE...` (tests/test_pangram_links_real.py).
+- **Stages:** show
+- **Links:** narrows R-clickable-links
+- **Replaces:** nothing
+- **Status:** active
+- **Record:** 2026-12-02, lesson bad-trips-2026-12-02-2030 (turn 94), my own error.
+
 #### R-references-explained | A reference he reads comes with what it is
 - **Rule:** In anything written for Joel, a reference he can't be expected to know (a gate number, a card, rule or lesson code, a file) comes with what it is, in plain words, where it appears, or it isn't used. In the tree's human view, rules point to each other by name, and each code a rule replaces says what it is.
 - **Why:** Joel, 2026-11-28: "many of these are referencing other things that iw asn't clear on, but hopefully clear for you, altho there should be a human view of the rule tree where everything makes sense, maybe with graphical links"
