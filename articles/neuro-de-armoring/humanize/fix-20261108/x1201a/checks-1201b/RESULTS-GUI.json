@@ -1,0 +1,164 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "b044": {
+   "uuid": "426a899f-60b7-4b32-bf8d-5be153438ec5",
+   "at": "2026-12-02T14:29:24Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 87,
+   "windows": [
+    [
+     "AI-Generated",
+     "High",
+     87,
+     "Important conflict: agmatine and D-serine (or DCS) pull in opposite directions. D-serine and DCS help the NMDA receptor do the learning that exposure or EMDR work depends on, and agmatine partly brakes that same receptor, so taking them together kind of defeats the purpose. Use agmatine to calm a storm, but keep it away from a D-serine or DCS session, or any session where you're reopening a memory on purpose to change it (the Glutamate Shield's timing rule says how far away)."
+    ]
+   ]
+  },
+  "b043": {
+   "uuid": "6261451a-0c55-4745-ad8d-9b449840ea32",
+   "at": "2026-12-02T14:29:10Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 96,
+   "windows": [
+    [
+     "AI-Generated",
+     "High",
+     96,
+     "The Governor (Agmatine): Agmatine is the optional \"voltage governor\", since it partly brakes the NMDA doors themselves. So it may help most when your storms feel hot, itchy and reactive, often with some pain or rumination mixed in, which can mean the doors are overreacting to the glutamate rather than just getting too much of it. I'd treat NAC, zinc, magnesium and L-serine as your daily basics and agmatine as something for when you're going through storms like that, and its cycle rule in Part 3's Glutamate Shield says when to stop."
+    ]
+   ]
+  },
+  "b041": {
+   "uuid": "05194673-f18a-4672-b01d-0219212c9b71",
+   "at": "2026-12-02T14:29:00Z",
+   "headline": "AI Generated",
+   "ai": 0.9999991059303284,
+   "words": 73,
+   "windows": [
+    [
+     "AI-Generated",
+     "Low",
+     19,
+     "The Lock (Zinc/Magnesium): Both of these cut down on how much calcium gets in through the NMDA doors."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     37,
+     "Magnesium basically sits in the doorway and plugs it, and the cell has to get pretty excited before it can push the magnesium out (Jalali-Yazdi, et al, 2018), so calcium has a harder time getting through."
+    ],
+    [
+     "AI-Generated",
+     "Medium",
+     17,
+     "Zinc does it another way, by making the door open less often (Amico-Ruvio, et al, 2011)."
+    ]
+   ]
+  },
+  "b040": {
+   "uuid": "8fe6916c-59c3-449a-98c7-a34165bac577",
+   "at": "2026-12-02T14:28:49Z",
+   "headline": "AI Detected",
+   "ai": 0.5852757692337036,
+   "words": 74,
+   "windows": [
+    [
+     "Human",
+     "Low",
+     30,
+     "The Fix: The Brake (NAC): NAC (N-acetylcysteine) is supposed to turn down how much glutamate gets released into the synapse, though how it does that sounds backwards at first."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     44,
+     "It gives your brain's support cells cystine, an amino acid they swap glutamate out for. But in rats, that glutamate ends up outside the synapse, where it switches on receptors that put the brakes on releasing more of it (Moran, et al, 2005)."
+    ]
+   ]
+  },
+  "b039": {
+   "uuid": "bed32ffc-92a3-4f10-a1ae-f8c96b38b844",
+   "at": "2026-12-02T14:28:38Z",
+   "headline": "AI Detected",
+   "ai": 0.8142134547233582,
+   "words": 172,
+   "windows": [
+    [
+     "Human",
+     "Low",
+     37,
+     "D-serine may also help therapy work, since the learning that therapy depends on needs the NMDA receptor, and that receptor only opens once D-serine (or glycine) fills a spot on it (Wolosker, et al, 1999)."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     23,
+     "The drug that's actually been tested with therapy is a different one, though, D-cycloserine (DCS), which works on that same spot."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     89,
+     "In 21 trials with over 1,000 patients, adding DCS to exposure therapy (where you face what you fear a little at a time) gave it a small boost (Mataix-Cols, et al, 2017). But DCS (and maybe D-serine) seems to make whatever you learn in a session stick, good or bad. If you end the session calmer and feeling like you got a handle on it, that's what sticks, and if you end it overwhelmed, the fear can get locked in instead (Smits, et al, 2013)."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     23,
+     "That's why I have the D-Serine Sessions below wait until you can stay under the red line through a whole session."
+    ]
+   ]
+  },
+  "pair-035-036": {
+   "uuid": "f026eebe-068a-448e-9e33-db833e2b1e96",
+   "at": "2026-12-02T14:28:28Z",
+   "headline": "Human Written",
+   "ai": 7.419634904370827e-22,
+   "words": 155,
+   "windows": [
+    [
+     "Human",
+     "High",
+     155,
+     "If you try to process trauma while you're above this red line, you're adding to the armor instead of taking it off. That's because above it, stress chemicals called catecholamines flood the Nucleus Accumbens, a reward center deep in the brain, where they build up DeltaFosB, the protein that is implicated in armoring. Your functional IQ drops a lot above the line too, since the same chemicals weaken your prefrontal cortex, the front part of the Cortex that does your reasoning (Arnsten, 2009). So only work on your trauma while you're under that line (what trauma therapists call your \"window of tolerance\").\nThe Problem: Glutamate is the brain's main excitatory neurotransmitter, the signal that tells neurons to fire. Stress floods your brain with it, and your neurons fire too much, kind of like a voltage spike that makes a CPU overheat. In this protocol I call that a \"Glutamate Storm\"."
+    ]
+   ]
+  },
+  "pair-036-037": {
+   "uuid": "9dbf10db-81fd-494e-9bcd-52665283bb33",
+   "at": "2026-12-02T14:28:17Z",
+   "headline": "Human Written",
+   "ai": 9.058036930248295e-16,
+   "words": 197,
+   "windows": [
+    [
+     "Human",
+     "High",
+     141,
+     "The Problem: Glutamate is the brain's main excitatory neurotransmitter, the signal that tells neurons to fire. Stress floods your brain with it, and your neurons fire too much, kind of like a voltage spike that makes a CPU overheat. In this protocol I call that a \"Glutamate Storm\".\nThe Mechanism: When glutamate floods into the neuron, it jams open the NMDA \"doors\" (receptors), which allows calcium to flood in. Calcium at such high levels caused by stress can injure the neurons. Possibly as a protective mechanism, those neurons have been observed (in rats) to pull back their complex interactions with other neurons for up to two weeks after a stressful event (Bonifacino, et al, 2023). It's theorized that chronic stress on neurons also makes them more vulnerable to other toxic insults (Conrad, 2008), which is kind of common sense."
+    ],
+    [
+     "Human",
+     "Medium",
+     6,
+     "What does all that feel like?"
+    ],
+    [
+     "Human",
+     "High",
+     37,
+     "Although popular neuroscience doesn't communicate this well, neurotransmitters affect different brain regions differently. Under chronic stress, glutamate rises in the part of the amygdala that flags threats (Wilson, 2015), producing anxiety, rage, all that good stuff."
+    ],
+    [
+     "Human",
+     "Medium",
+     13,
+     "Block the NMDA receptors there, and anxious behaviour drops in animals (Boyle, 2013)."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "b039": {
+  "lineage": "neuro-de-armoring/B039",
+  "scope": "paragraph",
+  "name": "P30 the D-serine paragraph (try 3)",
+  "text": "D-serine may also help therapy work, since the learning that therapy depends on needs the NMDA receptor, and that receptor only opens once D-serine (or glycine) fills a spot on it (Wolosker, et al, 1999). But what's actually been tested with therapy is D-cycloserine (DCS), a different drug that works on that same spot. Across 21 trials with over 1,000 patients it gave exposure therapy (facing what you fear a little at a time) a small boost (Mataix-Cols, et al, 2017). It seems to strengthen whatever you learn in a session, good or bad, so if a session ends with the fear down, that's what DCS (and maybe D-serine) helps lock in, but if it ends with you overwhelmed, the fear is what gets locked in (Smits, et al, 2013). That's why the D-Serine Sessions below wait until you can stay under the red line through a whole session.",
+  "chance": 0.35,
+  "tells": "S4 still a long \"so if ..., but if ...\" sentence; S5 \"That's why\" closer",
+  "diagnosis": "try 2 (#375) S1 Human Low, S2 AI Low, S3-S5 AI High (89 words: the trials, \"But DCS ... seems to make\", the \"If you end ..., that's what sticks, and if ...\" pair), S6 AI Low; kept S1, the trials now one plain clause, the good-or-bad point one sentence that names what gets locked in",
+  "humanized": "try 3 of the sense-pass versions (texts_x1201a.NEW): short and plain like P29 and P33, the two paragraphs of section B that read High by themselves, keeping what read Human in try 2"
+ },
+ "b040": {
+  "lineage": "neuro-de-armoring/B040",
+  "scope": "paragraph",
+  "name": "P31 The Brake (NAC) (try 3)",
+  "text": "The Fix: The Brake (NAC): NAC (N-acetylcysteine) is supposed to turn down how much glutamate gets released into the synapse, though how it does that sounds backwards at first. It gives your brain's support cells cystine, which they take in by pushing glutamate out. In rats that glutamate stays outside the synapse though, and out there it switches on receptors on the neuron that tell it to release less (Moran, et al, 2005).",
+  "chance": 0.5,
+  "tells": "S3 \"out there it switches on receptors on the neuron that tell it to release less\"",
+  "diagnosis": "try 2 (#376) S1 Human Low, S2-S3 AI Low; kept S1, S2 says the swap plainly, S3 ends on what the receptors do in plain words with \"though\" as his aside",
+  "humanized": "try 3 of the sense-pass versions (texts_x1201a.NEW): short and plain like P29 and P33, the two paragraphs of section B that read High by themselves, keeping what read Human in try 2"
+ },
+ "b041": {
+  "lineage": "neuro-de-armoring/B041",
+  "scope": "paragraph",
+  "name": "P32 The Lock (Zinc/Magnesium) (try 3)",
+  "text": "The Lock (Zinc/Magnesium): Magnesium and zinc both lower how much calcium gets in through the NMDA doors. Magnesium plugs the doorway until the cell gets excited enough to push it out (Jalali-Yazdi, et al, 2018), so calcium can only get in when the cell is really firing. Zinc works on the door itself, making it open less often (Amico-Ruvio, et al, 2011).",
+  "chance": 0.35,
+  "tells": "S1 summary opener; S3 \"Zinc works on the door itself, making it\"",
+  "diagnosis": "try 2 (#377) AI Low (S1), High (S2), Medium (S3): the casual \"basically\", \"pretty excited\" didn't help; now plain and short like P29",
+  "humanized": "try 3 of the sense-pass versions (texts_x1201a.NEW): short and plain like P29 and P33, the two paragraphs of section B that read High by themselves, keeping what read Human in try 2"
+ },
+ "b043": {
+  "lineage": "neuro-de-armoring/B043",
+  "scope": "paragraph",
+  "name": "P34 The Governor (Agmatine) (try 3)",
+  "text": "The Governor (Agmatine): Agmatine partly brakes the NMDA doors themselves, which is why I call it the optional \"voltage governor\". It may help most when your storms feel hot, itchy and reactive, often with pain or rumination in them, since that can mean the doors are overreacting to the glutamate rather than just getting too much of it. It isn't one of the daily basics like NAC, zinc, magnesium and L-serine though, so you'd take it while you're having storms like that and stop when its cycle rule in Part 3's Glutamate Shield says to.",
+  "chance": 0.3,
+  "tells": "S2 \"since that can mean ... rather than just\"; S3 \"so you'd take it ... and stop when\"",
+  "diagnosis": "try 2 (#378) AI High throughout; the label first then what it does, a felt-signs sentence, a first-person \"I'd treat\" pair; now what it does first, the name as mine, the daily point as \"It isn't one of the daily basics ... though\"",
+  "humanized": "try 3 of the sense-pass versions (texts_x1201a.NEW): short and plain like P29 and P33, the two paragraphs of section B that read High by themselves, keeping what read Human in try 2"
+ },
+ "b044": {
+  "lineage": "neuro-de-armoring/B044",
+  "scope": "paragraph",
+  "name": "P35 the agmatine conflict (try 3, his warning)",
+  "text": "Important conflict: keep agmatine away from D-serine or DCS sessions of exposure or EMDR work, and from any session where you're reopening a memory on purpose to change it (the Glutamate Shield's timing rule says how far away). D-serine and DCS help the NMDA receptor do the learning those sessions depend on, and agmatine partly brakes that same receptor, so it's better kept for calming storms.",
+  "chance": 0.3,
+  "tells": "S2 \"so it's better kept for calming storms\" closer",
+  "diagnosis": "try 2 (#379) AI High throughout, with \"pull in opposite directions\" and \"kind of defeats the purpose\"; now the rule first, short, the reason after it, every fact kept",
+  "humanized": "try 3 of the sense-pass versions (texts_x1201a.NEW): short and plain like P29 and P33, the two paragraphs of section B that read High by themselves, keeping what read Human in try 2"
+ }
+}

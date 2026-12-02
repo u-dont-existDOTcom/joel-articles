@@ -1,7 +1,7 @@
 # Neuro de-armoring: what I need from Joel
 
-Last updated 2026-12-01, after your message of 2026-12-01 16:14 UTC (the resume line from your other account).
-**Open questions: 0.** **For you to do**: 1 (sign in to Pangram in the desktop app's browser pane).
+Last updated 2026-12-02, after your message of 2026-12-02 14:23 UTC ("logged in ...").
+**Open questions: 0.** **For you to do**: 2 teaching cards on [the cards page](https://claude.ai/artifact/Fjp7rvxUptxhGUdHS1o3tX).
 
 Colours: 🟣 a question for you; 🟠 something for you to do; 🔵 next or in progress; 🟢 done or decided.
 
@@ -14,11 +14,25 @@ None right now.
 
 ## For you to do
 
-- 🟠 **Sign in to Pangram in the Claude desktop app's browser pane**, then tell me "logged in". The pane is on Pangram's
-  login page (its sign-in from 2026-11-29 has lapsed), and Claude in Chrome isn't connected from this account, so section
-  B's six checks can't run. If you're not in the desktop app on your laptop, open this conversation there first; bring
-  the browser back with Cmd+Shift+B (Mac) or Ctrl+Shift+B (Windows), or close what's open in the side panel and click the
-  globe icon. Everything is typed and predicted, so the checks start as soon as you say so.
+- 🟠 **Two teaching cards** on [the cards page](https://claude.ai/artifact/Fjp7rvxUptxhGUdHS1o3tX) (the same cards in
+  Git: [REVIEW-X1202A.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1201a/REVIEW-X1202A.md)):
+  W-P30, the D-serine paragraph (its second half reads AI in all eleven builds), and W-P35, your agmatine conflict warning
+  (all fourteen builds AI High). Revise with your version, or use my best try anyway. Your P35 version would also teach
+  me the Governor paragraph above it, which reads AI the same way.
+
+## Your message of 2026-12-02 14:23 UTC ("logged in ..."), and what I did
+
+- 🟢 **In at Human High** (each by itself or, for The Problem, with the paragraph before it): The Problem
+  ([check](https://www.pangram.com/history/f026eebe-068a-448e-9e33-db833e2b1e96)), The Brake (NAC)
+  ([check](https://www.pangram.com/history/32db11e8-15ef-46e1-b576-40b8a0924dda)) and The Lock (zinc and magnesium)
+  ([check](https://www.pangram.com/history/e2d2e8d2-7dbe-4d50-95e1-1da2e5869b1b)). The cuts I listed on 1 December for
+  these are in ("the engine is redlining"; "physically").
+- 🔵 **What got them there**: a fresh writer working from your fixes' ways and from my checks' windows, three or four
+  versions of each at once, after my own three tries each read AI. I used your GUI credits for that (about 60 checks
+  this turn).
+- 🔵 **What I ruled out for the agmatine paragraphs**: the "Important conflict:" and "The Governor" labels, and the
+  protocol's section names ("Glutamate Shield", "voltage governor", "D-Serine Sessions"); checked with and without, the
+  same AI High each time.
 
 ## Your message of 2026-12-01 16:14 UTC (the resume line), and what I did
 

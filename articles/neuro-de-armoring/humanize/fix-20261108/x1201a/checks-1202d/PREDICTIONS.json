@@ -1,0 +1,35 @@
+[
+ {
+  "key": "p35v",
+  "name": "P35 in the voice of his warnings at the top (first person, a plain reason)",
+  "lineage": "neuro-de-armoring/B044-v",
+  "scope": "paragraph",
+  "words": 77,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "ef1846d44527dc614ee84f368ed2eee236ab4cad019668951b1961ae55373427"
+ },
+ {
+  "key": "p34v",
+  "name": "P34 in the voice of his warnings at the top (first person, a plain reason)",
+  "lineage": "neuro-de-armoring/B043-v",
+  "scope": "paragraph",
+  "words": 85,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "3d6f6a90eba3cbdde869cfc2be091a6d902f6bd6f5a57f8d3d821c3ce8572439"
+ },
+ {
+  "key": "p30v",
+  "name": "P30 in the voice of his warnings at the top (first person, a plain reason)",
+  "lineage": "neuro-de-armoring/B039-v",
+  "scope": "paragraph",
+  "words": 164,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "3672607768ae8a011394abe3b56be516d52a70f59d9e9e201278aa45cb0c90dc"
+ }
+]

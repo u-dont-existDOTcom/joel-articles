@@ -1,0 +1,178 @@
+[
+ {
+  "key": "p30a",
+  "name": "P30 version A (writer-1202)",
+  "lineage": "neuro-de-armoring/B039",
+  "scope": "paragraph",
+  "words": 156,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "ef5b2d255d7542f11c57f8ee46e13e7e25c4d5fe5dd80e5faf4d0569a3f5dd2b"
+ },
+ {
+  "key": "p30b",
+  "name": "P30 version B (writer-1202)",
+  "lineage": "neuro-de-armoring/B039-wB",
+  "scope": "paragraph",
+  "words": 158,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "2b285a608f9686d7d3f32f7cffda05eb0c872c5e21d82b03d3a4a6fd2056250c"
+ },
+ {
+  "key": "p30c",
+  "name": "P30 version C (writer-1202)",
+  "lineage": "neuro-de-armoring/B039-wC",
+  "scope": "paragraph",
+  "words": 166,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "2aef76b503d04de85d4ca6de35a2b9a0dd8ed884c0c57907d877f23a9d58deeb"
+ },
+ {
+  "key": "p31a",
+  "name": "P31 version A (writer-1202)",
+  "lineage": "neuro-de-armoring/B040",
+  "scope": "paragraph",
+  "words": 78,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "6f8257c94af4b9bd03299771bc8d68f5c0139e4f13b1d81e1d657c63a5f261de"
+ },
+ {
+  "key": "p31b",
+  "name": "P31 version B (writer-1202)",
+  "lineage": "neuro-de-armoring/B040-wB",
+  "scope": "paragraph",
+  "words": 82,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "bc4c5900bcd16e32cf7f011aebd6dbf0371f3c8e3bc2180a36f923e1569f78f5"
+ },
+ {
+  "key": "p31c",
+  "name": "P31 version C (writer-1202)",
+  "lineage": "neuro-de-armoring/B040-wC",
+  "scope": "paragraph",
+  "words": 80,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "80894d1619e7ef9cf419ebde2e21e74a7d55aa0fdf2a350dbcc106137ad81a3f"
+ },
+ {
+  "key": "p32a",
+  "name": "P32 version A (writer-1202)",
+  "lineage": "neuro-de-armoring/B041",
+  "scope": "paragraph",
+  "words": 84,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "b3048ef6b93378671a420e3d22952ca40e35f8ef743f53294570b07981cffada"
+ },
+ {
+  "key": "p32b",
+  "name": "P32 version B (writer-1202)",
+  "lineage": "neuro-de-armoring/B041-wB",
+  "scope": "paragraph",
+  "words": 67,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "5f761432bbd037ea9b1f32894dfd88f03e794d0459c4043dbee52013439b2cff"
+ },
+ {
+  "key": "p32c",
+  "name": "P32 version C (writer-1202)",
+  "lineage": "neuro-de-armoring/B041-wC",
+  "scope": "paragraph",
+  "words": 76,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "a7230078a8b685df857e04998fb2068bec0b0e7dce61a3388880708fddddf3d5"
+ },
+ {
+  "key": "p34a",
+  "name": "P34 version A (writer-1202)",
+  "lineage": "neuro-de-armoring/B043",
+  "scope": "paragraph",
+  "words": 97,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "728388f74a830fb740453f56da2201050b30d571fcedbd3b8feefd4cb60b7bb8"
+ },
+ {
+  "key": "p34b",
+  "name": "P34 version B (writer-1202)",
+  "lineage": "neuro-de-armoring/B043-wB",
+  "scope": "paragraph",
+  "words": 96,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "8ceb14604d456bcbf8832fb37923e9f68dbec64f36a473907333258b544f0597"
+ },
+ {
+  "key": "p34c",
+  "name": "P34 version C (writer-1202)",
+  "lineage": "neuro-de-armoring/B043-wC",
+  "scope": "paragraph",
+  "words": 105,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "0752feeb2588aed4ab1aa9395a160403f749ad277050e15e72570650f22c6b72"
+ },
+ {
+  "key": "p35a",
+  "name": "P35 version A (writer-1202)",
+  "lineage": "neuro-de-armoring/B044",
+  "scope": "paragraph",
+  "words": 72,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "52f0337b5edbeb867e5b868a1dc69a040277aae4c9de237ef22ca8aa651529cd"
+ },
+ {
+  "key": "p35b",
+  "name": "P35 version B (writer-1202)",
+  "lineage": "neuro-de-armoring/B044-wB",
+  "scope": "paragraph",
+  "words": 69,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "94b75c077d314facfef1186be77a12ff76fa8dabc5d44afa9de32dff3bcebc52"
+ },
+ {
+  "key": "p35c",
+  "name": "P35 version C (writer-1202)",
+  "lineage": "neuro-de-armoring/B044-wC",
+  "scope": "paragraph",
+  "words": 72,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "b129fade328115cfd60807be14795bad693a3fbbc5535e4c0575156c096e31de"
+ },
+ {
+  "key": "p31m",
+  "name": "P31, my try 4 (a question as the turn)",
+  "lineage": "neuro-de-armoring/B040-m",
+  "scope": "paragraph",
+  "words": 80,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "338ff0165246aa5b123daa77c59eff158e8ea6bffbdf683eee5225768aa7ffbe"
+ }
+]

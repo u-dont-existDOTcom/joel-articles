@@ -1,0 +1,128 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "p34n2": {
+   "uuid": "2e5eb575-0b84-49a9-889d-34760dea057d",
+   "at": "2026-12-02T14:50:46Z",
+   "headline": "AI Generated",
+   "ai": 0.9999995827674866,
+   "words": 97,
+   "windows": [
+    [
+     "AI-Generated",
+     "Low",
+     9,
+     "The Governor (Agmatine): Do you need agmatine as well?"
+    ],
+    [
+     "AI-Generated",
+     "High",
+     88,
+     "You don't have to take it, since the daily basics are NAC, zinc, magnesium and L-serine and agmatine isn't one of them. Where it may help most is when your storms feel hot, itchy and reactive, often with pain or rumination, because that can mean the NMDA doors are overreacting to the glutamate and aren't only flooded with it. Agmatine partly brakes those doors themselves, so take it during storms like that and then stop when its cycle rule further down tells you to."
+    ]
+   ]
+  },
+  "p34n1": {
+   "uuid": "1e76f040-a725-4fc1-84ea-053e3b12c1ed",
+   "at": "2026-12-02T14:50:36Z",
+   "headline": "AI Detected",
+   "ai": 0.9920709133148193,
+   "words": 89,
+   "windows": [
+    [
+     "AI-Generated",
+     "Low",
+     13,
+     "The Governor (Agmatine): Agmatine, which is optional, partly brakes the NMDA doors themselves."
+    ],
+    [
+     "AI-Generated",
+     "Medium",
+     38,
+     "It may help most when your storms feel hot, itchy and reactive, often with pain or rumination in them, since that can mean the doors are overreacting to the glutamate rather than just getting too much of it."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     38,
+     "It isn't one of the daily basics like NAC, zinc, magnesium and L-serine though, so you'd take it while you're having storms like that and stop when its cycle rule further down says to."
+    ]
+   ]
+  },
+  "p35n2": {
+   "uuid": "e07f52f8-3c3c-42c6-9d62-194982a17217",
+   "at": "2026-12-02T14:50:26Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 94,
+   "windows": [
+    [
+     "AI-Generated",
+     "High",
+     94,
+     "Important conflict: Can you take agmatine around a D-serine or DCS session? Keep it away from those sessions of exposure or EMDR work, and from any session where you're reopening a memory on purpose to change it, because agmatine partly brakes the NMDA receptor, which is the same receptor D-serine and DCS are helping to do the learning that those sessions depend on. Agmatine is for calming storms, so use it for that, and follow its timing rule further down, which says how far away from a session to keep it."
+    ]
+   ]
+  },
+  "p35n1": {
+   "uuid": "a79fb8ad-b1b7-44cd-9e95-c948ead4c449",
+   "at": "2026-12-02T14:50:15Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 70,
+   "windows": [
+    [
+     "AI-Generated",
+     "High",
+     70,
+     "Important conflict: keep agmatine away from D-serine or DCS sessions of exposure or EMDR work, and from any session where you're reopening a memory on purpose to change it (its timing rule further down says how far away). D-serine and DCS help the NMDA receptor do the learning those sessions depend on, and agmatine partly brakes that same receptor, so it's better kept for calming storms."
+    ]
+   ]
+  },
+  "p30n1": {
+   "uuid": "e8236d53-fdc0-4c82-a532-625f603c6c3d",
+   "at": "2026-12-02T14:50:57Z",
+   "headline": "AI Detected",
+   "ai": 0.7853265404701233,
+   "words": 177,
+   "windows": [
+    [
+     "AI-Assisted",
+     "Low",
+     7,
+     "Why would D-serine matter for therapy?"
+    ],
+    [
+     "AI-Assisted",
+     "Medium",
+     38,
+     "The NMDA receptor only opens once D-serine (or glycine) fills a spot on it (Wolosker, et al, 1999), and the learning that therapy depends on needs that receptor, so D-serine may help therapy work as well."
+    ],
+    [
+     "AI-Assisted",
+     "Low",
+     21,
+     "We only have therapy trials for D-cycloserine (DCS) though, which is a different drug that works on the same spot."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     34,
+     "In 21 of those trials, with over 1,000 patients, DCS gave a small boost to exposure therapy, where you face what you fear a little at a time (Mataix-Cols, et al, 2017)."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     54,
+     "It also seems that DCS strengthens whatever you learn in a session, good or bad, so if you end a session overwhelmed, the fear is what gets locked in, and if you end it with the fear down, then that's what DCS (and maybe D-serine) helps lock in (Smits, et al, 2013)."
+    ],
+    [
+     "AI-Generated",
+     "Medium",
+     23,
+     "That's the reason I wait to bring in D-serine until you can stay under the red line through a whole session."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,57 @@
+[
+ {
+  "key": "b039",
+  "name": "P30 the D-serine paragraph (try 3)",
+  "lineage": "neuro-de-armoring/B039",
+  "scope": "paragraph",
+  "words": 149,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "5af82d1314d89b887b250dd00e7d1a0b0a498e99152d8c4bec723324677331a3"
+ },
+ {
+  "key": "b040",
+  "name": "P31 The Brake (NAC) (try 3)",
+  "lineage": "neuro-de-armoring/B040",
+  "scope": "paragraph",
+  "words": 73,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "d1448a7651de9f6931d1382553989ac0643baa28ef396379d787c2de88e2adc4"
+ },
+ {
+  "key": "b041",
+  "name": "P32 The Lock (Zinc/Magnesium) (try 3)",
+  "lineage": "neuro-de-armoring/B041",
+  "scope": "paragraph",
+  "words": 62,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "9c964732504e4ab0b3dd46ff50d0b806139c3a656d34b46b0fc26adac05a2458"
+ },
+ {
+  "key": "b043",
+  "name": "P34 The Governor (Agmatine) (try 3)",
+  "lineage": "neuro-de-armoring/B043",
+  "scope": "paragraph",
+  "words": 95,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "e7650368a2ce7c53b217c94a763dfdbe5d7705c6fc77450186d020f3c2cfdd8b"
+ },
+ {
+  "key": "b044",
+  "name": "P35 the agmatine conflict (try 3, his warning)",
+  "lineage": "neuro-de-armoring/B044",
+  "scope": "paragraph",
+  "words": 66,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "4c345bed8ca4dfea1ac6eb47897c6637aa24331d09e5467c872f22cb615c7591"
+ }
+]

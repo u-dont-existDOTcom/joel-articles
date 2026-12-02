@@ -18,6 +18,27 @@ From an account with Desktop Commander connected to the laptop: "Continue my neu
 
 ## START HERE
 
+- **2026-12-02, after his message of 14:23 UTC ("logged in. we have $180 in api credits and tons of gui credits to use
+  up on this account within a week so you can feel free to do whatever makes sense"): section B is half in, and two of
+  its paragraphs went to him as teaching cards.** HUMANIZED-SO-FAR.md 37412b93 -> e4f88b5b: **In at Human High**: The
+  Problem (P27, try 2, with section A's last paragraph before it, https://www.pangram.com/history/f026eebe-068a-448e-9e33-db833e2b1e96,
+  his first person "In this protocol I call that a "Glutamate Storm""), The Brake (P31, the writer's second round B,
+  https://www.pangram.com/history/32db11e8-15ef-46e1-b576-40b8a0924dda) and The Lock (P32, the writer's version C with
+  the comparison read's fix, https://www.pangram.com/history/e2d2e8d2-7dbe-4d50-95e1-1da2e5869b1b), each after a
+  comparison read beside the post (read-1202a, read-1202b, every finding with a fate). **Cards** (W-P30, the D-serine
+  paragraph, eleven builds, its first half Human Low, the rest AI; W-P35, his agmatine conflict warning, fourteen builds,
+  all AI High in one window): https://claude.ai/artifact/Fjp7rvxUptxhGUdHS1o3tX (slug 775a379e-3d1b-4d07-b5b9-c0c8c86edcc4,
+  this account's, version 1796223244-6f34, db, user and downloads declared; his answers: `db_query` on collection
+  "decisions"); the same cards in Git: `x1201a/REVIEW-X1202A.md` (`build_cards_x1202a.py`). **The Governor (P34) waits**
+  for what his P35 version teaches (sixteen builds, all AI High). **What this turn learned**: a fresh Fable writer given
+  his fixes' ways, the section and my windows (`writer-1202/BRIEF.txt`, then `writer-1202b/` with round one's results)
+  wrote the versions that passed, after my three tries each had not; for the agmatine paragraphs, minimal pairs ruled out
+  the label (p34x, p35x) and the protocol's coined section names (checks-1202c) as the tell, and first person didn't help
+  (checks-1202d). Variant lineages are `B0xx-wB`, `-wC`, `-w2A` to `-w2D`, `-names1`, `-names2`, `-diag`, `-v`, `-m` (the
+  ledger allows one open try per lineage). Batches checks-1201a to checks-1202d, all recorded; every prediction has its
+  result. The pane was signed in; `run_page_1201a.js` holds the helpers. **Next**: his answers on the two cards when he
+  sends them (Revise with his version, or "use my best try anyway"), then P34 from his P35 lesson; then C (P38, P39) and
+  D (P41, P42) from LEFT.md, with the fresh writer from the start (my tries and the writer's in parallel).
 - **2026-12-01, after his resume line of 16:14 UTC (sent from his other account): section B's six left paragraphs
   have had their sense pass and are typed up with predictions written, but none is checked: the desktop app's browser
   pane is signed out of Pangram (it redirects to /signup) and Claude in Chrome isn't connected from this account; he was

@@ -1,0 +1,104 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "b044": {
+   "uuid": "87edc51c-ec3e-49c3-bfa2-95b0671000e7",
+   "at": "2026-12-02T14:32:18Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 71,
+   "windows": [
+    [
+     "AI-Generated",
+     "High",
+     71,
+     "Important conflict: keep agmatine away from D-serine or DCS sessions of exposure or EMDR work, and from any session where you're reopening a memory on purpose to change it (the Glutamate Shield's timing rule says how far away). D-serine and DCS help the NMDA receptor do the learning those sessions depend on, and agmatine partly brakes that same receptor, so it's better kept for calming storms."
+    ]
+   ]
+  },
+  "b043": {
+   "uuid": "47bfb25e-35bd-4335-8ded-da9e159769f5",
+   "at": "2026-12-02T14:32:07Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 100,
+   "windows": [
+    [
+     "AI-Generated",
+     "High",
+     100,
+     "The Governor (Agmatine): Agmatine partly brakes the NMDA doors themselves, which is why I call it the optional \"voltage governor\". It may help most when your storms feel hot, itchy and reactive, often with pain or rumination in them, since that can mean the doors are overreacting to the glutamate rather than just getting too much of it. It isn't one of the daily basics like NAC, zinc, magnesium and L-serine though, so you'd take it while you're having storms like that and stop when its cycle rule in Part 3's Glutamate Shield says to."
+    ]
+   ]
+  },
+  "b041": {
+   "uuid": "2ca80d71-27a8-46eb-bb6c-be492871fddd",
+   "at": "2026-12-02T14:31:57Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 65,
+   "windows": [
+    [
+     "AI-Generated",
+     "Medium",
+     18,
+     "The Lock (Zinc/Magnesium): Magnesium and zinc both lower how much calcium gets in through the NMDA doors."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     47,
+     "Magnesium plugs the doorway until the cell gets excited enough to push it out (Jalali-Yazdi, et al, 2018), so calcium can only get in when the cell is really firing. Zinc works on the door itself, making it open less often (Amico-Ruvio, et al, 2011)."
+    ]
+   ]
+  },
+  "b040": {
+   "uuid": "478880a8-ba26-4eec-a659-a27fb584c240",
+   "at": "2026-12-02T14:31:45Z",
+   "headline": "AI Detected",
+   "ai": 0.3059236705303192,
+   "words": 75,
+   "windows": [
+    [
+     "Human",
+     "Medium",
+     30,
+     "The Fix: The Brake (NAC): NAC (N-acetylcysteine) is supposed to turn down how much glutamate gets released into the synapse, though how it does that sounds backwards at first."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     16,
+     "It gives your brain's support cells cystine, which they take in by pushing glutamate out."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     29,
+     "In rats that glutamate stays outside the synapse though, and out there it switches on receptors on the neuron that tell it to release less (Moran, et al, 2005)."
+    ]
+   ]
+  },
+  "b039": {
+   "uuid": "8170e1f3-5b81-4050-8f34-ffb0141a9bdb",
+   "at": "2026-12-02T14:31:35Z",
+   "headline": "AI Generated",
+   "ai": 0.9999998211860657,
+   "words": 159,
+   "windows": [
+    [
+     "AI-Generated",
+     "Low",
+     37,
+     "D-serine may also help therapy work, since the learning that therapy depends on needs the NMDA receptor, and that receptor only opens once D-serine (or glycine) fills a spot on it (Wolosker, et al, 1999)."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     122,
+     "But what's actually been tested with therapy is D-cycloserine (DCS), a different drug that works on that same spot. Across 21 trials with over 1,000 patients it gave exposure therapy (facing what you fear a little at a time) a small boost (Mataix-Cols, et al, 2017). It seems to strengthen whatever you learn in a session, good or bad, so if a session ends with the fear down, that's what DCS (and maybe D-serine) helps lock in, but if it ends with you overwhelmed, the fear is what gets locked in (Smits, et al, 2013). That's why the D-Serine Sessions below wait until you can stay under the red line through a whole session."
+    ]
+   ]
+  }
+ }
+}

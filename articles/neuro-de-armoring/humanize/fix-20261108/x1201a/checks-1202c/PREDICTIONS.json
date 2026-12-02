@@ -1,0 +1,57 @@
+[
+ {
+  "key": "p35n1",
+  "name": "P35 without the protocol's coined names (a diagnostic, version 1)",
+  "lineage": "neuro-de-armoring/B044-names1",
+  "scope": "paragraph",
+  "words": 66,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "b7eaa87b944b5f9279a76b78070df4e0f558089d0adab265d77a8d1a9b51a8fa"
+ },
+ {
+  "key": "p35n2",
+  "name": "P35 without the protocol's coined names (a diagnostic, version 2)",
+  "lineage": "neuro-de-armoring/B044-names2",
+  "scope": "paragraph",
+  "words": 91,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "72583639c3bdfce7f0633f21b894644ee24a35350ff83697f7c6cef6a3aec957"
+ },
+ {
+  "key": "p34n1",
+  "name": "P34 without the protocol's coined names (a diagnostic, version 1)",
+  "lineage": "neuro-de-armoring/B043-names1",
+  "scope": "paragraph",
+  "words": 85,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "3306f1bf601ebc01982268ab5afe5d5affa5670db5b09e505939c76692a69d48"
+ },
+ {
+  "key": "p34n2",
+  "name": "P34 without the protocol's coined names (a diagnostic, version 2)",
+  "lineage": "neuro-de-armoring/B043-names2",
+  "scope": "paragraph",
+  "words": 93,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "eb1277932d41fc5a56994672086fb4318de1cde7a90c7e6f17c43d77c634f436"
+ },
+ {
+  "key": "p30n1",
+  "name": "P30 without the protocol's coined names (a diagnostic, version 1)",
+  "lineage": "neuro-de-armoring/B039-names1",
+  "scope": "paragraph",
+  "words": 167,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "221ac77caee015bd6a8d32afa1773b07192813a7b07b800fe80ab42ed6f8b36b"
+ }
+]

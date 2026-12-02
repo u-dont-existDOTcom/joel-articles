@@ -1,0 +1,55 @@
+{
+ "summary": {
+  "readers_missing": [],
+  "totals": {
+   "1": {
+    "parsed": 1,
+    "total_line": 1
+   }
+  },
+  "findings": 1,
+  "by_severity": {
+   "1": 1
+  },
+  "by_kind": {
+   "unclear": 1
+  },
+  "same_as_original": [],
+  "owner_words": [],
+  "not_found": [],
+  "paragraphs": 2,
+  "paragraphs_hit": {
+   "1": 1,
+   "2": 0,
+   "3": 0
+  }
+ },
+ "findings": [
+  {
+   "id": "F1.1",
+   "part": 1,
+   "now": "The cell has to get excited enough to push that magnesium plug out (Jalali-Yazdi, et al, 2018), so it takes a lot of firing before any calcium gets in that way.",
+   "published": "The Lock (Zinc/Magnesium): Physically blocks the receptor channel to stop the voltage.",
+   "kind": "unclear",
+   "severity": 1,
+   "why": "The Problem just said a glutamate storm is neurons firing too much, so ending on \"it takes a lot of firing before any calcium gets in\" leaves the reader to work out how the magnesium plug still helps during a storm, where Published simply said it blocks the channel.",
+   "now_found": 1.0,
+   "now_blocks": [
+    2
+   ],
+   "where": [
+    "B. The \"Overheating\" CPU: Glutamate Excitotoxicity, P2"
+   ],
+   "block_hashes": [
+    "d626757a26c10d86"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    2
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  }
+ ]
+}

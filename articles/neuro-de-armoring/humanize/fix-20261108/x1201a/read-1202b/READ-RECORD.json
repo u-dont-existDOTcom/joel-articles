@@ -1,0 +1,26 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "articles/neuro-de-armoring/humanize/fix-20261108/x1201a/read-1202b-REWRITE.md",
+ "coverage": [
+  "d626757a26c10d86",
+  "e7e24305b6da10f3"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "d626757a26c10d86"
+   ],
+   "now": "The cell has to get excited enough to push that magnesium plug out (Jalali-Yazdi, et al, 2018), so it takes a lot of firing before any calcium gets in that way.",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "kept",
+   "severity 1: the clause says what the plug does, raise how hard a cell must fire before calcium gets in, which is how it helps; saying it simply stops a storm would claim more than the source review of 2026-11-07 found, and the zinc sentence before it covers the door itself"
+  ]
+ }
+}
