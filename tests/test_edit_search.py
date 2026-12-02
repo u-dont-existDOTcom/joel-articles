@@ -16,23 +16,19 @@ class EditSearchTest(unittest.TestCase):
         self.assertEqual(edit_search.apply_edit(t, 'the guide', 'my guide')[1], 'changes a digit or a link')
         self.assertEqual(edit_search.apply_edit(t, 'missing', 'x')[1], 'old not found exactly once')
 
-    def test_build_passing_pick(self):
+    def test_sense_before_pangram(self):
         d = tempfile.mkdtemp()
         json.dump({'N1': 'It is not safe. It was bad.'}, open(os.path.join(d, 'paras.json'), 'w'))
         edit_search.cmd_brief(os.path.join(d, 'paras.json'), d)
-        json.dump({'N1': [{'old': 'It is not', 'new': "It isn't"}, {'old': 'It', 'new': 'This'}]}, open(os.path.join(d, 'edits.json'), 'w'))
+        json.dump({'N1': [{'old': 'It is not', 'new': "It isn't"}, {'old': 'It', 'new': 'This'},
+                          {'old': 'was bad', 'new': 'went badly'}]}, open(os.path.join(d, 'edits.json'), 'w'))
+        with self.assertRaises(SystemExit):
+            edit_search.cmd_build(d)  # no reader's verdicts yet: nothing goes to Pangram
+        edit_search.cmd_sense(d)
+        self.assertEqual([c['id'] for c in json.load(open(os.path.join(d, 'CANDIDATES.json')))], ['N1-C1', 'N1-C3'])
+        json.dump({'N1-C1': {'verdict': 'keep'}, 'N1-C3': {'verdict': 'reject'}}, open(os.path.join(d, 'SENSE.json'), 'w'))
         edit_search.cmd_build(d)
-        texts = json.load(open(os.path.join(d, 'TEXTS.json')))
-        self.assertEqual(sorted(texts), ['N1-C1', 'N1-S0'])
-        log = os.path.join(d, 'CHECK.log')
-        with open(log, 'w') as f:
-            f.write(json.dumps({'name': 'N1-S0', 'windows': [['Human Written', 'Medium', 6]], 'dashboard_link': 'a'}) + '\n')
-            f.write(json.dumps({'name': 'N1-C1', 'windows': [['Human Written', 'High', 6]], 'dashboard_link': 'b'}) + '\n')
-        edit_search.cmd_passing(d, log)
-        passing = json.load(open(os.path.join(d, 'PASSING.json')))
-        self.assertEqual([p['id'] for p in passing], ['N1-C1'])
-        self.assertFalse(passing[0]['start_reads_high_now'])
-
+        self.assertEqual(sorted(json.load(open(os.path.join(d, 'TEXTS.json')))), ['N1-C1', 'N1-S0'])
 
 if __name__ == '__main__':
     unittest.main()

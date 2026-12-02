@@ -2,8 +2,10 @@
 """edit_search.py - the first try for a paragraph that reads Human with a window below High (rule R-edit-search).
 
 One round instead of one rewrite per try: about eight single edits per paragraph are proposed (by Codex, and by
-the editor if it likes), every candidate is checked by itself in Pangram at once, and a fresh reader judges
-whether each candidate that reads Human High still reads right. The editor takes one that does.
+the editor if it likes), a fresh reader judges whether each keeps the meaning and reads right, only the edits the
+reader keeps are checked in Pangram, each by itself and all at once, and the editor takes one that reads Human High.
+Sense comes before Pangram (R-reads-well-first): checking an edit the reader would reject spends a check on nothing
+(Joel, 2026-12-02: "isn't it pointless to test pangram before the sense check tho?").
 Evidence: research/pangram-data-20261202/t4-ablation (one small edit often decides) and t5-fast-loop (the trial).
 
   python3 tools/humanization/edit_search.py brief PARAS.json DIR
@@ -11,18 +13,18 @@ Evidence: research/pangram-data-20261202/t4-ablation (one small edit often decid
       laptop, run it with:  codex exec --skip-git-repo-check -s workspace-write -c model_reasoning_effort=medium \\
                               -C DIR -o DIR/last.md - < DIR/BRIEF.md
       An editor's own edits go in DIR/edits-editor.json in the same form as Codex's DIR/edits.json.
+  python3 tools/humanization/edit_search.py sense DIR
+      Drops (and lists in DIR/DROPPED.json) any edit whose `old` isn't found exactly once or that changes a digit,
+      a link or anything inside [...](...); writes the rest to DIR/CANDIDATES.json and DIR/BRIEF-SENSE.md for a
+      fresh reader (Codex is enough, run the same way), who writes DIR/SENSE.json.
   python3 tools/humanization/edit_search.py build DIR
-      Applies every proposed edit; drops (and lists in DIR/DROPPED.json) any whose `old` isn't found exactly once
-      or that changes a digit, a link or anything inside [...](...). Writes DIR/TEXTS.json (ID-S0 is the paragraph
-      as it stands, ID-C1.. Codex's, ID-E1.. the editor's) for pangram_api.py check.
-  python3 tools/humanization/edit_search.py passing DIR CHECK.log
-      Lists the candidates that read Human with every window High in DIR/PASSING.json and writes DIR/BRIEF-SENSE.md
-      for a fresh reader (Codex is enough), who writes DIR/SENSE.json.
-  python3 tools/humanization/edit_search.py pick DIR
-      Prints, per paragraph, the candidates that read Human High and that the reader kept, with their links.
+      Writes DIR/TEXTS.json for pangram_api.py check: ID-S0, the paragraph as it stands, and only the candidates
+      the reader kept (ID-C1.. Codex's, ID-E1.. the editor's).
+  python3 tools/humanization/edit_search.py pick DIR CHECK.log
+      Prints, per paragraph, the kept candidates that read Human with every window High, with their links.
 
 While R-edit-search is on trial, record each search in the lane's own folder, in edit-search-log.md, one line each:
-the date, the paragraph, the checks spent, found or not, and the edit taken.
+the date, the paragraph, the edits proposed, the reader kept and Pangram checked, found or not, and the edit taken.
 """
 import json
 import os
@@ -52,7 +54,7 @@ Write `edits.json` in this folder: an object mapping each id to a list of 8 obje
 
 SENSE = """# Does each single edit still read right?
 
-`PASSING.json` lists single edits to paragraphs of Joel's Substack guides; the full paragraphs are in `paragraphs.json` (id to text; each edit's `paragraph` names its paragraph). Each edit replaces `old` with `new`, once.
+`CANDIDATES.json` lists single edits proposed for paragraphs of Joel's Substack guides; the full paragraphs are in `paragraphs.json` (id to text; each edit's `paragraph` names its paragraph). Each edit replaces `old` with `new`, once.
 
 For every edit, read the paragraph before and after it and judge:
 1. **Meaning**: does every fact, claim, step, condition, hedge and warning stay exactly as it was? (A dropped "may", a changed subject, or a lost condition is a change.)
@@ -105,10 +107,10 @@ def cmd_brief(paras_file, d):
     print('wrote %s/BRIEF.md and paragraphs.json (%d paragraphs)' % (d, len(paras)))
 
 
-def cmd_build(d):
+def candidates(d):
+    """Every proposed edit that keeps digits and links, and the ones dropped."""
     paras = json.load(open(os.path.join(d, 'paragraphs.json'), encoding='utf-8'))
-    texts = {pid + '-S0': t for pid, t in paras.items()}
-    dropped = []
+    cands, dropped = [], []
     for fname, tag in PROPOSERS:
         f = os.path.join(d, fname)
         if not os.path.exists(f):
@@ -117,56 +119,58 @@ def cmd_build(d):
             if pid not in paras:
                 continue
             for k, e in enumerate(lst, 1):
-                cand, why = apply_edit(paras[pid], e.get('old', ''), e.get('new', ''))
-                key = '%s-%s%d' % (pid, tag, k)
+                text, why = apply_edit(paras[pid], e.get('old', ''), e.get('new', ''))
+                rec = {'id': '%s-%s%d' % (pid, tag, k), 'paragraph': pid, 'old': e.get('old', ''), 'new': e.get('new', '')}
                 if why:
-                    dropped.append({'id': key, 'old': e.get('old', ''), 'new': e.get('new', ''), 'why': why})
+                    dropped.append(dict(rec, why=why))
                 else:
-                    texts[key] = cand
-    json.dump(texts, open(os.path.join(d, 'TEXTS.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+                    cands.append(dict(rec, text=text))
+    return paras, cands, dropped
+
+
+def cmd_sense(d):
+    paras, cands, dropped = candidates(d)
+    json.dump([{k: c[k] for k in ('id', 'paragraph', 'old', 'new')} for c in cands],
+              open(os.path.join(d, 'CANDIDATES.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     json.dump(dropped, open(os.path.join(d, 'DROPPED.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-    print('%d texts to check (%d paragraphs as they stand), %d edits dropped' % (len(texts), len(paras), len(dropped)))
-
-
-def cmd_passing(d, log):
-    rows = rows_of(log)
-    edits = {}
-    for fname, tag in PROPOSERS:
-        f = os.path.join(d, fname)
-        if os.path.exists(f):
-            edits[tag] = json.load(open(f, encoding='utf-8'))
-    passing = []
-    for name, r in sorted(rows.items()):
-        pid, _, cand = name.rpartition('-')
-        if cand == 'S0' or not hh(r) or cand[:1] not in edits:
-            continue
-        e = edits[cand[0]][pid][int(cand[1:]) - 1]
-        start = rows.get(pid + '-S0')
-        passing.append({'id': name, 'paragraph': pid, 'old': e['old'], 'new': e['new'], 'link': r.get('dashboard_link'),
-                        'start_reads_high_now': bool(start and hh(start))})
-    json.dump(passing, open(os.path.join(d, 'PASSING.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     open(os.path.join(d, 'BRIEF-SENSE.md'), 'w', encoding='utf-8').write(SENSE)
-    print('%d candidates read Human High; for the reader: %s/BRIEF-SENSE.md' % (len(passing), d))
+    print('%d edits for the reader (%s/BRIEF-SENSE.md), %d dropped' % (len(cands), d, len(dropped)))
 
 
-def cmd_pick(d):
-    passing = json.load(open(os.path.join(d, 'PASSING.json'), encoding='utf-8'))
-    sense = json.load(open(os.path.join(d, 'SENSE.json'), encoding='utf-8'))
-    by = {}
-    for p in passing:
-        v = (sense.get(p['id']) or {}).get('verdict')
-        if v == 'keep':
-            by.setdefault(p['paragraph'], []).append(p)
-    for pid in sorted(by):
-        print(pid)
-        for p in by[pid]:
-            print('  %s: "%s" -> "%s"  %s' % (p['id'], p['old'], p['new'], p['link']))
-    print('%d paragraphs have an edit that reads Human High and that the reader kept' % len(by))
+def cmd_build(d):
+    sense_file = os.path.join(d, 'SENSE.json')
+    if not os.path.exists(sense_file):
+        sys.exit('no %s: the reader judges the edits before any goes to Pangram (run "sense" first)' % sense_file)
+    sense = json.load(open(sense_file, encoding='utf-8'))
+    paras, cands, _ = candidates(d)
+    texts = {pid + '-S0': t for pid, t in paras.items()}
+    kept = [c for c in cands if (sense.get(c['id']) or {}).get('verdict') == 'keep']
+    for c in kept:
+        texts[c['id']] = c['text']
+    json.dump(texts, open(os.path.join(d, 'TEXTS.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print('%d texts to check: %d paragraphs as they stand and %d of %d edits the reader kept' % (
+        len(texts), len(paras), len(kept), len(cands)))
+
+
+def cmd_pick(d, log):
+    rows = rows_of(log)
+    _, cands, _ = candidates(d)
+    found = {}
+    for c in cands:
+        r = rows.get(c['id'])
+        if r and hh(r):
+            found.setdefault(c['paragraph'], []).append((c, r))
+    for pid in sorted(found):
+        start = rows.get(pid + '-S0')
+        print('%s%s' % (pid, ' (reads Human High as it stands now)' if start and hh(start) else ''))
+        for c, r in found[pid]:
+            print('  %s: "%s" -> "%s"  %s' % (c['id'], c['old'], c['new'], r.get('dashboard_link')))
+    print('%d paragraphs have a kept edit that reads Human High' % len(found))
 
 
 def main(argv=None):
     a = sys.argv[1:] if argv is None else argv
-    cmds = {'brief': (cmd_brief, 2), 'build': (cmd_build, 1), 'passing': (cmd_passing, 2), 'pick': (cmd_pick, 1)}
+    cmds = {'brief': (cmd_brief, 2), 'sense': (cmd_sense, 1), 'build': (cmd_build, 1), 'pick': (cmd_pick, 2)}
     if not a or a[0] not in cmds or len(a) - 1 != cmds[a[0]][1]:
         sys.exit(__doc__)
     cmds[a[0]][0](*a[1:])

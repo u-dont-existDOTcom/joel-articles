@@ -36,6 +36,7 @@
   - [The trial on past near misses](t5-fast-loop/README.md) ($34.85): of 20 near misses still below High, one round of single edits found one that read Human High and that a reader kept for 11, among them 10 of the 16 the lanes had needed 2 to 4 more tries to fix. Codex's edits did as well as Opus's.
   - Made rule R-edit-search, on trial in the bad trips and neuro de-armoring lanes (lesson pangram-credits-2026-12-02a, `tools/humanization/edit_search.py`, `tests/test_edit_search.py`). A fresh reader with the rules check flagged the first draft for making it the default everywhere; it is scoped to the trial he approved, with each search recorded in the lane's `edit-search-log.md`.
   - API spent so far: about $116 of $180.
+- **2026-12-02, turn 5 (his message of 20:33 UTC: "isn't it pointless to test pangram before the sense check tho?").** Yes for the lanes: R-edit-search and `edit_search.py` now have the reader judge every proposed edit first and check only the kept ones in Pangram (`sense` before `build`, which refuses without the reader's verdicts); lesson pangram-credits-2026-12-02b, checked by a fresh reader (two flags, both taken).
 
 ## Next
 

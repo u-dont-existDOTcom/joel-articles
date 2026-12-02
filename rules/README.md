@@ -2,7 +2,7 @@
 
 Every rule the editor follows on Joel's articles, once, in a branch named for what it protects: the reader first, his words next, passing Pangram after those (hacks last), then working with Joel and how the lanes work. Where an older file says otherwise, this tree wins (AGENTS.md). Why this shape: [BRAINSTORM.md](BRAINSTORM.md).
 
-The source is [TREE.md](TREE.md); `python3 rules/build_tree.py` checks it and writes this page, [tree.json](tree.json) and the view. Built 2026-12-02 20:31 UTC; checks: [CHECKS.md](CHECKS.md).
+The source is [TREE.md](TREE.md); `python3 rules/build_tree.py` checks it and writes this page, [tree.json](tree.json) and the view. Built 2026-12-02 20:41 UTC; checks: [CHECKS.md](CHECKS.md).
 
 ```mermaid
 flowchart LR
@@ -192,7 +192,7 @@ Rules for getting the editor's text to read Human, after it reads well.
 
 - [Check the block's own last reading before rewriting it](TREE.md#r-check-block-not-section--check-the-blocks-own-last-reading-before-rewriting-it)
 - [After a near miss, start from it and clear up everything unclear](TREE.md#r-start-from-near-miss--after-a-near-miss-start-from-it-and-clear-up-everything-unclear)
-- [On trial: a near miss gets an edit search first, many single edits checked at once](TREE.md#r-edit-search--on-trial-a-near-miss-gets-an-edit-search-first-many-single-edits-checked-at-once)
+- [On trial: a near miss gets an edit search first, many single edits read for sense, then checked at once](TREE.md#r-edit-search--on-trial-a-near-miss-gets-an-edit-search-first-many-single-edits-read-for-sense-then-checked-at-once)
 - [Make the next obvious fix, and keep a strategy that is good for the reader](TREE.md#r-keep-strategy--make-the-next-obvious-fix-and-keep-a-strategy-that-is-good-for-the-reader)
 - [A reader's flag is a lead to weigh](TREE.md#r-flags-are-leads--a-readers-flag-is-a-lead-to-weigh)
 - [Try a new strategy on one paragraph](TREE.md#r-one-paragraph-for-strategy--try-a-new-strategy-on-one-paragraph)
