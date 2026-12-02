@@ -1,0 +1,39 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "articles/neuro-de-armoring/humanize/fix-20261108/x1201a/read-1202e-REWRITE.md",
+ "coverage": [
+  "bcb7f2038e17fb66"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 1,
+   "kind": "vaguer",
+   "block_hashes": [
+    "bcb7f2038e17fb66"
+   ],
+   "now": "Because sometimes the problem is more than just too much glutamate in the synapse, and the NMDA receptor itself is overreacting.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.2",
+   "severity": 1,
+   "kind": "lost",
+   "block_hashes": [
+    "bcb7f2038e17fb66"
+   ],
+   "now": "Agmatine may help with that kind, since it works as a brake on that receptor.",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "kept",
+   "severity 1: GluN2B is named nowhere else in the article and never explained; \"the NMDA receptor itself is overreacting\" says what the reader needs"
+  ],
+  "F1.2": [
+   "kept",
+   "severity 1: his intro paragraph now calls agmatine the \"voltage regulator\" (his card W-AGMINTRO, 2026-11-25), so the post's \"voltage governor\" would give it a second name; the label \"The Governor (Agmatine)\" stays as the section's other tools' labels do, and \"governor\" reads as regulator"
+  ]
+ }
+}

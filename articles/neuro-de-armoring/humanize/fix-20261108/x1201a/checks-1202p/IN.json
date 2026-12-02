@@ -1,0 +1,24 @@
+{
+ "estepss3b": {
+  "lineage": "neuro-de-armoring/SEC-E-STEPS-S3b",
+  "scope": "paragraph",
+  "name": "Section E, the exercise, my version S3b",
+  "text": "How to play: As soon as your heart rate is back down after a trigger (Scenario A's Steps 1 and 2), pick a color, say blue, and find every blue thing in the room. Then draw a line between them in your head, from left to right. Once you've connected them all, imagine turning each one around, or changing its shape, so that blue chair becomes a blue cube. Keep going for 10–20 minutes, so your brain is too busy to \"save\" the memory as strongly.",
+  "chance": 0.5,
+  "tells": "S3 read High on its first sentence, Low on the rest (6cb302a3)",
+  "diagnosis": "S3's second half read Low: \"turn them around in your mind\" reads two ways, the shape change is in brackets, and \"memory reconsolidation\" is the one unexplained term; here the first sentence stays as it was",
+  "humanized": "from the near miss S3: its High first sentence kept, the rest said in everyday words",
+  "trail": "S3 moved the exercise from AI High to Human High/Low"
+ },
+ "estepss3c": {
+  "lineage": "neuro-de-armoring/SEC-E-STEPS-S3c",
+  "scope": "paragraph",
+  "name": "Section E, the exercise, my version S3c",
+  "text": "How to play: As soon as your heart rate is back down after a trigger (Scenario A's Steps 1 and 2), pick a color, say blue, and find every blue thing in the room. Then draw a line between them in your head, from left to right. Once you've connected them all, imagine turning each one around, or changing its shape, so that blue chair becomes a blue cube. Keep going for 10–20 minutes. That's the \"jam\": your brain is too busy mapping blue things to \"save\" the flashback as strongly.",
+  "chance": 0.5,
+  "tells": "S3 read High on its first sentence, Low on the rest (6cb302a3)",
+  "diagnosis": "S3's second half read Low: \"turn them around in your mind\" reads two ways, the shape change is in brackets, and \"memory reconsolidation\" is the one unexplained term; here the first sentence stays as it was",
+  "humanized": "from the near miss S3: its High first sentence kept, the rest said in everyday words",
+  "trail": "S3 moved the exercise from AI High to Human High/Low"
+ }
+}

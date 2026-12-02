@@ -2,12 +2,12 @@
 
 Every rule the editor follows on Joel's articles, once, in a branch named for what it protects: the reader first, his words next, passing Pangram after those (hacks last), then working with Joel and how the lanes work. Where an older file says otherwise, this tree wins (AGENTS.md). Why this shape: [BRAINSTORM.md](BRAINSTORM.md).
 
-The source is [TREE.md](TREE.md); `python3 rules/build_tree.py` checks it and writes this page, [tree.json](tree.json) and the view. Built 2026-11-29 16:08 UTC; checks: [CHECKS.md](CHECKS.md).
+The source is [TREE.md](TREE.md); `python3 rules/build_tree.py` checks it and writes this page, [tree.json](tree.json) and the view. Built 2026-12-02 19:18 UTC; checks: [CHECKS.md](CHECKS.md).
 
 ```mermaid
 flowchart LR
   T(("The rules"))
-  T --> B1["1 For the reader (78)"]
+  T --> B1["1 For the reader (80)"]
   B1 --> G1_1["1.1 Make sense (12)"]
   B1 --> G1_2["1.2 Say it once (4)"]
   B1 --> G1_3["1.3 Lists (3)"]
@@ -15,7 +15,7 @@ flowchart LR
   B1 --> G1_5["1.5 Evidence and sources (5)"]
   B1 --> G1_6["1.6 Voice (6)"]
   B1 --> G1_7["1.7 Headings and contents (6)"]
-  B1 --> G1_8["1.8 How his fixes differ from my drafts (38)"]
+  B1 --> G1_8["1.8 How his fixes differ from my drafts (40)"]
   T --> B2["2 His words and meaning (13)"]
   B2 --> G2_1["2.1 Whose words (3)"]
   B2 --> G2_2["2.2 Keep the meaning (6)"]
@@ -141,6 +141,8 @@ Rules that make an article easy and worthwhile to read; they come before anythin
 - An aside with nothing to show it is one (the read against his fixes, way 34)
 - Advice that goes both ways, said one way (the read against his fixes, way 35)
 - A caveat tacked on about unsettled research (the read against his fixes, way 36)
+- A paragraph about why a tool helps, opened on the mechanism, with its steps untied (the read against his fixes, way 37)
+- A warning that says its reason twice and adds an instruction (the read against his fixes, way 38)
 - [The editor reads its own text against his fixes](TREE.md#r-read-against-his-fixes--the-editor-reads-its-own-text-against-his-fixes)
 - [His fixes are easy to search for the ones that could help](TREE.md#r-fixes-searchable--his-fixes-are-easy-to-search-for-the-ones-that-could-help) *(to build)*
 

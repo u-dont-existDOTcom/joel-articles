@@ -1,0 +1,53 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "articles/neuro-de-armoring/humanize/fix-20261108/x1201a/read-1202d-REWRITE.md",
+ "coverage": [
+  "13dacd1c740189d3"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 1,
+   "kind": "vaguer",
+   "block_hashes": [
+    "13dacd1c740189d3"
+   ],
+   "now": "That may mean the NMDA receptor itself is overreacting, on top of there being too much glutamate in the synapse.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.2",
+   "severity": 2,
+   "kind": "vaguer",
+   "block_hashes": [
+    "13dacd1c740189d3"
+   ],
+   "now": "That may mean the NMDA receptor itself is overreacting, on top of there being too much glutamate in the synapse. For that there's agmatine, which works as a brake on that receptor (I call it the \"voltage governor\").",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.3",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "13dacd1c740189d3"
+   ],
+   "now": "It's optional, and since it's only for that state, take it when the state shows up and not every day as with the foundation nutrients.",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "kept",
+   "version C did not go in (version A did, read in read-1202e); GluN2B is out of both, since the article never explains it"
+  ],
+  "F1.2": [
+   "fixed",
+   "by not using version C: its \"For that there's agmatine\" dropped the \"may\" on whether agmatine helps; version A, which went in instead, keeps \"Agmatine may help with that kind\""
+  ],
+  "F1.3": [
+   "fixed",
+   "by not using version C; version A says \"it isn't one of the daily foundation nutrients\", which reads one way"
+  ]
+ }
+}

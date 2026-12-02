@@ -1,0 +1,82 @@
+{
+ "summary": {
+  "readers_missing": [],
+  "totals": {
+   "1": {
+    "parsed": 2,
+    "total_line": 2
+   }
+  },
+  "findings": 2,
+  "by_severity": {
+   "1": 2
+  },
+  "by_kind": {
+   "vaguer": 1,
+   "lost": 1
+  },
+  "same_as_original": [],
+  "owner_words": [],
+  "not_found": [],
+  "paragraphs": 1,
+  "paragraphs_hit": {
+   "1": 1,
+   "2": 0,
+   "3": 0
+  }
+ },
+ "findings": [
+  {
+   "id": "F1.1",
+   "part": 1,
+   "now": "Because sometimes the problem is more than just too much glutamate in the synapse, and the NMDA receptor itself is overreacting.",
+   "published": "It may help when the problem is not just excess glutamate in the synapse, but NMDA/GluN2B over-reactivity — the hot, itchy, reactive, pain-y, rumination-heavy version of the Glutamate Storm.",
+   "kind": "vaguer",
+   "severity": 1,
+   "why": "PUBLISHED names the specific receptor subtype (NMDA/GluN2B), and NOW drops GluN2B, so it only says \"the NMDA receptor\" in general.",
+   "now_found": 1.0,
+   "now_blocks": [
+    1
+   ],
+   "where": [
+    "B. The \"Overheating\" CPU: Glutamate Excitotoxicity, P1"
+   ],
+   "block_hashes": [
+    "bcb7f2038e17fb66"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    1
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.2",
+   "part": 1,
+   "now": "Agmatine may help with that kind, since it works as a brake on that receptor.",
+   "published": "Agmatine is the optional “voltage governor.”",
+   "kind": "lost",
+   "severity": 1,
+   "why": "The \"voltage governor\" label, which ties agmatine to the overheating-CPU image, is gone from the body, so nothing explains why the heading calls it \"The Governor\".",
+   "now_found": 1.0,
+   "now_blocks": [
+    1
+   ],
+   "where": [
+    "B. The \"Overheating\" CPU: Glutamate Excitotoxicity, P1"
+   ],
+   "block_hashes": [
+    "bcb7f2038e17fb66"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    1
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  }
+ ]
+}

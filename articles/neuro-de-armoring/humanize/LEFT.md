@@ -1,8 +1,8 @@
 # Neuro de-armoring: what is left to humanize
 
-Computed by [coverage.py](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/coverage.py) from the article as it stands ([HUMANIZED-SO-FAR.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/HUMANIZED-SO-FAR.md), 2a062ead) and every recorded Pangram check ([the ledger](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/pangram-ledger.jsonl) and his own checks).
+Computed by [coverage.py](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/coverage.py) from the article as it stands ([HUMANIZED-SO-FAR.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/HUMANIZED-SO-FAR.md), be3b00f9) and every recorded Pangram check ([the ledger](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/pangram-ledger.jsonl) and his own checks).
 
-141 paragraphs of 8 words or more. Human High by itself: 47; under 50 words and inside a text that read Human High: 10; 50 words or more and only checked inside a larger text: 0; latest check below Human High: 81; never checked as they stand: 3.
+141 paragraphs of 8 words or more. Human High by itself: 49; under 50 words and inside a text that read Human High: 12; 50 words or more and only checked inside a larger text: 0; latest check below Human High: 77; never checked as they stand: 3.
 
 A paragraph listed here has no check of its present words that read Human High in every window. Paragraph numbers count the paragraphs of 8 words or more, from the top.
 
@@ -10,20 +10,16 @@ A paragraph listed here has no check of its present words that read Human High i
 
 - P22 (75 words) "The Anti-Breakthrough (Micro-Dosing): A brain stuck in alarm can often…": by itself: Human High, Human Medium ([the check](https://www.pangram.com/history/6d65ae17-7542-4c20-b62b-0a12a7b7d7a6))
 
-## B. The "Overheating" CPU: Glutamate Excitotoxicity (3 left)
+## B. The "Overheating" CPU: Glutamate Excitotoxicity (1 left)
 
-- P30 (132 words) "D-serine may help therapy update old memories, since it switches on a …": by itself: AI Low, AI High, AI Medium, AI High ([the check](https://www.pangram.com/history/7768cb2f-aa9a-4ab2-b99e-7e14ac8379f9))
-- P34 (48 words) "The Governor (Agmatine): Agmatine is the optional "voltage governor." …": inside a larger text: AI Low, AI Medium, AI High ([the check](https://www.pangram.com/feed/f481f824-5b0b-462f-96e4-237f0b2c057d))
-- P35 (56 words) "Important conflict: do not use agmatine as a same-session companion to…": by itself: AI High ([the check](https://www.pangram.com/history/7b60b168-9368-4ea1-990b-8f2ca338671f))
+- P30 (162 words) "Why would D-serine make therapy work better? Because the learning that…": by itself: Human Medium, Human High ([the check](https://www.pangram.com/history/69456bfa-a2b1-4367-845a-7ab468d344ff))
 
 ## C. The "Hardened" Circuit: Dynorphin & DeltaFosB (1 left)
 
 - P39 (92 words) "The Fix (The Unlock): DeltaFosB does fade on its own, but slowly, and …": by itself: Human Medium, Human High, Human Medium ([the check](https://www.pangram.com/history/c93a5329-1a0e-4bd0-8348-b41f151cd825))
 
-## E. The "Save Button": Memory Reconsolidation (5 left)
+## E. The "Save Button": Memory Reconsolidation (3 left)
 
-- P43 (22 words) "The Problem: Every time you have a flashback, your brain attempts to "…": inside a larger text: AI Low, AI Medium, AI High ([the check](https://www.pangram.com/feed/f481f824-5b0b-462f-96e4-237f0b2c057d))
-- P45 (73 words) "Instead of Tetris (which requires app/phone), you can use the "Color-P…": by itself: Human High, Human Low, Human Medium ([the check](https://www.pangram.com/history/ca261b88-c382-45be-9239-32d854d2b064))
 - P46 (21 words) "Trace a Path: Find every blue object in the room and mentally draw a l…": inside a larger text: AI Low, AI Medium, AI High ([the check](https://www.pangram.com/feed/f481f824-5b0b-462f-96e4-237f0b2c057d))
 - P47 (27 words) "Add Complexity: Now, mentally "rotate" those objects in your mind or i…": inside a larger text: AI High ([the check](https://www.pangram.com/history/931ed8c5-1985-43e3-8590-3ee7d3e63381))
 - P48 (32 words) "The Goal: You must do this for 10–20 minutes as soon as your heart rat…": inside a larger text: AI High ([the check](https://www.pangram.com/history/931ed8c5-1985-43e3-8590-3ee7d3e63381))

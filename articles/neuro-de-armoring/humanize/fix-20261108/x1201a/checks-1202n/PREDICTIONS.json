@@ -1,0 +1,68 @@
+[
+ {
+  "key": "eproba",
+  "name": "Section E, The Problem version A with The Fix after it",
+  "lineage": "neuro-de-armoring/SEC-E-PROB-A",
+  "scope": "pair",
+  "words": 98,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "b3a872feee780b9ebfc9b45a8f1506a525e8de411450100254e76a7596fe73e3"
+ },
+ {
+  "key": "eteta",
+  "name": "Section E, the Tetris alternative version A",
+  "lineage": "neuro-de-armoring/SEC-E-TET-A",
+  "scope": "paragraph",
+  "words": 96,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "dc6d79034f1ebc8421f4fffa5a87227ebc6b2414dee10b20f9d0fe9172c0d1c8"
+ },
+ {
+  "key": "estepsa",
+  "name": "Section E, the exercise version A as one block",
+  "lineage": "neuro-de-armoring/SEC-E-STEPS-A",
+  "scope": "section",
+  "words": 97,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "99fdbbe5232246e7fbb1d49d7ffb05c24ff719fbe9a7a1fc80e701880ba70653"
+ },
+ {
+  "key": "eprobb",
+  "name": "Section E, The Problem version B with The Fix after it",
+  "lineage": "neuro-de-armoring/SEC-E-PROB-B",
+  "scope": "pair",
+  "words": 104,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "edf70b31e919a497dd5d9b507efa55e2935cf6b17523b3a5b0225d328bce6043"
+ },
+ {
+  "key": "etetb",
+  "name": "Section E, the Tetris alternative version B",
+  "lineage": "neuro-de-armoring/SEC-E-TET-B",
+  "scope": "paragraph",
+  "words": 90,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "01f20946b3fd88acfa8d156c5986e494e26edc40b5188423677689e3fa05e36e"
+ },
+ {
+  "key": "estepsb",
+  "name": "Section E, the exercise version B as one block",
+  "lineage": "neuro-de-armoring/SEC-E-STEPS-B",
+  "scope": "section",
+  "words": 98,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "4e3a1ab817b3a7fd26c4b131b3057b60b105cffd925bb65238b78508595191c1"
+ }
+]

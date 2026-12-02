@@ -18,6 +18,31 @@ From an account with Desktop Commander connected to the laptop: "Continue my neu
 
 ## START HERE
 
+- **2026-12-02, after his answers of 18:50 UTC on the cards W-P30 and W-P35 (both Revise, his versions; his comments in
+  `x1201a/ANSWERS-X1202A-20261202-1850.json`).** HUMANIZED-SO-FAR.md 2a062ead -> be3b00f9. **His P30 and P35 are in**
+  (`apply_answers_x1202a.py`: his versions from the answers file, P30's study and section links put back, P35's double space
+  out; his same-post link "#2-the-glutamate-shield-anxiety" and "Serine" stay; APPLIED-X1202A.json). His P30 reads High but
+  for its 8-word question (his own check https://www.pangram.com/history/69456bfa-a2b1-4367-845a-7ab468d344ff); beside
+  P29 the question and the DCS sentence read Medium (537e581c): open work, his words, noted on his page. **P34 (the
+  Governor) is in at Human High**: the fresh writer's version A (`writer-1202c/`, briefed with his two fixes as my draft,
+  his version and his words), High by itself (b4471789) and with his P35 after it in one window (0fb8fe9d, a1fd42f6), so
+  his P35 reads High where it sits; comparison reads read-1202d (version C, not used: it dropped the "may" and kept
+  "voltage governor", which his intro now calls "voltage regulator") and read-1202e (A). **P39 is on a teaching card**,
+  W-P39 on the cards page (republished: https://claude.ai/artifact/Fjp7rvxUptxhGUdHS1o3tX, version 1796238456-d6e9,
+  `build_cards_x1202b.py`, REVIEW-X1202B.md): thirteen checks, none better than his; a fresh read against his fixes
+  (`hisfix-1202/READ-P39.md`) found three things named on the card. **Section E**: P43 (The Problem, writer B, High with
+  The Fix after it, fe8a6fbf) and P45 (the Tetris paragraph, writer B, High by itself, 044aa3ad) are in, comparison read
+  read-1202f; the exercise (How to play, P46-P48) read AI or Low in nine versions (writer A and B, my S1-S3, S3b-e), the
+  closest my S3 (one paragraph, High then Low, 6cb302a3; checks-1202o to q); splitting its second half into short
+  sentences read AI. **Lessons** neuro-2026-12-02a to f in `docs/lessons/2026-12-02-1850-neuro.md`, rules-checked (seven
+  flags, all taken), examples added to R-payoff-first, R-connect, R-accurate-word and R-cut-repeats, his two fixes as ways
+  37 and 38 of `tools/humanization/his_fixes_brief.md`. **The lesson test** (`replay-1202/`): a fresh writer given the
+  lessons without his versions wrote P30 and P35 twice each, all four AI; the writer given his before-and-after pairs did
+  far better (P34), so the next briefs carry his pairs. **Issue 616**: the music link in master.md and the article is now
+  https://ibogaqueen.substack.com/p/some-of-my-favorite-music. LEFT.md: 141 paragraphs, High by themselves 49, inside a High
+  text 12, below High 77, never checked 3. **Next**: his answer on W-P39; the exercise in section E (one try left in its
+  budget, then a card), with a writer that sees his pairs; then Part 2 section by section, writer and my tries in
+  parallel.
 - **2026-12-02, later the same turn, after his message of 15:09 UTC ("ok the rules should tell you the tries are
   flexible if you think you're making progress, if you have no idea then you should give up, right?"; answered yes, by
   R-budget, in chat): section D's The Problem (P41) is in at Human High, his Unlock paragraph (P39) is stopped, and the

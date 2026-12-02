@@ -350,7 +350,7 @@ If PS leaves you flat OR more wired, you’re not a high-cortisol responder — 
 
 Fuel: Start with BHB Salts (Strategy A) to manage initial fog.
 
-Rescue: “The Fire” + [Chantress Seba](https://www.youtube.com/channel/UCM9H6pHyg-J2eEZdX6wU_Dw) or other [music ](http://music.u-dont-exist.com/)+ The Repair Stack (Zn/Leu/Ser) + Tetris/Color Path for acute attacks.
+Rescue: “The Fire” + [Chantress Seba](https://www.youtube.com/channel/UCM9H6pHyg-J2eEZdX6wU_Dw) or other [music ](https://ibogaqueen.substack.com/p/some-of-my-favorite-music)+ The Repair Stack (Zn/Leu/Ser) + Tetris/Color Path for acute attacks.
 
 Weeks 3–5: The Dynorphin Void (Depression Phase)State: The anxiety stops, but the world turns gray/boring.
 

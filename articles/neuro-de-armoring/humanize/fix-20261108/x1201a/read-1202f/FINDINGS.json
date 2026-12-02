@@ -1,0 +1,81 @@
+{
+ "summary": {
+  "readers_missing": [],
+  "totals": {
+   "1": {
+    "parsed": 2,
+    "total_line": 2
+   }
+  },
+  "findings": 2,
+  "by_severity": {
+   "1": 2
+  },
+  "by_kind": {
+   "unclear": 2
+  },
+  "same_as_original": [],
+  "owner_words": [],
+  "not_found": [],
+  "paragraphs": 2,
+  "paragraphs_hit": {
+   "1": 1,
+   "2": 0,
+   "3": 0
+  }
+ },
+ "findings": [
+  {
+   "id": "F1.1",
+   "part": 1,
+   "now": "It hasn't been tested the way Tetris has, but it's built on the same idea, because it makes your brain map 3D space, which competes with the visual \"saving\" of a traumatic memory.",
+   "published": "This is more effective than simple counting because it forces your brain to map 3D space, which directly competes with the visual “saving” of a traumatic memory.",
+   "kind": "unclear",
+   "severity": 1,
+   "why": "\"built on the same idea, because it makes your brain map 3D space\" puts the idea itself in a \"because\" clause as if it were a reason, so the reader has to work out that \"the same idea\" means mapping space to compete with the memory's visual \"saving\".",
+   "now_found": 1.0,
+   "now_blocks": [
+    2
+   ],
+   "where": [
+    "E. The \"Save Button\": Memory Reconsolidation, P2"
+   ],
+   "block_hashes": [
+    "75f2574d5f109881"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    2
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.2",
+   "part": 1,
+   "now": "Counting and word games are tempting since you can do them anywhere too, but skip those, because in the lab a verbal quiz game after a trauma film led to more flashbacks (Holmes, et al, 2010).",
+   "published": "This is more effective than simple counting because it forces your brain to map 3D space, which directly competes with the visual “saving” of a traumatic memory.",
+   "kind": "unclear",
+   "severity": 1,
+   "why": "\"more flashbacks\" doesn't say compared with what (no task at all), and the reader has to bridge from a verbal quiz game to plain counting on their own.",
+   "now_found": 1.0,
+   "now_blocks": [
+    2
+   ],
+   "where": [
+    "E. The \"Save Button\": Memory Reconsolidation, P2"
+   ],
+   "block_hashes": [
+    "75f2574d5f109881"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    2
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+[
+ {
+  "key": "r30a",
+  "name": "Replay of his P30 fix by a fresh writer, version A",
+  "lineage": "neuro-de-armoring/REPLAY-P30-A",
+  "scope": "paragraph",
+  "words": 143,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "4d8e7e4972293a43a736306d951fb688efb40c196ae8264a6a7f9387cc7f0064"
+ },
+ {
+  "key": "r30b",
+  "name": "Replay of his P30 fix by a fresh writer, version B",
+  "lineage": "neuro-de-armoring/REPLAY-P30-B",
+  "scope": "paragraph",
+  "words": 165,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "e976bc70e9bf6774d242ca7fd40297d93e19d1b8044d9e87bd7a2153d580f17f"
+ },
+ {
+  "key": "r35a",
+  "name": "Replay of his P35 fix by a fresh writer, version A",
+  "lineage": "neuro-de-armoring/REPLAY-P35-A",
+  "scope": "paragraph",
+  "words": 68,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "542fd5f4f3996dd261154b0dcbd4afbdbcb89ffecab94a55f806493cc5afef95"
+ },
+ {
+  "key": "r35b",
+  "name": "Replay of his P35 fix by a fresh writer, version B",
+  "lineage": "neuro-de-armoring/REPLAY-P35-B",
+  "scope": "paragraph",
+  "words": 71,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "85cadaae0bbd0233cacc2f5e95c326ba023929c9e45e8a308f8788ff12f1a804"
+ },
+ {
+  "key": "p34a-p35his",
+  "name": "The Governor version A with his P35 after it",
+  "lineage": "neuro-de-armoring/PAIR-34-35-a",
+  "scope": "pair",
+  "words": 129,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "0b0b9aae7275cbf4be385ffe61a12262fab583aa0a08f759acfe0653a4a0ce08"
+ },
+ {
+  "key": "p34b-p35his",
+  "name": "The Governor version B with his P35 after it",
+  "lineage": "neuro-de-armoring/PAIR-34-35-b",
+  "scope": "pair",
+  "words": 131,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "d37379a8e03edc3dc0b1e59db58811bacc4eb86be65d8dcecbf309be0388bc12"
+ },
+ {
+  "key": "p34c-p35his",
+  "name": "The Governor version C with his P35 after it",
+  "lineage": "neuro-de-armoring/PAIR-34-35-c",
+  "scope": "pair",
+  "words": 125,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "ed4670b6b7e5d81a6ed25b4610069c318111a2d39b26b07c2bff0fb697d1e4ec"
+ },
+ {
+  "key": "p39a",
+  "name": "His Unlock paragraph, the writer's version A",
+  "lineage": "neuro-de-armoring/B050-w3a",
+  "scope": "paragraph",
+  "words": 107,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "18e445c16c9d40b798a234c02b370b516261e4a81cc3d3da815d4b32148cf025"
+ },
+ {
+  "key": "p39b",
+  "name": "His Unlock paragraph, the writer's version B",
+  "lineage": "neuro-de-armoring/B050-w3b",
+  "scope": "paragraph",
+  "words": 104,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "00003d37c620bc771132f6c64a69f37d3f7b3a44eccc2d6b36feb5f764884b52"
+ },
+ {
+  "key": "p39c",
+  "name": "His Unlock paragraph, the writer's version C",
+  "lineage": "neuro-de-armoring/B050-w3c",
+  "scope": "paragraph",
+  "words": 102,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "213c1d3fec2e634d7b16db6f3372f2fb18d6b4a012877291ee26e83b4f388ee1"
+ },
+ {
+  "key": "p34m1-p35his",
+  "name": "The Governor version M1 with his P35 after it",
+  "lineage": "neuro-de-armoring/PAIR-34-35-m1",
+  "scope": "pair",
+  "words": 101,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "828c5841041ce5f174f5bd101d974cde632527e238cdb700a85b4c573b47ec0e"
+ },
+ {
+  "key": "p34m2-p35his",
+  "name": "The Governor version M2 with his P35 after it",
+  "lineage": "neuro-de-armoring/PAIR-34-35-m2",
+  "scope": "pair",
+  "words": 103,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "a8b153e2b62dc1770a29be06ca5f72e3f9e8db9f94bc6c57f1694d80c7766566"
+ },
+ {
+  "key": "p34m3-p35his",
+  "name": "The Governor version M3 with his P35 after it",
+  "lineage": "neuro-de-armoring/PAIR-34-35-m3",
+  "scope": "pair",
+  "words": 113,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "071fd6401ed2f54a93513631d8fa5ed69438c947aacdec1dcd90da9c3b5a60b2"
+ },
+ {
+  "key": "p39q",
+  "name": "His Unlock paragraph with a question opening it",
+  "lineage": "neuro-de-armoring/B050-q",
+  "scope": "paragraph",
+  "words": 101,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "0281835420cc13c62c937d790ff9560ecb83e1b468c80b77535e69f00e8211b8"
+ }
+]

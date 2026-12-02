@@ -21,21 +21,22 @@ The reader always knows what is being said, why they are reading it, and how it 
 
 #### R-payoff-first | The reader knows early why they are reading this
 - **Rule:** At each sentence and paragraph, ask whether the reader knows early why they are reading it, without having to reach the end. The ways he has done it (opening on the reader's own case, the deciding limit first, the purpose before the means) are examples to consider, not forms to require. He is not asked again what "payoff first" means.
-- **Why:** Joel, 2026-11-04: "the fix was to give the reader payoff sooner so they understand why they should read ... we have to read all the way to the end of the sentence before we understand why we were reading the sentence ... how come i keep explaining this and you keep forgetting?" Joel, 2026-11-21: "my goal is to make it read well and lead on so i'm not wondering all the time why i am reading this"
+- **Why:** Joel, 2026-11-04: "the fix was to give the reader payoff sooner so they understand why they should read ... we have to read all the way to the end of the sentence before we understand why we were reading the sentence ... how come i keep explaining this and you keep forgetting?" Joel, 2026-11-21: "my goal is to make it read well and lead on so i'm not wondering all the time why i am reading this" Joel, 2026-12-02: "you made the same mistakes as always, not connecting ideas and bringing the payoff first"
+- **Example:** before (mine, already a question) "Why would D-serine matter for therapy? The NMDA receptor only opens once D-serine (or glycine) fills a spot on it, and the learning that therapy depends on needs that receptor, so D-serine may help therapy work as well." / after (his) "Why would D-serine make therapy work better? Because the learning that therapy depends on needs the NMDA receptor open to work." In mine the answer comes at the end of a long sentence; in his it comes next.
 - **Checked by:** judgment; the linter only points at candidates.
 - **Stages:** sense, humanize
 - **Links:** goes with R-connect; comes before R-reads-well-first
-- **Replaces:** audit card C03; gates E357, E368, E369, E374; the receipt's "opens" refusal; lesson bad-trips-2026-11-19 (limit first); "The means before the payoff" in the fixes brief; AGENTS.md "The point comes first in every sentence and paragraph"; his saved preferences
+- **Replaces:** audit card C03; gates E357, E368, E369, E374; lesson neuro-2026-12-02a (his question-then-answer opening); the receipt's "opens" refusal; lesson bad-trips-2026-11-19 (limit first); "The means before the payoff" in the fixes brief; AGENTS.md "The point comes first in every sentence and paragraph"; his saved preferences
 - **Status:** active
 - **Record:** 2026-11-28, audit card C03, approved, with his note: "yes and this also has to do usually with connections between sentences, paragraphs, ideas."
 
 #### R-connect | Each sentence, paragraph and idea shows how it follows
-- **Rule:** The reader sees early how a sentence follows from the one before, and how paragraphs and ideas connect; this is judged by reading, not by where a link word sits. A sentence that starts "In one trial on..." out of nowhere is the failure he keeps finding.
+- **Rule:** The reader sees early how a sentence follows from the one before, and how paragraphs and ideas connect; this is judged by reading, not by where a link word sits. A sentence that starts "In one trial on..." out of nowhere is the failure he keeps finding. In his D-serine paragraph (2026-12-02), each sentence follows from the one before, most with a word that says how: "Because ...", "And that receptor only opens once ...", "We only have therapy trials for D-cycloserine (DCS) though ...", "That's the reason ...".
 - **Why:** Joel, 2026-11-22: "S2 doesn't follow from S1 ... what's connecting them? even "So" would connect" Joel, 2026-11-28: "one classic fail eexample you keep making for some reason is a sentence that begins, "In one trial on.." like out of nowhere, totally unexpected. whenever i read AI articles people publish it always takes like so long for me to understand anything becauuse of how disconnected it all is"
 - **Checked by:** judgment.
 - **Stages:** sense, humanize
 - **Links:** builds on R-payoff-first; goes with R-reads-well-first
-- **Replaces:** audit cards C02, C03; the "first five words" test in the receipt tool; lesson bad-trips-2026-11-22 (ties)
+- **Replaces:** audit cards C02, C03; the "first five words" test in the receipt tool; lessons bad-trips-2026-11-22 (ties), neuro-2026-12-02b (his ties in the D-serine paragraph)
 - **Status:** active
 - **Record:** 2026-11-28, audit card C03, approved, with his note (quoted above).
 
@@ -51,14 +52,14 @@ The reader always knows what is being said, why they are reading it, and how it 
 
 #### R-accurate-word | The word that says exactly what the thing does
 - **Rule:** Use the accurate, natural word for what something does or is, whether or not the passage already has that word. A vaguer word, or one whose everyday sense could send the reader elsewhere, is replaced. A word is not swapped for a paraphrase to get past Pangram.
-- **Why:** Joel, 2026-11-27: "it's not about using the same word. it's about using a word that's accurate. didn't i explain that? "change" doesn't mean much. "improves" is not what smoothes means, it's more vague." Joel, 2026-11-05: "i felt the first way you statted it sounded like ai trying to bypass pangram with a paraphrase that looked strangely out of place"
-- **Example:** before "improves the trip" / after "smooth the trip"; before "turned straight into" / after "converted into"; before "tone" / after "receptors"
+- **Why:** Joel, 2026-11-27: "it's not about using the same word. it's about using a word that's accurate. didn't i explain that? "change" doesn't mean much. "improves" is not what smoothes means, it's more vague." Joel, 2026-11-05: "i felt the first way you statted it sounded like ai trying to bypass pangram with a paraphrase that looked strangely out of place" Joel, 2026-12-02, on a drug cited because it acts like the one the paragraph is about, which I had called "a different drug": "even contradictory (different instead of similar!)"
+- **Example:** before "improves the trip" / after "smooth the trip"; before "turned straight into" / after "converted into"; before "tone" / after "receptors"; before "a different drug that works on the same spot" / after "a similar drug that works on the same spot"
 - **Checked by:** judgment.
 - **Stages:** sense, humanize
 - **Links:** goes with R-clear-it; goes with R-lesson-reason-not-feature; goes with R-emphasis-only-where-called-for
-- **Replaces:** audit cards S1, C14, C21; ways 10 and 30 of the fixes brief; "The plain word" in SKILL.md and AGENTS.md; the three-part first-fix declaration; lessons bad-trips-2026-11-27j and l, neuro-2026-11-26 (plain word)
+- **Replaces:** audit cards S1, C14, C21; ways 10 and 30 of the fixes brief; "The plain word" in SKILL.md and AGENTS.md; the three-part first-fix declaration; lessons bad-trips-2026-11-27j and l, neuro-2026-11-26 (plain word), neuro-2026-12-02c (no word that works against why a thing is mentioned)
 - **Status:** active
-- **Record:** 2026-11-28, audit cards S1 and C14, approved.
+- **Record:** 2026-11-28, audit cards S1 and C14, approved; 2026-12-02, his fix of the D-serine paragraph (card W-P30) added its example.
 
 #### R-clear-it | "It" where it is clear, the name where it isn't
 - **Rule:** Whether to keep "it" or name what it stands for depends on the context. Name it when the thing it stands for is too far back, or when something in between could be taken for it; otherwise "it" is fine.
@@ -139,11 +140,12 @@ Each point is made in one place, and what repeats or only fills space goes.
 
 #### R-cut-repeats | Cut a repeat, a second explanation or filler when the article reads better without it
 - **Rule:** A repeat, a second explanation of something already explained, or filler that a model drafted is cut when the article reads better without it, whatever Pangram says, and anything only that copy said moves to the place that stays. An example, a term's explanation or a reason that adds understanding stays, and so does a qualifier the claim needs. A sentence that seems to restate or reassure is read for what it does before it is called a repeat. A cut is made only when no important meaning is lost; a sentence that implies something the reader should do is completed, not cut. A Pangram result is never the reason for a cut; the one exception he allowed is a title like "Dr." dropped as a hack, last (R-hacks-last).
-- **Why:** Joel, 2026-11-06: "make the cuts regardless of pangram if it makes the guide read better, that was what we were supposed to do already prior" Joel (old gate, no date recorded): "overcompletion is when you already have it explained and then you explain it again." and "as much as possible we should be deduplicating because i feel the article is really too redundant" Joel, 2026-10-17: "you can only cut if it isn't losing important meaning or there's no good way to merge"
+- **Why:** Joel, 2026-11-06: "make the cuts regardless of pangram if it makes the guide read better, that was what we were supposed to do already prior" Joel (old gate, no date recorded): "overcompletion is when you already have it explained and then you explain it again." and "as much as possible we should be deduplicating because i feel the article is really too redundant" Joel, 2026-10-17: "you can only cut if it isn't losing important meaning or there's no good way to merge" Joel, 2026-12-02, on my 60-word agmatine conflict warning beside his 45-word one: "youurs was way bloated"
+- **Example:** his warning is as long as the reader needs to act: "Serine can't help learning happen during an exposure therapy or EMDR session if you are also taking agmatine, since they work in opposite ways on the NMDA receptor. For exact timing between them, see the Glutamate Shield section." Mine (60 words) gave the reason as each substance's mechanism, named more kinds of session, added "so it's better kept for calming storms", and put the timing rule in brackets.
 - **Checked by:** judgment.
 - **Stages:** sense, humanize
 - **Links:** goes with R-cuts-shown; goes with R-never-cut-important; goes with R-link-not-repeat
-- **Replaces:** audit cards C06, C29; gates E209, E210, E257, E260, E328, E378; lessons bad-trips-2026-11-06a, bad-trips-2026-11-11 (every other place goes); "each sentence they can lose goes" in AGENTS.md; "Cut a sentence that restates, sums up or reassures" in the old gate; "Cut the hedge or the filler sentence" in EMULATE-FALLBACK.md; the two "My pick" lines in CLARITY-READ.md; his saved preferences
+- **Replaces:** audit cards C06, C29; gates E209, E210, E257, E260, E328, E378; lessons bad-trips-2026-11-06a, bad-trips-2026-11-11 (every other place goes), neuro-2026-12-02d (his short warning); "each sentence they can lose goes" in AGENTS.md; "Cut a sentence that restates, sums up or reassures" in the old gate; "Cut the hedge or the filler sentence" in EMULATE-FALLBACK.md; the two "My pick" lines in CLARITY-READ.md; his saved preferences
 - **Status:** active
 - **Record:** 2026-11-28, audit cards C06 and C29, approved; the repeat rule and the overcompletion rule made one, as his note on C07 asks ("in general merge any rules that could be merged").
 

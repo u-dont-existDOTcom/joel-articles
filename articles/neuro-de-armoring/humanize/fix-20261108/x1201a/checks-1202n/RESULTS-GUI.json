@@ -1,0 +1,125 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "estepsb": {
+   "uuid": "743f9bd7-686e-46c7-bc52-116f77fb7d16",
+   "at": "2026-12-02T19:13:13Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 103,
+   "windows": [
+    [
+     "AI-Generated",
+     "High",
+     103,
+     "The Goal: To \"jam\" the memory reconsolidation, you'd play this for 10–20 minutes, starting as soon as your heart rate is back down after a trigger (Scenario A's Steps 1 and 2).\nHow to play: First pick a color (e.g., Blue).\nTrace a Path: Look around the room for every blue object, then mentally draw a line that connects them all from left to right.\nAdd Complexity: Now that you have your blue objects, \"rotate\" each of them in your mind, or imagine it changing into a different shape (e.g., \"That blue chair is now a blue cube\")."
+    ]
+   ]
+  },
+  "etetb": {
+   "uuid": "044aa3ad-735f-44ec-8380-43a0f7b6f8ac",
+   "at": "2026-12-02T19:13:01Z",
+   "headline": "Human Written",
+   "ai": 3.4522442421904714e-17,
+   "words": 94,
+   "windows": [
+    [
+     "Human",
+     "High",
+     94,
+     "Tetris needs a phone or an app, so when you don't have one, you can use the \"Color-Path Connect\" method instead. It hasn't been tested the way Tetris has, but it's built on the same idea, because it makes your brain map 3D space, which competes with the visual \"saving\" of a traumatic memory. Counting and word games are tempting since you can do them anywhere too, but skip those, because in the lab a verbal quiz game after a trauma film led to more flashbacks (Holmes, et al, 2010)."
+    ]
+   ]
+  },
+  "eprobb": {
+   "uuid": "fe8a6fbf-2106-4fd5-a874-1be0aaf823f6",
+   "at": "2026-12-02T19:12:48Z",
+   "headline": "Human Written",
+   "ai": 4.358400681821347e-32,
+   "words": 108,
+   "windows": [
+    [
+     "Human",
+     "High",
+     108,
+     "The Problem: What's so bad about a flashback, besides how it feels? Every time you have one, your brain attempts to \"save\" the memory again, so each flashback often reinforces the emotional trauma loop.\nThe Fix (\"The Jammer\"): Memories require visual processing power to be restored. If you occupy the Visual-Spatial Working Memory (e.g., playing Tetris) during the critical window after a flashback, the brain fails to \"save\" the visual details as strongly, and the memory flashes back less often. In the lab, a reminder of a day-old memory followed by Tetris cut its flashbacks, and neither one alone did (James, et al, 2015)."
+    ]
+   ]
+  },
+  "estepsa": {
+   "uuid": "1f92c08e-960f-4b17-a2d0-4e6b44ab892c",
+   "at": "2026-12-02T19:12:37Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 102,
+   "windows": [
+    [
+     "AI-Generated",
+     "Medium",
+     30,
+     "How to play: Start as soon as your heart rate is back down after a trigger (Scenario A's Steps 1 and 2), and pick a color (e.g., Blue)."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     72,
+     "Trace a Path: Then find every blue object in the room, and mentally draw a line connecting them from left to right.\nAdd Complexity: Once they're connected, mentally \"rotate\" those objects, or imagine each one changing into a different shape (e.g., \"That blue chair is now a blue cube\").\nThe Goal: Keep doing this for 10–20 minutes, so that it \"jams\" the memory reconsolidation (the \"saving\" of the memory)."
+    ]
+   ]
+  },
+  "eteta": {
+   "uuid": "145c6521-6521-4212-abbb-196fd4ec5df5",
+   "at": "2026-12-02T19:12:26Z",
+   "headline": "AI Assisted",
+   "ai": 0.3994753956794739,
+   "words": 100,
+   "windows": [
+    [
+     "Human",
+     "Low",
+     14,
+     "What if you don't have a phone or an app handy for Tetris?"
+    ],
+    [
+     "AI-Assisted",
+     "Low",
+     28,
+     "Then you can use the \"Color-Path Connect\" method, which is built on the same idea as Tetris, although it hasn't been tested the way Tetris has."
+    ],
+    [
+     "AI-Assisted",
+     "Low",
+     19,
+     "It makes your brain map 3D space, and that mapping competes with the visual \"saving\" of a traumatic memory."
+    ],
+    [
+     "AI-Assisted",
+     "Low",
+     39,
+     "It might seem like any distraction would do the same job, but I'd skip counting and word games, since in the lab, a verbal quiz game after a trauma film led to more flashbacks (Holmes, et al, 2010)."
+    ]
+   ]
+  },
+  "eproba": {
+   "uuid": "2eaecc21-044f-4d0b-b692-9b7fdc7e1632",
+   "at": "2026-12-02T19:12:16Z",
+   "headline": "AI Detected",
+   "ai": 0.840301513671875,
+   "words": 101,
+   "windows": [
+    [
+     "AI-Generated",
+     "High",
+     76,
+     "The Problem: Every time you have a flashback, your brain tries to \"save\" that memory again afterward, and saving it again often makes the emotional trauma loop stronger.\nThe Fix (\"The Jammer\"): Memories require visual processing power to be restored. If you occupy the Visual-Spatial Working Memory (e.g., playing Tetris) during the critical window after a flashback, the brain fails to \"save\" the visual details as strongly, and the memory flashes back less often."
+    ],
+    [
+     "Human",
+     "Low",
+     25,
+     "In the lab, a reminder of a day-old memory followed by Tetris cut its flashbacks, and neither one alone did (James, et al, 2015)."
+    ]
+   ]
+  }
+ }
+}
