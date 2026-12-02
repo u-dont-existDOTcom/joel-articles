@@ -285,6 +285,14 @@ Eating a couple of coffee cherries helps my nausea. It can make a trip blissful 
 
 ## Too Intense? Stabilizers
 
+### CBD Isolate: Simplest
+
+**[Tried by Me]**
+
+CBD isolate is the simplest thing I know for bringing a trip's intensity down, and the body load with it, meaning how rough the trip feels in the body. It comes as a white powder rather than an oil, and I keep a jar of it around. Holding the open jar under my nose helps straight away, but a scoop under the tongue works best for me, and I feel that within a minute or so. I find 50-300mg is generally enough, depending on how intense the trip is, and you can't really use too much: healthy people in [a safety trial](https://www.doi.org/10.1007/S40263-018-0578-5) swallowed single doses as high as 6000mg, with nothing worse than mild or moderate side effects.
+
+Eating it is the one way I wouldn't bother with, since swallowed it can take hours to come on, plus absorption is pretty bad unless it's mixed into something fatty like cream.
+
 ### Metta Sniffer: Chill Love 🫶🏿
 
 **[Tried by Me and Friends]**
@@ -374,9 +382,13 @@ It feels grounding and cooling, and there's something organizing about it too th
 
 **[Tried by Me and Friends]**
 
-I honestly can't say how different these are from ocean water, because I've only used them a handful of times, but I do believe they're different in certain ways. Ocean water seems to reduce the intensity of the trip a bit more, while the "holy water" (ozonated charcoal water, no ozone left) seems more peaceful without necessarily reducing intensity, and ocean water seems more reliable for some reason. The holy water is different from zeolite and from swallowing charcoal.
+When a trip gets too intense, smelling shungite powder calms it down for me, as well as or better than the holy water further down the section, which is charcoal water ozonated and then left until the ozone has gone out of it. Shungite powder is cheap on Amazon, though I haven't tried smelling the crystal yet. Even smelling activated charcoal has some of that same calming effect, and plenty of people already have a jar of it in the house.
 
-What I usually use is the water part: water ozonated with activated charcoal in it, or with ordinary rock charcoal, then left to sit until the charcoal has settled to the bottom, the ozonating is over and the leftover ozone has gone out of the water.
+Touching or holding shungite can also feel similar to holding cleaned zeolite. Shungite pendants are sold on Amazon. Shungite should not be drunk unless it has been properly washed of heavy metals.
+
+For the holy water itself, what I use is the water part: water ozonated with activated charcoal in it, or with ordinary rock charcoal, then left to sit until the charcoal has settled to the bottom, the ozonating is over and the leftover ozone has gone out of the water. Without an ozone-water purifier--which can cost around $20 on Amazon--boiling water with charcoal gives some of the benefit.
+
+I honestly can't say how different these are from ocean water, because I've only used them a handful of times, but I do believe they're different in certain ways. Ocean water seems to reduce the intensity of the trip a bit more, while the holy water seems more peaceful without necessarily reducing intensity, and ocean water seems more reliable for some reason. The holy water is different from zeolite and from swallowing charcoal.
 
 The holy water doesn't fix the gut the way zeolite does.
 
@@ -387,8 +399,6 @@ Most sober people barely feel zeolite, but most people I have given the holy wat
 I have even watched the holy water calm a crying baby instantly, through touch alone, so it's not just placebo or the trip doing it.
 
 Earlier in my experiments, **I made the mistake of directly smelling ozone gas** during a psychedelic state. It made the experience much more intense, and I was becoming alarmed. I tried DMSO, but it didn't help. What helped immediately was the holy water. I don't recommend inhaling ozone, by the way! So if one doesn't work, try the other, since they help different kinds of overload.
-
-Without an ozone-water purifier--which can cost around $20 on Amazon--boiling water with charcoal gives some of the benefit. Touching or holding shungite can also feel similar to holding cleaned zeolite. Shungite pendants are sold on Amazon. Shungite should not be drunk unless it has been properly washed of heavy metals.
 
 ---
 

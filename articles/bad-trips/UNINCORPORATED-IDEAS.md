@@ -40,3 +40,15 @@ i also find that CBD isolate worked incredibly well last night for insomnia but 
   enzymes"; Guo et al. 2012 in the prep paragraph's draft).
 - **Still waiting, my call this turn:** C-60 smelled and his fullerene hunch stay out of the shungite paragraphs (he
   suspects much C-60 sold is fake, and a reader mid-trip can't check which is real); asked on his questions page.
+
+## His message of 2026-12-02 00:45 UTC (turn 86; `humanize/h91-20261201/HIS-MESSAGE-20261202-0045.md`)
+
+- **In the guide:** shungite first, and CBD Isolate: Simplest (its first two paragraphs).
+- **Drafted, waiting on Pangram** (OWNER-EDITS t86-cbd-enzymes, t86-cbd-iboga, t86-cbd-availability, t86-washout, and
+  t85-prep-interactions): CBD's own effect on the liver enzymes with his caveats; the iboga unknown; where to buy it,
+  with DMSO named as what he would reach for first; and the interactions warning in Plan a Trip with the waits from his
+  pasted research (three days for grapefruit, longer for berberine).
+- **Not used, my call:** his "most CBD is fake coming from China" goes in as the label testing without the origin claim,
+  which I could not source; and the Chinese-origin claim is on his questions page as a thing I could not confirm.
+- **Still waiting on him:** how he smells the shungite powder without breathing the dust; which form the tables and the
+  idea map take; berberine smelled (with the don't-eat-it warning) still waits for his hierarchy.

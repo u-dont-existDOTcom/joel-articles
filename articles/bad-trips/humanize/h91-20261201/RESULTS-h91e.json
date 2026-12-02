@@ -1,0 +1,81 @@
+{
+ "cbd-1": [
+  "Human Written",
+  3.0952694624950822e-21,
+  118,
+  "Human Written, High, 121",
+  "2026-12-02T14:35:54Z",
+  "/4b3e0572-b540-44a8-ba1b-5bc8e2b54da5",
+  []
+ ],
+ "cbd-3": [
+  "AI Detected",
+  0.5740965008735657,
+  81,
+  "Human Written, Low, 35; AI-Generated, High, 48",
+  "2026-12-02T14:35:58Z",
+  "/92b45bf0-0613-4752-9ea0-e240f8562bf9",
+  [
+   "",
+   ""
+  ]
+ ],
+ "cbd-4": [
+  "AI Generated",
+  1.0,
+  93,
+  "AI-Generated, High, 96",
+  "2026-12-02T14:36:02Z",
+  "/5ed57d0a-a1f4-431a-9a42-a5dc5cf3fc07",
+  [
+   ""
+  ]
+ ],
+ "pair-cbd-45": [
+  "AI Generated",
+  1.0,
+  160,
+  "AI-Generated, High, 166",
+  "2026-12-02T14:36:06Z",
+  "/c0ea0eec-e98f-41c2-abaa-a25b9a4053e1",
+  [
+   ""
+  ]
+ ],
+ "prep-1": [
+  "AI Generated",
+  1.0,
+  62,
+  "AI-Generated, Medium, 9; AI-Generated, High, 53",
+  "2026-12-02T14:36:11Z",
+  "/31bb317e-9d2d-4167-98fc-30d83b25615c",
+  [
+   "",
+   ""
+  ]
+ ],
+ "prep-2": [
+  "AI Generated",
+  1.0,
+  62,
+  "AI-Generated, Medium, 8; AI-Generated, High, 46; AI-Generated, Medium, 10",
+  "2026-12-02T14:36:15Z",
+  "/99835eba-179f-44db-beeb-783c3e6a1e24",
+  [
+   "",
+   "",
+   ""
+  ]
+ ],
+ "prep-3": [
+  "AI Generated",
+  1.0,
+  59,
+  "AI-Generated, High, 60",
+  "2026-12-02T14:36:19Z",
+  "/7a3d0679-1345-42c4-9956-0e8bafd02712",
+  [
+   ""
+  ]
+ ]
+}

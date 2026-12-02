@@ -343,11 +343,12 @@ dose, unit, timing and warning exactly as it went in, and his post updated with 
 - 2026-11-28 (turn 79, his message of 21:36 UTC): the API tool switches to his second key on HTTP 402 (pull request 590; key 1 ran out mid-turn, key 2 carried on). DMSO Human High 678 (73930f08) and Remedies Needing Caution Human High 189 (147173f7), each in one window; Shungite's B194 and B195 in (148800ec), the section AI (7bd5b77e). The sweep of 109 pairs of his fixes under way (`docs/slop-that-passed/sweep-20261128/`). 111 of 222 left (`humanize/h85-20261128/LEFT.md`).
 
 - 2026-12-01 (turn 85, his message of 16:14 UTC): B224 cut (his answer 1); shungite first, CBD Isolate: Simplest and the meds, supplements and grapefruit paragraph drafted, not in (no Pangram check could run this turn); his answer 3: ChatGPT in the browser for the Grounding Menu opening; two questions on his page (`humanize/h91-20261201/RESULTS.md`). 104 of 222 left.
+- 2026-12-02 (turn 86, his message of 00:45 UTC): shungite first and the CBD entry's first two paragraphs in the guide (four texts Human High, one on the first try); six paragraphs below Human High after four tries each go to him as teaching paragraphs, two of them named on his questions page; his pasted research checked against its sources (`humanize/h91-20261201/RESULTS.md`). 104 of 222 left.
 ## Current checkpoint
 
-- **In progress:** turn 85's drafts (`humanize/h91-20261201/DRAFTS.md`), waiting for their Pangram checks.
-- **Next step (updated on every push, so another account can pick up here):** the API check of `humanize/h91-20261201/TEXTS-h91a.json` on his laptop (predictions first, `run.py predict`), each text in once it reads Human High in every window; then the Grounding Menu opening through a ChatGPT chat in the browser (his answer 3, Codex the fallback); then `humanize/h90-20261129/LEFT.md` from B257 (B224 is cut). HANDOFF, turn 85.
-- **Waiting on Joel:** two questions on his page (where tables and an idea map live; what a berberine reader should do before iboga); nothing blocks the next step.
+- **In progress:** the six paragraphs in `humanize/h91-20261201/DRAFTS.md`, waiting on his fixes of the two teaching paragraphs.
+- **Next step (updated on every push, so another account can pick up here):** his fixes of the liver-enzyme and berberine paragraphs (his questions page), then the other four from what those show; then the triage table he picks; then `humanize/h90-20261129/LEFT.md` from B257. The checks run on his laptop from `~/ai-work/claude-dangerous-lane` (connected 2026-12-02; Pangram key 1 is empty, key 2 has credits). HANDOFF, turn 86.
+- **Waiting on Joel:** the two teaching paragraphs; which form the tables and idea map take; how he smells shungite powder without breathing the dust.
 
 ## Remaining
 
