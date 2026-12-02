@@ -2296,8 +2296,8 @@
   },
   {
    "id": "t85-prep-interactions",
-   "status": "pending",
-   "what": "Plan a Trip or Ceremony: a new paragraph after B366d on daily meds and supplements that slow the liver enzymes clearing drugs (berberine: three enzymes after two weeks, CYP2D6 among them, the one that breaks down ibogaine; grapefruit juice: about three times the oral ketamine in the blood). The berberine warning for a smelled berberine entry waits with that entry (UNINCORPORATED-IDEAS.md). Draft in humanize/h91-20261201/DRAFTS.md, waiting for its Pangram check",
+   "status": "cut by him, one sentence instead",
+   "what": "Plan a Trip or Ceremony: a new paragraph after B366d on daily meds and supplements that slow the liver enzymes clearing drugs (berberine: three enzymes after two weeks, CYP2D6 among them, the one that breaks down ibogaine; grapefruit juice: about three times the oral ketamine in the blood). The berberine warning for a smelled berberine entry waits with that entry (UNINCORPORATED-IDEAS.md). Draft in humanize/h91-20261201/DRAFTS.md, waiting for its Pangram check. 2026-12-02: he cut the paragraphs as off topic and asked for a mention only; one sentence is in after B366d",
    "joel": "2026-12-01 16:14 UTC (humanize/h91-20261201/HIS-MESSAGE-20261201-1614.md): \"let's also warn people about not eating some of these things like esp berberine can inhibit liver enzymes\" and \"we shoudl also warn people about whatever supplements and meds they take and grapefruit and stuff like that in the preparation section, i guess we already mention interactions somewhere right\"",
    "applied_by": "",
    "must_contain_exact": [
@@ -2308,10 +2308,10 @@
   },
   {
    "id": "t86-cbd-enzymes",
-   "status": "pending",
-   "what": "CBD's own effect on the liver enzymes said in the entry, with his caveats (he has never noticed a problem, probably not much at the lower doses, and mid-trip it tones the trip down long before any of it matters), plus what the one study found: a big CBD dose with a little THC slowed four of those enzymes and left ibogaine's alone. Best try read AI High (5ed57d0a); it goes to him as a teaching paragraph",
+   "status": "applied",
+   "what": "CBD and the liver enzymes, **his own paragraph** (2026-12-02 18:10 UTC), with the study link added. Human High 100w (e9b9653f)",
    "joel": "2026-12-02 00:45 UTC (humanize/h91-20261201/HIS-MESSAGE-20261202-0045.md): \"we should mention CBD also blocks liver enzymes, although so far i have not noticed that causing any proiblems, but i believe it also does not do that at lower doses much and it also wouldn't matter for the current trip problem as it would first tone down the trip before anything else\"",
-   "applied_by": "",
+   "applied_by": "humanize/h91-20261201/apply_h91e.py",
    "must_contain_exact": [],
    "must_not_contain": []
   },
@@ -2326,10 +2326,10 @@
   },
   {
    "id": "t86-cbd-availability",
-   "status": "pending",
-   "what": "why CBD leads the stabilizers rather than DMSO (he would reach for DMSO himself, but hardly anyone has it, while isolate is at most dispensaries and many people already have some), with the warning to buy it somewhere real. His \"most CBD is fake coming from China\" goes in as what the testing actually shows: three quarters of 202 products off their own label, a quarter not the product type claimed; the Chinese-origin part is not in, because I could not find a source for it. Best try read Human High then Human Medium (90526189)",
+   "status": "applied",
+   "what": "where to buy it and why CBD leads rather than DMSO, **his own paragraph** (2026-12-02 18:10 UTC), with the study link back on and \"weren't even CBD\" corrected to the product type the study counted. Human High 95w (472f3669)",
    "joel": "2026-12-02 00:45 UTC (humanize/h91-20261201/HIS-MESSAGE-20261202-0045.md): \"personally i'd go with DMSO in general but again, most people don't have that on hand either, while CBD you can get i think at any dispensary and many people have some CBD i think. ALTHOUGH, i saw one study saying most CBD (lake gas station drinks or whatever?)) is fake coming from China, but i assume dispos would have the real stuff.\"",
-   "applied_by": "",
+   "applied_by": "humanize/h91-20261201/apply_h91e.py",
    "must_contain_exact": [],
    "must_not_contain": [
     "from China"
@@ -2337,9 +2337,9 @@
   },
   {
    "id": "t86-washout",
-   "status": "pending",
-   "what": "how long to leave between these supplements and a session, from the research he pasted: grapefruit three days (Greenblatt 2003, recovery largely complete within three days), berberine longer because nobody has measured it in people. Part of the Plan a Trip paragraphs, all below Human High after four tries",
-   "joel": "2026-12-02 00:45 UTC (humanize/h91-20261201/HIS-MESSAGE-20261202-0045.md): \"berberine and cbd info let me paste the reserach\", with the pasted table and its bottom line (\"Separating them from an interacting medication by a few hours is not a reliable way to avoid interactions\")",
+   "status": "cut by him",
+   "what": "the waiting times after berberine and grapefruit: cut. He wants no such paragraph (\"berberine is not in this guide. don't go off topic or else it will bloat it\"), only berberine mentioned among the things to watch out for, which is now one sentence after his own look-up paragraph in Plan a Trip (Human High 114w with it, e96a6423). Nothing about days to wait or exposure figures goes in",
+   "joel": "2026-12-02 00:45 UTC (humanize/h91-20261201/HIS-MESSAGE-20261202-0045.md): \"berberine and cbd info let me paste the reserach\", with the pasted table and its bottom line (\"Separating them from an interacting medication by a few hours is not a reliable way to avoid interactions\") Then 2026-12-02 18:10 UTC (humanize/h91-20261201/HIS-MESSAGE-20261202-1810.md): \"as for berberine we don't need that paragraph ... i'd simply mention that berberine is among the things to watch out for.\"",
    "applied_by": "",
    "must_contain_exact": [],
    "must_not_contain": []
@@ -2357,8 +2357,8 @@
   },
   {
    "id": "t87-datawrapper",
-   "status": "built, waiting on him",
-   "what": "the triage router for the top of the post, his choice (a): what's happening, which section to open, and whether this one needs medics now, 15 rows built from the guide as it stands. `TRIAGE-ROUTER.csv` for Datawrapper and `TRIAGE-ROUTER.md` as the same rows to paste into the post. Two things need him: the live post still has the old headings, so every link lands at the top until the new ones are published, and a Datawrapper table is an iframe, so its links open a new tab instead of scrolling his post, which is why I recommend the rows go in the post itself and Datawrapper keeps the tables people read rather than tap. No line above the table: mine read AI Medium and said nothing the first column doesn't",
+   "status": "his choice made, ready to paste",
+   "what": "the triage router at the top of the post, 15 rows, **in the post itself** rather than a Datawrapper embed: he agreed the iframe's new tab is wrong for a router (\"right i agree we don't want opening new tab\"). TRIAGE-ROUTER.md holds both the absolute-link version and the same-post-anchor version to paste; the CSV stays as the fallback for a table people read rather than tap. The anchors resolve once this guide is the published post",
    "joel": "2026-12-02 15:09 UTC (humanize/h91-20261201/HIS-MESSAGE-20261202-1509.md): \"i agree with your suggestion for datawwrapper\"",
    "applied_by": "",
    "must_contain_exact": [],
@@ -2370,6 +2370,15 @@
    "what": "the waiting time after berberine before a session is his line, not mine. He is writing it himself; when he gives it, it goes in his words and stays intact, and nothing of mine replaces it. I don't write the days to wait or how much the exposure changes (see the handoff, turn 87)",
    "joel": "2026-12-02 15:19 UTC (humanize/h91-20261201/HIS-MESSAGE-20261202-1519.md): \"ok well i will say wait a few days after berberine, you don't have to writing anything yourself\"",
    "applied_by": "",
+   "must_contain_exact": [],
+   "must_not_contain": []
+  },
+  {
+   "id": "t89-no-waiting-times",
+   "status": "standing",
+   "what": "no paragraph in this guide gives waiting times after berberine or grapefruit, or how much a blocked enzyme changes a drug's level. He cut that content as off topic and bloat, and I don't write it. Berberine is mentioned once, as one of the things to watch out for",
+   "joel": "2026-12-02 18:10 UTC (humanize/h91-20261201/HIS-MESSAGE-20261202-1810.md): \"as for berberine we don't need that paragraph. berberine is not in this guide. don't go off topic or else it will bloat it.\"",
+   "applied_by": "humanize/h91-20261201/apply_h91e.py",
    "must_contain_exact": [],
    "must_not_contain": []
   }
