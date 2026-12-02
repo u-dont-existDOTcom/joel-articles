@@ -310,3 +310,28 @@ memory when writing the records. Eleven links in this turn's records (and the "H
 him) pointed to no check; a sweep found two more from turn 92 and one from turn 29. All are now the real links from the
 ledger, and `tools/humanization/pangram_links_real.py` (rule R-real-links, with a test) checks every link on a page
 against the ledger, the results files and his own messages.
+
+---
+
+# Turn 94, continued after the brief: the edit search on the near misses
+
+R-edit-search (on trial in this lane) ran on the nine paragraphs that read Human with a window below High, the way the
+tool does it: Codex proposed 8 single edits each (72), a fresh Codex reader kept 41, and Pangram checked only those,
+with each paragraph as it stands as a control ([the trial log](edit-search-log.md), files in `edit-search-h95/`).
+
+| Paragraph | Found | Taken | Second check |
+|---|---|---|---|
+| B333 | 3 of 4 kept | "Some people believe they deserve suffering" → "Some people think they deserve to suffer" | [Human High 42](https://www.pangram.com/history/3f40fab7-505b-444c-9a6f-72605b332709), **in** |
+| B380 | 1 of 4 kept | "There's hunger and ache in it" → "There's a hunger and an ache to it" | [Human High 56](https://www.pangram.com/history/e3242e43-b276-4ae4-bfa1-d12b933adfcd), **in** |
+| B165 | 4 of 4 kept | none: its best edit read High 26, then [Medium 23](https://www.pangram.com/history/86190552-f040-4117-b27b-1dbfe4d73660) | the paragraph is on the edge: as it stands, Medium 24 once and High 27 once |
+| B95, B330b, B387, B437, R31-ALONE, R37-CHEST-LIST | nothing in round 1 | - | go on the usual way |
+
+**A search's winner gets a second check before it goes in.** Two held; B165's did not. A paragraph at the edge flips
+between checks, which a single High reading hides.
+
+**B136**, the 1,064-word numbered list in Act Now on SS, read as it stands with a one-word Low or Medium window at each
+list number. Checked once without the numbers (on Substack an `<ol>`'s numbers are drawn by the browser, not text the
+Pangram extension reads), it read [Human High 203, Human Medium 56, Human High 837](https://www.pangram.com/history/9209643a-68b0-4d87-b817-db008ff64c6a):
+the numbers were most of it, but one 56-word stretch reads Medium on its own account. That stretch is the next fix there.
+
+`LEFT.md`: **37 of 230 blocks left.**
