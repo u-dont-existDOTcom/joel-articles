@@ -16,6 +16,10 @@ The lane's design is [the handoff](https://github.com/u-dont-existDOTcom/joel-ar
 
 My guess where I have one: innersignal could go to the app's own page, if it has one, or to the guide's app section; for the rest I have none.
 
+**Q8. One post needs a section before Substack lets it update.** [Holy Water much more powerful when ozonated!](https://ibogaqueen.substack.com/p/holy-water-much-more-powerful-when) has no section, and Substack now refuses Update without one ("Please choose a section"). Its one change is zholy2o to zholy3o; zholy2o still opens the same post, so nothing is broken. My pick: Physical Health, where your other holy water and ZHoly3O posts sit; or leave it as it is.
+
+**Q9. One post has an unpublished edit in its editor.** [Beyond the Standard of Care for Cancer & Adenomas](https://ibogaqueen.substack.com/p/beyond-the-standard-of-care-for-cancer): its draft says "I publish this article today (Dec. 9, 2025)" where the live post says "I post this article today". Pressing Update would publish that edit too, so I left the post alone (its mindset and vagalblitz links still work). Was that edit yours, and should it go live with the link changes? My pick: yes, if you made it.
+
 ## Answered
 
 **Q1. Where the movable copy lives** (2026-12-02, first round): a new private GitHub repository. Made the same turn: [substack-archive](https://github.com/u-dont-existDOTcom/substack-archive) (private, since 38 posts are paid-only). The subscriber list goes on your VPS, never in a repository.
