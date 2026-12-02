@@ -11,6 +11,8 @@
 // RULES is a list of [hostOrUrlPart, newHref]: a link whose host is hostOrUrlPart (a *.u-dont-exist.com name, e.g.
 // "music", matches music.u-dont-exist.com) or whose address contains it (anything with a "/" in it) gets newHref;
 // newHref null takes the link off and keeps its words.
+// opt.acceptDraft: Joel has said the unpublished edit sitting in this post's draft may go live with the links (his
+// yes for one post, as on 2026-12-02 for 177694270); the difference is then a note, not an error.
 // Like same_post_links.js, it refuses when the editor's text is not the published post's text (an unpublished edit
 // sitting in the draft would go live with Update). The proof is the live post afterwards
 // (/api/v1/posts/by-id/<id>: no old address left, the new ones there), never the click.
@@ -29,7 +31,7 @@ window.__relink = async (rules, opt) => {
   const edText = norm(edParts.join(''));
   if (edText !== liveText) {
     let k = 0; while (k < edText.length && edText[k] === liveText[k]) k++;
-    rep.errors.push('the editor\'s text is not the published post\'s (first difference at character ' + k + ': editor "' + edText.slice(k, k + 50) + '", live "' + liveText.slice(k, k + 50) + '")');
+    (opt.acceptDraft ? (rep.notes = rep.notes || []) : rep.errors).push('the editor\'s text is not the published post\'s (first difference at character ' + k + ': editor "' + edText.slice(k, k + 50) + '", live "' + liveText.slice(k, k + 50) + '")');
   }
   const target = href => {
     let u; try { u = new URL(href); } catch (e) { return undefined; }
@@ -82,4 +84,44 @@ window.__relinkCheck = async (ids, rules) => {
     out[id] = {updated_at: (p.post || p).updated_at, old_left: old};
   }
   return out;
+};
+
+// Cuts Joel asked for (2026-12-02: "orphanage remove references to that they were scamming", "remove references to the
+// signal group"), in the post's editor tab, before Update:
+//   await window.__cut({text: ' at a Kenyan orphanage'}, {dry: true})   -> words cut from inside one paragraph
+//   await window.__cut({tailFrom: 'Additional Discussion'}, {dry: true}) -> the block that starts so, and all after it
+// Each refuses unless what it names is found exactly once, and unless the editor's text is the published text.
+window.__cut = async (what, opt) => {
+  opt = opt || {};
+  const ed = document.querySelector('.ProseMirror').editor, st = ed.state, tr = st.tr;
+  const rep = {errors: [], cut: []};
+  const pre = await window.__relink([], {dry: true});
+  if (pre.errors && pre.errors.length) return Object.assign(rep, {errors: pre.errors});
+  if (what.text) {
+    const hits = [];
+    st.doc.descendants((n, pos) => { if (n.isTextblock) { const t = n.textContent; let i = -1; while ((i = t.indexOf(what.text, i + 1)) >= 0) hits.push([n, pos, i]); return false; } return true; });
+    if (hits.length !== 1) return Object.assign(rep, {errors: ['"' + what.text + '" is in the post ' + hits.length + ' times, not once']});
+    const [n, pos, i] = hits[0];
+    let from = null, to = null, off = 0;   // map the text offset to document positions
+    n.forEach((c, cOff) => { const len = c.isText ? c.text.length : 0; if (from === null && i < off + len) from = pos + 1 + cOff + (i - off); if (to === null && i + what.text.length <= off + len) to = pos + 1 + cOff + (i + what.text.length - off); off += len; });
+    if (from === null || to === null || st.doc.textBetween(from, to) !== what.text) return Object.assign(rep, {errors: ['could not place "' + what.text + '" exactly']});
+    tr.delete(from, to);
+    rep.cut.push(what.text);
+    rep.paragraph_after = n.textContent.replace(what.text, '');
+  } else if (what.tailFrom) {
+    const tops = []; st.doc.forEach((n, off) => tops.push([n, off]));
+    const k = tops.map(([n]) => n.textContent.trim()).reduce((a, t, j) => (t.startsWith(what.tailFrom) ? a.concat(j) : a), []);
+    if (k.length !== 1) return Object.assign(rep, {errors: ['a block starting "' + what.tailFrom + '" is in the post ' + k.length + ' times, not once']});
+    rep.cut = tops.slice(k[0]).map(([n]) => n.type.name + ': ' + n.textContent.slice(0, 80));
+    tr.delete(tops[k[0]][1], st.doc.content.size);
+  }
+  if (opt.dry) return rep;
+  ed.view.dispatch(tr);
+  rep.dispatched = true;
+  for (let j = 0; j < 30; j++) {
+    await new Promise(r => setTimeout(r, 500));
+    const s = [...document.querySelectorAll('button')].map(b => b.innerText.trim()).find(t => /^(Saved|Saving|Unsaved)/.test(t));
+    if (s === 'Saved') { rep.saved = true; break; }
+  }
+  return rep;
 };
