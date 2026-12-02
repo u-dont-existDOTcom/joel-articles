@@ -2343,6 +2343,26 @@
    "applied_by": "",
    "must_contain_exact": [],
    "must_not_contain": []
+  },
+  {
+   "id": "t87-smell-gently",
+   "status": "applied",
+   "what": "how to smell the powder, in his words, inside the shungite paragraph at the act: smell it gently a few inches away, since people get up close and sniff hard and then wonder why they have powder in their nose, and he never gets any in his. The whole paragraph read Human High 116w (84507c7a)",
+   "joel": "2026-12-02 15:09 UTC (humanize/h91-20261201/HIS-MESSAGE-20261202-1509.md): \"just smell it gently a few inches away. i never get any powder in my nose.\"",
+   "applied_by": "humanize/h91-20261201/apply_h91c.py",
+   "must_contain_exact": [
+    "Smell it gently, a few inches away"
+   ],
+   "must_not_contain": []
+  },
+  {
+   "id": "t87-datawrapper",
+   "status": "pending",
+   "what": "the triage table at the top of the post as a Datawrapper embed, with the full version linked above it, and the idea map on its own page. He agreed to the recommendation; what the table's columns hold is not settled (OWNER-QUESTIONS.md, turn 87)",
+   "joel": "2026-12-02 15:09 UTC (humanize/h91-20261201/HIS-MESSAGE-20261202-1509.md): \"i agree with your suggestion for datawwrapper\"",
+   "applied_by": "",
+   "must_contain_exact": [],
+   "must_not_contain": []
   }
  ]
 }

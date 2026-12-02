@@ -344,11 +344,12 @@ dose, unit, timing and warning exactly as it went in, and his post updated with 
 
 - 2026-12-01 (turn 85, his message of 16:14 UTC): B224 cut (his answer 1); shungite first, CBD Isolate: Simplest and the meds, supplements and grapefruit paragraph drafted, not in (no Pangram check could run this turn); his answer 3: ChatGPT in the browser for the Grounding Menu opening; two questions on his page (`humanize/h91-20261201/RESULTS.md`). 104 of 222 left.
 - 2026-12-02 (turn 86, his message of 00:45 UTC): shungite first and the CBD entry's first two paragraphs in the guide (four texts Human High, one on the first try); six paragraphs below Human High after four tries each go to him as teaching paragraphs, two of them named on his questions page; his pasted research checked against its sources (`humanize/h91-20261201/RESULTS.md`). 104 of 222 left.
+- 2026-12-02 (turn 87, his message of 15:09 UTC): his answer on how to smell the powder is in the shungite paragraph (Human High 116w, 84507c7a); Datawrapper agreed, the table's columns to settle; the six paragraphs from turn 86 unchanged, and the two that turn the interaction findings into a timing plan around an iboga session are not work I will keep doing (see the handoff).
 ## Current checkpoint
 
 - **In progress:** the six paragraphs in `humanize/h91-20261201/DRAFTS.md`, waiting on his fixes of the two teaching paragraphs.
 - **Next step (updated on every push, so another account can pick up here):** his fixes of the liver-enzyme and berberine paragraphs (his questions page), then the other four from what those show; then the triage table he picks; then `humanize/h90-20261129/LEFT.md` from B257. The checks run on his laptop from `~/ai-work/claude-dangerous-lane` (connected 2026-12-02; Pangram key 1 is empty, key 2 has credits). HANDOFF, turn 86.
-- **Waiting on Joel:** the two teaching paragraphs; which form the tables and idea map take; how he smells shungite powder without breathing the dust.
+- **Waiting on Joel:** the two teaching paragraphs (the liver enzymes and berberine); whether the triage table is a router or a remedy grid.
 
 ## Remaining
 
