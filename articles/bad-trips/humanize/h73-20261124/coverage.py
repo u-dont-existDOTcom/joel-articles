@@ -32,7 +32,9 @@ def main():
     if p.exists():
         for e in json.loads(p.read_text(encoding='utf-8'))['entries']:
             if e.get('status') in ('applied', 'claim'):
-                for s in (e.get('must_contain_exact') or []):
+                # (turn 95) must_contain holds his words too: R31-ALONE is his version (r31-method-where) and sat in the
+                # work list, and its opening was rewritten, because only must_contain_exact was read here
+                for s in (e.get('must_contain_exact') or []) + (e.get('must_contain') or []):
                     if len(norm(s).split()) >= 5:
                         locked.append((norm(s), e['id']))
     p = ART / 'KEEP-AS-IS.json'

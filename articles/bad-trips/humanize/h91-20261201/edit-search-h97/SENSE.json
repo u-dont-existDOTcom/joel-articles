@@ -1,0 +1,706 @@
+{
+  "B144-C1": {
+    "verdict": "keep",
+    "why": "“symptoms they're actually having” keeps the focus on finding out what the person is experiencing."
+  },
+  "B144-C2": {
+    "verdict": "keep",
+    "why": "“while the DMSO is in use” keeps the symptom check concurrent."
+  },
+  "B144-C3": {
+    "verdict": "doubtful",
+    "why": "“Don't offer reassurance” keeps the warning, but loses some of the bite of “manufacture reassurance”."
+  },
+  "B144-C4": {
+    "verdict": "keep",
+    "why": "“the drug is a psychedelic” makes the referent of “this” explicit and keeps the same branch."
+  },
+  "B144-C5": {
+    "verdict": "keep",
+    "why": "“Right now” keeps the emphasis on safety at this point in the response."
+  },
+  "B144-C6": {
+    "verdict": "reject",
+    "why": "“keeping the experience going” suggests actively prolonging it, while “preserving the experience” also covers leaving it alone."
+  },
+  "B144-C7": {
+    "verdict": "keep",
+    "why": "“the drug is MDMA” makes “this” explicit and keeps the same condition."
+  },
+  "B144-C8": {
+    "verdict": "keep",
+    "why": "“described in the” reads naturally before the guide title and keeps the same reference."
+  },
+  "B258-C1": {
+    "verdict": "reject",
+    "why": "“altered-state experience” sounds more clinical than the speaker's immediate “I'm in an intense psychedelic or altered state”."
+  },
+  "B258-C2": {
+    "verdict": "keep",
+    "why": "“I need grounding” works as a short standalone request after the speaker names their state."
+  },
+  "B258-C3": {
+    "verdict": "keep",
+    "why": "“help getting grounded” keeps the request and sounds natural when spoken to a sitter."
+  },
+  "B258-C4": {
+    "verdict": "doubtful",
+    "why": "“fix my life” keeps the boundary but trades away some of the distinctive phrasing in “solve my life.”"
+  },
+  "B258-C5": {
+    "verdict": "doubtful",
+    "why": "“Stay with me, please, speak slowly” makes the reader pause to work out where “please” attaches."
+  },
+  "B258-C6": {
+    "verdict": "keep",
+    "why": "“talk to me slowly” preserves the request for the sitter to slow their speech."
+  },
+  "B258-C7": {
+    "verdict": "reject",
+    "why": "“help me remember” asks for help recalling the location, whereas “remind me” asks the sitter to supply it."
+  },
+  "B258-C8": {
+    "verdict": "keep",
+    "why": "“leave any big decisions until tomorrow” keeps the request to delay every big decision until then."
+  },
+  "B278-C1": {
+    "verdict": "reject",
+    "why": "“Call” specifies a phone call where “Use local emergency services” allows other ways to reach them."
+  },
+  "B278-C2": {
+    "verdict": "keep",
+    "why": "“if there's” introduces the same four emergency conditions and carries through the list naturally."
+  },
+  "B278-C3": {
+    "verdict": "reject",
+    "why": "“give guidance in a mental-health crisis, de-escalation, and connection” breaks the parallel list and leaves the verb “give” awkwardly governing “de-escalation”."
+  },
+  "B278-C4": {
+    "verdict": "keep",
+    "why": "“help connecting to local resources” preserves the idea that 988 can facilitate a connection."
+  },
+  "B278-C5": {
+    "verdict": "keep",
+    "why": "“when there's no immediate physical emergency” carries over the full condition in plain speech."
+  },
+  "B278-C6": {
+    "verdict": "keep",
+    "why": "“If you're outside the United States, find” keeps the location condition and the advance lookup."
+  },
+  "B278-C7": {
+    "verdict": "keep",
+    "why": "“find the local emergency number” is a natural equivalent of “identify” in this instruction."
+  },
+  "B278-C8": {
+    "verdict": "doubtful",
+    "why": "“before you need them” keeps the timing but softens the urgency of “before you ever need them.”"
+  },
+  "B282-C1": {
+    "verdict": "keep",
+    "why": "“Keep the questions simple” naturally introduces the same short questions for the sitter to ask."
+  },
+  "B282-C2": {
+    "verdict": "keep",
+    "why": "“Use simple questions” keeps the instruction to ask the kind of questions that follow."
+  },
+  "B282-C3": {
+    "verdict": "reject",
+    "why": "“Keep it to simple questions” adds an instruction to limit the exchange to simple questions."
+  },
+  "B282-C4": {
+    "verdict": "reject",
+    "why": "“Stick to simple questions” makes simplicity an exclusive rule, stronger than “Ask simple questions”."
+  },
+  "B282-C5": {
+    "verdict": "reject",
+    "why": "“what people can do without humiliating anyone” can attach the condition to what people do instead of how the sitter sets limits."
+  },
+  "B282-C6": {
+    "verdict": "keep",
+    "why": "“Be clear about what's off limits without humiliating anyone” keeps the boundary-setting and its manner in plain language."
+  },
+  "B282-C7": {
+    "verdict": "doubtful",
+    "why": "“without shaming anyone” is close, though “shaming” can reach beyond the original warning against humiliation."
+  },
+  "B282-C8": {
+    "verdict": "doubtful",
+    "why": "“preserves their dignity” keeps the intent, but “their” has no explicit antecedent in that line."
+  },
+  "B321-C1": {
+    "verdict": "keep",
+    "why": "“No revelation can make” keeps the categorical warning and the limit “tonight.”"
+  },
+  "B321-C2": {
+    "verdict": "doubtful",
+    "why": "“Nothing revealed to you” is close, though it sounds more like something disclosed to the reader than a “revelation”."
+  },
+  "B321-C3": {
+    "verdict": "reject",
+    "why": "“cause harm” includes downstream effects, expanding the condition in “requiring violated consent or harm”."
+  },
+  "B321-C4": {
+    "verdict": "doubtful",
+    "why": "“would involve violating consent or causing harm” can reach incidental harm as well as harm the action requires."
+  },
+  "B321-C5": {
+    "verdict": "keep",
+    "why": "“goes in the notebook” keeps the practical instruction and reads naturally."
+  },
+  "B321-C6": {
+    "verdict": "doubtful",
+    "why": "“for now, until” repeats the temporary limit already set by “until”."
+  },
+  "B321-C7": {
+    "verdict": "doubtful",
+    "why": "“look it over” sounds like a cursory read of the notebook where “review it” suggests considering the proposed action."
+  },
+  "B321-C8": {
+    "verdict": "doubtful",
+    "why": "“until you can review it when your head is clear” stacks two timing clauses and makes the ending harder to parse."
+  },
+  "B324-C1": {
+    "verdict": "keep",
+    "why": "“especially important” preserves the degree of emphasis on the action lock."
+  },
+  "B324-C2": {
+    "verdict": "doubtful",
+    "why": "“is particularly important” keeps the emphasis but sounds a little more formal than “matters especially”."
+  },
+  "B324-C3": {
+    "verdict": "keep",
+    "why": "“you're feeling blissful” keeps the trigger on the reader's felt bliss in the state."
+  },
+  "B324-C4": {
+    "verdict": "doubtful",
+    "why": "“the state feels like bliss” keeps the idea, but the noun phrase is less natural than “feels blissful”."
+  },
+  "B324-C5": {
+    "verdict": "keep",
+    "why": "“Bliss isn't proof” keeps the warning and fits the conversational voice."
+  },
+  "B324-C6": {
+    "verdict": "doubtful",
+    "why": "“Feeling blissful” keeps the warning, but “it often” has a less immediate referent after the longer first clause."
+  },
+  "B324-C7": {
+    "verdict": "keep",
+    "why": "“Bliss often” gives the second sentence a clear subject and keeps the frequency intact."
+  },
+  "B324-C8": {
+    "verdict": "doubtful",
+    "why": "“less receptive to grounding” keeps the point, but sounds more clinical than “grounding less welcome.”"
+  },
+  "B327-C1": {
+    "verdict": "keep",
+    "why": "“Did I get any sleep?” keeps the direct self-check about whether the speaker slept."
+  },
+  "B327-C2": {
+    "verdict": "keep",
+    "why": "“Have I been through this before” keeps the check for a prior episode and how it ended."
+  },
+  "B327-C3": {
+    "verdict": "doubtful",
+    "why": "“A pattern that keeps coming back with” is grammatical but wordier and less direct than “A recurring pattern with”."
+  },
+  "B327-C4": {
+    "verdict": "doubtful",
+    "why": "“loss of sleep” keeps the symptom but sounds more clinical beside “racing thoughts”."
+  },
+  "B327-C5": {
+    "verdict": "reject",
+    "why": "“everyone telling you” requires direct feedback where “everyone saying” also covers comments the person overhears."
+  },
+  "B327-C6": {
+    "verdict": "keep",
+    "why": "“you aren't yourself” preserves the concern and sounds natural in reported speech."
+  },
+  "B327-C7": {
+    "verdict": "keep",
+    "why": "“calls for grounded support” still makes support necessary before action."
+  },
+  "B327-C8": {
+    "verdict": "keep",
+    "why": "“you need grounded support before acting” makes the implied person explicit and keeps the order."
+  },
+  "B336-C1": {
+    "verdict": "doubtful",
+    "why": "“The practice” implies a specific practice where the original “Practice” speaks more broadly."
+  },
+  "B336-C2": {
+    "verdict": "doubtful",
+    "why": "“love is here. So” keeps the causal link but puts a hard stop in a thought that originally flowed into action."
+  },
+  "B336-C3": {
+    "verdict": "doubtful",
+    "why": "“make things safer in the room” keeps the aim but makes the compact “make the room safer” sound vague."
+  },
+  "B336-C4": {
+    "verdict": "doubtful",
+    "why": "“when we need it” ties the need to the helpers' “we”, while “when needed” leaves room for anyone's need."
+  },
+  "B336-C5": {
+    "verdict": "keep",
+    "why": "“quit pretending” keeps the directness and the same action as “stop pretending”."
+  },
+  "B336-C6": {
+    "verdict": "doubtful",
+    "why": "“make room for” suggests allowing the experience, while “hold” can also suggest actively staying with it."
+  },
+  "B336-C7": {
+    "verdict": "reject",
+    "why": "“hold the experience without becoming the experience” repeats the noun at the end and breaks the cadence."
+  },
+  "B336-C8": {
+    "verdict": "doubtful",
+    "why": "“letting it become who we are” recasts “becoming it” as a change in identity caused by the experience."
+  },
+  "B337-C1": {
+    "verdict": "keep",
+    "why": "“That's tripsitting” keeps the backward reference and lands naturally as a closing line."
+  },
+  "B337-C2": {
+    "verdict": "doubtful",
+    "why": "“This is tripsitting” can point to the whole current discussion where “That” points back to the preceding action."
+  },
+  "B337-C3": {
+    "verdict": "doubtful",
+    "why": "“tripsitting and shadow work, and” groups the first two items and makes the last item feel tacked on."
+  },
+  "B337-C4": {
+    "verdict": "reject",
+    "why": "“the path put into practice” describes applying it, while “becoming practical” describes a change in the path."
+  },
+  "B337-C5": {
+    "verdict": "doubtful",
+    "why": "“the path in practice” keeps the practical emphasis but loses some of the movement in “becoming”."
+  },
+  "B337-C6": {
+    "verdict": "doubtful",
+    "why": "“what it looks like when the path gets practical” keeps the idea but makes the compact closing line less crisp."
+  },
+  "B337-C7": {
+    "verdict": "reject",
+    "why": "“how the path becomes practical” breaks the list's parallelism by switching from naming what's happening to naming how it happens."
+  },
+  "B337-C8": {
+    "verdict": "keep",
+    "why": "“It's the path becoming practical” keeps the third thought and gives it a natural closing beat."
+  },
+  "B384-C1": {
+    "verdict": "keep",
+    "why": "“the person you're missing” keeps the focus on the person and sounds natural in direct address."
+  },
+  "B384-C2": {
+    "verdict": "keep",
+    "why": "“without demanding that they come back” keeps the same boundary in plain speech."
+  },
+  "B384-C3": {
+    "verdict": "keep",
+    "why": "“that's still waiting for them” retains the unfinished waiting and reads naturally."
+  },
+  "B384-C4": {
+    "verdict": "doubtful",
+    "why": "“to come back” makes the kind of waiting explicit, where “waiting for them” can also leave room for contact or attention."
+  },
+  "B384-C5": {
+    "verdict": "keep",
+    "why": "“thought somebody else had to rescue him” keeps the child's belief about who had to act."
+  },
+  "B384-C6": {
+    "verdict": "doubtful",
+    "why": "“he needed somebody else” puts the emphasis on his dependence rather than the other person's role as rescuer."
+  },
+  "B384-C7": {
+    "verdict": "reject",
+    "why": "“parts that feel ashamed, angry, lonely, terrified, and exiled” turns being exiled into feeling exiled."
+  },
+  "B384-C8": {
+    "verdict": "keep",
+    "why": "“terrified and exiled” remains a clear end to the list without the serial comma."
+  },
+  "B399-C1": {
+    "verdict": "keep",
+    "why": "“The mistake people often make” keeps the frequency and the same description of the mistake."
+  },
+  "B399-C2": {
+    "verdict": "keep",
+    "why": "“what terrifies you” keeps the source of terror and makes the implied experiencer explicit."
+  },
+  "B399-C3": {
+    "verdict": "doubtful",
+    "why": "“eating up” keeps the consumption image, but its extra emphasis makes the opening a little chattier."
+  },
+  "B399-C4": {
+    "verdict": "keep",
+    "why": "“it's already using up” keeps the idea that the thing is consuming the energy before the fight begins."
+  },
+  "B399-C5": {
+    "verdict": "doubtful",
+    "why": "“pride fights pride. Suddenly” keeps the sequence, but the break weakens the buildup into the small war."
+  },
+  "B399-C6": {
+    "verdict": "doubtful",
+    "why": "“before you know it” can suggest unnoticed escalation, while “suddenly” describes how quickly the war starts."
+  },
+  "B399-C7": {
+    "verdict": "keep",
+    "why": "“a small war is playing out” keeps the metaphor and gives it a natural verb."
+  },
+  "B399-C8": {
+    "verdict": "doubtful",
+    "why": "“your consciousness” makes a general description sound more personally addressed than “inside consciousness.”"
+  },
+  "B406-C1": {
+    "verdict": "keep",
+    "why": "“Both psychedelics and intense practices” preserves the two sources and what they can bring up."
+  },
+  "B406-C2": {
+    "verdict": "keep",
+    "why": "“bring to the surface” keeps the idea of material coming up and fits the list that follows."
+  },
+  "B406-C3": {
+    "verdict": "doubtful",
+    "why": "“any mix of those” clearly allows subsets, while “mixtures of all of them” can suggest a mix containing them all."
+  },
+  "B406-C4": {
+    "verdict": "doubtful",
+    "why": "“what comes up” echoes “can bring up” within two sentences."
+  },
+  "B406-C5": {
+    "verdict": "keep",
+    "why": "“but don't” makes the balance between the two cautions explicit, and “either” still reads naturally."
+  },
+  "B406-C6": {
+    "verdict": "keep",
+    "why": "“how sure you feel” preserves the distinction between subjective certainty and evidence."
+  },
+  "B406-C7": {
+    "verdict": "doubtful",
+    "why": "“you feel while you're in that state” preserves the timing but sounds labored beside “you feel in that state”."
+  },
+  "B406-C8": {
+    "verdict": "keep",
+    "why": "“as evidence, either” adds a natural pause without changing the warning."
+  },
+  "B408-C1": {
+    "verdict": "doubtful",
+    "why": "“If you see or remember” makes the event more explicitly hypothetical than “When”."
+  },
+  "B408-C2": {
+    "verdict": "reject",
+    "why": "“get somewhere safe” narrows the broader instruction to “get safe” to a change of location."
+  },
+  "B408-C3": {
+    "verdict": "keep",
+    "why": "“Don't confront anyone” preserves the prohibition and fits the voice."
+  },
+  "B408-C4": {
+    "verdict": "keep",
+    "why": "“while you're intoxicated or destabilized” keeps both conditions and the same person."
+  },
+  "B408-C5": {
+    "verdict": "reject",
+    "why": "“after you've slept with a trauma-informed therapist” reads as if the therapist is there for the sleeping."
+  },
+  "B408-C6": {
+    "verdict": "reject",
+    "why": "“Revisit what you wrote down after sleep” narrows “it” to the notes and can sound as if the writing happens after sleep."
+  },
+  "B408-C7": {
+    "verdict": "doubtful",
+    "why": "“once you've slept, with” can briefly suggest sleeping with the therapist, even with the comma."
+  },
+  "B408-C8": {
+    "verdict": "doubtful",
+    "why": "“someone grounded whom you trust” preserves both qualifications but sounds more formal than “person you trust.”"
+  },
+  "B409-C1": {
+    "verdict": "doubtful",
+    "why": "“may matter a great deal” retains the hedge but sounds a shade more formal than “may matter deeply.”"
+  },
+  "B409-C2": {
+    "verdict": "reject",
+    "why": "“mean a great deal to you” limits the experience's significance to how much it means to the reader."
+  },
+  "B409-C3": {
+    "verdict": "keep",
+    "why": "“true only in part” keeps the limit on how much of it could be true."
+  },
+  "B409-C4": {
+    "verdict": "doubtful",
+    "why": "“it may be true in part” shifts the rhythm of the list by restarting a clause under the existing “It could be”."
+  },
+  "B409-C5": {
+    "verdict": "doubtful",
+    "why": "“as it first appeared” can suggest how it was perceived, where “the form it first took” describes the form of the experience."
+  },
+  "B409-C6": {
+    "verdict": "keep",
+    "why": "“in its original form” retains the qualification that the experience could be false in its first form."
+  },
+  "B409-C7": {
+    "verdict": "keep",
+    "why": "“leave that question open tonight” keeps the permission to defer judgment for the night."
+  },
+  "B409-C8": {
+    "verdict": "keep",
+    "why": "“There's no need to decide tonight” keeps the same permission in plain speech."
+  },
+  "B428-C1": {
+    "verdict": "doubtful",
+    "why": "“Do not take” preserves the prohibition but makes the opening more formal than “Don't take”."
+  },
+  "B428-C2": {
+    "verdict": "keep",
+    "why": "“cannabis, or ketamine” uses a serial comma to mark the same three items clearly."
+  },
+  "B428-C3": {
+    "verdict": "keep",
+    "why": "“practice intense breathwork” keeps the same activity and the qualifier “intense”."
+  },
+  "B428-C4": {
+    "verdict": "reject",
+    "why": "“go without sleep” covers involuntary sleeplessness as well as deliberately depriving yourself of sleep."
+  },
+  "B428-C5": {
+    "verdict": "reject",
+    "why": "“plan” extends the ban to considering arrangements that haven't reached the point of scheduling."
+  },
+  "B428-C6": {
+    "verdict": "keep",
+    "why": "“while you're destabilized” keeps the same condition on the full list."
+  },
+  "B428-C7": {
+    "verdict": "reject",
+    "why": "“go deep again” leaves out “practice” and assumes the reader has already gone deep."
+  },
+  "B428-C8": {
+    "verdict": "reject",
+    "why": "“until you feel the floor” makes subjective reassurance the threshold where “the floor is back” calls for stability to return."
+  },
+  "B429-C1": {
+    "verdict": "keep",
+    "why": "“ask yourself” makes the reflective question explicit and fits the questions that follow."
+  },
+  "B429-C2": {
+    "verdict": "keep",
+    "why": "“really” keeps the emphasis of “actually” and “ask yourself” makes the self-reflection explicit."
+  },
+  "B429-C3": {
+    "verdict": "keep",
+    "why": "“What part was medical or environmental?” keeps both explanations and reads naturally in the sequence."
+  },
+  "B429-C4": {
+    "verdict": "keep",
+    "why": "“What part was emotional?” keeps the same reflective question about emotion."
+  },
+  "B429-C5": {
+    "verdict": "reject",
+    "why": "“What came from old trauma?” asks what the trauma caused, while “What was old trauma?” asks what to classify as trauma."
+  },
+  "B429-C6": {
+    "verdict": "keep",
+    "why": "“What part was fantasy?” keeps the same question about fantasy and fits the sequence."
+  },
+  "B429-C7": {
+    "verdict": "reject",
+    "why": "“how you behaved” confines the question to the reader's own behavior, where “changed behavior” leaves whose behavior open."
+  },
+  "B429-C8": {
+    "verdict": "doubtful",
+    "why": "“a straightforward practical step” keeps the point but sounds more procedural than “plain practical action”."
+  },
+  "B82-C1": {
+    "verdict": "doubtful",
+    "why": "“coming up against” suggests an obstacle or encounter, while “touching a genuine wound” has a gentler feel."
+  },
+  "B82-C2": {
+    "verdict": "keep",
+    "why": "“asks for loving awareness” preserves the response and fits the compassionate tone."
+  },
+  "B82-C3": {
+    "verdict": "doubtful",
+    "why": "“Interrogating someone, analyzing things” is wordier, and “things” makes the second item vague."
+  },
+  "B82-C4": {
+    "verdict": "doubtful",
+    "why": "“analyzing what's happening” could narrow the warning to analyzing the present situation."
+  },
+  "B82-C5": {
+    "verdict": "keep",
+    "why": "“someone white-knuckles the carpet” keeps the vivid image and the same general subject."
+  },
+  "B82-C6": {
+    "verdict": "doubtful",
+    "why": "“grips the carpet with white knuckles” retains the image but gives up the snap of “white-knuckles”."
+  },
+  "B82-C7": {
+    "verdict": "keep",
+    "why": "“tend to be less helpful” keeps both the comparison and the qualification."
+  },
+  "B82-C8": {
+    "verdict": "keep",
+    "why": "“usually help less” carries over the qualified comparison in conversational terms."
+  },
+  "B83-C1": {
+    "verdict": "reject",
+    "why": "“Keep yourself present” sounds forced next to the plain instruction “Stay present.”"
+  },
+  "B83-C2": {
+    "verdict": "reject",
+    "why": "“with what you're feeling” narrows the instruction to feelings instead of presence more broadly."
+  },
+  "B83-C3": {
+    "verdict": "doubtful",
+    "why": "“Keep your attention here” is a more explicit instruction about focus, but “here” is vague."
+  },
+  "B83-C4": {
+    "verdict": "keep",
+    "why": "“Stay with what's happening” keeps the instruction to remain present and leads naturally into the self-talk."
+  },
+  "B83-C5": {
+    "verdict": "keep",
+    "why": "“Or just this” naturally introduces the shorter line of self-talk."
+  },
+  "B83-C6": {
+    "verdict": "keep",
+    "why": "“Or just ask yourself” fits the question that follows and preserves it as a simpler option."
+  },
+  "B83-C7": {
+    "verdict": "doubtful",
+    "why": "“ask yourself something simpler” spells out the comparison and slightly slows the transition."
+  },
+  "B83-C8": {
+    "verdict": "doubtful",
+    "why": "“keep it simple and ask” turns a light optional lead-in into a more directive one."
+  },
+  "B87-C1": {
+    "verdict": "doubtful",
+    "why": "“count as a revelation” preserves the caution but sounds more like a classification rule than the blunt original."
+  },
+  "B87-C2": {
+    "verdict": "keep",
+    "why": "“Just because a thought is horrible” keeps the same warning about what its being horrible can establish."
+  },
+  "B87-C3": {
+    "verdict": "doubtful",
+    "why": "“isn't necessarily” keeps the uncertainty but softens the point that horror alone doesn't make a thought revelatory."
+  },
+  "B87-C4": {
+    "verdict": "keep",
+    "why": "“Your body may need” keeps the bodily needs and the hedge in natural direct address."
+  },
+  "B87-C5": {
+    "verdict": "keep",
+    "why": "“might need” preserves the uncertainty of “may need”."
+  },
+  "B87-C6": {
+    "verdict": "reject",
+    "why": "“feels calmer” makes the room's perceived calm the criterion where the original calls for a calmer room."
+  },
+  "B87-C7": {
+    "verdict": "keep",
+    "why": "“The body, too” emphasizes the same inclusion and retains the echo of “The body”."
+  },
+  "B87-C8": {
+    "verdict": "doubtful",
+    "why": "“The spiritual field includes” keeps the claim but loses the repeated “The body” that ties it to the previous line."
+  },
+  "B97-C1": {
+    "verdict": "doubtful",
+    "why": "“persist beyond” preserves the threshold but sounds more clinical than “outlast”."
+  },
+  "B97-C2": {
+    "verdict": "keep",
+    "why": "“continue after the acute state has passed” preserves the same timing in plain language."
+  },
+  "B97-C3": {
+    "verdict": "doubtful",
+    "why": "“suicidal thoughts appear” can mean individual thoughts, while “suicidal thinking” can suggest a pattern."
+  },
+  "B97-C4": {
+    "verdict": "keep",
+    "why": "“The panic doesn't settle” keeps persistent panic as the warning sign."
+  },
+  "B97-C5": {
+    "verdict": "doubtful",
+    "why": "“isn't able to function” keeps the threshold but slows a short checklist item."
+  },
+  "B97-C6": {
+    "verdict": "reject",
+    "why": "“still can't function” assumes an earlier inability to function that “can't function afterward” leaves open."
+  },
+  "B97-C7": {
+    "verdict": "keep",
+    "why": "“more than the room can hold” keeps the same capacity limit and reads naturally."
+  },
+  "B97-C8": {
+    "verdict": "keep",
+    "why": "“too much for the room to hold” keeps the room-as-container image and the same threshold."
+  },
+  "R27-PFA2-C1": {
+    "verdict": "doubtful",
+    "why": "“Don't let your silence” drops the contrast signaled by “But” and singles out the reader's silence."
+  },
+  "R27-PFA2-C2": {
+    "verdict": "reject",
+    "why": "“come across as agreement with” limits validation to the appearance of assent, where silence can reinforce an idea without conveying agreement."
+  },
+  "R27-PFA2-C3": {
+    "verdict": "reject",
+    "why": "“sound like approval” narrows “validate” to apparent approval and makes the image of silence sounding awkward."
+  },
+  "R27-PFA2-C4": {
+    "verdict": "keep",
+    "why": "“That includes” keeps the example linked to harmful material and gives it a natural separate beat."
+  },
+  "R27-PFA2-C5": {
+    "verdict": "keep",
+    "why": "“including” keeps the plan as an example of harmful content in the same sentence."
+  },
+  "R27-PFA2-C6": {
+    "verdict": "keep",
+    "why": "“would end with” naturally expresses a projected outcome for a plan that hasn't been carried out."
+  },
+  "R27-PFA2-C7": {
+    "verdict": "keep",
+    "why": "“someone getting hurt” preserves the same consequence and fits the conversational line."
+  },
+  "R27-PFA2-C8": {
+    "verdict": "doubtful",
+    "why": "“would leave somebody hurt” puts the emphasis on their resulting condition, while “getting hurt” emphasizes the event."
+  },
+  "R37-CHEST-2-C1": {
+    "verdict": "doubtful",
+    "why": "“DMSO can also” keeps the warning but loses the explicit nudge to “Keep in mind” what follows."
+  },
+  "R37-CHEST-2-C2": {
+    "verdict": "keep",
+    "why": "“Remember that” retains the direct reminder and reads naturally in the sentence."
+  },
+  "R37-CHEST-2-C3": {
+    "verdict": "keep",
+    "why": "“can block pain signals too” preserves the possibility and the additive “also”."
+  },
+  "R37-CHEST-2-C4": {
+    "verdict": "doubtful",
+    "why": "“pain eases” plainly includes partial relief, while “pain fades” can suggest it gradually disappears."
+  },
+  "R37-CHEST-2-C5": {
+    "verdict": "doubtful",
+    "why": "“signals. So even if” keeps the causal link but interrupts the flow of the warning."
+  },
+  "R37-CHEST-2-C6": {
+    "verdict": "keep",
+    "why": "“might still be worth getting” keeps the hedged suggestion and makes the phrasing conversational."
+  },
+  "R37-CHEST-2-C7": {
+    "verdict": "doubtful",
+    "why": "“you might still want” sounds more like a personal preference than the possible benefit signaled by “could still be worth”."
+  },
+  "R37-CHEST-2-C8": {
+    "verdict": "doubtful",
+    "why": "“getting checked by a medical professional” could describe a narrower evaluation than “a medical checkup”."
+  }
+}
