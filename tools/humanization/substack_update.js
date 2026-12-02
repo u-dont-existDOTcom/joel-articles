@@ -7,7 +7,8 @@
 // Lesson toc-2026-11-25g. Two things went wrong by hand on 2026-11-25, and this guards both:
 //   1. The dialog is not the same for every post. On one post the top button says "Update" and the dialog has no
 //      delivery choice; on another it says "Continue" and the dialog has a box "Send via email and the Substack app".
-//      This refuses to press "Update now" unless every checkbox in the dialog is unticked (no email, no scheduling).
+//      This refuses to press "Update now" while a box that would send or schedule is ticked (no email, no scheduling);
+//      a box that only keeps a setting the post already has (KEEP below) is left as it is.
 //   2. Pressing the button is not the update. Leaving the page right after the click lost one update. This waits in
 //      the page until the address is the share page (.../share-center?alreadyPublished=true); the caller's script is cut
 //      off by that move, which is the sign it went. The proof is then the live post: fetch /api/v1/posts/by-id/<id> and
@@ -34,7 +35,12 @@ window.__updateNow = async (opt) => {
   }
   if (!go) return {clicked: false, why: 'no "Update now" in the dialog: is the post published?', label};
   const boxes = [...dlg.querySelectorAll('input[type=checkbox]')].map(i => [(i.closest('label') || i.parentElement).innerText.trim().slice(0, 60), i.checked]);
-  if (boxes.some(b => b[1])) return {clicked: false, why: 'a box in the dialog is ticked; untick it by hand or ask him', boxes, label};
+  // Boxes that only show a setting the post already has and send nothing (the Substack system lane, 2026-12-02: on 10
+  // posts the dialog came up with one of these ticked; unticking it would change the post, e.g. take its audio out of
+  // the podcast feed, so it stays as it is). Any other ticked box (email, the app, scheduling) still stops the update.
+  const KEEP = [/^Enable free subscribers to redeem/i, /^Add audio to podcast RSS feed/i];
+  const ticked = boxes.filter(b => b[1] && !KEEP.some(re => re.test(b[0])));
+  if (ticked.length) return {clicked: false, why: 'a box in the dialog is ticked; untick it by hand or ask him', boxes, label};
   if (opt.dry) {   // look only: say what the dialog has, then Cancel
     const cancel = [...dlg.querySelectorAll('button')].find(b => b.innerText.trim() === 'Cancel');
     if (cancel) cancel.click();
