@@ -2357,9 +2357,18 @@
   },
   {
    "id": "t87-datawrapper",
-   "status": "pending",
-   "what": "the triage table at the top of the post as a Datawrapper embed, with the full version linked above it, and the idea map on its own page. He agreed to the recommendation; what the table's columns hold is not settled (OWNER-QUESTIONS.md, turn 87)",
+   "status": "built, waiting on him",
+   "what": "the triage router for the top of the post, his choice (a): what's happening, which section to open, and whether this one needs medics now, 15 rows built from the guide as it stands. `TRIAGE-ROUTER.csv` for Datawrapper and `TRIAGE-ROUTER.md` as the same rows to paste into the post. Two things need him: the live post still has the old headings, so every link lands at the top until the new ones are published, and a Datawrapper table is an iframe, so its links open a new tab instead of scrolling his post, which is why I recommend the rows go in the post itself and Datawrapper keeps the tables people read rather than tap. No line above the table: mine read AI Medium and said nothing the first column doesn't",
    "joel": "2026-12-02 15:09 UTC (humanize/h91-20261201/HIS-MESSAGE-20261202-1509.md): \"i agree with your suggestion for datawwrapper\"",
+   "applied_by": "",
+   "must_contain_exact": [],
+   "must_not_contain": []
+  },
+  {
+   "id": "t88-berberine-wait-is-his",
+   "status": "his to write",
+   "what": "the waiting time after berberine before a session is his line, not mine. He is writing it himself; when he gives it, it goes in his words and stays intact, and nothing of mine replaces it. I don't write the days to wait or how much the exposure changes (see the handoff, turn 87)",
+   "joel": "2026-12-02 15:19 UTC (humanize/h91-20261201/HIS-MESSAGE-20261202-1519.md): \"ok well i will say wait a few days after berberine, you don't have to writing anything yourself\"",
    "applied_by": "",
    "must_contain_exact": [],
    "must_not_contain": []
