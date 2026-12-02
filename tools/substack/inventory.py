@@ -137,6 +137,8 @@ def pages(posts, short, links, date):
          'Made by [tools/substack/inventory.py](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/tools/substack/inventory.py) '
          'from the posts as Substack served them on %s, with every short address opened in his browser. What to do '
          'about each is asked on [the questions page](OWNER-QUESTIONS.md).' % stamp, '']
+    if short.get('fixed'):
+        f += ['**Fixed %s.** %s The details: [%s](%s).' % (short['fixed']['date'], short['fixed']['how'], short['fixed']['log'], short['fixed']['log']), '']
     dead_posts = short.get('dead_in_posts', {})
     n_links = sum(len(v) for v in dead_posts.values())
     touched = {p for v in dead_posts.values() for p in v}
