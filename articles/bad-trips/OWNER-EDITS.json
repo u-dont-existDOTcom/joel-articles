@@ -2270,10 +2270,10 @@
   },
   {
    "id": "t85-shungite-first",
-   "status": "pending",
-   "what": "Shungite, Holy Water reordered: smelling shungite powder first (as well as the holy water or better; the crystal not tried; cheap on Amazon), then activated charcoal for those without shungite (smelled; boiled in water, not quite as well as ozonating it), then the holy water as a side note marked as one, since hardly anyone has an ozone-water purifier; B198's points moved into the first three paragraphs; the holy water's definition kept at its first mention, now the first paragraph (t83-holy-water's string moves with it). Drafts in humanize/h91-20261201/DRAFTS.md, waiting for their Pangram checks",
+   "status": "applied",
+   "what": "Shungite, Holy Water reordered: smelling shungite powder first (as well as the holy water or better; the crystal not tried; cheap on Amazon), then activated charcoal for those without shungite (smelled; boiled in water, not quite as well as ozonating it), then the holy water as a side note marked as one, since hardly anyone has an ozone-water purifier; B198's points moved into the first three paragraphs; the holy water's definition kept at its first mention, now the first paragraph (t83-holy-water's string moves with it). Drafts in humanize/h91-20261201/DRAFTS.md, waiting for their Pangram checks. Applied 2026-12-02: the new first paragraph (Human High a9e65aed), his B198 split so its purifier-and-boiling sentence sits with the recipe and the rest stays as the second paragraph, B192 opening on what it makes (Human High 90ee585e), B190 without the duplicate gloss (Human High 7de32617)",
    "joel": "2026-12-01 16:14 UTC (humanize/h91-20261201/HIS-MESSAGE-20261201-1614.md): \"2. yeah i'm thinking actually shungite should go first, we can mention holy water as an aside since nobody has an ozone machine. nobody has shungite either tho. boiling activated charcoal also works, not quite as well as ozonating it.\" With his 2026-11-29 15:18 UTC finding (UNINCORPORATED-IDEAS.md): \"what works just as well or even better is smelling shungite powder ( i have not tried smelling the crystal yet) shungite powder is available on amazon cheap. even smelling activated charcoal has some of this relaxing effect.\"",
-   "applied_by": "",
+   "applied_by": "humanize/h91-20261201/apply_h91b.py",
    "must_contain_exact": [
     "smelling shungite powder",
     "I haven't tried smelling the crystal yet",
@@ -2283,10 +2283,10 @@
   },
   {
    "id": "t85-cbd-isolate",
-   "status": "pending",
-   "what": "CBD Isolate: Simplest, a new entry first under Too Intense? Stabilizers, in his words: the simplest thing for a trip's intensity and body load; smelling helps and is instant; under the tongue works best, felt within a minute or so; 50-300mg generally enough; can't really use too much (the safety trial's single doses up to 6000mg, side effects mild or moderate); not eaten (hours to work, poor absorption unless in cream or something fatty; the trial's high-fat meal raised exposure about four to five times). Drafts in humanize/h91-20261201/DRAFTS.md, waiting for their Pangram checks",
+   "status": "partly applied",
+   "what": "CBD Isolate: Simplest, a new entry first under Too Intense? Stabilizers, in his words: the simplest thing for a trip's intensity and body load; smelling helps and is instant; under the tongue works best, felt within a minute or so; 50-300mg generally enough; can't really use too much (the safety trial's single doses up to 6000mg, side effects mild or moderate); not eaten (hours to work, poor absorption unless in cream or something fatty; the trial's high-fat meal raised exposure about four to five times). Drafts in humanize/h91-20261201/DRAFTS.md, waiting for their Pangram checks. Applied 2026-12-02: the entry heading and its first two paragraphs (cbd-1 Human High 4b3e0572, the pair Human High 43d130c9). Not in: where to buy it with the DMSO comparison, the liver enzymes, and iboga, all below Human High after four tries",
    "joel": "2026-12-01 16:14 UTC (humanize/h91-20261201/HIS-MESSAGE-20261201-1614.md): \"CBD isolate is actually probably the simplest thing to reduce trip intensity (and body load) ... smelling helps, sublingual works best IME, you can't really use too much, but i find 50-300mg generally sufficient depending on the trip intensity. i feel effects sublingually within a minute or so. smelling is instant. eating it can take hours so i don't recommend that, plus absorption is pretty bad unless mixed into cream or something.\"",
-   "applied_by": "",
+   "applied_by": "humanize/h91-20261201/apply_h91b.py",
    "must_contain_exact": [
     "50-300mg",
     "within a minute or so",
@@ -2304,6 +2304,44 @@
     "Berberine",
     "Grapefruit juice"
    ],
+   "must_not_contain": []
+  },
+  {
+   "id": "t86-cbd-enzymes",
+   "status": "pending",
+   "what": "CBD's own effect on the liver enzymes said in the entry, with his caveats (he has never noticed a problem, probably not much at the lower doses, and mid-trip it tones the trip down long before any of it matters), plus what the one study found: a big CBD dose with a little THC slowed four of those enzymes and left ibogaine's alone. Best try read AI High (5ed57d0a); it goes to him as a teaching paragraph",
+   "joel": "2026-12-02 00:45 UTC (humanize/h91-20261201/HIS-MESSAGE-20261202-0045.md): \"we should mention CBD also blocks liver enzymes, although so far i have not noticed that causing any proiblems, but i believe it also does not do that at lower doses much and it also wouldn't matter for the current trip problem as it would first tone down the trip before anything else\"",
+   "applied_by": "",
+   "must_contain_exact": [],
+   "must_not_contain": []
+  },
+  {
+   "id": "t86-cbd-iboga",
+   "status": "pending",
+   "what": "the iboga unknown in the CBD entry, his words: he doesn't know whether CBD helps an iboga trip gone bad, iboga sometimes kicks cannabinoids off their receptors and sometimes makes them act more strongly, and it isn't predictable person to person or session to session. Best try read AI High (c0ea0eec)",
+   "joel": "2026-12-02 00:45 UTC (humanize/h91-20261201/HIS-MESSAGE-20261202-0045.md): \"Although I do NOT know if it would help with an iboga trip gone bad, iboga is different from other psychedelics, and iboga kicks cannabinoids off receptors SOMETIMES, but sometimes makes them act more strongly also, hard to understand how it affects each person differently each time\"",
+   "applied_by": "",
+   "must_contain_exact": [],
+   "must_not_contain": []
+  },
+  {
+   "id": "t86-cbd-availability",
+   "status": "pending",
+   "what": "why CBD leads the stabilizers rather than DMSO (he would reach for DMSO himself, but hardly anyone has it, while isolate is at most dispensaries and many people already have some), with the warning to buy it somewhere real. His \"most CBD is fake coming from China\" goes in as what the testing actually shows: three quarters of 202 products off their own label, a quarter not the product type claimed; the Chinese-origin part is not in, because I could not find a source for it. Best try read Human High then Human Medium (90526189)",
+   "joel": "2026-12-02 00:45 UTC (humanize/h91-20261201/HIS-MESSAGE-20261202-0045.md): \"personally i'd go with DMSO in general but again, most people don't have that on hand either, while CBD you can get i think at any dispensary and many people have some CBD i think. ALTHOUGH, i saw one study saying most CBD (lake gas station drinks or whatever?)) is fake coming from China, but i assume dispos would have the real stuff.\"",
+   "applied_by": "",
+   "must_contain_exact": [],
+   "must_not_contain": [
+    "from China"
+   ]
+  },
+  {
+   "id": "t86-washout",
+   "status": "pending",
+   "what": "how long to leave between these supplements and a session, from the research he pasted: grapefruit three days (Greenblatt 2003, recovery largely complete within three days), berberine longer because nobody has measured it in people. Part of the Plan a Trip paragraphs, all below Human High after four tries",
+   "joel": "2026-12-02 00:45 UTC (humanize/h91-20261201/HIS-MESSAGE-20261202-0045.md): \"berberine and cbd info let me paste the reserach\", with the pasted table and its bottom line (\"Separating them from an interacting medication by a few hours is not a reliable way to avoid interactions\")",
+   "applied_by": "",
+   "must_contain_exact": [],
    "must_not_contain": []
   }
  ]
