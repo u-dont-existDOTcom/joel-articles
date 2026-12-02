@@ -1,0 +1,1973 @@
+[
+ {
+  "id": "A01",
+  "article": "bad-trips",
+  "lineage": "bad-trips My Brain Feels Damaged's evidence paragraph with Lu & Mattson said once (h53)",
+  "fail": {
+   "text": "I believe, based on my experience and those of others I've heard from, as well as the books I've read on this, that DMSO works better for most acute brain damage than anything else readily available. The clinical evidence is incomplete, but it leans this way. In animals, when given after a stroke, it shrank the area of the brain that died (which is a good thing). In a human trial, some clot stroke patients seemed to recover better on DMSO, and doctors have used it in a small series of patients to bring down dangerous pressure inside the skull. But more relevant to the drug overdose issue this article deals with, DMSO calms NMDA- and AMPA-mediated excitotoxicity that kills brain cells, at least in rat brain cells in a dish.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human",
+     "words": 69
+    },
+    {
+     "confidence": "Medium",
+     "label": "Human",
+     "words": 33
+    },
+    {
+     "confidence": "High",
+     "label": "Human",
+     "words": 32
+    }
+   ],
+   "link": "https://www.pangram.com/history/c57fc390-e1be-4e4a-8b2f-11d8effb1555",
+   "at": "22:35:27"
+  },
+  "pass": {
+   "text": "I believe, based on my experience and those of others I've heard from, as well as the books I've read on this, that DMSO works better for most acute brain damage than anything else readily available. The clinical evidence is incomplete, but it leans this way. In animals, when given after a stroke, it shrank the area of the brain that died (which is a good thing). Some patients whose stroke came from a clot seemed to recover better on DMSO in a human trial, and doctors have used it in a handful of patients to bring down dangerous pressure inside the skull. But more relevant to the drug overdose issue this article deals with, DMSO calms NMDA- and AMPA-mediated excitotoxicity that kills brain cells, at least in rat brain cells in a dish.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human",
+     "words": 137
+    }
+   ],
+   "link": "https://www.pangram.com/history/392c6ee4-a6fa-4193-a894-0c99c6b46159",
+   "at": "22:37:39"
+  }
+ },
+ {
+  "id": "A02",
+  "article": "bad-trips",
+  "lineage": "bad-trips My Brain Feels Damaged's DMSO-and-bleeding paragraph (h55)",
+  "fail": {
+   "text": "DMSO cannot identify whether the problem is a clot, a hemorrhage, low oxygen, an electrolyte crisis, or something else. The larger adjacent risk is losing a treatment window or missing a bleed because the symptoms improved enough to feel reassuring. If someone is worried about a bleed, I'd probably skip DMSO, but it depends on how severe their issue is. It's not a powerful blood thinner like heparin, unless maybe injected; it's basically a dietary blood thinner. I've never had any issues with bleeding too much from consuming DMSO, and never heard of it either, but if bleeding is already a medical issue I'd want to think about that more.",
+   "verdict": "Mixed",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "AI-Generated",
+     "text": "DMSO cannot identify whether the problem is a clot, a hemorrhage, low oxygen, an electrolyte crisis, or something else. The larger adjacent risk is losing a treatment window or missing a bleed because the symptoms improved enough to feel reassuring.",
+     "words": 40
+    },
+    {
+     "confidence": "High",
+     "label": "Human",
+     "words": 75
+    }
+   ],
+   "link": "https://www.pangram.com/history/7caaa2f9-b611-4d1f-931c-de6584ed18e0",
+   "at": "01:26:59"
+  },
+  "pass": {
+   "text": "If someone is worried about a bleed, I'd probably skip DMSO, but it depends on how severe their issue is. It's not a powerful blood thinner like heparin, unless maybe injected; it's basically a dietary blood thinner. I've never had any issues with bleeding too much from consuming DMSO, and never heard of it either, but if bleeding is already a medical issue I'd want to think about that more. They can feel better on DMSO with a clot or a bleed still there. So if any of the checks above fail, call medics right away, before the window for treating a stroke closes.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human",
+     "words": 109
+    }
+   ],
+   "link": "https://www.pangram.com/history/d7836ec9-5d7c-416d-ba7b-ffb6102f6bab",
+   "at": "01:30:25"
+  }
+ },
+ {
+  "id": "A03",
+  "article": "bad-trips",
+  "lineage": "bad-trips Get One Human Anchor's second paragraph (B255) as the guide has it (h57)",
+  "fail": {
+   "text": "So have one calm person be the anchor and take the lead. One person can only handle so much, though. If fatigue or logistics start getting to be too much for them, or keeping everyone safe does, bring in one more calm adult or a crisis professional to back them up, and do it right away if there's any risk of violence or self-harm.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "Medium",
+     "label": "Human",
+     "words": 20
+    },
+    {
+     "confidence": "Low",
+     "label": "Human",
+     "words": 46
+    }
+   ],
+   "link": "https://www.pangram.com/history/3b156e68-33d6-4c02-8547-fad02b30caad",
+   "at": "11:28:36"
+  },
+  "pass": {
+   "text": "So have one calm person be the anchor and take the lead. One person can only handle so much, though. If fatigue or logistics start getting to be too much for the anchor, or keeping everyone from getting hurt does, bring in one more calm adult or a crisis professional to back them up, and get that help right away if there's any risk of violence or self-harm.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human",
+     "words": 70
+    }
+   ],
+   "link": "https://www.pangram.com/history/36cf33c5-55a8-4a4f-942f-4f9bea7d145d",
+   "at": "11:48:47"
+  }
+ },
+ {
+  "id": "A04",
+  "article": "bad-trips",
+  "lineage": "bad-trips the Grounding Menu's food, walking and exercise list (B312) as the guide has it (h57)",
+  "fail": {
+   "text": "Eat simple healthy food, such as fruit, when you can.\nWalk slowly with a clear-headed person in a safe environment.\nGoing outside can help too, if it's somewhere quiet with nothing high to fall from, away from roads and water.\nAvoid strenuous exercise if you're overheating or have chest pain, and hold off too if you feel faint or badly confused. The same goes after a stimulant or an unknown mixture, or with any medical concern.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human",
+     "words": 64
+    },
+    {
+     "confidence": "Medium",
+     "label": "Human",
+     "words": 15
+    }
+   ],
+   "link": "https://www.pangram.com/history/1ca236a0-1ccc-462c-8f5b-1f321a833cbe",
+   "at": "11:28:57"
+  },
+  "pass": {
+   "text": "Eat simple healthy food, such as fruit, when you can.\nWalk slowly with a clear-headed person in a safe environment.\nGoing outside can help too, if it's somewhere quiet with nothing high to fall from, away from roads and water.\nAvoid strenuous exercise if you're overheating or have chest pain, and hold off too if you feel faint or badly confused. Skip exercise too if you've taken a stimulant or an unknown mixture, or have any other medical concern.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human",
+     "words": 83
+    }
+   ],
+   "link": "https://www.pangram.com/history/0001ac55-32d6-4f5d-a1bd-3bbb0aa53b90",
+   "at": "11:48:58"
+  }
+ },
+ {
+  "id": "A05",
+  "article": "bad-trips",
+  "lineage": "bad-trips Shadow Work's opening paragraph, his definition (B344), as the guide has it (h57)",
+  "fail": {
+   "text": "Shadow work to me is neither BDSM nor \"feeding your demons.\" It means bringing loving awareness to the parts of the mind built in fear, pain, humiliation, rejection, and survival. Inner-child reparenting, giving yourself the parenting you missed, is central to this work. Most negative mind-states aren't some error in your philosophy, they're just young parts of you that are still waiting for love and protection and permission, and for the explanation nobody ever gave them.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "Medium",
+     "label": "Human",
+     "words": 44
+    },
+    {
+     "confidence": "High",
+     "label": "Human",
+     "words": 36
+    }
+   ],
+   "link": "https://www.pangram.com/history/6f1ae0bf-29a5-41f8-a18a-1e0b0eb811b0",
+   "at": "11:49:10"
+  },
+  "pass": {
+   "text": "Shadow work to me is neither BDSM nor \"feeding your demons.\" It means bringing loving awareness to the parts of the mind built in fear, pain, humiliation, rejection, and survival. Inner-child reparenting is central to shadow work. Most negative mind-states aren't some error in your philosophy, they're just young parts of you that are still waiting for love and protection and permission, and for the explanation nobody ever gave them.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human",
+     "words": 74
+    }
+   ],
+   "link": "https://www.pangram.com/history/4cd64fc3-6727-44be-b7a4-7f133522b078",
+   "at": "11:56:31"
+  }
+ },
+ {
+  "id": "A06",
+  "article": "bad-trips",
+  "lineage": "bad-trips the Appendix's list of further resources (B433) as the guide has it (h57)",
+  "fail": {
+   "text": "Other alternatives to standard mental-health care are listed at alternativementalhealth.com.\nU.C. Berkeley offers a free class, based partly on experimentally validated Buddhist teachings, about learning to be happy and helping others become happy.\nThe monk Ajahn Jayasaro gives useful guidance on shadow work in Buddhist teachings in the video below.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human",
+     "words": 12
+    },
+    {
+     "confidence": "Medium",
+     "label": "Human",
+     "words": 2
+    },
+    {
+     "confidence": "High",
+     "label": "Human",
+     "words": 39
+    }
+   ],
+   "link": "https://www.pangram.com/history/aa97a5fd-4eac-4a75-acfe-36a5dbf2e24e",
+   "at": "11:30:12"
+  },
+  "pass": {
+   "text": "Other alternatives to standard mental-health care are listed at alternativementalhealth.com.\nUC Berkeley offers a free class, based partly on experimentally validated Buddhist teachings, about learning to be happy and helping others become happy.\nThe monk Ajahn Jayasaro gives useful guidance on shadow work in Buddhist teachings in the video below.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human",
+     "words": 52
+    }
+   ],
+   "link": "https://www.pangram.com/history/2a9ff35b-4f66-4155-9936-216c4bedddc9",
+   "at": "11:49:32"
+  }
+ },
+ {
+  "id": "A07",
+  "article": "bad-trips",
+  "lineage": "bad-trips Aged Ozonated-Charcoal Water ozone story: B197, by itself as the guide has it (h62)",
+  "fail": {
+   "text": "Earlier in my experiments, I made the mistake of directly smelling ozone gas during a psychedelic state. It intensified the experience and became mentally alarming. DMSO didn't help that situation, while aged ozonated-charcoal water helped rapidly. I don't recommend inhaling ozone. The mistake suggested that DMSO and the water work on different kinds of overload, so if one doesn't help, try the other.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human",
+     "words": 38
+    },
+    {
+     "confidence": "Medium",
+     "label": "Human",
+     "words": 6
+    },
+    {
+     "confidence": "Low",
+     "label": "Human",
+     "words": 23
+    }
+   ],
+   "link": "https://www.pangram.com/history/71fcaf75-2e93-45bb-a605-d8a830b51f93",
+   "at": "23:57:28"
+  },
+  "pass": {
+   "text": "Earlier in my experiments, I made the mistake of directly smelling ozone gas during a psychedelic state. It intensified the experience and became mentally alarming. DMSO didn't help that situation, while aged ozonated-charcoal water helped rapidly. I don't recommend inhaling ozone. The mistake suggested that DMSO and aged ozonated-charcoal water work on different kinds of overload, so if DMSO doesn't help, try the water, and the other way around.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human",
+     "words": 74
+    }
+   ],
+   "link": "https://www.pangram.com/history/242c57e7-6cf6-4e87-97d5-87a6792a75d7",
+   "at": "23:59:03"
+  }
+ },
+ {
+  "id": "A08",
+  "article": "bad-trips",
+  "lineage": "bad-trips Suspected Serotonin Syndrome step 8 by itself: B136, \"Do this immediately when serotonin toxicity is reasonably suspected:\" (h62 c1-ss-steps-1, as it stood)",
+  "fail": {
+   "text": "While you wait, don't reach for niacin to end the trip: it's unsafe with serotonin syndrome. Leave out DMSO too, which this guide uses for other emergencies, since it isn't part of treating serotonin syndrome. What I would consider instead, once they're fully alert, is magnesium chloride by mouth, especially for MDMA-related jaw tension or muscle twitching (the amounts are in the MDMA section above).",
+   "verdict": "AI",
+   "windows": [
+    {
+     "confidence": "Medium",
+     "label": "AI-Generated",
+     "text": "While you wait, don't reach for niacin to end the trip: it's unsafe with serotonin syndrome.",
+     "words": 18
+    },
+    {
+     "confidence": "High",
+     "label": "AI-Generated",
+     "text": "Leave out DMSO too, which this guide uses for other emergencies, since it isn't part of treating serotonin syndrome. What I would consider instead, once they're fully alert, is magnesium chloride by mouth, especially for MDMA-related jaw tension or muscle twitching (the amounts are in the MDMA section above).",
+     "words": 52
+    }
+   ],
+   "link": "https://www.pangram.com/history/b9cb6c07-05cb-467a-8021-bd00a69db9d8",
+   "at": "09:44:39"
+  },
+  "pass": {
+   "text": "While you wait, you might think of this guide's other remedies, like niacin for ending a trip or DMSO for brain injuries, seizures and chest pain, but I wouldn't use either one here, and niacin is actually unsafe with serotonin syndrome. For MDMA-related jaw tension or muscle activity, though, I would consider oral magnesium chloride if they're fully alert and able to swallow (the amounts are in MDMA: Magnesium Alarm, above).",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human",
+     "words": 75
+    }
+   ],
+   "link": "https://www.pangram.com/history/6f055cb9-2165-4807-bb0e-4aeff880d999",
+   "at": "11:27:25"
+  }
+ },
+ {
+  "id": "A09",
+  "article": "bad-trips",
+  "lineage": "bad-trips serotonin step 5 with his tapping (h69)",
+  "fail": {
+   "text": "Since they're already overstimulated, it helps to clear out the crowd and stop any arguing. While it's natural for people who are overstimulated to start pacing or exercising to \"burn it off,\" the problem is that creates more body heat, and it raises the risk of their muscles breaking down into the blood, which hurts the kidneys (rhabdomyolysis). But if they feel a strong urge to keep moving (akathisia), I'd have them tap their fingertips on their head instead (the Emotional Freedom Technique), which can soothe that urge without the over-activity risk.",
+   "verdict": "Mixed",
+   "windows": [
+    {
+     "confidence": "Medium",
+     "label": "Human Written",
+     "words": 60
+    },
+    {
+     "confidence": "Low",
+     "label": "AI-Generated",
+     "text": "But if they feel a strong urge to keep moving (akathisia), I'd have them tap their fingertips on their head instead (the Emotional Freedom Technique), which can soothe that urge without the over-activity risk.",
+     "words": 36
+    }
+   ],
+   "link": "https://www.pangram.com/history/9f614e86-74a0-415b-a0e8-28034155634c",
+   "at": "2026-11-23T19:31:29Z"
+  },
+  "pass": {
+   "text": "Since they're already overstimulated, it helps to clear out the crowd and stop any arguing. While it's natural for people who are overstimulated to start pacing or exercising to \"burn it off,\" the problem is that creates more body heat, and it raises the risk of their muscles breaking down into the blood, which hurts the kidneys (rhabdomyolysis). But if they feel a strong urge to keep moving (akathisia), I'd have them do some tapping (the Emotional Freedom Technique, fingers tapping the head), which can soothe that urge without the over-activity risk.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 96
+    }
+   ],
+   "link": "https://www.pangram.com/history/f5546979-88b9-4cba-8a15-2fef4678cac0",
+   "at": "2026-11-23T19:37:04Z"
+  }
+ },
+ {
+  "id": "A10",
+  "article": "bad-trips",
+  "lineage": "bad-trips serotonin step 7 with his seizure line (h69)",
+  "fail": {
+   "text": "The ER doctors will want to know exactly what they took, so before the ambulance comes, **I'd gather their pill bottles and packages**. I'd also jot down how much of each they took and when, street drugs and supplements included. If they have a seizure while you wait for an ambulance, do the first aid in [Active Seizure](https://ibogaqueen.substack.com/i/170920118/active-seizure) above. Then I'd tell the medics whether their breathing got better or worse afterward, since [the CDC](https://www.cdc.gov/epilepsy/first-aid-for-seizures/index.html) counts trouble breathing after a seizure as a danger sign.",
+   "verdict": "AI",
+   "windows": [
+    {
+     "confidence": "Medium",
+     "label": "AI-Generated",
+     "text": "The ER doctors will want to know exactly what they took, so before the ambulance comes, I'd gather their pill bottles and packages. I'd also jot down how much of each they took and when, street drugs and supplements included.",
+     "words": 42
+    },
+    {
+     "confidence": "Low",
+     "label": "AI-Generated",
+     "text": "If they have a seizure while you wait for an ambulance, do the first aid in Active Seizure above.",
+     "words": 19
+    },
+    {
+     "confidence": "Low",
+     "label": "AI-Generated",
+     "text": "Then I'd tell the medics whether their breathing got better or worse afterward, since the CDC counts trouble breathing after a seizure as a danger sign.",
+     "words": 27
+    }
+   ],
+   "link": "https://www.pangram.com/history/ba508af2-77a3-4d47-bcc0-2fdbaf00d70a",
+   "at": "2026-11-23T19:31:37Z"
+  },
+  "pass": {
+   "text": "The ER doctors will want to know exactly what they took, so before the ambulance comes, **I'd gather their pill bottles and packages**. I'd also jot down how much of each they took and when, street drugs and supplements included. And if they have a seizure before the ambulance gets there, I'd do the first aid in [Active Seizure](https://ibogaqueen.substack.com/i/170920118/active-seizure) above, and keep track of how their breathing is doing afterward, as that's one of the main indicators of how dangerous the seizure is, according to [the CDC](https://www.cdc.gov/epilepsy/first-aid-for-seizures/index.html).",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 91
+    }
+   ],
+   "link": "https://www.pangram.com/history/e44eb897-a235-468f-adf2-4c9f150eb4ed",
+   "at": "2026-11-23T19:37:11Z"
+  }
+ },
+ {
+  "id": "A11",
+  "article": "bad-trips",
+  "lineage": "bad-trips serotonin step 8 with his DMSO answer (h69)",
+  "fail": {
+   "text": "While you wait, you might think of [niacin](https://ibogaqueen.substack.com/i/170920118/niacin-flushes-trips-out), which this guide uses for ending a trip, but it's actually unsafe with serotonin syndrome, since at the doses used to end a trip it can cause flushing, dizziness and low blood pressure ([NIH](https://ods.od.nih.gov/factsheets/Niacin-Consumer/)). [DMSO](https://ibogaqueen.substack.com/i/170920118/dmso), though, seems to help prevent seizures, so if there's any sign of an overdose, I'd have them smell it, or rub a little on a clean patch of skin (add 30% water if it makes the skin itch), then slowly use more as long as it seems to help. I'd also leave out this guide's [Syrian rue oil](https://ibogaqueen.substack.com/i/170920118/syrian-rue-oil-gentler) for now: made at home it has almost none of the harmala alkaloids, but I couldn't find any research on it with MDMA, so it could help or harm here. Magnesium chloride is the other one I'd use, since many people with serotonin syndrome run low on magnesium ([a nursing review](https://doi.org/10.1097/01.NME.0000432871.59839.f3)). If they're fully alert and able to swallow, I'd give it by mouth, especially if their jaw is tense or their muscles twitch, since those can be signs they're running low (the amounts are in [MDMA: Magnesium Alarm](https://ibogaqueen.substack.com/i/170920118/mdma-magnesium-alarm), above). Topical magnesium chloride if they're not able to swallow, or Epsom salt if that's all you have, though Epsom salt gets through the skin less well.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 137
+    },
+    {
+     "confidence": "Medium",
+     "label": "Human Written",
+     "words": 64
+    },
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 28
+    }
+   ],
+   "link": "https://www.pangram.com/history/12e8454d-dfbc-4973-9ba6-34ff7e338bf6",
+   "at": "2026-11-23T19:39:14Z"
+  },
+  "pass": {
+   "text": "While you wait, you might think of [niacin](https://ibogaqueen.substack.com/i/170920118/niacin-flushes-trips-out), which this guide uses for ending a trip, but it's actually unsafe with serotonin syndrome, since at the doses used to end a trip it can cause flushing, dizziness and low blood pressure ([NIH](https://ods.od.nih.gov/factsheets/Niacin-Consumer/)). [DMSO](https://ibogaqueen.substack.com/i/170920118/dmso), though, seems to help prevent seizures, so if there's any sign of an overdose, I'd have them smell it, or rub a little on a clean patch of skin (add 30% water if it makes the skin itch), then slowly use more as long as it seems to help. I'd also leave out this guide's [Syrian rue oil](https://ibogaqueen.substack.com/i/170920118/syrian-rue-oil-gentler) for now: made at home it has almost none of the harmala alkaloids, but I couldn't find any research on it with MDMA, so it could help or harm here. Magnesium chloride is the other one I'd use, since many people with serotonin syndrome run low on magnesium ([a nursing review](https://doi.org/10.1097/01.NME.0000432871.59839.f3)). If they're fully alert and able to swallow, I'd give it by mouth, especially with MDMA-related jaw tension or twitching, since those can be signs they're running low (the amounts are in [MDMA: Magnesium Alarm](https://ibogaqueen.substack.com/i/170920118/mdma-magnesium-alarm), above). Topical magnesium chloride if they're not able to swallow, or Epsom salt if that's all you have, though Epsom salt gets through the skin less well.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 227
+    }
+   ],
+   "link": "https://www.pangram.com/history/0bc23ace-94e6-4140-a8f2-4b247d0a8fdc",
+   "at": "2026-11-23T19:43:36Z"
+  }
+ },
+ {
+  "id": "A12",
+  "article": "bad-trips",
+  "lineage": "bad-trips Call Medics For with \"No sleep for days\" (h69)",
+  "fail": {
+   "text": "- Trouble breathing, blue or gray lips, or respiratory depression\n- A seizure after taking too much (or an unknown amount), or one on a normal dose lasting over 5 minutes\n- Collapse, inability to wake normally, or rapidly worsening consciousness\n- Dangerous overheating (not just regular sweating), severe rigidity, or clonus with fever\n- No sleep for days\n- Sudden one-sided weakness, loss of speech, inability to walk normally, or loss of control of bodily functions\n- A report that the brain feels damaged when the person cannot complete a basic neurological check or is rapidly worsening\n- Severe, worsening, radiating, or exertional chest pain--or chest pain with breathlessness, sweating, faintness, neurological changes, or collapse\n- Serious injury, uncontrolled bleeding, or a possible head or spinal injury\n- Repeated vomiting, severe dehydration, blood, or severe abdominal pain\n- Concerning symptoms after an MAOI, which slows the breakdown of serotonin (some older antidepressants, and the harmalas in ayahuasca and Syrian rue seeds), plus a serotonergic substance, one that raises serotonin, like MDMA or most antidepressants",
+   "verdict": "AI",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "AI-Generated",
+     "text": "the whole list",
+     "words": 166
+    }
+   ],
+   "link": "https://www.pangram.com/history/cfcc2d1a-1654-4d83-8a0f-92b833e438ea",
+   "at": "2026-11-23T19:31:51Z"
+  },
+  "pass": {
+   "text": "- Breathing that gets slow and shallow, or any trouble breathing\n- Lips that turn blue or gray\n- A [seizure](https://ibogaqueen.substack.com/i/170920118/active-seizure) after they took too much or nobody knows how much, or one on a normal dose that goes past 5 minutes\n- Collapsing, or not waking when you shake them and say their name\n- Getting harder to wake by the minute\n- A forehead that's dangerously hot to the touch, not just sweaty\n- Muscles gone rigid, or a fever along with jerking they can't stop (clonus)\n- No sleep for days\n- Sudden weakness on one side of the body, or losing the ability to speak\n- Not being able to walk normally\n- Wetting or soiling themselves\n- The feeling that their brain is damaged, when they can't do [the brain checks](https://ibogaqueen.substack.com/i/170920118/my-brain-feels-damaged) or are quickly getting worse at them\n- [Chest pain](https://ibogaqueen.substack.com/i/170920118/chest-pain-and-injury) that's severe or getting worse, or that spreads into an arm or the jaw\n- Chest pain that came on with hard movement, or that comes with sweating or shortness of breath, or makes them feel faint\n- A serious injury, like uncontrolled bleeding or a possible head or spine injury\n- Vomiting that won't stop\n- Blood in their vomit or stool\n- Being badly dried out: not peeing for hours, or dizzy when they stand up\n- Bad stomach pain\n- [Concerning symptoms](https://ibogaqueen.substack.com/i/170920118/how-to-check-for-ss) after they took an MAOI, which keeps serotonin from breaking down (some older antidepressants, or the harmalas in ayahuasca and Syrian rue seeds), with something that raises serotonin, like MDMA or most antidepressants",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 249
+    }
+   ],
+   "link": "https://www.pangram.com/history/20e18c3d-043c-43b2-ba62-411b433db4da",
+   "at": "2026-11-23T23:53:09Z"
+  }
+ },
+ {
+  "id": "A13",
+  "article": "bad-trips",
+  "lineage": "bad-trips serotonin step 6 from his round-51 notes (h70)",
+  "fail": {
+   "text": "Overstimulating also dehydrates them, but we can't give fluids unless they're fully alert, able to swallow and not vomiting, and then just small sips of an electrolyte drink. If they still show the signs of low electrolytes from [MDMA: Magnesium Alarm](https://ibogaqueen.substack.com/i/170920118/mdma-magnesium-alarm) above, they may need **more salt, potassium and magnesium than a normal electrolyte drink has**. Salty potato chips give the salt and the potassium with nothing to cook, so I'd let them eat as many as they want. That's the only way I'd give potassium, since too much pure potassium is dangerous for anyone. Their potassium could be running high as well as low, though: MDMA can drain it, but muscles breaking down into the blood push it up. High potassium also brings on vomiting and diarrhea, which then drain it again, so if those start, I'd stop the chips. Magnesium also runs low in many people with serotonin syndrome ([a nursing review](https://doi.org/10.1097/01.NME.0000432871.59839.f3)). Magnesium chloride tastes too bad for most people to drink, but the skin absorbs it, so I'd stir a handful of magnesium chloride flakes into a little water and rub the mix on their skin. If you don't have the flakes, Epsom salt, which is magnesium sulfate rather than a kind of table salt, works the same way, just less well. If they can stand the taste, they can also take magnesium chloride by mouth, especially with MDMA-related jaw tension or twitching (the amounts are in [MDMA: Magnesium Alarm](https://ibogaqueen.substack.com/i/170920118/mdma-magnesium-alarm), above).",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 125
+    },
+    {
+     "confidence": "Medium",
+     "label": "Human Written",
+     "words": 22
+    },
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 106
+    }
+   ],
+   "link": "https://www.pangram.com/history/90be4010-7d11-4c2e-9ce6-59ccd81f22e6",
+   "at": "2026-11-23T23:46:45Z"
+  },
+  "pass": {
+   "text": "Overstimulating also dehydrates them, but we can't give fluids unless they're fully alert, able to swallow and not vomiting, and then just small sips of an electrolyte drink. If they still show the signs of low electrolytes from [MDMA: Magnesium Alarm](https://ibogaqueen.substack.com/i/170920118/mdma-magnesium-alarm) above, they may need **more salt, potassium and magnesium than a normal electrolyte drink has**. Salty potato chips give the salt and the potassium with nothing to cook, so I'd let them eat as many as they want. That's the only way I'd give potassium, since too much pure potassium is dangerous for anyone. Their potassium could be running high as well as low, though: MDMA can drain it, but muscles breaking down into the blood push it up. So if they start vomiting or get diarrhea, I'd stop the chips, since too much potassium brings those on and the chips have to stop either way while they're being sick. Magnesium also runs low in many people with serotonin syndrome ([a nursing review](https://doi.org/10.1097/01.NME.0000432871.59839.f3)). Magnesium chloride tastes too bad for most people to drink, but the skin absorbs it, so I'd stir a handful of magnesium chloride flakes into a little water and rub the mix on their skin. If you don't have the flakes, Epsom salt, which is magnesium sulfate rather than a kind of table salt, works the same way, just less well. If they can stand the taste, they can also take magnesium chloride by mouth, especially with MDMA-related jaw tension or twitching (the amounts are in [MDMA: Magnesium Alarm](https://ibogaqueen.substack.com/i/170920118/mdma-magnesium-alarm), above).",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 264
+    }
+   ],
+   "link": "https://www.pangram.com/history/912c56b9-750f-46bb-b953-b1432b6e5d0f",
+   "at": "2026-11-24T14:35:16Z"
+  }
+ },
+ {
+  "id": "A14",
+  "article": "bad-trips",
+  "lineage": "bad-trips serotonin step 8 from his round-51 answers (h70)",
+  "fail": {
+   "text": "Since a seizure is one of the main dangers while you wait, I'd use [DMSO](https://ibogaqueen.substack.com/i/170920118/dmso), which seems to help prevent them, going by people's reports rather than studies: at any sign of an overdose, have them smell it or rub a little on a clean patch of skin (with 30% water if the skin itches), then use a little more at a time, since some people react more strongly than others. You might also think of [niacin](https://ibogaqueen.substack.com/i/170920118/niacin-flushes-trips-out), which this guide uses for ending a trip, but it's unsafe with serotonin syndrome, since at the doses used to end a trip it can cause flushing and low blood pressure ([NIH](https://ods.od.nih.gov/factsheets/Niacin-Consumer/)). The other remedy I'd keep for a last resort, if nothing else is helping and no medics are coming, is [Syrian rue oil](https://ibogaqueen.substack.com/i/170920118/syrian-rue-oil-gentler), since it makes trips, ayahuasca included, much less intense. The oil isn't the Syrian rue brew from step 1, which blocks MAO and is dangerous with MDMA for that reason, but nobody has studied the oil with MDMA either.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 73
+    },
+    {
+     "confidence": "Medium",
+     "label": "Human Written",
+     "words": 39
+    },
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 33
+    },
+    {
+     "confidence": "Medium",
+     "label": "Human Written",
+     "words": 31
+    }
+   ],
+   "link": "https://www.pangram.com/history/3ea237f3-fe3b-483f-a47b-80720d93ab03",
+   "at": "2026-11-23T23:46:49Z"
+  },
+  "pass": {
+   "text": "Since a seizure is one of the main dangers while you wait, I'd use [DMSO](https://ibogaqueen.substack.com/i/170920118/dmso), which seems to help prevent them, going by people's reports rather than studies: at any sign of an overdose, have them smell it or rub a little on a clean patch of skin (with 30% water if the skin itches), then use a little more at a time, since some people react more strongly than others. You might also think of [niacin](https://ibogaqueen.substack.com/i/170920118/niacin-flushes-trips-out), which this guide uses for ending a trip, but it's unsafe with serotonin syndrome, since at that dose it can cause flushing and a drop in blood pressure ([NIH](https://ods.od.nih.gov/factsheets/Niacin-Consumer/)). The other remedy I'd keep for a last resort, if nothing else is helping and no medics are coming, is [Syrian rue oil](https://ibogaqueen.substack.com/i/170920118/syrian-rue-oil-gentler), since it makes trips, ayahuasca included, much less intense. The oil isn't the Syrian rue brew from step 1, which blocks MAO and is dangerous with MDMA for that reason, but nobody has studied the oil with MDMA either.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 173
+    }
+   ],
+   "link": "https://www.pangram.com/history/e124ac32-130a-4d69-9315-0a04fbd514e2",
+   "at": "2026-11-24T14:35:23Z"
+  }
+ },
+ {
+  "id": "A15",
+  "article": "bad-trips",
+  "lineage": "bad-trips MDMA: the dance paragraph from his round-52 answers (h71)",
+  "fail": {
+   "text": "That's why I'd tell everyone not to dance on MDMA at all, however good the music is, since dancing makes the heat and the sweat that drain their salt. And really, what's the point of MDMA if someone wants to dance? For that they can take some San Pedro cactus or mescaline, which is way way safer, and still very therapeutic. Real MDMA, the kind that's therapeutic and helps people access very early childhood trauma, possibly better than San Pedro can in some cases, isn't the kind people want to dance on, which is why you don't see people in the MAPS trials of MDMA therapy saying \"I NEED TO DANCE!\" No, they're sitting there doing the therapy, and even if the science isn't clear on this yet, I and everyone I know are totally clear about what the real thing feels like. It's not like \"I don't feel like dancing\", it's like \"I can barely move\", couch lock. So if a pill makes someone feel like dancing, I'm highly suspicious that it contains amphetamines, or that it isn't real MDMA at all, maybe 6-APB, a similar drug. That might also be why women get low sodium far more often than men outside the lab, where what people take as \"MDMA\" is ecstasy, while a [lab study](https://pmc.ncbi.nlm.nih.gov/articles/PMC4923534/) that gave people pure MDMA and water found no difference between them. The lab also dosed everyone by their weight, though, so it couldn't show how much harder the same pill hits a smaller body.",
+   "verdict": "Mixed",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 243
+    },
+    {
+     "confidence": "Low",
+     "label": "AI-Generated",
+     "text": "The lab also dosed everyone by their weight, though, so it couldn't show how much harder the same pill hits a smaller body.",
+     "words": 24
+    }
+   ],
+   "link": "https://www.pangram.com/history/232c1e87-55f2-460c-a1c1-59fe480f0432",
+   "at": "2026-11-24T01:46:08Z"
+  },
+  "pass": {
+   "text": "That's why I'd tell everyone not to dance on MDMA at all, however good the music is, since dancing makes the heat and the sweat that drain their salt. And really, what's the point of MDMA if someone wants to dance? For that they can take some San Pedro cactus or mescaline, which is way way safer, and still very therapeutic. Real MDMA, the kind that's therapeutic and helps people access very early childhood trauma, possibly better than San Pedro can in some cases, isn't the kind people want to dance on, which is why you don't see people in the MAPS trials of MDMA therapy saying \"I NEED TO DANCE!\" No, they're sitting there doing the therapy, and even if the science isn't clear on this yet, I and everyone I know are totally clear about what the real thing feels like. It's not like \"I don't feel like dancing\", it's like \"I can barely move\", couch lock. So if a pill makes someone feel like dancing, I'm highly suspicious that it contains amphetamines, or that it isn't real MDMA at all, maybe 6-APB, a similar drug. That might also be why women get low sodium far more often than men outside the lab, where what people take as \"MDMA\" is ecstasy, while a [lab study](https://pmc.ncbi.nlm.nih.gov/articles/PMC4923534/) that gave people pure MDMA and water found no difference between them. Then again, the lab dosed everyone by their weight, and at a festival a small woman takes the same pill as a big guy, so she's getting a lot more for her size.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 277
+    }
+   ],
+   "link": "https://www.pangram.com/history/73794d7e-87cd-4f99-b07a-e2fc2f0188ef",
+   "at": "2026-11-24T01:47:53Z"
+  }
+ },
+ {
+  "id": "A16",
+  "article": "bad-trips",
+  "lineage": "bad-trips MDMA: Magnesium Alarm, his amounts (B115) (h73)",
+  "fail": {
+   "text": "A token dose may not be enough to make the jaw release. More than once, I've dissolved **Dead Sea magnesium chloride hexahydrate flakes** in water and taken about **one gram per minute by mouth for around twenty minutes** before mine fully released. I can take around twenty grams without diarrhea, which for me only starts above about forty grams. Magnesium chloride is also [less likely to cause diarrhea than several other kinds of magnesium](https://pmc.ncbi.nlm.nih.gov/articles/PMC10509448/), including the ones people take on purpose as laxatives.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 43
+    },
+    {
+     "confidence": "Medium",
+     "label": "Human Written",
+     "words": 41
+    }
+   ],
+   "link": "https://www.pangram.com/history/eb47893c-3785-4c43-a298-cdb7acbcbfb4",
+   "at": "2026-11-24T18:29:20Z"
+  },
+  "pass": {
+   "text": "A token dose may not be enough to make the jaw release. More than once, I've dissolved **Dead Sea magnesium chloride hexahydrate flakes** in water and taken about **one gram per minute by mouth for around twenty minutes** before mine fully released. I can take around twenty grams without diarrhea, and I only get it above about forty grams. Magnesium chloride is also [less likely to cause diarrhea than several other kinds of magnesium](https://pmc.ncbi.nlm.nih.gov/articles/PMC10509448/), including the ones people take on purpose as laxatives.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 84
+    }
+   ],
+   "link": "https://www.pangram.com/history/8afe7ed1-f282-4c1f-b49d-79eab672623a",
+   "at": "2026-11-24T18:34:04Z"
+  }
+ },
+ {
+  "id": "A17",
+  "article": "bad-trips",
+  "lineage": "bad-trips B118, his round-55 version (h74)",
+  "fail": {
+   "text": "My second wife had severe convulsions after an MDMA overdose. At the hospital, they figured out what caused that: her potassium was found to be critically low, and IV potassium was the only treatment they gave her. That experience is what leads me to treat serious MDMA toxicity as a broader electrolyte emergency, although magnesium is still the first and most useful supplement to give once the jaw tenses, since potassium gets depleted after magnesium.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 37
+    },
+    {
+     "confidence": "Medium",
+     "label": "Human Written",
+     "words": 38
+    }
+   ],
+   "link": "https://www.pangram.com/history/590654bf-e074-4d55-aa0f-3d3ea076bd37",
+   "at": "2026-11-24T20:00:41Z"
+  },
+  "pass": {
+   "text": "My second wife had severe convulsions after an MDMA overdose. At the hospital,  they figured out what caused that: her potassium was found to be critically low, and IV potassium was the only treatment they gave her. That experience is what leads me to treat serious MDMA toxicity as a broader electrolyte emergency, although magnesium is still the first and most useful supplement to give once the jaw tenses, since potassium gets depleted after magnesium.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 75
+    }
+   ],
+   "link": "https://www.pangram.com/history/9a72854c-b5a3-4515-a622-b4a2ae99b9b6",
+   "at": "2026-11-24T20:04:13Z"
+  }
+ },
+ {
+  "id": "A18",
+  "article": "bad-trips",
+  "lineage": "bad-trips MDMA: Magnesium Alarm, his amounts with why magnesium chloride (h74)",
+  "fail": {
+   "text": "A token dose may not be enough to make the jaw release. More than once, I've dissolved **Dead Sea magnesium chloride hexahydrate flakes** in water and taken about **one gram per minute by mouth for around twenty minutes** before mine fully released. Around twenty grams is fine for my gut, and I've only had diarrhea above about forty grams. Magnesium chloride is also [less likely to cause diarrhea than several other kinds of magnesium](https://pmc.ncbi.nlm.nih.gov/articles/PMC10509448/), including the ones people take on purpose as laxatives. I use it mostly because it absorbs [far better than magnesium oxide](https://pubmed.ncbi.nlm.nih.gov/11794633/), so you can see how it's helping, usually within a minute.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 61
+    },
+    {
+     "confidence": "Medium",
+     "label": "Human Written",
+     "words": 24
+    },
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 24
+    }
+   ],
+   "link": "https://www.pangram.com/history/93247bd7-2920-4267-8b4d-803fcff8b118",
+   "at": "2026-11-24T20:08:06Z"
+  },
+  "pass": {
+   "text": "A token dose may not be enough to make the jaw release. More than once, I've dissolved **Dead Sea magnesium chloride hexahydrate flakes** in water and taken about **one gram per minute by mouth for around twenty minutes** before mine fully released. Around twenty grams is fine for my gut, and I've only had diarrhea above about forty grams. And magnesium chloride is [less likely to cause diarrhea than several other kinds of magnesium](https://pmc.ncbi.nlm.nih.gov/articles/PMC10509448/), including the ones people take on purpose as laxatives. I use it mostly because it absorbs [far better than magnesium oxide](https://pubmed.ncbi.nlm.nih.gov/11794633/), so you can see how it's helping, usually within a minute.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 109
+    }
+   ],
+   "link": "https://www.pangram.com/history/af5fd4f9-ee90-40f4-8bf5-cedf55c61914",
+   "at": "2026-11-24T20:08:53Z"
+  }
+ },
+ {
+  "id": "A19",
+  "article": "bad-trips",
+  "lineage": "bad-trips MDMA: Magnesium Alarm, the softer peak from his post's text with his round-55 ways (h74)",
+  "fail": {
+   "text": "Magnesium taken before the MDMA peak also makes the peak less euphoric for me, which makes me think the magnesium calms some of the MDMA's stimulation, besides meeting a need for magnesium that's rising fast. I'm fine trading a little euphoria for a relaxed jaw, since in my experience the jaw relaxing comes with a much lower risk of the MDMA toxicity symptoms.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 37
+    },
+    {
+     "confidence": "Low",
+     "label": "Human Written",
+     "words": 29
+    }
+   ],
+   "link": "https://www.pangram.com/history/cc038ec8-3049-46ba-b14a-a0c0234403ec",
+   "at": "2026-11-24T20:03:59Z"
+  },
+  "pass": {
+   "text": "Magnesium taken before the MDMA peak also makes the peak less euphoric for me, which makes me think the magnesium calms some of the MDMA's stimulation, besides meeting a need for magnesium that's rising fast. I don't mind a little less euphoria, since in my experience a relaxed jaw means a much lower risk of the MDMA toxicity symptoms.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 62
+    }
+   ],
+   "link": "https://www.pangram.com/history/686d3bd1-6132-4f5c-b3d9-bec01f8f8455",
+   "at": "2026-11-24T20:06:06Z"
+  }
+ },
+ {
+  "id": "A20",
+  "article": "bad-trips",
+  "lineage": "bad-trips Swallowed Too Much?, the charcoal and poison control paragraphs (B127, B128) as they stand, together (h75)",
+  "fail": {
+   "text": "[Activated charcoal](https://ibogaqueen.substack.com/i/170920118/activated-charcoal) may help after some recent oral ingestions when the substance binds to it and the person is fully alert enough to swallow safely. It does not bind every toxin, can adsorb necessary medication, and creates aspiration risk in somebody who is vomiting, sedated, seizing, or unable to protect the airway. [Clinical review](https://pmc.ncbi.nlm.nih.gov/articles/PMC6620762/).\n\nPoison control may be useful when the substance, combination, delayed risk, or value of charcoal is unclear. I do not treat it as a mandatory ritual; usefulness varies by country and by whoever answers. It is decision support, not first aid.",
+   "verdict": "AI",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "AI-Generated",
+     "text": "the whole of both paragraphs",
+     "words": 95
+    }
+   ],
+   "link": "https://www.pangram.com/history/862a4a34-aeee-4b38-921d-64db9367992b",
+   "at": "2026-11-24T21:53:44Z"
+  },
+  "pass": {
+   "text": "If they swallowed it [within the last hour or so](https://pmc.ncbi.nlm.nih.gov/articles/PMC6620762/) (slow-release pills leave a few hours more), [activated charcoal](https://ibogaqueen.substack.com/i/170920118/activated-charcoal) may help, since it binds to a lot of drugs in the gut before the body can absorb them. It only helps with what binds to it, which leaves out alcohol and lithium among other things, and it can also adsorb medication they need. I'd only give it to somebody who's fully alert and able to swallow, because anybody who is vomiting, sedated, seizing or otherwise unable to protect their airway could breathe it into their lungs (aspiration).\n\nIf you're unsure charcoal would be of any value to them, poison control may be useful. They're also who to ask when you can't tell what the substance is or what it does in combination with something else they took, or when there may be a delayed risk (the worst coming hours later). I don't treat calling poison control as a mandatory ritual, though, since how useful they are varies by country and by whoever answers. And what they give you is help deciding, so go on with any first aid while you talk to them.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 200
+    }
+   ],
+   "link": "https://www.pangram.com/history/75a2458d-38e7-4413-8d12-9ac6f8e7824c",
+   "at": "2026-11-25T01:43:19Z"
+  }
+ },
+ {
+  "id": "A21",
+  "article": "bad-trips",
+  "lineage": "bad-trips Serotonin Syndrome (SS)?, its opening paragraph (B130) as it stands, by itself (h75)",
+  "fail": {
+   "text": "Serotonin syndrome can look like some of the emergencies above, since it can also bring on a seizure or dangerous overheating. But the rescue measures in those other branches do not necessarily treat it, so check for it too whenever they've had something that raises serotonin. That includes ayahuasca and other MAOI brews, MDMA, DXM cough syrup and many antidepressants, as well as other MAOIs, the painkiller tramadol, the antibiotic linezolid and some opioids. Too much of any one of them can bring on serotonin syndrome, and so can a medication that was just started or had its dose raised, but I'd suspect it most when two of them were combined.",
+   "verdict": "Mixed",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 21
+    },
+    {
+     "confidence": "Medium",
+     "label": "Human Written",
+     "words": 26
+    },
+    {
+     "confidence": "Low",
+     "label": "AI-Generated",
+     "text": "But the rescue measures in those other branches do not necessarily treat it, so check for it too whenever they've had something that raises serotonin.",
+     "words": 28
+    },
+    {
+     "confidence": "Low",
+     "label": "Human Written",
+     "words": 38
+    }
+   ],
+   "link": "https://www.pangram.com/history/f626837b-5722-4550-9863-edfd2ce3e857",
+   "at": "2026-11-25T01:43:23Z"
+  },
+  "pass": {
+   "text": "Serotonin syndrome can look like some of the emergencies above, since it can also bring on a seizure or dangerous overheating. But the rescue measures in those other branches do not necessarily treat it, so check for it too whenever they've had something that raises serotonin. That includes ayahuasca and other MAOI brews (or any other MAOI), MDMA, DXM cough syrup and many antidepressants, as well as the antibiotic linezolid, the painkiller tramadol and some other opioids. Too much of any one of them can bring on serotonin syndrome, and so can a medication that was just started or had its dose raised, but I'd suspect it most when two of them were combined.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 116
+    }
+   ],
+   "link": "https://www.pangram.com/history/a2d82519-7c1e-4578-9fee-aa547d6ae12d",
+   "at": "2026-11-25T01:45:22Z"
+  }
+ },
+ {
+  "id": "A22",
+  "article": "bad-trips",
+  "lineage": "bad-trips My Acute Rescue Remedies, its first three paragraphs (B139, N-AN-Q1, B86) as they stand, together (h77)",
+  "fail": {
+   "text": "This hierarchy is for acute situations, including emergencies--not merely uncomfortable trips.\n\nIn general it's good to try all these things in very low, increasing doses before they are needed in crisis.\n\nSometimes the mind isn't in a metaphysical crisis. The body feels awful and the altered mind writes cosmic horror to explain it. Nausea, heat, exhaustion, dehydration, overstimulation, and sleep loss all get read as spiritual content very quickly.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 56
+    },
+    {
+     "confidence": "Medium",
+     "label": "Human Written",
+     "words": 16
+    }
+   ],
+   "link": "https://www.pangram.com/history/2300bc16-a73c-42b2-9cd8-48e0a1069399",
+   "at": "2026-11-25T17:54:42Z"
+  },
+  "pass": {
+   "text": "This hierarchy is for acute situations, including emergencies--not merely uncomfortable trips.\n\nIn general it's good to try all these things in very low, increasing doses before they are needed in crisis.\n\nSometimes the mind isn't in a metaphysical crisis. The body feels awful and the altered mind writes cosmic horror to explain it. Nausea, heat, exhaustion, dehydration, overstimulation, and sleep loss all get read as spiritual signs very quickly.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 72
+    }
+   ],
+   "link": "https://www.pangram.com/history/6058dbfc-dc05-444e-b564-51b72e8acc74",
+   "at": "2026-11-25T17:55:36Z"
+  }
+ },
+ {
+  "id": "A23",
+  "article": "bad-trips",
+  "lineage": "bad-trips My Acute Rescue Remedies, the gut-driven paragraph (B141) as it stands, by itself (h77)",
+  "fail": {
+   "text": "A trip with diarrhea, nausea, toxic heaviness, a dirty body-feeling, loss of bodily control, jaw tension, neurological disorganization, or the sense that the mind is going crazy because the gut or brain is going crazy belongs in a different branch from a mainly emotional crisis. A gut-driven mental hell is often mistaken as shadow work.",
+   "verdict": "AI",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "AI-Generated",
+     "text": "the whole paragraph",
+     "words": 57
+    }
+   ],
+   "link": "https://www.pangram.com/history/a378ba15-aee0-4b83-9ca8-702971cc31c6",
+   "at": "2026-11-25T17:47:57Z"
+  },
+  "pass": {
+   "text": "If a trip comes with diarrhea or nausea, a toxic heaviness or a dirty body-feeling, jaw tension, loss of bodily control or neurological disorganization, the mind may feel like it's going crazy because the gut or the brain is going crazy. Those trips are what the remedies below are for, and the shadow work further down is for a mainly emotional crisis, since a gut-driven mental hell is often mistaken as shadow work.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 76
+    }
+   ],
+   "link": "https://www.pangram.com/history/6f789f5b-e8f0-451e-95a2-5de3b943f76d",
+   "at": "2026-11-25T17:54:46Z"
+  }
+ },
+ {
+  "id": "A24",
+  "article": "bad-trips",
+  "lineage": "bad-trips ZeoCharge & Ferment, ozonating the zeolite and keeping it from metal (B156, B157) as they stand, together (h78)",
+  "fail": {
+   "text": "For my ozonated zeolite, I mix the powder into water and use an ozone-water purifier in a glass vessel because ozone destroys plastic. I mean ozonating water, never inhaling ozone gas. With a machine producing about two grams of ozone per hour, ten minutes produced a working zeolite for me, however much zeolite was in the water. Less time did not work as well, and more time did not noticeably improve it.\n\nZeolite binds metals, which is part of why it is used for heavy-metal removal, so I don't put it into a metal thing or use a metal spoon. I use glass for ozonating and storing it whenever I can.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 58
+    },
+    {
+     "confidence": "Medium",
+     "label": "Human Written",
+     "words": 15
+    },
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 41
+    }
+   ],
+   "link": "https://www.pangram.com/history/1ba42201-943d-40d5-b238-ef3b9b316058",
+   "at": "2026-11-26T23:46:45Z"
+  },
+  "pass": {
+   "text": "For my ozonated zeolite, I mix the powder into water and use an ozone-water purifier in a glass vessel because ozone destroys plastic. I mean ozonating water, never inhaling ozone gas. With a machine producing about two grams of ozone per hour, ten minutes produced a working zeolite for me, however much zeolite was in the water. Less time didn't work as well, and more time didn't noticeably improve the zeolite.\n\nZeolite binds metals, which is part of why it is used for heavy-metal removal, so I don't put it into a metal thing or use a metal spoon. I use glass for ozonating and storing it whenever I can.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 115
+    }
+   ],
+   "link": "https://www.pangram.com/history/c6363909-7c94-4758-82e9-ecfc47240fef",
+   "at": "2026-11-26T23:49:05Z"
+  }
+ },
+ {
+  "id": "A25",
+  "article": "bad-trips",
+  "lineage": "bad-trips Activated Charcoal (B160, B161, B162) as they stand, together (h79)",
+  "fail": {
+   "text": "I don't treat charcoal and zeolite as interchangeable, because drugs bind to activated charcoal as well as gut toxins, so it can flatten or reduce a trip.\n\nSo if someone took too much, or the gut itself is toxic, I give charcoal. If the trip is going fine and only the gut feels bad, I give [zeolite](#§zeocharge-and-ferment), which leaves the trip alone.\n\nMedicines bind to charcoal too, so I'd think twice before giving it to someone who depends on one. If medics come, tell them charcoal was taken.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 82
+    },
+    {
+     "confidence": "Medium",
+     "label": "Human Written",
+     "words": 8
+    }
+   ],
+   "link": "https://www.pangram.com/history/a4614eee-ae46-43e4-adeb-401ba562ec87",
+   "at": "2026-11-26T23:49:09Z"
+  },
+  "pass": {
+   "text": "I don't treat charcoal and zeolite as interchangeable, because drugs bind to activated charcoal as well as gut toxins, so it can flatten or reduce a trip.\n\nSo if someone took too much, or the gut itself is toxic, I give charcoal. If the trip is going fine and only the gut feels bad, I give [zeolite](#§zeocharge-and-ferment), which leaves the trip alone.\n\nMedicines bind to charcoal too, so I'd think twice before giving it to someone who depends on one, and I'd tell any medics who come that charcoal was taken.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 94
+    }
+   ],
+   "link": "https://www.pangram.com/history/ae42aae9-c334-4a8f-a606-2ed5c9d313b9",
+   "at": "2026-11-26T23:51:27Z"
+  }
+ },
+ {
+  "id": "A26",
+  "article": "bad-trips",
+  "lineage": "bad-trips ZeoCharge & Ferment, how he takes zeolite (B158), by itself (h79)",
+  "fail": {
+   "text": "Most sober people don't feel much from zeolite, but when the trip is toxic or the gut is driving it, the effect is easy to feel. I put a spoonful of zeolite into a cup of water or juice and sip slowly (some people need a teaspoon, others a tablespoon). Rubbing the zeolite on the body or just holding its jar also helps me.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 51
+    },
+    {
+     "confidence": "Medium",
+     "label": "Human Written",
+     "words": 14
+    }
+   ],
+   "link": "https://www.pangram.com/history/1e17485d-fe6a-4fd7-8c3d-7adb1ef71eaf",
+   "at": "2026-11-26T23:51:18Z"
+  },
+  "pass": {
+   "text": "Most sober people don't feel much from zeolite, but when the trip is toxic or the gut is driving it, the effect is easy to feel. I put a spoonful of zeolite into a cup of water or juice and sip slowly (some people need a teaspoon, others a tablespoon). Rubbing the zeolite on my body, or just holding its jar in my hand, helps me too.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 68
+    }
+   ],
+   "link": "https://www.pangram.com/history/fe031537-bb41-4546-9e44-43acdd13df98",
+   "at": "2026-11-26T23:53:22Z"
+  }
+ },
+ {
+  "id": "A27",
+  "article": "bad-trips",
+  "lineage": "bad-trips Beach Morning Glory, what it is for and which plant (B171 with B172 joined), by itself (h80)",
+  "fail": {
+   "text": "In my experience, beach morning glory is the ultimate sledgehammer for stopping a psychedelic trip cold and fast. By beach morning glory I mean *Ipomoea pes-caprae*, not morning glories in general, since none of the many relatives and cousins I tried worked the same way. It isn't sold anywhere else, as far as I know.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 46
+    },
+    {
+     "confidence": "Medium",
+     "label": "Human Written",
+     "words": 11
+    }
+   ],
+   "link": "https://www.pangram.com/history/c747346c-607a-4f31-9616-39661a636687",
+   "at": "2026-11-27T16:12:27Z"
+  },
+  "pass": {
+   "text": "In my experience, beach morning glory is the ultimate sledgehammer for stopping a psychedelic trip cold and fast. By beach morning glory I mean *Ipomoea pes-caprae*, not morning glories in general, since none of the many relatives and cousins I tried worked the same way, though as far as I know nobody else sells it.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 56
+    }
+   ],
+   "link": "https://www.pangram.com/history/ecce6d40-9baa-4232-a086-96545839a508",
+   "at": "2026-11-27T16:14:23Z"
+  }
+ },
+ {
+  "id": "A28",
+  "article": "bad-trips",
+  "lineage": "bad-trips Beach Morning Glory, what it is for and which plant (B171 with B172 joined), by itself (h80)",
+  "fail": {
+   "text": "In my experience, beach morning glory is the ultimate sledgehammer for stopping a psychedelic trip cold and fast. By beach morning glory I mean *Ipomoea pes-caprae*, not morning glories in general, since none of the other kinds I tried worked the same way. People can find it growing wild on warm sandy beaches, sometimes under the name railroad vine.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "Medium",
+     "label": "Human Written",
+     "words": 44
+    },
+    {
+     "confidence": "Low",
+     "label": "Human Written",
+     "words": 16
+    }
+   ],
+   "link": "https://www.pangram.com/history/b0426828-1e97-419c-bdee-b80d7164359c",
+   "at": "2026-11-28T18:56:44Z"
+  },
+  "pass": {
+   "text": "In my experience, beach morning glory is the ultimate sledgehammer for stopping a psychedelic trip cold and fast. By beach morning glory I mean *Ipomoea pes-caprae*, not morning glories in general, since none of the many relatives and cousins I tried worked the same way. People can find it growing in some places, under names like railroad vine.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 59
+    }
+   ],
+   "link": "https://www.pangram.com/history/6d32671e-d06a-4bea-9d0b-ff8190795b49",
+   "at": "2026-11-28T18:58:33Z"
+  }
+ },
+ {
+  "id": "A29",
+  "article": "bad-trips",
+  "lineage": "bad-trips Beach Morning Glory, handling the leaf and the woman (B174, B176), together (h80)",
+  "fail": {
+   "text": "The leaf is strong enough that even picking one can affect me if the juice from the broken part touches sensitive skin, especially under my fingernails, so I keep my skin away from the broken end.\n\nI've seen it work on someone else too: I once gave beach morning glory to a woman who was nauseous and miserable on a psychedelic, and within a couple of minutes she was very happy. I was rushing to help her, so I may have given her more than I would give now.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 72
+    },
+    {
+     "confidence": "Medium",
+     "label": "Human Written",
+     "words": 18
+    }
+   ],
+   "link": "https://www.pangram.com/history/64cb7a2a-d530-4eff-8ec4-9c7954cdf475",
+   "at": "2026-11-27T16:17:40Z"
+  },
+  "pass": {
+   "text": "The leaf is strong enough that even picking one can relax me if the juice from the broken part touches sensitive skin, especially under my fingernails, so I keep my skin away from the broken end. Its juice works through sensitive skin almost as well as eating the leaf does, so to give it on purpose, you can put it under the armpits, for example. I'd use about the same amounts as by mouth, or maybe a few drops of fresh juice if you have any.\n\nI've seen it work on someone else too: I once gave beach morning glory to a woman who was nauseous and miserable on a psychedelic, and within a couple of minutes she was very happy, but I was rushing to help her, so I may have given her more than I would give now.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 142
+    }
+   ],
+   "link": "https://www.pangram.com/history/68297744-41ce-4e02-a17e-f6d259a7f39c",
+   "at": "2026-11-28T19:13:21Z"
+  }
+ },
+ {
+  "id": "A30",
+  "article": "bad-trips",
+  "lineage": "bad-trips Beach Morning Glory, which plant and handling the leaf (B171, B174), together (h80)",
+  "fail": {
+   "text": "In my experience, beach morning glory is the ultimate sledgehammer for stopping a psychedelic trip cold and fast. By beach morning glory I mean *Ipomoea pes-caprae*, not morning glories in general, since none of the many relatives and cousins I tried worked the same way, though as far as I know nobody else sells it.\n\nThe leaf is strong enough that even picking one can relax me if the juice from the broken part touches sensitive skin, especially under my fingernails, so I keep my skin away from the broken end. Its juice works through the skin almost as well as eating the leaf does.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 92
+    },
+    {
+     "confidence": "Medium",
+     "label": "Human Written",
+     "words": 14
+    }
+   ],
+   "link": "https://www.pangram.com/history/0253376f-369b-46d0-b3e9-ebe8e06fc758",
+   "at": "2026-11-27T17:31:26Z"
+  },
+  "pass": {
+   "text": "In my experience, beach morning glory is the ultimate sledgehammer for stopping a psychedelic trip cold and fast. By beach morning glory I mean *Ipomoea pes-caprae*, not morning glories in general, since none of the many relatives and cousins I tried worked the same way, though as far as I know nobody else sells it.\n\nThe leaf is strong enough that even picking one can relax me if the juice from the broken part touches sensitive skin, especially under my fingernails, so I keep my skin away from the broken end. Its juice works through the skin almost as well as eating the leaf does, so to give it on purpose, you can put the juice under the armpits, for example.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 122
+    }
+   ],
+   "link": "https://www.pangram.com/history/6026d11b-3fe2-4dc8-b6dc-da84f960f053",
+   "at": "2026-11-27T17:32:58Z"
+  }
+ },
+ {
+  "id": "A31",
+  "article": "bad-trips",
+  "lineage": "bad-trips Beach Morning Glory, how much does what, his round-63 version (B173), by itself (h82)",
+  "fail": {
+   "text": "Eating a whole leaf can easily end the trip and, in my experience, may keep you from tripping for days afterward. A tiny nibble can sometimes settle psychedelic nausea and even smooth the trip without ending it. For nausea I'd try 200mg of leaf at a time, or 10mg of the extract paste (the dried juice). But it takes only a little more than a nibble to end the trip, so I use it for nausea only when the person is okay with their trip possibly ending.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 21
+    },
+    {
+     "confidence": "Medium",
+     "label": "Human Written",
+     "words": 16
+    },
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 51
+    }
+   ],
+   "link": "https://www.pangram.com/history/f48a19c7-4d8e-4f94-81c3-8cc2b55c1188",
+   "at": "2026-11-28T18:56:48Z"
+  },
+  "pass": {
+   "text": "Eating a whole leaf can easily end the trip and, in my experience, may keep you from tripping for days afterward, but a tiny nibble can sometimes smooth psychedelic nausea and even smooth the trip without ending it. For nausea I'd try 200mg of leaf at a time, or 10mg of the extract paste (the dried juice). But it takes only a little more than a nibble to end the trip, so I use it for nausea only when the person is okay with their trip possibly ending.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 89
+    }
+   ],
+   "link": "https://www.pangram.com/history/32220667-6ae7-4a0b-af26-bb54392a8558",
+   "at": "2026-11-28T19:11:16Z"
+  }
+ },
+ {
+  "id": "A32",
+  "article": "bad-trips",
+  "lineage": "bad-trips CBD Isolate: iboga, on its own (h91)",
+  "fail": {
+   "text": "The one trip where I don't know if CBD helps is an iboga trip gone bad. Iboga does something strange with cannabinoids, CBD among them, where some of the time it seems to kick them off their receptors, and then other times it's making them act more strongly instead, and I haven't worked out what decides which. It doesn't even seem to go the same way twice, in the same person from one session to the next. So if you're deep in an iboga trip, CBD is more of a gamble than a stabilizer.",
+   "verdict": "Mixed",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 60
+    },
+    {
+     "confidence": "Low",
+     "label": "AI-Generated",
+     "words": 21
+    },
+    {
+     "confidence": "Medium",
+     "label": "AI-Generated",
+     "words": 18
+    }
+   ],
+   "link": "https://www.pangram.com/history/fa244900-fd29-4a35-81a2-912214cb9c37",
+   "at": "2026-12-02T15:30:15Z"
+  },
+  "pass": {
+   "text": "The one trip where I don't know if CBD helps is an iboga trip gone bad. Iboga does something strange with cannabinoids, CBD among them, where some of the time it seems to kick them off their receptors, and then other times it's making them act more strongly instead, and I haven't worked out what decides which. The same person can get it one way in one session and the other way the next, so deep in an iboga trip CBD is a gamble.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "words": 87
+    }
+   ],
+   "link": "https://www.pangram.com/history/5560ffba-cb25-4114-93af-04581f0e2995",
+   "at": "2026-12-02T15:31:33Z"
+  }
+ },
+ {
+  "id": "A33",
+  "article": "healing-the-gut",
+  "lineage": "b2-ST1-p1",
+  "fail": {
+   "text": "Optional Ready-Made Gut Stacks\nI don't think there's one universal supplement stack that heals everyone's gut, but the order you do things in does matter. You fix the mechanics of digestion first (Phase 1), then reset your diet and motility (Phase 2), and you only move on to antimicrobial or anti-parasite protocols if you still have symptoms after that (Phase 3).",
+   "verdict": "AI",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "AI-Generated",
+     "text": "Optional Ready-Made Gut Stacks\nI don't think there's one universal supplement stack that heals everyone's gut, but the order you do things in does matter. You fix the mechanics of digestion first (Phase 1), then reset your diet and motility (Phase 2), and you only move on to antimicrobial or anti-parasite protocols if you still have symptoms after that (Phase 3).",
+     "words": 66
+    }
+   ],
+   "link": "https://www.pangram.com/history/ae28f953-720a-408f-bb37-b42b7e47b87d",
+   "at": "2026-11-03T22:32:00Z"
+  },
+  "pass": {
+   "text": "Optional Ready-Made Gut Stacks\nI don't think there's one supplement stack that heals everyone's gut. Whatever you take, the order matters. Get your digestion working mechanically first, then reset your diet and your gut motility, and only go after bugs and parasites with antimicrobials if you still have symptoms after that.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human Written",
+     "text": "Optional Ready-Made Gut Stacks\nI don't think there's one supplement stack that heals everyone's gut. Whatever you take, the order matters. Get your digestion working mechanically first, then reset your diet and your gut motility, and only go after bugs and parasites with antimicrobials if you still have symptoms after that.",
+     "words": 55
+    }
+   ],
+   "link": "https://www.pangram.com/history/47470e70-14e0-430b-b643-3c8b8e2d6e49",
+   "at": "2026-11-03T22:40:57Z"
+  }
+ },
+ {
+  "id": "A34",
+  "article": "inner-signal",
+  "lineage": "inner-signal/CARRY-SH2",
+  "fail": {
+   "text": "If the symptom is pain that has lasted months, and doctors have found no injury or disease to explain it, I'd keep using self-hypnosis for it and also look for a therapist trained in one of the two talk therapies I go into in my somatic guide, Pain Reprocessing Therapy or Emotional Awareness and Expression Therapy. They've helped people with long-lasting back, muscle and joint pain, by changing their relationship to the pain without pretending it's not there.",
+   "verdict": "AI",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "AI-Generated",
+     "text": "the whole paragraph",
+     "words": 83
+    }
+   ],
+   "link": "https://www.pangram.com/history/67e9140d-2ec6-4101-bdeb-c0d34c7096ba",
+   "at": "10:09:29"
+  },
+  "pass": {
+   "text": "If the symptom is pain that's lasted months, and the tests keep coming back normal, then besides self-hypnosis I'd try one of the two talk therapies I go into in my somatic guide, Pain Reprocessing Therapy or Emotional Awareness and Expression Therapy. They've helped people with long-lasting back, muscle and joint pain, by changing their relationship to the pain without pretending it's not there.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human",
+     "words": 70
+    }
+   ],
+   "link": "https://www.pangram.com/history/a9b1ef2b-270f-4baa-baed-e9be319656d4",
+   "at": "19:27:48"
+  }
+ },
+ {
+  "id": "A35",
+  "article": "inner-signal",
+  "lineage": "inner-signal/CARRY-SH3",
+  "fail": {
+   "text": "Analyzing a feeling instead of feeling it can follow you into therapy sessions too, where you start explaining a feeling as soon as it comes up. If that keeps happening, ask whether your therapist is trained in Intensive Short-Term Dynamic Psychotherapy, or look for someone who is. That kind of therapist catches you each time they notice you moving away from a feeling, and asks what you're feeling right then. I go into this therapy in Can't Stay With a Feeling?, a section of my somatic guide, along with two other therapies for staying with feelings.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human",
+     "words": 48
+    },
+    {
+     "confidence": "Medium",
+     "label": "Human",
+     "words": 24
+    },
+    {
+     "confidence": "High",
+     "label": "Human",
+     "words": 27
+    }
+   ],
+   "link": "https://www.pangram.com/history/38e85844-70de-41bd-a533-3ae549bc98e0",
+   "at": "19:30:49"
+  },
+  "pass": {
+   "text": "Analyzing a feeling instead of feeling it can follow you into therapy sessions too, where you start explaining a feeling as soon as it comes up. If that keeps happening, ask whether your therapist is trained in Intensive Short-Term Dynamic Psychotherapy, or look for someone who is, because that kind of therapist catches you each time they notice you moving away from a feeling and asks what you're feeling right then. I go into this therapy in Can't Stay With a Feeling?, a section of my somatic guide, along with two other therapies for staying with feelings.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human",
+     "words": 100
+    }
+   ],
+   "link": "https://www.pangram.com/history/049a2639-c73c-4305-ae30-6d0daafa711b",
+   "at": "19:32:08"
+  }
+ },
+ {
+  "id": "A36",
+  "article": "neuro-de-armoring",
+  "lineage": "neuro-de-armoring/P032",
+  "fail": {
+   "text": "If you've tried to talk yourself out of a trigger and couldn't, it's because blood flow in your brain shifts away from the Cortex, which handles logic and reasoning, toward the Brainstem, the part that keeps you alive. That happens once your heart rate climbs above its usual resting rate, or its variability drops (a smartwatch shows both), and the shift lasts until you calm down. Perry describes the point where that happens as a \"Metabolic Red Line\" for the traumatized brain, and calls the state past it \"Fear\".",
+   "verdict": "Mixed",
+   "windows": [
+    {
+     "confidence": "Medium",
+     "label": "Human",
+     "text": "If you've tried to talk yourself out of a trigger and couldn't, it's because blood flow in your brain shifts away from the Cortex, which handles logic and reasoning, toward the Brainstem, the part that keeps you alive.",
+     "words": 41
+    },
+    {
+     "confidence": "Low",
+     "label": "Human",
+     "text": "That happens once your heart rate climbs above its usual resting rate, or its variability drops (a smartwatch shows both), and the shift lasts until you calm down.",
+     "words": 28
+    },
+    {
+     "confidence": "Low",
+     "label": "Human",
+     "text": "Perry describes the point where that happens as a \"Metabolic Red Line\" for the traumatized brain, and calls the state past it \"Fear\".",
+     "words": 23
+    }
+   ],
+   "link": "https://www.pangram.com/history/ed515fbb-e7ef-4f9a-8da5-982e87ea6b54",
+   "at": "2026-11-27T23:33:10Z"
+  },
+  "pass": {
+   "text": "If you've tried to talk yourself out of a trigger and couldn't, it's because blood flow in your brain shifts away from the Cortex, which handles logic and reasoning, toward the Brainstem, the part that keeps you alive. That happens once your heart rate climbs above its usual resting rate, or the time between its beats varies less (a smartwatch shows both), and it lasts until you calm down. Perry describes the point where that happens as a \"Metabolic Red Line\" for the traumatized brain, and calls the state past it \"Fear\".",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human",
+     "text": "If you've tried to talk yourself out of a trigger and couldn't, it's because blood flow in your brain shifts away from the Cortex, which handles logic and reasoning, toward the Brainstem, the part that keeps you alive. That happens once your heart rate climbs above its usual resting rate, or the time between its beats varies less (a smartwatch shows both), and it lasts until you calm down. Perry describes the point where that happens as a \"Metabolic Red Line\" for the traumatized brain, and calls the state past it \"Fear\".",
+     "words": 95
+    }
+   ],
+   "link": "https://www.pangram.com/history/ef537748-af2f-4cc0-92ee-80d4cb5bd35a",
+   "at": "2026-11-27T23:35:16Z"
+  }
+ },
+ {
+  "id": "A37",
+  "article": "neuro-de-armoring",
+  "lineage": "neuro-de-armoring/P032",
+  "fail": {
+   "text": "If you've tried to talk yourself out of a trigger and couldn't, it's because blood flow in your brain shifts away from the Cortex, which handles logic and reasoning, toward the Brainstem, the part that keeps you alive. That happens once your heart rate climbs above its usual resting rate, or the time between its beats varies less (a smartwatch shows both), and it lasts until you calm down. This protocol calls that point the \"Metabolic Red Line\", and Perry calls the state past it \"Fear\".",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human",
+     "words": 41
+    },
+    {
+     "confidence": "Medium",
+     "label": "Human",
+     "words": 31
+    },
+    {
+     "confidence": "High",
+     "label": "Human",
+     "words": 17
+    }
+   ],
+   "link": "https://www.pangram.com/history/0c71c4ed-f930-452a-b478-d33fd6153c29",
+   "at": "2026-11-29T15:26:55Z"
+  },
+  "pass": {
+   "text": "If you've tried to talk yourself out of a trigger and couldn't, it's because blood flow in your brain shifts away from the Cortex, which handles logic and reasoning, toward the Brainstem, the part that keeps you alive. That happens once your heart rate climbs above its usual resting rate, or the time between its beats varies less (a smartwatch shows both), and it lasts until you calm down. This protocol calls the point where that happens a \"Metabolic Red Line\" for the traumatized brain, and Perry calls the state past it \"Fear\".",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human",
+     "words": 96
+    }
+   ],
+   "link": "https://www.pangram.com/history/05a5bc3c-3064-43f5-b696-fd3a53bf72c3",
+   "at": "2026-11-29T15:28:53Z"
+  }
+ },
+ {
+  "id": "A38",
+  "article": "neuro-de-armoring",
+  "lineage": "neuro-de-armoring/W015-his",
+  "fail": {
+   "text": "Do not use agmatine concurrently with opioids and/or kratom (will reduce tolerance), clonidine and/or guanfacine, blood pressure lowering medications (including nitrates and PDE-5 inhibitors), or other complex psychoactive stacks (anything that works on the brain, beyond what this protocol pairs it with) without having a physician competent to consider the likelihoods of problematic interactions. Not recommended for use in pregnancy or breast-feeding. Use with extreme caution in those with a prior psychotic episode, lower end blood pressure, or kidney or liver issues.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human",
+     "text": "Do not use agmatine concurrently with opioids and/or kratom (will reduce tolerance), clonidine and/or guanfacine, blood pressure lowering medications (including nitrates and PDE-5 inhibitors), or other complex psychoactive stacks (anything that works on the brain, beyond what this protocol pairs it with) without having a physician competent to consider the likelihoods of problematic interactions.",
+     "words": 57
+    },
+    {
+     "confidence": "Low",
+     "label": "Human",
+     "text": "Not recommended for use in pregnancy or breast-feeding. Use with extreme caution in those with a prior psychotic episode, lower end blood pressure, or kidney or liver issues.",
+     "words": 29
+    }
+   ],
+   "link": "https://www.pangram.com/history/60d582cd-02cb-4328-a574-dc87abe2aacd",
+   "at": "2026-11-26T18:48:30.807490-05:00"
+  },
+  "pass": {
+   "text": "Do not use agmatine concurrently with opioids and/or kratom (will reduce tolerance), clonidine and/or guanfacine, blood pressure lowering medications (including nitrates and PDE-5 inhibitors), or other complex psychoactive stacks (anything that works on the brain, beyond what this protocol pairs it with) without having a physician competent to consider the likelihoods of problematic interactions. It's not recommended for use in pregnancy or breast-feeding. Use it with extreme caution in those with a prior psychotic episode, lower end blood pressure, or kidney or liver issues.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human",
+     "text": "Do not use agmatine concurrently with opioids and/or kratom (will reduce tolerance), clonidine and/or guanfacine, blood pressure lowering medications (including nitrates and PDE-5 inhibitors), or other complex psychoactive stacks (anything that works on the brain, beyond what this protocol pairs it with) without having a physician competent to consider the likelihoods of problematic interactions. It's not recommended for use in pregnancy or breast-feeding. Use it with extreme caution in those with a prior psychotic episode, lower end blood pressure, or kidney or liver issues.",
+     "words": 89
+    }
+   ],
+   "link": "https://www.pangram.com/history/f2c7211d-0412-40cc-b6ee-d77946543489",
+   "at": "2026-11-26T18:55:14.419789-05:00"
+  }
+ },
+ {
+  "id": "A39",
+  "article": "neuro-de-armoring",
+  "lineage": "neuro-de-armoring/W-DMSO",
+  "fail": {
+   "text": "DMSO Safety: This protocol has you smell DMSO for anxiety and brain fog. It's a solvent that goes straight through your skin and lungs into your blood, and the thing to watch is what it carries in with it, whether that's something in the bottle or something on you. So you should use 99.9% Pharmaceutical Grade DMSO, ideally in a glass bottle, since it can leach chemicals out of some plastics. It's sold on Amazon and other sites (I've never had a bad batch). Before using it, wash any lotions or other products off your hands and nose. Your lungs count too, so if you're a smoker, breathe in only a little at a time, since it can pull the tar from your lungs into your blood, and stop if you feel weak right afterwards, which is the first sign of that. My full DMSO reference goes into the other ways to use it and what else to watch for.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human",
+     "text": "DMSO Safety: This protocol has you smell DMSO for anxiety and brain fog.",
+     "words": 13
+    },
+    {
+     "confidence": "Medium",
+     "label": "Human",
+     "text": "It's a solvent that goes straight through your skin and lungs into your blood, and the thing to watch is what it carries in with it, whether that's something in the bottle or something on you.",
+     "words": 38
+    },
+    {
+     "confidence": "High",
+     "label": "Human",
+     "text": "So you should use 99.9% Pharmaceutical Grade DMSO, ideally in a glass bottle, since it can leach chemicals out of some plastics. It's sold on Amazon and other sites (I've never had a bad batch). Before using it, wash any lotions or other products off your hands and nose. Your lungs count too, so if you're a smoker, breathe in only a little at a time, since it can pull the tar from your lungs into your blood, and stop if you feel weak right afterwards, which is the first sign of that.",
+     "words": 97
+    },
+    {
+     "confidence": "Medium",
+     "label": "Human",
+     "text": "My full DMSO reference goes into the other ways to use it and what else to watch for.",
+     "words": 18
+    }
+   ],
+   "link": "https://www.pangram.com/history/16b45e52-1788-44e3-970c-b0b823ae7cae",
+   "at": "2026-11-24T21:05:28.208013-05:00"
+  },
+  "pass": {
+   "text": "DMSO Safety: This protocol has you smell DMSO for anxiety and brain fog. It's a solvent that goes straight through your skin and lungs into your blood, and it can carry in whatever else is in the bottle or on your skin. So you should use 99.9% Pharmaceutical Grade DMSO, ideally in a glass bottle, since it can leach chemicals out of some plastics. It's sold on Amazon and other sites (I've never had a bad batch). Before using it, wash any lotions or other products off your hands and nose. Your lungs count too, so if you're a smoker, breathe in only a little at a time, since it can pull the tar from your lungs into your blood, and stop if you feel weak right afterwards, which is the first sign of that (there's more on all this in my full DMSO reference).",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human",
+     "text": "DMSO Safety: This protocol has you smell DMSO for anxiety and brain fog. It's a solvent that goes straight through your skin and lungs into your blood, and it can carry in whatever else is in the bottle or on your skin. So you should use 99.9% Pharmaceutical Grade DMSO, ideally in a glass bottle, since it can leach chemicals out of some plastics. It's sold on Amazon and other sites (I've never had a bad batch). Before using it, wash any lotions or other products off your hands and nose. Your lungs count too, so if you're a smoker, breathe in only a little at a time, since it can pull the tar from your lungs into your blood, and stop if you feel weak right afterwards, which is the first sign of that (there's more on all this in my full DMSO reference).",
+     "words": 151
+    }
+   ],
+   "link": "https://www.pangram.com/history/af48d389-bcad-4fac-bf2f-2e25289edaba",
+   "at": "2026-11-24T21:21:08.514086-05:00"
+  }
+ },
+ {
+  "id": "A40",
+  "article": "neuro-de-armoring",
+  "lineage": "neuro-de-armoring/W-ELEC",
+  "fail": {
+   "text": "Electrolytes: This protocol has you eating a lot more potassium than most people get, so consult a doctor first if you have kidney disease or heart conditions, or take a blood pressure drug that holds on to potassium. Those are the ACE inhibitors and ARBs (names ending in -pril or -sartan), and with them or with weak kidneys, potassium can build up in your blood.",
+   "verdict": "Mixed",
+   "windows": [
+    {
+     "confidence": "Low",
+     "label": "Human",
+     "text": "Electrolytes: This protocol has you eating a lot more potassium than most people get, so consult a doctor first if you have kidney disease or heart conditions, or take a blood pressure drug that holds on to potassium.",
+     "words": 38
+    },
+    {
+     "confidence": "Medium",
+     "label": "AI",
+     "text": "Those are the ACE inhibitors and ARBs (names ending in -pril or -sartan), and with them or with weak kidneys, potassium can build up in your blood.",
+     "words": 27
+    }
+   ],
+   "link": "https://www.pangram.com/history/db02d981-2f00-4ec8-b1d0-7dce7f3e1b18",
+   "at": "2026-11-24T21:05:39.827563-05:00"
+  },
+  "pass": {
+   "text": "Electrolytes: This protocol has you eating a lot more potassium than most people get, so consult a doctor first if you have kidney disease or heart conditions, or take a blood pressure drug that holds on to potassium. Those are the ACE inhibitors and ARBs, and with either kind, or with weak kidneys, potassium can build up in your blood.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human",
+     "text": "Electrolytes: This protocol has you eating a lot more potassium than most people get, so consult a doctor first if you have kidney disease or heart conditions, or take a blood pressure drug that holds on to potassium. Those are the ACE inhibitors and ARBs, and with either kind, or with weak kidneys, potassium can build up in your blood.",
+     "words": 60
+    }
+   ],
+   "link": "https://www.pangram.com/history/107fdac9-c18d-4518-a639-09950f338556",
+   "at": "2026-11-24T21:21:49.903060-05:00"
+  }
+ },
+ {
+  "id": "A41",
+  "article": "neuro-de-armoring",
+  "lineage": "neuro-de-armoring/W-PROJ",
+  "fail": {
+   "text": "Your armored brain also reads its own threat level into neutral faces, so you will think people are judging you when they're mostly just thinking about themselves. So the rule during this protocol is, do not trust your social intuition: assume you are misreading every room, at least until your heart rate is back down to your usual resting rate, and under 90 BPM, since a racing heart means your reasoning brain is offline (see the \"Metabolic Red Line\" below).",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "Low",
+     "label": "Human",
+     "text": "Your armored brain also reads its own threat level into neutral faces, so you will think people are judging you when they're mostly just thinking about themselves. So the rule during this protocol is, do not trust your social intuition: assume you are misreading every room, at least until your heart rate is back down to your usual resting rate, and under 90 BPM, since a racing heart means your reasoning brain is offline (see the \"Metabolic Red Line\" below).",
+     "words": 81
+    }
+   ],
+   "link": "https://www.pangram.com/history/153b7654-92d0-4721-b482-69479955e095",
+   "at": "2026-11-24T21:07:03.179809-05:00"
+  },
+  "pass": {
+   "text": "Your armored brain also reads the threat it feels into neutral faces, so you will think people are judging you when they're mostly just thinking about themselves. So during this protocol, do not trust your social intuition: assume you are misreading every room, at least until your heart rate is back down to your usual resting rate, and under 90 BPM, since a racing heart means your reasoning brain is offline (see the \"Metabolic Red Line\" below).",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human",
+     "text": "Your armored brain also reads the threat it feels into neutral faces, so you will think people are judging you when they're mostly just thinking about themselves. So during this protocol, do not trust your social intuition: assume you are misreading every room, at least until your heart rate is back down to your usual resting rate, and under 90 BPM, since a racing heart means your reasoning brain is offline (see the \"Metabolic Red Line\" below).",
+     "words": 78
+    }
+   ],
+   "link": "https://www.pangram.com/history/67054583-220a-4f9f-94b8-f421bc4102b9",
+   "at": "2026-11-24T21:22:00.376834-05:00"
+  }
+ },
+ {
+  "id": "A42",
+  "article": "neuro-de-armoring",
+  "lineage": "neuro-de-armoring/P-SW21",
+  "fail": {
+   "text": "Neurological De-Armoring is about fixing the underpinnings, not redecorating. It's a protocol that works like a metabolic solvent, via HDAC inhibition, that softens the \"concrete\" in the brainstem by using Glutamate modulation and supplementing Ketones (BHB) so we can dig under the house and pour a new foundation, and eventually work on the psychology upstairs.",
+   "verdict": "Mixed",
+   "windows": [
+    {
+     "confidence": "Low",
+     "label": "Human",
+     "text": "Neurological De-Armoring is about fixing the underpinnings, not redecorating.",
+     "words": 10
+    },
+    {
+     "confidence": "Low",
+     "label": "AI",
+     "text": "It's a protocol that works like a metabolic solvent, via HDAC inhibition, that softens the \"concrete\" in the brainstem by using Glutamate modulation and supplementing Ketones (BHB) so we can dig under the house and pour a new foundation, and eventually work on the psychology upstairs.",
+     "words": 47
+    }
+   ],
+   "link": "https://www.pangram.com/history/fce546f2-99e5-47a3-b38f-a2ec75d14e15",
+   "at": "2026-11-27T20:40:48Z"
+  },
+  "pass": {
+   "text": "Neurological De-Armoring is about fixing the underpinnings, not redecorating. It's a protocol that works like a metabolic solvent that softens the \"concrete\" in the brainstem by using Glutamate modulation and supplementing Ketones (BHB, which block HDACs) so we can dig under the house and pour a new foundation, and eventually work on the psychology upstairs.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human",
+     "text": "Neurological De-Armoring is about fixing the underpinnings, not redecorating. It's a protocol that works like a metabolic solvent that softens the \"concrete\" in the brainstem by using Glutamate modulation and supplementing Ketones (BHB, which block HDACs) so we can dig under the house and pour a new foundation, and eventually work on the psychology upstairs.",
+     "words": 57
+    }
+   ],
+   "link": "https://www.pangram.com/history/8a7cf54b-2112-41e5-94ab-b14087a373f1",
+   "at": "2026-11-27T20:43:25Z"
+  }
+ },
+ {
+  "id": "A43",
+  "article": "neuro-de-armoring",
+  "lineage": "neuro-de-armoring/P-SW22",
+  "fail": {
+   "text": "The Anti-Breakthrough (Micro-Dosing): A brain stuck in alarm can often take in healing work for only a few seconds at a time, Perry finds. So for now we have to give up on the hour-long breakthrough that therapy aims for, since an hour spent working on the trauma itself overwhelms an armored nervous system more than it heals it. Instead, this protocol works in doses of a few seconds, and those small doses are what I mean by micro-dosing here.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human",
+     "text": "The Anti-Breakthrough (Micro-Dosing): A brain stuck in alarm can often take in healing work for only a few seconds at a time, Perry finds. So for now we have to give up on the hour-long breakthrough that therapy aims for, since an hour spent working on the trauma itself overwhelms an armored nervous system more than it heals it.",
+     "words": 62
+    },
+    {
+     "confidence": "Medium",
+     "label": "Human",
+     "text": "Instead, this protocol works in doses of a few seconds, and those small doses are what I mean by micro-dosing here.",
+     "words": 22
+    }
+   ],
+   "link": "https://www.pangram.com/history/97d19f12-4aa9-4349-ae0f-ac29b81f1e72",
+   "at": "2026-11-27T16:29:07Z"
+  },
+  "pass": {
+   "text": "The Anti-Breakthrough (Micro-Dosing): A brain stuck in alarm can often take in healing work for only a few seconds at a time, Perry finds. So for now we have to give up on the hour-long breakthrough that therapy aims for, since an hour spent working on the trauma itself overwhelms an armored nervous system more than it heals it. Instead, this protocol works in doses of a few seconds, which is what I mean by micro-dosing here.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human",
+     "text": "The Anti-Breakthrough (Micro-Dosing): A brain stuck in alarm can often take in healing work for only a few seconds at a time, Perry finds. So for now we have to give up on the hour-long breakthrough that therapy aims for, since an hour spent working on the trauma itself overwhelms an armored nervous system more than it heals it. Instead, this protocol works in doses of a few seconds, which is what I mean by micro-dosing here.",
+     "words": 81
+    }
+   ],
+   "link": "https://www.pangram.com/history/31905039-057d-4b64-9c9e-5dbde18dadef",
+   "at": "2026-11-27T16:29:48Z"
+  }
+ },
+ {
+  "id": "A44",
+  "article": "neuro-de-armoring",
+  "lineage": "neuro-de-armoring/W-ISO-his",
+  "fail": {
+   "text": "This neural de-armoring protocol demands starving your brain of \"Phasic\" Dopamine, which works in the brain to produce learning and excitement when chasing novelty. The easiest way for most folks to take a break from that is to hole up alone. But don't fall into the isolation trap of cutting yourself off completely, because that actually spikes cortisol, the chronic stress hormone. And cortisol sensitizes your brain to glutamate, thus locking the old neural armor in place that we're trying to gently remove. Calm company, like nature walk buddies, goes the other way, anchoring you via oxytocin, the bonding hormone. Good friends are ultimately more vital than any brain repair protocol.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human",
+     "text": "This neural de-armoring protocol demands starving your brain of \"Phasic\" Dopamine, which works in the brain to produce learning and excitement when chasing novelty. The easiest way for most folks to take a break from that is to hole up alone.",
+     "words": 42
+    },
+    {
+     "confidence": "Medium",
+     "label": "Human",
+     "text": "But don't fall into the isolation trap of cutting yourself off completely, because that actually spikes cortisol, the chronic stress hormone.",
+     "words": 22
+    },
+    {
+     "confidence": "High",
+     "label": "Human",
+     "text": "And cortisol sensitizes your brain to glutamate, thus locking the old neural armor in place that we're trying to gently remove. Calm company, like nature walk buddies, goes the other way, anchoring you via oxytocin, the bonding hormone.",
+     "words": 39
+    },
+    {
+     "confidence": "Medium",
+     "label": "Human",
+     "text": "Good friends are ultimately more vital than any brain repair protocol.",
+     "words": 11
+    }
+   ],
+   "link": "https://www.pangram.com/history/1b56b276-2c25-4f76-893c-26049942c2b8",
+   "at": "2026-11-26T18:47:38.100821-05:00"
+  },
+  "pass": {
+   "text": "This neural de-armoring protocol demands starving your brain of \"Phasic\" Dopamine, which works in the brain to produce learning and excitement when chasing novelty. The easiest way for most folks to take a break from that is to hole up alone. But don't isolate completely (the isolation trap), because that actually spikes cortisol, the chronic stress hormone. And cortisol sensitizes your brain to glutamate, thus locking the old neural armor in place that we're trying to gently remove. Calm company, like nature walk buddies, goes the other way, anchoring you via oxytocin, the bonding hormone. Good friends are ultimately more vital than any brain repair protocol.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human",
+     "text": "This neural de-armoring protocol demands starving your brain of \"Phasic\" Dopamine, which works in the brain to produce learning and excitement when chasing novelty. The easiest way for most folks to take a break from that is to hole up alone. But don't isolate completely (the isolation trap), because that actually spikes cortisol, the chronic stress hormone. And cortisol sensitizes your brain to glutamate, thus locking the old neural armor in place that we're trying to gently remove. Calm company, like nature walk buddies, goes the other way, anchoring you via oxytocin, the bonding hormone. Good friends are ultimately more vital than any brain repair protocol.",
+     "words": 109
+    }
+   ],
+   "link": "https://www.pangram.com/history/d0307fad-8033-4600-a211-55a5fbe847aa",
+   "at": "2026-11-26T18:55:03.239695-05:00"
+  }
+ },
+ {
+  "id": "A45",
+  "article": "neuro-de-armoring",
+  "lineage": "neuro-de-armoring/P033",
+  "fail": {
+   "text": "So if you try to process trauma while you're above this red line, you're adding to the armor instead of taking it off. Above the line your functional IQ drops a lot, and stress chemicals called catecholamines flood the Nucleus Accumbens, a reward center deep in the brain. There they switch on DeltaFosB, the protein researchers suspect holds the armor in place. Only work on your trauma while you're under that line (what trauma therapists call your \"window of tolerance\").",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human",
+     "text": "So if you try to process trauma while you're above this red line, you're adding to the armor instead of taking it off. Above the line your functional IQ drops a lot, and stress chemicals called catecholamines flood the Nucleus Accumbens, a reward center deep in the brain.",
+     "words": 50
+    },
+    {
+     "confidence": "Low",
+     "label": "Human",
+     "text": "There they switch on DeltaFosB, the protein researchers suspect holds the armor in place.",
+     "words": 14
+    },
+    {
+     "confidence": "Medium",
+     "label": "Human",
+     "text": "Only work on your trauma while you're under that line (what trauma therapists call your \"window of tolerance\").",
+     "words": 19
+    }
+   ],
+   "link": "https://www.pangram.com/history/d9eb7768-b356-42f7-985c-ba0dc2911d16",
+   "at": "2026-11-27T23:36:10Z"
+  },
+  "pass": {
+   "text": "So if you try to process trauma while you're above this red line, you're adding to the armor instead of taking it off. Above the line your functional IQ drops a lot, and stress chemicals called catecholamines flood the Nucleus Accumbens, a reward center deep in the brain, where they switch on DeltaFosB, the protein researchers suspect holds the armor in place. Only work on your trauma while you're under that line (what trauma therapists call your \"window of tolerance\").",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human",
+     "text": "So if you try to process trauma while you're above this red line, you're adding to the armor instead of taking it off. Above the line your functional IQ drops a lot, and stress chemicals called catecholamines flood the Nucleus Accumbens, a reward center deep in the brain, where they switch on DeltaFosB, the protein researchers suspect holds the armor in place. Only work on your trauma while you're under that line (what trauma therapists call your \"window of tolerance\").",
+     "words": 83
+    }
+   ],
+   "link": "https://www.pangram.com/history/72ba33d4-6a70-4601-88a8-a249cc49dd1e",
+   "at": "2026-11-27T23:37:01Z"
+  }
+ },
+ {
+  "id": "A46",
+  "article": "neuro-de-armoring",
+  "lineage": "neuro-de-armoring/P033",
+  "fail": {
+   "text": "If you try to process trauma while you're above this red line, you're adding to the armor instead of taking it off. Above the line your functional IQ drops a lot, and stress chemicals called catecholamines flood the Nucleus Accumbens, a reward center deep in the brain, where they build up DeltaFosB, the protein this protocol treats as the armor itself, though research hasn't settled whether it is. Only work on your trauma while you're under that line (what trauma therapists call your \"window of tolerance\").",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human",
+     "text": "If you try to process trauma while you're above this red line, you're adding to the armor instead of taking it off.",
+     "words": 24
+    },
+    {
+     "confidence": "Low",
+     "label": "Human",
+     "text": "Above the line your functional IQ drops a lot, and stress chemicals called catecholamines flood the Nucleus Accumbens, a reward center deep in the brain, where they build up DeltaFosB, the protein this protocol treats as the armor itself, though research hasn't settled whether it is.",
+     "words": 47
+    },
+    {
+     "confidence": "High",
+     "label": "Human",
+     "text": "Only work on your trauma while you're under that line (what trauma therapists call your \"window of tolerance\").",
+     "words": 19
+    }
+   ],
+   "link": "https://www.pangram.com/history/a8485271-f241-43e8-8977-24921d310ab5",
+   "at": "2026-11-27T23:42:20Z"
+  },
+  "pass": {
+   "text": "If you try to process trauma while you're above this red line, you're adding to the armor instead of taking it off. That's because above it, stress chemicals called catecholamines flood the Nucleus Accumbens, a reward center deep in the brain, where they build up DeltaFosB, the protein that is implicated in armoring. Your functional IQ drops a lot above the line too, since the same chemicals weaken your prefrontal cortex, the front part of the Cortex that does your reasoning (Arnsten, 2009). So only work on your trauma while you're under that line (what trauma therapists call your \"window of tolerance\").",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human",
+     "words": 106
+    }
+   ],
+   "link": "https://www.pangram.com/history/37bdbd6a-f057-4b88-b87f-97549ff194af",
+   "at": "2026-11-29T15:27:06Z"
+  }
+ },
+ {
+  "id": "A47",
+  "article": "romance",
+  "lineage": "romance-low-nitty-p201",
+  "fail": {
+   "text": "Dealing with somebody else’s emotional insecurities can also be exhausting. It’s easy to feel free when I don’t have to do that, especially since I’m a bit of an introvert and 10% autistic. All that works wonderfully until I’m in a romantic relationship and suddenly I’m expected to mind-read, check in constantly, notice every emotional shift (and what a silence means), and never use all that expert “management” to manipulate anyone.",
+   "verdict": "Mixed",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human",
+     "text": "Dealing with somebody else’s emotional insecurities can also be exhausting. It’s easy to feel free when I don’t have to do that, especially since I’m a bit of an introvert and 10% autistic.",
+     "words": 37
+    },
+    {
+     "confidence": "Low",
+     "label": "Human",
+     "text": "All that works wonderfully until I’m in a romantic relationship and suddenly I’m expected to mind-read, check in constantly, notice every emotional shift (and what a silence means), and never use all that expert “management” to manipulate anyone.",
+     "words": 41
+    }
+   ],
+   "link": "https://www.pangram.com/history/42a42ec6-34ff-4549-b51f-af0bd77b77df",
+   "at": "2026-11-07T17:19Z"
+  },
+  "pass": {
+   "text": "Dealing with somebody else’s emotional insecurities can also be exhausting. It’s easy to feel free when I don’t have to do that, especially since I’m a bit of an introvert and 10% autistic. All that works wonderfully until I’m in a romantic relationship and suddenly I’m expected to mind-read, silences included, and check in constantly, without manipulating based on all that expert “management.”",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human",
+     "text": "Dealing with somebody else’s emotional insecurities can also be exhausting. It’s easy to feel free when I don’t have to do that, especially since I’m a bit of an introvert and 10% autistic. All that works wonderfully until I’m in a romantic relationship and suddenly I’m expected to mind-read, silences included, and check in constantly, without manipulating based on all that expert “management.”",
+     "words": 70
+    }
+   ],
+   "link": "https://www.pangram.com/history/d4809ecd-0b65-4d76-b86d-59449193a1ec",
+   "at": "2026-11-07T17:21Z"
+  }
+ },
+ {
+  "id": "A48",
+  "article": "romance",
+  "lineage": "romance-low-jeal-p369b",
+  "fail": {
+   "text": "Polyamory can be dishonest too: a lot of the time, I think people use it to cope because they can’t connect deeply with one person, or to say “I can’t help myself” out loud without necessarily doing the inner work that would make the arrangement ethical. If you can’t do monogamy, it’s more honest to say so, since pretending sometimes does more damage than an affair would have.",
+   "verdict": "AI",
+   "windows": [
+    {
+     "confidence": "Medium",
+     "label": "AI-Generated",
+     "text": "Polyamory can be dishonest too: a lot of the time, I think people use it to cope (through) since pretending sometimes does more damage than an affair would have.",
+     "words": 72
+    }
+   ],
+   "link": "https://www.pangram.com/history/9c5519af-9216-4bfc-9a4c-dfeb4df6a593",
+   "at": "2026-11-07T23:23Z"
+  },
+  "pass": {
+   "text": "Polyamory can be dishonest too, like when someone who can’t get close to any one person dates four at once and calls it polyamory. Or when someone keeps cheating until they finally announce they’re poly, without necessarily doing the work on themselves that would make it ethical. If you can’t do monogamy, say so, since pretending can do more damage than an affair would have.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human",
+     "text": "Polyamory can be dishonest too, like when someone (through) since pretending can do more damage than an affair would have.",
+     "words": 68
+    }
+   ],
+   "link": "https://www.pangram.com/history/4b7466bb-9691-42f1-ab09-546c3fc28664",
+   "at": "2026-11-07T23:26Z"
+  }
+ },
+ {
+  "id": "A49",
+  "article": "somatic-therapies",
+  "lineage": "somatic-therapies/ADD-A1-P2",
+  "fail": {
+   "text": "It's usually anxiety about the feeling that makes you slip away, so the therapist also watches for its signs, like tense muscles, sighing, or your thinking going foggy, to tell when it's getting to be too much for you. If you can only handle a little of that anxiety, like most people who try this therapy, you'd get a slower version of it, where the therapist stops to help you settle whenever the anxiety climbs.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human",
+     "words": 41
+    },
+    {
+     "confidence": "Medium",
+     "label": "Human",
+     "words": 37
+    }
+   ],
+   "link": "https://www.pangram.com/history/4c0f336a-60ad-44b5-b90f-cbfd2932104f",
+   "at": "16:28:52"
+  },
+  "pass": {
+   "text": "It's usually anxiety about the feeling that makes you slip away, so the therapist also watches for its signs, like tense muscles, sighing, or your thinking going foggy, to tell when it's getting to be too much for you. If you can only take a little of that anxiety, like most people who try this therapy, you'd get a slower version of it, where the therapist stops to help you settle whenever the anxiety climbs.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human",
+     "words": 78
+    }
+   ],
+   "link": "https://www.pangram.com/history/63dc89df-a178-4ad6-94ea-0c9865645849",
+   "at": "16:34:45"
+  }
+ },
+ {
+  "id": "A50",
+  "article": "somatic-therapies",
+  "lineage": "somatic-therapies/ADD-A3-P5",
+  "fail": {
+   "text": "In a 2024 trial of veterans aged 60 and up, this therapy beat CBT: 63% had their pain drop by at least 30% afterward, compared to 17% with CBT. A 30% drop is a lower bar than 0 or 1 out of 10, so the two trials' numbers can't be compared.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human",
+     "words": 29
+    },
+    {
+     "confidence": "Medium",
+     "label": "Human",
+     "words": 23
+    }
+   ],
+   "link": "https://www.pangram.com/history/e6074eda-91ee-4517-8a45-72e3602b80bd",
+   "at": "16:22:37"
+  },
+  "pass": {
+   "text": "In a 2024 trial of veterans aged 60 and up, this therapy beat CBT: 63% had their pain drop by at least 30% afterward, compared to 17% with CBT. A 30% drop is a lower bar than getting your pain down to 0 or 1 out of 10, so the two trials' numbers can't be compared.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human",
+     "words": 57
+    }
+   ],
+   "link": "https://www.pangram.com/history/76768c4b-1a89-46e8-b37d-befaf314177b",
+   "at": "16:29:45"
+  }
+ },
+ {
+  "id": "A51",
+  "article": "somatic-therapies",
+  "lineage": "somatic-therapies/IC-IC1-SELF",
+  "fail": {
+   "text": "If a memory feels too big to redo on your own, there's an actual clinical therapy for that, called Imagery Rescripting, which I only found out about after I wrote this section. The therapist has you picture them stepping into that memory as the adult you needed back then, until you learn to be that adult yourself.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human",
+     "words": 33
+    },
+    {
+     "confidence": "Medium",
+     "label": "Human",
+     "words": 25
+    }
+   ],
+   "link": "https://www.pangram.com/history/6f326772-9c3d-478f-99fc-d5949125b7ce",
+   "at": "19:30:03"
+  },
+  "pass": {
+   "text": "If a memory feels too big to redo on your own, there's an actual clinical therapy for that, called Imagery Rescripting, which I only found out about after I wrote this section. The therapist steps into the memory as the ideal adult, protecting and nurturing your inner child, until you learn to do that yourself.",
+   "verdict": "Human",
+   "windows": [
+    {
+     "confidence": "High",
+     "label": "Human",
+     "words": 56
+    }
+   ],
+   "link": "https://www.pangram.com/history/cfb9154d-4b26-4e87-ad84-b4112676c8f0",
+   "at": "19:35:25"
+  }
+ }
+]
