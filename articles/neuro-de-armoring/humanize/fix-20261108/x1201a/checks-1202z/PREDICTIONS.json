@@ -1,0 +1,90 @@
+[
+ {
+  "key": "ps-who-c",
+  "name": "PS section, Who it's for, my version (try 3)",
+  "lineage": "neuro-de-armoring/PS-WHO",
+  "scope": "paragraph",
+  "words": 102,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "912f9630776f496733f20d65685f786c79191d4b34467ff62a85ce84749d9ee4"
+ },
+ {
+  "key": "ps-catch-c",
+  "name": "PS section, the catch and the two signals, my version (try 3)",
+  "lineage": "neuro-de-armoring/PS-CATCH",
+  "scope": "stretch",
+  "words": 126,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "37b202b62c5c60520daca929d07537afe720b372570583f59bdd78428473cde7"
+ },
+ {
+  "key": "ps-either-c",
+  "name": "PS section, either signal and the rule of thumb, my version (try 3)",
+  "lineage": "neuro-de-armoring/PS-EITHER",
+  "scope": "stretch",
+  "words": 109,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "4f419d7ee974c620aab30305a9d28d6b4cf827b064f48e503c63aebe55e97f4a"
+ },
+ {
+  "key": "ps-tools-c",
+  "name": "Agmatine vs PS vs PC, the first three paragraphs, my version (try 3)",
+  "lineage": "neuro-de-armoring/PS-TOOLS",
+  "scope": "stretch",
+  "words": 88,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "322c2980847a01ab48ae80aeb3f5e952e6c6555f49369d23af14a6afef8f9bbc"
+ },
+ {
+  "key": "ps-agm-c",
+  "name": "Agmatine vs PS vs PC, the agmatine paragraph, my version (try 3)",
+  "lineage": "neuro-de-armoring/PS-AGM",
+  "scope": "paragraph",
+  "words": 63,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "bfa38b917a644b2798483919fb781b13f07eac1abc0e2ab15201549b7eb843e5"
+ },
+ {
+  "key": "ps-dosefood-c",
+  "name": "PS section, dose and food, my version (try 3)",
+  "lineage": "neuro-de-armoring/PS-DOSEFOOD",
+  "scope": "stretch",
+  "words": 130,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "0b5c24d32926f866d02fb9caf64499d68790b3a8a0cb399e6959f18cb2864003"
+ },
+ {
+  "key": "ps-food-c1",
+  "name": "PS section, food, the writer's version B with its last sentence edited (Medium window)",
+  "lineage": "neuro-de-armoring/PS-FOOD-B",
+  "scope": "paragraph",
+  "words": 87,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "e0e8484af21eee7354e95ce7f3ffcb90c6d5b6e1a0ea99e84a20589b865fd58b"
+ },
+ {
+  "key": "ps-food-c2",
+  "name": "PS section, food, the writer's version B with its last sentence edited another way",
+  "lineage": "neuro-de-armoring/PS-FOOD-B2",
+  "scope": "paragraph",
+  "words": 86,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "671eb151dbb7e81f8d0339fc17bf0d36528a8da17857a71a92346a146a3bfd1e"
+ }
+]

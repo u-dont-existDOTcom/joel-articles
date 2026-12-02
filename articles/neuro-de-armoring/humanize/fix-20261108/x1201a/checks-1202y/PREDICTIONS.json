@@ -1,0 +1,189 @@
+[
+ {
+  "key": "es-p60-c1",
+  "name": "P60 with single edit C1 (There's no study showing that -> No study shows that)",
+  "lineage": "neuro-de-armoring/P60",
+  "scope": "paragraph",
+  "words": 146,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "93417f34a7965ffbe173f686cfb7d9122797c7f7edc849af4f8d1aab6adac4df"
+ },
+ {
+  "key": "es-p60-c2",
+  "name": "P60 with single edit C2 (only more basic research -> only basic research)",
+  "lineage": "neuro-de-armoring/P60-ES-C2",
+  "scope": "paragraph",
+  "words": 146,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "6c7df5ffe37c6a3c15653d72a342dbad4daeb7b1b2b4da198453afd6aadea664"
+ },
+ {
+  "key": "es-p60-c3",
+  "name": "P60 with single edit C3 (brain, which uses them -> brain, and it uses them)",
+  "lineage": "neuro-de-armoring/P60-ES-C3",
+  "scope": "paragraph",
+  "words": 148,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "9abdf254a3237e0c23684e403b2be6f73b547b4f8d666d678f9808b42fb15290"
+ },
+ {
+  "key": "es-p60-c4",
+  "name": "P60 with single edit C4 (Wurtman's research group -> Wurtman's group)",
+  "lineage": "neuro-de-armoring/P60-ES-C4",
+  "scope": "paragraph",
+  "words": 146,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "b13a21517d31f740d6cd3a9a4caed834c67b2dddd4b73351e28d857b007ef790"
+ },
+ {
+  "key": "es-p60-c5",
+  "name": "P60 with single edit C5 (made the neurons grow more new connectio -> made neurons grow more connection points)",
+  "lineage": "neuro-de-armoring/P60-ES-C5",
+  "scope": "paragraph",
+  "words": 145,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "e660af9e47d4b4be3eaa9fd043d7e5ab67f164f75478646bf39c9fca175942ce"
+ },
+ {
+  "key": "es-p60-c6",
+  "name": "P60 with single edit C6 (So it's plausible that it works on -> So it may work on)",
+  "lineage": "neuro-de-armoring/P60-ES-C6",
+  "scope": "paragraph",
+  "words": 145,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "d00437757a4ca01e2ae25f876c7320d05b2b873c65d1c180471d5956ee2f04ba"
+ },
+ {
+  "key": "es-p60-c7",
+  "name": "P60 with single edit C7 (from those studies and from anecdotes -> from those studies and anecdotes)",
+  "lineage": "neuro-de-armoring/P60-ES-C7",
+  "scope": "paragraph",
+  "words": 146,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "11ba18d1be7287d3b92e50d16fb20b54dc92169b294a0bb5ec55342a57c5f9d8"
+ },
+ {
+  "key": "es-p60-c8",
+  "name": "P60 with single edit C8 (The tool: Uridine monophosphate (UMP). -> The tool is uridine monophosphate (UMP).)",
+  "lineage": "neuro-de-armoring/P60-ES-C8",
+  "scope": "paragraph",
+  "words": 148,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "ce2cc5b457dec43e68367a9bbd0a48bf2714d9ae49074a236494eac5cdc4d27e"
+ },
+ {
+  "key": "es-p69-c1",
+  "name": "P69 with single edit C1 (risk with 5-HTP, like -> risk with 5-HTP, such as)",
+  "lineage": "neuro-de-armoring/P69",
+  "scope": "paragraph",
+  "words": 217,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "68cef95058d9c65309212fd80c03548cd1c256856df264bcd707bf3d19dc67b5"
+ },
+ {
+  "key": "es-p69-c4",
+  "name": "P69 with single edit C4 (iboga, though it's fine -> iboga, but it's fine)",
+  "lineage": "neuro-de-armoring/P69-ES-C4",
+  "scope": "paragraph",
+  "words": 216,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "d0db80cd2a4868b52f011b81f0e383c9ff8bc4f4199d2a9e92fe4ff1c368f8e8"
+ },
+ {
+  "key": "es-p69-c5",
+  "name": "P69 with single edit C5 (after a bigger dose usually -> after a bigger one usually)",
+  "lineage": "neuro-de-armoring/P69-ES-C5",
+  "scope": "paragraph",
+  "words": 216,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "1c5256cd354d2788fe7415ca2c51008018d532828a75a2947fa2961bbf021a41"
+ },
+ {
+  "key": "es-p69-c6",
+  "name": "P69 with single edit C6 (so they don't block the -> to avoid blocking the)",
+  "lineage": "neuro-de-armoring/P69-ES-C6",
+  "scope": "paragraph",
+  "words": 215,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "0f4a8a78f483994b7be7d81cfa97160e109bd87498c537a74844ba97ebffc8dd"
+ },
+ {
+  "key": "es-p71-c1",
+  "name": "P71 with single edit C1 (handle salt, since -> handle salt, because)",
+  "lineage": "neuro-de-armoring/P71",
+  "scope": "paragraph",
+  "words": 92,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "4976258ee4df5a5da464d0431e80db8ad5f15aee66985b3aa082de0f0136964b"
+ },
+ {
+  "key": "es-p71-c2",
+  "name": "P71 with single edit C2 (fog to lift fast -> fog gone fast)",
+  "lineage": "neuro-de-armoring/P71-ES-C2",
+  "scope": "paragraph",
+  "words": 91,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "96549d0ccc5cebe5d168583b4d9f4d01e4ec1bb86b9d2c8b323d527170329523"
+ },
+ {
+  "key": "es-p71-c3",
+  "name": "P71 with single edit C3 (a standard low-sugar diet -> a normal low-sugar diet)",
+  "lineage": "neuro-de-armoring/P71-ES-C3",
+  "scope": "paragraph",
+  "words": 92,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "9c0ea97d6cc12e5d5da367636640eebfcc792be6355357df09803b03e5054964"
+ },
+ {
+  "key": "es-p71-c4",
+  "name": "P71 with single edit C4 (a little against a placebo -> a little compared with placebo)",
+  "lineage": "neuro-de-armoring/P71-ES-C4",
+  "scope": "paragraph",
+  "words": 92,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "f863ed8223041b9eb2589bbe3bab01ad12ca4ef53971429cb7885a85fb87de78"
+ },
+ {
+  "key": "es-p71-c6",
+  "name": "P71 with single edit C6 (increased mental clarity -> more mental clarity)",
+  "lineage": "neuro-de-armoring/P71-ES-C6",
+  "scope": "paragraph",
+  "words": 92,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "447adced1743dc35110548dc5d3fe095265b18d4bcaebce8b384df3929f0b5e8"
+ }
+]

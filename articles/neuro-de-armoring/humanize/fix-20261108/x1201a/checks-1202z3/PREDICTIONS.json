@@ -1,0 +1,90 @@
+[
+ {
+  "key": "ps-who-d",
+  "name": "PS section, Who it's for, opening on the reader's question (his P30 move), try 4",
+  "lineage": "neuro-de-armoring/PS-WHO",
+  "scope": "paragraph",
+  "words": 99,
+  "call": "AI",
+  "chance": 0.25,
+  "why": "see the ledger record",
+  "sha256": "47c1b146a312f583fddacf7cbe92d1802c02d9ffb3dec06dac9e5d75736cd387"
+ },
+ {
+  "key": "ps-who-e",
+  "name": "PS section, Who it's for, shorter, Scott joined to the slow-COMT sentence, try 5",
+  "lineage": "neuro-de-armoring/PS-WHO-E",
+  "scope": "paragraph",
+  "words": 87,
+  "call": "AI",
+  "chance": 0.25,
+  "why": "see the ledger record",
+  "sha256": "c9b69cdc8b3555fbc1c29aa71e18e20deb8accb872cb72a0732b5ea659971a8c"
+ },
+ {
+  "key": "ps-catch-d",
+  "name": "PS section, The catch and the two signals as one paragraph opening on the reader's question, try 4",
+  "lineage": "neuro-de-armoring/PS-CATCH",
+  "scope": "paragraph",
+  "words": 104,
+  "call": "AI",
+  "chance": 0.25,
+  "why": "see the ledger record",
+  "sha256": "23f9ae6f6f1e8ccdebfe334122db3be2ae365b9c84206d2448c020a5bbb9c5ad"
+ },
+ {
+  "key": "ps-catch-e",
+  "name": "PS section, The catch and the two signals as one paragraph, the signals as what you'd feel, try 5",
+  "lineage": "neuro-de-armoring/PS-CATCH-E",
+  "scope": "paragraph",
+  "words": 95,
+  "call": "AI",
+  "chance": 0.25,
+  "why": "see the ledger record",
+  "sha256": "d7946a44046c0575ad5836e85846ad7b0142e6d792d38d1e435b1626cb1d7362"
+ },
+ {
+  "key": "ps-either-d",
+  "name": "PS section, Either signal and the rule of thumb as one paragraph, the act first (his P35 move), try 4",
+  "lineage": "neuro-de-armoring/PS-EITHER",
+  "scope": "paragraph",
+  "words": 97,
+  "call": "AI",
+  "chance": 0.25,
+  "why": "see the ledger record",
+  "sha256": "3c18fa0c539ef18d956037205928e75308ab056d452bb659dc877a1234635555"
+ },
+ {
+  "key": "ps-tools-d",
+  "name": "PS section, The three tools as one short paragraph, try 4",
+  "lineage": "neuro-de-armoring/PS-TOOLS",
+  "scope": "paragraph",
+  "words": 57,
+  "call": "AI",
+  "chance": 0.25,
+  "why": "see the ledger record",
+  "sha256": "3b7558783d9450c351e60280a32473eb46dcd364172cd735f88ac86b24f4b32f"
+ },
+ {
+  "key": "ps-agm-d",
+  "name": "PS section, Agmatine, shorter, the overcorrection said as what it does to the reader, try 4",
+  "lineage": "neuro-de-armoring/PS-AGM",
+  "scope": "paragraph",
+  "words": 57,
+  "call": "AI",
+  "chance": 0.25,
+  "why": "see the ledger record",
+  "sha256": "b590da4ce241dc0871aa68011f8616d17e146f607ede406e6ebd686efc92b22a"
+ },
+ {
+  "key": "ps-dosefood-d",
+  "name": "PS section, Dose said with what's odd about the studies, and the food paragraph that read Human High (cd88f4f3), try 4",
+  "lineage": "neuro-de-armoring/PS-DOSEFOOD",
+  "scope": "stretch",
+  "words": 130,
+  "call": "AI",
+  "chance": 0.25,
+  "why": "see the ledger record",
+  "sha256": "46b9a5f823aa570d3e3807d809a4d499c95a7d0dbe1cf378c2f297a0f4fef974"
+ }
+]

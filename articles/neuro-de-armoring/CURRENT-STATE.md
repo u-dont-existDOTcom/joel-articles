@@ -22,6 +22,8 @@ Every paragraph and every section reads Human in Pangram, with the meaning kept 
 
 ## Current checkpoint
 
+`humanize/HUMANIZED-SO-FAR.md` is 3349ee8d after his message of 2026-12-02 21:07 UTC: Part 2's PS opening (P47) and food paragraph (P50) and the UMP paragraph (P60) in at Human High; P66 put in by mistake (his Y-90 words) and taken out; cards W-P66 and W-P71 out on his two paragraphs; the third blind test failed (0/6); the rest of the PS section, P61 and P69 still below High (humanize/HANDOFF-neuro-de-armoring.md, START HERE).
+
 `humanize/HUMANIZED-SO-FAR.md` is b508dd22 after his message of 2026-12-02 20:32 UTC (his P39 in as he wrote it, section E's exercise in as one paragraph at Human High); before that, after his answers of 18:50 UTC: section B is in (his versions of P30 and P35 as he wrote them, the Governor P34 at Human High, The Problem, The Brake and The Lock at Human High); section C's P38 and D's P41 and P42 read High; his Unlock paragraph (P39) is on card W-P39 (all Human, two Medium windows, thirteen checks); section E's The Problem and Tetris paragraph are in at Human High, its exercise not yet; the D-serine paragraph and his agmatine conflict warning are on teaching cards (`humanize/fix-20261108/x1201a/REVIEW-X1202A.md`), the Governor waits for them (`humanize/HANDOFF-neuro-de-armoring.md`).
 
 `humanize/HUMANIZED-SO-FAR.md` is 37412b93, unchanged, after his resume line of 2026-12-01 16:14 UTC: section B's six left paragraphs have had their sense pass (three fresh reads, two comparison reads beside the post) and wait for their Pangram checks, predictions written; the browser pane is signed out of Pangram and he was asked to sign in (`humanize/fix-20261108/x1201a/`, `humanize/HANDOFF-neuro-de-armoring.md`).

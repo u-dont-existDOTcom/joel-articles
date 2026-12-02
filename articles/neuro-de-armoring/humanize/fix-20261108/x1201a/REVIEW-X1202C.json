@@ -1,0 +1,94 @@
+{
+ "format": "joel-suggestion-review-v1",
+ "review_id": "neuro-de-armoring-cards-20261202-x1202c",
+ "title": "Neuro De-Armoring Cards, 2 December (3): two of your paragraphs",
+ "intro": [
+  "Two of your own paragraphs read below High in Pangram now, and a tested change reads Human High in one window. They're your words, so each is here for you to decide.",
+  "No compound, dose, unit or timing changes."
+ ],
+ "git_file": "articles/neuro-de-armoring/humanize/fix-20261108/x1201a/REVIEW-X1202C.html",
+ "article": {
+  "file": "articles/neuro-de-armoring/humanize/HUMANIZED-SO-FAR.md",
+  "sha256": "3349ee8d05e2e7c968969487da9d4c739d8b9fafee5298de33ae73c7843e4a55"
+ },
+ "whole": {
+  "file": "articles/neuro-de-armoring/humanize/HUMANIZED-SO-FAR.md",
+  "sha256": "3349ee8d05e2e7c968969487da9d4c739d8b9fafee5298de33ae73c7843e4a55"
+ },
+ "built": "2026-12-02T21:52:27Z",
+ "links": {
+  "guide": "https://ibogaqueen.substack.com/p/trauma-and-addiction-why-neurological",
+  "guide_label": "your live post",
+  "review": "https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1201a/REVIEW-X1202C.md"
+ },
+ "types": {
+  "yours": {
+   "label": "Your words, a tested change",
+   "about": "A paragraph of yours with a change that reads Human High where yours doesn't."
+  }
+ },
+ "suggestions": [
+  {
+   "id": "W-P66",
+   "type": "yours",
+   "advice": "approve",
+   "approve_label": "use the change",
+   "title": "Your 5-HTP dosing line: one phrase changed",
+   "whose": "his own: his version on card Y-90 (2026-11-04 18:09 UTC)",
+   "spans": [
+    {
+     "block": 86,
+     "start": 190,
+     "end": 216
+    }
+   ],
+   "edits": [
+    {
+     "block": 86,
+     "before": "Scott took 100 mg 5-HTP sublingually at night, with 10–20 mg P5P sublingually in the morning. The P5P isn't there as a stimulant, but as the active form of vitamin B6, which the enzyme that turns 5-HTP into serotonin (aromatic amino-acid decarboxylase) needs. He's genetically slow-COMT, making him sensitive to too much P5P.",
+     "after": "Scott took 100 mg 5-HTP sublingually at night, with 10–20 mg P5P sublingually in the morning. The P5P isn't there as a stimulant, but as the active form of vitamin B6, which the enzyme that converts 5-HTP to serotonin (aromatic amino-acid decarboxylase) needs. He's genetically slow-COMT, making him sensitive to too much P5P."
+    }
+   ],
+   "what": "Your paragraph word for word, but \"turns 5-HTP into serotonin\" becomes \"converts 5-HTP to serotonin\".",
+   "why": "Your version read fully Human when you checked it, but Pangram now reads its last sentence Medium (Human High 48 words, Medium 12). In a search of eight single edits, a fresh reader kept seven as making full sense; this one alone read Human High in one window, twice. I put it in by mistake before I had checked whose words these were, and took it out again: they're yours, so the change is yours to make.",
+   "reading": "Yours now: [Human, High (48) / Medium (12)](https://www.pangram.com/history/e26a3831-27a8-4447-9cbc-09cf5a7c58b2). With the change: [Human High, one window](https://www.pangram.com/history/27d18fce-ad89-4828-b960-8d2bfcdbb8e2), and again [the same](https://www.pangram.com/history/e9bf6ac2-b25b-4648-8818-9df0ecbae95d).",
+   "tested": "Seven single edits: [this one, Human High](https://www.pangram.com/history/27d18fce-ad89-4828-b960-8d2bfcdbb8e2) and [again](https://www.pangram.com/history/e9bf6ac2-b25b-4648-8818-9df0ecbae95d); \"at night and 10 to 20 mg\" [Medium / Low](https://www.pangram.com/history/13a40ec2-e24e-45cc-8708-22d06dcc6e7c); \"not as a stimulant but\" [Medium / Low](https://www.pangram.com/history/63070990-ba97-47a2-8aeb-55f6124ad82f); \"so he's sensitive\" [High / Medium](https://www.pangram.com/history/a1e5bc2d-c2e2-4bfc-b363-d4403dd311be); \"excess P5P\" [High / Medium](https://www.pangram.com/history/7b724805-f310-43e6-81e9-c8327324bb59); \"100 mg of 5-HTP\" [High / Medium](https://www.pangram.com/history/8302bba0-2657-4218-991d-b3c6d107585a); \"isn't taken as\" [High / Medium](https://www.pangram.com/history/3d147120-89ed-4253-8c15-04e7f08ee9f4).",
+   "stays": "Every dose, timing and route, slow-COMT, the enzyme's name and what P5P is for.",
+   "deciding": "Whether \"turns ... into\" becomes \"converts ... to\".",
+   "advice_note": "Approve: it's the smallest change that reads High, and \"converts\" is the usual word for an enzyme.",
+   "ask_because": "his words: the paragraph is his version from card Y-90, and the change is to one of its phrases",
+   "found_by": "The edit search of 2 December on the paragraphs left below High (checks-1202y, checks-1202y2)"
+  },
+  {
+   "id": "W-P71",
+   "type": "yours",
+   "advice": "approve",
+   "approve_label": "use the change",
+   "title": "Your Strategy A paragraph: its first two sentences",
+   "whose": "his own: his version on card SC-95 (2026-11-12), as it went in with card SC-95b",
+   "spans": [
+    {
+     "block": 92,
+     "start": 0,
+     "end": 292
+    }
+   ],
+   "edits": [
+    {
+     "block": 92,
+     "before": "Your ketone strategy decides how you handle salt, since the salts bring their own sodium while the diet drains it. If you're in a crisis and need the fog to lift fast, there's Strategy A, the \"Crisis Mode\". You drink BHB (beta-hydroxybutyrate) salts and keep eating a standard low-sugar diet. In trials, ketone esters, salts and MCT oil improved thinking a little against a placebo, from a single dose as well as over two weeks or more (Bonnechère, et al, 2026). Amazon reviews do show many folks noting increased mental clarity, though.",
+     "after": "There are two ketone strategies, and the one you use decides how you handle salt, since Strategy A's BHB (beta-hydroxybutyrate) salts bring their own sodium, while Strategy B's keto diet drains it. Strategy A, the \"Crisis Mode\", is for when you're in a crisis and need the fog to lift fast: you drink the BHB salts and keep eating a standard low-sugar diet. In trials, ketone esters, salts and MCT oil improved thinking a little against a placebo, from a single dose as well as over two weeks or more (Bonnechère, et al, 2026). Amazon reviews do show many folks noting increased mental clarity, though."
+    }
+   ],
+   "what": "Your paragraph, with its first three sentences said as two: there are two ketone strategies, which decide how you handle salt because Strategy A's BHB salts bring sodium and Strategy B's keto diet drains it; then Strategy A is for a crisis, when you need the fog to lift fast. Your trials sentence and your Amazon sentence stay word for word.",
+   "why": "Its opening (40 words) reads AI High in every check, with the rest Human. A reader meets \"the salts\" and \"the diet\" before knowing which salts and which diet; saying the two strategies first fixes that, and that version reads Human High in one window. Five single edits of your opening didn't move it, and saying it as \"you can get ketones two ways\" read AI High again.",
+   "reading": "Yours now: [AI High (40) / Human Low (14) / Human High (31) / Human Low (11)](https://www.pangram.com/history/bb22a6d6-c95a-4ae2-ab77-129dfac94f32). With the change: [Human High, one window](https://www.pangram.com/history/7a189a71-8236-4a6e-b0b9-e84a8e69b6ec).",
+   "tested": "Five single edits (\"because\" for \"since\", \"the fog gone\", \"normal\" for \"standard\", \"compared with placebo\", \"more mental clarity\"), each AI High on the opening; [the two ways to get ketones](https://www.pangram.com/history/7e700199-1d9c-407b-bd58-62281a62be4a), AI High.",
+   "stays": "What each strategy does to salt, when Strategy A is for, what you drink and eat, the trials and the Amazon reviews.",
+   "deciding": "Whether the paragraph opens on the two strategies.",
+   "advice_note": "Approve, or revise if you'd say the two strategies differently.",
+   "ask_because": "his words: the paragraph is his version from card SC-95, and the change rewrites its opening",
+   "found_by": "The edit search of 2 December on the paragraphs left below High (checks-1202y, checks-1202y2)"
+  }
+ ]
+}

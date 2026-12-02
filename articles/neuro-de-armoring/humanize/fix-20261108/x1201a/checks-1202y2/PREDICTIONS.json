@@ -1,0 +1,134 @@
+[
+ {
+  "key": "y2-p60-r1",
+  "name": "P60, edits C1 and the rats sentence made 'made their neurons release ... and grow'",
+  "lineage": "neuro-de-armoring/P60-ES2-R1",
+  "scope": "paragraph",
+  "words": 145,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "57a4a5deba405d3a8f13f2363db1e1c4d1a5ba0f86900d9bbbbc514456fcc668"
+ },
+ {
+  "key": "y2-p60-r2",
+  "name": "P60, edits C1 and the rats sentence made 'old rats that got UMP ... had neurons that'",
+  "lineage": "neuro-de-armoring/P60-ES2-R2",
+  "scope": "paragraph",
+  "words": 147,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "37bc24ec64c4ba8ae51f405ab45ed90fa1caa98e9d5575a487c9fdb75759da2e"
+ },
+ {
+  "key": "y2-p60-r3",
+  "name": "P60, edit C1 and the rats sentence joined to the one before",
+  "lineage": "neuro-de-armoring/P60-ES2-R3",
+  "scope": "paragraph",
+  "words": 146,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "79f3a229222583a3aa042383e1205eb5d6f4d3312b3b0207186d092abdf0c037"
+ },
+ {
+  "key": "y2-p61-r1",
+  "name": "P61, the tolerance sentence joined to the cravings one",
+  "lineage": "neuro-de-armoring/P61-ES2-R1",
+  "scope": "paragraph",
+  "words": 94,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "d5394d69b14b2b52cba53db063c56ce9432712abc34075b0a33b2171761779d6"
+ },
+ {
+  "key": "y2-p61-r2",
+  "name": "P61, the tolerance sentence joined, and 'This can't prove' (C4)",
+  "lineage": "neuro-de-armoring/P61-ES2-R2",
+  "scope": "paragraph",
+  "words": 92,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "2efbe272324352bb4ff6fa73adc56126ae7992a841337fa35d1a7ccb5b374e4c"
+ },
+ {
+  "key": "y2-p61-r3",
+  "name": "P61, the tolerance sentence joined, and the long suggestion said plainly",
+  "lineage": "neuro-de-armoring/P61-ES2-R3",
+  "scope": "paragraph",
+  "words": 91,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "d4d2ed9f94e9829831228715a631f71e9d82919c28f9c3c8f272843ebc171c31"
+ },
+ {
+  "key": "y2-p66-c3-again",
+  "name": "P66 with single edit C3 ('converts 5-HTP to serotonin'), checked again: its first prediction was voided by my mistake",
+  "lineage": "neuro-de-armoring/P66-ES2-C3-AGAIN",
+  "scope": "paragraph",
+  "words": 53,
+  "call": "Human",
+  "chance": 0.75,
+  "why": "see the ledger record",
+  "sha256": "7d5833bc353902a636be80b353cced270b75ad4cf65aa37c671e87361807c51c"
+ },
+ {
+  "key": "y2-p69-split1",
+  "name": "P69 split in two, first part (the warning and the case report)",
+  "lineage": "neuro-de-armoring/P69-ES2-SPLIT1",
+  "scope": "paragraph",
+  "words": 80,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "b6e2ce51b0de9f6a97cf909f3af7ee6643da6fc8e53fa7c50a04d4913c24961b"
+ },
+ {
+  "key": "y2-p69-split2",
+  "name": "P69 split in two, second part (the psychedelics timing)",
+  "lineage": "neuro-de-armoring/P69-ES2-SPLIT2",
+  "scope": "paragraph",
+  "words": 136,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "277f4e3b4f88a8f915298fe0db4afe5bf2faa1c7054d6f04b9dedd0e084cbcbd"
+ },
+ {
+  "key": "y2-p69-split1-c1",
+  "name": "P69 split, first part with C1 ('such as this case report')",
+  "lineage": "neuro-de-armoring/P69-ES2-SPLIT1-C1",
+  "scope": "paragraph",
+  "words": 81,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "72af8a1e0a28ab7f8aca33b676d280634bbe9de8b45251ededdfc648bd831b05"
+ },
+ {
+  "key": "y2-p71-v1",
+  "name": "P71, its AI High opening rewritten: two strategies, each named with what it does to salt",
+  "lineage": "neuro-de-armoring/P71-ES2-V1",
+  "scope": "paragraph",
+  "words": 105,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "dcb2e1142619d054beb1e05617689256b246cc9bd82f7664e6d520718a837765"
+ },
+ {
+  "key": "y2-p71-v2",
+  "name": "P71, its AI High opening rewritten: the two ways to get ketones, then Strategy A",
+  "lineage": "neuro-de-armoring/P71-ES2-V2",
+  "scope": "paragraph",
+  "words": 102,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "b9f87bf3a6f405ae7e9417186d984c3d78680260b334c8b6442e1fe6edb247f3"
+ }
+]

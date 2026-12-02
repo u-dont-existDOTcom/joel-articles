@@ -1,0 +1,162 @@
+{
+ "P60-C1": {
+  "verdict": "keep",
+  "why": "Same claim, tighter; 'No study shows that' reads fine."
+ },
+ "P60-C2": {
+  "verdict": "keep",
+  "why": "'only basic research' keeps the point; loses faint 'further' sense of 'more'."
+ },
+ "P60-C3": {
+  "verdict": "keep",
+  "why": "'brain, and it uses them' is grammatical, same claim; marginally plainer."
+ },
+ "P60-C4": {
+  "verdict": "keep",
+  "why": "'Wurtman's group' is the same referent, natural."
+ },
+ "P60-C5": {
+  "verdict": "keep",
+  "why": "'more connection points' still implies new growth; fine."
+ },
+ "P60-C6": {
+  "verdict": "keep",
+  "why": "'plausible that it works' to 'may work' keeps the hedge; 'but ... extrapolating' still follows."
+ },
+ "P60-C7": {
+  "verdict": "keep",
+  "why": "Dropping the repeated 'from' is natural."
+ },
+ "P60-C8": {
+  "verdict": "keep",
+  "why": "Label fragment becomes a sentence; same content, slightly less terse than Joel's label style."
+ },
+ "P61-C1": {
+  "verdict": "doubtful",
+  "why": "'dropped a lot' is flatter than 'fell hard' and now echoes 'seemed to drop' two sentences later."
+ },
+ "P61-C2": {
+  "verdict": "keep",
+  "why": "'He already got choline from eggs' keeps 'already' and meaning."
+ },
+ "P61-C3": {
+  "verdict": "keep",
+  "why": "'drop as well' same meaning."
+ },
+ "P61-C4": {
+  "verdict": "keep",
+  "why": "'This can't prove whether' same claim; generic 'you' replaced by 'this', reads fine."
+ },
+ "P61-C5": {
+  "verdict": "doubtful",
+  "why": "Losing 'does' drops the concessive turn against 'can't prove'; mildly flatter."
+ },
+ "P61-C6": {
+  "verdict": "doubtful",
+  "why": "'short of' is milder than 'starved of'; changes the strength of the claim and loses vividness."
+ },
+ "P61-C7": {
+  "verdict": "doubtful",
+  "why": "'with ... memories surfacing' tied memories to the dreams; 'and real childhood memories surfaced' makes them a separate event."
+ },
+ "P61-C8": {
+  "verdict": "keep",
+  "why": "'clearly' is fine; slightly less emphatic."
+ },
+ "P66-C1": {
+  "verdict": "keep",
+  "why": "'at night and 10-20 mg P5P ... in the morning' keeps both doses and times."
+ },
+ "P66-C2": {
+  "verdict": "keep",
+  "why": "'not as a stimulant but as' is grammatical."
+ },
+ "P66-C3": {
+  "verdict": "keep",
+  "why": "'converts 5-HTP to serotonin' same meaning."
+ },
+ "P66-C4": {
+  "verdict": "keep",
+  "why": "'so he's sensitive' keeps the causal link."
+ },
+ "P66-C5": {
+  "verdict": "keep",
+  "why": "'excess P5P' same as 'too much P5P'."
+ },
+ "P66-C6": {
+  "verdict": "keep",
+  "why": "'100 mg of 5-HTP' is fine."
+ },
+ "P66-C7": {
+  "verdict": "keep",
+  "why": "'isn't taken as a stimulant but as the active form' reads fine; same claim."
+ },
+ "P66-C8": {
+  "verdict": "reject",
+  "why": "Deletes the enzyme name '(aromatic amino-acid decarboxylase)', a fact the paragraph gave."
+ },
+ "P69-C1": {
+  "verdict": "keep",
+  "why": "'such as' same sense."
+ },
+ "P69-C2": {
+  "verdict": "reject",
+  "why": "Deletes '(an antidepressant)', the gloss that tells readers what sertraline is."
+ },
+ "P69-C3": {
+  "verdict": "doubtful",
+  "why": "'a pile of' loses the 'whole' emphasis of the overload in the case report."
+ },
+ "P69-C4": {
+  "verdict": "keep",
+  "why": "'but it's fine' fine after 'never ... same day'."
+ },
+ "P69-C5": {
+  "verdict": "keep",
+  "why": "'a bigger one' refers back to 'dose' clearly."
+ },
+ "P69-C6": {
+  "verdict": "keep",
+  "why": "'mainly to avoid blocking' same meaning and reads fine."
+ },
+ "P69-C7": {
+  "verdict": "doubtful",
+  "why": "'I don't think it should be a problem' to 'I don't expect a problem' shifts the hedge slightly and loses the 'should'."
+ },
+ "P69-C8": {
+  "verdict": "reject",
+  "why": "Dropping 'altogether' weakens an absolute instruction in a safety warning."
+ },
+ "P71-C1": {
+  "verdict": "keep",
+  "why": "'because' same causal sense."
+ },
+ "P71-C2": {
+  "verdict": "keep",
+  "why": "'need the fog gone fast' same meaning, slightly more colloquial."
+ },
+ "P71-C3": {
+  "verdict": "keep",
+  "why": "'normal' for 'standard' is near-synonymous here."
+ },
+ "P71-C4": {
+  "verdict": "keep",
+  "why": "'compared with placebo' same claim."
+ },
+ "P71-C5": {
+  "verdict": "doubtful",
+  "why": "'from a single dose and over two weeks' mixes 'from' and 'over'; 'as well as' kept the two conditions parallel."
+ },
+ "P71-C6": {
+  "verdict": "keep",
+  "why": "'more mental clarity' same."
+ },
+ "P71-C7": {
+  "verdict": "doubtful",
+  "why": "'bring their own sodium and the diet drains it' loses the contrast that 'while' set up."
+ },
+ "P71-C8": {
+  "verdict": "doubtful",
+  "why": "Dropping 'do' removes the concessive tone that pairs with the closing 'though'."
+ }
+}

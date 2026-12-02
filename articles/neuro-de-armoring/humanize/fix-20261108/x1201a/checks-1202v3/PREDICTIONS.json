@@ -1,0 +1,46 @@
+[
+ {
+  "key": "g076-079",
+  "name": "P76 to P79, as they stand (69 words)",
+  "lineage": "neuro-de-armoring/SWEEP2-GROUP-076-079",
+  "scope": "pair",
+  "words": 69,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "6c6f46c2c4877e408da9e517f22abde4c78c4a437f16647c4597f3ad485777b6"
+ },
+ {
+  "key": "g101-104",
+  "name": "P101 to P104, as they stand (65 words)",
+  "lineage": "neuro-de-armoring/SWEEP2-GROUP-101-104",
+  "scope": "pair",
+  "words": 65,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "d6665f25405e314b42ca16332fdc84f8ea7aae2ad77a1aebdb6c0e9047ac2e45"
+ },
+ {
+  "key": "g111-113",
+  "name": "P111 to P113, as they stand (61 words)",
+  "lineage": "neuro-de-armoring/SWEEP2-GROUP-111-113",
+  "scope": "pair",
+  "words": 61,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "abc364ed7409b70493bfc48ca55c8db41dfd5a62a3ac8e7efebd9aacf9fa7e23"
+ },
+ {
+  "key": "g133-137",
+  "name": "P133 to P137, as they stand (96 words)",
+  "lineage": "neuro-de-armoring/SWEEP2-GROUP-133-137",
+  "scope": "pair",
+  "words": 96,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "65a8ae55e13bf6b1ff44d416b63d48b10131af37598b57f9b8d5bfd6c7c23587"
+ }
+]

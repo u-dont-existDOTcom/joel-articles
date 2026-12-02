@@ -1,0 +1,137 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "r3-39b": {
+   "uuid": "6238dbfa-5462-47dd-b661-19539d589d21",
+   "at": "2026-12-02T21:23:10Z",
+   "headline": "AI Assisted",
+   "ai": 0.5000059604644775,
+   "words": 126,
+   "windows": [
+    [
+     "AI-Assisted",
+     "Low",
+     53,
+     "The Fix (The Unlock): DeltaFosB does fade on its own, but slowly, and the same fears keep making more. That's the reason therapy and the de-armoring supplements aren't the whole fix here, and we also use \"System Reformats\" (Psychedelics and Iboga), the psilocybin and iboga sessions later in this protocol."
+    ],
+    [
+     "AI-Assisted",
+     "Medium",
+     73,
+     "Both of those have been shown to help with addictions, which DeltaFosB plays a role in, although whether iboga or psilocybin loosens DeltaFosB's hold hasn't been tested directly. What has been seen is in animals, where iboga raised GDNF, a growth factor that protects dopamine neurons, in rats (He, et al, 2005), and one dose of psilocybin grew new connections in mouse brains that lasted a month (Shao, et al, 2021)."
+    ]
+   ]
+  },
+  "r3-39a": {
+   "uuid": "f5762c00-3b08-49f4-86b1-c68a806a5519",
+   "at": "2026-12-02T21:23:00Z",
+   "headline": "AI Detected",
+   "ai": 0.6131392121315002,
+   "words": 118,
+   "windows": [
+    [
+     "Human",
+     "Low",
+     44,
+     "The Fix (The Unlock): DeltaFosB does fade on its own, but slowly, and the same fears keep making more. So along with therapy and the de-armoring supplements, we use \"System Reformats\" (Psychedelics and Iboga), which are the psilocybin and iboga sessions described later."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     47,
+     "We use them because of what they've done in animal brains: iboga raised GDNF, a growth factor that protects dopamine neurons, in rats (He, et al, 2005), and one dose of psilocybin grew new connections in mouse brains that lasted a month (Shao, et al, 2021)."
+    ],
+    [
+     "AI-Generated",
+     "Medium",
+     27,
+     "Nobody has tested directly whether iboga or psilocybin loosens DeltaFosB's hold, although they have been shown to help with addictions, which DeltaFosB plays a role in."
+    ]
+   ]
+  },
+  "r3-35b": {
+   "uuid": "e10cd524-c96b-40ca-9b6d-a1897e03a5ad",
+   "at": "2026-12-02T21:22:49Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 85,
+   "windows": [
+    [
+     "AI-Generated",
+     "Medium",
+     14,
+     "Important conflict: agmatine and the D-serine (or DCS) sessions don't go together."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     71,
+     "You take D-serine or DCS before exposure therapy or EMDR so that what you learn in the session sticks, and agmatine partly brakes the receptor which does that learning, so you'd lose some of what the session is for. So use agmatine when you need to calm a storm, and keep it as many hours away from a session as the timing rule in the Glutamate Shield section says."
+    ]
+   ]
+  },
+  "r3-35a": {
+   "uuid": "3ecfca81-8806-428b-ab11-8cbadd62682c",
+   "at": "2026-12-02T21:22:38Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 82,
+   "windows": [
+    [
+     "AI-Generated",
+     "High",
+     82,
+     "Important conflict: don't take agmatine close to a D-serine or DCS session (exposure therapy or EMDR). That's because agmatine partly brakes the same NMDA receptor that D-serine and DCS are switching on, so it would undo some of what they're there for, which is making the session's learning stick. Keep agmatine for calming a storm, and check the timing rule in the Glutamate Shield section for how many hours to leave between it and a session."
+    ]
+   ]
+  },
+  "r3-30b": {
+   "uuid": "a53d720e-74c6-40ce-b146-bf42f033a124",
+   "at": "2026-12-02T21:22:28Z",
+   "headline": "AI Detected",
+   "ai": 0.8271336555480957,
+   "words": 173,
+   "windows": [
+    [
+     "Human",
+     "Low",
+     30,
+     "D-serine has a second use in this protocol, which is taking it before a therapy session (the D-Serine Sessions later on) to help the session's learning stick."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     22,
+     "That's because it switches on a spot on the NMDA receptor that updating an old memory needs (Wolosker, et al, 1999)."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     121,
+     "We know the most about this from D-cycloserine (DCS), a drug that works on that same spot and has actually been tested alongside exposure therapy (facing the feared thing in small, safe doses). Across 21 trials with over 1,000 patients, DCS gave the therapy a small boost (Mataix-Cols, et al, 2017). And the boost goes to whatever you learn in the session, good or bad. If you end the session with the fear down and some sense of mastery, DCS (and maybe D-serine) helps that stick, but if you end it overwhelmed, it can lock in the fear instead (Smits, et al, 2013), which is one more reason to stay under your Red Line in those sessions."
+    ]
+   ]
+  },
+  "r3-30a": {
+   "uuid": "1175e69a-5537-4e79-b9f4-24a5279aa81c",
+   "at": "2026-12-02T21:22:18Z",
+   "headline": "AI Generated",
+   "ai": 0.9998026490211487,
+   "words": 143,
+   "windows": [
+    [
+     "AI-Generated",
+     "Low",
+     28,
+     "D-serine may help therapy update old memories, since it switches on a spot on the NMDA receptor that this kind of learning needs (Wolosker, et al, 1999)."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     115,
+     "The evidence for that comes from D-cycloserine (DCS), a drug that works on that same spot, because DCS is the one that's actually been tested alongside exposure therapy (facing the feared thing in small, safe doses). Across 21 trials with over 1,000 patients, it gave the therapy a small boost (Mataix-Cols, et al, 2017). The way DCS does that is by strengthening whatever you learn in the session, good or bad. So if you end the session with the fear down and some sense of mastery, DCS (and maybe D-serine) helps that stick, but if you end it overwhelmed, it can lock in the fear instead (Smits, et al, 2013)."
+    ]
+   ]
+  }
+ }
+}

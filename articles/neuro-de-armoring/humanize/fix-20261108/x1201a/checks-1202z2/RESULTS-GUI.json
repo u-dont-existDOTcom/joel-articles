@@ -1,0 +1,62 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "ps-intro-a4": {
+   "uuid": "71d4ed2c-8ac0-4281-9770-5762bbb769e0",
+   "at": "2026-12-02T21:41:42Z",
+   "headline": "Human Written",
+   "ai": 6.036624956926037e-26,
+   "words": 66,
+   "windows": [
+    [
+     "Human",
+     "High",
+     66,
+     "Before ketones and before D-Serine, deal with cortisol directly, because cortisol is what sensitizes the brain to Glutamate and locks the armor in place (see the Isolation Trap above). The most useful nutrient I've found for that is Phosphatidylserine (PS), a kind of fat (a phospholipid) that blunts how much cortisol your body's stress-hormone system puts out when you're under stress."
+    ]
+   ]
+  },
+  "ps-intro-a3": {
+   "uuid": "ccb29266-2d61-43b5-bff0-d1fe448f1c72",
+   "at": "2026-12-02T21:41:32Z",
+   "headline": "Human Written",
+   "ai": 3.380582489290185e-13,
+   "words": 71,
+   "windows": [
+    [
+     "Human",
+     "High",
+     32,
+     "Before ketones and before D-Serine, I'd deal with cortisol directly, because cortisol is what sensitizes the brain to Glutamate and locks the armor in place (see the Isolation Trap above)."
+    ],
+    [
+     "Human",
+     "Medium",
+     39,
+     "The most useful nutrient I've found for that is Phosphatidylserine (PS), a kind of fat (a phospholipid) that blunts how much cortisol your body's stress-hormone system (the HPA axis) puts out when you're under stress."
+    ]
+   ]
+  },
+  "ps-intro-a2": {
+   "uuid": "7c4755a5-0dbb-403a-a27c-262dafa9dc3a",
+   "at": "2026-12-02T21:41:22Z",
+   "headline": "Mostly Human Written",
+   "ai": 0.009393236599862576,
+   "words": 69,
+   "windows": [
+    [
+     "Human",
+     "High",
+     30,
+     "Before ketones and before D-Serine, deal with cortisol directly, because cortisol is what sensitizes the brain to Glutamate and locks the armor in place (see the Isolation Trap above)."
+    ],
+    [
+     "Human",
+     "Low",
+     39,
+     "The most useful nutrient I've found for that is Phosphatidylserine (PS), a kind of fat (a phospholipid) that blunts how much cortisol your body's stress-hormone system (the HPA axis) puts out when you're under stress."
+    ]
+   ]
+  }
+ }
+}

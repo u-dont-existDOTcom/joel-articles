@@ -30,10 +30,51 @@ WHOSE = {'p27': 'model text (the post), mine to fix', 'p30': 'mine (the science 
          'p34': 'model text (the post), mine to fix', 'p35': 'his warning as published (R-his-warnings-stay: the facts '
          'stay, the words may change)', 'p41': 'mine (science card SC-52, which he approved on 2026-11-08)', 'p43': 'model text (the post), mine to fix',
          'p45': 'model text (the post and the science pass), mine to fix',
-         'p46ex': 'model text (the post and the science pass), mine to fix'}
+         'p46ex': 'model text (the post and the science pass), mine to fix',
+         'p47': 'model text (the post), mine to fix', 'p50': 'model text (the post), mine to fix',
+         'p66': 'HIS version (Y-90, 2026-11-04): put in by mistake, then reverted; it goes on a card',
+         'p60': 'mine (Y-82, which he approved on 2026-11-04)'}
+
+
+def his_versions():
+    """Every version he wrote on a card in this lane (the "your_version" of each ANSWERS file), as plain text."""
+    out = []
+    for f in H.glob('fix-*/**/ANSWERS*.json'):
+        try:
+            d = json.loads(f.read_text(encoding='utf-8'))
+        except (ValueError, OSError):
+            continue
+        for a in (d.get('items') or []) if isinstance(d, dict) else []:
+            v = (a.get('your_version') or '').strip()
+            if v:
+                out.append((f.name, a.get('id'), T.plain(v)))
+    return out
+
+
+def check_whose(keys):
+    """2026-12-02: I put a change to P66 in as model text, though it was his version on card Y-90; a change to his own
+    words goes on a card (AGENTS.md). So before any write, a paragraph whose old text holds a sentence of one of his
+    card versions is refused unless WHOSE says it is his and he approved the change here."""
+    his = his_versions()
+    bad = []
+    for k in keys:
+        old = T.plain(T.OLD[k])
+        sents = [s.strip() for s in old.replace('!', '.').split('. ') if len(s.split()) >= 8]
+        for name, cid, v in his:
+            hit = [s for s in sents if s[:60] in v]
+            if hit and not WHOSE[k].startswith('HIS, approved'):
+                bad.append('%s: "%s..." is in his version on card %s (%s); it goes on a card, not in'
+                           % (k, hit[0][:60], cid, name))
+                break
+    return bad
 
 
 def main(keys, write):
+    bad = check_whose(keys)
+    for b in bad:
+        print('REFUSED', b)
+    if bad and write:
+        raise SystemExit(1)
     text = ARTICLE.read_text(encoding='utf-8')
     before = hashlib.sha256(text.encode('utf-8')).hexdigest()
     G.require(str(LEDGER), [T.plain(T.NEW[k]) for k in keys])

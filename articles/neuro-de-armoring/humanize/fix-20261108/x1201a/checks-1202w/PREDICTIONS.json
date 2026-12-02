@@ -1,0 +1,68 @@
+[
+ {
+  "key": "r3-30a",
+  "name": "Blind replay 3 of his P30 fix, version A",
+  "lineage": "neuro-de-armoring/REPLAY3-P30-A",
+  "scope": "paragraph",
+  "words": 137,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "91ab1f7b948b48a19879c5addf2ecac5f917f857d10b2e6729752160b3bfaae4"
+ },
+ {
+  "key": "r3-30b",
+  "name": "Blind replay 3 of his P30 fix, version B",
+  "lineage": "neuro-de-armoring/REPLAY3-P30-B",
+  "scope": "paragraph",
+  "words": 165,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "ef39bbd4a5e32d8ffd3089037ad0865ebebbcc850b287094d1417ca7aa309fbd"
+ },
+ {
+  "key": "r3-35a",
+  "name": "Blind replay 3 of his P35 fix, version A",
+  "lineage": "neuro-de-armoring/REPLAY3-P35-A",
+  "scope": "paragraph",
+  "words": 76,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "0d86983ee3a3a4b64496461a3073063de95d785bd5f92c36a6688f07698204e1"
+ },
+ {
+  "key": "r3-35b",
+  "name": "Blind replay 3 of his P35 fix, version B",
+  "lineage": "neuro-de-armoring/REPLAY3-P35-B",
+  "scope": "paragraph",
+  "words": 81,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "456b59eea39dc5b0d1f44f0519c77b3e55f77234930d0b356b2b462acd7863be"
+ },
+ {
+  "key": "r3-39a",
+  "name": "Blind replay 3 of his P39 fix, version A",
+  "lineage": "neuro-de-armoring/REPLAY3-P39-A",
+  "scope": "paragraph",
+  "words": 115,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "020acbe9d8f2550a18ac7b51e9e162d930d85983bebc87c82b1192713833761a"
+ },
+ {
+  "key": "r3-39b",
+  "name": "Blind replay 3 of his P39 fix, version B",
+  "lineage": "neuro-de-armoring/REPLAY3-P39-B",
+  "scope": "paragraph",
+  "words": 121,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "a5d6a9e46500ca6d776efbfc6329ae0f678ca4c376a5e41af1a20d08bf94b46c"
+ }
+]

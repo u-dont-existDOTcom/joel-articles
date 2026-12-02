@@ -1,0 +1,39 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "read-1202k/INTRO-A.md",
+ "coverage": [
+  "c52f9b5365248e33"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 1,
+   "kind": "vaguer",
+   "block_hashes": [
+    "c52f9b5365248e33"
+   ],
+   "now": "Before ketones and before D-Serine, I'd deal with cortisol directly, because cortisol is what sensitizes the brain to Glutamate and locks the armor in place (see the Isolation Trap above).",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.2",
+   "severity": 1,
+   "kind": "vaguer",
+   "block_hashes": [
+    "c52f9b5365248e33"
+   ],
+   "now": "The most useful nutrient I've found for that is Phosphatidylserine (PS), a kind of fat (a phospholipid) that blunts how much cortisol your body's stress-hormone system puts out when you're under stress.",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "fixed",
+   "back to an instruction, \"deal with cortisol directly\" (ps-intro-a4, 71d4ed2c)"
+  ],
+  "F1.2": [
+   "kept",
+   "the HPA axis is named nowhere else in the article, and \"your body's stress-hormone system\" says what it is; naming it back read Low or Medium (7c4755a5, ccb29266)"
+  ]
+ }
+}
