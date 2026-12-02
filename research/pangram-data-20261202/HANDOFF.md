@@ -26,13 +26,17 @@
   - Cost of the Opus arms in his Claude allowance: about 146,000 tokens for 20 paragraphs under the rules (the brief is about 16,000 words) and about 91,000 with the plain brief.
   - Spent so far on Pangram: 170 checks in the pilot and baseline (about $10.60), plus the larger test's.
 
+- **2026-12-02, turn 3 (his message of 17:39 UTC: "hm ok i guess i'm not sure how to use the credits then in a way that would improve the system").**
+  - [The larger Codex test](t3-scale-1/RESULTS.md) finished: originals 193 of 200 Human High; every window stayed High in 59 plain rewrites, 93 under his rules and 88 under his rules told it read AI. Cost $46.40.
+  - Started: [which edits flipped Pangram](t4-ablation/README.md), the 51 one-try fixes in the lane ledgers taken apart one change at a time, 352 checks (about $24), running on his laptop at the end of the turn (`ablate/` in the laptop folder; it writes `CHECK.exit` when done).
+  - The Opus scale-up asked about in turn 2 is dropped in my recommendation: the pilot answers its question, and his Claude allowance is better spent on the articles.
+
 ## Next
 
-0. His answer on scaling the Opus arms (asked in turn 2's reply; my recommendation: 60 more paragraphs, Opus plain and Opus rules told it read AI, about 0.7 million tokens of his Claude allowance).
-1. When `scale-1/DONE` is on the laptop: bring the batches' rewrites and check logs into `t3-scale-1/`, build the table as for the pilot, and have a Codex reader sort the changes where windows dropped. Check a sample of the told-it-read-AI rewrites for meaning against their originals (R-check-rewrite-once): they kept only a fifth of the words.
-2. What the pilot suggests for his rules, to test at scale before any lesson: a gloss (R-gloss) or a payoff sentence (R-payoff-first) added where the text didn't need one is what read AI; the rules held up when the writer was also working to pass Pangram.
-3. The stand-in (promise 23): the pilot's 130 checks and the scale's 800 are its first training data beside the repository's recorded checks; train, test on checks it hasn't seen, report how well it predicts.
-4. The dashboard's 14,000 credits: the CSV upload (a tag column and a text column) for the next round, tested with 20 rows first.
+1. When `ablate/CHECK.exit` is on the laptop: bring `ablate/CHECK.log` into `t4-ablation/`, score each unit (enough by itself, needed, neither), sort the units that mattered by kind, and write the evidence-backed lesson candidates; then test the best one once on fresh paragraphs that read below High, with Opus as the writer.
+2. If the units sort into clear kinds: the same test on his own fixes (the sweep's 109 pairs), through the dashboard's CSV upload (14,000 credits left; test 20 rows first).
+3. What the pilot suggests for his rules, to test before any lesson: a gloss (R-gloss) or a payoff sentence (R-payoff-first) added where the text didn't need one is what read AI in Codex's rewrites; Opus and Fable under his rules kept High.
+4. The stand-in (promise 23): the pilot's 170 checks, the scale's 800 and the ablation's 352 are its first training data beside the repository's recorded checks; train, test on checks it hasn't seen, report how well it predicts.
 
 ## Where things are
 

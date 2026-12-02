@@ -1,0 +1,522 @@
+{
+ "units": {
+  "A01#1": {
+   "fail_words": "In a human trial, some clot stroke patients",
+   "pass_words": "Some patients whose stroke came from a clot"
+  },
+  "A01#2": {
+   "fail_words": "DMSO,",
+   "pass_words": "DMSO in a human trial,"
+  },
+  "A01#3": {
+   "fail_words": "small series",
+   "pass_words": "handful"
+  },
+  "A02#1": {
+   "fail_words": "DMSO cannot identify whether the problem is a clot, a hemorrhage, low oxygen, an electrolyte crisis, or something else. The larger adjacent risk is losing a treatment window or missing a bleed because the symptoms improved enough to feel reassuring.",
+   "pass_words": ""
+  },
+  "A02#2": {
+   "fail_words": "",
+   "pass_words": "They can feel better on DMSO with a clot or a bleed still there. So if any of the checks above fail, call medics right away, before the window for treating a stroke closes."
+  },
+  "A03#1": {
+   "fail_words": "them,",
+   "pass_words": "the anchor,"
+  },
+  "A03#2": {
+   "fail_words": "safe",
+   "pass_words": "from getting hurt"
+  },
+  "A03#3": {
+   "fail_words": "do it",
+   "pass_words": "get that help"
+  },
+  "A04#1": {
+   "fail_words": "The same goes after",
+   "pass_words": "Skip exercise too if you've taken"
+  },
+  "A04#2": {
+   "fail_words": "with any",
+   "pass_words": "have any other"
+  },
+  "A05#1": {
+   "fail_words": "reparenting, giving yourself the parenting you missed,",
+   "pass_words": "reparenting"
+  },
+  "A05#2": {
+   "fail_words": "this",
+   "pass_words": "shadow"
+  },
+  "A06#1": {
+   "fail_words": "U.C.",
+   "pass_words": "UC"
+  },
+  "A07#1": {
+   "fail_words": "the",
+   "pass_words": "aged ozonated-charcoal"
+  },
+  "A07#2": {
+   "fail_words": "one",
+   "pass_words": "DMSO"
+  },
+  "A07#3": {
+   "fail_words": "other.",
+   "pass_words": "water, and the other way around."
+  },
+  "A08#1": {
+   "fail_words": "don't reach for niacin to end the trip: it's",
+   "pass_words": "you might think of this guide's other remedies, like niacin for ending a trip or DMSO for brain injuries, seizures and chest pain, but I wouldn't use either one here, and niacin is actually"
+  },
+  "A08#2": {
+   "fail_words": "Leave out DMSO too, which this guide uses for other emergencies, since it isn't part of treating serotonin syndrome. What I would consider instead, once they're fully alert, is magnesium chloride by mouth, especially for",
+   "pass_words": "For"
+  },
+  "A08#3": {
+   "fail_words": "twitching",
+   "pass_words": "activity, though, I would consider oral magnesium chloride if they're fully alert and able to swallow"
+  },
+  "A08#4": {
+   "fail_words": "the MDMA section",
+   "pass_words": "MDMA: Magnesium Alarm,"
+  },
+  "A09#1": {
+   "fail_words": "tap their fingertips on their head instead",
+   "pass_words": "do some tapping"
+  },
+  "A09#2": {
+   "fail_words": "Technique),",
+   "pass_words": "Technique, fingers tapping the head),"
+  },
+  "A10#1": {
+   "fail_words": "If",
+   "pass_words": "And if"
+  },
+  "A10#2": {
+   "fail_words": "while you wait for an ambulance,",
+   "pass_words": "before the ambulance gets there, I'd"
+  },
+  "A10#3": {
+   "fail_words": "above. Then I'd tell the medics whether",
+   "pass_words": "above, and keep track of how"
+  },
+  "A10#4": {
+   "fail_words": "got better or worse afterward, since [the CDC](https://www.cdc.gov/epilepsy/first-aid-for-seizures/index.html) counts trouble breathing after a seizure as a danger sign.",
+   "pass_words": "is doing afterward, as that's one of the main indicators of how dangerous the seizure is, according to [the CDC](https://www.cdc.gov/epilepsy/first-aid-for-seizures/index.html)."
+  },
+  "A11#1": {
+   "fail_words": "if their jaw is tense or their muscles twitch,",
+   "pass_words": "with MDMA-related jaw tension or twitching,"
+  },
+  "A13#1": {
+   "fail_words": "High potassium also brings on vomiting and diarrhea, which then drain it again, so if those start,",
+   "pass_words": "So if they start vomiting or get diarrhea,"
+  },
+  "A13#2": {
+   "fail_words": "chips.",
+   "pass_words": "chips, since too much potassium brings those on and the chips have to stop either way while they're being sick."
+  },
+  "A14#1": {
+   "fail_words": "the doses used to end a trip",
+   "pass_words": "that dose"
+  },
+  "A14#2": {
+   "fail_words": "low",
+   "pass_words": "a drop in"
+  },
+  "A15#1": {
+   "fail_words": "The lab also",
+   "pass_words": "Then again, the lab"
+  },
+  "A15#2": {
+   "fail_words": "though, so it couldn't show how much harder",
+   "pass_words": "and at a festival a small woman takes"
+  },
+  "A15#3": {
+   "fail_words": "hits a smaller body.",
+   "pass_words": "as a big guy, so she's getting a lot more for her size."
+  },
+  "A16#1": {
+   "fail_words": "which for me only starts",
+   "pass_words": "and I only get it"
+  },
+  "A18#1": {
+   "fail_words": "Magnesium",
+   "pass_words": "And magnesium"
+  },
+  "A18#2": {
+   "fail_words": "also",
+   "pass_words": ""
+  },
+  "A19#1": {
+   "fail_words": "I'm fine trading",
+   "pass_words": "I don't mind"
+  },
+  "A19#2": {
+   "fail_words": "euphoria for a relaxed jaw,",
+   "pass_words": "less euphoria,"
+  },
+  "A19#3": {
+   "fail_words": "the jaw relaxing comes with",
+   "pass_words": "a relaxed jaw means"
+  },
+  "A20#1": {
+   "fail_words": "[Activated",
+   "pass_words": "If they swallowed it [within the last hour or so](https://pmc.ncbi.nlm.nih.gov/articles/PMC6620762/) (slow-release pills leave a few hours more), [activated"
+  },
+  "A20#2": {
+   "fail_words": "help after some recent oral ingestions when the substance",
+   "pass_words": "help, since it"
+  },
+  "A20#3": {
+   "fail_words": "it and the person is",
+   "pass_words": "a lot of drugs in the gut before the body can absorb them. It only helps with what binds to it, which leaves out alcohol and lithium among other things, and it can also adsorb medication they need. I'd only give it to somebody who's"
+  },
+  "A20#4": {
+   "fail_words": "enough to swallow safely. It does not bind every toxin, can adsorb necessary medication, and creates aspiration risk in somebody",
+   "pass_words": "and able to swallow, because anybody"
+  },
+  "A20#5": {
+   "fail_words": "seizing, or",
+   "pass_words": "seizing or otherwise"
+  },
+  "A20#6": {
+   "fail_words": "the airway. [Clinical review](https://pmc.ncbi.nlm.nih.gov/articles/PMC6620762/). Poison",
+   "pass_words": "their airway could breathe it into their lungs (aspiration). If you're unsure charcoal would be of any value to them, poison"
+  },
+  "A20#7": {
+   "fail_words": "useful when the substance, combination, delayed risk, or value of charcoal is unclear. I do not treat it",
+   "pass_words": "useful. They're also who to ask when you can't tell what the substance is or what it does in combination with something else they took, or when there may be a delayed risk (the worst coming hours later). I don't treat calling poison control"
+  },
+  "A20#8": {
+   "fail_words": "ritual; usefulness",
+   "pass_words": "ritual, though, since how useful they are"
+  },
+  "A20#9": {
+   "fail_words": "It is decision support, not first aid.",
+   "pass_words": "And what they give you is help deciding, so go on with any first aid while you talk to them."
+  },
+  "A21#1": {
+   "fail_words": "brews,",
+   "pass_words": "brews (or any other MAOI),"
+  },
+  "A21#2": {
+   "fail_words": "other MAOIs,",
+   "pass_words": "the antibiotic linezolid,"
+  },
+  "A21#3": {
+   "fail_words": "tramadol, the antibiotic linezolid",
+   "pass_words": "tramadol"
+  },
+  "A21#4": {
+   "fail_words": "",
+   "pass_words": "other"
+  },
+  "A22#1": {
+   "fail_words": "content",
+   "pass_words": "signs"
+  },
+  "A23#1": {
+   "fail_words": "A trip with diarrhea, nausea, toxic heaviness,",
+   "pass_words": "If a trip comes with diarrhea or nausea, a toxic heaviness or"
+  },
+  "A23#2": {
+   "fail_words": "",
+   "pass_words": "jaw tension,"
+  },
+  "A23#3": {
+   "fail_words": "control, jaw tension,",
+   "pass_words": "control or"
+  },
+  "A23#4": {
+   "fail_words": "or the sense that",
+   "pass_words": ""
+  },
+  "A23#5": {
+   "fail_words": "is",
+   "pass_words": "may feel like it's"
+  },
+  "A23#6": {
+   "fail_words": "",
+   "pass_words": "the"
+  },
+  "A23#7": {
+   "fail_words": "crazy belongs in a different branch from",
+   "pass_words": "crazy. Those trips are what the remedies below are for, and the shadow work further down is for"
+  },
+  "A23#8": {
+   "fail_words": "crisis. A",
+   "pass_words": "crisis, since a"
+  },
+  "A24#1": {
+   "fail_words": "did not",
+   "pass_words": "didn't"
+  },
+  "A24#2": {
+   "fail_words": "did not",
+   "pass_words": "didn't"
+  },
+  "A24#3": {
+   "fail_words": "it.",
+   "pass_words": "the zeolite."
+  },
+  "A25#1": {
+   "fail_words": "one. If medics come, tell them",
+   "pass_words": "one, and I'd tell any medics who come that"
+  },
+  "A26#1": {
+   "fail_words": "the body",
+   "pass_words": "my body,"
+  },
+  "A26#2": {
+   "fail_words": "also helps me.",
+   "pass_words": "in my hand, helps me too."
+  },
+  "A27#1": {
+   "fail_words": "way. It isn't sold anywhere else,",
+   "pass_words": "way, though"
+  },
+  "A27#2": {
+   "fail_words": "know.",
+   "pass_words": "know nobody else sells it."
+  },
+  "A28#1": {
+   "fail_words": "other kinds",
+   "pass_words": "many relatives and cousins"
+  },
+  "A28#2": {
+   "fail_words": "wild on warm sandy beaches, sometimes under the name",
+   "pass_words": "in some places, under names like"
+  },
+  "A29#1": {
+   "fail_words": "affect",
+   "pass_words": "relax"
+  },
+  "A29#2": {
+   "fail_words": "",
+   "pass_words": "Its juice works through sensitive skin almost as well as eating the leaf does, so to give it on purpose, you can put it under the armpits, for example. I'd use about the same amounts as by mouth, or maybe a few drops of fresh juice if you have any."
+  },
+  "A29#3": {
+   "fail_words": "happy.",
+   "pass_words": "happy, but"
+  },
+  "A30#1": {
+   "fail_words": "does.",
+   "pass_words": "does, so to give it on purpose, you can put the juice under the armpits, for example."
+  },
+  "A31#1": {
+   "fail_words": "afterward. A",
+   "pass_words": "afterward, but a"
+  },
+  "A31#2": {
+   "fail_words": "settle",
+   "pass_words": "smooth"
+  },
+  "A32#1": {
+   "fail_words": "It doesn't even seem to go the same way twice, in the",
+   "pass_words": "The"
+  },
+  "A32#2": {
+   "fail_words": "from",
+   "pass_words": "can get it one way in"
+  },
+  "A32#3": {
+   "fail_words": "to the next. So if you're",
+   "pass_words": "and the other way the next, so"
+  },
+  "A32#4": {
+   "fail_words": "trip,",
+   "pass_words": "trip"
+  },
+  "A32#5": {
+   "fail_words": "more of a gamble than a stabilizer.",
+   "pass_words": "a gamble."
+  },
+  "A33#1": {
+   "fail_words": "universal",
+   "pass_words": ""
+  },
+  "A33#2": {
+   "fail_words": "gut, but",
+   "pass_words": "gut. Whatever you take,"
+  },
+  "A33#3": {
+   "fail_words": "you do things in does matter. You fix the mechanics of digestion first (Phase 1),",
+   "pass_words": "matters. Get your digestion working mechanically first,"
+  },
+  "A33#4": {
+   "fail_words": "motility (Phase 2), and you only move on to antimicrobial or anti-parasite protocols",
+   "pass_words": "your gut motility, and only go after bugs and parasites with antimicrobials"
+  },
+  "A33#5": {
+   "fail_words": "that (Phase 3).",
+   "pass_words": "that."
+  },
+  "A34#1": {
+   "fail_words": "that has",
+   "pass_words": "that's"
+  },
+  "A34#2": {
+   "fail_words": "doctors have found no injury or disease to explain it, I'd keep using self-hypnosis for it and also look for a therapist trained in",
+   "pass_words": "the tests keep coming back normal, then besides self-hypnosis I'd try"
+  },
+  "A35#1": {
+   "fail_words": "is. That",
+   "pass_words": "is, because that"
+  },
+  "A35#2": {
+   "fail_words": "feeling,",
+   "pass_words": "feeling"
+  },
+  "A36#1": {
+   "fail_words": "its variability drops",
+   "pass_words": "the time between its beats varies less"
+  },
+  "A36#2": {
+   "fail_words": "the shift",
+   "pass_words": "it"
+  },
+  "A37#1": {
+   "fail_words": "that point the",
+   "pass_words": "the point where that happens a"
+  },
+  "A37#2": {
+   "fail_words": "Line\",",
+   "pass_words": "Line\" for the traumatized brain,"
+  },
+  "A38#1": {
+   "fail_words": "Not",
+   "pass_words": "It's not"
+  },
+  "A38#2": {
+   "fail_words": "",
+   "pass_words": "it"
+  },
+  "A39#1": {
+   "fail_words": "the thing to watch is what it carries in with it, whether that's something",
+   "pass_words": "it can carry in whatever else is"
+  },
+  "A39#2": {
+   "fail_words": "something on you.",
+   "pass_words": "on your skin."
+  },
+  "A39#3": {
+   "fail_words": "that. My",
+   "pass_words": "that (there's more on all this in my"
+  },
+  "A39#4": {
+   "fail_words": "reference goes into the other ways to use it and what else to watch for.",
+   "pass_words": "reference)."
+  },
+  "A40#1": {
+   "fail_words": "ARBs (names ending in -pril or -sartan),",
+   "pass_words": "ARBs,"
+  },
+  "A40#2": {
+   "fail_words": "them",
+   "pass_words": "either kind,"
+  },
+  "A41#1": {
+   "fail_words": "its own threat level",
+   "pass_words": "the threat it feels"
+  },
+  "A41#2": {
+   "fail_words": "the rule",
+   "pass_words": ""
+  },
+  "A41#3": {
+   "fail_words": "protocol is,",
+   "pass_words": "protocol,"
+  },
+  "A42#1": {
+   "fail_words": "solvent, via HDAC inhibition,",
+   "pass_words": "solvent"
+  },
+  "A42#2": {
+   "fail_words": "(BHB)",
+   "pass_words": "(BHB, which block HDACs)"
+  },
+  "A43#1": {
+   "fail_words": "and those small doses are",
+   "pass_words": "which is"
+  },
+  "A44#1": {
+   "fail_words": "fall into the isolation trap of cutting yourself off completely,",
+   "pass_words": "isolate completely (the isolation trap),"
+  },
+  "A45#1": {
+   "fail_words": "brain. There",
+   "pass_words": "brain, where"
+  },
+  "A46#1": {
+   "fail_words": "Above the line your functional IQ drops a lot, and",
+   "pass_words": "That's because above it,"
+  },
+  "A46#2": {
+   "fail_words": "this protocol treats as the armor itself, though research hasn't settled whether it is. Only",
+   "pass_words": "that is implicated in armoring. Your functional IQ drops a lot above the line too, since the same chemicals weaken your prefrontal cortex, the front part of the Cortex that does your reasoning (Arnsten, 2009). So only"
+  },
+  "A47#1": {
+   "fail_words": "",
+   "pass_words": "silences included, and"
+  },
+  "A47#2": {
+   "fail_words": "notice every emotional shift (and what a silence means), and never use",
+   "pass_words": "without manipulating based on"
+  },
+  "A47#3": {
+   "fail_words": "“management” to manipulate anyone.",
+   "pass_words": "“management.”"
+  },
+  "A48#1": {
+   "fail_words": "too: a lot of the time, I think people use it to cope because they can’t connect deeply with one person, or to say “I can’t help myself” out loud",
+   "pass_words": "too, like when someone who can’t get close to any one person dates four at once and calls it polyamory. Or when someone keeps cheating until they finally announce they’re poly,"
+  },
+  "A48#2": {
+   "fail_words": "inner work",
+   "pass_words": "work on themselves"
+  },
+  "A48#3": {
+   "fail_words": "the arrangement",
+   "pass_words": "it"
+  },
+  "A48#4": {
+   "fail_words": "it’s more honest to",
+   "pass_words": ""
+  },
+  "A48#5": {
+   "fail_words": "sometimes does",
+   "pass_words": "can do"
+  },
+  "A49#1": {
+   "fail_words": "handle",
+   "pass_words": "take"
+  },
+  "A50#1": {
+   "fail_words": "",
+   "pass_words": "getting your pain down to"
+  },
+  "A51#1": {
+   "fail_words": "has you picture them stepping into that",
+   "pass_words": "steps into the"
+  },
+  "A51#2": {
+   "fail_words": "adult you needed back then,",
+   "pass_words": "ideal adult, protecting and nurturing your inner child,"
+  },
+  "A51#3": {
+   "fail_words": "be that adult",
+   "pass_words": "do that"
+  }
+ },
+ "skipped": [
+  {
+   "id": "A12",
+   "units": 16
+  },
+  {
+   "id": "A17",
+   "units": 0
+  }
+ ]
+}
