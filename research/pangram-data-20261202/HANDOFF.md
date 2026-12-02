@@ -32,13 +32,17 @@
   - [Which edits flipped Pangram](t4-ablation/README.md) finished ($23.60): 46 of 49 pairs read as before when rechecked; of 127 change units in the stable pairs, 51 were enough alone to make the failing version High, 55 were needed, 31 both. A fix often turns on one small edit ("did not" → "didn't", "is. That" → "is, because that").
   - The Opus scale-up asked about in turn 2 is dropped in my recommendation: the pilot answers its question, and his Claude allowance is better spent on the articles.
 
+- **2026-12-02, turn 4 (his message of 19:09 UTC: "yes try the faster way").**
+  - [The trial on past near misses](t5-fast-loop/README.md) ($34.85): of 20 near misses still below High, one round of single edits found one that read Human High and that a reader kept for 11, among them 10 of the 16 the lanes had needed 2 to 4 more tries to fix. Codex's edits did as well as Opus's.
+  - Made rule R-edit-search, on trial in the bad trips and neuro de-armoring lanes (lesson pangram-credits-2026-12-02a, `tools/humanization/edit_search.py`, `tests/test_edit_search.py`). A fresh reader with the rules check flagged the first draft for making it the default everywhere; it is scoped to the trial he approved, with each search recorded in the lane's `edit-search-log.md`.
+  - API spent so far: about $116 of $180.
+
 ## Next
 
-1. Sort the one-change units that mattered by kind (a Codex reader), and write each kind as a lesson candidate with its evidence; then test them once on fresh paragraphs that read below High, with Opus as the writer.
-1b. Proposed to him (turn 3): for a paragraph just below High, check several single-edit candidates at once instead of one rewrite per try, since one small edit often decides it; his answer decides whether the lanes try it.
-2. If the units sort into clear kinds: the same test on his own fixes (the sweep's 109 pairs), through the dashboard's CSV upload (14,000 credits left; test 20 rows first).
-3. What the pilot suggests for his rules, to test before any lesson: a gloss (R-gloss) or a payoff sentence (R-payoff-first) added where the text didn't need one is what read AI in Codex's rewrites; Opus and Fable under his rules kept High.
-4. The stand-in (promise 23): the pilot's 170 checks, the scale's 800 and the ablation's 352 are its first training data beside the repository's recorded checks; train, test on checks it hasn't seen, report how well it predicts.
+1. Watch the trial: when the bad trips and neuro de-armoring lanes have run edit searches, read their `edit-search-log.md` files and compare checks spent and fixes found with their usual tries; then propose making R-edit-search the default in every lane, or not.
+2. Sort the one-change test's units that mattered by kind (a Codex reader), and write each kind as a lesson candidate with its evidence.
+3. The stand-in (promise 23): the 170 pilot checks, the 800 of the larger test, the 352 of the one-change test and the 408 of the trial are its first training data beside the repository's recorded checks.
+4. The dashboard's 14,000 credits: the edit searches' checks can go through its CSV upload (a tag column and a text column) once a 20-row test shows the results can be read back.
 
 ## Where things are
 

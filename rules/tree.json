@@ -1,6 +1,6 @@
 {
- "built": "2026-12-02 19:25 UTC",
- "source_sha256": "a3533091d36dec56829134f22f620451d4dd6b6aee54184faaa8ff113903bd48",
+ "built": "2026-12-02 20:06 UTC",
+ "source_sha256": "1abc185cd75341328942acb8505e5b3c57b2f14f4eb3e33fee779c714b700155",
  "stages": [
   {
    "id": "start",
@@ -2802,6 +2802,36 @@
        "anchor": "r-start-from-near-miss--after-a-near-miss-start-from-it-and-clear-up-everything-unclear"
       },
       {
+       "id": "R-edit-search",
+       "title": "On trial: a near miss gets an edit search first, many single edits checked at once",
+       "fields": {
+        "Rule": "On trial in the bad trips and neuro de-armoring lanes: when a paragraph reads Human with some window below High, the first try is an edit search. Codex proposes about eight single edits (one place each, a word to about eight words, of the kinds that turned such paragraphs High), the editor may add its own, every candidate is checked by itself in one round, a fresh reader judges whether each that reads Human High keeps the meaning and reads right, and the editor takes one that does. When none passes both, the next try starts from the near miss (R-start-from-near-miss). A paragraph that reads AI, and his own words, are outside it. Each search is recorded (paragraph, checks spent, found or not) so that the trial can be compared with the usual way before it becomes the default in every lane. `tools/humanization/edit_search.py` runs it.",
+        "Why": "Joel, 2026-12-02: \"yes try the faster way\", answering whether the two articles he is on should check several single edits at once instead of one rewrite per try. Replayed on 20 past near misses, one round found an edit reading Human High that a reader kept for 11, among them 10 that the lanes had needed 2 to 4 more tries to fix (research/pangram-data-20261202/t5-fast-loop).",
+        "Checked by": "tools/humanization/edit_search.py (digits and links by code; the sense by a fresh reader).",
+        "Stages": "humanize, check",
+        "Links": "comes before R-start-from-near-miss; builds on R-reads-well-first",
+        "Replaces": "nothing.",
+        "Status": "active (on trial in two lanes)",
+        "Record": "2026-12-02, lesson pangram-credits-2026-12-02a; a fresh reader's flag (made the default before the live trial) answered by scoping it to the trial he approved."
+       },
+       "stages": [
+        "humanize",
+        "check"
+       ],
+       "links": [
+        {
+         "rel": "comes before",
+         "to": "R-start-from-near-miss"
+        },
+        {
+         "rel": "builds on",
+         "to": "R-reads-well-first"
+        }
+       ],
+       "status": "active",
+       "anchor": "r-edit-search--on-trial-a-near-miss-gets-an-edit-search-first-many-single-edits-checked-at-once"
+      },
+      {
        "id": "R-keep-strategy",
        "title": "Make the next obvious fix, and keep a strategy that is good for the reader",
        "fields": {
@@ -4548,7 +4578,7 @@
  "counts": {
   "B1": 80,
   "B2": 13,
-  "B3": 27,
+  "B3": 28,
   "B4": 14,
   "B5": 18
  },
