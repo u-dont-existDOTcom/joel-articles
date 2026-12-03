@@ -2502,6 +2502,41 @@
     }
    ],
    "recorded_utc": "2026-12-02T22:54Z"
+  },
+  {
+   "turn": "2026-12-03T00:08Z",
+   "lines_of_work": [
+    "neuro de-armoring"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "no new items (all six in the ledger); UDA main ea2142c, root AGENTS.md read this turn"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "no new issues or comments since 23:00 UTC (REST); this lane's #638 merged at 23:21"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "no edits by others to the handoff note or questions page since 23:21"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "the three notifications of 23:21 (#638 merged), read then; none since"
+    }
+   ],
+   "items": [
+    {
+     "item": "Joel's answers of 2026-12-03 00:08 UTC on W-P59 (approved), W-P61 and W-P69 (his versions), with two comments on the cards' reading lines",
+     "outcome": "all three in; lessons neuro-2026-12-03a (one best try, its reading first) and b (an edit search can't cut) in the tree and the card tool; blind test on P61 and P69"
+    }
+   ],
+   "recorded_utc": "2026-12-03T00:13Z"
   }
  ]
 }

@@ -18,6 +18,17 @@ From an account with Desktop Commander connected to the laptop: "Continue my neu
 
 ## START HERE
 
+- **2026-12-03, after his answers of 00:08 UTC (W-P59 approved; W-P61, W-P69 his versions;
+  `x1201a/ANSWERS-X1202D-20261203-0008.json`).** All three in (`apply_answers_x1202d.py`; three links put back in his
+  P69, the case report left out; his checks in HIS-CHECKS-X1203.json). HUMANIZED-SO-FAR.md e8db36dd -> ba508320. Lessons
+  neuro-2026-12-03a (every card: one best try, its reading first; `suggestion_review.py` TESTED_ONE_FROM) and b (read
+  for bloat, point first, sentence placement before any edit search, whatever Pangram says) in the tree
+  (R-marking-page, R-stuck-paragraph, R-edit-search, R-cut-repeats) after the rules check rules-check-1203 (5 flags,
+  all taken); ways 40 and 41 in his_fixes_brief.md. Blind test 4 (replay-1203, checks-1203b): 0 of 4. **Cards W-P48
+  and W-P51 out** (REVIEW-X1203A: PS "Who it's for" and the catch, ten tries each, teaching). **Still below High:** PS
+  tools/agmatine (10 tries; a teaching card next if the next try fails), P54 stop rule (six wordings), the dose line,
+  P75, and the sweep's paragraphs from Part 3 on. **Next:** his answers on W-P48/W-P51; then Part 3 with a fresh writer
+  shown the failed tries (what got P55 and P72 through).
 - **2026-12-02, after his answers of 22:53 UTC (W-P66, W-P71 approved; `x1201a/ANSWERS-X1202C-20261202-2253.json`).**
   Both in (`apply_answers_x1202c.py`, the Markdown from read-1202l/read-1202m pairs since the card's blocks drop
   links). Then P55 (rule of thumb, writer-1202g's A, d0d6d75b, read-1202n) and P72 (Strategy B, writer-1202h's B with

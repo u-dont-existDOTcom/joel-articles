@@ -1,0 +1,35 @@
+{
+ "about": "His own Pangram checks of the versions he gave on the cards of 2 December (4), read from his history in the built-in browser by their links in his answers of 2026-12-03 00:08 UTC (prompt and windows as his history returned them); coverage.py counts them.",
+ "checks": [
+  {
+   "uuid": "b2bafcc8-996d-4cf8-9886-ff01ebd4e577",
+   "card": "W-P61",
+   "at": "2026-12-03T00:08:33.576Z",
+   "headline": "Human Written",
+   "windows": [
+    [
+     "Human",
+     "High",
+     63
+    ]
+   ],
+   "prompt": "Scott added a standard dose of UMP, and within a day his ketamine/LSD cravings and general psychedelic tolerances fell hard. He already had choline covered with eggs, and took fish oil for DHA/EPA. This case suggests that in the right person, UMP can help rebuild synaptic membranes and recover dopamine receptors. Scott was having vivid dreams again too, with real childhood memories surfacing.",
+   "text_sha256": "ac81b571e2b29a7519f4d50a4253c7bbba15d0c41d904cd4ce40ec4cdd112a53"
+  },
+  {
+   "uuid": "546336d0-e8eb-4d55-8a86-01c078905268",
+   "card": "W-P69",
+   "at": "2026-12-03T00:07:17.676Z",
+   "headline": "Human Written",
+   "windows": [
+    [
+     "Human",
+     "High",
+     88
+    ]
+   ],
+   "prompt": "Avoid mixing 5-HTP with anything else that raises serotonin, like antidepressants or MAOIs, as this can cause serotonin syndrome. Never take 5-HTP on the same day as ayahuasca. Wait a day after a low dose of iboga, or a few days for a medium dose, or even weeks after a huge visionary dose (flood dose). Some people do take 5-HTP with mushrooms and LSD, as those don't raise serotonin, although the trip can be affected. I don't think it should be a problem with this protocol's mushroom microdoses.",
+   "text_sha256": "4aad276f24f4529ff711be0d7edd0e268c43d4c8302a9b858b60bcd83da5629b"
+  }
+ ]
+}

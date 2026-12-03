@@ -63,7 +63,13 @@ REVIEW.json (the lane's build script writes it; see find_quote, block_text and c
       "reading" (optional): what Pangram read on the stretch, with the link to each result (check() refuses a reading
                  with no Pangram link: Joel, 2026-11-02, "always give me the links"),
       "tested" (needed when there is a reading): what Pangram read on the suggestion itself, with its link; both show
-                 on the card (1.5; before it, an approve card didn't show its reading at all),
+                 on the card (1.5; before it, an approve card didn't show its reading at all). From reviews built
+                 2026-12-03 it holds the card's own suggestion only: for each part of it (a paragraph of the "after"), its
+                 check and at most a second check,
+                 the reading said first in plain words ("Human High, one window"); other tries go in a sentence of
+                 "why" at most (lesson neuro-2026-12-03a; Joel, 2026-12-03 00:08 UTC: "it should tell me 'the
+                 suggestion is Human high'", "you're supposed to say, 'Here's my best try: ...' instead you give me
+                 a whole bunch of versions and i don't know what to click"),
       "receipt" (optional): the repo-relative path of the new paragraph's making-sense receipt
                  (tools/humanization/sense_receipt.py), or a list of them, one per new paragraph. From reviews built
                  2026-11-05 a card that added or changed words needed one that passed (gate E365); since the rules audit
@@ -648,6 +654,7 @@ def unit_problems(review):
     return probs
 
 PERCENT_FROM = '2026-11-25'
+TESTED_ONE_FROM = '2026-12-03'   # "tested" shows the card's own suggestion only (lesson neuro-2026-12-03a)
 PERCENT_FIELDS = UNIT_FIELDS + ('reading', 'tested')
 
 
@@ -699,6 +706,13 @@ def check(review, bl):
                 probs.append('%s: a suggestion for a stretch Pangram flagged needs its own Pangram check, with the link, '
                              'in "tested" (Joel, 2026-11-02: "you didn\'t check if your changes passed.. they didn\'t. '
                              'don\'t waste my time")' % sid)
+            if (review.get('built') or '') >= TESTED_ONE_FROM:
+                parts = sum((e.get('after') or '').count('\n\n') + 1 for e in (s.get('edits') or [])) or 1
+                if len(PANGRAM_LINK.findall(s.get('tested') or '')) > 2 * parts:
+                    probs.append('%s: "Pangram on the suggestion" holds this card\'s own suggestion only (each part\'s '
+                                 'check and at most a second check of it), its reading said first; other tries go in a '
+                                 'sentence of "why" at most (lesson neuro-2026-12-03a; Joel, 2026-12-03: "you give me a '
+                                 'whole bunch of versions and i don\'t know what to click")' % sid)
         # rules audit 2026-11-28, card C02: a card needs no making-sense receipt; what a given one shows is in notes()
         if s.get('advice') not in ('approve', 'leave', 'ask', 'edit'):
             probs.append('%s: advice must be "approve", "leave", "ask" or "edit"' % sid)

@@ -1,0 +1,89 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "a-ps-either-e8": {
+   "uuid": "26b9ef35-a15b-408f-8dc8-55deefa0a1fe",
+   "at": "2026-12-03T00:15:12Z",
+   "headline": "Human Written",
+   "ai": 3.5715351259568706e-05,
+   "words": 63,
+   "windows": [
+    [
+     "Human",
+     "High",
+     20,
+     "If either of those happens to you, stop taking PS, because it's the wrong tool for you right now."
+    ],
+    [
+     "Human",
+     "Low",
+     43,
+     "Raising the dose to push through would only lower your cortisol further, when too little cortisol is already what's causing the problem. Before you ever start, a 4-point salivary cortisol test can also tell you whether your cortisol is actually high."
+    ]
+   ]
+  },
+  "a-ps-tools-cut": {
+   "uuid": "316043eb-78b6-4067-a644-aca3c627029b",
+   "at": "2026-12-03T00:15:00Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 81,
+   "windows": [
+    [
+     "AI-Generated",
+     "Medium",
+     6,
+     "Don't confuse these three tools."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     75,
+     "Phosphatidylserine (PS) is the cortisol one, only for the \"wired and tired\" profile. Phosphatidylcholine (PC), despite the near-identical name, is a membrane and choline nutrient, not a way to lower cortisol or brake glutamate. Agmatine is the optional \"voltage regulator\" from the Shield section, not a stand-in for either, and like PS it can overcorrect: PS can flatten people whose cortisol isn't high, and agmatine can blunt people who are already numb."
+    ]
+   ]
+  },
+  "a-ps-catch-cut": {
+   "uuid": "85133624-7d04-486c-aa58-2ae50fd56ac6",
+   "at": "2026-12-03T00:14:51Z",
+   "headline": "AI Detected",
+   "ai": 0.7976424098014832,
+   "words": 96,
+   "windows": [
+    [
+     "Human",
+     "Medium",
+     19,
+     "⚠️ The catch, again: PS only helps if your cortisol really is high, since all it does is blunt cortisol"
+    ],
+    [
+     "AI-Generated",
+     "Medium",
+     49,
+     ". If yours wasn't high, it goes too low, which can feel almost the same as too much, and you'll know in one of two ways: you go flat and numb with no drive, or you get more wired instead of less, with racing thoughts, 3 a.m"
+    ],
+    [
+     "AI-Generated",
+     "High",
+     28,
+     ". waking, irritability, and vivid or stressful dreams. That second one happens because your body props up your blood pressure and alertness with adrenaline when cortisol drops too far"
+    ]
+   ]
+  },
+  "a-ps-who-cut": {
+   "uuid": "7de7457a-d00b-49f0-a356-d0c2cf7d3084",
+   "at": "2026-12-03T00:14:39Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 95,
+   "windows": [
+    [
+     "AI-Generated",
+     "High",
+     95,
+     "Who it's for: People whose cortisol runs high or spikes easily, the \"wired and tired\" type who can't downshift and wakes at 3 a.m. Many people with slow COMT (the Val158Met variant) are like this, since they clear adrenaline and noradrenaline slowly and those stress hormones linger. My friend Scott has exactly this profile, and nothing else in this protocol helped him as much. The cortisol effect is best shown in chronically stressed people, though, and the slow-COMT link is the mechanism plus what I've seen, not a controlled finding."
+    ]
+   ]
+  }
+ }
+}

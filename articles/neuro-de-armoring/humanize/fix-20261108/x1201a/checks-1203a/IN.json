@@ -1,0 +1,46 @@
+{
+ "a-ps-who-cut": {
+  "lineage": "neuro-de-armoring/PS-WHO-CUT",
+  "scope": "paragraph",
+  "name": "PS section, Who it's for, cut to what the reader needs (lesson neuro-2026-12-03b)",
+  "text": "Who it's for: People whose cortisol runs high or spikes easily, the \"wired and tired\" type who can't downshift and wakes at 3 a.m. Many people with slow COMT (the Val158Met variant) are like this, since they clear adrenaline and noradrenaline slowly and those stress hormones linger. My friend Scott has exactly this profile, and nothing else in this protocol helped him as much. The cortisol effect is best shown in chronically stressed people, though, and the slow-COMT link is the mechanism plus what I've seen, not a controlled finding.",
+  "chance": 0.3,
+  "tells": "eight or nine versions read AI (checks-1202x to z6)",
+  "diagnosis": "every version kept everything and explained it; his fixes of P61 and P69 were cuts of a third and a half (lesson neuro-2026-12-03b)",
+  "humanized": "cut to what the reader acts on, the point first in each sentence, facts of one kind in one clause, after his P61 and P69 fixes",
+  "trail": "checks-1202x, z, z3, z4, z6"
+ },
+ "a-ps-catch-cut": {
+  "lineage": "neuro-de-armoring/PS-CATCH-CUT",
+  "scope": "paragraph",
+  "name": "PS section, The catch and its two signs as one shorter paragraph (lesson neuro-2026-12-03b)",
+  "text": "⚠️ The catch, again: PS only helps if your cortisol really is high, since all it does is blunt cortisol. If yours wasn't high, it goes too low, which can feel almost the same as too much, and you'll know in one of two ways: you go flat and numb with no drive, or you get more wired instead of less, with racing thoughts, 3 a.m. waking, irritability, and vivid or stressful dreams. That second one happens because your body props up your blood pressure and alertness with adrenaline when cortisol drops too far.",
+  "chance": 0.3,
+  "tells": "eight or nine versions read AI (checks-1202x to z6)",
+  "diagnosis": "every version kept everything and explained it; his fixes of P61 and P69 were cuts of a third and a half (lesson neuro-2026-12-03b)",
+  "humanized": "cut to what the reader acts on, the point first in each sentence, facts of one kind in one clause, after his P61 and P69 fixes",
+  "trail": "checks-1202x, z, z3, z4, z6"
+ },
+ "a-ps-tools-cut": {
+  "lineage": "neuro-de-armoring/PS-TOOLS-CUT",
+  "scope": "paragraph",
+  "name": "PS section, The three tools and agmatine as one shorter paragraph (lesson neuro-2026-12-03b)",
+  "text": "Don't confuse these three tools. Phosphatidylserine (PS) is the cortisol one, only for the \"wired and tired\" profile. Phosphatidylcholine (PC), despite the near-identical name, is a membrane and choline nutrient, not a way to lower cortisol or brake glutamate. Agmatine is the optional \"voltage regulator\" from the Shield section, not a stand-in for either, and like PS it can overcorrect: PS can flatten people whose cortisol isn't high, and agmatine can blunt people who are already numb.",
+  "chance": 0.3,
+  "tells": "eight or nine versions read AI (checks-1202x to z6)",
+  "diagnosis": "every version kept everything and explained it; his fixes of P61 and P69 were cuts of a third and a half (lesson neuro-2026-12-03b)",
+  "humanized": "cut to what the reader acts on, the point first in each sentence, facts of one kind in one clause, after his P61 and P69 fixes",
+  "trail": "checks-1202x, z, z3, z4, z6"
+ },
+ "a-ps-either-e8": {
+  "lineage": "neuro-de-armoring/PS-EITHER-GA-E8",
+  "scope": "paragraph",
+  "name": "PS section, PS stop rule (either A + C3), the test sentence with the test as subject and the time first",
+  "text": "If either of those happens to you, stop taking PS, because it's the wrong tool for you right now. Raising the dose to push through would only lower your cortisol further, when too little cortisol is already what's causing the problem. Before you ever start, a 4-point salivary cortisol test can also tell you whether your cortisol is actually high.",
+  "chance": 0.3,
+  "tells": "C3 read High but its comparison read marked the test sentence hard to parse; four rewordings read Medium or Low",
+  "diagnosis": "the verb kept beside its object",
+  "humanized": "the test sentence a sixth way",
+  "trail": "checks-1202z8, z11, z12"
+ }
+}
