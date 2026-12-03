@@ -1,0 +1,46 @@
+[
+ {
+  "key": "r4-p61a",
+  "name": "Blind replay 4 of his P61 fix, version A",
+  "lineage": "neuro-de-armoring/REPLAY4-P61-A",
+  "scope": "paragraph",
+  "words": 109,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "909a18c26fb9e7f5af589fb8d57568d3db83ac599df08a4f72e0e1e2ed905f92"
+ },
+ {
+  "key": "r4-p61b",
+  "name": "Blind replay 4 of his P61 fix, version B",
+  "lineage": "neuro-de-armoring/REPLAY4-P61-B",
+  "scope": "paragraph",
+  "words": 77,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "4f98af357e0aca602a61381a642c20e3577a062a1a2c4e05ad195e9c6416fee2"
+ },
+ {
+  "key": "r4-p69a",
+  "name": "Blind replay 4 of his P69 fix, version A",
+  "lineage": "neuro-de-armoring/REPLAY4-P69-A",
+  "scope": "paragraph",
+  "words": 223,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "61da8f92c1aa03f98ad2e060f3ddc871f56861138a48406783b3abef9ac9a94d"
+ },
+ {
+  "key": "r4-p69b",
+  "name": "Blind replay 4 of his P69 fix, version B",
+  "lineage": "neuro-de-armoring/REPLAY4-P69-B",
+  "scope": "paragraph",
+  "words": 161,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "5f981ae5dcaf914ee0299dff4e13ceaf36c04978854ce49c9e2c108f797d5668"
+ }
+]

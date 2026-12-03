@@ -16,7 +16,7 @@ Built by `tools/humanization/pangram_ledger.py build` from `articles/neuro-de-ar
 | web app, his account, run by the lane in the desktop app's browser pane (E356) | 38 | 34 (89%) | 87% | 13% | 8% | 0.183 (base 0.114, 38) |
 | pangram-4.1-substack | 1 | 1 (100%) | 100% | 0% | 0% | 0.000 (base 0.000, 1) |
 | Pangram 4.1 (web app) | 21 | 11 (52%) | 48% | 52% | 90% | 0.212 (base 0.249, 21) |
-| Pangram 4.1 (web app, his account, in the desktop app's browser pane) | 483 | 329 (68%) | 53% | 47% | 36% | 0.216 (base 0.249, 483) |
+| Pangram 4.1 (web app, his account, in the desktop app's browser pane) | 491 | 336 (68%) | 53% | 47% | 36% | 0.215 (base 0.249, 491) |
 | Pangram 4.1 (web app, his account, Claude in Chrome in his browser) | 29 | 22 (76%) | 52% | 48% | 45% | 0.179 (base 0.250, 29) |
 
 ## pangram 4.1, the API (Joel's key, run on his laptop; E218)
@@ -243,15 +243,15 @@ Calibration:
 
 | window | calls | right | always AI would be | always Human would be | I said Human | Brier (base-rate Brier, calls with a chance) |
 |---|---|---|---|---|---|---|
-| the latest 50 | 50 | 26 (52%) | 42% | 58% | 14% | 0.272 (base 0.244, 50) |
-| the latest 100 | 100 | 58 (58%) | 51% | 49% | 11% | 0.244 (base 0.250, 100) |
-| all | 483 | 329 (68%) | 53% | 47% | 36% | 0.216 (base 0.249, 483) |
+| the latest 50 | 50 | 28 (56%) | 46% | 54% | 14% | 0.259 (base 0.248, 50) |
+| the latest 100 | 100 | 59 (59%) | 52% | 48% | 11% | 0.242 (base 0.250, 100) |
+| all | 491 | 336 (68%) | 53% | 47% | 36% | 0.215 (base 0.249, 491) |
 
 The boundary mix (what was checked; accuracy differs a lot between a paragraph and a section):
 
 | scope or kind | calls | right | always AI would be | always Human would be | I said Human | Brier (base-rate Brier, calls with a chance) |
 |---|---|---|---|---|---|---|
-| paragraph | 363 | 242 (67%) | 53% | 47% | 34% | 0.219 (base 0.249, 363) |
+| paragraph | 371 | 249 (67%) | 53% | 47% | 34% | 0.217 (base 0.249, 371) |
 | pair | 86 | 65 (76%) | 51% | 49% | 43% | 0.207 (base 0.250, 86) |
 | section | 14 | 10 (71%) | 36% | 64% | 79% | 0.207 (base 0.230, 14) |
 | stretch | 20 | 12 (60%) | 70% | 30% | 10% | 0.216 (base 0.210, 20) |
@@ -260,7 +260,7 @@ Calibration:
 
 | my chance of a 100% Human result | calls | mean chance | read Human |
 |---|---|---|---|
-| 0.2 to 0.4 | 159 | 0.30 | 33% |
+| 0.2 to 0.4 | 167 | 0.31 | 32% |
 | 0.4 to 0.6 | 270 | 0.47 | 47% |
 | 0.6 to 0.8 | 81 | 0.65 | 80% |
 | 0.8 to 1.0 | 8 | 0.81 | 100% |
@@ -289,11 +289,11 @@ Calibration:
 | 0.6 to 0.8 | 6 | 0.65 | 100% |
 | 0.8 to 1.0 | 1 | 0.80 | 100% |
 
-## Misses since the ledger (184)
+## Misses since the ledger (185)
 
 | cause | misses |
 |---|---|
-| not explained yet | 143 |
+| not explained yet | 144 |
 | shape | 19 |
 | register | 4 |
 | context | 2 |
@@ -317,7 +317,6 @@ The latest:
 
 | check | lineage, try | said | read | cause |
 |---|---|---|---|---|
-| [z8-d1](https://www.pangram.com/history/b11d2a47-a2df-47e3-8ddf-361ba2b171ac) | neuro-de-armoring/PS-DOSE-GA-D1, 1 | AI | Human | **not explained yet** |
 | [z8-d2](https://www.pangram.com/history/4cec87ee-ba73-4e2f-92b2-78e1e8bf8a55) | neuro-de-armoring/PS-DOSE-GA-D2, 1 | AI | Human | **not explained yet** |
 | [z9-p59s-1](https://www.pangram.com/history/15c18a5b-5978-4513-ba14-4d9b10bfa61d) | neuro-de-armoring/P59-SPLIT2-1, 1 | AI | Human | **not explained yet** |
 | [z9-p59s-2](https://www.pangram.com/history/d6ef57b2-4a70-4457-83ca-6f96d3af064a) | neuro-de-armoring/P59-SPLIT2-2, 1 | AI | Human | **not explained yet** |
@@ -332,6 +331,7 @@ The latest:
 | [z12-e6](https://www.pangram.com/history/fe853728-f741-4a49-ae80-f294ec4dedfc) | neuro-de-armoring/PS-EITHER-GA-E6, 1 | AI | Human | **not explained yet** |
 | [z13-p59s4](https://www.pangram.com/history/ada5fb4b-25b6-45ee-9a84-3fdb1c4cd882) | neuro-de-armoring/P59-SPLIT2-S4, 1 | AI | Human | **not explained yet** |
 | [z13-p59s5](https://www.pangram.com/history/3f361d90-295e-4bc3-b31c-bf671c8e682d) | neuro-de-armoring/P59-SPLIT2-S5, 1 | AI | Human | **not explained yet** |
+| [a-ps-either-e8](https://www.pangram.com/history/26b9ef35-a15b-408f-8dc8-55deefa0a1fe) | neuro-de-armoring/PS-EITHER-GA-E8, 1 | AI | Human | **not explained yet** |
 
 ## Lineages still open (tries used of the cap)
 
@@ -612,4 +612,11 @@ The latest:
 | neuro-de-armoring/P72-HB-2 | paragraph | 1 of 10 | Mixed |
 | neuro-de-armoring/P72-HB-4 | paragraph | 1 of 10 | Mixed |
 | neuro-de-armoring/PS-EITHER-GA-E7 | paragraph | 1 of 10 | Mixed |
+| neuro-de-armoring/PS-WHO-CUT | paragraph | 1 of 10 | AI |
+| neuro-de-armoring/PS-CATCH-CUT | paragraph | 1 of 10 | Mixed |
+| neuro-de-armoring/PS-TOOLS-CUT | paragraph | 1 of 10 | AI |
+| neuro-de-armoring/REPLAY4-P61-A | paragraph | 1 of 10 | AI |
+| neuro-de-armoring/REPLAY4-P61-B | paragraph | 1 of 10 | AI |
+| neuro-de-armoring/REPLAY4-P69-A | paragraph | 1 of 10 | Mixed |
+| neuro-de-armoring/REPLAY4-P69-B | paragraph | 1 of 10 | Mixed |
 

@@ -1,7 +1,7 @@
 # Neuro de-armoring: what I need from Joel
 
-Last updated 2026-12-02, after your answers of 2026-12-02 22:53 UTC (W-P66 and W-P71 approved).
-**Open questions: 0.** **For you to do**: 3 cards on [the cards page](https://claude.ai/artifact/Fjp7rvxUptxhGUdHS1o3tX).
+Last updated 2026-12-03, after your answers of 2026-12-03 00:08 UTC (W-P59 approved, W-P61 and W-P69 your versions).
+**Open questions: 0.** **For you to do**: 2 teaching cards on [the cards page](https://claude.ai/artifact/Fjp7rvxUptxhGUdHS1o3tX).
 
 Colours: 🟣 a question for you; 🟠 something for you to do; 🔵 next or in progress; 🟢 done or decided.
 
@@ -14,12 +14,30 @@ None right now.
 
 ## For you to do
 
-- 🟠 **Three cards** on [the cards page](https://claude.ai/artifact/Fjp7rvxUptxhGUdHS1o3tX) (the same cards in Git:
-  [REVIEW-X1202D.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1201a/REVIEW-X1202D.md)),
-  all on your own words in Part 2: W-P59, your UMP "Who this is for" split at its two beats, both halves Human High
-  with your DAWS sentence kept; W-P61, your Scott UMP paragraph, whose one short tolerance sentence stays Medium in
-  every try (for you to teach me); W-P69, your serotonin syndrome paragraph, where one word ("did") takes both Low
-  windows to Medium and three Medium are left (for you to teach me, or take the word).
+- 🟠 **Two teaching cards** on [the cards page](https://claude.ai/artifact/Fjp7rvxUptxhGUdHS1o3tX) (the same cards in
+  Git: [REVIEW-X1203A.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1201a/REVIEW-X1203A.md)),
+  both in the PS section and both model text from the post: "Who it's for", and the catch with its two signs. Ten
+  versions of each read AI. Each card shows my one best try and what it reads (AI, with one Human Low window).
+
+## Your answers of 2026-12-03 00:08 UTC (W-P59 approved, W-P61 and W-P69 your versions), and what I did
+
+- 🟢 **All three are in**: the UMP "Who this is for" split in two, and your Scott and serotonin syndrome paragraphs as
+  you wrote them, each Human High in one window by your checks. Your serotonin syndrome version drops four links; three
+  of their claims are still in it, so those links are back on the words that carry them ("serotonin syndrome",
+  "ayahuasca", "don't raise serotonin"), and the case report went with its story. The warnings you cut (no 5-HTP with
+  harmalas, nor while microdosing iboga) are still in the safety section near the top and in the plan.
+- 🟢 **The cards' reading lines.** You're right: a card now shows one version, my best try, and its line "Pangram on the
+  suggestion" says that version's reading first, in plain words, with its link; the other tries are at most a sentence.
+  The card tool refuses a line with more links than that, and the rule is in the rule tree for every card
+  (R-marking-page). Today's cards are built that way.
+- 🟢 **What your two fixes teach**, now in the rules: before any round of small edits, read a paragraph for what the
+  reader can lose, the point first, and each sentence in its place, whatever Pangram says; small edits can't cut or
+  move a sentence. A fresh reader checked the new rules and its five flags are taken.
+- 🔵 **The blind test on your two paragraphs failed** (0 of 4). The writer cut less than you did, kept a hedge on top of
+  "suggests", and in one version put a conclusion in your mouth ("so I think ...").
+- 🔵 **The PS section**: the rule of thumb and your approved paragraphs are in; "Who it's for" and the catch are on the
+  teaching cards; the three tools, agmatine, the stop rule and the dose line still read below High, and they're mine to
+  keep at.
 
 ## Your answers of 2026-12-02 22:53 UTC (W-P66 and W-P71 approved), and what I did
 

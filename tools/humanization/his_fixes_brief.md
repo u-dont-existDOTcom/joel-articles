@@ -439,6 +439,20 @@ that still reads the first way.
    neuro-2026-12-02g). The clause after the name says what the System Reformats do, so the studies that follow read as
    evidence for it, and "either" is named ("either of these psychedelics"). When a read marks such a gap, write the tie
    from the studies cited as your best try; put it to him only when the claim would be new or his to make.
+40. **A paragraph that keeps every detail.** My card's version of his serotonin syndrome
+   paragraph (216 words: the cause, a case report, the ayahuasca and iboga rules, the waits, microdosing, mushrooms).
+   His fix, 88 words, opens on what to do with the reason after it: "Avoid mixing 5-HTP with anything else that raises
+   serotonin, like antidepressants or MAOIs, as this can cause serotonin syndrome." It cuts the case report and the
+   detail the safety section already gives, and says the iboga waits in one sentence that rises ("Wait a day after a
+   low dose of iboga, or a few days for a medium dose, or even weeks after a huge visionary dose (flood dose)")
+   (2026-12-03: "your version was so bad, way bloated and failing clarity and point-first flow as usual"; lesson
+   neuro-2026-12-03b). Mark a sentence the reader can lose here, and a reason that comes before what to do.
+41. **A sentence in the wrong place.** In his Scott paragraph the tolerance drop was its own sentence after
+   the eggs and fish oil; his fix puts it with the cravings ("his ketamine/LSD cravings and general psychedelic
+   tolerances fell hard") and cuts "You can't prove from this ..." with the long sentence after it to "This case
+   suggests that in the right person, UMP can help rebuild synaptic membranes and recover dopamine receptors."
+   (2026-12-03: "your version was bloated and 3rd sentence was in the wrong place"). Mark a sentence in the wrong place,
+   and a hedge that repeats what "suggests" already says.
 
 When the text is a rewrite of another, also mark every detail, reason or line it adds that the text it rewrites and its
 section don't already hold (lesson romance-2026-11-22f: a blind rewrite added "my month with a bad knee", a month he never

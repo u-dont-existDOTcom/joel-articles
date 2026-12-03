@@ -1,0 +1,46 @@
+[
+ {
+  "key": "a-ps-who-cut",
+  "name": "PS section, Who it's for, cut to what the reader needs (lesson neuro-2026-12-03b)",
+  "lineage": "neuro-de-armoring/PS-WHO-CUT",
+  "scope": "paragraph",
+  "words": 90,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "38c30c93723745b9109a905220bb4153fe0c6aedd24c1ccbbae822506d0d6a42"
+ },
+ {
+  "key": "a-ps-catch-cut",
+  "name": "PS section, The catch and its two signs as one shorter paragraph (lesson neuro-2026-12-03b)",
+  "lineage": "neuro-de-armoring/PS-CATCH-CUT",
+  "scope": "paragraph",
+  "words": 94,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "f505e3913dfb35d0e24988838af4eeac74fa693bb7ab7f26d8e89b2054db8d5c"
+ },
+ {
+  "key": "a-ps-tools-cut",
+  "name": "PS section, The three tools and agmatine as one shorter paragraph (lesson neuro-2026-12-03b)",
+  "lineage": "neuro-de-armoring/PS-TOOLS-CUT",
+  "scope": "paragraph",
+  "words": 77,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "60d9252937e861a331719b31da529a3073978c1ef8e9a7c527d1ee25baaf3932"
+ },
+ {
+  "key": "a-ps-either-e8",
+  "name": "PS section, PS stop rule (either A + C3), the test sentence with the test as subject and the time first",
+  "lineage": "neuro-de-armoring/PS-EITHER-GA-E8",
+  "scope": "paragraph",
+  "words": 60,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "5b2d615466305a9480aa21bf4b518e18027f3787a7f26e6c81b93bc8b7981313"
+ }
+]

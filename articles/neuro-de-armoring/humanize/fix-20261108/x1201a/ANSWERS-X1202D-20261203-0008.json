@@ -1,0 +1,86 @@
+{
+ "format": "joel-suggestion-review-answers-v1",
+ "review_id": "neuro-de-armoring-cards-20261202-x1202d",
+ "title": "Neuro De-Armoring Cards, 2 December (4): three of your paragraphs in Part 2",
+ "git_file": "articles/neuro-de-armoring/humanize/fix-20261108/x1201a/REVIEW-X1202D.html",
+ "article": {
+  "file": "articles/neuro-de-armoring/humanize/HUMANIZED-SO-FAR.md",
+  "sha256": "e8db36dd001e52effc8f0b0288b773abb4b28d08b83cc208fc9e5a69bcf76f81"
+ },
+ "built": "2026-12-02T23:17:43Z",
+ "generator": "suggestion_review.py 1.15 (2026-11-28)",
+ "exported_at": "2026-12-03T00:08:40.544Z",
+ "counts": {
+  "approved": 1,
+  "rejected": 0,
+  "revise": 2,
+  "pending": 0
+ },
+ "items": [
+  {
+   "id": "W-P59",
+   "type": "yours",
+   "title": "Your UMP \"Who this is for\": split at its two beats",
+   "where": "Dopamine Receptor Burnout / DAWS Pattern: Uridine Monophosphate, P1",
+   "advice": "approve",
+   "status": "approved",
+   "your_version": "Who this is for: Uridine isn't for everyone with depression. It could be helpful, though, for folks that show a \"burned-out dopamine receptor\" pattern, where everything feels gray and there's no desire for anything (anhedonia). These folks also find that their dreams and psychedelic visuals are weak, so they need unusually high doses to feel anything, and as a result they tend to compulsively reach for ketamine/LSD/novelty just to get a hit.\n\nIn the medical literature, this burnout pattern is talked about with regard to dopamine agonist withdrawal syndrome (DAWS). After tapering off dopamine agonist drugs (like pramipexole or ropinirole), people with DAWS present with anxiety, panic, dysphoria (a low, uneasy mood), depression, agitation, fatigue, autonomic symptoms, pain, and drug cravings. Scott's case looked like DAWS, with the D2/D3 dopamine receptors of his reward system turned down (downregulation). Frequent LSD microdosing made that worse, and so did trying to force dopamine hits with ketamine.",
+   "comment": "i was quite confused about whether your version was all human high. re-read this with all these links. it should tell me \"the suggestion is Human high\" because that's what pangram says about it to me.  \"Pangram on the suggestion First half: the writer's A, High, B, AI Low. Second half: A, AI-Assisted, B, Medium / High / Medium, B joined, Medium / High / Medium, both, High, \"comes up in\", High / Medium (the name read High, High, but changed what you said), and yours kept, High.\"",
+   "my_version": "Who this is for: Uridine isn't for everyone with depression. It could be helpful, though, for folks that show a \"burned-out dopamine receptor\" pattern, where everything feels gray and there's no desire for anything (anhedonia). These folks also find that their dreams and psychedelic visuals are weak, so they need unusually high doses to feel anything, and as a result they tend to compulsively reach for ketamine/LSD/novelty just to get a hit.\n\nIn the medical literature, this burnout pattern is talked about with regard to dopamine agonist withdrawal syndrome (DAWS). After tapering off dopamine agonist drugs (like pramipexole or ropinirole), people with DAWS present with anxiety, panic, dysphoria (a low, uneasy mood), depression, agitation, fatigue, autonomic symptoms, pain, and drug cravings. Scott's case looked like DAWS, with the D2/D3 dopamine receptors of his reward system turned down (downregulation). Frequent LSD microdosing made that worse, and so did trying to force dopamine hits with ketamine.",
+   "before": "Who this is for: Uridine isn't for everyone with depression. It could be helpful, though, for folks that show a \"burned-out dopamine receptor\" pattern, where everything feels gray and there's no desire for anything (anhedonia). These folks also find that dreams and psychedelic visuals are weak, so they need unusually high doses to feel anything, and as a result they tend to compulsively reach for ketamine/LSD/novelty just to get a hit. In the medical literature, this burnout pattern is talked about with regard to dopamine agonist withdrawal syndrome (DAWS). People with DAWS, after tapering off dopamine agonist drugs (like pramipexole or ropinirole), present with symptoms of anxiety, panic, dysphoria, depression, agitation, fatigue, autonomic symptoms, pain, and drug cravings. Scott's case looked like DAWS with dopamine receptor D2/D3 reward-system downregulation, which then got worse from frequent LSD microdosing and from trying to force dopamine hits with ketamine.",
+   "history": [
+    {
+     "from": "pending",
+     "to": "revise",
+     "at": "2026-12-02T23:55:39.535Z"
+    },
+    {
+     "from": "revise",
+     "to": "approved",
+     "at": "2026-12-02T23:57:18.862Z"
+    }
+   ],
+   "updated": "2026-12-03T00:00:23.843Z"
+  },
+  {
+   "id": "W-P61",
+   "type": "teach",
+   "title": "Your Scott UMP paragraph: one short sentence reads Medium",
+   "where": "Dopamine Receptor Burnout / DAWS Pattern: Uridine Monophosphate, P3",
+   "advice": "approve",
+   "status": "revise",
+   "your_version": "Scott added a standard dose of UMP, and within a day his ketamine/LSD cravings and general psychedelic tolerances fell hard. He already had choline covered with eggs, and took fish oil for DHA/EPA. This case suggests that in the right person, UMP can help rebuild synaptic membranes and recover dopamine receptors. Scott was having vivid dreams again too, with real childhood memories surfacing.",
+   "comment": "again very confusing, you're supposed to say, \"Here's my best try: ... \" instead you give me a whole bunch of versions and i don't know what to click. \n\nok your version was bloated and 3rd sentence was in the wrong place, fixed: https://www.pangram.com/history/b2bafcc8-996d-4cf8-9886-ff01ebd4e577?ucc=OtHTNRntBuc&utm_source=pangram_share&utm_medium=copy_link",
+   "my_version": "Scott added a standard dose of UMP, and within a day his ketamine/LSD cravings fell hard. He already had choline covered with eggs, and took fish oil for DHA/EPA. His psychedelic tolerance seemed to drop too. You can't prove from this whether UMP rebuilt his D3 receptors overnight, but it does suggest that in the right person, UMP can show very clearly when the brain has been starved of what it needs to rebuild synaptic membranes and recover dopamine receptors. Scott was having vivid dreams again too, with real childhood memories surfacing.",
+   "before": "Scott added a standard dose of UMP, and within a day his ketamine/LSD cravings fell hard. He already had choline covered with eggs, and took fish oil for DHA/EPA. His psychedelic tolerance seemed to drop too. You can't prove from this whether UMP rebuilt his D3 receptors overnight, but it does suggest that in the right person, UMP can show you very clearly when the brain's system for rebuilding synaptic membranes and recovering dopamine receptors has been starved of building materials. Scott was having vivid dreams again too, with real childhood memories surfacing.",
+   "history": [
+    {
+     "from": "pending",
+     "to": "revise",
+     "at": "2026-12-03T00:00:50.499Z"
+    }
+   ],
+   "updated": "2026-12-03T00:08:33.576Z"
+  },
+  {
+   "id": "W-P69",
+   "type": "teach",
+   "title": "Your serotonin syndrome paragraph: two Low windows gone, three Medium left",
+   "where": "Serotonin Bottleneck Pattern: 5-HTP + Low-Dose P5P, P5",
+   "advice": "approve",
+   "status": "revise",
+   "your_version": "Avoid mixing 5-HTP with anything else that raises serotonin, like antidepressants or MAOIs, as this can cause serotonin syndrome. Never take 5-HTP on the same day as ayahuasca. Wait a day after a low dose of iboga, or a few days for a medium dose, or even weeks after a huge visionary dose (flood dose). Some people do take 5-HTP with mushrooms and LSD, as those don't raise serotonin, although the trip can be affected. I don't think it should be a problem with this protocol's mushroom microdoses.",
+   "comment": "https://www.pangram.com/history/546336d0-e8eb-4d55-8a86-01c078905268?ucc=OtHTNRntBuc&utm_source=pangram_share&utm_medium=copy_link\n\nyour version was so bad, way bloated and failing clarity and point-first flow as usual",
+   "my_version": "Serotonin syndrome usually comes from mixing 5-HTP casually with anything else that raises serotonin, like antidepressants or MAOIs. Reviews keep warning about the risk with 5-HTP, like this case report, where a young guy on sertraline (an antidepressant) took 5-HTP with a whole pile of weight-loss and energy supplements before a workout, and ended up with serotonin syndrome so bad that surgeons had to cut open both of his legs and his forearm to relieve the pressure! Luckily he did recover. If you're doing psychedelics, be especially strict around ayahuasca's harmala MAOI chemistry and around iboga or ibogaine: never take 5-HTP on the same day as ayahuasca or iboga, though it's fine the day before either one, or the day after ayahuasca. After a low dose of iboga, wait a day, and after a bigger dose usually a few days. After a flood dose (one big dose), people often wait weeks before taking anything psychoactive, mainly so they don't block the after-effects they took iboga for. While you're microdosing iboga, leave 5-HTP out altogether. Mushrooms and LSD act on serotonin receptors rather than raising serotonin, so whether you take 5-HTP on the same day as a trip with them is up to you, and I don't think it should be a problem with this protocol's mushroom microdoses.",
+   "before": "Serotonin syndrome usually comes from mixing 5-HTP casually with anything else that raises serotonin, like antidepressants or MAOIs. Reviews keep warning about the risk with 5-HTP, like this case report, where a young guy on sertraline (an antidepressant) took 5-HTP with a whole pile of weight-loss and energy supplements before a workout, and ended up with serotonin syndrome so bad that surgeons had to cut open both of his legs and his forearm to relieve the pressure! Luckily he recovered. If you're doing psychedelics, be especially strict around ayahuasca's harmala MAOI chemistry and around iboga or ibogaine: never take 5-HTP on the same day as ayahuasca or iboga, though it's fine the day before either one, or the day after ayahuasca. After a low dose of iboga, wait a day, and after a bigger dose usually a few days. After a flood dose (one big dose), people often wait weeks before taking anything psychoactive, mainly so they don't block the after-effects they took iboga for. While you're microdosing iboga, leave 5-HTP out altogether. Mushrooms and LSD act on serotonin receptors rather than raising serotonin, so whether you take 5-HTP on the same day as a trip with them is up to you, and I don't think it should be a problem with this protocol's mushroom microdoses.",
+   "history": [
+    {
+     "from": "pending",
+     "to": "revise",
+     "at": "2026-12-02T23:38:35.054Z"
+    }
+   ],
+   "updated": "2026-12-03T00:07:17.676Z"
+  }
+ ]
+}
