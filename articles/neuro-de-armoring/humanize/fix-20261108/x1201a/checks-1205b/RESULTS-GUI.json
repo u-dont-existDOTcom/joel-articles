@@ -1,0 +1,53 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "p51p54-v2": {
+   "uuid": "4caf9a14-75d0-4a57-9b16-f025e00394d4",
+   "at": "2026-12-05T02:13:42Z",
+   "headline": "Human Written",
+   "ai": 3.033132078833489e-11,
+   "words": 201,
+   "windows": [
+    [
+     "Human",
+     "High",
+     186,
+     "⚠️ The catch, again: what if your cortisol isn't actually high? In that case, PS could push it down too far, and too little cortisol can have many of the same symptoms as when it's too high. But there are some validated ways to tell the difference. When cortisol goes too low, the main symptoms to look for are low blood pressure, including dizziness or faintness when standing, unexplained weight loss, salt cravings (low sodium levels, sometimes high potassium), darkening of skin or gums, GI distress including loss of appetite. When it goes too high, the most important indicators are easy bruising, weak muscles (esp. legs), wide reddish-purple stretch marks, and reddish facial color.\nTo know before you start whether your cortisol is actually high, you can do a 4-point salivary cortisol test, which samples your saliva 4 times from morning to night. If you can't test, you can still try PS, but stop taking it if any of those low-cortisol symptoms show up. I wouldn't push through with a higher dose, since that would only push your cortisol lower"
+    ],
+    [
+     "Human",
+     "Medium",
+     15,
+     ". And if the symptoms don't fade after you stop, get checked by a doctor"
+    ]
+   ]
+  },
+  "p54-v2": {
+   "uuid": "781e726a-814b-49d7-ae0e-59284e37922d",
+   "at": "2026-12-05T02:13:33Z",
+   "headline": "AI Detected",
+   "ai": 0.6251733899116516,
+   "words": 85,
+   "windows": [
+    [
+     "Human",
+     "Low",
+     30,
+     "To know before you start whether your cortisol is actually high, you can do a 4-point salivary cortisol test, which samples your saliva 4 times from morning to night."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     23,
+     "If you can't test, you can still try PS, but stop taking it if any of those low-cortisol symptoms show up."
+    ],
+    [
+     "AI-Generated",
+     "Medium",
+     32,
+     "I wouldn't push through with a higher dose, since that would only push your cortisol lower. And if the symptoms don't fade after you stop, get checked by a doctor."
+    ]
+   ]
+  }
+ }
+}

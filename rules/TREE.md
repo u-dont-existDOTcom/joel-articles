@@ -275,8 +275,8 @@ How few cautions an article carries, where they sit, and which ones stay.
 What an article claims, what backs it, and how much research it carries.
 
 #### R-science-first | In a science article, get the science right before the wording
-- **Rule:** Before a science article is humanized, its claims are checked, so the wording isn't worked on twice.
-- **Why:** Joel (no date recorded): "the first thing before humanizing a science article is to make sure the science is right"
+- **Rule:** Before a science article is humanized, its claims are checked, so the wording isn't worked on twice. A paragraph whose tries keep reading AI, or that he sends back as unclear, has its claims checked again before the next try: a claim that doesn't hold can't be worded clear.
+- **Why:** Joel (no date recorded): "the first thing before humanizing a science article is to make sure the science is right". On 5 December his fixes of W-P48 and W-P51, each after ten tries of mine read AI, changed the claims: the catch's two signs don't tell high cortisol from low (his research), and slow COMT is about adrenaline, not cortisol ("I don't know if he had high cortisol"). The twenty tries had reworded claims that didn't hold (lesson neuro-2026-12-05b).
 - **Checked by:** judgment.
 - **Stages:** start, sense
 - **Links:** comes before R-reads-well-first
@@ -458,8 +458,8 @@ The ways Joel's fixes read differently from the drafts he fixed, and how the edi
 <!-- include: his_fixes_ways -->
 
 #### R-read-against-his-fixes | The editor reads its own text against his fixes
-- **Rule:** Before any check, the editor itself reads its text against his fixes: the ones in this article and any in the repository that could help in this context. A fresh reader before a text's first check is a help whose marks are each judged; it is not a gate rerun on every version. Any such reader runs on the lead's own model. A reading quiz without Pangram is offered only when the editor thinks it would help more than trying first through Pangram.
-- **Why:** Joel, 2026-11-12: "have you systematically looked at all of the fixes i've shown you and what are the idfferences in how you write vs how i fix?" Joel, 2026-11-28: "and not just against my own fixes in that article of course but any fixes in the repo that could be useful for that context" and "and quizzes are only offered if you think they would be more helpful than trying first thru pangram"
+- **Rule:** Before any check, the editor itself reads its text against his fixes: the ones in this article and any in the repository that could help in this context. A fresh reader before a text's first check is a help whose marks are each judged; it is not a gate rerun on every version. Any such reader runs on the lead's own model. A reading quiz without Pangram is offered only when the editor thinks it would help more than trying first through Pangram. On trial from 5 December for the next six cards in the neuro de-armoring lane (lesson neuro-2026-12-05a): the reader is taught with his fixes in full, each as my draft, his comment and his version, never with his complaints written as rules, and a version it fails goes to him only with what it flagged named on the card. In the test that started the trial, readers given his five recurring complaints in his own words told his accepted versions from my sent-back ones 11 times in 32, worse than chance, and readers taught with eight of his fixes did it 26 times in 32 on the other eight. He decides after the six cards whether it stays.
+- **Why:** Joel, 2026-11-12: "have you systematically looked at all of the fixes i've shown you and what are the idfferences in how you write vs how i fix?" Joel, 2026-12-05: "it seems like i keep teaching lessons and they often aren't applied. is this sort of hopeless?" Joel, 2026-11-28: "and not just against my own fixes in that article of course but any fixes in the repo that could be useful for that context" and "and quizzes are only offered if you think they would be more helpful than trying first thru pangram"
 - **Checked by:** judgment.
 - **Stages:** sense, humanize, show
 - **Links:** goes with R-fixes-searchable; goes with R-lesson-reason-not-feature; comes before R-reads-well-first

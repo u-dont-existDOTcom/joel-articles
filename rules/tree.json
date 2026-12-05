@@ -1,6 +1,6 @@
 {
- "built": "2026-12-03 00:16 UTC",
- "source_sha256": "2a46c9f0baa57c58bdfba031b91665adb9bca776334b622c40e96bec46219c3b",
+ "built": "2026-12-05 02:27 UTC",
+ "source_sha256": "5c938ceb48411bbc54b275c223182a0b2270f692496b0f3f2a0ea5a65e9c0a2f",
  "stages": [
   {
    "id": "start",
@@ -784,8 +784,8 @@
        "id": "R-science-first",
        "title": "In a science article, get the science right before the wording",
        "fields": {
-        "Rule": "Before a science article is humanized, its claims are checked, so the wording isn't worked on twice.",
-        "Why": "Joel (no date recorded): \"the first thing before humanizing a science article is to make sure the science is right\"",
+        "Rule": "Before a science article is humanized, its claims are checked, so the wording isn't worked on twice. A paragraph whose tries keep reading AI, or that he sends back as unclear, has its claims checked again before the next try: a claim that doesn't hold can't be worded clear.",
+        "Why": "Joel (no date recorded): \"the first thing before humanizing a science article is to make sure the science is right\". On 5 December his fixes of W-P48 and W-P51, each after ten tries of mine read AI, changed the claims: the catch's two signs don't tell high cortisol from low (his research), and slow COMT is about adrenaline, not cortisol (\"I don't know if he had high cortisol\"). The twenty tries had reworded claims that didn't hold (lesson neuro-2026-12-05b).",
         "Checked by": "judgment.",
         "Stages": "start, sense",
         "Links": "comes before R-reads-well-first",
@@ -2075,11 +2075,51 @@
        "anchor": "r-way-39--studies-cited-with-nothing-that-says-what-they-are-evidence-for"
       },
       {
+       "id": "R-way-40",
+       "title": "A paragraph that keeps every detail",
+       "fields": {
+        "Rule": "My card's version of his serotonin syndrome paragraph (216 words: the cause, a case report, the ayahuasca and iboga rules, the waits, microdosing, mushrooms). His fix, 88 words, opens on what to do with the reason after it: \"Avoid mixing 5-HTP with anything else that raises serotonin, like antidepressants or MAOIs, as this can cause serotonin syndrome.\" It cuts the case report and the detail the safety section already gives, and says the iboga waits in one sentence that rises (\"Wait a day after a low dose of iboga, or a few days for a medium dose, or even weeks after a huge visionary dose (flo",
+        "Why": "From his fixes: the read against his fixes, way 40, with his words and examples there.",
+        "Checked by": "judgment: a fresh reader with the read against his fixes marks it before a check",
+        "Stages": "sense, humanize",
+        "Replaces": "tools/humanization/his_fixes_brief.md, way 40",
+        "Status": "active",
+        "Record": "way 40 of the read against his fixes (the full text, his words and examples: https://github.com/u-dont-existDOTcom/joel-articles/blob/main/tools/humanization/his_fixes_brief.md)"
+       },
+       "stages": [
+        "sense",
+        "humanize"
+       ],
+       "links": [],
+       "status": "active",
+       "anchor": "r-way-40--a-paragraph-that-keeps-every-detail"
+      },
+      {
+       "id": "R-way-41",
+       "title": "A sentence in the wrong place",
+       "fields": {
+        "Rule": "In his Scott paragraph the tolerance drop was its own sentence after the eggs and fish oil; his fix puts it with the cravings (\"his ketamine/LSD cravings and general psychedelic tolerances fell hard\") and cuts \"You can't prove from this ...\" with the long sentence after it to \"This case suggests that in the right person, UMP can help rebuild synaptic membranes and recover dopamine receptors.\" (2026-12-03: \"your version was bloated and 3rd sentence was in the wrong place\"). Mark a sentence in the wrong place, and a hedge that repeats what \"suggests\" already says.",
+        "Why": "From his fixes: the read against his fixes, way 41, with his words and examples there.",
+        "Checked by": "judgment: a fresh reader with the read against his fixes marks it before a check",
+        "Stages": "sense, humanize",
+        "Replaces": "tools/humanization/his_fixes_brief.md, way 41",
+        "Status": "active",
+        "Record": "way 41 of the read against his fixes (the full text, his words and examples: https://github.com/u-dont-existDOTcom/joel-articles/blob/main/tools/humanization/his_fixes_brief.md)"
+       },
+       "stages": [
+        "sense",
+        "humanize"
+       ],
+       "links": [],
+       "status": "active",
+       "anchor": "r-way-41--a-sentence-in-the-wrong-place"
+      },
+      {
        "id": "R-read-against-his-fixes",
        "title": "The editor reads its own text against his fixes",
        "fields": {
-        "Rule": "Before any check, the editor itself reads its text against his fixes: the ones in this article and any in the repository that could help in this context. A fresh reader before a text's first check is a help whose marks are each judged; it is not a gate rerun on every version. Any such reader runs on the lead's own model. A reading quiz without Pangram is offered only when the editor thinks it would help more than trying first through Pangram.",
-        "Why": "Joel, 2026-11-12: \"have you systematically looked at all of the fixes i've shown you and what are the idfferences in how you write vs how i fix?\" Joel, 2026-11-28: \"and not just against my own fixes in that article of course but any fixes in the repo that could be useful for that context\" and \"and quizzes are only offered if you think they would be more helpful than trying first thru pangram\"",
+        "Rule": "Before any check, the editor itself reads its text against his fixes: the ones in this article and any in the repository that could help in this context. A fresh reader before a text's first check is a help whose marks are each judged; it is not a gate rerun on every version. Any such reader runs on the lead's own model. A reading quiz without Pangram is offered only when the editor thinks it would help more than trying first through Pangram. On trial from 5 December for the next six cards in the neuro de-armoring lane (lesson neuro-2026-12-05a): the reader is taught with his fixes in full, each as my draft, his comment and his version, never with his complaints written as rules, and a version it fails goes to him only with what it flagged named on the card. In the test that started the trial, readers given his five recurring complaints in his own words told his accepted versions from my sent-back ones 11 times in 32, worse than chance, and readers taught with eight of his fixes did it 26 times in 32 on the other eight. He decides after the six cards whether it stays.",
+        "Why": "Joel, 2026-11-12: \"have you systematically looked at all of the fixes i've shown you and what are the idfferences in how you write vs how i fix?\" Joel, 2026-12-05: \"it seems like i keep teaching lessons and they often aren't applied. is this sort of hopeless?\" Joel, 2026-11-28: \"and not just against my own fixes in that article of course but any fixes in the repo that could be useful for that context\" and \"and quizzes are only offered if you think they would be more helpful than trying first thru pangram\"",
         "Checked by": "judgment.",
         "Stages": "sense, humanize, show",
         "Links": "goes with R-fixes-searchable; goes with R-lesson-reason-not-feature; comes before R-reads-well-first",
@@ -4649,7 +4689,7 @@
   }
  ],
  "counts": {
-  "B1": 82,
+  "B1": 84,
   "B2": 13,
   "B3": 28,
   "B4": 15,

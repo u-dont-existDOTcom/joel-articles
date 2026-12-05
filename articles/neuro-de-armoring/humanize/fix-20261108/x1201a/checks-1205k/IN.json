@@ -1,0 +1,35 @@
+{
+ "p54-v8d": {
+  "lineage": "neuro-de-armoring/P54-P55-AFTER-HIS-P51-V8D",
+  "scope": "paragraph",
+  "name": "P54+P55 after his P51, v8d",
+  "text": "To find out whether your cortisol is actually high before you start PS, you can do a 4-point salivary cortisol test, which samples your saliva 4 times from morning to night. If you can't test, you can still try PS, but stop taking it if any of those low-cortisol symptoms show up. Don't chalk them up to stress and raise the dose, since more PS would drive your cortisol even lower. If they're still there after you've stopped, see a doctor.",
+  "humanized": "'chalk them up to stress', the doctor step its own sentence (the taught reader fails it joined)",
+  "trail": "x1205a: P54+P55 after his P51, try 8 (one phrase, both structures)",
+  "chance": 0.4,
+  "tells": "the taught reader passes v7a and v7c (doctor step its own sentence) but Pangram reads their last window AI Low; it fails the joined doctor step, which Pangram read Human High in v6b",
+  "diagnosis": "the gate and Pangram pull apart on one join; trying the new phrase with the gate's structure"
+ },
+ "p54-v8e": {
+  "lineage": "neuro-de-armoring/P54-P55-AFTER-HIS-P51-V8E",
+  "scope": "paragraph",
+  "name": "P54+P55 after his P51, v8e",
+  "text": "To find out whether your cortisol is actually high before you start PS, you can do a 4-point salivary cortisol test, which samples your saliva 4 times from morning to night. If you can't test, you can still try PS, but stop taking it if any of those low-cortisol symptoms show up. Don't write them off as stress and raise the dose, since more PS would drive your cortisol even lower. If they're still there after you've stopped, see a doctor.",
+  "humanized": "'write them off as stress', the doctor step its own sentence",
+  "trail": "x1205a: P54+P55 after his P51, try 8 (one phrase, both structures)",
+  "chance": 0.4,
+  "tells": "the taught reader passes v7a and v7c (doctor step its own sentence) but Pangram reads their last window AI Low; it fails the joined doctor step, which Pangram read Human High in v6b",
+  "diagnosis": "the gate and Pangram pull apart on one join; trying the new phrase with the gate's structure"
+ },
+ "p54-v8f": {
+  "lineage": "neuro-de-armoring/P54-P55-AFTER-HIS-P51-V8F",
+  "scope": "paragraph",
+  "name": "P54+P55 after his P51, v8f",
+  "text": "To find out whether your cortisol is actually high before you start PS, you can do a 4-point salivary cortisol test, which samples your saliva 4 times from morning to night. If you can't test, you can still try PS, but stop taking it if any of those low-cortisol symptoms show up. Don't assume they're just stress and raise the dose, since more PS would drive your cortisol even lower. If they're still there after you've stopped, see a doctor.",
+  "humanized": "'assume they're just stress', the doctor step its own sentence",
+  "trail": "x1205a: P54+P55 after his P51, try 8 (one phrase, both structures)",
+  "chance": 0.4,
+  "tells": "the taught reader passes v7a and v7c (doctor step its own sentence) but Pangram reads their last window AI Low; it fails the joined doctor step, which Pangram read Human High in v6b",
+  "diagnosis": "the gate and Pangram pull apart on one join; trying the new phrase with the gate's structure"
+ }
+}

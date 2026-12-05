@@ -1,0 +1,210 @@
+[
+ {
+  "card": "W-AGMINTRO",
+  "whose": "his",
+  "text": "Agmatine Warning  (The \"Voltage Regulator\"): Agmatine acts like a brake on NMDA/glutamate signaling, which is why we use it in this protocol. But we'll keep it as an optional add-on, since it can interact with a lot more medications than the protocol's safer nutrients would (magnesium, phosphatidylcholine, etc). People may think it's pretty safe, since it's  a common health supplement, but we have to treat it with caution since it acts powerfully on imidazoline/alpha-2 adrenergic tone, nitric-oxide pathways, and opioid reward/tolerance.",
+  "tid": "T01"
+ },
+ {
+  "card": "W-AGM",
+  "whose": "his",
+  "text": "Agmatine can leave some folks flat and numb, according to reports online (although in the human studies we've only seen stomach problems), so stop it right away if you notice you're flatter or more depressed than before you started. I wouldn't push through that signal, because a few people say the numbness hung on for weeks after they quit, so it's not like one of those side effects that you'd only feel at first. Also stop if agmatine winds you up instead (more irritable, can't sleep), or you get dizziness, palpitations, nausea, loose stools or stronger cravings.",
+  "tid": "T02"
+ },
+ {
+  "card": "W-P51",
+  "whose": "his",
+  "text": "⚠️ The catch, again: what if your cortisol isn't actually high? In that case, PS could push it down too far, and too little cortisol can have many of the same symptoms as when it's too high. But there are some validated ways to tell the difference. When cortisol goes too low, the main symptoms to look for are low blood pressure, including dizziness or faintness when standing, unexplained weight loss, salt cravings (low sodium levels, sometimes high potassium), darkening of skin or gums, GI distress including loss of appetite. When it goes too high, the most important indicators are easy bruising, weak muscles (esp. legs), wide reddish-purple stretch marks, and reddish facial color.",
+  "tid": "T03"
+ },
+ {
+  "card": "W-P48",
+  "whose": "mine",
+  "text": "Who it's for: Is your cortisol running high? If you're \"wired and tired\", can't downshift and keep waking at 3 a.m., it probably is, and PS is for you. That's common with slow COMT, a gene variant (Val158Met) that clears adrenaline and noradrenaline slowly, so they hang around and keep you on high alert. My friend Scott has exactly this profile, and nothing else in this protocol helped him as much as PS. The cortisol-lowering effect is mostly shown in chronically stressed people though, and the slow-COMT link is the mechanism plus what I've seen, not a controlled finding.",
+  "complaint": "your version was scattered, and the connections were unclear\n\nhigh conf human now: https://www.pangram.com/history/2e6c630f-44b1-4a4e-8e5b-895acc3bfc9a?ucc=fTJznbxsT1N&utm_source=pangram_share&utm_med",
+  "tid": "T04"
+ },
+ {
+  "card": "W-P48",
+  "whose": "his",
+  "text": "Who it's for: Folks with high cortisol, indicated by symptoms described as \"wired but tired\", along with waking up in the middle of the night. My friend Scott has exactly this profile, and nothing else in this protocol here helped him as much as PS. The cortisol-lowering effect of PS is mostly shown in chronically stressed people like him. Having said that, I don't know if he had high cortisol, but he knows he's got slow-COMT, a gene variant (Val158Met) that slows the clearance of the more acute stress hormones, adrenaline and noradrenaline. When those two hang around, you get stuck on high alert, as with high cortisol, although the evidence for PS lowering acute stress hormones is weaker.",
+  "tid": "T05"
+ },
+ {
+  "card": "W-HTPTOP",
+  "whose": "his",
+  "text": "Uridine & 5-HTP Warning for Psychedelic Users: These two supplements are in this protocol for repairing neural signaling, and they can quickly change how strongly psychedelics hit you, so don't mix everything together all at once. Especially dangerous would be to take 5-HTP with anything else that raises serotonin levels, since 5-HTP is also what your body makes serotonin out of. That's how folks end up with serotonin syndrome, which can be deadly (see the 5-HTP section). The following drugs are especially dangerous to take with 5-HTP: SSRIs, SNRIs, MAOIs (including ayahuasca), linezolid, lithium, tramadol, methadone, fentanyl, DXM, MDMA, St. John's wort, SAM-e or L-tryptophan. Do not use it anywhere near iboga, even when microdosing, because ibogaine and noribogaine in iboga interact with serotonin transport.",
+  "tid": "T06"
+ },
+ {
+  "card": "W-LMA-73A",
+  "whose": "mine",
+  "text": "I'm not advising lion's mane or ashwagandha, even though they're popular herbs for focus and stress, because some people report anhedonia (no joy or desire) and sexual dysfunction long after they stop taking them. Post-ashwa and post-lion's mane syndrome are rare, but it's the same kind of thing SSRIs and finasteride can do, so if you're already on either herb, I'd quit it as soon as you notice any of that.",
+  "complaint": "\"it's the same kind of thing\" isn't a human tell, ai can write that also. we should have some better heuristics to understand human tells. same for \"advising lion's mane\" how would that be a human tel",
+  "tid": "T07"
+ },
+ {
+  "card": "W-SW19",
+  "whose": "his",
+  "text": "That works out to about one-sixteenth of the grown-ups per child that our brains evolved with (Perry, 2023). So the emptiness you feel (the \"Void\") is real, since it's what that missing company feels like. Once you've de-armored, going back to a lonely life will tend to feel worse than it did with the armor on. So gather a tribe of people you're close to and who you hang with on most days, or you'll eventually put the armor back on just to get through the loneliness.",
+  "tid": "T08"
+ },
+ {
+  "card": "W-ISO",
+  "whose": "his",
+  "text": "Behavioral Warning (The Isolation Trap): This neural de-armoring protocol demands starving your brain of \"Phasic\" Dopamine, which works in the brain to produce learning and excitement when chasing novelty. The easiest way for most folks to take a break from that is to hole up alone. But don't isolate completely, because that actually spikes cortisol, the chronic stress hormone. And cortisol sensitizes your brain to glutamate, thus locking the old neural armor in place that we're trying to gently remove. Calm company, like nature walk buddies, goes the other way, anchoring you via oxytocin, the bonding hormone. Good friends are ultimately more vital than any brain repair protocol.",
+  "tid": "T09"
+ },
+ {
+  "card": "W-P30",
+  "whose": "his",
+  "text": "Why would D-serine make therapy work better? Because the learning that therapy depends on needs the NMDA receptor open to work. And that receptor only opens once D-serine (or glycine) fills a spot on it (Wolosker, et al, 1999). We only have therapy trials for D-cycloserine (DCS) though, which is a similar drug that works on the same spot. In 21 of those trials, with over 1,000 patients, DCS slightly improved outcomes to exposure therapy, where you face what you fear a little at a time (Mataix-Cols, et al, 2017). It also seems that DCS strengthens whatever you learn in a session, good or bad, so if you end a session overwhelmed, the fear is what gets locked in, and if you end it with the fear down, then that's what DCS (and maybe D-serine) helps lock in (Smits, et al, 2013). That's the reason the D-Serine Sessions below wait until you can stay under the red line through a whole session.",
+  "tid": "T10"
+ },
+ {
+  "card": "W-P35",
+  "whose": "his",
+  "text": "Important conflict: Serine can't help learning happen during an exposure therapy  or EMDR session if you are also taking agmatine, since they work in opposite ways on the NMDA receptor. For exact timing between them, see [the Glutamate Shield section](#2-the-glutamate-shield-anxiety).",
+  "tid": "T11"
+ },
+ {
+  "card": "W-HTPTOP",
+  "whose": "mine",
+  "text": "Uridine & 5-HTP Warning for Psychedelic Users: These two supplements are in this protocol for repair, so don't use them as \"trip enhancers.\" In practice they can quickly change how strongly psychedelics hit you, so don't count on your usual dose acting the way it used to. 5-HTP is also what your body makes serotonin out of, so taking it on top of anything else that raises serotonin is how people end up with serotonin syndrome, which can be deadly (see [the 5-HTP section](https://ibogaqueen.substack.com/i/181671197/serotonin-bottleneck-pattern-5-htp-low-dose-p5p)). So never take it with any of these: SSRIs, SNRIs, MAOIs, linezolid, lithium, tramadol, methadone, fentanyl, DXM, MDMA, St. John's wort, SAM-e or L-tryptophan. Rule: psychedelics act on serotonin too, so do not take 5-HTP on the same day as a psychedelic trip, and do not use it anywhere near ayahuasca/harmalas or iboga, iboga microdoses included. That's because ayahuasca's harmalas inhibit MAO-A, which amplifies the serotonin load, while ibogaine and noribogaine interact with serotonin transport themselves, on top of the serious cardiac and neurological risk iboga already carries.",
+  "complaint": "you had some redundancy and lack of connection again. \n\ni had to remove the part about iboga cardiac risk, that was not related, and neurological risk is high doses in rats. it's high conf hum now: ht",
+  "tid": "T12"
+ },
+ {
+  "card": "W-AGMINTRO",
+  "whose": "mine",
+  "text": "Agmatine Warning (The Voltage Governor): Agmatine is optional in this protocol, and although it's sold as a supplement, it's a neuromodulator, here as a brake on NMDA/glutamate signaling. It can interact with a lot more medications than a basic nutrient like magnesium or a membrane nutrient like phosphatidylcholine would, since it also acts on imidazoline/alpha-2 adrenergic tone, nitric-oxide pathways, and opioid reward/tolerance.",
+  "complaint": "did you read this? I read the first sentence and didn't understand why it's optional, why a supplement is different from a neuromodulator, or why a brake on nmda would be related to any of that. \n\nso ",
+  "tid": "T13"
+ },
+ {
+  "card": "W-P30",
+  "whose": "mine",
+  "text": "Why would D-serine matter for therapy? The NMDA receptor only opens once D-serine (or glycine) fills a spot on it ([Wolosker, et al, 1999](https://pmc.ncbi.nlm.nih.gov/articles/PMC23961)), and the learning that therapy depends on needs that receptor, so D-serine may help therapy work as well. We only have therapy trials for D-cycloserine (DCS) though, which is a different drug that works on the same spot. In 21 of those trials, with over 1,000 patients, DCS gave a small boost to exposure therapy, where you face what you fear a little at a time ([Mataix-Cols, et al, 2017](https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2599177)). It also seems that DCS strengthens whatever you learn in a session, good or bad, so if you end a session overwhelmed, the fear is what gets locked in, and if you end it with the fear down, then that's what DCS (and maybe D-serine) helps lock in ([Smits, et al, 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3747985)). That's the reason the [D-Serine Sessions](https://ibogaqueen.substack.com/i/181671197/d-serine-sessions) below wait until you can stay under [the red line](https://ibogaqueen.substack.com/i/181671197/a-the-metabolic-red-line) through a whole session.",
+  "complaint": "mine i high conf except first sentence, which i wouldn' texpect to be high conf because it references something pangram can't see. \n\nhttps://www.pangram.com/history/69456bfa-a2b1-4367-845a-7ab468d344f",
+  "tid": "T14"
+ },
+ {
+  "card": "W-LMA",
+  "whose": "mine",
+  "text": "Lion's Mane & Ashwagandha: I'm not advising either of these. They're popular for focus and stress, but unfortunately some people report anhedonia (when nothing feels good anymore) and sexual dysfunction that hangs around even after they stop taking them--people call it post-ashwa or post-lion's mane syndrome. It's rare, but it's the same kind of thing SSRIs and finasteride can do, so it's something to keep in mind.",
+  "complaint": "here's my first attempt that reduced AI confidence level, basically trying to make the points faster: https://www.pangram.com/history/e8bbd7a1-a04b-40f6-9bcd-54b789bad815?ucc=4rq5Ko7gBiW&utm_source=pa",
+  "tid": "T15"
+ },
+ {
+  "card": "W-P033",
+  "whose": "mine",
+  "text": "If you try to process trauma while you're above this red line, you're adding to the armor instead of taking it off. Above the line your functional IQ drops a lot, and stress chemicals called catecholamines flood the Nucleus Accumbens, a reward center deep in the brain, where they build up DeltaFosB, the protein this protocol treats as the armor itself, though research hasn't settled whether it is. Only work on your trauma while you're under that line (what trauma therapists call your \"window of tolerance\").",
+  "complaint": "https://www.pangram.com/history/b645beb4-fe04-4b8f-8959-2fcd9eb92007?ucc=4rq5Ko7gBiW&utm_source=pangram_share&utm_medium=copy_link\n\nthe ai hedging is annoying, you don't need to do it like that, and y",
+  "tid": "T16"
+ },
+ {
+  "card": "W-AGM",
+  "whose": "mine",
+  "text": "Agmatine can leave you flat and numb--people do get that in practice, even if the human trials only turned up stomach problems--so stop it right away if you notice you're flatter or more depressed than before you started, things stop feeling good, or you just stop caring. Same if it winds you up instead (more irritable, can't sleep), or you get dizziness, palpitations, nausea, loose stools or stronger cravings. Unfortunately a few people say the numbness hung on for weeks after they quit, so don't push through it hoping it'll settle like side effects sometimes do.",
+  "complaint": "now hum high conf: https://www.pangram.com/history/2406fb09-5b1d-4236-b141-e1becf296cf9?ucc=4rq5Ko7gBiW&utm_source=pangram_share&utm_medium=copy_link\n\nyou had some redundancy, ideas were broken up, an",
+  "tid": "T17"
+ },
+ {
+  "card": "W-ISO",
+  "whose": "mine",
+  "text": "Behavioral Warning (The Isolation Trap): This protocol demands starving your brain of \"Phasic\" Dopamine (excitement, novelty, the chase), and the easiest way to do that is to hole up alone. But do not isolate completely, because total social isolation spikes cortisol, the chronic stress hormone, and that sensitizes your brain to glutamate and locks the armor in place even if you've never had an addiction. You still need the \"Oxytocinergic Anchoring\" of having people around you, as long as it's the calm kind of company.",
+  "complaint": "why do you think hole up alone, but do not isolate completely, or locks the armor in place are human tells? in general, if AI wrote it, it can't be a human tell, right? fix that rule... you could make",
+  "tid": "T18"
+ },
+ {
+  "card": "W-SW23",
+  "whose": "his",
+  "text": "The Anti-Breakthrough (Micro-Dosing): A brain stuck in alarm can often take in healing work for only a few seconds at a time, Perry finds. So for now we have to give up on the hour-long breakthrough that therapy aims for, since an hour spent working on the trauma itself overwhelms an armored nervous system more than it heals it. Instead, this protocol works in doses of a few seconds, which is another dimension of micro-dosing.\n\nIn practice, I'd do something like 30 seconds of slow breathing, 20 times a day.",
+  "tid": "T19"
+ },
+ {
+  "card": "W-P033",
+  "whose": "his",
+  "text": "If you try to process trauma while you're above this red line, you're adding to the armor instead of taking it off. Above the line, your functional IQ drops a lot. That's because stress chemicals called catecholamines flood the Nucleus Accumbens, a reward center deep in the brain, where they build up DeltaFosB, the protein that is implicated in armoring. Only work on your trauma while you're under that line (what trauma therapists call your \"window of tolerance\").",
+  "tid": "T20"
+ },
+ {
+  "card": "W-P61",
+  "whose": "his",
+  "text": "Scott added a standard dose of UMP, and within a day his ketamine/LSD cravings and general psychedelic tolerances fell hard. He already had choline covered with eggs, and took fish oil for DHA/EPA. This case suggests that in the right person, UMP can help rebuild synaptic membranes and recover dopamine receptors. Scott was having vivid dreams again too, with real childhood memories surfacing.",
+  "tid": "T21"
+ },
+ {
+  "card": "W-LMA",
+  "whose": "his",
+  "text": "Lion's Mane & Ashwagandha: I'm not advising either of these, even though they're popular herbs for focus and stress, because some people report anhedonia (no desire) and sexual dysfunction long after they stop taking them. Post-ashwa and post-lion's mane syndrome are rare, but it's the same kind of thing SSRIs and finasteride can do, so it's something to keep in mind.",
+  "tid": "T22"
+ },
+ {
+  "card": "W-LMA-73A",
+  "whose": "his",
+  "text": "I'm not advising lion's mane or ashwagandha, even though they're popular herbs for focus and stress, because some people report anhedonia (no joy or desire) and sexual dysfunction long after they stop taking them. Post-ashwa and post-lion's mane syndrome are rare, but we know about this phenomenon already from SSRIs and finasteride users, so if you're already on either herb, I'd quit it as soon as you notice any of that.",
+  "tid": "T23"
+ },
+ {
+  "card": "W-SW23",
+  "whose": "mine",
+  "text": "The Anti-Breakthrough (Micro-Dosing): A brain stuck in alarm can often take in healing work for only a few seconds at a time, Perry finds. So for now we have to give up on the hour-long breakthrough that therapy aims for, since an hour spent working on the trauma itself overwhelms an armored nervous system more than it heals it. Instead, this protocol works in doses of a few seconds, which is what I mean by micro-dosing here.\n\nIn practice, I'd do 30 seconds of slow breathing, twenty times a day.",
+  "complaint": "last line of 1st para was unclear with what it referred to (no context), and even with the article context it was unclear since i'm not usually talking about time when talking about microdosing (nor a",
+  "tid": "T24"
+ },
+ {
+  "card": "W-P35",
+  "whose": "mine",
+  "text": "Important conflict: keep agmatine away from D-serine or DCS sessions of exposure or EMDR work, and from any session where you're reopening a memory on purpose to change it ([the Glutamate Shield's timing rule](https://ibogaqueen.substack.com/i/181671197/2-the-glutamate-shield-anxiety) says how far away). D-serine and DCS help the NMDA receptor do the learning those sessions depend on, and agmatine partly brakes that same receptor, so it's better kept for calming storms.",
+  "complaint": "i couldn't test it as it wasn't long enough, but youurs was way bloated",
+  "tid": "T25"
+ },
+ {
+  "card": "W-P39",
+  "whose": "his",
+  "text": "The Fix (The Unlock): DeltaFosB does fade on its own, but slowly, and the same fears keep making more, so along with therapy and the de-armoring supplements, we use \"System Reformats\" (Psychedelics and Iboga) which help new neurons, axons, and connections grow and regenerate. Iboga raised GDNF, a growth factor that protects dopamine neurons, in rats (He, et al, 2005), and one dose of psilocybin grew new connections in mouse brains that lasted a month (Shao, et al, 2021). Whether either of these psychedelics loosens DeltaFosB armoring hasn't been tested directly, although these have been shown to help with addictions, which DeltaFosB plays a role in.",
+  "tid": "T26"
+ },
+ {
+  "card": "W-SW19",
+  "whose": "mine",
+  "text": "That works out to about one-sixteenth of the grown-ups per child that our brains evolved with ([Perry, 2023](https://issuu.com/familyjusticegroup/docs/20230629_journal_final/s/27001732)). So the emptiness you feel (the \"Void\") is real, since it's what that missing company feels like. Once you've de-armored, going back to a lonely life will tend to feel worse than it did with the armor on. So gather a tribe of people you're close to and see most days, or you'll eventually put the armor back on just to get through the loneliness.",
+  "complaint": "who you're close to and see most days was hard to parse. i fixed it:\nhttps://www.pangram.com/history/51ceffa5-98f3-4fd5-b160-e438f540d9d8?ucc=4rq5Ko7gBiW&utm_source=pangram_share&utm_medium=copy_link",
+  "tid": "T27"
+ },
+ {
+  "card": "W-P39",
+  "whose": "mine",
+  "text": "The Fix (The Unlock): DeltaFosB does fade on its own, but slowly, and the same fears keep making more, so along with therapy and the de-armoring supplements, we use \"System Reformats\" (Psychedelics and Iboga). Iboga raised GDNF, a growth factor that protects dopamine neurons, in rats (He, et al, 2005), and one dose of psilocybin grew new connections in mouse brains that lasted a month (Shao, et al, 2021). Whether either loosens DeltaFosB's hold hasn't been tested directly, although these have been shown to help with addictions, which DeltaFosB plays a role in.",
+  "complaint": "https://www.pangram.com/history/9bd60089-3102-4332-81d2-b513c3691b3d?ucc=OtHTNRntBuc&utm_source=pangram_share&utm_medium=copy_link\n\ni clarified and connected, same as always now it's all high conf",
+  "tid": "T28"
+ },
+ {
+  "card": "W-P69",
+  "whose": "his",
+  "text": "Avoid mixing 5-HTP with anything else that raises serotonin, like antidepressants or MAOIs, as this can cause serotonin syndrome. Never take 5-HTP on the same day as ayahuasca. Wait a day after a low dose of iboga, or a few days for a medium dose, or even weeks after a huge visionary dose (flood dose). Some people do take 5-HTP with mushrooms and LSD, as those don't raise serotonin, although the trip can be affected. I don't think it should be a problem with this protocol's mushroom microdoses.",
+  "tid": "T29"
+ },
+ {
+  "card": "W-P51",
+  "whose": "mine",
+  "text": "⚠️ The catch, again: what if your cortisol isn't actually high? PS only blunts cortisol, so if yours wasn't high, it pushes it too low, and too little feels almost the same as too much. You'll know you guessed wrong if you go flat and numb with no drive, the classic sign of too little cortisol. Or you might feel more wired instead of less, with racing thoughts, 3 a.m. waking, irritability, or vivid, stressful dreams. That sounds backwards, but when cortisol drops too far your body props up your blood pressure and alertness with adrenaline, and that's what makes you feel more stressed.",
+  "complaint": "hum high conf: https://www.pangram.com/history/2e38773c-267a-4ddb-81a0-0076968b7156?ucc=fTJznbxsT1N&utm_source=pangram_share&utm_medium=copy_link\n\n\nhere's the reserach from gpt:\nYou're right. I was in",
+  "tid": "T30"
+ },
+ {
+  "card": "W-P61",
+  "whose": "mine",
+  "text": "Scott added a standard dose of UMP, and within a day his ketamine/LSD cravings fell hard. He already had choline covered with eggs, and took fish oil for DHA/EPA. His psychedelic tolerance seemed to drop too. You can't prove from this whether UMP rebuilt his D3 receptors overnight, but it does suggest that in the right person, UMP can show very clearly when the brain has been starved of what it needs to rebuild synaptic membranes and recover dopamine receptors. Scott was having vivid dreams again too, with real childhood memories surfacing.",
+  "complaint": "again very confusing, you're supposed to say, \"Here's my best try: ... \" instead you give me a whole bunch of versions and i don't know what to click. \n\nok your version was bloated and 3rd sentence wa",
+  "tid": "T31"
+ },
+ {
+  "card": "W-P69",
+  "whose": "mine",
+  "text": "Serotonin syndrome usually comes from mixing 5-HTP casually with anything else that raises serotonin, like antidepressants or MAOIs. Reviews keep warning about the risk with 5-HTP, like this case report, where a young guy on sertraline (an antidepressant) took 5-HTP with a whole pile of weight-loss and energy supplements before a workout, and ended up with serotonin syndrome so bad that surgeons had to cut open both of his legs and his forearm to relieve the pressure! Luckily he did recover. If you're doing psychedelics, be especially strict around ayahuasca's harmala MAOI chemistry and around iboga or ibogaine: never take 5-HTP on the same day as ayahuasca or iboga, though it's fine the day before either one, or the day after ayahuasca. After a low dose of iboga, wait a day, and after a bigger dose usually a few days. After a flood dose (one big dose), people often wait weeks before taking anything psychoactive, mainly so they don't block the after-effects they took iboga for. While you're microdosing iboga, leave 5-HTP out altogether. Mushrooms and LSD act on serotonin receptors rather than raising serotonin, so whether you take 5-HTP on the same day as a trip with them is up to you, and I don't think it should be a problem with this protocol's mushroom microdoses.",
+  "complaint": "https://www.pangram.com/history/546336d0-e8eb-4d55-8a86-01c078905268?ucc=OtHTNRntBuc&utm_source=pangram_share&utm_medium=copy_link\n\nyour version was so bad, way bloated and failing clarity and point-f",
+  "tid": "T32"
+ }
+]

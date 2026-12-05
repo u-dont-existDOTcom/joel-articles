@@ -1,0 +1,13 @@
+{
+ "p51p54-v9": {
+  "lineage": "neuro-de-armoring/P51-P54-PAIR-V9",
+  "scope": "stretch",
+  "name": "His P51 with P54 v9",
+  "text": "⚠️ The catch, again: what if your cortisol isn't actually high? In that case, PS could push it down too far, and too little cortisol can have many of the same symptoms as when it's too high. But there are some validated ways to tell the difference. When cortisol goes too low, the main symptoms to look for are low blood pressure, including dizziness or faintness when standing, unexplained weight loss, salt cravings (low sodium levels, sometimes high potassium), darkening of skin or gums, GI distress including loss of appetite. When it goes too high, the most important indicators are easy bruising, weak muscles (esp. legs), wide reddish-purple stretch marks, and reddish facial color.\n\nTo find out whether your cortisol is actually high before you start PS, you can do a 4-point salivary cortisol test, which samples your saliva 4 times from morning to night. If you can't test, you can still try PS, but stop taking it if any of those low-cortisol symptoms show up. Don't take them for stress and raise the dose, since the higher doses didn't do anything in the stress studies, and if they're still there after you've stopped, see a doctor.",
+  "chance": 0.8,
+  "tells": "v9 read Human High by itself (e8f988ea)",
+  "diagnosis": "check the pair as it will sit in the article",
+  "humanized": "v9 unchanged after his P51",
+  "trail": "x1205a: the pair with v9"
+ }
+}

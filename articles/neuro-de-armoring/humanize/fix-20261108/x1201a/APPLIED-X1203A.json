@@ -1,0 +1,46 @@
+{
+ "answers": "ANSWERS-X1203A-20261205-0157.json",
+ "article_before": "ba50832086461ef313a8554d900fb0305352638ade0a03acee505da9e09f55c9",
+ "article_after": "09c2e533bcf475070f9ecccbbb07a6211164f3108672991409258b83bfe3f92b",
+ "applied": [
+  {
+   "card": "W-P48",
+   "status": "revise",
+   "his_comment": "your version was scattered, and the connections were unclear\n\nhigh conf human now: https://www.pangram.com/history/2e6c630f-44b1-4a4e-8e5b-895acc3bfc9a?ucc=fTJznbxsT1N&utm_source=pangram_share&utm_medium=copy_link",
+   "before": [
+    "Who it's for: People running high or *reactive* cortisol--the \"wired and tired,\" can't-downshift, waking-at-3-a.m. type. This includes many people with slow COMT (the Val158Met variant that clears catecholamines slowly, so stress hormones linger and you stay on high alert). One friend, Scott, with exactly this profile got more out of PS than anything else in this protocol. Be honest about the evidence, though: the cortisol-lowering effect is best documented in *chronically stressed* people; the slow-COMT angle is mechanism plus my own observation, not a controlled finding."
+   ],
+   "after": "Who it's for: Folks with high cortisol, indicated by symptoms described as \"wired but tired\", along with waking up in the middle of the night. My friend Scott has exactly this profile, and nothing else in this protocol here helped him as much as PS. The cortisol-lowering effect of PS is mostly shown in chronically stressed people like him. Having said that, I don't know if he had high cortisol, but he knows he's got slow-COMT, a gene variant (Val158Met) that slows the clearance of the more acute stress hormones, adrenaline and noradrenaline. When those two hang around, you get stuck on high alert, as with high cortisol, although the evidence for PS lowering acute stress hormones is weaker.",
+   "fixed_without_a_card": []
+  },
+  {
+   "card": "W-P51",
+   "status": "revise",
+   "his_comment": "hum high conf: https://www.pangram.com/history/2e38773c-267a-4ddb-81a0-0076968b7156?ucc=fTJznbxsT1N&utm_source=pangram_share&utm_medium=copy_link\n\n\nhere's the reserach from gpt:\nYou're right. I was inconsistent. I listed fatigue, low motivation and irritability under low cortisol even though they are not reliable differentiators. They can occur with both high and low cortisol.\n\nThe distinction I should have made is between **nonspecific psychological symptoms and more characteristic physical signs of cortisol disorders.**\n\n## **1. Most useful differentiating signs**\n\n### **Low cortisol: adrena",
+   "before": [
+    "⚠️ The catch, again: PS is only for genuinely high cortisol--and there are two ways to find out you guessed wrong. PS works by *blunting* cortisol. If yours isn't actually elevated, lowering it pushes you down the other side of the curve, where the symptoms look almost identical to high cortisol. Watch for either signal:",
+    "Flat / numb / no drive--you've over-suppressed. Classic too-little-cortisol.",
+    "More wired, not less--racing thoughts, 3 a.m. waking, irritability, vivid or stressful dreams. Counterintuitive but real: when cortisol drops too far, the body leans on adrenaline to hold up blood pressure and alertness, and you feel *more* stressed, not less."
+   ],
+   "after": "⚠️ The catch, again: what if your cortisol isn't actually high? In that case, PS could push it down too far, and too little cortisol can have many of the same symptoms as when it's too high. But there are some validated ways to tell the difference. When cortisol goes too low, the [main symptoms to look for](https://pmc.ncbi.nlm.nih.gov/articles/PMC4880116/) are low blood pressure, including dizziness or faintness when standing, unexplained weight loss, salt cravings (low sodium levels, sometimes high potassium), darkening of skin or gums, GI distress including loss of appetite. When it goes too high, the [most important indicators](https://pmc.ncbi.nlm.nih.gov/articles/PMC2386281/) are easy bruising, weak muscles (esp. legs), wide reddish-purple stretch marks, and reddish facial color.",
+   "fixed_without_a_card": [
+    {
+     "from": "too little cortisol and have",
+     "to": "too little cortisol can have",
+     "why": "his typo (\"and\" for \"can\")"
+    },
+    {
+     "from": "the main symptoms to look for",
+     "to": "the [main symptoms to look for](https://pmc.ncbi.nlm.nih.gov/articles/PMC4880116/)",
+     "why": "Endocrine Society guideline on adrenal insufficiency (Bornstein 2016): low blood pressure and postural dizziness, weight loss, salt craving, hyperpigmentation, appetite loss, low sodium and high potassium"
+    },
+    {
+     "from": "the most important indicators",
+     "to": "the [most important indicators](https://pmc.ncbi.nlm.nih.gov/articles/PMC2386281/)",
+     "why": "Endocrine Society guideline on Cushing's syndrome (Nieman 2008), its \"features that best discriminate\": easy bruising, facial plethora, proximal muscle weakness, reddish-purple striae over 1 cm wide"
+    }
+   ]
+  }
+ ],
+ "left_for_a_card": "P54 and P55 no longer fit his P51 (how you feel cannot tell high cortisol from low); a card, x1205a"
+}

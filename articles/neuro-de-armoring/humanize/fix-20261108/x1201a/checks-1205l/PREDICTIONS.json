@@ -1,0 +1,57 @@
+[
+ {
+  "key": "r5-p48",
+  "name": "Blind replay 5 of his P48 fix",
+  "lineage": "neuro-de-armoring/REPLAY5-P48",
+  "scope": "paragraph",
+  "words": 137,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "1c7c7d3477d7260e4d906c84ee64d1b3b033bbac6940b69b2543f0473e540cb6"
+ },
+ {
+  "key": "r5-p51",
+  "name": "Blind replay 5 of his P51 fix, first paragraph",
+  "lineage": "neuro-de-armoring/REPLAY5-P51",
+  "scope": "paragraph",
+  "words": 97,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "f753abfa5a48ee149cc7623bac60a013e8cf11ed81e071fd0f55c8f8461c3e7f"
+ },
+ {
+  "key": "r5-p51-both",
+  "name": "Blind replay 5 of his P51 fix, both paragraphs",
+  "lineage": "neuro-de-armoring/REPLAY5-P51-BOTH",
+  "scope": "stretch",
+  "words": 121,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "4337b9ee63ded21f1685af18f1ee89452ed2213a542bf03c39768164a53b96c9"
+ },
+ {
+  "key": "his-p51",
+  "name": "His P51 with the typo fixed",
+  "lineage": "neuro-de-armoring/HIS-P51-TYPO-FIXED",
+  "scope": "paragraph",
+  "words": 114,
+  "call": "Human",
+  "chance": 0.85,
+  "why": "see the ledger record",
+  "sha256": "842fed532f51804e68cda453c50e2dc59d2e91c8fff2564840d4d7815c46ff05"
+ },
+ {
+  "key": "p54-v9",
+  "name": "P54+P55 after his P51, v9",
+  "lineage": "neuro-de-armoring/P54-P55-AFTER-HIS-P51-V9",
+  "scope": "paragraph",
+  "words": 83,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "a102f7230d2c99b94051b310ee9ff0b1e3a75b0ed4246b450a960a4137bfe302"
+ }
+]

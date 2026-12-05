@@ -18,6 +18,18 @@ From an account with Desktop Commander connected to the laptop: "Continue my neu
 
 ## START HERE
 
+- **2026-12-05, after his answers of 01:57 UTC (W-P48, W-P51 his versions; `x1201a/ANSWERS-X1203A-20261205-0157.json`)
+  and his question "is this sort of hopeless?".** Both in (`apply_answers_x1203a.py`; his typo fixed; the two Endocrine
+  Society guidelines linked; his checks in HIS-CHECKS-X1205.json). HUMANIZED-SO-FAR.md ba508320 -> 09c2e533. The test
+  behind the answer: `x1201a/gate-test-1205/RESULTS.md` (rules-only readers 11 of 32, readers taught with his fixes in
+  full 26 of 32). Lessons neuro-2026-12-05a (on trial for six cards, R-read-against-his-fixes: a reader taught with his
+  fixes judges each version; what it flags that I can't fix goes on the card) and b (R-science-first: claims checked
+  again before the next try on a stuck paragraph). Blind test 5 (replay-1205, checks-1205l): 0 of 2, but it found that
+  PS did nothing to normal cortisol in Hellhammer 2014. **Card W-P54 out** (REVIEW-X1205A: P54+P55 after his catch, v9,
+  Human High by itself and after his catch; checks-1205a to m, 22 versions). **Two questions out**: six more cards the
+  new way or switch now (he writes, I prep), and whether his catch keeps "PS could push it down too far". **Next:** his
+  answers; then the PS tools/agmatine, the dose line, P75 and Part 3, each version through the taught reader (his 16
+  pairs: `gate-test-1205/BRIEF-P54.txt` holds them) before Pangram and before a card.
 - **2026-12-03, after his answers of 00:08 UTC (W-P59 approved; W-P61, W-P69 his versions;
   `x1201a/ANSWERS-X1202D-20261203-0008.json`).** All three in (`apply_answers_x1202d.py`; three links put back in his
   P69, the case report left out; his checks in HIS-CHECKS-X1203.json). HUMANIZED-SO-FAR.md e8db36dd -> ba508320. Lessons

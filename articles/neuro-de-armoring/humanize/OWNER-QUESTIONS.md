@@ -1,7 +1,7 @@
 # Neuro de-armoring: what I need from Joel
 
-Last updated 2026-12-03, after your answers of 2026-12-03 00:08 UTC (W-P59 approved, W-P61 and W-P69 your versions).
-**Open questions: 0.** **For you to do**: 2 teaching cards on [the cards page](https://claude.ai/artifact/Fjp7rvxUptxhGUdHS1o3tX).
+Last updated 2026-12-05, after your answers of 2026-12-05 01:57 UTC (W-P48 and W-P51 your versions) and your question.
+**Open questions: 2.** **For you to do**: 1 card on [the cards page](https://claude.ai/artifact/Fjp7rvxUptxhGUdHS1o3tX).
 
 Colours: 🟣 a question for you; 🟠 something for you to do; 🔵 next or in progress; 🟢 done or decided.
 
@@ -10,14 +10,26 @@ can read and update it. Every file it points to is a link.
 
 ## Open questions
 
-None right now.
+**🟣 74. Keep teaching me for six more cards, made the new way, or switch now?** You asked whether this is hopeless. The test below says your rules haven't been landing because I read them through my own taste, and that your fixes in full do carry. From the next card on, a reader taught with your fixes judges every version before it reaches you, and the writer works from your fixes, not the rule list.
+
+- a) Six more cards this way. If you're still sending most of them back for the same reasons, I stop writing versions and we switch to b). **My recommendation.**
+- b) Switch now: you write each paragraph, and I do the science check, the links, Pangram and putting it in.
+
+**🟣 75. Your catch says "PS could push it down too far". Keep that?** The blind writer, checking the science, found that in the main trial ([Hellhammer 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC4237891/)) 400 mg of PS calmed the cortisol response only in chronically stressed men and did nothing in men who weren't very stressed, and no group went too low. I found no source that PS pushes normal cortisol too low.
+
+- a) Keep your low and high signs (they're right and useful), but say what's known: if your cortisol isn't high, PS probably won't do much, and the low signs are what to stop for if it somehow does. The card's paragraph changes a little too. **My recommendation.**
+- b) Keep it as you wrote it (it's said as a possibility, with "could").
 
 ## For you to do
 
-- 🟠 **Two teaching cards** on [the cards page](https://claude.ai/artifact/Fjp7rvxUptxhGUdHS1o3tX) (the same cards in
-  Git: [REVIEW-X1203A.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1201a/REVIEW-X1203A.md)),
-  both in the PS section and both model text from the post: "Who it's for", and the catch with its two signs. Ten
-  versions of each read AI. Each card shows my one best try and what it reads (AI, with one Human Low window).
+- 🟠 **One card** on [the cards page](https://claude.ai/artifact/Fjp7rvxUptxhGUdHS1o3tX) (the same card in Git: [REVIEW-X1205A.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1201a/REVIEW-X1205A.md)): your new catch makes the two paragraphs after it wrong ("Either one means PS is the wrong tool", and the rule of thumb that says to go by how you feel). My best try makes them one paragraph and reads Human High, by itself and after your catch. It names one thing I couldn't fix.
+
+## Your answers of 2026-12-05 01:57 UTC (W-P48 and W-P51 your versions), your question, and what I did
+
+- 🟢 **Both are in** as you wrote them, each Human High in one window by your checks. In your catch I fixed one typo ("too little cortisol can have") and linked the two Endocrine Society guidelines your research names, on the words that carry those claims ([adrenal insufficiency](https://pmc.ncbi.nlm.nih.gov/articles/PMC4880116/), [Cushing's syndrome](https://pmc.ncbi.nlm.nih.gov/articles/PMC2386281/)).
+- 🟢 **Why your lessons haven't been landing** ([the test](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1201a/gate-test-1205/RESULTS.md)). The 16 teaching cards since 23 November went to fresh readers, my sent-back version and your accepted one each, shuffled and unlabelled. Given your five recurring complaints in your own words, two readers picked yours 11 times in 32, worse than a coin toss: they passed my versions as "properly hedged" and failed yours for stating things as fact. Taught instead with eight of your fixes in full (my draft, your comment, your version), readers got the other eight cards right 26 times in 32. The limit: 16 cards, and a taught reader may partly be spotting your voice.
+- 🟢 **Both your fixes changed the claims, not only the wording**: slow COMT is about adrenaline, not cortisol, and the post's two signs don't tell high from low. My twenty tries had reworded claims that didn't hold, though your rule says to check the science first. The rule now says a paragraph that keeps reading AI, or that you send back, gets its claims checked again before the next try.
+- 🔵 **The blind test** with your fixes in full instead of the rules: 0 of 2 read Human High ([P48](https://www.pangram.com/history/4a201495-e661-4269-9356-c9d934adf856), [the catch](https://www.pangram.com/history/e4357036-4341-40d9-856e-f7756cbbdce8)), so your fixes teach a reader to judge better than they teach a writer to write; all blind tests so far: 0 of 22. But checking the science first, the writer found something the rest of us missed (next question).
 
 ## Your answers of 2026-12-03 00:08 UTC (W-P59 approved, W-P61 and W-P69 your versions), and what I did
 

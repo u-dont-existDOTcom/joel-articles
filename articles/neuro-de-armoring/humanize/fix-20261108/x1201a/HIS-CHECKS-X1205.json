@@ -1,0 +1,35 @@
+{
+ "about": "His own Pangram checks of the versions he gave on the cards of 3 December (x1203a), read from his history in the built-in browser by their links in his answers of 2026-12-05 01:56 UTC (prompt and windows as his history returned them: label, confidence, word count); coverage.py counts them.",
+ "checks": [
+  {
+   "uuid": "2e6c630f-44b1-4a4e-8e5b-895acc3bfc9a",
+   "card": "W-P48",
+   "at": "2026-12-05T01:37:57Z",
+   "headline": "Human Written",
+   "windows": [
+    [
+     "Human",
+     "High",
+     124
+    ]
+   ],
+   "prompt": "Who it's for: Folks with high cortisol, indicated by symptoms described as \"wired but tired\", along with waking up in the middle of the night. My friend Scott has exactly this profile, and nothing else in this protocol here helped him as much as PS. The cortisol-lowering effect of PS is mostly shown in chronically stressed people like him. Having said that, I don't know if he had high cortisol, but he knows he's got slow-COMT, a gene variant (Val158Met) that slows the clearance of the more acute stress hormones, adrenaline and noradrenaline. When those two hang around, you get stuck on high alert, as with high cortisol, although the evidence for PS lowering acute stress hormones is weaker.",
+   "text_sha256": "f0231aa900c6861faeaa6030877720956c7532f11ab4ccc53e0f811cc2431c08"
+  },
+  {
+   "uuid": "2e38773c-267a-4ddb-81a0-0076968b7156",
+   "card": "W-P51",
+   "at": "2026-12-05T01:55:12Z",
+   "headline": "Human Written",
+   "windows": [
+    [
+     "Human",
+     "High",
+     116
+    ]
+   ],
+   "prompt": "⚠️ The catch, again: what if your cortisol isn't actually high? In that case, PS could push it down too far, and too little cortisol and have many of the same symptoms as when it's too high. But there are some validated ways to tell the difference. When cortisol goes too low, the main symptoms to look for are low blood pressure, including dizziness or faintness when standing, unexplained weight loss, salt cravings (low sodium levels, sometimes high potassium), darkening of skin or gums, GI distress including loss of appetite. When it goes too high, the most important indicators are easy bruising, weak muscles (esp. legs), wide reddish-purple stretch marks, and reddish facial color. ",
+   "text_sha256": "f00cb328142e268e8b3b24c2f05ad3e8db840376670aa1579f4ebd073213aa29"
+  }
+ ]
+}

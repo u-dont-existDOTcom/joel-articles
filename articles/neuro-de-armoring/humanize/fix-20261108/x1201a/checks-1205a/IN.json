@@ -1,0 +1,24 @@
+{
+ "p54-v1": {
+  "lineage": "neuro-de-armoring/P54-P55-AFTER-HIS-P51-V1",
+  "scope": "paragraph",
+  "name": "P54+P55 rewritten after his P51, v1",
+  "text": "If any of those low signs show up once you're on PS, stop taking it rather than pushing through with a higher dose, and if they don't fade after you stop, get checked by a doctor. To know before you start, you can do a 4-point salivary cortisol test, which samples from morning to night and shows whether yours is actually high. If you can't test, start PS anyway and keep an eye out for the low signs.",
+  "chance": 0.45,
+  "tells": "P54 and P55 as they stood read AI (P54 AI High, AI Medium) and no longer fit his new P51: 'Either one' now points at both his lists, and the rule of thumb says how you feel tells high cortisol from low, which his research says it can't",
+  "diagnosis": "the old text kept two signs his research showed don't tell high from low; science first, then the five checks he keeps repeating (makes sense, point first, connected, nothing extra, clear references)",
+  "humanized": "rewritten from the point, not from the old sentences: what to do if the low signs show up, how to know before starting, what to do without a test; P55's rule of thumb cut because his P51 now says the feelings overlap; a doctor line added because the low signs are signs of a medical problem PS is unlikely to cause; no Pangram-driven wording",
+  "trail": "x1205a: P54+P55 after his P51"
+ },
+ "p51p54-v1": {
+  "lineage": "neuro-de-armoring/P51-P54-PAIR-V1",
+  "scope": "stretch",
+  "name": "His P51 with P54 v1",
+  "text": "⚠️ The catch, again: what if your cortisol isn't actually high? In that case, PS could push it down too far, and too little cortisol can have many of the same symptoms as when it's too high. But there are some validated ways to tell the difference. When cortisol goes too low, the main symptoms to look for are low blood pressure, including dizziness or faintness when standing, unexplained weight loss, salt cravings (low sodium levels, sometimes high potassium), darkening of skin or gums, GI distress including loss of appetite. When it goes too high, the most important indicators are easy bruising, weak muscles (esp. legs), wide reddish-purple stretch marks, and reddish facial color.\n\nIf any of those low signs show up once you're on PS, stop taking it rather than pushing through with a higher dose, and if they don't fade after you stop, get checked by a doctor. To know before you start, you can do a 4-point salivary cortisol test, which samples from morning to night and shows whether yours is actually high. If you can't test, start PS anyway and keep an eye out for the low signs.",
+  "chance": 0.45,
+  "tells": "P54 and P55 as they stood read AI (P54 AI High, AI Medium) and no longer fit his new P51: 'Either one' now points at both his lists, and the rule of thumb says how you feel tells high cortisol from low, which his research says it can't",
+  "diagnosis": "the old text kept two signs his research showed don't tell high from low; science first, then the five checks he keeps repeating (makes sense, point first, connected, nothing extra, clear references)",
+  "humanized": "rewritten from the point, not from the old sentences: what to do if the low signs show up, how to know before starting, what to do without a test; P55's rule of thumb cut because his P51 now says the feelings overlap; a doctor line added because the low signs are signs of a medical problem PS is unlikely to cause; no Pangram-driven wording",
+  "trail": "x1205a: P54+P55 after his P51"
+ }
+}

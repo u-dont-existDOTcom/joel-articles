@@ -1,0 +1,71 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "p51p54-v3": {
+   "uuid": "294e5ec5-dc8c-4c1b-acd5-562b684b9870",
+   "at": "2026-12-05T02:15:16Z",
+   "headline": "Mostly Human Written",
+   "ai": 0.03344627469778061,
+   "words": 225,
+   "windows": [
+    [
+     "Human",
+     "High",
+     147,
+     "⚠️ The catch, again: what if your cortisol isn't actually high? In that case, PS could push it down too far, and too little cortisol can have many of the same symptoms as when it's too high. But there are some validated ways to tell the difference. When cortisol goes too low, the main symptoms to look for are low blood pressure, including dizziness or faintness when standing, unexplained weight loss, salt cravings (low sodium levels, sometimes high potassium), darkening of skin or gums, GI distress including loss of appetite. When it goes too high, the most important indicators are easy bruising, weak muscles (esp. legs), wide reddish-purple stretch marks, and reddish facial color.\nTo know whether your cortisol is actually high before you start PS, you can do a 4-point salivary cortisol test, which samples your saliva 4 times from morning to night"
+    ],
+    [
+     "Human",
+     "Low",
+     23,
+     ". If you can't test, you can still try PS, but stop taking it if any of those low-cortisol symptoms show up"
+    ],
+    [
+     "Human",
+     "Low",
+     19,
+     ". I wouldn't push through them with a higher dose, since more PS would drive your cortisol even lower"
+    ],
+    [
+     "Human",
+     "Low",
+     36,
+     ". And if the symptoms hang on after you've stopped, get checked by a doctor, because lasting symptoms like those can be signs of a real adrenal problem, which PS is unlikely to cause by itself"
+    ]
+   ]
+  },
+  "p54-v3": {
+   "uuid": "56bce252-4fad-4896-818c-70bbb4083a7f",
+   "at": "2026-12-05T02:15:04Z",
+   "headline": "AI Detected",
+   "ai": 0.798378586769104,
+   "words": 109,
+   "windows": [
+    [
+     "AI-Assisted",
+     "Low",
+     31,
+     "To know whether your cortisol is actually high before you start PS, you can do a 4-point salivary cortisol test, which samples your saliva 4 times from morning to night."
+    ],
+    [
+     "AI-Assisted",
+     "Low",
+     23,
+     "If you can't test, you can still try PS, but stop taking it if any of those low-cortisol symptoms show up."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     19,
+     "I wouldn't push through them with a higher dose, since more PS would drive your cortisol even lower."
+    ],
+    [
+     "AI-Generated",
+     "Medium",
+     36,
+     "And if the symptoms hang on after you've stopped, get checked by a doctor, because lasting symptoms like those can be signs of a real adrenal problem, which PS is unlikely to cause by itself."
+    ]
+   ]
+  }
+ }
+}

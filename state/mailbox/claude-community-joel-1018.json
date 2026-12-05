@@ -2537,6 +2537,41 @@
     }
    ],
    "recorded_utc": "2026-12-03T00:13Z"
+  },
+  {
+   "turn": "2026-12-05T01:57Z",
+   "lines_of_work": [
+    "neuro de-armoring"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "no new items (the queue's newest is 2026-11-06, all in the ledger); UDA main ea2142c, root AGENTS.md read this turn and at 02:11"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "no new issues, pull requests or comments since 00:20 UTC on 3 December (REST); this lane's #639 merged then"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "no edits by others to the handoff note or questions page since #639"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "no queued notifications this turn; his 02:11 message (use the cloud browser, he signed in to Pangram) acted on"
+    }
+   ],
+   "items": [
+    {
+     "item": "Joel's answers of 2026-12-05 01:57 UTC on W-P48 and W-P51 (his versions) and his question whether this is hopeless",
+     "outcome": "both in; reader test (rules-only 11/32, taught with his fixes 26/32); lessons neuro-2026-12-05a (trial) and b; blind test 5 (0/2, found a science gap); card W-P54; questions 74 and 75"
+    }
+   ],
+   "recorded_utc": "2026-12-05T02:34Z"
   }
  ]
 }
