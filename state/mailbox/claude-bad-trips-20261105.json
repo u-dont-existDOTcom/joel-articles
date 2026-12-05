@@ -3963,6 +3963,49 @@
     }
    ],
    "recorded_utc": "2026-12-05T17:25Z"
+  },
+  {
+   "turn": "2026-12-05T18:00Z",
+   "lines_of_work": [
+    "bad-trips"
+   ],
+   "places": [
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "origin/main merged at the start (019572c5, my PR 644), nothing new since; no open pull request or issue updated since turn 100"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "his message of 18:00 local: his plain-voice B289 (no pretending to be him) and his B278 fix"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "no queued notifications"
+    },
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "suggested-fixes/joel-articles still has the same six items, all in docs/suggested-fixes-ledger.md"
+    }
+   ],
+   "items": [
+    {
+     "item": "his B278",
+     "outcome": "in word for word with the guide link kept, owner edit h101-b278-his, ledger #1083"
+    },
+    {
+     "item": "his B289 without the first person",
+     "outcome": "recorded (#1084); the guide keeps his first B289; questions page item 2's question closed"
+    },
+    {
+     "item": "the ten left",
+     "outcome": "point first 0 of 9; versions from his fixes in full 4 of 32 Human in 3 paragraphs; none in after second checks; 22 of 230 left"
+    }
+   ],
+   "recorded_utc": "2026-12-05T18:30Z"
   }
  ]
 }

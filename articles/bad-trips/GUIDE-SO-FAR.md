@@ -43,7 +43,7 @@ You can sit through a lot with someone, but the moment you think they might hurt
 
 If for whatever reason you feel like this is more than you can handle, reach out.
 
-Use local emergency services (911 in the United States) for immediate danger, a medical emergency, a weapon, or a crime in progress. In the United States, 988 can provide mental-health crisis guidance, de-escalation, and connection to local resources when no immediate physical emergency exists. Outside the United States, identify the local emergency number and [crisis line](#§who-to-contact) before you ever need them.
+If there's immediate danger, like a medical emergency, someone with a weapon or an actual crime happening, call local emergency services (911 in the United States). There's usually a separate number to call for mental-health crisis guidance, de-escalation, and connection to local resources when no immediate physical emergency exists (988 in USA). Outside the United States, identify the local emergency number and [crisis line](#§who-to-contact) before you ever need them.
 
 ## Who to Contact
 
