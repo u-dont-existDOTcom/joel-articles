@@ -1,13 +1,12 @@
 # What is left (as of the ledger's last result): the guide's blocks below Human High or with no check of their words
 
-230 blocks of 8 words or more; 23 left.
+230 blocks of 8 words or more; 22 left.
 
 | Block | Section | Words | Why | Latest reading | Lineage | Keeps his words |
 |---|---|---|---|---|---|---|
 | B144 | "My Brain Feels Damaged" | 113 | AI window | AI-Generated Low 1; AI-Generated Medium 2; AI-Generated High 28; AI-Generated Me | bad-trips "My Brain Feels Damaged": B144 as the guide has it | c4-humic-no-first, r39-humic |
 | B258 | Get One Human Anchor | 42 | AI window | AI-Generated High 43 | bad-trips Get One Human Anchor: B258 as the guide has it (h9 |  |
 | B272 | Alone at 3 a.m. | 38 | AI window | AI-Generated High 40 | bad-trips Alone at 3 a.m.: B272 as the guide has it (h94) | q4-note-quote |
-| B278 | If Someone Might Get Hurt | 61 | AI window | AI-Generated High 63 | bad-trips If Someone Might Get Hurt: B278 as the guide has i |  |
 | B282 | What to Do and Say | 41 | AI window | AI-Generated High 10; AI-Generated Medium 4; AI-Generated High 22; AI-Generated  | bad-trips What to Do and Say: B282 as the guide has it (h94) | t16-room-cuts, t17-room-cut |
 | B324 | If the Trip Feels Amazing | 38 | AI window | AI-Generated Low 25; AI-Generated Medium 13 | bad-trips If the Trip Feels Amazing: B324 as the guide has i |  |
 | B327 | If the Trip Feels Amazing | 38 | AI window | AI-Generated Low 1; AI-Generated Medium 3; AI-Generated High 36 | bad-trips If the Trip Feels Amazing: B327 as the guide has i |  |

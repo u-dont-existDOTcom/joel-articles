@@ -2465,6 +2465,23 @@
     "Divine doesn't need a violent test",
     "no proof, no mission, sleep first"
    ]
+  },
+  {
+   "id": "h101-b278-his",
+   "status": "applied",
+   "what": "B278, which emergency number to call, in his own words; the guide's link on \"crisis line\" kept. My version and three rewrites read AI High; his reads Human High, one window, 73 words (https://www.pangram.com/history/6cce2a8e-2d18-440f-ba86-8f08a61aa613). What it fixed: humanize/h91-20261201/HIS-MESSAGE-20261205-1800.md",
+   "joel": "2026-12-05 18:00 local (humanize/h91-20261201/HIS-MESSAGE-20261205-1800.md): \"i fixed b278, it was mostly just not bringing th e point home fast enough as usual\"",
+   "applied_by": "humanize/h91-20261201/apply_h101.py",
+   "must_contain_exact": [
+    "If there's immediate danger, like a medical emergency, someone with a weapon or an actual crime happening, call local emergency services (911 in the United States).",
+    "There's usually a separate number to call for mental-health crisis guidance, de-escalation, and connection to local resources when no immediate physical emergency exists (988 in USA)."
+   ],
+   "must_contain": [
+    "Outside the United States, identify the local emergency number and [crisis line](#§who-to-contact) before you ever need them."
+   ],
+   "must_not_contain": [
+    "Use local emergency services (911 in the United States) for immediate danger"
+   ]
   }
  ]
 }
