@@ -1,0 +1,24 @@
+[
+ {
+  "key": "p54-v3",
+  "name": "P54+P55 after his P51, v3",
+  "lineage": "neuro-de-armoring/P54-P55-AFTER-HIS-P51-V3",
+  "scope": "paragraph",
+  "words": 104,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "494c99fba8dfa66c0494c4f6ba4dcc63ac762f1c3e1ee4f68b71224cb47fea5a"
+ },
+ {
+  "key": "p51p54-v3",
+  "name": "His P51 with P54 v3",
+  "lineage": "neuro-de-armoring/P51-P54-PAIR-V3",
+  "scope": "stretch",
+  "words": 218,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "67c744784d06f9e9c048b1acb9ff160474ee667626e5df2a36b413d2186b2f7e"
+ }
+]

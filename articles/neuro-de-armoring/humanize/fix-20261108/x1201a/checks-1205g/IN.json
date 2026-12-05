@@ -1,0 +1,35 @@
+{
+ "p54-v6a": {
+  "lineage": "neuro-de-armoring/P54-P55-AFTER-HIS-P51-V6A",
+  "scope": "paragraph",
+  "name": "P54+P55 after his P51, v6a",
+  "text": "To find out whether your cortisol is actually high before you start PS, you can do a 4-point salivary cortisol test, which samples your saliva 4 times from morning to night. If you can't test, you can still try PS, but stop taking it if any of those low-cortisol symptoms show up, and don't raise the dose thinking it's stress, since more PS would drive your cortisol even lower. If the symptoms are still there after you've stopped, see a doctor.",
+  "humanized": "the dose warning moved beside the stop with why anyone would raise it ('thinking it's stress'), the doctor line last; from v5b and v5c",
+  "trail": "x1205a: P54+P55 after his P51, try 6 (the taught reader's objections to v5b)",
+  "chance": 0.5,
+  "tells": "v5b read Human High by itself and after his catch (155f83b2, ed87a766), but the reader taught with his 16 fixed pairs failed it: the dose warning comes after the doctor line, away from the stop it belongs to, nothing says why anyone would raise the dose, 'know before you start whether' snags, 'only drive' reads two ways",
+  "diagnosis": "his 'sentence in the wrong place' and missing-connection faults, caught by the taught reader before he sees it"
+ },
+ "p54-v6b": {
+  "lineage": "neuro-de-armoring/P54-P55-AFTER-HIS-P51-V6B",
+  "scope": "paragraph",
+  "name": "P54+P55 after his P51, v6b",
+  "text": "To find out whether your cortisol is actually high before you start PS, you can do a 4-point salivary cortisol test, which samples your saliva 4 times from morning to night. If you can't test, you can still try PS, but stop taking it if any of those low-cortisol symptoms show up. Don't take them for stress and raise the dose, since more PS would drive your cortisol even lower, and if they're still there after you've stopped, see a doctor.",
+  "humanized": "the stop as its own sentence, then the dose warning with its reason joined to the doctor line; from v5b and v5c",
+  "trail": "x1205a: P54+P55 after his P51, try 6 (the taught reader's objections to v5b)",
+  "chance": 0.5,
+  "tells": "v5b read Human High by itself and after his catch (155f83b2, ed87a766), but the reader taught with his 16 fixed pairs failed it: the dose warning comes after the doctor line, away from the stop it belongs to, nothing says why anyone would raise the dose, 'know before you start whether' snags, 'only drive' reads two ways",
+  "diagnosis": "his 'sentence in the wrong place' and missing-connection faults, caught by the taught reader before he sees it"
+ },
+ "p54-v6c": {
+  "lineage": "neuro-de-armoring/P54-P55-AFTER-HIS-P51-V6C",
+  "scope": "paragraph",
+  "name": "P54+P55 after his P51, v6c",
+  "text": "If you want to find out whether your cortisol is actually high before you start PS, you can do a 4-point salivary cortisol test, which samples your saliva 4 times from morning to night. If you can't test, you can still try PS, but stop taking it as soon as any of those low-cortisol symptoms show up, rather than raising the dose because you think they're stress, since more PS would drive your cortisol even lower. And if they're still there after you've stopped, see a doctor.",
+  "humanized": "v5c's order (stop, not raising the dose, doctor last) with the reason for raising it, 'even lower', and an opening that doesn't split 'find out' from 'whether'; from v5b and v5c",
+  "trail": "x1205a: P54+P55 after his P51, try 6 (the taught reader's objections to v5b)",
+  "chance": 0.5,
+  "tells": "v5b read Human High by itself and after his catch (155f83b2, ed87a766), but the reader taught with his 16 fixed pairs failed it: the dose warning comes after the doctor line, away from the stop it belongs to, nothing says why anyone would raise the dose, 'know before you start whether' snags, 'only drive' reads two ways",
+  "diagnosis": "his 'sentence in the wrong place' and missing-connection faults, caught by the taught reader before he sees it"
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "p54-v4a": {
+  "lineage": "neuro-de-armoring/P54-P55-AFTER-HIS-P51-V4A",
+  "scope": "paragraph",
+  "name": "P54+P55 after his P51, v4a",
+  "text": "To know before you start whether your cortisol is actually high, you can do a 4-point salivary cortisol test, which samples your saliva 4 times from morning to night. If you can't test, you can still try PS, but stop taking it if any of those low-cortisol symptoms show up, and see a doctor if they're still there after you've stopped. I wouldn't push through with a higher dose, since that would only push your cortisol lower.",
+  "humanized": "the doctor line, the one Medium window in v2's pair, folded into the stop sentence it belongs to, without a reason clause (v3's reason clause made it worse); started from v2, the near miss",
+  "trail": "x1205a: P54+P55 after his P51, try 4 (three variants from v2)",
+  "chance": 0.5,
+  "tells": "v2 (the near miss) read Human High in the pair except its doctor line, Human Medium (4caf9a14); alone it read Human Low, AI Low, AI Medium (781e726a); v3's longer doctor reason made both worse (294e5ec5, 56bce252)",
+  "diagnosis": "the doctor line stood alone as a generic instruction; alone, the paragraph's sentences sat apart"
+ },
+ "p54-v4b": {
+  "lineage": "neuro-de-armoring/P54-P55-AFTER-HIS-P51-V4B",
+  "scope": "paragraph",
+  "name": "P54+P55 after his P51, v4b",
+  "text": "To know before you start whether your cortisol is actually high, you can do a 4-point salivary cortisol test, which samples your saliva 4 times from morning to night. If you can't test, you can still try PS, but stop as soon as any of those low-cortisol symptoms show up, instead of pushing through with a higher dose, which would only drive your cortisol lower. And if they don't clear up after you stop, see a doctor.",
+  "humanized": "the dose warning joined to the stop it qualifies, so the stop and why not to push through read as one thought; the doctor line short and last; started from v2, the near miss",
+  "trail": "x1205a: P54+P55 after his P51, try 4 (three variants from v2)",
+  "chance": 0.5,
+  "tells": "v2 (the near miss) read Human High in the pair except its doctor line, Human Medium (4caf9a14); alone it read Human Low, AI Low, AI Medium (781e726a); v3's longer doctor reason made both worse (294e5ec5, 56bce252)",
+  "diagnosis": "the doctor line stood alone as a generic instruction; alone, the paragraph's sentences sat apart"
+ },
+ "p54-v4c": {
+  "lineage": "neuro-de-armoring/P54-P55-AFTER-HIS-P51-V4C",
+  "scope": "paragraph",
+  "name": "P54+P55 after his P51, v4c",
+  "text": "Before you start, a 4-point salivary cortisol test, where you spit into a tube 4 times from morning to night, can tell you whether your cortisol is actually high. If you can't test, you can still try PS, but stop as soon as any of those low-cortisol symptoms show up. Don't push through with a higher dose, since that only drives your cortisol lower, and if the symptoms don't clear up after you stop, see a doctor.",
+  "humanized": "the test sentence opens on when (before you start) and says what the test is in plain words; the dose warning and doctor line joined as one closing instruction; started from v2, the near miss",
+  "trail": "x1205a: P54+P55 after his P51, try 4 (three variants from v2)",
+  "chance": 0.5,
+  "tells": "v2 (the near miss) read Human High in the pair except its doctor line, Human Medium (4caf9a14); alone it read Human Low, AI Low, AI Medium (781e726a); v3's longer doctor reason made both worse (294e5ec5, 56bce252)",
+  "diagnosis": "the doctor line stood alone as a generic instruction; alone, the paragraph's sentences sat apart"
+ }
+}

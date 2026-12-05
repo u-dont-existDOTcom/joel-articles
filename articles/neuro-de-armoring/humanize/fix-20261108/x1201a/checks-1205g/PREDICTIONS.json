@@ -1,0 +1,35 @@
+[
+ {
+  "key": "p54-v6a",
+  "name": "P54+P55 after his P51, v6a",
+  "lineage": "neuro-de-armoring/P54-P55-AFTER-HIS-P51-V6A",
+  "scope": "paragraph",
+  "words": 81,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "a80a9d4e3bf417a2fedb64ffc1a0a826999b7176f5177dee39ae898010ec456f"
+ },
+ {
+  "key": "p54-v6b",
+  "name": "P54+P55 after his P51, v6b",
+  "lineage": "neuro-de-armoring/P54-P55-AFTER-HIS-P51-V6B",
+  "scope": "paragraph",
+  "words": 81,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "7fb198154a83f45329440b3859dcd1d85dc2888258de37b0d7fd0558b0bde3b3"
+ },
+ {
+  "key": "p54-v6c",
+  "name": "P54+P55 after his P51, v6c",
+  "lineage": "neuro-de-armoring/P54-P55-AFTER-HIS-P51-V6C",
+  "scope": "paragraph",
+  "words": 87,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "dee0241e77f3e63048152f83c535c8cb0971fa0de7daf386704a9bd1f43bd469"
+ }
+]

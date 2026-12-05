@@ -1,0 +1,86 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "p54-v8f": {
+   "uuid": "66fdb07d-ff57-4729-91c2-89bc724a0b5e",
+   "at": "2026-12-05T02:24:48Z",
+   "headline": "AI Detected",
+   "ai": 0.3714161217212677,
+   "words": 87,
+   "windows": [
+    [
+     "Human",
+     "Medium",
+     32,
+     "To find out whether your cortisol is actually high before you start PS, you can do a 4-point salivary cortisol test, which samples your saliva 4 times from morning to night."
+    ],
+    [
+     "Human",
+     "Low",
+     23,
+     "If you can't test, you can still try PS, but stop taking it if any of those low-cortisol symptoms show up."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     32,
+     "Don't assume they're just stress and raise the dose, since more PS would drive your cortisol even lower. If they're still there after you've stopped, see a doctor."
+    ]
+   ]
+  },
+  "p54-v8e": {
+   "uuid": "820f1009-d5cb-48f4-ae45-1cf32581a867",
+   "at": "2026-12-05T02:24:39Z",
+   "headline": "AI Detected",
+   "ai": 0.3665187358856201,
+   "words": 87,
+   "windows": [
+    [
+     "Human",
+     "Medium",
+     32,
+     "To find out whether your cortisol is actually high before you start PS, you can do a 4-point salivary cortisol test, which samples your saliva 4 times from morning to night."
+    ],
+    [
+     "Human",
+     "Low",
+     23,
+     "If you can't test, you can still try PS, but stop taking it if any of those low-cortisol symptoms show up."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     32,
+     "Don't write them off as stress and raise the dose, since more PS would drive your cortisol even lower. If they're still there after you've stopped, see a doctor."
+    ]
+   ]
+  },
+  "p54-v8d": {
+   "uuid": "f3330cd9-3fb0-4138-9b1e-7e7ac739e2fd",
+   "at": "2026-12-05T02:24:26Z",
+   "headline": "AI Detected",
+   "ai": 0.3679254651069641,
+   "words": 87,
+   "windows": [
+    [
+     "Human",
+     "Low",
+     32,
+     "To find out whether your cortisol is actually high before you start PS, you can do a 4-point salivary cortisol test, which samples your saliva 4 times from morning to night."
+    ],
+    [
+     "Human",
+     "Low",
+     23,
+     "If you can't test, you can still try PS, but stop taking it if any of those low-cortisol symptoms show up."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     32,
+     "Don't chalk them up to stress and raise the dose, since more PS would drive your cortisol even lower. If they're still there after you've stopped, see a doctor."
+    ]
+   ]
+  }
+ }
+}

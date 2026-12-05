@@ -1,0 +1,35 @@
+{
+ "p54-v5a": {
+  "lineage": "neuro-de-armoring/P54-P55-AFTER-HIS-P51-V5A",
+  "scope": "paragraph",
+  "name": "P54+P55 after his P51, v5a",
+  "text": "To know before you start whether your cortisol is actually high, you can do a 4-point salivary cortisol test, which samples your saliva 4 times from morning to night. If you can't test, you can still try PS, but stop taking it if any of those low-cortisol symptoms show up, and see a doctor if they're still there after you've stopped. I wouldn't push through with a higher dose either, since more PS would only drive your cortisol lower.",
+  "humanized": "the last sentence, the one Medium window in v4a, without the doubled 'push' and with 'either' tying it to the stop; started from v4a, the near miss",
+  "trail": "x1205a: P54+P55 after his P51, try 5 (three variants from v4a)",
+  "chance": 0.55,
+  "tells": "v4a read Human High for its first 66 words and Human Medium for its last sentence, the dose warning (91039e48)",
+  "diagnosis": "'push through ... push your cortisol' says push twice, and the dose warning came after the doctor line, away from the stop it qualifies"
+ },
+ "p54-v5b": {
+  "lineage": "neuro-de-armoring/P54-P55-AFTER-HIS-P51-V5B",
+  "scope": "paragraph",
+  "name": "P54+P55 after his P51, v5b",
+  "text": "To know before you start whether your cortisol is actually high, you can do a 4-point salivary cortisol test, which samples your saliva 4 times from morning to night. If you can't test, you can still try PS, but stop taking it if any of those low-cortisol symptoms show up, and see a doctor if they're still there after you've stopped. And don't try to get past them by raising the dose, since more PS would only drive your cortisol lower.",
+  "humanized": "the last sentence says what pushing through would mean ('get past them by raising the dose') and joins with 'And'; started from v4a, the near miss",
+  "trail": "x1205a: P54+P55 after his P51, try 5 (three variants from v4a)",
+  "chance": 0.55,
+  "tells": "v4a read Human High for its first 66 words and Human Medium for its last sentence, the dose warning (91039e48)",
+  "diagnosis": "'push through ... push your cortisol' says push twice, and the dose warning came after the doctor line, away from the stop it qualifies"
+ },
+ "p54-v5c": {
+  "lineage": "neuro-de-armoring/P54-P55-AFTER-HIS-P51-V5C",
+  "scope": "paragraph",
+  "name": "P54+P55 after his P51, v5c",
+  "text": "To know before you start whether your cortisol is actually high, you can do a 4-point salivary cortisol test, which samples your saliva 4 times from morning to night. If you can't test, you can still try PS, but stop taking it if any of those low-cortisol symptoms show up, rather than raising the dose to push through them, since more PS would only drive your cortisol lower. And if they're still there after you've stopped, see a doctor.",
+  "humanized": "the dose warning beside the stop it qualifies, the doctor line last and short; started from v4a, the near miss",
+  "trail": "x1205a: P54+P55 after his P51, try 5 (three variants from v4a)",
+  "chance": 0.55,
+  "tells": "v4a read Human High for its first 66 words and Human Medium for its last sentence, the dose warning (91039e48)",
+  "diagnosis": "'push through ... push your cortisol' says push twice, and the dose warning came after the doctor line, away from the stop it qualifies"
+ }
+}

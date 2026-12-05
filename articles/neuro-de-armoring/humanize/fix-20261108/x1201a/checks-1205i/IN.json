@@ -1,0 +1,35 @@
+{
+ "p54-v7a": {
+  "lineage": "neuro-de-armoring/P54-P55-AFTER-HIS-P51-V7A",
+  "scope": "paragraph",
+  "name": "P54+P55 after his P51, v7a",
+  "text": "To find out whether your cortisol is actually high before you start PS, you can do a 4-point salivary cortisol test, which samples your saliva 4 times from morning to night. If you can't test, you can still try PS, but stop taking it if any of those low-cortisol symptoms show up. Don't mistake them for stress and raise the dose, since more PS would drive your cortisol even lower. If they're still there after you've stopped, see a doctor.",
+  "humanized": "v6b with 'mistake them for stress' (the taught reader read 'take them' as taking the pills) and the doctor step as its own sentence",
+  "trail": "x1205a: P54+P55 after his P51, try 7 (from v6b, the taught reader's objections)",
+  "chance": 0.55,
+  "tells": "v6b read Human High by itself and after his catch (c45d8020, 0619933e); the taught reader failed it: 'Don't take them for stress' can read as taking the pills, and the doctor step is buried at the end of the dose sentence; it passed v6a (AI Low by Pangram, 98adfb9a)",
+  "diagnosis": "a two-way word and two steps in one sentence, his kinds of fault"
+ },
+ "p54-v7b": {
+  "lineage": "neuro-de-armoring/P54-P55-AFTER-HIS-P51-V7B",
+  "scope": "paragraph",
+  "name": "P54+P55 after his P51, v7b",
+  "text": "To find out whether your cortisol is actually high before you start PS, you can do a 4-point salivary cortisol test, which samples your saliva 4 times from morning to night. If you can't test, you can still try PS, but stop taking it if any of those low-cortisol symptoms show up. Don't mistake them for stress and raise the dose, since more PS would drive your cortisol even lower, and see a doctor if they're still there after you've stopped.",
+  "humanized": "v6b with 'mistake them for stress', the doctor step kept joined but leading with the action",
+  "trail": "x1205a: P54+P55 after his P51, try 7 (from v6b, the taught reader's objections)",
+  "chance": 0.55,
+  "tells": "v6b read Human High by itself and after his catch (c45d8020, 0619933e); the taught reader failed it: 'Don't take them for stress' can read as taking the pills, and the doctor step is buried at the end of the dose sentence; it passed v6a (AI Low by Pangram, 98adfb9a)",
+  "diagnosis": "a two-way word and two steps in one sentence, his kinds of fault"
+ },
+ "p54-v7c": {
+  "lineage": "neuro-de-armoring/P54-P55-AFTER-HIS-P51-V7C",
+  "scope": "paragraph",
+  "name": "P54+P55 after his P51, v7c",
+  "text": "To find out whether your cortisol is actually high before you start PS, you can do a 4-point salivary cortisol test, which samples your saliva 4 times from morning to night. If you can't test, you can still try PS, but stop taking it if any of those low-cortisol symptoms show up. Don't mistake them for stress and raise the dose, since more PS would drive your cortisol even lower. And if they're still there after you've stopped, see a doctor.",
+  "humanized": "v6b with 'mistake them for stress' and the doctor step as its own sentence joined by 'And'",
+  "trail": "x1205a: P54+P55 after his P51, try 7 (from v6b, the taught reader's objections)",
+  "chance": 0.55,
+  "tells": "v6b read Human High by itself and after his catch (c45d8020, 0619933e); the taught reader failed it: 'Don't take them for stress' can read as taking the pills, and the doctor step is buried at the end of the dose sentence; it passed v6a (AI Low by Pangram, 98adfb9a)",
+  "diagnosis": "a two-way word and two steps in one sentence, his kinds of fault"
+ }
+}

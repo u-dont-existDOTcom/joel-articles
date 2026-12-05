@@ -1,0 +1,61 @@
+{
+ "format": "joel-suggestion-review-answers-v1",
+ "review_id": "neuro-de-armoring-cards-20261203-x1203a",
+ "title": "Neuro De-Armoring Cards, 3 December: two stretches of the PS section for you to teach me",
+ "git_file": "articles/neuro-de-armoring/humanize/fix-20261108/x1201a/REVIEW-X1203A.html",
+ "article": {
+  "file": "articles/neuro-de-armoring/humanize/HUMANIZED-SO-FAR.md",
+  "sha256": "ba50832086461ef313a8554d900fb0305352638ade0a03acee505da9e09f55c9"
+ },
+ "built": "2026-12-03T00:18:11Z",
+ "generator": "suggestion_review.py 1.15 (2026-11-28)",
+ "exported_at": "2026-12-05T01:56:04.284Z",
+ "counts": {
+  "approved": 0,
+  "rejected": 0,
+  "revise": 2,
+  "pending": 0
+ },
+ "items": [
+  {
+   "id": "W-P48",
+   "type": "teach",
+   "title": "The PS section's \"Who it's for\": ten tries, all AI",
+   "where": "Part 2: Reducing Anxiety & Depression, P3",
+   "advice": "approve",
+   "status": "revise",
+   "your_version": "Who it's for: Folks with high cortisol, indicated by symptoms described as \"wired but tired\", along with waking up in the middle of the night. My friend Scott has exactly this profile, and nothing else in this protocol here helped him as much as PS. The cortisol-lowering effect of PS is mostly shown in chronically stressed people like him. Having said that, I don't know if he had high cortisol, but he knows he's got slow-COMT, a gene variant (Val158Met) that slows the clearance of the more acute stress hormones, adrenaline and noradrenaline. When those two hang around, you get stuck on high alert, as with high cortisol, although the evidence for PS lowering acute stress hormones is weaker.",
+   "comment": "your version was scattered, and the connections were unclear\n\nhigh conf human now: https://www.pangram.com/history/2e6c630f-44b1-4a4e-8e5b-895acc3bfc9a?ucc=fTJznbxsT1N&utm_source=pangram_share&utm_medium=copy_link",
+   "my_version": "Who it's for: Is your cortisol running high? If you're \"wired and tired\", can't downshift and keep waking at 3 a.m., it probably is, and PS is for you. That's common with slow COMT, a gene variant (Val158Met) that clears adrenaline and noradrenaline slowly, so they hang around and keep you on high alert. My friend Scott has exactly this profile, and nothing else in this protocol helped him as much as PS. The cortisol-lowering effect is mostly shown in chronically stressed people though, and the slow-COMT link is the mechanism plus what I've seen, not a controlled finding.",
+   "before": "Who it's for: People running high or reactive cortisol--the \"wired and tired,\" can't-downshift, waking-at-3-a.m. type. This includes many people with slow COMT (the Val158Met variant that clears catecholamines slowly, so stress hormones linger and you stay on high alert). One friend, Scott, with exactly this profile got more out of PS than anything else in this protocol. Be honest about the evidence, though: the cortisol-lowering effect is best documented in chronically stressed people; the slow-COMT angle is mechanism plus my own observation, not a controlled finding.",
+   "history": [
+    {
+     "from": "pending",
+     "to": "revise",
+     "at": "2026-12-03T14:06:02.780Z"
+    }
+   ],
+   "updated": "2026-12-05T01:38:47.644Z"
+  },
+  {
+   "id": "W-P51",
+   "type": "teach",
+   "title": "The PS catch and its two signs: ten tries, all AI",
+   "where": "Part 2: Reducing Anxiety & Depression, P6",
+   "advice": "approve",
+   "status": "revise",
+   "your_version": "⚠️ The catch, again: what if your cortisol isn't actually high? In that case, PS could push it down too far, and too little cortisol and have many of the same symptoms as when it's too high. But there are some validated ways to tell the difference. When cortisol goes too low, the main symptoms to look for are low blood pressure, including dizziness or faintness when standing, unexplained weight loss, salt cravings (low sodium levels, sometimes high potassium), darkening of skin or gums, GI distress including loss of appetite. When it goes too high, the most important indicators are easy bruising, weak muscles (esp. legs), wide reddish-purple stretch marks, and reddish facial color. ",
+   "comment": "hum high conf: https://www.pangram.com/history/2e38773c-267a-4ddb-81a0-0076968b7156?ucc=fTJznbxsT1N&utm_source=pangram_share&utm_medium=copy_link\n\n\nhere's the reserach from gpt:\nYou're right. I was inconsistent. I listed fatigue, low motivation and irritability under low cortisol even though they are not reliable differentiators. They can occur with both high and low cortisol.\n\nThe distinction I should have made is between **nonspecific psychological symptoms and more characteristic physical signs of cortisol disorders.**\n\n## **1. Most useful differentiating signs**\n\n### **Low cortisol: adrenal insufficiency**\n\nThe more informative clues are:\n\n1. **Low blood pressure**, particularly dizziness or faintness upon standing.\n2. **Unexplained weight loss.**\n3. **Salt cravings.**\n4. **Hyperpigmentation** (darkening of skin, gums or scars), particularly in primary adrenal insufficiency.\n5. **Persistent gastrointestinal symptoms**, such as nausea, abdominal pain and loss of appetite.\n6. **Electrolyte abnormalities:** low sodium and, in primary adrenal insufficiency, often high potassium.\n\nThese are much more useful than fatigue or mood changes.&#x20;\n\n[image](https://www.google.com/s2/favicons?domain=https://www.endocrine.org\\&sz=32)\n\nEndocrine Society+1\n\n\n\n### **High cortisol: Cushing syndrome**\n\nThe most discriminating features are:\n\n1. **Easy bruising**, without significant trauma.\n2. **Proximal muscle weakness:** difficulty climbing stairs or getting up from a chair.\n3. **Wide reddish-purple stretch marks**, particularly on the abdomen.\n4. **Facial plethora:** unusually reddish appearance of the face.\n5. **Thin skin and poor wound healing.**\n6. **Unexplained osteoporosis or fractures.**\n\nThe first four are specifically identified by the Endocrine Society as particularly useful discriminating features. Their absence does not rule out Cushing syndrome.&#x20;\n\n[image](https://www.google.com/s2/favicons?domain=https://academic.oup.com\\&sz=32)\n\nOUP Academic+1\n\n\n\n## **2. Which symptoms are actually poor differentiators?**\n\n| Symptom              | Low cortisol   | High cortisol  | Diagnostic value   |\n| -------------------- | -------------- | -------------- | ------------------ |\n| Low motivation       | Possible       | Possible       | Very poor          |\n| Low energy           | Common         | Possible       | Poor               |\n| Anxiety              | Possible       | Possible       | Very poor          |\n| Irritability         | Possible       | Possible       | Very poor          |\n| Depression           | Possible       | Possible       | Very poor          |\n| Insomnia             | Possible       | Possible       | Poor               |\n| Muscle weakness      | Possible       | Possible       | Depends on pattern |\n| Low blood pressure   | Characteristic | Not typical    | Useful             |\n| Easy bruising        | Not typical    | Characteristic | Useful             |\n| Salt cravings        | Characteristic | Not typical    | Useful             |\n| Purple stretch marks | Not typical    | Characteristic | Useful             |\n\n## **3. My actual conclusion**\n\nThere are two important distinctions:\n\n- **If we're talking about clinically significant cortisol deficiency versus Cushing syndrome:** the physical signs above are useful differentiators.\n- **If we're talking about ordinary variations in cortisol among otherwise healthy people:** there are no well-validated psychological symptoms that reliably distinguish low from high cortisol.\n\nFor that second question, laboratory measurements are necessary.\n\n| Suspected problem | Most useful diagnostic approach                                                          |\n| ----------------- | ---------------------------------------------------------------------------------------- |\n| Low cortisol      | Morning cortisol + ACTH, followed when indicated by ACTH stimulation                     |\n| High cortisol     | Late-night salivary cortisol, 24-hour urinary cortisol or dexamethasone suppression test |\n\n[image](https://www.google.com/s2/favicons?domain=https://www.endocrine.org\\&sz=32)\n\nEndocrine Society+1\n\n**The key correction:** Neither low motivation nor anxiety tells us whether cortisol is high or low. Even energy levels are insufficient. The strongest clinical clues are physical and metabolic changes, not psychological states.",
+   "my_version": "⚠️ The catch, again: what if your cortisol isn't actually high? PS only blunts cortisol, so if yours wasn't high, it pushes it too low, and too little feels almost the same as too much. You'll know you guessed wrong if you go flat and numb with no drive, the classic sign of too little cortisol. Or you might feel more wired instead of less, with racing thoughts, 3 a.m. waking, irritability, or vivid, stressful dreams. That sounds backwards, but when cortisol drops too far your body props up your blood pressure and alertness with adrenaline, and that's what makes you feel more stressed.",
+   "before": "⚠️ The catch, again: PS is only for genuinely high cortisol--and there are two ways to find out you guessed wrong. PS works by blunting cortisol. If yours isn't actually elevated, lowering it pushes you down the other side of the curve, where the symptoms look almost identical to high cortisol. Watch for either signal:\n\nFlat / numb / no drive--you've over-suppressed. Classic too-little-cortisol.\n\nMore wired, not less--racing thoughts, 3 a.m. waking, irritability, vivid or stressful dreams. Counterintuitive but real: when cortisol drops too far, the body leans on adrenaline to hold up blood pressure and alertness, and you feel more stressed, not less.",
+   "history": [
+    {
+     "from": "pending",
+     "to": "revise",
+     "at": "2026-12-05T01:38:58.431Z"
+    }
+   ],
+   "updated": "2026-12-05T01:55:40.432Z"
+  }
+ ]
+}

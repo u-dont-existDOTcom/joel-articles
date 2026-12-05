@@ -16,7 +16,7 @@ Built by `tools/humanization/pangram_ledger.py build` from `articles/neuro-de-ar
 | web app, his account, run by the lane in the desktop app's browser pane (E356) | 38 | 34 (89%) | 87% | 13% | 8% | 0.183 (base 0.114, 38) |
 | pangram-4.1-substack | 1 | 1 (100%) | 100% | 0% | 0% | 0.000 (base 0.000, 1) |
 | Pangram 4.1 (web app) | 21 | 11 (52%) | 48% | 52% | 90% | 0.212 (base 0.249, 21) |
-| Pangram 4.1 (web app, his account, in the desktop app's browser pane) | 491 | 336 (68%) | 53% | 47% | 36% | 0.215 (base 0.249, 491) |
+| Pangram 4.1 (web app, his account, in the desktop app's browser pane) | 523 | 360 (69%) | 54% | 46% | 37% | 0.214 (base 0.248, 523) |
 | Pangram 4.1 (web app, his account, Claude in Chrome in his browser) | 29 | 22 (76%) | 52% | 48% | 45% | 0.179 (base 0.250, 29) |
 
 ## pangram 4.1, the API (Joel's key, run on his laptop; E218)
@@ -243,27 +243,27 @@ Calibration:
 
 | window | calls | right | always AI would be | always Human would be | I said Human | Brier (base-rate Brier, calls with a chance) |
 |---|---|---|---|---|---|---|
-| the latest 50 | 50 | 28 (56%) | 46% | 54% | 14% | 0.259 (base 0.248, 50) |
-| the latest 100 | 100 | 59 (59%) | 52% | 48% | 11% | 0.242 (base 0.250, 100) |
-| all | 491 | 336 (68%) | 53% | 47% | 36% | 0.215 (base 0.249, 491) |
+| the latest 50 | 50 | 37 (74%) | 58% | 42% | 44% | 0.211 (base 0.244, 50) |
+| the latest 100 | 100 | 60 (60%) | 52% | 48% | 24% | 0.243 (base 0.250, 100) |
+| all | 523 | 360 (69%) | 54% | 46% | 37% | 0.214 (base 0.248, 523) |
 
 The boundary mix (what was checked; accuracy differs a lot between a paragraph and a section):
 
 | scope or kind | calls | right | always AI would be | always Human would be | I said Human | Brier (base-rate Brier, calls with a chance) |
 |---|---|---|---|---|---|---|
-| paragraph | 371 | 249 (67%) | 53% | 47% | 34% | 0.217 (base 0.249, 371) |
+| paragraph | 396 | 267 (67%) | 55% | 45% | 35% | 0.217 (base 0.248, 396) |
 | pair | 86 | 65 (76%) | 51% | 49% | 43% | 0.207 (base 0.250, 86) |
 | section | 14 | 10 (71%) | 36% | 64% | 79% | 0.207 (base 0.230, 14) |
-| stretch | 20 | 12 (60%) | 70% | 30% | 10% | 0.216 (base 0.210, 20) |
+| stretch | 27 | 18 (67%) | 63% | 37% | 19% | 0.199 (base 0.233, 27) |
 
 Calibration:
 
 | my chance of a 100% Human result | calls | mean chance | read Human |
 |---|---|---|---|
-| 0.2 to 0.4 | 167 | 0.31 | 32% |
-| 0.4 to 0.6 | 270 | 0.47 | 47% |
-| 0.6 to 0.8 | 81 | 0.65 | 80% |
-| 0.8 to 1.0 | 8 | 0.81 | 100% |
+| 0.2 to 0.4 | 170 | 0.31 | 32% |
+| 0.4 to 0.6 | 295 | 0.47 | 45% |
+| 0.6 to 0.8 | 83 | 0.66 | 81% |
+| 0.8 to 1.0 | 10 | 0.82 | 100% |
 
 ## Pangram 4.1 (web app, his account, Claude in Chrome in his browser)
 
@@ -289,11 +289,11 @@ Calibration:
 | 0.6 to 0.8 | 6 | 0.65 | 100% |
 | 0.8 to 1.0 | 1 | 0.80 | 100% |
 
-## Misses since the ledger (185)
+## Misses since the ledger (193)
 
 | cause | misses |
 |---|---|
-| not explained yet | 144 |
+| not explained yet | 152 |
 | shape | 19 |
 | register | 4 |
 | context | 2 |
@@ -317,14 +317,6 @@ The latest:
 
 | check | lineage, try | said | read | cause |
 |---|---|---|---|---|
-| [z8-d2](https://www.pangram.com/history/4cec87ee-ba73-4e2f-92b2-78e1e8bf8a55) | neuro-de-armoring/PS-DOSE-GA-D2, 1 | AI | Human | **not explained yet** |
-| [z9-p59s-1](https://www.pangram.com/history/15c18a5b-5978-4513-ba14-4d9b10bfa61d) | neuro-de-armoring/P59-SPLIT2-1, 1 | AI | Human | **not explained yet** |
-| [z9-p59s-2](https://www.pangram.com/history/d6ef57b2-4a70-4457-83ca-6f96d3af064a) | neuro-de-armoring/P59-SPLIT2-2, 1 | AI | Human | **not explained yet** |
-| [z9-p59s-3](https://www.pangram.com/history/de84fcd1-31ae-4515-a805-b7d4e2b53a18) | neuro-de-armoring/P59-SPLIT2-3, 1 | AI | Human | **not explained yet** |
-| [z9-p75s-2](https://www.pangram.com/history/f5a8f55d-0908-4a13-98b7-8471ad23fb40) | neuro-de-armoring/P75-SPLIT2-2, 1 | AI | Human | **not explained yet** |
-| [z9-p72b-2](https://www.pangram.com/history/7ce5eb86-b833-4c6d-949c-669ededa8e00) | neuro-de-armoring/P72-HB-2, 1 | Human | AI or mixed | **not explained yet** |
-| [z10-food-3](https://www.pangram.com/history/fc9516bb-35e8-4639-878d-3ae6cbd1afeb) | neuro-de-armoring/PS-FOOD-B3, 1 | AI | Human | **not explained yet** |
-| [z10-dosefood-3](https://www.pangram.com/history/3ac6f9a3-7df8-4eea-a1e8-25694fa0068e) | neuro-de-armoring/PS-DOSE-GA-D3, 1 | AI | Human | **not explained yet** |
 | [z11-e4](https://www.pangram.com/history/b512b4f1-6077-4bfa-8ec2-6cdb8de04ad6) | neuro-de-armoring/PS-EITHER-GA-E4, 1 | AI | Human | **not explained yet** |
 | [z11-e5](https://www.pangram.com/history/b862c768-c032-4a53-b5e3-8a2a99731311) | neuro-de-armoring/PS-EITHER-GA-E5, 1 | AI | Human | **not explained yet** |
 | [z11-p72-5](https://www.pangram.com/history/49961779-ddbe-4818-8910-04cd918f2842) | neuro-de-armoring/P72-HB-5, 1 | AI | Human | **not explained yet** |
@@ -332,6 +324,14 @@ The latest:
 | [z13-p59s4](https://www.pangram.com/history/ada5fb4b-25b6-45ee-9a84-3fdb1c4cd882) | neuro-de-armoring/P59-SPLIT2-S4, 1 | AI | Human | **not explained yet** |
 | [z13-p59s5](https://www.pangram.com/history/3f361d90-295e-4bc3-b31c-bf671c8e682d) | neuro-de-armoring/P59-SPLIT2-S5, 1 | AI | Human | **not explained yet** |
 | [a-ps-either-e8](https://www.pangram.com/history/26b9ef35-a15b-408f-8dc8-55deefa0a1fe) | neuro-de-armoring/PS-EITHER-GA-E8, 1 | AI | Human | **not explained yet** |
+| [p51p54-v2](https://www.pangram.com/history/4caf9a14-75d0-4a57-9b16-f025e00394d4) | neuro-de-armoring/P51-P54-PAIR-V2, 1 | AI | Human | **not explained yet** |
+| [p54-v4b](https://www.pangram.com/history/55703da8-3953-4707-b9c8-cf34c27e4535) | neuro-de-armoring/P54-P55-AFTER-HIS-P51-V4B, 1 | Human | AI or mixed | **not explained yet** |
+| [p54-v4c](https://www.pangram.com/history/3d10e082-8256-45cf-9d7e-04fe34ac09e4) | neuro-de-armoring/P54-P55-AFTER-HIS-P51-V4C, 1 | Human | AI or mixed | **not explained yet** |
+| [p54-v5a](https://www.pangram.com/history/15fb4c70-7244-40c0-bae5-29714b62b2cc) | neuro-de-armoring/P54-P55-AFTER-HIS-P51-V5A, 1 | Human | AI or mixed | **not explained yet** |
+| [p54-v6a](https://www.pangram.com/history/98adfb9a-d50c-4a61-a5ac-d8c2626b1614) | neuro-de-armoring/P54-P55-AFTER-HIS-P51-V6A, 1 | Human | AI or mixed | **not explained yet** |
+| [p54-v7a](https://www.pangram.com/history/e54b39c5-2b76-458f-895c-220102473e9d) | neuro-de-armoring/P54-P55-AFTER-HIS-P51-V7A, 1 | Human | AI or mixed | **not explained yet** |
+| [p54-v7b](https://www.pangram.com/history/879d910a-0425-4fbb-a2f9-cced209b8c30) | neuro-de-armoring/P54-P55-AFTER-HIS-P51-V7B, 1 | Human | AI or mixed | **not explained yet** |
+| [p54-v7c](https://www.pangram.com/history/8de84a1c-6c5b-4172-8183-bc97b7829750) | neuro-de-armoring/P54-P55-AFTER-HIS-P51-V7C, 1 | Human | AI or mixed | **not explained yet** |
 
 ## Lineages still open (tries used of the cap)
 
@@ -619,4 +619,25 @@ The latest:
 | neuro-de-armoring/REPLAY4-P61-B | paragraph | 1 of 10 | AI |
 | neuro-de-armoring/REPLAY4-P69-A | paragraph | 1 of 10 | Mixed |
 | neuro-de-armoring/REPLAY4-P69-B | paragraph | 1 of 10 | Mixed |
+| neuro-de-armoring/P54-P55-AFTER-HIS-P51-V1 | paragraph | 1 of 10 | AI |
+| neuro-de-armoring/P51-P54-PAIR-V1 | stretch | 1 of 2 | Mixed |
+| neuro-de-armoring/P54-P55-AFTER-HIS-P51-V2 | paragraph | 1 of 10 | Mixed |
+| neuro-de-armoring/P54-P55-AFTER-HIS-P51-V3 | paragraph | 1 of 10 | Mixed |
+| neuro-de-armoring/P51-P54-PAIR-V3 | stretch | 1 of 2 | Mixed |
+| neuro-de-armoring/P54-P55-AFTER-HIS-P51-V4B | paragraph | 1 of 10 | Mixed |
+| neuro-de-armoring/P54-P55-AFTER-HIS-P51-V4C | paragraph | 1 of 10 | AI |
+| neuro-de-armoring/P54-P55-AFTER-HIS-P51-V5A | paragraph | 1 of 10 | Mixed |
+| neuro-de-armoring/P54-P55-AFTER-HIS-P51-V6A | paragraph | 1 of 10 | Mixed |
+| neuro-de-armoring/P54-P55-AFTER-HIS-P51-V7A | paragraph | 1 of 10 | Mixed |
+| neuro-de-armoring/P54-P55-AFTER-HIS-P51-V7B | paragraph | 1 of 10 | Mixed |
+| neuro-de-armoring/P54-P55-AFTER-HIS-P51-V7C | paragraph | 1 of 10 | Mixed |
+| neuro-de-armoring/P54-P55-AFTER-HIS-P51-V8A | paragraph | 1 of 10 | Mixed |
+| neuro-de-armoring/P54-P55-AFTER-HIS-P51-V8B | paragraph | 1 of 10 | Mixed |
+| neuro-de-armoring/P54-P55-AFTER-HIS-P51-V8C | paragraph | 1 of 10 | Mixed |
+| neuro-de-armoring/P54-P55-AFTER-HIS-P51-V8D | paragraph | 1 of 10 | Mixed |
+| neuro-de-armoring/P54-P55-AFTER-HIS-P51-V8E | paragraph | 1 of 10 | Mixed |
+| neuro-de-armoring/P54-P55-AFTER-HIS-P51-V8F | paragraph | 1 of 10 | Mixed |
+| neuro-de-armoring/REPLAY5-P48 | paragraph | 1 of 10 | AI |
+| neuro-de-armoring/REPLAY5-P51 | paragraph | 1 of 10 | AI |
+| neuro-de-armoring/REPLAY5-P51-BOTH | stretch | 1 of 2 | AI |
 

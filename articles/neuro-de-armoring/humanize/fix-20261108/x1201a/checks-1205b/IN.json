@@ -1,0 +1,24 @@
+{
+ "p54-v2": {
+  "lineage": "neuro-de-armoring/P54-P55-AFTER-HIS-P51-V2",
+  "scope": "paragraph",
+  "name": "P54+P55 after his P51, v2 (pairs-taught)",
+  "text": "To know before you start whether your cortisol is actually high, you can do a 4-point salivary cortisol test, which samples your saliva 4 times from morning to night. If you can't test, you can still try PS, but stop taking it if any of those low-cortisol symptoms show up. I wouldn't push through with a higher dose, since that would only push your cortisol lower. And if the symptoms don't fade after you stop, get checked by a doctor.",
+  "chance": 0.4,
+  "tells": "v1 read AI High alone (c82c01ba) and AI Medium in the pair (34db35fe); a reader taught with his 16 fixed pairs failed it for order (the test answers the catch's question, so it comes first), a repeat, 'know what?', an unexplained 'higher dose' and clipped 'the low signs'",
+  "diagnosis": "the same order and connection faults his cards keep naming; written by a reader that had his 16 draft/comment/fix pairs in front of it, not the rule list",
+  "humanized": "the taught reader's own rewrite: test first (answers 'what if your cortisol isn't actually high?'), then what to do without a test, then why not raise the dose, then the doctor line; terms said plainly ('samples your saliva 4 times', 'low-cortisol symptoms')",
+  "trail": "x1205a: P54+P55 after his P51, try 2 (pairs-taught writer)"
+ },
+ "p51p54-v2": {
+  "lineage": "neuro-de-armoring/P51-P54-PAIR-V2",
+  "scope": "stretch",
+  "name": "His P51 with P54 v2",
+  "text": "⚠️ The catch, again: what if your cortisol isn't actually high? In that case, PS could push it down too far, and too little cortisol can have many of the same symptoms as when it's too high. But there are some validated ways to tell the difference. When cortisol goes too low, the main symptoms to look for are low blood pressure, including dizziness or faintness when standing, unexplained weight loss, salt cravings (low sodium levels, sometimes high potassium), darkening of skin or gums, GI distress including loss of appetite. When it goes too high, the most important indicators are easy bruising, weak muscles (esp. legs), wide reddish-purple stretch marks, and reddish facial color.\n\nTo know before you start whether your cortisol is actually high, you can do a 4-point salivary cortisol test, which samples your saliva 4 times from morning to night. If you can't test, you can still try PS, but stop taking it if any of those low-cortisol symptoms show up. I wouldn't push through with a higher dose, since that would only push your cortisol lower. And if the symptoms don't fade after you stop, get checked by a doctor.",
+  "chance": 0.4,
+  "tells": "v1 read AI High alone (c82c01ba) and AI Medium in the pair (34db35fe); a reader taught with his 16 fixed pairs failed it for order (the test answers the catch's question, so it comes first), a repeat, 'know what?', an unexplained 'higher dose' and clipped 'the low signs'",
+  "diagnosis": "the same order and connection faults his cards keep naming; written by a reader that had his 16 draft/comment/fix pairs in front of it, not the rule list",
+  "humanized": "the taught reader's own rewrite: test first (answers 'what if your cortisol isn't actually high?'), then what to do without a test, then why not raise the dose, then the doctor line; terms said plainly ('samples your saliva 4 times', 'low-cortisol symptoms')",
+  "trail": "x1205a: P54+P55 after his P51, try 2 (pairs-taught writer)"
+ }
+}
