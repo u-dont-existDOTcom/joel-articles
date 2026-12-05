@@ -660,7 +660,7 @@ If someone's too overwhelmed to send love, because they're sick or too scared to
 
 ## Abuse Memories Surface?
 
-Psychedelics and intense practices can bring up true trauma, symbolic material, distorted fragments, fears, fantasies, archetypes, past-life narratives, and mixtures of all of them. Don't dismiss what arises. Don't treat the certainty you feel in that state as evidence either.
+What comes up on psychedelics or in an intense practice might be trauma that actually happened to you. It might also be something symbolic, or bits of a memory that got distorted, or one of your fears or fantasies. Archetypes and stories about past lives come up too, and sometimes it's a mix of all of these. Don't dismiss any of it, but don't count how sure you feel about it in that state as evidence that it's true, either.
 
 **Don't confront tonight**
 

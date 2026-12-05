@@ -66,7 +66,7 @@ The reader always knows what is being said, why they are reading it, and how it 
 - **Stages:** sense, humanize
 - **Links:** goes with R-doer; goes with R-claims-match-sources; goes with R-no-invented-life; goes with R-lesson-reason-not-feature
 - **Also (his, 2026-12-05 18:00):** said plainly, the reference still reads Human: "It's like how the apostle Paul said that God's peace surpasses all understanding. So it doesn't ask for violence as a test." (Human High 67, https://www.pangram.com/history/da209a3f-5e34-44c4-8ed9-c0d2e87ee025); "no you can't pretend you are me, but you didn't need to".
-- **Tested:** 2026-12-05, the same turn: a blind writer grounded B289 in Genesis 22 and read AI High; fresh writers grounding the 11 paragraphs left with true, checked references read 0 of 11 Human (articles/bad-trips/humanize/h91-20261201/RESULTS-H100.md). A reference added as a citation does not do what his did; his came in his own voice.
+- **Tested:** 2026-12-05, the same turn: a blind writer grounded B289 in Genesis 22 and read AI High; fresh writers grounding the 11 paragraphs left with true, checked references read 0 of 11 Human (articles/bad-trips/humanize/h91-20261201/RESULTS-H100.md). A reference added as a citation does not do what his did; his came in his own voice. 2026-12-05 18:37: stock example pairs added to B258's script ("like quitting my job or ending a relationship") read AI Low and AI High where the version without them read Human High 75 (articles/bad-trips/humanize/h91-20261201/RESULTS-H102.md, section 3); stock cases are not grounding.
 - **Replaces:** nothing; lesson bad-trips-2026-12-05b
 - **Status:** active
 - **Record:** 2026-12-05, his message of 17:10 local, lesson bad-trips-2026-12-05b.
@@ -713,6 +713,7 @@ How a Pangram result is read and what counts as done.
 - **Links:** goes with R-every-window-high; goes with R-stuck-paragraph
 - **Replaces:** his saved preferences (first half)
 - **Status:** active
+- **Also (the editor's reading of its record, 2026-12-05 18:37, lesson bad-trips-2026-12-05d):** where two or more paragraphs that read AI sit together, each one's winner alone tends to fail beside the others (B408 y3, Human High 97 alone, read AI High in its section; B406, in on its own checks, read AI beside it). Such a stretch is written and checked as one piece, each paragraph also alone; the gate is unchanged.
 - **Record:** his saved preference. Then 2026-11-28, turn 78: where a fix is checked (lesson bad-trips-2026-11-28i, the editor's reading of its own record).
 
 ### 3.3 Strategy

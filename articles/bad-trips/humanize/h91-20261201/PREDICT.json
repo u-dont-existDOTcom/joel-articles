@@ -4118,5 +4118,1111 @@
   "diagnosis": "a winner, checked again",
   "after_fix": "Human High 54 once (138af036)",
   "first_fix": "one edit to the sentence under the window below High"
+ },
+ "b428v2ds": {
+  "lineage": "bad-trips After the Storm: B428 version 2 of 4 from his fixes in full (h101), near-miss edit d",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether one edit takes the near miss to Human High in every window; checked in its section (heading and paragraph before it), where the last winner failed",
+  "tells": [
+   "five rounds of rule-following rewrites read AI"
+  ],
+  "human": [
+   "the edited sentence (a model writes the near miss's wording)"
+  ],
+  "humanized": "one edit to the near miss b428v2c: Human High 54 alone (138af036), but its first sentence read AI Low 25 in its section (2658a799)",
+  "diagnosis": "a near miss; single edits move near misses (turn 95-98 trial)",
+  "after_fix": "Human High 54 alone (138af036), but its first sentence read AI Low 25 in its section (2658a799)",
+  "first_fix": "one edit to the sentence most likely under the window below High"
+ },
+ "b428v2es": {
+  "lineage": "bad-trips After the Storm: B428 version 2 of 4 from his fixes in full (h101), near-miss edit e",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether one edit takes the near miss to Human High in every window; checked in its section (heading and paragraph before it), where the last winner failed",
+  "tells": [
+   "five rounds of rule-following rewrites read AI"
+  ],
+  "human": [
+   "the edited sentence (a model writes the near miss's wording)"
+  ],
+  "humanized": "one edit to the near miss b428v2c: Human High 54 alone (138af036), but its first sentence read AI Low 25 in its section (2658a799)",
+  "diagnosis": "a near miss; single edits move near misses (turn 95-98 trial)",
+  "after_fix": "Human High 54 alone (138af036), but its first sentence read AI Low 25 in its section (2658a799)",
+  "first_fix": "one edit to the sentence most likely under the window below High"
+ },
+ "b428v2fs": {
+  "lineage": "bad-trips After the Storm: B428 version 2 of 4 from his fixes in full (h101), near-miss edit f",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether one edit takes the near miss to Human High in every window; checked in its section (heading and paragraph before it), where the last winner failed",
+  "tells": [
+   "five rounds of rule-following rewrites read AI"
+  ],
+  "human": [
+   "the edited sentence (a model writes the near miss's wording)"
+  ],
+  "humanized": "one edit to the near miss b428v2c: Human High 54 alone (138af036), but its first sentence read AI Low 25 in its section (2658a799)",
+  "diagnosis": "a near miss; single edits move near misses (turn 95-98 trial)",
+  "after_fix": "Human High 54 alone (138af036), but its first sentence read AI Low 25 in its section (2658a799)",
+  "first_fix": "one edit to the sentence most likely under the window below High"
+ },
+ "b399v1d": {
+  "lineage": "bad-trips Demons, Jinn, and Entities: B399 version 1 of 4 from his fixes in full (h101), near-miss edit d",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether one edit takes the near miss to Human High in every window",
+  "tells": [
+   "five rounds of rule-following rewrites read AI"
+  ],
+  "human": [
+   "the edited sentence (a model writes the near miss's wording)"
+  ],
+  "humanized": "one edit to the near miss b399v1b: Human Medium 62, one window (39468b03)",
+  "diagnosis": "a near miss; single edits move near misses (turn 95-98 trial)",
+  "after_fix": "Human Medium 62, one window (39468b03)",
+  "first_fix": "one edit to the sentence most likely under the window below High"
+ },
+ "b399v1e": {
+  "lineage": "bad-trips Demons, Jinn, and Entities: B399 version 1 of 4 from his fixes in full (h101), near-miss edit e",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether one edit takes the near miss to Human High in every window",
+  "tells": [
+   "five rounds of rule-following rewrites read AI"
+  ],
+  "human": [
+   "the edited sentence (a model writes the near miss's wording)"
+  ],
+  "humanized": "one edit to the near miss b399v1b: Human Medium 62, one window (39468b03)",
+  "diagnosis": "a near miss; single edits move near misses (turn 95-98 trial)",
+  "after_fix": "Human Medium 62, one window (39468b03)",
+  "first_fix": "one edit to the sentence most likely under the window below High"
+ },
+ "b399v1f": {
+  "lineage": "bad-trips Demons, Jinn, and Entities: B399 version 1 of 4 from his fixes in full (h101), near-miss edit f",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether one edit takes the near miss to Human High in every window",
+  "tells": [
+   "five rounds of rule-following rewrites read AI"
+  ],
+  "human": [
+   "the edited sentence (a model writes the near miss's wording)"
+  ],
+  "humanized": "one edit to the near miss b399v1b: Human Medium 62, one window (39468b03)",
+  "diagnosis": "a near miss; single edits move near misses (turn 95-98 trial)",
+  "after_fix": "Human Medium 62, one window (39468b03)",
+  "first_fix": "one edit to the sentence most likely under the window below High"
+ },
+ "b83v2d": {
+  "lineage": "bad-trips Helping? Anchor, Not Guru: B83 version 2 of 4 from his fixes in full (h101), near-miss edit d",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether one edit takes the near miss to Human High in every window",
+  "tells": [
+   "five rounds of rule-following rewrites read AI"
+  ],
+  "human": [
+   "the edited sentence (a model writes the near miss's wording)"
+  ],
+  "humanized": "one edit to the near miss b83v2: Human Medium 71, one window (80f5a2e7)",
+  "diagnosis": "a near miss; single edits move near misses (turn 95-98 trial)",
+  "after_fix": "Human Medium 71, one window (80f5a2e7)",
+  "first_fix": "one edit to the sentence most likely under the window below High"
+ },
+ "b83v2e": {
+  "lineage": "bad-trips Helping? Anchor, Not Guru: B83 version 2 of 4 from his fixes in full (h101), near-miss edit e",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether one edit takes the near miss to Human High in every window",
+  "tells": [
+   "five rounds of rule-following rewrites read AI"
+  ],
+  "human": [
+   "the edited sentence (a model writes the near miss's wording)"
+  ],
+  "humanized": "one edit to the near miss b83v2: Human Medium 71, one window (80f5a2e7)",
+  "diagnosis": "a near miss; single edits move near misses (turn 95-98 trial)",
+  "after_fix": "Human Medium 71, one window (80f5a2e7)",
+  "first_fix": "one edit to the sentence most likely under the window below High"
+ },
+ "b83v2f": {
+  "lineage": "bad-trips Helping? Anchor, Not Guru: B83 version 2 of 4 from his fixes in full (h101), near-miss edit f",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether one edit takes the near miss to Human High in every window",
+  "tells": [
+   "five rounds of rule-following rewrites read AI"
+  ],
+  "human": [
+   "the edited sentence (a model writes the near miss's wording)"
+  ],
+  "humanized": "one edit to the near miss b83v2: Human Medium 71, one window (80f5a2e7)",
+  "diagnosis": "a near miss; single edits move near misses (turn 95-98 trial)",
+  "after_fix": "Human Medium 71, one window (80f5a2e7)",
+  "first_fix": "one edit to the sentence most likely under the window below High"
+ },
+ "b399v1ds": {
+  "lineage": "bad-trips Demons, Jinn, and Entities: B399 version 1 of 4 from his fixes in full (h101), near-miss edit d",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.8,
+  "decides": "the second check of a winner before it goes in, with the line before and the paragraph after it",
+  "tells": [
+   "five rounds of rule-following rewrites read AI"
+  ],
+  "human": [
+   "the edited sentence (a model writes the near miss's wording)"
+  ],
+  "humanized": "the near-miss edit that read Human High 63 once (d73299c1), unchanged",
+  "diagnosis": "a winner, checked again",
+  "after_fix": "Human High 63 once (d73299c1)",
+  "first_fix": "one edit to the sentence most likely under the window below High"
+ },
+ "b258x1": {
+  "lineage": "bad-trips Get One Human Anchor: B258 new version 1 from his fixes in full (h102)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether new versions from his fixes in full, told which earlier versions read AI, read Human",
+  "tells": [
+   "every earlier version read AI"
+  ],
+  "human": [],
+  "humanized": "a fresh Opus writer's version 1, from his fixes in full and every earlier AI version of this paragraph as what not to repeat (select-h102); his locked words untouched",
+  "diagnosis": "32 versions from his fixes in full moved 3 of 8 paragraphs; this one had none",
+  "after_fix": "all earlier versions AI",
+  "first_fix": "more versions from his fixes in full, told what read AI"
+ },
+ "b258x2": {
+  "lineage": "bad-trips Get One Human Anchor: B258 new version 2 from his fixes in full (h102)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether new versions from his fixes in full, told which earlier versions read AI, read Human",
+  "tells": [
+   "every earlier version read AI"
+  ],
+  "human": [],
+  "humanized": "a fresh Opus writer's version 2, from his fixes in full and every earlier AI version of this paragraph as what not to repeat (select-h102); his locked words untouched",
+  "diagnosis": "32 versions from his fixes in full moved 3 of 8 paragraphs; this one had none",
+  "after_fix": "all earlier versions AI",
+  "first_fix": "more versions from his fixes in full, told what read AI"
+ },
+ "b258x3": {
+  "lineage": "bad-trips Get One Human Anchor: B258 new version 3 from his fixes in full (h102)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether new versions from his fixes in full, told which earlier versions read AI, read Human",
+  "tells": [
+   "every earlier version read AI"
+  ],
+  "human": [],
+  "humanized": "a fresh Opus writer's version 3, from his fixes in full and every earlier AI version of this paragraph as what not to repeat (select-h102); his locked words untouched",
+  "diagnosis": "32 versions from his fixes in full moved 3 of 8 paragraphs; this one had none",
+  "after_fix": "all earlier versions AI",
+  "first_fix": "more versions from his fixes in full, told what read AI"
+ },
+ "b258x4": {
+  "lineage": "bad-trips Get One Human Anchor: B258 new version 4 from his fixes in full (h102)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether new versions from his fixes in full, told which earlier versions read AI, read Human",
+  "tells": [
+   "every earlier version read AI"
+  ],
+  "human": [],
+  "humanized": "a fresh Opus writer's version 4, from his fixes in full and every earlier AI version of this paragraph as what not to repeat (select-h102); his locked words untouched",
+  "diagnosis": "32 versions from his fixes in full moved 3 of 8 paragraphs; this one had none",
+  "after_fix": "all earlier versions AI",
+  "first_fix": "more versions from his fixes in full, told what read AI"
+ },
+ "b272x1": {
+  "lineage": "bad-trips Alone at 3 a.m.: B272 new version 1 from his fixes in full (h102)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether new versions from his fixes in full, told which earlier versions read AI, read Human",
+  "tells": [
+   "every earlier version read AI"
+  ],
+  "human": [],
+  "humanized": "a fresh Opus writer's version 1, from his fixes in full and every earlier AI version of this paragraph as what not to repeat (select-h102); his locked words untouched",
+  "diagnosis": "32 versions from his fixes in full moved 3 of 8 paragraphs; this one had none",
+  "after_fix": "all earlier versions AI",
+  "first_fix": "more versions from his fixes in full, told what read AI"
+ },
+ "b272x2": {
+  "lineage": "bad-trips Alone at 3 a.m.: B272 new version 2 from his fixes in full (h102)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether new versions from his fixes in full, told which earlier versions read AI, read Human",
+  "tells": [
+   "every earlier version read AI"
+  ],
+  "human": [],
+  "humanized": "a fresh Opus writer's version 2, from his fixes in full and every earlier AI version of this paragraph as what not to repeat (select-h102); his locked words untouched",
+  "diagnosis": "32 versions from his fixes in full moved 3 of 8 paragraphs; this one had none",
+  "after_fix": "all earlier versions AI",
+  "first_fix": "more versions from his fixes in full, told what read AI"
+ },
+ "b272x3": {
+  "lineage": "bad-trips Alone at 3 a.m.: B272 new version 3 from his fixes in full (h102)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether new versions from his fixes in full, told which earlier versions read AI, read Human",
+  "tells": [
+   "every earlier version read AI"
+  ],
+  "human": [],
+  "humanized": "a fresh Opus writer's version 3, from his fixes in full and every earlier AI version of this paragraph as what not to repeat (select-h102); his locked words untouched",
+  "diagnosis": "32 versions from his fixes in full moved 3 of 8 paragraphs; this one had none",
+  "after_fix": "all earlier versions AI",
+  "first_fix": "more versions from his fixes in full, told what read AI"
+ },
+ "b272x4": {
+  "lineage": "bad-trips Alone at 3 a.m.: B272 new version 4 from his fixes in full (h102)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether new versions from his fixes in full, told which earlier versions read AI, read Human",
+  "tells": [
+   "every earlier version read AI"
+  ],
+  "human": [],
+  "humanized": "a fresh Opus writer's version 4, from his fixes in full and every earlier AI version of this paragraph as what not to repeat (select-h102); his locked words untouched",
+  "diagnosis": "32 versions from his fixes in full moved 3 of 8 paragraphs; this one had none",
+  "after_fix": "all earlier versions AI",
+  "first_fix": "more versions from his fixes in full, told what read AI"
+ },
+ "b327x1": {
+  "lineage": "bad-trips If the Trip Feels Amazing: B327 new version 1 from his fixes in full (h102)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether new versions from his fixes in full, told which earlier versions read AI, read Human",
+  "tells": [
+   "every earlier version read AI"
+  ],
+  "human": [],
+  "humanized": "a fresh Opus writer's version 1, from his fixes in full and every earlier AI version of this paragraph as what not to repeat (select-h102); his locked words untouched",
+  "diagnosis": "32 versions from his fixes in full moved 3 of 8 paragraphs; this one had none",
+  "after_fix": "all earlier versions AI",
+  "first_fix": "more versions from his fixes in full, told what read AI"
+ },
+ "b327x2": {
+  "lineage": "bad-trips If the Trip Feels Amazing: B327 new version 2 from his fixes in full (h102)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether new versions from his fixes in full, told which earlier versions read AI, read Human",
+  "tells": [
+   "every earlier version read AI"
+  ],
+  "human": [],
+  "humanized": "a fresh Opus writer's version 2, from his fixes in full and every earlier AI version of this paragraph as what not to repeat (select-h102); his locked words untouched",
+  "diagnosis": "32 versions from his fixes in full moved 3 of 8 paragraphs; this one had none",
+  "after_fix": "all earlier versions AI",
+  "first_fix": "more versions from his fixes in full, told what read AI"
+ },
+ "b327x4": {
+  "lineage": "bad-trips If the Trip Feels Amazing: B327 new version 4 from his fixes in full (h102)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether new versions from his fixes in full, told which earlier versions read AI, read Human",
+  "tells": [
+   "every earlier version read AI"
+  ],
+  "human": [],
+  "humanized": "a fresh Opus writer's version 4, from his fixes in full and every earlier AI version of this paragraph as what not to repeat (select-h102); his locked words untouched",
+  "diagnosis": "32 versions from his fixes in full moved 3 of 8 paragraphs; this one had none",
+  "after_fix": "all earlier versions AI",
+  "first_fix": "more versions from his fixes in full, told what read AI"
+ },
+ "b144x1": {
+  "lineage": "bad-trips \"My Brain Feels Damaged\": B144 new version 1 from his fixes in full (h102)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether new versions from his fixes in full, told which earlier versions read AI, read Human",
+  "tells": [
+   "every earlier version read AI"
+  ],
+  "human": [],
+  "humanized": "a fresh Opus writer's version 1, from his fixes in full and every earlier AI version of this paragraph as what not to repeat (select-h102); his locked words untouched",
+  "diagnosis": "32 versions from his fixes in full moved 3 of 8 paragraphs; this one had none",
+  "after_fix": "all earlier versions AI",
+  "first_fix": "more versions from his fixes in full, told what read AI"
+ },
+ "b144x2": {
+  "lineage": "bad-trips \"My Brain Feels Damaged\": B144 new version 2 from his fixes in full (h102)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether new versions from his fixes in full, told which earlier versions read AI, read Human",
+  "tells": [
+   "every earlier version read AI"
+  ],
+  "human": [],
+  "humanized": "a fresh Opus writer's version 2, from his fixes in full and every earlier AI version of this paragraph as what not to repeat (select-h102); his locked words untouched",
+  "diagnosis": "32 versions from his fixes in full moved 3 of 8 paragraphs; this one had none",
+  "after_fix": "all earlier versions AI",
+  "first_fix": "more versions from his fixes in full, told what read AI"
+ },
+ "b144x3": {
+  "lineage": "bad-trips \"My Brain Feels Damaged\": B144 new version 3 from his fixes in full (h102)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether new versions from his fixes in full, told which earlier versions read AI, read Human",
+  "tells": [
+   "every earlier version read AI"
+  ],
+  "human": [],
+  "humanized": "a fresh Opus writer's version 3, from his fixes in full and every earlier AI version of this paragraph as what not to repeat (select-h102); his locked words untouched",
+  "diagnosis": "32 versions from his fixes in full moved 3 of 8 paragraphs; this one had none",
+  "after_fix": "all earlier versions AI",
+  "first_fix": "more versions from his fixes in full, told what read AI"
+ },
+ "b406x1": {
+  "lineage": "bad-trips Abuse Memories Surface?: B406 new version 1 from his fixes in full (h102)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether new versions from his fixes in full, told which earlier versions read AI, read Human",
+  "tells": [
+   "every earlier version read AI"
+  ],
+  "human": [],
+  "humanized": "a fresh Opus writer's version 1, from his fixes in full and every earlier AI version of this paragraph as what not to repeat (select-h102); his locked words untouched",
+  "diagnosis": "32 versions from his fixes in full moved 3 of 8 paragraphs; this one had none",
+  "after_fix": "all earlier versions AI",
+  "first_fix": "more versions from his fixes in full, told what read AI"
+ },
+ "b406x2": {
+  "lineage": "bad-trips Abuse Memories Surface?: B406 new version 2 from his fixes in full (h102)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether new versions from his fixes in full, told which earlier versions read AI, read Human",
+  "tells": [
+   "every earlier version read AI"
+  ],
+  "human": [],
+  "humanized": "a fresh Opus writer's version 2, from his fixes in full and every earlier AI version of this paragraph as what not to repeat (select-h102); his locked words untouched",
+  "diagnosis": "32 versions from his fixes in full moved 3 of 8 paragraphs; this one had none",
+  "after_fix": "all earlier versions AI",
+  "first_fix": "more versions from his fixes in full, told what read AI"
+ },
+ "b406x3": {
+  "lineage": "bad-trips Abuse Memories Surface?: B406 new version 3 from his fixes in full (h102)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether new versions from his fixes in full, told which earlier versions read AI, read Human",
+  "tells": [
+   "every earlier version read AI"
+  ],
+  "human": [],
+  "humanized": "a fresh Opus writer's version 3, from his fixes in full and every earlier AI version of this paragraph as what not to repeat (select-h102); his locked words untouched",
+  "diagnosis": "32 versions from his fixes in full moved 3 of 8 paragraphs; this one had none",
+  "after_fix": "all earlier versions AI",
+  "first_fix": "more versions from his fixes in full, told what read AI"
+ },
+ "b406x4": {
+  "lineage": "bad-trips Abuse Memories Surface?: B406 new version 4 from his fixes in full (h102)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether new versions from his fixes in full, told which earlier versions read AI, read Human",
+  "tells": [
+   "every earlier version read AI"
+  ],
+  "human": [],
+  "humanized": "a fresh Opus writer's version 4, from his fixes in full and every earlier AI version of this paragraph as what not to repeat (select-h102); his locked words untouched",
+  "diagnosis": "32 versions from his fixes in full moved 3 of 8 paragraphs; this one had none",
+  "after_fix": "all earlier versions AI",
+  "first_fix": "more versions from his fixes in full, told what read AI"
+ },
+ "b408x1": {
+  "lineage": "bad-trips Abuse Memories Surface?: B408 new version 1 from his fixes in full (h102)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether new versions from his fixes in full, told which earlier versions read AI, read Human",
+  "tells": [
+   "every earlier version read AI"
+  ],
+  "human": [],
+  "humanized": "a fresh Opus writer's version 1, from his fixes in full and every earlier AI version of this paragraph as what not to repeat (select-h102); his locked words untouched",
+  "diagnosis": "32 versions from his fixes in full moved 3 of 8 paragraphs; this one had none",
+  "after_fix": "all earlier versions AI",
+  "first_fix": "more versions from his fixes in full, told what read AI"
+ },
+ "b408x2": {
+  "lineage": "bad-trips Abuse Memories Surface?: B408 new version 2 from his fixes in full (h102)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether new versions from his fixes in full, told which earlier versions read AI, read Human",
+  "tells": [
+   "every earlier version read AI"
+  ],
+  "human": [],
+  "humanized": "a fresh Opus writer's version 2, from his fixes in full and every earlier AI version of this paragraph as what not to repeat (select-h102); his locked words untouched",
+  "diagnosis": "32 versions from his fixes in full moved 3 of 8 paragraphs; this one had none",
+  "after_fix": "all earlier versions AI",
+  "first_fix": "more versions from his fixes in full, told what read AI"
+ },
+ "b408x3": {
+  "lineage": "bad-trips Abuse Memories Surface?: B408 new version 3 from his fixes in full (h102)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether new versions from his fixes in full, told which earlier versions read AI, read Human",
+  "tells": [
+   "every earlier version read AI"
+  ],
+  "human": [],
+  "humanized": "a fresh Opus writer's version 3, from his fixes in full and every earlier AI version of this paragraph as what not to repeat (select-h102); his locked words untouched",
+  "diagnosis": "32 versions from his fixes in full moved 3 of 8 paragraphs; this one had none",
+  "after_fix": "all earlier versions AI",
+  "first_fix": "more versions from his fixes in full, told what read AI"
+ },
+ "b408x4": {
+  "lineage": "bad-trips Abuse Memories Surface?: B408 new version 4 from his fixes in full (h102)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether new versions from his fixes in full, told which earlier versions read AI, read Human",
+  "tells": [
+   "every earlier version read AI"
+  ],
+  "human": [],
+  "humanized": "a fresh Opus writer's version 4, from his fixes in full and every earlier AI version of this paragraph as what not to repeat (select-h102); his locked words untouched",
+  "diagnosis": "32 versions from his fixes in full moved 3 of 8 paragraphs; this one had none",
+  "after_fix": "all earlier versions AI",
+  "first_fix": "more versions from his fixes in full, told what read AI"
+ },
+ "b429x1": {
+  "lineage": "bad-trips After the Storm: B429 new version 1 from his fixes in full (h102)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether new versions from his fixes in full, told which earlier versions read AI, read Human",
+  "tells": [
+   "every earlier version read AI"
+  ],
+  "human": [],
+  "humanized": "a fresh Opus writer's version 1, from his fixes in full and every earlier AI version of this paragraph as what not to repeat (select-h102); his locked words untouched",
+  "diagnosis": "32 versions from his fixes in full moved 3 of 8 paragraphs; this one had none",
+  "after_fix": "all earlier versions AI",
+  "first_fix": "more versions from his fixes in full, told what read AI"
+ },
+ "b429x2": {
+  "lineage": "bad-trips After the Storm: B429 new version 2 from his fixes in full (h102)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether new versions from his fixes in full, told which earlier versions read AI, read Human",
+  "tells": [
+   "every earlier version read AI"
+  ],
+  "human": [],
+  "humanized": "a fresh Opus writer's version 2, from his fixes in full and every earlier AI version of this paragraph as what not to repeat (select-h102); his locked words untouched",
+  "diagnosis": "32 versions from his fixes in full moved 3 of 8 paragraphs; this one had none",
+  "after_fix": "all earlier versions AI",
+  "first_fix": "more versions from his fixes in full, told what read AI"
+ },
+ "b429x3": {
+  "lineage": "bad-trips After the Storm: B429 new version 3 from his fixes in full (h102)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether new versions from his fixes in full, told which earlier versions read AI, read Human",
+  "tells": [
+   "every earlier version read AI"
+  ],
+  "human": [],
+  "humanized": "a fresh Opus writer's version 3, from his fixes in full and every earlier AI version of this paragraph as what not to repeat (select-h102); his locked words untouched",
+  "diagnosis": "32 versions from his fixes in full moved 3 of 8 paragraphs; this one had none",
+  "after_fix": "all earlier versions AI",
+  "first_fix": "more versions from his fixes in full, told what read AI"
+ },
+ "b429x4": {
+  "lineage": "bad-trips After the Storm: B429 new version 4 from his fixes in full (h102)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether new versions from his fixes in full, told which earlier versions read AI, read Human",
+  "tells": [
+   "every earlier version read AI"
+  ],
+  "human": [],
+  "humanized": "a fresh Opus writer's version 4, from his fixes in full and every earlier AI version of this paragraph as what not to repeat (select-h102); his locked words untouched",
+  "diagnosis": "32 versions from his fixes in full moved 3 of 8 paragraphs; this one had none",
+  "after_fix": "all earlier versions AI",
+  "first_fix": "more versions from his fixes in full, told what read AI"
+ },
+ "b258x2a": {
+  "lineage": "bad-trips Get One Human Anchor: B258 new version 2 from his fixes in full (h102), near-miss edit a",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether one edit takes the near miss to Human High in every window",
+  "tells": [
+   "every earlier version read AI"
+  ],
+  "human": [
+   "the edited sentence (a model writes the near miss's wording)"
+  ],
+  "humanized": "one edit to the near miss b258x2, Human High 35 / Medium 40 (8ad31b0d), in the sentence under the Medium window",
+  "diagnosis": "32 versions from his fixes in full moved 3 of 8 paragraphs; this one had none",
+  "after_fix": "Human High 35 / Medium 40 (8ad31b0d)",
+  "first_fix": "one edit to the sentence under the window below High"
+ },
+ "b258x2b": {
+  "lineage": "bad-trips Get One Human Anchor: B258 new version 2 from his fixes in full (h102), near-miss edit b",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether one edit takes the near miss to Human High in every window",
+  "tells": [
+   "every earlier version read AI"
+  ],
+  "human": [
+   "the edited sentence (a model writes the near miss's wording)"
+  ],
+  "humanized": "one edit to the near miss b258x2, Human High 35 / Medium 40 (8ad31b0d), in the sentence under the Medium window",
+  "diagnosis": "32 versions from his fixes in full moved 3 of 8 paragraphs; this one had none",
+  "after_fix": "Human High 35 / Medium 40 (8ad31b0d)",
+  "first_fix": "one edit to the sentence under the window below High"
+ },
+ "b258x2c": {
+  "lineage": "bad-trips Get One Human Anchor: B258 new version 2 from his fixes in full (h102), near-miss edit c",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether one edit takes the near miss to Human High in every window",
+  "tells": [
+   "every earlier version read AI"
+  ],
+  "human": [
+   "the edited sentence (a model writes the near miss's wording)"
+  ],
+  "humanized": "one edit to the near miss b258x2, Human High 35 / Medium 40 (8ad31b0d), in the sentence under the Medium window",
+  "diagnosis": "32 versions from his fixes in full moved 3 of 8 paragraphs; this one had none",
+  "after_fix": "Human High 35 / Medium 40 (8ad31b0d)",
+  "first_fix": "one edit to the sentence under the window below High"
+ },
+ "b406x1a": {
+  "lineage": "bad-trips Abuse Memories Surface?: B406 new version 1 from his fixes in full (h102), near-miss edit a",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether one edit takes the near miss to Human High in every window",
+  "tells": [
+   "every earlier version read AI"
+  ],
+  "human": [
+   "the edited sentence (a model writes the near miss's wording)"
+  ],
+  "humanized": "one edit to the near miss b406x1, Human High 58 / Medium 25 (8aca5f90), in the sentence under the Medium window",
+  "diagnosis": "32 versions from his fixes in full moved 3 of 8 paragraphs; this one had none",
+  "after_fix": "Human High 58 / Medium 25 (8aca5f90)",
+  "first_fix": "one edit to the sentence under the window below High"
+ },
+ "b406x1b": {
+  "lineage": "bad-trips Abuse Memories Surface?: B406 new version 1 from his fixes in full (h102), near-miss edit b",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether one edit takes the near miss to Human High in every window",
+  "tells": [
+   "every earlier version read AI"
+  ],
+  "human": [
+   "the edited sentence (a model writes the near miss's wording)"
+  ],
+  "humanized": "one edit to the near miss b406x1, Human High 58 / Medium 25 (8aca5f90), in the sentence under the Medium window",
+  "diagnosis": "32 versions from his fixes in full moved 3 of 8 paragraphs; this one had none",
+  "after_fix": "Human High 58 / Medium 25 (8aca5f90)",
+  "first_fix": "one edit to the sentence under the window below High"
+ },
+ "b406x1c": {
+  "lineage": "bad-trips Abuse Memories Surface?: B406 new version 1 from his fixes in full (h102), near-miss edit c",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether one edit takes the near miss to Human High in every window",
+  "tells": [
+   "every earlier version read AI"
+  ],
+  "human": [
+   "the edited sentence (a model writes the near miss's wording)"
+  ],
+  "humanized": "one edit to the near miss b406x1, Human High 58 / Medium 25 (8aca5f90), in the sentence under the Medium window",
+  "diagnosis": "32 versions from his fixes in full moved 3 of 8 paragraphs; this one had none",
+  "after_fix": "Human High 58 / Medium 25 (8aca5f90)",
+  "first_fix": "one edit to the sentence under the window below High"
+ },
+ "b406x1bs": {
+  "lineage": "bad-trips Abuse Memories Surface?: B406 new version 1 from his fixes in full (h102), near-miss edit b",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.8,
+  "decides": "the second check of a winner before it goes in, with its neighbours in the section",
+  "tells": [
+   "every earlier version read AI"
+  ],
+  "human": [
+   "the edited sentence (a model writes the near miss's wording)"
+  ],
+  "humanized": "the near-miss edit that read Human High once (30e5008f), unchanged",
+  "diagnosis": "a winner, checked again",
+  "after_fix": "Human High once (30e5008f)",
+  "first_fix": "one edit to the sentence under the window below High"
+ },
+ "b258x2bs": {
+  "lineage": "bad-trips Get One Human Anchor: B258 new version 2 from his fixes in full (h102), near-miss edit b",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.8,
+  "decides": "the second check of a winner before it goes in, with its neighbours in the section",
+  "tells": [
+   "every earlier version read AI"
+  ],
+  "human": [
+   "the edited sentence (a model writes the near miss's wording)"
+  ],
+  "humanized": "the near-miss edit that read Human High once (0cf2e6b7), unchanged",
+  "diagnosis": "a winner, checked again",
+  "after_fix": "Human High once (0cf2e6b7)",
+  "first_fix": "one edit to the sentence under the window below High"
+ },
+ "b258x2bt": {
+  "lineage": "bad-trips Get One Human Anchor: B258 new version 2 from his fixes in full (h102), near-miss edit b",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.8,
+  "decides": "the second check of a winner before it goes in, with its neighbours in the section",
+  "tells": [
+   "every earlier version read AI"
+  ],
+  "human": [
+   "the edited sentence (a model writes the near miss's wording)"
+  ],
+  "humanized": "the near-miss edit that read Human High once (0cf2e6b7), unchanged",
+  "diagnosis": "a winner, checked again",
+  "after_fix": "Human High once (0cf2e6b7)",
+  "first_fix": "one edit to the sentence under the window below High"
+ },
+ "b258x2bu": {
+  "lineage": "bad-trips Get One Human Anchor: B258 new version 2 from his fixes in full (h102), near-miss edit b",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.8,
+  "decides": "the second check of a winner before it goes in, with its neighbours in the section",
+  "tells": [
+   "every earlier version read AI"
+  ],
+  "human": [
+   "the edited sentence (a model writes the near miss's wording)"
+  ],
+  "humanized": "the near-miss edit that read Human High once (0cf2e6b7), unchanged",
+  "diagnosis": "a winner, checked again",
+  "after_fix": "Human High once (0cf2e6b7)",
+  "first_fix": "one edit to the sentence under the window below High"
+ },
+ "b258x2d": {
+  "lineage": "bad-trips Get One Human Anchor: B258 new version 2 from his fixes in full (h102), near-miss edit b, ending edited (h103 d)",
+  "scope": "paragraph",
+  "tells": [
+   "the last 24 words read Medium beside the anchor paragraph (c363d390)"
+  ],
+  "human": [
+   "concrete examples of a big decision, and a reason to wait (after I've slept)"
+  ],
+  "humanized": "b258x2b (Human High 75 alone, 0cf2e6b7) with its last two sentences edited",
+  "diagnosis": "the ending was the Medium window in the second check",
+  "after_fix": "Medium at the end beside its neighbours (c363d390)",
+  "first_fix": "ground the last request in concrete examples",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the edited ending reads Human High by itself"
+ },
+ "b258x2ds": {
+  "lineage": "bad-trips Get One Human Anchor: B258 new version 2 from his fixes in full (h102), near-miss edit b, ending edited (h103 d), second check in its section",
+  "scope": "paragraph",
+  "tells": [
+   "the last 24 words read Medium beside the anchor paragraph (c363d390)"
+  ],
+  "human": [
+   "concrete examples of a big decision, and a reason to wait (after I've slept)"
+  ],
+  "humanized": "b258x2b (Human High 75 alone, 0cf2e6b7) with its last two sentences edited",
+  "diagnosis": "the ending was the Medium window in the second check",
+  "after_fix": "Medium at the end beside its neighbours (c363d390)",
+  "first_fix": "ground the last request in concrete examples",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "the second check, with the anchor paragraph and label before it"
+ },
+ "b258x2e": {
+  "lineage": "bad-trips Get One Human Anchor: B258 new version 2 from his fixes in full (h102), near-miss edit b, ending edited (h103 e)",
+  "scope": "paragraph",
+  "tells": [
+   "the last 24 words read Medium beside the anchor paragraph (c363d390)"
+  ],
+  "human": [
+   "concrete place details for 'where I am'"
+  ],
+  "humanized": "b258x2b (Human High 75 alone, 0cf2e6b7) with its last two sentences edited",
+  "diagnosis": "the ending was the Medium window in the second check",
+  "after_fix": "Medium at the end beside its neighbours (c363d390)",
+  "first_fix": "ground the last request in concrete examples",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the edited ending reads Human High by itself"
+ },
+ "b258x2es": {
+  "lineage": "bad-trips Get One Human Anchor: B258 new version 2 from his fixes in full (h102), near-miss edit b, ending edited (h103 e), second check in its section",
+  "scope": "paragraph",
+  "tells": [
+   "the last 24 words read Medium beside the anchor paragraph (c363d390)"
+  ],
+  "human": [
+   "concrete place details for 'where I am'"
+  ],
+  "humanized": "b258x2b (Human High 75 alone, 0cf2e6b7) with its last two sentences edited",
+  "diagnosis": "the ending was the Medium window in the second check",
+  "after_fix": "Medium at the end beside its neighbours (c363d390)",
+  "first_fix": "ground the last request in concrete examples",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "the second check, with the anchor paragraph and label before it"
+ },
+ "b258x2f": {
+  "lineage": "bad-trips Get One Human Anchor: B258 new version 2 from his fixes in full (h102), near-miss edit b, ending edited (h103 f)",
+  "scope": "paragraph",
+  "tells": [
+   "the last 24 words read Medium beside the anchor paragraph (c363d390)"
+  ],
+  "human": [
+   "concrete examples of a big decision, and a reason to wait (after I've slept)"
+  ],
+  "humanized": "b258x2b (Human High 75 alone, 0cf2e6b7) with its last two sentences edited",
+  "diagnosis": "the ending was the Medium window in the second check",
+  "after_fix": "Medium at the end beside its neighbours (c363d390)",
+  "first_fix": "ground the last request in concrete examples",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the edited ending reads Human High by itself"
+ },
+ "b258x2fs": {
+  "lineage": "bad-trips Get One Human Anchor: B258 new version 2 from his fixes in full (h102), near-miss edit b, ending edited (h103 f), second check in its section",
+  "scope": "paragraph",
+  "tells": [
+   "the last 24 words read Medium beside the anchor paragraph (c363d390)"
+  ],
+  "human": [
+   "concrete examples of a big decision, and a reason to wait (after I've slept)"
+  ],
+  "humanized": "b258x2b (Human High 75 alone, 0cf2e6b7) with its last two sentences edited",
+  "diagnosis": "the ending was the Medium window in the second check",
+  "after_fix": "Medium at the end beside its neighbours (c363d390)",
+  "first_fix": "ground the last request in concrete examples",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "the second check, with the anchor paragraph and label before it"
+ },
+ "b272y1": {
+  "lineage": "bad-trips Alone at 3 a.m.: B272 version y1 (h103), written from his fixes in full with the taught reader's named tells fixed",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.3,
+  "decides": "whether fixing the tells a reader taught with his fixes named (vague it/that, actions with no doer, 'that state' unnamed, point late) moves a paragraph where 12 versions read AI",
+  "tells": [
+   "x1-x4 all read AI High; the taught reader named the tells left in each (select-h102/STUCK-READ.md)"
+  ],
+  "human": [
+   "every it/that named, every action with its doer, the reader's situation first"
+  ],
+  "humanized": "a fresh Opus writer's version from HIS-FIXES-IN-FULL.md and STUCK-READ.md",
+  "diagnosis": "the tells the reader named in x1-x4",
+  "first_fix": "fix every named tell"
+ },
+ "b272y2": {
+  "lineage": "bad-trips Alone at 3 a.m.: B272 version y2 (h103), written from his fixes in full with the taught reader's named tells fixed",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.3,
+  "decides": "whether fixing the tells a reader taught with his fixes named (vague it/that, actions with no doer, 'that state' unnamed, point late) moves a paragraph where 12 versions read AI",
+  "tells": [
+   "x1-x4 all read AI High; the taught reader named the tells left in each (select-h102/STUCK-READ.md)"
+  ],
+  "human": [
+   "every it/that named, every action with its doer, the reader's situation first"
+  ],
+  "humanized": "a fresh Opus writer's version from HIS-FIXES-IN-FULL.md and STUCK-READ.md",
+  "diagnosis": "the tells the reader named in x1-x4",
+  "first_fix": "fix every named tell"
+ },
+ "b272y3": {
+  "lineage": "bad-trips Alone at 3 a.m.: B272 version y3 (h103), written from his fixes in full with the taught reader's named tells fixed",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.3,
+  "decides": "whether fixing the tells a reader taught with his fixes named (vague it/that, actions with no doer, 'that state' unnamed, point late) moves a paragraph where 12 versions read AI",
+  "tells": [
+   "x1-x4 all read AI High; the taught reader named the tells left in each (select-h102/STUCK-READ.md)"
+  ],
+  "human": [
+   "every it/that named, every action with its doer, the reader's situation first"
+  ],
+  "humanized": "a fresh Opus writer's version from HIS-FIXES-IN-FULL.md and STUCK-READ.md",
+  "diagnosis": "the tells the reader named in x1-x4",
+  "first_fix": "fix every named tell"
+ },
+ "b408y1": {
+  "lineage": "bad-trips Don't confront tonight: B408 version y1 (h103), written from his fixes in full with the taught reader's named tells fixed",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.3,
+  "decides": "whether fixing the tells a reader taught with his fixes named (vague it/that, actions with no doer, 'that state' unnamed, point late) moves a paragraph where 12 versions read AI",
+  "tells": [
+   "x1-x4 all read AI High; the taught reader named the tells left in each (select-h102/STUCK-READ.md)"
+  ],
+  "human": [
+   "every it/that named, every action with its doer, the reader's situation first"
+  ],
+  "humanized": "a fresh Opus writer's version from HIS-FIXES-IN-FULL.md and STUCK-READ.md",
+  "diagnosis": "the tells the reader named in x1-x4",
+  "first_fix": "fix every named tell"
+ },
+ "b408y2": {
+  "lineage": "bad-trips Don't confront tonight: B408 version y2 (h103), written from his fixes in full with the taught reader's named tells fixed",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.3,
+  "decides": "whether fixing the tells a reader taught with his fixes named (vague it/that, actions with no doer, 'that state' unnamed, point late) moves a paragraph where 12 versions read AI",
+  "tells": [
+   "x1-x4 all read AI High; the taught reader named the tells left in each (select-h102/STUCK-READ.md)"
+  ],
+  "human": [
+   "every it/that named, every action with its doer, the reader's situation first"
+  ],
+  "humanized": "a fresh Opus writer's version from HIS-FIXES-IN-FULL.md and STUCK-READ.md",
+  "diagnosis": "the tells the reader named in x1-x4",
+  "first_fix": "fix every named tell"
+ },
+ "b408y3": {
+  "lineage": "bad-trips Don't confront tonight: B408 version y3 (h103), written from his fixes in full with the taught reader's named tells fixed",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.3,
+  "decides": "whether fixing the tells a reader taught with his fixes named (vague it/that, actions with no doer, 'that state' unnamed, point late) moves a paragraph where 12 versions read AI",
+  "tells": [
+   "x1-x4 all read AI High; the taught reader named the tells left in each (select-h102/STUCK-READ.md)"
+  ],
+  "human": [
+   "every it/that named, every action with its doer, the reader's situation first"
+  ],
+  "humanized": "a fresh Opus writer's version from HIS-FIXES-IN-FULL.md and STUCK-READ.md",
+  "diagnosis": "the tells the reader named in x1-x4",
+  "first_fix": "fix every named tell"
+ },
+ "b429y1": {
+  "lineage": "bad-trips After the Storm: B429 version y1 (h103), written from his fixes in full with the taught reader's named tells fixed",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.3,
+  "decides": "whether fixing the tells a reader taught with his fixes named (vague it/that, actions with no doer, 'that state' unnamed, point late) moves a paragraph where 12 versions read AI",
+  "tells": [
+   "x1-x4 all read AI High; the taught reader named the tells left in each (select-h102/STUCK-READ.md)"
+  ],
+  "human": [
+   "every it/that named, every action with its doer, the reader's situation first"
+  ],
+  "humanized": "a fresh Opus writer's version from HIS-FIXES-IN-FULL.md and STUCK-READ.md",
+  "diagnosis": "the tells the reader named in x1-x4",
+  "first_fix": "fix every named tell"
+ },
+ "b429y2": {
+  "lineage": "bad-trips After the Storm: B429 version y2 (h103), written from his fixes in full with the taught reader's named tells fixed",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.3,
+  "decides": "whether fixing the tells a reader taught with his fixes named (vague it/that, actions with no doer, 'that state' unnamed, point late) moves a paragraph where 12 versions read AI",
+  "tells": [
+   "x1-x4 all read AI High; the taught reader named the tells left in each (select-h102/STUCK-READ.md)"
+  ],
+  "human": [
+   "every it/that named, every action with its doer, the reader's situation first"
+  ],
+  "humanized": "a fresh Opus writer's version from HIS-FIXES-IN-FULL.md and STUCK-READ.md",
+  "diagnosis": "the tells the reader named in x1-x4",
+  "first_fix": "fix every named tell"
+ },
+ "b429y3": {
+  "lineage": "bad-trips After the Storm: B429 version y3 (h103), written from his fixes in full with the taught reader's named tells fixed",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.3,
+  "decides": "whether fixing the tells a reader taught with his fixes named (vague it/that, actions with no doer, 'that state' unnamed, point late) moves a paragraph where 12 versions read AI",
+  "tells": [
+   "x1-x4 all read AI High; the taught reader named the tells left in each (select-h102/STUCK-READ.md)"
+  ],
+  "human": [
+   "every it/that named, every action with its doer, the reader's situation first"
+  ],
+  "humanized": "a fresh Opus writer's version from HIS-FIXES-IN-FULL.md and STUCK-READ.md",
+  "diagnosis": "the tells the reader named in x1-x4",
+  "first_fix": "fix every named tell"
+ },
+ "b408y3s": {
+  "lineage": "bad-trips Don't confront tonight: B408 version y3 (h103), written from his fixes in full with the taught reader's named tells fixed, second check in its section",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "the second check of a winner before it goes in, with the heading, the paragraph before it (B406 as it now stands) and its label",
+  "tells": [
+   "x1-x4 all read AI High; the taught reader named the tells left in each (select-h102/STUCK-READ.md)"
+  ],
+  "human": [
+   "every it/that named, every action with its doer, the reader's situation first"
+  ],
+  "humanized": "b408y3 (Human High 97 alone, 05a75773), unchanged",
+  "diagnosis": "a winner, checked again",
+  "first_fix": "fix every named tell",
+  "after_fix": "Human High 97 alone (05a75773)"
+ },
+ "b408y3t": {
+  "lineage": "bad-trips Don't confront tonight: B408 version y3 (h103), written from his fixes in full with the taught reader's named tells fixed, third check in its section",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "the third check of a winner before it goes in, with its label and the paragraph after it",
+  "tells": [
+   "x1-x4 all read AI High; the taught reader named the tells left in each (select-h102/STUCK-READ.md)"
+  ],
+  "human": [
+   "every it/that named, every action with its doer, the reader's situation first"
+  ],
+  "humanized": "b408y3 (Human High 97 alone, 05a75773), unchanged",
+  "diagnosis": "a winner, checked again",
+  "first_fix": "fix every named tell",
+  "after_fix": "Human High 97 alone (05a75773)"
+ },
+ "b272z1": {
+  "lineage": "bad-trips Alone at 3 a.m.: B272 version z1 (h103), the reader's own moment first and a line said to themselves, after B408 y3",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.3,
+  "decides": "whether what B408 y3 did (the reader's moment first, a quoted line the reader says) moves B272 and B429, where 15 versions read AI",
+  "tells": [
+   "x1-x4 and y1-y3 all read AI; y1-y3 fixed the taught reader's named tells"
+  ],
+  "human": [
+   "the reader's own moment first; a quoted line in the reader's voice"
+  ],
+  "humanized": "a fresh Opus writer's version, told what B408 y3 did",
+  "diagnosis": "15 versions AI; the y round showed fixing named tells alone didn't move these two",
+  "first_fix": "copy B408 y3's moves"
+ },
+ "b272z2": {
+  "lineage": "bad-trips Alone at 3 a.m.: B272 version z2 (h103), the reader's own moment first and a line said to themselves, after B408 y3",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.3,
+  "decides": "whether what B408 y3 did (the reader's moment first, a quoted line the reader says) moves B272 and B429, where 15 versions read AI",
+  "tells": [
+   "x1-x4 and y1-y3 all read AI; y1-y3 fixed the taught reader's named tells"
+  ],
+  "human": [
+   "the reader's own moment first; a quoted line in the reader's voice"
+  ],
+  "humanized": "a fresh Opus writer's version, told what B408 y3 did",
+  "diagnosis": "15 versions AI; the y round showed fixing named tells alone didn't move these two",
+  "first_fix": "copy B408 y3's moves"
+ },
+ "b272z3": {
+  "lineage": "bad-trips Alone at 3 a.m.: B272 version z3 (h103), the reader's own moment first and a line said to themselves, after B408 y3",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.3,
+  "decides": "whether what B408 y3 did (the reader's moment first, a quoted line the reader says) moves B272 and B429, where 15 versions read AI",
+  "tells": [
+   "x1-x4 and y1-y3 all read AI; y1-y3 fixed the taught reader's named tells"
+  ],
+  "human": [
+   "the reader's own moment first; a quoted line in the reader's voice"
+  ],
+  "humanized": "a fresh Opus writer's version, told what B408 y3 did",
+  "diagnosis": "15 versions AI; the y round showed fixing named tells alone didn't move these two",
+  "first_fix": "copy B408 y3's moves"
+ },
+ "b429z1": {
+  "lineage": "bad-trips After the Storm: B429 version z1 (h103), the reader's own moment first and a line said to themselves, after B408 y3",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.3,
+  "decides": "whether what B408 y3 did (the reader's moment first, a quoted line the reader says) moves B272 and B429, where 15 versions read AI",
+  "tells": [
+   "x1-x4 and y1-y3 all read AI; y1-y3 fixed the taught reader's named tells"
+  ],
+  "human": [
+   "the reader's own moment first; a quoted line in the reader's voice"
+  ],
+  "humanized": "a fresh Opus writer's version, told what B408 y3 did",
+  "diagnosis": "15 versions AI; the y round showed fixing named tells alone didn't move these two",
+  "first_fix": "copy B408 y3's moves"
+ },
+ "b429z2": {
+  "lineage": "bad-trips After the Storm: B429 version z2 (h103), the reader's own moment first and a line said to themselves, after B408 y3",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.3,
+  "decides": "whether what B408 y3 did (the reader's moment first, a quoted line the reader says) moves B272 and B429, where 15 versions read AI",
+  "tells": [
+   "x1-x4 and y1-y3 all read AI; y1-y3 fixed the taught reader's named tells"
+  ],
+  "human": [
+   "the reader's own moment first; a quoted line in the reader's voice"
+  ],
+  "humanized": "a fresh Opus writer's version, told what B408 y3 did",
+  "diagnosis": "15 versions AI; the y round showed fixing named tells alone didn't move these two",
+  "first_fix": "copy B408 y3's moves"
+ },
+ "b429z3": {
+  "lineage": "bad-trips After the Storm: B429 version z3 (h103), the reader's own moment first and a line said to themselves, after B408 y3",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.3,
+  "decides": "whether what B408 y3 did (the reader's moment first, a quoted line the reader says) moves B272 and B429, where 15 versions read AI",
+  "tells": [
+   "x1-x4 and y1-y3 all read AI; y1-y3 fixed the taught reader's named tells"
+  ],
+  "human": [
+   "the reader's own moment first; a quoted line in the reader's voice"
+  ],
+  "humanized": "a fresh Opus writer's version, told what B408 y3 did",
+  "diagnosis": "15 versions AI; the y round showed fixing named tells alone didn't move these two",
+  "first_fix": "copy B408 y3's moves"
  }
 }
