@@ -1,6 +1,6 @@
 {
- "built": "2026-12-05 02:50 UTC",
- "source_sha256": "a830b7f54332735a41c6c0aa268534442df3afa1f4d028f732453f7d61a073ba",
+ "built": "2026-12-05 03:17 UTC",
+ "source_sha256": "1a5a40d791be7705f1060c678cf4b0f2767732a265f44d6f6bdc74852c61501d",
  "stages": [
   {
    "id": "start",
@@ -138,6 +138,49 @@
        ],
        "status": "active",
        "anchor": "r-connect--each-sentence-paragraph-and-idea-shows-how-it-follows"
+      },
+      {
+       "id": "R-doer",
+       "title": "Every action has its doer and its object, and no sentence carries three claims",
+       "fields": {
+        "Rule": "Every verb, and every noun that stands for an action (\"talk\", \"confrontation\", \"response\", \"support\"), has its doer in the sentence or in the one just before, as a word the reader can point to (\"you\", \"they\", \"the tripper\"); a passive or a nominalized action with no one doing it is rewritten with the doer as the subject. A verb that acts on someone has its object (\"them\"). People and things are named, not filed under a category (\"potential targets\", \"means\"). No sentence carries three or more claims or actions, and no idea is said twice in a paragraph. A passive stays where the clause around it has its doer. This is checked clause by clause, in writing, on every paragraph of model text before its Pangram check (tools/humanization/clause_audit_brief.md), because the editor's own drafts read fluent to it: reading the paragraph through is not the check.",
+        "Why": "Joel, 2026-12-05, on B291, which read AI High in my version and which he fixed to Human High in one try: \"you were failing to apply the same old rules as always. stop using passive voice, connect the agent to the actions, and make connections more direct between the ideas/sentences\"; on B293: \"for b293 you had redundancy and overcompression\"; and \"i really want an explanation for why you can't see the obvious tells i'm seeing all the time\". Joel, 2026-10-30: \"passive voice overuse also high freq AI\" (tell O48). Joel, 2026-10-07, on abstract agents: \"that AI tell again, in the linter. abstracts doing things.\" Until this rule, the doer was only a linter entry (O48 counted three passives a paragraph before it spoke; the abstract-agent check needed a parser that was not installed), not a rule of the tree, and neither caught \"When talk of harm continues\" or \"that can be done\".",
+        "Checked by": "the clause audit, in writing (tools/humanization/clause_audit_brief.md); the linter's O48 and abstract-agent checks only point at candidates.",
+        "Stages": "sense, humanize",
+        "Links": "goes with R-connect; goes with R-cut-repeats; goes with R-explain-hidden-links; goes with R-unpack-lists; goes with R-read-against-his-fixes",
+        "Tested": "2026-12-05, the same turn: a blind writer from the audit read Human High on B291 and AI on B293; applied to 24 paragraphs it moved 3 to High by my hand and 3 of 16 more by fresh writers (articles/bad-trips/humanize/h91-20261201/RESULTS-H99.md). Needed, and not enough by itself.",
+        "Replaces": "tells O48 and W78 as the place this rule lives (they stay in the linter as candidate finders); lesson bad-trips-2026-12-05a",
+        "Status": "active",
+        "Record": "2026-12-05, his message of 02:17 local, lesson bad-trips-2026-12-05a."
+       },
+       "stages": [
+        "sense",
+        "humanize"
+       ],
+       "links": [
+        {
+         "rel": "goes with",
+         "to": "R-connect"
+        },
+        {
+         "rel": "goes with",
+         "to": "R-cut-repeats"
+        },
+        {
+         "rel": "goes with",
+         "to": "R-explain-hidden-links"
+        },
+        {
+         "rel": "goes with",
+         "to": "R-unpack-lists"
+        },
+        {
+         "rel": "goes with",
+         "to": "R-read-against-his-fixes"
+        }
+       ],
+       "status": "active",
+       "anchor": "r-doer--every-action-has-its-doer-and-its-object-and-no-sentence-carries-three-claims"
       },
       {
        "id": "R-explain-hidden-links",
@@ -4689,7 +4732,7 @@
   }
  ],
  "counts": {
-  "B1": 84,
+  "B1": 85,
   "B2": 13,
   "B3": 28,
   "B4": 15,

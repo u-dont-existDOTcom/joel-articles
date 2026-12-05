@@ -1,6 +1,6 @@
 # What is left (as of the ledger's last result): the guide's blocks below Human High or with no check of their words
 
-230 blocks of 8 words or more; 30 left.
+230 blocks of 8 words or more; 24 left.
 
 | Block | Section | Words | Why | Latest reading | Lineage | Keeps his words |
 |---|---|---|---|---|---|---|
@@ -10,13 +10,8 @@
 | B278 | If Someone Might Get Hurt | 61 | AI window | AI-Generated High 63 | bad-trips If Someone Might Get Hurt: B278 as the guide has i |  |
 | B282 | What to Do and Say | 41 | AI window | AI-Generated High 10; AI-Generated Medium 4; AI-Generated High 22; AI-Generated  | bad-trips What to Do and Say: B282 as the guide has it (h94) | t16-room-cuts, t17-room-cut |
 | B289 | When Talk Turns to Harm | 27 | AI window | AI-Generated High 28 | bad-trips When Talk Turns to Harm: B289 as the guide has it  |  |
-| B291 | When Talk Turns to Harm | 48 | AI window | AI-Generated Medium 10; AI-Generated High 39 | bad-trips When Talk Turns to Harm: B291 as the guide has it  |  |
-| B293 | When Talk Turns to Harm | 46 | AI window | AI-Generated High 51 | bad-trips When Talk Turns to Harm: B293 as the guide has it  |  |
-| B321 | No Rash Actions | 33 | AI window | AI-Generated High 35 | bad-trips No Rash Actions: B321 as the guide has it (h94) |  |
 | B324 | If the Trip Feels Amazing | 38 | AI window | AI-Generated Low 25; AI-Generated Medium 13 | bad-trips If the Trip Feels Amazing: B324 as the guide has i |  |
 | B327 | If the Trip Feels Amazing | 38 | AI window | AI-Generated Low 1; AI-Generated Medium 3; AI-Generated High 36 | bad-trips If the Trip Feels Amazing: B327 as the guide has i |  |
-| B336 | Spiritual ≠ "Ass-Kicking" | 25 | AI window | AI-Generated High 25 | bad-trips Spiritual ≠ "Ass-Kicking": B336 as the guide has i |  |
-| B337 | Spiritual ≠ "Ass-Kicking" | 10 | AI window | AI-Generated Low 10 | bad-trips Spiritual ≠ "Ass-Kicking": B337 as the guide has i |  |
 | B399 | Demons, Jinn, and Entities | 32 | AI window | AI-Generated High 32 | bad-trips Demons, Jinn, and Entities: B399 as the guide has  |  |
 | B406 | Abuse Memories Surface? | 40 | AI window | AI-Generated High 43 | bad-trips Abuse Memories Surface?: B406 as the guide has it  |  |
 | B408 | Abuse Memories Surface? | 44 | AI window | AI-Generated High 46 | bad-trips Abuse Memories Surface?: B408 as the guide has it  |  |
@@ -32,7 +27,6 @@
 | R37-CHEST-LIST | Chest Pain and Injury | 57 | Low window | Human Written Low 13; Human Written Medium 11; Human Written High 27; Human Writ | bad-trips Chest Pain and Injury: R37-CHEST-LIST as the guide | r37-teach-chest |
 | B136 | Act Now on SS | 1056 | Medium window | Human Written High 203; Human Written Medium 56; Human Written High 837 | bad-trips Act Now on SS: B136 as the guide has it (h94) | c1-ss-call-any, r41-cyp-his, r48-teach-ss, r49-asked-answers, r49-his-steps, r50-ss-steps, r51-answers, r53-answers |
 | B395 | Demons, Jinn, and Entities | 27 | Medium window | Human Written High 25; Human Written Medium 3 | bad-trips Demons, Jinn, and Entities: B395 as the guide has  |  |
-| B95 | Call Medics For: | 10 | Medium window | Human Written Medium 10 | bad-trips Call Medics For:: B95 as the guide has it (h94) |  |
 | R31-ALONE | Alone at 3 a.m. | 41 | Medium window | Human Written High 31; Human Written Medium 10 | bad-trips Alone at 3 a.m.: R31-ALONE as the guide has it (h9 | K24, r31-method-where |
 
 ## His own words, not work left (35 blocks)

@@ -2018,5 +2018,1110 @@
   "diagnosis": "one four-word item at Medium; the plainer phrase is the next obvious fix",
   "after_fix": "try 2: Human Medium 4 + Human High 55 (7569ab0c)",
   "first_fix": "\"worsening\" said as \"getting worse\""
+ },
+ "b82ca": {
+  "lineage": "bad-trips Helping? Anchor, Not Guru: B82 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether his three rules of 2026-12-05 (a doer on every action, every object named, a direct link between sentences) and the two he named for B293 (no idea said twice, no sentence packed with three claims), applied clause by clause, move a paragraph the edit search could not",
+  "tells": [
+   "four gerunds with no one crying (\"Crying, grieving, remembering ... calls for\")",
+   "nominalized don'ts with no doer (\"Interrogation, analysis ... are generally less helpful\")",
+   "no link to the Zendo principles before it"
+  ],
+  "human": [
+   "\"In practice, that means\" (a model writes a fresh topic sentence)",
+   "\"while they're white-knuckling the carpet\" (a model writes \"while somebody white-knuckles the carpet\")"
+  ],
+  "humanized": "rewritten from the clause audit (AUDIT-H99.md, tools/humanization/clause_audit_brief.md): every action given its doer, every object named, each sentence linked to the one before, repeats cut, packed sentences split; his locked words untouched",
+  "diagnosis": "the as-it-stands check read AI; his fixes of B291 and B293 show the defect sits in every clause, which a one-edit search cannot reach",
+  "after_fix": "as the guide has it, AI",
+  "first_fix": "the clause audit, all clauses at once"
+ },
+ "b83ca": {
+  "lineage": "bad-trips Helping? Anchor, Not Guru: B83 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether his three rules of 2026-12-05 (a doer on every action, every object named, a direct link between sentences) and the two he named for B293 (no idea said twice, no sentence packed with three claims), applied clause by clause, move a paragraph the edit search could not",
+  "tells": [
+   "\"Stay present\" with no one to stay with, and no link to why the helper needs words for themselves",
+   "\"Or simply:\" with no doer"
+  ],
+  "human": [
+   "\"starts stirring things up in you\" (a model writes \"Stay present.\")",
+   "\"Or you can simply ask yourself\" (a model writes \"Or simply:\")"
+  ],
+  "humanized": "rewritten from the clause audit (AUDIT-H99.md, tools/humanization/clause_audit_brief.md): every action given its doer, every object named, each sentence linked to the one before, repeats cut, packed sentences split; his locked words untouched",
+  "diagnosis": "the as-it-stands check read AI; his fixes of B291 and B293 show the defect sits in every clause, which a one-edit search cannot reach",
+  "after_fix": "as the guide has it, AI",
+  "first_fix": "the clause audit, all clauses at once"
+ },
+ "b87ca": {
+  "lineage": "bad-trips My Acute Rescue Remedies: B87 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether his three rules of 2026-12-05 (a doer on every action, every object named, a direct link between sentences) and the two he named for B293 (no idea said twice, no sentence packed with three claims), applied clause by clause, move a paragraph the edit search could not",
+  "tells": [
+   "no one taking the thought for a revelation",
+   "six needs packed in one sentence, cooling and warmth side by side",
+   "an aphorism with no link (\"The body is part of the spiritual field.\")"
+  ],
+  "human": [
+   "\"don't take it for a revelation right away\" (a model writes \"isn't automatically a revelation\")",
+   "\"If it's overheating, cool it down, and if it's chilled, warm it up\" (a model writes \"cooling, warmth\")"
+  ],
+  "humanized": "rewritten from the clause audit (AUDIT-H99.md, tools/humanization/clause_audit_brief.md): every action given its doer, every object named, each sentence linked to the one before, repeats cut, packed sentences split; his locked words untouched",
+  "diagnosis": "the as-it-stands check read AI; his fixes of B291 and B293 show the defect sits in every clause, which a one-edit search cannot reach",
+  "after_fix": "as the guide has it, AI",
+  "first_fix": "the clause audit, all clauses at once"
+ },
+ "b97ca": {
+  "lineage": "bad-trips Get Mental-Health Help If:: B97 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether his three rules of 2026-12-05 (a doer on every action, every object named, a direct link between sentences) and the two he named for B293 (no idea said twice, no sentence packed with three claims), applied clause by clause, move a paragraph the edit search could not",
+  "tells": [
+   "items with no person in them (\"Psychosis-like symptoms outlast the acute state\", \"Mania or suicidal thinking appears\")",
+   "\"bigger than the room can hold\": a figure with no people"
+  ],
+  "human": [
+   "\"more than the people with them can handle\" (a model writes \"bigger than the room can hold\")",
+   "\"last after the trip has worn off\" (a model writes \"outlast the acute state\")"
+  ],
+  "humanized": "rewritten from the clause audit (AUDIT-H99.md, tools/humanization/clause_audit_brief.md): every action given its doer, every object named, each sentence linked to the one before, repeats cut, packed sentences split; his locked words untouched",
+  "diagnosis": "the as-it-stands check read AI; his fixes of B291 and B293 show the defect sits in every clause, which a one-edit search cannot reach",
+  "after_fix": "as the guide has it, AI",
+  "first_fix": "the clause audit, all clauses at once"
+ },
+ "b258ca": {
+  "lineage": "bad-trips Get One Human Anchor: B258 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether his three rules of 2026-12-05 (a doer on every action, every object named, a direct link between sentences) and the two he named for B293 (no idea said twice, no sentence packed with three claims), applied clause by clause, move a paragraph the edit search could not",
+  "tells": [
+   "four requests packed in one sentence",
+   "\"I need grounding\": a noun for what the friend should do"
+  ],
+  "human": [
+   "\"Please just stay with me and talk to me slowly\" (a model writes \"Please stay with me, speak slowly\")",
+   "\"help me hold off on any big decisions\" (a model writes \"help me not make any big decisions\")"
+  ],
+  "humanized": "rewritten from the clause audit (AUDIT-H99.md, tools/humanization/clause_audit_brief.md): every action given its doer, every object named, each sentence linked to the one before, repeats cut, packed sentences split; his locked words untouched",
+  "diagnosis": "the as-it-stands check read AI; his fixes of B291 and B293 show the defect sits in every clause, which a one-edit search cannot reach",
+  "after_fix": "as the guide has it, AI",
+  "first_fix": "the clause audit, all clauses at once"
+ },
+ "b272ca": {
+  "lineage": "bad-trips Alone at 3 a.m.: B272 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether his three rules of 2026-12-05 (a doer on every action, every object named, a direct link between sentences) and the two he named for B293 (no idea said twice, no sentence packed with three claims), applied clause by clause, move a paragraph the edit search could not",
+  "tells": [
+   "the app as subject with no reader in the sentence",
+   "three states with no one doing them (\"Once the lamp is on, the keys are away, and ... is visible\")"
+  ],
+  "human": [
+   "\"Start by opening the triage app\" (a model writes \"The triage app has\")",
+   "\"After that, only use your phone\" (a model writes \"use the phone only\")"
+  ],
+  "humanized": "rewritten from the clause audit (AUDIT-H99.md, tools/humanization/clause_audit_brief.md): every action given its doer, every object named, each sentence linked to the one before, repeats cut, packed sentences split; his locked words untouched",
+  "diagnosis": "the as-it-stands check read AI; his fixes of B291 and B293 show the defect sits in every clause, which a one-edit search cannot reach",
+  "after_fix": "as the guide has it, AI",
+  "first_fix": "the clause audit, all clauses at once"
+ },
+ "b278ca": {
+  "lineage": "bad-trips If Someone Might Get Hurt: B278 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether his three rules of 2026-12-05 (a doer on every action, every object named, a direct link between sentences) and the two he named for B293 (no idea said twice, no sentence packed with three claims), applied clause by clause, move a paragraph the edit search could not",
+  "tells": [
+   "category nouns with no one in danger (\"for immediate danger, a medical emergency\")",
+   "988 as the doer of three nominalized services",
+   "\"emergency\" three times, \"In the United States\" twice, \"immediate\" twice"
+  ],
+  "human": [
+   "\"the people who answer can talk you through calming things down\" (a model writes \"988 can provide mental-health crisis guidance, de-escalation\")",
+   "\"If nobody's in physical danger\" (a model writes \"when no immediate physical emergency exists\")"
+  ],
+  "humanized": "rewritten from the clause audit (AUDIT-H99.md, tools/humanization/clause_audit_brief.md): every action given its doer, every object named, each sentence linked to the one before, repeats cut, packed sentences split; his locked words untouched",
+  "diagnosis": "the as-it-stands check read AI; his fixes of B291 and B293 show the defect sits in every clause, which a one-edit search cannot reach",
+  "after_fix": "as the guide has it, AI",
+  "first_fix": "the clause audit, all clauses at once"
+ },
+ "b282ca": {
+  "lineage": "bad-trips What to Do and Say: B282 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether his three rules of 2026-12-05 (a doer on every action, every object named, a direct link between sentences) and the two he named for B293 (no idea said twice, no sentence packed with three claims), applied clause by clause, move a paragraph the edit search could not",
+  "tells": [
+   "\"Set behavioral boundaries without humiliation\": a category and a nominalization with no one humiliated",
+   "\"Ask simple questions\" with no one asked"
+  ],
+  "human": [
+   "\"If you need to set a limit on what they do, say it without humiliating them\" (a model writes \"Set behavioral boundaries without humiliation\")"
+  ],
+  "humanized": "rewritten from the clause audit (AUDIT-H99.md, tools/humanization/clause_audit_brief.md): every action given its doer, every object named, each sentence linked to the one before, repeats cut, packed sentences split; his locked words untouched",
+  "diagnosis": "the as-it-stands check read AI; his fixes of B291 and B293 show the defect sits in every clause, which a one-edit search cannot reach",
+  "after_fix": "as the guide has it, AI",
+  "first_fix": "the clause audit, all clauses at once"
+ },
+ "b289ca": {
+  "lineage": "bad-trips When Talk Turns to Harm: B289 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether his three rules of 2026-12-05 (a doer on every action, every object named, a direct link between sentences) and the two he named for B293 (no idea said twice, no sentence packed with three claims), applied clause by clause, move a paragraph the edit search could not",
+  "tells": [
+   "\"Other useful lines:\" with no one using them and no link to the paragraph before",
+   "a four-item slogan (\"no harm, no proof, no mission, sleep first\")"
+  ],
+  "human": [
+   "\"start from what they believe\" (a model writes \"Other useful lines:\")",
+   "\"There's nothing to prove and no mission to go on\" (a model writes \"no proof, no mission\")"
+  ],
+  "humanized": "rewritten from the clause audit (AUDIT-H99.md, tools/humanization/clause_audit_brief.md): every action given its doer, every object named, each sentence linked to the one before, repeats cut, packed sentences split; his locked words untouched",
+  "diagnosis": "the as-it-stands check read AI; his fixes of B291 and B293 show the defect sits in every clause, which a one-edit search cannot reach",
+  "after_fix": "as the guide has it, AI",
+  "first_fix": "the clause audit, all clauses at once"
+ },
+ "b321ca": {
+  "lineage": "bad-trips No Rash Actions: B321 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether his three rules of 2026-12-05 (a doer on every action, every object named, a direct link between sentences) and the two he named for B293 (no idea said twice, no sentence packed with three claims), applied clause by clause, move a paragraph the edit search could not",
+  "tells": [
+   "\"No revelation makes ... safe\": an abstract doer, and six harms in one sentence",
+   "\"Anything requiring violated consent\" passive",
+   "\"review it with a clear head\" repeats the bold line above the paragraph"
+  ],
+  "human": [
+   "\"Murder and assault are the obvious ones, but\" (a model writes a list of six)",
+   "\"leave it there for now\" (a model writes \"until you can review it with a clear head\")"
+  ],
+  "humanized": "rewritten from the clause audit (AUDIT-H99.md, tools/humanization/clause_audit_brief.md): every action given its doer, every object named, each sentence linked to the one before, repeats cut, packed sentences split; his locked words untouched",
+  "diagnosis": "the as-it-stands check read AI; his fixes of B291 and B293 show the defect sits in every clause, which a one-edit search cannot reach",
+  "after_fix": "as the guide has it, AI",
+  "first_fix": "the clause audit, all clauses at once"
+ },
+ "b324ca": {
+  "lineage": "bad-trips If the Trip Feels Amazing: B324 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether his three rules of 2026-12-05 (a doer on every action, every object named, a direct link between sentences) and the two he named for B293 (no idea said twice, no sentence packed with three claims), applied clause by clause, move a paragraph the edit search could not",
+  "tells": [
+   "\"The action lock matters\": an abstract doer",
+   "\"Bliss is not proof of safety, and it often makes grounding less welcome\": abstract doers, no one doing the grounding"
+  ],
+  "human": [
+   "\"you probably won't want anyone grounding you\" (a model writes \"it often makes grounding less welcome\")",
+   "\"Feeling that good doesn't mean you're safe\" (a model writes \"Bliss is not proof of safety\")"
+  ],
+  "humanized": "rewritten from the clause audit (AUDIT-H99.md, tools/humanization/clause_audit_brief.md): every action given its doer, every object named, each sentence linked to the one before, repeats cut, packed sentences split; his locked words untouched",
+  "diagnosis": "the as-it-stands check read AI; his fixes of B291 and B293 show the defect sits in every clause, which a one-edit search cannot reach",
+  "after_fix": "as the guide has it, AI",
+  "first_fix": "the clause audit, all clauses at once"
+ },
+ "b327ca": {
+  "lineage": "bad-trips If the Trip Feels Amazing: B327 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether his three rules of 2026-12-05 (a doer on every action, every object named, a direct link between sentences) and the two he named for B293 (no idea said twice, no sentence packed with three claims), applied clause by clause, move a paragraph the edit search could not",
+  "tells": [
+   "\"A recurring pattern ... needs grounded support before action\": abstract doer and nominalizations"
+  ],
+  "human": [
+   "\"get someone grounded to help you before you act on anything\" (a model writes \"needs grounded support before action\")"
+  ],
+  "humanized": "rewritten from the clause audit (AUDIT-H99.md, tools/humanization/clause_audit_brief.md): every action given its doer, every object named, each sentence linked to the one before, repeats cut, packed sentences split; his locked words untouched",
+  "diagnosis": "the as-it-stands check read AI; his fixes of B291 and B293 show the defect sits in every clause, which a one-edit search cannot reach",
+  "after_fix": "as the guide has it, AI",
+  "first_fix": "the clause audit, all clauses at once"
+ },
+ "b336ca": {
+  "lineage": "bad-trips Spiritual ≠ \"Ass-Kicking\": B336 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether his three rules of 2026-12-05 (a doer on every action, every object named, a direct link between sentences) and the two he named for B293 (no idea said twice, no sentence packed with three claims), applied clause by clause, move a paragraph the edit search could not",
+  "tells": [
+   "\"Practice says\": an abstract doer",
+   "four actions in one sentence, \"when needed\" with no one needing"
+  ],
+  "human": [
+   "\"and then we act on it\" (a model writes \"so we make the room safer, call for help when needed, stop pretending\")",
+   "\"for that person in the corner\" (a model writes nothing pointing back)"
+  ],
+  "humanized": "rewritten from the clause audit (AUDIT-H99.md, tools/humanization/clause_audit_brief.md): every action given its doer, every object named, each sentence linked to the one before, repeats cut, packed sentences split; his locked words untouched",
+  "diagnosis": "the as-it-stands check read AI; his fixes of B291 and B293 show the defect sits in every clause, which a one-edit search cannot reach",
+  "after_fix": "as the guide has it, AI",
+  "first_fix": "the clause audit, all clauses at once"
+ },
+ "b337ca": {
+  "lineage": "bad-trips Spiritual ≠ \"Ass-Kicking\": B337 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether his three rules of 2026-12-05 (a doer on every action, every object named, a direct link between sentences) and the two he named for B293 (no idea said twice, no sentence packed with three claims), applied clause by clause, move a paragraph the edit search could not",
+  "tells": [
+   "\"the path becoming practical\": no one making it so",
+   "\"That is\" with nothing named"
+  ],
+  "human": [
+   "\"come down to\" (a model writes \"That is tripsitting, shadow work\")"
+  ],
+  "humanized": "rewritten from the clause audit (AUDIT-H99.md, tools/humanization/clause_audit_brief.md): every action given its doer, every object named, each sentence linked to the one before, repeats cut, packed sentences split; his locked words untouched",
+  "diagnosis": "the as-it-stands check read AI; his fixes of B291 and B293 show the defect sits in every clause, which a one-edit search cannot reach",
+  "after_fix": "as the guide has it, AI",
+  "first_fix": "the clause audit, all clauses at once"
+ },
+ "b399ca": {
+  "lineage": "bad-trips Demons, Jinn, and Entities: B399 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether his three rules of 2026-12-05 (a doer on every action, every object named, a direct link between sentences) and the two he named for B293 (no idea said twice, no sentence packed with three claims), applied clause by clause, move a paragraph the edit search could not",
+  "tells": [
+   "\"The common mistake is fighting\": no one fighting",
+   "\"Panic fights panic, hatred fights hatred, pride fights pride\": abstract doers in a triple",
+   "\"a small war is running inside consciousness\""
+  ],
+  "human": [
+   "\"Where most people go wrong\" (a model writes \"The common mistake\")",
+   "\"inside your own mind\" (a model writes \"inside consciousness\")"
+  ],
+  "humanized": "rewritten from the clause audit (AUDIT-H99.md, tools/humanization/clause_audit_brief.md): every action given its doer, every object named, each sentence linked to the one before, repeats cut, packed sentences split; his locked words untouched",
+  "diagnosis": "the as-it-stands check read AI; his fixes of B291 and B293 show the defect sits in every clause, which a one-edit search cannot reach",
+  "after_fix": "as the guide has it, AI",
+  "first_fix": "the clause audit, all clauses at once"
+ },
+ "b406ca": {
+  "lineage": "bad-trips Abuse Memories Surface?: B406 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether his three rules of 2026-12-05 (a doer on every action, every object named, a direct link between sentences) and the two he named for B293 (no idea said twice, no sentence packed with three claims), applied clause by clause, move a paragraph the edit search could not",
+  "tells": [
+   "\"Psychedelics and intense practices can bring up\": abstract doers with eight objects in one sentence",
+   "two \"Don't\" sentences with no link"
+  ],
+  "human": [
+   "\"So don't dismiss what you see, but\" (a model writes \"Don't dismiss what arises.\")"
+  ],
+  "humanized": "rewritten from the clause audit (AUDIT-H99.md, tools/humanization/clause_audit_brief.md): every action given its doer, every object named, each sentence linked to the one before, repeats cut, packed sentences split; his locked words untouched",
+  "diagnosis": "the as-it-stands check read AI; his fixes of B291 and B293 show the defect sits in every clause, which a one-edit search cannot reach",
+  "after_fix": "as the guide has it, AI",
+  "first_fix": "the clause audit, all clauses at once"
+ },
+ "b408ca": {
+  "lineage": "bad-trips Abuse Memories Surface?: B408 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether his three rules of 2026-12-05 (a doer on every action, every object named, a direct link between sentences) and the two he named for B293 (no idea said twice, no sentence packed with three claims), applied clause by clause, move a paragraph the edit search could not",
+  "tells": [
+   "\"while intoxicated or destabilized\" with no one intoxicated",
+   "a six-item list and a three-item list"
+  ],
+  "human": [
+   "\"while you're still intoxicated or destabilized\" (a model writes \"while intoxicated or destabilized\")",
+   "\"go back to it with someone grounded you trust\" (a model writes \"Return to it after sleep with\")"
+  ],
+  "humanized": "rewritten from the clause audit (AUDIT-H99.md, tools/humanization/clause_audit_brief.md): every action given its doer, every object named, each sentence linked to the one before, repeats cut, packed sentences split; his locked words untouched",
+  "diagnosis": "the as-it-stands check read AI; his fixes of B291 and B293 show the defect sits in every clause, which a one-edit search cannot reach",
+  "after_fix": "as the guide has it, AI",
+  "first_fix": "the clause audit, all clauses at once"
+ },
+ "b409ca": {
+  "lineage": "bad-trips Abuse Memories Surface?: B409 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether his three rules of 2026-12-05 (a doer on every action, every object named, a direct link between sentences) and the two he named for B293 (no idea said twice, no sentence packed with three claims), applied clause by clause, move a paragraph the edit search could not",
+  "tells": [
+   "\"The experience may matter deeply\": an abstract doer with no link to \"don't confront tonight\"",
+   "\"You don't have to decide tonight\": decide what"
+  ],
+  "human": [
+   "\"Putting it off doesn't mean\" (a model writes \"The experience may matter deeply.\")",
+   "\"which one it is\" (a model writes \"decide tonight\")"
+  ],
+  "humanized": "rewritten from the clause audit (AUDIT-H99.md, tools/humanization/clause_audit_brief.md): every action given its doer, every object named, each sentence linked to the one before, repeats cut, packed sentences split; his locked words untouched",
+  "diagnosis": "the as-it-stands check read AI; his fixes of B291 and B293 show the defect sits in every clause, which a one-edit search cannot reach",
+  "after_fix": "as the guide has it, AI",
+  "first_fix": "the clause audit, all clauses at once"
+ },
+ "b428ca": {
+  "lineage": "bad-trips After the Storm: B428 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether his three rules of 2026-12-05 (a doer on every action, every object named, a direct link between sentences) and the two he named for B293 (no idea said twice, no sentence packed with three claims), applied clause by clause, move a paragraph the edit search could not",
+  "tells": [
+   "one sentence with eight actions",
+   "\"while destabilized\" with no one destabilized",
+   "\"Deep practice can wait until the floor is back\": abstract doer"
+  ],
+  "human": [
+   "\"once you feel the floor under you again\" (a model writes \"until the floor is back\")",
+   "\"Hold off on intense breathwork and fasting too\" (a model writes one list)"
+  ],
+  "humanized": "rewritten from the clause audit (AUDIT-H99.md, tools/humanization/clause_audit_brief.md): every action given its doer, every object named, each sentence linked to the one before, repeats cut, packed sentences split; his locked words untouched",
+  "diagnosis": "the as-it-stands check read AI; his fixes of B291 and B293 show the defect sits in every clause, which a one-edit search cannot reach",
+  "after_fix": "as the guide has it, AI",
+  "first_fix": "the clause audit, all clauses at once"
+ },
+ "b429ca": {
+  "lineage": "bad-trips After the Storm: B429 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether his three rules of 2026-12-05 (a doer on every action, every object named, a direct link between sentences) and the two he named for B293 (no idea said twice, no sentence packed with three claims), applied clause by clause, move a paragraph the edit search could not",
+  "tells": [
+   "seven questions in a row of one shape",
+   "\"Then ask\" with no one asked",
+   "\"What changed behavior?\" with no one behaving"
+  ],
+  "human": [
+   "\"did any of it change how you act\" (a model writes \"What changed behavior?\")",
+   "\"Then ask yourself\" (a model writes \"Then ask\")"
+  ],
+  "humanized": "rewritten from the clause audit (AUDIT-H99.md, tools/humanization/clause_audit_brief.md): every action given its doer, every object named, each sentence linked to the one before, repeats cut, packed sentences split; his locked words untouched",
+  "diagnosis": "the as-it-stands check read AI; his fixes of B291 and B293 show the defect sits in every clause, which a one-edit search cannot reach",
+  "after_fix": "as the guide has it, AI",
+  "first_fix": "the clause audit, all clauses at once"
+ },
+ "r27pfa2ca": {
+  "lineage": "bad-trips The First Five Minutes: R27-PFA2 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether his three rules of 2026-12-05 (a doer on every action, every object named, a direct link between sentences) and the two he named for B293 (no idea said twice, no sentence packed with three claims), applied clause by clause, move a paragraph the edit search could not",
+  "tells": [
+   "\"don't let silence validate anything harmful\": an abstract doer (silence) and a category (\"anything harmful\")",
+   "two sentences opening \"But\""
+  ],
+  "human": [
+   "\"they might take your silence to mean you agree\" (a model writes \"don't let silence validate\")"
+  ],
+  "humanized": "rewritten from the clause audit (AUDIT-H99.md, tools/humanization/clause_audit_brief.md): every action given its doer, every object named, each sentence linked to the one before, repeats cut, packed sentences split; his locked words untouched",
+  "diagnosis": "the as-it-stands check read AI; his fixes of B291 and B293 show the defect sits in every clause, which a one-edit search cannot reach",
+  "after_fix": "as the guide has it, AI",
+  "first_fix": "the clause audit, all clauses at once"
+ },
+ "b144ca": {
+  "lineage": "bad-trips \"My Brain Feels Damaged\": B144 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether his three rules of 2026-12-05 (a doer on every action, every object named, a direct link between sentences) and the two he named for B293 (no idea said twice, no sentence packed with three claims), applied clause by clause, move a paragraph the edit search could not",
+  "tells": [
+   "\"DMSO immediately\" with no verb",
+   "\"while the DMSO is being used\" passive",
+   "\"Do not manufacture reassurance from missing information\": nominalizations",
+   "\"when basic stability cannot be established\" passive"
+  ],
+  "human": [
+   "\"don't tell them it's fine\" (a model writes \"Do not manufacture reassurance from missing information\")",
+   "\"if you can't get them stable\" (a model writes \"when basic stability cannot be established\")"
+  ],
+  "humanized": "rewritten from the clause audit (AUDIT-H99.md, tools/humanization/clause_audit_brief.md): every action given its doer, every object named, each sentence linked to the one before, repeats cut, packed sentences split; his locked words untouched",
+  "diagnosis": "the as-it-stands check read AI; his fixes of B291 and B293 show the defect sits in every clause, which a one-edit search cannot reach",
+  "after_fix": "as the guide has it, AI",
+  "first_fix": "the clause audit, all clauses at once"
+ },
+ "b387ca": {
+  "lineage": "bad-trips Hand on Heart, Gratitude: B387 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether his three rules of 2026-12-05 (a doer on every action, every object named, a direct link between sentences) and the two he named for B293 (no idea said twice, no sentence packed with three claims), applied clause by clause, move a paragraph the edit search could not",
+  "tells": [
+   "\"Once love reaches the inner child\": an abstract doer",
+   "\"Recognizing ... can open awareness\": a gerund doing the opening",
+   "\"the heart\", \"the inner child\" with no one's heart"
+  ],
+  "human": [
+   "\"Sometimes you'll feel the whole field shift\" (a model writes \"Sometimes that shifts the whole field.\")",
+   "\"When you realize you're not the only one suffering\" (a model writes \"Recognizing that you are not the only one suffering\")"
+  ],
+  "humanized": "rewritten from the clause audit (AUDIT-H99.md, tools/humanization/clause_audit_brief.md): every action given its doer, every object named, each sentence linked to the one before, repeats cut, packed sentences split; his locked words untouched",
+  "diagnosis": "the as-it-stands check read AI; his fixes of B291 and B293 show the defect sits in every clause, which a one-edit search cannot reach",
+  "after_fix": "as the guide has it, AI",
+  "first_fix": "the clause audit, all clauses at once"
+ },
+ "b95ca": {
+  "lineage": "bad-trips Call Medics For:: B95 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether his three rules of 2026-12-05 (a doer on every action, every object named, a direct link between sentences) and the two he named for B293 (no idea said twice, no sentence packed with three claims), applied clause by clause, move a paragraph the edit search could not",
+  "tells": [
+   "two passives and an abstract doer (\"The remedies below can begin while help is being arranged\")"
+  ],
+  "human": [
+   "\"while you wait for help to arrive\" (a model writes \"while help is being arranged\")"
+  ],
+  "humanized": "rewritten from the clause audit (AUDIT-H99.md, tools/humanization/clause_audit_brief.md): every action given its doer, every object named, each sentence linked to the one before, repeats cut, packed sentences split; his locked words untouched",
+  "diagnosis": "the as-it-stands check read AI; his fixes of B291 and B293 show the defect sits in every clause, which a one-edit search cannot reach",
+  "after_fix": "as the guide has it, AI",
+  "first_fix": "the clause audit, all clauses at once"
+ },
+ "b291blind": {
+  "lineage": "bad-trips When Talk Turns to Harm: B291 blind rewrite from the clause audit (h99)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.45,
+  "decides": "whether the clause audit, given to a fresh writer that never saw his version, reaches Human High on the paragraph he fixed (lesson romance-2026-11-22h)",
+  "tells": [
+   "a fresh Fable writer's text; the neuro lane's 20 such rewrites read 0 of 20 Human High"
+  ],
+  "human": [
+   "\"without a fuss\" (a model writes \"quietly\")"
+  ],
+  "humanized": "a fresh Fable writer's rewrite of my version, from blind-h99/BRIEF-CLAUSE-AUDIT-BLIND.md and the section as it stood, without his version (blind-h99/WRITER.md)",
+  "diagnosis": "the blind test of lesson bad-trips-2026-12-05a",
+  "after_fix": "my version: AI High",
+  "first_fix": "the clause audit, by a fresh writer"
+ },
+ "b293blind": {
+  "lineage": "bad-trips When Talk Turns to Harm: B293 blind rewrite from the clause audit (h99)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.45,
+  "decides": "whether the clause audit, given to a fresh writer that never saw his version, reaches Human High on the paragraph he fixed (lesson romance-2026-11-22h)",
+  "tells": [
+   "a fresh Fable writer's text; the neuro lane's 20 such rewrites read 0 of 20 Human High"
+  ],
+  "human": [
+   "\"if you have them\" (a model writes \"if available\")"
+  ],
+  "humanized": "a fresh Fable writer's rewrite of my version, from blind-h99/BRIEF-CLAUSE-AUDIT-BLIND.md and the section as it stood, without his version (blind-h99/WRITER.md)",
+  "diagnosis": "the blind test of lesson bad-trips-2026-12-05a",
+  "after_fix": "my version: AI High",
+  "first_fix": "the clause audit, by a fresh writer"
+ },
+ "b82can": {
+  "lineage": "bad-trips Helping? Anchor, Not Guru: B82 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether his three rules of 2026-12-05 (a doer on every action, every object named, a direct link between sentences) and the two he named for B293 (no idea said twice, no sentence packed with three claims), applied clause by clause, move a paragraph the edit search could not; checked with the Zendo paragraph before it, since the web app needs 50 words (the rewrite's own window is what counts)",
+  "tells": [
+   "four gerunds with no one crying (\"Crying, grieving, remembering ... calls for\")",
+   "nominalized don'ts with no doer (\"Interrogation, analysis ... are generally less helpful\")",
+   "no link to the Zendo principles before it"
+  ],
+  "human": [
+   "\"In practice, that means\" (a model writes a fresh topic sentence)",
+   "\"while they're white-knuckling the carpet\" (a model writes \"while somebody white-knuckles the carpet\")"
+  ],
+  "humanized": "rewritten from the clause audit (AUDIT-H99.md, tools/humanization/clause_audit_brief.md): every action given its doer, every object named, each sentence linked to the one before, repeats cut, packed sentences split; his locked words untouched",
+  "diagnosis": "the as-it-stands check read AI; his fixes of B291 and B293 show the defect sits in every clause, which a one-edit search cannot reach",
+  "after_fix": "as the guide has it, AI",
+  "first_fix": "the clause audit, all clauses at once"
+ },
+ "b97can": {
+  "lineage": "bad-trips Get Mental-Health Help If:: B97 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether his three rules of 2026-12-05 (a doer on every action, every object named, a direct link between sentences) and the two he named for B293 (no idea said twice, no sentence packed with three claims), applied clause by clause, move a paragraph the edit search could not; checked with its heading, since the web app needs 50 words (the rewrite's own window is what counts)",
+  "tells": [
+   "items with no person in them (\"Psychosis-like symptoms outlast the acute state\", \"Mania or suicidal thinking appears\")",
+   "\"bigger than the room can hold\": a figure with no people"
+  ],
+  "human": [
+   "\"more than the people with them can handle\" (a model writes \"bigger than the room can hold\")",
+   "\"last after the trip has worn off\" (a model writes \"outlast the acute state\")"
+  ],
+  "humanized": "rewritten from the clause audit (AUDIT-H99.md, tools/humanization/clause_audit_brief.md): every action given its doer, every object named, each sentence linked to the one before, repeats cut, packed sentences split; his locked words untouched",
+  "diagnosis": "the as-it-stands check read AI; his fixes of B291 and B293 show the defect sits in every clause, which a one-edit search cannot reach",
+  "after_fix": "as the guide has it, AI",
+  "first_fix": "the clause audit, all clauses at once"
+ },
+ "b258can": {
+  "lineage": "bad-trips Get One Human Anchor: B258 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether his three rules of 2026-12-05 (a doer on every action, every object named, a direct link between sentences) and the two he named for B293 (no idea said twice, no sentence packed with three claims), applied clause by clause, move a paragraph the edit search could not; checked with its label (his, K33), since the web app needs 50 words (the rewrite's own window is what counts)",
+  "tells": [
+   "four requests packed in one sentence",
+   "\"I need grounding\": a noun for what the friend should do"
+  ],
+  "human": [
+   "\"Please just stay with me and talk to me slowly\" (a model writes \"Please stay with me, speak slowly\")",
+   "\"help me hold off on any big decisions\" (a model writes \"help me not make any big decisions\")"
+  ],
+  "humanized": "rewritten from the clause audit (AUDIT-H99.md, tools/humanization/clause_audit_brief.md): every action given its doer, every object named, each sentence linked to the one before, repeats cut, packed sentences split; his locked words untouched",
+  "diagnosis": "the as-it-stands check read AI; his fixes of B291 and B293 show the defect sits in every clause, which a one-edit search cannot reach",
+  "after_fix": "as the guide has it, AI",
+  "first_fix": "the clause audit, all clauses at once"
+ },
+ "b272can": {
+  "lineage": "bad-trips Alone at 3 a.m.: B272 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether his three rules of 2026-12-05 (a doer on every action, every object named, a direct link between sentences) and the two he named for B293 (no idea said twice, no sentence packed with three claims), applied clause by clause, move a paragraph the edit search could not; checked with the line after it (\"Send the human-anchor script.\"), since the web app needs 50 words (the rewrite's own window is what counts)",
+  "tells": [
+   "the app as subject with no reader in the sentence",
+   "three states with no one doing them (\"Once the lamp is on, the keys are away, and ... is visible\")"
+  ],
+  "human": [
+   "\"Start by opening the triage app\" (a model writes \"The triage app has\")",
+   "\"After that, only use your phone\" (a model writes \"use the phone only\")"
+  ],
+  "humanized": "rewritten from the clause audit (AUDIT-H99.md, tools/humanization/clause_audit_brief.md): every action given its doer, every object named, each sentence linked to the one before, repeats cut, packed sentences split; his locked words untouched",
+  "diagnosis": "the as-it-stands check read AI; his fixes of B291 and B293 show the defect sits in every clause, which a one-edit search cannot reach",
+  "after_fix": "as the guide has it, AI",
+  "first_fix": "the clause audit, all clauses at once"
+ },
+ "b327can": {
+  "lineage": "bad-trips If the Trip Feels Amazing: B327 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether his three rules of 2026-12-05 (a doer on every action, every object named, a direct link between sentences) and the two he named for B293 (no idea said twice, no sentence packed with three claims), applied clause by clause, move a paragraph the edit search could not; checked with its heading line, since the web app needs 50 words (the rewrite's own window is what counts)",
+  "tells": [
+   "\"A recurring pattern ... needs grounded support before action\": abstract doer and nominalizations"
+  ],
+  "human": [
+   "\"get someone grounded to help you before you act on anything\" (a model writes \"needs grounded support before action\")"
+  ],
+  "humanized": "rewritten from the clause audit (AUDIT-H99.md, tools/humanization/clause_audit_brief.md): every action given its doer, every object named, each sentence linked to the one before, repeats cut, packed sentences split; his locked words untouched",
+  "diagnosis": "the as-it-stands check read AI; his fixes of B291 and B293 show the defect sits in every clause, which a one-edit search cannot reach",
+  "after_fix": "as the guide has it, AI",
+  "first_fix": "the clause audit, all clauses at once"
+ },
+ "b336can": {
+  "lineage": "bad-trips Spiritual ≠ \"Ass-Kicking\": B336 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether his three rules of 2026-12-05 (a doer on every action, every object named, a direct link between sentences) and the two he named for B293 (no idea said twice, no sentence packed with three claims), applied clause by clause, move a paragraph the edit search could not; checked with the Bypassing sentence before it, since the web app needs 50 words (the rewrite's own window is what counts)",
+  "tells": [
+   "\"Practice says\": an abstract doer",
+   "four actions in one sentence, \"when needed\" with no one needing"
+  ],
+  "human": [
+   "\"and then we act on it\" (a model writes \"so we make the room safer, call for help when needed, stop pretending\")",
+   "\"for that person in the corner\" (a model writes nothing pointing back)"
+  ],
+  "humanized": "rewritten from the clause audit (AUDIT-H99.md, tools/humanization/clause_audit_brief.md): every action given its doer, every object named, each sentence linked to the one before, repeats cut, packed sentences split; his locked words untouched",
+  "diagnosis": "the as-it-stands check read AI; his fixes of B291 and B293 show the defect sits in every clause, which a one-edit search cannot reach",
+  "after_fix": "as the guide has it, AI",
+  "first_fix": "the clause audit, all clauses at once"
+ },
+ "b337can": {
+  "lineage": "bad-trips Spiritual ≠ \"Ass-Kicking\": B337 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether his three rules of 2026-12-05 (a doer on every action, every object named, a direct link between sentences) and the two he named for B293 (no idea said twice, no sentence packed with three claims), applied clause by clause, move a paragraph the edit search could not; checked with my rewrite of B336 before it, since the web app needs 50 words (the rewrite's own window is what counts)",
+  "tells": [
+   "\"the path becoming practical\": no one making it so",
+   "\"That is\" with nothing named"
+  ],
+  "human": [
+   "\"come down to\" (a model writes \"That is tripsitting, shadow work\")"
+  ],
+  "humanized": "rewritten from the clause audit (AUDIT-H99.md, tools/humanization/clause_audit_brief.md): every action given its doer, every object named, each sentence linked to the one before, repeats cut, packed sentences split; his locked words untouched",
+  "diagnosis": "the as-it-stands check read AI; his fixes of B291 and B293 show the defect sits in every clause, which a one-edit search cannot reach",
+  "after_fix": "as the guide has it, AI",
+  "first_fix": "the clause audit, all clauses at once"
+ },
+ "b399can": {
+  "lineage": "bad-trips Demons, Jinn, and Entities: B399 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether his three rules of 2026-12-05 (a doer on every action, every object named, a direct link between sentences) and the two he named for B293 (no idea said twice, no sentence packed with three claims), applied clause by clause, move a paragraph the edit search could not; checked with the hooks sentence before it, since the web app needs 50 words (the rewrite's own window is what counts)",
+  "tells": [
+   "\"The common mistake is fighting\": no one fighting",
+   "\"Panic fights panic, hatred fights hatred, pride fights pride\": abstract doers in a triple",
+   "\"a small war is running inside consciousness\""
+  ],
+  "human": [
+   "\"Where most people go wrong\" (a model writes \"The common mistake\")",
+   "\"inside your own mind\" (a model writes \"inside consciousness\")"
+  ],
+  "humanized": "rewritten from the clause audit (AUDIT-H99.md, tools/humanization/clause_audit_brief.md): every action given its doer, every object named, each sentence linked to the one before, repeats cut, packed sentences split; his locked words untouched",
+  "diagnosis": "the as-it-stands check read AI; his fixes of B291 and B293 show the defect sits in every clause, which a one-edit search cannot reach",
+  "after_fix": "as the guide has it, AI",
+  "first_fix": "the clause audit, all clauses at once"
+ },
+ "b409can": {
+  "lineage": "bad-trips Abuse Memories Surface?: B409 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether his three rules of 2026-12-05 (a doer on every action, every object named, a direct link between sentences) and the two he named for B293 (no idea said twice, no sentence packed with three claims), applied clause by clause, move a paragraph the edit search could not; checked with my rewrite of B408 before it, since the web app needs 50 words (the rewrite's own window is what counts)",
+  "tells": [
+   "\"The experience may matter deeply\": an abstract doer with no link to \"don't confront tonight\"",
+   "\"You don't have to decide tonight\": decide what"
+  ],
+  "human": [
+   "\"Putting it off doesn't mean\" (a model writes \"The experience may matter deeply.\")",
+   "\"which one it is\" (a model writes \"decide tonight\")"
+  ],
+  "humanized": "rewritten from the clause audit (AUDIT-H99.md, tools/humanization/clause_audit_brief.md): every action given its doer, every object named, each sentence linked to the one before, repeats cut, packed sentences split; his locked words untouched",
+  "diagnosis": "the as-it-stands check read AI; his fixes of B291 and B293 show the defect sits in every clause, which a one-edit search cannot reach",
+  "after_fix": "as the guide has it, AI",
+  "first_fix": "the clause audit, all clauses at once"
+ },
+ "b95can": {
+  "lineage": "bad-trips Call Medics For:: B95 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether his three rules of 2026-12-05 (a doer on every action, every object named, a direct link between sentences) and the two he named for B293 (no idea said twice, no sentence packed with three claims), applied clause by clause, move a paragraph the edit search could not; checked with his naloxone paragraph before it, since the web app needs 50 words (the rewrite's own window is what counts)",
+  "tells": [
+   "two passives and an abstract doer (\"The remedies below can begin while help is being arranged\")"
+  ],
+  "human": [
+   "\"while you wait for help to arrive\" (a model writes \"while help is being arranged\")"
+  ],
+  "humanized": "rewritten from the clause audit (AUDIT-H99.md, tools/humanization/clause_audit_brief.md): every action given its doer, every object named, each sentence linked to the one before, repeats cut, packed sentences split; his locked words untouched",
+  "diagnosis": "the as-it-stands check read AI; his fixes of B291 and B293 show the defect sits in every clause, which a one-edit search cannot reach",
+  "after_fix": "as the guide has it, AI",
+  "first_fix": "the clause audit, all clauses at once"
+ },
+ "b82cbn": {
+  "lineage": "bad-trips Helping? Anchor, Not Guru: B82 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the near miss reaches Human High in every window; with the Zendo paragraph before it, since the web app needs 50 words",
+  "tells": [
+   "the round-1 sentences read Medium 20 and Low 33"
+  ],
+  "human": [
+   "\"definitely don't tell them\" (a model writes \"And don't ... or tell them\")",
+   "\"just stay with them in loving awareness\" (a model writes \"you give them your loving awareness\")"
+  ],
+  "humanized": "round 1 of the clause audit read Human with windows below High; this try rewrites only the sentences under those windows: Human High 62 / Medium 20 / Low 33 (8e5fd435)",
+  "diagnosis": "a near miss after the clause audit",
+  "after_fix": "round 1: Human High 62 / Medium 20 / Low 33 (8e5fd435)",
+  "first_fix": "the sentences under the Low or Medium windows, by the clause audit again"
+ },
+ "r27pfa2cb": {
+  "lineage": "bad-trips The First Five Minutes: R27-PFA2 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the near miss reaches Human High in every window",
+  "tells": [
+   "my second sentence read Low 33"
+  ],
+  "human": [
+   "\"or they might think you're okay with it\" (a model writes \"they might take your silence to mean you agree\")"
+  ],
+  "humanized": "round 1 of the clause audit read Human with windows below High; this try rewrites only the sentences under those windows: Human High 38 / Low 33 (932671cf)",
+  "diagnosis": "a near miss after the clause audit",
+  "after_fix": "round 1: Human High 38 / Low 33 (932671cf)",
+  "first_fix": "the sentences under the Low or Medium windows, by the clause audit again"
+ },
+ "b282cb": {
+  "lineage": "bad-trips What to Do and Say: B282 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the near miss reaches Human High in every window",
+  "tells": [
+   "Medium 17 on the first item, Medium 6 on the last line"
+  ],
+  "human": [
+   "\"We're keeping every body safe here.\" (a model writes \"We are keeping every body safe.\")"
+  ],
+  "humanized": "round 1 of the clause audit read Human with windows below High; this try rewrites only the sentences under those windows: Human Medium 17 / High 32 / Medium 6 (3033ef97)",
+  "diagnosis": "a near miss after the clause audit",
+  "after_fix": "round 1: Human Medium 17 / High 32 / Medium 6 (3033ef97)",
+  "first_fix": "the sentences under the Low or Medium windows, by the clause audit again"
+ },
+ "b387cb": {
+  "lineage": "bad-trips Hand on Heart, Gratitude: B387 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the near miss reaches Human High in every window",
+  "tells": [
+   "Medium 33 and Low 27 on the last three sentences"
+  ],
+  "human": [
+   "\"getting through to that little one\" (a model writes \"Once love reaches the inner child\")"
+  ],
+  "humanized": "round 1 of the clause audit read Human with windows below High; this try rewrites only the sentences under those windows: Human High 23 / Medium 33 / Low 27 (96805e0d)",
+  "diagnosis": "a near miss after the clause audit",
+  "after_fix": "round 1: Human High 23 / Medium 33 / Low 27 (96805e0d)",
+  "first_fix": "the sentences under the Low or Medium windows, by the clause audit again"
+ },
+ "b324cb": {
+  "lineage": "bad-trips If the Trip Feels Amazing: B324 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the near miss reaches Human High in every window",
+  "tells": [
+   "Low 21 on the last sentence"
+  ],
+  "human": [
+   "\"when you're that blissed out\" (a model writes \"in that state\")"
+  ],
+  "humanized": "round 1 of the clause audit read Human with windows below High; this try rewrites only the sentences under those windows: Human High 23 / Medium 8 / Low 4 / Low 21 (235810e0)",
+  "diagnosis": "a near miss after the clause audit",
+  "after_fix": "round 1: Human High 23 / Medium 8 / Low 4 / Low 21 (235810e0)",
+  "first_fix": "the sentences under the Low or Medium windows, by the clause audit again"
+ },
+ "b95cs": {
+  "lineage": "bad-trips Call Medics For:: B95 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.8,
+  "decides": "the second check of a winner before it goes in (lesson bad-trips-2026-12-02-2030 i), here with other neighbours from its section: the heading and paragraph after it",
+  "tells": [
+   "two passives and an abstract doer (\"The remedies below can begin while help is being arranged\")"
+  ],
+  "human": [
+   "\"while you wait for help to arrive\" (a model writes \"while help is being arranged\")"
+  ],
+  "humanized": "the round-1 clause-audit rewrite that read Human High once (7baf5885), unchanged",
+  "diagnosis": "a winner, checked again",
+  "after_fix": "Human High once (7baf5885)",
+  "first_fix": "the clause audit, all clauses at once"
+ },
+ "b97cs": {
+  "lineage": "bad-trips Get Mental-Health Help If:: B97 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.8,
+  "decides": "the second check of a winner before it goes in (lesson bad-trips-2026-12-02-2030 i), here with other neighbours from its section: the two list items before its heading",
+  "tells": [
+   "items with no person in them (\"Psychosis-like symptoms outlast the acute state\", \"Mania or suicidal thinking appears\")",
+   "\"bigger than the room can hold\": a figure with no people"
+  ],
+  "human": [
+   "\"more than the people with them can handle\" (a model writes \"bigger than the room can hold\")",
+   "\"last after the trip has worn off\" (a model writes \"outlast the acute state\")"
+  ],
+  "humanized": "the round-1 clause-audit rewrite that read Human High once (03f7dec0), unchanged",
+  "diagnosis": "a winner, checked again",
+  "after_fix": "Human High once (03f7dec0)",
+  "first_fix": "the clause audit, all clauses at once"
+ },
+ "b336cs": {
+  "lineage": "bad-trips Spiritual ≠ \"Ass-Kicking\": B336 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.8,
+  "decides": "the second check of a winner before it goes in (lesson bad-trips-2026-12-02-2030 i), here with other neighbours from its section: the two paragraphs before it",
+  "tells": [
+   "\"Practice says\": an abstract doer",
+   "four actions in one sentence, \"when needed\" with no one needing"
+  ],
+  "human": [
+   "\"and then we act on it\" (a model writes \"so we make the room safer, call for help when needed, stop pretending\")",
+   "\"for that person in the corner\" (a model writes nothing pointing back)"
+  ],
+  "humanized": "the round-1 clause-audit rewrite that read Human High once (171e8b63), unchanged",
+  "diagnosis": "a winner, checked again",
+  "after_fix": "Human High once (171e8b63)",
+  "first_fix": "the clause audit, all clauses at once"
+ },
+ "b83w": {
+  "lineage": "bad-trips Helping? Anchor, Not Guru: B83 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether a fresh writer working from the clause audit moves a paragraph that my own clause-audit rewrite left AI",
+  "tells": [
+   "round 1 read AI with the same rules applied by me"
+  ],
+  "human": [],
+  "humanized": "a fresh Fable writer's rewrite from the clause audit with his B291 and B293 fixes as examples (writers-h99/BRIEF-CLAUSE-AUDIT.md, its table in writers-h99/OUT-*.md), written sentence by sentence from the table instead of edited in place, after my own round-1 rewrite read AI; his locked words untouched",
+  "diagnosis": "round 1 (my clause audit) read AI; the blind writer's B291 read Human High 135 from the same audit, so a fresh writer tries each paragraph that stayed AI",
+  "after_fix": "round 1 (mine): AI",
+  "first_fix": "a fresh writer, writing from the audit table"
+ },
+ "b87w": {
+  "lineage": "bad-trips My Acute Rescue Remedies: B87 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether a fresh writer working from the clause audit moves a paragraph that my own clause-audit rewrite left AI",
+  "tells": [
+   "round 1 read AI with the same rules applied by me"
+  ],
+  "human": [],
+  "humanized": "a fresh Fable writer's rewrite from the clause audit with his B291 and B293 fixes as examples (writers-h99/BRIEF-CLAUSE-AUDIT.md, its table in writers-h99/OUT-*.md), written sentence by sentence from the table instead of edited in place, after my own round-1 rewrite read AI; his locked words untouched",
+  "diagnosis": "round 1 (my clause audit) read AI; the blind writer's B291 read Human High 135 from the same audit, so a fresh writer tries each paragraph that stayed AI",
+  "after_fix": "round 1 (mine): AI",
+  "first_fix": "a fresh writer, writing from the audit table"
+ },
+ "b289w": {
+  "lineage": "bad-trips When Talk Turns to Harm: B289 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether a fresh writer working from the clause audit moves a paragraph that my own clause-audit rewrite left AI",
+  "tells": [
+   "round 1 read AI with the same rules applied by me"
+  ],
+  "human": [],
+  "humanized": "a fresh Fable writer's rewrite from the clause audit with his B291 and B293 fixes as examples (writers-h99/BRIEF-CLAUSE-AUDIT.md, its table in writers-h99/OUT-*.md), written sentence by sentence from the table instead of edited in place, after my own round-1 rewrite read AI; his locked words untouched",
+  "diagnosis": "round 1 (my clause audit) read AI; the blind writer's B291 read Human High 135 from the same audit, so a fresh writer tries each paragraph that stayed AI",
+  "after_fix": "round 1 (mine): AI",
+  "first_fix": "a fresh writer, writing from the audit table"
+ },
+ "b399w": {
+  "lineage": "bad-trips Demons, Jinn, and Entities: B399 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether a fresh writer working from the clause audit moves a paragraph that my own clause-audit rewrite left AI",
+  "tells": [
+   "round 1 read AI with the same rules applied by me"
+  ],
+  "human": [],
+  "humanized": "a fresh Fable writer's rewrite from the clause audit with his B291 and B293 fixes as examples (writers-h99/BRIEF-CLAUSE-AUDIT.md, its table in writers-h99/OUT-*.md), written sentence by sentence from the table instead of edited in place, after my own round-1 rewrite read AI; his locked words untouched",
+  "diagnosis": "round 1 (my clause audit) read AI; the blind writer's B291 read Human High 135 from the same audit, so a fresh writer tries each paragraph that stayed AI",
+  "after_fix": "round 1 (mine): AI",
+  "first_fix": "a fresh writer, writing from the audit table"
+ },
+ "b278w": {
+  "lineage": "bad-trips If Someone Might Get Hurt: B278 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether a fresh writer working from the clause audit moves a paragraph that my own clause-audit rewrite left AI",
+  "tells": [
+   "round 1 read AI with the same rules applied by me"
+  ],
+  "human": [],
+  "humanized": "a fresh Fable writer's rewrite from the clause audit with his B291 and B293 fixes as examples (writers-h99/BRIEF-CLAUSE-AUDIT.md, its table in writers-h99/OUT-*.md), written sentence by sentence from the table instead of edited in place, after my own round-1 rewrite read AI; his locked words untouched",
+  "diagnosis": "round 1 (my clause audit) read AI; the blind writer's B291 read Human High 135 from the same audit, so a fresh writer tries each paragraph that stayed AI",
+  "after_fix": "round 1 (mine): AI",
+  "first_fix": "a fresh writer, writing from the audit table"
+ },
+ "b258wn": {
+  "lineage": "bad-trips Get One Human Anchor: B258 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether a fresh writer working from the clause audit moves a paragraph that my own clause-audit rewrite left AI; checked with a neighbour, since the web app needs 50 words",
+  "tells": [
+   "round 1 read AI with the same rules applied by me"
+  ],
+  "human": [],
+  "humanized": "a fresh Fable writer's rewrite from the clause audit with his B291 and B293 fixes as examples (writers-h99/BRIEF-CLAUSE-AUDIT.md, its table in writers-h99/OUT-*.md), written sentence by sentence from the table instead of edited in place, after my own round-1 rewrite read AI; his locked words untouched",
+  "diagnosis": "round 1 (my clause audit) read AI; the blind writer's B291 read Human High 135 from the same audit, so a fresh writer tries each paragraph that stayed AI",
+  "after_fix": "round 1 (mine): AI",
+  "first_fix": "a fresh writer, writing from the audit table"
+ },
+ "b272wn": {
+  "lineage": "bad-trips Alone at 3 a.m.: B272 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether a fresh writer working from the clause audit moves a paragraph that my own clause-audit rewrite left AI; checked with a neighbour, since the web app needs 50 words",
+  "tells": [
+   "round 1 read AI with the same rules applied by me"
+  ],
+  "human": [],
+  "humanized": "a fresh Fable writer's rewrite from the clause audit with his B291 and B293 fixes as examples (writers-h99/BRIEF-CLAUSE-AUDIT.md, its table in writers-h99/OUT-*.md), written sentence by sentence from the table instead of edited in place, after my own round-1 rewrite read AI; his locked words untouched",
+  "diagnosis": "round 1 (my clause audit) read AI; the blind writer's B291 read Human High 135 from the same audit, so a fresh writer tries each paragraph that stayed AI",
+  "after_fix": "round 1 (mine): AI",
+  "first_fix": "a fresh writer, writing from the audit table"
+ },
+ "b327w": {
+  "lineage": "bad-trips If the Trip Feels Amazing: B327 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether a fresh writer working from the clause audit moves a paragraph that my own clause-audit rewrite left AI",
+  "tells": [
+   "round 1 read AI with the same rules applied by me"
+  ],
+  "human": [],
+  "humanized": "a fresh Fable writer's rewrite from the clause audit with his B291 and B293 fixes as examples (writers-h99/BRIEF-CLAUSE-AUDIT.md, its table in writers-h99/OUT-*.md), written sentence by sentence from the table instead of edited in place, after my own round-1 rewrite read AI; his locked words untouched",
+  "diagnosis": "round 1 (my clause audit) read AI; the blind writer's B291 read Human High 135 from the same audit, so a fresh writer tries each paragraph that stayed AI",
+  "after_fix": "round 1 (mine): AI",
+  "first_fix": "a fresh writer, writing from the audit table"
+ },
+ "b321w": {
+  "lineage": "bad-trips No Rash Actions: B321 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether a fresh writer working from the clause audit moves a paragraph that my own clause-audit rewrite left AI",
+  "tells": [
+   "round 1 read AI with the same rules applied by me"
+  ],
+  "human": [],
+  "humanized": "a fresh Fable writer's rewrite from the clause audit with his B291 and B293 fixes as examples (writers-h99/BRIEF-CLAUSE-AUDIT.md, its table in writers-h99/OUT-*.md), written sentence by sentence from the table instead of edited in place, after my own round-1 rewrite read AI; his locked words untouched",
+  "diagnosis": "round 1 (my clause audit) read AI; the blind writer's B291 read Human High 135 from the same audit, so a fresh writer tries each paragraph that stayed AI",
+  "after_fix": "round 1 (mine): AI",
+  "first_fix": "a fresh writer, writing from the audit table"
+ },
+ "b406w": {
+  "lineage": "bad-trips Abuse Memories Surface?: B406 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether a fresh writer working from the clause audit moves a paragraph that my own clause-audit rewrite left AI",
+  "tells": [
+   "round 1 read AI with the same rules applied by me"
+  ],
+  "human": [],
+  "humanized": "a fresh Fable writer's rewrite from the clause audit with his B291 and B293 fixes as examples (writers-h99/BRIEF-CLAUSE-AUDIT.md, its table in writers-h99/OUT-*.md), written sentence by sentence from the table instead of edited in place, after my own round-1 rewrite read AI; his locked words untouched",
+  "diagnosis": "round 1 (my clause audit) read AI; the blind writer's B291 read Human High 135 from the same audit, so a fresh writer tries each paragraph that stayed AI",
+  "after_fix": "round 1 (mine): AI",
+  "first_fix": "a fresh writer, writing from the audit table"
+ },
+ "b408w": {
+  "lineage": "bad-trips Abuse Memories Surface?: B408 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether a fresh writer working from the clause audit moves a paragraph that my own clause-audit rewrite left AI",
+  "tells": [
+   "round 1 read AI with the same rules applied by me"
+  ],
+  "human": [],
+  "humanized": "a fresh Fable writer's rewrite from the clause audit with his B291 and B293 fixes as examples (writers-h99/BRIEF-CLAUSE-AUDIT.md, its table in writers-h99/OUT-*.md), written sentence by sentence from the table instead of edited in place, after my own round-1 rewrite read AI; his locked words untouched",
+  "diagnosis": "round 1 (my clause audit) read AI; the blind writer's B291 read Human High 135 from the same audit, so a fresh writer tries each paragraph that stayed AI",
+  "after_fix": "round 1 (mine): AI",
+  "first_fix": "a fresh writer, writing from the audit table"
+ },
+ "b409w": {
+  "lineage": "bad-trips Abuse Memories Surface?: B409 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether a fresh writer working from the clause audit moves a paragraph that my own clause-audit rewrite left AI",
+  "tells": [
+   "round 1 read AI with the same rules applied by me"
+  ],
+  "human": [],
+  "humanized": "a fresh Fable writer's rewrite from the clause audit with his B291 and B293 fixes as examples (writers-h99/BRIEF-CLAUSE-AUDIT.md, its table in writers-h99/OUT-*.md), written sentence by sentence from the table instead of edited in place, after my own round-1 rewrite read AI; his locked words untouched",
+  "diagnosis": "round 1 (my clause audit) read AI; the blind writer's B291 read Human High 135 from the same audit, so a fresh writer tries each paragraph that stayed AI",
+  "after_fix": "round 1 (mine): AI",
+  "first_fix": "a fresh writer, writing from the audit table"
+ },
+ "b428w": {
+  "lineage": "bad-trips After the Storm: B428 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether a fresh writer working from the clause audit moves a paragraph that my own clause-audit rewrite left AI",
+  "tells": [
+   "round 1 read AI with the same rules applied by me"
+  ],
+  "human": [],
+  "humanized": "a fresh Fable writer's rewrite from the clause audit with his B291 and B293 fixes as examples (writers-h99/BRIEF-CLAUSE-AUDIT.md, its table in writers-h99/OUT-*.md), written sentence by sentence from the table instead of edited in place, after my own round-1 rewrite read AI; his locked words untouched",
+  "diagnosis": "round 1 (my clause audit) read AI; the blind writer's B291 read Human High 135 from the same audit, so a fresh writer tries each paragraph that stayed AI",
+  "after_fix": "round 1 (mine): AI",
+  "first_fix": "a fresh writer, writing from the audit table"
+ },
+ "b429w": {
+  "lineage": "bad-trips After the Storm: B429 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether a fresh writer working from the clause audit moves a paragraph that my own clause-audit rewrite left AI",
+  "tells": [
+   "round 1 read AI with the same rules applied by me"
+  ],
+  "human": [],
+  "humanized": "a fresh Fable writer's rewrite from the clause audit with his B291 and B293 fixes as examples (writers-h99/BRIEF-CLAUSE-AUDIT.md, its table in writers-h99/OUT-*.md), written sentence by sentence from the table instead of edited in place, after my own round-1 rewrite read AI; his locked words untouched",
+  "diagnosis": "round 1 (my clause audit) read AI; the blind writer's B291 read Human High 135 from the same audit, so a fresh writer tries each paragraph that stayed AI",
+  "after_fix": "round 1 (mine): AI",
+  "first_fix": "a fresh writer, writing from the audit table"
+ },
+ "b337wn": {
+  "lineage": "bad-trips Spiritual ≠ \"Ass-Kicking\": B337 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether a fresh writer working from the clause audit moves a paragraph that my own clause-audit rewrite left AI; checked with a neighbour, since the web app needs 50 words",
+  "tells": [
+   "round 1 read AI with the same rules applied by me"
+  ],
+  "human": [],
+  "humanized": "a fresh Fable writer's rewrite from the clause audit with his B291 and B293 fixes as examples (writers-h99/BRIEF-CLAUSE-AUDIT.md, its table in writers-h99/OUT-*.md), written sentence by sentence from the table instead of edited in place, after my own round-1 rewrite read AI; his locked words untouched",
+  "diagnosis": "round 1 (my clause audit) read AI; the blind writer's B291 read Human High 135 from the same audit, so a fresh writer tries each paragraph that stayed AI",
+  "after_fix": "round 1 (mine): AI",
+  "first_fix": "a fresh writer, writing from the audit table"
+ },
+ "b144w": {
+  "lineage": "bad-trips \"My Brain Feels Damaged\": B144 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether a fresh writer working from the clause audit moves a paragraph that my own clause-audit rewrite left AI",
+  "tells": [
+   "round 1 read AI with the same rules applied by me"
+  ],
+  "human": [],
+  "humanized": "a fresh Fable writer's rewrite from the clause audit with his B291 and B293 fixes as examples (writers-h99/BRIEF-CLAUSE-AUDIT.md, its table in writers-h99/OUT-*.md), written sentence by sentence from the table instead of edited in place, after my own round-1 rewrite read AI; his locked words untouched",
+  "diagnosis": "round 1 (my clause audit) read AI; the blind writer's B291 read Human High 135 from the same audit, so a fresh writer tries each paragraph that stayed AI",
+  "after_fix": "round 1 (mine): AI",
+  "first_fix": "a fresh writer, writing from the audit table"
+ },
+ "b321ws": {
+  "lineage": "bad-trips No Rash Actions: B321 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.75,
+  "decides": "the second check of a winner before it goes in, with the paragraph before it",
+  "tells": [
+   "round 1 read AI with the same rules applied by me"
+  ],
+  "human": [],
+  "humanized": "the fresh writer's rewrite that read Human High once (3298cc9f), unchanged",
+  "diagnosis": "a winner, checked again",
+  "after_fix": "Human High once (3298cc9f)",
+  "first_fix": "a fresh writer, writing from the audit table"
+ },
+ "b409ws": {
+  "lineage": "bad-trips Abuse Memories Surface?: B409 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.75,
+  "decides": "the second check of a winner before it goes in, with the heading and paragraph after it",
+  "tells": [
+   "round 1 read AI with the same rules applied by me"
+  ],
+  "human": [],
+  "humanized": "the fresh writer's rewrite that read Human High once (790e075a), unchanged",
+  "diagnosis": "a winner, checked again",
+  "after_fix": "Human High once (790e075a)",
+  "first_fix": "a fresh writer, writing from the audit table"
+ },
+ "b337ws": {
+  "lineage": "bad-trips Spiritual ≠ \"Ass-Kicking\": B337 as the guide has it (h94)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.75,
+  "decides": "the second check of a winner before it goes in, with the heading and paragraph after it",
+  "tells": [
+   "round 1 read AI with the same rules applied by me"
+  ],
+  "human": [],
+  "humanized": "the fresh writer's rewrite that read Human High once (033f2d6e), unchanged",
+  "diagnosis": "a winner, checked again",
+  "after_fix": "Human High once (033f2d6e)",
+  "first_fix": "a fresh writer, writing from the audit table"
  }
 }
