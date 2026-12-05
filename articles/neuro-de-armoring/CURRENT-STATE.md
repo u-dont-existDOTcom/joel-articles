@@ -22,6 +22,8 @@ Every paragraph and every section reads Human in Pangram, with the meaning kept 
 
 ## Current checkpoint
 
+`humanize/HUMANIZED-SO-FAR.md` is 5db72ded after his message of 2026-12-05 02:56 UTC: card W-P51b in (his catch after question 75); nothing waiting on him (humanize/HANDOFF-neuro-de-armoring.md, START HERE).
+
 `humanize/HUMANIZED-SO-FAR.md` is 09c2e533 after his answers of 2026-12-05 01:57 UTC: his W-P48 and W-P51 in; card W-P54 out on the two paragraphs his catch made wrong; two questions out (humanize/HANDOFF-neuro-de-armoring.md, START HERE).
 
 `humanize/HUMANIZED-SO-FAR.md` is ba508320 after his answers of 2026-12-03 00:08 UTC: his W-P59, W-P61 and W-P69 in; teaching cards W-P48 and W-P51 out on the PS section (humanize/HANDOFF-neuro-de-armoring.md, START HERE).

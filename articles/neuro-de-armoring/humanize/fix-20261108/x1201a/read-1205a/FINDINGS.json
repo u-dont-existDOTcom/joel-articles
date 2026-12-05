@@ -1,0 +1,136 @@
+{
+ "summary": {
+  "readers_missing": [],
+  "totals": {
+   "1": {
+    "parsed": 4,
+    "total_line": 4
+   }
+  },
+  "findings": 4,
+  "by_severity": {
+   "2": 1,
+   "3": 1,
+   "1": 2
+  },
+  "by_kind": {
+   "unclear": 2,
+   "lost": 2
+  },
+  "same_as_original": [],
+  "owner_words": [],
+  "not_found": [],
+  "paragraphs": 2,
+  "paragraphs_hit": {
+   "1": 2,
+   "2": 2,
+   "3": 1
+  }
+ },
+ "findings": [
+  {
+   "id": "F1.1",
+   "part": 1,
+   "now": "Still, the trials mostly didn't check for feeling flat, numb or losing your drive, so if PS does that to you, stop taking it rather than pushing through with a higher dose, since the higher doses didn't work in the trial.",
+   "published": "Don't raise the dose to push through--stop.",
+   "kind": "unclear",
+   "severity": 2,
+   "why": "\"the higher doses\" were never introduced (the sentence before only names 400 mg), \"the trials\" switches to \"the trial\", and \"didn't work\" doesn't say at what, so a reader has to reread to work out why the dose matters.",
+   "now_found": 1.0,
+   "now_blocks": [
+    0
+   ],
+   "where": [
+    "the opening, P1"
+   ],
+   "block_hashes": [
+    "c0a11a71a3f3d475"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    1
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.2",
+   "part": 1,
+   "now": "How you feel can't tell you whether your cortisol is high, since being wired, tired or flat can come with high or low cortisol alike.",
+   "published": "The rule of thumb if you can't test: go by how you already feel. If you're wired and tired, can't switch off and wake at 3 a.m., then your cortisol is probably high and PS is worth a trial. It's the other way round if you already feel numb, flat and low on drive: your cortisol probably isn't high and PS will likely make you feel worse, so skip it, or test first.",
+   "kind": "lost",
+   "severity": 3,
+   "why": "NOW reverses the published rule of thumb and drops its advice for readers who can't test (wired and tired: worth a trial; already numb or flat: skip it or test first), so nothing tells an untested reader whether to try PS.",
+   "now_found": 1.0,
+   "now_blocks": [
+    1
+   ],
+   "where": [
+    "the opening, P2"
+   ],
+   "block_hashes": [
+    "4593090bad7acaa4"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    2
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.3",
+   "part": 1,
+   "now": "Only a lab test can tell the difference, like a 4-point salivary cortisol test, which samples your saliva 4 times from morning to night.",
+   "published": "If you want to know before you start, a 4-point salivary cortisol test tells you whether you're actually high.",
+   "kind": "lost",
+   "severity": 1,
+   "why": "The step \"before you start\" and the purpose of finding out whether you're actually high are gone, so the test is no longer tied to the decision to take PS.",
+   "now_found": 1.0,
+   "now_blocks": [
+    1
+   ],
+   "where": [
+    "the opening, P2"
+   ],
+   "block_hashes": [
+    "4593090bad7acaa4"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    1
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.4",
+   "part": 1,
+   "now": "But adrenal disease does show physical signs, and the signs of very low cortisol include low blood pressure, including dizziness or faintness when standing, unexplained weight loss, salt cravings (low sodium levels, sometimes high potassium), darkening of skin or gums, and GI distress including loss of appetite.",
+   "published": "But there are some validated ways to tell the difference. When cortisol goes too low, the main symptoms to look for are low blood pressure, including dizziness or faintness when standing, unexplained weight loss, salt cravings (low sodium levels, sometimes high potassium), darkening of skin or gums, GI distress including loss of appetite.",
+   "kind": "unclear",
+   "severity": 1,
+   "why": "\"Adrenal disease\" appears without saying it is what drives cortisol very low or very high, and \"But\" sets these signs against \"only a lab test\", so a reader may take them as a home way to tell whether their cortisol is high enough for PS.",
+   "now_found": 1.0,
+   "now_blocks": [
+    1
+   ],
+   "where": [
+    "the opening, P2"
+   ],
+   "block_hashes": [
+    "4593090bad7acaa4"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    0
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  }
+ ]
+}

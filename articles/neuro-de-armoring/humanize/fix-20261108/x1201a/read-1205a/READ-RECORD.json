@@ -1,0 +1,69 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "read-1205a/NEW.md",
+ "coverage": [
+  "4593090bad7acaa4",
+  "c0a11a71a3f3d475"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 2,
+   "kind": "unclear",
+   "block_hashes": [
+    "c0a11a71a3f3d475"
+   ],
+   "now": "Still, the trials mostly didn't check for feeling flat, numb or losing your drive, so if PS does that to you, stop taking it rather than pushing through with a higher dose, since the higher doses didn't work in the trial.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.2",
+   "severity": 3,
+   "kind": "lost",
+   "block_hashes": [
+    "4593090bad7acaa4"
+   ],
+   "now": "How you feel can't tell you whether your cortisol is high, since being wired, tired or flat can come with high or low cortisol alike.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.3",
+   "severity": 1,
+   "kind": "lost",
+   "block_hashes": [
+    "4593090bad7acaa4"
+   ],
+   "now": "Only a lab test can tell the difference, like a 4-point salivary cortisol test, which samples your saliva 4 times from morning to night.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.4",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "4593090bad7acaa4"
+   ],
+   "now": "But adrenal disease does show physical signs, and the signs of very low cortisol include low blood pressure, including dizziness or faintness when standing, unexplained weight loss, salt cravings (low sodium levels, sometimes high potassium), darkening of skin or gums, and GI distress including loss",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "kept",
+   "severity 1 in the article: the read had only these paragraphs, and the dose paragraph two paragraphs up says 400 mg worked while 600 or 800 mg didn't, which is what 'the higher doses' points to; 'the trials' (studies of PS in general) beside 'the trial' (the main one) is a small snag; he took the card's text as it is (02:56 UTC)",
+   1
+  ],
+  "F1.2": [
+   "kept",
+   "severity 3: the rule of thumb was cut on purpose and shown on the card he approved; its claim that how you feel tells high cortisol from low doesn't hold (his research), and the catch now tells an untested reader what to watch for and when to stop"
+  ],
+  "F1.3": [
+   "kept",
+   "severity 1: the test follows 'How you feel can't tell you whether your cortisol is high', so its purpose holds; his approval of the card's text"
+  ],
+  "F1.4": [
+   "kept",
+   "severity 1: the sentence names 'the signs of very low cortisol' and the next 'Signs of very high cortisol', and the paragraph ends 'see a doctor instead of taking PS', so the signs aren't offered as a home test for PS; his approval of the card's text"
+  ]
+ }
+}

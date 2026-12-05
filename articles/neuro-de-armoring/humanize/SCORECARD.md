@@ -16,7 +16,7 @@ Built by `tools/humanization/pangram_ledger.py build` from `articles/neuro-de-ar
 | web app, his account, run by the lane in the desktop app's browser pane (E356) | 38 | 34 (89%) | 87% | 13% | 8% | 0.183 (base 0.114, 38) |
 | pangram-4.1-substack | 1 | 1 (100%) | 100% | 0% | 0% | 0.000 (base 0.000, 1) |
 | Pangram 4.1 (web app) | 21 | 11 (52%) | 48% | 52% | 90% | 0.212 (base 0.249, 21) |
-| Pangram 4.1 (web app, his account, in the desktop app's browser pane) | 540 | 377 (70%) | 53% | 47% | 38% | 0.214 (base 0.249, 540) |
+| Pangram 4.1 (web app, his account, in the desktop app's browser pane) | 542 | 379 (70%) | 53% | 47% | 38% | 0.214 (base 0.249, 542) |
 | Pangram 4.1 (web app, his account, Claude in Chrome in his browser) | 29 | 22 (76%) | 52% | 48% | 45% | 0.179 (base 0.250, 29) |
 
 ## pangram 4.1, the API (Joel's key, run on his laptop; E218)
@@ -243,25 +243,25 @@ Calibration:
 
 | window | calls | right | always AI would be | always Human would be | I said Human | Brier (base-rate Brier, calls with a chance) |
 |---|---|---|---|---|---|---|
-| the latest 50 | 50 | 42 (84%) | 50% | 50% | 62% | 0.198 (base 0.250, 50) |
-| the latest 100 | 100 | 70 (70%) | 48% | 52% | 38% | 0.228 (base 0.250, 100) |
-| all | 540 | 377 (70%) | 53% | 47% | 38% | 0.214 (base 0.249, 540) |
+| the latest 50 | 50 | 42 (84%) | 46% | 54% | 66% | 0.202 (base 0.248, 50) |
+| the latest 100 | 100 | 70 (70%) | 46% | 54% | 40% | 0.231 (base 0.248, 100) |
+| all | 542 | 379 (70%) | 53% | 47% | 38% | 0.214 (base 0.249, 542) |
 
 The boundary mix (what was checked; accuracy differs a lot between a paragraph and a section):
 
 | scope or kind | calls | right | always AI would be | always Human would be | I said Human | Brier (base-rate Brier, calls with a chance) |
 |---|---|---|---|---|---|---|
-| paragraph | 408 | 279 (68%) | 53% | 47% | 37% | 0.217 (base 0.249, 408) |
+| paragraph | 409 | 280 (68%) | 53% | 47% | 37% | 0.217 (base 0.249, 409) |
 | pair | 86 | 65 (76%) | 51% | 49% | 43% | 0.207 (base 0.250, 86) |
 | section | 14 | 10 (71%) | 36% | 64% | 79% | 0.207 (base 0.230, 14) |
-| stretch | 32 | 23 (72%) | 56% | 44% | 28% | 0.200 (base 0.246, 32) |
+| stretch | 33 | 24 (73%) | 55% | 45% | 30% | 0.201 (base 0.248, 33) |
 
 Calibration:
 
 | my chance of a 100% Human result | calls | mean chance | read Human |
 |---|---|---|---|
 | 0.2 to 0.4 | 170 | 0.31 | 32% |
-| 0.4 to 0.6 | 312 | 0.47 | 47% |
+| 0.4 to 0.6 | 314 | 0.47 | 48% |
 | 0.6 to 0.8 | 83 | 0.66 | 81% |
 | 0.8 to 1.0 | 10 | 0.82 | 100% |
 

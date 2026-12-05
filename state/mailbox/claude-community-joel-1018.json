@@ -2607,6 +2607,76 @@
     }
    ],
    "recorded_utc": "2026-12-05T02:41Z"
+  },
+  {
+   "turn": "2026-12-05T02:54Z",
+   "lines_of_work": [
+    "neuro de-armoring"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "no new items; UDA main ea2142c, root AGENTS.md read this turn"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "no new issues or comments since #641 merged (REST)"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "no edits by others to the handoff note or questions page since #641"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "no queued notifications this turn"
+    }
+   ],
+   "items": [
+    {
+     "item": "Joel's message of 2026-12-05 02:54 UTC: the low-cortisol signs aren't from PS; say PS might cause anhedonia in some people, with no evidence of the other low-cortisol symptoms, and watch for anhedonia as the original did",
+     "outcome": "card W-P51b replaced by W-P51c: the catch says what holds (no effect if not high; anhedonia possible, cause unknown; stop), the signs list out"
+    }
+   ],
+   "recorded_utc": "2026-12-05T02:54Z"
+  },
+  {
+   "turn": "2026-12-05T02:56Z",
+   "lines_of_work": [
+    "neuro de-armoring"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "no new items; UDA main ea2142c (root AGENTS.md read at 02:54, two minutes before)"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "no new issues or comments since #641 (REST)"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "no edits by others since #641"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "no queued notifications"
+    }
+   ],
+   "items": [
+    {
+     "item": "Joel's message of 02:56 UTC: W-P51b seems fine",
+     "outcome": "W-P51b in (apply_answers_x1205b.py); the 02:54 rewrite set aside"
+    }
+   ],
+   "recorded_utc": "2026-12-05T02:58Z"
   }
  ]
 }
