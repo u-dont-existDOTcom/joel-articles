@@ -1,0 +1,35 @@
+{
+ "c2": {
+  "lineage": "neuro-de-armoring/CATCH-AFTER-Q75-V2",
+  "scope": "paragraph",
+  "name": "Catch after question 75, v2",
+  "text": "⚠️ The catch, again: what if your cortisol isn't actually high? Then PS probably won't do much for you. In the main trial, 400 mg calmed the cortisol response to stress in chronically stressed men, but did nothing in men who weren't very stressed, and no group's cortisol went too low (Hellhammer, et al, 2014). Still, the trials mostly didn't measure whether people felt flat, numb or lost their drive, so if that happens to you on PS, we can't rule PS out as the cause. In that case, stop taking it rather than pushing through with a higher dose, since the higher doses didn't work in the trial.",
+  "chance": 0.5,
+  "tells": "my v1 of both read AI (702d3a61, 93248b6d, 87939b8d); the reader taught with his 16 fixed pairs failed both: his hook dropped, two-way 'that' and 'it', hedges piled up, a dangling 'can.', his list of signs trimmed",
+  "diagnosis": "the faults his cards name, caught before he sees them",
+  "humanized": "the taught reader's own rewrites: his hook and his list of signs kept, the trial's finding as the answer, his sign list framed as adrenal disease for a doctor",
+  "trail": "x1205b: his catch and P54 after question 75, try 2 (taught reader)"
+ },
+ "n2": {
+  "lineage": "neuro-de-armoring/P54-AFTER-Q75-V2",
+  "scope": "paragraph",
+  "name": "P54 after question 75, v2",
+  "text": "How you feel can't tell you whether your cortisol is high, since being wired, tired or flat can come with high or low cortisol alike. Only a lab test can tell the difference, like a 4-point salivary cortisol test, which samples your saliva 4 times from morning to night. There are also physical signs of adrenal disease, which is a medical problem for a doctor, not something to treat with PS. Signs of very low cortisol include low blood pressure, including dizziness or faintness when standing, unexplained weight loss, salt cravings (low sodium levels, sometimes high potassium), darkening of skin or gums, and GI distress including loss of appetite. Signs of very high cortisol include easy bruising, weak muscles (esp. legs), wide reddish-purple stretch marks, and reddish facial color. If you have any of these, see a doctor instead of taking PS.",
+  "chance": 0.5,
+  "tells": "my v1 of both read AI (702d3a61, 93248b6d, 87939b8d); the reader taught with his 16 fixed pairs failed both: his hook dropped, two-way 'that' and 'it', hedges piled up, a dangling 'can.', his list of signs trimmed",
+  "diagnosis": "the faults his cards name, caught before he sees them",
+  "humanized": "the taught reader's own rewrites: his hook and his list of signs kept, the trial's finding as the answer, his sign list framed as adrenal disease for a doctor",
+  "trail": "x1205b: his catch and P54 after question 75, try 2 (taught reader)"
+ },
+ "cn2": {
+  "lineage": "neuro-de-armoring/CATCH-P54-AFTER-Q75-V2",
+  "scope": "stretch",
+  "name": "Catch and P54 after question 75, v2",
+  "text": "⚠️ The catch, again: what if your cortisol isn't actually high? Then PS probably won't do much for you. In the main trial, 400 mg calmed the cortisol response to stress in chronically stressed men, but did nothing in men who weren't very stressed, and no group's cortisol went too low (Hellhammer, et al, 2014). Still, the trials mostly didn't measure whether people felt flat, numb or lost their drive, so if that happens to you on PS, we can't rule PS out as the cause. In that case, stop taking it rather than pushing through with a higher dose, since the higher doses didn't work in the trial.\n\nHow you feel can't tell you whether your cortisol is high, since being wired, tired or flat can come with high or low cortisol alike. Only a lab test can tell the difference, like a 4-point salivary cortisol test, which samples your saliva 4 times from morning to night. There are also physical signs of adrenal disease, which is a medical problem for a doctor, not something to treat with PS. Signs of very low cortisol include low blood pressure, including dizziness or faintness when standing, unexplained weight loss, salt cravings (low sodium levels, sometimes high potassium), darkening of skin or gums, and GI distress including loss of appetite. Signs of very high cortisol include easy bruising, weak muscles (esp. legs), wide reddish-purple stretch marks, and reddish facial color. If you have any of these, see a doctor instead of taking PS.",
+  "chance": 0.5,
+  "tells": "my v1 of both read AI (702d3a61, 93248b6d, 87939b8d); the reader taught with his 16 fixed pairs failed both: his hook dropped, two-way 'that' and 'it', hedges piled up, a dangling 'can.', his list of signs trimmed",
+  "diagnosis": "the faults his cards name, caught before he sees them",
+  "humanized": "the taught reader's own rewrites: his hook and his list of signs kept, the trial's finding as the answer, his sign list framed as adrenal disease for a doctor",
+  "trail": "x1205b: his catch and P54 after question 75, try 2 (taught reader)"
+ }
+}

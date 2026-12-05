@@ -1,0 +1,35 @@
+[
+ {
+  "key": "c2",
+  "name": "Catch after question 75, v2",
+  "lineage": "neuro-de-armoring/CATCH-AFTER-Q75-V2",
+  "scope": "paragraph",
+  "words": 109,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "c3177d6688c4b57818500f4103cb4d968269e6175ea6d4ee049777961161e9a0"
+ },
+ {
+  "key": "n2",
+  "name": "P54 after question 75, v2",
+  "lineage": "neuro-de-armoring/P54-AFTER-Q75-V2",
+  "scope": "paragraph",
+  "words": 142,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "e0dffc9625e8f983438bc0e03ed7d79fef6069a4fa19ca57658088928b8714da"
+ },
+ {
+  "key": "cn2",
+  "name": "Catch and P54 after question 75, v2",
+  "lineage": "neuro-de-armoring/CATCH-P54-AFTER-Q75-V2",
+  "scope": "stretch",
+  "words": 251,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "367cb1fee0e84222a15396b06f0dc72399ef7e1e2a22ec35b800b4e7931abbe2"
+ }
+]

@@ -1,7 +1,7 @@
 # Neuro de-armoring: what I need from Joel
 
-Last updated 2026-12-05, after your answers of 2026-12-05 01:57 UTC (W-P48 and W-P51 your versions) and your question.
-**Open questions: 2.** **For you to do**: 1 card on [the cards page](https://claude.ai/artifact/Fjp7rvxUptxhGUdHS1o3tX).
+Last updated 2026-12-05, after your answers of 02:40 UTC (74a; 75 with your research on PS and anhedonia).
+**Open questions: 0.** **For you to do**: 1 card on [the cards page](https://claude.ai/artifact/Fjp7rvxUptxhGUdHS1o3tX).
 
 Colours: 🟣 a question for you; 🟠 something for you to do; 🔵 next or in progress; 🟢 done or decided.
 
@@ -10,19 +10,16 @@ can read and update it. Every file it points to is a link.
 
 ## Open questions
 
-**🟣 74. Keep teaching me for six more cards, made the new way, or switch now?** You asked whether this is hopeless. The test below says your rules haven't been landing because I read them through my own taste, and that your fixes in full do carry. From the next card on, a reader taught with your fixes judges every version before it reaches you, and the writer works from your fixes, not the rule list.
-
-- a) Six more cards this way. If you're still sending most of them back for the same reasons, I stop writing versions and we switch to b). **My recommendation.**
-- b) Switch now: you write each paragraph, and I do the science check, the links, Pangram and putting it in.
-
-**🟣 75. Your catch says "PS could push it down too far". Keep that?** The blind writer, checking the science, found that in the main trial ([Hellhammer 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC4237891/)) 400 mg of PS calmed the cortisol response only in chronically stressed men and did nothing in men who weren't very stressed, and no group went too low. I found no source that PS pushes normal cortisol too low.
-
-- a) Keep your low and high signs (they're right and useful), but say what's known: if your cortisol isn't high, PS probably won't do much, and the low signs are what to stop for if it somehow does. The card's paragraph changes a little too. **My recommendation.**
-- b) Keep it as you wrote it (it's said as a possibility, with "could").
+None right now.
 
 ## For you to do
 
-- 🟠 **One card** on [the cards page](https://claude.ai/artifact/Fjp7rvxUptxhGUdHS1o3tX) (the same card in Git: [REVIEW-X1205A.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1201a/REVIEW-X1205A.md)): your new catch makes the two paragraphs after it wrong ("Either one means PS is the wrong tool", and the rule of thumb that says to go by how you feel). My best try makes them one paragraph and reads Human High, by itself and after your catch. It names one thing I couldn't fix.
+- 🟠 **One card** on [the cards page](https://claude.ai/artifact/Fjp7rvxUptxhGUdHS1o3tX) (the same card in Git: [REVIEW-X1205B.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1201a/REVIEW-X1205B.md)): your catch and the paragraph after it, rewritten after your answer to 75. It replaces yesterday's card W-P54. Both paragraphs read Human High, by themselves and together, and the reader taught with your fixes passed them before you saw them.
+
+## Your answers of 2026-12-05 02:40 UTC (74a; 75 with your research), and what I did
+
+- 🟢 **74a**: six more cards made the new way, then you decide whether it stays. This card is the first of the six.
+- 🟢 **75**: your research says the trials mostly didn't measure flattening, so it can't be ruled out, and that PS isn't shown to lower baseline cortisol. The card's catch says both: if your cortisol isn't high, PS probably won't do much, and if it leaves you flat, stop. Your list of signs stays whole, as signs of adrenal disease to see a doctor about. I couldn't find the forum report your research mentions (PS worsening anhedonia above about 200 mg), so the paragraph uses no anecdote.
 
 ## Your answers of 2026-12-05 01:57 UTC (W-P48 and W-P51 your versions), your question, and what I did
 

@@ -1,0 +1,46 @@
+{
+ "c4a": {
+  "lineage": "neuro-de-armoring/CATCH-AFTER-Q75-V4A",
+  "scope": "paragraph",
+  "name": "Catch after question 75, v4a",
+  "text": "⚠️ The catch, again: what if your cortisol isn't actually high? Then PS probably won't do much for you. In the main trial, 400 mg calmed the cortisol response to stress in chronically stressed men, but did nothing in men who weren't very stressed, and no group's cortisol went too low (Hellhammer, et al, 2014). Still, the trials mostly didn't check for feeling flat, numb or losing your drive, so if PS does that to you, stop taking it rather than pushing through with a higher dose, since the higher doses didn't work in the trial.",
+  "humanized": "the flat-feeling sentence joined to the stop it leads to",
+  "chance": 0.55,
+  "tells": "v3 read Human High as a pair (50b62325); alone, the catch's 'Still, the trials mostly didn't check... it could be the PS.' read Human Medium (35b007fa) and the next paragraph's 'There are also physical signs that point to adrenal disease.' Human Medium (02018cfe)",
+  "diagnosis": "a sentence that stops on an unfinished thought before the stop it leads to; a bare connector sentence",
+  "trail": "x1205b: try 4 from v3"
+ },
+ "c4b": {
+  "lineage": "neuro-de-armoring/CATCH-AFTER-Q75-V4B",
+  "scope": "paragraph",
+  "name": "Catch after question 75, v4b",
+  "text": "⚠️ The catch, again: what if your cortisol isn't actually high? Then PS probably won't do much for you. In the main trial, 400 mg calmed the cortisol response to stress in chronically stressed men, but did nothing in men who weren't very stressed, and no group's cortisol went too low (Hellhammer, et al, 2014). But the trials mostly didn't ask whether people felt flat or numb or lost their drive on it, so if you do, it may well be the PS. Stop taking it rather than pushing through with a higher dose, since the higher doses didn't work in the trial.",
+  "humanized": "'didn't ask whether people felt... on it, so if you do, it may well be the PS'",
+  "chance": 0.55,
+  "tells": "v3 read Human High as a pair (50b62325); alone, the catch's 'Still, the trials mostly didn't check... it could be the PS.' read Human Medium (35b007fa) and the next paragraph's 'There are also physical signs that point to adrenal disease.' Human Medium (02018cfe)",
+  "diagnosis": "a sentence that stops on an unfinished thought before the stop it leads to; a bare connector sentence",
+  "trail": "x1205b: try 4 from v3"
+ },
+ "n4a": {
+  "lineage": "neuro-de-armoring/P54-AFTER-Q75-V4A",
+  "scope": "paragraph",
+  "name": "P54 after question 75, v4a",
+  "text": "How you feel can't tell you whether your cortisol is high, since being wired, tired or flat can come with high or low cortisol alike. Only a lab test can tell the difference, like a 4-point salivary cortisol test, which samples your saliva 4 times from morning to night. Adrenal disease does have physical signs, though. Signs of very low cortisol include low blood pressure, including dizziness or faintness when standing, unexplained weight loss, salt cravings (low sodium levels, sometimes high potassium), darkening of skin or gums, and GI distress including loss of appetite. Signs of very high cortisol include easy bruising, weak muscles (esp. legs), wide reddish-purple stretch marks, and reddish facial color. If you have any of these, see a doctor instead of taking PS.",
+  "humanized": "the connector ties to the test sentence before it ('does have physical signs, though')",
+  "chance": 0.55,
+  "tells": "v3 read Human High as a pair (50b62325); alone, the catch's 'Still, the trials mostly didn't check... it could be the PS.' read Human Medium (35b007fa) and the next paragraph's 'There are also physical signs that point to adrenal disease.' Human Medium (02018cfe)",
+  "diagnosis": "a sentence that stops on an unfinished thought before the stop it leads to; a bare connector sentence",
+  "trail": "x1205b: try 4 from v3"
+ },
+ "n4b": {
+  "lineage": "neuro-de-armoring/P54-AFTER-Q75-V4B",
+  "scope": "paragraph",
+  "name": "P54 after question 75, v4b",
+  "text": "How you feel can't tell you whether your cortisol is high, since being wired, tired or flat can come with high or low cortisol alike. Only a lab test can tell the difference, like a 4-point salivary cortisol test, which samples your saliva 4 times from morning to night. The physical signs of adrenal disease are easier to spot. Signs of very low cortisol include low blood pressure, including dizziness or faintness when standing, unexplained weight loss, salt cravings (low sodium levels, sometimes high potassium), darkening of skin or gums, and GI distress including loss of appetite. Signs of very high cortisol include easy bruising, weak muscles (esp. legs), wide reddish-purple stretch marks, and reddish facial color. If you have any of these, see a doctor instead of taking PS.",
+  "humanized": "the connector says why the signs follow ('easier to spot')",
+  "chance": 0.55,
+  "tells": "v3 read Human High as a pair (50b62325); alone, the catch's 'Still, the trials mostly didn't check... it could be the PS.' read Human Medium (35b007fa) and the next paragraph's 'There are also physical signs that point to adrenal disease.' Human Medium (02018cfe)",
+  "diagnosis": "a sentence that stops on an unfinished thought before the stop it leads to; a bare connector sentence",
+  "trail": "x1205b: try 4 from v3"
+ }
+}

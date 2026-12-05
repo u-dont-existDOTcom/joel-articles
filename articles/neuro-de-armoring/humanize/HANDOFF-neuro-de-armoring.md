@@ -18,6 +18,11 @@ From an account with Desktop Commander connected to the laptop: "Continue my neu
 
 ## START HERE
 
+- **2026-12-05, after his answers of 02:40 UTC (74a; 75 with GPT's research on PS and anhedonia).** The six-card trial
+  is on (R-read-against-his-fixes). **Card W-P51b out** (REVIEW-X1205B, replaces W-P54): his catch and P54+P55 rewritten
+  after question 75; both paragraphs Human High by themselves and together (checks-1205n to r), passed by the taught
+  reader. Trial card 1 of 6. **Next:** his answer on W-P51b; then the PS tools/agmatine, the dose line, P75 and Part 3,
+  each through the taught reader (resume its context from `gate-test-1205/BRIEF-P54.txt`) before Pangram and a card.
 - **2026-12-05, after his answers of 01:57 UTC (W-P48, W-P51 his versions; `x1201a/ANSWERS-X1203A-20261205-0157.json`)
   and his question "is this sort of hopeless?".** Both in (`apply_answers_x1203a.py`; his typo fixed; the two Endocrine
   Society guidelines linked; his checks in HIS-CHECKS-X1205.json). HUMANIZED-SO-FAR.md ba508320 -> 09c2e533. The test

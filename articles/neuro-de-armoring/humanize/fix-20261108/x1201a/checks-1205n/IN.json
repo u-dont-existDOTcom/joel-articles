@@ -1,0 +1,35 @@
+{
+ "c1": {
+  "lineage": "neuro-de-armoring/CATCH-AFTER-Q75-V1",
+  "scope": "paragraph",
+  "name": "Catch after question 75, v1",
+  "text": "⚠️ The catch, again: PS only does much if your cortisol really is high. In the main trial, 400 mg calmed the cortisol response to stress in chronically stressed men but did nothing in men who weren't very stressed. PS isn't known to push normal cortisol too low, but the trials didn't really measure whether people felt flat, numb or lost their drive, so we can't rule out that it does that to some people. If it happens to you, stop, and don't push through with a higher dose, since the higher doses didn't help in the trials either.",
+  "chance": 0.4,
+  "tells": "his catch rests on 'PS could push it down too far', which Hellhammer 2014 doesn't support (no effect in low-stressed men, no group too low); his answer to question 75 (02:40 UTC) gave research: flattening can't be ruled out, its cause is unknown, PS isn't shown to lower baseline cortisol",
+  "diagnosis": "a claim that doesn't hold (R-science-first, his answer to question 75)",
+  "humanized": "rewritten from what holds: the catch says when PS does much, what isn't known (flattening) and what to do; the next paragraph says only a test tells high from low and his physical signs mean see a doctor; written for his five checks, no Pangram wording",
+  "trail": "x1205b: his catch and P54 after question 75"
+ },
+ "n1": {
+  "lineage": "neuro-de-armoring/P54-AFTER-Q75-V1",
+  "scope": "paragraph",
+  "name": "P54 after question 75, v1",
+  "text": "How you feel can't tell you whether your cortisol is high, since being wired, tired or flat can come with high or low cortisol alike. A 4-point salivary cortisol test, which samples your saliva 4 times from morning to night, can. And the physical signs of really low cortisol (low blood pressure with dizziness when you stand, unexplained weight loss, salt cravings, darkening skin or gums) or of really high cortisol (easy bruising, weak legs, wide reddish-purple stretch marks, a red face) point to a medical problem, so see a doctor rather than taking PS.",
+  "chance": 0.4,
+  "tells": "his catch rests on 'PS could push it down too far', which Hellhammer 2014 doesn't support (no effect in low-stressed men, no group too low); his answer to question 75 (02:40 UTC) gave research: flattening can't be ruled out, its cause is unknown, PS isn't shown to lower baseline cortisol",
+  "diagnosis": "a claim that doesn't hold (R-science-first, his answer to question 75)",
+  "humanized": "rewritten from what holds: the catch says when PS does much, what isn't known (flattening) and what to do; the next paragraph says only a test tells high from low and his physical signs mean see a doctor; written for his five checks, no Pangram wording",
+  "trail": "x1205b: his catch and P54 after question 75"
+ },
+ "cn1": {
+  "lineage": "neuro-de-armoring/CATCH-P54-AFTER-Q75-V1",
+  "scope": "stretch",
+  "name": "Catch and P54 after question 75, v1",
+  "text": "⚠️ The catch, again: PS only does much if your cortisol really is high. In the main trial, 400 mg calmed the cortisol response to stress in chronically stressed men but did nothing in men who weren't very stressed. PS isn't known to push normal cortisol too low, but the trials didn't really measure whether people felt flat, numb or lost their drive, so we can't rule out that it does that to some people. If it happens to you, stop, and don't push through with a higher dose, since the higher doses didn't help in the trials either.\n\nHow you feel can't tell you whether your cortisol is high, since being wired, tired or flat can come with high or low cortisol alike. A 4-point salivary cortisol test, which samples your saliva 4 times from morning to night, can. And the physical signs of really low cortisol (low blood pressure with dizziness when you stand, unexplained weight loss, salt cravings, darkening skin or gums) or of really high cortisol (easy bruising, weak legs, wide reddish-purple stretch marks, a red face) point to a medical problem, so see a doctor rather than taking PS.",
+  "chance": 0.4,
+  "tells": "his catch rests on 'PS could push it down too far', which Hellhammer 2014 doesn't support (no effect in low-stressed men, no group too low); his answer to question 75 (02:40 UTC) gave research: flattening can't be ruled out, its cause is unknown, PS isn't shown to lower baseline cortisol",
+  "diagnosis": "a claim that doesn't hold (R-science-first, his answer to question 75)",
+  "humanized": "rewritten from what holds: the catch says when PS does much, what isn't known (flattening) and what to do; the next paragraph says only a test tells high from low and his physical signs mean see a doctor; written for his five checks, no Pangram wording",
+  "trail": "x1205b: his catch and P54 after question 75"
+ }
+}

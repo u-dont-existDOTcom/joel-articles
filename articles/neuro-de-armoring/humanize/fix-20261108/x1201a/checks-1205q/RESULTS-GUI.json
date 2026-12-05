@@ -1,0 +1,89 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "n4b": {
+   "uuid": "f252a327-4991-4001-9b74-aeacc521f8dd",
+   "at": "2026-12-05T02:47:20Z",
+   "headline": "Human Written",
+   "ai": 2.475127680666e-15,
+   "words": 133,
+   "windows": [
+    [
+     "Human",
+     "High",
+     51,
+     "How you feel can't tell you whether your cortisol is high, since being wired, tired or flat can come with high or low cortisol alike. Only a lab test can tell the difference, like a 4-point salivary cortisol test, which samples your saliva 4 times from morning to night."
+    ],
+    [
+     "Human",
+     "Medium",
+     10,
+     "The physical signs of adrenal disease are easier to spot."
+    ],
+    [
+     "Human",
+     "High",
+     72,
+     "Signs of very low cortisol include low blood pressure, including dizziness or faintness when standing, unexplained weight loss, salt cravings (low sodium levels, sometimes high potassium), darkening of skin or gums, and GI distress including loss of appetite. Signs of very high cortisol include easy bruising, weak muscles (esp. legs), wide reddish-purple stretch marks, and reddish facial color. If you have any of these, see a doctor instead of taking PS."
+    ]
+   ]
+  },
+  "n4a": {
+   "uuid": "fdde6b56-97f6-434c-afd7-84a3668813b3",
+   "at": "2026-12-05T02:47:10Z",
+   "headline": "Human Written",
+   "ai": 2.536547098462593e-16,
+   "words": 130,
+   "windows": [
+    [
+     "Human",
+     "High",
+     51,
+     "How you feel can't tell you whether your cortisol is high, since being wired, tired or flat can come with high or low cortisol alike. Only a lab test can tell the difference, like a 4-point salivary cortisol test, which samples your saliva 4 times from morning to night."
+    ],
+    [
+     "Human",
+     "Medium",
+     7,
+     "Adrenal disease does have physical signs, though."
+    ],
+    [
+     "Human",
+     "High",
+     72,
+     "Signs of very low cortisol include low blood pressure, including dizziness or faintness when standing, unexplained weight loss, salt cravings (low sodium levels, sometimes high potassium), darkening of skin or gums, and GI distress including loss of appetite. Signs of very high cortisol include easy bruising, weak muscles (esp. legs), wide reddish-purple stretch marks, and reddish facial color. If you have any of these, see a doctor instead of taking PS."
+    ]
+   ]
+  },
+  "c4b": {
+   "uuid": "893adcc6-6965-4a4d-be2a-6b805695e2a5",
+   "at": "2026-12-05T02:46:59Z",
+   "headline": "Human Written",
+   "ai": 5.217432330639978e-28,
+   "words": 108,
+   "windows": [
+    [
+     "Human",
+     "High",
+     108,
+     "⚠️ The catch, again: what if your cortisol isn't actually high? Then PS probably won't do much for you. In the main trial, 400 mg calmed the cortisol response to stress in chronically stressed men, but did nothing in men who weren't very stressed, and no group's cortisol went too low (Hellhammer, et al, 2014). But the trials mostly didn't ask whether people felt flat or numb or lost their drive on it, so if you do, it may well be the PS. Stop taking it rather than pushing through with a higher dose, since the higher doses didn't work in the trial"
+    ]
+   ]
+  },
+  "c4a": {
+   "uuid": "dabd47ed-b2f1-44c8-bd60-f8f6f6ba7af0",
+   "at": "2026-12-05T02:46:49Z",
+   "headline": "Human Written",
+   "ai": 8.893893000145428e-22,
+   "words": 101,
+   "windows": [
+    [
+     "Human",
+     "High",
+     101,
+     "⚠️ The catch, again: what if your cortisol isn't actually high? Then PS probably won't do much for you. In the main trial, 400 mg calmed the cortisol response to stress in chronically stressed men, but did nothing in men who weren't very stressed, and no group's cortisol went too low (Hellhammer, et al, 2014). Still, the trials mostly didn't check for feeling flat, numb or losing your drive, so if PS does that to you, stop taking it rather than pushing through with a higher dose, since the higher doses didn't work in the trial"
+    ]
+   ]
+  }
+ }
+}

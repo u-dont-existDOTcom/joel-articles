@@ -1,6 +1,6 @@
 {
- "built": "2026-12-05 02:27 UTC",
- "source_sha256": "5c938ceb48411bbc54b275c223182a0b2270f692496b0f3f2a0ea5a65e9c0a2f",
+ "built": "2026-12-05 02:50 UTC",
+ "source_sha256": "a830b7f54332735a41c6c0aa268534442df3afa1f4d028f732453f7d61a073ba",
  "stages": [
   {
    "id": "start",
@@ -2118,7 +2118,7 @@
        "id": "R-read-against-his-fixes",
        "title": "The editor reads its own text against his fixes",
        "fields": {
-        "Rule": "Before any check, the editor itself reads its text against his fixes: the ones in this article and any in the repository that could help in this context. A fresh reader before a text's first check is a help whose marks are each judged; it is not a gate rerun on every version. Any such reader runs on the lead's own model. A reading quiz without Pangram is offered only when the editor thinks it would help more than trying first through Pangram. On trial from 5 December for the next six cards in the neuro de-armoring lane (lesson neuro-2026-12-05a): the reader is taught with his fixes in full, each as my draft, his comment and his version, never with his complaints written as rules, and a version it fails goes to him only with what it flagged named on the card. In the test that started the trial, readers given his five recurring complaints in his own words told his accepted versions from my sent-back ones 11 times in 32, worse than chance, and readers taught with eight of his fixes did it 26 times in 32 on the other eight. He decides after the six cards whether it stays.",
+        "Rule": "Before any check, the editor itself reads its text against his fixes: the ones in this article and any in the repository that could help in this context. A fresh reader before a text's first check is a help whose marks are each judged; it is not a gate rerun on every version. Any such reader runs on the lead's own model. A reading quiz without Pangram is offered only when the editor thinks it would help more than trying first through Pangram. On trial from 5 December for the next six cards in the neuro de-armoring lane (lesson neuro-2026-12-05a): the reader is taught with his fixes in full, each as my draft, his comment and his version, never with his complaints written as rules, and a version it fails goes to him only with what it flagged named on the card. In the test that started the trial, readers given his five recurring complaints in his own words told his accepted versions from my sent-back ones 11 times in 32, worse than chance, and readers taught with eight of his fixes did it 26 times in 32 on the other eight. He chose the six-card trial on 5 December, 02:40 UTC (question 74, answer a); he decides after them whether it stays.",
         "Why": "Joel, 2026-11-12: \"have you systematically looked at all of the fixes i've shown you and what are the idfferences in how you write vs how i fix?\" Joel, 2026-12-05: \"it seems like i keep teaching lessons and they often aren't applied. is this sort of hopeless?\" Joel, 2026-11-28: \"and not just against my own fixes in that article of course but any fixes in the repo that could be useful for that context\" and \"and quizzes are only offered if you think they would be more helpful than trying first thru pangram\"",
         "Checked by": "judgment.",
         "Stages": "sense, humanize, show",
