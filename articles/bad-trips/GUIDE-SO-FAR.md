@@ -35,7 +35,7 @@
 
 Slow, shallow breathing and losing consciousness can indicate an opioid overdose, which wouldn't seem to make sense if they think they took MDMA, but in fact, opioids like fentanyl have turned up in pills sold as MDMA. Luckily, opioid overdoses are the easiest thing to treat. Naloxone reverses them safely, so if you have it, spray it into a nostril right away. But naloxone can wear off before the opioid does, so call medics even if it works to wake them up, and if their breathing slows again before help comes, give the second spray in the pack.
 
-[The remedies below](#§medical-and-brain-rescue) can begin while help is being arranged.
+You can start [the remedies below](#§medical-and-brain-rescue) while you wait for help to arrive.
 
 ## If Someone Might Get Hurt
 
@@ -566,9 +566,9 @@ When somebody says, "I am God, so I can kill," take it as a sign they could real
 
 Other useful lines: "Maybe you are touching something divine. Divine doesn't need a violent test." "Tonight the commandment is no harm, no proof, no mission, sleep first."
 
-When talk of harm continues, shift from philosophy to safety. Create distance from potential targets and keep your own exit. Don't block, crowd, threaten, mock, or physically wrestle away a weapon. Quietly remove means only when that can be done without confrontation or turning yourself into the target.
+When they keep talking about doing harm to others, shift your focus from philosophy to safety. Create distance between the tripper and anybody who might be a target, while also keeping your own path to an exit. Don't block, or crowd them, and obviously don't threaten or mock them. Don't attempt to physically wrestle away a weapon. The only time you should consider physically removing the means of violence would be when it can be done without being noticed and turned into a target.
 
-Be brief and specific with emergency services: "Someone is in an altered-state or mental-health crisis, has threatened to harm others, may have access to [means if known], and needs a medical or mental-health crisis response with de-escalation support. Please send crisis-trained responders or EMS if available."
+Be brief and specific when speaking with emergency services. A sample script would be, "Someone is in an altered-state or mental-health crisis. They have threatened to harm others, they may have access to weapons. Please send crisis-trained responders or EMS if available to help with de-escalation."
 
 ## No Rash Actions
 
@@ -582,7 +582,7 @@ Until you have slept and eaten, maybe don't drive, travel, break up, make up, qu
 
 Treat trip content first as **experience-content**, rather than fact-content. Because you saw it, it might feel like you have to act on it, and because it felt cosmic, obeying it might seem wise. But more likely you had an experience, and it can wait until the state has passed.
 
-**No revelation makes murder, assault, coercion, sexual boundary-crossing, reckless driving, or self-harm safe tonight.** Anything requiring violated consent or harm belongs in the notebook until you can review it with a clear head.
+**However true a revelation felt, it doesn't make it safe tonight for you to murder or assault someone, coerce them, cross their sexual boundaries, drive recklessly, or harm yourself.** If it tells you to do anything that would harm someone, or that the other person hasn't consented to, write it in the notebook and leave it there until you can go back over it with a clear head.
 
 ![](https://substack-post-media.s3.amazonaws.com/public/images/82a089c6-bd6f-4fa8-86ec-a359a5905538_1122x1402.png)
 
@@ -797,9 +797,9 @@ This is one side of the difference between [spiritual bypassing](http://goenka.u
 
 Bypassing reaches for an ultimate view--"we are all One," "I don't exist," "this is all karma," "everything is Love"--while ignoring the person shaking in the corner.
 
-Practice says love is here, so we make the room safer, call for help when needed, stop pretending, and hold the experience without becoming it.
+When we're practicing, we say love is here too, and then we act on it. We make the room safer for that person in the corner, and we call for help if they need it. We stop pretending, and we stay with the experience without becoming it.
 
-That is tripsitting, shadow work, and the path becoming practical.
+Doing those things in the room with that person is how we make tripsitting, shadow work and the path practical.
 
 ## The Feel-Good Bypass
 

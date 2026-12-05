@@ -2416,6 +2416,39 @@
     "three times the oral ketamine",
     "about four to five times"
    ]
+  },
+  {
+   "id": "h99-b291-his",
+   "status": "applied",
+   "what": "B291, what to do when the tripper keeps talking about harming others, in his own words. My version read AI High; his reads Human 0%, one window, 84 words (https://www.pangram.com/history/15a8c40e-9f15-48d0-921f-0246384f9caa). Applied word for word. What each of his changes fixed is in humanize/h91-20261201/HIS-MESSAGE-20261205-0217.md",
+   "joel": "2026-12-05 02:17 local (humanize/h91-20261201/HIS-MESSAGE-20261205-0217.md): \"i fixed b291 easily, you were failing to apply the same old rules as always. stop using passive voice, connect the agent to the actions, and make connections more direct between the ideas/sentences\"",
+   "applied_by": "humanize/h91-20261201/apply_h99.py",
+   "must_contain_exact": [
+    "When they keep talking about doing harm to others, shift your focus from philosophy to safety.",
+    "Create distance between the tripper and anybody who might be a target, while also keeping your own path to an exit.",
+    "Don't block, or crowd them, and obviously don't threaten or mock them.",
+    "The only time you should consider physically removing the means of violence would be when it can be done without being noticed and turned into a target."
+   ],
+   "must_not_contain": [
+    "When talk of harm continues",
+    "Quietly remove means"
+   ]
+  },
+  {
+   "id": "h99-b293-his",
+   "status": "applied",
+   "what": "B293, the script for emergency services, in his own words. My version read AI High; his reads Human 0%, one window, 46 words (https://www.pangram.com/history/29f98727-75d4-4f28-8e87-0bbaa0acce80). Applied word for word; he named weapons where my version had a placeholder",
+   "joel": "2026-12-05 02:17 local (humanize/h91-20261201/HIS-MESSAGE-20261205-0217.md): \"for b293 you had redundancy and overcompression\"",
+   "applied_by": "humanize/h91-20261201/apply_h99.py",
+   "must_contain_exact": [
+    "Be brief and specific when speaking with emergency services. A sample script would be,",
+    "They have threatened to harm others, they may have access to weapons.",
+    "Please send crisis-trained responders or EMS if available to help with de-escalation."
+   ],
+   "must_not_contain": [
+    "[means if known]",
+    "needs a medical or mental-health crisis response"
+   ]
   }
  ]
 }

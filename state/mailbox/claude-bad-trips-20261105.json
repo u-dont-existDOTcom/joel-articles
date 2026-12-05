@@ -3865,6 +3865,57 @@
     }
    ],
    "recorded_utc": "2026-12-02T23:08Z"
+  },
+  {
+   "turn": "2026-12-05T02:17Z",
+   "lines_of_work": [
+    "bad-trips"
+   ],
+   "places": [
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "origin/main merged at the start (92d98586) and again before the push (81e41ccf: neuro lesson 2026-12-05-0157, the same finding from the reader's side); no open pull request or issue updated since turn 96"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "his message of 02:17 local: his B291 and B293 fixes and his question why I can't see the tells"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "no queued notifications"
+    },
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "suggested-fixes/joel-articles has the same six items, all six already in docs/suggested-fixes-ledger.md"
+    }
+   ],
+   "items": [
+    {
+     "item": "his B291 and B293",
+     "outcome": "in word for word, owner edits h99-b291-his and h99-b293-his, ledger #1005-1006"
+    },
+    {
+     "item": "his question: why I can't see the tells",
+     "outcome": "answered in the reply and in lesson bad-trips-2026-12-05a; rule R-doer and tools/humanization/clause_audit_brief.md"
+    },
+    {
+     "item": "blind test",
+     "outcome": "B291 Human High 135, B293 AI: 1 of 2"
+    },
+    {
+     "item": "the 24 paragraphs below High",
+     "outcome": "B95, B336, B321, B337 in after second checks; 12 AI through two rounds go to questions page item 2; 24 of 230 left"
+    },
+    {
+     "item": "Pangram API key",
+     "outcome": "out of credits (HTTP 402); checks through the web app in the built-in browser"
+    }
+   ],
+   "recorded_utc": "2026-12-05T03:18Z"
   }
  ]
 }
