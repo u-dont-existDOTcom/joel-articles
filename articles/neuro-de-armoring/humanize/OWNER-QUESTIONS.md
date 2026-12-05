@@ -1,7 +1,7 @@
 # Neuro de-armoring: what I need from Joel
 
-Last updated 2026-12-05, after your answers of 02:40 UTC (74a; 75 with your research on PS and anhedonia).
-**Open questions: 0.** **For you to do**: 1 card on [the cards page](https://claude.ai/artifact/Fjp7rvxUptxhGUdHS1o3tX).
+Last updated 2026-12-05, after your message of 02:56 UTC (card W-P51b "seems fine").
+**Open questions: 0.** **For you to do**: nothing right now.
 
 Colours: 🟣 a question for you; 🟠 something for you to do; 🔵 next or in progress; 🟢 done or decided.
 
@@ -14,7 +14,11 @@ None right now.
 
 ## For you to do
 
-- 🟠 **One card** on [the cards page](https://claude.ai/artifact/Fjp7rvxUptxhGUdHS1o3tX) (the same card in Git: [REVIEW-X1205B.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1201a/REVIEW-X1205B.md)): your catch and the paragraph after it, rewritten after your answer to 75. It replaces yesterday's card W-P54. Both paragraphs read Human High, by themselves and together, and the reader taught with your fixes passed them before you saw them.
+Nothing right now.
+
+## Your messages of 02:54 and 02:56 UTC (card W-P51b), and what I did
+
+- 🟢 **W-P51b is in** as the card showed it, on your "but i checked your version it seems fine": your catch says that if your cortisol isn't high PS probably won't do much, that flattening can't be ruled out, and to stop if it happens; the next paragraph keeps your list of signs as signs of adrenal disease, for a doctor, not as something PS does. Both read Human High by themselves and together. The rewrite I'd started from your 02:54 message is set aside ([what it read](https://www.pangram.com/history/d8f68c74-2546-4321-b4a2-6f5ba96d3c39)). It's the first card of the six-card trial, and you took it as it was.
 
 ## Your answers of 2026-12-05 02:40 UTC (74a; 75 with your research), and what I did
 

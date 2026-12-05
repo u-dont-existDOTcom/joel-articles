@@ -18,6 +18,10 @@ From an account with Desktop Commander connected to the laptop: "Continue my neu
 
 ## START HERE
 
+- **2026-12-05, after his messages of 02:54 and 02:56 UTC.** He found card W-P51b fine ("but i checked your version it
+  seems fine"); it is in (`apply_answers_x1205b.py`, HUMANIZED-SO-FAR.md 09c2e533 -> 5db72ded). Trial card 1 of 6:
+  taken as it was. The rewrite started from his 02:54 message (checks-1205s) is set aside. **Next:** the PS tools and
+  agmatine, the dose line, P75 and Part 3, each version through the taught reader before Pangram and before a card.
 - **2026-12-05, after his answers of 02:40 UTC (74a; 75 with GPT's research on PS and anhedonia).** The six-card trial
   is on (R-read-against-his-fixes). **Card W-P51b out** (REVIEW-X1205B, replaces W-P54): his catch and P54+P55 rewritten
   after question 75; both paragraphs Human High by themselves and together (checks-1205n to r), passed by the taught

@@ -1,0 +1,21 @@
+{
+ "rewrite": "read-1205a/NEW.md",
+ "original": "read-1205a/OLD.md",
+ "parts": [
+  {
+   "part": 1,
+   "rewrite_words": 225,
+   "original_words": 225,
+   "first": null,
+   "last": null,
+   "rewrite_blocks": [
+    0,
+    1
+   ],
+   "coverage": [
+    "c0a11a71a3f3d475",
+    "4593090bad7acaa4"
+   ]
+  }
+ ]
+}

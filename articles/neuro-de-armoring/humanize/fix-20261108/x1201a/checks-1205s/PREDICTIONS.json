@@ -1,0 +1,24 @@
+[
+ {
+  "key": "c5",
+  "name": "Catch after his correction, v1",
+  "lineage": "neuro-de-armoring/CATCH-AFTER-HIS-0254-V1",
+  "scope": "paragraph",
+  "words": 115,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "ebcf108b20134f735c796f9cf6f556ad8d1da516f4909a6f5e0c3464d8a76acd"
+ },
+ {
+  "key": "ct5",
+  "name": "Catch and test after his correction, v1",
+  "lineage": "neuro-de-armoring/CATCH-TEST-AFTER-HIS-0254-V1",
+  "scope": "stretch",
+  "words": 146,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "a3436498c1301e33906453a1e7efa29ce1d020e5ce90ebef5f51065e729d140a"
+ }
+]
