@@ -1,6 +1,6 @@
 # What is left (as of the ledger's last result): the guide's blocks below Human High or with no check of their words
 
-230 blocks of 8 words or more; 22 left.
+230 blocks of 8 words or more; 21 left.
 
 | Block | Section | Words | Why | Latest reading | Lineage | Keeps his words |
 |---|---|---|---|---|---|---|
@@ -11,9 +11,8 @@
 | B324 | If the Trip Feels Amazing | 38 | AI window | AI-Generated Low 25; AI-Generated Medium 13 | bad-trips If the Trip Feels Amazing: B324 as the guide has i |  |
 | B327 | If the Trip Feels Amazing | 38 | AI window | AI-Generated Low 1; AI-Generated Medium 3; AI-Generated High 36 | bad-trips If the Trip Feels Amazing: B327 as the guide has i |  |
 | B399 | Demons, Jinn, and Entities | 32 | AI window | AI-Generated High 32 | bad-trips Demons, Jinn, and Entities: B399 as the guide has  |  |
-| B406 | Abuse Memories Surface? | 40 | AI window | AI-Generated High 43 | bad-trips Abuse Memories Surface?: B406 as the guide has it  |  |
 | B408 | Abuse Memories Surface? | 44 | AI window | AI-Generated High 46 | bad-trips Abuse Memories Surface?: B408 as the guide has it  |  |
-| B409 | Abuse Memories Surface? | 32 | AI window | AI-Generated Medium 5; AI-Generated High 21; AI-Generated Medium 7 | bad-trips Abuse Memories Surface?: B409 as the guide has it  | r20-abuse-true |
+| B409 | Abuse Memories Surface? | 32 | AI window | AI-Generated High 127; AI-Generated Medium 7 | bad-trips Don't confront tonight: B408 version y3 (h103), wr | r20-abuse-true |
 | B428 | After the Storm | 40 | AI window | AI-Generated High 41 | bad-trips After the Storm: B428 as the guide has it (h94) |  |
 | B429 | After the Storm | 36 | AI window | AI-Generated Medium 5; AI-Generated High 31 | bad-trips After the Storm: B429 as the guide has it (h94) |  |
 | B82 | Helping? Anchor, Not Guru | 32 | AI window | AI-Generated High 34 | bad-trips Helping? Anchor, Not Guru: B82 as the guide has it |  |
