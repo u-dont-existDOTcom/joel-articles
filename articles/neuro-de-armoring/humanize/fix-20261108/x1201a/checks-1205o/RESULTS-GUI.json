@@ -1,0 +1,68 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "cn2": {
+   "uuid": "86ed4751-d14e-4f48-9ec6-2b58efb9aab7",
+   "at": "2026-12-05T02:44:12Z",
+   "headline": "Human Written",
+   "ai": 6.4976788545022096e-24,
+   "words": 260,
+   "windows": [
+    [
+     "Human",
+     "High",
+     260,
+     "⚠️ The catch, again: what if your cortisol isn't actually high? Then PS probably won't do much for you. In the main trial, 400 mg calmed the cortisol response to stress in chronically stressed men, but did nothing in men who weren't very stressed, and no group's cortisol went too low (Hellhammer, et al, 2014). Still, the trials mostly didn't measure whether people felt flat, numb or lost their drive, so if that happens to you on PS, we can't rule PS out as the cause. In that case, stop taking it rather than pushing through with a higher dose, since the higher doses didn't work in the trial.\nHow you feel can't tell you whether your cortisol is high, since being wired, tired or flat can come with high or low cortisol alike. Only a lab test can tell the difference, like a 4-point salivary cortisol test, which samples your saliva 4 times from morning to night. There are also physical signs of adrenal disease, which is a medical problem for a doctor, not something to treat with PS. Signs of very low cortisol include low blood pressure, including dizziness or faintness when standing, unexplained weight loss, salt cravings (low sodium levels, sometimes high potassium), darkening of skin or gums, and GI distress including loss of appetite. Signs of very high cortisol include easy bruising, weak muscles (esp. legs), wide reddish-purple stretch marks, and reddish facial color. If you have any of these, see a doctor instead of taking PS"
+    ]
+   ]
+  },
+  "n2": {
+   "uuid": "aded5c80-6499-4a30-9a23-3717df616ab3",
+   "at": "2026-12-05T02:44:02Z",
+   "headline": "Human Written",
+   "ai": 1.2703801466408977e-16,
+   "words": 145,
+   "windows": [
+    [
+     "Human",
+     "High",
+     51,
+     "How you feel can't tell you whether your cortisol is high, since being wired, tired or flat can come with high or low cortisol alike. Only a lab test can tell the difference, like a 4-point salivary cortisol test, which samples your saliva 4 times from morning to night."
+    ],
+    [
+     "Human",
+     "Medium",
+     22,
+     "There are also physical signs of adrenal disease, which is a medical problem for a doctor, not something to treat with PS."
+    ],
+    [
+     "Human",
+     "High",
+     72,
+     "Signs of very low cortisol include low blood pressure, including dizziness or faintness when standing, unexplained weight loss, salt cravings (low sodium levels, sometimes high potassium), darkening of skin or gums, and GI distress including loss of appetite. Signs of very high cortisol include easy bruising, weak muscles (esp. legs), wide reddish-purple stretch marks, and reddish facial color. If you have any of these, see a doctor instead of taking PS."
+    ]
+   ]
+  },
+  "c2": {
+   "uuid": "4d45754c-c49c-4d37-9e62-2213aae8d39d",
+   "at": "2026-12-05T02:43:51Z",
+   "headline": "Human Written",
+   "ai": 1.1864270213512475e-14,
+   "words": 115,
+   "windows": [
+    [
+     "Human",
+     "High",
+     58,
+     "⚠️ The catch, again: what if your cortisol isn't actually high? Then PS probably won't do much for you. In the main trial, 400 mg calmed the cortisol response to stress in chronically stressed men, but did nothing in men who weren't very stressed, and no group's cortisol went too low (Hellhammer, et al, 2014)"
+    ],
+    [
+     "Human",
+     "Medium",
+     57,
+     ". Still, the trials mostly didn't measure whether people felt flat, numb or lost their drive, so if that happens to you on PS, we can't rule PS out as the cause. In that case, stop taking it rather than pushing through with a higher dose, since the higher doses didn't work in the trial"
+    ]
+   ]
+  }
+ }
+}

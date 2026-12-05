@@ -1,0 +1,46 @@
+[
+ {
+  "key": "c4a",
+  "name": "Catch after question 75, v4a",
+  "lineage": "neuro-de-armoring/CATCH-AFTER-Q75-V4A",
+  "scope": "paragraph",
+  "words": 96,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "see the ledger record",
+  "sha256": "b632ea6da4f9c7ebfaea41c9497c3a7aa6352ac475ac080135fa267ed8df898c"
+ },
+ {
+  "key": "c4b",
+  "name": "Catch after question 75, v4b",
+  "lineage": "neuro-de-armoring/CATCH-AFTER-Q75-V4B",
+  "scope": "paragraph",
+  "words": 103,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "see the ledger record",
+  "sha256": "f5644f6b035ab97e3032f4c5a5c06b9c12beeb7050f344d1d8ab5a733e6c4cd1"
+ },
+ {
+  "key": "n4a",
+  "name": "P54 after question 75, v4a",
+  "lineage": "neuro-de-armoring/P54-AFTER-Q75-V4A",
+  "scope": "paragraph",
+  "words": 127,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "see the ledger record",
+  "sha256": "bc3fd9a0df35cb71ee91ca43594aa5a3b363eccc514a79357256c0053dd445be"
+ },
+ {
+  "key": "n4b",
+  "name": "P54 after question 75, v4b",
+  "lineage": "neuro-de-armoring/P54-AFTER-Q75-V4B",
+  "scope": "paragraph",
+  "words": 130,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "see the ledger record",
+  "sha256": "85bcdbba26363a56a3d870119cbd3e0e1c7137f283ce210b2f417663029a52bd"
+ }
+]
