@@ -2,13 +2,13 @@
 
 Every rule the editor follows on Joel's articles, once, in a branch named for what it protects: the reader first, his words next, passing Pangram after those (hacks last), then working with Joel and how the lanes work. Where an older file says otherwise, this tree wins (AGENTS.md). Why this shape: [BRAINSTORM.md](BRAINSTORM.md).
 
-The source is [TREE.md](TREE.md); `python3 rules/build_tree.py` checks it and writes this page, [tree.json](tree.json) and the view. Built 2026-12-05 03:17 UTC; checks: [CHECKS.md](CHECKS.md).
+The source is [TREE.md](TREE.md); `python3 rules/build_tree.py` checks it and writes this page, [tree.json](tree.json) and the view. Built 2026-12-05 17:24 UTC; checks: [CHECKS.md](CHECKS.md).
 
 ```mermaid
 flowchart LR
   T(("The rules"))
-  T --> B1["1 For the reader (85)"]
-  B1 --> G1_1["1.1 Make sense (14)"]
+  T --> B1["1 For the reader (86)"]
+  B1 --> G1_1["1.1 Make sense (15)"]
   B1 --> G1_2["1.2 Say it once (4)"]
   B1 --> G1_3["1.3 Lists (3)"]
   B1 --> G1_4["1.4 Cautions and safety (4)"]
@@ -48,6 +48,7 @@ Rules that make an article easy and worthwhile to read; they come before anythin
 - [The reader knows early why they are reading this](TREE.md#r-payoff-first--the-reader-knows-early-why-they-are-reading-this)
 - [Each sentence, paragraph and idea shows how it follows](TREE.md#r-connect--each-sentence-paragraph-and-idea-shows-how-it-follows)
 - [Every action has its doer and its object, and no sentence carries three claims](TREE.md#r-doer--every-action-has-its-doer-and-its-object-and-no-sentence-carries-three-claims)
+- [Ground a general point in something real, true and checked](TREE.md#r-ground--ground-a-general-point-in-something-real-true-and-checked)
 - [Explain for the reader the article is written for](TREE.md#r-explain-hidden-links--explain-for-the-reader-the-article-is-written-for)
 - [The word that says exactly what the thing does](TREE.md#r-accurate-word--the-word-that-says-exactly-what-the-thing-does)
 - [One person per passage: no switching between I and you](TREE.md#r-one-person--one-person-per-passage-no-switching-between-i-and-you)

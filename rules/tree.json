@@ -1,6 +1,6 @@
 {
- "built": "2026-12-05 03:17 UTC",
- "source_sha256": "1a5a40d791be7705f1060c678cf4b0f2767732a265f44d6f6bdc74852c61501d",
+ "built": "2026-12-05 17:24 UTC",
+ "source_sha256": "94bb50f55540e5458e899787420b706315cf7b783c7691c295444e6b9368be2b",
  "stages": [
   {
    "id": "start",
@@ -181,6 +181,45 @@
        ],
        "status": "active",
        "anchor": "r-doer--every-action-has-its-doer-and-its-object-and-no-sentence-carries-three-claims"
+      },
+      {
+       "id": "R-ground",
+       "title": "Ground a general point in something real, true and checked",
+       "fields": {
+        "Rule": "Where a general point would land better tied to something from the real world (a named source the reader may know, such as a scripture, a teaching, a study or a known saying; a real case, place or thing), the editor ties it there, and the tie is true, checked against a source in the same turn, and fits the point. The reference goes where the point then follows from it (\"So it doesn't ask for violence as a test\"). Never an invented reference, and never a reference put in his mouth as his habit or memory (\"I always think of ...\") unless he wrote it; in model text it is said plainly (\"Paul wrote that ...\"). It is not a decoration added to every paragraph: a lesson's method is the reason he gave (R-lesson-reason-not-feature), here that a model \"pretty much never grounds things\".",
+        "Why": "Joel, 2026-12-05 17:10 local, on B289, which read AI High in my version and in both rewrites of turn 99: \"I added a reference to what Paul said as it sounded relevant and grounded it in something from the real world (ai pretty much never grounds things)\".",
+        "Checked by": "the clause audit, item 8 (tools/humanization/clause_audit_brief.md); every reference checked against a source the same turn (R-claims-match-sources).",
+        "Stages": "sense, humanize",
+        "Links": "goes with R-doer; goes with R-claims-match-sources; goes with R-no-invented-life; goes with R-lesson-reason-not-feature",
+        "Tested": "2026-12-05, the same turn: a blind writer grounded B289 in Genesis 22 and read AI High; fresh writers grounding the 11 paragraphs left with true, checked references read 0 of 11 Human (articles/bad-trips/humanize/h91-20261201/RESULTS-H100.md). A reference added as a citation does not do what his did; his came in his own voice.",
+        "Replaces": "nothing; lesson bad-trips-2026-12-05b",
+        "Status": "active",
+        "Record": "2026-12-05, his message of 17:10 local, lesson bad-trips-2026-12-05b."
+       },
+       "stages": [
+        "sense",
+        "humanize"
+       ],
+       "links": [
+        {
+         "rel": "goes with",
+         "to": "R-doer"
+        },
+        {
+         "rel": "goes with",
+         "to": "R-claims-match-sources"
+        },
+        {
+         "rel": "goes with",
+         "to": "R-no-invented-life"
+        },
+        {
+         "rel": "goes with",
+         "to": "R-lesson-reason-not-feature"
+        }
+       ],
+       "status": "active",
+       "anchor": "r-ground--ground-a-general-point-in-something-real-true-and-checked"
       },
       {
        "id": "R-explain-hidden-links",
@@ -4732,7 +4771,7 @@
   }
  ],
  "counts": {
-  "B1": 85,
+  "B1": 86,
   "B2": 13,
   "B3": 28,
   "B4": 15,

@@ -564,7 +564,7 @@ Stay present. If it helps, you can say to yourself: *This feeling is allowed to 
 
 When somebody says, "I am God, so I can kill," take it as a sign they could really hurt someone. To lead them back to not hurting anyone, start from what they believe, like the script below does: "Yes, I know you are God. God is in everyone, so every body is sacred." If instead you argue, that can make them dig in to prove they're God, so don't tell them "No you're not" or "That's delusional." And the other failing alternative, just nodding along, might let them think you're okay with them hurting someone.
 
-Other useful lines: "Maybe you are touching something divine. Divine doesn't need a violent test." "Tonight the commandment is no harm, no proof, no mission, sleep first."
+Here are some other useful lines I might say: "It's wonderful if you are touching something divine. I always think of the apostle Paul when he said that God's peace surpasses all understanding. So it doesn't ask for violence as a test." and "Tonight the commandment we obey is no harm, no need to prove anything, no mission to complete other than to get some rest."
 
 When they keep talking about doing harm to others, shift your focus from philosophy to safety. Create distance between the tripper and anybody who might be a target, while also keeping your own path to an exit. Don't block, or crowd them, and obviously don't threaten or mock them. Don't attempt to physically wrestle away a weapon. The only time you should consider physically removing the means of violence would be when it can be done without being noticed and turned into a target.
 

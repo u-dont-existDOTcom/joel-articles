@@ -3916,6 +3916,53 @@
     }
    ],
    "recorded_utc": "2026-12-05T03:18Z"
+  },
+  {
+   "turn": "2026-12-05T17:10Z",
+   "lines_of_work": [
+    "bad-trips"
+   ],
+   "places": [
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "origin/main merged at the start (d5eefb48, my PR 643) and nothing new since; no open pull request or issue updated since turn 99"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "his message of 17:10 local: his B289 fix, the grounding lesson, a missing link for B278, and a note about a friend (answered in chat, kept out of the public record)"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "no queued notifications"
+    },
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "suggested-fixes/joel-articles still has the same six items, all in docs/suggested-fixes-ledger.md"
+    }
+   ],
+   "items": [
+    {
+     "item": "his B289",
+     "outcome": "in word for word, owner edit h100-b289-his, ledger #1070"
+    },
+    {
+     "item": "grounding lesson",
+     "outcome": "rule R-ground, audit item 8, lesson bad-trips-2026-12-05b; tested: blind 0 of 1, the 11 left 0 of 11"
+    },
+    {
+     "item": "link for B278",
+     "outcome": "B278's text and its check link given in the reply"
+    },
+    {
+     "item": "the 11 left",
+     "outcome": "questions page item 2 asks whether lines meant to be said may carry first-person grounding"
+    }
+   ],
+   "recorded_utc": "2026-12-05T17:25Z"
   }
  ]
 }
