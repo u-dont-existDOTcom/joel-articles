@@ -13,6 +13,7 @@ The editor's own drafts read fluent to the editor, because the agentless, packed
 5. **No idea said twice.** Mark every idea that appears twice in the paragraph, in the same word or a near one ("crisis" three times; "medical" and "EMS"; a need stated, then requested). Keep it once, where it does the most.
 6. **No sentence carries three or more claims or actions.** One subject with four predicates, or a list of verbs of different kinds (how you stand, what you do with a weapon), is split into sentences, with "they" or "you" carrying the subject across. Shorthand is said in full: "keep your own exit" becomes "keep your own path to an exit".
 7. **No template marks.** A placeholder ("[means if known]"), a slash pair or an arrow standing for a sentence is replaced by the word or the sentence.
+8. **Ground the point in something real, where a true thing fits.** Ask of each general claim: is there a named source, a known saying, a real case or a real thing that this point follows from, and that the reader may know? If a true one fits, tie the point to it and make the point follow ("So ..."); check it against a source before it goes in. Never invent one, and never write it as the author's habit or memory. Joel, 2026-12-05: "I added a reference to what Paul said as it sounded relevant and grounded it in something from the real world (ai pretty much never grounds things)" (R-ground).
 
 Write the audit as a table, one row per clause: the clause, its doer, its object, its link to the sentence before, and the fix. Then write the paragraph from the fixes. Keep every instruction and fact the paragraph had; longer is fine where the doer, object or link needed words.
 
@@ -22,3 +23,4 @@ Write the audit as a table, one row per clause: the clause, its doer, its object
 - One person: "the line I would call first", in an entry addressed to "you", became "the line to call first" (same fix).
 - A connective that answers nothing goes: "U.S. only for now, though" became "U.S. only, for now" (same fix).
 - Passive to doer: "Are roles ... being used" became "Is the hypnotist using ..." (his hypnosis guide fix, 2026-10-30, tell O48).
+- Grounding and expanding (his B289 fix, 2026-12-05 17:10): "Divine doesn't need a violent test." became "I always think of the apostle Paul when he said that God's peace surpasses all understanding. So it doesn't ask for violence as a test."; "no proof, no mission, sleep first" became "no need to prove anything, no mission to complete other than to get some rest".
