@@ -1,0 +1,65 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "st": {
+   "uuid": "71942c95-aead-4fbc-a60a-685adbd1b86a",
+   "at": "2026-12-06T20:21:00Z",
+   "headline": "AI Detected",
+   "ai": 0.5645222067832947,
+   "words": 126,
+   "windows": [
+    [
+     "Human",
+     "High",
+     13,
+     "Sulforaphane from 1 cup of broccoli sprouts (which also contain the myrosinase needed)."
+    ],
+    [
+     "Human",
+     "Low",
+     27,
+     "Function: Sulforaphane switches on Nrf2, your cells' own antioxidant switch, and one thing it makes more of is glutathione, which your brain builds partly out of glutamate."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     75,
+     "When 9 healthy people took broccoli sprout extract for a week, the glutathione in their blood went up by about a third, and it rose in parts of their brains too (Sedlak, et al, 2018). In rat brain cells, more glutathione slowed how fast the cells fired (Johns Hopkins Medicine, 2019), so in a Glutamate Storm, sulforaphane may help tie up some of the extra glutamate, along with the oxidative stress that comes with it."
+    ],
+    [
+     "Human",
+     "High",
+     7,
+     "NAC: 1.8g – 2.4g (divided doses)."
+    ],
+    [
+     "Human",
+     "Medium",
+     4,
+     "Turns down glutamate release."
+    ]
+   ]
+  },
+  "fn": {
+   "uuid": "a18d1e32-f05a-435b-94fe-e7f2ea87d98e",
+   "at": "2026-12-06T20:20:50Z",
+   "headline": "AI Assisted",
+   "ai": 0.5000001192092896,
+   "words": 102,
+   "windows": [
+    [
+     "AI-Assisted",
+     "Medium",
+     27,
+     "Function: Sulforaphane switches on Nrf2, your cells' own antioxidant switch, and one thing it makes more of is glutathione, which your brain builds partly out of glutamate."
+    ],
+    [
+     "AI-Assisted",
+     "Low",
+     75,
+     "When 9 healthy people took broccoli sprout extract for a week, the glutathione in their blood went up by about a third, and it rose in parts of their brains too (Sedlak, et al, 2018). In rat brain cells, more glutathione slowed how fast the cells fired (Johns Hopkins Medicine, 2019), so in a Glutamate Storm, sulforaphane may help tie up some of the extra glutamate, along with the oxidative stress that comes with it."
+    ]
+   ]
+  }
+ }
+}

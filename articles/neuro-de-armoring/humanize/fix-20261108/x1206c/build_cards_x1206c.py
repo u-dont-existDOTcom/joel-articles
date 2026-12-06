@@ -76,14 +76,44 @@ def main():
         'advice_note': 'Revise with your version if you can; my tries read AI, so I wouldn\'t use them.',
         'ask_because': 'tries spent: 8 versions of the evidence and 9 of the target lines read AI, and your fix teaches the most',
         'found_by': 'The potassium stretch of 6 December (x1206a, x1206c)'}
+    sys.path.insert(0, str(HERE.parent / 'x1206d'))
+    import texts_x1206d as TD
+    i_f, now_f = blk('Function: It acts as a "Guardian of the Proteasome,"')
+    card2 = {
+        'id': 'W-P76', 'type': 'teach', 'advice': 'approve', 'approve_label': 'use my try anyway',
+        'title': 'Sulforaphane in the Glutamate Shield: what it does, said by what holds',
+        'whose': 'model text (the post)',
+        'spans': [{'block': i_f, 'start': 0, 'end': len(now_f)}],
+        'edits': [{'block': i_f, 'before': now_f, 'after': TD.NEW_FN2}],
+        'what': ('The paragraph says what sulforaphane may do in a Glutamate Storm first, then how: it switches on '
+                 'Nrf2, which makes more glutathione, which the brain builds partly out of glutamate; then the two '
+                 'studies by their detail (9 healthy people, a week of broccoli sprout extract; rat brain cells).'),
+        'why': ('Checking the science first: "a Guardian of the Proteasome, preventing the premature degradation of '
+                'the cleanup machinery you are working so hard to build" refers to nothing in the article; no cleanup '
+                'machinery is built anywhere in it. What holds and ties sulforaphane to this section is glutathione: '
+                'a week of it raised glutathione in 9 people\'s blood by about a third and in parts of their brains '
+                '(Sedlak 2018), and in rat brain cells more glutathione slowed their firing (Johns Hopkins, 2019).'),
+        'reading': 'As it stands: AI High and Medium inside its stretch ([the check](%sf2e2eb29-a96f-4434-8db0-417d8ab81f4e)).' % PG,
+        'tested': ('My best try reads AI by itself, AI-Assisted Low and Medium ([the check](%s810cca86-6c41-4e11-8e10-1c91bc20d26c)); '
+                   'with the sprouts and NAC lines around it, its first sentence reads Human High and the rest AI '
+                   '([the check](%s51a7d3de-2155-4749-88c3-06dc51e04178)).' % (PG, PG)),
+        'stays': 'Nrf2, the oxidative-stress point (as the antioxidant switch), the 1 cup of sprouts and the NAC line.',
+        'deciding': ('Whether the point changes as I have it (the proteasome line goes, glutathione comes in), and the '
+                     'wording: I can\'t find any more AI tells here, and I see some human tells, like these: the '
+                     'payoff first, the studies by their detail (9 healthy people, a week), "tie up". Can you help '
+                     'show me the tells I\'m missing?'),
+        'advice_note': 'Approve the point if it holds for you, and Revise with your version if you can; my try reads AI.',
+        'ask_because': 'a changed point (E348: the proteasome line refers to nothing, glutathione comes in with its sources), and its tries read AI',
+        'found_by': 'The science check of the Glutamate Shield, 6 December (x1206d)'}
     sha = hashlib.sha256(MD.encode('utf-8')).hexdigest()
     review = {
         'format': 'joel-suggestion-review-v1',
         'review_id': 'neuro-de-armoring-cards-20261206-x1206c',
-        'title': 'Neuro De-Armoring Cards, 6 December: potassium on Strategy A, for you to teach me',
+        'title': 'Neuro De-Armoring Cards, 6 December: potassium and sulforaphane, for you to teach me',
         'intro': ['The PS section is in at Human High. The potassium stretch of Strategy A is model text with your '
                   'points in it; every try of its evidence paragraph and its target lines read AI, so it\'s here for '
-                  'your fix. The card shows my best try and what it reads.',
+                  'your fix. In the Glutamate Shield, the sulforaphane paragraph\'s point didn\'t hold, so its card asks about the '
+                  'point as well as the wording. Each card shows my best try and what it reads.',
                   'No compound, dose, unit or timing changes.'],
         'git_file': REL + 'REVIEW-X1206C.html',
         'article': {'file': LANE + 'HUMANIZED-SO-FAR.md', 'sha256': sha},
@@ -94,7 +124,7 @@ def main():
         'types': {'teach': {'label': 'For you to teach me',
                             'about': 'A text whose Pangram tries are spent below High: my best tested try, what it '
                                      'reads, and room for yours.'}},
-        'suggestions': [card],
+        'suggestions': [card, card2],
     }
     bad = ['PROBLEM ' + x for x in sr.check(review, bl)]
     (HERE / 'REVIEW-X1206C.json').write_text(json.dumps(review, indent=1, ensure_ascii=False) + '\n', encoding='utf-8')
@@ -111,6 +141,12 @@ def main():
     out = ['# %s' % review['title'], ''] + [p + '\n' for p in review['intro']]
     out += ['## %s: %s' % (c['id'], c['title']), '', '*At %s*' % sr.where(bl, i_s), '', '**As it stands:**', '',
             '> ' + now.replace('\n\n', '\n>\n> '), '', '**Here\'s my best try:**', '', '> ' + best.replace('\n\n', '\n>\n> '), '',
+            '**Pangram on the suggestion:** %s' % c['tested'], '', '**What it says:** %s' % c['what'], '',
+            '**Why:** %s' % c['why'], '', '**As it stands, Pangram:** %s' % c['reading'], '',
+            '**What stays:** %s' % c['stays'], '', '**What you\'re deciding:** %s' % c['deciding'], '', '**My advice:** %s' % c['advice_note'], '']
+    c = card2
+    out += ['## %s: %s' % (c['id'], c['title']), '', '*At %s*' % sr.where(bl, i_f), '', '**As it stands:**', '',
+            '> ' + now_f, '', '**Here\'s my best try:**', '', '> ' + TD.NEW_FN2, '',
             '**Pangram on the suggestion:** %s' % c['tested'], '', '**What it says:** %s' % c['what'], '',
             '**Why:** %s' % c['why'], '', '**As it stands, Pangram:** %s' % c['reading'], '',
             '**What stays:** %s' % c['stays'], '', '**What you\'re deciding:** %s' % c['deciding'], '', '**My advice:** %s' % c['advice_note'], '']

@@ -1,0 +1,25 @@
+{
+ "fn2": {
+  "lineage": "neuro-de-armoring/SULFORAPHANE-FN-X1206E",
+  "scope": "paragraph",
+  "name": "Sulforaphane function, payoff first",
+  "text": "Function: In a Glutamate Storm, sulforaphane may help tie up some of the extra glutamate. It switches on Nrf2, your cells' own antioxidant switch, and one thing it makes more of is glutathione, which your brain builds partly out of glutamate. When 9 healthy people took broccoli sprout extract for a week, the glutathione in their blood went up by about a third, and it rose in parts of their brains too (Sedlak, et al, 2018). In rat brain cells, more glutathione slowed how fast the cells fired (Johns Hopkins Medicine, 2019).",
+  "chance": 0.5,
+  "tells": "the first try read AI-Assisted Medium then Low (a18d1e32)",
+  "diagnosis": "the payoff for this section came last, with a tacked-on tail",
+  "humanized": "the payoff first ('In a Glutamate Storm, sulforaphane may help tie up some of the extra glutamate'), the tail gone",
+  "trail": "x1206d: the Glutamate Shield"
+ },
+ "st2": {
+  "lineage": "neuro-de-armoring/SULFORAPHANE-NAC-STRETCH-X1206D",
+  "scope": "stretch",
+  "name": "Sprouts, function payoff first, NAC",
+  "text": "Sulforaphane from 1 cup of broccoli sprouts (which also contain the myrosinase needed).\n\nFunction: In a Glutamate Storm, sulforaphane may help tie up some of the extra glutamate. It switches on Nrf2, your cells' own antioxidant switch, and one thing it makes more of is glutathione, which your brain builds partly out of glutamate. When 9 healthy people took broccoli sprout extract for a week, the glutathione in their blood went up by about a third, and it rose in parts of their brains too (Sedlak, et al, 2018). In rat brain cells, more glutathione slowed how fast the cells fired (Johns Hopkins Medicine, 2019).\n\nNAC: 1.8g – 2.4g (divided doses). Turns down glutamate release.",
+  "chance": 0.45,
+  "tells": "in its stretch the studies read AI Low (71942c95)",
+  "diagnosis": "the payoff last",
+  "humanized": "the payoff first, the tail gone",
+  "narrowed": "neuro-de-armoring/SULFORAPHANE-FN-X1206E",
+  "trail": "x1206d: the Glutamate Shield"
+ }
+}

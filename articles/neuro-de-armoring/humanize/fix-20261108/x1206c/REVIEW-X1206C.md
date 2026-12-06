@@ -1,6 +1,6 @@
-# Neuro De-Armoring Cards, 6 December: potassium on Strategy A, for you to teach me
+# Neuro De-Armoring Cards, 6 December: potassium and sulforaphane, for you to teach me
 
-The PS section is in at Human High. The potassium stretch of Strategy A is model text with your points in it; every try of its evidence paragraph and its target lines read AI, so it's here for your fix. The card shows my best try and what it reads.
+The PS section is in at Human High. The potassium stretch of Strategy A is model text with your points in it; every try of its evidence paragraph and its target lines read AI, so it's here for your fix. In the Glutamate Shield, the sulforaphane paragraph's point didn't hold, so its card asks about the point as well as the wording. Each card shows my best try and what it reads.
 
 No compound, dose, unit or timing changes.
 
@@ -41,4 +41,30 @@ No compound, dose, unit or timing changes.
 **What you're deciding:** I can't find any more AI tells here, and I see some human tells, like these: each study told by its detail (16 children with leukemia on steroid drugs, 13 helped), your paleo point as you put it, "folks", your "--", and the label's "% DV" as something a reader can use. Can you help show me the tells I'm missing? Your version of the evidence paragraph, or of the target lines, teaches me the most.
 
 **My advice:** Revise with your version if you can; my tries read AI, so I wouldn't use them.
+
+## W-P76: Sulforaphane in the Glutamate Shield: what it does, said by what holds
+
+*At 2. The Glutamate Shield (Anxiety):, P2*
+
+**As it stands:**
+
+> Function: It acts as a "Guardian of the Proteasome," preventing the premature degradation of the cleanup machinery you are working so hard to build. Sulforaphane is also a potent Nrf2 activator; if you are in a "Glutamate Storm," it helps clear oxidative stress.
+
+**Here's my best try:**
+
+> Function: In a Glutamate Storm, sulforaphane may help tie up some of the extra glutamate. It switches on Nrf2, your cells' own antioxidant switch, and one thing it makes more of is glutathione, which your brain builds partly out of glutamate. When 9 healthy people took broccoli sprout extract for a week, the glutathione in their blood went up by about a third, and it rose in parts of their brains too ([Sedlak, et al, 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC5981770/)). In rat brain cells, more glutathione slowed how fast the cells fired ([Johns Hopkins Medicine, 2019](https://www.hopkinsmedicine.org/news/newsroom/news-releases/2019/05/broccoli-sprout-compound-may-restore-brain-chemistry-imbalance-linked-to-schizophrenia)).
+
+**Pangram on the suggestion:** My best try reads AI by itself, AI-Assisted Low and Medium ([the check](https://www.pangram.com/history/810cca86-6c41-4e11-8e10-1c91bc20d26c)); with the sprouts and NAC lines around it, its first sentence reads Human High and the rest AI ([the check](https://www.pangram.com/history/51a7d3de-2155-4749-88c3-06dc51e04178)).
+
+**What it says:** The paragraph says what sulforaphane may do in a Glutamate Storm first, then how: it switches on Nrf2, which makes more glutathione, which the brain builds partly out of glutamate; then the two studies by their detail (9 healthy people, a week of broccoli sprout extract; rat brain cells).
+
+**Why:** Checking the science first: "a Guardian of the Proteasome, preventing the premature degradation of the cleanup machinery you are working so hard to build" refers to nothing in the article; no cleanup machinery is built anywhere in it. What holds and ties sulforaphane to this section is glutathione: a week of it raised glutathione in 9 people's blood by about a third and in parts of their brains (Sedlak 2018), and in rat brain cells more glutathione slowed their firing (Johns Hopkins, 2019).
+
+**As it stands, Pangram:** As it stands: AI High and Medium inside its stretch ([the check](https://www.pangram.com/history/f2e2eb29-a96f-4434-8db0-417d8ab81f4e)).
+
+**What stays:** Nrf2, the oxidative-stress point (as the antioxidant switch), the 1 cup of sprouts and the NAC line.
+
+**What you're deciding:** Whether the point changes as I have it (the proteasome line goes, glutathione comes in), and the wording: I can't find any more AI tells here, and I see some human tells, like these: the payoff first, the studies by their detail (9 healthy people, a week), "tie up". Can you help show me the tells I'm missing?
+
+**My advice:** Approve the point if it holds for you, and Revise with your version if you can; my try reads AI.
 
