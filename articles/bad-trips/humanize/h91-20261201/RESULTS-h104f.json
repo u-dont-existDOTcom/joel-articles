@@ -1,0 +1,60 @@
+{
+ "s405gy": [
+  "AI Detected",
+  0.86,
+  345,
+  "Human, Medium, 42; AI-Generated, Low, 21; AI-Generated, High, 32; AI-Generated, Low, 14; AI-Generated, Medium, 85; AI-Generated, High, 33; AI-Generated, Medium, 12; AI-Generated, High, 38; AI-Generated, Medium, 15; AI-Generated, High, 53",
+  "2026-12-06T00:29:22Z",
+  "/ecb71cc2-50ac-401e-b357-8fd902e315be",
+  [
+   "Human, Medium (42 words): the heading and the reddit poster sentence",
+   "AI-Generated, Low 21, High 32, Low 14: the rest of the first paragraph g3",
+   "AI-Generated, Medium (85 words): So don't dismiss ... through B408 y's first two sentences",
+   "AI-Generated, High 33, Medium 12, High 38: the rest of B408 y",
+   "AI-Generated, Medium 15, High 53: B409 g"
+  ]
+ ],
+ "s405gz": [
+  "AI Detected",
+  0.86,
+  337,
+  "Human, Medium, 42; AI-Generated, Low, 31; AI-Generated, High, 28; AI-Generated, Medium, 29; AI-Generated, Low, 56; AI-Generated, High, 33; AI-Generated, Medium, 12; AI-Generated, High, 38; AI-Generated, Medium, 15; AI-Generated, High, 53",
+  "2026-12-06T00:29:32Z",
+  "/60d45902-05ab-4b12-bdff-e4f31178fdd0",
+  [
+   "Human, Medium (42 words): the heading and the reddit poster sentence",
+   "AI-Generated, Low 31, High 28, Medium 29: the rest of the first paragraph g",
+   "AI-Generated, Low 56, High 33, Medium 12, High 38: the label and B408 y",
+   "AI-Generated, Medium 15, High 53: B409 g"
+  ]
+ ],
+ "b406g3": [
+  "Human Written",
+  0,
+  135,
+  "Human, High, 135",
+  "2026-12-06T00:29:43Z",
+  "/8bcfec07-7d96-4a5f-934a-3a2f184bb1b4",
+  []
+ ],
+ "b408y": [
+  "Human Written",
+  0,
+  135,
+  "Human, High, 135",
+  "2026-12-06T00:29:53Z",
+  "/6d94a5b4-d724-492a-80c7-e077578a3431",
+  []
+ ],
+ "b409g": [
+  "Human Written",
+  0,
+  68,
+  "Human, High, 39; Human, Low, 29",
+  "2026-12-06T00:30:04Z",
+  "/9a71e078-5c41-4b5f-beb3-3be23a27c0d7",
+  [
+   "Human, Low (29 words): That reddit poster needed dozens of MDMA sessions before she could accept what happened to her, so one night isn't going to settle which of these it is."
+  ]
+ ]
+}

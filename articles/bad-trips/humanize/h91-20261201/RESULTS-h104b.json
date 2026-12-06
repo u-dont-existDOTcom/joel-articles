@@ -1,0 +1,57 @@
+{
+ "abl1": [
+  "AI Detected",
+  0.93,
+  177,
+  "AI-Generated, High, 37; AI-Generated, Low, 15; AI-Generated, Low, 37; AI-Generated, Medium, 26; AI-Generated, Low, 15; AI-Generated, Medium, 24; AI-Generated, Low, 23",
+  "2026-12-06T00:21:20Z",
+  "/9207809e-001d-4d27-b7a2-53f6c11563f7",
+  [
+   "every window AI: the label with B408 d's first sentence High 37; the rest of B408 d Low 15, Low 37, Medium 26; B409 e1 Low 15, Medium 24, Low 23"
+  ]
+ ],
+ "abl2": [
+  "AI Generated",
+  1,
+  202,
+  "AI-Generated, Low, 3; AI-Generated, Medium, 18; AI-Generated, High, 181",
+  "2026-12-06T00:21:31Z",
+  "/71480ec8-0d22-4494-a29e-9f440773dfbd",
+  [
+   "every window AI: the heading Low 3; B406's first sentence Medium 18; the rest of B406, the label and B408 d High 181"
+  ]
+ ],
+ "abl3": [
+  "AI Generated",
+  1,
+  257,
+  "AI-Generated, High, 156; AI-Generated, Medium, 13; AI-Generated, High, 88",
+  "2026-12-06T00:21:41Z",
+  "/c14ae0e6-1489-4982-a3b0-388f630476a5",
+  [
+   "every window AI: B406 and B408 d to 'so don't confront anybody yet' High 156; 'Write down what you saw instead, and get yourself somewhere you feel safe.' Medium 13; the rest High 88"
+  ]
+ ],
+ "abl4": [
+  "AI Generated",
+  1,
+  173,
+  "AI-Generated, High, 33; AI-Generated, Medium, 52; AI-Generated, High, 26; AI-Generated, Medium, 15; AI-Generated, High, 47",
+  "2026-12-06T00:21:52Z",
+  "/d130b8cd-6a20-4b47-9f85-8f2643b6e386",
+  [
+   "every window AI: B408 d High 33, Medium 52, High 26; B409 e1 Medium 15, High 47"
+  ]
+ ],
+ "abl5": [
+  "AI Generated",
+  1,
+  261,
+  "AI-Generated, High, 261",
+  "2026-12-06T00:22:03Z",
+  "/9a27387f-fb57-4f02-b688-f7071da10499",
+  [
+   "AI-Generated, High (261 words): the whole text - B406, the label, B408 d and B409 e1"
+  ]
+ ]
+}
