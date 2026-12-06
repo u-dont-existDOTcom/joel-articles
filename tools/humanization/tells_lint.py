@@ -998,6 +998,17 @@ HISTORY_CUTS = [
 ]
 # O61: a label of up to four words at the start of a sentence, a colon, and a dose within the next two words ("Trial: UMP
 # 150–300 mg", "Magnesium Glycinate: 400mg (Night)", "NAC: 1.8g – 2.4g")
+# O83 (R-connect; Joel 2026-11-28 "In one trial on.." and 2026-12-06 "In a review..."): a sentence that opens on a study
+_STUDY = (r"(?:review|trial|study|studies|meta-analysis|analysis|survey|experiment|case report|case series|cohort|RCT|"
+          r"test|lab|scan|scans)")
+STUDY_OPEN = re.compile(
+    r"\W*(?:In\s+(?:(?:a|an|one|two|three|four|five|six|seven|eight|nine|ten|\d+|the|that|this|their|its|another|later)\s+)?"
+    r"(?:[\w-]+\s+){0,4}?" + _STUDY + r"s?\b"
+    r"|In\s+(?:rats?|mice|a mouse|animals|(?:rat|mouse|human|animal)\s+(?:brain\s+)?cells|test tubes?|the lab)\b"
+    r"|When\s+(?:\d+|a few|a group of|some)\s+(?:[\w-]+\s+){0,2}?(?:people|adults|men|women|patients|kids|children|"
+    r"volunteers|students|subjects|veterans|rats|mice)\b"
+    r"|(?:A|An|One|Another|Two|Three)\s+(?:[\w-]+\s+){0,3}?" + _STUDY + r"\s+(?:of|on|in|with|found|showed|shows|reports)\b)",
+    re.I)
 DOSE_SPEC = re.compile(r"^\W*[A-Z][\w'&/-]*(?:\s+[\w'&/()-]+){0,3}\s*:\s*(?:[^\s\d]\S*\s+){0,2}~?\d+(?:[.,]\d+)?\s*"
                        r"(?:[-–]\s*\d+(?:[.,]\d+)?\s*)?(?:mg|g|mcg|µg|ml|mL|IU)\b")
 PASSIVE = re.compile(r"\b(?:am|is|are|was|were|be|been|being|get|gets|got|gotten|getting)\s+(?:\w+ly\s+)?(?:being\s+)?"
@@ -1463,6 +1474,20 @@ def main():
             # REVIEW, keep it only where the context calls for that emphasis.
             if re.search(r"\bstraight into\b", without_quotes(n), re.I):
                 flag('REVIEW', 'O82 "straight into" (Joel 2026-11-28: "straight into is emphatic, don\'t overuse emphasis to sound more human unless the context calls for more emphasis. it\'s not synonymous with "converted into""): keep it only where the context calls for emphasis; otherwise the accurate word', s)
+            # O83 (rules R-connect and R-payoff-first; Joel, 2026-11-28: "one classic fail eexample you keep making for some
+            # reason is a sentence that begins, "In one trial on.." like out of nowhere"; Joel, 2026-12-06 20:55 UTC, on card
+            # W-P73, refusing the card: "look at what you have there. "In a review..." where is that coming from? no
+            # introduction? why should i read? i'm done"): a sentence of mine that opens on a study ("In a review of 16
+            # children with leukemia whose ...", "In rat brain cells, ...", "When 9 healthy people took ...") makes the reader
+            # hold the study before they know what it shows or why it is here. A REVIEW: the sentence before must already
+            # say what this study shows for this reader, or the sentence says it first. On a card that asks for his help
+            # (suggestion_review.py, type "teach") it is a refusal until the card's "connect_ok" names the tie.
+            if STUDY_OPEN.match(without_quotes(n)):
+                flag('REVIEW', 'O83 a study opens the sentence (Joel 2026-11-28: "a sentence that begins, \\"In one trial on..\\" '
+                     'like out of nowhere"; 2026-12-06: "\\"In a review...\\" where is that coming from? no introduction? why '
+                     'should i read?"): say first what it shows for this reader and how it follows from the sentence before, '
+                     'then the study, the way he did ("we use \\"System Reformats\\" ... which help new neurons ... grow and '
+                     'regenerate. Iboga raised GDNF ... in rats")', s)
             # O67 (E357; Joel, 2026-11-04 18:09 UTC, on the 5-HTP trial: "removed spaces before "mg" and that helped a bit ...
             # don't think i've seen humans put spaces there")
             if re.search(r"(?<![\w.])\d+(?:[.,]\d+)?(?:\s*[\u2013-]\s*\d+(?:[.,]\d+)?)?\s+(?:mg|mcg)\b", s):

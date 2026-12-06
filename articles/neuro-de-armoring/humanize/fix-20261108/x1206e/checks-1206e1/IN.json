@@ -1,0 +1,86 @@
+{
+ "k1f": {
+  "lineage": "neuro-de-armoring/POTASSIUM-SCI-X1206E",
+  "scope": "paragraph",
+  "name": "Potassium science, reader first (why on Strategy A, mood, studies tied)",
+  "text": "The Science: On Strategy A, the BHB salts bring their own sodium, which can push your blood pressure up, and eating more potassium brings it back down (Aburto, et al, 2013). Potassium seems to help with mood too. People in a diet trial who ate more of it and less salt ended up in a slightly better mood and less tired (Torres, et al, 2008). It may help with the mood problems that high cortisol brings on, judging by steroid drugs, which act like cortisol. When they brought on mood and behavior problems in 16 children with leukemia, potassium supplements eased those problems in 13 of them (Pariury, et al, 2019). Folks online report the same kind of thing, with some tying their panic attacks to low potassium and others saying potassium helped them feel emotions again. People who eat more of it also tend to keep their memory better as they age (Na, et al, 2022), although not every study agrees. And we don't know yet if extra helps when you already get enough.",
+  "chance": 0.4,
+  "tells": "long sentences, two hedges at the end; eight earlier versions of this evidence read AI",
+  "human_tells": "each study after the claim it shows (\"judging by steroid drugs, which act like cortisol\" before the children; a model writes \"In a review of 16 children ...\")",
+  "diagnosis": "the earlier versions opened on cortisol and put studies at sentence starts with what they showed held to the end (his refusal, 20:55)",
+  "humanized": "opens on why this reader eats potassium (the BHB salts' sodium), says mood before its studies, ties each study, online reports tied to the studies",
+  "trail": "x1206e: the potassium stretch and the sulforaphane paragraph, redone for the reader after his refusal of cards W-P73 and W-P76"
+ },
+ "k2f": {
+  "lineage": "neuro-de-armoring/POTASSIUM-SHORT-X1206E",
+  "scope": "paragraph",
+  "name": "Potassium shortfall and paleo, Stone Age split off",
+  "text": "Most of us fall short, though--only about 3 in 10 Americans reach even the official Adequate Intake of 2,600mg a day for women and 3,400mg for men (Dietary Guidelines Advisory Committee, 2024). Stone Age diets are estimated to have had more than 4 times the potassium we eat now (Sebastian, et al, 2006), so eating closer to a paleo diet probably gets you more potassium than adding a couple of potatoes would, but the potatoes and greens in the menu below are the easy way to start.",
+  "chance": 0.6,
+  "tells": "a long first sentence with two intake numbers",
+  "human_tells": "\"fall short\" (a model writes \"don't get enough\"); his paleo point as he put it (a model writes \"a balanced diet\")",
+  "diagnosis": "k2b read Human High alone (3652f552); the reader found it packed and \"does more\" vague",
+  "humanized": "the Stone Age figure its own sentence leading into the paleo point; \"gets you more potassium\"; \"fall short\" for \"don't get enough\"",
+  "trail": "x1206e: the potassium stretch and the sulforaphane paragraph, redone for the reader after his refusal of cards W-P73 and W-P76"
+ },
+ "k3f": {
+  "lineage": "neuro-de-armoring/POTASSIUM-TARGET-X1206E",
+  "scope": "paragraph",
+  "name": "Potassium target with its reason and who needs more",
+  "text": "The Target: Aim for 4,700mg of potassium a day. That's the older official recommendation, higher than the Adequate Intake above but still far less than Stone Age diets had. US food labels use it for their Daily Value, so a label's \"% DV\" for potassium tells you how much of the 4,700mg a food gives you. You'll need more than that if you're losing potassium, as with diarrhea, a water pill that flushes it out, or an inherited condition that makes your kidneys pass too much of it (NIH, 2022; Cruz, et al, 2001).",
+  "chance": 0.45,
+  "tells": "four sentences of explanation after a short label",
+  "human_tells": "\"a water pill that flushes it out\" (a model writes \"certain diuretic medications\")",
+  "diagnosis": "nine earlier target versions read AI; they explained the number without saying why to follow it, and put the doctor step here twice over",
+  "humanized": "the reason from his paleo point, the label use, who needs more right after the number; the doctor step left to the top warnings",
+  "trail": "x1206e: the potassium stretch and the sulforaphane paragraph, redone for the reader after his refusal of cards W-P73 and W-P76"
+ },
+ "k34f": {
+  "lineage": "neuro-de-armoring/POTASSIUM-SOURCE-X1206E",
+  "scope": "pair",
+  "name": "Potassium target and source (source under 50 words)",
+  "text": "The Target: Aim for 4,700mg of potassium a day. That's the older official recommendation, higher than the Adequate Intake above but still far less than Stone Age diets had. US food labels use it for their Daily Value, so a label's \"% DV\" for potassium tells you how much of the 4,700mg a food gives you. You'll need more than that if you're losing potassium, as with diarrhea, a water pill that flushes it out, or an inherited condition that makes your kidneys pass too much of it (NIH, 2022; Cruz, et al, 2001).\n\nThe Source: Food, because potassium pills sold without a prescription in the US hold at most 99mg, about 2% of the target. The FDA has tied larger doses of potassium chloride to injuries of the small bowel, so anything stronger needs a prescription.",
+  "chance": 0.45,
+  "tells": "the FDA clause",
+  "human_tells": "the cap with its reason first (a model writes \"Supplements are limited to 99mg\")",
+  "diagnosis": "the source line under 50 words is checked with the target before it",
+  "humanized": "the source said as one reason, the cap's cause before the prescription",
+  "trail": "x1206e: the potassium stretch and the sulforaphane paragraph, redone for the reader after his refusal of cards W-P73 and W-P76"
+ },
+ "kst": {
+  "lineage": "neuro-de-armoring/POTASSIUM-STRETCH-X1206E",
+  "scope": "stretch",
+  "name": "Strategy A potassium stretch as it would stand",
+  "text": "If on Crisis Mode, Strategy A (BHB Salts / Low-Sugar Diet):Sodium: Standard intake. DO NOT load extra salt (Risk of High Blood Pressure).\n\nPotassium:\n\nThe Science: On Strategy A, the BHB salts bring their own sodium, which can push your blood pressure up, and eating more potassium brings it back down (Aburto, et al, 2013). Potassium seems to help with mood too. People in a diet trial who ate more of it and less salt ended up in a slightly better mood and less tired (Torres, et al, 2008). It may help with the mood problems that high cortisol brings on, judging by steroid drugs, which act like cortisol. When they brought on mood and behavior problems in 16 children with leukemia, potassium supplements eased those problems in 13 of them (Pariury, et al, 2019). Folks online report the same kind of thing, with some tying their panic attacks to low potassium and others saying potassium helped them feel emotions again. People who eat more of it also tend to keep their memory better as they age (Na, et al, 2022), although not every study agrees. And we don't know yet if extra helps when you already get enough.\n\nMost of us fall short, though--only about 3 in 10 Americans reach even the official Adequate Intake of 2,600mg a day for women and 3,400mg for men (Dietary Guidelines Advisory Committee, 2024). Stone Age diets are estimated to have had more than 4 times the potassium we eat now (Sebastian, et al, 2006), so eating closer to a paleo diet probably gets you more potassium than adding a couple of potatoes would, but the potatoes and greens in the menu below are the easy way to start.\n\nThe Target: Aim for 4,700mg of potassium a day. That's the older official recommendation, higher than the Adequate Intake above but still far less than Stone Age diets had. US food labels use it for their Daily Value, so a label's \"% DV\" for potassium tells you how much of the 4,700mg a food gives you. You'll need more than that if you're losing potassium, as with diarrhea, a water pill that flushes it out, or an inherited condition that makes your kidneys pass too much of it (NIH, 2022; Cruz, et al, 2001).\n\nThe Source: Food, because potassium pills sold without a prescription in the US hold at most 99mg, about 2% of the target. The FDA has tied larger doses of potassium chloride to injuries of the small bowel, so anything stronger needs a prescription.\n\nThe Menu (The \"Shield\" Foods):\n\nPotato (Baked with skin): ~925mg.\n\nBeet Greens (Cooked): ~1,300mg per cup.\n\nSalmon: ~1,000mg per filet.\n\nAvocado: ~700-900mg.\n\nCoconut Water: ~600mg per cup.\n\nThe Strategy: Eat 2 large potatoes and 2 cups of greens every single day. That gets you close to the target, and the rest comes from your other food.",
+  "chance": 0.35,
+  "tells": "the menu as a list of labels",
+  "human_tells": "each study after the claim it shows (\"judging by steroid drugs, which act like cortisol\" before the children; a model writes \"In a review of 16 children ...\")",
+  "diagnosis": "every earlier stretch read AI",
+  "humanized": "the four paragraphs above in place, the menu and strategy as they stand",
+  "trail": "x1206e: the potassium stretch and the sulforaphane paragraph, redone for the reader after his refusal of cards W-P73 and W-P76"
+ },
+ "fn3": {
+  "lineage": "neuro-de-armoring/SULFORAPHANE-FN-X1206F",
+  "scope": "paragraph",
+  "name": "Sulforaphane function, both payoffs first, studies tied",
+  "text": "Function: In a Glutamate Storm, sulforaphane may help tie up some of the extra glutamate and clear the oxidative stress that comes with it. It does both by switching on Nrf2, your cells' own antioxidant switch, which makes more glutathione, an antioxidant your brain builds partly out of glutamate. We've seen that in people too, since glutathione went up by about a third in the blood of 9 healthy volunteers who took broccoli sprout extract for a week, and it rose in parts of their brains as well (Sedlak, et al, 2018). And more glutathione may calm the brain down, since rat brain cells fired more slowly when they had more of it (Johns Hopkins Medicine, 2019).",
+  "chance": 0.45,
+  "tells": "\"We've seen that in people too, since\", a long study sentence",
+  "human_tells": "\"It does both by switching on Nrf2\" (a model writes \"Sulforaphane is a potent Nrf2 activator\")",
+  "diagnosis": "the card version opened two sentences on studies (\"When 9 healthy people took ...\", \"In rat brain cells, ...\") and dropped the post's oxidative-stress point",
+  "humanized": "both functions first, how second, each study after the claim it shows",
+  "trail": "x1206e: the potassium stretch and the sulforaphane paragraph, redone for the reader after his refusal of cards W-P73 and W-P76"
+ },
+ "fst": {
+  "lineage": "neuro-de-armoring/SULFORAPHANE-STRETCH-X1206F",
+  "scope": "stretch",
+  "name": "Sprouts, sulforaphane function, NAC",
+  "text": "Sulforaphane from 1 cup of broccoli sprouts (which also contain the myrosinase needed).\n\nFunction: In a Glutamate Storm, sulforaphane may help tie up some of the extra glutamate and clear the oxidative stress that comes with it. It does both by switching on Nrf2, your cells' own antioxidant switch, which makes more glutathione, an antioxidant your brain builds partly out of glutamate. We've seen that in people too, since glutathione went up by about a third in the blood of 9 healthy volunteers who took broccoli sprout extract for a week, and it rose in parts of their brains as well (Sedlak, et al, 2018). And more glutathione may calm the brain down, since rat brain cells fired more slowly when they had more of it (Johns Hopkins Medicine, 2019).\n\nNAC: 1.8g – 2.4g (divided doses). Turns down glutamate release.",
+  "chance": 0.4,
+  "tells": "the NAC line as a label",
+  "human_tells": "\"It does both by switching on Nrf2\" (a model writes \"Sulforaphane is a potent Nrf2 activator\")",
+  "diagnosis": "the stretch around the paragraph, as it would stand",
+  "humanized": "the new function paragraph between the sprouts and NAC lines",
+  "trail": "x1206e: the potassium stretch and the sulforaphane paragraph, redone for the reader after his refusal of cards W-P73 and W-P76"
+ }
+}

@@ -1,0 +1,68 @@
+[
+ {
+  "key": "k1g",
+  "name": "Potassium science A: claim, evidence, then the cortisol bridge",
+  "lineage": "neuro-de-armoring/POTASSIUM-SCI-X1206E",
+  "scope": "paragraph",
+  "words": 172,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "5730298adb54bd02b730b8f06b3ca806ebee79e5ae96de226c4dea36170bc240"
+ },
+ {
+  "key": "k1h",
+  "name": "Potassium science B: question, then each claim with its reason",
+  "lineage": "neuro-de-armoring/POTASSIUM-SCI-Q-X1206E",
+  "scope": "paragraph",
+  "words": 171,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "6b5fdbf46ffcdf7fbee29ca9b8c09fb5d8fbf60c0db3c71df87eb96368edcf40"
+ },
+ {
+  "key": "k34g",
+  "name": "Target, then the source as one plain sentence",
+  "lineage": "neuro-de-armoring/POTASSIUM-SOURCE-X1206E",
+  "scope": "pair",
+  "words": 131,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "947e1736fad7859b89fc0e6104463d382a4aa6f2f3b714bdfc3ad9c66ee5c225"
+ },
+ {
+  "key": "k34h",
+  "name": "Target, then the source: cap, then prescription with its reason",
+  "lineage": "neuro-de-armoring/POTASSIUM-SOURCE-B-X1206E",
+  "scope": "pair",
+  "words": 140,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "f3843c837a4c3933f7a48e4697b10d2b97d81509cdb344bf09c12165f90c7e6e"
+ },
+ {
+  "key": "fn4",
+  "name": "Sulforaphane: calms the storm by ..., \"In people\" before the study",
+  "lineage": "neuro-de-armoring/SULFORAPHANE-FN-X1206F",
+  "scope": "paragraph",
+  "words": 104,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "1cb15cb3b7054bba77e7fb94263bc5037f249f07eb30abf4d545fadb743857ab"
+ },
+ {
+  "key": "fn5",
+  "name": "Sulforaphane: question, then because",
+  "lineage": "neuro-de-armoring/SULFORAPHANE-FN-Q-X1206F",
+  "scope": "paragraph",
+  "words": 109,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "720b1d4b75e0bbac7703ff292cbdf166939fd073fae94f2ac239637801fdb784"
+ }
+]

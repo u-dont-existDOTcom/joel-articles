@@ -1,0 +1,28 @@
+{
+ "k1o": {
+  "lineage": "neuro-de-armoring/POTASSIUM-SCI-W1-X1206E",
+  "scope": "paragraph",
+  "name": "Writer version 1: first sentence tied to the sodium line",
+  "text": "The Science: The BHB salts already bring you sodium, which is why you shouldn't add more, and potassium works the other way, bringing high blood pressure down (Aburto, et al, 2013). Potassium seems to help your brain too, since people who ate more of it and less salt in a diet trial ended up in a slightly better mood and less tired (Torres, et al, 2008). Thinking and memory tend to be better with more potassium as well, at least among the 4,213 Chinese adults over 50 whose diets were studied (Na, et al, 2022). It can even ease the mood and behavior problems brought on by steroid drugs, which act like cortisol, as potassium supplements did for 13 of 16 children with leukemia (Pariury, et al, 2019). This lines up with folks online, who say potassium helped them feel emotions again, or tie their panic attacks to low potassium.",
+  "chance": 0.5,
+  "tells": "\"This lines up with folks online\"",
+  "human_tells": "\"which is why you shouldn't add more\" (a model writes \"Additionally, potassium plays a key role\")",
+  "diagnosis": "k1n read AI-Assisted Medium over its first sentence and AI-Assisted Low after (816dce68)",
+  "after_fix": "k1n",
+  "humanized": "one change: the first sentence says why the sodium line says no extra salt, then what potassium does the other way",
+  "trail": "x1206e: the potassium stretch and the sulforaphane paragraph, redone for the reader after his refusal of cards W-P73 and W-P76"
+ },
+ "k1p": {
+  "lineage": "neuro-de-armoring/POTASSIUM-SCI-W1B-X1206E",
+  "scope": "paragraph",
+  "name": "Writer version 1: the online sentence reworded",
+  "text": "The Science: On Strategy A, the BHB salts bring their own sodium, which can push your blood pressure up, and eating more potassium brings it back down (Aburto, et al, 2013). Potassium seems to help your brain too, since people who ate more of it and less salt in a diet trial ended up in a slightly better mood and less tired (Torres, et al, 2008). Thinking and memory tend to be better with more potassium as well, at least among the 4,213 Chinese adults over 50 whose diets were studied (Na, et al, 2022). It can even ease the mood and behavior problems brought on by steroid drugs, which act like cortisol, as potassium supplements did for 13 of 16 children with leukemia (Pariury, et al, 2019). And folks online say similar things, some that potassium helped them feel emotions again, and others that their panic attacks came with low potassium.",
+  "chance": 0.45,
+  "tells": "the first sentence as in k1n",
+  "human_tells": "\"some that potassium helped them feel emotions again, and others that\" (a model writes \"anecdotal reports suggest\")",
+  "diagnosis": "k1n read AI-Assisted Medium over its first sentence and AI-Assisted Low after (816dce68)",
+  "after_fix": "k1n",
+  "humanized": "one change: \"This lines up with folks online, who say\" made a plain sentence with \"some ... others\"",
+  "trail": "x1206e: the potassium stretch and the sulforaphane paragraph, redone for the reader after his refusal of cards W-P73 and W-P76"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "about": "Put round x1206e's sulforaphane line into HUMANIZED-SO-FAR.md (after Joel refused card W-P76 on 2026-12-06 20:55 UTC):\nthe Glutamate Shield's \"Function:\" paragraph, redone for the reader first (both things it does first, how second, the\none human study after the claim it shows). Through the apply gate (its check by itself read Human High in every window),\nthen the comparison gate and the fidelity check. The potassium stretch waits for its science paragraph.",
+ "runs": [
+  {
+   "applied": [
+    {
+     "key": "sulforaphane",
+     "whose": "mine",
+     "check": "checks-1206e14 fn16, Human High in one window (02fb1733); its stretch with the sprouts and NAC lines, checks-1206e14 fst6, Human High 138, Medium 4 (the NAC line's \"Turns down glutamate release.\", as it stands) (a9671563)",
+     "why": "card W-P76 refused (his message of 20:55 UTC: the card's studies opened sentences out of nowhere); redone for the reader: what it does for a Glutamate Storm first (tie up glutamate, clear oxidative stress, the post's own point), how (glutathione, made partly from glutamate, so making more glutathione uses up some of the extra glutamate), the one human study after the claim; the post's proteasome point kept in the form that holds (Liu 2014, in mice: the proteasome and autophagy), tied to the keto weeks' repair. Cut: the name Nrf2 (the reader can't act on it; with it the sentence read Human Medium, 5a58f6d4) and \"preventing the premature degradation of the cleanup machinery you are working so hard to build\" (no source shows that; Liu 2014 shows the cleanup boosted)",
+     "old": "Function: It acts as a \"Guardian of the Proteasome,\" preventing the premature degradation of the cleanup machinery you are working so hard to build. Sulforaphane is also a potent Nrf2 activator; if you are in a \"Glutamate Storm,\" it helps clear oxidative stress.",
+     "new": "Function: In a Glutamate Storm, sulforaphane may help tie up some of the extra glutamate and clear the oxidative stress that comes with it. It does both by raising glutathione, an antioxidant your brain makes partly out of glutamate, so making more glutathione uses up some of the extra glutamate. A week of broccoli sprout extract was enough to raise people's glutathione, in their blood and in parts of their brains ([Sedlak, et al, 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC5981770/)). Sulforaphane may also help your cells break down worn-out proteins, which is the repair the keto weeks of Strategy B are for. It boosted both of the systems that do that, the proteasome and autophagy, in mice ([Liu, et al, 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC3997618/))."
+    }
+   ],
+   "before_sha256": "d8181596ae24503bb37ab8a367d10ed2ee9896e0cd2b00177497e98593404a72",
+   "after_sha256": "7340505afb5d1687365a837395b9b1cc3d2395c93156ae42f8b70d5ce4cfddf2"
+  }
+ ]
+}

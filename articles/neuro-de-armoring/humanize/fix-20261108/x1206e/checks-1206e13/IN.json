@@ -1,0 +1,28 @@
+{
+ "fn15": {
+  "lineage": "neuro-de-armoring/SULFORAPHANE-FN-X1206F",
+  "scope": "paragraph",
+  "name": "Sulforaphane with both compare-read fixes (fn13 and fn14 together)",
+  "text": "Function: In a Glutamate Storm, sulforaphane may help tie up some of the extra glutamate and clear the oxidative stress that comes with it. It does both by raising glutathione, an antioxidant your brain makes partly out of glutamate, so making more of it uses up some of the extra. A week of broccoli sprout extract was enough to raise people's glutathione, in their blood and in parts of their brains (Sedlak, et al, 2018). Sulforaphane may also help with the repair the keto weeks of Strategy B are for, where your cells break down worn-out proteins, since in mice it boosted both systems that do that, the proteasome and autophagy (Liu, et al, 2014).",
+  "chance": 0.6,
+  "tells": "-",
+  "human_tells": "\"uses up some of the extra\" (a model writes \"facilitates glutamate sequestration\")",
+  "diagnosis": "each fix read Human High apart (431ca512, ae6b41b4)",
+  "after_fix": "fn13",
+  "humanized": "fn14's clause in fn13",
+  "trail": "x1206e: the potassium stretch and the sulforaphane paragraph, redone for the reader after his refusal of cards W-P73 and W-P76"
+ },
+ "fst5": {
+  "lineage": "neuro-de-armoring/SULFORAPHANE-STRETCH-X1206F2",
+  "scope": "stretch",
+  "name": "Sprouts, fn15, NAC",
+  "text": "Sulforaphane from 1 cup of broccoli sprouts (which also contain the myrosinase needed).\n\nFunction: In a Glutamate Storm, sulforaphane may help tie up some of the extra glutamate and clear the oxidative stress that comes with it. It does both by raising glutathione, an antioxidant your brain makes partly out of glutamate, so making more of it uses up some of the extra. A week of broccoli sprout extract was enough to raise people's glutathione, in their blood and in parts of their brains (Sedlak, et al, 2018). Sulforaphane may also help with the repair the keto weeks of Strategy B are for, where your cells break down worn-out proteins, since in mice it boosted both systems that do that, the proteasome and autophagy (Liu, et al, 2014).\n\nNAC: 1.8g – 2.4g (divided doses). Turns down glutamate release.",
+  "chance": 0.55,
+  "tells": "the NAC label",
+  "human_tells": "as fn15 (a model writes \"facilitates glutamate sequestration\")",
+  "diagnosis": "fst4 read High, Medium, High, Medium (a2a63f7a)",
+  "humanized": "fn15 in place between the sprouts and NAC lines; each sentence leads on its payoff",
+  "narrowed": "neuro-de-armoring/SULFORAPHANE-FN-X1206F, neuro-de-armoring/SULFORAPHANE-FN-UP-X1206F",
+  "trail": "x1206e: the potassium stretch and the sulforaphane paragraph, redone for the reader after his refusal of cards W-P73 and W-P76"
+ }
+}

@@ -1,0 +1,24 @@
+[
+ {
+  "key": "fn11",
+  "name": "fn8 plus the proteasome sentence only",
+  "lineage": "neuro-de-armoring/SULFORAPHANE-FN-X1206F",
+  "scope": "paragraph",
+  "words": 106,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "7d132cabb5b58c55e1f032f61b6dbacf77fed31cbd41702905ae8d6016ce4666"
+ },
+ {
+  "key": "fn12",
+  "name": "fn8 plus \"uses some of that glutamate up\" only",
+  "lineage": "neuro-de-armoring/SULFORAPHANE-FN-UP-X1206F",
+  "scope": "paragraph",
+  "words": 75,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "e16e190934866bd1fc4964e3d2c2b0b083ed41e65d639eb2e0a5c0da18504c36"
+ }
+]

@@ -1,0 +1,26 @@
+# x1206e: taught writer's versions
+
+Each text checked by itself in Pangram's web app (Pangram 4.1 (web app, his account, in the desktop app's browser pane)). Predictions were written first (PREDICTIONS.md). Each window's confidence is given; a window that reads Human at less than High is work to do (E278), Low first.
+
+| text | words | mine | result | windows | link |
+|---|---|---|---|---|---|
+| k1l: Potassium science, taught writer version 1 | 153 | AI (0.45) | AI Detected, 54.3% AI | AI-Assisted (Medium, 33 words), AI-Assisted (Low, 35 words), AI-Assisted (Low, 30 words), AI-Assisted (Low, 55 words) | [result](https://www.pangram.com/history/216c5b2f-cb02-49c8-8cfb-1174c53ed756) |
+| k1m: Potassium science, taught writer version 2 ("two jobs") | 154 | AI (0.45) | AI Detected, 88.3% AI | AI-Assisted (Low, 35 words), AI (Low, 39 words), AI (High, 29 words), AI (Low, 51 words) | [result](https://www.pangram.com/history/a52b1a0c-6e19-4f5e-9013-01b5080d5688) |
+
+## k1l: Potassium science, taught writer version 1
+
+AI Detected, 54.3% AI: https://www.pangram.com/history/216c5b2f-cb02-49c8-8cfb-1174c53ed756
+
+- AI-Assisted (Medium, 33 words): The Science: On Strategy A, the BHB salts bring their own sodium, which can push your blood pressure up, so we eat more potassium to bring it back down (Aburto, et al, 2013). ...
+- AI-Assisted (Low, 35 words): Potassium seems to help your brain too, since people who ate more of it and less salt in a diet trial ended up in a slightly better mood and less tired (Torres, et al, 2008). ...
+- AI-Assisted (Low, 30 words): Thinking and memory tend to be better with more potassium as well, at least among the 4,213 Chinese adults over 50 whose diets were studied (Na, et al, 2022). ...
+- AI-Assisted (Low, 55 words): It can even ease the mood and behavior problems brought on by steroid drugs, which act like cortisol, as potassium supplements did for 13 of 16 children with leukemia (Pariury, et al, 2019). This lines up with folks online, who say potassium helped them feel emotions again, or tie their panic attacks to low potassium. ...
+
+## k1m: Potassium science, taught writer version 2 ("two jobs")
+
+AI Detected, 88.3% AI: https://www.pangram.com/history/a52b1a0c-6e19-4f5e-9013-01b5080d5688
+
+- AI-Assisted (Low, 35 words): The Science: Potassium does two jobs on Strategy A. The BHB salts bring their own sodium, which can push your blood pressure up, and eating more potassium brings it back down (Aburto, et al, 2013). ...
+- AI (Low, 39 words): The other job is in your brain, where it seems to help, since people in a diet trial who ate more potassium and less salt ended up in a slightly better mood and less tired (Torres, et al, 2008). ...
+- AI (High, 29 words): People who eat more of it also tend to think and remember better, which is what showed up among 4,213 Chinese adults over 50 (Na, et al, 2022). ...
+- AI (Low, 51 words): Even when mood and behavior problems come from steroid drugs, which act like cortisol, potassium supplements can ease them, as they did in 13 of 16 children with leukemia (Pariury, et al, 2019). And folks online say potassium helped them feel emotions again, or tie their panic attacks to low potassium. ...

@@ -1,0 +1,41 @@
+{
+ "k1k": {
+  "lineage": "neuro-de-armoring/POTASSIUM-SCI-X1206E",
+  "scope": "paragraph",
+  "name": "Potassium science E: the brain point with its first reason",
+  "text": "The Science: On Strategy A, the BHB salts bring their own sodium, which can push your blood pressure up, and eating more potassium brings it back down (Aburto, et al, 2013). It seems to help your brain too, since people in a diet trial who ate more potassium and less salt ended up in a slightly better mood and less tired (Torres, et al, 2008). And in a study of 4,213 Chinese adults over 50, the ones who ate more of it tended to think and remember better (Na, et al, 2022). Potassium supplements even eased the mood and behavior problems that steroid drugs, which act like cortisol, had brought on in 13 of 16 children with leukemia (Pariury, et al, 2019). And folks online say potassium helped them feel emotions again, or tie their panic attacks to low potassium.",
+  "chance": 0.45,
+  "tells": "the online sentence",
+  "human_tells": "\"It seems to help your brain too, since\" (a model writes \"Additionally, research indicates\")",
+  "diagnosis": "k1j read AI Low over \"It seems to help your brain too.\" and the joined studies (7a4d079b)",
+  "after_fix": "k1j",
+  "humanized": "one change: the short claim joined to its first reason, the memory study its own sentence",
+  "trail": "x1206e: the potassium stretch and the sulforaphane paragraph, redone for the reader after his refusal of cards W-P73 and W-P76"
+ },
+ "fn8": {
+  "lineage": "neuro-de-armoring/SULFORAPHANE-FN-X1206F",
+  "scope": "paragraph",
+  "name": "Sulforaphane short, the Nrf2 clause out",
+  "text": "Function: In a Glutamate Storm, sulforaphane may help tie up some of the extra glutamate and clear the oxidative stress that comes with it. It does both by raising glutathione, an antioxidant your brain makes partly out of glutamate. A week of broccoli sprout extract was enough to raise people's glutathione, in their blood and in parts of their brains (Sedlak, et al, 2018).",
+  "chance": 0.55,
+  "tells": "-",
+  "human_tells": "\"It does both by raising glutathione\" (a model writes \"Sulforaphane is a potent Nrf2 activator\")",
+  "diagnosis": "fn7 read Human Medium, Low (over the Nrf2 clause), Medium (b7f11abd)",
+  "after_fix": "fn7",
+  "humanized": "one change: the Low window's Nrf2 clause cut",
+  "trail": "x1206e: the potassium stretch and the sulforaphane paragraph, redone for the reader after his refusal of cards W-P73 and W-P76"
+ },
+ "fn9": {
+  "lineage": "neuro-de-armoring/SULFORAPHANE-FN-NRF2-X1206F",
+  "scope": "paragraph",
+  "name": "Sulforaphane short, Nrf2 as what it switches on",
+  "text": "Function: In a Glutamate Storm, sulforaphane may help tie up some of the extra glutamate and clear the oxidative stress that comes with it. It does both by switching on Nrf2, which raises glutathione, an antioxidant your brain makes partly out of glutamate. A week of broccoli sprout extract was enough to raise people's glutathione, in their blood and in parts of their brains (Sedlak, et al, 2018).",
+  "chance": 0.5,
+  "tells": "-",
+  "human_tells": "\"It does both by switching on Nrf2\" (a model writes \"acts as a potent Nrf2 activator\")",
+  "diagnosis": "fn7 read Human Medium, Low (over the Nrf2 clause), Medium (b7f11abd)",
+  "after_fix": "fn7",
+  "humanized": "one change: the second sentence reordered, Nrf2 kept",
+  "trail": "x1206e: the potassium stretch and the sulforaphane paragraph, redone for the reader after his refusal of cards W-P73 and W-P76"
+ }
+}

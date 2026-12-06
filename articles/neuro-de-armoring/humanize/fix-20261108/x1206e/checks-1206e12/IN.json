@@ -1,0 +1,28 @@
+{
+ "fn13": {
+  "lineage": "neuro-de-armoring/SULFORAPHANE-FN-X1206F",
+  "scope": "paragraph",
+  "name": "fn11 with the proteasome sentence leading on the repair",
+  "text": "Function: In a Glutamate Storm, sulforaphane may help tie up some of the extra glutamate and clear the oxidative stress that comes with it. It does both by raising glutathione, an antioxidant your brain makes partly out of glutamate. A week of broccoli sprout extract was enough to raise people's glutathione, in their blood and in parts of their brains (Sedlak, et al, 2018). Sulforaphane may also help with the repair the keto weeks of Strategy B are for, where your cells break down worn-out proteins, since in mice it boosted both systems that do that, the proteasome and autophagy (Liu, et al, 2014).",
+  "chance": 0.5,
+  "tells": "-",
+  "human_tells": "\"the repair the keto weeks of Strategy B are for\" (a model writes \"which supports cellular homeostasis\")",
+  "diagnosis": "fn11 read Medium over the proteasome sentence (1883175e)",
+  "after_fix": "fn11",
+  "humanized": "one change: that sentence leads on the repair it helps, the systems after",
+  "trail": "x1206e: the potassium stretch and the sulforaphane paragraph, redone for the reader after his refusal of cards W-P73 and W-P76"
+ },
+ "fn14": {
+  "lineage": "neuro-de-armoring/SULFORAPHANE-FN-UP-X1206F",
+  "scope": "paragraph",
+  "name": "fn8 with \"making more of it uses up some of the extra\"",
+  "text": "Function: In a Glutamate Storm, sulforaphane may help tie up some of the extra glutamate and clear the oxidative stress that comes with it. It does both by raising glutathione, an antioxidant your brain makes partly out of glutamate, so making more of it uses up some of the extra. A week of broccoli sprout extract was enough to raise people's glutathione, in their blood and in parts of their brains (Sedlak, et al, 2018).",
+  "chance": 0.5,
+  "tells": "-",
+  "human_tells": "\"uses up some of the extra\" (a model writes \"facilitates glutamate sequestration\")",
+  "diagnosis": "fn12 read Medium over its second sentence (132e0d37)",
+  "after_fix": "fn12",
+  "humanized": "one change: the clause said shorter, \"the extra\" pointing back to the extra glutamate",
+  "trail": "x1206e: the potassium stretch and the sulforaphane paragraph, redone for the reader after his refusal of cards W-P73 and W-P76"
+ }
+}

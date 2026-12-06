@@ -1,0 +1,80 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "fn6": {
+   "uuid": "988a3111-5223-41a4-b05b-8758611c1043",
+   "at": "2026-12-06T21:19:03Z",
+   "headline": "AI Detected",
+   "ai": 0.669289767742157,
+   "words": 71,
+   "windows": [
+    [
+     "Human",
+     "Low",
+     24,
+     "Function: In a Glutamate Storm, sulforaphane may help tie up some of the extra glutamate and clear the oxidative stress that comes with it."
+    ],
+    [
+     "AI-Generated",
+     "Medium",
+     47,
+     "It switches on Nrf2, your cells' own antioxidant switch, which makes more glutathione, and your brain builds glutathione partly out of glutamate. A week of broccoli sprout extract was enough to raise it in people's blood and in parts of their brains (Sedlak, et al, 2018)."
+    ]
+   ]
+  },
+  "k2g": {
+   "uuid": "b98cc31e-2957-40cb-93dd-5d2fdbaf55e2",
+   "at": "2026-12-06T21:18:53Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 102,
+   "windows": [
+    [
+     "Human",
+     "High",
+     102,
+     "We don't know yet if extra helps when you already get enough, but few of us do--only about 3 in 10 Americans reach even the official Adequate Intake of 2,600mg a day for women and 3,400mg for men (Dietary Guidelines Advisory Committee, 2024). Stone Age diets are estimated to have had more than 4 times the potassium we eat now (Sebastian, et al, 2006), so eating closer to a paleo diet probably gets you more potassium than adding a couple of potatoes would, but the potatoes and greens in the menu below are the easy way to start."
+    ]
+   ]
+  },
+  "k1i": {
+   "uuid": "30ac710f-92ef-4912-925d-0d1bea5d7ce6",
+   "at": "2026-12-06T21:18:43Z",
+   "headline": "AI Detected",
+   "ai": 0.7552448511123657,
+   "words": 137,
+   "windows": [
+    [
+     "AI-Assisted",
+     "Medium",
+     31,
+     "The Science: On Strategy A, the BHB salts bring their own sodium, which can push your blood pressure up, and eating more potassium brings it back down (Aburto, et al, 2013)."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     7,
+     "It seems to help your brain too."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     51,
+     "People in a diet trial who ate more potassium and less salt ended up in a slightly better mood and less tired (Torres, et al, 2008), and people who eat more of it tend to keep their memory better as they age (Na, et al, 2022), though not every study agrees."
+    ],
+    [
+     "AI-Assisted",
+     "Low",
+     30,
+     "Potassium supplements even eased the mood and behavior problems that steroid drugs, which act like cortisol, had brought on in 13 of 16 children with leukemia (Pariury, et al, 2019)."
+    ],
+    [
+     "AI-Assisted",
+     "Low",
+     18,
+     "And folks online say potassium helped them feel emotions again, or tie their panic attacks to low potassium."
+    ]
+   ]
+  }
+ }
+}

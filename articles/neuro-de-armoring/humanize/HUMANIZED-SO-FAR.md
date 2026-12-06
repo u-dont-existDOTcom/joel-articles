@@ -130,11 +130,11 @@ Before ketones and before D-Serine, deal with cortisol directly, because cortiso
 
 Who it's for: Folks with high cortisol, indicated by symptoms described as "wired but tired", along with waking up in the middle of the night. My friend Scott has exactly this profile, and nothing else in this protocol here helped him as much as PS. The cortisol-lowering effect of PS is mostly shown in chronically stressed people like him. Having said that, I don't know if he had high cortisol, but he knows he's got slow-COMT, a gene variant (Val158Met) that slows the clearance of the more acute stress hormones, adrenaline and noradrenaline. When those two hang around, you get stuck on high alert, as with high cortisol, although the evidence for PS lowering acute stress hormones is weaker.
 
-Dose: Take about 800 mg of plain PS a day, earlier in the day. Why 800 mg? Because that's the dose of plain PS that blunted the cortisol response to hard exercise when healthy men took it for 10 days ([Monteleone, et al, 1992](https://pubmed.ncbi.nlm.nih.gov/1325348/)). A later study reports that 400 mg a day of plain PS didn't blunt it, although in that study's own test, 600 mg a day for 10 days did lower the cortisol peak after moderate exercise ([Starks, et al, 2008](https://pmc.ncbi.nlm.nih.gov/articles/PMC2503954/)). You'll also see a "PS complex" for sale, which is PS mixed with another fat, phosphatidic acid (PA). I'm not recommending that mix, because its dose response looks hard to predict: it worked at 400 mg in the mental stress test studies, but its 600 and 800 mg doses didn't ([Hellhammer, et al, 2004](https://edoc.unibas.ch/8375)). Plain PS is also the only kind I've seen work, with Scott. Just make sure the bottle says phosphatidylserine, because phosphatidylcholine (PC) has almost the same name, and it won't lower your cortisol. We use PC in this protocol for something else, as a source of choline (see [the uridine section below](https://ibogaqueen.substack.com/i/181671197/dopamine-receptor-burnout-daws-pattern-uridine-monophosphate)).
+Dose: Take about 800mg of plain PS a day, earlier in the day. Why 800mg? Because that's the dose of plain PS that blunted the cortisol response to hard exercise when healthy men took it for 10 days ([Monteleone, et al, 1992](https://pubmed.ncbi.nlm.nih.gov/1325348/)). A later study reports that 400mg a day of plain PS didn't blunt it, although in that study's own test, 600mg a day for 10 days did lower the cortisol peak after moderate exercise ([Starks, et al, 2008](https://pmc.ncbi.nlm.nih.gov/articles/PMC2503954/)). You'll also see a "PS complex" for sale, which is PS mixed with another fat, phosphatidic acid (PA). I'm not recommending that mix, because its dose response looks hard to predict: it worked at 400mg in the mental stress test studies, but its 600 and 800mg doses didn't ([Hellhammer, et al, 2004](https://edoc.unibas.ch/8375)). Plain PS is also the only kind I've seen work, with Scott. Just make sure the bottle says phosphatidylserine, because phosphatidylcholine (PC) has almost the same name, and it won't lower your cortisol. We use PC in this protocol for something else, as a source of choline (see [the uridine section below](https://ibogaqueen.substack.com/i/181671197/dopamine-receptor-burnout-daws-pattern-uridine-monophosphate)).
 
-Food instead of capsules: If you'd rather not take capsules, this is one of the few supplements you can get enough of from eating fish. Atlantic mackerel has the most (~480 mg/100g), so about 170g of it gives you the 800 mg dose, though the studies tested capsules, not fish. Herring has ~360 mg, and tuna less (~194 mg), but tuna's not one to eat every day anyway, because of the mercury.
+Food instead of capsules: If you'd rather not take capsules, this is one of the few supplements you can get enough of from eating fish. Atlantic mackerel has the most (~480mg/100g), so about 170g of it gives you the 800mg dose, though the studies tested capsules, not fish. Herring has ~360mg, and tuna less (~194mg), but tuna's not one to eat every day anyway, because of the mercury.
 
-⚠️ The catch, again: PS probably won't do much for you if your cortisol isn't high. In the main trial, which used the PS-and-PA mix at 400 mg, the mix calmed the cortisol response to stress in chronically stressed men, but did nothing in men who weren't very stressed, and no group's cortisol went too low ([Hellhammer, et al, 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC4237891/)). But the trials mostly didn't look at whether PS can leave you feeling flat, numb or without drive, so if you notice that, stop taking it rather than upping the dose.
+⚠️ The catch, again: PS probably won't do much for you if your cortisol isn't high. In the main trial, which used the PS-and-PA mix at 400mg, the mix calmed the cortisol response to stress in chronically stressed men, but did nothing in men who weren't very stressed, and no group's cortisol went too low ([Hellhammer, et al, 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC4237891/)). But the trials mostly didn't look at whether PS can leave you feeling flat, numb or without drive, so if you notice that, stop taking it rather than upping the dose.
 
 Being "wired but tired" can indicate high cortisol, but other things can also cause it, even low cortisol, so how you feel can't tell you for sure. Only a lab test can tell the difference, like a 4-point salivary cortisol test, which samples your saliva 4 times from morning to night. Adrenal disease does show physical signs though, and [the signs of very low cortisol](https://pmc.ncbi.nlm.nih.gov/articles/PMC4880116/) include low blood pressure, including dizziness or faintness when standing, unexplained weight loss, salt cravings (low sodium levels, sometimes high potassium), darkening of skin or gums, and GI distress including loss of appetite. [Signs of very high cortisol](https://pmc.ncbi.nlm.nih.gov/articles/PMC2386281/) include easy bruising, weak muscles (esp. legs), wide reddish-purple stretch marks, and reddish facial color. If you have any of these, see a doctor instead of taking PS.
 
@@ -158,7 +158,7 @@ Vivid dreams and increased sensitivity to psychedelics are the hoped-for benefit
 
 Who this is for: 5-HTP is not for every depressed person either. It could help, though, with a low-serotonin-looking pattern, where it's hard to fall asleep and your mood is low, without much warmth to it. At night you get anxious and keep going over the same things. It makes more sense if there's also a genetic or clinical reason to suspect a bottleneck in serotonin synthesis, like with Scott, whose genetic data pointed to a TPH2 bottleneck, and 5-HTP helped his sleep and mood. 5-HTP skips over that bottleneck, because your body uses it to make serotonin directly, so people who respond to it can feel it quickly, although it's not as strong for sleep or mood as some hype it up to be (see this [broad review of 5-HTP](https://pmc.ncbi.nlm.nih.gov/articles/PMC7796270/)). I'd avoid casually experimenting with 5-HTP if you're agitated or manic, as it could sometimes push that further. And don't take it with anything else that raises serotonin, like most antidepressants or MDMA, since together they can cause serotonin syndrome, a dangerous overload of serotonin (the warnings at the top list those drugs).
 
-Scott took 100 mg 5-HTP sublingually at night, with 10–20 mg P5P sublingually in the morning. The P5P isn't there as a stimulant, but as the active form of vitamin B6, which the enzyme that converts 5-HTP to serotonin (aromatic amino-acid decarboxylase) needs. He's genetically slow-COMT, making him sensitive to too much P5P.
+Scott took 100mg 5-HTP sublingually at night, with 10–20mg P5P sublingually in the morning. The P5P isn't there as a stimulant, but as the active form of vitamin B6, which the enzyme that converts 5-HTP to serotonin (aromatic amino-acid decarboxylase) needs. He's genetically slow-COMT, making him sensitive to too much P5P.
 
 Start lower and do the trial with just 50mg 5-HTP at night for 2–3 nights, then go up to 100mg if 50mg was clearly helpful and not causing side effects, and stay on it as long as it benefits you. You can also add 10–20mg P5P in the morning, like Scott did, especially if the 5-HTP felt like it "almost worked," as that could be a sign it wasn't converting cleanly over to serotonin. Don't do the trial at the same time as the other suggested regimen changes (like UMP, agmatine, D-serine, psychedelics, or prescription medication changes), since the point is to see whether the 5-HTP itself is doing anything. If it's the right tool, the first things you'll usually notice are your mood or sleep quality improves, you have less nighttime rumination, and your dreams become more vivid or memorable.
 
@@ -190,21 +190,21 @@ Potassium:
 
 The Science: Your nerves need potassium to fire and reset ([NIH, 2022](https://ods.od.nih.gov/factsheets/Potassium-HealthProfessional/)), yet most of us eat less than the recommended amount: only about 3 in 10 Americans reach it ([Dietary Guidelines Advisory Committee, 2024](https://www.dietaryguidelines.gov/sites/default/files/2024-12/Part%20D_Ch%201_%20Data%20Analysis_FINAL_508.pdf)). In a diet trial, people who took in more potassium and less salt had better mood and less fatigue ([Torres, et al, 2008](https://pubmed.ncbi.nlm.nih.gov/18466657/)), and potassium supplements eased mood and behavior problems in 13 of 16 children taking steroid drugs, which mimic the stress hormone cortisol ([Pariury, et al, 2019](https://pubmed.ncbi.nlm.nih.gov/31538841/)). People describe it firsthand too: some say potassium helped them [feel emotions again](https://www.reddit.com/r/POTS/comments/1go5xl1/did_anybody_notice_how_potassium_makes_you/), and others tie their [panic attacks to low potassium](https://www.reddit.com/r/Anxietyhelp/comments/1d52hl6/low_potassium_an_issue_for_anyone/). People who eat more of it also tend to think and remember better as they get older ([Na, et al, 2022](https://doaj.org/article/335f413ec4a5414d8abb24b26101837e)), though not every study agrees, and none yet shows extra potassium helping people who already get enough. Some people need more than others, too, since diarrhea, diuretics and some inherited kidney conditions drain it ([NIH, 2022](https://ods.od.nih.gov/factsheets/Potassium-HealthProfessional/); [Cruz, et al, 2001](https://pubmed.ncbi.nlm.nih.gov/11168953/)). More potassium also brings high blood pressure down ([Aburto, et al, 2013](https://pubmed.ncbi.nlm.nih.gov/23558164/)), which matters on Strategy A, since its salts bring their own sodium. Stone Age diets are estimated to have had more than four times the potassium we eat now ([Sebastian, et al, 2006](https://pubmed.ncbi.nlm.nih.gov/17275582/)), so eating closer to a paleo diet probably does more than adding a couple of potatoes, but the potatoes and greens below are the easy way to start. If you have kidney disease or take a blood pressure drug that holds on to potassium, like an ACE inhibitor or an ARB, ask your doctor first, since potassium can build up in your blood ([NIH, 2022](https://ods.od.nih.gov/factsheets/Potassium-HealthProfessional/)).
 
-The Target: Aim for 4,700 mg of Potassium daily.
+The Target: Aim for 4,700mg of Potassium daily.
 
 The Source: Food Only. (Supplements are limited to 99mg, and bigger doses need a doctor's supervision.)
 
 The Menu (The "Shield" Foods):
 
-Potato (Baked with skin): ~925 mg.
+Potato (Baked with skin): ~925mg.
 
-Beet Greens (Cooked): ~1,300 mg per cup.
+Beet Greens (Cooked): ~1,300mg per cup.
 
-Salmon: ~1,000 mg per filet.
+Salmon: ~1,000mg per filet.
 
-Avocado: ~700-900 mg.
+Avocado: ~700-900mg.
 
-Coconut Water: ~600 mg per cup.
+Coconut Water: ~600mg per cup.
 
 The Strategy: Eat 2 large potatoes and 2 cups of greens every single day. That gets you close to the target, and the rest comes from your other food.
 
@@ -214,11 +214,11 @@ If on Resilience Mode, Strategy B (Keto Diet): [***See my Keto Adaptation Guide 
 
 Sulforaphane from 1 cup of broccoli sprouts (which also contain the myrosinase needed).
 
-Function: It acts as a "Guardian of the Proteasome," preventing the premature degradation of the cleanup machinery you are working so hard to build. Sulforaphane is also a potent Nrf2 activator; if you are in a "Glutamate Storm," it helps clear oxidative stress.
+Function: In a Glutamate Storm, sulforaphane may help tie up some of the extra glutamate and clear the oxidative stress that comes with it. It does both by raising glutathione, an antioxidant your brain makes partly out of glutamate, so making more glutathione uses up some of the extra glutamate. A week of broccoli sprout extract was enough to raise people's glutathione, in their blood and in parts of their brains ([Sedlak, et al, 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC5981770/)). Sulforaphane may also help your cells break down worn-out proteins, which is the repair the keto weeks of Strategy B are for. It boosted both of the systems that do that, the proteasome and autophagy, in mice ([Liu, et al, 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC3997618/)).
 
 NAC: 1.8g – 2.4g (divided doses). *Turns down glutamate release.*
 
-Agmatine Sulfate (Optional Trial): Start with 250–500 mg in the morning or early afternoon for 3 days. If it clearly reduces the hot/itchy/reactive state without flattening mood, use 500 mg once or twice daily. For this protocol, cap at 1 g/day.
+Agmatine Sulfate (Optional Trial): Start with 250–500mg in the morning or early afternoon for 3 days. If it clearly reduces the hot/itchy/reactive state without flattening mood, use 500mg once or twice daily. For this protocol, cap at 1g/day.
 
 Best fit: Glutamate Storm + rumination/compulsion + inflammatory or neuropathic "pain-y" body state.
 
@@ -318,7 +318,7 @@ Use L-Serine for daily maintenance and background hardware support.
 
 Use D-Serine for planned sessions where you need to "force" memory reconsolidation. [Best price from LifeLab](https://www.lifelabsupplements.com/d-serine). Take PQQ & Ketones first, the D-serine about 45 minutes later, and start the session about 45 minutes after that, so that your brain is fueled when the D-serine starts working.
 
-Warning: High doses of D-Serine damaged the kidneys in rat studies, so it carries a kidney caution, though kidney problems have been rare in human studies. Do not exceed 30mg/kg, even when that's less than the dose above, as it is for anyone under about 47 kg (104 lb), and ensure high water intake.
+Warning: High doses of D-Serine damaged the kidneys in rat studies, so it carries a kidney caution, though kidney problems have been rare in human studies. Do not exceed 30mg/kg, even when that's less than the dose above, as it is for anyone under about 47kg (104lb), and ensure high water intake.
 
 ## Part 5: THE TIMELINE (The 8-Week Path)
 
@@ -326,11 +326,11 @@ Weeks 1–2: The Glutamate Storm (Anxiety Phase)Protocol:Self-care: Cold showers
 
 Supplement daily:
 
-Phosphatidylserine (plain PS) about 800 mg earlier in the day only if you fit the high-cortisol profile + 1 cup broccoli sprouts + Magnesium Glycinate 400 mg with zinc at night + L-Serine + NAC 1.8–2.4 g divided.
+Phosphatidylserine (plain PS) about 800mg earlier in the day only if you fit the high-cortisol profile + 1 cup broccoli sprouts + Magnesium Glycinate 400mg with zinc at night + L-Serine + NAC 1.8–2.4g divided.
 
-For the zinc, I'd use zinc carnosine, since it's better tolerated than other forms of zinc and also helps repair leaky gut ([Mahmood, et al, 2007](https://pmc.ncbi.nlm.nih.gov/articles/PMC1856764)). A standard dose is up to 75 mg a day, which holds 16 mg of elemental zinc, and if it causes nausea, take less at a time. Zinc can lower your copper over time, so I'd also take 1–2 mg of elemental copper a day, as copper gluconate or citrate (not cupric oxide, which is poorly absorbed). For L-serine, I'd do 5–15 g a day, depending how it feels. Higher doses bring more GI distress, though up to 30 g a day has been used in trials for neurodegenerative conditions ([Levine, et al, 2017](https://doi.org/10.1080/21678421.2016.1221971)).
+For the zinc, I'd use zinc carnosine, since it's better tolerated than other forms of zinc and also helps repair leaky gut ([Mahmood, et al, 2007](https://pmc.ncbi.nlm.nih.gov/articles/PMC1856764)). A standard dose is up to 75mg a day, which holds 16mg of elemental zinc, and if it causes nausea, take less at a time. Zinc can lower your copper over time, so I'd also take 1–2mg of elemental copper a day, as copper gluconate or citrate (not cupric oxide, which is poorly absorbed). For L-serine, I'd do 5–15g a day, depending how it feels. Higher doses bring more GI distress, though up to 30g a day has been used in trials for neurodegenerative conditions ([Levine, et al, 2017](https://doi.org/10.1080/21678421.2016.1221971)).
 
-Optional add-on: Agmatine Sulfate 250–500 mg in the morning or early afternoon for 3 days, then increasing to 500 mg once or twice daily only if it clearly reduces the hot/itchy/reactive state without flattening mood. Cap at 1 g/day in this protocol. Do not add agmatine on the same day you start PS, start D-Serine, change NAC dose, begin keto, microdose, or introduce any other major variable.
+Optional add-on: Agmatine Sulfate 250–500mg in the morning or early afternoon for 3 days, then increasing to 500mg once or twice daily only if it clearly reduces the hot/itchy/reactive state without flattening mood. Cap at 1g/day in this protocol. Do not add agmatine on the same day you start PS, start D-Serine, change NAC dose, begin keto, microdose, or introduce any other major variable.
 
 If PS leaves you flat OR more wired, you're not a high-cortisol responder--drop it. If agmatine gives you any of its stop signs ([the Agmatine Warning at the top](https://ibogaqueen.substack.com/i/181671197/a-complete-guide-to-bio-de-armoring))--drop it.
 
@@ -346,9 +346,9 @@ Protocol:Reduce or stop phosphatidylserine here. This phase is low-drive and gra
 
 Also stop agmatine here unless it is unmistakably helping acute glutamate storms without worsening flatness. The Void phase is already low-drive and gray; agmatine can over-brake the system in the same direction.
 
-UMP trial if the Void looks like DAWS: 150–300 mg UMP in the morning with food for 3–7 days, with choline + DHA/EPA in place. Best fit: low dreams, weak visuals, high psychedelic tolerance, dopamine-agonist withdrawal history, ketamine/LSD craving, or dopamine-hit chasing. Do not take UMP on the same day as a psychedelic trip, and assume old psychedelic doses may become too strong if sensitivity returns.
+UMP trial if the Void looks like DAWS: 150–300mg UMP in the morning with food for 3–7 days, with choline + DHA/EPA in place. Best fit: low dreams, weak visuals, high psychedelic tolerance, dopamine-agonist withdrawal history, ketamine/LSD craving, or dopamine-hit chasing. Do not take UMP on the same day as a psychedelic trip, and assume old psychedelic doses may become too strong if sensitivity returns.
 
-5-HTP trial if the bottleneck looks serotonergic: 50 mg at night for 2–3 nights, then 100 mg if that clearly helped without side effects, for as long as it benefits you, with optional P5P 10–20 mg in the morning. Best fit: poor sleep, low mood warmth, nighttime rumination, or TPH2-style serotonin synthesis bottleneck. Do not use with serotonergic medications/supplements, ayahuasca/harmalas, iboga, MDMA, DXM, or tramadol.
+5-HTP trial if the bottleneck looks serotonergic: 50mg at night for 2–3 nights, then 100mg if that clearly helped without side effects, for as long as it benefits you, with optional P5P 10–20mg in the morning. Best fit: poor sleep, low mood warmth, nighttime rumination, or TPH2-style serotonin synthesis bottleneck. Do not use with serotonergic medications/supplements, ayahuasca/harmalas, iboga, MDMA, DXM, or tramadol.
 
 Hot showers for the numbness, with [Scenario C](https://ibogaqueen.substack.com/i/181671197/scenario-c-the-void)'s hot and cold routine as the stronger option. *No hot showers if heart rate elevated or heart-rate-variability reduced*. Micro-dose Tabernanthe elliptica or Male Iboga (if heart is ok: an ECG is how to know).
 

@@ -1,0 +1,35 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "fn14": {
+   "uuid": "ae6b41b4-d32c-48c1-9909-9d0074520bfe",
+   "at": "2026-12-06T21:33:21Z",
+   "headline": "Human Written",
+   "ai": 2.233806967279385e-36,
+   "words": 76,
+   "windows": [
+    [
+     "Human",
+     "High",
+     76,
+     "Function: In a Glutamate Storm, sulforaphane may help tie up some of the extra glutamate and clear the oxidative stress that comes with it. It does both by raising glutathione, an antioxidant your brain makes partly out of glutamate, so making more of it uses up some of the extra. A week of broccoli sprout extract was enough to raise people's glutathione, in their blood and in parts of their brains (Sedlak, et al, 2018)."
+    ]
+   ]
+  },
+  "fn13": {
+   "uuid": "431ca512-6e96-46a6-a902-8506ff31620a",
+   "at": "2026-12-06T21:33:09Z",
+   "headline": "Human Written",
+   "ai": 5.45857147968233e-18,
+   "words": 106,
+   "windows": [
+    [
+     "Human",
+     "High",
+     106,
+     "Function: In a Glutamate Storm, sulforaphane may help tie up some of the extra glutamate and clear the oxidative stress that comes with it. It does both by raising glutathione, an antioxidant your brain makes partly out of glutamate. A week of broccoli sprout extract was enough to raise people's glutathione, in their blood and in parts of their brains (Sedlak, et al, 2018). Sulforaphane may also help with the repair the keto weeks of Strategy B are for, where your cells break down worn-out proteins, since in mice it boosted both systems that do that, the proteasome and autophagy (Liu, et al, 2014)."
+    ]
+   ]
+  }
+ }
+}

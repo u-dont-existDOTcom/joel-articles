@@ -1,0 +1,55 @@
+{
+ "summary": {
+  "readers_missing": [],
+  "totals": {
+   "1": {
+    "parsed": 1,
+    "total_line": 1
+   }
+  },
+  "findings": 1,
+  "by_severity": {
+   "1": 1
+  },
+  "by_kind": {
+   "lost": 1
+  },
+  "same_as_original": [],
+  "owner_words": [],
+  "not_found": [],
+  "paragraphs": 16,
+  "paragraphs_hit": {
+   "1": 1,
+   "2": 0,
+   "3": 0
+  }
+ },
+ "findings": [
+  {
+   "id": "F1.1",
+   "part": 1,
+   "now": "Sulforaphane may also help your cells break down worn-out proteins, which is the repair the keto weeks of Strategy B are for. It boosted both of the systems that do that, the proteasome and autophagy, in mice (Liu, et al, 2014).",
+   "published": "Function: It acts as a \"Guardian of the Proteasome,\" preventing the premature degradation of the cleanup machinery you are working so hard to build.",
+   "kind": "lost",
+   "severity": 1,
+   "why": "PUBLISHED says sulforaphane protects the cleanup machinery (the proteasome) from breaking down too early, but NOW says it boosts the proteasome and autophagy, which is a different claim (fine if this was a deliberate, sourced correction, otherwise the protection point is gone).",
+   "now_found": 1.0,
+   "now_blocks": [
+    8
+   ],
+   "where": [
+    "the opening, P9"
+   ],
+   "block_hashes": [
+    "34783b4d846c748b"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    8
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  }
+ ]
+}
