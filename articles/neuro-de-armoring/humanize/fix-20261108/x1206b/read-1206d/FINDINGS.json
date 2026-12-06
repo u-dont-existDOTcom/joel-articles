@@ -1,0 +1,339 @@
+{
+ "summary": {
+  "readers_missing": [],
+  "totals": {
+   "1": {
+    "parsed": 12,
+    "total_line": 12
+   }
+  },
+  "findings": 12,
+  "by_severity": {
+   "1": 6,
+   "2": 6
+  },
+  "by_kind": {
+   "unclear": 7,
+   "lost": 4,
+   "vaguer": 1
+  },
+  "same_as_original": [],
+  "owner_words": [
+   "F1.1",
+   "F1.2",
+   "F1.3"
+  ],
+  "not_found": [],
+  "paragraphs": 10,
+  "paragraphs_hit": {
+   "1": 5,
+   "2": 4,
+   "3": 0
+  }
+ },
+ "findings": [
+  {
+   "id": "F1.1",
+   "part": 1,
+   "now": "Who it's for: Folks with high cortisol, indicated by symptoms described as \"wired but tired\", along with waking up in the middle of the night.",
+   "published": "Who it’s for: People running high or reactive cortisol — the “wired and tired,” can’t-downshift, waking-at-3-a.m. type.",
+   "kind": "unclear",
+   "severity": 1,
+   "why": "\"indicated by symptoms described as ..., along with waking up\" is a clumsy chain whose last clause hangs loose, and the \"can't-downshift\" sign is dropped.",
+   "now_found": 1.0,
+   "now_blocks": [
+    2
+   ],
+   "where": [
+    "the opening, P3"
+   ],
+   "block_hashes": [
+    "edd5ea3c0923d759"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    2
+   ],
+   "same_as_original": false,
+   "owner_words": true,
+   "origin": null
+  },
+  {
+   "id": "F1.2",
+   "part": 1,
+   "now": "My friend Scott has exactly this profile, and nothing else in this protocol here helped him as much as PS. The cortisol-lowering effect of PS is mostly shown in chronically stressed people like him. Having said that, I don't know if he had high cortisol, but he knows he's got slow-COMT, a gene variant (Val158Met) that slows the clearance of the more acute stress hormones, adrenaline and noradrenaline.",
+   "published": "One friend, Scott, with exactly this profile got more out of PS than anything else in this protocol.",
+   "kind": "unclear",
+   "severity": 2,
+   "why": "The \"profile\" was just defined as people with high cortisol, so saying Scott has \"exactly this profile\" and then \"I don't know if he had high cortisol\" reads as a contradiction the reader has to untangle.",
+   "now_found": 1.0,
+   "now_blocks": [
+    2
+   ],
+   "where": [
+    "the opening, P3"
+   ],
+   "block_hashes": [
+    "edd5ea3c0923d759"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    2
+   ],
+   "same_as_original": false,
+   "owner_words": true,
+   "origin": null
+  },
+  {
+   "id": "F1.3",
+   "part": 1,
+   "now": "When those two hang around, you get stuck on high alert, as with high cortisol, although the evidence for PS lowering acute stress hormones is weaker.",
+   "published": "This includes many people with slow COMT (the Val158Met variant that clears catecholamines slowly, so stress hormones linger and you stay on high alert). [...] the slow-COMT angle is mechanism plus my own observation, not a controlled finding.",
+   "kind": "lost",
+   "severity": 2,
+   "why": "NOW never says that PS is meant for many slow-COMT people, so the \"although\" contrasts with a claim the reader never saw, and \"weaker\" is vaguer than \"mechanism plus my own observation, not a controlled finding\".",
+   "now_found": 1.0,
+   "now_blocks": [
+    2
+   ],
+   "where": [
+    "the opening, P3"
+   ],
+   "block_hashes": [
+    "edd5ea3c0923d759"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    2
+   ],
+   "same_as_original": false,
+   "owner_words": true,
+   "origin": null
+  },
+  {
+   "id": "F1.4",
+   "part": 1,
+   "now": "A later study reports that 400 mg a day of plain PS didn't blunt it, although in that study's own test, 600 mg a day for 10 days did lower the cortisol peak after moderate exercise (Starks, et al, 2008).",
+   "published": "none",
+   "kind": "unclear",
+   "severity": 1,
+   "why": "The reader has to reread to see that the 400 mg result came from somewhere other than the later study's \"own test\", and it is left unclear why 800 mg is better than the 600 mg that worked.",
+   "now_found": 1.0,
+   "now_blocks": [
+    3
+   ],
+   "where": [
+    "the opening, P4"
+   ],
+   "block_hashes": [
+    "7f83ca964e6074b3"
+   ],
+   "pub_found": null,
+   "pub_blocks": [],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.5",
+   "part": 1,
+   "now": "I'm not recommending that mix, because its dose response looks hard to predict: it worked at 400 mg in the mental stress test studies, but its 600 and 800 mg doses didn't (Hellhammer, et al, 2004).",
+   "published": "none",
+   "kind": "unclear",
+   "severity": 1,
+   "why": "\"the mental stress test studies\" are named as if the reader already knew them, but they haven't been introduced.",
+   "now_found": 1.0,
+   "now_blocks": [
+    3
+   ],
+   "where": [
+    "the opening, P4"
+   ],
+   "block_hashes": [
+    "7f83ca964e6074b3"
+   ],
+   "pub_found": null,
+   "pub_blocks": [],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.6",
+   "part": 1,
+   "now": "Plain PS is also the only kind I know about, from Scott.",
+   "published": "none",
+   "kind": "unclear",
+   "severity": 2,
+   "why": "Taken literally, this contradicts the sentences just before it about the PS-and-PA mix, so the reader has to guess that it means plain PS is the only kind he has seen work, through Scott.",
+   "now_found": 1.0,
+   "now_blocks": [
+    3
+   ],
+   "where": [
+    "the opening, P4"
+   ],
+   "block_hashes": [
+    "7f83ca964e6074b3"
+   ],
+   "pub_found": null,
+   "pub_blocks": [],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.7",
+   "part": 1,
+   "now": "Just make sure the bottle says phosphatidylserine, because phosphatidylcholine (PC) has almost the same name, and it won't lower your cortisol. We use PC in this protocol for something else, as a source of choline (see the uridine section below).",
+   "published": "Agmatine is different from both. It is an optional glutamate/NO/imidazoline “voltage governor.” It belongs in the Shield section, not as a replacement for PS or PC. Like PS, it can overcorrect the system: PS can push low-cortisol people into flatness; agmatine can push already-numb people into more emotional blunting.",
+   "kind": "lost",
+   "severity": 2,
+   "why": "The PS/PC/Agmatine comparison is reduced to the PC name warning, and this part no longer says that agmatine is a separate Shield tool rather than a substitute, or that it can deepen blunting in people who are already numb (unless that moved elsewhere in NOW).",
+   "now_found": 1.0,
+   "now_blocks": [
+    3
+   ],
+   "where": [
+    "the opening, P4"
+   ],
+   "block_hashes": [
+    "7f83ca964e6074b3"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    14
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.8",
+   "part": 1,
+   "now": "But the trials mostly didn't look at whether PS can leave you feeling flat, numb or without drive, so if you notice that, stop taking it rather than upping the dose.",
+   "published": "More wired, not less — racing thoughts, 3 a.m. waking, irritability, vivid or stressful dreams. Counterintuitive but real: when cortisol drops too far, the body leans on adrenaline to hold up blood pressure and alertness, and you feel more stressed, not less. Either one means PS is the wrong tool for you right now. Don’t raise the dose to push through — stop. [...] (A minority also report low blood pressure, water-weight gain, or restless legs — all consistent with cortisol going too low.)",
+   "kind": "lost",
+   "severity": 2,
+   "why": "Only flatness now triggers \"stop\", and the second warning sign (feeling more wired, with racing thoughts or 3 a.m. waking) and the reported low blood pressure, water-weight gain and restless legs have been dropped.",
+   "now_found": 1.0,
+   "now_blocks": [
+    5
+   ],
+   "where": [
+    "the opening, P6"
+   ],
+   "block_hashes": [
+    "adc8c19968fc493c"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    7,
+    8
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.9",
+   "part": 1,
+   "now": "Being \"wired but tired\" can indicate high cortisol, but other things can also cause it, even low cortisol, so how you feel can't tell you for sure. Only a lab test can tell the difference, like a 4-point salivary cortisol test, which samples your saliva 4 times from morning to night.",
+   "published": "The rule of thumb if you can’t test: Wired, tired, can’t switch off, 3 a.m. waking → probably high, PS is worth a trial. Numb, low-drive, flat → probably not high; PS will likely make it worse. Skip it or test first.",
+   "kind": "lost",
+   "severity": 2,
+   "why": "NOW says only a test can tell, but never says what to do with that (test before starting, or whether a trial is fine on symptoms alone), and it drops the step \"numb, low-drive, flat: skip it or test first\".",
+   "now_found": 1.0,
+   "now_blocks": [
+    6
+   ],
+   "where": [
+    "the opening, P7"
+   ],
+   "block_hashes": [
+    "42e1e249e94173de"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    9
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.10",
+   "part": 1,
+   "now": "Adrenal disease does show physical signs though, and the signs of very low cortisol include low blood pressure, including dizziness or faintness when standing, unexplained weight loss, salt cravings (low sodium levels, sometimes high potassium), darkening of skin or gums, and GI distress including loss of appetite.",
+   "published": "none",
+   "kind": "unclear",
+   "severity": 1,
+   "why": "\"Adrenal disease\" comes in with no link to the cortisol question, the \"though\" seems to undo \"only a lab test can tell\", and the long nested list mixes lab values (sodium, potassium) in with physical signs.",
+   "now_found": 1.0,
+   "now_blocks": [
+    6
+   ],
+   "where": [
+    "the opening, P7"
+   ],
+   "block_hashes": [
+    "42e1e249e94173de"
+   ],
+   "pub_found": null,
+   "pub_blocks": [],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.11",
+   "part": 1,
+   "now": "Phosphatidylserine (plain PS) about 800 mg earlier in the day only if you fit the high-cortisol profile + 1 cup broccoli sprouts + Magnesium Glycinate 400 mg with zinc at night + L-Serine + NAC 1.8–2.4 g divided.",
+   "published": "Phosphatidylserine 300–600 mg earlier in the day only if you fit the high-cortisol profile + 1 cup broccoli sprouts + Magnesium Glycinate 400 mg + NAC 1.8–2.4 g divided.",
+   "kind": "unclear",
+   "severity": 1,
+   "why": "Now that NOW says how you feel can't show whether cortisol is high and drops the rule of thumb, it's unclear whether \"fit the high-cortisol profile\" means having the symptoms or testing high.",
+   "now_found": 1.0,
+   "now_blocks": [
+    9
+   ],
+   "where": [
+    "the opening, P10"
+   ],
+   "block_hashes": [
+    "d71a61110c8290cd"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    16
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.12",
+   "part": 1,
+   "now": "Phosphatidylserine (plain PS) about 800 mg earlier in the day only if you fit the high-cortisol profile + 1 cup broccoli sprouts + Magnesium Glycinate 400 mg with zinc at night + L-Serine + NAC 1.8–2.4 g divided.",
+   "published": "none",
+   "kind": "vaguer",
+   "severity": 1,
+   "why": "The new zinc and L-Serine items have no amounts while every other item does, and it's unclear whether \"at night\" applies to the magnesium too.",
+   "now_found": 1.0,
+   "now_blocks": [
+    9
+   ],
+   "where": [
+    "the opening, P10"
+   ],
+   "block_hashes": [
+    "d71a61110c8290cd"
+   ],
+   "pub_found": null,
+   "pub_blocks": [],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  }
+ ]
+}

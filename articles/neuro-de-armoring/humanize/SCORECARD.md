@@ -16,7 +16,7 @@ Built by `tools/humanization/pangram_ledger.py build` from `articles/neuro-de-ar
 | web app, his account, run by the lane in the desktop app's browser pane (E356) | 38 | 34 (89%) | 87% | 13% | 8% | 0.183 (base 0.114, 38) |
 | pangram-4.1-substack | 1 | 1 (100%) | 100% | 0% | 0% | 0.000 (base 0.000, 1) |
 | Pangram 4.1 (web app) | 21 | 11 (52%) | 48% | 52% | 90% | 0.212 (base 0.249, 21) |
-| Pangram 4.1 (web app, his account, in the desktop app's browser pane) | 576 | 406 (70%) | 53% | 47% | 39% | 0.213 (base 0.249, 576) |
+| Pangram 4.1 (web app, his account, in the desktop app's browser pane) | 593 | 421 (71%) | 51% | 49% | 40% | 0.213 (base 0.250, 593) |
 | Pangram 4.1 (web app, his account, Claude in Chrome in his browser) | 29 | 22 (76%) | 52% | 48% | 45% | 0.179 (base 0.250, 29) |
 
 ## pangram 4.1, the API (Joel's key, run on his laptop; E218)
@@ -243,26 +243,26 @@ Calibration:
 
 | window | calls | right | always AI would be | always Human would be | I said Human | Brier (base-rate Brier, calls with a chance) |
 |---|---|---|---|---|---|---|
-| the latest 50 | 50 | 43 (86%) | 38% | 62% | 60% | 0.203 (base 0.236, 50) |
-| the latest 100 | 100 | 82 (82%) | 50% | 50% | 52% | 0.203 (base 0.250, 100) |
-| all | 576 | 406 (70%) | 53% | 47% | 39% | 0.213 (base 0.249, 576) |
+| the latest 50 | 50 | 41 (82%) | 40% | 60% | 58% | 0.202 (base 0.240, 50) |
+| the latest 100 | 100 | 83 (83%) | 42% | 58% | 63% | 0.202 (base 0.244, 100) |
+| all | 593 | 421 (71%) | 51% | 49% | 40% | 0.213 (base 0.250, 593) |
 
 The boundary mix (what was checked; accuracy differs a lot between a paragraph and a section):
 
 | scope or kind | calls | right | always AI would be | always Human would be | I said Human | Brier (base-rate Brier, calls with a chance) |
 |---|---|---|---|---|---|---|
-| paragraph | 430 | 297 (69%) | 53% | 47% | 37% | 0.216 (base 0.249, 430) |
-| pair | 86 | 65 (76%) | 51% | 49% | 43% | 0.207 (base 0.250, 86) |
-| section | 16 | 12 (75%) | 44% | 56% | 69% | 0.203 (base 0.246, 16) |
-| stretch | 44 | 32 (73%) | 61% | 39% | 30% | 0.199 (base 0.237, 44) |
+| paragraph | 440 | 306 (70%) | 52% | 48% | 39% | 0.216 (base 0.250, 440) |
+| pair | 87 | 66 (76%) | 51% | 49% | 44% | 0.206 (base 0.250, 87) |
+| section | 21 | 16 (76%) | 33% | 67% | 71% | 0.210 (base 0.222, 21) |
+| stretch | 45 | 33 (73%) | 60% | 40% | 31% | 0.198 (base 0.240, 45) |
 
 Calibration:
 
 | my chance of a 100% Human result | calls | mean chance | read Human |
 |---|---|---|---|
-| 0.2 to 0.4 | 177 | 0.31 | 31% |
-| 0.4 to 0.6 | 340 | 0.47 | 48% |
-| 0.6 to 0.8 | 86 | 0.66 | 81% |
+| 0.2 to 0.4 | 178 | 0.31 | 31% |
+| 0.4 to 0.6 | 356 | 0.48 | 50% |
+| 0.6 to 0.8 | 93 | 0.65 | 83% |
 | 0.8 to 1.0 | 10 | 0.82 | 100% |
 
 ## Pangram 4.1 (web app, his account, Claude in Chrome in his browser)
@@ -289,11 +289,11 @@ Calibration:
 | 0.6 to 0.8 | 6 | 0.65 | 100% |
 | 0.8 to 1.0 | 1 | 0.80 | 100% |
 
-## Misses since the ledger (200)
+## Misses since the ledger (202)
 
 | cause | misses |
 |---|---|
-| not explained yet | 159 |
+| not explained yet | 161 |
 | shape | 19 |
 | register | 4 |
 | context | 2 |
@@ -317,8 +317,6 @@ The latest:
 
 | check | lineage, try | said | read | cause |
 |---|---|---|---|---|
-| [p51p54-v2](https://www.pangram.com/history/4caf9a14-75d0-4a57-9b16-f025e00394d4) | neuro-de-armoring/P51-P54-PAIR-V2, 1 | AI | Human | **not explained yet** |
-| [p54-v4b](https://www.pangram.com/history/55703da8-3953-4707-b9c8-cf34c27e4535) | neuro-de-armoring/P54-P55-AFTER-HIS-P51-V4B, 1 | Human | AI or mixed | **not explained yet** |
 | [p54-v4c](https://www.pangram.com/history/3d10e082-8256-45cf-9d7e-04fe34ac09e4) | neuro-de-armoring/P54-P55-AFTER-HIS-P51-V4C, 1 | Human | AI or mixed | **not explained yet** |
 | [p54-v5a](https://www.pangram.com/history/15fb4c70-7244-40c0-bae5-29714b62b2cc) | neuro-de-armoring/P54-P55-AFTER-HIS-P51-V5A, 1 | Human | AI or mixed | **not explained yet** |
 | [p54-v6a](https://www.pangram.com/history/98adfb9a-d50c-4a61-a5ac-d8c2626b1614) | neuro-de-armoring/P54-P55-AFTER-HIS-P51-V6A, 1 | Human | AI or mixed | **not explained yet** |
@@ -332,6 +330,8 @@ The latest:
 | [k2](https://www.pangram.com/history/791411dd-4ed7-47c3-8bcc-8c7ce6698584) | neuro-de-armoring/POTASSIUM-SCI2-X1206A, 1 | AI | Human | **not explained yet** |
 | [pf6](https://www.pangram.com/history/6c069bf5-5d0f-40f0-9b6c-90897e84e66c) | neuro-de-armoring/PAIR-DOSEPC3-FOOD5-X1206A, 1 | Human | AI or mixed | **not explained yet** |
 | [pf5](https://www.pangram.com/history/3d5d4354-fce6-4d56-baf2-4743571765e5) | neuro-de-armoring/PAIR-DOSEPC2-FOOD5-X1206A, 1 | Human | AI or mixed | **not explained yet** |
+| [sec](https://www.pangram.com/history/025610ba-f143-42be-ae1e-450bdf5fb95d) | neuro-de-armoring/SEC-PS-X1206B, 1 | AI | Human | **not explained yet** |
+| [c4](https://www.pangram.com/history/7724d523-75d1-48f6-a583-128b0845d6b8) | neuro-de-armoring/CATCH-X1206H, 1 | Human | AI or mixed | **not explained yet** |
 
 ## Lineages still open (tries used of the cap)
 
@@ -661,4 +661,5 @@ The latest:
 | neuro-de-armoring/POTASSIUM-2X-X1206A | stretch | 1 of 2 | Mixed |
 | neuro-de-armoring/POTASSIUM-2Y-X1206A | stretch | 1 of 2 | AI |
 | neuro-de-armoring/POTASSIUM-2Z-X1206A | paragraph | 1 of 10 | Mixed |
+| neuro-de-armoring/CATCH-X1206H | paragraph | 1 of 10 | Mixed |
 

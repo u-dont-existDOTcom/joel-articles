@@ -1,0 +1,113 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "articles/neuro-de-armoring/humanize/fix-20261108/x1206b/read-1206e-REWRITE.md",
+ "coverage": [
+  "1d76654aab394bac",
+  "728c4a60b669a38d"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 2,
+   "kind": "lost",
+   "block_hashes": [
+    "728c4a60b669a38d"
+   ],
+   "now": "Dose: Take about 800 mg of plain PS a day, earlier in the day.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.2",
+   "severity": 2,
+   "kind": "lost",
+   "block_hashes": [
+    "728c4a60b669a38d"
+   ],
+   "now": "Dose: Take about 800 mg of plain PS a day, earlier in the day.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.3",
+   "severity": 1,
+   "kind": "lost",
+   "block_hashes": [
+    "728c4a60b669a38d"
+   ],
+   "now": "Dose: Take about 800 mg of plain PS a day, earlier in the day.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.4",
+   "severity": 2,
+   "kind": "unclear",
+   "block_hashes": [
+    "728c4a60b669a38d"
+   ],
+   "now": "A later study reports that 400 mg a day of plain PS didn't blunt it, although in that study's own test, 600 mg a day for 10 days did lower the cortisol peak after moderate exercise (Starks, et al, 2008).",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.5",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "728c4a60b669a38d"
+   ],
+   "now": "I'm not recommending that mix, because its dose response looks hard to predict: it worked at 400 mg in the mental stress test studies, but its 600 and 800 mg doses didn't (Hellhammer, et al, 2004).",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.6",
+   "severity": 2,
+   "kind": "unclear",
+   "block_hashes": [
+    "728c4a60b669a38d"
+   ],
+   "now": "Plain PS is also the only kind I've seen work, with Scott.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.7",
+   "severity": 2,
+   "kind": "lost",
+   "block_hashes": [
+    "728c4a60b669a38d"
+   ],
+   "now": "We use PC in this protocol for something else, as a source of choline (see the uridine section below).",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "not",
+   "the read had only the dose; in the article the PS opening (why cortisol first, what PS is) sits right above it, read in read-1206d"
+  ],
+  "F1.2": [
+   "not",
+   "his 'Who it's for' sits right above the dose in the article, read in read-1206d"
+  ],
+  "F1.3": [
+   "kept",
+   "severity 1: the catch, two paragraphs down, says to stop rather than up the dose, and 800 mg is the most the plain-PS cortisol studies tested",
+   1
+  ],
+  "F1.4": [
+   "kept",
+   "severity 1 on my check (read-1206d rated it 1 too): 'in that study's own test' already sets its 600 mg result apart from the 400 mg one it reports; 800 over 600 is his pick, and the sentence before says 800 mg is what worked against hard exercise, 600 mg moderate",
+   1
+  ],
+  "F1.5": [
+   "kept",
+   "severity 1: the 2004 study is linked on the same sentence",
+   1
+  ],
+  "F1.6": [
+   "not",
+   "Scott is introduced in 'Who it's for' right above, where nothing else in the protocol helped him as much as PS"
+  ],
+  "F1.7": [
+   "not",
+   "the food paragraph follows the dose in the article, read in read-1206d"
+  ]
+ }
+}

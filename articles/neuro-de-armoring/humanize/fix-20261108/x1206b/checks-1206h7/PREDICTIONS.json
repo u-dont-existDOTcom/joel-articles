@@ -1,0 +1,24 @@
+[
+ {
+  "key": "c6",
+  "name": "Catch with its hook point first",
+  "lineage": "neuro-de-armoring/CATCH-X1206J",
+  "scope": "paragraph",
+  "words": 91,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "b366617bb6f14247331d26f75f067c65e5d5f530e30eb5af39695b5ec5a54699"
+ },
+ {
+  "key": "s4",
+  "name": "PS section with the hook point first",
+  "lineage": "neuro-de-armoring/SEC-PS-X1206C",
+  "scope": "section",
+  "words": 669,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "see the ledger record",
+  "sha256": "4c21f40e63b1ef2212135f684f0121bbe7a354e458e882c50a9d300997a26b0c"
+ }
+]

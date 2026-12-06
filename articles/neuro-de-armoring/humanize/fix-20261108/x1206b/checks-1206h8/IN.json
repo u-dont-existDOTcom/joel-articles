@@ -1,0 +1,13 @@
+{
+ "p5": {
+  "lineage": "neuro-de-armoring/P5-PS-LINE-X1206B",
+  "scope": "stretch",
+  "name": "Weeks 1-2 supplement line with plain PS at 800 mg, and the zinc paragraph after it",
+  "text": "Phosphatidylserine (plain PS) about 800 mg earlier in the day only if you fit the high-cortisol profile + 1 cup broccoli sprouts + Magnesium Glycinate 400 mg with zinc at night + L-Serine + NAC 1.8–2.4 g divided.\n\nFor the zinc, I'd use zinc carnosine, since it's better tolerated than other forms of zinc and also helps repair leaky gut (Mahmood, et al, 2007). A standard dose is up to 75 mg a day, which holds 16 mg of elemental zinc, and if it causes nausea, take less at a time. Zinc can lower your copper over time, so I'd also take 1–2 mg of elemental copper a day, as copper gluconate or citrate (not cupric oxide, which is poorly absorbed). For L-serine, I'd do 5–15 g a day, depending how it feels. Higher doses bring more GI distress, though up to 30 g a day has been used in trials for neurodegenerative conditions (Levine, et al, 2017).",
+  "chance": 0.6,
+  "tells": "the line read in its stretch before; only its PS dose changes",
+  "diagnosis": "his 800 mg pick for plain PS, followed through to the protocol line in Part 5 (it said 400 mg)",
+  "humanized": "the dose and form only: 'Phosphatidylserine (plain PS) about 800 mg'; nothing else changed",
+  "trail": "x1206b: the PS section after his answers"
+ }
+}

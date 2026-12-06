@@ -1,0 +1,57 @@
+[
+ {
+  "key": "sec",
+  "name": "PS section after his answers (taught writer A)",
+  "lineage": "neuro-de-armoring/SEC-PS-X1206B",
+  "scope": "section",
+  "words": 673,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "c999ae66653d05fb8367538a7be718fa1cda0b9f0c761cd45fd675abd4e78bed"
+ },
+ {
+  "key": "dose",
+  "name": "Dose: plain PS 800 mg (taught writer A)",
+  "lineage": "neuro-de-armoring/PS-DOSE-X1206B",
+  "scope": "paragraph",
+  "words": 190,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "7a609d838b23c841a1f49eb6ea1047c30c78c1e7b73f33ff6c0ea2688766727d"
+ },
+ {
+  "key": "food",
+  "name": "Food: 170g for the 800 mg dose",
+  "lineage": "neuro-de-armoring/FOOD-X1206D",
+  "scope": "paragraph",
+  "words": 72,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "9f38c6cd30e62d70e600b76112e553b65cd71e9739887af651a23ca6af84b3d6"
+ },
+ {
+  "key": "catch",
+  "name": "Catch: the main trial named as the mix, the higher-dose clause cut",
+  "lineage": "neuro-de-armoring/CATCH-X1206E",
+  "scope": "paragraph",
+  "words": 95,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "31776eefabf21b1a1683f81bf01c657d02977fe10aa5bdd5828e97387842c6aa"
+ },
+ {
+  "key": "feel",
+  "name": "How you feel: 'can indicate high cortisol', other causes",
+  "lineage": "neuro-de-armoring/FEEL-X1206A",
+  "scope": "paragraph",
+  "words": 131,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "see the ledger record",
+  "sha256": "ec0cc02e422281d6419537533d257b062dfb26102573cd7a5ef195562392943b"
+ }
+]

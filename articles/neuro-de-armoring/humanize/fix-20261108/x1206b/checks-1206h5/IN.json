@@ -1,0 +1,13 @@
+{
+ "c5": {
+  "lineage": "neuro-de-armoring/CATCH-X1206I",
+  "scope": "paragraph",
+  "name": "Catch: hook as one sentence, the last sentence with its doers",
+  "text": "⚠️ The catch, again: if your cortisol isn't actually high, PS probably won't do much for you. In the main trial, which used the PS-and-PA mix at 400 mg, the mix calmed the cortisol response to stress in chronically stressed men, but did nothing in men who weren't very stressed, and no group's cortisol went too low (Hellhammer, et al, 2014). But the trials mostly didn't look at whether PS can leave you feeling flat, numb or without drive, so if you notice that, stop taking it rather than upping the dose.",
+  "chance": 0.5,
+  "tells": "its last sentence read Medium, Low or AI by itself in four versions (8a7862e4, a6e397d6, 6a250c9a, 7724d523)",
+  "diagnosis": "'the trials mostly didn't check for X, so if PS does that to you, stop' hides who does what and why the one follows the other",
+  "humanized": "said with its doers: what the trials looked at (whether PS can leave you flat), and the reader noticing it; 'upping the dose' for 'pushing through with a higher dose'",
+  "trail": "x1206b: the PS section after his answers"
+ }
+}

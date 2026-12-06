@@ -1,7 +1,7 @@
 # Neuro de-armoring: what I need from Joel
 
-Last updated 2026-12-06, after your resume line of 00:00 UTC (the PS dose line, the three-tools section, potassium).
-**Open questions: 2.** **For you to do**: nothing besides questions 76 and 77.
+Last updated 2026-12-06, after your answers to 76 and 77 (15:27 UTC) and your dose pick (800 mg/day).
+**Open questions: 0.** **For you to do**: nothing right now.
 
 Colours: 🟣 a question for you; 🟠 something for you to do; 🔵 next or in progress; 🟢 done or decided.
 
@@ -10,23 +10,18 @@ can read and update it. Every file it points to is a link.
 
 ## Open questions
 
-**🟣 76. Your "Who it's for" and the paragraph after your catch pull against each other.**
-
-"Who it's for" says high cortisol is "indicated by symptoms described as "wired but tired", along with waking up in the middle of the night"; two paragraphs later, "How you feel can't tell you whether your cortisol is high, since being wired, tired or flat can come with high or low cortisol alike". A reader can't tell whether to go by the symptoms. Both are yours (your W-P48 version, and the card W-P51b you took), so it's your call. The fresh reader beside your post caught it this turn ([its read](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1206a/read-1206a/READER-1.md), F1.1).
-- a) (my pick) "Who it's for" says the symptoms are what people with high cortisol often describe, and the later paragraph says they can't settle it by themselves, so a test is how to be sure. I'd write it on a card and check it.
-- b) keep "Who it's for" as it is and drop "How you feel can't tell you ..." down to the test.
-- c) leave both; you see no conflict.
-
-**🟣 77. Which PS should the dose line tell readers to buy?**
-
-The stress studies behind "400 mg" used PS mixed with phosphatidic acid (PA), where 400 mg worked and 600 or 800 mg didn't ([2004](https://edoc.unibas.ch/8375), [2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC4237891/)). The studies of plain PS went the other way: after exercise, [800 mg of PS blunted cortisol](https://pubmed.ncbi.nlm.nih.gov/1325348/) and so did [600 mg of soy PS](https://pubmed.ncbi.nlm.nih.gov/18662395/), while 400 mg didn't (as the 600 mg paper's review of the earlier studies reports). So "more wasn't better" holds for the complex, not for plain PS, and a reader buying plain PS can't tell which dose applies (the fresh reader's F1.4, [its read](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1206a/read-1206c/READER-1.md)).
-- a) (my pick) say 400 mg of the PS+PA complex (the form the stress studies used), and that plain PS was only tested against exercise stress, where 600 to 800 mg worked.
-- b) recommend only the PS+PA complex at 400 mg.
-- c) keep it as it is (400 mg, any PS).
+None right now.
 
 ## For you to do
 
-Nothing besides questions 76 and 77.
+Nothing right now.
+
+## Your answers to 76 and 77 (2026-12-06 15:27 UTC) and your dose pick, and what I did
+
+- 🟢 **76** ("it can indicate high cortisol. other things can also cause it."): the paragraph after your catch now opens "Being "wired but tired" can indicate high cortisol, but other things can also cause it, even low cortisol, so how you feel can't tell you for sure." Your "Who it's for" stays as you wrote it. Human High ([check](https://www.pangram.com/history/f495381f-472d-4c19-8e53-98762c6ff512)).
+- 🟢 **77** ("i'm recommending PS itself") and **800 mg/day** (your pick in the chat): the dose line now recommends about 800 mg of plain PS a day, with why ([Monteleone 1992](https://pubmed.ncbi.nlm.nih.gov/1325348/): 800 mg blunted cortisol after hard exercise; [Starks 2008](https://pmc.ncbi.nlm.nih.gov/articles/PMC2503954/): 600 mg worked too, 400 mg didn't), and why not the "PS complex" with PA, in your words (its dose response looks hard to predict; plain PS is the only kind you've seen work, with Scott). The PC warning stays. Human High ([check](https://www.pangram.com/history/513993d4-14dd-4221-aeeb-5232bb5819f2)). Followed through: the food paragraph (about 170g of mackerel for 800 mg, [check](https://www.pangram.com/history/b65fcb64-2e49-4eba-b0f7-58a91d51456f)), the catch (its main trial named as the PS+PA mix at 400 mg, and its "the higher doses didn't work" clause gone, since that's wrong for plain PS; [check](https://www.pangram.com/history/f59ce019-e812-49c2-bf29-14a8458e2295)), and the weeks 1-2 protocol line in Part 5, which said 400 mg ([check](https://www.pangram.com/history/f1844c7f-720f-4702-a6aa-4f34fdfa5022)).
+- 🟢 **The whole PS section now reads Human**: High over 209 words, Medium over the 3-word "Why 800 mg?", High over the other 487 ([check](https://www.pangram.com/history/60d12684-ea5e-424f-8ed2-69069915d728)). Every changed paragraph reads High by itself.
+- 🔵 **Next**: the potassium stretch (Part 3), then the rest of Part 3.
 
 ## Your resume line of 2026-12-06 00:00 UTC, and what I did
 

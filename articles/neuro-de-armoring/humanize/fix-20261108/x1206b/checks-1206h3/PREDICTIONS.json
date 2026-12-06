@@ -1,0 +1,35 @@
+[
+ {
+  "key": "s2",
+  "name": "PS section, the catch hook as one plain sentence",
+  "lineage": "neuro-de-armoring/SEC-PS-X1206B",
+  "scope": "section",
+  "words": 671,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "see the ledger record",
+  "sha256": "0e0fe3f60c027e926192a52d34b7dddcdca6f593c13fcf8c8f316e24347c2390"
+ },
+ {
+  "key": "c2",
+  "name": "Catch with the hook as one sentence",
+  "lineage": "neuro-de-armoring/CATCH-X1206F",
+  "scope": "paragraph",
+  "words": 93,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "see the ledger record",
+  "sha256": "8deb263525913997effce9710c8e43fb68fb7f8c2b069291ad58657aaeddf064"
+ },
+ {
+  "key": "c3",
+  "name": "Catch ending 'instead of raising the dose'",
+  "lineage": "neuro-de-armoring/CATCH-X1206G",
+  "scope": "paragraph",
+  "words": 92,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "5f6a66b9ff52ed5325c47a6bdf75364813d83271afaae6c22db82995544c1dc7"
+ }
+]

@@ -18,6 +18,20 @@ From an account with Desktop Commander connected to the laptop: "Continue my neu
 
 ## START HERE
 
+- **2026-12-06, after his answers of 15:27 UTC (76: "it can indicate high cortisol. other things can also cause it."; 77:
+  "i'm recommending PS itself"; dose asked in the chat at 15:29, his pick "800 mg/day"); round `fix-20261108/x1206b/`,
+  record [RESULTS.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1206b/RESULTS.md).**
+  A Fable writer taught with his 16 pairs wrote the four changed PS paragraphs as one piece (version A); then one change
+  per check (lesson bad-trips-2026-12-06a). **In** (`apply_x1206b.py`, HUMANIZED-SO-FAR.md 6b849a41 -> 7ff811de): the dose (plain PS 800 mg, Monteleone 1992 and
+  Starks 2008, why not the PS+PA mix in his words, the PC warning; d2 High, 513993d4), food (170g of mackerel, b65fcb64),
+  the catch (main trial named as the mix at 400 mg; hook point first; last sentence with its doers; f59ce019), "How you
+  feel" opening per 76 (f495381f), the weeks 1-2 protocol line 400 -> 800 mg (pair, f1844c7f). **The PS section reads
+  Human**: High 209, Medium 3 ("Why 800 mg?", a 3-word question), High 487 (60d12684). Comparison reads read-1206d and
+  read-1206e. Questions page republished (version 1796574228-5061). Nothing waiting on him. **Next**: potassium (Part 3): k2b (shortfall, High) is in hand; the evidence
+  paragraph and the target lines are stuck (5 versions each in x1206a); write the stretch as one piece and check it whole
+  first, then add one neighbour sentence at a time to find what turns it (lesson bad-trips-2026-12-06a); then the
+  Glutamate Shield. Contradiction still to raise: Part 5's "If PS leaves you flat OR more wired, you're not a
+  high-cortisol responder--drop it" and "you do *not* want to keep blunting cortisol in an already-flattened system".
 - **2026-12-06, after his resume line of 00:00 UTC (round `fix-20261108/x1206a/`, its [RESULTS.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1206a/RESULTS.md) is the
   record; questions page republished, version 1796517173-cc56, https://claude.ai/artifact/8cWv5mbXY8y53RL1nhvzky).** Every version this turn came from, or was judged by, a fresh Fable reader taught with his 16 fixed pairs in full
   (`x1206a/HIS-16-PAIRS.txt`), after the claims were checked again. **In** (`apply_x1206a.py`; HUMANIZED-SO-FAR.md

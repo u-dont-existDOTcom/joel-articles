@@ -1,0 +1,192 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "articles/neuro-de-armoring/humanize/fix-20261108/x1206b/read-1206d-REWRITE.md",
+ "coverage": [
+  "113c85b7db8f386b",
+  "1d76654aab394bac",
+  "260c540462b170fa",
+  "311516896617860e",
+  "42e1e249e94173de",
+  "7f83ca964e6074b3",
+  "adc8c19968fc493c",
+  "cd15ebb86fed19f4",
+  "d71a61110c8290cd",
+  "edd5ea3c0923d759"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "edd5ea3c0923d759"
+   ],
+   "now": "Who it's for: Folks with high cortisol, indicated by symptoms described as \"wired but tired\", along with waking up in the middle of the night.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.2",
+   "severity": 2,
+   "kind": "unclear",
+   "block_hashes": [
+    "edd5ea3c0923d759"
+   ],
+   "now": "My friend Scott has exactly this profile, and nothing else in this protocol here helped him as much as PS. The cortisol-lowering effect of PS is mostly shown in chronically stressed people like him. Having said that, I don't know if he had high cortisol, but he knows he's got slow-COMT, a gene varia",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.3",
+   "severity": 2,
+   "kind": "lost",
+   "block_hashes": [
+    "edd5ea3c0923d759"
+   ],
+   "now": "When those two hang around, you get stuck on high alert, as with high cortisol, although the evidence for PS lowering acute stress hormones is weaker.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.4",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "7f83ca964e6074b3"
+   ],
+   "now": "A later study reports that 400 mg a day of plain PS didn't blunt it, although in that study's own test, 600 mg a day for 10 days did lower the cortisol peak after moderate exercise (Starks, et al, 2008).",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.5",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "7f83ca964e6074b3"
+   ],
+   "now": "I'm not recommending that mix, because its dose response looks hard to predict: it worked at 400 mg in the mental stress test studies, but its 600 and 800 mg doses didn't (Hellhammer, et al, 2004).",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.6",
+   "severity": 2,
+   "kind": "unclear",
+   "block_hashes": [
+    "7f83ca964e6074b3"
+   ],
+   "now": "Plain PS is also the only kind I know about, from Scott.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.7",
+   "severity": 2,
+   "kind": "lost",
+   "block_hashes": [
+    "7f83ca964e6074b3"
+   ],
+   "now": "Just make sure the bottle says phosphatidylserine, because phosphatidylcholine (PC) has almost the same name, and it won't lower your cortisol. We use PC in this protocol for something else, as a source of choline (see the uridine section below).",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.8",
+   "severity": 2,
+   "kind": "lost",
+   "block_hashes": [
+    "adc8c19968fc493c"
+   ],
+   "now": "But the trials mostly didn't look at whether PS can leave you feeling flat, numb or without drive, so if you notice that, stop taking it rather than upping the dose.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.9",
+   "severity": 2,
+   "kind": "lost",
+   "block_hashes": [
+    "42e1e249e94173de"
+   ],
+   "now": "Being \"wired but tired\" can indicate high cortisol, but other things can also cause it, even low cortisol, so how you feel can't tell you for sure. Only a lab test can tell the difference, like a 4-point salivary cortisol test, which samples your saliva 4 times from morning to night.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.10",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "42e1e249e94173de"
+   ],
+   "now": "Adrenal disease does show physical signs though, and the signs of very low cortisol include low blood pressure, including dizziness or faintness when standing, unexplained weight loss, salt cravings (low sodium levels, sometimes high potassium), darkening of skin or gums, and GI distress including l",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.11",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "d71a61110c8290cd"
+   ],
+   "now": "Phosphatidylserine (plain PS) about 800 mg earlier in the day only if you fit the high-cortisol profile + 1 cup broccoli sprouts + Magnesium Glycinate 400 mg with zinc at night + L-Serine + NAC 1.8–2.4 g divided.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.12",
+   "severity": 1,
+   "kind": "vaguer",
+   "block_hashes": [
+    "d71a61110c8290cd"
+   ],
+   "now": "Phosphatidylserine (plain PS) about 800 mg earlier in the day only if you fit the high-cortisol profile + 1 cup broccoli sprouts + Magnesium Glycinate 400 mg with zinc at night + L-Serine + NAC 1.8–2.4 g divided.",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "his",
+   "his own version on card W-P48 (answers of 2026-12-05 01:57 UTC), in as he wrote it"
+  ],
+  "F1.2": [
+   "his",
+   "his own version on card W-P48 (answers of 2026-12-05 01:57 UTC), in as he wrote it; his answer to 76 today keeps 'indicated by' ('it can indicate high cortisol')"
+  ],
+  "F1.3": [
+   "his",
+   "his own version on card W-P48 (answers of 2026-12-05 01:57 UTC), in as he wrote it"
+  ],
+  "F1.4": [
+   "kept",
+   "severity 1: the citation sits on the sentence that reports both results, and 800 over 600 mg is his pick (chat, 2026-12-06 15:29 UTC)",
+   1
+  ],
+  "F1.5": [
+   "kept",
+   "severity 1: the 2004 study is linked on the same sentence, and the catch names the main trial of that mix",
+   1
+  ],
+  "F1.6": [
+   "fixed",
+   "now 'Plain PS is also the only kind I've seen work, with Scott', what his answer to 77 meant ('i only know about PS with scott'); checks-1206h10 d2, Human High (513993d4), and the section (60d12684)"
+  ],
+  "F1.7": [
+   "not",
+   "the cut of 'Agmatine vs PS vs Phosphatidylcholine' was last turn's (x1206a, listed on his page with its text): agmatine's role and its blunting warning are in the Agmatine Warning at the top and the Shield section's agmatine entry ('Poor fit: already numb ...')"
+  ],
+  "F1.8": [
+   "his",
+   "the catch's one stop sign, flatness, is from the card W-P51b he took (2026-12-05 02:56 UTC: 'i checked your version it seems fine'), after his research on question 75; it replaced the post's two signs and its side-effect list"
+  ],
+  "F1.9": [
+   "his",
+   "the paragraph is from the card W-P51b he took (2026-12-05 02:56 UTC: 'i checked your version it seems fine'), after his research on question 75, with its opening now his answer to 76; it ends 'see a doctor instead of taking PS' for the physical signs"
+  ],
+  "F1.10": [
+   "his",
+   "from the card W-P51b he took (2026-12-05 02:56 UTC: 'i checked your version it seems fine'), after his research on question 75"
+  ],
+  "F1.11": [
+   "kept",
+   "severity 1: 'the high-cortisol profile' is his 'Who it's for' in Part 2, which the line has pointed to since the post",
+   1
+  ],
+  "F1.12": [
+   "kept",
+   "severity 1: the zinc and L-serine amounts are in the two paragraphs right after the line ('For the zinc, ...', 'For L-serine, I'd do 5-15 g a day'); this turn changed only the PS dose",
+   1
+  ]
+ }
+}
