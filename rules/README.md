@@ -2,20 +2,20 @@
 
 Every rule the editor follows on Joel's articles, once, in a branch named for what it protects: the reader first, his words next, passing Pangram after those (hacks last), then working with Joel and how the lanes work. Where an older file says otherwise, this tree wins (AGENTS.md). Why this shape: [BRAINSTORM.md](BRAINSTORM.md).
 
-The source is [TREE.md](TREE.md); `python3 rules/build_tree.py` checks it and writes this page, [tree.json](tree.json) and the view. Built 2026-12-06 00:37 UTC; checks: [CHECKS.md](CHECKS.md).
+The source is [TREE.md](TREE.md); `python3 rules/build_tree.py` checks it and writes this page, [tree.json](tree.json) and the view. Built 2026-12-06 15:42 UTC; checks: [CHECKS.md](CHECKS.md).
 
 ```mermaid
 flowchart LR
   T(("The rules"))
-  T --> B1["1 For the reader (86)"]
+  T --> B1["1 For the reader (89)"]
   B1 --> G1_1["1.1 Make sense (15)"]
-  B1 --> G1_2["1.2 Say it once (4)"]
+  B1 --> G1_2["1.2 Say it once (5)"]
   B1 --> G1_3["1.3 Lists (3)"]
   B1 --> G1_4["1.4 Cautions and safety (4)"]
   B1 --> G1_5["1.5 Evidence and sources (5)"]
   B1 --> G1_6["1.6 Voice (6)"]
   B1 --> G1_7["1.7 Headings and contents (6)"]
-  B1 --> G1_8["1.8 How his fixes differ from my drafts (43)"]
+  B1 --> G1_8["1.8 How his fixes differ from my drafts (45)"]
   T --> B2["2 His words and meaning (13)"]
   B2 --> G2_1["2.1 Whose words (3)"]
   B2 --> G2_2["2.2 Keep the meaning (6)"]
@@ -63,6 +63,7 @@ Rules that make an article easy and worthwhile to read; they come before anythin
 ### 1.2 Say it once
 
 - [Cut a repeat, a second explanation or filler when the article reads better without it](TREE.md#r-cut-repeats--cut-a-repeat-a-second-explanation-or-filler-when-the-article-reads-better-without-it)
+- [A line that could be said in any situation is said for this one, or it goes](TREE.md#r-specific-or-cut--a-line-that-could-be-said-in-any-situation-is-said-for-this-one-or-it-goes)
 - [Every cut or merge can be seen and put back](TREE.md#r-cuts-shown--every-cut-or-merge-can-be-seen-and-put-back)
 - [Point to the other section instead of saying it again](TREE.md#r-link-not-repeat--point-to-the-other-section-instead-of-saying-it-again)
 - [Across his Substack, one link per thing and one copy per shared passage](TREE.md#r-shared-links-and-passages--across-his-substack-one-link-per-thing-and-one-copy-per-shared-passage) *(open question)*
@@ -149,6 +150,8 @@ Rules that make an article easy and worthwhile to read; they come before anythin
 - Studies cited with nothing that says what they are evidence for (the read against his fixes, way 39)
 - A paragraph that keeps every detail (the read against his fixes, way 40)
 - A sentence in the wrong place (the read against his fixes, way 41)
+- A line that could be said in any situation (the read against his fixes, way 42)
+- The tie word at the end, a verb that moves the reader for no reason, a bracket away from its item (the read against his fixes, way 43)
 - [The editor reads its own text against his fixes](TREE.md#r-read-against-his-fixes--the-editor-reads-its-own-text-against-his-fixes)
 - [His fixes are easy to search for the ones that could help](TREE.md#r-fixes-searchable--his-fixes-are-easy-to-search-for-the-ones-that-could-help) *(to build)*
 

@@ -454,6 +454,22 @@ that still reads the first way.
    (2026-12-03: "your version was bloated and 3rd sentence was in the wrong place"). Mark a sentence in the wrong place,
    and a hedge that repeats what "suggests" already says.
 
+42. **A line that could be said in any situation.** Stock reassurance or therapy talk that fits any hard night
+   unchanged: "You don't have to decide tonight." (2026-12-06: "that's cookie cutter therapy speak. we should try to
+   avoid that cookie cutter filler. if it can't be said specific to the situation it doesn't dserve its spot"). Added by
+   itself to a paragraph that read Human High, that line turned all of it AI High. He says it for this situation or
+   cuts it: the section keeps "After you've slept, you can go back to what you wrote with a trauma-informed therapist
+   ... With their help, you can start to work out what it was that you saw." Mark a sentence that would read the same
+   in a guide about anything else, and say what it would be if it were about this.
+43. **The tie word at the end, a verb that moves the reader for no reason, a bracket away from its item.** My "Write
+   down what you saw instead, and get yourself somewhere you feel safe." became his "Instead, write down what you saw,
+   and stay somewhere you feel safe."; my "... a trauma-informed therapist, an integration specialist, or a grounded
+   person you trust (the ICEERS Support Center in Who to Contact gives up to five free online sessions for going over
+   what happened)." became his "... an integration specialist (the ICEERS Support Center in Who to Contact gives up
+   to five free online sessions), or a grounded person you trust." (2026-12-06, "i fixed the medium windows"). Mark a
+   tie word ("instead", "though", "too") that could lead its sentence, a verb that sends the reader somewhere the text
+   gives no reason to go, a bracket that isn't beside what it explains, and words in it the sentence already says.
+
 When the text is a rewrite of another, also mark every detail, reason or line it adds that the text it rewrites and its
 section don't already hold (lesson romance-2026-11-22f: a blind rewrite added "my month with a bad knee", a month he never
 gave; his rule: "don't confabulate things about my life").

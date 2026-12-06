@@ -5960,5 +5960,337 @@
   "diagnosis": "the section's content is the kind a model writes the same way every time (balanced possibilities, no case); his fixes that read Human at length carry concrete cases",
   "first_fix": "ground both sides of 'don't dismiss, don't count it as evidence' in a real case",
   "lineage": "bad-trips Abuse Memories Surface?: the first paragraph grounded in two real cases, version g (h104d), by itself"
+ },
+ "s405hisctx": {
+  "call": "Human",
+  "chance": 0.85,
+  "decides": "whether his checked version of the section (02494ec5, one High window of 384 words) still reads High with its one doubled space made single, and whether his B408 reads High by itself",
+  "tells": [
+   "none he left: his check read one High window; the only change here is the doubled space before '(the ICEERS' made single"
+  ],
+  "human": [
+   "'Instead, write down what you saw, and stay somewhere you feel safe.': the tie to the don't comes first and the verb says what 'get safe' meant, where a model writes 'Write down what you saw instead, and get yourself somewhere you feel safe.'",
+   "the ICEERS bracket placed right after 'an integration specialist', the item it explains, where a model hangs it on the end of the list"
+  ],
+  "unchanged": "his checked text word for word (02494ec5), with the links and the label's bold restored",
+  "humanized": "his own two fixes to my gn8: 'Instead' moved to the front and 'get yourself' made 'stay'; the bracket moved beside its item and 'for going over what happened' cut",
+  "diagnosis": "his text; one typo fixed",
+  "first_fix": "none: a confirmation of the text as applied",
+  "scope": "section",
+  "lineage": "bad-trips Abuse Memories Surface?: his checked version as applied (one doubled space made single), with the paragraph before it (h105a)"
+ },
+ "b408his": {
+  "call": "Human",
+  "chance": 0.75,
+  "decides": "whether his checked version of the section (02494ec5, one High window of 384 words) still reads High with its one doubled space made single, and whether his B408 reads High by itself",
+  "tells": [
+   "none he left: his check read one High window; the only change here is the doubled space before '(the ICEERS' made single"
+  ],
+  "human": [
+   "'Instead, write down what you saw, and stay somewhere you feel safe.': the tie to the don't comes first and the verb says what 'get safe' meant, where a model writes 'Write down what you saw instead, and get yourself somewhere you feel safe.'",
+   "the ICEERS bracket placed right after 'an integration specialist', the item it explains, where a model hangs it on the end of the list"
+  ],
+  "unchanged": "his checked text word for word (02494ec5), with the links and the label's bold restored",
+  "humanized": "his own two fixes to my gn8: 'Instead' moved to the front and 'get yourself' made 'stay'; the bracket moved beside its item and 'for going over what happened' cut",
+  "diagnosis": "his text; one typo fixed",
+  "first_fix": "none: a confirmation of the text as applied",
+  "scope": "paragraph",
+  "lineage": "bad-trips Abuse Memories Surface?: his B408 as applied, by itself (h105a)"
+ },
+ "sAmaz": {
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.4,
+  "lineage": "bad-trips If the Trip Feels Amazing: the section as one piece, version a (h105b)",
+  "decides": "whether the section reads Human High as a stretch once its stock lines are said for this situation or cut (his rule of 2026-12-06, R-specific-or-cut) and its first point is tied to a real thing the guide already has",
+  "tells": [
+   "B324 read AI Low 25 / Medium 13 and B327 AI High 36 as the guide has them; 'Bliss is not proof of safety', 'Sleep comes before mission.' and 'needs grounded support before action' would fit any guide unchanged"
+  ],
+  "human": [
+   "the stock line said for this situation ('it'll make you want to wave off anyone who tries to ground you'), where a model writes 'Bliss is not proof of safety, and it often makes grounding less welcome.'",
+   "the lock tied to the guide's own rule ('Keep the lock on anyway, for the same 24–72 hours'), where a model ends on the aphorism"
+  ],
+  "humanized": "each stock line said for this situation: who waves off whom, what to do after sleeping, what the pattern is called (mania) and who to get; the action lock linked to No Rash Actions and the last line to Get Mental-Health Help If:",
+  "diagnosis": "three stock lines (R-specific-or-cut) and an abstract last clause with no doer",
+  "first_fix": "each stock line said for this situation: who waves off whom, what to do after sleeping, what the pattern is called (mania) and who to get; the action lock linked to No Rash Actions and the last line to Get Mental-Health Help If:"
+ },
+ "b324a": {
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "lineage": "bad-trips If the Trip Feels Amazing: B324 version a, by itself (h105b)",
+  "decides": "whether the section reads Human High as a stretch once its stock lines are said for this situation or cut (his rule of 2026-12-06, R-specific-or-cut) and its first point is tied to a real thing the guide already has",
+  "tells": [
+   "B324 read AI Low 25 / Medium 13 and B327 AI High 36 as the guide has them; 'Bliss is not proof of safety', 'Sleep comes before mission.' and 'needs grounded support before action' would fit any guide unchanged"
+  ],
+  "human": [
+   "the stock line said for this situation ('it'll make you want to wave off anyone who tries to ground you'), where a model writes 'Bliss is not proof of safety, and it often makes grounding less welcome.'",
+   "the lock tied to the guide's own rule ('Keep the lock on anyway, for the same 24–72 hours'), where a model ends on the aphorism"
+  ],
+  "humanized": "each stock line said for this situation: who waves off whom, what to do after sleeping, what the pattern is called (mania) and who to get; the action lock linked to No Rash Actions and the last line to Get Mental-Health Help If:",
+  "diagnosis": "three stock lines (R-specific-or-cut) and an abstract last clause with no doer",
+  "first_fix": "each stock line said for this situation: who waves off whom, what to do after sleeping, what the pattern is called (mania) and who to get; the action lock linked to No Rash Actions and the last line to Get Mental-Health Help If:"
+ },
+ "b327a": {
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "lineage": "bad-trips If the Trip Feels Amazing: B327 version a, by itself (h105b)",
+  "decides": "whether the section reads Human High as a stretch once its stock lines are said for this situation or cut (his rule of 2026-12-06, R-specific-or-cut) and its first point is tied to a real thing the guide already has",
+  "tells": [
+   "B324 read AI Low 25 / Medium 13 and B327 AI High 36 as the guide has them; 'Bliss is not proof of safety', 'Sleep comes before mission.' and 'needs grounded support before action' would fit any guide unchanged"
+  ],
+  "human": [
+   "the stock line said for this situation ('it'll make you want to wave off anyone who tries to ground you'), where a model writes 'Bliss is not proof of safety, and it often makes grounding less welcome.'",
+   "the lock tied to the guide's own rule ('Keep the lock on anyway, for the same 24–72 hours'), where a model ends on the aphorism"
+  ],
+  "humanized": "each stock line said for this situation: who waves off whom, what to do after sleeping, what the pattern is called (mania) and who to get; the action lock linked to No Rash Actions and the last line to Get Mental-Health Help If:",
+  "diagnosis": "three stock lines (R-specific-or-cut) and an abstract last clause with no doer",
+  "first_fix": "each stock line said for this situation: who waves off whom, what to do after sleeping, what the pattern is called (mania) and who to get; the action lock linked to No Rash Actions and the last line to Get Mental-Health Help If:"
+ },
+ "sStorm": {
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.4,
+  "lineage": "bad-trips After the Storm: the section as one piece, version a (h105b)",
+  "decides": "whether the section reads Human High as a stretch once its stock lines are said for this situation or cut (his rule of 2026-12-06, R-specific-or-cut) and its first point is tied to a real thing the guide already has",
+  "tells": [
+   "B428 read AI High 41 and B429 AI Medium 5 / High 31 as the guide has them; B429 is a run of eight questions (way 23); 'Deep practice can wait until the floor is back.' is a stock closer"
+  ],
+  "human": [
+   "the urge said before the don't and tied to the guide's own section ('which is the treadmill that Off the Healing Treadmill describes'), where a model writes the flat list of don'ts",
+   "the reason in place of the stock closer ('Any of those can stir you up again before you've settled from the last time.'), where a model writes 'Deep practice can wait until the floor is back.'"
+  ],
+  "humanized": "B428: the urge first (way 14), the guide's own section as its real thing, the don't list word for word, the reason in place of the closer; B429: the eight questions said as what to go over, a piece at a time, each with its doer",
+  "diagnosis": "a flat list of don'ts with a stock closer; a run of questions with no doer",
+  "first_fix": "B428: the urge first (way 14), the guide's own section as its real thing, the don't list word for word, the reason in place of the closer; B429: the eight questions said as what to go over, a piece at a time, each with its doer"
+ },
+ "b428a": {
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "lineage": "bad-trips After the Storm: B428 version a, by itself (h105b)",
+  "decides": "whether the section reads Human High as a stretch once its stock lines are said for this situation or cut (his rule of 2026-12-06, R-specific-or-cut) and its first point is tied to a real thing the guide already has",
+  "tells": [
+   "B428 read AI High 41 and B429 AI Medium 5 / High 31 as the guide has them; B429 is a run of eight questions (way 23); 'Deep practice can wait until the floor is back.' is a stock closer"
+  ],
+  "human": [
+   "the urge said before the don't and tied to the guide's own section ('which is the treadmill that Off the Healing Treadmill describes'), where a model writes the flat list of don'ts",
+   "the reason in place of the stock closer ('Any of those can stir you up again before you've settled from the last time.'), where a model writes 'Deep practice can wait until the floor is back.'"
+  ],
+  "humanized": "B428: the urge first (way 14), the guide's own section as its real thing, the don't list word for word, the reason in place of the closer; B429: the eight questions said as what to go over, a piece at a time, each with its doer",
+  "diagnosis": "a flat list of don'ts with a stock closer; a run of questions with no doer",
+  "first_fix": "B428: the urge first (way 14), the guide's own section as its real thing, the don't list word for word, the reason in place of the closer; B429: the eight questions said as what to go over, a piece at a time, each with its doer"
+ },
+ "b429a": {
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "lineage": "bad-trips After the Storm: B429 version a, by itself (h105b)",
+  "decides": "whether the section reads Human High as a stretch once its stock lines are said for this situation or cut (his rule of 2026-12-06, R-specific-or-cut) and its first point is tied to a real thing the guide already has",
+  "tells": [
+   "B428 read AI High 41 and B429 AI Medium 5 / High 31 as the guide has them; B429 is a run of eight questions (way 23); 'Deep practice can wait until the floor is back.' is a stock closer"
+  ],
+  "human": [
+   "the urge said before the don't and tied to the guide's own section ('which is the treadmill that Off the Healing Treadmill describes'), where a model writes the flat list of don'ts",
+   "the reason in place of the stock closer ('Any of those can stir you up again before you've settled from the last time.'), where a model writes 'Deep practice can wait until the floor is back.'"
+  ],
+  "humanized": "B428: the urge first (way 14), the guide's own section as its real thing, the don't list word for word, the reason in place of the closer; B429: the eight questions said as what to go over, a piece at a time, each with its doer",
+  "diagnosis": "a flat list of don'ts with a stock closer; a run of questions with no doer",
+  "first_fix": "B428: the urge first (way 14), the guide's own section as its real thing, the don't list word for word, the reason in place of the closer; B429: the eight questions said as what to go over, a piece at a time, each with its doer"
+ },
+ "sAmaz2": {
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.4,
+  "lineage": "bad-trips If the Trip Feels Amazing: the section as one piece, version b (h105c)",
+  "decides": "whether a real thing with its detail (psychiatry's own signs of mania; the reddit poster's dozens of sessions) moves these sections the way it moved Abuse Memories Surface?",
+  "tells": [
+   "version a read AI in every window, whole and by paragraph; it tied its points to other sections by name only, with no fact from them"
+  ],
+  "human": [
+   "the four thoughts named for what psychiatry calls them, with a checked detail ('one of the signs of mania, along with feeling rested on three hours of sleep', DSM-5's own example), where a model writes 'Bliss is not proof of safety'"
+  ],
+  "humanized": "version a, with the blissful thoughts tied to a real thing: psychiatry's signs of mania (grandiosity; 'feels rested after only 3 hours of sleep', DSM-5 criterion B, checked 2026-12-06); 'even if you don't feel tired' added to the sleep question; the help section named for why it lists mania",
+  "diagnosis": "version a pointed at sections; what moved Abuse Memories Surface? was a real thing with its detail at first mention (the reddit poster's sessions, the 1990s, ICEERS's five sessions)",
+  "first_fix": "version a, with the blissful thoughts tied to a real thing: psychiatry's signs of mania (grandiosity; 'feels rested after only 3 hours of sleep', DSM-5 criterion B, checked 2026-12-06); 'even if you don't feel tired' added to the sleep question; the help section named for why it lists mania"
+ },
+ "b324b": {
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "lineage": "bad-trips If the Trip Feels Amazing: B324 version b, by itself (h105c)",
+  "decides": "whether a real thing with its detail (psychiatry's own signs of mania; the reddit poster's dozens of sessions) moves these sections the way it moved Abuse Memories Surface?",
+  "tells": [
+   "version a read AI in every window, whole and by paragraph; it tied its points to other sections by name only, with no fact from them"
+  ],
+  "human": [
+   "the four thoughts named for what psychiatry calls them, with a checked detail ('one of the signs of mania, along with feeling rested on three hours of sleep', DSM-5's own example), where a model writes 'Bliss is not proof of safety'"
+  ],
+  "humanized": "version a, with the blissful thoughts tied to a real thing: psychiatry's signs of mania (grandiosity; 'feels rested after only 3 hours of sleep', DSM-5 criterion B, checked 2026-12-06); 'even if you don't feel tired' added to the sleep question; the help section named for why it lists mania",
+  "diagnosis": "version a pointed at sections; what moved Abuse Memories Surface? was a real thing with its detail at first mention (the reddit poster's sessions, the 1990s, ICEERS's five sessions)",
+  "first_fix": "version a, with the blissful thoughts tied to a real thing: psychiatry's signs of mania (grandiosity; 'feels rested after only 3 hours of sleep', DSM-5 criterion B, checked 2026-12-06); 'even if you don't feel tired' added to the sleep question; the help section named for why it lists mania"
+ },
+ "b327b": {
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "lineage": "bad-trips If the Trip Feels Amazing: B327 version b, by itself (h105c)",
+  "decides": "whether a real thing with its detail (psychiatry's own signs of mania; the reddit poster's dozens of sessions) moves these sections the way it moved Abuse Memories Surface?",
+  "tells": [
+   "version a read AI in every window, whole and by paragraph; it tied its points to other sections by name only, with no fact from them"
+  ],
+  "human": [
+   "the four thoughts named for what psychiatry calls them, with a checked detail ('one of the signs of mania, along with feeling rested on three hours of sleep', DSM-5's own example), where a model writes 'Bliss is not proof of safety'"
+  ],
+  "humanized": "version a, with the blissful thoughts tied to a real thing: psychiatry's signs of mania (grandiosity; 'feels rested after only 3 hours of sleep', DSM-5 criterion B, checked 2026-12-06); 'even if you don't feel tired' added to the sleep question; the help section named for why it lists mania",
+  "diagnosis": "version a pointed at sections; what moved Abuse Memories Surface? was a real thing with its detail at first mention (the reddit poster's sessions, the 1990s, ICEERS's five sessions)",
+  "first_fix": "version a, with the blissful thoughts tied to a real thing: psychiatry's signs of mania (grandiosity; 'feels rested after only 3 hours of sleep', DSM-5 criterion B, checked 2026-12-06); 'even if you don't feel tired' added to the sleep question; the help section named for why it lists mania"
+ },
+ "sStorm2a": {
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.4,
+  "lineage": "bad-trips After the Storm: the section as one piece, version 2a, B429 cut (h105c)",
+  "decides": "whether a real thing with its detail (psychiatry's own signs of mania; the reddit poster's dozens of sessions) moves these sections the way it moved Abuse Memories Surface?",
+  "tells": [
+   "version a read AI in every window, whole and by paragraph; it tied its points to other sections by name only, with no fact from them"
+  ],
+  "human": [
+   "the urge answered by a real case with its detail ('went through dozens of MDMA sessions that felt harmful before one finally helped her, and very few people could keep that up', the guide's own words in Off the Healing Treadmill), where a model gives a flat list of don'ts"
+  ],
+  "humanized": "B428: the urge, then the guide's reddit poster with what happened to her as the reason, then the don't list word for word; the stock closer cut. B429: cut (2a), or said as two acts tied to the journal and the grounded person the section's first paragraph names (2b)",
+  "diagnosis": "version a pointed at sections; what moved Abuse Memories Surface? was a real thing with its detail at first mention (the reddit poster's sessions, the 1990s, ICEERS's five sessions)",
+  "first_fix": "B428: the urge, then the guide's reddit poster with what happened to her as the reason, then the don't list word for word; the stock closer cut. B429: cut (2a), or said as two acts tied to the journal and the grounded person the section's first paragraph names (2b)"
+ },
+ "sStorm2b": {
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.4,
+  "lineage": "bad-trips After the Storm: the section as one piece, version 2b, B429 as two acts (h105c)",
+  "decides": "whether a real thing with its detail (psychiatry's own signs of mania; the reddit poster's dozens of sessions) moves these sections the way it moved Abuse Memories Surface?",
+  "tells": [
+   "version a read AI in every window, whole and by paragraph; it tied its points to other sections by name only, with no fact from them"
+  ],
+  "human": [
+   "the urge answered by a real case with its detail ('went through dozens of MDMA sessions that felt harmful before one finally helped her, and very few people could keep that up', the guide's own words in Off the Healing Treadmill), where a model gives a flat list of don'ts"
+  ],
+  "humanized": "B428: the urge, then the guide's reddit poster with what happened to her as the reason, then the don't list word for word; the stock closer cut. B429: cut (2a), or said as two acts tied to the journal and the grounded person the section's first paragraph names (2b)",
+  "diagnosis": "version a pointed at sections; what moved Abuse Memories Surface? was a real thing with its detail at first mention (the reddit poster's sessions, the 1990s, ICEERS's five sessions)",
+  "first_fix": "B428: the urge, then the guide's reddit poster with what happened to her as the reason, then the don't list word for word; the stock closer cut. B429: cut (2a), or said as two acts tied to the journal and the grounded person the section's first paragraph names (2b)"
+ },
+ "b428b": {
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "lineage": "bad-trips After the Storm: B428 version b, by itself (h105c)",
+  "decides": "whether a real thing with its detail (psychiatry's own signs of mania; the reddit poster's dozens of sessions) moves these sections the way it moved Abuse Memories Surface?",
+  "tells": [
+   "version a read AI in every window, whole and by paragraph; it tied its points to other sections by name only, with no fact from them"
+  ],
+  "human": [
+   "the urge answered by a real case with its detail ('went through dozens of MDMA sessions that felt harmful before one finally helped her, and very few people could keep that up', the guide's own words in Off the Healing Treadmill), where a model gives a flat list of don'ts"
+  ],
+  "humanized": "B428: the urge, then the guide's reddit poster with what happened to her as the reason, then the don't list word for word; the stock closer cut. B429: cut (2a), or said as two acts tied to the journal and the grounded person the section's first paragraph names (2b)",
+  "diagnosis": "version a pointed at sections; what moved Abuse Memories Surface? was a real thing with its detail at first mention (the reddit poster's sessions, the 1990s, ICEERS's five sessions)",
+  "first_fix": "B428: the urge, then the guide's reddit poster with what happened to her as the reason, then the don't list word for word; the stock closer cut. B429: cut (2a), or said as two acts tied to the journal and the grounded person the section's first paragraph names (2b)"
+ },
+ "b429b": {
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "lineage": "bad-trips After the Storm: B429 version b, by itself (h105c)",
+  "decides": "whether a real thing with its detail (psychiatry's own signs of mania; the reddit poster's dozens of sessions) moves these sections the way it moved Abuse Memories Surface?",
+  "tells": [
+   "version a read AI in every window, whole and by paragraph; it tied its points to other sections by name only, with no fact from them"
+  ],
+  "human": [
+   "the urge answered by a real case with its detail ('went through dozens of MDMA sessions that felt harmful before one finally helped her, and very few people could keep that up', the guide's own words in Off the Healing Treadmill), where a model gives a flat list of don'ts"
+  ],
+  "humanized": "B428: the urge, then the guide's reddit poster with what happened to her as the reason, then the don't list word for word; the stock closer cut. B429: cut (2a), or said as two acts tied to the journal and the grounded person the section's first paragraph names (2b)",
+  "diagnosis": "version a pointed at sections; what moved Abuse Memories Surface? was a real thing with its detail at first mention (the reddit poster's sessions, the 1990s, ICEERS's five sessions)",
+  "first_fix": "B428: the urge, then the guide's reddit poster with what happened to her as the reason, then the don't list word for word; the stock closer cut. B429: cut (2a), or said as two acts tied to the journal and the grounded person the section's first paragraph names (2b)"
+ },
+ "b428c": {
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.45,
+  "lineage": "bad-trips After the Storm: B428 version c, by itself (h105d)",
+  "decides": "whether B428 reads High alone once its list of nine is in three kinds, and whether the section holds with B429 cut or kept as the guide has it",
+  "tells": [
+   "B428 b read High inside section 2a but AI alone (Medium 48, High 36): its High window alone is the sentence with nine don'ts in a row"
+  ],
+  "human": [
+   "the urge answered by a real case with its detail ('went through dozens of MDMA sessions that felt harmful before one finally helped her, and very few people could keep that up', the guide's own words in Off the Healing Treadmill), where a model gives a flat list of don'ts"
+  ],
+  "humanized": "version b with the nine don'ts taken apart the way he takes a long list apart: the ceremony first (the label's subject), then the three substances, then the practices as 'anything else that pushes hard, like ...'; 'deprive yourself of sleep' said as 'going without sleep'",
+  "diagnosis": "a list of nine in one sentence (branch 1.3, Lists); the case and the urge read Medium",
+  "first_fix": "take the list of nine apart into three kinds"
+ },
+ "sStorm3": {
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.45,
+  "lineage": "bad-trips After the Storm: the section as one piece, version 3, B428 c and B429 cut (h105d)",
+  "decides": "whether B428 reads High alone once its list of nine is in three kinds, and whether the section holds with B429 cut or kept as the guide has it",
+  "tells": [
+   "B428 b read High inside section 2a but AI alone (Medium 48, High 36): its High window alone is the sentence with nine don'ts in a row"
+  ],
+  "human": [
+   "the urge answered by a real case with its detail ('went through dozens of MDMA sessions that felt harmful before one finally helped her, and very few people could keep that up', the guide's own words in Off the Healing Treadmill), where a model gives a flat list of don'ts"
+  ],
+  "humanized": "version b with the nine don'ts taken apart the way he takes a long list apart: the ceremony first (the label's subject), then the three substances, then the practices as 'anything else that pushes hard, like ...'; 'deprive yourself of sleep' said as 'going without sleep'",
+  "diagnosis": "a list of nine in one sentence (branch 1.3, Lists); the case and the urge read Medium",
+  "first_fix": "take the list of nine apart into three kinds",
+  "after_fix": "B428 b's list of nine taken apart; from the near miss 2a"
+ },
+ "sStorm3k": {
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.25,
+  "lineage": "bad-trips After the Storm: the section as one piece, version 3k, B428 c with B429 as the guide has it (h105d)",
+  "decides": "whether B428 reads High alone once its list of nine is in three kinds, and whether the section holds with B429 cut or kept as the guide has it",
+  "tells": [
+   "B428 b read High inside section 2a but AI alone (Medium 48, High 36): its High window alone is the sentence with nine don'ts in a row"
+  ],
+  "human": [
+   "the urge answered by a real case with its detail ('went through dozens of MDMA sessions that felt harmful before one finally helped her, and very few people could keep that up', the guide's own words in Off the Healing Treadmill), where a model gives a flat list of don'ts"
+  ],
+  "humanized": "version b with the nine don'ts taken apart the way he takes a long list apart: the ceremony first (the label's subject), then the three substances, then the practices as 'anything else that pushes hard, like ...'; 'deprive yourself of sleep' said as 'going without sleep'",
+  "diagnosis": "a list of nine in one sentence (branch 1.3, Lists); the case and the urge read Medium",
+  "first_fix": "take the list of nine apart into three kinds"
+ },
+ "b428d": {
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.5,
+  "lineage": "bad-trips After the Storm: B428 version d, by itself (h105e)",
+  "decides": "whether B428 reads High alone once the group of practices is named for what it is",
+  "tells": [
+   "B428 c read Human alone but below High: its Low window is 'The same goes for anything else that pushes hard, like ...', a vague name for what the five practices have in common"
+  ],
+  "human": [
+   "the urge answered by a real case with its detail ('went through dozens of MDMA sessions that felt harmful before one finally helped her, and very few people could keep that up', the guide's own words in Off the Healing Treadmill), where a model gives a flat list of don'ts"
+  ],
+  "humanized": "version c with the five practices named for what they are, 'the ways people get into these states without drugs'",
+  "diagnosis": "'anything else that pushes hard' doesn't say what the five are (his way 30, a vague word the reader fills in)",
+  "first_fix": "the accurate name for the group"
+ },
+ "sStorm4": {
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.5,
+  "lineage": "bad-trips After the Storm: the section as one piece, version 4, B428 d and B429 cut (h105e)",
+  "decides": "whether B428 reads High alone once the group of practices is named for what it is",
+  "tells": [
+   "B428 c read Human alone but below High: its Low window is 'The same goes for anything else that pushes hard, like ...', a vague name for what the five practices have in common"
+  ],
+  "human": [
+   "the urge answered by a real case with its detail ('went through dozens of MDMA sessions that felt harmful before one finally helped her, and very few people could keep that up', the guide's own words in Off the Healing Treadmill), where a model gives a flat list of don'ts"
+  ],
+  "humanized": "version c with the five practices named for what they are, 'the ways people get into these states without drugs'",
+  "diagnosis": "'anything else that pushes hard' doesn't say what the five are (his way 30, a vague word the reader fills in)",
+  "first_fix": "the accurate name for the group",
+  "after_fix": "one phrase of B428 c changed; section 3 read High in its body"
  }
 }
