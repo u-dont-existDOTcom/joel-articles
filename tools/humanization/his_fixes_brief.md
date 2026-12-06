@@ -479,6 +479,14 @@ that still reads the first way.
    (2026-12-06, "7 i fixed it"). A question turned into a task ("sort what happened into ...") reads no better than
    the question. Mark a question the writer could have answered, and a don't that could be the act to do in its place.
 
+45. **A stock clause kept behind a new fact, a question that answers itself, a loose "it".** My "Going without sleep can
+   set mania off by itself, so sleep comes before any mission, even if you don't feel tired." became his "... so
+   adhering to a normal sleep schedule should be prioritized over any mission, even if you don't feel tired when you
+   should."; he cut my "Has this happened before, and how did it end?" before "If the lost sleep ... have come around
+   before"; "show that pattern" became "show those pattern observations" and "before you act on any of it" became
+   "before you act on any compulsion" (2026-12-06, "i fixed it", after five versions of mine read AI). Mark a clause
+   that is still the aphorism, a question the next sentence answers, and an "it" or "that" with no thing behind it.
+
 When the text is a rewrite of another, also mark every detail, reason or line it adds that the text it rewrites and its
 section don't already hold (lesson romance-2026-11-22f: a blind rewrite added "my month with a bad knee", a month he never
 gave; his rule: "don't confabulate things about my life").

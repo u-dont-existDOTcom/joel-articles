@@ -592,8 +592,8 @@ The action lock matters especially when the state feels blissful: *I am God. I a
 
 **Two questions while glowing:**
 
-1. **Have I slept?** Sleep comes before mission.
-2. **Has this happened before, and how did it end?** A recurring pattern with lost sleep, racing thoughts, pressured speech, or everyone saying you are not yourself needs grounded support before action.
+1. **Have I slept?** Going without sleep can set mania off by itself, so adhering to a normal sleep schedule should be prioritized over any mission, even if you don't feel tired when you should.
+2. If the lost sleep, racing thoughts and/or pressured speech (talking so fast nobody can get a word in) have come around before, or everyone's telling you you're not yourself, show those pattern observations to a grounded person or a professional before you act on any compulsion.
 
 # Shadow Work
 
