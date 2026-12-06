@@ -29,7 +29,7 @@ From an account with Desktop Commander connected to the laptop: "Continue my neu
   sulforaphane's "Guardian of the Proteasome ... cleanup machinery" refers to nothing; my version says what holds
   (Nrf2, glutathione built partly from glutamate; Sedlak 2018, Johns Hopkins 2019) and reads AI in 2 tries (a18d1e32,
   810cca86), its payoff-first sentence Human High in its stretch (51a7d3de). **Next**: his answers on W-P73 and W-P76;
-  then the rest of the Glutamate Shield (the agmatine block P78 to P82, magnesium, DMSO, the Void Bridge; LEFT.md). Note: this article spaces units ("400 mg") everywhere, from the post; his rule from
+  then the rest of the Glutamate Shield (the agmatine block P78 to P82, magnesium, DMSO, the Void Bridge; LEFT.md). Push note: lane_push warns that 3 Pangram links in OWNER-QUESTIONS (75361775, b9ba21e6, 3d7bf59d) aren't on record; they're his own checks, read from his history (x1127b/HIS-CHECKS-X1127B.json, x1119a/HIS-CHECKS-READ-20261119.json, fix-20261106/APPLIED-1940.json), and from 2026-12-08 the warning refuses, so push with --links-ok naming those. Note: this article spaces units ("400 mg") everywhere, from the post; his rule from
   the bad trips lane is no space ("12mg"); the cards follow it, the article doesn't yet (ask before a pass over it).
 - **2026-12-06, after his answers of 15:27 UTC (76: "it can indicate high cortisol. other things can also cause it."; 77:
   "i'm recommending PS itself"; dose asked in the chat at 15:29, his pick "800 mg/day"); round `fix-20261108/x1206b/`,
