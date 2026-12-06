@@ -1,0 +1,68 @@
+[
+ {
+  "key": "pf3",
+  "name": "Dose line with PC note 2, then food with tuna moved",
+  "lineage": "neuro-de-armoring/PAIR-DOSEPC2-FOOD3-X1206A",
+  "scope": "stretch",
+  "words": 191,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "2dcf94347a129ffe53eb13abcfd99b037b7472f1b8cf5ef3c9ef68b9d02356d1"
+ },
+ {
+  "key": "pf4",
+  "name": "Dose line with PC note 2, then food as it stands",
+  "lineage": "neuro-de-armoring/PAIR-DOSEPC2-FOOD-X1206A",
+  "scope": "stretch",
+  "words": 189,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "d3e912a5ce86cf04ab1d5c66582bda1076a736b877f9e46956da6ad9bef92835"
+ },
+ {
+  "key": "kA",
+  "name": "Potassium stretch, taught writer A",
+  "lineage": "neuro-de-armoring/POTASSIUM-STRETCH-X1206A",
+  "scope": "stretch",
+  "words": 478,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "64b7fc9815d61d34b8aec8a20a2782f44965848df19c9027ea68a89fb477673e"
+ },
+ {
+  "key": "k1",
+  "name": "Potassium science, the evidence (A)",
+  "lineage": "neuro-de-armoring/POTASSIUM-SCI1-X1206A",
+  "scope": "paragraph",
+  "words": 137,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "58f4789c970af431b0f4f532a746e342aa67260c49a64faee7076f21cc1edf14"
+ },
+ {
+  "key": "k2",
+  "name": "Potassium science, the shortfall and paleo (A)",
+  "lineage": "neuro-de-armoring/POTASSIUM-SCI2-X1206A",
+  "scope": "paragraph",
+  "words": 135,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "ee78ba808d951dbf158c193c18f83182ee61f1e731eda3005df003d258edc03b"
+ },
+ {
+  "key": "k3",
+  "name": "Doctor step, target and source (A)",
+  "lineage": "neuro-de-armoring/POTASSIUM-DOCTOR-TARGET-SOURCE-X1206A",
+  "scope": "stretch",
+  "words": 119,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "3308493cbd0c84b31501ab4f2eb565efc5796969ca0753e56961d259bd9db079"
+ }
+]

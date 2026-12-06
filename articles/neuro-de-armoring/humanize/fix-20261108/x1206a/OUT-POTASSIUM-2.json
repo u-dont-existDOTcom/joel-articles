@@ -1,0 +1,23 @@
+{
+ "piece1": {
+  "objections": [
+   "\"Potassium seems to help mood and thinking, and your nerves need it to fire and reset\": two ideas joined by a bare \"and\" with no stated connection.",
+   "\"In a diet trial ... and potassium supplements eased mood and behavior problems in 13 of 16 children taking steroid drugs, which mimic the stress hormone cortisol\": a run-on gluing two studies together; the cortisol clause tacked on with no payoff.",
+   "\"You can find the same thing in reports online\": \"the same thing\" is vague and not accurate.",
+   "\"People who eat more potassium also tend to think and remember better as they get older\": the thinking half of the opening claim islanded at the far end, with a filler \"also\".",
+   "\"although the studies don't all agree, and we don't know yet if extra potassium helps people who already get enough\": two hedges stacked on the end of a long sentence."
+  ],
+  "best": "1a"
+ },
+ "piece2": {
+  "objections": [
+   "\"ask your doctor first, since potassium can build up in your blood\": \"first\" before what? It belongs after the target, tied to eating that much potassium.",
+   "\"That's the Daily Value on US food labels (and it was the official recommendation before 2019), so it's higher than the Adequate Intake above\": the \"so\" doesn't follow; the parenthesis buries half the reason.",
+   "\"Aim for 4,700 mg of Potassium daily\": stiff, capitalised \"Potassium\".",
+   "\"Food Only, because you can't reach the target with pills. Potassium supplements sold without a prescription ...\": claim and reason split into two unconnected sentences; 99 mg never tied back to 4,700 mg.",
+   "\"since the FDA has linked ..., so bigger doses are by prescription\": a since ... so chain hung on a long sentence."
+  ],
+  "best": "2a"
+ },
+ "note": "versions 1a, 1b, 2a, 2b as returned are in texts_x1206a.py (P1A, P2A) where used; 1b and 2b not tested"
+}

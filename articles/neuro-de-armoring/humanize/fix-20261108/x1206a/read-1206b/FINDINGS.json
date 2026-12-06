@@ -1,0 +1,136 @@
+{
+ "summary": {
+  "readers_missing": [],
+  "totals": {
+   "1": {
+    "parsed": 4,
+    "total_line": 4
+   }
+  },
+  "findings": 4,
+  "by_severity": {
+   "2": 3,
+   "1": 1
+  },
+  "by_kind": {
+   "unclear": 3,
+   "lost": 1
+  },
+  "same_as_original": [],
+  "owner_words": [],
+  "not_found": [],
+  "paragraphs": 4,
+  "paragraphs_hit": {
+   "1": 3,
+   "2": 3,
+   "3": 0
+  }
+ },
+ "findings": [
+  {
+   "id": "F1.1",
+   "part": 1,
+   "now": "Why 400 mg? Because that's the only dose that blunted the cortisol response in the stress studies, which used a PS complex rather than plain PS.",
+   "published": "Below ~300 mg the cortisol effect is unreliable; above ~800 mg adds nothing.",
+   "kind": "unclear",
+   "severity": 2,
+   "why": "\"A PS complex rather than plain PS\" is never explained, and \"the stress studies\" haven't been introduced, so the reader can't tell whether the plain PS they would buy (the next sentence only says to check the bottle says phosphatidylserine) is what the 400 mg advice is about.",
+   "now_found": 1.0,
+   "now_blocks": [
+    1
+   ],
+   "where": [
+    "the opening, P2"
+   ],
+   "block_hashes": [
+    "8f13ea26f685f96e"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    3
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.2",
+   "part": 1,
+   "now": "Tuna has less (~194 mg), and it's not one to eat every day anyway, because of the mercury. That means a 200g mackerel fillet has roughly 960 mg of PS in it, more than twice the 400 mg dose, though the stress studies tested capsules, not fish.",
+   "published": "Atlantic mackerel (~480 mg/100g) and herring (~360 mg) are richest; tuna is lower (~194 mg). A 200g mackerel fillet ≈ 960 mg PS — above clinical doses. (Don’t lean on tuna daily — mercury.)",
+   "kind": "unclear",
+   "severity": 1,
+   "why": "With the tuna caution moved in between, \"That means\" now follows the mercury sentence, so the fillet figure reads as a consequence of the mercury warning instead of the mackerel figure it is worked out from.",
+   "now_found": 1.0,
+   "now_blocks": [
+    2
+   ],
+   "where": [
+    "the opening, P3"
+   ],
+   "block_hashes": [
+    "9a06144b1f7b0258"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    4
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.3",
+   "part": 1,
+   "now": "That means a 200g mackerel fillet has roughly 960 mg of PS in it, more than twice the 400 mg dose, though the stress studies tested capsules, not fish.",
+   "published": "A 200g mackerel fillet ≈ 960 mg PS — above clinical doses.",
+   "kind": "unclear",
+   "severity": 2,
+   "why": "Right after the dose paragraph says 600 and 800 mg didn't blunt cortisol, \"more than twice the 400 mg dose\" leaves the reader unsure whether a fillet is then too much (and whether to eat less), where PUBLISHED's \"above clinical doses\" plainly meant a fillet covers the dose.",
+   "now_found": 1.0,
+   "now_blocks": [
+    2
+   ],
+   "where": [
+    "the opening, P3"
+   ],
+   "block_hashes": [
+    "9a06144b1f7b0258"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    4
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.4",
+   "part": 1,
+   "now": "⚠️ The catch, again: what if your cortisol isn't actually high? Then PS probably won't do much for you.",
+   "published": "If you want to know before you start, a 4-point salivary cortisol test tells you whether you’re actually high. The rule of thumb if you can’t test: Wired, tired, can’t switch off, 3 a.m. waking → probably high, PS is worth a trial. Numb, low-drive, flat → probably not high; PS will likely make it worse. Skip it or test first.",
+   "kind": "lost",
+   "severity": 2,
+   "why": "NOW raises the question of whether your cortisol is really high but no longer gives the salivary test or the rule of thumb for telling before you start, so unless these moved elsewhere the reader has no way to act on it.",
+   "now_found": 1.0,
+   "now_blocks": [
+    3
+   ],
+   "where": [
+    "the opening, P4"
+   ],
+   "block_hashes": [
+    "b2bfb1d99dd8bb0a"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    8,
+    9
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  }
+ ]
+}

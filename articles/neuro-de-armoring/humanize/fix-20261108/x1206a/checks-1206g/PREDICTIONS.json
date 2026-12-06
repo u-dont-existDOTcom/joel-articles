@@ -1,0 +1,79 @@
+[
+ {
+  "key": "ps2",
+  "name": "The PS section with the catch cut and food 7",
+  "lineage": "neuro-de-armoring/SEC-PS-X1206A",
+  "scope": "section",
+  "words": 586,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "1b6cd3183ed6b26ccf91acc629ae6a02786a202e9ee9f1f4ffd126b52c38bbea"
+ },
+ {
+  "key": "k1x",
+  "name": "Potassium piece 1x (writer shown every failed try)",
+  "lineage": "neuro-de-armoring/POTASSIUM-1X-X1206A",
+  "scope": "paragraph",
+  "words": 161,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "bc67dd0c390c4e5a5d3057f2a66bf058ff4a5720858fc5ab1cb4f65b73ef6974"
+ },
+ {
+  "key": "k1y",
+  "name": "Potassium piece 1y (writer shown every failed try)",
+  "lineage": "neuro-de-armoring/POTASSIUM-1Y-X1206A",
+  "scope": "paragraph",
+  "words": 151,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "b3a90d3c5ed0dbc089f754688795bc38daad2a00e7f65f1f476d0b8e79593a25"
+ },
+ {
+  "key": "k1z",
+  "name": "Potassium piece 1z (writer shown every failed try)",
+  "lineage": "neuro-de-armoring/POTASSIUM-1Z-X1206A",
+  "scope": "paragraph",
+  "words": 142,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "6a80366a36d8906b58a5ab3572b73b2e5cf332287a12b954ccc6c15c49ab6717"
+ },
+ {
+  "key": "k2x",
+  "name": "Potassium piece 2x (writer shown every failed try)",
+  "lineage": "neuro-de-armoring/POTASSIUM-2X-X1206A",
+  "scope": "stretch",
+  "words": 133,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "5b5adaefe4caa212aaa1fb27cb8cfea7cb56ac95c0fcf78e46f0fb2538750a90"
+ },
+ {
+  "key": "k2y",
+  "name": "Potassium piece 2y (writer shown every failed try)",
+  "lineage": "neuro-de-armoring/POTASSIUM-2Y-X1206A",
+  "scope": "stretch",
+  "words": 124,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "5e666619057dab6e22e477448f058339aa20f950359b35cf57c9ae98892d06a4"
+ },
+ {
+  "key": "k2z",
+  "name": "Potassium piece 2z (writer shown every failed try)",
+  "lineage": "neuro-de-armoring/POTASSIUM-2Z-X1206A",
+  "scope": "paragraph",
+  "words": 126,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "0a08d401f69232faf703bdf2cc7502809a8440d314d18c5b54c05d6b8d9a8b33"
+ }
+]

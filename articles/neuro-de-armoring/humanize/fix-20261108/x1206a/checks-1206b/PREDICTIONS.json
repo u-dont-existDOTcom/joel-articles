@@ -1,0 +1,57 @@
+[
+ {
+  "key": "pf2",
+  "name": "Dose line A, then the food paragraph as it stands",
+  "lineage": "neuro-de-armoring/PAIR-DOSE-FOOD-X1206A",
+  "scope": "stretch",
+  "words": 149,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "e704d6244070ffd2811ad79d04be5badbb575358edf34ee3d67ed23a0c77b8de"
+ },
+ {
+  "key": "pc2",
+  "name": "Dose line A with PC note 2 (point first: which bottle)",
+  "lineage": "neuro-de-armoring/PS-DOSE-PC-X1206B",
+  "scope": "paragraph",
+  "words": 102,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "2bec3326ac6906b8e7959080add6dc173902323297458c935327b8703dc050c0"
+ },
+ {
+  "key": "pc3",
+  "name": "Dose line A with PC note 3 (PC as subject)",
+  "lineage": "neuro-de-armoring/PS-DOSE-PC-X1206C",
+  "scope": "paragraph",
+  "words": 98,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "cf51391efe8475589e65df2ac9a98adfed680109e4be048c004d61a093a0bb64"
+ },
+ {
+  "key": "c2",
+  "name": "Catch with 'the 2004 study'",
+  "lineage": "neuro-de-armoring/CATCH-X1206B",
+  "scope": "paragraph",
+  "words": 97,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "see the ledger record",
+  "sha256": "19e27dff69a35dd2c5deb24b23cbc83300bec2709df835c1b4ab7291d80649c1"
+ },
+ {
+  "key": "c3",
+  "name": "Catch with 'the studies'",
+  "lineage": "neuro-de-armoring/CATCH-X1206C",
+  "scope": "paragraph",
+  "words": 96,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "see the ledger record",
+  "sha256": "19f1031cc9e58f3fca19bfe2876eaea9cf1a8950ea9678cba1a1397894f57bfa"
+ }
+]

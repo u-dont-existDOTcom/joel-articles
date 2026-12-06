@@ -1,0 +1,46 @@
+[
+ {
+  "key": "f5",
+  "name": "Food paragraph 5 by itself",
+  "lineage": "neuro-de-armoring/FOOD-X1206A",
+  "scope": "paragraph",
+  "words": 90,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "see the ledger record",
+  "sha256": "ab0bca932669815ca5f8e9fdf117bccf3ea52b88a342ec6efad4eb7a1a3a6757"
+ },
+ {
+  "key": "pf5",
+  "name": "Dose with PC note 2, then food 5",
+  "lineage": "neuro-de-armoring/PAIR-DOSEPC2-FOOD5-X1206A",
+  "scope": "stretch",
+  "words": 192,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "08eda93c660e4ed36b7b85e96fa1965799672a8b4d5fe3b63391db4085e9709f"
+ },
+ {
+  "key": "pf6",
+  "name": "Dose with PC note 3, then food 5",
+  "lineage": "neuro-de-armoring/PAIR-DOSEPC3-FOOD5-X1206A",
+  "scope": "stretch",
+  "words": 188,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "da78899ef7633e40c503a06a78e5072dbec159c2985e2729fc386a3a9e9395de"
+ },
+ {
+  "key": "k2b",
+  "name": "Potassium shortfall with its opener joined",
+  "lineage": "neuro-de-armoring/POTASSIUM-SCI2-X1206B",
+  "scope": "paragraph",
+  "words": 134,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "e25ebf292d072dfb14373d7ce22050fd770fea57ef17c593b9cb5c61fb00b887"
+ }
+]

@@ -1,0 +1,24 @@
+[
+ {
+  "key": "c4",
+  "name": "Catch with its repeated last clause cut",
+  "lineage": "neuro-de-armoring/CATCH-X1206D",
+  "scope": "paragraph",
+  "words": 87,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "27c4a1c28990dd4b76a219ecdfb3a55462f9e83d65c40016757c50defc661ff3"
+ },
+ {
+  "key": "f7",
+  "name": "Food paragraph 7 by itself",
+  "lineage": "neuro-de-armoring/FOOD-X1206B",
+  "scope": "paragraph",
+  "words": 83,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "see the ledger record",
+  "sha256": "62422b137db3041f237bc1378624adc4ff4967e099c5bb827eb91f193ec10160"
+ }
+]

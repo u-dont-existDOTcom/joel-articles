@@ -18,6 +18,24 @@ From an account with Desktop Commander connected to the laptop: "Continue my neu
 
 ## START HERE
 
+- **2026-12-06, after his resume line of 00:00 UTC (round `fix-20261108/x1206a/`, its [RESULTS.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1206a/RESULTS.md) is the
+  record; questions page republished, version 1796517173-cc56, https://claude.ai/artifact/8cWv5mbXY8y53RL1nhvzky).** Every version this turn came from, or was judged by, a fresh Fable reader taught with his 16 fixed pairs in full
+  (`x1206a/HIS-16-PAIRS.txt`), after the claims were checked again. **In** (`apply_x1206a.py`; HUMANIZED-SO-FAR.md
+  5db72ded -> 6b849a41; LEFT.md 134 paragraphs, 57 below High): the PS dose line (d8, Human High, b71621d0: why 400 mg, Hellhammer 2004 and 2014
+  linked, the PS complex said, the PC warning), the cut of "Agmatine vs PS vs Phosphatidylcholine" (its PS-flatness line
+  contradicted his catch; its agmatine warning repeats the top and the Shield), the food paragraph (f8, Human High,
+  fdf49f61), the catch's "in the 2004 study" (c2, Human High, c3c20f84). Comparison reads read-1206a, b, c (all with
+  fates). **Questions 76 and 77** out (76: his "Who it's for" vs "How you feel can't tell you", both his; 77: which PS to buy, since plain PS needed 600-800 mg against exercise stress, Monteleone 1992 and Starks 2008, where the PS+PA complex worked at 400 mg). **Not done**: the PS
+  section reads AI over the catch's "Still, ..." and the food's end in both section checks (095b3081, e36203b2; lineage
+  SEC-PS-X1206A spent, 2 of 2), though every paragraph is High alone; potassium: the science check found the 3-in-10
+  figure is the 2019 Adequate Intake (2,600/3,400 mg), not the 4,700 mg target (the label Daily Value); the shortfall
+  paragraph reads High (k2b, 3652f552) but the evidence paragraph and target lines read AI in 5 versions each, so none
+  is in. **Next**: his answers to 76 and 77; the food+catch pair as one piece (versions of the pair, checked whole and each
+  alone, the catch's "Still, ..." first), then the section check again; potassium's evidence paragraph cut by a third
+  the way his P61/P69 fixes did (every study kept), or a teaching card for it; then the rest of Part 3 (Glutamate
+  Shield, P78 on). Contradictions to raise later (model text in Part 5): "If PS leaves you flat OR more wired, you're not
+  a high-cortisol responder" and "you do *not* want to keep blunting cortisol in an already-flattened system" both rest
+  on the PS-flatness claim his catch dropped.
 - **2026-12-05, after his messages of 02:54 and 02:56 UTC.** He found card W-P51b fine ("but i checked your version it
   seems fine"); it is in (`apply_answers_x1205b.py`, HUMANIZED-SO-FAR.md 09c2e533 -> 5db72ded). Trial card 1 of 6:
   taken as it was. The rewrite started from his 02:54 message (checks-1205s) is set aside. **Next:** the PS tools and

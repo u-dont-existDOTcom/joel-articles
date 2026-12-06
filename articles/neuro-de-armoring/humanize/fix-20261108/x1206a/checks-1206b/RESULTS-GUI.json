@@ -1,0 +1,110 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "c3": {
+   "uuid": "bc7213c1-aed6-40c5-8fcc-a4e655ac39ba",
+   "at": "2026-12-06T00:12:39Z",
+   "headline": "Human Written",
+   "ai": 0.0005260866018943489,
+   "words": 101,
+   "windows": [
+    [
+     "Human",
+     "High",
+     58,
+     "⚠️ The catch, again: what if your cortisol isn't actually high? Then PS probably won't do much for you. In the main trial, 400 mg calmed the cortisol response to stress in chronically stressed men, but did nothing in men who weren't very stressed, and no group's cortisol went too low (Hellhammer, et al, 2014)"
+    ],
+    [
+     "Human",
+     "Low",
+     43,
+     ". Still, the trials mostly didn't check for feeling flat, numb or losing your drive, so if PS does that to you, stop taking it rather than pushing through with a higher dose, since the higher doses didn't work in the studies"
+    ]
+   ]
+  },
+  "c2": {
+   "uuid": "c3c20f84-803f-4438-a01d-55c2b4bcf4aa",
+   "at": "2026-12-06T00:12:28Z",
+   "headline": "Human Written",
+   "ai": 2.73468010773305e-20,
+   "words": 102,
+   "windows": [
+    [
+     "Human",
+     "High",
+     102,
+     "⚠️ The catch, again: what if your cortisol isn't actually high? Then PS probably won't do much for you. In the main trial, 400 mg calmed the cortisol response to stress in chronically stressed men, but did nothing in men who weren't very stressed, and no group's cortisol went too low (Hellhammer, et al, 2014). Still, the trials mostly didn't check for feeling flat, numb or losing your drive, so if PS does that to you, stop taking it rather than pushing through with a higher dose, since the higher doses didn't work in the 2004 study"
+    ]
+   ]
+  },
+  "pc3": {
+   "uuid": "d92a3893-1ebf-42bf-b07c-8c634eb1b26f",
+   "at": "2026-12-06T00:12:17Z",
+   "headline": "Human Written",
+   "ai": 3.59840723995929e-20,
+   "words": 103,
+   "windows": [
+    [
+     "Human",
+     "High",
+     103,
+     "Dose: Take about 400 mg a day, earlier in the day. Why 400 mg? Because that's the only dose that blunted the cortisol response in the stress studies, which used a PS complex rather than plain PS. More wasn't better, since 600 and 800 mg didn't blunt it (Hellhammer, et al, 2004), and 200 mg did nothing either (Hellhammer, et al, 2014). Phosphatidylcholine (PC) is easy to grab by mistake, since the name is almost the same, but it won't lower your cortisol. It's in this protocol as a source of choline instead (see the uridine section below)."
+    ]
+   ]
+  },
+  "pc2": {
+   "uuid": "86913eaf-3618-4d40-8819-41d980c00456",
+   "at": "2026-12-06T00:12:06Z",
+   "headline": "Human Written",
+   "ai": 8.595865641556254e-22,
+   "words": 106,
+   "windows": [
+    [
+     "Human",
+     "High",
+     106,
+     "Dose: Take about 400 mg a day, earlier in the day. Why 400 mg? Because that's the only dose that blunted the cortisol response in the stress studies, which used a PS complex rather than plain PS. More wasn't better, since 600 and 800 mg didn't blunt it (Hellhammer, et al, 2004), and 200 mg did nothing either (Hellhammer, et al, 2014). Just make sure the bottle says phosphatidylserine, because phosphatidylcholine (PC) has almost the same name, and it won't lower your cortisol. We use PC in this protocol for something else, as a source of choline (see the uridine section below)."
+    ]
+   ]
+  },
+  "pf2": {
+   "uuid": "6bdf32b4-e18c-42e8-93d4-a36faa418c86",
+   "at": "2026-12-06T00:11:56Z",
+   "headline": "Human Written",
+   "ai": 7.597505735645882e-09,
+   "words": 157,
+   "windows": [
+    [
+     "Human",
+     "High",
+     11,
+     "Dose: Take about 400 mg a day, earlier in the day."
+    ],
+    [
+     "Human",
+     "Medium",
+     3,
+     "Why 400 mg?"
+    ],
+    [
+     "Human",
+     "High",
+     94,
+     "Because that's the only dose that blunted the cortisol response in the stress studies, which used a PS complex rather than plain PS. More wasn't better, since 600 and 800 mg didn't blunt it (Hellhammer, et al, 2004), and 200 mg did nothing either (Hellhammer, et al, 2014).\nFood instead of capsules: If you'd rather not take capsules, this is one of the few supplements you can get enough of from eating fish. Atlantic mackerel has the most (~480 mg/100g), then herring (~360 mg), with tuna lower (~194 mg)."
+    ],
+    [
+     "Human",
+     "Low",
+     37,
+     "That means a 200g mackerel fillet has roughly 960 mg of PS in it, more than the 400 mg that worked, although it's harder to compare when the PS comes in food and isn't isolated."
+    ],
+    [
+     "Human",
+     "Medium",
+     12,
+     "(Just don't make tuna your daily source, because of the mercury.)"
+    ]
+   ]
+  }
+ }
+}

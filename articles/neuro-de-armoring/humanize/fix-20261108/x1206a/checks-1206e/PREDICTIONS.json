@@ -1,0 +1,35 @@
+[
+ {
+  "key": "ps1",
+  "name": "The PS section as it would stand (dose with PC note 2, catch c2, tools section cut)",
+  "lineage": "neuro-de-armoring/SEC-PS-X1206A",
+  "scope": "section",
+  "words": 600,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "da6546eb014d3c266605916866045f867b23530b83ede01d288d3962563f1d16"
+ },
+ {
+  "key": "k1c",
+  "name": "Potassium evidence, taught reader 1a with my two edits",
+  "lineage": "neuro-de-armoring/POTASSIUM-SCI1-X1206B",
+  "scope": "paragraph",
+  "words": 162,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "52baa99c0180ad0a450b5e25075448bfd9394203c4491131d2838088923f677a"
+ },
+ {
+  "key": "k3b",
+  "name": "Target, doctor step and source, taught reader 2a",
+  "lineage": "neuro-de-armoring/POTASSIUM-DOCTOR-TARGET-SOURCE-X1206B",
+  "scope": "stretch",
+  "words": 141,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "716a4dcc83d88ad55b48fd498504bb3a0ee1d1c0fadfbc975558e2c8e9f447e6"
+ }
+]

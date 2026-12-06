@@ -1,0 +1,101 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "articles/neuro-de-armoring/humanize/fix-20261108/x1206a/read-1206c-REWRITE.md",
+ "coverage": [
+  "1d76654aab394bac",
+  "b2bfb1d99dd8bb0a",
+  "c0eb7c0770daf488",
+  "f8510663c6d44c4e"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 2,
+   "kind": "lost",
+   "block_hashes": [
+    "c0eb7c0770daf488"
+   ],
+   "now": "Dose: Take about 400 mg a day, earlier in the day.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.2",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "c0eb7c0770daf488"
+   ],
+   "now": "Why 400 mg? Because that's the only dose that blunted the cortisol response in the stress studies, which used PS mixed with another fat, phosphatidic acid (PA), rather than plain PS.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.3",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "c0eb7c0770daf488"
+   ],
+   "now": "More wasn't better, since 600 and 800 mg didn't blunt it (Hellhammer, et al, 2004), and 200 mg did nothing either (Hellhammer, et al, 2014).",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.4",
+   "severity": 2,
+   "kind": "unclear",
+   "block_hashes": [
+    "c0eb7c0770daf488"
+   ],
+   "now": "Just make sure the bottle says phosphatidylserine, because phosphatidylcholine (PC) has almost the same name, and it won't lower your cortisol.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.5",
+   "severity": 2,
+   "kind": "lost",
+   "block_hashes": [
+    "f8510663c6d44c4e"
+   ],
+   "now": "Atlantic mackerel has the most (~480 mg/100g), so about 100g of it gives you the 400 mg dose, though the stress studies tested capsules, not fish.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.6",
+   "severity": 2,
+   "kind": "lost",
+   "block_hashes": [
+    "b2bfb1d99dd8bb0a"
+   ],
+   "now": "⚠️ The catch, again: what if your cortisol isn't actually high? Then PS probably won't do much for you.",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "not",
+   "the read had only the dose, food and catch paragraphs; in the article the PS opening ('a kind of fat ... that blunts how much cortisol ...') and his 'Who it's for' come right before the dose, as they do in the post"
+  ],
+  "F1.2": [
+   "kept",
+   "severity 1: the next sentence names both studies with links, and the catch names the main trial",
+   1
+  ],
+  "F1.3": [
+   "his",
+   "the sentence's scope waits on question 77 (plain PS at 600 and 800 mg did blunt cortisol after exercise: Monteleone 1992, Starks 2008); severity 1 as a sentence"
+  ],
+  "F1.4": [
+   "his",
+   "question 77: whether to tell readers to buy the PS+PA complex the stress studies used, or plain PS, whose exercise studies needed 600-800 mg"
+  ],
+  "F1.5": [
+   "kept",
+   "severity 1 on my check: 'about 100g' of fish at ~480 mg/100g covers the 400 mg dose; the dropped 200g figure was the post's illustration of the same figure, and a reader acts on how much gives the dose",
+   1
+  ],
+  "F1.6": [
+   "kept",
+   "severity 1 in the article: the salivary test is in the paragraph right after the catch ('How you feel can't tell you ...'), from the card W-P51b he took; read-1206b F1.4 the same",
+   1
+  ]
+ }
+}

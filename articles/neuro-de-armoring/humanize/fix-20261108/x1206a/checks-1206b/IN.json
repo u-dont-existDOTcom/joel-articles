@@ -1,0 +1,57 @@
+{
+ "pf2": {
+  "lineage": "neuro-de-armoring/PAIR-DOSE-FOOD-X1206A",
+  "scope": "stretch",
+  "name": "Dose line A, then the food paragraph as it stands",
+  "text": "Dose: Take about 400 mg a day, earlier in the day. Why 400 mg? Because that's the only dose that blunted the cortisol response in the stress studies, which used a PS complex rather than plain PS. More wasn't better, since 600 and 800 mg didn't blunt it (Hellhammer, et al, 2004), and 200 mg did nothing either (Hellhammer, et al, 2014).\n\nFood instead of capsules: If you'd rather not take capsules, this is one of the few supplements you can get enough of from eating fish. Atlantic mackerel has the most (~480 mg/100g), then herring (~360 mg), with tuna lower (~194 mg). That means a 200g mackerel fillet has roughly 960 mg of PS in it, more than the 400 mg that worked, although it's harder to compare when the PS comes in food and isn't isolated. (Just don't make tuna your daily source, because of the mercury.)",
+  "chance": 0.5,
+  "tells": "the older 'Why 400 mg?' dose line left the tuna sentence Medium in the pair (b11d2a47); with the PC note between them the food paragraph read Low and AI (fb995668)",
+  "diagnosis": "dose A read High by itself (f7cd0646); the pair as the article would have it without the PC note",
+  "humanized": "dose A from the taught writer",
+  "trail": "x1206a: dose and food as a pair"
+ },
+ "pc2": {
+  "lineage": "neuro-de-armoring/PS-DOSE-PC-X1206B",
+  "scope": "paragraph",
+  "name": "Dose line A with PC note 2 (point first: which bottle)",
+  "text": "Dose: Take about 400 mg a day, earlier in the day. Why 400 mg? Because that's the only dose that blunted the cortisol response in the stress studies, which used a PS complex rather than plain PS. More wasn't better, since 600 and 800 mg didn't blunt it (Hellhammer, et al, 2004), and 200 mg did nothing either (Hellhammer, et al, 2014). Just make sure the bottle says phosphatidylserine, because phosphatidylcholine (PC) has almost the same name, and it won't lower your cortisol. We use PC in this protocol for something else, as a source of choline (see the uridine section below).",
+  "chance": 0.45,
+  "tells": "PC note 1 read Low over its first sentence and Medium over its second (38882a3e)",
+  "diagnosis": "the note opened on 'check the label' and its reason ran in a because-chain; his fixes put the act first, then the reason at the reader's level",
+  "humanized": "my edit of the taught writer's note: the act (the bottle says phosphatidylserine) first, then why, then what PC is here for",
+  "trail": "x1206a: tools section cut to the PC note"
+ },
+ "pc3": {
+  "lineage": "neuro-de-armoring/PS-DOSE-PC-X1206C",
+  "scope": "paragraph",
+  "name": "Dose line A with PC note 3 (PC as subject)",
+  "text": "Dose: Take about 400 mg a day, earlier in the day. Why 400 mg? Because that's the only dose that blunted the cortisol response in the stress studies, which used a PS complex rather than plain PS. More wasn't better, since 600 and 800 mg didn't blunt it (Hellhammer, et al, 2004), and 200 mg did nothing either (Hellhammer, et al, 2014). Phosphatidylcholine (PC) is easy to grab by mistake, since the name is almost the same, but it won't lower your cortisol. It's in this protocol as a source of choline instead (see the uridine section below).",
+  "chance": 0.4,
+  "tells": "PC note 1 read Low over its first sentence and Medium over its second (38882a3e)",
+  "diagnosis": "the note's two sentences each carried a stacked reason; one plain clause each",
+  "humanized": "my edit: PC the subject, the mix-up and what it does not do in one sentence, what it is for in the next",
+  "trail": "x1206a: tools section cut to the PC note"
+ },
+ "c2": {
+  "lineage": "neuro-de-armoring/CATCH-X1206B",
+  "scope": "paragraph",
+  "name": "Catch with 'the 2004 study'",
+  "text": "⚠️ The catch, again: what if your cortisol isn't actually high? Then PS probably won't do much for you. In the main trial, 400 mg calmed the cortisol response to stress in chronically stressed men, but did nothing in men who weren't very stressed, and no group's cortisol went too low (Hellhammer, et al, 2014). Still, the trials mostly didn't check for feeling flat, numb or losing your drive, so if PS does that to you, stop taking it rather than pushing through with a higher dose, since the higher doses didn't work in the 2004 study.",
+  "chance": 0.55,
+  "tells": "'the earlier study' turned the catch's second half Human Low (0855a12d); with 'the trial' it read High in one window",
+  "diagnosis": "the fact fix kept, the study named by its year as the dose line names it",
+  "humanized": "the reworded clause names the study by its year, as the dose line above links it, so a reader can find which study tried the higher doses; the rest of the catch is as it read High",
+  "trail": "x1206a: the catch after the dose science check"
+ },
+ "c3": {
+  "lineage": "neuro-de-armoring/CATCH-X1206C",
+  "scope": "paragraph",
+  "name": "Catch with 'the studies'",
+  "text": "⚠️ The catch, again: what if your cortisol isn't actually high? Then PS probably won't do much for you. In the main trial, 400 mg calmed the cortisol response to stress in chronically stressed men, but did nothing in men who weren't very stressed, and no group's cortisol went too low (Hellhammer, et al, 2014). Still, the trials mostly didn't check for feeling flat, numb or losing your drive, so if PS does that to you, stop taking it rather than pushing through with a higher dose, since the higher doses didn't work in the studies.",
+  "chance": 0.55,
+  "tells": "'the earlier study' turned the catch's second half Human Low (0855a12d)",
+  "diagnosis": "the same fix in the plainest words",
+  "humanized": "the reworded clause uses the dose line's own word for them ('the studies'), one word from the High version, so the reader ties it to the dose line just above; nothing else changed",
+  "trail": "x1206a: the catch after the dose science check"
+ }
+}

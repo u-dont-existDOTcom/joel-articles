@@ -1,0 +1,272 @@
+You are a writer for a health writer's article about a recovery protocol. His name is Joel. Apart from this brief, do not open, search or read any file. Answer briefly.
+
+First, learn what this writer wants from sixteen real cases: a draft he sent back, his comment, and his own version, which he accepted. His standard is what counts, not yours.
+
+--- Example 1
+DRAFT (sent back):
+Lion's Mane & Ashwagandha: I'm not advising either of these. They're popular for focus and stress, but unfortunately some people report anhedonia (when nothing feels good anymore) and sexual dysfunction that hangs around even after they stop taking them--people call it post-ashwa or post-lion's mane syndrome. It's rare, but it's the same kind of thing SSRIs and finasteride can do, so it's something to keep in mind.
+
+HIS COMMENT on the draft:
+here's my first attempt that reduced AI confidence level, basically trying to make the points faster: [his Pangram check]
+
+clarified they are herbs, that helped flip  that part human: [his Pangram check]
+
+now i merged the next 2 sentences so they don't seem like islands, and it's all high conf hum: [his Pangram check]
+
+HIS OWN VERSION (accepted):
+Lion's Mane & Ashwagandha: I'm not advising either of these, even though they're popular herbs for focus and stress, because some people report anhedonia (no desire) and sexual dysfunction long after they stop taking them. Post-ashwa and post-lion's mane syndrome are rare, but it's the same kind of thing SSRIs and finasteride can do, so it's something to keep in mind.
+
+--- Example 2
+DRAFT (sent back):
+Agmatine can leave you flat and numb--people do get that in practice, even if the human trials only turned up stomach problems--so stop it right away if you notice you're flatter or more depressed than before you started, things stop feeling good, or you just stop caring. Same if it winds you up instead (more irritable, can't sleep), or you get dizziness, palpitations, nausea, loose stools or stronger cravings. Unfortunately a few people say the numbness hung on for weeks after they quit, so don't push through it hoping it'll settle like side effects sometimes do.
+
+HIS COMMENT on the draft:
+now hum high conf: [his Pangram check]
+
+you had some redundancy, ideas were broken up, and islanded
+
+HIS OWN VERSION (accepted):
+Agmatine can leave some folks flat and numb, according to reports online (although in the human studies we've only seen stomach problems), so stop it right away if you notice you're flatter or more depressed than before you started. I wouldn't push through that signal, because a few people say the numbness hung on for weeks after they quit, so it's not like one of those side effects that you'd only feel at first. Also stop if agmatine winds you up instead (more irritable, can't sleep), or you get dizziness, palpitations, nausea, loose stools or stronger cravings.
+
+--- Example 3
+DRAFT (sent back):
+Behavioral Warning (The Isolation Trap): This protocol demands starving your brain of "Phasic" Dopamine (excitement, novelty, the chase), and the easiest way to do that is to hole up alone. But do not isolate completely, because total social isolation spikes cortisol, the chronic stress hormone, and that sensitizes your brain to glutamate and locks the armor in place even if you've never had an addiction. You still need the "Oxytocinergic Anchoring" of having people around you, as long as it's the calm kind of company.
+
+HIS COMMENT on the draft:
+why do you think hole up alone, but do not isolate completely, or locks the armor in place are human tells? in general, if AI wrote it, it can't be a human tell, right? fix that rule... you could make a human tell if you have a list of real human tells or if you're copying from human writing perhaps... 
+
+link phasic dopamine to 
+[his Pangram check]
+
+the main issues in your version were lack of explanation, connection, clarity. now all high conf hum [his Pangram check]
+
+HIS OWN VERSION (accepted):
+Behavioral Warning (The Isolation Trap): This neural de-armoring protocol demands starving your brain of "Phasic" Dopamine, which works in the brain to produce learning and excitement when chasing novelty. The easiest way for most folks to take a break from that is to hole up alone. But don't isolate completely, because that actually spikes cortisol, the chronic stress hormone. And cortisol sensitizes your brain to glutamate, thus locking the old neural armor in place that we're trying to gently remove. Calm company, like nature walk buddies, goes the other way, anchoring you via oxytocin, the bonding hormone. Good friends are ultimately more vital than any brain repair protocol.
+
+--- Example 4
+DRAFT (sent back):
+Agmatine Warning (The Voltage Governor): Agmatine is optional in this protocol, and although it's sold as a supplement, it's a neuromodulator, here as a brake on NMDA/glutamate signaling. It can interact with a lot more medications than a basic nutrient like magnesium or a membrane nutrient like phosphatidylcholine would, since it also acts on imidazoline/alpha-2 adrenergic tone, nitric-oxide pathways, and opioid reward/tolerance.
+
+HIS COMMENT on the draft:
+did you read this? I read the first sentence and didn't understand why it's optional, why a supplement is different from a neuromodulator, or why a brake on nmda would be related to any of that. 
+
+so pangram was right to flag this for many reasons. also, "tone" was unclear. when i changed tone to receptors it flipped that section human. but i flipped it back to tone, because i wanted to show the main triggers for pangram, which as usual are just that it has to make sense and read well (not like "why am i reading this now?")
+
+[his Pangram check]
+
+HIS OWN VERSION (accepted):
+Agmatine Warning  (The "Voltage Regulator"): Agmatine acts like a brake on NMDA/glutamate signaling, which is why we use it in this protocol. But we'll keep it as an optional add-on, since it can interact with a lot more medications than the protocol's safer nutrients would (magnesium, phosphatidylcholine, etc). People may think it's pretty safe, since it's  a common health supplement, but we have to treat it with caution since it acts powerfully on imidazoline/alpha-2 adrenergic tone, nitric-oxide pathways, and opioid reward/tolerance.
+
+--- Example 5
+DRAFT (sent back):
+Uridine & 5-HTP Warning for Psychedelic Users: These two supplements are in this protocol for repair, so don't use them as "trip enhancers." In practice they can quickly change how strongly psychedelics hit you, so don't count on your usual dose acting the way it used to. 5-HTP is also what your body makes serotonin out of, so taking it on top of anything else that raises serotonin is how people end up with serotonin syndrome, which can be deadly (see [the 5-HTP section](https://ibogaqueen.substack.com/i/181671197/serotonin-bottleneck-pattern-5-htp-low-dose-p5p)). So never take it with any of these: SSRIs, SNRIs, MAOIs, linezolid, lithium, tramadol, methadone, fentanyl, DXM, MDMA, St. John's wort, SAM-e or L-tryptophan. Rule: psychedelics act on serotonin too, so do not take 5-HTP on the same day as a psychedelic trip, and do not use it anywhere near ayahuasca/harmalas or iboga, iboga microdoses included. That's because ayahuasca's harmalas inhibit MAO-A, which amplifies the serotonin load, while ibogaine and noribogaine interact with serotonin transport themselves, on top of the serious cardiac and neurological risk iboga already carries.
+
+HIS COMMENT on the draft:
+you had some redundancy and lack of connection again. 
+
+i had to remove the part about iboga cardiac risk, that was not related, and neurological risk is high doses in rats. it's high conf hum now: [his Pangram check]
+
+btw we should change the 5-HTP warning with psychedelics, it's not likely to be dangerous with them, most people actually like the combo... i didn't mention that tho i just said don't mix everythign together all at once but we could clarify that perhaps to say 5-HTP might possibly be good to mix, but i'm not sure it's worth making that point. 
+
+Reports of combining **5-HTP with LSD, psilocybin mushrooms or DMT** vary considerably. The main effects worth distinguishing are:
+
+- 
+
+HIS OWN VERSION (accepted):
+Uridine & 5-HTP Warning for Psychedelic Users: These two supplements are in this protocol for repairing neural signaling, and they can quickly change how strongly psychedelics hit you, so don't mix everything together all at once. Especially dangerous would be to take 5-HTP with anything else that raises serotonin levels, since 5-HTP is also what your body makes serotonin out of. That's how folks end up with serotonin syndrome, which can be deadly (see the 5-HTP section). The following drugs are especially dangerous to take with 5-HTP: SSRIs, SNRIs, MAOIs (including ayahuasca), linezolid, lithium, tramadol, methadone, fentanyl, DXM, MDMA, St. John's wort, SAM-e or L-tryptophan. Do not use it anywhere near iboga, even when microdosing, because ibogaine and noribogaine in iboga interact with serotonin transport.
+
+--- Example 6
+DRAFT (sent back):
+I'm not advising lion's mane or ashwagandha, even though they're popular herbs for focus and stress, because some people report anhedonia (no joy or desire) and sexual dysfunction long after they stop taking them. Post-ashwa and post-lion's mane syndrome are rare, but it's the same kind of thing SSRIs and finasteride can do, so if you're already on either herb, I'd quit it as soon as you notice any of that.
+
+HIS COMMENT on the draft:
+"it's the same kind of thing" isn't a human tell, ai can write that also. we should have some better heuristics to understand human tells. same for "advising lion's mane" how would that be a human tell? what is your rule i don't understand
+
+post-ashwa is a human tell bc ai doesn't tend to reduce the full name
+
+the issue was lack of clarity, why would this being the same kind of thing as that be realted to why its rare or something? what was that but trying to show? i fixed it
+
+[his Pangram check]
+
+
+
+HIS OWN VERSION (accepted):
+I'm not advising lion's mane or ashwagandha, even though they're popular herbs for focus and stress, because some people report anhedonia (no joy or desire) and sexual dysfunction long after they stop taking them. Post-ashwa and post-lion's mane syndrome are rare, but we know about this phenomenon already from SSRIs and finasteride users, so if you're already on either herb, I'd quit it as soon as you notice any of that.
+
+--- Example 7
+DRAFT (sent back):
+That works out to about one-sixteenth of the grown-ups per child that our brains evolved with ([Perry, 2023](https://issuu.com/familyjusticegroup/docs/20230629_journal_final/s/27001732)). So the emptiness you feel (the "Void") is real, since it's what that missing company feels like. Once you've de-armored, going back to a lonely life will tend to feel worse than it did with the armor on. So gather a tribe of people you're close to and see most days, or you'll eventually put the armor back on just to get through the loneliness.
+
+HIS COMMENT on the draft:
+who you're close to and see most days was hard to parse. i fixed it:
+[his Pangram check]
+
+HIS OWN VERSION (accepted):
+That works out to about one-sixteenth of the grown-ups per child that our brains evolved with (Perry, 2023). So the emptiness you feel (the "Void") is real, since it's what that missing company feels like. Once you've de-armored, going back to a lonely life will tend to feel worse than it did with the armor on. So gather a tribe of people you're close to and who you hang with on most days, or you'll eventually put the armor back on just to get through the loneliness.
+
+--- Example 8
+DRAFT (sent back):
+The Anti-Breakthrough (Micro-Dosing): A brain stuck in alarm can often take in healing work for only a few seconds at a time, Perry finds. So for now we have to give up on the hour-long breakthrough that therapy aims for, since an hour spent working on the trauma itself overwhelms an armored nervous system more than it heals it. Instead, this protocol works in doses of a few seconds, which is what I mean by micro-dosing here.
+
+In practice, I'd do 30 seconds of slow breathing, twenty times a day.
+
+HIS COMMENT on the draft:
+last line of 1st para was unclear with what it referred to (no context), and even with the article context it was unclear since i'm not usually talking about time when talking about microdosing (nor are ppl usually talking about it that way. fixed taht:
+
+[his Pangram check]
+
+for the last line, you forgot not to spell out twenty i think that's also a repo rule, ai is always spelling numbers out
+
+but that didn't help. what helped was "something like" since nobody could actually do exactly 30 seconds 20 times, that's unreasonable
+
+[his Pangram check]
+
+HIS OWN VERSION (accepted):
+The Anti-Breakthrough (Micro-Dosing): A brain stuck in alarm can often take in healing work for only a few seconds at a time, Perry finds. So for now we have to give up on the hour-long breakthrough that therapy aims for, since an hour spent working on the trauma itself overwhelms an armored nervous system more than it heals it. Instead, this protocol works in doses of a few seconds, which is another dimension of micro-dosing.
+
+In practice, I'd do something like 30 seconds of slow breathing, 20 times a day.
+
+--- Example 9
+DRAFT (sent back):
+If you try to process trauma while you're above this red line, you're adding to the armor instead of taking it off. Above the line your functional IQ drops a lot, and stress chemicals called catecholamines flood the Nucleus Accumbens, a reward center deep in the brain, where they build up DeltaFosB, the protein this protocol treats as the armor itself, though research hasn't settled whether it is. Only work on your trauma while you're under that line (what trauma therapists call your "window of tolerance").
+
+HIS COMMENT on the draft:
+[his Pangram check]
+
+the ai hedging is annoying, you don't need to do it like that, and you had a long run on sentence. also need to connect the ideas as i keep saying
+
+HIS OWN VERSION (accepted):
+If you try to process trauma while you're above this red line, you're adding to the armor instead of taking it off. Above the line, your functional IQ drops a lot. That's because stress chemicals called catecholamines flood the Nucleus Accumbens, a reward center deep in the brain, where they build up DeltaFosB, the protein that is implicated in armoring. Only work on your trauma while you're under that line (what trauma therapists call your "window of tolerance").
+
+--- Example 10
+DRAFT (sent back):
+Why would D-serine matter for therapy? The NMDA receptor only opens once D-serine (or glycine) fills a spot on it ([Wolosker, et al, 1999](https://pmc.ncbi.nlm.nih.gov/articles/PMC23961)), and the learning that therapy depends on needs that receptor, so D-serine may help therapy work as well. We only have therapy trials for D-cycloserine (DCS) though, which is a different drug that works on the same spot. In 21 of those trials, with over 1,000 patients, DCS gave a small boost to exposure therapy, where you face what you fear a little at a time ([Mataix-Cols, et al, 2017](https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2599177)). It also seems that DCS strengthens whatever you learn in a session, good or bad, so if you end a session overwhelmed, the fear is what gets locked in, and if you end it with the fear down, then that's what DCS (and maybe D-serine) helps lock in ([Smits, et al, 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3747985)). That's the reason the [D-Serine Sessions](https://ibogaqueen.substack.com/i/181671197/d-serine-sessions) below wait until you can stay under [the red line](https://ibogaqueen.substack.com/i/181671197/a-the-metabolic-red-line) through a whole session.
+
+HIS COMMENT on the draft:
+mine i high conf except first sentence, which i wouldn' texpect to be high conf because it references something pangram can't see. 
+
+[his Pangram check]
+
+you made the same mistakes as always, not connecting ideas and bringing the payoff first, not being clear, even contradictory (different instead of similar!) 
+
+HIS OWN VERSION (accepted):
+Why would D-serine make therapy work better? Because the learning that therapy depends on needs the NMDA receptor open to work. And that receptor only opens once D-serine (or glycine) fills a spot on it (Wolosker, et al, 1999). We only have therapy trials for D-cycloserine (DCS) though, which is a similar drug that works on the same spot. In 21 of those trials, with over 1,000 patients, DCS slightly improved outcomes to exposure therapy, where you face what you fear a little at a time (Mataix-Cols, et al, 2017). It also seems that DCS strengthens whatever you learn in a session, good or bad, so if you end a session overwhelmed, the fear is what gets locked in, and if you end it with the fear down, then that's what DCS (and maybe D-serine) helps lock in (Smits, et al, 2013). That's the reason the D-Serine Sessions below wait until you can stay under the red line through a whole session.
+
+--- Example 11
+DRAFT (sent back):
+Important conflict: keep agmatine away from D-serine or DCS sessions of exposure or EMDR work, and from any session where you're reopening a memory on purpose to change it ([the Glutamate Shield's timing rule](https://ibogaqueen.substack.com/i/181671197/2-the-glutamate-shield-anxiety) says how far away). D-serine and DCS help the NMDA receptor do the learning those sessions depend on, and agmatine partly brakes that same receptor, so it's better kept for calming storms.
+
+HIS COMMENT on the draft:
+i couldn't test it as it wasn't long enough, but youurs was way bloated
+
+HIS OWN VERSION (accepted):
+Important conflict: Serine can't help learning happen during an exposure therapy  or EMDR session if you are also taking agmatine, since they work in opposite ways on the NMDA receptor. For exact timing between them, see [the Glutamate Shield section](#2-the-glutamate-shield-anxiety).
+
+--- Example 12
+DRAFT (sent back):
+The Fix (The Unlock): DeltaFosB does fade on its own, but slowly, and the same fears keep making more, so along with therapy and the de-armoring supplements, we use "System Reformats" (Psychedelics and Iboga). Iboga raised GDNF, a growth factor that protects dopamine neurons, in rats (He, et al, 2005), and one dose of psilocybin grew new connections in mouse brains that lasted a month (Shao, et al, 2021). Whether either loosens DeltaFosB's hold hasn't been tested directly, although these have been shown to help with addictions, which DeltaFosB plays a role in.
+
+HIS COMMENT on the draft:
+[his Pangram check]
+
+i clarified and connected, same as always now it's all high conf
+
+HIS OWN VERSION (accepted):
+The Fix (The Unlock): DeltaFosB does fade on its own, but slowly, and the same fears keep making more, so along with therapy and the de-armoring supplements, we use "System Reformats" (Psychedelics and Iboga) which help new neurons, axons, and connections grow and regenerate. Iboga raised GDNF, a growth factor that protects dopamine neurons, in rats (He, et al, 2005), and one dose of psilocybin grew new connections in mouse brains that lasted a month (Shao, et al, 2021). Whether either of these psychedelics loosens DeltaFosB armoring hasn't been tested directly, although these have been shown to help with addictions, which DeltaFosB plays a role in.
+
+--- Example 13
+DRAFT (sent back):
+Scott added a standard dose of UMP, and within a day his ketamine/LSD cravings fell hard. He already had choline covered with eggs, and took fish oil for DHA/EPA. His psychedelic tolerance seemed to drop too. You can't prove from this whether UMP rebuilt his D3 receptors overnight, but it does suggest that in the right person, UMP can show very clearly when the brain has been starved of what it needs to rebuild synaptic membranes and recover dopamine receptors. Scott was having vivid dreams again too, with real childhood memories surfacing.
+
+HIS COMMENT on the draft:
+again very confusing, you're supposed to say, "Here's my best try: ... " instead you give me a whole bunch of versions and i don't know what to click. 
+
+ok your version was bloated and 3rd sentence was in the wrong place, fixed: [his Pangram check]
+
+HIS OWN VERSION (accepted):
+Scott added a standard dose of UMP, and within a day his ketamine/LSD cravings and general psychedelic tolerances fell hard. He already had choline covered with eggs, and took fish oil for DHA/EPA. This case suggests that in the right person, UMP can help rebuild synaptic membranes and recover dopamine receptors. Scott was having vivid dreams again too, with real childhood memories surfacing.
+
+--- Example 14
+DRAFT (sent back):
+Serotonin syndrome usually comes from mixing 5-HTP casually with anything else that raises serotonin, like antidepressants or MAOIs. Reviews keep warning about the risk with 5-HTP, like this case report, where a young guy on sertraline (an antidepressant) took 5-HTP with a whole pile of weight-loss and energy supplements before a workout, and ended up with serotonin syndrome so bad that surgeons had to cut open both of his legs and his forearm to relieve the pressure! Luckily he did recover. If you're doing psychedelics, be especially strict around ayahuasca's harmala MAOI chemistry and around iboga or ibogaine: never take 5-HTP on the same day as ayahuasca or iboga, though it's fine the day before either one, or the day after ayahuasca. After a low dose of iboga, wait a day, and after a bigger dose usually a few days. After a flood dose (one big dose), people often wait weeks before taking anything psychoactive, mainly so they don't block the after-effects they took iboga for. While you're microdosing iboga, leave 5-HTP out altogether. Mushrooms and LSD act on serotonin receptors rather than raising serotonin, so whether you take 5-HTP on the same day as a trip with them is up to you, and I don't think it should be a problem with this protocol's mushroom microdoses.
+
+HIS COMMENT on the draft:
+[his Pangram check]
+
+your version was so bad, way bloated and failing clarity and point-first flow as usual
+
+HIS OWN VERSION (accepted):
+Avoid mixing 5-HTP with anything else that raises serotonin, like antidepressants or MAOIs, as this can cause serotonin syndrome. Never take 5-HTP on the same day as ayahuasca. Wait a day after a low dose of iboga, or a few days for a medium dose, or even weeks after a huge visionary dose (flood dose). Some people do take 5-HTP with mushrooms and LSD, as those don't raise serotonin, although the trip can be affected. I don't think it should be a problem with this protocol's mushroom microdoses.
+
+--- Example 15
+DRAFT (sent back):
+Who it's for: Is your cortisol running high? If you're "wired and tired", can't downshift and keep waking at 3 a.m., it probably is, and PS is for you. That's common with slow COMT, a gene variant (Val158Met) that clears adrenaline and noradrenaline slowly, so they hang around and keep you on high alert. My friend Scott has exactly this profile, and nothing else in this protocol helped him as much as PS. The cortisol-lowering effect is mostly shown in chronically stressed people though, and the slow-COMT link is the mechanism plus what I've seen, not a controlled finding.
+
+HIS COMMENT on the draft:
+your version was scattered, and the connections were unclear
+
+high conf human now: [his Pangram check]
+
+HIS OWN VERSION (accepted):
+Who it's for: Folks with high cortisol, indicated by symptoms described as "wired but tired", along with waking up in the middle of the night. My friend Scott has exactly this profile, and nothing else in this protocol here helped him as much as PS. The cortisol-lowering effect of PS is mostly shown in chronically stressed people like him. Having said that, I don't know if he had high cortisol, but he knows he's got slow-COMT, a gene variant (Val158Met) that slows the clearance of the more acute stress hormones, adrenaline and noradrenaline. When those two hang around, you get stuck on high alert, as with high cortisol, although the evidence for PS lowering acute stress hormones is weaker.
+
+--- Example 16
+DRAFT (sent back):
+⚠️ The catch, again: what if your cortisol isn't actually high? PS only blunts cortisol, so if yours wasn't high, it pushes it too low, and too little feels almost the same as too much. You'll know you guessed wrong if you go flat and numb with no drive, the classic sign of too little cortisol. Or you might feel more wired instead of less, with racing thoughts, 3 a.m. waking, irritability, or vivid, stressful dreams. That sounds backwards, but when cortisol drops too far your body props up your blood pressure and alertness with adrenaline, and that's what makes you feel more stressed.
+
+HIS COMMENT on the draft:
+hum high conf: [his Pangram check]
+
+
+here's the reserach from gpt:
+You're right. I was inconsistent. I listed fatigue, low motivation and irritability under low cortisol even though they are not reliable differentiators. They can occur with both high and low cortisol.
+
+The distinction I should have made is between **nonspecific psychological symptoms and more characteristic physical signs of cortisol disorders.**
+
+## **1. Most useful differentiating signs**
+
+### **Low cortisol: adrenal insufficiency**
+
+The more informative clues are:
+
+1. **Low blood pressure**, particularly dizziness or faintness upon standing.
+2. **Unexplained weight loss.**
+3. **Salt cravings.**
+4. **Hyperpigmentation** (d
+
+HIS OWN VERSION (accepted):
+⚠️ The catch, again: what if your cortisol isn't actually high? In that case, PS could push it down too far, and too little cortisol can have many of the same symptoms as when it's too high. But there are some validated ways to tell the difference. When cortisol goes too low, the main symptoms to look for are low blood pressure, including dizziness or faintness when standing, unexplained weight loss, salt cravings (low sodium levels, sometimes high potassium), darkening of skin or gums, GI distress including loss of appetite. When it goes too high, the most important indicators are easy bruising, weak muscles (esp. legs), wide reddish-purple stretch marks, and reddish facial color.
+
+--- End of examples
+
+Now two pieces of his potassium section that still read as AI to an AI detector (Pangram), after every try below. The paragraph between them reads fully Human and stays as it is:
+
+Most of us don't get enough, though--only about 3 in 10 Americans reach even the official Adequate Intake of 2,600 mg a day for women and 3,400 mg for men ([Dietary Guidelines Advisory Committee, 2024](https://www.dietaryguidelines.gov/sites/default/files/2024-12/Part%20D_Ch%201_%20Data%20Analysis_FINAL_508.pdf)), while Stone Age diets are estimated to have had more than 4 times the potassium we eat now ([Sebastian, et al, 2006](https://pubmed.ncbi.nlm.nih.gov/17275582/)). So eating closer to a paleo diet probably does more than adding a couple of potatoes, but the potatoes and greens below are the easy way to start. You'll need even more than most people if you're losing potassium through diarrhea, diuretics or certain inherited kidney conditions ([NIH, 2022](https://ods.od.nih.gov/factsheets/Potassium-HealthProfessional/); [Cruz, et al, 2001](https://pubmed.ncbi.nlm.nih.gov/11168953/)). Potassium also brings high blood pressure down ([Aburto, et al, 2013](https://pubmed.ncbi.nlm.nih.gov/23558164/)), which helps on Strategy A, since the BHB salts bring their own sodium.
+
+PIECE 1 (it comes right before that paragraph). Tries so far, each AI:
+TRY 1:
+The Science: Potassium seems to help mood and thinking, and your nerves need it to fire and reset ([NIH, 2022](https://ods.od.nih.gov/factsheets/Potassium-HealthProfessional/)). In a diet trial, people who took in more potassium and less salt had better mood and less fatigue ([Torres, et al, 2008](https://pubmed.ncbi.nlm.nih.gov/18466657/)), and potassium supplements eased mood and behavior problems in 13 of 16 children taking steroid drugs, which mimic the stress hormone cortisol ([Pariury, et al, 2019](https://pubmed.ncbi.nlm.nih.gov/31538841/)). You can find the same thing in reports online, where some folks say potassium helped them [feel emotions again](https://www.reddit.com/r/POTS/comments/1go5xl1/did_anybody_notice_how_potassium_makes_you/), and others tie their [panic attacks to low potassium](https://www.reddit.com/r/Anxietyhelp/comments/1d52hl6/low_potassium_an_issue_for_anyone/). People who eat more potassium also tend to think and remember better as they get older ([Na, et al, 2022](https://doaj.org/article/335f413ec4a5414d8abb24b26101837e)), although the studies don't all agree, and we don't know yet if extra potassium helps people who already get enough.
+Pangram: AI Low over "The Science: Potassium seems to help mood and thinking, and your nerve..."; AI Medium over "In a diet trial, people who took in more potassium and less salt had b..."; AI Low over "You can find the same thing in reports online, where some folks say po..."; AI Medium over "People who eat more potassium also tend to think and remember better a..."
+TRY 2:
+The Science: Your nerves need potassium to fire and reset ([NIH, 2022](https://ods.od.nih.gov/factsheets/Potassium-HealthProfessional/)), and getting more of it seems to help both mood and thinking. For mood, we have a diet trial where people who took in more potassium and less salt had better mood and less fatigue ([Torres, et al, 2008](https://pubmed.ncbi.nlm.nih.gov/18466657/)). Potassium supplements also eased mood and behavior problems in 13 of 16 children who were taking steroid drugs ([Pariury, et al, 2019](https://pubmed.ncbi.nlm.nih.gov/31538841/)), and since those drugs mimic cortisol, the stress hormone, potassium may help with the mood side of high cortisol too. Reports online line up with those studies, since some folks say potassium helped them [feel emotions again](https://www.reddit.com/r/POTS/comments/1go5xl1/did_anybody_notice_how_potassium_makes_you/), and others tie their [panic attacks to low potassium](https://www.reddit.com/r/Anxietyhelp/comments/1d52hl6/low_potassium_an_issue_for_anyone/). As for thinking, people who eat more potassium tend to think and remember better as they get older ([Na, et al, 2022](https://doaj.org/article/335f413ec4a5414d8abb24b26101837e)), although the studies don't all agree. What we don't know yet is if extra potassium helps people who already get enough.
+Pangram: AI Low over "The Science: Your nerves need potassium to fire and reset (NIH, 2022),..."; AI Medium over "For mood, we have a diet trial where people who took in more potassium..."; AI Low over "Reports online line up with those studies, since some folks say potass..."; AI Low over "As for thinking, people who eat more potassium tend to think and remem..."; AI High over "What we don't know yet is if extra potassium helps people who already ..."
+
+PIECE 2 (it comes after that paragraph; after it come a short food list and "The Strategy: Eat 2 large potatoes and 2 cups of cooked greens every single day. That gets you close to the target, and the rest comes from your other food."). Tries so far, each AI:
+TRY 1:
+If you have kidney disease or take a blood pressure drug that holds on to potassium, like an ACE inhibitor or an ARB, ask your doctor first, since potassium can build up in your blood ([NIH, 2022](https://ods.od.nih.gov/factsheets/Potassium-HealthProfessional/)).
+
+The Target: Aim for 4,700 mg of Potassium daily. That's the Daily Value on US food labels (and it was the official recommendation before 2019), so it's higher than the Adequate Intake above.
+
+The Source: Food Only, because you can't reach the target with pills. Potassium supplements sold without a prescription in the US hold at most 99 mg a serving, since the FDA has linked larger potassium chloride pills to injuries of the small bowel, so bigger doses are by prescription.
+Pangram: AI High over "If you have kidney disease or take a blood pressure drug that holds on..."; AI Low over "The Target: Aim for 4,700 mg of Potassium daily. That's the Daily Valu..."; AI Medium over "The Source: Food Only, because you can't reach the target with pills...."; AI High over "Potassium supplements sold without a prescription in the US hold at mo..."
+TRY 2:
+The Target: Aim for 4,700 mg of potassium a day. That's higher than the Adequate Intake I mentioned above, but it's still an official number, since it's the Daily Value on US food labels, and it was the official recommendation before 2019.
+
+Ask your doctor before eating that much potassium if you have kidney disease or take a blood pressure drug that holds on to potassium, like an ACE inhibitor or an ARB, since in both cases potassium can build up in your blood ([NIH, 2022](https://ods.od.nih.gov/factsheets/Potassium-HealthProfessional/)).
+
+The Source: Food only, because potassium supplements sold without a prescription in the US hold at most 99 mg a serving, which won't get you anywhere near 4,700 mg. They're kept that small since the FDA has linked larger potassium chloride pills to injuries of the small bowel, so bigger doses are by prescription only.
+Pangram: Human Medium over "The Target: Aim for 4,700 mg of potassium a day. That's higher than th..."; Human Low over "Ask your doctor before eating that much potassium if you have kidney d..."; AI Medium over "The Source: Food only, because potassium supplements sold without a pr..."; AI High over "They're kept that small since the FDA has linked larger potassium chlo..."
+
+What must stay (checked): in piece 1, every study with its link next to its claim (NIH 2022 on nerves; Torres 2008, the diet trial; Pariury 2019, 13 of 16 children on steroid drugs, which mimic cortisol; the two online reports with their links; Na 2022 on thinking and memory with age, and that the studies don't all agree; that we don't know if extra potassium helps people who already get enough). Don't say nerve firing is WHY potassium helps mood: the sources don't tie the two. In piece 2: 4,700 mg a day is the target; it's the Daily Value on US food labels and was the official recommendation before 2019, so it's higher than the 2,600/3,400 mg Adequate Intake named in the paragraph above; ask a doctor first with kidney disease or a blood pressure drug that holds on to potassium (an ACE inhibitor or an ARB), since it can build up in the blood (NIH 2022, linked); food only, because supplements sold without a prescription in the US hold at most 99 mg a serving, since the FDA has linked larger potassium chloride pills to injuries of the small bowel, so bigger doses are by prescription. Keep Markdown links as they are. No new facts. Labels ("The Science:", "The Target:", "The Source:") may stay or go.
+
+His fixes most often: the reader's question or situation first, then the answer; fewer words (his fixes often cut a third); one person talking to the reader, plainly, with the connection between sentences said; nothing announced. Write three versions of each piece that are different in kind from the tries above and from each other (not rewordings of them). Reply with only a JSON object: {"piece1": [{"id": "1x", "text": "..."}, {"id": "1y", "text": "..."}, {"id": "1z", "text": "..."}], "piece2": [{"id": "2x", "text": "..."}, {"id": "2y", "text": "..."}, {"id": "2z", "text": "..."}], "best1": "...", "best2": "..."}
