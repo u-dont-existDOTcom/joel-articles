@@ -52,3 +52,15 @@ i also find that CBD isolate worked incredibly well last night for insomnia but 
   which I could not source; and the Chinese-origin claim is on his questions page as a thing I could not confirm.
 - **Still waiting on him:** how he smells the shungite powder without breathing the dust; which form the tables and the
   idea map take; berberine smelled (with the don't-eat-it warning) still waits for his hierarchy.
+
+## His seizure notes, 2026-12-06 (not in the guide yet, by his word)
+
+His message of 00:00 local, word for word: "btw they had tried sniffing iboga before, it didn't work for seizure abortion. they feel elliptica is more stabilizing in general. i guess no reserach on elliptica. but then don't recommend iboga i guess if it's specifically elliptica that might help with seizures. they also say that the elliptica didn't help with the post-seizure catatonic state, but sipping potent kava kava tea did."
+
+His message of 15:24 local, word for word: "6 yes I'd note that. i'd also note naringin looks potentially beneficial (from grapefruit membrane) 6b yes yes yes", "there is substantial preliminary evidence that some kavalactones can be useful for serizures btw i'm going to paste the reserach (it can also cause seizures at high or prolonged dosage/use/withdrawal., like benzos)", "i'm waiting on my friend to respond about how the kava tea was administered. you don't need to put these things in just yet, put it on the todo list but priority is to humanize what we have".
+
+- **Where it would go:** "Seizure: What Else Helps", beside the smells.
+- **Settled by him:** it goes in (6); it is smelling, at the warning stage, the root bark powder (6b "yes yes yes"); iboga is not suggested.
+- **Waiting:** how the kava tea was given (his friend's answer); the humanizing, which comes first.
+- **To check before writing:** the studies in [his paste](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/humanize/h91-20261201/HIS-PASTE-20261206-kava.md) against their sources (kava: the zebrafish study, methysticin in rat brain slices, kavain and sodium channels, losigamone's two trials, the Clough 2001 series of seizures in heavy kava drinkers, the NCCIH advice against kava with benzodiazepines; naringin: the 2014 and 2017 rat studies and the TRPV1 experiment). PubMed has no paper on Tabernanthe elliptica (searched 2026-12-06).
+- **Promise:** [PROMISES.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/PROMISES.md), promise 36.

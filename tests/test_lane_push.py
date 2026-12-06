@@ -170,6 +170,44 @@ class LaneIntegration(unittest.TestCase):
         self.assertTrue(any('#285' in n for n in notes))
 
 
+class PangramLinksGate(unittest.TestCase):
+    """Lesson bad-trips-2026-12-06d (Joel, 2026-12-06: "3. yes"): a push checks the Pangram links on the pages it
+    changes; a warning until LINKS_REFUSE_FROM, a refusal from then, --links-ok to say where a real link comes from."""
+    REAL = 'https://www.pangram.com/history/e0e3bea8-7d32-48c2-a1be-49958c6abc3c'
+    MADE_UP = 'https://www.pangram.com/history/e0e3bea8-0000-4000-8000-000000000000'
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        art = pathlib.Path(self.tmp.name) / 'articles' / 'x'
+        (art / 'humanize').mkdir(parents=True)
+        self.ledger = art / 'humanize' / 'pangram-ledger.jsonl'
+        self.ledger.write_text('{"kind": "result", "link": "%s"}\n' % self.REAL, encoding='utf-8')
+        self.page = art / 'PAGE.md'
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def test_a_link_a_check_returned_passes(self):
+        self.page.write_text('Human High ([check](%s))\n' % self.REAL, encoding='utf-8')
+        self.assertEqual(P.links_check(self.ledger, [self.page], today='2027-01-01'), ('pass', ''))
+
+    def test_a_made_up_link_warns_before_the_day_and_refuses_from_it(self):
+        self.page.write_text('Human High ([check](%s))\n' % self.MADE_UP, encoding='utf-8')
+        what, text = P.links_check(self.ledger, [self.page], today='2026-12-07')
+        self.assertEqual(what, 'warn')
+        self.assertIn('e0e3bea8-7d32-48c2-a1be-49958c6abc3c', text)   # the real check that starts the same is named
+        self.assertEqual(P.links_check(self.ledger, [self.page], today=P.LINKS_REFUSE_FROM)[0], 'refuse')
+
+    def test_links_ok_passes_with_its_reason(self):
+        self.page.write_text('Human High ([check](%s))\n' % self.MADE_UP, encoding='utf-8')
+        self.assertEqual(P.links_check(self.ledger, [self.page], links_ok='his own check, sent in chat', today='2027-01-01')[0], 'ok')
+
+    def test_no_ledger_or_no_pages_passes(self):
+        self.page.write_text('([check](%s))\n' % self.MADE_UP, encoding='utf-8')
+        self.assertEqual(P.links_check(self.ledger.parent / 'none.jsonl', [self.page])[0], 'pass')
+        self.assertEqual(P.links_check(self.ledger, [])[0], 'pass')
+
+
 if __name__ == '__main__':
     unittest.main()
 

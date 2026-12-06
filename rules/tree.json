@@ -1,6 +1,6 @@
 {
- "built": "2026-12-06 00:37 UTC",
- "source_sha256": "ae51355908b8f341ad8530dcfd41045043657a142a7178c869449ca40f088ce5",
+ "built": "2026-12-06 15:42 UTC",
+ "source_sha256": "6adc05b4a66a04347c556a2bdce57f5a60ec379146e18b4af401411d096de532",
  "stages": [
   {
    "id": "start",
@@ -191,7 +191,7 @@
         "Checked by": "the clause audit, item 8 (tools/humanization/clause_audit_brief.md); every reference checked against a source the same turn (R-claims-match-sources).",
         "Stages": "sense, humanize",
         "Links": "goes with R-doer; goes with R-claims-match-sources; goes with R-no-invented-life; goes with R-lesson-reason-not-feature",
-        "Tested": "2026-12-05, the same turn: a blind writer grounded B289 in Genesis 22 and read AI High; fresh writers grounding the 11 paragraphs left with true, checked references read 0 of 11 Human (articles/bad-trips/humanize/h91-20261201/RESULTS-H100.md). A reference added as a citation does not do what his did; his came in his own voice. 2026-12-05 18:37: stock example pairs added to B258's script (\"like quitting my job or ending a relationship\") read AI Low and AI High where the version without them read Human High 75 (articles/bad-trips/humanize/h91-20261201/RESULTS-H102.md, section 3); stock cases are not grounding. 2026-12-06: grounding at a real thing's first mention moved a whole section. \"Abuse Memories Surface?\" read AI High in fourteen ungrounded versions though its paragraphs read Human High alone; with its first paragraph tied to the guide's own reddit poster and to the people of the 1990s who took back accusations made from memories recovered in therapy (checked against a 2025 review), the don't given a concrete consequence, and the helpers tied to the guide's own ICEERS entry, its body read one High window of 338 words (https://www.pangram.com/history/e0e3bea8-7d32-48c2-a1be-49958c6abc3c). The same cases mentioned a second time, to tie a later sentence back to them, read AI both times (articles/bad-trips/humanize/h91-20261201/RESULTS-H103.md); lesson bad-trips-2026-12-06a.",
+        "Tested": "2026-12-05, the same turn: a blind writer grounded B289 in Genesis 22 and read AI High; fresh writers grounding the 11 paragraphs left with true, checked references read 0 of 11 Human (articles/bad-trips/humanize/h91-20261201/RESULTS-H100.md). A reference added as a citation does not do what his did; his came in his own voice. 2026-12-05 18:37: stock example pairs added to B258's script (\"like quitting my job or ending a relationship\") read AI Low and AI High where the version without them read Human High 75 (articles/bad-trips/humanize/h91-20261201/RESULTS-H102.md, section 3); stock cases are not grounding. 2026-12-06: grounding at a real thing's first mention moved a whole section. \"Abuse Memories Surface?\" read AI High in fourteen ungrounded versions though its paragraphs read Human High alone; with its first paragraph tied to the guide's own reddit poster and to the people of the 1990s who took back accusations made from memories recovered in therapy (checked against a 2025 review), the don't given a concrete consequence, and the helpers tied to the guide's own ICEERS entry, its body read one High window of 338 words (https://www.pangram.com/history/e0e3bea8-7d32-48c2-a1be-49958c6abc3c). The same cases mentioned a second time, to tie a later sentence back to them, read AI both times (articles/bad-trips/humanize/h91-20261201/RESULTS-H103.md); lesson bad-trips-2026-12-06a. 2026-12-06, turn 104: a real thing grounds by its detail, not its name. \"the treadmill that Off the Healing Treadmill describes\" left B428 and its section AI; \"went through dozens of MDMA sessions that felt harmful before one finally helped her, and very few people could keep that up\" moved both, and with the section's run of eight questions out it read one High window of 242 words (https://www.pangram.com/history/1c89f8a8-5b50-48c6-82e5-301f97669916; articles/bad-trips/humanize/h91-20261201/RESULTS-H104.md); lesson bad-trips-2026-12-06e.",
         "Replaces": "nothing; lesson bad-trips-2026-12-05b",
         "Status": "active",
         "Record": "2026-12-05, his message of 17:10 local, lesson bad-trips-2026-12-05b."
@@ -535,6 +535,41 @@
        ],
        "status": "active",
        "anchor": "r-cut-repeats--cut-a-repeat-a-second-explanation-or-filler-when-the-article-reads-better-without-it"
+      },
+      {
+       "id": "R-specific-or-cut",
+       "title": "A line that could be said in any situation is said for this one, or it goes",
+       "fields": {
+        "Rule": "Each sentence earns its place by saying something about this situation: what this reader, in this state, does, sees or can expect. A stock line of reassurance or therapy talk that would fit any hard night unchanged (\"You don't have to decide tonight.\", \"Be gentle with yourself.\") is filler. The editor says it for this situation (who does what, when, with what from the text or the guide), and if it can't be said that way, it goes and the cut is listed. A caution, or a line he wrote, goes to him first (R-cuts-shown).",
+        "Why": "Joel, 2026-12-06 15:24 local, on my cut of \"You don't have to decide tonight.\": \"yeah that's cookie cutter therapy speak. we should try to avoid that cookie cutter filler. if it can't be said specific to the situation it doesn't dserve its spot. make that a rule.\"",
+        "Example": "bad-trips, \"Abuse Memories Surface?\": \"You don't have to decide tonight.\" added by itself to a paragraph that read Human High 111 (https://www.pangram.com/history/d05be6e2-3006-466f-94d4-3cbb5b03ab05) turned all 122 words AI High (https://www.pangram.com/history/7d78a808-5be7-4c56-937e-cf622545d391). What it means there is said by the sentences that name who, when and what: \"After you've slept, you can go back to what you wrote with a trauma-informed therapist, an integration specialist (...), or a grounded person you trust. With their help, you can start to work out what it was that you saw.\" The section with the line cut is in the guide as he checked it (https://www.pangram.com/history/02494ec5-733f-478e-b4d4-52ecab114184).",
+        "Checked by": "the clause audit, item 9 (tools/humanization/clause_audit_brief.md); a fresh reader given tools/humanization/his_fixes_brief.md (way 42).",
+        "Stages": "sense, humanize",
+        "Links": "goes with R-cut-repeats; goes with R-ground; goes with R-cuts-shown",
+        "Replaces": "nothing; lesson bad-trips-2026-12-06b",
+        "Status": "active",
+        "Record": "2026-12-06, his message of 15:24 local, lesson bad-trips-2026-12-06b."
+       },
+       "stages": [
+        "sense",
+        "humanize"
+       ],
+       "links": [
+        {
+         "rel": "goes with",
+         "to": "R-cut-repeats"
+        },
+        {
+         "rel": "goes with",
+         "to": "R-ground"
+        },
+        {
+         "rel": "goes with",
+         "to": "R-cuts-shown"
+        }
+       ],
+       "status": "active",
+       "anchor": "r-specific-or-cut--a-line-that-could-be-said-in-any-situation-is-said-for-this-one-or-it-goes"
       },
       {
        "id": "R-cuts-shown",
@@ -2195,6 +2230,46 @@
        "links": [],
        "status": "active",
        "anchor": "r-way-41--a-sentence-in-the-wrong-place"
+      },
+      {
+       "id": "R-way-42",
+       "title": "A line that could be said in any situation",
+       "fields": {
+        "Rule": "Stock reassurance or therapy talk that fits any hard night unchanged: \"You don't have to decide tonight.\" (2026-12-06: \"that's cookie cutter therapy speak. we should try to avoid that cookie cutter filler. if it can't be said specific to the situation it doesn't dserve its spot\"). Added by itself to a paragraph that read Human High, that line turned all of it AI High.",
+        "Why": "From his fixes: the read against his fixes, way 42, with his words and examples there.",
+        "Checked by": "judgment: a fresh reader with the read against his fixes marks it before a check",
+        "Stages": "sense, humanize",
+        "Replaces": "tools/humanization/his_fixes_brief.md, way 42",
+        "Status": "active",
+        "Record": "way 42 of the read against his fixes (the full text, his words and examples: https://github.com/u-dont-existDOTcom/joel-articles/blob/main/tools/humanization/his_fixes_brief.md)"
+       },
+       "stages": [
+        "sense",
+        "humanize"
+       ],
+       "links": [],
+       "status": "active",
+       "anchor": "r-way-42--a-line-that-could-be-said-in-any-situation"
+      },
+      {
+       "id": "R-way-43",
+       "title": "The tie word at the end, a verb that moves the reader for no reason, a bracket away from its item",
+       "fields": {
+        "Rule": "My \"Write down what you saw instead, and get yourself somewhere you feel safe.\" became his \"Instead, write down what you saw, and stay somewhere you feel safe.\"; my \"... a trauma-informed therapist, an integration specialist, or a grounded person you trust (the ICEERS Support Center in Who to Contact gives up to five free online sessions for going over what happened).\" became his \"... an integration specialist (the ICEERS Support Center in Who to Contact gives up to five free online sessions), or a grounded person you trust.\" (2026-12-06, \"i fixed the medium windows\"). Mark a tie word (\"instea",
+        "Why": "From his fixes: the read against his fixes, way 43, with his words and examples there.",
+        "Checked by": "judgment: a fresh reader with the read against his fixes marks it before a check",
+        "Stages": "sense, humanize",
+        "Replaces": "tools/humanization/his_fixes_brief.md, way 43",
+        "Status": "active",
+        "Record": "way 43 of the read against his fixes (the full text, his words and examples: https://github.com/u-dont-existDOTcom/joel-articles/blob/main/tools/humanization/his_fixes_brief.md)"
+       },
+       "stages": [
+        "sense",
+        "humanize"
+       ],
+       "links": [],
+       "status": "active",
+       "anchor": "r-way-43--the-tie-word-at-the-end-a-verb-that-moves-the-reader-for-no-reason-a-bracket-away-from-its-item"
       },
       {
        "id": "R-read-against-his-fixes",
@@ -4771,7 +4846,7 @@
   }
  ],
  "counts": {
-  "B1": 86,
+  "B1": 89,
   "B2": 13,
   "B3": 28,
   "B4": 15,

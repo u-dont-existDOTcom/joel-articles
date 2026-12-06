@@ -423,6 +423,8 @@ def parser():
     ap.add_argument('--boundary', help='what ends the turn with this turn\'s checks still below Human High: the card he '
                                         'answers next, the budget spent, a gate, or "mid-turn save" (lesson '
                                         'bad-trips-2026-11-14b)')
+    ap.add_argument('--links-ok', help='push although a changed page has a Pangram link no check on record returned, and '
+                                        'say why in the commit message (lesson bad-trips-2026-12-06d)')
     ap.add_argument('--mailbox', metavar='TURN',
                     help='the turn\'s first clock reading ("2026-11-01 22:27", UTC): its mailbox check must be on record '
                          '(tools/humanization/lane_mailbox.py record); required')
@@ -576,6 +578,62 @@ def open_work(ledger, since):
     return out
 
 
+LINKS_REFUSE_FROM = '2026-12-08'   # until this UTC day the links gate only warns (Joel, 2026-12-06: "3. yes")
+
+
+def links_check(ledger, files, links_ok=None, today=None):
+    """What the links gate does with these files: ('pass', ''), ('warn', text), ('ok', text) when --links-ok says why,
+    or ('refuse', text). A Pangram history link counts when a check on record returned it
+    (tools/humanization/pangram_links_real.py: the article's ledger, its RESULTS-*.json, his own messages and answers)."""
+    import contextlib, io
+    import pangram_links_real
+    files = [str(f) for f in files]
+    if not files or not pathlib.Path(ledger).exists():
+        return 'pass', ''
+    buf = io.StringIO()
+    with contextlib.redirect_stdout(buf):
+        bad = pangram_links_real.main(['--ledger', str(ledger)] + files)
+    if not bad:
+        return 'pass', ''
+    text = buf.getvalue().strip()
+    if links_ok:
+        return 'ok', text
+    today = today or time.strftime('%Y-%m-%d', time.gmtime())
+    return ('warn' if today < LINKS_REFUSE_FROM else 'refuse'), text
+
+
+def changed_pages(article):
+    """The Markdown pages this push changes against main, in the article's folder and docs/lessons/: the pages he reads."""
+    names = set(run(['git', 'diff', '--name-only', 'origin/main'], check=False).stdout.split('\n'))
+    names |= set(run(['git', 'ls-files', '--others', '--exclude-standard'], check=False).stdout.split('\n'))
+    return sorted(REPO / n for n in names if n.endswith('.md') and (REPO / n).is_file()
+                  and (n.startswith('articles/%s/' % article) or n.startswith('docs/lessons/')))
+
+
+def links_gate(a):
+    """Every Pangram link on a page this push changes is one a check returned (lesson bad-trips-2026-12-06d; Joel,
+    2026-12-06 15:24 local, to "Should every lane's push check its Pangram links? ... I recommend yes, with one turn where
+    it only warns": "3. yes"). In turn 94 this lane completed shortened ids from memory and sent him eleven links that
+    opened no check. Returns a line for the commit message when --links-ok passes one."""
+    if not a.article:
+        return ''
+    ledger = REPO / 'articles' / a.article / 'humanize' / 'pangram-ledger.jsonl'
+    what, text = links_check(ledger, changed_pages(a.article), a.links_ok)
+    if what == 'pass':
+        return ''
+    if what == 'ok':
+        print('PANGRAM LINKS not on record, pushed with --links-ok: %s\n%s' % (a.links_ok, text))
+        return 'Pangram links not on record, pushed anyway: ' + a.links_ok
+    if what == 'warn':
+        print('PANGRAM LINKS (a warning until %s, a refusal from then): a page this push changes has a link no check on '
+              'record returned. Fix each from the result it names, never from memory:\n%s' % (LINKS_REFUSE_FROM, text))
+        return ''
+    sys.exit('refused: a page this push changes has a Pangram link no check on record returned (lesson '
+             'bad-trips-2026-12-06d). Copy each link from the result it names (the ledger or a RESULTS-*.json), never from '
+             'memory:\n%s\nA link that is real but not in this article\'s records (his own check, another lane\'s) passes '
+             'with --links-ok "where it comes from".' % text)
+
+
 def boundary_gate(a):
     """Refuse a push that ends a turn with this turn's checks below Human High unless --boundary says what ends it."""
     if not a.article:
@@ -669,7 +727,10 @@ def main(argv=None):
     merge_gate(a, pending)
     boundary_gate(a)
     lesson_numbers_gate()
+    links_note = links_gate(a)
     note = compare_gate(a.article, a.unread_ok)
+    if links_note:
+        note = ((note + '\n\n') if note else '') + links_note
     if pending and a.no_merge:
         note = ((note + '\n\n') if note else '') + 'Shared changes not merged into main this turn: ' + a.no_merge
     register(a.article)

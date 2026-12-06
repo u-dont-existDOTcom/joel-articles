@@ -2482,6 +2482,24 @@
    "must_not_contain": [
     "Use local emergency services (911 in the United States) for immediate danger"
    ]
+  },
+  {
+   "id": "t104-abuse-memories-his",
+   "status": "applied",
+   "what": "\"Abuse Memories Surface?\" (B406, B408, B409) as he checked it: my section version gn8 of turn 103 with his two fixes to the sentences that read Medium beside their neighbours. The text applied is his check (https://www.pangram.com/history/02494ec5-733f-478e-b4d4-52ecab114184, Human, one High window of 384 words, with the paragraph before it), word for word, with the four links and the label's bold restored and his one doubled space made single. He approved the 1990s reference (5a) and the cut of \"You don't have to decide tonight.\" (5c). What his fixes teach is in humanize/h91-20261201/HIS-MESSAGE-20261206-1524.md and docs/lessons/2026-12-06-1524-bad-trips.md",
+   "joel": "2026-12-06 15:24 local (humanize/h91-20261201/HIS-MESSAGE-20261206-1524.md): \"5a fine 5b i fixed the medium windows\", \"5c yeah that's cookie cutter therapy speak. we should try to avoid that cookie cutter filler. if it can't be said specific to the situation it doesn't dserve its spot. make that a rule.\"",
+   "applied_by": "humanize/h91-20261201/apply_h104.py",
+   "must_contain_exact": [
+    "Instead, write down what you saw, and stay somewhere you feel safe.",
+    "gives up to five free online sessions), or a grounded person you trust.",
+    "That's what happened to a lot of people in the 1990s, when they accused their parents over abuse memories that came up in therapy and later said those memories were false.",
+    "It could be true psychologically, or symbolically, or literally"
+   ],
+   "must_not_contain": [
+    "You don't have to decide tonight",
+    "get yourself somewhere you feel safe",
+    "for going over what happened"
+   ]
   }
  ]
 }

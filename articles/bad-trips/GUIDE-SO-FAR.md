@@ -660,13 +660,13 @@ If someone's too overwhelmed to send love, because they're sick or too scared to
 
 ## Abuse Memories Surface?
 
-What comes up on psychedelics or in an intense practice might be trauma that actually happened to you. It might also be something symbolic, or bits of a memory that got distorted, or one of your fears or fantasies. Archetypes and stories about past lives come up too, and sometimes it's a mix of all of these. Don't dismiss any of it, but don't count how sure you feel about it in that state as evidence that it's true, either.
+What comes up on psychedelics or in an intense practice might be trauma that actually happened to you, like it was for the [reddit poster](https://www.reddit.com/r/mdmatherapy/comments/17nne25/reaching_resolution_32_sessions_over_5_years_for/) in [Off the Healing Treadmill](#§off-the-healing-treadmill), whose MDMA sessions uncovered sex abuse from her childhood. But fears and fantasies can come up looking just like memories, and so can bits of real memory that got distorted. That's what happened to a lot of people in the 1990s, when they accused their parents over abuse memories that came up in therapy and later said those memories were false. Symbols, archetypes and stories about past lives come up too, sometimes all mixed together. So don't dismiss any of what comes up, but don't count how sure you feel about it in that state as evidence that it's true, either.
 
 **Don't confront tonight**
 
-When you see or remember abuse, betrayal, murder, past lives, hidden crimes, or cosmic plots, write it down and get safe. Don't confront anybody while intoxicated or destabilized. Return to it after sleep with a trauma-informed therapist, integration specialist, or grounded person you trust.
+When you see or remember something terrible that someone did, like abusing or betraying you, committing a murder or covering up a crime, it's natural to want to call them up and confront them right then. The same goes for what you see of a past life or a cosmic plot. But you can't tell yet how much of it really happened, and you can't take an accusation back in the morning, so don't confront anybody while you're still intoxicated or destabilized. Instead, write down what you saw, and stay somewhere you feel safe. After you've slept, you can go back to what you wrote with a trauma-informed therapist, an integration specialist (the [ICEERS Support Center](https://www.iceers.org/en/support-and-integration/) in [Who to Contact](#§who-to-contact) gives up to five free online sessions), or a grounded person you trust.
 
-The experience may matter deeply. It could be true psychologically, or symbolically, or literally, or only partly true, or false in the form it first took. You don't have to decide tonight.
+With their help, you can start to work out what it was that you saw. It could be true psychologically, or symbolically, or literally, or it could be only partly true, or false in the form it first took. It may matter deeply to you whichever of these it turns out to be.
 
 ## Shadow Thoughts
 
