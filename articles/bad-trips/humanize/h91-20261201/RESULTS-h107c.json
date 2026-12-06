@@ -1,0 +1,38 @@
+{
+ "amzX1": [
+  "Human Written",
+  0,
+  174,
+  "Human, High, 23; Human, Medium, 12; Human, High, 24; Human, Medium, 34; Human, High, 81",
+  "2026-12-06T17:12:43Z",
+  "/e8cdbdfe-a657-4f1f-b3ad-13706000b536",
+  [
+   "Human, Medium (12 words): I am chosen. Everybody must hear this tonight. I finally understand everything.",
+   "Human, Medium (34 words): You may well not be manic, but feeling this good will make you want to wave off anyone who tries to ground you, so keep the lock on for the same 24–72 hours."
+  ]
+ ],
+ "amzX2": [
+  "AI Detected",
+  0.27,
+  177,
+  "Human, High, 23; Human, Medium, 12; Human, High, 24; Human, Low, 69; AI-Generated, Low, 49",
+  "2026-12-06T17:12:53Z",
+  "/7f59f3f6-1da4-49cc-b2d4-e620f85af9f7",
+  [
+   "Human, Medium (12 words): the three short thoughts",
+   "Human, Low (69 words): You may well not be manic ... through 'Have I slept?' and his first sentence",
+   "AI-Generated, Low (49 words): If the lost sleep, racing thoughts and/or pressured speech ... any compulsion."
+  ]
+ ],
+ "amzX3": [
+  "AI Generated",
+  1,
+  90,
+  "AI-Generated, Low, 8; AI-Generated, High, 32; AI-Generated, Low, 1; AI-Generated, High, 49",
+  "2026-12-06T17:13:04Z",
+  "/903692cc-e876-4cb1-b00f-09ff46e7f2da",
+  [
+   "every window AI: the label with 'Have I slept?' Low 8; his two items High 32 and High 49"
+  ]
+ ]
+}

@@ -407,7 +407,7 @@
   {
    "id": "t17-pfa-next-cut",
    "status": "applied",
-   "what": "Psychological First Aid's last paragraph (B246) cut: its pointer is the next two sections' own headings, and protecting sleep and leaving the meaning until after sleep are said in No Rash Actions, When the Trip Feels Amazing and Give the Session a Beginning and an End (experiments/t17-room-cut/apply_t17b.py)",
+   "what": "Psychological First Aid's last paragraph (B246) cut: its pointer is the next two sections' own headings, and protecting sleep and leaving the meaning until after sleep are said in No Rash Actions, When the Trip Feels Amazing and Give the Session a Beginning and an End (experiments/t17-room-cut/apply_t17b.py) [2026-12-06, turn 106: the sleep line this cut relies on is now his own wording of it, \"adhering to a normal sleep schedule should be prioritized over any mission\" (t106-two-questions-his); the check holds that instead of \"Sleep comes before mission.\"]",
    "joel": "2026-11-06 19:43 UTC: \"i'd say make the cuts regardless of pangram if it makes the guide read better, that was what we were supposed to do already prior\"",
    "must_not_contain": [
     "Then help them pick one safe thing to try with their body",
@@ -415,7 +415,7 @@
    ],
    "must_contain_exact": [
     "**Write it down, get some sleep, and go back over it with one grounded person once your head is clear.**",
-    "Sleep comes before mission."
+    "adhering to a normal sleep schedule should be prioritized over any mission"
    ],
    "superseded": [
     "2026-11-07: No Rash Actions' write-it-down line reworded by round 16's NRA-WRITE (approved; entry r16-nra-write)",
@@ -2517,6 +2517,21 @@
     "Then ask what actually happened.",
     "Deep practice can wait until the floor is back",
     "No \"another ceremony will fix this\" reflex"
+   ]
+  },
+  {
+   "id": "t106-two-questions-his",
+   "status": "applied",
+   "what": "B327, the two questions under \"If the Trip Feels Amazing\", as he checked it (https://www.pangram.com/history/419eae42-b731-42b8-b61f-75fc21d2a768, Human, 86 words): my version d with the aphorism made an instruction, the second question cut, 'and/or', 'those pattern observations', 'any compulsion'. Applied word for word, the first question's bold restored. The two sentences are locked; their form (numbered under the label, or prose) is open on his questions page, item 10. What his fix teaches is in humanize/h91-20261201/HIS-MESSAGE-20261206-1709.md and docs/lessons/2026-12-06-1709-bad-trips.md",
+   "joel": "2026-12-06 17:09 local (humanize/h91-20261201/HIS-MESSAGE-20261206-1709.md): \"i fixed it\"",
+   "applied_by": "humanize/h91-20261201/apply_h106.py",
+   "must_contain_exact": [
+    "Going without sleep can set mania off by itself, so adhering to a normal sleep schedule should be prioritized over any mission, even if you don't feel tired when you should.",
+    "If the lost sleep, racing thoughts and/or pressured speech (talking so fast nobody can get a word in) have come around before, or everyone's telling you you're not yourself, show those pattern observations to a grounded person or a professional before you act on any compulsion."
+   ],
+   "must_not_contain": [
+    "Sleep comes before mission.",
+    "needs grounded support before action"
    ]
   }
  ]

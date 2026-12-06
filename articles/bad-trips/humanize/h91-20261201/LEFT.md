@@ -9,7 +9,7 @@
 | B272 | Alone at 3 a.m. | 38 | AI window | AI-Generated High 40 | bad-trips Alone at 3 a.m.: B272 as the guide has it (h94) | q4-note-quote |
 | B282 | What to Do and Say | 41 | AI window | AI-Generated High 10; AI-Generated Medium 4; AI-Generated High 22; AI-Generated  | bad-trips What to Do and Say: B282 as the guide has it (h94) | t16-room-cuts, t17-room-cut |
 | B324 | If the Trip Feels Amazing | 38 | AI window | AI-Generated Low 25; AI-Generated Medium 13 | bad-trips If the Trip Feels Amazing: B324 as the guide has i |  |
-| B327 | If the Trip Feels Amazing | 38 | AI window | AI-Generated Low 1; AI-Generated Medium 3; AI-Generated High 36 | bad-trips If the Trip Feels Amazing: B327 as the guide has i |  |
+| B327 | If the Trip Feels Amazing | 80 | AI window | AI-Generated Low 8; AI-Generated High 32; AI-Generated Low 1; AI-Generated High  | bad-trips If the Trip Feels Amazing: what turns his B327 in  | t106-two-questions-his |
 | B395 | Demons, Jinn, and Entities | 27 | AI window | Human High 29; Human Medium 3; Human High 60; AI-Generated Low 30; AI-Generated  | bad-trips Demons, Jinn, and Entities: the section without B3 |  |
 | B399 | Demons, Jinn, and Entities | 32 | AI window | AI-Generated High 32 | bad-trips Demons, Jinn, and Entities: B399 as the guide has  |  |
 | B82 | Helping? Anchor, Not Guru | 32 | AI window | AI-Generated High 34 | bad-trips Helping? Anchor, Not Guru: B82 as the guide has it |  |

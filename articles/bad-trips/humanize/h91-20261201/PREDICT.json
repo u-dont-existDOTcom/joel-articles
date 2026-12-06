@@ -6459,5 +6459,273 @@
   "humanized": "B327 with no question in it: the facts the two questions ask about, each with its consequence; the label and the numbered list gone",
   "diagnosis": "a question put to the reader that the writer could answer (his way 44)",
   "first_fix": "the facts in place of the questions"
+ },
+ "sAmazHis": {
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether the section reads High with his B327 (419eae42: Human, High 32 and High 49, the question's 4 words Medium, the numeral Low) under B324 b, which he approved, and whether the label has to change now that his second item is no longer a question",
+  "tells": [
+   "B324 b read Human alone and AI beside all five of my versions of B327"
+  ],
+  "human": [
+   "'adhering to a normal sleep schedule should be prioritized over any mission, even if you don't feel tired when you should', where a model writes the aphorism 'Sleep comes before mission.'",
+   "what is shown and what is acted on named ('show those pattern observations', 'before you act on any compulsion'), where a model writes 'that pattern' and 'any of it'"
+  ],
+  "unchanged": "his checked B327 word for word (419eae42), the bold of the guide's first question restored",
+  "humanized": "his own fix of my version d: the aphorism made the exact instruction, the second question cut (the sentence under it already says it), 'and/or', 'those pattern observations', 'any compulsion'",
+  "diagnosis": "his text under my approved B324 b",
+  "first_fix": "none: the section with his paragraph in it",
+  "scope": "section",
+  "lineage": "bad-trips If the Trip Feels Amazing: the section with B324 b and his B327, the label as the guide has it (h107a)"
+ },
+ "sAmazHis2": {
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether the section reads High with his B327 (419eae42: Human, High 32 and High 49, the question's 4 words Medium, the numeral Low) under B324 b, which he approved, and whether the label has to change now that his second item is no longer a question",
+  "tells": [
+   "B324 b read Human alone and AI beside all five of my versions of B327"
+  ],
+  "human": [
+   "'adhering to a normal sleep schedule should be prioritized over any mission, even if you don't feel tired when you should', where a model writes the aphorism 'Sleep comes before mission.'",
+   "what is shown and what is acted on named ('show those pattern observations', 'before you act on any compulsion'), where a model writes 'that pattern' and 'any of it'"
+  ],
+  "unchanged": "his checked B327 word for word (419eae42), the bold of the guide's first question restored",
+  "humanized": "his own fix of my version d: the aphorism made the exact instruction, the second question cut (the sentence under it already says it), 'and/or', 'those pattern observations', 'any compulsion'",
+  "diagnosis": "his text under my approved B324 b",
+  "first_fix": "none: the section with his paragraph in it",
+  "scope": "section",
+  "lineage": "bad-trips If the Trip Feels Amazing: the section with B324 b and his B327, the label made 'Two checks while glowing:' (h107a)"
+ },
+ "b327hisA": {
+  "call": "Human",
+  "chance": 0.8,
+  "decides": "whether the section reads High with his B327 (419eae42: Human, High 32 and High 49, the question's 4 words Medium, the numeral Low) under B324 b, which he approved, and whether the label has to change now that his second item is no longer a question",
+  "tells": [
+   "B324 b read Human alone and AI beside all five of my versions of B327"
+  ],
+  "human": [
+   "'adhering to a normal sleep schedule should be prioritized over any mission, even if you don't feel tired when you should', where a model writes the aphorism 'Sleep comes before mission.'",
+   "what is shown and what is acted on named ('show those pattern observations', 'before you act on any compulsion'), where a model writes 'that pattern' and 'any of it'"
+  ],
+  "unchanged": "his checked B327 word for word (419eae42), the bold of the guide's first question restored",
+  "humanized": "his own fix of my version d: the aphorism made the exact instruction, the second question cut (the sentence under it already says it), 'and/or', 'those pattern observations', 'any compulsion'",
+  "diagnosis": "his text under my approved B324 b",
+  "first_fix": "none: the section with his paragraph in it",
+  "scope": "paragraph",
+  "lineage": "bad-trips If the Trip Feels Amazing: his B327 as applied, by itself (h107a)"
+ },
+ "amzA1": {
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.45,
+  "lineage": "bad-trips If the Trip Feels Amazing: which part turns the section with his B327 to AI (h107b) - the heading, the label and his B327, without B324 b",
+  "decides": "which part turns the section AI now that his B327 reads Human alone and B324 b reads Human alone",
+  "tells": [
+   "the section with B324 b, the label and his B327 read AI in every window (1ea7d2cb); each paragraph reads Human by itself"
+  ],
+  "human": [
+   "his B327 as it read Human alone: 'adhering to a normal sleep schedule should be prioritized over any mission', where a model writes 'Sleep comes before mission.'"
+  ],
+  "humanized": "his B327 and my B324 b as they stand, with one part of the section left out at a time",
+  "diagnosis": "not known which part turns the whole; this narrows it",
+  "first_fix": "none: parts left out",
+  "narrowed": "the heading, the label and his B327, without B324 b"
+ },
+ "amzA2": {
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.45,
+  "lineage": "bad-trips If the Trip Feels Amazing: which part turns the section with his B327 to AI (h107b) - the heading and B324 b only",
+  "decides": "which part turns the section AI now that his B327 reads Human alone and B324 b reads Human alone",
+  "tells": [
+   "the section with B324 b, the label and his B327 read AI in every window (1ea7d2cb); each paragraph reads Human by itself"
+  ],
+  "human": [
+   "his B327 as it read Human alone: 'adhering to a normal sleep schedule should be prioritized over any mission', where a model writes 'Sleep comes before mission.'"
+  ],
+  "humanized": "his B327 and my B324 b as they stand, with one part of the section left out at a time",
+  "diagnosis": "not known which part turns the whole; this narrows it",
+  "first_fix": "none: parts left out",
+  "narrowed": "the heading and B324 b only"
+ },
+ "amzA3": {
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.45,
+  "lineage": "bad-trips If the Trip Feels Amazing: which part turns the section with his B327 to AI (h107b) - B324 b and his B327, without the heading and the label",
+  "decides": "which part turns the section AI now that his B327 reads Human alone and B324 b reads Human alone",
+  "tells": [
+   "the section with B324 b, the label and his B327 read AI in every window (1ea7d2cb); each paragraph reads Human by itself"
+  ],
+  "human": [
+   "his B327 as it read Human alone: 'adhering to a normal sleep schedule should be prioritized over any mission', where a model writes 'Sleep comes before mission.'"
+  ],
+  "humanized": "his B327 and my B324 b as they stand, with one part of the section left out at a time",
+  "diagnosis": "not known which part turns the whole; this narrows it",
+  "first_fix": "none: parts left out",
+  "narrowed": "B324 b and his B327, without the heading and the label"
+ },
+ "amzX1": {
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.45,
+  "lineage": "bad-trips If the Trip Feels Amazing: what turns his B327 in its section (h107c) - the heading, B324 b and his two items as one paragraph of prose (no label, numerals or question)",
+  "decides": "whether the label, the numbered form or the question in front is what turns his B327 once anything stands before it",
+  "tells": [
+   "his B327 reads Human alone and AI High under the heading and label (795cf8ed) and under B324 b (86372e03); B324 b with the heading reads Human (0af8ba3e)"
+  ],
+  "human": [
+   "his B327 as it read Human alone: 'adhering to a normal sleep schedule should be prioritized over any mission', where a model writes 'Sleep comes before mission.'"
+  ],
+  "humanized": "his B327 and my B324 b as they stand, with one part of the section left out at a time",
+  "diagnosis": "not known which part turns the whole; this narrows it",
+  "first_fix": "none: parts left out",
+  "narrowed": "the heading, B324 b and his two items as one paragraph of prose (no label, numerals or question)"
+ },
+ "amzX2": {
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.45,
+  "lineage": "bad-trips If the Trip Feels Amazing: what turns his B327 in its section (h107c) - the same with 'Have I slept?' kept in front, no label or numerals",
+  "decides": "whether the label, the numbered form or the question in front is what turns his B327 once anything stands before it",
+  "tells": [
+   "his B327 reads Human alone and AI High under the heading and label (795cf8ed) and under B324 b (86372e03); B324 b with the heading reads Human (0af8ba3e)"
+  ],
+  "human": [
+   "his B327 as it read Human alone: 'adhering to a normal sleep schedule should be prioritized over any mission', where a model writes 'Sleep comes before mission.'"
+  ],
+  "humanized": "his B327 and my B324 b as they stand, with one part of the section left out at a time",
+  "diagnosis": "not known which part turns the whole; this narrows it",
+  "first_fix": "none: parts left out",
+  "narrowed": "the same with 'Have I slept?' kept in front, no label or numerals"
+ },
+ "amzX3": {
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.45,
+  "lineage": "bad-trips If the Trip Feels Amazing: what turns his B327 in its section (h107c) - the label and his B327 only",
+  "decides": "whether the label, the numbered form or the question in front is what turns his B327 once anything stands before it",
+  "tells": [
+   "his B327 reads Human alone and AI High under the heading and label (795cf8ed) and under B324 b (86372e03); B324 b with the heading reads Human (0af8ba3e)"
+  ],
+  "human": [
+   "his B327 as it read Human alone: 'adhering to a normal sleep schedule should be prioritized over any mission', where a model writes 'Sleep comes before mission.'"
+  ],
+  "humanized": "his B327 and my B324 b as they stand, with one part of the section left out at a time",
+  "diagnosis": "not known which part turns the whole; this narrows it",
+  "first_fix": "none: parts left out",
+  "narrowed": "the label and his B327 only"
+ },
+ "sAmaz6": {
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether the section reads High in every window from the near miss X1 (Human 0.00: his two sentences as prose High 81; Medium on the three short thoughts and on my last sentence of B324 b)",
+  "tells": [
+   "X1's two Medium windows: 'I am chosen. Everybody must hear this tonight. I finally understand everything.' (three short sentences in a row) and 'You may well not be manic, but feeling this good will make you want to wave off anyone who tries to ground you' (a hedge, 'feeling this good', 'ground you')"
+  ],
+  "human": [
+   "his two sentences as prose, which read High 81 in the section: 'adhering to a normal sleep schedule should be prioritized over any mission', where a model writes 'Sleep comes before mission.'",
+   "the thoughts in quotation marks in one sentence, his rule for what a voice says, where a model sets four short sentences in italics"
+  ],
+  "unchanged": "his two sentences word for word (419eae42), without the numerals and 'Have I slept?', which turn them AI in the section (7f59f3f6, 903692cc)",
+  "humanized": "from the near miss X1: the four thoughts joined in one sentence in quotation marks; my last sentence with its hedge said plainly ('Even if it isn't mania') and its loose words made exact ('dismiss anyone who tries to calm you down', 'the action lock')",
+  "diagnosis": "two Medium windows in my paragraph: choppy short sentences, and a hedge with loose referents (his lesson of 17:09)",
+  "first_fix": "join the thoughts; exact words in the last sentence",
+  "scope": "section",
+  "lineage": "bad-trips If the Trip Feels Amazing: the section as one piece, version f: B324 c and his two sentences as prose (h107d)",
+  "after_fix": "from X1: two Medium windows in B324 b fixed"
+ },
+ "b324c": {
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether the section reads High in every window from the near miss X1 (Human 0.00: his two sentences as prose High 81; Medium on the three short thoughts and on my last sentence of B324 b)",
+  "tells": [
+   "X1's two Medium windows: 'I am chosen. Everybody must hear this tonight. I finally understand everything.' (three short sentences in a row) and 'You may well not be manic, but feeling this good will make you want to wave off anyone who tries to ground you' (a hedge, 'feeling this good', 'ground you')"
+  ],
+  "human": [
+   "his two sentences as prose, which read High 81 in the section: 'adhering to a normal sleep schedule should be prioritized over any mission', where a model writes 'Sleep comes before mission.'",
+   "the thoughts in quotation marks in one sentence, his rule for what a voice says, where a model sets four short sentences in italics"
+  ],
+  "unchanged": "his two sentences word for word (419eae42), without the numerals and 'Have I slept?', which turn them AI in the section (7f59f3f6, 903692cc)",
+  "humanized": "from the near miss X1: the four thoughts joined in one sentence in quotation marks; my last sentence with its hedge said plainly ('Even if it isn't mania') and its loose words made exact ('dismiss anyone who tries to calm you down', 'the action lock')",
+  "diagnosis": "two Medium windows in my paragraph: choppy short sentences, and a hedge with loose referents (his lesson of 17:09)",
+  "first_fix": "join the thoughts; exact words in the last sentence",
+  "scope": "paragraph",
+  "lineage": "bad-trips If the Trip Feels Amazing: B324 version c, by itself (h107d)"
+ },
+ "b327prose": {
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the section reads High in every window from the near miss X1 (Human 0.00: his two sentences as prose High 81; Medium on the three short thoughts and on my last sentence of B324 b)",
+  "tells": [
+   "X1's two Medium windows: 'I am chosen. Everybody must hear this tonight. I finally understand everything.' (three short sentences in a row) and 'You may well not be manic, but feeling this good will make you want to wave off anyone who tries to ground you' (a hedge, 'feeling this good', 'ground you')"
+  ],
+  "human": [
+   "his two sentences as prose, which read High 81 in the section: 'adhering to a normal sleep schedule should be prioritized over any mission', where a model writes 'Sleep comes before mission.'",
+   "the thoughts in quotation marks in one sentence, his rule for what a voice says, where a model sets four short sentences in italics"
+  ],
+  "unchanged": "his two sentences word for word (419eae42), without the numerals and 'Have I slept?', which turn them AI in the section (7f59f3f6, 903692cc)",
+  "humanized": "from the near miss X1: the four thoughts joined in one sentence in quotation marks; my last sentence with its hedge said plainly ('Even if it isn't mania') and its loose words made exact ('dismiss anyone who tries to calm you down', 'the action lock')",
+  "diagnosis": "two Medium windows in my paragraph: choppy short sentences, and a hedge with loose referents (his lesson of 17:09)",
+  "first_fix": "join the thoughts; exact words in the last sentence",
+  "scope": "paragraph",
+  "lineage": "bad-trips If the Trip Feels Amazing: his two sentences as one paragraph of prose, by itself (h107d)"
+ },
+ "amzY1": {
+  "call": "AI",
+  "chance": 0.45,
+  "decides": "which of the two changes to B324 turned the section, one at a time",
+  "tells": [
+   "version f, X1 with both changes, read AI 99% (381ea844) where X1 read Human 0% (e8cdbdfe); I changed two things at once again"
+  ],
+  "human": [
+   "his two sentences as prose, which read High 81 in the section: 'adhering to a normal sleep schedule should be prioritized over any mission', where a model writes 'Sleep comes before mission.'",
+   "the thoughts in quotation marks in one sentence, his rule for what a voice says, where a model sets four short sentences in italics"
+  ],
+  "unchanged": "his two sentences word for word (419eae42), without the numerals and 'Have I slept?', which turn them AI in the section (7f59f3f6, 903692cc)",
+  "humanized": "X1's pass, with one of the two changes of version f at a time",
+  "diagnosis": "two changes at once to a near miss (lesson bad-trips-2026-12-06a, point 4), repeated",
+  "first_fix": "one change per check",
+  "scope": "section",
+  "lineage": "bad-trips If the Trip Feels Amazing: which of my two changes turned the near miss X1 (h107e) - X1 with only B324's last sentence changed",
+  "narrowed": "X1 with only B324's last sentence changed"
+ },
+ "amzY2": {
+  "call": "AI",
+  "chance": 0.45,
+  "decides": "which of the two changes to B324 turned the section, one at a time",
+  "tells": [
+   "version f, X1 with both changes, read AI 99% (381ea844) where X1 read Human 0% (e8cdbdfe); I changed two things at once again"
+  ],
+  "human": [
+   "his two sentences as prose, which read High 81 in the section: 'adhering to a normal sleep schedule should be prioritized over any mission', where a model writes 'Sleep comes before mission.'",
+   "the thoughts in quotation marks in one sentence, his rule for what a voice says, where a model sets four short sentences in italics"
+  ],
+  "unchanged": "his two sentences word for word (419eae42), without the numerals and 'Have I slept?', which turn them AI in the section (7f59f3f6, 903692cc)",
+  "humanized": "X1's pass, with one of the two changes of version f at a time",
+  "diagnosis": "two changes at once to a near miss (lesson bad-trips-2026-12-06a, point 4), repeated",
+  "first_fix": "one change per check",
+  "scope": "section",
+  "lineage": "bad-trips If the Trip Feels Amazing: which of my two changes turned the near miss X1 (h107e) - X1 with only the four thoughts joined in quotation marks",
+  "narrowed": "X1 with only the four thoughts joined in quotation marks"
+ },
+ "amzZ1": {
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether cutting the hedge clause lifts X1's Medium window",
+  "tells": [
+   "X1's Medium window of 34 is my sentence 'You may well not be manic, but feeling this good will make you want to wave off anyone who tries to ground you ...'; its first clause is a hedge that would fit any warning (R-specific-or-cut, checked by the clause)"
+  ],
+  "human": [
+   "his two sentences as prose, which read High 81 in the section: 'adhering to a normal sleep schedule should be prioritized over any mission', where a model writes 'Sleep comes before mission.'",
+   "the thoughts in quotation marks in one sentence, his rule for what a voice says, where a model sets four short sentences in italics"
+  ],
+  "unchanged": "his two sentences word for word (419eae42), without the numerals and 'Have I slept?', which turn them AI in the section (7f59f3f6, 903692cc)",
+  "humanized": "X1's pass with the hedge clause cut",
+  "diagnosis": "a stock hedge clause in front of the point",
+  "first_fix": "cut the stock hedge",
+  "scope": "section",
+  "lineage": "bad-trips If the Trip Feels Amazing: from the near miss X1, the hedge 'You may well not be manic, but' cut (h107f)",
+  "narrowed": "X1 with one clause cut"
  }
 }
