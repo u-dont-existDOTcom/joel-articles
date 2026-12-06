@@ -18,6 +18,20 @@ From an account with Desktop Commander connected to the laptop: "Continue my neu
 
 ## START HERE
 
+- **2026-12-06, after his message of 20:55 UTC ("no space before units"; he refused cards W-P73 and W-P76: ""In a
+  review..." where is that coming from? no introduction? why should i read? i'm done"); round `fix-20261108/x1206e/`,
+  record [RESULTS.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1206e/RESULTS.md).**
+  Both cards withdrawn (questions page and cards page say so). Lesson neuro-2026-12-06f: `tells_lint.py` O83 points at a
+  sentence of mine opening on a study; `suggestion_review.py` refuses a teaching card with one until "connect_ok" names
+  the tie; rule R-connect carries his words. Every unit closed up (39, "800mg"; `coverage.py` counts a check of the
+  spaced text for the closed-up one). The sulforaphane line is in (fn16, Human High alone 02fb1733, its stretch High
+  with Medium over the NAC line's 4 words, a9671563; the post's proteasome point back as Liu 2014 shows it, Nrf2 out;
+  compare read `read-1206h` PASS). Article 7340505a; LEFT.md 134, 56 below High. **Next**: the potassium science
+  paragraph, AI after 11 tries (closest AI-Assisted 50%, k1n 816dce68, k1o baddf41e; its first sentence reads
+  AI-Assisted Medium whatever follows): a causally different try, the paragraph cut down the way his P61/P69 fixes cut,
+  read for the reader first; then the stretch goes in whole with k2g, k3f and k34g's source (each High), through
+  `apply_gate` and a compare read. No card to him on it unless he asks: he refused today's. Then the rest of the
+  Glutamate Shield (the agmatine block P78 to P82, magnesium, DMSO, the Void Bridge).
 - **2026-12-06, after his "continue, don't stop until you need help" (17:10 UTC); round `fix-20261108/x1206c/`, record
   [RESULTS.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1206c/RESULTS.md).**
   The potassium stretch as one piece, grounded (lessons bad-trips 12-06a, b, e), then cut by a third: every version AI

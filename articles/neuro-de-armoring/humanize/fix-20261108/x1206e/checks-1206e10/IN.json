@@ -1,0 +1,27 @@
+{
+ "fn10": {
+  "lineage": "neuro-de-armoring/SULFORAPHANE-FN-X1206F",
+  "scope": "paragraph",
+  "name": "Sulforaphane fn8 with the compare read's two fixes",
+  "text": "Function: In a Glutamate Storm, sulforaphane may help tie up some of the extra glutamate and clear the oxidative stress that comes with it. It does both by raising glutathione, an antioxidant your brain makes partly out of glutamate, so building more of it uses some of that glutamate up. A week of broccoli sprout extract was enough to raise people's glutathione, in their blood and in parts of their brains (Sedlak, et al, 2018). Sulforaphane also seems to help your cells clear out worn-out proteins, the repair the keto weeks of Strategy B are for, since in mice it boosted both the proteasome and autophagy, the two systems that do that clearing (Liu, et al, 2014).",
+  "chance": 0.5,
+  "tells": "a long added last sentence",
+  "human_tells": "\"uses some of that glutamate up\" (a model writes \"facilitates glutamate sequestration\")",
+  "diagnosis": "fn8 read Human High (51efe697); the compare read found the post's proteasome point lost and \"tie up\" unexplained",
+  "after_fix": "fn8",
+  "humanized": "\"so building more of it uses some of that glutamate up\"; the proteasome point back in the form that holds, tied to the keto weeks, its mouse study after the claim",
+  "trail": "x1206e: the potassium stretch and the sulforaphane paragraph, redone for the reader after his refusal of cards W-P73 and W-P76"
+ },
+ "fst4": {
+  "lineage": "neuro-de-armoring/SULFORAPHANE-STRETCH-X1206F2",
+  "scope": "stretch",
+  "name": "Sprouts, fn10, NAC",
+  "text": "Sulforaphane from 1 cup of broccoli sprouts (which also contain the myrosinase needed).\n\nFunction: In a Glutamate Storm, sulforaphane may help tie up some of the extra glutamate and clear the oxidative stress that comes with it. It does both by raising glutathione, an antioxidant your brain makes partly out of glutamate, so building more of it uses some of that glutamate up. A week of broccoli sprout extract was enough to raise people's glutathione, in their blood and in parts of their brains (Sedlak, et al, 2018). Sulforaphane also seems to help your cells clear out worn-out proteins, the repair the keto weeks of Strategy B are for, since in mice it boosted both the proteasome and autophagy, the two systems that do that clearing (Liu, et al, 2014).\n\nNAC: 1.8g – 2.4g (divided doses). Turns down glutamate release.",
+  "chance": 0.5,
+  "tells": "the NAC label",
+  "human_tells": "as fn10 (a model writes \"facilitates glutamate sequestration\")",
+  "diagnosis": "fst3 with fn8 read Human High (16b4ca87)",
+  "humanized": "fn10 in place between the sprouts and NAC lines; its payoffs lead each sentence (what it does in a Glutamate Storm, then how, then the proteasome point with why it is here before the mouse study)",
+  "trail": "x1206e: the potassium stretch and the sulforaphane paragraph, redone for the reader after his refusal of cards W-P73 and W-P76"
+ }
+}

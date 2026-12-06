@@ -1,0 +1,51 @@
+{
+ "k1i": {
+  "lineage": "neuro-de-armoring/POTASSIUM-SCI-X1206E",
+  "scope": "paragraph",
+  "name": "Potassium science C: the hedge ending moved to the next paragraph",
+  "text": "The Science: On Strategy A, the BHB salts bring their own sodium, which can push your blood pressure up, and eating more potassium brings it back down (Aburto, et al, 2013). It seems to help your brain too. People in a diet trial who ate more potassium and less salt ended up in a slightly better mood and less tired (Torres, et al, 2008), and people who eat more of it tend to keep their memory better as they age (Na, et al, 2022), though not every study agrees. Potassium supplements even eased the mood and behavior problems that steroid drugs, which act like cortisol, had brought on in 13 of 16 children with leukemia (Pariury, et al, 2019). And folks online say potassium helped them feel emotions again, or tie their panic attacks to low potassium.",
+  "chance": 0.4,
+  "tells": "a run of study sentences",
+  "human_tells": "\"It seems to help your brain too.\" (a model writes \"Beyond blood pressure, potassium may also support cognitive health\")",
+  "diagnosis": "three tries (155d66c0, de21d5f6, eb2bbe1a) each read AI High over the stacked hedges at the end",
+  "after_fix": "k1f",
+  "humanized": "the closing hedge sentence moved into the shortfall paragraph; mood and memory under one point said first; the steroid study as what it eased",
+  "trail": "x1206e: the potassium stretch and the sulforaphane paragraph, redone for the reader after his refusal of cards W-P73 and W-P76"
+ },
+ "k2g": {
+  "lineage": "neuro-de-armoring/POTASSIUM-SHORT-X1206E",
+  "scope": "paragraph",
+  "name": "Shortfall opening on the hedge it answers",
+  "text": "We don't know yet if extra helps when you already get enough, but few of us do--only about 3 in 10 Americans reach even the official Adequate Intake of 2,600mg a day for women and 3,400mg for men (Dietary Guidelines Advisory Committee, 2024). Stone Age diets are estimated to have had more than 4 times the potassium we eat now (Sebastian, et al, 2006), so eating closer to a paleo diet probably gets you more potassium than adding a couple of potatoes would, but the potatoes and greens in the menu below are the easy way to start.",
+  "chance": 0.5,
+  "tells": "a long first sentence",
+  "human_tells": "\"but few of us do--only\" (a model writes \"However, most individuals fall short\")",
+  "diagnosis": "k2f read Human High (042c96c8); the hedge moves here from the science paragraph",
+  "humanized": "one change: the opening clause",
+  "trail": "x1206e: the potassium stretch and the sulforaphane paragraph, redone for the reader after his refusal of cards W-P73 and W-P76"
+ },
+ "fn6": {
+  "lineage": "neuro-de-armoring/SULFORAPHANE-FN-X1206F",
+  "scope": "paragraph",
+  "name": "Sulforaphane short, as the Shield's other lines",
+  "text": "Function: In a Glutamate Storm, sulforaphane may help tie up some of the extra glutamate and clear the oxidative stress that comes with it. It switches on Nrf2, your cells' own antioxidant switch, which makes more glutathione, and your brain builds glutathione partly out of glutamate. A week of broccoli sprout extract was enough to raise it in people's blood and in parts of their brains (Sedlak, et al, 2018).",
+  "chance": 0.45,
+  "tells": "\"your cells' own antioxidant switch\"",
+  "human_tells": "\"A week of broccoli sprout extract was enough\" (a model writes \"Studies have shown\")",
+  "diagnosis": "three tries over 100 words read AI (ff3987ce, 2c4c8389, e1c561ea); the Shield's NAC line is one phrase, so the reader there expects a short line",
+  "humanized": "cut to what it does, how, and the one human study; the rat cells and numbers out",
+  "trail": "x1206e: the potassium stretch and the sulforaphane paragraph, redone for the reader after his refusal of cards W-P73 and W-P76"
+ },
+ "fst2": {
+  "lineage": "neuro-de-armoring/SULFORAPHANE-STRETCH-X1206F",
+  "scope": "stretch",
+  "name": "Sprouts, short sulforaphane line, NAC",
+  "text": "Sulforaphane from 1 cup of broccoli sprouts (which also contain the myrosinase needed).\n\nFunction: In a Glutamate Storm, sulforaphane may help tie up some of the extra glutamate and clear the oxidative stress that comes with it. It switches on Nrf2, your cells' own antioxidant switch, which makes more glutathione, and your brain builds glutathione partly out of glutamate. A week of broccoli sprout extract was enough to raise it in people's blood and in parts of their brains (Sedlak, et al, 2018).\n\nNAC: 1.8g – 2.4g (divided doses). Turns down glutamate release.",
+  "chance": 0.4,
+  "tells": "the NAC label",
+  "human_tells": "as fn6 (a model writes \"Studies have shown\")",
+  "diagnosis": "fst read AI over the long paragraph (7d567cfa)",
+  "humanized": "the short line in place",
+  "trail": "x1206e: the potassium stretch and the sulforaphane paragraph, redone for the reader after his refusal of cards W-P73 and W-P76"
+ }
+}

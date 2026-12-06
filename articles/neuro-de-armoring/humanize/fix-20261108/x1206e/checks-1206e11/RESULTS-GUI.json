@@ -1,0 +1,65 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "fn12": {
+   "uuid": "132e0d37-4c32-4a30-99f8-371d0a713495",
+   "at": "2026-12-06T21:32:08Z",
+   "headline": "Human Written",
+   "ai": 6.325694460258726e-16,
+   "words": 76,
+   "windows": [
+    [
+     "Human",
+     "High",
+     24,
+     "Function: In a Glutamate Storm, sulforaphane may help tie up some of the extra glutamate and clear the oxidative stress that comes with it."
+    ],
+    [
+     "Human",
+     "Medium",
+     26,
+     "It does both by raising glutathione, an antioxidant your brain makes partly out of glutamate, so building more of it uses some of that glutamate up."
+    ],
+    [
+     "Human",
+     "High",
+     26,
+     "A week of broccoli sprout extract was enough to raise people's glutathione, in their blood and in parts of their brains (Sedlak, et al, 2018)."
+    ]
+   ]
+  },
+  "fn11": {
+   "uuid": "1883175e-cdca-44dc-8a3e-c08329931e94",
+   "at": "2026-12-06T21:31:58Z",
+   "headline": "Human Written",
+   "ai": 1.9360236070548043e-12,
+   "words": 108,
+   "windows": [
+    [
+     "Human",
+     "High",
+     24,
+     "Function: In a Glutamate Storm, sulforaphane may help tie up some of the extra glutamate and clear the oxidative stress that comes with it."
+    ],
+    [
+     "Human",
+     "Medium",
+     15,
+     "It does both by raising glutathione, an antioxidant your brain makes partly out of glutamate."
+    ],
+    [
+     "Human",
+     "High",
+     26,
+     "A week of broccoli sprout extract was enough to raise people's glutathione, in their blood and in parts of their brains (Sedlak, et al, 2018)."
+    ],
+    [
+     "Human",
+     "Medium",
+     43,
+     "Sulforaphane also seems to help your cells clear out worn-out proteins, the repair the keto weeks of Strategy B are for, since in mice it boosted both the proteasome and autophagy, the two systems that do that clearing (Liu, et al, 2014)."
+    ]
+   ]
+  }
+ }
+}

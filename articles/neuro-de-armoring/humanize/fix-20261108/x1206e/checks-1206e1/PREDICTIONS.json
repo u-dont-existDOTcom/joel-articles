@@ -1,0 +1,79 @@
+[
+ {
+  "key": "k1f",
+  "name": "Potassium science, reader first (why on Strategy A, mood, studies tied)",
+  "lineage": "neuro-de-armoring/POTASSIUM-SCI-X1206E",
+  "scope": "paragraph",
+  "words": 175,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "e3adb4d54c854da09ba3a8c60264b53d9d323232f9414ba3220b89f4b52b685d"
+ },
+ {
+  "key": "k2f",
+  "name": "Potassium shortfall and paleo, Stone Age split off",
+  "lineage": "neuro-de-armoring/POTASSIUM-SHORT-X1206E",
+  "scope": "paragraph",
+  "words": 87,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "f54b9b6866bab96a821e6348829f1363b1c951921aa343c23f9eb3589f859567"
+ },
+ {
+  "key": "k3f",
+  "name": "Potassium target with its reason and who needs more",
+  "lineage": "neuro-de-armoring/POTASSIUM-TARGET-X1206E",
+  "scope": "paragraph",
+  "words": 94,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "a36e90ee39fd4816b793604bca176d94e8f065da7fa4abfe71940c61c6b010a4"
+ },
+ {
+  "key": "k34f",
+  "name": "Potassium target and source (source under 50 words)",
+  "lineage": "neuro-de-armoring/POTASSIUM-SOURCE-X1206E",
+  "scope": "pair",
+  "words": 137,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "8f3757776254f548c653e4355c2829e721abca2db94d4d242d8b3dd74da19837"
+ },
+ {
+  "key": "kst",
+  "name": "Strategy A potassium stretch as it would stand",
+  "lineage": "neuro-de-armoring/POTASSIUM-STRETCH-X1206E",
+  "scope": "stretch",
+  "words": 479,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "96deea9a66c86a631ca5d382845332d12ca76ce84569a37adb674dda8a00fba0"
+ },
+ {
+  "key": "fn3",
+  "name": "Sulforaphane function, both payoffs first, studies tied",
+  "lineage": "neuro-de-armoring/SULFORAPHANE-FN-X1206F",
+  "scope": "paragraph",
+  "words": 117,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "22ed242c47a113cc305c12f6578a3ebe6322a80e28e50e1771d124b06ecccfce"
+ },
+ {
+  "key": "fst",
+  "name": "Sprouts, sulforaphane function, NAC",
+  "lineage": "neuro-de-armoring/SULFORAPHANE-STRETCH-X1206F",
+  "scope": "stretch",
+  "words": 140,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "b3b01f47cecf1160e9246e95651b4f7ff82072e8adb80d026cfabf3fd8f68365"
+ }
+]

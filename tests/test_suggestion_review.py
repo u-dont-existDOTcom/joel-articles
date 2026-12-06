@@ -536,3 +536,27 @@ class WholePageTests(unittest.TestCase):
         self.assertNotIn('<iframe', h)
         # pages built before the rule keep their old blocks, so their spans still point where they did
         self.assertFalse(any(b['kind'] == 'embed' for b in R.blocks(self.whole)))
+
+
+class TeachConnect(unittest.TestCase):
+    """Lesson neuro-2026-12-06f: a teaching card whose new words open a sentence on a study is refused until connect_ok
+    names the tie (Joel, 2026-12-06: ""In a review..." where is that coming from? no introduction? why should i read?")."""
+    CARD = {'id': 'W-P73', 'type': 'teach', 'edits': [{'after': (
+        'The Science: Potassium may help with the mood side of high cortisol. In a review of 16 children with leukemia '
+        'whose steroid drugs had brought on mood problems, potassium supplements helped 13 ([Pariury, et al, 2019]'
+        '(https://pubmed.ncbi.nlm.nih.gov/31538841/)).')}]}
+
+    def test_refused_without_the_tie(self):
+        p = R.teach_connect_problems(self.CARD)
+        self.assertEqual(len(p), 1)
+        self.assertIn('In a review of 16 children', p[0])
+
+    def test_named_tie_passes(self):
+        c = dict(self.CARD, connect_ok={'In a review of 16 children': 'the sentence before says what it shows'})
+        self.assertEqual(R.teach_connect_problems(c), [])
+
+    def test_tied_first_passes(self):
+        c = {'id': 'x', 'type': 'teach', 'edits': [{'after': (
+            'Potassium may also lift your mood. Kids whose steroid drugs had brought on mood problems got better on it.')}]}
+        self.assertEqual(R.teach_connect_problems(c), [])
+

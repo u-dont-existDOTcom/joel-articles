@@ -1,0 +1,24 @@
+[
+ {
+  "key": "k1o",
+  "name": "Writer version 1: first sentence tied to the sodium line",
+  "lineage": "neuro-de-armoring/POTASSIUM-SCI-W1-X1206E",
+  "scope": "paragraph",
+  "words": 150,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "68ab1b4b7739cf6721d8696f0b1363ab986db4f84fd8cbdeb22c515649f72b49"
+ },
+ {
+  "key": "k1p",
+  "name": "Writer version 1: the online sentence reworded",
+  "lineage": "neuro-de-armoring/POTASSIUM-SCI-W1B-X1206E",
+  "scope": "paragraph",
+  "words": 152,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "b562acdb7930fb02d56994d05e4f6f9d2bdb21795b83880b8d326a0a7f7e0635"
+ }
+]

@@ -1,7 +1,7 @@
 # Neuro de-armoring: what I need from Joel
 
-Last updated 2026-12-06, after your "continue, don't stop until you need help" (17:10 UTC).
-**Open questions: 0.** **For you to do**: two cards, W-P73 and W-P76, on [the cards page](https://claude.ai/artifact/9nENpt9AEJCB43a9Wy5jqn).
+Last updated 2026-12-06, after your message of 20:55 UTC (no space before units; the cards withdrawn).
+**Open questions: 0.** **For you to do**: nothing.
 
 Colours: 🟣 a question for you; 🟠 something for you to do; 🔵 next or in progress; 🟢 done or decided.
 
@@ -14,8 +14,15 @@ None right now.
 
 ## For you to do
 
-- 🟠 **Card W-P73, potassium on Strategy A, for you to teach me** ([the cards page](https://claude.ai/artifact/9nENpt9AEJCB43a9Wy5jqn); [the card in Git](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1206c/REVIEW-X1206C.md)). Every version of the evidence paragraph (8) and of the target lines (9) read AI; your shortfall-and-paleo paragraph reads Human High. I can't find any more AI tells there, and I see some human tells; the card names them and asks for the ones I'm missing.
-- 🟠 **Card W-P76, sulforaphane in the Glutamate Shield** (same page). Its point didn't hold: "a Guardian of the Proteasome, preventing the premature degradation of the cleanup machinery you are working so hard to build" refers to nothing in the article. My try says what holds and ties it to the section: it switches on Nrf2, which makes more glutathione, which the brain builds partly out of glutamate ([Sedlak 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC5981770/): a week of broccoli sprout extract raised glutathione in 9 people's blood by about a third and in parts of their brains). The card has the change and why; my two tries of its wording read AI, so it asks for the tells I'm missing too.
+Nothing right now.
+
+
+## Your message of 2026-12-06 20:55 UTC, and what I did
+
+- 🟢 **"no space before units"**: all 39 units in the article are closed up ("800mg", "4,700mg", "1.8g", "47kg"). Nothing else changed in those paragraphs.
+- 🟢 **Cards W-P73 and W-P76 are withdrawn.** You were right: the potassium try opened its second sentence on "In a review of 16 children with leukemia whose ...", the failure R-connect names in your words, and its first sentence opened on cortisol instead of on why a reader on Strategy A eats potassium. The sulforaphane try did it twice ("When 9 healthy people took ...", "In rat brain cells, ..."). The judgment was done on my first version, not on the try that went on the card. Now [the linter](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/tools/humanization/tells_lint.py) points at a sentence that opens on a study, and [the card builder](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/tools/humanization/suggestion_review.py) refuses a card asking your help while one is in its new words ([the lesson](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/docs/lessons/2026-12-06-2055-neuro.md)).
+- 🟢 **The sulforaphane line is in, redone for the reader**: what it does in a Glutamate Storm first (ties up some of the extra glutamate, clears the oxidative stress), then how (it raises glutathione, which your brain makes partly out of glutamate), then the study in people after the claim it shows. The post's proteasome point is back in the form a source supports ([Liu 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC3997618/): in mice it boosted the proteasome and autophagy), tied to the keto weeks' repair; the name Nrf2 is out (with it the sentence read Medium). Human High by itself ([check](https://www.pangram.com/history/02fb1733-2b3f-4ce2-99b8-afd4f9977b08)) and in its stretch, apart from Medium over the 4-word NAC line "Turns down glutamate release." ([check](https://www.pangram.com/history/a9671563-f2da-485f-ae7e-43c6e68914f5)).
+- 🔵 **Potassium**: the shortfall, target and source paragraphs read Human High ([shortfall](https://www.pangram.com/history/b98cc31e-2957-40cb-93dd-5d2fdbaf55e2), [target](https://www.pangram.com/history/38c893e9-6916-4f26-8ab8-323478a8de1d), [target and source](https://www.pangram.com/history/90e90681-881f-49c9-a954-55421e95b182)), but the science paragraph still reads AI after 11 tries (closest: AI-Assisted, 50%, [check](https://www.pangram.com/history/816dce68-dd37-40b8-ae94-85fc197ccad6)), so the stretch waits. Next turn: a causally different try (the paragraph cut down), no card. [Every try](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1206e/RESULTS.md).
 
 ## Your answers to 76 and 77 (2026-12-06 15:27 UTC) and your dose pick, and what I did
 

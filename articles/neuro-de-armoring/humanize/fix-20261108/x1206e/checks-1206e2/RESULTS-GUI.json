@@ -1,0 +1,197 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "fn5": {
+   "uuid": "e1c561ea-b5b5-4075-8382-951eb8ae46a4",
+   "at": "2026-12-06T21:16:16Z",
+   "headline": "AI Detected",
+   "ai": 0.9214162826538086,
+   "words": 109,
+   "windows": [
+    [
+     "Human",
+     "Low",
+     7,
+     "Function: Why sulforaphane in a Glutamate Storm?"
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     30,
+     "Because it may tie up some of the extra glutamate and clear the oxidative stress that comes with it, by switching on Nrf2, the switch for your cells' own antioxidants."
+    ],
+    [
+     "AI-Generated",
+     "Medium",
+     47,
+     "One of those antioxidants is glutathione, which your brain makes partly out of glutamate, and in people, a week of broccoli sprout extract raised it by about a third in the blood of 9 healthy volunteers, and in parts of their brains too (Sedlak, et al, 2018)."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     25,
+     "More glutathione may also calm the brain down, since rat brain cells fired more slowly when they had more of it (Johns Hopkins Medicine, 2019)."
+    ]
+   ]
+  },
+  "fn4": {
+   "uuid": "2c4c8389-6030-460f-879d-b3539a509d02",
+   "at": "2026-12-06T21:16:06Z",
+   "headline": "AI Detected",
+   "ai": 0.7521008849143982,
+   "words": 104,
+   "windows": [
+    [
+     "AI-Assisted",
+     "Medium",
+     25,
+     "Function: Sulforaphane may help calm a Glutamate Storm by tying up some of the extra glutamate and clearing the oxidative stress that comes with it."
+    ],
+    [
+     "AI-Assisted",
+     "Low",
+     25,
+     "It switches on Nrf2, the switch for your cells' own antioxidants, and one of those is glutathione, which your brain makes partly out of glutamate."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     54,
+     "In people, a week of broccoli sprout extract raised glutathione by about a third in the blood of 9 healthy volunteers, and in parts of their brains too (Sedlak, et al, 2018), which may calm things down, since rat brain cells fired more slowly when they had more of it (Johns Hopkins Medicine, 2019)."
+    ]
+   ]
+  },
+  "k34h": {
+   "uuid": "f0d1fffe-7cde-427b-b700-4e289c674726",
+   "at": "2026-12-06T21:15:56Z",
+   "headline": "AI Detected",
+   "ai": 0.8891751170158386,
+   "words": 145,
+   "windows": [
+    [
+     "AI-Assisted",
+     "Low",
+     31,
+     "The Target: Aim for 4,700mg of potassium a day. That's the older official recommendation, higher than the Adequate Intake above but still far less than Stone Age diets had."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     28,
+     "US food labels use it for their Daily Value, so a label's \"% DV\" for potassium tells you how much of the 4,700mg a food gives you."
+    ],
+    [
+     "AI-Generated",
+     "Medium",
+     40,
+     "You'll need more than that if you're losing potassium, as with diarrhea, a water pill that flushes it out, or an inherited condition that makes your kidneys pass too much of it (NIH, 2022; Cruz, et al, 2001)."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     46,
+     "The Source: Food only, since the potassium pills you can buy without a prescription in the US stop at 99mg, about 2% of the target. Anything stronger needs a prescription, because the FDA has tied larger doses of potassium chloride to injuries of the small bowel"
+    ]
+   ]
+  },
+  "k34g": {
+   "uuid": "90e90681-881f-49c9-a954-55421e95b182",
+   "at": "2026-12-06T21:15:45Z",
+   "headline": "Human Written",
+   "ai": 7.212456958508398e-16,
+   "words": 136,
+   "windows": [
+    [
+     "Human",
+     "High",
+     99,
+     "The Target: Aim for 4,700mg of potassium a day. That's the older official recommendation, higher than the Adequate Intake above but still far less than Stone Age diets had. US food labels use it for their Daily Value, so a label's \"% DV\" for potassium tells you how much of the 4,700mg a food gives you. You'll need more than that if you're losing potassium, as with diarrhea, a water pill that flushes it out, or an inherited condition that makes your kidneys pass too much of it (NIH, 2022; Cruz, et al, 2001)."
+    ],
+    [
+     "Human",
+     "Medium",
+     3,
+     "The Source: Food"
+    ],
+    [
+     "Human",
+     "High",
+     34,
+     ". Without a prescription, potassium pills in the US only go up to 99mg, about 2% of the target, because the FDA has tied larger doses of potassium chloride to injuries of the small bowel"
+    ]
+   ]
+  },
+  "k1h": {
+   "uuid": "eb2bbe1a-5492-4592-962e-b5a0590eeae1",
+   "at": "2026-12-06T21:15:34Z",
+   "headline": "AI Detected",
+   "ai": 0.945568859577179,
+   "words": 172,
+   "windows": [
+    [
+     "AI-Generated",
+     "Low",
+     9,
+     "The Science: Why eat more potassium on Strategy A?"
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     25,
+     "Because the BHB salts bring their own sodium, which can push your blood pressure up, and potassium brings it back down (Aburto, et al, 2013)."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     35,
+     "It seems to help with mood too, since people in a diet trial who ate more of it and less salt ended up in a slightly better mood and less tired (Torres, et al, 2008)."
+    ],
+    [
+     "AI-Generated",
+     "Medium",
+     41,
+     "It may even help with the mood problems high cortisol brings on, because when steroid drugs, which act like cortisol, brought on mood and behavior problems in 16 children with leukemia, potassium supplements eased them in 13 (Pariury, et al, 2019)."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     62,
+     "Folks online say similar things, with some tying their panic attacks to low potassium and others saying it helped them feel emotions again. People who eat more of it also tend to keep their memory better as they age (Na, et al, 2022), though not every study agrees, and we don't know yet if extra helps when you already get enough."
+    ]
+   ]
+  },
+  "k1g": {
+   "uuid": "de21d5f6-dffb-4317-bda3-0f9a03645bbe",
+   "at": "2026-12-06T21:15:24Z",
+   "headline": "AI Generated",
+   "ai": 0.9991218447685242,
+   "words": 173,
+   "windows": [
+    [
+     "AI-Generated",
+     "Low",
+     33,
+     "The Science: On Strategy A, the BHB salts bring their own sodium, which can push your blood pressure up, so you need more potassium to bring it back down (Aburto, et al, 2013)."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     60,
+     "It seems to help with mood too. People in a diet trial who ate more of it and less salt ended up in a slightly better mood and less tired (Torres, et al, 2008), and potassium supplements eased the mood and behavior problems that steroid drugs had brought on in 13 of 16 children with leukemia (Pariury, et al, 2019)."
+    ],
+    [
+     "AI-Generated",
+     "Medium",
+     41,
+     "Those drugs act like cortisol, so potassium may help with the moods high cortisol brings on as well, and folks online say similar things, some tying their panic attacks to low potassium and others saying it helped them feel emotions again."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     39,
+     "People who eat more of it also tend to keep their memory better as they age (Na, et al, 2022), though not every study agrees, and we don't know yet if extra helps when you already get enough."
+    ]
+   ]
+  }
+ }
+}

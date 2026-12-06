@@ -3611,6 +3611,20 @@
    "rule": "O82",
    "level": "REVIEW",
    "example": "The leftover broth went straight into the freezer before we left for the lake."
+  },
+  {
+   "id": "W138",
+   "tell": "a sentence of mine opens on a study (\"In a review of 16 children with leukemia whose ...\", \"In rat brain cells, ...\", \"When 9 healthy people took ...\") before the reader knows what it shows or why it is here (Joel 2026-11-28: \"a sentence that begins, \\\"In one trial on..\\\" like out of nowhere\"; 2026-12-06: \"\\\"In a review...\\\" where is that coming from? no introduction? why should i read?\") [REVIEW, rules R-connect and R-payoff-first; a refusal on a teaching card until connect_ok names the tie]",
+   "kind": "mechanical",
+   "sources": [
+    {
+     "file": "articles/neuro-de-armoring/humanize/fix-20261108/x1206e/HIS-MESSAGE-20261206-2055.md",
+     "quote": "where is that coming from? no introduction?"
+    }
+   ],
+   "rule": "O83",
+   "level": "REVIEW",
+   "example": "In a review of 16 children with leukemia whose steroid drugs had brought on mood problems, potassium supplements helped 13."
   }
  ]
 }

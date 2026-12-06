@@ -1,0 +1,28 @@
+{
+ "fn16": {
+  "lineage": "neuro-de-armoring/SULFORAPHANE-FN-X1206F",
+  "scope": "paragraph",
+  "name": "Sulforaphane with the second compare read's fixes",
+  "text": "Function: In a Glutamate Storm, sulforaphane may help tie up some of the extra glutamate and clear the oxidative stress that comes with it. It does both by raising glutathione, an antioxidant your brain makes partly out of glutamate, so making more glutathione uses up some of the extra glutamate. A week of broccoli sprout extract was enough to raise people's glutathione, in their blood and in parts of their brains (Sedlak, et al, 2018). Sulforaphane may also help your cells break down worn-out proteins, which is the repair the keto weeks of Strategy B are for. It boosted both of the systems that do that, the proteasome and autophagy, in mice (Liu, et al, 2014).",
+  "chance": 0.55,
+  "tells": "-",
+  "human_tells": "\"uses up some of the extra glutamate\" (a model writes \"facilitates glutamate sequestration\")",
+  "diagnosis": "fn15 read Human High (b3f377a1); the compare read found \"it\" and \"the extra\" unclear and the proteasome sentence stacked",
+  "after_fix": "fn15",
+  "humanized": "glutathione and glutamate named; the proteasome point split, its claim and why it is here first, the mice after",
+  "trail": "x1206e: the potassium stretch and the sulforaphane paragraph, redone for the reader after his refusal of cards W-P73 and W-P76"
+ },
+ "fst6": {
+  "lineage": "neuro-de-armoring/SULFORAPHANE-STRETCH-X1206F3",
+  "scope": "stretch",
+  "name": "Sprouts, fn16, NAC",
+  "text": "Sulforaphane from 1 cup of broccoli sprouts (which also contain the myrosinase needed).\n\nFunction: In a Glutamate Storm, sulforaphane may help tie up some of the extra glutamate and clear the oxidative stress that comes with it. It does both by raising glutathione, an antioxidant your brain makes partly out of glutamate, so making more glutathione uses up some of the extra glutamate. A week of broccoli sprout extract was enough to raise people's glutathione, in their blood and in parts of their brains (Sedlak, et al, 2018). Sulforaphane may also help your cells break down worn-out proteins, which is the repair the keto weeks of Strategy B are for. It boosted both of the systems that do that, the proteasome and autophagy, in mice (Liu, et al, 2014).\n\nNAC: 1.8g – 2.4g (divided doses). Turns down glutamate release.",
+  "chance": 0.55,
+  "tells": "the NAC label",
+  "human_tells": "as fn16 (a model writes \"facilitates glutamate sequestration\")",
+  "diagnosis": "fst5 read High, Medium over the second sentence, High, Medium over the NAC line (1af251cc)",
+  "humanized": "fn16 in place; its second sentence names both things now; each sentence leads on its payoff",
+  "narrowed": "neuro-de-armoring/SULFORAPHANE-FN-X1206F",
+  "trail": "x1206e: the potassium stretch and the sulforaphane paragraph, redone for the reader after his refusal of cards W-P73 and W-P76"
+ }
+}

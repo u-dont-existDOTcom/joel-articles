@@ -1,0 +1,28 @@
+{
+ "fn11": {
+  "lineage": "neuro-de-armoring/SULFORAPHANE-FN-X1206F",
+  "scope": "paragraph",
+  "name": "fn8 plus the proteasome sentence only",
+  "text": "Function: In a Glutamate Storm, sulforaphane may help tie up some of the extra glutamate and clear the oxidative stress that comes with it. It does both by raising glutathione, an antioxidant your brain makes partly out of glutamate. A week of broccoli sprout extract was enough to raise people's glutathione, in their blood and in parts of their brains (Sedlak, et al, 2018). Sulforaphane also seems to help your cells clear out worn-out proteins, the repair the keto weeks of Strategy B are for, since in mice it boosted both the proteasome and autophagy, the two systems that do that clearing (Liu, et al, 2014).",
+  "chance": 0.5,
+  "tells": "a long last sentence",
+  "human_tells": "\"the repair the keto weeks of Strategy B are for\" (a model writes \"which supports cellular homeostasis\")",
+  "diagnosis": "fn10 (two changes) read Human Low, Low, Medium, Low (f8eed34a)",
+  "after_fix": "fn10",
+  "humanized": "one change from fn8: the proteasome sentence added, its why before its mouse study",
+  "trail": "x1206e: the potassium stretch and the sulforaphane paragraph, redone for the reader after his refusal of cards W-P73 and W-P76"
+ },
+ "fn12": {
+  "lineage": "neuro-de-armoring/SULFORAPHANE-FN-UP-X1206F",
+  "scope": "paragraph",
+  "name": "fn8 plus \"uses some of that glutamate up\" only",
+  "text": "Function: In a Glutamate Storm, sulforaphane may help tie up some of the extra glutamate and clear the oxidative stress that comes with it. It does both by raising glutathione, an antioxidant your brain makes partly out of glutamate, so building more of it uses some of that glutamate up. A week of broccoli sprout extract was enough to raise people's glutathione, in their blood and in parts of their brains (Sedlak, et al, 2018).",
+  "chance": 0.5,
+  "tells": "-",
+  "human_tells": "\"uses some of that glutamate up\" (a model writes \"facilitates glutamate sequestration\")",
+  "diagnosis": "fn10 (two changes) read Human Low, Low, Medium, Low (f8eed34a)",
+  "after_fix": "fn10",
+  "humanized": "one change from fn8: how raising glutathione ties up glutamate, said",
+  "trail": "x1206e: the potassium stretch and the sulforaphane paragraph, redone for the reader after his refusal of cards W-P73 and W-P76"
+ }
+}

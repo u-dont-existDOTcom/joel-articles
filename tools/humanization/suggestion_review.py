@@ -681,6 +681,29 @@ def percent_problems(review):
     return probs
 
 
+def teach_connect_problems(s):
+    """A teaching card's new sentences that open on a study (tells_lint O83) without a "connect_ok" entry naming the tie:
+    [message]. Lesson neuro-2026-12-06f, in check()."""
+    import tells_lint
+    ok = s.get('connect_ok') or {}
+    texts = [e.get('after') or '' for e in (s.get('edits') or [])] + [i.get('text') or '' for i in (s.get('inserts') or [])]
+    out = []
+    for t in texts:
+        plain = re.sub(r'\[([^\]]+)\]\((?:[^()]|\([^)]*\))+\)', r'\1', t)
+        for p in tells_lint.paragraphs(plain):
+            for sen in tells_lint.sentences(p):
+                n = tells_lint.straight(sen)
+                if not tells_lint.STUDY_OPEN.match(tells_lint.without_quotes(n)):
+                    continue
+                if any(len(k.split()) >= 5 and n.strip().startswith(k.strip()) and (v or '').strip() for k, v in ok.items()):
+                    continue
+                out.append('%s: "%s" opens on a study, out of nowhere unless the words before it already tell the reader '
+                           'what it shows and why it is here (R-connect; Joel, 2026-12-06: "\\"In a review...\\" where is that '
+                           'coming from? no introduction? why should i read?"): fix the text, or name that tie in '
+                           '"connect_ok" under the sentence\'s first five words or more' % (s.get('id', '?'), sen[:90]))
+    return out
+
+
 def check(review, bl):
     """Problems with REVIEW against the article's blocks: [message]."""
     probs, ids = whole_problems(review, bl), set()
@@ -724,6 +747,16 @@ def check(review, bl):
                          'a reader flagged and I\'d leave": use advice "approve" with an approve_label such as "use mine '
                          'anyway" (lesson neuro-2026-11-27f; Joel, 2026-11-27: "your cards have no card in them btw")'
                          % sid)
+        # Lesson neuro-2026-12-06f (rules R-connect, R-payoff-first; tells_lint O83): a card that asks his help with my
+        # text goes only once the text reads right for a reader. Joel, 2026-12-06 20:55 UTC, refusing card W-P73, whose
+        # evidence paragraph opened its second sentence "In a review of 16 children with leukemia whose ...": "i'm not
+        # helping you with the cards because you're not listening to the rules i already gave you. look at what you have
+        # there. "In a review..." where is that coming from? no introduction? why should i read?" R-connect was "checked by
+        # judgment", and the judgment was skipped on the try that went on the card. So a teaching card whose new words
+        # have a sentence opening on a study is refused until "connect_ok" names, for that sentence (keyed by its first
+        # five words or more), the words before it that already tell this reader what the study shows and why it is here.
+        if s.get('type') == 'teach' and not s.get('owner_text'):
+            probs += teach_connect_problems(s)
         need = ('title', 'question', 'why') if ask else ('title', 'why', 'advice_note') if edit else \
             ('title', 'what', 'why', 'stays', 'deciding')
         for k in need:

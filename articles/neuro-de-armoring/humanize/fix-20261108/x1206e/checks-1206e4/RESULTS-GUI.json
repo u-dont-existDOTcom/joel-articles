@@ -1,0 +1,59 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "fn7": {
+   "uuid": "b7f11abd-4e28-48f0-abf3-4e7519036c0c",
+   "at": "2026-12-06T21:20:27Z",
+   "headline": "Human Written",
+   "ai": 0.0001930259313667193,
+   "words": 74,
+   "windows": [
+    [
+     "Human",
+     "Medium",
+     24,
+     "Function: In a Glutamate Storm, sulforaphane may help tie up some of the extra glutamate and clear the oxidative stress that comes with it."
+    ],
+    [
+     "Human",
+     "Low",
+     24,
+     "It does both by raising glutathione, an antioxidant your brain makes partly out of glutamate, through Nrf2, which switches on your cells' own antioxidants."
+    ],
+    [
+     "Human",
+     "Medium",
+     26,
+     "A week of broccoli sprout extract was enough to raise people's glutathione, in their blood and in parts of their brains (Sedlak, et al, 2018)."
+    ]
+   ]
+  },
+  "k1j": {
+   "uuid": "7a4d079b-ef6b-4d01-a062-a704f59fbf54",
+   "at": "2026-12-06T21:20:15Z",
+   "headline": "AI Detected",
+   "ai": 0.6304174661636353,
+   "words": 140,
+   "windows": [
+    [
+     "AI-Assisted",
+     "Medium",
+     31,
+     "The Science: On Strategy A, the BHB salts bring their own sodium, which can push your blood pressure up, and eating more potassium brings it back down (Aburto, et al, 2013)."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     61,
+     "It seems to help your brain too. People in a diet trial who ate more potassium and less salt ended up in a slightly better mood and less tired (Torres, et al, 2008), and in a study of 4,213 Chinese adults over 50, the ones who ate more of it tended to think and remember better (Na, et al, 2022)."
+    ],
+    [
+     "AI-Assisted",
+     "Low",
+     48,
+     "Potassium supplements even eased the mood and behavior problems that steroid drugs, which act like cortisol, had brought on in 13 of 16 children with leukemia (Pariury, et al, 2019). And folks online say potassium helped them feel emotions again, or tie their panic attacks to low potassium."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "articles/neuro-de-armoring/humanize/fix-20261108/x1206e/read-1206h-REWRITE.md",
+ "coverage": [
+  "0bc04557f5d37ea3",
+  "16fdfb8e3613f2eb",
+  "20e2c54c370561a2",
+  "34783b4d846c748b",
+  "3f3fbac6162a7fb4",
+  "438f3f2fa517bca5",
+  "53bbaef34740623e",
+  "78813c043724a4d4",
+  "89166a5b32146550",
+  "a30c16b7426be05f",
+  "a48cc7d3a0ea366b",
+  "dd81c58fb586ff10",
+  "ee0ce7a159646c61",
+  "ef59e7da7ddbdf6f",
+  "f651051b9d9e2771",
+  "f99d1ff69fad3efb"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 1,
+   "kind": "lost",
+   "block_hashes": [
+    "34783b4d846c748b"
+   ],
+   "now": "Sulforaphane may also help your cells break down worn-out proteins, which is the repair the keto weeks of Strategy B are for. It boosted both of the systems that do that, the proteasome and autophagy, in mice (Liu, et al, 2014).",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "kept",
+   "severity 1, on purpose: the post's 'preventing the premature degradation' has no source; what holds is that sulforaphane boosted the proteasome and autophagy in mice (Liu, et al, 2014, PMC3997618), so the point is said that way (lesson E348), tied to the keto weeks' repair the post's 'cleanup machinery you are working so hard to build' meant",
+   1
+  ]
+ }
+}

@@ -1,0 +1,24 @@
+[
+ {
+  "key": "k1l",
+  "name": "Potassium science, taught writer version 1",
+  "lineage": "neuro-de-armoring/POTASSIUM-SCI-W1-X1206E",
+  "scope": "paragraph",
+  "words": 152,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "dad1f21565c1814a43803b6458eb0f46423d436416d6baa4294154d13ca9a102"
+ },
+ {
+  "key": "k1m",
+  "name": "Potassium science, taught writer version 2 (\"two jobs\")",
+  "lineage": "neuro-de-armoring/POTASSIUM-SCI-W2-X1206E",
+  "scope": "paragraph",
+  "words": 153,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "b8c83a9b89f69f6feff368809c0ac61d56cfe5b0a7064c93a23a0a9b008e2730"
+ }
+]

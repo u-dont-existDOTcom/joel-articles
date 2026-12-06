@@ -2782,6 +2782,41 @@
     }
    ],
    "recorded_utc": "2026-12-06T20:16Z"
+  },
+  {
+   "turn": "2026-12-06T20:55Z",
+   "lines_of_work": [
+    "neuro de-armoring"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "no new items (latest 2026-11-06-open-pull-request-outcomes.md, in the ledger); UDA main ea2142c, AGENTS.md and LESSON-INDEX unchanged"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "pull requests 654 and 655 (this lane's) merged by the lane workflow; no new issue or review comments since 20:20 UTC; no new open pull request on articles/neuro-de-armoring"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "no edits by anyone else to this lane's handoff or questions page; branch merged with main 8a4976e4"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "no queued notifications"
+    }
+   ],
+   "items": [
+    {
+     "item": "Joel's message of 2026-12-06 20:55 UTC: no space before units; won't help with cards W-P73/W-P76 because the evidence paragraph opens a study out of nowhere ('In a review...'), no introduction, no reason to read",
+     "outcome": "saved word for word (x1206e/HIS-MESSAGE-20261206-2055.md); both cards withdrawn; the texts redone for the reader first (R-payoff-first, R-connect), the enforcement repaired (a lint flag for a study opening out of nowhere, refused on a card that asks his help), units without a space through the article"
+    }
+   ],
+   "recorded_utc": "2026-12-06T20:58Z"
   }
  ]
 }

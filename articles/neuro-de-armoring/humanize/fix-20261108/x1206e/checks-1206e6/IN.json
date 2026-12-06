@@ -1,0 +1,15 @@
+{
+ "fst3": {
+  "lineage": "neuro-de-armoring/SULFORAPHANE-STRETCH-X1206F",
+  "scope": "stretch",
+  "name": "Sprouts, sulforaphane fn8, NAC",
+  "text": "Sulforaphane from 1 cup of broccoli sprouts (which also contain the myrosinase needed).\n\nFunction: In a Glutamate Storm, sulforaphane may help tie up some of the extra glutamate and clear the oxidative stress that comes with it. It does both by raising glutathione, an antioxidant your brain makes partly out of glutamate. A week of broccoli sprout extract was enough to raise people's glutathione, in their blood and in parts of their brains (Sedlak, et al, 2018).\n\nNAC: 1.8g – 2.4g (divided doses). Turns down glutamate release.",
+  "chance": 0.55,
+  "tells": "the NAC label",
+  "human_tells": "\"It does both by raising glutathione\" (a model writes \"Sulforaphane is a potent Nrf2 activator\")",
+  "diagnosis": "fst read AI over the long paragraph (7d567cfa); its paragraph now reads Human High alone (51efe697)",
+  "humanized": "fn8 in place between the sprouts and NAC lines",
+  "narrowed": "neuro-de-armoring/SULFORAPHANE-FN-X1206F",
+  "trail": "x1206e: the potassium stretch and the sulforaphane paragraph, redone for the reader after his refusal of cards W-P73 and W-P76"
+ }
+}

@@ -1,0 +1,24 @@
+[
+ {
+  "key": "fn15",
+  "name": "Sulforaphane with both compare-read fixes (fn13 and fn14 together)",
+  "lineage": "neuro-de-armoring/SULFORAPHANE-FN-X1206F",
+  "scope": "paragraph",
+  "words": 115,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "43faa43d029b8a2faef6a83ecf303849c197968c64a3cfcffdfd8e67e5309c81"
+ },
+ {
+  "key": "fst5",
+  "name": "Sprouts, fn15, NAC",
+  "lineage": "neuro-de-armoring/SULFORAPHANE-STRETCH-X1206F2",
+  "scope": "stretch",
+  "words": 138,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "see the ledger record",
+  "sha256": "f60ccb2c19198ae95c2dfe0f8d96ecba9accf465837b7b88e0535df8975332fe"
+ }
+]

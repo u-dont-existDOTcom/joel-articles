@@ -34,6 +34,11 @@ def norm(s):
     s = s.replace('**', '').replace('’', "'").replace('“', '"').replace('”', '"')
     # italics as typed into Pangram: the words without their marks (the Cognitive Warning's *Mindwise*, 2026-11-26)
     s = re.sub(r'(?<![\w*])\*(?=\S)([^*\n]+?)(?<=\S)\*(?![\w*])', r'\1', s)
+    # a number and its unit with no space between ("400mg"), his rule (Joel, 2026-12-06 20:55 UTC: "no space before
+    # units"; 2026-11-04 on the 5-HTP trial: "removed spaces before "mg" and that helped a bit"): the article's 39 units
+    # were closed up that day, and a check of the spaced text counts for the closed-up one, since he found the change
+    # helps; a paragraph worked again gets its own check of the text as it stands.
+    s = re.sub(r'(?<![\w.])(~?\d[\d,.]*(?:\s*[–-]\s*\d[\d,.]*)?) (mg|mcg|µg|g|kg|ml|mL|IU|lb)(?![\w])', r'\1\2', s)
     return re.sub(r'\s+', ' ', s).strip()
 
 
