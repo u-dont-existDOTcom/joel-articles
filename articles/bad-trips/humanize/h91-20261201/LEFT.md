@@ -1,6 +1,6 @@
 # What is left (as of the ledger's last result): the guide's blocks below Human High or with no check of their words
 
-230 blocks of 8 words or more; 19 left.
+230 blocks of 8 words or more; 17 left.
 
 | Block | Section | Words | Why | Latest reading | Lineage | Keeps his words |
 |---|---|---|---|---|---|---|
@@ -10,9 +10,8 @@
 | B282 | What to Do and Say | 41 | AI window | AI-Generated High 10; AI-Generated Medium 4; AI-Generated High 22; AI-Generated  | bad-trips What to Do and Say: B282 as the guide has it (h94) | t16-room-cuts, t17-room-cut |
 | B324 | If the Trip Feels Amazing | 38 | AI window | AI-Generated Low 25; AI-Generated Medium 13 | bad-trips If the Trip Feels Amazing: B324 as the guide has i |  |
 | B327 | If the Trip Feels Amazing | 38 | AI window | AI-Generated Low 1; AI-Generated Medium 3; AI-Generated High 36 | bad-trips If the Trip Feels Amazing: B327 as the guide has i |  |
+| B395 | Demons, Jinn, and Entities | 27 | AI window | Human High 29; Human Medium 3; Human High 60; AI-Generated Low 30; AI-Generated  | bad-trips Demons, Jinn, and Entities: the section without B3 |  |
 | B399 | Demons, Jinn, and Entities | 32 | AI window | AI-Generated High 32 | bad-trips Demons, Jinn, and Entities: B399 as the guide has  |  |
-| B428 | After the Storm | 40 | AI window | AI-Generated High 41 | bad-trips After the Storm: B428 as the guide has it (h94) |  |
-| B429 | After the Storm | 36 | AI window | AI-Generated Medium 5; AI-Generated High 31 | bad-trips After the Storm: B429 as the guide has it (h94) |  |
 | B82 | Helping? Anchor, Not Guru | 32 | AI window | AI-Generated High 34 | bad-trips Helping? Anchor, Not Guru: B82 as the guide has it |  |
 | B83 | Helping? Anchor, Not Guru | 44 | AI window | AI-Generated Low 2; AI-Generated High 32; AI-Generated Medium 12 | bad-trips Helping? Anchor, Not Guru: B83 as the guide has it | r15-helper-phrase |
 | B87 | My Acute Rescue Remedies | 28 | AI window | AI-Generated Medium 8; AI-Generated High 13; AI-Generated Medium 8 | bad-trips My Acute Rescue Remedies: B87 as the guide has it  |  |
@@ -21,10 +20,9 @@
 | B387 | Hand on Heart, Gratitude | 61 | Low window | Human Written High 22; Human Written Low 39 | bad-trips Hand on Heart, Gratitude: B387 as the guide has it |  |
 | R37-CHEST-LIST | Chest Pain and Injury | 57 | Low window | Human Written Low 13; Human Written Medium 11; Human Written High 27; Human Writ | bad-trips Chest Pain and Injury: R37-CHEST-LIST as the guide | r37-teach-chest |
 | B136 | Act Now on SS | 1056 | Medium window | Human Written High 203; Human Written Medium 56; Human Written High 837 | bad-trips Act Now on SS: B136 as the guide has it (h94) | c1-ss-call-any, r41-cyp-his, r48-teach-ss, r49-asked-answers, r49-his-steps, r50-ss-steps, r51-answers, r53-answers |
-| B395 | Demons, Jinn, and Entities | 27 | Medium window | Human Written High 25; Human Written Medium 3 | bad-trips Demons, Jinn, and Entities: B395 as the guide has  |  |
 | R31-ALONE | Alone at 3 a.m. | 41 | Medium window | Human Written High 31; Human Written Medium 10 | bad-trips Alone at 3 a.m.: R31-ALONE as the guide has it (h9 | K24, r31-method-where |
 
-## His own words, not work left (35 blocks)
+## His own words, not work left (36 blocks)
 
 Locked by an applied owner edit or the keep-as-is list: these stay as they are, whatever they read.
 
@@ -58,6 +56,7 @@ Locked by an applied owner edit or the keep-as-is list: these stay as they are, 
 | B414 | Shadow Thoughts | 41 | r43-shadow-his |
 | B415 | Shadow Thoughts | 114 | r44-shadow-p7-his |
 | B425 | Lingering Symptoms? | 61 | r44-aftermath-his |
+| B429 | After the Storm | 25 | t105-after-the-storm-his |
 | N-AN-Q1 | My Acute Rescue Remedies | 20 | K6 |
 | R27-HIER | My Acute Rescue Remedies | 16 | r27-his-versions |
 | R33-SMELL-L | Grounding Menu | 25 | r33-smell |

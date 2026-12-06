@@ -2500,6 +2500,24 @@
     "get yourself somewhere you feel safe",
     "for going over what happened"
    ]
+  },
+  {
+   "id": "t105-after-the-storm-his",
+   "status": "applied",
+   "what": "\"After the Storm\" as he checked it (https://www.pangram.com/history/dbe4b100-2ef3-4bce-82b5-fb934c9424af, Human, one High window of 269 words): the paragraph on the fruit of an insight moved up under the heading; the label 'No \"another ceremony will fix this\" reflex.' cut; B428 with his \", even if her success could be generalized\" and his three sentences in place of the list of don'ts; B429's eight questions made his two sentences. Applied word for word, the two links of B428 restored, his single line breaks read as paragraph breaks. What his fix teaches is in humanize/h91-20261201/HIS-MESSAGE-20261206-1622.md and docs/lessons/2026-12-06-1622-bad-trips.md",
+   "joel": "2026-12-06 16:22 local (humanize/h91-20261201/HIS-MESSAGE-20261206-1622.md): \"7 i fixed it\"",
+   "applied_by": "humanize/h91-20261201/apply_h105.py",
+   "must_contain_exact": [
+    "and very few people could keep that up, even if her success could be generalized.",
+    "Integration therapy has you investigate what the blockage is. Diagnose and debug why that session didn't work or made things worse while you're sober and thinking well.",
+    "The same advice applies for the results from intense breathwork, fasting, pushing kundalini, going without sleep, or meditating or stretching to extremes.",
+    "Sometimes the blockage was medical or environmental rather than psychological. Sometimes there's a change in one's outward life that's needed in addition to inner change."
+   ],
+   "must_not_contain": [
+    "Then ask what actually happened.",
+    "Deep practice can wait until the floor is back",
+    "No \"another ceremony will fix this\" reflex"
+   ]
   }
  ]
 }
