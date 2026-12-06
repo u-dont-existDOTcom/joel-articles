@@ -16,7 +16,7 @@ Built by `tools/humanization/pangram_ledger.py build` from `articles/neuro-de-ar
 | web app, his account, run by the lane in the desktop app's browser pane (E356) | 38 | 34 (89%) | 87% | 13% | 8% | 0.183 (base 0.114, 38) |
 | pangram-4.1-substack | 1 | 1 (100%) | 100% | 0% | 0% | 0.000 (base 0.000, 1) |
 | Pangram 4.1 (web app) | 21 | 11 (52%) | 48% | 52% | 90% | 0.212 (base 0.249, 21) |
-| Pangram 4.1 (web app, his account, in the desktop app's browser pane) | 593 | 421 (71%) | 51% | 49% | 40% | 0.213 (base 0.250, 593) |
+| Pangram 4.1 (web app, his account, in the desktop app's browser pane) | 599 | 427 (71%) | 52% | 48% | 40% | 0.212 (base 0.250, 599) |
 | Pangram 4.1 (web app, his account, Claude in Chrome in his browser) | 29 | 22 (76%) | 52% | 48% | 45% | 0.179 (base 0.250, 29) |
 
 ## pangram 4.1, the API (Joel's key, run on his laptop; E218)
@@ -243,25 +243,25 @@ Calibration:
 
 | window | calls | right | always AI would be | always Human would be | I said Human | Brier (base-rate Brier, calls with a chance) |
 |---|---|---|---|---|---|---|
-| the latest 50 | 50 | 41 (82%) | 40% | 60% | 58% | 0.202 (base 0.240, 50) |
-| the latest 100 | 100 | 83 (83%) | 42% | 58% | 63% | 0.202 (base 0.244, 100) |
-| all | 593 | 421 (71%) | 51% | 49% | 40% | 0.213 (base 0.250, 593) |
+| the latest 50 | 50 | 42 (84%) | 48% | 52% | 52% | 0.194 (base 0.250, 50) |
+| the latest 100 | 100 | 85 (85%) | 44% | 56% | 61% | 0.196 (base 0.246, 100) |
+| all | 599 | 427 (71%) | 52% | 48% | 40% | 0.212 (base 0.250, 599) |
 
 The boundary mix (what was checked; accuracy differs a lot between a paragraph and a section):
 
 | scope or kind | calls | right | always AI would be | always Human would be | I said Human | Brier (base-rate Brier, calls with a chance) |
 |---|---|---|---|---|---|---|
-| paragraph | 440 | 306 (70%) | 52% | 48% | 39% | 0.216 (base 0.250, 440) |
-| pair | 87 | 66 (76%) | 51% | 49% | 44% | 0.206 (base 0.250, 87) |
+| paragraph | 443 | 309 (70%) | 52% | 48% | 39% | 0.215 (base 0.250, 443) |
+| pair | 89 | 68 (76%) | 52% | 48% | 43% | 0.205 (base 0.250, 89) |
 | section | 21 | 16 (76%) | 33% | 67% | 71% | 0.210 (base 0.222, 21) |
-| stretch | 45 | 33 (73%) | 60% | 40% | 31% | 0.198 (base 0.240, 45) |
+| stretch | 46 | 34 (74%) | 61% | 39% | 30% | 0.196 (base 0.238, 46) |
 
 Calibration:
 
 | my chance of a 100% Human result | calls | mean chance | read Human |
 |---|---|---|---|
-| 0.2 to 0.4 | 178 | 0.31 | 31% |
-| 0.4 to 0.6 | 356 | 0.48 | 50% |
+| 0.2 to 0.4 | 182 | 0.31 | 30% |
+| 0.4 to 0.6 | 358 | 0.48 | 50% |
 | 0.6 to 0.8 | 93 | 0.65 | 83% |
 | 0.8 to 1.0 | 10 | 0.82 | 100% |
 
@@ -662,4 +662,10 @@ The latest:
 | neuro-de-armoring/POTASSIUM-2Y-X1206A | stretch | 1 of 2 | AI |
 | neuro-de-armoring/POTASSIUM-2Z-X1206A | paragraph | 1 of 10 | Mixed |
 | neuro-de-armoring/CATCH-X1206H | paragraph | 1 of 10 | Mixed |
+| neuro-de-armoring/POTASSIUM-STRETCH-X1206C | stretch | 1 of 2 | Mixed |
+| neuro-de-armoring/POTASSIUM-SCI1-X1206G | paragraph | 1 of 10 | Mixed |
+| neuro-de-armoring/POTASSIUM-TARGET-X1206C | paragraph | 1 of 10 | Mixed |
+| neuro-de-armoring/POTASSIUM-TARGET-SOURCE-X1206C | pair | 1 of 10 | AI |
+| neuro-de-armoring/POTASSIUM-SCI1-X1206H | paragraph | 1 of 10 | Mixed |
+| neuro-de-armoring/POTASSIUM-TARGET-SOURCE-X1206D | pair | 1 of 10 | AI |
 

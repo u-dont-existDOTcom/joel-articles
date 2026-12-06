@@ -1,0 +1,59 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "p34c": {
+   "uuid": "80864ee5-50da-4a60-a497-1a4dbdf0a676",
+   "at": "2026-12-06T20:14:15Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 119,
+   "windows": [
+    [
+     "AI-Generated",
+     "High",
+     75,
+     "The Target: 4,700 mg of potassium a day, the older official recommendation, still used as the Daily Value on US food labels, so a label's \"% DV\" for potassium tells you how much of it a food covers. Check with your doctor first if you have kidney disease or take an ACE inhibitor or an ARB, blood pressure drugs that hold on to potassium, since it can build up in your blood (NIH, 2022)."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     3,
+     "The Source: Food."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     41,
+     "Pills sold without a prescription in the US hold at most 99 mg of potassium, about 2% of the target, and bigger doses need a prescription because the FDA has tied bigger potassium chloride pills to injuries of the small bowel."
+    ]
+   ]
+  },
+  "p1c": {
+   "uuid": "09001f2d-eae7-49fa-a030-c46687bad226",
+   "at": "2026-12-06T20:14:04Z",
+   "headline": "AI Detected",
+   "ai": 0.7951489686965942,
+   "words": 112,
+   "windows": [
+    [
+     "AI-Assisted",
+     "Low",
+     42,
+     "The Science: Potassium may help with the mood side of high cortisol. In a review of 16 children with leukemia whose steroid drugs, which act like cortisol, had brought on mood and behavior problems, potassium supplements helped 13 (Pariury, et al, 2019)."
+    ],
+    [
+     "AI-Generated",
+     "Medium",
+     45,
+     "Adults in a diet trial were in a slightly better mood and less tired when they ate more potassium and less salt (Torres, et al, 2008), and online some folks say it helped them feel emotions again or tie their panic attacks to low potassium."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     25,
+     "People who eat more of it also tend to keep their memory better as they age (Na, et al, 2022), though not every study agrees."
+    ]
+   ]
+  }
+ }
+}

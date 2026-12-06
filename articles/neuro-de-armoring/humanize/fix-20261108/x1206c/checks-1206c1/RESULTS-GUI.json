@@ -1,0 +1,173 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "p34": {
+   "uuid": "0b25adec-0ce5-480e-8566-e2af461593d6",
+   "at": "2026-12-06T20:13:04Z",
+   "headline": "AI Generated",
+   "ai": 0.9999367594718933,
+   "words": 140,
+   "windows": [
+    [
+     "AI-Generated",
+     "Low",
+     9,
+     "The Target: 4,700 mg of potassium a day."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     131,
+     "That's the Daily Value US food labels use, so a label's \"% DV\" for potassium is a share of 4,700 mg, and it was the official recommendation before 2019, which is why it's higher than the Adequate Intake above. If you have kidney disease or take an ACE inhibitor or an ARB (blood pressure drugs that hold on to potassium), check with your doctor before eating this much, since potassium can build up in your blood (NIH, 2022).\nThe Source: Food, because pills can't get you there. Potassium pills sold without a prescription in the US hold at most 99 mg, about 2% of the target, since the FDA has tied bigger potassium chloride pills to injuries of the small bowel, so bigger doses are by prescription."
+    ]
+   ]
+  },
+  "p3": {
+   "uuid": "bbc3bcbb-cfac-40c4-a49a-dbcaf3956cca",
+   "at": "2026-12-06T20:12:53Z",
+   "headline": "AI Detected",
+   "ai": 0.914190948009491,
+   "words": 90,
+   "windows": [
+    [
+     "Human",
+     "Low",
+     9,
+     "The Target: 4,700 mg of potassium a day."
+    ],
+    [
+     "AI-Generated",
+     "Medium",
+     42,
+     "That's the Daily Value US food labels use, so a label's \"% DV\" for potassium is a share of 4,700 mg, and it was the official recommendation before 2019, which is why it's higher than the Adequate Intake above."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     39,
+     "If you have kidney disease or take an ACE inhibitor or an ARB (blood pressure drugs that hold on to potassium), check with your doctor before eating this much, since potassium can build up in your blood (NIH, 2022)."
+    ]
+   ]
+  },
+  "p1": {
+   "uuid": "2e3ba54b-1bfe-49b5-a616-8538dcc1477b",
+   "at": "2026-12-06T20:12:43Z",
+   "headline": "AI Detected",
+   "ai": 0.815674364566803,
+   "words": 146,
+   "windows": [
+    [
+     "AI-Assisted",
+     "Low",
+     53,
+     "The Science: Potassium may help with the mood side of high cortisol. Children with leukemia are given steroid drugs, which act like cortisol, and those drugs often bring mood and behavior problems; in a review of 16 such kids, potassium supplements helped 13 of them, with no side effects (Pariury, et al, 2019)."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     44,
+     "Adults in a diet trial also had slightly better mood and less fatigue when they ate more potassium and less salt (Torres, et al, 2008), and some folks online say potassium helped them feel emotions again, or tie their panic attacks to low potassium."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     49,
+     "Your nerves need potassium to fire and reset (NIH, 2022), and people who eat more of it keep sharper thinking and memory as they get older (Na, et al, 2022), though not every study agrees, and we don't know yet if extra helps when you already get enough."
+    ]
+   ]
+  },
+  "w1": {
+   "uuid": "d08ea0a7-d1f7-4d56-9ddc-48d41b9cca25",
+   "at": "2026-12-06T20:12:34Z",
+   "headline": "AI Detected",
+   "ai": 0.8226314187049866,
+   "words": 515,
+   "windows": [
+    [
+     "Human",
+     "High",
+     24,
+     "If on Crisis Mode, Strategy A (BHB Salts / Low-Sugar Diet):\nSodium: Standard intake. DO NOT load extra salt (Risk of High Blood Pressure)."
+    ],
+    [
+     "Human",
+     "Low",
+     13,
+     "Potassium:\nThe Science: Potassium may help with the mood side of high cortisol."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     41,
+     "Children with leukemia are given steroid drugs, which act like cortisol, and those drugs often bring mood and behavior problems; in a review of 16 such kids, potassium supplements helped 13 of them, with no side effects (Pariury, et al, 2019)."
+    ],
+    [
+     "AI-Generated",
+     "Medium",
+     44,
+     "Adults in a diet trial also had slightly better mood and less fatigue when they ate more potassium and less salt (Torres, et al, 2008), and some folks online say potassium helped them feel emotions again, or tie their panic attacks to low potassium."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     165,
+     "Your nerves need potassium to fire and reset (NIH, 2022), and people who eat more of it keep sharper thinking and memory as they get older (Na, et al, 2022), though not every study agrees, and we don't know yet if extra helps when you already get enough.\nMost of us don't get enough, though--only about 3 in 10 Americans reach even the official Adequate Intake of 2,600 mg a day for women and 3,400 mg for men (Dietary Guidelines Advisory Committee, 2024), while Stone Age diets are estimated to have had more than 4 times the potassium we eat now (Sebastian, et al, 2006). So eating closer to a paleo diet probably does more than adding a couple of potatoes, but the potatoes and greens below are the easy way to start. You'll need even more than most people if you're losing potassium through diarrhea, diuretics or certain inherited kidney conditions (NIH, 2022; Cruz, et al, 2001)."
+    ],
+    [
+     "Human",
+     "Low",
+     33,
+     "Potassium also brings high blood pressure down (Aburto, et al, 2013), which helps on Strategy A, since the BHB salts bring their own sodium.\nThe Target: 4,700 mg of potassium a day."
+    ],
+    [
+     "AI-Generated",
+     "Medium",
+     42,
+     "That's the Daily Value US food labels use, so a label's \"% DV\" for potassium is a share of 4,700 mg, and it was the official recommendation before 2019, which is why it's higher than the Adequate Intake above."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     39,
+     "If you have kidney disease or take an ACE inhibitor or an ARB (blood pressure drugs that hold on to potassium), check with your doctor before eating this much, since potassium can build up in your blood (NIH, 2022)."
+    ],
+    [
+     "AI-Generated",
+     "Medium",
+     10,
+     "The Source: Food, because pills can't get you there."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     40,
+     "Potassium pills sold without a prescription in the US hold at most 99 mg, about 2% of the target, since the FDA has tied bigger potassium chloride pills to injuries of the small bowel, so bigger doses are by prescription."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     11,
+     "The Menu (The \"Shield\" Foods):\nPotato (Baked with skin): ~925 mg."
+    ],
+    [
+     "Human",
+     "Low",
+     18,
+     "Beet Greens (Cooked): ~1,300 mg per cup.\nSalmon: ~1,000 mg per filet.\nAvocado: ~700-900 mg."
+    ],
+    [
+     "Human",
+     "Low",
+     6,
+     "Coconut Water: ~600 mg per cup."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     29,
+     "The Strategy: Eat 2 large potatoes and 2 cups of greens every single day. That gets you close to the target, and the rest comes from your other food."
+    ]
+   ]
+  }
+ }
+}

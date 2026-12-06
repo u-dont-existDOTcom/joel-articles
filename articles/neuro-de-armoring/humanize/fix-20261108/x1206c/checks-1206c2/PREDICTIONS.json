@@ -1,0 +1,24 @@
+[
+ {
+  "key": "p1c",
+  "name": "Potassium evidence cut by a third",
+  "lineage": "neuro-de-armoring/POTASSIUM-SCI1-X1206H",
+  "scope": "paragraph",
+  "words": 112,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "7d48af23d458f9a756234728aa18542e1d217967a912137072cb91e083b76fda"
+ },
+ {
+  "key": "p34c",
+  "name": "Target and source cut",
+  "lineage": "neuro-de-armoring/POTASSIUM-TARGET-SOURCE-X1206D",
+  "scope": "pair",
+  "words": 118,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "1303f43e5f9a263da54f586c89507843593a40d81013930fcfcf705738ba5fc6"
+ }
+]
