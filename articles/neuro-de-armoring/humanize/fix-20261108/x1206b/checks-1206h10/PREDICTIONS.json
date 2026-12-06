@@ -1,0 +1,24 @@
+[
+ {
+  "key": "d2",
+  "name": "Dose with 'the only kind I've seen work, with Scott'",
+  "lineage": "neuro-de-armoring/PS-DOSE-X1206C",
+  "scope": "paragraph",
+  "words": 190,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "e8e67ddfb83d63039dfc49299db2179b5f974a1f631ad2232faa494b2b116394"
+ },
+ {
+  "key": "s5",
+  "name": "PS section with the Scott sentence fixed",
+  "lineage": "neuro-de-armoring/SEC-PS-X1206D",
+  "scope": "section",
+  "words": 669,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "2c0560bf6817c68b66eed7cfe6a2b5f220c0b40710cf5c2d29d7607333f9d455"
+ }
+]

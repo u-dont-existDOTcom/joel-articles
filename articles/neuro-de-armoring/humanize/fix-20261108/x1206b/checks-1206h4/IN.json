@@ -1,0 +1,13 @@
+{
+ "c4": {
+  "lineage": "neuro-de-armoring/CATCH-X1206H",
+  "scope": "paragraph",
+  "name": "Catch: hook as one sentence, the last clause with its reason",
+  "text": "⚠️ The catch, again: if your cortisol isn't actually high, PS probably won't do much for you. In the main trial, which used the PS-and-PA mix at 400 mg, the mix calmed the cortisol response to stress in chronically stressed men, but did nothing in men who weren't very stressed, and no group's cortisol went too low (Hellhammer, et al, 2014). Still, the trials mostly didn't check for feeling flat, numb or losing your drive, so if PS does that to you, stop taking it rather than pushing through with a higher dose, since 800 mg is already the most the cortisol studies tested.",
+  "chance": 0.55,
+  "tells": "its last sentence read Medium or Low by itself in three versions without a reason after 'a higher dose' (8a7862e4, a6e397d6, 6a250c9a)",
+  "diagnosis": "the warning against a higher dose gave no reason, so the sentence ended on an instruction a reader can't weigh",
+  "humanized": "the reason that holds for his 800 mg said: it's already the most the cortisol studies tested; the hook as one sentence (High in the section, 2811d32a)",
+  "trail": "x1206b: the PS section after his answers"
+ }
+}

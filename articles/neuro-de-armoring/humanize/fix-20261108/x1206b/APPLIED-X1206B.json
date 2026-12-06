@@ -1,0 +1,52 @@
+{
+ "about": "Put round x1206b's PS changes into HUMANIZED-SO-FAR.md, after his answers to questions 76 and 77 and his dose pick\n(plain PS, 800 mg a day): the dose paragraph, the food paragraph, the catch, the opening of \"How you feel ...\", and the\nweeks 1-2 protocol line. Each through the apply gate (a check by itself read Human High in every window; the protocol\nline in its stretch), then the comparison gate and the fidelity check.",
+ "runs": [
+  {
+   "applied": [
+    {
+     "key": "dose",
+     "whose": "mine, on his answers",
+     "check": "checks-1206h10 d2, Human High in one window (513993d4)",
+     "why": "his answer to 77 ('i'm recommending PS itself') and his dose pick in the chat (800 mg/day); why 800 mg with Monteleone 1992 and Starks 2008, why not the PS-and-PA mix in his words",
+     "old": "Dose: Take about 400 mg a day, earlier in the day. Why 400 mg? Because that's the only dose that blunted the cortisol response in the stress studies, which used PS mixed with another fat, phosphatidic acid (PA), rather than plain PS. More wasn't better, since 600 and 800 mg didn't blunt it ([Hellhammer, et al, 2004](https://edoc.unibas.ch/8375)), and 200 mg did nothing either ([Hellhammer, et al, 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC4237891/)). Just make sure the bottle says phosphatidylserine, because phosphatidylcholine (PC) has almost the same name, and it won't lower your cortisol. We use PC in this protocol for something else, as a source of choline (see [the uridine section below](https://ibogaqueen.substack.com/i/181671197/dopamine-receptor-burnout-daws-pattern-uridine-monophosphate)).",
+     "new": "Dose: Take about 800 mg of plain PS a day, earlier in the day. Why 800 mg? Because that's the dose of plain PS that blunted the cortisol response to hard exercise when healthy men took it for 10 days ([Monteleone, et al, 1992](https://pubmed.ncbi.nlm.nih.gov/1325348/)). A later study reports that 400 mg a day of plain PS didn't blunt it, although in that study's own test, 600 mg a day for 10 days did lower the cortisol peak after moderate exercise ([Starks, et al, 2008](https://pmc.ncbi.nlm.nih.gov/articles/PMC2503954/)). You'll also see a \"PS complex\" for sale, which is PS mixed with another fat, phosphatidic acid (PA). I'm not recommending that mix, because its dose response looks hard to predict: it worked at 400 mg in the mental stress test studies, but its 600 and 800 mg doses didn't ([Hellhammer, et al, 2004](https://edoc.unibas.ch/8375)). Plain PS is also the only kind I've seen work, with Scott. Just make sure the bottle says phosphatidylserine, because phosphatidylcholine (PC) has almost the same name, and it won't lower your cortisol. We use PC in this protocol for something else, as a source of choline (see [the uridine section below](https://ibogaqueen.substack.com/i/181671197/dopamine-receptor-burnout-daws-pattern-uridine-monophosphate))."
+    },
+    {
+     "key": "food",
+     "whose": "mine, on his answers",
+     "check": "checks-1206h2 food, Human High in one window (b65fcb64)",
+     "why": "about 170g of mackerel for the 800 mg dose",
+     "old": "Food instead of capsules: If you'd rather not take capsules, this is one of the few supplements you can get enough of from eating fish. Atlantic mackerel has the most (~480 mg/100g), so about 100g of it gives you the 400 mg dose, though the stress studies tested capsules, not fish. Herring has ~360 mg, and tuna less (~194 mg), but tuna's not one to eat every day anyway, because of the mercury.",
+     "new": "Food instead of capsules: If you'd rather not take capsules, this is one of the few supplements you can get enough of from eating fish. Atlantic mackerel has the most (~480 mg/100g), so about 170g of it gives you the 800 mg dose, though the studies tested capsules, not fish. Herring has ~360 mg, and tuna less (~194 mg), but tuna's not one to eat every day anyway, because of the mercury."
+    },
+    {
+     "key": "catch",
+     "whose": "mine, on his answers",
+     "check": "checks-1206h7 c6, Human High in one window (f59ce019)",
+     "why": "the main trial named as the mix at 400 mg; the hook point first; the last sentence with its doers, and its 'higher doses didn't work' clause gone, which his 800 mg made wrong",
+     "old": "⚠️ The catch, again: what if your cortisol isn't actually high? Then PS probably won't do much for you. In the main trial, 400 mg calmed the cortisol response to stress in chronically stressed men, but did nothing in men who weren't very stressed, and no group's cortisol went too low ([Hellhammer, et al, 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC4237891/)). Still, the trials mostly didn't check for feeling flat, numb or losing your drive, so if PS does that to you, stop taking it rather than pushing through with a higher dose, since the higher doses didn't work in the 2004 study.",
+     "new": "⚠️ The catch, again: PS probably won't do much for you if your cortisol isn't high. In the main trial, which used the PS-and-PA mix at 400 mg, the mix calmed the cortisol response to stress in chronically stressed men, but did nothing in men who weren't very stressed, and no group's cortisol went too low ([Hellhammer, et al, 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC4237891/)). But the trials mostly didn't look at whether PS can leave you feeling flat, numb or without drive, so if you notice that, stop taking it rather than upping the dose."
+    },
+    {
+     "key": "feel",
+     "whose": "mine, on his answers",
+     "check": "checks-1206h2 feel, Human High in one window (f495381f)",
+     "why": "his answer to 76: 'it can indicate high cortisol. other things can also cause it.'",
+     "old": "How you feel can't tell you whether your cortisol is high, since being wired, tired or flat can come with high or low cortisol alike. Only a lab test can tell the difference, like a 4-point salivary cortisol test, which samples your saliva 4 times from morning to night. But adrenal disease does show physical signs, and [the signs of very low cortisol](https://pmc.ncbi.nlm.nih.gov/articles/PMC4880116/) include low blood pressure, including dizziness or faintness when standing, unexplained weight loss, salt cravings (low sodium levels, sometimes high potassium), darkening of skin or gums, and GI distress including loss of appetite. [Signs of very high cortisol](https://pmc.ncbi.nlm.nih.gov/articles/PMC2386281/) include easy bruising, weak muscles (esp. legs), wide reddish-purple stretch marks, and reddish facial color. If you have any of these, see a doctor instead of taking PS.",
+     "new": "Being \"wired but tired\" can indicate high cortisol, but other things can also cause it, even low cortisol, so how you feel can't tell you for sure. Only a lab test can tell the difference, like a 4-point salivary cortisol test, which samples your saliva 4 times from morning to night. Adrenal disease does show physical signs though, and [the signs of very low cortisol](https://pmc.ncbi.nlm.nih.gov/articles/PMC4880116/) include low blood pressure, including dizziness or faintness when standing, unexplained weight loss, salt cravings (low sodium levels, sometimes high potassium), darkening of skin or gums, and GI distress including loss of appetite. [Signs of very high cortisol](https://pmc.ncbi.nlm.nih.gov/articles/PMC2386281/) include easy bruising, weak muscles (esp. legs), wide reddish-purple stretch marks, and reddish facial color. If you have any of these, see a doctor instead of taking PS."
+    },
+    {
+     "key": "p5",
+     "whose": "mine, on his answers",
+     "check": "checks-1206h8 p5 (its stretch), Human High in one window (604d0b14)",
+     "why": "his answer to 77 ('i'm recommending PS itself') and his dose pick in the chat (800 mg/day), followed through to the weeks 1-2 line",
+     "old": "Phosphatidylserine about 400 mg earlier in the day only if you fit the high-cortisol profile",
+     "new": "Phosphatidylserine (plain PS) about 800 mg earlier in the day only if you fit the high-cortisol profile"
+    }
+   ],
+   "section_check": "checks-1206h10 s5: Human High 209, Medium 3 (\"Why 800 mg?\"), High 487 (60d12684)",
+   "before_sha256": "6b849a41efbf4505c35faeedfc18d3602b9671f903da4580652dafcb96505040",
+   "after_sha256": "7ff811debbad82e9631249b94ffd26d8e8b70eb18982e2bf463b66f33eb75649"
+  }
+ ]
+}
