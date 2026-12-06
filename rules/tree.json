@@ -1,6 +1,6 @@
 {
- "built": "2026-12-06 16:28 UTC",
- "source_sha256": "f648ec928b5d6b57033c681f4c43f50d36ced9a342879d55f34ddeafff9e5009",
+ "built": "2026-12-06 21:19 UTC",
+ "source_sha256": "95dd7ee6a510bcabbbee4d3c167890626edbbd242643d18f7a60f16947e7e003",
  "stages": [
   {
    "id": "start",
@@ -570,6 +570,49 @@
        ],
        "status": "active",
        "anchor": "r-specific-or-cut--a-line-that-could-be-said-in-any-situation-is-said-for-this-one-or-it-goes"
+      },
+      {
+       "id": "R-reason-not-label",
+       "title": "Advice comes with a reason the reader can test, said the way he reasons",
+       "fields": {
+        "Rule": "Where the article tells the reader what to do, what to hold off on or what their state is, it gives the reason, and the reason is one the reader can try for themselves in the state they are in. A label from outside (\"Psychiatrists call thoughts like these grandiosity\"), the rule from the section before said again (\"so keep the lock on for the same 24–72 hours\"), a slogan (\"Bliss is not proof of safety\") or the list of signs any leaflet gives is generic even when it is about this very situation: it tells the reader what somebody else concluded about them and gives them nothing to do with their own thought. Before writing such a line, the editor looks for how he reasons about that very thing, in the article and in his other guides (a story of his, what he says to the person, the test he uses), and says the reason that way. Where the article holds none, the editor asks him one pointed question; it doesn't fill the place with a standard line or invent a reason for him (R-no-invented-life). What he leaves open stays open (a vision may be a real insight; his test tells which). Emergency checklists are the exception: there the short instruction is the right form. A passage like this can read Human High, so Pangram doesn't find it; a read of the whole article does.",
+        "Why": "Joel, 2026-12-06 20:52 local, on my version of a section that read Human: \"the whole section actually sounded super lame and generic, we need to check the guide for lame generic junk like that. i fixed it\"",
+        "Example": "bad-trips, \"If the Trip Feels Amazing\". Mine (Human; High 23, Medium 12, High 24, Medium 27, High 81; https://www.pangram.com/history/79ed4656-7b68-4520-9b21-46c09a6fac78): \"Psychiatrists call thoughts like these grandiosity, and they're one of the signs of mania, along with feeling rested on three hours of sleep. Feeling this good will make you want to wave off anyone who tries to ground you, so keep the lock on for the same 24–72 hours.\" His: \"The important thing is whether you can question your thoughts. ... If everyone \"must\" do something, what happens when reality hits and they don't do it? That's what happens in daily life, so if God isn't able to handle that, that's not a very powerful God. What happens when someone says your ideas are wrong, can you listen and consider their points? That's what differentiates grandiosity and mania from genuine spiritual insight.\" And where the guide had \"Have I slept?\" with a rule, his gives the reason turned on the reader's own aim: \"everyone needs to get deep restorative sleep, so what is the mission worth if it can't even accomplish that first?\" (https://www.pangram.com/history/9c1bcfdd-b241-48d8-8674-97c01ca92ef1, Human, High 246 and High 199). The guide already showed how he reasons with such a thought (he asks the commanding voice for its timeline in The First Five Minutes; \"Yes, I know you are God. God is in everyone\" in When Talk Turns to Harm), and I had brought a clinical frame from outside it.",
+        "Checked by": "the clause audit, item 10 (tools/humanization/clause_audit_brief.md); a fresh reader given tools/humanization/his_fixes_brief.md (way 46); a read of the whole article for it when he asks (the first: articles/bad-trips/humanize/h91-20261201/RESULTS-H107.md).",
+        "Stages": "sense, humanize",
+        "Links": "builds on R-specific-or-cut; goes with R-ground; goes with R-slop-that-passed; goes with R-no-invented-life; goes with R-few-cautions",
+        "Replaces": "nothing; lesson bad-trips-2026-12-06i",
+        "Status": "active",
+        "Record": "2026-12-06, his message of 20:52 local (articles/bad-trips/humanize/h91-20261201/HIS-MESSAGE-20261206-2052.md), lesson bad-trips-2026-12-06i. What the rule says his rewrite shows is the editor's reading until he confirms it (R-slop-that-passed)."
+       },
+       "stages": [
+        "sense",
+        "humanize"
+       ],
+       "links": [
+        {
+         "rel": "builds on",
+         "to": "R-specific-or-cut"
+        },
+        {
+         "rel": "goes with",
+         "to": "R-ground"
+        },
+        {
+         "rel": "goes with",
+         "to": "R-slop-that-passed"
+        },
+        {
+         "rel": "goes with",
+         "to": "R-no-invented-life"
+        },
+        {
+         "rel": "goes with",
+         "to": "R-few-cautions"
+        }
+       ],
+       "status": "active",
+       "anchor": "r-reason-not-label--advice-comes-with-a-reason-the-reader-can-test-said-the-way-he-reasons"
       },
       {
        "id": "R-cuts-shown",
@@ -2292,6 +2335,46 @@
        "anchor": "r-way-44--questions-where-facts-would-do-and-donts-where-an-act-would-do"
       },
       {
+       "id": "R-way-45",
+       "title": "A stock clause kept behind a new fact, a question that answers itself, a loose \"it\"",
+       "fields": {
+        "Rule": "My \"Going without sleep can set mania off by itself, so sleep comes before any mission, even if you don't feel tired.\" became his \"... so adhering to a normal sleep schedule should be prioritized over any mission, even if you don't feel tired when you should.\"; he cut my \"Has this happened before, and how did it end?\" before \"If the lost sleep ... have come around before\"; \"show that pattern\" became \"show those pattern observations\" and \"before you act on any of it\" became \"before you act on any compulsion\" (2026-12-06, \"i fixed it\", after five versions of mine read AI). Mark a clause that is ",
+        "Why": "From his fixes: the read against his fixes, way 45, with his words and examples there.",
+        "Checked by": "judgment: a fresh reader with the read against his fixes marks it before a check",
+        "Stages": "sense, humanize",
+        "Replaces": "tools/humanization/his_fixes_brief.md, way 45",
+        "Status": "active",
+        "Record": "way 45 of the read against his fixes (the full text, his words and examples: https://github.com/u-dont-existDOTcom/joel-articles/blob/main/tools/humanization/his_fixes_brief.md)"
+       },
+       "stages": [
+        "sense",
+        "humanize"
+       ],
+       "links": [],
+       "status": "active",
+       "anchor": "r-way-45--a-stock-clause-kept-behind-a-new-fact-a-question-that-answers-itself-a-loose-it"
+      },
+      {
+       "id": "R-way-46",
+       "title": "A label, a repeated rule or a slogan where his reason would be",
+       "fields": {
+        "Rule": "My \"Psychiatrists call thoughts like these grandiosity, and they're one of the signs of mania ... so keep the lock on for the same 24–72 hours.\" (it read Human) became his \"The important thing is whether you can question your thoughts. ... If everyone \"must\" do something, what happens when reality hits and they don't do it?",
+        "Why": "From his fixes: the read against his fixes, way 46, with his words and examples there.",
+        "Checked by": "judgment: a fresh reader with the read against his fixes marks it before a check",
+        "Stages": "sense, humanize",
+        "Replaces": "tools/humanization/his_fixes_brief.md, way 46",
+        "Status": "active",
+        "Record": "way 46 of the read against his fixes (the full text, his words and examples: https://github.com/u-dont-existDOTcom/joel-articles/blob/main/tools/humanization/his_fixes_brief.md)"
+       },
+       "stages": [
+        "sense",
+        "humanize"
+       ],
+       "links": [],
+       "status": "active",
+       "anchor": "r-way-46--a-label-a-repeated-rule-or-a-slogan-where-his-reason-would-be"
+      },
+      {
        "id": "R-read-against-his-fixes",
        "title": "The editor reads its own text against his fixes",
        "fields": {
@@ -2933,9 +3016,9 @@
        "id": "R-every-window-high",
        "title": "Every window of the editor's text is aimed at Human High",
        "fields": {
-        "Rule": "A window that reads AI, or Human at Low or Medium confidence, is work to do and doesn't count as done; one such reading is enough, with no second check to confirm it. The editor keeps fixing while it is on track. A paragraph of the editor's that is still short of High when its tries are spent stays out of the article and is reported as open work with its link, never as passed; a window reading Medium that is only a heading, a word or a phrase doesn't hold it out, while one with a whole sentence does. Content he approved still goes in at once (R-approved-goes-in), and its paragraph is then open work. Some pieces aren't worth fixing, because Pangram has bugs: a short \"Why?\" often reads Medium, and such pieces are left. A split at \"Dr.\" may be closed by dropping the title, especially where the person was already introduced with it; that is a hack, so it comes last (R-hacks-last).",
-        "Why": "Joel, 2026-11-23: \"actually i don't like the medium windows ... i often find the medium windows indicate other issues also\" Joel (old gate, no date recorded): \"if a section reads ai or human low, we don't need to check it again to verify that, we need to fix it\" Joel, 2026-11-06: \"some things are not worth fixing, pangram has some bugs, like \"Why?\" often reads as medium, etc.\" Joel, 2026-11-28: \"unless it's just a heading or a word or phrase, but a whole sentence at least yeah that's more important to fix\"",
-        "Checked by": "the record of Pangram checks; the apply gate holds out a paragraph short of High, but for a Medium window that is only a heading, a word or a phrase; judgment on what is still open.",
+        "Rule": "A window that reads AI, or Human at Low or Medium confidence, is work to do and doesn't count as done; one such reading is enough, with no second check to confirm it. The editor keeps fixing while it is on track. A paragraph of the editor's that is still short of High when its tries are spent stays out of the article and is reported as open work with its link, never as passed; a window reading Medium that is only a heading, a word or a phrase doesn't hold it out, while one with a whole sentence does. A window of one word or one number (a list numeral like \"2.\", a lone \"Why?\") is ignored whatever it reads: it is not work to do, it holds nothing out, and a report says what it is in passing, not as a window below High. Content he approved still goes in at once (R-approved-goes-in), and its paragraph is then open work. Some pieces aren't worth fixing, because Pangram has bugs: a short \"Why?\" often reads Medium, and such pieces are left. A split at \"Dr.\" may be closed by dropping the title, especially where the person was already introduced with it; that is a hack, so it comes last (R-hacks-last).",
+        "Why": "Joel, 2026-11-23: \"actually i don't like the medium windows ... i often find the medium windows indicate other issues also\" Joel (old gate, no date recorded): \"if a section reads ai or human low, we don't need to check it again to verify that, we need to fix it\" Joel, 2026-11-06: \"some things are not worth fixing, pangram has some bugs, like \"Why?\" often reads as medium, etc.\" Joel, 2026-11-28: \"unless it's just a heading or a word or phrase, but a whole sentence at least yeah that's more important to fix\" Joel, 2026-12-06 20:52 local: \"pangram has a bug where it treats 1 word or 1 number as a whole section, ignore that. There's no way human vs ai can be differentiated when it's one word or number, that's logically impossible.\"",
+        "Checked by": "the record of Pangram checks; the apply gate holds out a paragraph short of High, but for a Medium window that is only a heading, a word or a phrase, and for a window of one word or one number whatever it reads (apply_gate.py, one_word); judgment on what is still open.",
         "Stages": "humanize, check, show",
         "Links": "builds on R-record-confidence; goes with R-budget; goes with R-approved-goes-in; goes with R-hacks-last",
         "Replaces": "audit card C04; his saved preferences; the apply step's absolute refusal; \"put it on the article's later list\" in SKILL.md; lessons gut-2026-11-06a, neuro-2026-11-06c, romance-2026-11-23i; audit card OLD-GATE; gates E306, E324",
@@ -4866,7 +4949,7 @@
   }
  ],
  "counts": {
-  "B1": 90,
+  "B1": 93,
   "B2": 13,
   "B3": 28,
   "B4": 15,

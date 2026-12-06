@@ -58,6 +58,14 @@ class Gate(unittest.TestCase):
         # Low or AI is never minor
         ok, _ = G.check(rec({'label': 'Human', 'confidence': 'Low', 'words': 2, 'text': 'For H.'}), PARA)
         self.assertFalse(ok)
+        # a window of one word or one number is ignored whatever it reads (Joel, 2026-12-06: "pangram has a bug where it
+        # treats 1 word or 1 number as a whole section, ignore that")
+        ok, _ = G.check(rec({'label': 'Human', 'confidence': 'Low', 'words': 1, 'text': '2.'}), PARA)
+        self.assertTrue(ok)
+        ok, _ = G.check(rec({'label': 'AI-Generated', 'confidence': 'High', 'words': 1}), PARA)
+        self.assertTrue(ok)
+        self.assertTrue(G.one_word('Human, Medium, 1'))
+        self.assertFalse(G.one_word('Human, Medium, 2'))
         # and a paragraph whose only window is Medium has nothing High
         ok, _ = G.check(recs(('paragraph', PARA, [('Human', 'Medium', 3)])), PARA)
         self.assertFalse(ok)

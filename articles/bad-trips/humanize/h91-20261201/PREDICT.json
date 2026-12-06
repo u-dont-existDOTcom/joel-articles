@@ -6727,5 +6727,281 @@
   "scope": "section",
   "lineage": "bad-trips If the Trip Feels Amazing: from the near miss X1, the hedge 'You may well not be manic, but' cut (h107f)",
   "narrowed": "X1 with one clause cut"
+ },
+ "amzHis": {
+  "call": "Human",
+  "tells": [
+   "none he left in the section: his check read High 246 and High 199, with the numeral '2.' a one-word window he says to ignore"
+  ],
+  "human": [
+   "an argument put to the grandiose thought on its own terms ('if God isn't able to handle that, that's not a very powerful God'), where a model writes 'Bliss is not proof of safety'",
+   "the reason after each question, turned on the mission itself ('what is the mission worth if it can't even accomplish that first?'), where a model writes 'Have I slept?' and a rule",
+   "'almost invariably in life we go through lessons we already learned to some extent, due to a lack of integration', where a model writes a warning sign and who to call"
+  ],
+  "unchanged": "his checked text word for word (9c1bcfdd)",
+  "humanized": "his own rewrite of the whole section: the slogan replaced by his test (can you question your thoughts) and his argument about 'must', the label said plainly, each question given its reason, a closing paragraph on sleep everyone has lost and other people as mirrors",
+  "diagnosis": "his text",
+  "first_fix": "none: a confirmation of the text as applied",
+  "chance": 0.92,
+  "scope": "section",
+  "lineage": "bad-trips If the Trip Feels Amazing: his whole-section rewrite as applied (h108a)",
+  "decides": "whether his checked \"If the Trip Feels Amazing\" (9c1bcfdd, High 246 and High 199) reads the same as applied (a blank line after the heading, the space after 'play out.\"' dropped), and each of his four paragraphs by itself"
+ },
+ "b324his": {
+  "call": "Human",
+  "tells": [
+   "none he left in the section: his check read High 246 and High 199, with the numeral '2.' a one-word window he says to ignore"
+  ],
+  "human": [
+   "an argument put to the grandiose thought on its own terms ('if God isn't able to handle that, that's not a very powerful God'), where a model writes 'Bliss is not proof of safety'",
+   "the reason after each question, turned on the mission itself ('what is the mission worth if it can't even accomplish that first?'), where a model writes 'Have I slept?' and a rule",
+   "'almost invariably in life we go through lessons we already learned to some extent, due to a lack of integration', where a model writes a warning sign and who to call"
+  ],
+  "unchanged": "his checked text word for word (9c1bcfdd)",
+  "humanized": "his own rewrite of the whole section: the slogan replaced by his test (can you question your thoughts) and his argument about 'must', the label said plainly, each question given its reason, a closing paragraph on sleep everyone has lost and other people as mirrors",
+  "diagnosis": "his text",
+  "first_fix": "none: a confirmation of the text as applied",
+  "chance": 0.85,
+  "scope": "paragraph",
+  "lineage": "bad-trips If the Trip Feels Amazing: his first paragraph (B324) by itself (h108a)",
+  "decides": "whether his checked \"If the Trip Feels Amazing\" (9c1bcfdd, High 246 and High 199) reads the same as applied (a blank line after the heading, the space after 'play out.\"' dropped), and each of his four paragraphs by itself"
+ },
+ "b327his3": {
+  "call": "Human",
+  "tells": [
+   "none he left in the section: his check read High 246 and High 199, with the numeral '2.' a one-word window he says to ignore"
+  ],
+  "human": [
+   "an argument put to the grandiose thought on its own terms ('if God isn't able to handle that, that's not a very powerful God'), where a model writes 'Bliss is not proof of safety'",
+   "the reason after each question, turned on the mission itself ('what is the mission worth if it can't even accomplish that first?'), where a model writes 'Have I slept?' and a rule",
+   "'almost invariably in life we go through lessons we already learned to some extent, due to a lack of integration', where a model writes a warning sign and who to call"
+  ],
+  "unchanged": "his checked text word for word (9c1bcfdd)",
+  "humanized": "his own rewrite of the whole section: the slogan replaced by his test (can you question your thoughts) and his argument about 'must', the label said plainly, each question given its reason, a closing paragraph on sleep everyone has lost and other people as mirrors",
+  "diagnosis": "his text",
+  "first_fix": "none: a confirmation of the text as applied",
+  "chance": 0.7,
+  "scope": "paragraph",
+  "lineage": "bad-trips If the Trip Feels Amazing: his first question with its reason (B327) by itself (h108a)",
+  "decides": "whether his checked \"If the Trip Feels Amazing\" (9c1bcfdd, High 246 and High 199) reads the same as applied (a blank line after the heading, the space after 'play out.\"' dropped), and each of his four paragraphs by itself"
+ },
+ "b327bhis": {
+  "call": "Human",
+  "tells": [
+   "none he left in the section: his check read High 246 and High 199, with the numeral '2.' a one-word window he says to ignore"
+  ],
+  "human": [
+   "an argument put to the grandiose thought on its own terms ('if God isn't able to handle that, that's not a very powerful God'), where a model writes 'Bliss is not proof of safety'",
+   "the reason after each question, turned on the mission itself ('what is the mission worth if it can't even accomplish that first?'), where a model writes 'Have I slept?' and a rule",
+   "'almost invariably in life we go through lessons we already learned to some extent, due to a lack of integration', where a model writes a warning sign and who to call"
+  ],
+  "unchanged": "his checked text word for word (9c1bcfdd)",
+  "humanized": "his own rewrite of the whole section: the slogan replaced by his test (can you question your thoughts) and his argument about 'must', the label said plainly, each question given its reason, a closing paragraph on sleep everyone has lost and other people as mirrors",
+  "diagnosis": "his text",
+  "first_fix": "none: a confirmation of the text as applied",
+  "chance": 0.8,
+  "scope": "paragraph",
+  "lineage": "bad-trips If the Trip Feels Amazing: his second question with its reason (B327b) by itself (h108a)",
+  "decides": "whether his checked \"If the Trip Feels Amazing\" (9c1bcfdd, High 246 and High 199) reads the same as applied (a blank line after the heading, the space after 'play out.\"' dropped), and each of his four paragraphs by itself"
+ },
+ "b327chis": {
+  "call": "Human",
+  "tells": [
+   "none he left in the section: his check read High 246 and High 199, with the numeral '2.' a one-word window he says to ignore"
+  ],
+  "human": [
+   "an argument put to the grandiose thought on its own terms ('if God isn't able to handle that, that's not a very powerful God'), where a model writes 'Bliss is not proof of safety'",
+   "the reason after each question, turned on the mission itself ('what is the mission worth if it can't even accomplish that first?'), where a model writes 'Have I slept?' and a rule",
+   "'almost invariably in life we go through lessons we already learned to some extent, due to a lack of integration', where a model writes a warning sign and who to call"
+  ],
+  "unchanged": "his checked text word for word (9c1bcfdd)",
+  "humanized": "his own rewrite of the whole section: the slogan replaced by his test (can you question your thoughts) and his argument about 'must', the label said plainly, each question given its reason, a closing paragraph on sleep everyone has lost and other people as mirrors",
+  "diagnosis": "his text",
+  "first_fix": "none: a confirmation of the text as applied",
+  "chance": 0.75,
+  "scope": "paragraph",
+  "lineage": "bad-trips If the Trip Feels Amazing: his closing paragraph (B327c) by itself (h108a)",
+  "decides": "whether his checked \"If the Trip Feels Amazing\" (9c1bcfdd, High 246 and High 199) reads the same as applied (a blank line after the heading, the space after 'play out.\"' dropped), and each of his four paragraphs by itself"
+ },
+ "gDem": {
+  "call": "AI",
+  "chance": 0.4,
+  "scope": "section",
+  "lineage": "bad-trips Demons, Jinn, and Entities: the section with the slogan lines cut (B398 whole, B399's triple, B400's last line) (h108b)",
+  "tells": [
+   "'The common mistake is fighting the terrifying thing with the energy it already consumes.' is still an abstract sentence about a mistake",
+   "'Love is a better move, although it is difficult advice.' and 'I don't have to settle whether these things are objectively real or internal formations', which read AI in 8e64334b, are unchanged"
+  ],
+  "human": [
+   "his story of the entity and the hours of practice with her, where a model writes that love dissolves fear",
+   "'since its hooks catch on hatred, fear, pride and grandiosity, not on love' (his check 3a1603ee), where a model writes 'Love removes hooks.'"
+  ],
+  "humanized": "a cut only, no new words: 'Hatred, fear, shame, pride, and rage make hooks. Love removes hooks.' out (his last paragraph says it), 'Panic fights panic ... a small war is running inside consciousness.' out, 'Practice being the space rather than the storm.' out",
+  "diagnosis": "slogans standing where the reason or the practice would be; three AI sentences are left as they are",
+  "first_fix": "cut the slogan lines",
+  "unchanged": "every other sentence of the section as the guide has it",
+  "decides": "whether cutting only the slogan lines the generic sweep found (turn 107) lifts what Pangram reads, before the cuts go to him as cards on round 64's page"
+ },
+ "gDem39": {
+  "call": "AI",
+  "chance": 0.35,
+  "scope": "paragraph",
+  "lineage": "bad-trips Demons, Jinn, and Entities: B399 and B400 with their slogan lines cut, the two together (h108b)",
+  "tells": [
+   "'The common mistake is fighting the terrifying thing with the energy it already consumes.'",
+   "'Love is a better move, although it is difficult advice. Almost nobody can authentically love what terrifies them while they are terrified.' read AI in 8e64334b and are unchanged"
+  ],
+  "human": [
+   "'to someone you hate (without approving of what they did)', a condition in brackets where a model writes a clean list"
+  ],
+  "humanized": "a cut only: the triple 'Panic fights panic, hatred fights hatred, pride fights pride ...' and 'Practice being the space rather than the storm.' taken out",
+  "diagnosis": "slogans cut, the abstract sentences around them left",
+  "first_fix": "cut the slogan lines",
+  "unchanged": "the rest of both paragraphs",
+  "decides": "whether cutting only the slogan lines the generic sweep found (turn 107) lifts what Pangram reads, before the cuts go to him as cards on round 64's page"
+ },
+ "gBrain": {
+  "call": "Human",
+  "chance": 0.5,
+  "scope": "paragraph",
+  "lineage": "bad-trips My Brain Feels Damaged: the numbered steps (B144) with the two slogans and the manual-speak tail cut (h108b)",
+  "tells": [
+   "'Bring in medical help in parallel for objective neurological signs, dangerous heat, prolonged or repeated seizure, breathing trouble, severe chest pain, or collapse.' is still a seven-item list in clinical words",
+   "five bold imperative steps in a row"
+  ],
+  "human": [
+   "'if that doesn't help, take a 5mg lick of it', his amount and his word, where a model writes 'a small amount'",
+   "the two brackets pointing to his own guides"
+  ],
+  "humanized": "a cut only: 'Do not manufacture reassurance from missing information.' and 'At this point safety matters more than preserving the experience.' out; the last step ends at 'severe chest pain, or collapse.'",
+  "diagnosis": "two slogans and a manual phrase in a list of steps",
+  "first_fix": "cut the slogans",
+  "unchanged": "every step and its links",
+  "decides": "whether cutting only the slogan lines the generic sweep found (turn 107) lifts what Pangram reads, before the cuts go to him as cards on round 64's page"
+ },
+ "gBrainS": {
+  "call": "Human",
+  "chance": 0.6,
+  "scope": "section",
+  "lineage": "bad-trips My Brain Feels Damaged: the paragraph on bleeding (B106) and the numbered steps as cut (h108b)",
+  "tells": [
+   "the last step's seven-item list in clinical words"
+  ],
+  "human": [
+   "'It's not a powerful blood thinner like heparin, unless maybe injected; it's basically a dietary blood thinner', his own comparison, where a model writes a caution",
+   "'I've never had any issues with bleeding too much from consuming DMSO, and never heard of it either'"
+  ],
+  "humanized": "a cut only in the steps, as in gBrain; B106 as the guide has it",
+  "diagnosis": "the steps as cut, read after his paragraph",
+  "first_fix": "cut the slogans",
+  "unchanged": "B106 word for word",
+  "decides": "whether cutting only the slogan lines the generic sweep found (turn 107) lifts what Pangram reads, before the cuts go to him as cards on round 64's page"
+ },
+ "gResc": {
+  "call": "Human",
+  "chance": 0.65,
+  "scope": "section",
+  "lineage": "bad-trips My Acute Rescue Remedies: the opening with B87 out (h108b)",
+  "tells": [
+   "'The body feels awful and the altered mind writes cosmic horror to explain it.' is a model's figure",
+   "'love doesn't require us to ignore the body' is an X-doesn't-Y line he put back himself"
+  ],
+  "human": [
+   "'the mind may feel like it's going crazy because the gut or the brain is going crazy', where a model writes 'physical distress can present as psychological'",
+   "'A gut-driven mental hell is often mistaken as shadow work.'"
+  ],
+  "humanized": "a cut only: the paragraph 'A horrible thought isn't automatically a revelation. The body may need quiet, water, cooling, warmth, rest, or a calmer room. The body is part of the spiritual field.' taken out",
+  "diagnosis": "two slogans around a list, in a paragraph whose point the ones beside it make",
+  "first_fix": "cut the paragraph",
+  "unchanged": "the other six paragraphs",
+  "decides": "whether cutting only the slogan lines the generic sweep found (turn 107) lifts what Pangram reads, before the cuts go to him as cards on round 64's page"
+ },
+ "gSorrow": {
+  "call": "Human",
+  "chance": 0.6,
+  "scope": "section",
+  "lineage": "bad-trips Dealing With Sorrow: the section with \"The difference is enormous.\" out (h108b)",
+  "tells": [
+   "'Love can bless without grabbing.' is an aphorism at a paragraph's end",
+   "the four 'Send love to' lines in a row, which read AI Low on 2026-11-07 (5f70db5e)"
+  ],
+  "human": [
+   "'it took me months of daily loveyhuasca after my ex-wife Bee left to understand it', where a model writes 'this takes time to learn'",
+   "'or sending heart emojis to everybody'"
+  ],
+  "humanized": "a cut only: the one-line paragraph 'The difference is enormous.' taken out",
+  "diagnosis": "a line that says nothing between two paragraphs",
+  "first_fix": "cut the line",
+  "unchanged": "every other line of the section",
+  "decides": "whether cutting only the slogan lines the generic sweep found (turn 107) lifts what Pangram reads, before the cuts go to him as cards on round 64's page"
+ },
+ "gAnchor": {
+  "call": "Human",
+  "chance": 0.5,
+  "scope": "section",
+  "lineage": "bad-trips Helping? Anchor, Not Guru: the section with B83 cut to his question (h108b)",
+  "tells": [
+   "'calls for loving awareness' and 'are generally less helpful' in B82, which reads below High alone",
+   "'talking them through it rather than down from it', Zendo's own contrast"
+  ],
+  "human": [
+   "'bro, you're purging ancestral karma' while somebody white-knuckles the carpet, his joke, where a model writes 'unhelpful interpretations'"
+  ],
+  "humanized": "a cut only: 'Stay present.' and the third telling of 'This feeling is allowed to move through. I don't have to become it. I can love the part of me that feels it.' out of B83, which keeps 'If it helps, you can say to yourself: Can I send love to the one who's suffering?'",
+  "diagnosis": "a bare imperative and a line the guide says in two other places",
+  "first_fix": "cut the repeat",
+  "unchanged": "the Zendo paragraph and B82",
+  "decides": "whether cutting only the slogan lines the generic sweep found (turn 107) lifts what Pangram reads, before the cuts go to him as cards on round 64's page"
+ },
+ "gResc0": {
+  "call": "Human",
+  "chance": 0.5,
+  "scope": "section",
+  "lineage": "bad-trips My Acute Rescue Remedies: the opening as it stands, B87 in (h108c)",
+  "tells": [
+   "'A horrible thought isn't automatically a revelation.' and 'The body is part of the spiritual field.', two slogans around a six-item list"
+  ],
+  "human": [
+   "'the mind may feel like it's going crazy because the gut or the brain is going crazy', where a model writes 'physical distress can present as psychological'"
+  ],
+  "decides": "how each of the three sections reads as the guide has it, so the cut checks of h108b (one change each) can be read against it",
+  "humanized": "the section as the guide has it today, checked whole for the first time as a baseline for the one-cut check beside it (h108b)",
+  "diagnosis": "baseline",
+  "first_fix": "none: a baseline",
+  "unchanged": "the guide's text word for word"
+ },
+ "gSorrow0": {
+  "call": "AI",
+  "chance": 0.15,
+  "scope": "section",
+  "lineage": "bad-trips Dealing With Sorrow: the section as it stands (h108c)",
+  "tells": [
+   "with one line out it read AI 79% (0b8a4eb0): 'Missing someone is a contraction ...', 'Sending love is different.', the four 'Send love to' lines"
+  ],
+  "human": [
+   "'it took me months of daily loveyhuasca after my ex-wife Bee left to understand it', where a model writes 'this takes time to learn'"
+  ],
+  "decides": "how each of the three sections reads as the guide has it, so the cut checks of h108b (one change each) can be read against it",
+  "humanized": "the section as the guide has it today, checked whole for the first time as a baseline for the one-cut check beside it (h108b)",
+  "diagnosis": "baseline",
+  "first_fix": "none: a baseline",
+  "unchanged": "the guide's text word for word"
+ },
+ "gAnchor0": {
+  "call": "AI",
+  "chance": 0.1,
+  "scope": "section",
+  "lineage": "bad-trips Helping? Anchor, Not Guru: the section as it stands (h108c)",
+  "tells": [
+   "with B83 cut it read AI 89% (556cc2f1): the Zendo sentence's four principles and 'calls for loving awareness' in one AI High window of 99"
+  ],
+  "human": [
+   "'bro, you're purging ancestral karma' while somebody white-knuckles the carpet, where a model writes 'unhelpful interpretations'"
+  ],
+  "decides": "how each of the three sections reads as the guide has it, so the cut checks of h108b (one change each) can be read against it",
+  "humanized": "the section as the guide has it today, checked whole for the first time as a baseline for the one-cut check beside it (h108b)",
+  "diagnosis": "baseline",
+  "first_fix": "none: a baseline",
+  "unchanged": "the guide's text word for word"
  }
 }

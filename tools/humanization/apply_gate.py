@@ -73,11 +73,28 @@ def all_high(ws):
 SENTENCE = re.compile(r"(?:\b[\w'’-]+\b[^.!?\n]*?){3,}[.!?](?=\s|$)")
 
 
+def one_word(w):
+    """True for a window that is one word or one number (a list numeral like "2.", a lone "Why?"). Pangram sometimes cuts
+    such a piece off as a window of its own, and whatever it reads there says nothing. Joel, 2026-12-06 20:52 local:
+    "pangram has a bug where it treats 1 word or 1 number as a whole section, ignore that. There's no way human vs ai can
+    be differentiated when it's one word or number, that's logically impossible." """
+    if not isinstance(w, dict):
+        parts = [x.strip() for x in str(w).split(',')]
+        w = {'words': int(parts[2]) if len(parts) > 2 and parts[2].isdigit() else None}
+    text = (w.get('text') or '').strip()
+    if text:
+        return len(text.split()) == 1
+    return w.get('words') == 1
+
+
 def minor(w):
     """True for a window that reads Human at Medium confidence and is only a heading, a word or a phrase, not a whole
     sentence. Joel, 2026-11-28 15:23 UTC, answering whether a paragraph still Medium after its budget goes in: "unless
     it's just a heading or a word or phrase, but a whole sentence at least yeah that's more important to fix". Without
-    the window's text, only a window of three words or fewer counts as a word or phrase."""
+    the window's text, only a window of three words or fewer counts as a word or phrase. A window of one word or one
+    number is minor whatever it reads (one_word)."""
+    if one_word(w):
+        return True
     if not isinstance(w, dict):
         parts = [x.strip() for x in str(w).split(',')]
         w = {'label': parts[0] if parts else '', 'confidence': parts[1] if len(parts) > 1 else '',

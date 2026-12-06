@@ -2526,12 +2526,36 @@
    "joel": "2026-12-06 17:09 local (humanize/h91-20261201/HIS-MESSAGE-20261206-1709.md): \"i fixed it\"",
    "applied_by": "humanize/h91-20261201/apply_h106.py",
    "must_contain_exact": [
-    "Going without sleep can set mania off by itself, so adhering to a normal sleep schedule should be prioritized over any mission, even if you don't feel tired when you should.",
-    "If the lost sleep, racing thoughts and/or pressured speech (talking so fast nobody can get a word in) have come around before, or everyone's telling you you're not yourself, show those pattern observations to a grounded person or a professional before you act on any compulsion."
+    "so adhering to a normal sleep schedule should be prioritized over any mission, even if you don't feel tired when you should.",
+    "racing thoughts and/or pressured speech (talking so fast nobody can get a word in) have come around before, or everyone's telling you you're not yourself, show those pattern observations to a grounded person or a professional before you act on any compulsion."
    ],
    "must_not_contain": [
     "Sleep comes before mission.",
     "needs grounded support before action"
+   ],
+   "superseded": [
+    "2026-12-06 20:52 local, turn 107: he rewrote the whole section (entry t107-amazing-section-his). His two sentences are still in it with his new words around them (\"going without deep, relaxing, restorative sleep can set mania off by itself\", \"If the lost restorative sleep\"); this check holds the parts he kept"
+   ]
+  },
+  {
+   "id": "t107-amazing-section-his",
+   "status": "applied",
+   "what": "\"If the Trip Feels Amazing\", the whole section, as he rewrote and checked it (https://www.pangram.com/history/9c1bcfdd-b241-48d8-8674-97c01ca92ef1, Human, 446 words: High 246 and High 199; the one-word window between them is the numeral \"2.\", which he says to ignore). He said the section as it stood \"sounded super lame and generic\". Applied word for word: the first paragraph his (whether you can question your thoughts, the \"must\" and God argument, what tells grandiosity and mania from genuine spiritual insight), the label his, both questions his with his reason after each, and a closing paragraph of his where the old second item was. The label and the two questions keep the bold the guide gave them; the space after 'play out.\"' is dropped. What his rewrite teaches is in humanize/h91-20261201/HIS-MESSAGE-20261206-2052.md and docs/lessons/2026-12-06-2052-bad-trips.md",
+   "joel": "2026-12-06 20:52 local (humanize/h91-20261201/HIS-MESSAGE-20261206-2052.md): \"the whole section actually sounded super lame and generic, we need to check the guide for lame generic junk like that. i fixed it\"",
+   "applied_by": "humanize/h91-20261201/apply_h107.py",
+   "must_contain_exact": [
+    "The important thing is whether you can question your thoughts.",
+    "That's what happens in daily life, so if God isn't able to handle that, that's not a very powerful God.",
+    "That's what differentiates grandiosity and mania from genuine spiritual insight.",
+    "but it's not valid for them until they decide that it is.",
+    "so what is the mission worth if it can't even accomplish that first?",
+    "And when we ignore the lessons, they come back more forcefully, but with less room for nuanced understanding.",
+    "Other people are important to rely on as mirrors when our self-awareness lags behind."
+   ],
+   "must_not_contain": [
+    "Bliss is not proof of safety",
+    "Two questions while glowing",
+    "it often makes grounding less welcome"
    ]
   }
  ]

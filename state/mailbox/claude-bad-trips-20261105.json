@@ -4156,6 +4156,36 @@
    ],
    "items": [],
    "recorded_utc": "2026-12-06T17:17Z"
+  },
+  {
+   "turn": "2026-12-06T20:52Z",
+   "lines_of_work": [
+    "bad trips guide"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "universal-dev-architecture main at ea2142c (unchanged): suggested-fixes/joel-articles has 6 items, all already in docs/suggested-fixes-ledger.md; nothing new"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "origin/main at 8a4976e4, merged at the start of the turn (neuro de-armoring commits only); open pull requests read through the REST API: none new, none touching this turn's shared files; no new issue comments since 17:00 UTC"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "HANDOFF-bad-trips.md and OWNER-QUESTIONS.md unchanged by others since turn 106; his message of 20:52 local is the only new word from him"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "no queued notifications; his Pangram check 9c1bcfdd read from his history in the built-in browser"
+    }
+   ],
+   "items": [],
+   "recorded_utc": "2026-12-06T21:20Z"
   }
  ]
 }

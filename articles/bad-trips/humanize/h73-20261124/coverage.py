@@ -19,9 +19,16 @@ def norm(s):
     return re.sub(r'\s+', ' ', s).strip()
 
 
+def one_word(w):
+    """A window of one word or one number says nothing and is ignored (Joel, 2026-12-06 20:52 local: "pangram has a bug
+    where it treats 1 word or 1 number as a whole section, ignore that"; rule R-every-window-high)."""
+    return w.get('words') == 1 or len(str(w.get('text') or '').split()) == 1
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--md', default='')
+    ap.add_argument('--note', default='', help='a Markdown file whose text goes under the count (turn 107: the sections known to read AI whole)')
     a = ap.parse_args()
     blocks = json.loads((ART / 'GUIDE-SO-FAR-blocks.json').read_text(encoding='utf-8'))
     # (turn 94) his own words are not work left, however they read: a block whose words are locked by an applied owner
@@ -78,7 +85,7 @@ def main():
         # included them read worse in words that were not theirs (B189a, B240, B395, B396).
         for at, ct, r, p in checked:
             if t in ct:
-                ws = [w for w in (r.get('windows') or []) if isinstance(w, dict)]
+                ws = [w for w in (r.get('windows') or []) if isinstance(w, dict) and not one_word(w)]
                 if ws and all(str(w.get('label', '')).startswith('Human') and w.get('confidence') == 'High' for w in ws):
                     hit = 'done'
                     break
@@ -91,7 +98,7 @@ def main():
             rows.append((0, b['id'], heading, len(t.split()), 'never checked as it stands', '', '', keeps))
             continue
         at, ct, r, p = hit
-        ws = [w for w in (r.get('windows') or []) if isinstance(w, dict)]
+        ws = [w for w in (r.get('windows') or []) if isinstance(w, dict) and not one_word(w)]
         bad = [w for w in ws if not (str(w.get('label', '')).startswith('Human') and w.get('confidence') == 'High')]
         if ws and not bad:
             continue
@@ -102,6 +109,7 @@ def main():
     kinds = {3: 'AI window', 2: 'Low window', 1: 'Medium window', 0: 'no check of these words'}
     out = ['# What is left (as of the ledger\'s last result): the guide\'s blocks below Human High or with no check of their words', '',
            '%d blocks of 8 words or more; %d left.' % (sum(1 for b in blocks if not b['kind'].startswith('h') and len(norm(b['md']).split()) >= 8), len(rows)), '',
+           *(([pathlib.Path(a.note).read_text(encoding='utf-8').strip(), ''] if a.note else [])),
            '| Block | Section | Words | Why | Latest reading | Lineage | Keeps his words |',
            '|---|---|---|---|---|---|---|']
     for w, bid, h, n, shown, lin, link, keeps in rows:

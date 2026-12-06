@@ -487,6 +487,19 @@ that still reads the first way.
    "before you act on any compulsion" (2026-12-06, "i fixed it", after five versions of mine read AI). Mark a clause
    that is still the aphorism, a question the next sentence answers, and an "it" or "that" with no thing behind it.
 
+46. **A label, a repeated rule or a slogan where his reason would be.** My "Psychiatrists call thoughts like these
+   grandiosity, and they're one of the signs of mania ... so keep the lock on for the same 24–72 hours." (it read
+   Human) became his "The important thing is whether you can question your thoughts. ... If everyone "must" do
+   something, what happens when reality hits and they don't do it? That's what happens in daily life, so if God isn't
+   able to handle that, that's not a very powerful God. What happens when someone says your ideas are wrong, can you
+   listen and consider their points? That's what differentiates grandiosity and mania from genuine spiritual insight.";
+   "Have I slept?" got its reason turned on the reader's own aim ("what is the mission worth if it can't even
+   accomplish that first?"); the instruction to show the signs to somebody got its reason first ("Other people are
+   important to rely on as mirrors when our self-awareness lags behind.") (2026-12-06, "the whole section actually
+   sounded super lame and generic"). Mark an instruction with no reason the reader could try for themselves, a name
+   for the reader's state taken from outside the article, and a rule from an earlier section said again; say where in
+   the article the author already reasons about that thing, if he does.
+
 When the text is a rewrite of another, also mark every detail, reason or line it adds that the text it rewrites and its
 section don't already hold (lesson romance-2026-11-22f: a blind rewrite added "my month with a bad knee", a month he never
 gave; his rule: "don't confabulate things about my life").
