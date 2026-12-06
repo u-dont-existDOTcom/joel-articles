@@ -208,6 +208,29 @@ class PangramLinksGate(unittest.TestCase):
         self.assertEqual(P.links_check(self.ledger, [])[0], 'pass')
 
 
+
+class MarkingPageGate(unittest.TestCase):
+    """Lesson bad-trips-2026-12-06l (Joel, 2026-12-06 23:15 local: "can you give me cards like you used to in context?
+    what happened to that rule?"): a push that adds lettered choices about the article's text to his questions page needs
+    a marking page in the same push, or --no-page with its reason."""
+    ASKED = ['- **12. Cut this paragraph?** "A horrible thought ..." **12a** cut it; **12b** keep it.']
+
+    def test_new_choices_without_a_page_are_refused(self):
+        what, text = P.page_check('x', self.ASKED, {'articles/x/OWNER-QUESTIONS.md', 'articles/x/GUIDE.md'})
+        self.assertEqual(what, 'refuse')
+        self.assertIn('12a', text)
+
+    def test_a_page_in_the_same_push_passes(self):
+        names = {'articles/x/OWNER-QUESTIONS.md', 'articles/x/review/r64/REVIEW-R64.md'}
+        self.assertEqual(P.page_check('x', self.ASKED, names)[0], 'pass')
+        # another article's page doesn't count
+        self.assertEqual(P.page_check('x', self.ASKED, {'articles/y/review/r64/REVIEW-R64.md'})[0], 'refuse')
+
+    def test_no_choices_or_a_reason_passes(self):
+        self.assertEqual(P.page_check('x', ['- **2. Status, no question.** Fourteen blocks left.'], set())[0], 'pass')
+        self.assertEqual(P.page_check('x', self.ASKED, set(), no_page='a question about his account, not the text')[0], 'ok')
+        self.assertEqual(P.page_check('x', self.ASKED, set(), no_page='later')[0], 'refuse')
+
 if __name__ == '__main__':
     unittest.main()
 

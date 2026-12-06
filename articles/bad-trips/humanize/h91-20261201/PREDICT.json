@@ -7003,5 +7003,339 @@
   "diagnosis": "baseline",
   "first_fix": "none: a baseline",
   "unchanged": "the guide's text word for word"
+ },
+ "dem1": {
+  "call": "AI",
+  "chance": 0.35,
+  "scope": "section",
+  "lineage": "bad-trips Demons, Jinn, and Entities: the section with his answer to 16 in B396 and the slogans out (h109a)",
+  "tells": [
+   "'I don't have to settle whether these things are objectively real or internal formations' read AI Low in b3868f54 and is unchanged",
+   "his own closing pair ('this is how you become unhookable ...') read AI in the section in b3868f54 though High in his own check",
+   "'Almost nobody can authentically love what terrifies them while they are terrified.' read AI Medium there"
+  ],
+  "human": [
+   "'how to realize it was attacking because of its own lack of love, and to imagine it as needy', his answer nearly word for word, where a model writes 'meet it with compassion'",
+   "'it took hours of practice before it worked'"
+  ],
+  "humanized": "his answer to item 16 put into the story where it says 'I had to show her'; 'Hatred ... make hooks. Love removes hooks.' and the paragraph 'The common mistake is fighting ... a small war is running inside consciousness.' out (his first and last paragraphs say both); 'Love is a better move, although it is difficult advice.' made 'Sending love is difficult advice.'; 'Practice being the space rather than the storm.' out",
+  "diagnosis": "slogans where what he showed her belongs",
+  "first_fix": "his answer in, the slogans out",
+  "unchanged": "B395, B397, B401 and B404 word for word",
+  "decides": "whether the paragraphs made from his answers of 2026-12-06 23:15 (items 13b, 15, 16) read Human High alone and in their sections, before they go on round 64's page in context"
+ },
+ "dem396": {
+  "call": "Human",
+  "chance": 0.75,
+  "scope": "paragraph",
+  "lineage": "bad-trips Demons, Jinn, and Entities: B396 with his answer to 16 in, by itself (h109a)",
+  "tells": [
+   "'In one especially dramatic situation involving another person' is a stiff opening from the post"
+  ],
+  "human": [
+   "'to imagine it as needy', where a model writes 'to see its suffering'",
+   "'because she had never gone deeply into \"Love Thy Enemy.\"', where a model writes 'because she wasn't ready'"
+  ],
+  "humanized": "his answer to 16 written into the sentence that said only 'I had to show her'; 'it took hours of practice' made its own sentence",
+  "diagnosis": "the story stopped short of what he showed her",
+  "first_fix": "his answer in",
+  "unchanged": "the first three sentences",
+  "decides": "whether the paragraphs made from his answers of 2026-12-06 23:15 (items 13b, 15, 16) read Human High alone and in their sections, before they go on round 64's page in context"
+ },
+ "dem400": {
+  "call": "Human",
+  "chance": 0.6,
+  "scope": "paragraph",
+  "lineage": "bad-trips Demons, Jinn, and Entities: B400 with its two slogans out, by itself (h109a)",
+  "tells": [
+   "'Almost nobody can authentically love what terrifies them while they are terrified.'",
+   "a five-part list of what to send love to"
+  ],
+  "human": [
+   "'to someone you hate (without approving of what they did)', a condition in brackets where a model writes a clean list"
+  ],
+  "humanized": "'Love is a better move, although it is difficult advice.' made 'Sending love is difficult advice.'; 'Practice being the space rather than the storm.' out",
+  "diagnosis": "two slogans around his training list",
+  "first_fix": "slogans out",
+  "unchanged": "the middle two sentences",
+  "decides": "whether the paragraphs made from his answers of 2026-12-06 23:15 (items 13b, 15, 16) read Human High alone and in their sections, before they go on round 64's page in context"
+ },
+ "grat1": {
+  "call": "Human",
+  "chance": 0.8,
+  "scope": "paragraph",
+  "lineage": "bad-trips Hand on Heart, Gratitude: the gratitude paragraph made from his answer to 15, by itself (h109a)",
+  "tells": [
+   "'Then there's gratitude.' is a short lead-in of mine"
+  ],
+  "human": [
+   "'it cuts away the fight that produces a lot of the challenge', his words, where a model writes 'gratitude softens resistance'",
+   "'you can be like Mr. Rogers and say \"Thank you, can you explain more about what you'd recommend?\"', where a model writes 'respond with curiosity instead of defensiveness'",
+   "'(maybe your dad is saying that)', where a model writes 'whoever is saying it'"
+  ],
+  "humanized": "his answer to 15 nearly word for word in place of 'Gratitude comes like icing on the cake. Being thankful for every lesson ... can create a deep connection with the sacred. Never force gratitude. Let it bubble up gently.'; 'for me' and 'like let's say' dropped, capitals and a lead-in added",
+  "diagnosis": "a paragraph any wellness guide could carry, where his practice belongs",
+  "first_fix": "his answer in",
+  "unchanged": "nothing of the old paragraph",
+  "decides": "whether the paragraphs made from his answers of 2026-12-06 23:15 (items 13b, 15, 16) read Human High alone and in their sections, before they go on round 64's page in context"
+ },
+ "gratS": {
+  "call": "Human",
+  "chance": 0.55,
+  "scope": "section",
+  "lineage": "bad-trips Hand on Heart, Gratitude: the section with the gratitude paragraph from his answer (h109a)",
+  "tells": [
+   "'you're just giving the body one simple signal: love is here' (a colon reveal he approved in round 19)",
+   "'Sometimes that shifts the whole field.' and 'with real heart magic' in B387, which reads Low alone"
+  ],
+  "human": [
+   "his gratitude paragraph: the voice, his dad, Mr. Rogers"
+  ],
+  "humanized": "only B388 changed, to his answer; B386 and B387 as the guide has them",
+  "diagnosis": "his paragraph after two the guide already had",
+  "first_fix": "his answer in",
+  "unchanged": "B386 and B387",
+  "decides": "whether the paragraphs made from his answers of 2026-12-06 23:15 (items 13b, 15, 16) read Human High alone and in their sections, before they go on round 64's page in context"
+ },
+ "gratS0": {
+  "call": "AI",
+  "chance": 0.2,
+  "scope": "section",
+  "lineage": "bad-trips Hand on Heart, Gratitude: the section as it stands, a baseline (h109a)",
+  "tells": [
+   "'can create a deep connection with the sacred'",
+   "'Never force gratitude. Let it bubble up gently.'",
+   "'Sometimes that shifts the whole field.'"
+  ],
+  "human": [
+   "'Gratitude comes like icing on the cake.'"
+  ],
+  "humanized": "the section as the guide has it today, checked whole as the baseline for gratS (lesson bad-trips-2026-12-06k: the baseline goes in the same batch)",
+  "diagnosis": "baseline",
+  "first_fix": "none: a baseline",
+  "unchanged": "the guide word for word",
+  "decides": "whether the paragraphs made from his answers of 2026-12-06 23:15 (items 13b, 15, 16) read Human High alone and in their sections, before they go on round 64's page in context"
+ },
+ "ord1": {
+  "call": "Human",
+  "chance": 0.6,
+  "scope": "section",
+  "lineage": "bad-trips Grounding Menu: the opening with the order said in words (his 13b) and the first three entries (h109a)",
+  "tells": [
+   "'Grounding is love becoming practical.' (his to keep, round 32)",
+   "'tends to find meanings that feed the panic' is my reason clause"
+  ],
+  "human": [
+   "'(the lights, the noise, who's in it)', where a model writes 'the environment'",
+   "'Scratch & sniff a lime peel'"
+  ],
+  "humanized": "the arrows said in words; where the room and the meaning are handled named with links (The First Five Minutes, After the Storm); a reason added to 'Most people begin with meaning because the experience feels cosmic'",
+  "diagnosis": "an order that named two things the menu lacks",
+  "first_fix": "say where each is",
+  "unchanged": "B295 and the entries",
+  "decides": "whether the paragraphs made from his answers of 2026-12-06 23:15 (items 13b, 15, 16) read Human High alone and in their sections, before they go on round 64's page in context"
+ },
+ "ord0": {
+  "call": "Human",
+  "chance": 0.5,
+  "scope": "section",
+  "lineage": "bad-trips Grounding Menu: the opening as it stands with the first three entries, a baseline (h109a)",
+  "tells": [
+   "'A useful order is room → body → human → time → meaning.'",
+   "'Grounding is love becoming practical.'"
+  ],
+  "human": [
+   "'Scratch & sniff a lime peel'"
+  ],
+  "humanized": "the opening as the guide has it today, checked as the baseline for ord1 (lesson bad-trips-2026-12-06k)",
+  "diagnosis": "baseline",
+  "first_fix": "none: a baseline",
+  "unchanged": "the guide word for word",
+  "decides": "whether the paragraphs made from his answers of 2026-12-06 23:15 (items 13b, 15, 16) read Human High alone and in their sections, before they go on round 64's page in context"
+ },
+ "dem2": {
+  "call": "Human",
+  "chance": 0.6,
+  "scope": "section",
+  "lineage": "bad-trips Demons, Jinn, and Entities: the section, one change: his answer to 16 in B396 and the slogans out (h109b)",
+  "tells": [
+   "'Sending love did.' (3 words) and his 'It might look passive, but this is how you become unhookable.' read Medium in dfd602dd and are unchanged"
+  ],
+  "human": [
+   "'how to realize it was attacking because of its own lack of love, and to imagine it as needy', his answer nearly word for word, where a model writes 'meet it with compassion'",
+   "'it took hours of practice before it worked'"
+  ],
+  "humanized": "one change from dem1 (Human, three short Medium windows): 'Sending love is difficult advice.' joined to its reason with 'since', as he joins a claim to its reason",
+  "diagnosis": "a five-word sentence standing apart read Medium 5",
+  "first_fix": "join it to the sentence that gives its reason",
+  "unchanged": "every other sentence of dem1",
+  "narrowed": "dem1 read Human with Medium 3, Medium 5, Medium 11; the Medium 5 is my sentence 'Sending love is difficult advice.'",
+  "after_fix": "the same section with that sentence joined to the next by 'since'",
+  "decides": "the second round on the paragraphs made from his answers of 23:15: one change each on the two near misses (Demons, gratitude), and two rewrites of the Grounding Menu's order line, which read AI"
+ },
+ "dem400b": {
+  "call": "Human",
+  "chance": 0.75,
+  "scope": "paragraph",
+  "lineage": "bad-trips Demons, Jinn, and Entities: B400 with its first two sentences joined by \"since\", by itself (h109b)",
+  "tells": [
+   "a five-part list of what to send love to"
+  ],
+  "human": [
+   "'to someone you hate (without approving of what they did)', a condition in brackets where a model writes a clean list"
+  ],
+  "humanized": "one change from dem400 (Human High 58): 'Sending love is difficult advice.' joined to 'Almost nobody can authentically love ...' with 'since'",
+  "diagnosis": "near miss in its section only",
+  "first_fix": "join",
+  "unchanged": "the middle of B400 as the guide has it now: 'So train before you need it, sending love to a frightening image ... and to the inner child.'",
+  "decides": "the second round on the paragraphs made from his answers of 23:15: one change each on the two near misses (Demons, gratitude), and two rewrites of the Grounding Menu's order line, which read AI"
+ },
+ "grat2": {
+  "call": "Human",
+  "chance": 0.8,
+  "scope": "paragraph",
+  "lineage": "bad-trips Hand on Heart, Gratitude: the gratitude paragraph with the lead-in folded into his first sentence, by itself (h109b)",
+  "tells": [
+   "'As for gratitude,' is a lead-in of mine"
+  ],
+  "human": [
+   "'it cuts away the fight that produces a lot of the challenge', his words, where a model writes 'gratitude softens resistance'",
+   "'you can be like Mr. Rogers and say \"Thank you, can you explain more about what you'd recommend?\"', where a model writes 'respond with curiosity instead of defensiveness'",
+   "'(maybe your dad is saying that)', where a model writes 'whoever is saying it'"
+  ],
+  "humanized": "one change from grat1 (Human High 88): 'Then there's gratitude.' made 'As for gratitude,' at the head of his first sentence",
+  "diagnosis": "a four-word lead-in read Medium 4 in the section",
+  "first_fix": "fold it into his sentence",
+  "unchanged": "his answer",
+  "decides": "the second round on the paragraphs made from his answers of 23:15: one change each on the two near misses (Demons, gratitude), and two rewrites of the Grounding Menu's order line, which read AI"
+ },
+ "gratS2": {
+  "call": "Human",
+  "chance": 0.65,
+  "scope": "section",
+  "lineage": "bad-trips Hand on Heart, Gratitude: the section, one change: the lead-in folded into his first sentence (h109b)",
+  "tells": [
+   "'Sometimes that shifts the whole field.' read Medium with the sentence after it in 9f95affd and is unchanged here"
+  ],
+  "human": [
+   "his gratitude paragraph: the voice, his dad, Mr. Rogers, where a model writes 'meet resistance with thanks'"
+  ],
+  "humanized": "one change from gratS: the lead-in 'Then there's gratitude.' made 'As for gratitude,' at the head of his sentence",
+  "diagnosis": "Medium 4 on the lead-in",
+  "first_fix": "fold it in",
+  "unchanged": "B386 and B387",
+  "narrowed": "gratS read Human with Medium 19 (B387's 'Sometimes that shifts the whole field. Once love reaches ...') and Medium 4 (my lead-in)",
+  "after_fix": "the same section with the lead-in folded into his first sentence",
+  "decides": "the second round on the paragraphs made from his answers of 23:15: one change each on the two near misses (Demons, gratitude), and two rewrites of the Grounding Menu's order line, which read AI"
+ },
+ "gratS3": {
+  "call": "Human",
+  "chance": 0.6,
+  "scope": "section",
+  "lineage": "bad-trips Hand on Heart, Gratitude: the section, the lead-in folded in and \"Sometimes that shifts the whole field.\" cut (h109b)",
+  "tells": [
+   "'with real heart magic' and 'can open awareness in a liberating way' in B387"
+  ],
+  "human": [
+   "his gratitude paragraph: the voice, his dad, Mr. Rogers, where a model writes 'meet resistance with thanks'"
+  ],
+  "humanized": "gratS2 with one more change: 'Sometimes that shifts the whole field.' cut from B387 (it read Low 6 in the baseline ea4ae4da and Medium in 9f95affd)",
+  "diagnosis": "a line that says nothing specific",
+  "first_fix": "cut it",
+  "unchanged": "the rest of B387 and B386",
+  "narrowed": "read beside gratS2, which differs only by this cut",
+  "after_fix": "gratS2 without the sentence",
+  "decides": "the second round on the paragraphs made from his answers of 23:15: one change each on the two near misses (Demons, gratitude), and two rewrites of the Grounding Menu's order line, which read AI"
+ },
+ "ord2": {
+  "call": "AI",
+  "chance": 0.4,
+  "scope": "section",
+  "lineage": "bad-trips Grounding Menu: the opening with the order as \"I'd start with the room ...\" (h109b)",
+  "tells": [
+   "'Grounding is love becoming practical. Choose one or two options rather than all of them.' read AI in the baseline f1590ded and is unchanged",
+   "'Put one hand on your heart ...' read AI Low in both checks"
+  ],
+  "human": [
+   "'(the lights, the noise, who's in it, which The First Five Minutes already covered)', where a model writes 'the environment'",
+   "'What it all means comes last, even though most people begin there', where a model writes 'meaning-making should be deferred'"
+  ],
+  "humanized": "a rewrite of the order line, not a tweak (ord1 read AI High 68 on it): said as what he would do ('I'd start with the room ...'), the room's pointer inside the bracket, 'What it all means comes last', and the reason clause of mine dropped",
+  "diagnosis": "an enumerated order with two pointer sentences read as a model's",
+  "first_fix": "say it as what he would do",
+  "unchanged": "B295 and the entries",
+  "decides": "the second round on the paragraphs made from his answers of 23:15: one change each on the two near misses (Demons, gratitude), and two rewrites of the Grounding Menu's order line, which read AI"
+ },
+ "ord3": {
+  "call": "AI",
+  "chance": 0.45,
+  "scope": "section",
+  "lineage": "bad-trips Grounding Menu: the opening as one paragraph, \"You only need one or two of these\" (h109b)",
+  "tells": [
+   "'Grounding is love becoming practical.' read AI Medium at the head of the section in both checks",
+   "'Put one hand on your heart ...' read AI Low in both checks"
+  ],
+  "human": [
+   "'(the lights, the noise, who's in it, which The First Five Minutes already covered)', where a model writes 'the environment'",
+   "'You only need one or two of these, not all of them.', where a model writes 'Choose one or two options rather than all of them.'"
+  ],
+  "humanized": "the two opening paragraphs made one: his 'Grounding is love becoming practical.', then 'You only need one or two of these, not all of them.' for 'Choose one or two options rather than all of them.', then the order as in ord2 with its last two sentences joined",
+  "diagnosis": "the opening reads AI as it stands (24%), from its first line",
+  "first_fix": "one paragraph in spoken words",
+  "unchanged": "the entries",
+  "decides": "the second round on the paragraphs made from his answers of 23:15: one change each on the two near misses (Demons, gratitude), and two rewrites of the Grounding Menu's order line, which read AI"
+ },
+ "ord4": {
+  "call": "AI",
+  "chance": 0.3,
+  "scope": "section",
+  "lineage": "bad-trips Grounding Menu: the opening with his order line in words, \"the room\" and \"the meaning\" as links (h109c)",
+  "tells": [
+   "the opening reads AI as it stands (f1590ded): 'Grounding is love becoming practical.' and 'Choose one or two options rather than all of them.'",
+   "'Put one hand on your heart ...' read AI Low in every check"
+  ],
+  "human": [
+   "'Most people begin with meaning because the experience feels cosmic.', a plain observation where a model writes 'meaning-making is premature'"
+  ],
+  "humanized": "his approved order line with the arrows said as 'then', nothing added in prose: the two things the menu lacks become links ('the room' to The First Five Minutes, 'the meaning' to After the Storm)",
+  "diagnosis": "two rewrites read AI High on the order line (ord2, ord3)",
+  "first_fix": "keep his line; links instead of pointer sentences",
+  "unchanged": "B295, his second sentence and the entries",
+  "decides": "whether the order line reads AI because of its own words or because of the menu's opening around it, which reads AI as it stands (f1590ded, 24%)"
+ },
+ "ordV2a": {
+  "call": "Human",
+  "chance": 0.6,
+  "scope": "paragraph",
+  "lineage": "bad-trips Grounding Menu: the \"I'd start with the room ...\" order paragraph by itself (h109c)",
+  "tells": [
+   "an order of four things in one sentence"
+  ],
+  "human": [
+   "'(the lights, the noise, who's in it, which The First Five Minutes already covered)', where a model writes 'the environment'"
+  ],
+  "humanized": "the order paragraph of ord2 checked by itself, to tell its own words from the opening around it",
+  "diagnosis": "AI High 57 in the opening, with the sentence before it in the window",
+  "first_fix": "none: a check of the same words alone",
+  "unchanged": "the paragraph as in ord2 (TEST-ord2.txt), not in the guide",
+  "decides": "whether the order line reads AI because of its own words or because of the menu's opening around it, which reads AI as it stands (f1590ded, 24%)"
+ },
+ "ordV4a": {
+  "call": "AI",
+  "chance": 0.35,
+  "scope": "paragraph",
+  "lineage": "bad-trips Grounding Menu: its first paragraph and the order line in words, the two alone (h109c)",
+  "tells": [
+   "'Grounding is love becoming practical.'",
+   "'Choose one or two options rather than all of them.'"
+  ],
+  "human": [
+   "'Most people begin with meaning because the experience feels cosmic.', a plain observation where a model writes 'meaning-making is premature'"
+  ],
+  "humanized": "the menu's first paragraph as the guide has it with the order line of ord4 after it, no entries",
+  "diagnosis": "the opening read AI in five checks",
+  "first_fix": "none: the two paragraphs alone",
+  "unchanged": "B295 as the guide has it now",
+  "decides": "whether the order line reads AI because of its own words or because of the menu's opening around it, which reads AI as it stands (f1590ded, 24%)"
  }
 }

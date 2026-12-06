@@ -2557,6 +2557,46 @@
     "Two questions while glowing",
     "it often makes grounding less welcome"
    ]
+  },
+  {
+   "id": "t108-b87-cut",
+   "status": "applied",
+   "what": "B87 cut from the opening of \"My Acute Rescue Remedies\", his answer to item 12 of his questions page: \"A horrible thought isn't automatically a revelation. The body may need quiet, water, cooling, warmth, rest, or a calmer room. The body is part of the spiritual field.\" (from his post). With it out the opening reads Human High in one window of 263 (https://www.pangram.com/history/a550e2df-bf06-4f06-baf5-8c7d9357b296); with it in, AI 22% (https://www.pangram.com/history/235af7bf-4a91-4e0d-b1a4-89d638262ead)",
+   "joel": "2026-12-06 23:15 local (humanize/h91-20261201/HIS-MESSAGE-20261206-2315.md): \"12.cut, it's already expolained right after that.\"",
+   "applied_by": "humanize/h91-20261201/apply_h108.py",
+   "must_not_contain": [
+    "A horrible thought isn't automatically a revelation",
+    "The body is part of the spiritual field"
+   ]
+  },
+  {
+   "id": "t108-gratitude-his-answer",
+   "status": "applied",
+   "what": "The gratitude paragraph of \"Hand on Heart, Gratitude\" (B388) is his answer to item 15 nearly word for word, with \"As for gratitude,\" at its head; \"Sometimes that shifts the whole field.\" is cut from B387. Out with the old paragraph: \"Gratitude comes like icing on the cake. Being thankful for every lesson, difficult experience, reprieve, heart opening, and moment of compassion can create a deep connection with the sacred. Never force gratitude. Let it bubble up gently.\" (from his post; shown to him on round 64's page, card GRATITUDE). The section reads Human High in one window of 189 (https://www.pangram.com/history/693a1883-64fc-463d-bd91-ea6052b76276); the paragraph alone High 87 (https://www.pangram.com/history/d316ba43-ebd0-4647-8ee4-8742ec8f32ac)",
+   "joel": "2026-12-06 23:15 local (humanize/h91-20261201/HIS-MESSAGE-20261206-2315.md): \"we can't remove gratitude that's like a core feature here. for me, in a hard trip, i find that if i say \"thank you\" to the difficulty, it cuts away the fight that produces a lot of the challenge ...\"",
+   "applied_by": "humanize/h91-20261201/apply_h108.py",
+   "must_contain_exact": [
+    "if I say \"thank you\" to the difficulty, it cuts away the fight that produces a lot of the challenge.",
+    "you can take it as an attack, or you can be like Mr. Rogers and say \"Thank you, can you explain more about what you'd recommend?\""
+   ],
+   "must_not_contain": [
+    "Sometimes that shifts the whole field"
+   ]
+  },
+  {
+   "id": "t108-demons-his-answer",
+   "status": "applied",
+   "what": "\"Demons, Jinn, and Entities\": his answer to item 16 is in B396, where the story said only \"I had to show her\"; the slogans go (B398 \"Hatred, fear, shame, pride, and rage make hooks. Love removes hooks.\"; B399 \"The common mistake is fighting the terrifying thing with the energy it already consumes. Panic fights panic, hatred fights hatred, pride fights pride, and suddenly a small war is running inside consciousness.\"; from B400 \"Love is a better move, although\" and \"Practice being the space rather than the storm.\"), all from his post and shown to him on round 64's page, card DEMONS. The section reads Human: High 29, Medium 3, High 170, Medium 11, High 76 (https://www.pangram.com/history/3046f4cc-b68f-415a-ad3b-8f00f4fa10ec); the two Medium windows are his own \"Sending love did.\" and \"It might look passive, but this is how you become unhookable.\"",
+   "joel": "2026-12-06 23:15 local (humanize/h91-20261201/HIS-MESSAGE-20261206-2315.md): \"i had to show her how to send love to the attacking demon. how to realize it was attacking because of its own lack of love. imagine it as needy.\"",
+   "applied_by": "humanize/h91-20261201/apply_h108.py",
+   "must_contain_exact": [
+    "how to realize it was attacking because of its own lack of love, and to imagine it as needy."
+   ],
+   "must_not_contain": [
+    "Love removes hooks",
+    "Practice being the space rather than the storm",
+    "a small war is running inside consciousness"
+   ]
   }
  ]
 }
