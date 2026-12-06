@@ -1,0 +1,67 @@
+# The generic sweep: the whole guide read against your rewrite (turn 107, 2026-12-06)
+
+Your message of 20:52: "the whole section actually sounded super lame and generic, we need to check the guide for lame generic junk like that. i fixed it" ([word for word, with the before and after](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/humanize/h91-20261201/HIS-MESSAGE-20261206-2052.md)).
+
+## 1. Your rewrite is in
+
+"If the Trip Feels Amazing" is in [the guide](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/GUIDE-SO-FAR.md) as you checked it, word for word. As applied it reads [Human: High 246, High 199](https://www.pangram.com/history/c730700f-78b9-497e-b318-2437a2a8cebe), and the only window below High is the numeral "2." by itself, which is now ignored by rule. Each of your four paragraphs also reads Human High by itself (links on the page above).
+
+## 2. What I looked for
+
+This is my reading of what was lame and generic in the section you threw out. Correct it if it is off, because I read the whole guide with it (question 11).
+
+1. **A label from outside where your test belongs.** "Psychiatrists call thoughts like these grandiosity" tells the reader what somebody else would call them. Yours gives them something to try on the thought: can you question it, what happens when people don't do what they "must", can you listen when someone says you're wrong.
+2. **A rule said again, or an instruction with no reason.** "so keep the lock on for the same 24–72 hours". Yours gives the reason each time, and turns it on what the reader wants ("what is the mission worth if it can't even accomplish that first?").
+3. **A slogan.** "Bliss is not proof of safety."
+4. **What any leaflet says, in leaflet words.** Lists of signs, "set boundaries", "seek support", with nothing of how you do it.
+
+So in each section I asked: is there a line here that names, orders or sums up, where you would give the reason? I left emergency checklists out of it, since a short instruction is the right form there.
+
+## 3. What I found, in the guide's order
+
+"From the post" means the words are in your published post as you imported it (most of these read like a model drafted them there). "Mine" means I wrote them in this lane.
+
+| # | Section | The lines | From | What is generic about them | What happens |
+| --- | --- | --- | --- | --- | --- |
+| 1 | "My Brain Feels Damaged", the numbered steps | "Do not manufacture reassurance from missing information." / "At this point safety matters more than preserving the experience." / "... or when basic stability cannot be established." | the post | Two slogans and a manual phrase inside steps that are otherwise yours (DMSO first, the 5mg lick). | Mine to rework. With only those three cut the steps still read [AI 69% alone](https://www.pangram.com/history/31f0422e-5687-43d3-8ead-5137222b29b9) and [AI 32% after the bleeding paragraph](https://www.pangram.com/history/ef790d7f-7e31-466e-bd81-037341b9b55b): the last step ("Bring in medical help in parallel for objective neurological signs ...") is the AI High window. |
+| 2 | "My Acute Rescue Remedies", the opening | "A horrible thought isn't automatically a revelation. The body may need quiet, water, cooling, warmth, rest, or a calmer room. The body is part of the spiritual field." | the post | Two slogans around a list. The paragraph before it and the two after it make the point with your specifics ("the mind may feel like it's going crazy because the gut or the brain is going crazy"). | **Question 12**: cut it? As it stands the opening reads [AI 22%](https://www.pangram.com/history/235af7bf-4a91-4e0d-b1a4-89d638262ead); with this paragraph out it reads [Human High, one window of 263](https://www.pangram.com/history/a550e2df-bf06-4f06-baf5-8c7d9357b296). |
+| 3 | "Grounding Menu", the order line | "A useful order is room → body → human → time → meaning. Most people begin with meaning because the experience feels cosmic." | you approved it in round 32 | Not generic, but it now points at two things the menu doesn't have: Room was cut in round 33 and there is no Meaning entry. | **Question 13.** |
+| 4 | "Grounding Menu", two tails | "... or if anything else worries you medically." / "... or have any other medical concern." | mine | A catch-all caution at the end of a specific one. | Mine: the tails go (your rule on cautions), checked in their list. |
+| 5 | "Get One Human Anchor" | "If fatigue or logistics start getting to be too much for the anchor, or keeping everyone from getting hurt does ..." | mine | "fatigue or logistics" is manual talk for "when the anchor gets tired or has too much to do". | Mine to say plainly. |
+| 6 | "Helping? Anchor, Not Guru" | "... calls for loving awareness." / "... are generally less helpful." / "Stay present." and the "This feeling is allowed to move through ..." line, its third telling | the post | The section tells the helper to be loving and present and doesn't say what you do. It reads [AI 100% as it stands](https://www.pangram.com/history/8a37f401-a44f-4f43-8d79-03f8116f88ef) and [AI 89%](https://www.pangram.com/history/556cc2f1-34f0-4c88-994e-853c90b97110) with the last paragraph cut to your question. | Mine to rework as one piece. **Question 14** is about the line said three times. |
+| 7 | "What to Do and Say" | "Set behavioral boundaries without humiliation:" | the post | A manual's label on a line of yours ("I won't help anybody hurt themselves or another person."). | Mine to say plainly. |
+| 8 | "No Rash Actions" | "But more likely the urgency is just part of the state. It isn't safe to act on the urgency." / "Treat trip content first as experience-content, rather than fact-content. ... But more likely you had an experience, and it can wait until the state has passed." | mine, rewording the post | The same fault as the section you rewrote, one section earlier: it tells the reader the urgency isn't real and gives no way to test that. | Mine, and next. Your reasons are already in the guide: your new section (can you question the thought?) and your story of asking the voice for its timeline. No question needed. |
+| 9 | "Dealing With Sorrow" | "Love can bless without grabbing." / "The difference is enormous." | the post | Two lines that state a contrast and add nothing to your story of Bee and "Missing hurts. Sending love feels good." | Mine to rework as one piece. The section reads [AI 79% as it stands](https://www.pangram.com/history/1e572807-d21c-4e94-94c3-a2a07dd7eb97), and [the same](https://www.pangram.com/history/0b8a4eb0-339a-408a-9f40-0a9b35992e4c) with "The difference is enormous." out, though every paragraph in it passed by itself. |
+| 10 | "Hand on Heart, Gratitude" | "Sometimes that shifts the whole field." / "... with real heart magic." / the gratitude paragraph: "Gratitude comes like icing on the cake. Being thankful for every lesson, difficult experience, reprieve, heart opening, and moment of compassion can create a deep connection with the sacred. Never force gratitude. Let it bubble up gently." | the post | The gratitude paragraph could sit in any wellness guide: it doesn't say what gratitude does in a hard trip or when you turn to it. | **Question 15.** The rest is mine to rework. |
+| 11 | "Demons, Jinn, and Entities" | "Hatred, fear, shame, pride, and rage make hooks. Love removes hooks." / "Panic fights panic, hatred fights hatred, pride fights pride, and suddenly a small war is running inside consciousness." / "Practice being the space rather than the storm." | the post | Slogans, where the section's real content is what you did and what you showed her. Your last paragraph already says the hooks point in your words. | Mine to rework. With the three cut, the two middle paragraphs read [Human High 77 by themselves](https://www.pangram.com/history/72c0f70c-519a-4452-86c4-b729f3045d1f) but the section still reads [AI 53%](https://www.pangram.com/history/b3868f54-7631-4833-a5c8-f3f646f8b36c). **Question 16**: what you showed her. |
+| 12 | "Spiritual ≠ "Ass-Kicking"" | "Doing those things in the room with that person is how we make tripsitting, shadow work and the path practical." | mine, from the post's closer | A closer that sums up the paragraph before it. | Mine: it goes, checked with its section. |
+| 13 | "Get Mental-Health Help If:" | "The trauma material is bigger than the room can hold" | the post | A figure where a plain sign belongs, in a list of plain signs. | Mine to say plainly. |
+| 14 | "Plan a Trip or Ceremony" | "Set up the space you'll be in ..." / "Go in curious about what might come up, along with gentle intentions ..." / "know what you're taking and roughly how much, and look up what it mixes badly with and any medical concerns" / "the sitter ... keeps you safe and offers you choices if relevant" / "give it some closure" / "Use this sequence for planned sessions." | mine | The standard planning checklist in prose. What is yours in the section stands out from it: starting early so there is time to sleep, training to send love beforehand, the woman in Kenya, no redosing, the "plastic" day after. | Mine to rework from what the guide already says to do beforehand (the remedies tried at low doses ahead of time, the numbers saved). |
+
+## 4. Read and left alone
+
+- **The emergency parts**: Call Medics For, the brain checks, Active Seizure, the MDMA and serotonin syndrome sections, the remedies. They are checklists or your own research and experience, and they are specific.
+- **Your own versions**: The First Five Minutes, When Talk Turns to Harm, Abuse Memories Surface?, After the Storm, Lingering Symptoms?, the (Re)defining "Bad Trip" paragraphs, Shadow Thoughts, The Feel-Good Bypass, Off the Healing Treadmill.
+- **Two lines you chose**: "Grounding is love becoming practical." (you kept it in round 32) and "The hierarchy appears before the mystical sections because love doesn't require us to ignore the body." (you put it back in round 27).
+
+## 5. Pangram on the same places (batches h108b and h108c)
+
+Each cut check has one change in it, and three sections were also checked as they stand, so the two can be compared.
+
+| What | As it stands | With only the generic lines cut |
+| --- | --- | --- |
+| My Acute Rescue Remedies, the opening | [AI 22%](https://www.pangram.com/history/235af7bf-4a91-4e0d-b1a4-89d638262ead): AI High 37 and AI Low on the cut paragraph, Human Low on two lines beside it | [Human, High 263, one window](https://www.pangram.com/history/a550e2df-bf06-4f06-baf5-8c7d9357b296) |
+| Dealing With Sorrow | [AI 79%](https://www.pangram.com/history/1e572807-d21c-4e94-94c3-a2a07dd7eb97): Human High 37 on the first paragraph, AI (Low to High) on everything after the quote | [AI 79%](https://www.pangram.com/history/0b8a4eb0-339a-408a-9f40-0a9b35992e4c), the same windows |
+| Helping? Anchor, Not Guru | [AI 100%](https://www.pangram.com/history/8a37f401-a44f-4f43-8d79-03f8116f88ef): AI High 99 on the first two paragraphs | [AI 89%](https://www.pangram.com/history/556cc2f1-34f0-4c88-994e-853c90b97110): the same AI High 99, your question Human Low 18 |
+| Demons, Jinn, and Entities | [AI 41%](https://www.pangram.com/history/8e64334b-1c8c-42cb-a2df-6d293c14ff45) (turn 105, one paragraph out) | [AI 53%](https://www.pangram.com/history/b3868f54-7631-4833-a5c8-f3f646f8b36c): Human High on your story, AI from "I don't have to settle ..." to "... not on love", Human Low on the last paragraph; the two cut paragraphs [Human High 77 by themselves](https://www.pangram.com/history/72c0f70c-519a-4452-86c4-b729f3045d1f) |
+| "My Brain Feels Damaged", the steps | below High by its own earlier checks | [AI 69% alone](https://www.pangram.com/history/31f0422e-5687-43d3-8ead-5137222b29b9); [AI 32% after the bleeding paragraph](https://www.pangram.com/history/ef790d7f-7e31-466e-bd81-037341b9b55b), your paragraph Human High 75 in it |
+
+Two things this shows. Where the generic lines were the whole problem (the Rescue Remedies opening), cutting them is enough. Everywhere else the section reads AI as a piece, and "Dealing With Sorrow" does so although each of its paragraphs passed by itself, so the count of blocks left has been too low.
+
+## 6. The order from here
+
+1. "No Rash Actions" (row 8), with your new section after it, as one piece.
+2. "Helping? Anchor, Not Guru" with "What to Do and Say" (rows 6 and 7).
+3. "Demons, Jinn, and Entities" (row 11), with your answer to question 16 if you give one.
+4. "Dealing With Sorrow" and "Hand on Heart, Gratitude" (rows 9 and 10).
+5. The steps in "My Brain Feels Damaged" (row 1), "Plan a Trip or Ceremony" (row 14), then the small ones (rows 4, 5, 12, 13).

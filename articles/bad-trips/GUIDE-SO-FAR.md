@@ -588,12 +588,15 @@ Treat trip content first as **experience-content**, rather than fact-content. Be
 
 ## If the Trip Feels Amazing
 
-The action lock matters especially when the state feels blissful: *I am God. I am chosen. Everybody must hear this tonight. I finally understand everything.* Bliss is not proof of safety, and it often makes grounding less welcome.
+The action lock applies even more when the trip feels blissful and you're thinking "I am God. I am chosen. Everybody must hear this tonight. I finally understand everything." The important thing is whether you can question your thoughts. Most people don't practice this in daily life, and then when their thoughts get super powerful, they don't understand how to choose the skillful ones. If everyone "must" do something, what happens when reality hits and they don't do it? That's what happens in daily life, so if God isn't able to handle that, that's not a very powerful God. What happens when someone says your ideas are wrong, can you listen and consider their points? That's what differentiates grandiosity and mania from genuine spiritual insight. It doesn't mean that everyone has to understand you for your experience to be valid for you, but it's not valid for them until they decide that it is.
 
-**Two questions while glowing:**
+**Two questions that help at this point would be:**
 
-1. **Have I slept?** Going without sleep can set mania off by itself, so adhering to a normal sleep schedule should be prioritized over any mission, even if you don't feel tired when you should.
-2. If the lost sleep, racing thoughts and/or pressured speech (talking so fast nobody can get a word in) have come around before, or everyone's telling you you're not yourself, show those pattern observations to a grounded person or a professional before you act on any compulsion.
+1. **How much and how deeply have I slept?** Because going without deep, relaxing, restorative sleep can set mania off by itself, so adhering to a normal sleep schedule should be prioritized over any mission, even if you don't feel tired when you should. And besides, everyone needs to get deep restorative sleep, so what is the mission worth if it can't even accomplish that first?
+
+2. **Is this pattern I'm in now something I've already learned about?** It helps to reflect on that, because almost invariably in life we go through lessons we already learned to some extent, due to a lack of integration. And when we ignore the lessons, they come back more forcefully, but with less room for nuanced understanding. If we can go back and see why we failed to apply them in the past, we can ask something more useful this time, even if it's just "help me understand how to integrate this better than I have before, considering how it tends to play out."
+
+Anyone who has lived for a bit has already gone through periods where they didn't sleep well and their mind wasn't working optimally as a result. Other people are important to rely on as mirrors when our self-awareness lags behind. If the lost restorative sleep, racing thoughts and/or pressured speech (talking so fast nobody can get a word in) have come around before, or everyone's telling you you're not yourself, show those pattern observations to a grounded person or a professional before you act on any compulsion.
 
 # Shadow Work
 

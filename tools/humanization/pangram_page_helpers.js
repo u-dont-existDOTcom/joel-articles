@@ -5,6 +5,9 @@
 //   [headline, ai likelihood (2 decimals), words, "label, confidence, words; ...", "HH:MM:SS" UTC, "/uuid", [flagged windows]]
 // items: [[key, text, sha256], ...]. __run is the source the page held on 2026-10-17 (read back from the page); __readC is
 // rebuilt from bNNN-read.js and checked against batch 427g's saved results.
+// The page runs its timers only while a script call is waiting on it (2026-12-06: a batch left alone had clicked two of
+// five texts minutes later). Start __run without awaiting it, then poll window[name] with calls that wait, e.g.
+// `await new Promise(r => setTimeout(r, 30000)); JSON.stringify(window[name])`, until it ends with 'end'.
 window.__run = async function(name, items) {
   window[name] = [];
   const log = m => window[name].push(m);

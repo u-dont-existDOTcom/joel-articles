@@ -1,25 +1,24 @@
 # What is left (as of the ledger's last result): the guide's blocks below Human High or with no check of their words
 
-230 blocks of 8 words or more; 17 left.
+233 blocks of 8 words or more; 14 left.
+
+**The count is too low.** It goes by each block's own checks, and a section whose blocks all passed alone may never have been checked whole (lesson bad-trips-2026-12-06k). Sections known to read AI as a whole, as the guide has them: "Dealing With Sorrow" ([AI 79%](https://www.pangram.com/history/1e572807-d21c-4e94-94c3-a2a07dd7eb97), every paragraph passed alone), "Helping? Anchor, Not Guru" ([AI 100%](https://www.pangram.com/history/8a37f401-a44f-4f43-8d79-03f8116f88ef)), "Demons, Jinn, and Entities" ([AI 41% with one paragraph out](https://www.pangram.com/history/8e64334b-1c8c-42cb-a2df-6d293c14ff45)), and the opening of "My Acute Rescue Remedies" ([AI 22%](https://www.pangram.com/history/235af7bf-4a91-4e0d-b1a4-89d638262ead); Human High in one window with B87 out, his to decide). The read of the whole guide for generic lines found the same places: [RESULTS-H107.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/humanize/h91-20261201/RESULTS-H107.md).
 
 | Block | Section | Words | Why | Latest reading | Lineage | Keeps his words |
 |---|---|---|---|---|---|---|
-| B144 | "My Brain Feels Damaged" | 113 | AI window | AI-Generated Low 1; AI-Generated Medium 2; AI-Generated High 28; AI-Generated Me | bad-trips "My Brain Feels Damaged": B144 as the guide has it | c4-humic-no-first, r39-humic |
+| B144 | "My Brain Feels Damaged" | 113 | AI window | AI-Generated Medium 2; AI-Generated High 28; AI-Generated High 19; AI-Generated  | bad-trips "My Brain Feels Damaged": B144 as the guide has it | c4-humic-no-first, r39-humic |
 | B258 | Get One Human Anchor | 42 | AI window | AI-Generated High 43 | bad-trips Get One Human Anchor: B258 as the guide has it (h9 |  |
 | B272 | Alone at 3 a.m. | 38 | AI window | AI-Generated High 40 | bad-trips Alone at 3 a.m.: B272 as the guide has it (h94) | q4-note-quote |
 | B282 | What to Do and Say | 41 | AI window | AI-Generated High 10; AI-Generated Medium 4; AI-Generated High 22; AI-Generated  | bad-trips What to Do and Say: B282 as the guide has it (h94) | t16-room-cuts, t17-room-cut |
-| B324 | If the Trip Feels Amazing | 38 | AI window | AI-Generated Low 25; AI-Generated Medium 13 | bad-trips If the Trip Feels Amazing: B324 as the guide has i |  |
-| B327 | If the Trip Feels Amazing | 80 | AI window | AI-Generated Low 8; AI-Generated High 32; AI-Generated Low 1; AI-Generated High  | bad-trips If the Trip Feels Amazing: what turns his B327 in  | t106-two-questions-his |
-| B395 | Demons, Jinn, and Entities | 27 | AI window | Human High 29; Human Medium 3; Human High 60; AI-Generated Low 30; AI-Generated  | bad-trips Demons, Jinn, and Entities: the section without B3 |  |
+| B395 | Demons, Jinn, and Entities | 27 | AI window | Human High 29; Human Medium 3; Human High 28; Human Medium 8; Human High 24; AI- | bad-trips Demons, Jinn, and Entities: the section with the s |  |
 | B399 | Demons, Jinn, and Entities | 32 | AI window | AI-Generated High 32 | bad-trips Demons, Jinn, and Entities: B399 as the guide has  |  |
-| B82 | Helping? Anchor, Not Guru | 32 | AI window | AI-Generated High 34 | bad-trips Helping? Anchor, Not Guru: B82 as the guide has it |  |
-| B83 | Helping? Anchor, Not Guru | 44 | AI window | AI-Generated Low 2; AI-Generated High 32; AI-Generated Medium 12 | bad-trips Helping? Anchor, Not Guru: B83 as the guide has it | r15-helper-phrase |
-| B87 | My Acute Rescue Remedies | 28 | AI window | AI-Generated Medium 8; AI-Generated High 13; AI-Generated Medium 8 | bad-trips My Acute Rescue Remedies: B87 as the guide has it  |  |
+| B82 | Helping? Anchor, Not Guru | 32 | AI window | AI-Generated High 99; AI-Generated Medium 2; AI-Generated High 22; AI-Generated  | bad-trips Helping? Anchor, Not Guru: the section as it stand |  |
+| B83 | Helping? Anchor, Not Guru | 44 | AI window | AI-Generated High 99; AI-Generated Medium 2; AI-Generated High 22; AI-Generated  | bad-trips Helping? Anchor, Not Guru: the section as it stand | r15-helper-phrase |
+| B87 | My Acute Rescue Remedies | 28 | AI window | Human High 37; Human Low 9; AI-Generated Low 14; AI-Generated High 37; AI-Genera | bad-trips My Acute Rescue Remedies: the opening as it stands |  |
 | B97 | Get Mental-Health Help If: | 32 | AI window | AI-Generated High 36 | bad-trips Get Mental-Health Help If:: B97 as the guide has i |  |
 | R27-PFA2 | The First Five Minutes | 54 | AI window | AI-Generated High 56 | bad-trips The First Five Minutes: R27-PFA2 as the guide has  | r24-his-versions, r27-his-versions |
 | B387 | Hand on Heart, Gratitude | 61 | Low window | Human Written High 22; Human Written Low 39 | bad-trips Hand on Heart, Gratitude: B387 as the guide has it |  |
 | R37-CHEST-LIST | Chest Pain and Injury | 57 | Low window | Human Written Low 13; Human Written Medium 11; Human Written High 27; Human Writ | bad-trips Chest Pain and Injury: R37-CHEST-LIST as the guide | r37-teach-chest |
-| B136 | Act Now on SS | 1056 | Medium window | Human Written High 203; Human Written Medium 56; Human Written High 837 | bad-trips Act Now on SS: B136 as the guide has it (h94) | c1-ss-call-any, r41-cyp-his, r48-teach-ss, r49-asked-answers, r49-his-steps, r50-ss-steps, r51-answers, r53-answers |
 | R31-ALONE | Alone at 3 a.m. | 41 | Medium window | Human Written High 31; Human Written Medium 10 | bad-trips Alone at 3 a.m.: R31-ALONE as the guide has it (h9 | K24, r31-method-where |
 
 ## His own words, not work left (36 blocks)
