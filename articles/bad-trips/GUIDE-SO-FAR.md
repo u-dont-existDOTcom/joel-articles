@@ -813,15 +813,13 @@ When shadow work is bypassed in meditation and therapy, it may appear in ordinar
 
 # After the Storm
 
+It can feel like the more cosmic the story sounds, the bigger the insight. But the fruit of an insight is whether suffering goes down and love gets more available.
+
 Don't make huge decisions or diagnose yourself from an intense night. You don't need to assume every vision was literal, nor that anything you realized is actually true (or false). Ask your body what it needs from you now. I'm betting it will tell you: Give me sleep, natural food, pure water, a nice nature walk. It helps to integrate the experience via journaling your feelings, and talking with someone grounded (not the 20 chaotic people who are still coming down). To prevent your mind from giving spirituality a negative connotation, engage in some calm prayer or gentle meditation.
 
-**No "another ceremony will fix this" reflex.**
+It's tempting to go back in after a rough night and fix it with another ceremony. But the [reddit poster](https://www.reddit.com/r/mdmatherapy/comments/17nne25/reaching_resolution_32_sessions_over_5_years_for/) in [Off the Healing Treadmill](#§off-the-healing-treadmill) went through dozens of MDMA sessions that felt harmful before one finally helped her, and very few people could keep that up, even if her success could be generalized. Integration therapy has you investigate what the blockage is. Diagnose and debug why that session didn't work or made things worse while you're sober and thinking well. The same advice applies for the results from intense breathwork, fasting, pushing kundalini, going without sleep, or meditating or stretching to extremes.
 
-Don't take more psychedelics, cannabis or ketamine, do intense breathwork, fast, push kundalini, deprive yourself of sleep, meditate or stretch to extremes, or schedule "another ceremony to fix it" while destabilized. Deep practice can wait until the floor is back.
-
-Then ask what actually happened. What was medical or environmental? What was emotional? What was old trauma? What was fantasy? What was useful? What changed behavior? What needs therapy, an apology, rest, or plain practical action?
-
-It can feel like the more cosmic the story sounds, the bigger the insight. But the fruit of an insight is whether suffering goes down and love gets more available.
+Sometimes the blockage was medical or environmental rather than psychological. Sometimes there's a change in one's outward life that's needed in addition to inner change.
 
 ![](https://substack-post-media.s3.amazonaws.com/public/images/287aef23-c49e-4977-a360-504aa2b632e4_1122x1402.png)
 

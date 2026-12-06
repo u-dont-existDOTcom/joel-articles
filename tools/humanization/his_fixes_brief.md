@@ -470,6 +470,15 @@ that still reads the first way.
    tie word ("instead", "though", "too") that could lead its sentence, a verb that sends the reader somewhere the text
    gives no reason to go, a bracket that isn't beside what it explains, and words in it the sentence already says.
 
+44. **Questions where facts would do, and don'ts where an act would do.** The guide's "Then ask what actually happened.
+   What was medical or environmental? What was emotional? What was old trauma? ..." (eight questions) became his
+   "Sometimes the blockage was medical or environmental rather than psychological. Sometimes there's a change in one's
+   outward life that's needed in addition to inner change."; a list of nine don'ts ("don't take more psychedelics,
+   cannabis or ketamine, do intense breathwork, ...") became "Integration therapy has you investigate what the blockage
+   is. Diagnose and debug why that session didn't work or made things worse while you're sober and thinking well."
+   (2026-12-06, "7 i fixed it"). A question turned into a task ("sort what happened into ...") reads no better than
+   the question. Mark a question the writer could have answered, and a don't that could be the act to do in its place.
+
 When the text is a rewrite of another, also mark every detail, reason or line it adds that the text it rewrites and its
 section don't already hold (lesson romance-2026-11-22f: a blind rewrite added "my month with a bad knee", a month he never
 gave; his rule: "don't confabulate things about my life").
