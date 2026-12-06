@@ -1,0 +1,14 @@
+{
+ "core": {
+  "lineage": "neuro-de-armoring/POTASSIUM-MP-CORE-X1206G",
+  "scope": "paragraph",
+  "name": "k1n with only the three changes that carry his fix (inference, evidence relation, bridge)",
+  "text": "The Science: On Strategy A, the BHB salts bring their own sodium, which can push your blood pressure up, and so it makes sense to balance that additional sodium impact on your pressure by eating more potassium (Aburto, et al, 2013). Potassium seems to help your brain too, as evidenced by one diet trial that showed people who ate more of it and less salt ended up in a slightly better mood and less tired (Torres, et al, 2008). Thinking and memory tend to be better with more potassium as well, at least among the 4,213 Chinese adults over 50 whose diets were studied (Na, et al, 2022). It can even ease the mood and behavior problems brought on by steroid drugs, which act like the stress hormone cortisol that we've been trying to reduce with this protocol, as potassium supplements did for 13 of 16 children with leukemia (Pariury, et al, 2019). This lines up with folks online, who say potassium helped them feel emotions again, or tie their panic attacks to low potassium.",
+  "chance": 0.55,
+  "tells": "k1n's hedge, nouns, S3 and S4 form kept",
+  "human_tells": "\"so it makes sense to balance\", \"as evidenced by one diet trial that showed\", \"that we've been trying to reduce with this protocol\" (a model writes \"brings it back down\", \"since people in a diet trial\", \"which act like cortisol\")",
+  "diagnosis": "the forward test of the finding of checks-1206g2: the three relations said, nothing else from his version",
+  "humanized": "three phrases of his in k1n",
+  "trail": "x1206g: his fix of the potassium science paragraph (f5a583af) taken apart in minimal pairs, his ask of 22:58 UTC"
+ }
+}

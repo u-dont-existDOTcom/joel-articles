@@ -1,6 +1,6 @@
 {
- "built": "2026-12-06 21:41 UTC",
- "source_sha256": "f813ffb82fc534716e523703c05e268b60caaa36a1f53922f112ff63283007a5",
+ "built": "2026-12-06 23:23 UTC",
+ "source_sha256": "534dcf762f4a5a96ffdebc4320b4e6bcc9973113977a77f456e435ef9d38f507",
  "stages": [
   {
    "id": "start",
@@ -114,8 +114,8 @@
        "fields": {
         "Rule": "The reader sees early how a sentence follows from the one before, and how paragraphs and ideas connect; this is judged by reading, not by where a link word sits. A sentence that starts \"In one trial on...\" out of nowhere is the failure he keeps finding. In his D-serine paragraph (2026-12-02), each sentence follows from the one before, most with a word that says how: \"Because ...\", \"And that receptor only opens once ...\", \"We only have therapy trials for D-cycloserine (DCS) though ...\", \"That's the reason ...\". In his Unlock paragraph (2026-12-02), the studies are tied to what they show before they come: \"we use \"System Reformats\" (Psychedelics and Iboga) which help new neurons, axons, and connections grow and regenerate.\"",
         "Why": "Joel, 2026-11-22: \"S2 doesn't follow from S1 ... what's connecting them? even \"So\" would connect\" Joel, 2026-11-28: \"one classic fail eexample you keep making for some reason is a sentence that begins, \"In one trial on..\" like out of nowhere, totally unexpected. whenever i read AI articles people publish it always takes like so long for me to understand anything becauuse of how disconnected it all is\" Joel, 2026-12-06 20:55 UTC, refusing to help with a teaching card whose evidence paragraph went on \"In a review of 16 children with leukemia whose ...\": \"i'm not helping you with the cards because you're not listening to the rules i already gave you. look at what you have there.\" Then, of \"In a review...\": \"where is that coming from? no introduction? why should i read? i'm done\" (lesson neuro-2026-12-06f)",
-        "Also": "a connective that answers nothing is itself a tell, not a harmless word. Joel, 2026-12-02, cutting one word from a list entry: \"now almost all high conf after i removed \\\"though\\\" since that wasn't responding to anything\" (\"Their FAQ says they are U.S. only for now, though\" set up a contrast with nothing before it; f5d66763).",
-        "Checked by": "judgment, and since 2026-12-06 a pointer and a refusal: `tools/humanization/tells_lint.py` O83 points at a sentence of mine that opens on a study (\"In a review of ...\", \"In rat brain cells, ...\", \"When 9 healthy people took ...\"), and `suggestion_review.py` refuses a teaching card with one in its new words until its \"connect_ok\" names the words before it that tell the reader what the study shows and why it is here (lesson neuro-2026-12-06f: the judgment was skipped on the try that went on his card, twice in two cards).",
+        "Also": "in a paragraph that gives evidence, every claim-and-study sentence says its study as the evidence, and the paragraph says the step from a fact to what the reader does and the tie from a fact to what the article is working on. Joel, 2026-12-06, after fixing the potassium science paragraph himself: \"i keep fixing this kind of thing over and over\" (his version Human High in one window, f5a583af; mine AI-Assisted 50%, 816dce68). Minimal pairs: no one change of his lifted mine; the inference (\"and so it makes sense to balance ... by eating more potassium\"), the study said as evidence (\"as evidenced by one diet trial that showed\") and the tie (\"the stress hormone cortisol that we've been trying to reduce with this protocol\") carried it, with one more claim-and-study sentence said his way; the hedge, the nouns and the reader's-situation phrasing were noise. A fresh writer that made the same moves in its own polished words read AI every time (76%, 95%, 100%, 100%), so the regression case `neuro-potassium-evidence-20261206` (`tools/humanization/regression_cases.json`) stays open, and his plain wording is the model for the fix (way 47 of `his_fixes_brief.md`; lesson neuro-2026-12-06g).",
+        "Checked by": "judgment, and since 2026-12-06 a pointer and a refusal: `tools/humanization/tells_lint.py` O83 points at a sentence of mine that opens on a study (\"In a review of ...\", \"In rat brain cells, ...\", \"When 9 healthy people took ...\"), and `suggestion_review.py` refuses a teaching card with one in its new words until its \"connect_ok\" names the words before it that tell the reader what the study shows and why it is here (lesson neuro-2026-12-06f: the judgment was skipped on the try that went on his card, twice in two cards). Since 2026-12-06 also O84, a study tucked behind \"since\", \"as ... did for\" or \"at least among\" with its citation trailing (a pointer: the regression case shows the lint can be satisfied by text that still reads AI).",
         "Stages": "sense, humanize",
         "Links": "builds on R-payoff-first; goes with R-reads-well-first",
         "Replaces": "audit cards C02, C03; the \"first five words\" test in the receipt tool; lessons bad-trips-2026-11-22 (ties), neuro-2026-12-02b (his ties in the D-serine paragraph), neuro-2026-12-02g (studies tied to what they show)",
@@ -2373,6 +2373,26 @@
        "links": [],
        "status": "active",
        "anchor": "r-way-46--a-label-a-repeated-rule-or-a-slogan-where-his-reason-would-be"
+      },
+      {
+       "id": "R-way-47",
+       "title": "Each study tucked behind a small connective, the citation trailing; the inference and the tie left out",
+       "fields": {
+        "Rule": "My potassium science paragraph (AI-Assisted 50%), \"Potassium seems to help your brain too, since people who ate more of it and less salt in a diet trial ended up in a slightly better mood and less tired (...). Thinking and memory tend to be better with more potassium as well, at least among the 4,213 Chinese adults over 50 whose diets were studied (...).",
+        "Why": "From his fixes: the read against his fixes, way 47, with his words and examples there.",
+        "Checked by": "judgment: a fresh reader with the read against his fixes marks it before a check",
+        "Stages": "sense, humanize",
+        "Replaces": "tools/humanization/his_fixes_brief.md, way 47",
+        "Status": "active",
+        "Record": "way 47 of the read against his fixes (the full text, his words and examples: https://github.com/u-dont-existDOTcom/joel-articles/blob/main/tools/humanization/his_fixes_brief.md)"
+       },
+       "stages": [
+        "sense",
+        "humanize"
+       ],
+       "links": [],
+       "status": "active",
+       "anchor": "r-way-47--each-study-tucked-behind-a-small-connective-the-citation-trailing-the-inference-and-the-tie-left-out"
       },
       {
        "id": "R-read-against-his-fixes",
@@ -4949,7 +4969,7 @@
   }
  ],
  "counts": {
-  "B1": 93,
+  "B1": 94,
   "B2": 13,
   "B3": 28,
   "B4": 15,

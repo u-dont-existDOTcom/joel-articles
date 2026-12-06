@@ -1,0 +1,24 @@
+[
+ {
+  "key": "rep3",
+  "name": "Blind replay, second lesson wording, version 1",
+  "lineage": "neuro-de-armoring/POTASSIUM-REPLAY3-X1206G",
+  "scope": "paragraph",
+  "words": 192,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "dcc54b2046c7ebf397682dd2e47de3426639af5879ead2e19cf41cb31b2eeed3"
+ },
+ {
+  "key": "rep4",
+  "name": "Blind replay, second lesson wording, version 2",
+  "lineage": "neuro-de-armoring/POTASSIUM-REPLAY4-X1206G",
+  "scope": "paragraph",
+  "words": 196,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "46cd43a9dba953e4100979bca91636e15dafe66825f537fede736d2113f36ec7"
+ }
+]

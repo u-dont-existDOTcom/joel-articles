@@ -500,6 +500,27 @@ that still reads the first way.
    for the reader's state taken from outside the article, and a rule from an earlier section said again; say where in
    the article the author already reasons about that thing, if he does.
 
+47. **Each study tucked behind a small connective, the citation trailing; the inference and the tie left out.** My
+   potassium science paragraph (AI-Assisted 50%), "Potassium seems to help your brain too, since people who ate more of
+   it and less salt in a diet trial ended up in a slightly better mood and less tired (...). Thinking and memory tend to
+   be better with more potassium as well, at least among the 4,213 Chinese adults over 50 whose diets were studied
+   (...). It can even ease the mood and behavior problems brought on by steroid drugs, which act like cortisol, as
+   potassium supplements did for 13 of 16 children with leukemia (...).", became his (Human High, one window): "...
+   and so it makes sense to balance that additional sodium impact on your pressure by eating more potassium (...).
+   Potassium also helps your brain, as evidenced by one diet trial that showed people who ate more potassium and less
+   sodium ended up ... Thinking and memory tend to be better with more potassium as well, as shown in the Na, et al,
+   2022 diet trial that studied 4,213 Chinese adults over 50. Potassium can even ease the mood and behavior problems
+   brought on by corticosteroid drugs, which act like the stress hormone cortisol that we've been trying to reduce with
+   this protocol. That was shown by Pariury, et al, in 2019, in a study of children with leukemia (13 out of 16 showed
+   improvement)." (2026-12-06: "i keep fixing this kind of thing over and over"; lesson neuro-2026-12-06g; the
+   regression case neuro-potassium-evidence-20261206). Minimal pairs showed what carries it: the inference to what the
+   reader does, each study said as the evidence, and the tie to what the article is working on; the hedge, the nouns
+   and the reader's-situation phrasing were noise, and no one change was enough: every claim-and-study sentence needed
+   it. Mark a sentence whose study hangs off "since", "as ... did for" or "at least among" with its citation at the end,
+   an appositive bridge ("which act like X") where the article has a reason to name, and an effect stated where the
+   reader needs the step to an action. Write the fix in plain words close to his; a model's polished wording of the
+   same moves read AI 100%.
+
 When the text is a rewrite of another, also mark every detail, reason or line it adds that the text it rewrites and its
 section don't already hold (lesson romance-2026-11-22f: a blind rewrite added "my month with a bad knee", a month he never
 gave; his rule: "don't confabulate things about my life").

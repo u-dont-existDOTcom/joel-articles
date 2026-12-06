@@ -1,0 +1,24 @@
+[
+ {
+  "key": "c3",
+  "name": "CORE plus his S3 (the study named in the prose)",
+  "lineage": "neuro-de-armoring/POTASSIUM-MP-C3-X1206G",
+  "scope": "paragraph",
+  "words": 175,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "1530b35f48d702ae58cc1c63a49a87c19f1c909771717459569bb8cfab632b4b"
+ },
+ {
+  "key": "c4",
+  "name": "CORE plus his S4 (claim ends on the bridge, evidence its own sentence)",
+  "lineage": "neuro-de-armoring/POTASSIUM-MP-C4-X1206G",
+  "scope": "paragraph",
+  "words": 182,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "691d15541365fd0c363d11bcbde45c553796e468b97d6bd5ce988bb275fd4edc"
+ }
+]

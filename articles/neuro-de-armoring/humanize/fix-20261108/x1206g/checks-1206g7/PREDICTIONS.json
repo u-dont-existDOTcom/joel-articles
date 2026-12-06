@@ -1,0 +1,24 @@
+[
+ {
+  "key": "acc2",
+  "name": "His version, Na 2022 as \"the Na, et al, 2022 study of\"",
+  "lineage": "neuro-de-armoring/POTASSIUM-SCI-HIS-X1206G",
+  "scope": "paragraph",
+  "words": 182,
+  "call": "Human",
+  "chance": 0.7,
+  "why": "see the ledger record",
+  "sha256": "03d336d6e7fd48e7f6cf52a71faca80f7281de62188d1db50357a4badde374aa"
+ },
+ {
+  "key": "acc3",
+  "name": "acc with the online sentence reworded",
+  "lineage": "neuro-de-armoring/POTASSIUM-SCI-HIS-B-X1206G",
+  "scope": "paragraph",
+  "words": 187,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "98586d0205247467bdd05e8f63e56eb280b48f1c30804495c30401e1ae24e859"
+ }
+]

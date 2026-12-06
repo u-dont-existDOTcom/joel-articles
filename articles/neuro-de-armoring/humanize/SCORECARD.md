@@ -16,7 +16,7 @@ Built by `tools/humanization/pangram_ledger.py build` from `articles/neuro-de-ar
 | web app, his account, run by the lane in the desktop app's browser pane (E356) | 38 | 34 (89%) | 87% | 13% | 8% | 0.183 (base 0.114, 38) |
 | pangram-4.1-substack | 1 | 1 (100%) | 100% | 0% | 0% | 0.000 (base 0.000, 1) |
 | Pangram 4.1 (web app) | 21 | 11 (52%) | 48% | 52% | 90% | 0.212 (base 0.249, 21) |
-| Pangram 4.1 (web app, his account, in the desktop app's browser pane) | 640 | 462 (72%) | 52% | 48% | 40% | 0.212 (base 0.249, 640) |
+| Pangram 4.1 (web app, his account, in the desktop app's browser pane) | 671 | 485 (72%) | 52% | 48% | 42% | 0.211 (base 0.250, 671) |
 | Pangram 4.1 (web app, his account, Claude in Chrome in his browser) | 29 | 22 (76%) | 52% | 48% | 45% | 0.179 (base 0.250, 29) |
 
 ## pangram 4.1, the API (Joel's key, run on his laptop; E218)
@@ -243,27 +243,27 @@ Calibration:
 
 | window | calls | right | always AI would be | always Human would be | I said Human | Brier (base-rate Brier, calls with a chance) |
 |---|---|---|---|---|---|---|
-| the latest 50 | 50 | 44 (88%) | 62% | 38% | 42% | 0.196 (base 0.236, 50) |
-| the latest 100 | 100 | 85 (85%) | 51% | 49% | 50% | 0.201 (base 0.250, 100) |
-| all | 640 | 462 (72%) | 52% | 48% | 40% | 0.212 (base 0.249, 640) |
+| the latest 50 | 50 | 39 (78%) | 40% | 60% | 78% | 0.204 (base 0.240, 50) |
+| the latest 100 | 100 | 84 (84%) | 48% | 52% | 60% | 0.198 (base 0.250, 100) |
+| all | 671 | 485 (72%) | 52% | 48% | 42% | 0.211 (base 0.250, 671) |
 
 The boundary mix (what was checked; accuracy differs a lot between a paragraph and a section):
 
 | scope or kind | calls | right | always AI would be | always Human would be | I said Human | Brier (base-rate Brier, calls with a chance) |
 |---|---|---|---|---|---|---|
-| paragraph | 473 | 334 (71%) | 53% | 47% | 39% | 0.215 (base 0.249, 473) |
-| pair | 92 | 70 (76%) | 52% | 48% | 41% | 0.206 (base 0.250, 92) |
+| paragraph | 502 | 356 (71%) | 52% | 48% | 41% | 0.214 (base 0.250, 502) |
+| pair | 93 | 71 (76%) | 52% | 48% | 42% | 0.205 (base 0.250, 93) |
 | section | 21 | 16 (76%) | 33% | 67% | 71% | 0.210 (base 0.222, 21) |
-| stretch | 54 | 42 (78%) | 59% | 41% | 33% | 0.194 (base 0.241, 54) |
+| stretch | 55 | 42 (76%) | 60% | 40% | 35% | 0.197 (base 0.240, 55) |
 
 Calibration:
 
 | my chance of a 100% Human result | calls | mean chance | read Human |
 |---|---|---|---|
-| 0.2 to 0.4 | 184 | 0.31 | 30% |
-| 0.4 to 0.6 | 397 | 0.48 | 49% |
-| 0.6 to 0.8 | 95 | 0.65 | 83% |
-| 0.8 to 1.0 | 10 | 0.82 | 100% |
+| 0.2 to 0.4 | 188 | 0.31 | 29% |
+| 0.4 to 0.6 | 422 | 0.48 | 50% |
+| 0.6 to 0.8 | 114 | 0.64 | 82% |
+| 0.8 to 1.0 | 11 | 0.82 | 100% |
 
 ## Pangram 4.1 (web app, his account, Claude in Chrome in his browser)
 
@@ -289,11 +289,11 @@ Calibration:
 | 0.6 to 0.8 | 6 | 0.65 | 100% |
 | 0.8 to 1.0 | 1 | 0.80 | 100% |
 
-## Misses since the ledger (208)
+## Misses since the ledger (216)
 
 | cause | misses |
 |---|---|
-| not explained yet | 167 |
+| not explained yet | 175 |
 | shape | 19 |
 | register | 4 |
 | context | 2 |
@@ -317,14 +317,6 @@ The latest:
 
 | check | lineage, try | said | read | cause |
 |---|---|---|---|---|
-| [pc2](https://www.pangram.com/history/86913eaf-3618-4d40-8819-41d980c00456) | neuro-de-armoring/PS-DOSE-PC-X1206B, 1 | AI | Human | **not explained yet** |
-| [pc3](https://www.pangram.com/history/d92a3893-1ebf-42bf-b07c-8c634eb1b26f) | neuro-de-armoring/PS-DOSE-PC-X1206C, 1 | AI | Human | **not explained yet** |
-| [c3](https://www.pangram.com/history/bc7213c1-aed6-40c5-8fcc-a4e655ac39ba) | neuro-de-armoring/CATCH-X1206C, 1 | Human | AI or mixed | **not explained yet** |
-| [pf3](https://www.pangram.com/history/0a3dfe87-d3ab-4119-83b5-0b8382178b58) | neuro-de-armoring/PAIR-DOSEPC2-FOOD3-X1206A, 1 | AI | Human | **not explained yet** |
-| [k2](https://www.pangram.com/history/791411dd-4ed7-47c3-8bcc-8c7ce6698584) | neuro-de-armoring/POTASSIUM-SCI2-X1206A, 1 | AI | Human | **not explained yet** |
-| [pf6](https://www.pangram.com/history/6c069bf5-5d0f-40f0-9b6c-90897e84e66c) | neuro-de-armoring/PAIR-DOSEPC3-FOOD5-X1206A, 1 | Human | AI or mixed | **not explained yet** |
-| [pf5](https://www.pangram.com/history/3d5d4354-fce6-4d56-baf2-4743571765e5) | neuro-de-armoring/PAIR-DOSEPC2-FOOD5-X1206A, 1 | Human | AI or mixed | **not explained yet** |
-| [sec](https://www.pangram.com/history/025610ba-f143-42be-ae1e-450bdf5fb95d) | neuro-de-armoring/SEC-PS-X1206B, 1 | AI | Human | **not explained yet** |
 | [c4](https://www.pangram.com/history/7724d523-75d1-48f6-a583-128b0845d6b8) | neuro-de-armoring/CATCH-X1206H, 1 | Human | AI or mixed | **not explained yet** |
 | [fn2](https://www.pangram.com/history/810cca86-6c41-4e11-8e10-1c91bc20d26c) | neuro-de-armoring/SULFORAPHANE-FN-X1206E, 1 | Human | AI or mixed | **not explained yet** |
 | [k3f](https://www.pangram.com/history/38c893e9-6916-4f26-8ab8-323478a8de1d) | neuro-de-armoring/POTASSIUM-TARGET-X1206E, 1 | AI | Human | **not explained yet** |
@@ -332,6 +324,14 @@ The latest:
 | [k1n](https://www.pangram.com/history/816dce68-dd37-40b8-ae94-85fc197ccad6) | neuro-de-armoring/POTASSIUM-SCI-W1-X1206E, 2 | Human | AI or mixed | **not explained yet** |
 | [k1o](https://www.pangram.com/history/baddf41e-c6c5-4dd5-b423-703d6adef53f) | neuro-de-armoring/POTASSIUM-SCI-W1-X1206E, 3 | Human | AI or mixed | **not explained yet** |
 | [fn10](https://www.pangram.com/history/f8eed34a-e25d-4808-b43e-0bd158dd33ee) | neuro-de-armoring/SULFORAPHANE-FN-X1206F, 6 | Human | AI or mixed | **not explained yet** |
+| [r2](https://www.pangram.com/history/caf3c23b-e9fa-461c-a156-26da30fc66d5) | neuro-de-armoring/POTASSIUM-MP-R2-X1206G, 1 | Human | AI or mixed | **not explained yet** |
+| [r4](https://www.pangram.com/history/328c77cc-50a6-468d-916d-afb76f3d7128) | neuro-de-armoring/POTASSIUM-MP-R4-X1206G, 1 | Human | AI or mixed | **not explained yet** |
+| [core](https://www.pangram.com/history/61e3bb79-7821-44da-afb5-8cac567df29b) | neuro-de-armoring/POTASSIUM-MP-CORE-X1206G, 1 | Human | AI or mixed | **not explained yet** |
+| [rep3](https://www.pangram.com/history/b97faeda-b533-42a4-9195-ab8ceccc3bcb) | neuro-de-armoring/POTASSIUM-REPLAY3-X1206G, 1 | Human | AI or mixed | **not explained yet** |
+| [rep4](https://www.pangram.com/history/21676b9e-9413-4629-82c2-36ad3007a688) | neuro-de-armoring/POTASSIUM-REPLAY4-X1206G, 1 | Human | AI or mixed | **not explained yet** |
+| [c3](https://www.pangram.com/history/571fec12-80ba-4ec4-8831-d525751ba87e) | neuro-de-armoring/POTASSIUM-MP-C3-X1206G, 1 | AI | Human | **not explained yet** |
+| [acc3](https://www.pangram.com/history/daf454c7-6d4a-49d1-a6df-c3fa0c0bb568) | neuro-de-armoring/POTASSIUM-SCI-HIS-B-X1206G, 1 | Human | AI or mixed | **not explained yet** |
+| [kst2](https://www.pangram.com/history/66454e45-d910-4bba-829a-fe5574d7fa19) | neuro-de-armoring/POTASSIUM-STRETCH-X1206E, 2 | Human | AI or mixed | **not explained yet** |
 
 ## Lineages still open (tries used of the cap)
 
@@ -671,7 +671,7 @@ The latest:
 | neuro-de-armoring/SULFORAPHANE-FN-X1206D | paragraph | 1 of 10 | Mixed |
 | neuro-de-armoring/SULFORAPHANE-NAC-STRETCH-X1206D | stretch | 2 of 2 | Mixed |
 | neuro-de-armoring/SULFORAPHANE-FN-X1206E | paragraph | 1 of 10 | Mixed |
-| neuro-de-armoring/POTASSIUM-STRETCH-X1206E | stretch | 1 of 2 | Mixed |
+| neuro-de-armoring/POTASSIUM-STRETCH-X1206E | stretch | 2 of 2 | Mixed |
 | neuro-de-armoring/POTASSIUM-SCI-X1206E | paragraph | 5 of 10 | Mixed |
 | neuro-de-armoring/POTASSIUM-SCI-Q-X1206E | paragraph | 1 of 10 | Mixed |
 | neuro-de-armoring/POTASSIUM-SOURCE-B-X1206E | pair | 1 of 10 | Mixed |
@@ -679,4 +679,15 @@ The latest:
 | neuro-de-armoring/POTASSIUM-SCI-W1-X1206E | paragraph | 3 of 10 | Mixed |
 | neuro-de-armoring/POTASSIUM-SCI-W2-X1206E | paragraph | 1 of 10 | Mixed |
 | neuro-de-armoring/POTASSIUM-SCI-W1B-X1206E | paragraph | 1 of 10 | Mixed |
+| neuro-de-armoring/POTASSIUM-MP-F1-X1206G | paragraph | 1 of 10 | Mixed |
+| neuro-de-armoring/POTASSIUM-MP-F2-X1206G | paragraph | 1 of 10 | Mixed |
+| neuro-de-armoring/POTASSIUM-MP-R2-X1206G | paragraph | 1 of 10 | Mixed |
+| neuro-de-armoring/POTASSIUM-MP-F3-X1206G | paragraph | 1 of 10 | Mixed |
+| neuro-de-armoring/POTASSIUM-MP-F4-X1206G | paragraph | 1 of 10 | Mixed |
+| neuro-de-armoring/POTASSIUM-MP-R4-X1206G | paragraph | 1 of 10 | Mixed |
+| neuro-de-armoring/POTASSIUM-MP-CORE-X1206G | paragraph | 1 of 10 | Mixed |
+| neuro-de-armoring/POTASSIUM-REPLAY1-X1206G | paragraph | 1 of 10 | Mixed |
+| neuro-de-armoring/POTASSIUM-REPLAY2-X1206G | paragraph | 1 of 10 | Mixed |
+| neuro-de-armoring/POTASSIUM-REPLAY3-X1206G | paragraph | 1 of 10 | AI |
+| neuro-de-armoring/POTASSIUM-REPLAY4-X1206G | paragraph | 1 of 10 | AI |
 

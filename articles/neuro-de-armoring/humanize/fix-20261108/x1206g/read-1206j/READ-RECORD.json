@@ -1,0 +1,90 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "articles/neuro-de-armoring/humanize/fix-20261108/x1206g/read-1206j-REWRITE.md",
+ "coverage": [
+  "042fa94e87b01a67",
+  "2b357caef287c71b",
+  "6499e182ef37326d",
+  "8ff67b5fd15d81b2",
+  "a7ea6b0ab3357471"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 1,
+   "kind": "garbled",
+   "block_hashes": [
+    "2b357caef287c71b"
+   ],
+   "now": "When you're following Strategy A, the BHB salts you consume will bring their own sodium, which can push your blood pressure up, and so it makes sense to balance that additional sodium impact on your pressure by eating more potassium (Aburto, et al, 2013).",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.2",
+   "severity": 2,
+   "kind": "lost",
+   "block_hashes": [
+    "2b357caef287c71b"
+   ],
+   "now": "Potassium also helps your brain, as evidenced by one diet trial that showed people who ate more potassium and less sodium ended up in a slightly better mood and less tired (Torres, et al, 2008).",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.3",
+   "severity": 2,
+   "kind": "lost",
+   "block_hashes": [
+    "2b357caef287c71b"
+   ],
+   "now": "Thinking and memory tend to be better with more potassium as well, as shown in the Na, et al, 2022 diet study that followed 4,213 Chinese adults over 50.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.4",
+   "severity": 3,
+   "kind": "lost",
+   "block_hashes": [
+    "042fa94e87b01a67"
+   ],
+   "now": "You'll need more than that if you're losing potassium, as with diarrhea, a water pill that flushes it out, or an inherited condition that makes your kidneys pass too much of it (NIH, 2022; Cruz, et al, 2001).",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.5",
+   "severity": 1,
+   "kind": "vaguer",
+   "block_hashes": [
+    "6499e182ef37326d"
+   ],
+   "now": "The Source: Food.",
+   "same_as_original": true
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "his",
+   "his own words, and the minimal pairs show this clause carries the paragraph (without it, Medium windows: ad8bd322)",
+   1
+  ],
+  "F1.2": [
+   "not",
+   "severity 2: the body's use of potassium is not a reason to eat more of it, and the post's \"brakes\" reason runs the wrong way (sci-p23/SCIENCE-P23.md); the paragraph now opens on the reason that holds on Strategy A (the salts' sodium), as his version does",
+   2
+  ],
+  "F1.3": [
+   "his",
+   "severity 2: his version, which kept the taught writer's drop of that caveat (k1l); \"tend to\" keeps it a tendency, and the study named is the one that showed it in its cohort; the article's next paragraph opens on what isn't known yet",
+   2
+  ],
+  "F1.4": [
+   "kept",
+   "severity 3, cut on purpose: the warnings at the top of the article say it in full (kidney disease or heart conditions, ACE inhibitors and ARBs, potassium building up in the blood) and link to this section; his rule puts cautions in one place rather than repeating them",
+   3
+  ],
+  "F1.5": [
+   "not",
+   "the sentence right after says the pills hold 2% of the target; \"Food only.\" before \"only go up to 99mg\" doubled the word (k34j)",
+   1
+  ]
+ }
+}

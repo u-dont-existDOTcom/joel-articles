@@ -3625,6 +3625,20 @@
    "rule": "O83",
    "level": "REVIEW",
    "example": "In a review of 16 children with leukemia whose steroid drugs had brought on mood problems, potassium supplements helped 13."
+  },
+  {
+   "id": "W139",
+   "tell": "a claim with its study tucked behind \"since ...\", \"as supplements did for ...\" or \"at least among ...\", the citation trailing at the end of the sentence, where his fix says the study as the evidence (\"as evidenced by one diet trial that showed ...\", \"That was shown by ..., in a study of ...\") in every claim-and-study sentence of the paragraph (Joel 2026-12-06: \"i keep fixing this kind of thing over and over\") [REVIEW, rule R-connect, way 47; a pointer only, the regression case neuro-potassium-evidence-20261206 is the test]",
+   "kind": "mechanical",
+   "sources": [
+    {
+     "file": "articles/neuro-de-armoring/humanize/fix-20261108/x1206g/HIS-FIX-20261206-2258.md",
+     "quote": "i keep fixing this kind of thing over and over"
+    }
+   ],
+   "rule": "O84",
+   "level": "REVIEW",
+   "example": "Potassium seems to help your brain too, since people who ate more of it and less salt in a diet trial ended up in a slightly better mood (Torres, et al, 2008)."
   }
  ]
 }
