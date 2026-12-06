@@ -18,6 +18,16 @@ From an account with Desktop Commander connected to the laptop: "Continue my neu
 
 ## START HERE
 
+- **2026-12-06, after his "continue, don't stop until you need help" (17:10 UTC); round `fix-20261108/x1206c/`, record
+  [RESULTS.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1206c/RESULTS.md).**
+  The potassium stretch as one piece, grounded (lessons bad-trips 12-06a, b, e), then cut by a third: every version AI
+  (8 of the evidence paragraph, 9 of the target lines, 2 of the stretch, with x1206a). **Teaching card W-P73 out**
+  (`build_cards_x1206c.py`, REVIEW-X1206C; cards page https://claude.ai/artifact/9nENpt9AEJCB43a9Wy5jqn, slug
+  4719d286-ca5a-4311-87a8-a00631b476b5, version 1796588189-fb7a): the science paragraph split (my evidence version
+  p1c + his shortfall paragraph k2b, High), the target, doctor step and source (x1206a P2A, the closest reading). His
+  answers come back as the page's JSON. **Next**: his answer on W-P73; meanwhile the Glutamate Shield (Part 3 after
+  Electrolytes; LEFT.md lists it). Note: this article spaces units ("400 mg") everywhere, from the post; his rule from
+  the bad trips lane is no space ("12mg"); the cards follow it, the article doesn't yet (ask before a pass over it).
 - **2026-12-06, after his answers of 15:27 UTC (76: "it can indicate high cortisol. other things can also cause it."; 77:
   "i'm recommending PS itself"; dose asked in the chat at 15:29, his pick "800 mg/day"); round `fix-20261108/x1206b/`,
   record [RESULTS.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1206b/RESULTS.md).**

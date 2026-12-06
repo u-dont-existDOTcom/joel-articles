@@ -1,0 +1,46 @@
+[
+ {
+  "key": "w1",
+  "name": "Potassium stretch as one piece, grounded",
+  "lineage": "neuro-de-armoring/POTASSIUM-STRETCH-X1206C",
+  "scope": "stretch",
+  "words": 500,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "293e864769c462bd7691792413a238eda8c703df56eccdb0ef8a862f41f09426"
+ },
+ {
+  "key": "p1",
+  "name": "Potassium evidence, grounded, payoff first",
+  "lineage": "neuro-de-armoring/POTASSIUM-SCI1-X1206G",
+  "scope": "paragraph",
+  "words": 145,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "35301c97007886b9ba98f812eb59a4f967b51a86054d4810a09e656fcad4485f"
+ },
+ {
+  "key": "p3",
+  "name": "Target with the label and the doctor step",
+  "lineage": "neuro-de-armoring/POTASSIUM-TARGET-X1206C",
+  "scope": "paragraph",
+  "words": 86,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "225273a973b6fe13a6cc6960ba078a813a0bb897fe08635192528f569eaed29e"
+ },
+ {
+  "key": "p34",
+  "name": "Target and source, the pill cap as a share of the target",
+  "lineage": "neuro-de-armoring/POTASSIUM-TARGET-SOURCE-X1206C",
+  "scope": "pair",
+  "words": 135,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "4bd8c6383f60199168e6777e5091e6a2236640033131a64cac7d1359afe401bd"
+ }
+]

@@ -1,7 +1,7 @@
 # Neuro de-armoring: what I need from Joel
 
-Last updated 2026-12-06, after your answers to 76 and 77 (15:27 UTC) and your dose pick (800 mg/day).
-**Open questions: 0.** **For you to do**: nothing right now.
+Last updated 2026-12-06, after your "continue, don't stop until you need help" (17:10 UTC).
+**Open questions: 0.** **For you to do**: one card, W-P73, on [the cards page](https://claude.ai/artifact/9nENpt9AEJCB43a9Wy5jqn).
 
 Colours: 🟣 a question for you; 🟠 something for you to do; 🔵 next or in progress; 🟢 done or decided.
 
@@ -14,7 +14,7 @@ None right now.
 
 ## For you to do
 
-Nothing right now.
+- 🟠 **Card W-P73, potassium on Strategy A, for you to teach me** ([the cards page](https://claude.ai/artifact/9nENpt9AEJCB43a9Wy5jqn); [the card in Git](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1206c/REVIEW-X1206C.md)). Every version of the evidence paragraph (8) and of the target lines (9) read AI; your shortfall-and-paleo paragraph reads Human High. I can't find any more AI tells there, and I see some human tells; the card names them and asks for the ones I'm missing.
 
 ## Your answers to 76 and 77 (2026-12-06 15:27 UTC) and your dose pick, and what I did
 
