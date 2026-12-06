@@ -1,0 +1,35 @@
+[
+ {
+  "key": "core2",
+  "name": "His version with the three parts that didn't matter all taken out",
+  "lineage": "neuro-de-armoring/POTASSIUM-MP-CORE2-X1206G",
+  "scope": "paragraph",
+  "words": 182,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "ea1fb05f18095ef8e719d0bcd5bd68d25b95772e6839efdc3c507ab954de5af7"
+ },
+ {
+  "key": "rep1",
+  "name": "Blind replay version 1 (his 16 pairs and the new lesson, none of his words)",
+  "lineage": "neuro-de-armoring/POTASSIUM-REPLAY1-X1206G",
+  "scope": "paragraph",
+  "words": 269,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "712ff44b4d3c82673826a3ace2856c9d73afeac9bfb3b2a1ef37ba4feb790a7e"
+ },
+ {
+  "key": "rep2",
+  "name": "Blind replay version 2 (question opening)",
+  "lineage": "neuro-de-armoring/POTASSIUM-REPLAY2-X1206G",
+  "scope": "paragraph",
+  "words": 249,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "c3a4e2db2a10884eebdf0c20e7dc2696819932c7536c077f431b576e0988d74d"
+ }
+]

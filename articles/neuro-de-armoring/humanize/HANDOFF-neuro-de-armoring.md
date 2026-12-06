@@ -18,6 +18,16 @@ From an account with Desktop Commander connected to the laptop: "Continue my neu
 
 ## START HERE
 
+- **2026-12-06, after his message of 22:58 UTC: he fixed the potassium science paragraph himself (f5a583af, Human High) and asked for it to be taken apart and made "a strong regression case because i keep fixing this kind of thing over and over"; round `fix-20261108/x1206g/`, record [RESULTS.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1206g/RESULTS.md).**
+  19 minimal pairs (31 checks in all): no one change of his lifts mine; said relations carry it (the inference to what the reader does, each
+  study said as the evidence, the tie to what the protocol lowers), in every claim-and-study sentence; hedge, nouns and
+  situation phrasing are noise. Blind replay 0 of 4 (a fresh writer made the moves in polished words: AI 76 to 100%), so
+  the regression case `neuro-potassium-evidence-20261206` in `tools/humanization/regression_cases.json` is open; run any
+  lesson about evidence paragraphs against it (`regression_cases.py brief ... --lessons FILE`). Lint O84, way 47 of
+  `his_fixes_brief.md`, R-connect, lesson neuro-2026-12-06g. The potassium stretch is in (article 8dfe7579): his paragraph
+  with Na 2022 as a "diet study that followed" (b92c7496), the shortfall (k2h 8d54fe51), target and source; compare read
+  `read-1206j` PASS. LEFT.md 135, 54 below High. **Next**: the Strategy A menu and strategy lines (AI Low 59 in the stretch,
+  66454e45), then the rest of the Glutamate Shield (the agmatine block, magnesium, DMSO, the Void Bridge).
 - **2026-12-06, after his message of 20:55 UTC ("no space before units"; he refused cards W-P73 and W-P76: ""In a
   review..." where is that coming from? no introduction? why should i read? i'm done"); round `fix-20261108/x1206e/`,
   record [RESULTS.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1206e/RESULTS.md).**

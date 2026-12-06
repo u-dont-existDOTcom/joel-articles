@@ -1,0 +1,86 @@
+{
+ "r1a": {
+  "lineage": "neuro-de-armoring/POTASSIUM-MP-R1A-X1206G",
+  "scope": "paragraph",
+  "name": "His version with only S1 (a): \"When you're following Strategy A, the BHB salts you consume will bring\" taken out",
+  "text": "The Science: On Strategy A, the BHB salts bring their own sodium, which can push your blood pressure up, and so it makes sense to balance that additional sodium impact on your pressure by eating more potassium (Aburto, et al, 2013). Potassium also helps your brain, as evidenced by one diet trial that showed people who ate more potassium and less sodium ended up in a slightly better mood and less tired (Torres, et al, 2008). Thinking and memory tend to be better with more potassium as well, as shown in the Na, et al, 2022 diet trial that studied 4,213 Chinese adults over 50. Potassium can even ease the mood and behavior problems brought on by corticosteroid drugs, which act like the stress hormone cortisol that we've been trying to reduce with this protocol. That was shown by Pariury, et al, in 2019, in a study of children with leukemia (13 out of 16 showed improvement). This lines up with folks online, who say potassium helped them feel emotions again, or tie their panic attacks to low potassium.",
+  "chance": 0.6,
+  "tells": "the one part of mine put back",
+  "human_tells": "his other changes (a model writes the k1n sentences)",
+  "diagnosis": "a minimal pair inside the sentence: what this part of his change does (his f5a583af, Human High; the whole sentence back read Human with Low windows)",
+  "humanized": "his version with only this part as mine had it",
+  "trail": "x1206g: his fix of the potassium science paragraph (f5a583af) taken apart in minimal pairs, his ask of 22:58 UTC"
+ },
+ "r1b": {
+  "lineage": "neuro-de-armoring/POTASSIUM-MP-R1B-X1206G",
+  "scope": "paragraph",
+  "name": "His version with only S1 (b): \"and so it makes sense to balance that additional sodium impact on your pressure by eating more potassium\" taken out",
+  "text": "The Science: When you're following Strategy A, the BHB salts you consume will bring their own sodium, which can push your blood pressure up, and eating more potassium brings it back down (Aburto, et al, 2013). Potassium also helps your brain, as evidenced by one diet trial that showed people who ate more potassium and less sodium ended up in a slightly better mood and less tired (Torres, et al, 2008). Thinking and memory tend to be better with more potassium as well, as shown in the Na, et al, 2022 diet trial that studied 4,213 Chinese adults over 50. Potassium can even ease the mood and behavior problems brought on by corticosteroid drugs, which act like the stress hormone cortisol that we've been trying to reduce with this protocol. That was shown by Pariury, et al, in 2019, in a study of children with leukemia (13 out of 16 showed improvement). This lines up with folks online, who say potassium helped them feel emotions again, or tie their panic attacks to low potassium.",
+  "chance": 0.6,
+  "tells": "the one part of mine put back",
+  "human_tells": "his other changes (a model writes the k1n sentences)",
+  "diagnosis": "a minimal pair inside the sentence: what this part of his change does (his f5a583af, Human High; the whole sentence back read Human with Low windows)",
+  "humanized": "his version with only this part as mine had it",
+  "trail": "x1206g: his fix of the potassium science paragraph (f5a583af) taken apart in minimal pairs, his ask of 22:58 UTC"
+ },
+ "r2a": {
+  "lineage": "neuro-de-armoring/POTASSIUM-MP-R2A-X1206G",
+  "scope": "paragraph",
+  "name": "His version with only S2 (a): \"also helps\" for \"seems to help ... too\" taken out",
+  "text": "The Science: When you're following Strategy A, the BHB salts you consume will bring their own sodium, which can push your blood pressure up, and so it makes sense to balance that additional sodium impact on your pressure by eating more potassium (Aburto, et al, 2013). Potassium seems to help your brain too, as evidenced by one diet trial that showed people who ate more potassium and less sodium ended up in a slightly better mood and less tired (Torres, et al, 2008). Thinking and memory tend to be better with more potassium as well, as shown in the Na, et al, 2022 diet trial that studied 4,213 Chinese adults over 50. Potassium can even ease the mood and behavior problems brought on by corticosteroid drugs, which act like the stress hormone cortisol that we've been trying to reduce with this protocol. That was shown by Pariury, et al, in 2019, in a study of children with leukemia (13 out of 16 showed improvement). This lines up with folks online, who say potassium helped them feel emotions again, or tie their panic attacks to low potassium.",
+  "chance": 0.6,
+  "tells": "the one part of mine put back",
+  "human_tells": "his other changes (a model writes the k1n sentences)",
+  "diagnosis": "a minimal pair inside the sentence: what this part of his change does (his f5a583af, Human High; the whole sentence back read AI-Assisted 17%)",
+  "humanized": "his version with only this part as mine had it",
+  "trail": "x1206g: his fix of the potassium science paragraph (f5a583af) taken apart in minimal pairs, his ask of 22:58 UTC"
+ },
+ "r2b": {
+  "lineage": "neuro-de-armoring/POTASSIUM-MP-R2B-X1206G",
+  "scope": "paragraph",
+  "name": "His version with only S2 (b): \"as evidenced by one diet trial that showed\" taken out",
+  "text": "The Science: When you're following Strategy A, the BHB salts you consume will bring their own sodium, which can push your blood pressure up, and so it makes sense to balance that additional sodium impact on your pressure by eating more potassium (Aburto, et al, 2013). Potassium also helps your brain, since people who ate more potassium and less sodium in a diet trial ended up in a slightly better mood and less tired (Torres, et al, 2008). Thinking and memory tend to be better with more potassium as well, as shown in the Na, et al, 2022 diet trial that studied 4,213 Chinese adults over 50. Potassium can even ease the mood and behavior problems brought on by corticosteroid drugs, which act like the stress hormone cortisol that we've been trying to reduce with this protocol. That was shown by Pariury, et al, in 2019, in a study of children with leukemia (13 out of 16 showed improvement). This lines up with folks online, who say potassium helped them feel emotions again, or tie their panic attacks to low potassium.",
+  "chance": 0.6,
+  "tells": "the one part of mine put back",
+  "human_tells": "his other changes (a model writes the k1n sentences)",
+  "diagnosis": "a minimal pair inside the sentence: what this part of his change does (his f5a583af, Human High; the whole sentence back read AI-Assisted 17%)",
+  "humanized": "his version with only this part as mine had it",
+  "trail": "x1206g: his fix of the potassium science paragraph (f5a583af) taken apart in minimal pairs, his ask of 22:58 UTC"
+ },
+ "r2c": {
+  "lineage": "neuro-de-armoring/POTASSIUM-MP-R2C-X1206G",
+  "scope": "paragraph",
+  "name": "His version with only S2 (c): \"more potassium and less sodium\" for \"more of it and less salt\" taken out",
+  "text": "The Science: When you're following Strategy A, the BHB salts you consume will bring their own sodium, which can push your blood pressure up, and so it makes sense to balance that additional sodium impact on your pressure by eating more potassium (Aburto, et al, 2013). Potassium also helps your brain, as evidenced by one diet trial that showed people who ate more of it and less salt ended up in a slightly better mood and less tired (Torres, et al, 2008). Thinking and memory tend to be better with more potassium as well, as shown in the Na, et al, 2022 diet trial that studied 4,213 Chinese adults over 50. Potassium can even ease the mood and behavior problems brought on by corticosteroid drugs, which act like the stress hormone cortisol that we've been trying to reduce with this protocol. That was shown by Pariury, et al, in 2019, in a study of children with leukemia (13 out of 16 showed improvement). This lines up with folks online, who say potassium helped them feel emotions again, or tie their panic attacks to low potassium.",
+  "chance": 0.6,
+  "tells": "the one part of mine put back",
+  "human_tells": "his other changes (a model writes the k1n sentences)",
+  "diagnosis": "a minimal pair inside the sentence: what this part of his change does (his f5a583af, Human High; the whole sentence back read AI-Assisted 17%)",
+  "humanized": "his version with only this part as mine had it",
+  "trail": "x1206g: his fix of the potassium science paragraph (f5a583af) taken apart in minimal pairs, his ask of 22:58 UTC"
+ },
+ "r4b": {
+  "lineage": "neuro-de-armoring/POTASSIUM-MP-R4B-X1206G",
+  "scope": "paragraph",
+  "name": "His version with only S4 (b): \"the stress hormone cortisol that we've been trying to reduce with this protocol\" taken out",
+  "text": "The Science: When you're following Strategy A, the BHB salts you consume will bring their own sodium, which can push your blood pressure up, and so it makes sense to balance that additional sodium impact on your pressure by eating more potassium (Aburto, et al, 2013). Potassium also helps your brain, as evidenced by one diet trial that showed people who ate more potassium and less sodium ended up in a slightly better mood and less tired (Torres, et al, 2008). Thinking and memory tend to be better with more potassium as well, as shown in the Na, et al, 2022 diet trial that studied 4,213 Chinese adults over 50. Potassium can even ease the mood and behavior problems brought on by corticosteroid drugs, which act like cortisol. That was shown by Pariury, et al, in 2019, in a study of children with leukemia (13 out of 16 showed improvement). This lines up with folks online, who say potassium helped them feel emotions again, or tie their panic attacks to low potassium.",
+  "chance": 0.6,
+  "tells": "the one part of mine put back",
+  "human_tells": "his other changes (a model writes the k1n sentences)",
+  "diagnosis": "a minimal pair inside the sentence: what this part of his change does (his f5a583af, Human High; the whole sentence back read Human with Low windows)",
+  "humanized": "his version with only this part as mine had it",
+  "trail": "x1206g: his fix of the potassium science paragraph (f5a583af) taken apart in minimal pairs, his ask of 22:58 UTC"
+ },
+ "r4c": {
+  "lineage": "neuro-de-armoring/POTASSIUM-MP-R4C-X1206G",
+  "scope": "paragraph",
+  "name": "His version with only S4 (c): \"That was shown by Pariury, et al, in 2019, in a study of ...\" taken out",
+  "text": "The Science: When you're following Strategy A, the BHB salts you consume will bring their own sodium, which can push your blood pressure up, and so it makes sense to balance that additional sodium impact on your pressure by eating more potassium (Aburto, et al, 2013). Potassium also helps your brain, as evidenced by one diet trial that showed people who ate more potassium and less sodium ended up in a slightly better mood and less tired (Torres, et al, 2008). Thinking and memory tend to be better with more potassium as well, as shown in the Na, et al, 2022 diet trial that studied 4,213 Chinese adults over 50. Potassium can even ease the mood and behavior problems brought on by corticosteroid drugs, which act like the stress hormone cortisol that we've been trying to reduce with this protocol. Potassium supplements did that for 13 of 16 children with leukemia (Pariury, et al, 2019). This lines up with folks online, who say potassium helped them feel emotions again, or tie their panic attacks to low potassium.",
+  "chance": 0.6,
+  "tells": "the one part of mine put back",
+  "human_tells": "his other changes (a model writes the k1n sentences)",
+  "diagnosis": "a minimal pair inside the sentence: what this part of his change does (his f5a583af, Human High; the whole sentence back read Human with Low windows)",
+  "humanized": "his version with only this part as mine had it",
+  "trail": "x1206g: his fix of the potassium science paragraph (f5a583af) taken apart in minimal pairs, his ask of 22:58 UTC"
+ }
+}

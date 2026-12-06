@@ -2817,6 +2817,41 @@
     }
    ],
    "recorded_utc": "2026-12-06T20:58Z"
+  },
+  {
+   "turn": "2026-12-06T22:58Z",
+   "lines_of_work": [
+    "neuro de-armoring"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "no new items (latest 2026-11-06-open-pull-request-outcomes.md, in the ledger); UDA main ea2142c, AGENTS.md and LESSON-INDEX unchanged"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "pull request 657 merged; no new issue or review comments since 21:40 UTC; open pull requests 545, 438, 309, 278, 244 unchanged and not on this lane's files"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "no edits by anyone else to this lane's handoff or questions page; branch merged with main 835dc81c"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "no queued notifications"
+    }
+   ],
+   "items": [
+    {
+     "item": "Joel's message of 2026-12-06 22:58 UTC: he fixed the potassium science paragraph himself (f5a583af); take it apart deeply and make it a strong regression case",
+     "outcome": "taken apart in 31 checks (19 minimal pairs, 4 blind replays, 6 for the article); regression case neuro-potassium-evidence-20261206 open in tools/humanization/regression_cases.json with its tool and tests; lint O84; way 47; R-connect; his paragraph in the article with one accurate word"
+    }
+   ],
+   "recorded_utc": "2026-12-06T23:25Z"
   }
  ]
 }

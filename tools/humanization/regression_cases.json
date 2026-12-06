@@ -1,0 +1,259 @@
+{
+ "about": "Regression cases: paragraphs Joel had to fix himself, kept with what changed and how it was tested, so a lesson can be checked against them before it is trusted (Joel, 2026-12-06 22:58 UTC: \"make this a strong regression case because i keep fixing this kind of thing over and over\"). A case stays open until a blind rewrite from the lessons alone reads Human High; tools/humanization/regression_cases.py lists them, builds a blind brief and checks it for leaks.",
+ "cases": [
+  {
+   "id": "neuro-potassium-evidence-20261206",
+   "kind": "evidence paragraph: each claim's study tucked behind a small connective with its citation trailing; the inference and the tie to the article's aim left out",
+   "lane": "neuro-de-armoring",
+   "article": "neuro-de-armoring",
+   "paragraph": "Part 3, 1. Electrolytes, Strategy A, Potassium: The Science",
+   "his_words": "i fixed it, i want you to \"delve\" deeply into the way it changed and make this a strong regression case because i keep fixing this kind of thing over and over",
+   "his_words_at": "2026-12-06 22:58 UTC",
+   "his_words_file": "articles/neuro-de-armoring/humanize/fix-20261108/x1206g/HIS-FIX-20261206-2258.md",
+   "same_kind_before": [
+    "his_fixes_brief.md way 39 (System Reformats, 2026-12-02: \"i clarified and connected, same as always\")",
+    "rule R-connect (2026-11-28: \"a sentence that begins, \\\"In one trial on..\\\" like out of nowhere\")",
+    "lesson neuro-2026-12-06f (\"In a review...\" where is that coming from? no introduction?)"
+   ],
+   "context": "The reader has decided on Strategy A (BHB ketone salts, a low-sugar diet) and has just read \"Sodium: Standard intake. DO NOT load extra salt (Risk of High Blood Pressure).\" then \"Potassium:\". Earlier the article works on lowering cortisol (a phosphatidylserine section). After this paragraph: \"We don't know yet if extra helps when you already get enough, but few of us do--only about 3 in 10 Americans reach even the official Adequate Intake ...\"",
+   "before": "The Science: On Strategy A, the BHB salts bring their own sodium, which can push your blood pressure up, and eating more potassium brings it back down (Aburto, et al, 2013). Potassium seems to help your brain too, since people who ate more of it and less salt in a diet trial ended up in a slightly better mood and less tired (Torres, et al, 2008). Thinking and memory tend to be better with more potassium as well, at least among the 4,213 Chinese adults over 50 whose diets were studied (Na, et al, 2022). It can even ease the mood and behavior problems brought on by steroid drugs, which act like cortisol, as potassium supplements did for 13 of 16 children with leukemia (Pariury, et al, 2019). This lines up with folks online, who say potassium helped them feel emotions again, or tie their panic attacks to low potassium.",
+   "before_check": "https://www.pangram.com/history/816dce68-dd37-40b8-ae94-85fc197ccad6",
+   "before_result": "AI Assisted 50%: AI-Assisted Medium 31, AI-Assisted Low 120",
+   "after": "The Science: When you're following Strategy A, the BHB salts you consume will bring their own sodium, which can push your blood pressure up, and so it makes sense to balance that additional sodium impact on your pressure by eating more potassium (Aburto, et al, 2013). Potassium also helps your brain, as evidenced by one diet trial that showed people who ate more potassium and less sodium ended up in a slightly better mood and less tired (Torres, et al, 2008). Thinking and memory tend to be better with more potassium as well, as shown in the Na, et al, 2022 diet trial that studied 4,213 Chinese adults over 50. Potassium can even ease the mood and behavior problems brought on by corticosteroid drugs, which act like the stress hormone cortisol that we've been trying to reduce with this protocol. That was shown by Pariury, et al, in 2019, in a study of children with leukemia (13 out of 16 showed improvement). This lines up with folks online, who say potassium helped them feel emotions again, or tie their panic attacks to low potassium.",
+   "after_check": "https://www.pangram.com/history/f5a583af-be56-4267-8016-5d24a5eb6231",
+   "after_result": "Human Written: Human High 187",
+   "lint": {
+    "O84": {
+     "before_at_least": 3,
+     "after_at_most": 0
+    }
+   },
+   "minimal_pairs": [
+    {
+     "key": "f1",
+     "what": "k1n plus only his S1",
+     "check": "https://www.pangram.com/history/7ec4e295-e7f7-432a-a2bb-bdf23e34ede4",
+     "headline": "AI Detected",
+     "ai": 0.602,
+     "windows": "AI-Assisted Medium 82; AI-Assisted Low 30; AI-Assisted Low 55"
+    },
+    {
+     "key": "f2",
+     "what": "k1n plus only his S2",
+     "check": "https://www.pangram.com/history/dfadcdd0-25cd-41ad-bcc8-09d3dfd9609d",
+     "headline": "AI Detected",
+     "ai": 0.783,
+     "windows": "AI-Assisted Medium 31; AI-Assisted Low 35; AI-Generated Low 30; AI-Generated Medium 55"
+    },
+    {
+     "key": "f3",
+     "what": "k1n plus only his S3",
+     "check": "https://www.pangram.com/history/39a89bf2-a2a6-4e46-a98b-b0362188746d",
+     "headline": "AI Assisted",
+     "ai": 0.5,
+     "windows": "AI-Assisted Medium 129; AI-Assisted Low 22"
+    },
+    {
+     "key": "f4",
+     "what": "k1n plus only his S4",
+     "check": "https://www.pangram.com/history/123f9878-b885-4ae0-b7bc-3e29fde6de01",
+     "headline": "AI Assisted",
+     "ai": 0.5,
+     "windows": "AI-Assisted Medium 66; AI-Assisted Low 30; AI-Assisted Medium 53; AI-Assisted Low 22"
+    },
+    {
+     "key": "r1",
+     "what": "his less S1 (mine back)",
+     "check": "https://www.pangram.com/history/ba65267b-8370-4761-9bce-737cc3339806",
+     "headline": "Human Written",
+     "ai": 0.0,
+     "windows": "Human High 31; Human Medium 35; Human High 30; Human Low 31; Human High 22; Human Low 22"
+    },
+    {
+     "key": "r2",
+     "what": "his less S2",
+     "check": "https://www.pangram.com/history/caf3c23b-e9fa-461c-a156-26da30fc66d5",
+     "headline": "AI Assisted",
+     "ai": 0.166,
+     "windows": "Human High 47; Human Low 35; AI-Assisted Low 30; AI-Assisted Medium 31; Human Low 44"
+    },
+    {
+     "key": "r3",
+     "what": "his less S3",
+     "check": "https://www.pangram.com/history/652d0048-b1c7-44b6-ba0d-4458ccb424f4",
+     "headline": "Human Written",
+     "ai": 0.0,
+     "windows": "Human High 112; Human Medium 31; Human High 22; Human Medium 22"
+    },
+    {
+     "key": "r4",
+     "what": "his less S4",
+     "check": "https://www.pangram.com/history/328c77cc-50a6-468d-916d-afb76f3d7128",
+     "headline": "Human Written",
+     "ai": 0.005,
+     "windows": "Human High 112; Human Low 33; Human Low 22"
+    },
+    {
+     "key": "r1a",
+     "what": "his less S1 (a) the reader's situation (\"When you're following ... you consume will bring\")",
+     "check": "https://www.pangram.com/history/52266f29-1318-4b38-8604-613e9f472d9f",
+     "headline": "Human Written",
+     "ai": 0.0,
+     "windows": "Human High 181"
+    },
+    {
+     "key": "r1b",
+     "what": "his less S1 (b) the inference (\"and so it makes sense to balance ... by eating more potassium\")",
+     "check": "https://www.pangram.com/history/ad8bd322-524e-4a47-a0c6-3ed0ca15279f",
+     "headline": "Human Written",
+     "ai": 0.0,
+     "windows": "Human High 102; Human Medium 31; Human High 22; Human Medium 22"
+    },
+    {
+     "key": "r2a",
+     "what": "his less S2 (a) the hedge (\"also helps\" for \"seems to help ... too\")",
+     "check": "https://www.pangram.com/history/88cfba9c-9693-44cf-99d3-aa9d6a94863c",
+     "headline": "Human Written",
+     "ai": 0.0,
+     "windows": "Human High 189"
+    },
+    {
+     "key": "r2b",
+     "what": "his less S2 (b) the evidence relation (\"as evidenced by one diet trial that showed\")",
+     "check": "https://www.pangram.com/history/532b0ef3-2923-4049-a02e-e46a3af6f0a4",
+     "headline": "Human Written",
+     "ai": 0.0,
+     "windows": "Human High 109; Human Low 31; Human High 22; Human Medium 22"
+    },
+    {
+     "key": "r2c",
+     "what": "his less S2 (c) the nouns (\"more potassium and less sodium\" for \"more of it and less salt\")",
+     "check": "https://www.pangram.com/history/093727bd-635c-4d04-a905-430ecceb7a5b",
+     "headline": "Human Written",
+     "ai": 0.0,
+     "windows": "Human High 188"
+    },
+    {
+     "key": "r4b",
+     "what": "his less S4 (b) the bridge (\"the stress hormone cortisol that we've been trying to reduce with this protocol\")",
+     "check": "https://www.pangram.com/history/b001145e-869e-4a5d-8d82-d72acc40b0c3",
+     "headline": "Human Written",
+     "ai": 0.0,
+     "windows": "Human High 112; Human Medium 40; Human Low 22"
+    },
+    {
+     "key": "r4c",
+     "what": "his less S4 (c) the evidence sentence's form (\"That was shown by Pariury, et al, in 2019, in a study of ...\")",
+     "check": "https://www.pangram.com/history/e294eab3-6495-4d71-bc62-38327dff92fa",
+     "headline": "Human Written",
+     "ai": 0.0,
+     "windows": "Human High 180"
+    },
+    {
+     "key": "core",
+     "what": "k1n plus S1 (b), S2 (b), S4 (b) only",
+     "check": "https://www.pangram.com/history/61e3bb79-7821-44da-afb5-8cac567df29b",
+     "headline": "AI Detected",
+     "ai": 0.568,
+     "windows": "Human High 41; Human Low 38; AI-Generated Low 30; AI-Generated Medium 68"
+    },
+    {
+     "key": "core2",
+     "what": "his less S1 (a), S2 (a), S2 (c) together",
+     "check": "https://www.pangram.com/history/6b4faf0a-8f62-4708-a483-b9ad6d98fd5d",
+     "headline": "Human Written",
+     "ai": 0.0,
+     "windows": "Human High 184"
+    },
+    {
+     "key": "c3",
+     "what": "CORE plus his S3",
+     "check": "https://www.pangram.com/history/571fec12-80ba-4ec4-8831-d525751ba87e",
+     "headline": "Human Written",
+     "ai": 0.0,
+     "windows": "Human High 155; Human Medium 22"
+    },
+    {
+     "key": "c4",
+     "what": "CORE plus his S4",
+     "check": "https://www.pangram.com/history/b11ea14c-1742-46ce-b4d6-e27e68736f35",
+     "headline": "Human Written",
+     "ai": 0.0,
+     "windows": "Human High 79; Human Medium 61; Human High 22; Human Medium 22"
+    }
+   ],
+   "findings": [
+    "No single change of his lifts the paragraph from mine (f1 to f4: AI 60%, AI 78%, AI-Assisted 50%, AI-Assisted 50%).",
+    "Taking one of his changes out: S2 breaks it (r2, AI-Assisted 17%); S1 and S4 leave it Human with Low windows; S3 barely matters.",
+    "Inside the sentences, what carries it is said relations: S1 (b) the inference to what the reader does, S2 (b) the study said as the evidence, S4 (b) the tie to what the protocol is lowering. The reader's situation phrasing, the hedge, the nouns and the evidence sentence's form are noise: all three taken out together still reads Human High (core2).",
+    "Those three alone in mine are not enough (core, AI 57%): one more claim-and-study sentence said his way finishes it (c3 or c4, Human). Every claim-and-study sentence needs it, not most.",
+    "The moves are necessary, not sufficient: a fresh writer making all of them in its own words read AI 76% and 95% (lesson v1, padded with lines about why the section matters) and AI 100% twice with lesson v2, whose templates carried 5 runs of his words (\"as shown in the\", \"so it makes sense\", \"that was shown by\"): the same moves, polished. His words carry part of it: \"that additional sodium impact on your pressure\", \"one diet trial that showed people who\", \"(13 out of 16 showed improvement)\", \"that we've been trying to reduce with this protocol\".",
+    "My polish of one sentence of his (the online reports, \"That lines up with what folks say online, where some say ...\") turned his whole paragraph AI 56% (acc3); his own words kept with one accuracy change, \"diet study that followed\" for \"diet trial that studied\", stayed Human High (acc4)."
+   ],
+   "replays": [
+    {
+     "key": "rep1",
+     "writer": "Fable, his 16 fixed pairs and the lesson, none of his words from this paragraph",
+     "lesson": "lesson v1: say every relation in words (inference, study as evidence, tie to the article's aim)",
+     "brief": "articles/neuro-de-armoring/humanize/fix-20261108/x1206g/BRIEF-REPLAY.txt",
+     "check": "https://www.pangram.com/history/2b554add-c645-4a1e-b4f0-35afde1af60a",
+     "headline": "AI Detected",
+     "ai": 0.762,
+     "windows": "AI-Generated Medium 34; AI-Generated High 70; AI-Generated Medium 33; Human Low 44; AI-Generated Low 14; AI-Generated Medium 22; Human Low 25; AI-Generated Low 34",
+     "blind": true
+    },
+    {
+     "key": "rep2",
+     "writer": "Fable, his 16 fixed pairs and the lesson, none of his words from this paragraph",
+     "lesson": "lesson v1",
+     "brief": "articles/neuro-de-armoring/humanize/fix-20261108/x1206g/BRIEF-REPLAY.txt",
+     "check": "https://www.pangram.com/history/8922b3bd-fa60-4d40-b2f1-ae24d2fd66f0",
+     "headline": "AI Detected",
+     "ai": 0.953,
+     "windows": "Human Low 12; AI-Generated Medium 26; AI-Generated High 131; AI-Generated Medium 34; AI-Generated Low 19; AI-Generated Medium 32",
+     "blind": true
+    },
+    {
+     "key": "rep3",
+     "writer": "Fable, his 16 fixed pairs and the lesson, none of his words from this paragraph",
+     "lesson": "lesson v2: the study as the named object of an evidence verb; no sentences about why; a fifth longer at most",
+     "brief": "articles/neuro-de-armoring/humanize/fix-20261108/x1206g/BRIEF-REPLAY2.txt",
+     "check": "https://www.pangram.com/history/b97faeda-b533-42a4-9195-ab8ceccc3bcb",
+     "headline": "AI Generated",
+     "ai": 1,
+     "windows": "AI-Generated Medium 45; AI-Generated High 148",
+     "blind": false,
+     "leaked": [
+      "as shown in the",
+      "in a study of",
+      "it makes sense to",
+      "so it makes sense",
+      "that was shown by"
+     ],
+     "note": "not blind: lesson v2 carried his templates (these runs of 4 words are his); it read AI 100% even so"
+    },
+    {
+     "key": "rep4",
+     "writer": "Fable, his 16 fixed pairs and the lesson, none of his words from this paragraph",
+     "lesson": "lesson v2",
+     "brief": "articles/neuro-de-armoring/humanize/fix-20261108/x1206g/BRIEF-REPLAY2.txt",
+     "check": "https://www.pangram.com/history/21676b9e-9413-4629-82c2-36ad3007a688",
+     "headline": "AI Generated",
+     "ai": 1,
+     "windows": "AI-Generated Medium 27; AI-Generated High 26; AI-Generated Medium 7; AI-Generated High 116; AI-Generated Medium 22",
+     "blind": false,
+     "leaked": [
+      "as shown in the",
+      "in a study of",
+      "it makes sense to",
+      "so it makes sense",
+      "that was shown by"
+     ],
+     "note": "not blind: lesson v2 carried his templates (these runs of 4 words are his); it read AI 100% even so"
+    }
+   ],
+   "status": "open",
+   "closes_when": "a fresh writer, given the lessons and his fixes brief without this paragraph's fix, rewrites the before so it reads Human High by itself in Pangram, keeping every fact, source and the order of points"
+  }
+ ]
+}

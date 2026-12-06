@@ -1009,6 +1009,12 @@ STUDY_OPEN = re.compile(
     r"volunteers|students|subjects|veterans|rats|mice)\b"
     r"|(?:A|An|One|Another|Two|Three)\s+(?:[\w-]+\s+){0,3}?" + _STUDY + r"\s+(?:of|on|in|with|found|showed|shows|reports)\b)",
     re.I)
+# O84 (Joel, 2026-12-06 22:58 UTC, his fix of the potassium science paragraph: "i keep fixing this kind of thing over and
+# over"): a claim whose study is tucked behind a small connective with its citation trailing at the end of the sentence.
+STUDY_TUCKED = re.compile(r"\b(?:since\b|as\s+(?:\w+\s+){1,3}?(?:did|does|do|had|has)\b|at least among\b)", re.I)
+CITE_END = re.compile(r"\((?:[^()]*?\b(?:et al|[A-Z][a-z]+)\b[^()]*?(?:19|20)\d\d[a-z]?)\)\s*[.!?]?[\"'\u201d]*\s*$")
+EVIDENCE_SAID = re.compile(r"\b(?:as (?:shown|evidenced|found|reported|seen)|(?:that|which) (?:showed|shows|found|finds|"
+                           r"studied|followed|tested)|(?:was|were|been) shown|showed that|found that|shown by|evidence)\b", re.I)
 DOSE_SPEC = re.compile(r"^\W*[A-Z][\w'&/-]*(?:\s+[\w'&/()-]+){0,3}\s*:\s*(?:[^\s\d]\S*\s+){0,2}~?\d+(?:[.,]\d+)?\s*"
                        r"(?:[-–]\s*\d+(?:[.,]\d+)?\s*)?(?:mg|g|mcg|µg|ml|mL|IU)\b")
 PASSIVE = re.compile(r"\b(?:am|is|are|was|were|be|been|being|get|gets|got|gotten|getting)\s+(?:\w+ly\s+)?(?:being\s+)?"
@@ -1474,6 +1480,18 @@ def main():
             # REVIEW, keep it only where the context calls for that emphasis.
             if re.search(r"\bstraight into\b", without_quotes(n), re.I):
                 flag('REVIEW', 'O82 "straight into" (Joel 2026-11-28: "straight into is emphatic, don\'t overuse emphasis to sound more human unless the context calls for more emphasis. it\'s not synonymous with "converted into""): keep it only where the context calls for emphasis; otherwise the accurate word', s)
+            # O84 (rule R-connect, way 47 of his_fixes_brief.md; lesson neuro-2026-12-06g; Joel, 2026-12-06 22:58 UTC, after
+            # fixing the potassium science paragraph himself: "i keep fixing this kind of thing over and over"): a claim with
+            # its study tucked behind "since ...", "as supplements did for ..." or "at least among ...", the citation trailing.
+            # His fix said each study as the evidence ("as evidenced by one diet trial that showed", "as shown in the ... study
+            # that followed", "That was shown by ..., in a study of"), and in minimal pairs every such sentence had to change:
+            # one alone never lifted the paragraph (articles/neuro-de-armoring/humanize/fix-20261108/x1206g/RESULTS.md). A
+            # REVIEW, and a pointer only: a fresh writer that made all the moves in its own polished words read AI 100%.
+            if CITE_END.search(n) and STUDY_TUCKED.search(without_quotes(n)) and not EVIDENCE_SAID.search(n):
+                flag('REVIEW', 'O84 the study is tucked behind a connective, its citation trailing (Joel 2026-12-06, his potassium '
+                     'fix: "i keep fixing this kind of thing over and over"): say the study as the evidence ("as evidenced by '
+                     'one diet trial that showed ...", "That was shown by ..., in a study of ..."), and do it in every '
+                     'claim-and-study sentence of the paragraph, not one', s)
             # O83 (rules R-connect and R-payoff-first; Joel, 2026-11-28: "one classic fail eexample you keep making for some
             # reason is a sentence that begins, "In one trial on.." like out of nowhere"; Joel, 2026-12-06 20:55 UTC, on card
             # W-P73, refusing the card: "look at what you have there. "In a review..." where is that coming from? no

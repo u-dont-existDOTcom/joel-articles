@@ -1,0 +1,101 @@
+[
+ {
+  "key": "f1",
+  "name": "Forward pair: my k1n with only his S1 the reason said as the reader's situation and inference (\"When you're following ... and so it makes sense to balance ...\")",
+  "lineage": "neuro-de-armoring/POTASSIUM-MP-F1-X1206G",
+  "scope": "paragraph",
+  "words": 165,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "0813867326bab49caca4f4e01ab4989f1b26086be8ed060b079250ba51890da1"
+ },
+ {
+  "key": "r1",
+  "name": "Reverse pair: his version with my k1n sentence 1 back",
+  "lineage": "neuro-de-armoring/POTASSIUM-MP-R1-X1206G",
+  "scope": "paragraph",
+  "words": 169,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "8888d7bdef105f94311f722720ae37f0c5179be3adde5381d08289d8121366da"
+ },
+ {
+  "key": "f2",
+  "name": "Forward pair: my k1n with only his S2 the hedge out, the evidence said as evidence (\"also helps ..., as evidenced by one diet trial that showed\")",
+  "lineage": "neuro-de-armoring/POTASSIUM-MP-F2-X1206G",
+  "scope": "paragraph",
+  "words": 150,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "8379586fa96ed5ea26ccefe577d1a43833a52ef001f5ded84bbf65ac3cf7c774"
+ },
+ {
+  "key": "r2",
+  "name": "Reverse pair: his version with my k1n sentence 2 back",
+  "lineage": "neuro-de-armoring/POTASSIUM-MP-R2-X1206G",
+  "scope": "paragraph",
+  "words": 184,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "c5a4f6ff4edd07832e38a7442f638e6459d0b5a7e85c2f9a84e95f8df01c24fc"
+ },
+ {
+  "key": "f3",
+  "name": "Forward pair: my k1n with only his S3 the study named in the prose (\"as shown in the Na, et al, 2022 diet trial that studied\")",
+  "lineage": "neuro-de-armoring/POTASSIUM-MP-F3-X1206G",
+  "scope": "paragraph",
+  "words": 150,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "5f648dd0932409274e322e5c2e74de7c6edb0e783e77d42adaa2510a44e00a5e"
+ },
+ {
+  "key": "r3",
+  "name": "Reverse pair: his version with my k1n sentence 3 back",
+  "lineage": "neuro-de-armoring/POTASSIUM-MP-R3-X1206G",
+  "scope": "paragraph",
+  "words": 184,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "20269764eb9abaf4840bb8f7a45716a8290444f8fd3ca8cdd46196b982a9dec6"
+ },
+ {
+  "key": "f4",
+  "name": "Forward pair: my k1n with only his S4 split: the claim with the bridge spelled out (\"the stress hormone cortisol that we've been trying to reduce with this protocol\"), then the evidence as its own sentence (\"That was shown by Pariury, et al, in 2019, in a study of ...\")",
+  "lineage": "neuro-de-armoring/POTASSIUM-MP-F4-X1206G",
+  "scope": "paragraph",
+  "words": 169,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "0b8b00bc8caadcf143d7d36c69f478164c734eecfae962fc1c10d9be91416770"
+ },
+ {
+  "key": "r4",
+  "name": "Reverse pair: his version with my k1n sentence 4 back",
+  "lineage": "neuro-de-armoring/POTASSIUM-MP-R4-X1206G",
+  "scope": "paragraph",
+  "words": 165,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "b461a32d84aa659f0e81a7b8c9b9c6e5f80b42f0396ff93b7df60a6edd91958e"
+ },
+ {
+  "key": "acc",
+  "name": "His version with Na 2022 called a study that followed, not a diet trial",
+  "lineage": "neuro-de-armoring/POTASSIUM-SCI-HIS-X1206G",
+  "scope": "paragraph",
+  "words": 183,
+  "call": "Human",
+  "chance": 0.85,
+  "why": "see the ledger record",
+  "sha256": "ed1af3bfaf3c25124ef8e6ab13f07daea65ccceeb3d06e3f3037f18d3b5d7917"
+ }
+]

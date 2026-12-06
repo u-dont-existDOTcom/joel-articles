@@ -1,6 +1,6 @@
 # Neuro de-armoring: what I need from Joel
 
-Last updated 2026-12-06, after your message of 20:55 UTC (no space before units; the cards withdrawn).
+Last updated 2026-12-06, after your fix of the potassium paragraph (22:58 UTC).
 **Open questions: 0.** **For you to do**: nothing.
 
 Colours: 🟣 a question for you; 🟠 something for you to do; 🔵 next or in progress; 🟢 done or decided.
@@ -16,6 +16,12 @@ None right now.
 
 Nothing right now.
 
+
+## Your fix of the potassium paragraph (2026-12-06 22:58 UTC), and what it taught
+
+- 🟢 **Taken apart in 31 Pangram checks, 19 of them minimal pairs** ([the analysis](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1206g/RESULTS.md)): no single change of yours lifts my version; what carries it is the relations you said in words (the step to eating potassium, each study said as the evidence, the tie to the cortisol the protocol lowers), in every claim-and-study sentence. The hedge, the nouns and "When you're following" were noise.
+- 🟢 **A regression case**, [regression_cases.json](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/tools/humanization/regression_cases.json): open, since 0 of 4 blind rewrites from the lesson read Human (a fresh writer made the same moves in polished words and read AI). Every lesson about evidence paragraphs gets run against it before it's trusted.
+- 🟢 **In the article**, with one word made accurate: Na 2022 followed a group of adults from 1997 to 2006, so "diet trial that studied" became "diet study that followed" (Human High, [check](https://www.pangram.com/history/b92c7496-c9f7-4e91-8cf8-60f2d49350e8)).
 
 ## Your message of 2026-12-06 20:55 UTC, and what I did
 

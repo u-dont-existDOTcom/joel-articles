@@ -1,0 +1,79 @@
+[
+ {
+  "key": "r1a",
+  "name": "His version with only S1 (a): \"When you're following Strategy A, the BHB salts you consume will bring\" taken out",
+  "lineage": "neuro-de-armoring/POTASSIUM-MP-R1A-X1206G",
+  "scope": "paragraph",
+  "words": 179,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "ea39e814b1f9916fb9579f142b501697a20816ab47f4db6e164564814bf04995"
+ },
+ {
+  "key": "r1b",
+  "name": "His version with only S1 (b): \"and so it makes sense to balance that additional sodium impact on your pressure by eating more potassium\" taken out",
+  "lineage": "neuro-de-armoring/POTASSIUM-MP-R1B-X1206G",
+  "scope": "paragraph",
+  "words": 174,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "8565551f2b0638a84fc680bbec3f564e524882fae96de71917c919aa84389edc"
+ },
+ {
+  "key": "r2a",
+  "name": "His version with only S2 (a): \"also helps\" for \"seems to help ... too\" taken out",
+  "lineage": "neuro-de-armoring/POTASSIUM-MP-R2A-X1206G",
+  "scope": "paragraph",
+  "words": 186,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "a5ff4e41486ddc969ce844399ba9cfda63713fde36c5e0675d6050891853472e"
+ },
+ {
+  "key": "r2b",
+  "name": "His version with only S2 (b): \"as evidenced by one diet trial that showed\" taken out",
+  "lineage": "neuro-de-armoring/POTASSIUM-MP-R2B-X1206G",
+  "scope": "paragraph",
+  "words": 181,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "27f2801a9d42f7d20a3cf41ef03829ff8a6c03ac61ee606e565bbb02b2200939"
+ },
+ {
+  "key": "r2c",
+  "name": "His version with only S2 (c): \"more potassium and less sodium\" for \"more of it and less salt\" taken out",
+  "lineage": "neuro-de-armoring/POTASSIUM-MP-R2C-X1206G",
+  "scope": "paragraph",
+  "words": 185,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "f357a14363f9ea82b74bd1cc8b15a29701a813d2e2ca53251b0d461406572208"
+ },
+ {
+  "key": "r4b",
+  "name": "His version with only S4 (b): \"the stress hormone cortisol that we've been trying to reduce with this protocol\" taken out",
+  "lineage": "neuro-de-armoring/POTASSIUM-MP-R4B-X1206G",
+  "scope": "paragraph",
+  "words": 172,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "3b42a69b61473e2aeb28147f5fce10d7c5590697aa8089fa7adb81d2d159c5b1"
+ },
+ {
+  "key": "r4c",
+  "name": "His version with only S4 (c): \"That was shown by Pariury, et al, in 2019, in a study of ...\" taken out",
+  "lineage": "neuro-de-armoring/POTASSIUM-MP-R4C-X1206G",
+  "scope": "paragraph",
+  "words": 177,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "d3dbdc830f0c0c6060bf6decef67bb9d14e0fbda9ead0b37bb81897533bc4465"
+ }
+]

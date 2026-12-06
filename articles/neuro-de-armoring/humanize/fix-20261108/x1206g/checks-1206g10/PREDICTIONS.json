@@ -1,0 +1,24 @@
+[
+ {
+  "key": "k2h",
+  "name": "Shortfall: \"extra potassium\", \"few of us are getting that much\"",
+  "lineage": "neuro-de-armoring/POTASSIUM-SHORT-X1206E",
+  "scope": "paragraph",
+  "words": 102,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "7960080a74d95900c6e5c26927ed843b1a3c78d323281ba0e8a82be103230179"
+ },
+ {
+  "key": "k34j",
+  "name": "Target and source with \"Food only.\"",
+  "lineage": "neuro-de-armoring/POTASSIUM-SOURCE-X1206E",
+  "scope": "pair",
+  "words": 132,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "99d7eadb3f7a2b0af8d20bf673cb80b2323483fcfaf0f54bf3c3ceeb266dbebb"
+ }
+]

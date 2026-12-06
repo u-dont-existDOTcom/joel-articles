@@ -1,0 +1,24 @@
+{
+ "rewrite": "articles/neuro-de-armoring/humanize/fix-20261108/x1206g/read-1206j-REWRITE.md",
+ "original": "articles/neuro-de-armoring/humanize/fix-20261108/x1206g/read-1206j-ORIGINAL.md",
+ "parts": [
+  {
+   "part": 1,
+   "rewrite_words": 418,
+   "original_words": 302,
+   "first": null,
+   "last": null,
+   "rewrite_blocks": [
+    0,
+    4
+   ],
+   "coverage": [
+    "a7ea6b0ab3357471",
+    "2b357caef287c71b",
+    "8ff67b5fd15d81b2",
+    "042fa94e87b01a67",
+    "6499e182ef37326d"
+   ]
+  }
+ ]
+}

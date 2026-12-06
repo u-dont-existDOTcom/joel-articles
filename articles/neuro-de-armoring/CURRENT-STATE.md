@@ -74,3 +74,5 @@ Questions 77 and 78 and card W-P033 wait on him (the questions page, `humanize/O
 `humanize/HUMANIZED-SO-FAR.md` is 7ff811de after his answers of 2026-12-06 15:27 UTC to questions 76 and 77 and his dose pick (plain PS, 800 mg a day): the PS section rewritten on them, every changed paragraph Human High by itself, the section High but for the 3-word "Why 800 mg?" (round x1206b); nothing waiting on him (humanize/HANDOFF-neuro-de-armoring.md, START HERE).
 
 `humanize/HUMANIZED-SO-FAR.md` is 7340505a after his message of 2026-12-06 20:55 UTC ("no space before units"; cards W-P73 and W-P76 refused, and withdrawn): every unit closed up (39), and the Glutamate Shield's sulforaphane line redone for the reader, Human High by itself (02fb1733) (round x1206e); the potassium stretch waits on its science paragraph.
+
+`humanize/HUMANIZED-SO-FAR.md` is 8dfe7579 after his fix of the potassium science paragraph (2026-12-06 22:58 UTC): the Strategy A potassium stretch in, his paragraph with one accurate word and my shortfall, target and source, each Human High by itself (round x1206g); the menu and strategy lines next.
