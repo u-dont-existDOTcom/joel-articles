@@ -1,0 +1,57 @@
+{
+ "gxE": [
+  "AI Detected",
+  0.73,
+  330,
+  "Human, Medium, 42; AI-Generated, Low, 31; AI-Generated, High, 28; AI-Generated, Medium, 29; Human, Low, 41; AI-Generated, Low, 15; AI-Generated, High, 37; AI-Generated, Medium, 13; AI-Generated, High, 26; AI-Generated, Medium, 15; AI-Generated, High, 53",
+  "2026-12-06T00:30:31Z",
+  "/fadf3c13-ef17-41ca-8b74-756492288cab",
+  [
+   "Human only over the heading with the reddit poster sentence (Medium 42) and the label with B408 x's first sentence (Low 41); every other window AI, B409 g High 53"
+  ]
+ ],
+ "gxD": [
+  "AI Detected",
+  0.44,
+  331,
+  "Human, Medium, 3; Human, High, 39; Human, Medium, 31; Human, Low, 57; Human, Medium, 41; Human, Low, 15; AI-Generated, Medium, 33; AI-Generated, Low, 12; AI-Generated, High, 38; AI-Generated, Low, 62",
+  "2026-12-06T00:30:41Z",
+  "/f230374d-576f-45a9-bedd-09c0e90cedf8",
+  [
+   "Human through the first paragraph and B408 y's first two sentences (High 39, Medium 31, Low 57, Medium 41, Low 15)",
+   "AI-Generated, Medium (33 words): But you can't tell yet how much of it really happened, and as those families in the 1990s found out ...",
+   "AI-Generated, Low (12 words): So don't confront anybody while you're still intoxicated or destabilized.",
+   "AI-Generated, High (38 words): Write down what you saw instead and get yourself somewhere you feel safe, and after you've slept ...",
+   "AI-Generated, Low (62 words): the whole of B409 e1"
+  ]
+ ],
+ "gxC": [
+  "AI Detected",
+  0.38,
+  301,
+  "Human, Medium, 3; Human, High, 70; Human, Medium, 57; Human, High, 41; Human, Low, 15; AI-Generated, Low, 37; AI-Generated, Low, 13; AI-Generated, Medium, 65",
+  "2026-12-06T00:30:52Z",
+  "/8f045435-0f08-4710-8f56-717f37229157",
+  [
+   "Human through the first paragraph and B408 x's first two sentences",
+   "AI-Generated, Low (37 words): But you can't tell yet how much of it really happened ...",
+   "AI-Generated, Low (13 words): Write down what you saw instead ...",
+   "AI-Generated, Medium (65 words): After you've slept ... and B409 ending on his clause"
+  ]
+ ],
+ "gxM": [
+  "Human Written",
+  0,
+  315,
+  "Human, Medium, 3; Human, High, 183; Human, Medium, 37; Human, Low, 39; Human, Medium, 15; Human, High, 24; Human, Medium, 14",
+  "2026-12-06T00:31:02Z",
+  "/72c6df7f-5ed5-469f-bb1b-ebeb51c3d288",
+  [
+   "Human, Medium (3 words): ## Abuse Memories Surface?",
+   "Human, Medium (37 words): But you can't tell yet how much of it really happened, and an accusation isn't something you can take back in the morning, so don't confront anybody while you're still intoxicated or destabilized.",
+   "Human, Low (39 words): Write down what you saw instead, and get yourself somewhere you feel safe. After you've slept, you can go back to what you wrote with a trauma-informed therapist, an integration specialist, or a grounded person you trust.",
+   "Human, Medium (15 words): With their help, you can start to work out what it was that you saw.",
+   "Human, Medium (14 words): It may matter deeply to you whichever of these it turns out to be."
+  ]
+ ]
+}

@@ -5224,5 +5224,741 @@
   "humanized": "a fresh Opus writer's version, told what B408 y3 did",
   "diagnosis": "15 versions AI; the y round showed fixing named tells alone didn't move these two",
   "first_fix": "copy B408 y3's moves"
+ },
+ "s405d1": {
+  "lineage": "bad-trips Abuse Memories Surface?: the section as one piece, version d1 (h104): B406 as it stands, B408 with the urge first, B409 tied to it",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether the section Abuse Memories Surface?, written as one piece from his fixes (the urge named before the don't, each action with its doer, B409 tied to the paragraph before), reads Human High whole and paragraph by paragraph",
+  "tells": [
+   "B408 y3 read Human High 97 alone and AI in both section checks; B406 read AI beside it"
+  ],
+  "human": [
+   "the natural urge said before the don't (his way 14: 'While it's natural for people who are overstimulated to start pacing', where a model writes the flat rule 'Don't confront anybody')",
+   "B409 opens on 'With their help', tied to the therapist sentence before it, where a model opens on the standalone 'The experience may matter deeply.'"
+  ],
+  "humanized": "my version from his fixes in full (ways 14, 15, 12, 18) and the clause audit",
+  "diagnosis": "y3's self-talk line and hypothetical opener were the taught reader's two new marks; B409's short first and last sentences stood alone (way 18)",
+  "first_fix": "urge first, reason from B406 (how sure you feel isn't evidence), do instead, then after sleep; B409 joined to it"
+ },
+ "b408d": {
+  "lineage": "bad-trips Abuse Memories Surface?: B408 version d (h104), the urge first, then the don't with its reason, by itself",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether the section Abuse Memories Surface?, written as one piece from his fixes (the urge named before the don't, each action with its doer, B409 tied to the paragraph before), reads Human High whole and paragraph by paragraph",
+  "tells": [
+   "16 versions of B408 read AI; only y3 read Human High alone"
+  ],
+  "human": [
+   "'it's natural to want to confront them right away' before the don't (his way 14), where a model writes 'Don't confront anybody while intoxicated or destabilized.'",
+   "examples with people in them ('abusing or betraying you, committing a murder or covering up a crime'), as in his B278 ('someone with a weapon or an actual crime happening'), where a model lists categories ('abuse, betrayal, murder')"
+  ],
+  "humanized": "my version from his fixes in full and the clause audit",
+  "diagnosis": "the guide's B408 is three flat imperatives over a six-category list",
+  "first_fix": "urge first; reason tied to B406; do instead; after sleep"
+ },
+ "b409e1": {
+  "lineage": "bad-trips Abuse Memories Surface?: B409 version e1 (h104), opened on 'With their help', by itself",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether the section Abuse Memories Surface?, written as one piece from his fixes (the urge named before the don't, each action with its doer, B409 tied to the paragraph before), reads Human High whole and paragraph by paragraph",
+  "tells": [
+   "B409 as the guide has it read AI in the y3t check; its w and ca versions read AI"
+  ],
+  "human": [
+   "a first sentence that points back to the people just named ('With their help'), where a model writes the freestanding 'The experience may matter deeply.'",
+   "the last sentence joined with 'but' to the one before, where a model ends on the short 'You don't have to decide tonight.'"
+  ],
+  "unchanged": "his approved wording 'It could be true psychologically, or symbolically, or literally' (r20-abuse-true)",
+  "humanized": "my version; his locked clause kept exactly",
+  "diagnosis": "two short standalone lines around his clause (way 18); 'The experience' names nothing the reader saw",
+  "first_fix": "tie the opening to B408's last sentence; join the ending"
+ },
+ "s405c2": {
+  "lineage": "bad-trips Abuse Memories Surface?: the section as one piece, version c2 (h104): B406 as it stands, B408 with what to do first, B409 opened on 'What you saw may be very important'",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.3,
+  "decides": "whether the section Abuse Memories Surface?, written as one piece from his fixes (the urge named before the don't, each action with its doer, B409 tied to the paragraph before), reads Human High whole and paragraph by paragraph",
+  "tells": [
+   "B408 y3 read Human High 97 alone and AI in both section checks; B406 read AI beside it"
+  ],
+  "human": [
+   "what to do first, then the don't with the urge named ('You'll probably want to confront somebody about it right away, but ...'), his way 27, where a model writes the rule flat",
+   "B409's ending gives its reason ('with a clearer head, so you don't have to decide that tonight'), where a model ends on 'You don't have to decide tonight.'"
+  ],
+  "humanized": "my version from his fixes in full (ways 14, 15, 12, 18) and the clause audit",
+  "diagnosis": "y3's self-talk line and hypothetical opener were the taught reader's two new marks; B409's short first and last sentences stood alone (way 18)",
+  "first_fix": "what to do first (his way 27), the urge and the don't with its reason, then after sleep; B409 answers the worry that waiting is dismissing"
+ },
+ "b408c": {
+  "lineage": "bad-trips Abuse Memories Surface?: B408 version c (h104), what to do first, then the urge and the don't, by itself",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether the section Abuse Memories Surface?, written as one piece from his fixes (the urge named before the don't, each action with its doer, B409 tied to the paragraph before), reads Human High whole and paragraph by paragraph",
+  "tells": [
+   "16 versions of B408 read AI; only y3 read Human High alone"
+  ],
+  "human": [
+   "'If you see or remember something terrible that someone did, like ..., write down what you saw' (the shape of his B278: situation, examples with people in them, then the act), where a model writes 'When you see or remember abuse, betrayal, murder, ...'",
+   "'You'll probably want to confront somebody about it right away, but don't do that while ...' (his way 14), where a model writes the flat 'Don't confront anybody'"
+  ],
+  "humanized": "my version from his fixes in full and the clause audit",
+  "diagnosis": "the guide's B408 is three flat imperatives over a six-category list",
+  "first_fix": "his B278 shape; do before don't (way 27)"
+ },
+ "b409e2": {
+  "lineage": "bad-trips Abuse Memories Surface?: B409 version e2 (h104), opened on 'What you saw may be very important for you', by itself",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.3,
+  "decides": "whether the section Abuse Memories Surface?, written as one piece from his fixes (the urge named before the don't, each action with its doer, B409 tied to the paragraph before), reads Human High whole and paragraph by paragraph",
+  "tells": [
+   "B409 as the guide has it read AI in the y3t check; its w and ca versions read AI"
+  ],
+  "human": [
+   "'so waiting until you've slept isn't the same as dismissing it' answers the worry B406 raised ('Don't dismiss any of it'), where a model writes 'The experience may matter deeply.' and stops",
+   "the ending gives its reason ('with a clearer head, so ...'), where a model ends on 'You don't have to decide tonight.'"
+  ],
+  "unchanged": "his approved wording 'It could be true psychologically, or symbolically, or literally' (r20-abuse-true)",
+  "humanized": "my version; his locked clause kept exactly",
+  "diagnosis": "two short standalone lines around his clause (way 18); 'The experience' names nothing the reader saw",
+  "first_fix": "answer the worry first; reason before the last instruction"
+ },
+ "abl1": {
+  "lineage": "bad-trips Abuse Memories Surface?: which part turns section d1 to AI (h104b) - the label, B408 d and B409 e1, without the heading and B406",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.45,
+  "decides": "which part of section d1 turns it to AI High, since B406, B408 d and B409 e1 each read Human High by themselves",
+  "tells": [
+   "section d1 read AI High in one 261-word window (1e10f0e3) though each paragraph reads Human High alone"
+  ],
+  "human": [
+   "each paragraph alone read Human High in one window: B406 84 words, B408 d 111, B409 e1 62; a model's version of each read AI High"
+  ],
+  "humanized": "the pass section d1 had: in B408 the urge leads before the don't with its reason from B406, the examples have people in them, the flat imperatives are joined ('so don't confront anybody yet', 'Write down what you saw instead'); B409's short first and last sentences are joined to their neighbours; here parts of d1 are left out one at a time",
+  "diagnosis": "not known which part turns the whole; this check narrows it",
+  "first_fix": "none: an ablation of d1",
+  "narrowed": "section d1 minus one or two parts: the label, B408 d and B409 e1, without the heading and B406"
+ },
+ "abl2": {
+  "lineage": "bad-trips Abuse Memories Surface?: which part turns section d1 to AI (h104b) - the heading, B406, the label and B408 d, without B409 e1",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.45,
+  "decides": "which part of section d1 turns it to AI High, since B406, B408 d and B409 e1 each read Human High by themselves",
+  "tells": [
+   "section d1 read AI High in one 261-word window (1e10f0e3) though each paragraph reads Human High alone"
+  ],
+  "human": [
+   "each paragraph alone read Human High in one window: B406 84 words, B408 d 111, B409 e1 62; a model's version of each read AI High"
+  ],
+  "humanized": "the pass section d1 had: in B408 the urge leads before the don't with its reason from B406, the examples have people in them, the flat imperatives are joined ('so don't confront anybody yet', 'Write down what you saw instead'); B409's short first and last sentences are joined to their neighbours; here parts of d1 are left out one at a time",
+  "diagnosis": "not known which part turns the whole; this check narrows it",
+  "first_fix": "none: an ablation of d1",
+  "narrowed": "section d1 minus one or two parts: the heading, B406, the label and B408 d, without B409 e1"
+ },
+ "abl3": {
+  "lineage": "bad-trips Abuse Memories Surface?: which part turns section d1 to AI (h104b) - B406, B408 d and B409 e1, without the heading and the label",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.45,
+  "decides": "which part of section d1 turns it to AI High, since B406, B408 d and B409 e1 each read Human High by themselves",
+  "tells": [
+   "section d1 read AI High in one 261-word window (1e10f0e3) though each paragraph reads Human High alone"
+  ],
+  "human": [
+   "each paragraph alone read Human High in one window: B406 84 words, B408 d 111, B409 e1 62; a model's version of each read AI High"
+  ],
+  "humanized": "the pass section d1 had: in B408 the urge leads before the don't with its reason from B406, the examples have people in them, the flat imperatives are joined ('so don't confront anybody yet', 'Write down what you saw instead'); B409's short first and last sentences are joined to their neighbours; here parts of d1 are left out one at a time",
+  "diagnosis": "not known which part turns the whole; this check narrows it",
+  "first_fix": "none: an ablation of d1",
+  "narrowed": "section d1 minus one or two parts: B406, B408 d and B409 e1, without the heading and the label"
+ },
+ "abl4": {
+  "lineage": "bad-trips Abuse Memories Surface?: which part turns section d1 to AI (h104b) - B408 d and B409 e1 only",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.45,
+  "decides": "which part of section d1 turns it to AI High, since B406, B408 d and B409 e1 each read Human High by themselves",
+  "tells": [
+   "section d1 read AI High in one 261-word window (1e10f0e3) though each paragraph reads Human High alone"
+  ],
+  "human": [
+   "each paragraph alone read Human High in one window: B406 84 words, B408 d 111, B409 e1 62; a model's version of each read AI High"
+  ],
+  "humanized": "the pass section d1 had: in B408 the urge leads before the don't with its reason from B406, the examples have people in them, the flat imperatives are joined ('so don't confront anybody yet', 'Write down what you saw instead'); B409's short first and last sentences are joined to their neighbours; here parts of d1 are left out one at a time",
+  "diagnosis": "not known which part turns the whole; this check narrows it",
+  "first_fix": "none: an ablation of d1",
+  "narrowed": "section d1 minus one or two parts: B408 d and B409 e1 only"
+ },
+ "abl5": {
+  "lineage": "bad-trips Abuse Memories Surface?: which part turns section d1 to AI (h104b) - the section d1 without its heading line",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.45,
+  "decides": "which part of section d1 turns it to AI High, since B406, B408 d and B409 e1 each read Human High by themselves",
+  "tells": [
+   "section d1 read AI High in one 261-word window (1e10f0e3) though each paragraph reads Human High alone"
+  ],
+  "human": [
+   "each paragraph alone read Human High in one window: B406 84 words, B408 d 111, B409 e1 62; a model's version of each read AI High"
+  ],
+  "humanized": "the pass section d1 had: in B408 the urge leads before the don't with its reason from B406, the examples have people in them, the flat imperatives are joined ('so don't confront anybody yet', 'Write down what you saw instead'); B409's short first and last sentences are joined to their neighbours; here parts of d1 are left out one at a time",
+  "diagnosis": "not known which part turns the whole; this check narrows it",
+  "first_fix": "none: an ablation of d1",
+  "narrowed": "section d1 minus one or two parts: the section d1 without its heading line"
+ },
+ "s405x": {
+  "lineage": "bad-trips Abuse Memories Surface?: the section as one piece, version x (h104c): B408 with the concrete consequence of confronting",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.3,
+  "decides": "what moves the section as a whole, now that B408 d and B409 e1 read Human High alone and AI in every combination: a concrete consequence for the don't (x), or the section's two lists of what it could be said once (m)",
+  "tells": [
+   "sections d1 and c2 read AI High whole; five cut-down versions of d1 read AI too"
+  ],
+  "human": [
+   "the don't followed by what could go wrong in the reader's own night ('an accusation isn't something you can take back in the morning'), as his B391 does ('they might feel attacked and fight you'), where a model gives the abstract reason or none"
+  ],
+  "humanized": "section d1's pass, plus in B408 the urge said as an act ('call them up and confront them right then') and the don't given its consequence, joined with 'so'",
+  "diagnosis": "d1's reason was abstract ('you can't tell how much of it really happened'); his own paragraphs give each instruction a concrete consequence",
+  "first_fix": "the consequence of confronting, said concretely, before the don't"
+ },
+ "b408x": {
+  "lineage": "bad-trips Abuse Memories Surface?: B408 version x (h104c), d with the concrete consequence of confronting, by itself",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "what moves the section as a whole, now that B408 d and B409 e1 read Human High alone and AI in every combination: a concrete consequence for the don't (x), or the section's two lists of what it could be said once (m)",
+  "tells": [
+   "B408 d read Human High 111 alone (d05be6e2) and AI in every combination"
+  ],
+  "human": [
+   "the don't followed by what could go wrong in the reader's own night ('an accusation isn't something you can take back in the morning'), as his B391 does ('they might feel attacked and fight you'), where a model gives the abstract reason or none"
+  ],
+  "humanized": "section d1's pass, plus in B408 the urge said as an act ('call them up and confront them right then') and the don't given its consequence, joined with 'so'",
+  "diagnosis": "d1's reason was abstract ('you can't tell how much of it really happened'); his own paragraphs give each instruction a concrete consequence",
+  "first_fix": "the consequence of confronting, said concretely, before the don't"
+ },
+ "s405m": {
+  "lineage": "bad-trips Abuse Memories Surface?: the section as one piece, version m (h104c): the two lists of what it could be merged into the first paragraph, two paragraphs in all",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.3,
+  "decides": "what moves the section as a whole, now that B408 d and B409 e1 read Human High alone and AI in every combination: a concrete consequence for the don't (x), or the section's two lists of what it could be said once (m)",
+  "tells": [
+   "sections d1 and c2 read AI High whole; the section says what the vision could be three times (B406's list, B408's reason, B409's list)"
+  ],
+  "human": [
+   "one place for what it could be, with his approved clause following from the list by 'So', where a model's section opens and closes on the same list of possibilities"
+  ],
+  "unchanged": "his approved wording 'It could be true psychologically, or symbolically, or literally' (r20-abuse-true), now in the first paragraph",
+  "humanized": "section d1's pass, plus the consolidation: B409's clause moved up beside B406's list (his way 28, each point where it belongs, and way 16, said once), B409's first and last sentences joined to the end of B408",
+  "diagnosis": "an idea said three times across three paragraphs built alike (ways 2 and 16)",
+  "first_fix": "say what it could be once; end the act paragraph on 'you don't have to decide tonight how true it is'"
+ },
+ "b406m": {
+  "lineage": "bad-trips Abuse Memories Surface?: the merged first paragraph, version m (h104c), by itself",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.45,
+  "decides": "what moves the section as a whole, now that B408 d and B409 e1 read Human High alone and AI in every combination: a concrete consequence for the don't (x), or the section's two lists of what it could be said once (m)",
+  "tells": [
+   "sections d1 and c2 read AI High whole; the section says what the vision could be three times (B406's list, B408's reason, B409's list)"
+  ],
+  "human": [
+   "one place for what it could be, with his approved clause following from the list by 'So', where a model's section opens and closes on the same list of possibilities"
+  ],
+  "humanized": "section d1's pass, plus the consolidation: B409's clause moved up beside B406's list (his way 28, each point where it belongs, and way 16, said once), B409's first and last sentences joined to the end of B408",
+  "diagnosis": "an idea said three times across three paragraphs built alike (ways 2 and 16)",
+  "first_fix": "say what it could be once; end the act paragraph on 'you don't have to decide tonight how true it is'",
+  "unchanged": "his approved wording 'It could be true psychologically, or symbolically, or literally' (r20-abuse-true)"
+ },
+ "b408m": {
+  "lineage": "bad-trips Abuse Memories Surface?: B408 d with B409's first and last sentences joined to its end, version m (h104c), by itself",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "what moves the section as a whole, now that B408 d and B409 e1 read Human High alone and AI in every combination: a concrete consequence for the don't (x), or the section's two lists of what it could be said once (m)",
+  "tells": [
+   "sections d1 and c2 read AI High whole; the section says what the vision could be three times (B406's list, B408's reason, B409's list)"
+  ],
+  "human": [
+   "one place for what it could be, with his approved clause following from the list by 'So', where a model's section opens and closes on the same list of possibilities"
+  ],
+  "humanized": "section d1's pass, plus the consolidation: B409's clause moved up beside B406's list (his way 28, each point where it belongs, and way 16, said once), B409's first and last sentences joined to the end of B408",
+  "diagnosis": "an idea said three times across three paragraphs built alike (ways 2 and 16)",
+  "first_fix": "say what it could be once; end the act paragraph on 'you don't have to decide tonight how true it is'"
+ },
+ "s405g": {
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether grounding the section's first paragraph in two real cases (the guide's own reddit poster, whose memories were real, and the people of the 1990s who took their accusations back) moves the section as a whole, where nine multi-paragraph versions read AI",
+  "tells": [
+   "nine texts of two or more of the section's paragraphs read AI, though seven paragraph versions read Human alone"
+  ],
+  "human": [
+   "a claim tied to a named real case on each side ('like it was for the reddit poster in Off the Healing Treadmill'; 'In the 1990s, a lot of people accused their parents ... and some of them later said those memories were false'), his R-ground move in B289 (the apostle Paul), where a model lists possibilities with no case behind them"
+  ],
+  "humanized": "section d1's pass, plus the first paragraph grounded (R-ground): the real-trauma case is the guide's own reddit poster, linked; the distorted-memory case is the retractors of the 1990s (Frontiers in Psychology 2025 review of retractors); the list of what else comes up said in one sentence; 'So' ties the stance to the two cases",
+  "diagnosis": "the section's content is the kind a model writes the same way every time (balanced possibilities, no case); his fixes that read Human at length carry concrete cases",
+  "first_fix": "ground both sides of 'don't dismiss, don't count it as evidence' in a real case",
+  "lineage": "bad-trips Abuse Memories Surface?: the section as one piece, version g (h104d): the first paragraph grounded in two real cases, then B408 d and B409 e1"
+ },
+ "s405gx": {
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether grounding the section's first paragraph in two real cases (the guide's own reddit poster, whose memories were real, and the people of the 1990s who took their accusations back) moves the section as a whole, where nine multi-paragraph versions read AI",
+  "tells": [
+   "nine texts of two or more of the section's paragraphs read AI, though seven paragraph versions read Human alone"
+  ],
+  "human": [
+   "a claim tied to a named real case on each side ('like it was for the reddit poster in Off the Healing Treadmill'; 'In the 1990s, a lot of people accused their parents ... and some of them later said those memories were false'), his R-ground move in B289 (the apostle Paul), where a model lists possibilities with no case behind them"
+  ],
+  "humanized": "section d1's pass, plus the first paragraph grounded (R-ground): the real-trauma case is the guide's own reddit poster, linked; the distorted-memory case is the retractors of the 1990s (Frontiers in Psychology 2025 review of retractors); the list of what else comes up said in one sentence; 'So' ties the stance to the two cases",
+  "diagnosis": "the section's content is the kind a model writes the same way every time (balanced possibilities, no case); his fixes that read Human at length carry concrete cases",
+  "first_fix": "ground both sides of 'don't dismiss, don't count it as evidence' in a real case",
+  "lineage": "bad-trips Abuse Memories Surface?: the section as one piece, version gx (h104d): the grounded first paragraph, then B408 x and B409 e1"
+ },
+ "s405f1": {
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "which sentence turns the section: B408 d read Human High 111 alone (d05be6e2) and AI High 131 with one sentence added, 'What you saw may matter deeply to you, but you don't have to decide tonight how true it is.' (7a9c6b53)",
+  "tells": [
+   "B408 d plus 'What you saw may matter deeply to you, but you don't have to decide tonight how true it is.' read AI High over the whole paragraph (7a9c6b53); B408 d alone read Human High"
+  ],
+  "human": [
+   "B408 d as it read Human High 111 alone: the urge before the don't ('it's natural to want to confront them right away'), where a model writes the flat rule"
+  ],
+  "humanized": "section d1's pass; here the reassuring closer from B409 ('may matter deeply', 'you don't have to decide tonight') is cut, or joined to his clause, or added to B408 d one half at a time, to see which half turns the reading",
+  "diagnosis": "a line that reassures and sums up at the end (his way 6, 'a line that sounds wise'; 'matter' is on his list of a model's words)",
+  "first_fix": "end on what to do (work it out with their help) and his clause; the closer cut or joined",
+  "lineage": "bad-trips Abuse Memories Surface?: the section as one piece, version f1 (h104e): B409 without 'may matter deeply', its last line joined to his clause",
+  "unchanged": "his approved wording 'It could be true psychologically, or symbolically, or literally' (r20-abuse-true)"
+ },
+ "s405f2": {
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "which sentence turns the section: B408 d read Human High 111 alone (d05be6e2) and AI High 131 with one sentence added, 'What you saw may matter deeply to you, but you don't have to decide tonight how true it is.' (7a9c6b53)",
+  "tells": [
+   "B408 d plus 'What you saw may matter deeply to you, but you don't have to decide tonight how true it is.' read AI High over the whole paragraph (7a9c6b53); B408 d alone read Human High"
+  ],
+  "human": [
+   "B408 d as it read Human High 111 alone: the urge before the don't ('it's natural to want to confront them right away'), where a model writes the flat rule"
+  ],
+  "humanized": "section d1's pass; here the reassuring closer from B409 ('may matter deeply', 'you don't have to decide tonight') is cut, or joined to his clause, or added to B408 d one half at a time, to see which half turns the reading",
+  "diagnosis": "a line that reassures and sums up at the end (his way 6, 'a line that sounds wise'; 'matter' is on his list of a model's words)",
+  "first_fix": "end on what to do (work it out with their help) and his clause; the closer cut or joined",
+  "lineage": "bad-trips Abuse Memories Surface?: the section as one piece, version f2 (h104e): B409 ending on his clause, the reassuring closer cut",
+  "unchanged": "his approved wording 'It could be true psychologically, or symbolically, or literally' (r20-abuse-true)"
+ },
+ "mp1": {
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "which sentence turns the section: B408 d read Human High 111 alone (d05be6e2) and AI High 131 with one sentence added, 'What you saw may matter deeply to you, but you don't have to decide tonight how true it is.' (7a9c6b53)",
+  "tells": [
+   "B408 d plus 'What you saw may matter deeply to you, but you don't have to decide tonight how true it is.' read AI High over the whole paragraph (7a9c6b53); B408 d alone read Human High"
+  ],
+  "human": [
+   "B408 d as it read Human High 111 alone: the urge before the don't ('it's natural to want to confront them right away'), where a model writes the flat rule"
+  ],
+  "humanized": "section d1's pass; here the reassuring closer from B409 ('may matter deeply', 'you don't have to decide tonight') is cut, or joined to his clause, or added to B408 d one half at a time, to see which half turns the reading",
+  "diagnosis": "a line that reassures and sums up at the end (his way 6, 'a line that sounds wise'; 'matter' is on his list of a model's words)",
+  "first_fix": "end on what to do (work it out with their help) and his clause; the closer cut or joined",
+  "lineage": "bad-trips Abuse Memories Surface?: minimal pair (h104e) - B408 d and B409 ending on his clause, no closer",
+  "narrowed": "abl4 (B408 d and B409 e1, AI) minus e1's last sentence"
+ },
+ "mp6": {
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "which sentence turns the section: B408 d read Human High 111 alone (d05be6e2) and AI High 131 with one sentence added, 'What you saw may matter deeply to you, but you don't have to decide tonight how true it is.' (7a9c6b53)",
+  "tells": [
+   "B408 d plus 'What you saw may matter deeply to you, but you don't have to decide tonight how true it is.' read AI High over the whole paragraph (7a9c6b53); B408 d alone read Human High"
+  ],
+  "human": [
+   "B408 d as it read Human High 111 alone: the urge before the don't ('it's natural to want to confront them right away'), where a model writes the flat rule"
+  ],
+  "humanized": "section d1's pass; here the reassuring closer from B409 ('may matter deeply', 'you don't have to decide tonight') is cut, or joined to his clause, or added to B408 d one half at a time, to see which half turns the reading",
+  "diagnosis": "a line that reassures and sums up at the end (his way 6, 'a line that sounds wise'; 'matter' is on his list of a model's words)",
+  "first_fix": "end on what to do (work it out with their help) and his clause; the closer cut or joined",
+  "lineage": "bad-trips Abuse Memories Surface?: minimal pair (h104e) - B408 d plus 'What you saw may matter deeply to you.'",
+  "narrowed": "b408m (AI High) with only the first half of the added sentence"
+ },
+ "mp7": {
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "which sentence turns the section: B408 d read Human High 111 alone (d05be6e2) and AI High 131 with one sentence added, 'What you saw may matter deeply to you, but you don't have to decide tonight how true it is.' (7a9c6b53)",
+  "tells": [
+   "B408 d plus 'What you saw may matter deeply to you, but you don't have to decide tonight how true it is.' read AI High over the whole paragraph (7a9c6b53); B408 d alone read Human High"
+  ],
+  "human": [
+   "B408 d as it read Human High 111 alone: the urge before the don't ('it's natural to want to confront them right away'), where a model writes the flat rule"
+  ],
+  "humanized": "section d1's pass; here the reassuring closer from B409 ('may matter deeply', 'you don't have to decide tonight') is cut, or joined to his clause, or added to B408 d one half at a time, to see which half turns the reading",
+  "diagnosis": "a line that reassures and sums up at the end (his way 6, 'a line that sounds wise'; 'matter' is on his list of a model's words)",
+  "first_fix": "end on what to do (work it out with their help) and his clause; the closer cut or joined",
+  "lineage": "bad-trips Abuse Memories Surface?: minimal pair (h104e) - B408 d plus 'You don't have to decide tonight how true it is.'",
+  "narrowed": "b408m (AI High) with only the second half of the added sentence"
+ },
+ "s405gy": {
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether the near miss gx (the whole section Human for the first time, 0.03, with Low windows over its second half) reaches High once the Low windows get what moved the first half: a tie to the real cases, and the reassuring closer gone ('you don't have to decide tonight' turned B408 d from Human High to AI High by itself, 7d78a808)",
+  "tells": [
+   "gx's Low windows: the reason and the don't (37), write it down and after sleep (39), all of B409 e1 (62); 'You don't have to decide tonight how true it is.' alone turned B408 d to AI High"
+  ],
+  "human": [
+   "the consequence tied to the case just told ('as those families in the 1990s found out, an accusation isn't something you can take back in the morning'), where a model gives a reason with no case behind it",
+   "the closer grounded in the guide's own reddit poster ('needed dozens of MDMA sessions before she could accept what happened to her, so one night isn't going to settle which of these it is'), where a model ends on 'You don't have to decide tonight.'"
+  ],
+  "unchanged": "his approved wording 'It could be true psychologically, or symbolically, or literally' (r20-abuse-true)",
+  "humanized": "from the near miss gx (R-start-from-near-miss): B408's consequence tied to the 1990s families and its don't made its own sentence; write-it-down joined to after-you've-slept; B409's 'may matter deeply ... you don't have to decide that tonight' replaced by a closer grounded in the reddit poster's dozens of sessions (the guide's own words in Off the Healing Treadmill)",
+  "diagnosis": "gx read Human with Low windows where the text was still ungrounded advice; two minimal pairs show the reassuring closer is the strongest AI cue",
+  "first_fix": "ground the second half the way the first half is grounded",
+  "lineage": "bad-trips Abuse Memories Surface?: the section as one piece, version gy (h104f), from the near miss gx: first paragraph reordered (g3), B408 tied to the 1990s, B409's closer grounded"
+ },
+ "s405gz": {
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether the near miss gx (the whole section Human for the first time, 0.03, with Low windows over its second half) reaches High once the Low windows get what moved the first half: a tie to the real cases, and the reassuring closer gone ('you don't have to decide tonight' turned B408 d from Human High to AI High by itself, 7d78a808)",
+  "tells": [
+   "gx's Low windows: the reason and the don't (37), write it down and after sleep (39), all of B409 e1 (62); 'You don't have to decide tonight how true it is.' alone turned B408 d to AI High"
+  ],
+  "human": [
+   "the consequence tied to the case just told ('as those families in the 1990s found out, an accusation isn't something you can take back in the morning'), where a model gives a reason with no case behind it",
+   "the closer grounded in the guide's own reddit poster ('needed dozens of MDMA sessions before she could accept what happened to her, so one night isn't going to settle which of these it is'), where a model ends on 'You don't have to decide tonight.'"
+  ],
+  "unchanged": "his approved wording 'It could be true psychologically, or symbolically, or literally' (r20-abuse-true)",
+  "humanized": "from the near miss gx (R-start-from-near-miss): B408's consequence tied to the 1990s families and its don't made its own sentence; write-it-down joined to after-you've-slept; B409's 'may matter deeply ... you don't have to decide that tonight' replaced by a closer grounded in the reddit poster's dozens of sessions (the guide's own words in Off the Healing Treadmill)",
+  "diagnosis": "gx read Human with Low windows where the text was still ungrounded advice; two minimal pairs show the reassuring closer is the strongest AI cue",
+  "first_fix": "ground the second half the way the first half is grounded",
+  "lineage": "bad-trips Abuse Memories Surface?: the section as one piece, version gz (h104f), from the near miss gx: first paragraph as in gx, B408 tied to the 1990s, B409's closer grounded"
+ },
+ "b406g3": {
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.45,
+  "decides": "whether the near miss gx (the whole section Human for the first time, 0.03, with Low windows over its second half) reaches High once the Low windows get what moved the first half: a tie to the real cases, and the reassuring closer gone ('you don't have to decide tonight' turned B408 d from Human High to AI High by itself, 7d78a808)",
+  "tells": [
+   "gx's Low windows: the reason and the don't (37), write it down and after sleep (39), all of B409 e1 (62); 'You don't have to decide tonight how true it is.' alone turned B408 d to AI High"
+  ],
+  "human": [
+   "the consequence tied to the case just told ('as those families in the 1990s found out, an accusation isn't something you can take back in the morning'), where a model gives a reason with no case behind it",
+   "the closer grounded in the guide's own reddit poster ('needed dozens of MDMA sessions before she could accept what happened to her, so one night isn't going to settle which of these it is'), where a model ends on 'You don't have to decide tonight.'"
+  ],
+  "humanized": "from the near miss gx (R-start-from-near-miss): B408's consequence tied to the 1990s families and its don't made its own sentence; write-it-down joined to after-you've-slept; B409's 'may matter deeply ... you don't have to decide that tonight' replaced by a closer grounded in the reddit poster's dozens of sessions (the guide's own words in Off the Healing Treadmill)",
+  "diagnosis": "gx read Human with Low windows where the text was still ungrounded advice; two minimal pairs show the reassuring closer is the strongest AI cue",
+  "first_fix": "ground the second half the way the first half is grounded",
+  "lineage": "bad-trips Abuse Memories Surface?: the grounded first paragraph reordered, version g3 (h104f), by itself"
+ },
+ "b408y": {
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether the near miss gx (the whole section Human for the first time, 0.03, with Low windows over its second half) reaches High once the Low windows get what moved the first half: a tie to the real cases, and the reassuring closer gone ('you don't have to decide tonight' turned B408 d from Human High to AI High by itself, 7d78a808)",
+  "tells": [
+   "gx's Low windows: the reason and the don't (37), write it down and after sleep (39), all of B409 e1 (62); 'You don't have to decide tonight how true it is.' alone turned B408 d to AI High"
+  ],
+  "human": [
+   "the consequence tied to the case just told ('as those families in the 1990s found out, an accusation isn't something you can take back in the morning'), where a model gives a reason with no case behind it",
+   "the closer grounded in the guide's own reddit poster ('needed dozens of MDMA sessions before she could accept what happened to her, so one night isn't going to settle which of these it is'), where a model ends on 'You don't have to decide tonight.'"
+  ],
+  "humanized": "from the near miss gx (R-start-from-near-miss): B408's consequence tied to the 1990s families and its don't made its own sentence; write-it-down joined to after-you've-slept; B409's 'may matter deeply ... you don't have to decide that tonight' replaced by a closer grounded in the reddit poster's dozens of sessions (the guide's own words in Off the Healing Treadmill)",
+  "diagnosis": "gx read Human with Low windows where the text was still ungrounded advice; two minimal pairs show the reassuring closer is the strongest AI cue",
+  "first_fix": "ground the second half the way the first half is grounded",
+  "lineage": "bad-trips Abuse Memories Surface?: B408 version y' (h104f), x tied to the 1990s families, by itself"
+ },
+ "b409g": {
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether the near miss gx (the whole section Human for the first time, 0.03, with Low windows over its second half) reaches High once the Low windows get what moved the first half: a tie to the real cases, and the reassuring closer gone ('you don't have to decide tonight' turned B408 d from Human High to AI High by itself, 7d78a808)",
+  "tells": [
+   "gx's Low windows: the reason and the don't (37), write it down and after sleep (39), all of B409 e1 (62); 'You don't have to decide tonight how true it is.' alone turned B408 d to AI High"
+  ],
+  "human": [
+   "the consequence tied to the case just told ('as those families in the 1990s found out, an accusation isn't something you can take back in the morning'), where a model gives a reason with no case behind it",
+   "the closer grounded in the guide's own reddit poster ('needed dozens of MDMA sessions before she could accept what happened to her, so one night isn't going to settle which of these it is'), where a model ends on 'You don't have to decide tonight.'"
+  ],
+  "unchanged": "his approved wording 'It could be true psychologically, or symbolically, or literally' (r20-abuse-true)",
+  "humanized": "from the near miss gx (R-start-from-near-miss): B408's consequence tied to the 1990s families and its don't made its own sentence; write-it-down joined to after-you've-slept; B409's 'may matter deeply ... you don't have to decide that tonight' replaced by a closer grounded in the reddit poster's dozens of sessions (the guide's own words in Off the Healing Treadmill)",
+  "diagnosis": "gx read Human with Low windows where the text was still ungrounded advice; two minimal pairs show the reassuring closer is the strongest AI cue",
+  "first_fix": "ground the second half the way the first half is grounded",
+  "lineage": "bad-trips Abuse Memories Surface?: B409 version g (h104f), the closer grounded in the reddit poster, by itself"
+ },
+ "gxE": {
+  "lineage": "bad-trips Abuse Memories Surface?: which change turned the near miss gx (h104g) - gx with only B409 changed, to the closer grounded in the reddit poster",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.45,
+  "decides": "which of the two changes made to the near miss gx (Human, 0.03) turned gz to AI (0.86), and whether gx's last lines hold its second half at Low",
+  "tells": [
+   "gz, gx with B408 and B409 both changed, read AI 0.86 (60d45902); gx read Human 0.03 (6338b974)"
+  ],
+  "human": [
+   "gx as it read Human in every window: both sides of the stance tied to a real case, where a model lists possibilities with no case behind them"
+  ],
+  "unchanged": "his approved wording 'It could be true psychologically, or symbolically, or literally' (r20-abuse-true)",
+  "humanized": "gx's pass (the first paragraph grounded in two real cases, the concrete consequence before the don't); here one paragraph of gx is changed at a time",
+  "diagnosis": "two changes were made at once to a near miss and the reading got worse; this separates them",
+  "first_fix": "one change at a time",
+  "narrowed": "gx with only B409 changed, to the closer grounded in the reddit poster"
+ },
+ "gxD": {
+  "lineage": "bad-trips Abuse Memories Surface?: which change turned the near miss gx (h104g) - gx with only B408 changed, to the version tied to the 1990s families",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.45,
+  "decides": "which of the two changes made to the near miss gx (Human, 0.03) turned gz to AI (0.86), and whether gx's last lines hold its second half at Low",
+  "tells": [
+   "gz, gx with B408 and B409 both changed, read AI 0.86 (60d45902); gx read Human 0.03 (6338b974)"
+  ],
+  "human": [
+   "gx as it read Human in every window: both sides of the stance tied to a real case, where a model lists possibilities with no case behind them"
+  ],
+  "unchanged": "his approved wording 'It could be true psychologically, or symbolically, or literally' (r20-abuse-true)",
+  "humanized": "gx's pass (the first paragraph grounded in two real cases, the concrete consequence before the don't); here one paragraph of gx is changed at a time",
+  "diagnosis": "two changes were made at once to a near miss and the reading got worse; this separates them",
+  "first_fix": "one change at a time",
+  "narrowed": "gx with only B408 changed, to the version tied to the 1990s families"
+ },
+ "gxC": {
+  "lineage": "bad-trips Abuse Memories Surface?: which change turned the near miss gx (h104g) - gx with B409 ending on his clause, both closing lines cut",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.45,
+  "decides": "which of the two changes made to the near miss gx (Human, 0.03) turned gz to AI (0.86), and whether gx's last lines hold its second half at Low",
+  "tells": [
+   "gz, gx with B408 and B409 both changed, read AI 0.86 (60d45902); gx read Human 0.03 (6338b974)"
+  ],
+  "human": [
+   "gx as it read Human in every window: both sides of the stance tied to a real case, where a model lists possibilities with no case behind them"
+  ],
+  "unchanged": "his approved wording 'It could be true psychologically, or symbolically, or literally' (r20-abuse-true)",
+  "humanized": "gx's pass (the first paragraph grounded in two real cases, the concrete consequence before the don't); here one paragraph of gx is changed at a time",
+  "diagnosis": "two changes were made at once to a near miss and the reading got worse; this separates them",
+  "first_fix": "one change at a time",
+  "narrowed": "gx with B409 ending on his clause, both closing lines cut"
+ },
+ "gxM": {
+  "lineage": "bad-trips Abuse Memories Surface?: which change turned the near miss gx (h104g) - gx with B409's last line cut to 'It may matter deeply to you whichever of these it turns out to be.'",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.45,
+  "decides": "which of the two changes made to the near miss gx (Human, 0.03) turned gz to AI (0.86), and whether gx's last lines hold its second half at Low",
+  "tells": [
+   "gz, gx with B408 and B409 both changed, read AI 0.86 (60d45902); gx read Human 0.03 (6338b974)"
+  ],
+  "human": [
+   "gx as it read Human in every window: both sides of the stance tied to a real case, where a model lists possibilities with no case behind them"
+  ],
+  "unchanged": "his approved wording 'It could be true psychologically, or symbolically, or literally' (r20-abuse-true)",
+  "humanized": "gx's pass (the first paragraph grounded in two real cases, the concrete consequence before the don't); here one paragraph of gx is changed at a time",
+  "diagnosis": "two changes were made at once to a near miss and the reading got worse; this separates them",
+  "first_fix": "one change at a time",
+  "narrowed": "gx with B409's last line cut to 'It may matter deeply to you whichever of these it turns out to be.'"
+ },
+ "gn1": {
+  "lineage": "bad-trips Abuse Memories Surface?: from the near miss gxM (h104h) - the helpers grounded in the guide's own ICEERS entry, linked to Who to Contact",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether the near miss gxM (Human 0.00, the first 183 words High, then Medium 37, Low 39, Medium 15, High 24, Medium 14) reaches High in its second half with one change at a time",
+  "tells": [
+   "gxM's Low window: 'Write down what you saw instead ... a trauma-informed therapist, an integration specialist, or a grounded person you trust.' (three kinds of helper, nobody named); its Medium window holds 'an accusation isn't something you can take back'"
+  ],
+  "human": [
+   "both sides of the stance tied to a real case in the first paragraph (the guide's reddit poster; the people of the 1990s who took their accusations back), where a model lists possibilities with no case behind them"
+  ],
+  "unchanged": "his approved wording 'It could be true psychologically, or symbolically, or literally' (r20-abuse-true); everything in gxM but the one change named",
+  "humanized": "gxM's pass (first paragraph grounded in two real cases; the concrete consequence before the don't; 'you don't have to decide that tonight' cut after it turned B408 d to AI High by itself), plus one change: the helpers grounded in the guide's own ICEERS entry, linked to Who to Contact",
+  "diagnosis": "the two callbacks tried on gx (the 1990s families again, the reddit poster again) each read AI; a first mention of a real thing read Human",
+  "first_fix": "the helpers grounded in the guide's own ICEERS entry, linked to Who to Contact"
+ },
+ "gn2": {
+  "lineage": "bad-trips Abuse Memories Surface?: from the near miss gxM (h104h) - the helpers said by what they are for ('someone who can help you make sense of it, like ...')",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether the near miss gxM (Human 0.00, the first 183 words High, then Medium 37, Low 39, Medium 15, High 24, Medium 14) reaches High in its second half with one change at a time",
+  "tells": [
+   "gxM's Low window: 'Write down what you saw instead ... a trauma-informed therapist, an integration specialist, or a grounded person you trust.' (three kinds of helper, nobody named); its Medium window holds 'an accusation isn't something you can take back'"
+  ],
+  "human": [
+   "both sides of the stance tied to a real case in the first paragraph (the guide's reddit poster; the people of the 1990s who took their accusations back), where a model lists possibilities with no case behind them"
+  ],
+  "unchanged": "his approved wording 'It could be true psychologically, or symbolically, or literally' (r20-abuse-true); everything in gxM but the one change named",
+  "humanized": "gxM's pass (first paragraph grounded in two real cases; the concrete consequence before the don't; 'you don't have to decide that tonight' cut after it turned B408 d to AI High by itself), plus one change: the helpers said by what they are for ('someone who can help you make sense of it, like ...')",
+  "diagnosis": "the two callbacks tried on gx (the 1990s families again, the reddit poster again) each read AI; a first mention of a real thing read Human",
+  "first_fix": "the helpers said by what they are for ('someone who can help you make sense of it, like ...')"
+ },
+ "gn6": {
+  "lineage": "bad-trips Abuse Memories Surface?: from the near miss gxM (h104h) - 'an accusation isn't something you can take back' said with its doer ('you can't take an accusation back')",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether the near miss gxM (Human 0.00, the first 183 words High, then Medium 37, Low 39, Medium 15, High 24, Medium 14) reaches High in its second half with one change at a time",
+  "tells": [
+   "gxM's Low window: 'Write down what you saw instead ... a trauma-informed therapist, an integration specialist, or a grounded person you trust.' (three kinds of helper, nobody named); its Medium window holds 'an accusation isn't something you can take back'"
+  ],
+  "human": [
+   "both sides of the stance tied to a real case in the first paragraph (the guide's reddit poster; the people of the 1990s who took their accusations back), where a model lists possibilities with no case behind them"
+  ],
+  "unchanged": "his approved wording 'It could be true psychologically, or symbolically, or literally' (r20-abuse-true); everything in gxM but the one change named",
+  "humanized": "gxM's pass (first paragraph grounded in two real cases; the concrete consequence before the don't; 'you don't have to decide that tonight' cut after it turned B408 d to AI High by itself), plus one change: 'an accusation isn't something you can take back' said with its doer ('you can't take an accusation back')",
+  "diagnosis": "the two callbacks tried on gx (the 1990s families again, the reddit poster again) each read AI; a first mention of a real thing read Human",
+  "first_fix": "'an accusation isn't something you can take back' said with its doer ('you can't take an accusation back')"
+ },
+ "gn7": {
+  "lineage": "bad-trips Abuse Memories Surface?: from the near miss gxM (h104h) - both: the ICEERS grounding and the doer",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether the near miss gxM (Human 0.00, the first 183 words High, then Medium 37, Low 39, Medium 15, High 24, Medium 14) reaches High in its second half with one change at a time",
+  "tells": [
+   "gxM's Low window: 'Write down what you saw instead ... a trauma-informed therapist, an integration specialist, or a grounded person you trust.' (three kinds of helper, nobody named); its Medium window holds 'an accusation isn't something you can take back'"
+  ],
+  "human": [
+   "both sides of the stance tied to a real case in the first paragraph (the guide's reddit poster; the people of the 1990s who took their accusations back), where a model lists possibilities with no case behind them"
+  ],
+  "unchanged": "his approved wording 'It could be true psychologically, or symbolically, or literally' (r20-abuse-true); everything in gxM but the one change named",
+  "humanized": "gxM's pass (first paragraph grounded in two real cases; the concrete consequence before the don't; 'you don't have to decide that tonight' cut after it turned B408 d to AI High by itself), plus one change: both: the ICEERS grounding and the doer",
+  "diagnosis": "the two callbacks tried on gx (the 1990s families again, the reddit poster again) each read AI; a first mention of a real thing read Human",
+  "first_fix": "both: the ICEERS grounding and the doer"
+ },
+ "gn8": {
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether section gn7 (Human 0.00, the whole body one High window of 330 words, 90446cdb) holds beside its neighbours, with the first paragraph that reads High alone (g3), and paragraph by paragraph",
+  "tells": [
+   "the first paragraph g read Mixed alone (76ebe86b) though High inside gn7; g3 read Human High 135 alone"
+  ],
+  "human": [
+   "both sides of the stance tied to a real case (the guide's reddit poster; the people of the 1990s who took their accusations back), and the helpers tied to the guide's own ICEERS entry, where a model lists possibilities and kinds of helper with nothing named"
+  ],
+  "unchanged": "his approved wording 'It could be true psychologically, or symbolically, or literally' (r20-abuse-true)",
+  "humanized": "gn7's pass: first paragraph grounded in two real cases; the urge and the concrete consequence before the don't, each with its doer ('you can't take an accusation back in the morning'); the helpers grounded in the ICEERS entry of Who to Contact; 'you don't have to decide that tonight' cut",
+  "diagnosis": "gn7 reached High in every body window; this is its second check and its paragraphs alone",
+  "first_fix": "none: second checks of gn7",
+  "lineage": "bad-trips Abuse Memories Surface?: section gn7 with the first paragraph that reads High alone, g3 (h104i)"
+ },
+ "b408n7": {
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether section gn7 (Human 0.00, the whole body one High window of 330 words, 90446cdb) holds beside its neighbours, with the first paragraph that reads High alone (g3), and paragraph by paragraph",
+  "tells": [
+   "the first paragraph g read Mixed alone (76ebe86b) though High inside gn7; g3 read Human High 135 alone"
+  ],
+  "human": [
+   "both sides of the stance tied to a real case (the guide's reddit poster; the people of the 1990s who took their accusations back), and the helpers tied to the guide's own ICEERS entry, where a model lists possibilities and kinds of helper with nothing named"
+  ],
+  "humanized": "gn7's pass: first paragraph grounded in two real cases; the urge and the concrete consequence before the don't, each with its doer ('you can't take an accusation back in the morning'); the helpers grounded in the ICEERS entry of Who to Contact; 'you don't have to decide that tonight' cut",
+  "diagnosis": "gn7 reached High in every body window; this is its second check and its paragraphs alone",
+  "first_fix": "none: second checks of gn7",
+  "lineage": "bad-trips Abuse Memories Surface?: B408 as in gn7 (the doer and the ICEERS grounding), by itself (h104i)"
+ },
+ "b409md": {
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether section gn7 (Human 0.00, the whole body one High window of 330 words, 90446cdb) holds beside its neighbours, with the first paragraph that reads High alone (g3), and paragraph by paragraph",
+  "tells": [
+   "the first paragraph g read Mixed alone (76ebe86b) though High inside gn7; g3 read Human High 135 alone"
+  ],
+  "human": [
+   "both sides of the stance tied to a real case (the guide's reddit poster; the people of the 1990s who took their accusations back), and the helpers tied to the guide's own ICEERS entry, where a model lists possibilities and kinds of helper with nothing named"
+  ],
+  "unchanged": "his approved wording 'It could be true psychologically, or symbolically, or literally' (r20-abuse-true)",
+  "humanized": "gn7's pass: first paragraph grounded in two real cases; the urge and the concrete consequence before the don't, each with its doer ('you can't take an accusation back in the morning'); the helpers grounded in the ICEERS entry of Who to Contact; 'you don't have to decide that tonight' cut",
+  "diagnosis": "gn7 reached High in every body window; this is its second check and its paragraphs alone",
+  "first_fix": "none: second checks of gn7",
+  "lineage": "bad-trips Abuse Memories Surface?: B409 as in gn7 (ending on 'It may matter deeply to you whichever of these it turns out to be.'), by itself (h104i)"
+ },
+ "gn7ctx": {
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether section gn7 (Human 0.00, the whole body one High window of 330 words, 90446cdb) holds beside its neighbours, with the first paragraph that reads High alone (g3), and paragraph by paragraph",
+  "tells": [
+   "the first paragraph g read Mixed alone (76ebe86b) though High inside gn7; g3 read Human High 135 alone"
+  ],
+  "human": [
+   "both sides of the stance tied to a real case (the guide's reddit poster; the people of the 1990s who took their accusations back), and the helpers tied to the guide's own ICEERS entry, where a model lists possibilities and kinds of helper with nothing named"
+  ],
+  "unchanged": "his approved wording 'It could be true psychologically, or symbolically, or literally' (r20-abuse-true)",
+  "humanized": "gn7's pass: first paragraph grounded in two real cases; the urge and the concrete consequence before the don't, each with its doer ('you can't take an accusation back in the morning'); the helpers grounded in the ICEERS entry of Who to Contact; 'you don't have to decide that tonight' cut",
+  "diagnosis": "gn7 reached High in every body window; this is its second check and its paragraphs alone",
+  "first_fix": "none: second checks of gn7",
+  "lineage": "bad-trips Abuse Memories Surface?: section gn7 with the paragraph before it and the next heading and paragraph, a second check (h104i)",
+  "after_fix": "second check of gn7 (Human, body one High window) beside its neighbours as the guide has them"
+ },
+ "gn8ctx": {
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether section gn8 (Human 0.00, the whole body one High window of 338 words, e0e3bea8; each paragraph High alone) holds beside its neighbours as the guide has them",
+  "tells": [
+   "gn7 beside its neighbours read Human with Low windows over its second half (8f543e61); gn7's first paragraph g read Mixed alone, gn8's g3 reads High alone"
+  ],
+  "human": [
+   "both sides of the stance tied to a real case (the guide's reddit poster; the people of the 1990s who took their accusations back), and the helpers tied to the guide's own ICEERS entry, where a model lists possibilities and kinds of helper with nothing named"
+  ],
+  "unchanged": "his approved wording 'It could be true psychologically, or symbolically, or literally' (r20-abuse-true)",
+  "humanized": "gn7's pass: first paragraph grounded in two real cases; the urge and the concrete consequence before the don't, each with its doer ('you can't take an accusation back in the morning'); the helpers grounded in the ICEERS entry of Who to Contact; 'you don't have to decide that tonight' cut",
+  "diagnosis": "gn7 reached High in every body window; this is its second check and its paragraphs alone",
+  "first_fix": "none: second checks of gn7",
+  "lineage": "bad-trips Abuse Memories Surface?: section gn8 with the paragraph before it and the next heading and paragraph, a second check (h104j)",
+  "after_fix": "second check of gn8 beside its neighbours as the guide has them"
+ },
+ "gn8pre": {
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether section gn8 (Human 0.00, the whole body one High window of 338 words, e0e3bea8; each paragraph High alone) holds beside its neighbours as the guide has them",
+  "tells": [
+   "gn7 beside its neighbours read Human with Low windows over its second half (8f543e61); gn7's first paragraph g read Mixed alone, gn8's g3 reads High alone"
+  ],
+  "human": [
+   "both sides of the stance tied to a real case (the guide's reddit poster; the people of the 1990s who took their accusations back), and the helpers tied to the guide's own ICEERS entry, where a model lists possibilities and kinds of helper with nothing named"
+  ],
+  "unchanged": "his approved wording 'It could be true psychologically, or symbolically, or literally' (r20-abuse-true)",
+  "humanized": "gn7's pass: first paragraph grounded in two real cases; the urge and the concrete consequence before the don't, each with its doer ('you can't take an accusation back in the morning'); the helpers grounded in the ICEERS entry of Who to Contact; 'you don't have to decide that tonight' cut",
+  "diagnosis": "gn7 reached High in every body window; this is its second check and its paragraphs alone",
+  "first_fix": "none: second checks of gn7",
+  "lineage": "bad-trips Abuse Memories Surface?: section gn8 with only the paragraph before it, a second check (h104j)",
+  "after_fix": "second check of gn8 with the paragraph before it"
+ },
+ "b406gr": {
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether grounding the section's first paragraph in two real cases (the guide's own reddit poster, whose memories were real, and the people of the 1990s who took their accusations back) moves the section as a whole, where nine multi-paragraph versions read AI",
+  "tells": [
+   "nine texts of two or more of the section's paragraphs read AI, though seven paragraph versions read Human alone"
+  ],
+  "human": [
+   "a claim tied to a named real case on each side ('like it was for the reddit poster in Off the Healing Treadmill'; 'In the 1990s, a lot of people accused their parents ... and some of them later said those memories were false'), his R-ground move in B289 (the apostle Paul), where a model lists possibilities with no case behind them"
+  ],
+  "humanized": "section d1's pass, plus the first paragraph grounded (R-ground): the real-trauma case is the guide's own reddit poster, linked; the distorted-memory case is the retractors of the 1990s (Frontiers in Psychology 2025 review of retractors); the list of what else comes up said in one sentence; 'So' ties the stance to the two cases",
+  "diagnosis": "the section's content is the kind a model writes the same way every time (balanced possibilities, no case); his fixes that read Human at length carry concrete cases",
+  "first_fix": "ground both sides of 'don't dismiss, don't count it as evidence' in a real case",
+  "lineage": "bad-trips Abuse Memories Surface?: the first paragraph grounded in two real cases, version g (h104d), by itself"
  }
 }

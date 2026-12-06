@@ -1,6 +1,6 @@
 {
- "built": "2026-12-05 19:10 UTC",
- "source_sha256": "cbc0d20b6e3057c6271ccc448706cd1737df1ed9f98d673c1aa6113b0f10e717",
+ "built": "2026-12-06 00:37 UTC",
+ "source_sha256": "ae51355908b8f341ad8530dcfd41045043657a142a7178c869449ca40f088ce5",
  "stages": [
   {
    "id": "start",
@@ -191,7 +191,7 @@
         "Checked by": "the clause audit, item 8 (tools/humanization/clause_audit_brief.md); every reference checked against a source the same turn (R-claims-match-sources).",
         "Stages": "sense, humanize",
         "Links": "goes with R-doer; goes with R-claims-match-sources; goes with R-no-invented-life; goes with R-lesson-reason-not-feature",
-        "Tested": "2026-12-05, the same turn: a blind writer grounded B289 in Genesis 22 and read AI High; fresh writers grounding the 11 paragraphs left with true, checked references read 0 of 11 Human (articles/bad-trips/humanize/h91-20261201/RESULTS-H100.md). A reference added as a citation does not do what his did; his came in his own voice. 2026-12-05 18:37: stock example pairs added to B258's script (\"like quitting my job or ending a relationship\") read AI Low and AI High where the version without them read Human High 75 (articles/bad-trips/humanize/h91-20261201/RESULTS-H102.md, section 3); stock cases are not grounding.",
+        "Tested": "2026-12-05, the same turn: a blind writer grounded B289 in Genesis 22 and read AI High; fresh writers grounding the 11 paragraphs left with true, checked references read 0 of 11 Human (articles/bad-trips/humanize/h91-20261201/RESULTS-H100.md). A reference added as a citation does not do what his did; his came in his own voice. 2026-12-05 18:37: stock example pairs added to B258's script (\"like quitting my job or ending a relationship\") read AI Low and AI High where the version without them read Human High 75 (articles/bad-trips/humanize/h91-20261201/RESULTS-H102.md, section 3); stock cases are not grounding. 2026-12-06: grounding at a real thing's first mention moved a whole section. \"Abuse Memories Surface?\" read AI High in fourteen ungrounded versions though its paragraphs read Human High alone; with its first paragraph tied to the guide's own reddit poster and to the people of the 1990s who took back accusations made from memories recovered in therapy (checked against a 2025 review), the don't given a concrete consequence, and the helpers tied to the guide's own ICEERS entry, its body read one High window of 338 words (https://www.pangram.com/history/e0e3bea8-7d32-48c2-a1be-49958c6abc3c). The same cases mentioned a second time, to tie a later sentence back to them, read AI both times (articles/bad-trips/humanize/h91-20261201/RESULTS-H103.md); lesson bad-trips-2026-12-06a.",
         "Replaces": "nothing; lesson bad-trips-2026-12-05b",
         "Status": "active",
         "Record": "2026-12-05, his message of 17:10 local, lesson bad-trips-2026-12-05b."
