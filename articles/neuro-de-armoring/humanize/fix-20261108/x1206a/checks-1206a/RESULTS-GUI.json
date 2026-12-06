@@ -1,0 +1,170 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "c1": {
+   "uuid": "0855a12d-86be-44f6-afaf-242e78e734e9",
+   "at": "2026-12-06T00:10:14Z",
+   "headline": "Human Written",
+   "ai": 4.314152101869695e-05,
+   "words": 102,
+   "windows": [
+    [
+     "Human",
+     "High",
+     58,
+     "⚠️ The catch, again: what if your cortisol isn't actually high? Then PS probably won't do much for you. In the main trial, 400 mg calmed the cortisol response to stress in chronically stressed men, but did nothing in men who weren't very stressed, and no group's cortisol went too low (Hellhammer, et al, 2014)"
+    ],
+    [
+     "Human",
+     "Low",
+     44,
+     ". Still, the trials mostly didn't check for feeling flat, numb or losing your drive, so if PS does that to you, stop taking it rather than pushing through with a higher dose, since the higher doses didn't work in the earlier study"
+    ]
+   ]
+  },
+  "tb1": {
+   "uuid": "2dd2c3ab-4105-43a0-a25b-d8f22ba4e937",
+   "at": "2026-12-06T00:10:03Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 82,
+   "windows": [
+    [
+     "AI-Generated",
+     "Low",
+     20,
+     "Don't mix up PS with phosphatidylcholine (PC) when you're buying supplements, since the names are nearly the same."
+    ],
+    [
+     "AI-Generated",
+     "Medium",
+     30,
+     "PS is the one for high cortisol, while PC is one of the protocol's safer nutrients that we use as a source of choline (see the uridine section below)."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     32,
+     "Agmatine is a different tool again, a brake on NMDA/glutamate signaling, which is why it's kept for the Glutamate Shield section and isn't a replacement for either of these."
+    ]
+   ]
+  },
+  "dpf1": {
+   "uuid": "fb995668-8df6-466f-9495-474d898d0ef7",
+   "at": "2026-12-06T00:09:53Z",
+   "headline": "AI Detected",
+   "ai": 0.2435092329978943,
+   "words": 210,
+   "windows": [
+    [
+     "Human",
+     "High",
+     11,
+     "Dose: Take about 400 mg a day, earlier in the day."
+    ],
+    [
+     "Human",
+     "Medium",
+     27,
+     "Why 400 mg? Because that's the only dose that blunted the cortisol response in the stress studies, which used a PS complex rather than plain PS."
+    ],
+    [
+     "Human",
+     "High",
+     27,
+     "More wasn't better, since 600 and 800 mg didn't blunt it (Hellhammer, et al, 2004), and 200 mg did nothing either (Hellhammer, et al, 2014)."
+    ],
+    [
+     "Human",
+     "Low",
+     25,
+     "When you buy PS, check the label, because phosphatidylcholine (PC) has nearly the same name and it's easy to pick up the wrong bottle."
+    ],
+    [
+     "Human",
+     "Low",
+     28,
+     "PC is in this protocol too, but as a source of choline (see the uridine section below), so it isn't what we're using to lower cortisol."
+    ],
+    [
+     "Human",
+     "Low",
+     26,
+     "Food instead of capsules: If you'd rather not take capsules, this is one of the few supplements you can get enough of from eating fish."
+    ],
+    [
+     "Human",
+     "Medium",
+     17,
+     "Atlantic mackerel has the most (~480 mg/100g), then herring (~360 mg), with tuna lower (~194 mg)."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     37,
+     "That means a 200g mackerel fillet has roughly 960 mg of PS in it, more than the 400 mg that worked, although it's harder to compare when the PS comes in food and isn't isolated."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     12,
+     "(Just don't make tuna your daily source, because of the mercury.)"
+    ]
+   ]
+  },
+  "dpc1": {
+   "uuid": "38882a3e-da81-4877-be7a-470f06e15775",
+   "at": "2026-12-06T00:09:42Z",
+   "headline": "Human Written",
+   "ai": 1.0726416421746876e-09,
+   "words": 118,
+   "windows": [
+    [
+     "Human",
+     "High",
+     11,
+     "Dose: Take about 400 mg a day, earlier in the day."
+    ],
+    [
+     "Human",
+     "Medium",
+     3,
+     "Why 400 mg?"
+    ],
+    [
+     "Human",
+     "High",
+     51,
+     "Because that's the only dose that blunted the cortisol response in the stress studies, which used a PS complex rather than plain PS. More wasn't better, since 600 and 800 mg didn't blunt it (Hellhammer, et al, 2004), and 200 mg did nothing either (Hellhammer, et al, 2014)."
+    ],
+    [
+     "Human",
+     "Low",
+     25,
+     "When you buy PS, check the label, because phosphatidylcholine (PC) has nearly the same name and it's easy to pick up the wrong bottle."
+    ],
+    [
+     "Human",
+     "Medium",
+     28,
+     "PC is in this protocol too, but as a source of choline (see the uridine section below), so it isn't what we're using to lower cortisol."
+    ]
+   ]
+  },
+  "d1": {
+   "uuid": "f7cd0646-4ae0-4322-af17-82f9b75b6eb9",
+   "at": "2026-12-06T00:09:32Z",
+   "headline": "Human Written",
+   "ai": 3.7169922841133614e-25,
+   "words": 65,
+   "windows": [
+    [
+     "Human",
+     "High",
+     65,
+     "Dose: Take about 400 mg a day, earlier in the day. Why 400 mg? Because that's the only dose that blunted the cortisol response in the stress studies, which used a PS complex rather than plain PS. More wasn't better, since 600 and 800 mg didn't blunt it (Hellhammer, et al, 2004), and 200 mg did nothing either (Hellhammer, et al, 2014)."
+    ]
+   ]
+  }
+ }
+}

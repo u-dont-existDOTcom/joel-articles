@@ -1,0 +1,41 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "f7": {
+   "uuid": "6aa9d3a0-ca95-4401-9f3f-4f267e7e60eb",
+   "at": "2026-12-06T00:21:47Z",
+   "headline": "Human Written",
+   "ai": 2.8411296352887544e-25,
+   "words": 86,
+   "windows": [
+    [
+     "Human",
+     "High",
+     86,
+     "Food instead of capsules: If you'd rather not take capsules, this is one of the few supplements you can get enough of from eating fish. Atlantic mackerel has the most (~480 mg/100g), then herring (~360 mg). Tuna has less (~194 mg), and it's not one to eat every day anyway, because of the mercury. That means a 200g mackerel fillet has roughly 960 mg of PS in it, more than twice the 400 mg dose, though the stress studies tested capsules, not fish."
+    ]
+   ]
+  },
+  "c4": {
+   "uuid": "f93e6c9e-d4b5-46b6-8c4c-28a6a75f4563",
+   "at": "2026-12-06T00:21:36Z",
+   "headline": "Human Written",
+   "ai": 3.2064269587985667e-14,
+   "words": 91,
+   "windows": [
+    [
+     "Human",
+     "High",
+     58,
+     "⚠️ The catch, again: what if your cortisol isn't actually high? Then PS probably won't do much for you. In the main trial, 400 mg calmed the cortisol response to stress in chronically stressed men, but did nothing in men who weren't very stressed, and no group's cortisol went too low (Hellhammer, et al, 2014)"
+    ],
+    [
+     "Human",
+     "Medium",
+     33,
+     ". Still, the trials mostly didn't check for feeling flat, numb or losing your drive, so if PS does that to you, stop taking it rather than pushing through with a higher dose"
+    ]
+   ]
+  }
+ }
+}

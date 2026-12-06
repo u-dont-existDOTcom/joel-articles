@@ -1,0 +1,57 @@
+{
+ "d1": {
+  "lineage": "neuro-de-armoring/PS-DOSE-X1206A",
+  "scope": "paragraph",
+  "name": "Dose line, taught writer A",
+  "text": "Dose: Take about 400 mg a day, earlier in the day. Why 400 mg? Because that's the only dose that blunted the cortisol response in the stress studies, which used a PS complex rather than plain PS. More wasn't better, since 600 and 800 mg didn't blunt it (Hellhammer, et al, 2004), and 200 mg did nothing either (Hellhammer, et al, 2014).",
+  "chance": 0.55,
+  "tells": "the dose line read AI inside every larger text so far (6565c76b); its nearest miss, 'Why 400 mg?', read High with the food paragraph except the tuna sentence Medium (b11d2a47)",
+  "diagnosis": "the dose given as a label with no reason; the studies unnamed (R-science-first: both studies checked, claims hold)",
+  "humanized": "a fresh Fable writer taught with his 16 fixed pairs in full (BRIEF-DOSE.txt), its first-ranked version A, links added on the claims",
+  "trail": "x1206a: dose line from his fixes in full"
+ },
+ "dpc1": {
+  "lineage": "neuro-de-armoring/PS-DOSE-PC-X1206A",
+  "scope": "paragraph",
+  "name": "Dose line A with the PC note (tools section cut)",
+  "text": "Dose: Take about 400 mg a day, earlier in the day. Why 400 mg? Because that's the only dose that blunted the cortisol response in the stress studies, which used a PS complex rather than plain PS. More wasn't better, since 600 and 800 mg didn't blunt it (Hellhammer, et al, 2004), and 200 mg did nothing either (Hellhammer, et al, 2014). When you buy PS, check the label, because phosphatidylcholine (PC) has nearly the same name and it's easy to pick up the wrong bottle. PC is in this protocol too, but as a source of choline (see the uridine section below), so it isn't what we're using to lower cortisol.",
+  "chance": 0.5,
+  "tells": "ten versions of the tools section read AI (checks-1202x to 1203a)",
+  "diagnosis": "the tools section repeats the PS part and its PS-flatness line contradicts his catch; its one point the reader acts on (don't buy PC for PS) goes where the reader buys PS",
+  "humanized": "the taught writer (BRIEF-TOOLS.txt), version A ranked first",
+  "trail": "x1206a: tools section cut to the PC note"
+ },
+ "dpf1": {
+  "lineage": "neuro-de-armoring/PAIR-DOSEPC-FOOD-X1206A",
+  "scope": "stretch",
+  "name": "Dose line A with PC note, then food paragraph",
+  "text": "Dose: Take about 400 mg a day, earlier in the day. Why 400 mg? Because that's the only dose that blunted the cortisol response in the stress studies, which used a PS complex rather than plain PS. More wasn't better, since 600 and 800 mg didn't blunt it (Hellhammer, et al, 2004), and 200 mg did nothing either (Hellhammer, et al, 2014). When you buy PS, check the label, because phosphatidylcholine (PC) has nearly the same name and it's easy to pick up the wrong bottle. PC is in this protocol too, but as a source of choline (see the uridine section below), so it isn't what we're using to lower cortisol.\n\nFood instead of capsules: If you'd rather not take capsules, this is one of the few supplements you can get enough of from eating fish. Atlantic mackerel has the most (~480 mg/100g), then herring (~360 mg), with tuna lower (~194 mg). That means a 200g mackerel fillet has roughly 960 mg of PS in it, more than the 400 mg that worked, although it's harder to compare when the PS comes in food and isn't isolated. (Just don't make tuna your daily source, because of the mercury.)",
+  "chance": 0.45,
+  "tells": "the food paragraph's tuna sentence read Medium after the dose line (b11d2a47)",
+  "diagnosis": "the pair as the article would have it",
+  "humanized": "dose A and PC note from the taught writer; the food paragraph as it stands (in at High alone)",
+  "trail": "x1206a: dose and food as a pair"
+ },
+ "tb1": {
+  "lineage": "neuro-de-armoring/PS-TOOLS-X1206B",
+  "scope": "paragraph",
+  "name": "Tools section as one closing paragraph, taught writer B",
+  "text": "Don't mix up PS with phosphatidylcholine (PC) when you're buying supplements, since the names are nearly the same. PS is the one for high cortisol, while PC is one of the protocol's safer nutrients that we use as a source of choline (see the uridine section below). Agmatine is a different tool again, a brake on NMDA/glutamate signaling, which is why it's kept for the Glutamate Shield section and isn't a replacement for either of these.",
+  "chance": 0.4,
+  "tells": "ten versions of the tools section read AI (checks-1202x to 1203a)",
+  "diagnosis": "the same as dpc1, keeping the agmatine note",
+  "humanized": "the taught writer (BRIEF-TOOLS.txt), version B ranked second",
+  "trail": "x1206a: tools section as one paragraph"
+ },
+ "c1": {
+  "lineage": "neuro-de-armoring/CATCH-X1206A",
+  "scope": "paragraph",
+  "name": "Catch with 'the earlier study'",
+  "text": "⚠️ The catch, again: what if your cortisol isn't actually high? Then PS probably won't do much for you. In the main trial, 400 mg calmed the cortisol response to stress in chronically stressed men, but did nothing in men who weren't very stressed, and no group's cortisol went too low (Hellhammer, et al, 2014). Still, the trials mostly didn't check for feeling flat, numb or losing your drive, so if PS does that to you, stop taking it rather than pushing through with a higher dose, since the higher doses didn't work in the earlier study.",
+  "chance": 0.75,
+  "tells": "none: the catch read Human High by itself (W-P51b)",
+  "diagnosis": "its last clause said 'the higher doses didn't work in the trial', but the main trial it cites tested only 200 and 400 mg; 600 and 800 mg were in the 2004 study",
+  "humanized": "one-phrase fact fix of my own text",
+  "trail": "x1206a: the catch after the dose science check"
+ }
+}

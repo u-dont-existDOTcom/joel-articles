@@ -1,0 +1,71 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "articles/neuro-de-armoring/humanize/fix-20261108/x1206a/read-1206b-REWRITE.md",
+ "coverage": [
+  "1d76654aab394bac",
+  "8f13ea26f685f96e",
+  "9a06144b1f7b0258",
+  "b2bfb1d99dd8bb0a"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 2,
+   "kind": "unclear",
+   "block_hashes": [
+    "8f13ea26f685f96e"
+   ],
+   "now": "Why 400 mg? Because that's the only dose that blunted the cortisol response in the stress studies, which used a PS complex rather than plain PS.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.2",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "9a06144b1f7b0258"
+   ],
+   "now": "Tuna has less (~194 mg), and it's not one to eat every day anyway, because of the mercury. That means a 200g mackerel fillet has roughly 960 mg of PS in it, more than twice the 400 mg dose, though the stress studies tested capsules, not fish.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.3",
+   "severity": 2,
+   "kind": "unclear",
+   "block_hashes": [
+    "9a06144b1f7b0258"
+   ],
+   "now": "That means a 200g mackerel fillet has roughly 960 mg of PS in it, more than twice the 400 mg dose, though the stress studies tested capsules, not fish.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.4",
+   "severity": 2,
+   "kind": "lost",
+   "block_hashes": [
+    "b2bfb1d99dd8bb0a"
+   ],
+   "now": "⚠️ The catch, again: what if your cortisol isn't actually high? Then PS probably won't do much for you.",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "fixed",
+   "as read-1206a F1.6 (d8)"
+  ],
+  "F1.2": [
+   "fixed",
+   "as read-1206a F1.7 (f8)"
+  ],
+  "F1.3": [
+   "fixed",
+   "as read-1206a F1.7 (f8)"
+  ],
+  "F1.4": [
+   "kept",
+   "severity 1 in the article: the read had only these paragraphs, and the salivary test is in the paragraph right after the catch ('How you feel can't tell you ...'), from the card he took",
+   1
+  ]
+ }
+}

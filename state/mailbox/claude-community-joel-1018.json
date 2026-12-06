@@ -2677,6 +2677,41 @@
     }
    ],
    "recorded_utc": "2026-12-05T02:58Z"
+  },
+  {
+   "turn": "2026-12-06T00:18Z",
+   "lines_of_work": [
+    "neuro de-armoring"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "no new items; UDA main ea2142c, root AGENTS.md re-read at 00:00 and 00:18 (unchanged); six lane items, all in the ledger"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "no new issues or comments since #642 except the bad trips lane's merged PRs #643 to #646 (REST); main merged at 00:03"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "no edits by others to the handoff note or questions page since #642"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "no queued notifications (00:02 and 00:30)"
+    }
+   ],
+   "items": [
+    {
+     "item": "Joel's resume line of 00:00 UTC, repeated as 'Continue from where you left off' at 00:18",
+     "outcome": "round x1206a: dose line, food, catch fact fix in; three-tools section cut; question 76; potassium checked, not in yet"
+    }
+   ],
+   "recorded_utc": "2026-12-06T00:29Z"
   }
  ]
 }

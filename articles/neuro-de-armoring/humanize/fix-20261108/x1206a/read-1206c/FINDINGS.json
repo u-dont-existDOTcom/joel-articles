@@ -1,0 +1,185 @@
+{
+ "summary": {
+  "readers_missing": [],
+  "totals": {
+   "1": {
+    "parsed": 6,
+    "total_line": 6
+   }
+  },
+  "findings": 6,
+  "by_severity": {
+   "2": 4,
+   "1": 2
+  },
+  "by_kind": {
+   "lost": 3,
+   "unclear": 3
+  },
+  "same_as_original": [],
+  "owner_words": [],
+  "not_found": [],
+  "paragraphs": 4,
+  "paragraphs_hit": {
+   "1": 3,
+   "2": 3,
+   "3": 0
+  }
+ },
+ "findings": [
+  {
+   "id": "F1.1",
+   "part": 1,
+   "now": "Dose: Take about 400 mg a day, earlier in the day.",
+   "published": "The single most useful nutrient I’ve found for this is Phosphatidylserine (PS), a phospholipid that blunts the HPA-axis cortisol response to stress. Who it’s for: People running high or reactive cortisol — the “wired and tired,” can’t-downshift, waking-at-3-a.m. type.",
+   "kind": "lost",
+   "severity": 2,
+   "why": "If the opening paragraph and \"Who it's for\" haven't been moved somewhere else, NOW goes straight from the heading to a dose without saying what PS does, why cortisol matters or who should take it, and it never spells out \"PS\".",
+   "now_found": 1.0,
+   "now_blocks": [
+    1
+   ],
+   "where": [
+    "the opening, P2"
+   ],
+   "block_hashes": [
+    "c0eb7c0770daf488"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    1,
+    2
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.2",
+   "part": 1,
+   "now": "Why 400 mg? Because that's the only dose that blunted the cortisol response in the stress studies, which used PS mixed with another fat, phosphatidic acid (PA), rather than plain PS.",
+   "published": "none",
+   "kind": "unclear",
+   "severity": 1,
+   "why": "Nothing before \"the stress studies\" says which studies these are or that PS was tested on stressed people, so the reader has to guess until the citations in the next sentence.",
+   "now_found": 1.0,
+   "now_blocks": [
+    1
+   ],
+   "where": [
+    "the opening, P2"
+   ],
+   "block_hashes": [
+    "c0eb7c0770daf488"
+   ],
+   "pub_found": null,
+   "pub_blocks": [],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.3",
+   "part": 1,
+   "now": "More wasn't better, since 600 and 800 mg didn't blunt it (Hellhammer, et al, 2004), and 200 mg did nothing either (Hellhammer, et al, 2014).",
+   "published": "Below ~300 mg the cortisol effect is unreliable; above ~800 mg adds nothing.",
+   "kind": "unclear",
+   "severity": 1,
+   "why": "The sentence is framed as a reason that \"more wasn't better\" but then adds a result about a lower dose, so its \"since ... either\" logic doesn't hold together and the low-dose point reads like an afterthought.",
+   "now_found": 1.0,
+   "now_blocks": [
+    1
+   ],
+   "where": [
+    "the opening, P2"
+   ],
+   "block_hashes": [
+    "c0eb7c0770daf488"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    3
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.4",
+   "part": 1,
+   "now": "Just make sure the bottle says phosphatidylserine, because phosphatidylcholine (PC) has almost the same name, and it won't lower your cortisol.",
+   "published": "none",
+   "kind": "unclear",
+   "severity": 2,
+   "why": "The reader has just learned that the studies used PS mixed with PA rather than plain PS, but is told only to check that the bottle says phosphatidylserine, so it's unclear whether to buy the PS+PA complex or whether plain PS will do.",
+   "now_found": 1.0,
+   "now_blocks": [
+    1
+   ],
+   "where": [
+    "the opening, P2"
+   ],
+   "block_hashes": [
+    "c0eb7c0770daf488"
+   ],
+   "pub_found": null,
+   "pub_blocks": [],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.5",
+   "part": 1,
+   "now": "Atlantic mackerel has the most (~480 mg/100g), so about 100g of it gives you the 400 mg dose, though the stress studies tested capsules, not fish.",
+   "published": "A 200g mackerel fillet ≈ 960 mg PS — above clinical doses.",
+   "kind": "lost",
+   "severity": 2,
+   "why": "NOW drops the point that an ordinary 200g fillet (~960 mg) gives far more than the dose, which matters more now that NOW says 600 and 800 mg didn't work, and its \"100g gives you the 400 mg dose\" doesn't match the ~480 mg/100g it has just given.",
+   "now_found": 1.0,
+   "now_blocks": [
+    2
+   ],
+   "where": [
+    "the opening, P3"
+   ],
+   "block_hashes": [
+    "f8510663c6d44c4e"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    4
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.6",
+   "part": 1,
+   "now": "⚠️ The catch, again: what if your cortisol isn't actually high? Then PS probably won't do much for you.",
+   "published": "If you want to know before you start, a 4-point salivary cortisol test tells you whether you’re actually high. The rule of thumb if you can’t test: Wired, tired, can’t switch off, 3 a.m. waking → probably high, PS is worth a trial.",
+   "kind": "lost",
+   "severity": 2,
+   "why": "NOW asks whether your cortisol is actually high but no longer gives the salivary test or the rule of thumb for finding out, so the reader can't act on the question (worth checking whether his approved catch meant to drop them).",
+   "now_found": 1.0,
+   "now_blocks": [
+    3
+   ],
+   "where": [
+    "the opening, P4"
+   ],
+   "block_hashes": [
+    "b2bfb1d99dd8bb0a"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    8,
+    9
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  }
+ ]
+}

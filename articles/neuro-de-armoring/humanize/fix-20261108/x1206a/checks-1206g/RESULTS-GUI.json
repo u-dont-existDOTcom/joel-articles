@@ -1,0 +1,326 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "k2z": {
+   "uuid": "2594ccfd-43ca-4007-984f-707273b1fdac",
+   "at": "2026-12-06T00:24:34Z",
+   "headline": "AI Detected",
+   "ai": 0.9168286323547363,
+   "words": 130,
+   "windows": [
+    [
+     "Human",
+     "Low",
+     14,
+     "Aim for 4,700 mg of potassium a day, all of it from food."
+    ],
+    [
+     "AI-Generated",
+     "Medium",
+     27,
+     "That number is the Daily Value on US food labels (and it was the official recommendation before 2019), so it's higher than the Adequate Intake above."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     89,
+     "Pills won't get you there, because the ones sold without a prescription in the US hold at most 99 mg a serving. They're kept that small since the FDA has linked larger potassium chloride pills to injuries of the small bowel, so bigger doses are by prescription. And if you have kidney disease, or take a blood pressure drug that holds on to potassium (an ACE inhibitor or an ARB), ask your doctor before going this high, since potassium can build up in your blood (NIH, 2022)."
+    ]
+   ]
+  },
+  "k2y": {
+   "uuid": "4fe9c893-270c-49cb-8803-cddca2381f67",
+   "at": "2026-12-06T00:24:23Z",
+   "headline": "AI Generated",
+   "ai": 0.9999680519104004,
+   "words": 127,
+   "windows": [
+    [
+     "AI-Generated",
+     "Low",
+     4,
+     "The Source: Food only."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     46,
+     "You might hope to cover the gap with pills, but potassium supplements sold without a prescription in the US hold at most 99 mg a serving. Bigger doses are by prescription, since the FDA has linked larger potassium chloride pills to injuries of the small bowel."
+    ],
+    [
+     "AI-Generated",
+     "Medium",
+     13,
+     "The Target: From food, aim for 4,700 mg of potassium a day."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     64,
+     "That's the Daily Value on US food labels (it was also the official recommendation before 2019), so it's higher than the Adequate Intake above. Ask your doctor first if you have kidney disease or take a blood pressure drug that holds on to potassium, like an ACE inhibitor or an ARB, since then it can build up in your blood (NIH, 2022)."
+    ]
+   ]
+  },
+  "k2x": {
+   "uuid": "8418ca25-980d-49d1-9097-e8ac44f9cc05",
+   "at": "2026-12-06T00:24:12Z",
+   "headline": "AI Generated",
+   "ai": 0.9957297444343567,
+   "words": 139,
+   "windows": [
+    [
+     "AI-Generated",
+     "Low",
+     17,
+     "The Target: So how much should you aim for? I'd say 4,700 mg a day."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     29,
+     "That's higher than the Adequate Intake above, but it's the Daily Value you'll see on US food labels, and it was the official recommendation before 2019."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     41,
+     "If you have kidney disease, or you take a blood pressure drug that holds on to potassium (an ACE inhibitor or an ARB), ask your doctor before you eat this much, because potassium can build up in your blood (NIH, 2022)."
+    ],
+    [
+     "AI-Generated",
+     "Medium",
+     9,
+     "The Source: Can't you just take a pill?"
+    ],
+    [
+     "AI-Generated",
+     "High",
+     40,
+     "Not really, since the potassium supplements sold without a prescription in the US hold at most 99 mg a serving. The FDA has linked larger potassium chloride pills to injuries of the small bowel, so bigger doses are by prescription."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     3,
+     "That leaves food."
+    ]
+   ]
+  },
+  "k1z": {
+   "uuid": "0a9e9de1-7347-474d-bb6d-c0dc290ddaf8",
+   "at": "2026-12-06T00:24:02Z",
+   "headline": "AI Detected",
+   "ai": 0.8119364380836487,
+   "words": 145,
+   "windows": [
+    [
+     "AI-Generated",
+     "High",
+     20,
+     "The Science: The evidence that potassium helps mood and thinking is still thin, but so far it points one way."
+    ],
+    [
+     "AI-Generated",
+     "Medium",
+     10,
+     "Your nerves need potassium to fire and reset (NIH, 2022)."
+    ],
+    [
+     "AI-Assisted",
+     "Medium",
+     51,
+     "For mood we've got 2 studies: a diet trial where more potassium and less salt meant better mood and less fatigue (Torres, et al, 2008), and one where potassium supplements eased mood and behavior problems in 13 of 16 children taking steroid drugs, which mimic cortisol (Pariury, et al, 2019)."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     21,
+     "People online describe the same thing, like potassium helping them feel emotions again, or their panic attacks coming with low potassium."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     43,
+     "For thinking, people who eat more potassium tend to think and remember better as they get older (Na, et al, 2022), but the studies don't all agree there, and we don't know if extra potassium helps people who already get enough."
+    ]
+   ]
+  },
+  "k1y": {
+   "uuid": "fcf2585b-5d3e-4f87-9015-dd5ff689d05f",
+   "at": "2026-12-06T00:23:52Z",
+   "headline": "AI Detected",
+   "ai": 0.809665858745575,
+   "words": 153,
+   "windows": [
+    [
+     "AI-Generated",
+     "Low",
+     21,
+     "The Science: Some folks online say potassium helped them feel emotions again, and others tie their panic attacks to low potassium."
+    ],
+    [
+     "AI-Generated",
+     "Medium",
+     18,
+     "I wouldn't go on those reports alone, but the few studies we have point the same way."
+    ],
+    [
+     "AI-Assisted",
+     "Medium",
+     56,
+     "When people in a diet trial took in more potassium and less salt, their mood got better and they were less tired (Torres, et al, 2008). And when 16 children on steroid drugs (which mimic cortisol, the stress hormone) got potassium supplements, the mood and behavior problems eased in 13 of them (Pariury, et al, 2019)."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     58,
+     "We do know your nerves need potassium to fire and reset (NIH, 2022), and people who eat more of it tend to think and remember better as they get older (Na, et al, 2022), although the studies on that don't all agree. What nobody has shown yet is that extra potassium helps people who already get enough."
+    ]
+   ]
+  },
+  "k1x": {
+   "uuid": "5aa74dfb-2342-49a9-8e11-f89a54bd1195",
+   "at": "2026-12-06T00:23:41Z",
+   "headline": "AI Detected",
+   "ai": 0.8408786654472351,
+   "words": 164,
+   "windows": [
+    [
+     "AI-Generated",
+     "Low",
+     13,
+     "The Science: Why bother with potassium if you're here for your mood?"
+    ],
+    [
+     "AI-Generated",
+     "Medium",
+     13,
+     "For one thing, your nerves need it to fire and reset (NIH, 2022)."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     12,
+     "And when people get more of it, they seem to feel better."
+    ],
+    [
+     "AI-Assisted",
+     "Low",
+     24,
+     "In a diet trial, the folks who took in more potassium and less salt had better mood and less fatigue (Torres, et al, 2008)."
+    ],
+    [
+     "AI-Assisted",
+     "Medium",
+     26,
+     "Potassium supplements also eased mood and behavior problems in 13 of 16 children on steroid drugs, which mimic cortisol, the stress hormone (Pariury, et al, 2019)."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     26,
+     "That matches what you can read online, where some folks say potassium helped them feel emotions again, and others tie their panic attacks to low potassium."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     50,
+     "It may help your thinking too, since people who eat more potassium tend to think and remember better as they get older (Na, et al, 2022), although those studies don't all agree. We also don't know yet if extra potassium does anything for people who already get enough."
+    ]
+   ]
+  },
+  "ps2": {
+   "uuid": "e36203b2-8217-4a03-ad8f-a6422a9dfbb2",
+   "at": "2026-12-06T00:23:31Z",
+   "headline": "AI Detected",
+   "ai": 0.16315247118473053,
+   "words": 610,
+   "windows": [
+    [
+     "Human",
+     "Medium",
+     35,
+     "Lower the Cortisol Floor (Phosphatidylserine)\nBefore ketones and before D-Serine, deal with cortisol directly, because cortisol is what sensitizes the brain to Glutamate and locks the armor in place (see the Isolation Trap above)."
+    ],
+    [
+     "Human",
+     "High",
+     171,
+     "The most useful nutrient I've found for that is Phosphatidylserine (PS), a kind of fat (a phospholipid) that blunts how much cortisol your body's stress-hormone system puts out when you're under stress.\nWho it's for: Folks with high cortisol, indicated by symptoms described as \"wired but tired\", along with waking up in the middle of the night. My friend Scott has exactly this profile, and nothing else in this protocol here helped him as much as PS. The cortisol-lowering effect of PS is mostly shown in chronically stressed people like him. Having said that, I don't know if he had high cortisol, but he knows he's got slow-COMT, a gene variant (Val158Met) that slows the clearance of the more acute stress hormones, adrenaline and noradrenaline. When those two hang around, you get stuck on high alert, as with high cortisol, although the evidence for PS lowering acute stress hormones is weaker.\nDose: Take about 400 mg a day, earlier in the day."
+    ],
+    [
+     "Human",
+     "Medium",
+     3,
+     "Why 400 mg?"
+    ],
+    [
+     "Human",
+     "High",
+     130,
+     "Because that's the only dose that blunted the cortisol response in the stress studies, which used a PS complex rather than plain PS. More wasn't better, since 600 and 800 mg didn't blunt it (Hellhammer, et al, 2004), and 200 mg did nothing either (Hellhammer, et al, 2014). Just make sure the bottle says phosphatidylserine, because phosphatidylcholine (PC) has almost the same name, and it won't lower your cortisol. We use PC in this protocol for something else, as a source of choline (see the uridine section below).\nFood instead of capsules: If you'd rather not take capsules, this is one of the few supplements you can get enough of from eating fish. Atlantic mackerel has the most (~480 mg/100g), then herring (~360 mg)."
+    ],
+    [
+     "Human",
+     "Medium",
+     19,
+     "Tuna has less (~194 mg), and it's not one to eat every day anyway, because of the mercury."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     29,
+     "That means a 200g mackerel fillet has roughly 960 mg of PS in it, more than twice the 400 mg dose, though the stress studies tested capsules, not fish."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     11,
+     "⚠️ The catch, again: what if your cortisol isn't actually high"
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     9,
+     "? Then PS probably won't do much for you"
+    ],
+    [
+     "Human",
+     "Low",
+     38,
+     ". In the main trial, 400 mg calmed the cortisol response to stress in chronically stressed men, but did nothing in men who weren't very stressed, and no group's cortisol went too low (Hellhammer, et al, 2014)"
+    ],
+    [
+     "AI-Generated",
+     "High",
+     33,
+     ". Still, the trials mostly didn't check for feeling flat, numb or losing your drive, so if PS does that to you, stop taking it rather than pushing through with a higher dose"
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     26,
+     ".\nHow you feel can't tell you whether your cortisol is high, since being wired, tired or flat can come with high or low cortisol alike"
+    ],
+    [
+     "Human",
+     "Low",
+     25,
+     ". Only a lab test can tell the difference, like a 4-point salivary cortisol test, which samples your saliva 4 times from morning to night"
+    ],
+    [
+     "Human",
+     "High",
+     68,
+     ". But adrenal disease does show physical signs, and the signs of very low cortisol include low blood pressure, including dizziness or faintness when standing, unexplained weight loss, salt cravings (low sodium levels, sometimes high potassium), darkening of skin or gums, and GI distress including loss of appetite. Signs of very high cortisol include easy bruising, weak muscles (esp. legs), wide reddish-purple stretch marks, and reddish facial color"
+    ],
+    [
+     "Human",
+     "Medium",
+     13,
+     ". If you have any of these, see a doctor instead of taking PS"
+    ]
+   ]
+  }
+ }
+}

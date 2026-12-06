@@ -1,7 +1,7 @@
 # Neuro de-armoring: what I need from Joel
 
-Last updated 2026-12-05, after your message of 02:56 UTC (card W-P51b "seems fine").
-**Open questions: 0.** **For you to do**: nothing right now.
+Last updated 2026-12-06, after your resume line of 00:00 UTC (the PS dose line, the three-tools section, potassium).
+**Open questions: 2.** **For you to do**: nothing besides questions 76 and 77.
 
 Colours: 🟣 a question for you; 🟠 something for you to do; 🔵 next or in progress; 🟢 done or decided.
 
@@ -10,11 +10,32 @@ can read and update it. Every file it points to is a link.
 
 ## Open questions
 
-None right now.
+**🟣 76. Your "Who it's for" and the paragraph after your catch pull against each other.**
+
+"Who it's for" says high cortisol is "indicated by symptoms described as "wired but tired", along with waking up in the middle of the night"; two paragraphs later, "How you feel can't tell you whether your cortisol is high, since being wired, tired or flat can come with high or low cortisol alike". A reader can't tell whether to go by the symptoms. Both are yours (your W-P48 version, and the card W-P51b you took), so it's your call. The fresh reader beside your post caught it this turn ([its read](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1206a/read-1206a/READER-1.md), F1.1).
+- a) (my pick) "Who it's for" says the symptoms are what people with high cortisol often describe, and the later paragraph says they can't settle it by themselves, so a test is how to be sure. I'd write it on a card and check it.
+- b) keep "Who it's for" as it is and drop "How you feel can't tell you ..." down to the test.
+- c) leave both; you see no conflict.
+
+**🟣 77. Which PS should the dose line tell readers to buy?**
+
+The stress studies behind "400 mg" used PS mixed with phosphatidic acid (PA), where 400 mg worked and 600 or 800 mg didn't ([2004](https://edoc.unibas.ch/8375), [2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC4237891/)). The studies of plain PS went the other way: after exercise, [800 mg of PS blunted cortisol](https://pubmed.ncbi.nlm.nih.gov/1325348/) and so did [600 mg of soy PS](https://pubmed.ncbi.nlm.nih.gov/18662395/), while 400 mg didn't (as the 600 mg paper's review of the earlier studies reports). So "more wasn't better" holds for the complex, not for plain PS, and a reader buying plain PS can't tell which dose applies (the fresh reader's F1.4, [its read](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1206a/read-1206c/READER-1.md)).
+- a) (my pick) say 400 mg of the PS+PA complex (the form the stress studies used), and that plain PS was only tested against exercise stress, where 600 to 800 mg worked.
+- b) recommend only the PS+PA complex at 400 mg.
+- c) keep it as it is (400 mg, any PS).
 
 ## For you to do
 
-Nothing right now.
+Nothing besides questions 76 and 77.
+
+## Your resume line of 2026-12-06 00:00 UTC, and what I did
+
+- 🟢 **The dose line is in at Human High** ([check](https://www.pangram.com/history/b71621d0-dd3d-41f8-b5ee-a6300f987ddc)), after 12 earlier versions that read AI or below High. It now says why 400 mg, links both studies ([2004](https://edoc.unibas.ch/8375): only 400 of 400, 600 and 800 mg worked; [2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC4237891/): 200 mg did nothing), says what the tested "PS complex" was (PS mixed with phosphatidic acid), and warns not to buy phosphatidylcholine by mistake. A fresh reader taught with your 16 fixed pairs wrote it; its first try read High.
+- 🟢 **The section "Agmatine vs PS vs Phosphatidylcholine" is cut**, after ten versions read AI. Its "PS can push low-cortisol people into flatness" contradicted your catch (no group's cortisol went too low), its agmatine warning is already in the Agmatine Warning at the top and the Shield's "Poor fit" line, and its PS line repeated the section above. Its one point a reader acts on, don't buy PC for PS, is in the dose line now. The whole cut text is in [APPLIED-X1206A.json](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1206a/APPLIED-X1206A.json); say if you want any of it back.
+- 🟢 **The food paragraph**: how much mackerel gives the 400 mg dose (about 100g) right after its figure, and the vague "harder to compare when the PS comes in food" said plainly (the studies tested capsules, not fish); tuna's mercury caution sits with tuna. Human High ([check](https://www.pangram.com/history/fdf49f61-3558-4108-abc7-e39cca766c24)).
+- 🟢 **One fact fixed in the catch**: it said the higher doses "didn't work in the trial", but the main trial it cites only tried 200 and 400 mg; it now says "in the 2004 study". Still Human High by itself ([check](https://www.pangram.com/history/c3c20f84-803f-4438-a01d-55c2b4bcf4aa)).
+- 🔵 **The PS section as a whole still reads AI** over the catch's "Still, ..." sentence and the food paragraph's end, though every paragraph reads High by itself ([check](https://www.pangram.com/history/e36203b2-8217-4a03-ad8f-a6422a9dfbb2)). Next I write the food paragraph and the catch as one piece.
+- 🔵 **Potassium (Part 3)**: checking the science first found that "only about 3 in 10 Americans reach" the recommended amount is the 2019 Adequate Intake (2,600 mg for women, 3,400 for men), while the target line's 4,700 mg is the Daily Value on US food labels, so a reader takes 4,700 for the amount 3 in 10 reach. The rewrites say what 4,700 is; the target stays. The shortfall paragraph, with your paleo point, now reads Human High ([check](https://www.pangram.com/history/3652f552-c1c4-4eda-9edd-5ffa26967de9)), but the evidence paragraph and the target lines read AI in five versions each, so nothing of potassium is in yet; it goes in whole. Every check of the turn: [RESULTS.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1206a/RESULTS.md).
 
 ## Your messages of 02:54 and 02:56 UTC (card W-P51b), and what I did
 

@@ -1,0 +1,68 @@
+{
+ "pf3": {
+  "lineage": "neuro-de-armoring/PAIR-DOSEPC2-FOOD3-X1206A",
+  "scope": "stretch",
+  "name": "Dose line with PC note 2, then food with tuna moved",
+  "text": "Dose: Take about 400 mg a day, earlier in the day. Why 400 mg? Because that's the only dose that blunted the cortisol response in the stress studies, which used a PS complex rather than plain PS. More wasn't better, since 600 and 800 mg didn't blunt it (Hellhammer, et al, 2004), and 200 mg did nothing either (Hellhammer, et al, 2014). Just make sure the bottle says phosphatidylserine, because phosphatidylcholine (PC) has almost the same name, and it won't lower your cortisol. We use PC in this protocol for something else, as a source of choline (see the uridine section below).\n\nFood instead of capsules: If you'd rather not take capsules, this is one of the few supplements you can get enough of from eating fish. Atlantic mackerel has the most (~480 mg/100g), then herring (~360 mg). Tuna has less (~194 mg), and it's not one to eat every day anyway, because of the mercury. That means a 200g mackerel fillet has roughly 960 mg of PS in it, more than the 400 mg that worked, although it's harder to compare when the PS comes in food and isn't isolated.",
+  "chance": 0.45,
+  "tells": "beside the dose line the food paragraph's middle read Low and its tuna sentence Medium (6bdf32b4)",
+  "diagnosis": "the tuna caution sat apart at the end as a parenthesis; the taught writer moved it to where tuna is named",
+  "humanized": "the taught writer's tuna move, without its 'I wouldn't eat it' (no habit of his put in his mouth)",
+  "trail": "x1206a: dose and food as a pair"
+ },
+ "pf4": {
+  "lineage": "neuro-de-armoring/PAIR-DOSEPC2-FOOD-X1206A",
+  "scope": "stretch",
+  "name": "Dose line with PC note 2, then food as it stands",
+  "text": "Dose: Take about 400 mg a day, earlier in the day. Why 400 mg? Because that's the only dose that blunted the cortisol response in the stress studies, which used a PS complex rather than plain PS. More wasn't better, since 600 and 800 mg didn't blunt it (Hellhammer, et al, 2004), and 200 mg did nothing either (Hellhammer, et al, 2014). Just make sure the bottle says phosphatidylserine, because phosphatidylcholine (PC) has almost the same name, and it won't lower your cortisol. We use PC in this protocol for something else, as a source of choline (see the uridine section below).\n\nFood instead of capsules: If you'd rather not take capsules, this is one of the few supplements you can get enough of from eating fish. Atlantic mackerel has the most (~480 mg/100g), then herring (~360 mg), with tuna lower (~194 mg). That means a 200g mackerel fillet has roughly 960 mg of PS in it, more than the 400 mg that worked, although it's harder to compare when the PS comes in food and isn't isolated. (Just don't make tuna your daily source, because of the mercury.)",
+  "chance": 0.4,
+  "tells": "beside dose A alone the food paragraph read Low then Medium (6bdf32b4)",
+  "diagnosis": "the baseline for pf3: the PC note ends the dose paragraph",
+  "humanized": "dose A and PC note 2 (each High by itself), the food paragraph as it stands",
+  "trail": "x1206a: dose and food as a pair"
+ },
+ "kA": {
+  "lineage": "neuro-de-armoring/POTASSIUM-STRETCH-X1206A",
+  "scope": "stretch",
+  "name": "Potassium stretch, taught writer A",
+  "text": "If on Crisis Mode, Strategy A (BHB Salts / Low-Sugar Diet):\n\nSodium: Standard intake. DO NOT load extra salt (Risk of High Blood Pressure).\n\nPotassium:\n\nThe Science: Potassium seems to help mood and thinking, and your nerves need it to fire and reset (NIH, 2022). In a diet trial, people who took in more potassium and less salt had better mood and less fatigue (Torres, et al, 2008), and potassium supplements eased mood and behavior problems in 13 of 16 children taking steroid drugs, which mimic the stress hormone cortisol (Pariury, et al, 2019). You can find the same thing in reports online, where some folks say potassium helped them feel emotions again, and others tie their panic attacks to low potassium. People who eat more potassium also tend to think and remember better as they get older (Na, et al, 2022), although the studies don't all agree, and we don't know yet if extra potassium helps people who already get enough.\n\nMost of us don't get enough, though. Only about 3 in 10 Americans reach even the official Adequate Intake of 2,600 mg a day for women and 3,400 mg for men (Dietary Guidelines Advisory Committee, 2024), while Stone Age diets are estimated to have had more than 4 times the potassium we eat now (Sebastian, et al, 2006). So eating closer to a paleo diet probably does more than adding a couple of potatoes, but the potatoes and greens below are the easy way to start. You'll need even more than most people if you're losing potassium through diarrhea, diuretics or certain inherited kidney conditions (NIH, 2022; Cruz, et al, 2001). Potassium also brings high blood pressure down (Aburto, et al, 2013), which helps on Strategy A, since the BHB salts bring their own sodium.\n\nIf you have kidney disease or take a blood pressure drug that holds on to potassium, like an ACE inhibitor or an ARB, ask your doctor first, since potassium can build up in your blood (NIH, 2022).\n\nThe Target: Aim for 4,700 mg of Potassium daily. That's the Daily Value on US food labels (and it was the official recommendation before 2019), so it's higher than the Adequate Intake above.\n\nThe Source: Food Only, because you can't reach the target with pills. Potassium supplements sold without a prescription in the US hold at most 99 mg a serving, since the FDA has linked larger potassium chloride pills to injuries of the small bowel, so bigger doses are by prescription.\n\nThe Menu (The \"Shield\" Foods):\n\nPotato (Baked with skin): ~925 mg.\n\nBeet Greens (Cooked): ~1,300 mg per cup.\n\nSalmon: ~1,000 mg per filet.\n\nAvocado: ~700-900 mg.\n\nCoconut Water: ~600 mg per cup.\n\nThe Strategy: Eat 2 large potatoes and 2 cups of cooked greens every single day. That gets you close to the target, and the rest comes from your other food.",
+  "chance": 0.35,
+  "tells": "the potassium stretch read AI in every check: the science paragraph by itself AI High/Low (860c80d4), the short lines with it AI Low/High (3eeca070); writer-1202h's halves AI",
+  "diagnosis": "R-science-first: the 3-in-10 figure is the 2019 Adequate Intake (2,600/3,400 mg), lower than the 4,700 mg target (the label Daily Value), which the stretch let a reader take as the recommended amount; the 99 mg cap is the FDA's (21 CFR 201.306)",
+  "humanized": "a fresh Fable writer taught with his 16 fixed pairs in full (BRIEF-POTASSIUM.txt), its first-ranked version A: the science split into the evidence and the shortfall with his paleo point beside it, the doctor step its own paragraph, the target said for what it is, the reason pills can't reach it; its first sentence's 'because' taken out by me",
+  "trail": "x1206a: potassium from his fixes in full"
+ },
+ "k1": {
+  "lineage": "neuro-de-armoring/POTASSIUM-SCI1-X1206A",
+  "scope": "paragraph",
+  "name": "Potassium science, the evidence (A)",
+  "text": "The Science: Potassium seems to help mood and thinking, and your nerves need it to fire and reset (NIH, 2022). In a diet trial, people who took in more potassium and less salt had better mood and less fatigue (Torres, et al, 2008), and potassium supplements eased mood and behavior problems in 13 of 16 children taking steroid drugs, which mimic the stress hormone cortisol (Pariury, et al, 2019). You can find the same thing in reports online, where some folks say potassium helped them feel emotions again, and others tie their panic attacks to low potassium. People who eat more potassium also tend to think and remember better as they get older (Na, et al, 2022), although the studies don't all agree, and we don't know yet if extra potassium helps people who already get enough.",
+  "chance": 0.4,
+  "tells": "the potassium stretch read AI in every check: the science paragraph by itself AI High/Low (860c80d4), the short lines with it AI Low/High (3eeca070); writer-1202h's halves AI",
+  "diagnosis": "R-science-first: the 3-in-10 figure is the 2019 Adequate Intake (2,600/3,400 mg), lower than the 4,700 mg target (the label Daily Value), which the stretch let a reader take as the recommended amount; the 99 mg cap is the FDA's (21 CFR 201.306)",
+  "humanized": "a fresh Fable writer taught with his 16 fixed pairs in full (BRIEF-POTASSIUM.txt), its first-ranked version A: the science split into the evidence and the shortfall with his paleo point beside it, the doctor step its own paragraph, the target said for what it is, the reason pills can't reach it; its first sentence's 'because' taken out by me",
+  "trail": "x1206a: potassium from his fixes in full"
+ },
+ "k2": {
+  "lineage": "neuro-de-armoring/POTASSIUM-SCI2-X1206A",
+  "scope": "paragraph",
+  "name": "Potassium science, the shortfall and paleo (A)",
+  "text": "Most of us don't get enough, though. Only about 3 in 10 Americans reach even the official Adequate Intake of 2,600 mg a day for women and 3,400 mg for men (Dietary Guidelines Advisory Committee, 2024), while Stone Age diets are estimated to have had more than 4 times the potassium we eat now (Sebastian, et al, 2006). So eating closer to a paleo diet probably does more than adding a couple of potatoes, but the potatoes and greens below are the easy way to start. You'll need even more than most people if you're losing potassium through diarrhea, diuretics or certain inherited kidney conditions (NIH, 2022; Cruz, et al, 2001). Potassium also brings high blood pressure down (Aburto, et al, 2013), which helps on Strategy A, since the BHB salts bring their own sodium.",
+  "chance": 0.4,
+  "tells": "the potassium stretch read AI in every check: the science paragraph by itself AI High/Low (860c80d4), the short lines with it AI Low/High (3eeca070); writer-1202h's halves AI",
+  "diagnosis": "R-science-first: the 3-in-10 figure is the 2019 Adequate Intake (2,600/3,400 mg), lower than the 4,700 mg target (the label Daily Value), which the stretch let a reader take as the recommended amount; the 99 mg cap is the FDA's (21 CFR 201.306)",
+  "humanized": "a fresh Fable writer taught with his 16 fixed pairs in full (BRIEF-POTASSIUM.txt), its first-ranked version A: the science split into the evidence and the shortfall with his paleo point beside it, the doctor step its own paragraph, the target said for what it is, the reason pills can't reach it; its first sentence's 'because' taken out by me",
+  "trail": "x1206a: potassium from his fixes in full"
+ },
+ "k3": {
+  "lineage": "neuro-de-armoring/POTASSIUM-DOCTOR-TARGET-SOURCE-X1206A",
+  "scope": "stretch",
+  "name": "Doctor step, target and source (A)",
+  "text": "If you have kidney disease or take a blood pressure drug that holds on to potassium, like an ACE inhibitor or an ARB, ask your doctor first, since potassium can build up in your blood (NIH, 2022).\n\nThe Target: Aim for 4,700 mg of Potassium daily. That's the Daily Value on US food labels (and it was the official recommendation before 2019), so it's higher than the Adequate Intake above.\n\nThe Source: Food Only, because you can't reach the target with pills. Potassium supplements sold without a prescription in the US hold at most 99 mg a serving, since the FDA has linked larger potassium chloride pills to injuries of the small bowel, so bigger doses are by prescription.",
+  "chance": 0.4,
+  "tells": "the potassium stretch read AI in every check: the science paragraph by itself AI High/Low (860c80d4), the short lines with it AI Low/High (3eeca070); writer-1202h's halves AI",
+  "diagnosis": "R-science-first: the 3-in-10 figure is the 2019 Adequate Intake (2,600/3,400 mg), lower than the 4,700 mg target (the label Daily Value), which the stretch let a reader take as the recommended amount; the 99 mg cap is the FDA's (21 CFR 201.306)",
+  "humanized": "a fresh Fable writer taught with his 16 fixed pairs in full (BRIEF-POTASSIUM.txt), its first-ranked version A: the science split into the evidence and the shortfall with his paleo point beside it, the doctor step its own paragraph, the target said for what it is, the reason pills can't reach it; its first sentence's 'because' taken out by me",
+  "trail": "x1206a: potassium from his fixes in full"
+ }
+}

@@ -1,0 +1,57 @@
+[
+ {
+  "key": "d1",
+  "name": "Dose line, taught writer A",
+  "lineage": "neuro-de-armoring/PS-DOSE-X1206A",
+  "scope": "paragraph",
+  "words": 62,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "see the ledger record",
+  "sha256": "f21a18cb7970b755e2940c2bce4687aa6a3cdebb518a62eedae1b72b8ddc4682"
+ },
+ {
+  "key": "dpc1",
+  "name": "Dose line A with the PC note (tools section cut)",
+  "lineage": "neuro-de-armoring/PS-DOSE-PC-X1206A",
+  "scope": "paragraph",
+  "words": 112,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "fe85572fd20b2718bbff31dbcafb29b66601a23b576163df8bbb28e73bc7d796"
+ },
+ {
+  "key": "dpf1",
+  "name": "Dose line A with PC note, then food paragraph",
+  "lineage": "neuro-de-armoring/PAIR-DOSEPC-FOOD-X1206A",
+  "scope": "stretch",
+  "words": 199,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "8cd86211df49b3c002cebeedd2bd4dbf8f77622ff68446f727300a23e3965731"
+ },
+ {
+  "key": "tb1",
+  "name": "Tools section as one closing paragraph, taught writer B",
+  "lineage": "neuro-de-armoring/PS-TOOLS-X1206B",
+  "scope": "paragraph",
+  "words": 76,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "cf39ae9db5bfb32c2f32f8fdba7ef16d11ce2fc37cae9ead58185ba17b999b2e"
+ },
+ {
+  "key": "c1",
+  "name": "Catch with 'the earlier study'",
+  "lineage": "neuro-de-armoring/CATCH-X1206A",
+  "scope": "paragraph",
+  "words": 97,
+  "call": "Human",
+  "chance": 0.75,
+  "why": "see the ledger record",
+  "sha256": "ecd8c370b26d2c9444213febe4c4bbb18cb300632b5b9577abba7ceb0e9b016e"
+ }
+]

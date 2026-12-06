@@ -69,3 +69,5 @@ Questions 77 and 78 and card W-P033 wait on him (the questions page, `humanize/O
 ## Next safe action
 
 `humanize/HANDOFF-neuro-de-armoring.md`, Next step: the humanizing pass over what `humanize/LEFT.md` lists, a section at a time from the warnings at the top, each paragraph fixed for sense and flow first and then checked by itself (lessons neuro-2026-11-24a to f, `docs/lessons/2026-11-24-1847-neuro.md`). The master is unchanged (his post as it stands).
+`humanize/HUMANIZED-SO-FAR.md` is 6b849a41 after his resume line of 2026-12-06 00:00 UTC: the PS dose line, food paragraph and the catch's study year in at Human High, the section "Agmatine vs PS vs Phosphatidylcholine" cut (round x1206a); questions 76 and 77 wait on him (humanize/HANDOFF-neuro-de-armoring.md, START HERE).
+

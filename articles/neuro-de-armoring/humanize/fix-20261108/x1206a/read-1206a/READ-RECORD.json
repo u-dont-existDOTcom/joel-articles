@@ -1,0 +1,185 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "articles/neuro-de-armoring/humanize/fix-20261108/x1206a/read-1206a-REWRITE.md",
+ "coverage": [
+  "1d76654aab394bac",
+  "4593090bad7acaa4",
+  "4700085724ead93b",
+  "8f13ea26f685f96e",
+  "9a06144b1f7b0258",
+  "cd15ebb86fed19f4",
+  "edd5ea3c0923d759"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 2,
+   "kind": "unclear",
+   "block_hashes": [
+    "edd5ea3c0923d759"
+   ],
+   "now": "Who it's for: Folks with high cortisol, indicated by symptoms described as \"wired but tired\", along with waking up in the middle of the night.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.2",
+   "severity": 1,
+   "kind": "lost",
+   "block_hashes": [
+    "edd5ea3c0923d759"
+   ],
+   "now": "Who it's for: Folks with high cortisol, indicated by symptoms described as \"wired but tired\", along with waking up in the middle of the night.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.3",
+   "severity": 2,
+   "kind": "unclear",
+   "block_hashes": [
+    "edd5ea3c0923d759"
+   ],
+   "now": "My friend Scott has exactly this profile, and nothing else in this protocol here helped him as much as PS. The cortisol-lowering effect of PS is mostly shown in chronically stressed people like him. Having said that, I don't know if he had high cortisol, but he knows he's got slow-COMT, a gene varia",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.4",
+   "severity": 1,
+   "kind": "garbled",
+   "block_hashes": [
+    "edd5ea3c0923d759"
+   ],
+   "now": "Having said that, I don't know if he had high cortisol, but he knows he's got slow-COMT, a gene variant (Val158Met) that slows the clearance of the more acute stress hormones, adrenaline and noradrenaline.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.5",
+   "severity": 2,
+   "kind": "vaguer",
+   "block_hashes": [
+    "edd5ea3c0923d759"
+   ],
+   "now": "When those two hang around, you get stuck on high alert, as with high cortisol, although the evidence for PS lowering acute stress hormones is weaker.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.6",
+   "severity": 2,
+   "kind": "unclear",
+   "block_hashes": [
+    "8f13ea26f685f96e"
+   ],
+   "now": "Why 400 mg? Because that's the only dose that blunted the cortisol response in the stress studies, which used a PS complex rather than plain PS.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.7",
+   "severity": 2,
+   "kind": "unclear",
+   "block_hashes": [
+    "9a06144b1f7b0258"
+   ],
+   "now": "That means a 200g mackerel fillet has roughly 960 mg of PS in it, more than twice the 400 mg dose, though the stress studies tested capsules, not fish.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.8",
+   "severity": 3,
+   "kind": "lost",
+   "block_hashes": [
+    "4700085724ead93b"
+   ],
+   "now": "⚠️ The catch, again: what if your cortisol isn't actually high? Then PS probably won't do much for you.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.9",
+   "severity": 2,
+   "kind": "lost",
+   "block_hashes": [
+    "4700085724ead93b"
+   ],
+   "now": "Still, the trials mostly didn't check for feeling flat, numb or losing your drive, so if PS does that to you, stop taking it rather than pushing through with a higher dose.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.10",
+   "severity": 3,
+   "kind": "lost",
+   "block_hashes": [
+    "4593090bad7acaa4"
+   ],
+   "now": "How you feel can't tell you whether your cortisol is high, since being wired, tired or flat can come with high or low cortisol alike. Only a lab test can tell the difference, like a 4-point salivary cortisol test, which samples your saliva 4 times from morning to night.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.11",
+   "severity": 2,
+   "kind": "unclear",
+   "block_hashes": [
+    "4593090bad7acaa4"
+   ],
+   "now": "But adrenal disease does show physical signs, and the signs of very low cortisol include low blood pressure, including dizziness or faintness when standing, unexplained weight loss, salt cravings (low sodium levels, sometimes high potassium), darkening of skin or gums, and GI distress including loss",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.12",
+   "severity": 1,
+   "kind": "lost",
+   "block_hashes": [
+    "4593090bad7acaa4"
+   ],
+   "now": "But adrenal disease does show physical signs, and the signs of very low cortisol include low blood pressure, including dizziness or faintness when standing, unexplained weight loss, salt cravings (low sodium levels, sometimes high potassium), darkening of skin or gums, and GI distress including loss",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "his",
+   "both sentences are his: 'Who it's for' is his W-P48 version and 'How you feel can't tell you' is from the card W-P51b he took as it was (2026-12-05 02:56 UTC: 'i checked your version it seems fine'), after his research on question 75; the two pull against each other, so it goes to him as question 76 (contradictions check)"
+  ],
+  "F1.2": [
+   "his",
+   "his own version on card W-P48 (answers of 2026-12-05 01:57 UTC), in as he wrote it"
+  ],
+  "F1.3": [
+   "his",
+   "his own version on card W-P48 (answers of 2026-12-05 01:57 UTC), in as he wrote it"
+  ],
+  "F1.4": [
+   "his",
+   "his own version on card W-P48 (answers of 2026-12-05 01:57 UTC), in as he wrote it"
+  ],
+  "F1.5": [
+   "his",
+   "his own version on card W-P48 (answers of 2026-12-05 01:57 UTC), in as he wrote it"
+  ],
+  "F1.6": [
+   "fixed",
+   "the PS complex said as what it is, PS mixed with another fat, phosphatidic acid (PA) (checks-1206h d8, Human High, b71621d0)"
+  ],
+  "F1.7": [
+   "fixed",
+   "the amount said right after mackerel's figure, as how much gives the dose (about 100g), so it reads neither after the tuna sentence nor as too much (checks-1206h f8, Human High, fdf49f61)"
+  ],
+  "F1.8": [
+   "his",
+   "the catch is the card W-P51b he took as it was (2026-12-05 02:56 UTC: 'i checked your version it seems fine'), after his research on question 75: PS isn't shown to push normal cortisol too low"
+  ],
+  "F1.9": [
+   "his",
+   "the card W-P51b he took as it was (2026-12-05 02:56 UTC: 'i checked your version it seems fine'), after his research on question 75; his catch replaced the post's two stop signs with the flatness one his research supports"
+  ],
+  "F1.10": [
+   "his",
+   "the card W-P51b he took as it was (2026-12-05 02:56 UTC: 'i checked your version it seems fine'), after his research on question 75; read-1205a F1.2 gave the same finding the same fate"
+  ],
+  "F1.11": [
+   "his",
+   "the card W-P51b he took as it was (2026-12-05 02:56 UTC: 'i checked your version it seems fine'), after his research on question 75; the paragraph ends 'see a doctor instead of taking PS', so the signs are for a doctor, not a home test"
+  ],
+  "F1.12": [
+   "his",
+   "the card W-P51b he took as it was (2026-12-05 02:56 UTC: 'i checked your version it seems fine'), after his research on question 75"
+  ]
+ }
+}
