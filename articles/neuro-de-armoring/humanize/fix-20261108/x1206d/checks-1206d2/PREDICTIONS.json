@@ -1,0 +1,24 @@
+[
+ {
+  "key": "fn2",
+  "name": "Sulforaphane function, payoff first",
+  "lineage": "neuro-de-armoring/SULFORAPHANE-FN-X1206E",
+  "scope": "paragraph",
+  "words": 92,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "a1cee1667b8765877739657f048d858efd73bd98dbc096a8fad59a3b95c283eb"
+ },
+ {
+  "key": "st2",
+  "name": "Sprouts, function payoff first, NAC",
+  "lineage": "neuro-de-armoring/SULFORAPHANE-NAC-STRETCH-X1206D",
+  "scope": "stretch",
+  "words": 115,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "b334772a7ca43cf3542647998b72b140118ba63887e664a0de0215676369a5b1"
+ }
+]

@@ -1,0 +1,24 @@
+[
+ {
+  "key": "fn",
+  "name": "Sulforaphane function, what holds",
+  "lineage": "neuro-de-armoring/SULFORAPHANE-FN-X1206D",
+  "scope": "paragraph",
+  "words": 102,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "24dac596bacff3de3037da473e67953b00a5f13b22c15964ff8d1e6d57ea3cd6"
+ },
+ {
+  "key": "st",
+  "name": "Sprouts, function and NAC lines together",
+  "lineage": "neuro-de-armoring/SULFORAPHANE-NAC-STRETCH-X1206D",
+  "scope": "stretch",
+  "words": 125,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "6a51b42f6bb19e43c604a31695fd4454b86bbdb0192c09edb22f7c02bd24c865"
+ }
+]

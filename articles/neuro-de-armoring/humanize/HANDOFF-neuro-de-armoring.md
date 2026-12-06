@@ -25,8 +25,11 @@ From an account with Desktop Commander connected to the laptop: "Continue my neu
   (`build_cards_x1206c.py`, REVIEW-X1206C; cards page https://claude.ai/artifact/9nENpt9AEJCB43a9Wy5jqn, slug
   4719d286-ca5a-4311-87a8-a00631b476b5, version 1796588189-fb7a): the science paragraph split (my evidence version
   p1c + his shortfall paragraph k2b, High), the target, doctor step and source (x1206a P2A, the closest reading). His
-  answers come back as the page's JSON. **Next**: his answer on W-P73; meanwhile the Glutamate Shield (Part 3 after
-  Electrolytes; LEFT.md lists it). Note: this article spaces units ("400 mg") everywhere, from the post; his rule from
+  answers come back as the page's JSON. **Then card W-P76** (round `x1206d/`, same page, version 1796588578-6f81):
+  sulforaphane's "Guardian of the Proteasome ... cleanup machinery" refers to nothing; my version says what holds
+  (Nrf2, glutathione built partly from glutamate; Sedlak 2018, Johns Hopkins 2019) and reads AI in 2 tries (a18d1e32,
+  810cca86), its payoff-first sentence Human High in its stretch (51a7d3de). **Next**: his answers on W-P73 and W-P76;
+  then the rest of the Glutamate Shield (the agmatine block P78 to P82, magnesium, DMSO, the Void Bridge; LEFT.md). Note: this article spaces units ("400 mg") everywhere, from the post; his rule from
   the bad trips lane is no space ("12mg"); the cards follow it, the article doesn't yet (ask before a pass over it).
 - **2026-12-06, after his answers of 15:27 UTC (76: "it can indicate high cortisol. other things can also cause it."; 77:
   "i'm recommending PS itself"; dose asked in the chat at 15:29, his pick "800 mg/day"); round `fix-20261108/x1206b/`,

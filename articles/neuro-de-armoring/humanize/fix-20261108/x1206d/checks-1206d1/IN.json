@@ -1,0 +1,24 @@
+{
+ "fn": {
+  "lineage": "neuro-de-armoring/SULFORAPHANE-FN-X1206D",
+  "scope": "paragraph",
+  "name": "Sulforaphane function, what holds",
+  "text": "Function: Sulforaphane switches on Nrf2, your cells' own antioxidant switch, and one thing it makes more of is glutathione, which your brain builds partly out of glutamate. When 9 healthy people took broccoli sprout extract for a week, the glutathione in their blood went up by about a third, and it rose in parts of their brains too (Sedlak, et al, 2018). In rat brain cells, more glutathione slowed how fast the cells fired (Johns Hopkins Medicine, 2019), so in a Glutamate Storm, sulforaphane may help tie up some of the extra glutamate, along with the oxidative stress that comes with it.",
+  "chance": 0.4,
+  "tells": "the function line read AI High and Medium inside its stretch (f2e2eb29)",
+  "diagnosis": "its 'cleanup machinery you are working so hard to build' refers to nothing in the article; 'Guardian of the Proteasome' is a label, not a finding",
+  "humanized": "by me after the science check: what sulforaphane does said by what holds (Nrf2, glutathione built partly from glutamate), each study by its detail (9 healthy people, a week of broccoli sprout extract; rat brain cells), the payoff for this section last as a hedged 'may'",
+  "trail": "x1206d: the Glutamate Shield"
+ },
+ "st": {
+  "lineage": "neuro-de-armoring/SULFORAPHANE-NAC-STRETCH-X1206D",
+  "scope": "stretch",
+  "name": "Sprouts, function and NAC lines together",
+  "text": "Sulforaphane from 1 cup of broccoli sprouts (which also contain the myrosinase needed).\n\nFunction: Sulforaphane switches on Nrf2, your cells' own antioxidant switch, and one thing it makes more of is glutathione, which your brain builds partly out of glutamate. When 9 healthy people took broccoli sprout extract for a week, the glutathione in their blood went up by about a third, and it rose in parts of their brains too (Sedlak, et al, 2018). In rat brain cells, more glutathione slowed how fast the cells fired (Johns Hopkins Medicine, 2019), so in a Glutamate Storm, sulforaphane may help tie up some of the extra glutamate, along with the oxidative stress that comes with it.\n\nNAC: 1.8g – 2.4g (divided doses). Turns down glutamate release.",
+  "chance": 0.35,
+  "tells": "the sprouts, function and NAC lines read AI in their stretch (f481f824, f2e2eb29)",
+  "diagnosis": "the same, with its neighbours",
+  "humanized": "by me after the science check: what sulforaphane does said by what holds (Nrf2, glutathione built partly from glutamate), each study by its detail (9 healthy people, a week of broccoli sprout extract; rat brain cells), the payoff for this section last as a hedged 'may'",
+  "trail": "x1206d: the Glutamate Shield"
+ }
+}

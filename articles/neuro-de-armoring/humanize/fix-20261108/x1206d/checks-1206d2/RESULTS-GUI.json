@@ -1,0 +1,83 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "st2": {
+   "uuid": "51a7d3de-2155-4749-88c3-06dc51e04178",
+   "at": "2026-12-06T20:22:00Z",
+   "headline": "AI Detected",
+   "ai": 0.6448327898979187,
+   "words": 116,
+   "windows": [
+    [
+     "Human",
+     "High",
+     28,
+     "Sulforaphane from 1 cup of broccoli sprouts (which also contain the myrosinase needed).\nFunction: In a Glutamate Storm, sulforaphane may help tie up some of the extra glutamate."
+    ],
+    [
+     "AI-Generated",
+     "Medium",
+     26,
+     "It switches on Nrf2, your cells' own antioxidant switch, and one thing it makes more of is glutathione, which your brain builds partly out of glutamate."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     35,
+     "When 9 healthy people took broccoli sprout extract for a week, the glutathione in their blood went up by about a third, and it rose in parts of their brains too (Sedlak, et al, 2018)."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     16,
+     "In rat brain cells, more glutathione slowed how fast the cells fired (Johns Hopkins Medicine, 2019)."
+    ],
+    [
+     "Human",
+     "High",
+     7,
+     "NAC: 1.8g – 2.4g (divided doses)."
+    ],
+    [
+     "Human",
+     "Medium",
+     4,
+     "Turns down glutamate release."
+    ]
+   ]
+  },
+  "fn2": {
+   "uuid": "810cca86-6c41-4e11-8e10-1c91bc20d26c",
+   "at": "2026-12-06T20:21:48Z",
+   "headline": "AI Detected",
+   "ai": 0.5467448234558105,
+   "words": 92,
+   "windows": [
+    [
+     "AI-Assisted",
+     "Low",
+     15,
+     "Function: In a Glutamate Storm, sulforaphane may help tie up some of the extra glutamate."
+    ],
+    [
+     "AI-Assisted",
+     "Medium",
+     26,
+     "It switches on Nrf2, your cells' own antioxidant switch, and one thing it makes more of is glutathione, which your brain builds partly out of glutamate."
+    ],
+    [
+     "AI-Assisted",
+     "Low",
+     35,
+     "When 9 healthy people took broccoli sprout extract for a week, the glutathione in their blood went up by about a third, and it rose in parts of their brains too (Sedlak, et al, 2018)."
+    ],
+    [
+     "AI-Assisted",
+     "Low",
+     16,
+     "In rat brain cells, more glutathione slowed how fast the cells fired (Johns Hopkins Medicine, 2019)."
+    ]
+   ]
+  }
+ }
+}

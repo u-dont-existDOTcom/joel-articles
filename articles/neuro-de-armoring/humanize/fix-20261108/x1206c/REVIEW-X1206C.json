@@ -1,9 +1,9 @@
 {
  "format": "joel-suggestion-review-v1",
  "review_id": "neuro-de-armoring-cards-20261206-x1206c",
- "title": "Neuro De-Armoring Cards, 6 December: potassium on Strategy A, for you to teach me",
+ "title": "Neuro De-Armoring Cards, 6 December: potassium and sulforaphane, for you to teach me",
  "intro": [
-  "The PS section is in at Human High. The potassium stretch of Strategy A is model text with your points in it; every try of its evidence paragraph and its target lines read AI, so it's here for your fix. The card shows my best try and what it reads.",
+  "The PS section is in at Human High. The potassium stretch of Strategy A is model text with your points in it; every try of its evidence paragraph and its target lines read AI, so it's here for your fix. In the Glutamate Shield, the sulforaphane paragraph's point didn't hold, so its card asks about the point as well as the wording. Each card shows my best try and what it reads.",
   "No compound, dose, unit or timing changes."
  ],
  "git_file": "articles/neuro-de-armoring/humanize/fix-20261108/x1206c/REVIEW-X1206C.html",
@@ -15,7 +15,7 @@
   "file": "articles/neuro-de-armoring/humanize/HUMANIZED-SO-FAR.md",
   "sha256": "7ff811debbad82e9631249b94ffd26d8e8b70eb18982e2bf463b66f33eb75649"
  },
- "built": "2026-12-06T20:16:12Z",
+ "built": "2026-12-06T20:22:52Z",
  "links": {
   "guide": "https://ibogaqueen.substack.com/p/trauma-and-addiction-why-neurological",
   "guide_label": "your live post",
@@ -78,6 +78,37 @@
    "advice_note": "Revise with your version if you can; my tries read AI, so I wouldn't use them.",
    "ask_because": "tries spent: 8 versions of the evidence and 9 of the target lines read AI, and your fix teaches the most",
    "found_by": "The potassium stretch of 6 December (x1206a, x1206c)"
+  },
+  {
+   "id": "W-P76",
+   "type": "teach",
+   "advice": "approve",
+   "approve_label": "use my try anyway",
+   "title": "Sulforaphane in the Glutamate Shield: what it does, said by what holds",
+   "whose": "model text (the post)",
+   "spans": [
+    {
+     "block": 107,
+     "start": 0,
+     "end": 262
+    }
+   ],
+   "edits": [
+    {
+     "block": 107,
+     "before": "Function: It acts as a \"Guardian of the Proteasome,\" preventing the premature degradation of the cleanup machinery you are working so hard to build. Sulforaphane is also a potent Nrf2 activator; if you are in a \"Glutamate Storm,\" it helps clear oxidative stress.",
+     "after": "Function: In a Glutamate Storm, sulforaphane may help tie up some of the extra glutamate. It switches on Nrf2, your cells' own antioxidant switch, and one thing it makes more of is glutathione, which your brain builds partly out of glutamate. When 9 healthy people took broccoli sprout extract for a week, the glutathione in their blood went up by about a third, and it rose in parts of their brains too ([Sedlak, et al, 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC5981770/)). In rat brain cells, more glutathione slowed how fast the cells fired ([Johns Hopkins Medicine, 2019](https://www.hopkinsmedicine.org/news/newsroom/news-releases/2019/05/broccoli-sprout-compound-may-restore-brain-chemistry-imbalance-linked-to-schizophrenia))."
+    }
+   ],
+   "what": "The paragraph says what sulforaphane may do in a Glutamate Storm first, then how: it switches on Nrf2, which makes more glutathione, which the brain builds partly out of glutamate; then the two studies by their detail (9 healthy people, a week of broccoli sprout extract; rat brain cells).",
+   "why": "Checking the science first: \"a Guardian of the Proteasome, preventing the premature degradation of the cleanup machinery you are working so hard to build\" refers to nothing in the article; no cleanup machinery is built anywhere in it. What holds and ties sulforaphane to this section is glutathione: a week of it raised glutathione in 9 people's blood by about a third and in parts of their brains (Sedlak 2018), and in rat brain cells more glutathione slowed their firing (Johns Hopkins, 2019).",
+   "reading": "As it stands: AI High and Medium inside its stretch ([the check](https://www.pangram.com/history/f2e2eb29-a96f-4434-8db0-417d8ab81f4e)).",
+   "tested": "My best try reads AI by itself, AI-Assisted Low and Medium ([the check](https://www.pangram.com/history/810cca86-6c41-4e11-8e10-1c91bc20d26c)); with the sprouts and NAC lines around it, its first sentence reads Human High and the rest AI ([the check](https://www.pangram.com/history/51a7d3de-2155-4749-88c3-06dc51e04178)).",
+   "stays": "Nrf2, the oxidative-stress point (as the antioxidant switch), the 1 cup of sprouts and the NAC line.",
+   "deciding": "Whether the point changes as I have it (the proteasome line goes, glutathione comes in), and the wording: I can't find any more AI tells here, and I see some human tells, like these: the payoff first, the studies by their detail (9 healthy people, a week), \"tie up\". Can you help show me the tells I'm missing?",
+   "advice_note": "Approve the point if it holds for you, and Revise with your version if you can; my try reads AI.",
+   "ask_because": "a changed point (E348: the proteasome line refers to nothing, glutathione comes in with its sources), and its tries read AI",
+   "found_by": "The science check of the Glutamate Shield, 6 December (x1206d)"
   }
  ]
 }
