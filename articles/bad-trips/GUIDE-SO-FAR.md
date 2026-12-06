@@ -221,8 +221,6 @@ In general it's good to try all these things in very low, increasing doses befor
 
 Sometimes the mind isn't in a metaphysical crisis. The body feels awful and the altered mind writes cosmic horror to explain it. Nausea, heat, exhaustion, dehydration, overstimulation, and sleep loss all get read as spiritual signs very quickly.
 
-A horrible thought isn't automatically a revelation. The body may need quiet, water, cooling, warmth, rest, or a calmer room. The body is part of the spiritual field.
-
 The hierarchy appears before the mystical sections because love doesn't require us to ignore the body.
 
 If a trip comes with diarrhea or nausea, a toxic heaviness or a dirty body-feeling, or jaw tension, the mind may feel like it's going crazy because the gut or the brain is going crazy. The same goes for loss of bodily control (someone wetting or soiling themselves, or not being able to sit up, stand, walk or talk) and for neurological disorganization, my catch-all for that loss of control plus a whole lot more. Losing control of the body like that is on [the list to call medics for](#§call-medics-for), and [the brain checks](#§my-brain-feels-damaged) further up show what else to look for.
@@ -629,9 +627,9 @@ But the deepest utility is sending love to the places where love is missing.
 
 A hand on the heart can change the direction of a trip, especially when the problem is emotional contraction, grief, fear, or loneliness. There's no need to manufacture loving thoughts, you're just giving the body one simple signal: love is here.
 
-Put one hand on the heart and the other on the solar plexus just below it, sending love to the inner child. Sometimes that shifts the whole field. Once love reaches the inner child, send it toward all beings suffering now. Recognizing that you are not the only one suffering can open awareness in a liberating way, with real heart magic.
+Put one hand on the heart and the other on the solar plexus just below it, sending love to the inner child. Once love reaches the inner child, send it toward all beings suffering now. Recognizing that you are not the only one suffering can open awareness in a liberating way, with real heart magic.
 
-Gratitude comes like icing on the cake. Being thankful for every lesson, difficult experience, reprieve, heart opening, and moment of compassion can create a deep connection with the sacred. Never force gratitude. Let it bubble up gently.
+As for gratitude, in a hard trip I find that if I say "thank you" to the difficulty, it cuts away the fight that produces a lot of the challenge. Let's say there's a voice that says "You're destroying your life!" Regardless of whether you're in a trip or not (maybe your dad is saying that), you can take it as an attack, or you can be like Mr. Rogers and say "Thank you, can you explain more about what you'd recommend?"
 
 [YouTube video kzq6idkl1B4](https://www.youtube.com/watch?v=kzq6idkl1B4)
 
@@ -647,15 +645,11 @@ If they did permit touch, stop as soon as they say stop. Pulling away or freezin
 
 I have faced demons and jinn during psychedelic and exorcism-type situations. The most important thing I discovered was that fighting them did not help. Sending love did.
 
-In one especially dramatic situation involving another person, the entity seemed to attack both of us psychically. I sent it love, and within a few seconds it left. The other person could not do that immediately. I had to show her, and it took hours of practice before it worked because she had never gone deeply into "Love Thy Enemy."
+In one especially dramatic situation involving another person, the entity seemed to attack both of us psychically. I sent it love, and within a few seconds it left. The other person could not do that immediately. I had to show her how to send love to the demon that was attacking her: how to realize it was attacking because of its own lack of love, and to imagine it as needy. It took hours of practice before it worked, because she had never gone deeply into "Love Thy Enemy."
 
 I don't have to settle whether these things are objectively real or internal formations because the response is mostly the same.
 
-Hatred, fear, shame, pride, and rage make hooks. Love removes hooks.
-
-The common mistake is fighting the terrifying thing with the energy it already consumes. Panic fights panic, hatred fights hatred, pride fights pride, and suddenly a small war is running inside consciousness.
-
-Love is a better move, although it is difficult advice. Almost nobody can authentically love what terrifies them while they are terrified. So train before you need it, sending love to a frightening image, to someone you hate (without approving of what they did), to your shame and your body, to sickness and aging and fear and death, and to the inner child. Practice being the space rather than the storm.
+Sending love is difficult advice, since almost nobody can authentically love what terrifies them while they are terrified. So train before you need it, sending love to a frightening image, to someone you hate (without approving of what they did), to your shame and your body, to sickness and aging and fear and death, and to the inner child.
 
 It might look passive, but this is how you become unhookable. When you meet a demon with love, the demon has nothing to hook into, since its hooks catch on hatred, fear, pride and grandiosity, not on love.
 

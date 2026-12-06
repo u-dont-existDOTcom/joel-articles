@@ -65,3 +65,18 @@ Two things this shows. Where the generic lines were the whole problem (the Rescu
 3. "Demons, Jinn, and Entities" (row 11), with your answer to question 16 if you give one.
 4. "Dealing With Sorrow" and "Hand on Heart, Gratitude" (rows 9 and 10).
 5. The steps in "My Brain Feels Damaged" (row 1), "Plan a Trip or Ceremony" (row 14), then the small ones (rows 4, 5, 12, 13).
+
+## 7. Fates so far (turn 108, after his answers of 23:15)
+
+He confirmed the reading in section 2 ("11a yes exactly ... not just labeling stuff as if it solves everything").
+
+| Row | Fate |
+| --- | --- |
+| 2, Rescue Remedies opening | Done: the paragraph is cut on his word ("it's already expolained right after that"). [Human High, one window of 263](https://www.pangram.com/history/a550e2df-bf06-4f06-baf5-8c7d9357b296). |
+| 3, the order line | On round 64's page, card ORDER-LINE, with where the room and the meaning are handled. The menu's opening reads AI as it stands and is still to be worked. |
+| 6, Helping? Anchor, Not Guru | Card MANTRA-3X (the line said three times). The first two paragraphs are still mine to rework. |
+| 10, Hand on Heart, Gratitude | Done: the gratitude paragraph is his answer; "Sometimes that shifts the whole field." cut. [Human High, one window of 189](https://www.pangram.com/history/693a1883-64fc-463d-bd91-ea6052b76276). Shown to him on card GRATITUDE. |
+| 11, Demons | Done: what he showed her is in the story; the slogans are out. [Human: High 29, Medium 3, High 170, Medium 11, High 76](https://www.pangram.com/history/3046f4cc-b68f-415a-ad3b-8f00f4fa10ec). Shown to him on card DEMONS. |
+| 1, 4, 5, 7, 8, 9, 12, 13, 14 | Open, mine to rework, in the order of section 6. |
+
+[This turn's checks](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/humanize/h91-20261201/RESULTS-H108.md). [Round 64's page](https://claude.ai/artifact/VVhjQAiLMiDQswvzs6mTv7).

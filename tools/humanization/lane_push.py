@@ -423,6 +423,8 @@ def parser():
     ap.add_argument('--boundary', help='what ends the turn with this turn\'s checks still below Human High: the card he '
                                         'answers next, the budget spent, a gate, or "mid-turn save" (lesson '
                                         'bad-trips-2026-11-14b)')
+    ap.add_argument('--no-page', help='push a questions page with new choices about the article\'s text although no '
+                    'marking page goes out with it, and say why (lesson bad-trips-2026-12-06l)')
     ap.add_argument('--links-ok', help='push although a changed page has a Pangram link no check on record returned, and '
                                         'say why in the commit message (lesson bad-trips-2026-12-06d)')
     ap.add_argument('--mailbox', metavar='TURN',
@@ -634,6 +636,50 @@ def links_gate(a):
              'with --links-ok "where it comes from".' % text)
 
 
+CHOICE = re.compile(r'\*\*\d+[a-z]\*\*')   # "**12a** cut it; **12b** keep it": a lettered choice on a questions page
+
+
+def page_check(article, added_lines, changed_names, no_page=None):
+    """('pass'|'ok'|'refuse', text). A question to him about the article's text goes out on a marking page, the whole
+    article with the card where the words are, the same turn (rule R-marking-page; gate E265). The bad trips lane put 16
+    such questions on OWNER-QUESTIONS.md as numbered items with lettered choices from turn 74 to turn 107 and built no
+    page; Joel, 2026-12-06 23:15 local: "can you give me cards like you used to in context? what happened to that rule?"
+    and "pls show me things in context as before" (lesson bad-trips-2026-12-06l). ADDED_LINES are the lines this push
+    adds to the article's OWNER-QUESTIONS.md; CHANGED_NAMES the repository paths it changes or adds."""
+    asked = [l.strip() for l in added_lines if CHOICE.search(l)]
+    if not asked:
+        return 'pass', ''
+    page = re.compile(r'^articles/%s/review/r\d+/REVIEW-R\d+\.(md|html|json)$' % re.escape(article))
+    if any(page.match(n) for n in changed_names):
+        return 'pass', ''
+    text = '\n'.join('  ' + l[:160] for l in asked[:6])
+    if no_page and len(no_page.split()) >= 4:
+        return 'ok', text
+    return 'refuse', text
+
+
+def page_gate(a):
+    """Refuse a push whose questions page gains choices about the article's text with no marking page beside it."""
+    if not a.article:
+        return ''
+    q = 'articles/%s/OWNER-QUESTIONS.md' % a.article
+    diff = run(['git', 'diff', 'origin/main', '--', q], check=False).stdout.split('\n')
+    added = [l[1:] for l in diff if l.startswith('+') and not l.startswith('+++')]
+    names = set(run(['git', 'diff', '--name-only', 'origin/main'], check=False).stdout.split('\n'))
+    names |= set(run(['git', 'ls-files', '--others', '--exclude-standard'], check=False).stdout.split('\n'))
+    what, text = page_check(a.article, added, names, a.no_page)
+    if what == 'pass':
+        return ''
+    if what == 'ok':
+        print('QUESTIONS with no marking page, pushed with --no-page: %s\n%s' % (a.no_page, text))
+        return 'Questions with no marking page, pushed anyway: ' + a.no_page
+    sys.exit('refused: this push adds choices about the article\'s text to his questions page and no marking page goes '
+             'out with it (lesson bad-trips-2026-12-06l; Joel: "pls show me things in context as before"):\n%s\nBuild '
+             'the round\'s page (articles/%s/review/rN/, the whole article with each card where its words are), publish '
+             'it, and push again. A question that is not about the article\'s text passes with --no-page "why".'
+             % (text, a.article))
+
+
 def boundary_gate(a):
     """Refuse a push that ends a turn with this turn's checks below Human High unless --boundary says what ends it."""
     if not a.article:
@@ -728,9 +774,12 @@ def main(argv=None):
     boundary_gate(a)
     lesson_numbers_gate()
     links_note = links_gate(a)
+    page_note = page_gate(a)
     note = compare_gate(a.article, a.unread_ok)
     if links_note:
         note = ((note + '\n\n') if note else '') + links_note
+    if page_note:
+        note = ((note + '\n\n') if note else '') + page_note
     if pending and a.no_merge:
         note = ((note + '\n\n') if note else '') + 'Shared changes not merged into main this turn: ' + a.no_merge
     register(a.article)
