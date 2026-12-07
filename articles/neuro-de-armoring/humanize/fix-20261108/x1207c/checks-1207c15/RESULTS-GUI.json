@@ -1,0 +1,44 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "d15": {
+   "uuid": "acc95757-c5c5-4a21-aa0a-f2c50837e324",
+   "at": "2026-12-07T17:01:31Z",
+   "headline": "AI Detected",
+   "ai": 0.633,
+   "words": 160,
+   "windows": [
+    [
+     "Human",
+     "Medium",
+     11,
+     "DMSO (99.9%): Smell it, as in the Fog table below."
+    ],
+    [
+     "AI-Assisted",
+     "Low",
+     47,
+     "It quiets glutamate right at its receptors, at least in rat brain cells in a dish, where DMSO made up 0.5 to 1.5% of the fluid and quickly turned down the signals coming through the NMDA and AMPA receptors, and the calcium they let in."
+    ],
+    [
+     "Human",
+     "Low",
+     11,
+     "It also kept glutamate from killing the cells (Lu & Mattson, 2001)."
+    ],
+    [
+     "AI-Assisted",
+     "Low",
+     35,
+     "It's calmed anxious people too, as Ramírez & Luza found in 1967, when they injected it into the muscles of 42 psychiatric inpatients in Lima, nine of them with severe anxiety or obsessive-compulsive disorder."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     56,
+     "The anxious ones said they felt calm from the first doses, and the acute cases went home sooner than 16 patients with similar diagnoses who got the usual treatments of the time, such as electroshock, insulin comas and tranquilizers, although there was no placebo, and the patients they were compared with weren't picked at random."
+    ]
+   ]
+  }
+ }
+}

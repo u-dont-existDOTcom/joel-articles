@@ -1,7 +1,7 @@
 # Neuro de-armoring: what I need from Joel
 
-Last updated 2026-12-07, after your answers to 80 and 81 (01:40 UTC).
-**Open questions: 0.** **For you to do**: nothing.
+Last updated 2026-12-07, after your "continue" of 16:58 UTC.
+**Open questions: 3** (82, 83, 84). **For you to do**: nothing else.
 
 Colours: 🟣 a question for you; 🟠 something for you to do; 🔵 next or in progress; 🟢 done or decided.
 
@@ -10,7 +10,48 @@ can read and update it. Every file it points to is a link.
 
 ## Open questions
 
-None right now.
+**🟣 82. The Void Bridge in the Glutamate Shield**
+
+At the end of the Glutamate Shield (anxiety), three lines repeat what the article already says, and in more detail, elsewhere:
+
+> The Void Bridge (Apathy / DAWS-pattern Void):Cordyceps mushrooms: A gentle vitality tool for some people, especially when the Void is mostly fatigue and low respiratory/mitochondrial drive.
+>
+> Uridine Monophosphate: The more targeted option when the Void looks like dopamine-receptor burnout: low dreams, low visuals, high psychedelic tolerance, dopamine-agonist withdrawal history, or ketamine/LSD chasing. Use UMP as a 3–7 day morning trial with choline + DHA/EPA in place. Do not take it on the same day as a psychedelic trip.
+>
+> 5-HTP: Not a dopamine tool. Use only when the parallel problem looks like low serotonin / poor sleep / TPH2 bottleneck. Do not combine with serotonergic medications, ayahuasca/harmalas, iboga, MDMA, DXM, or tramadol.
+
+The UMP line repeats your UMP section in Part 2, the timeline's UMP trial (with the same "best fit" list and the no-psychedelic-day rule) and the caution near the top; the 5-HTP line repeats the 5-HTP section, the timeline's 5-HTP trial and the caution near the top, word for word in its list of what not to combine. Scenario C's "First-Line Void Add-Ons" already sends a reader in the Void to UMP or 5-HTP. Only cordyceps is said nowhere else. So I'd cut the three lines and give cordyceps its place in Scenario C, where a reader in the Void looks, after the add-ons line:
+
+> First-Line Void Add-Ons: If the Void has a DAWS / D2-D3 burnout flavor, trial UMP before chasing more stimulation. If the Void is mainly sleep + serotonin bottleneck, trial 5-HTP at night. Do not start both together, and do not use either to force stronger psychedelic effects. If the Void is mostly fatigue and low stamina, cordyceps mushrooms give some people a gentle lift.
+
+"Low respiratory/mitochondrial drive" becomes "low stamina", what a reader would notice. ([The article](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/HUMANIZED-SO-FAR.md), Part 3, end of section 2, and Part 4, Scenario C.)
+
+- a) Yes: cut the three lines, cordyceps to Scenario C as above.
+- b) Cut them, but keep cordyceps where it is (say how).
+- c) Keep the three lines.
+
+**🟣 83. Can you help with my DMSO paragraph?**
+
+I can't find any more AI tells here, and I see some human tells, like these: "It's calmed anxious people too", said before the study rather than after it; "The anxious ones said they felt calm from the first doses", the paper's finding in plain words; the no-placebo caveat folded into its sentence with "although". Can you help show me the tells I'm missing? This is my best version (Human 2.5%, [check](https://www.pangram.com/history/bbcd03ac-aef2-4a93-b5bf-12876646f9d6)); the article still has the older one, which reads AI:
+
+> DMSO (99.9%): Smell it, as in the Fog table below. It quiets glutamate right at its receptors, at least in rat brain cells in a dish: at 0.5 to 1.5%, DMSO quickly turned down the signals coming through the NMDA and AMPA receptors, and the calcium they let in. It also kept glutamate from killing the cells ([Lu & Mattson, 2001](https://pubmed.ncbi.nlm.nih.gov/11421595/)). It's calmed anxious people too, as [Ramírez & Luza](https://doi.org/10.1111/j.1749-6632.1967.tb34937.x) found in 1967, when they injected it into the muscles of 42 psychiatric inpatients in Lima, nine of them with severe anxiety or obsessive-compulsive disorder. The anxious ones said they felt calm from the first doses, and the acute cases went home sooner than 16 patients with similar diagnoses who got the usual treatments of the time, such as electroshock, insulin comas and tranquilizers, although there was no placebo, and the patients they were compared with weren't picked at random.
+
+Two windows stay Human Low, over "It quiets glutamate right at its receptors ... the calcium they let in" and over "It's calmed anxious people too ... obsessive-compulsive disorder", with Medium over "It also kept glutamate from killing the cells" between them. They held through 17 tries ([the record](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1207c/RESULTS.md)): moving each study's citation into the sentence, the "has been shown to" frame of the sheep sentence two paragraphs down, which reads High, saying what the 0.5 to 1.5% was, joining the short sentence. What moved the paragraph from AI to Human was tying each study to what it shows, your potassium fix's lesson, and folding the caveat in.
+
+- a) I'll fix it (edit it in place on the page or paste your version).
+- b) Leave it for now.
+
+**🟣 84. Zinc and L-serine in the Glutamate Shield**
+
+The Shield's daily list has magnesium but not the zinc and L-serine that go with it everywhere else: Part 1's [The Lock and The Repair](https://ibogaqueen.substack.com/i/181671197/b-the-overheating-cpu-glutamate-excitotoxicity) explain all three, and your timeline's daily supplements say "Magnesium Glycinate 400mg with zinc at night + L-Serine", with which zinc, how much, the copper to go with it and the L-serine dose in [the timeline](https://ibogaqueen.substack.com/i/181671197/part-5-the-timeline-the-8-week-path). A reader building the Shield from its own list would leave two of them out. I'd add one line after the magnesium line, pointing to the timeline rather than repeating it:
+
+> Magnesium Glycinate: 400mg (Night). *The "Plug" for the anxiety channel.*
+>
+> Zinc and L-Serine: the other two pieces of [The Lock and The Repair](https://ibogaqueen.substack.com/i/181671197/b-the-overheating-cpu-glutamate-excitotoxicity), taken with the magnesium. The timeline says which zinc, how much of each, and the copper to take with the zinc.
+
+- a) Yes, add that line.
+- b) Something else (say what).
+- c) Leave the Shield as it is.
 
 ## For you to do
 

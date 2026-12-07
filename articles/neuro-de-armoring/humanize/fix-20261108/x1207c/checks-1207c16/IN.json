@@ -1,0 +1,15 @@
+{
+ "d16": {
+  "lineage": "neuro-de-armoring/DMSO-P86-RAT-X1207C",
+  "scope": "paragraph",
+  "name": "DMSO P86 from d14, the percentage as the share of the fluid, in d14's shape",
+  "text": "DMSO (99.9%): Smell it, as in the Fog table below. It quiets glutamate right at its receptors, at least in rat brain cells in a dish: 0.5 to 1.5% DMSO in the fluid around them quickly turned down the signals coming through the NMDA and AMPA receptors, and the calcium they let in. It also kept glutamate from killing the cells (Lu & Mattson, 2001). It's calmed anxious people too, as Ramírez & Luza found in 1967, when they injected it into the muscles of 42 psychiatric inpatients in Lima, nine of them with severe anxiety or obsessive-compulsive disorder. The anxious ones said they felt calm from the first doses, and the acute cases went home sooner than 16 patients with similar diagnoses who got the usual treatments of the time, such as electroshock, insulin comas and tranquilizers, although there was no placebo, and the patients they were compared with weren't picked at random.",
+  "chance": 0.45,
+  "tells": "the 1967 sentence as in d14 (Low)",
+  "human_tells": "\"0.5 to 1.5% DMSO in the fluid around them\" (a model writes \"at concentrations of 0.5-1.5%\")",
+  "diagnosis": "d14 (bbcd03ac) the percentage reads as a strength to use; d15 fixed it with a \"where\" clause and read AI 63% (acc95757)",
+  "after_fix": "d14",
+  "humanized": "the reader fix in d14's colon shape, no \"where\" clause",
+  "trail": "x1207c: DMSO P86, each study tied to what it shows (R-connect, his potassium fix)"
+ }
+}

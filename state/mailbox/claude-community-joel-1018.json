@@ -2922,6 +2922,41 @@
     }
    ],
    "recorded_utc": "2026-12-07T01:47Z"
+  },
+  {
+   "turn": "2026-12-07T16:58Z",
+   "lines_of_work": [
+    "neuro de-armoring"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "no new items (latest 2026-11-06-open-pull-request-outcomes.md, in the ledger); UDA main ea2142c, AGENTS.md and LESSON-INDEX unchanged"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "pull request 662 (this lane's) merged at 02:03 UTC; 663 (bad trips lane) merged; no new issue or review comments since 02:03 UTC"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "no edits by anyone else to this lane's handoff or questions page; the branch merged with main 6809484f"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "no queued notifications"
+    }
+   ],
+   "items": [
+    {
+     "item": "his 'continue' of 2026-12-07 16:58 UTC",
+     "outcome": "DMSO P86 read for the reader first: d14 every window Human, two Low; questions 82 (Void Bridge repeats), 83 (DMSO help, asked his way), 84 (zinc and L-serine in the Shield)"
+    }
+   ],
+   "recorded_utc": "2026-12-07T17:07Z"
   }
  ]
 }

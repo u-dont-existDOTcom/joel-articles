@@ -123579,7 +123579,7 @@
         },
         {
           "path": "articles/neuro-de-armoring/humanize/HANDOFF-neuro-de-armoring.md",
-          "sha256": "c4f75ec4a0b59da02606376053a8c297c83b36c35b89a1d8530733e639d42967",
+          "sha256": "2b3c5a2582f0cce41690e2182a6e635c1131de40e7f6455d58d17fb02b870ef9",
           "role": "humanization_working_record"
         },
         {
@@ -123589,7 +123589,7 @@
         },
         {
           "path": "articles/neuro-de-armoring/humanize/OWNER-QUESTIONS.md",
-          "sha256": "9033e34b2929f9fd3150665427db3c8304fd5aec5eac7db4bdbb74b3622311fc",
+          "sha256": "e284c9afdd0fb5e82927f726f7747219051e3f6a30ff3ac67082b24b725fc79b",
           "role": "humanization_working_record"
         },
         {
@@ -123684,7 +123684,7 @@
         },
         {
           "path": "articles/neuro-de-armoring/humanize/pangram-ledger.jsonl",
-          "sha256": "50a73557906f2c92cd206e8a49a3277ca1fe0478ec827b81875da90759a5a846",
+          "sha256": "3e3f2cd06cc7a8eb504d4b3b3839bcd0b014b53dd4d48a8c763b1c50b85e63b9",
           "role": "humanization_working_record"
         },
         {
@@ -123754,7 +123754,7 @@
         },
         {
           "path": "articles/neuro-de-armoring/humanize/neuro-questions.html",
-          "sha256": "4ddd6963854549c9895132ddace7b5595a003bc3a4228ba056f008e1181a1bd3",
+          "sha256": "40fcf61c98340a59ac9e0199e8b8f21bf2010c7cfd1fd813829ad50cd9750fa5",
           "role": "humanization_working_record"
         },
         {
@@ -128649,7 +128649,7 @@
         },
         {
           "path": "articles/neuro-de-armoring/humanize/SCORECARD.md",
-          "sha256": "845ef15f30ab001c26ff3d04806cedeb1edcd2159f15d6e1f62dee6a7d5d6c5e",
+          "sha256": "6dfb4d871333d7a6dfd9815ed3c9a2c670b4639d105cb7bc72b27006cc133766",
           "role": "humanization_working_record"
         },
         {
@@ -151269,7 +151269,7 @@
         },
         {
           "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1207c/neuro-questions.doc.html",
-          "sha256": "1f7f82441db73097ebfb0f7486c3de685745027af513e6eafed94a852b0bfc18",
+          "sha256": "6a67466e763b1e586b75f2ddf5d114b89dbd4ab067e4795c50d53d55e837f678",
           "role": "humanization_working_record"
         },
         {
@@ -151364,7 +151364,7 @@
         },
         {
           "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1207c/texts_x1207c.py",
-          "sha256": "e5a3954c5923bbc43beb137d8a1ed162aef7cecd269740fb03194c1ea4077c6a",
+          "sha256": "bcf468da2ec49b4e22cec9c32c27d901297a9aa11544a4886f188d7e21b6f425",
           "role": "humanization_working_record"
         },
         {
@@ -151374,7 +151374,7 @@
         },
         {
           "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1207c/RESULTS.md",
-          "sha256": "9f9ae60bac6a662a7b79ef0a031726c6c736e52988254408e5b9b988ad4251b1",
+          "sha256": "5edb4f719760a9c237b8d27c42786aaec6eefd4c73894cdf27f81a536db40de2",
           "role": "humanization_working_record"
         },
         {
@@ -151690,6 +151690,181 @@
         {
           "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1207c/checks-1207c9/texts/d6.txt",
           "sha256": "33afe9524e7fcd08b74979248638d94bb0c20ddced176357e29f309b1e3f3021",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1207c/checks-1207c13/IN.json",
+          "sha256": "cb4309b090480dbbd527aecd17dfcf88e0c0260bc97609501573e120ab14bc7d",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1207c/checks-1207c13/ITEMS.js",
+          "sha256": "d0b3b70bbf4218db874e8b4c681d8fe0e91b49acd95e2ce0170cd4af6b8ced8f",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1207c/checks-1207c13/PREDICTIONS.json",
+          "sha256": "6a3515e320198a930bc85d904257b3ebf97253896220836dd5e8442b06e83d26",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1207c/checks-1207c13/RESULTS-GUI.json",
+          "sha256": "8b80a2dd4e2762245785831af529c994a4eb7e4f1f05fb08beba7b46c8245f16",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1207c/checks-1207c13/RESULTS.md",
+          "sha256": "416a6ab62720f68677b15bdfa7139807ab7eced6230ec8277595e57ebe1ea8d6",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1207c/checks-1207c13/TEXTS.json",
+          "sha256": "6aca5fd34cb0b88b7359181acb3e806bce7661cdb59c9fcb3753ce2dcf6bce60",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1207c/checks-1207c13/texts/d13.txt",
+          "sha256": "5471aa225ddc14f905fc57be0db6cef4b6af8a0d756896f049c6f7557be03e1f",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1207c/checks-1207c14/IN.json",
+          "sha256": "edb6d8b5e27cf617fab2caf8be942bd49f31ae5f5a09ed29b323862241e9a2ec",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1207c/checks-1207c14/ITEMS.js",
+          "sha256": "fb5b12b9ead74d60d3f84d7c83933164d04194baf1764af1f79174c6d362bce7",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1207c/checks-1207c14/PREDICTIONS.json",
+          "sha256": "1301f1a2fd8f5c2c1c773b7ed7710d5252398529ab5b20b6e36f5a867eb20560",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1207c/checks-1207c14/RESULTS-GUI.json",
+          "sha256": "971a95419c28be2ef6eea875215352425307660f30d1141ce5149b961bba4856",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1207c/checks-1207c14/RESULTS.md",
+          "sha256": "6147d8a7768e35449b87e6d5ccfeddbde22c106538ffeac5996df0a41c9b124a",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1207c/checks-1207c14/TEXTS.json",
+          "sha256": "c0bb064554d2db3fac32781ac6394a041bf5faa770421af1e3ae5daff94fb54a",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1207c/checks-1207c14/texts/d14.txt",
+          "sha256": "f9130e3fc207381d7a39921068ed46681d94e2b273d63905b7bdf02b11d5c317",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1207c/checks-1207c15/IN.json",
+          "sha256": "3352be112985d32e876ee595e692f94c05cd2cfb2e5c62f52b850498fb78eedd",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1207c/checks-1207c15/ITEMS.js",
+          "sha256": "52231a03b7010ffc56b0c21c64ce291756f36860c4f77213233e3ba84b552a33",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1207c/checks-1207c15/PREDICTIONS.json",
+          "sha256": "08d5e5f9e7b2348857f60f7b80da5b3c83d14fd20add6cb98da466ff7eb2a573",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1207c/checks-1207c15/RESULTS-GUI.json",
+          "sha256": "b25606a35b7bee3e754c913c117e30767189ace33bfd95010361feeea38842fe",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1207c/checks-1207c15/RESULTS.md",
+          "sha256": "a89cf17240def119e077e28cc01241456c06242e974d8ff05ec08016437e7f73",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1207c/checks-1207c15/TEXTS.json",
+          "sha256": "c76504edf77d6c77bf58392b0e39aa27e7f4ee106ca67f6641ec25237318164a",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1207c/checks-1207c15/texts/d15.txt",
+          "sha256": "cb7c6e4bfaf8e3cc7505ca9619d9041139c505fba60d2af3ec5ba9408b4011e1",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1207c/checks-1207c16/IN.json",
+          "sha256": "67d953c1594f0581a7f09c00f50b327e211ff320448671ed458a8005c5eb5b3b",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1207c/checks-1207c16/ITEMS.js",
+          "sha256": "f0f76a91b413414e9826a782f0c1ad96f9c9d97f61d52325ab021d69fdc44ed0",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1207c/checks-1207c16/PREDICTIONS.json",
+          "sha256": "53433ef1d49e11db91f72c4586f0c0aa39a2d5306776e218fb1e98a62304435e",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1207c/checks-1207c16/RESULTS-GUI.json",
+          "sha256": "774b6da8cb1d12429a1c61e80a48ecc3e33610443191495a4c11f37c8a4ff61b",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1207c/checks-1207c16/RESULTS.md",
+          "sha256": "3d1ecc88b3c84f89da84386231cc25ea1da89efa375ddb147817c5913649e5c4",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1207c/checks-1207c16/TEXTS.json",
+          "sha256": "323c0a29dc2cbd59e5ba8a4b7aa52251cb9ed7bb13fbbeaa1f8c3e36ba77f8e4",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1207c/checks-1207c16/texts/d16.txt",
+          "sha256": "d10fa07f29e6f8e94ffb6937cd8270d865041c3f21f5fc313fa13d549a0340c9",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1207c/checks-1207c17/IN.json",
+          "sha256": "25abfdbd94b76690ea4379f749c1ef87bc127ef01d0f9d2b3fe162791b9deaa5",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1207c/checks-1207c17/ITEMS.js",
+          "sha256": "9e00fb03d1f74624c78420f7d00e8eb9d7b66be37fc548a7f1fd51892082ad75",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1207c/checks-1207c17/PREDICTIONS.json",
+          "sha256": "3ae7785aacfe128d65cf4da6f590a1d58a05ab1643f2e7167f86ad5daacb87ff",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1207c/checks-1207c17/RESULTS-GUI.json",
+          "sha256": "9afdc21768d6d968bee6cb84da9b958a34eca86ad62e8a474270c6fa78186af4",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1207c/checks-1207c17/RESULTS.md",
+          "sha256": "19828a0571ef65dfbbee4422a180c4f375a7a5c81664d1ea23047afea41d5b69",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1207c/checks-1207c17/TEXTS.json",
+          "sha256": "e77c99d420bd378f4ce5f2375bc1a58fa709dc62e1038dad7cc2c0a531f32d0e",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1207c/checks-1207c17/texts/d17.txt",
+          "sha256": "fc9db001ea649ee08510a92a9fe0b064f7dcb45b74ca4fefd649231d45cda3c4",
           "role": "humanization_working_record"
         }
       ]

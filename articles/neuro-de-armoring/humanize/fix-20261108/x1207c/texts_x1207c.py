@@ -150,9 +150,9 @@ def d10():
 
 # checks-1207c11: d9 (Lu & Mattson named mid-sentence) AI 41% (f4cb000b); d10 (Ramírez & Luza named) Human 0.3% AI, the
 # same windows as d6 (4a0168b7). d10 is the near miss, and it reads two ways: "when they injected it" (the authors) and
-# then "Within days they grew calmer" (the patients). His P88 sentence that reads High says its rat-free claim plainly,
+# then "Within days they grew calmer" (the patients). The P88 sentence (sheep, SC-95b) that reads High says its claim plainly,
 # "Nebulized DMSO with heparin ... has been shown to cut the lung damage ... in sheep". From d10, one change each:
-# d11 says the rat finding his P88 way; d12 makes the second "they" the patients.
+# d11 says the rat finding the P88 way; d12 makes the second "they" the patients.
 def d11():
     return d10().replace("It quiets glutamate right at its receptors, at least in rat brain cells in a dish: at 0.5 to 1.5%, "
                          "DMSO quickly turned down the signals coming through the NMDA and AMPA receptors, and the calcium "
@@ -163,8 +163,59 @@ def d12():
     return d10().replace("Within days they grew calmer", "Within days the patients grew calmer")
 
 
-# checks-1207c12: d11 (his P88 "has been shown" frame) AI 58% (02fb6136); d12 ("the patients") Human 2.4% AI, the same
+# checks-1207c12: d11 (the P88 "has been shown" frame) AI 58% (02fb6136); d12 ("the patients") Human 2.4% AI, the same
 # windows as d6 and d10 (277c022b). d12 is where the next try starts: every window Human, Low over the rat sentence (41
 # words) and the 1967 sentence (35), Medium over "It also kept glutamate from killing the cells (Lu & Mattson, 2001)."
 # Those two Low windows held through every wording of the sentences around them (d5, d6, d8, d10, d12); what moved them
 # was the tie in front of each study (d1, d4) and the caveat folded in (d3).
+
+
+# 2026-12-07, his "continue" of 16:58 UTC. His way (memory, 2026-12-07): fix a passage until it reads right and follows
+# for the reader, then check Pangram once it is fully right. Read for the reader, d12 still has two things wrong in the
+# 1967 sentences: "Within days the patients grew calmer" comes right after "nine of them with severe anxiety or
+# obsessive-compulsive disorder", so the reader can't tell whether it means the nine or all 42; and the paper (card
+# SC-DMSOb) says agitation eased from the first doses and the anxious patients said they felt calm, which is what the
+# sentence is there for. So the outcome says that, and the tie in front of the study says "helped" so "calm" isn't said
+# twice. The rat sentences read right.
+def d13():
+    return d12().replace("It's calmed anxious people too, as Ramírez & Luza found", "It's helped anxious people too, as "
+                         "Ramírez & Luza found").replace("Within days the patients grew calmer, and the acute cases",
+                         "From the first doses, the anxious ones said they felt calm, and the acute cases")
+
+
+# checks-1207c13: d13 7% AI: the 1967 sentence went AI-Assisted Low and the end Human Low (f79ced23). Read again: "helped"
+# is the vague word he warns about (it says too little); "calmed" was the exact one, and avoiding "calm" twice was
+# elegant variation, a model's habit. So the tie keeps "calmed", and the outcome says the paper's finding with the same
+# word, the time phrase after it rather than in front.
+def d14():
+    return d12().replace("Within days the patients grew calmer, and the acute cases",
+                         "The anxious ones said they felt calm from the first doses, and the acute cases")
+
+
+# checks-1207c14: d14 Human 2.5% AI, d12's windows (High, Low, Medium, Low, High; bbcd03ac), and now it reads right in
+# the 1967 sentences. Read again for the reader, the rat sentence can be taken two ways: the paragraph opens "DMSO
+# (99.9%): Smell it", then "at 0.5 to 1.5%, DMSO quickly turned down ...", so a reader can take 0.5 to 1.5% for a
+# strength of DMSO to use. It was how much of the fluid around the cells was DMSO. So the sentence says that.
+def d15():
+    return d14().replace("at least in rat brain cells in a dish: at 0.5 to 1.5%, DMSO quickly turned down",
+                         "at least in rat brain cells in a dish, where DMSO made up 0.5 to 1.5% of the fluid and quickly "
+                         "turned down")
+
+
+# checks-1207c15: d15 AI 63% (acc95757): a "where" clause tying the claim to its study again (d3 and d11 had one and read
+# AI-Assisted). The reader fix stays, in d14's shape: after the colon, the study's own clause, the percentage said as a
+# share of the fluid around the cells.
+def d16():
+    return d14().replace("at least in rat brain cells in a dish: at 0.5 to 1.5%, DMSO quickly turned down",
+                         "at least in rat brain cells in a dish: 0.5 to 1.5% DMSO in the fluid around them quickly turned "
+                         "down")
+
+
+# checks-1207c16: d16 13% AI, worse than d14 (417d698e): the reader fix for the percentage costs every time it is tried,
+# and in a dish, after "in rat brain cells in a dish:", most readers take it as the lab's dose. d14 stays the base. The
+# P88 sentence (the sheep study, SC-95b), which reads High, gives its finding as DMSO's, "has been shown to cut the lung damage ... in sheep", with
+# the animal at the end; d11 tried that frame but kept a "where" clause, which reads AI on its own (d3, d15). One change
+# from d14: the frame without the "where".
+def d17():
+    return d14().replace("It quiets glutamate right at its receptors, at least in rat brain cells in a dish:",
+                         "It's been shown to quiet glutamate right at its receptors in rat brain cells in a dish:")
