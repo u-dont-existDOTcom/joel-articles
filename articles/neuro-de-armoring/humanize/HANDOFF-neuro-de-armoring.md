@@ -18,6 +18,17 @@ From an account with Desktop Commander connected to the laptop: "Continue my neu
 
 ## START HERE
 
+- **2026-12-07, after his "continue" of 00:47 UTC; rounds `fix-20261108/x1207a/` (the Strategy A menu, record
+  [RESULTS.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1207a/RESULTS.md)) and `x1207b/` (the agmatine block, record [RESULTS.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1207b/RESULTS.md)).**
+  Read for the reader: the strategy's "2 large potatoes" disagrees with the menu's medium-potato ~925mg (2 medium + 2 cups
+  of beet greens = ~4,450mg), and the agmatine block's five label lines give rules with no reasons. Nine texts of mine
+  read AI 100% (five menu, four agmatine: list or prose, relations said, his voice, lean, "I'd") while his P84 control
+  read Human High in the same session (a47d60ed): the open regression case holds here too, so I stopped instead of trying
+  blind. Both content changes are his questions **80** and **81** on the questions page (C04: a content change he
+  approves goes in, its humanizing stays mine). Nothing applied; article 8dfe7579 unchanged. **Next**: his answers to 80
+  and 81 (apply with `apply_gate --owner-card`); then magnesium (P85), DMSO (P86: "In rat brain cells in a dish" opens
+  on a study with no tie, R-connect; his way 47), the Void Bridge (P90); try any of mine against the regression case
+  first (`regression_cases.py brief`).
 - **2026-12-06, after his message of 22:58 UTC: he fixed the potassium science paragraph himself (f5a583af, Human High) and asked for it to be taken apart and made "a strong regression case because i keep fixing this kind of thing over and over"; round `fix-20261108/x1206g/`, record [RESULTS.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1206g/RESULTS.md).**
   19 minimal pairs (31 checks in all): no one change of his lifts mine; said relations carry it (the inference to what the reader does, each
   study said as the evidence, the tie to what the protocol lowers), in every claim-and-study sentence; hedge, nouns and

@@ -1,0 +1,14 @@
+{
+ "ag5": {
+  "lineage": "neuro-de-armoring/AGMATINE-A-X1207B",
+  "scope": "paragraph",
+  "name": "Agmatine block in one lean paragraph, each thing said once",
+  "text": "Agmatine Sulfate (Optional Trial): Try it when it's the hot, itchy, reactive kind of storm from The Governor. Start with 250–500mg in the morning or early afternoon for 3 days, and if it clearly helps and your mood doesn't go flat, go up to 500mg once or twice a day, but not over 1g a day. Don't use it if you're already numb, low-drive, depressed, dissociated or sedated, heading into the Void, or your blood pressure runs low, since it's a brake and can take you further down. Give it 7–14 days during the anxiety phase and then stop, unless it's unmistakably helping with storms and you're no flatter than before, and stop right away at any of the stop signs in the Agmatine Warning at the top. On a D-Serine session day, skip it, or keep it at least 12–24 hours away from the session.",
+  "chance": 0.45,
+  "tells": "a paragraph of instructions, \"unmistakably\"",
+  "human_tells": "\"since it's a brake and can take you further down\" (a model writes \"as it may exacerbate these states\")",
+  "diagnosis": "ag3/ag4 AI 100% High: each said again what the Governor, the Warning and his conflict line already say (bloat, his way 38)",
+  "humanized": "each thing said once, the why left to the Governor and the Warning, the timing only",
+  "trail": "x1207b: the agmatine block of the Glutamate Shield, read for the reader first"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "ag1": {
+  "lineage": "neuro-de-armoring/AGMATINE-A-X1207B",
+  "scope": "paragraph",
+  "name": "Agmatine: who it is for, the dose, who should skip it and why",
+  "text": "Agmatine Sulfate (Optional Trial): This is for the hot, itchy, reactive kind of Glutamate Storm from The Governor, especially if you're also ruminating or stuck on compulsions, or your body feels inflamed or has that nerve-pain feeling. Start with 250–500mg in the morning or early afternoon for 3 days. If it clearly cools that state down without flattening your mood, you can go up to 500mg once or twice a day, but don't go over 1g a day on this protocol. Skip it if you're already numb, low on drive, depressed, dissociated, sedated or heading into the Void, or if your blood pressure runs low. Agmatine is a brake, so in those states it pushes you further the way you're already going, and it can lower your blood pressure too.",
+  "chance": 0.5,
+  "tells": "\"especially if\", \"Skip it if\"",
+  "human_tells": "\"has that nerve-pain feeling\" (a model writes \"neuropathic discomfort\")",
+  "diagnosis": "P79-P81 read AI High as label lines (Best fit/Poor fit) with no reasons",
+  "humanized": "payoff first, the labels said as sentences, the reason for the skip list said (a brake, lowers blood pressure)",
+  "trail": "x1207b: the agmatine block of the Glutamate Shield, read for the reader first"
+ },
+ "ag2": {
+  "lineage": "neuro-de-armoring/AGMATINE-B-X1207B",
+  "scope": "paragraph",
+  "name": "Agmatine: how long to stay on it and when not to take it, with the reason",
+  "text": "Treat it as a 7–14 day experiment for the anxiety phase, not something to stay on for good, unless it's unmistakably helping with acute glutamate storms without making you any flatter, and stop it at any of the stop signs in the Agmatine Warning at the top. Don't take it on the days you do a D-Serine session (or one with DCS), or keep it at least 12–24 hours away from one. The session needs the NMDA receptor open so the learning can lock in, and agmatine brakes that same receptor.",
+  "chance": 0.5,
+  "tells": "\"unmistakably\", \"Treat it as\"",
+  "human_tells": "\"agmatine brakes that same receptor\" (a model writes \"may interfere with NMDA-dependent processes\")",
+  "diagnosis": "P82-P83 read AI High as rule lines (Cycle rule/Timing rule) with no reason for the timing",
+  "humanized": "the rules said as sentences, the D-Serine clash said with its reason",
+  "trail": "x1207b: the agmatine block of the Glutamate Shield, read for the reader first"
+ }
+}

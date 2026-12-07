@@ -1,0 +1,15 @@
+{
+ "m5": {
+  "lineage": "neuro-de-armoring/POTASSIUM-MENU-P-X1207A",
+  "scope": "pair",
+  "name": "Menu saying which foods do the work, strategy saying how the rest is used",
+  "text": "The Menu (The \"Shield\" Foods): Cooked beet greens have the most, about 1,300mg a cup, and a medium potato baked with the skin on has about 925mg, so those two do most of the work. Salmon has about 1,000mg in half a fillet, a whole avocado has 700-900mg, and a cup of coconut water has about 600mg.\n\nThe Strategy: Eat 2 medium potatoes and 2 cups of cooked beet greens a day. That's about 4,450mg, which gets you close to the target, and the rest can come from your other food, like the salmon, avocado or coconut water above.",
+  "chance": 0.45,
+  "tells": "\"has about\" twice",
+  "human_tells": "\"so those two do most of the work\" (a model writes \"Key potassium-rich foods include\")",
+  "diagnosis": "m3 read AI 100% (32866660): a flat catalog of food-and-number pairs",
+  "after_fix": "m3",
+  "humanized": "the relations said: which foods carry it and why, and what the other items are for",
+  "trail": "x1207a: the Strategy A menu and strategy lines, read for the reader first"
+ }
+}

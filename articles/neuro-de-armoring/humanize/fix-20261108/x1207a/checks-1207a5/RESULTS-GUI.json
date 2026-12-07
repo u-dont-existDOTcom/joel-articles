@@ -1,0 +1,32 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "m7": {
+   "uuid": "a5f4e03f-dee1-4901-ad45-04ac6004b781",
+   "at": "2026-12-07T00:56:29Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 89,
+   "windows": [
+    [
+     "AI-Generated",
+     "High",
+     47,
+     "The Menu (The \"Shield\" Foods): Beet greens are the real King of Potassium, with ~1,300mg in a cup cooked. A medium potato baked with the skin on has ~925mg, and you get about the same from a salmon filet (~1,000mg) or an avocado (~700-900mg)."
+    ],
+    [
+     "AI-Generated",
+     "Medium",
+     6,
+     "Coconut water has ~600mg a cup."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     36,
+     "The Strategy: Eat 2 medium potatoes and 2 cups of cooked beet greens every single day. That's ~4,450mg, so you're only ~250mg short of the target, and whatever else you eat covers that"
+    ]
+   ]
+  }
+ }
+}

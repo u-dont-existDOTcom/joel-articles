@@ -1,0 +1,26 @@
+{
+ "m3": {
+  "lineage": "neuro-de-armoring/POTASSIUM-MENU-P-X1207A",
+  "scope": "pair",
+  "name": "Menu as two sentences, then the strategy with its sum",
+  "text": "The Menu (The \"Shield\" Foods): A medium potato baked with the skin on gives you about 925mg, and a cup of cooked beet greens about 1,300mg. Salmon has about 1,000mg in half a fillet, a whole avocado has 700-900mg, and a cup of coconut water has about 600mg.\n\nThe Strategy: Eat 2 medium potatoes and 2 cups of cooked beet greens a day, which adds up to about 4,450mg. That gets you close to the target, and the rest comes from your other food.",
+  "chance": 0.5,
+  "tells": "\"gives you about\", \"has about\" repeated",
+  "human_tells": "\"Salmon has about 1,000mg in half a fillet\" (a model writes \"Salmon (per fillet): ~1,000mg\")",
+  "diagnosis": "the menu as a list read AI 100% (4c268173): five labels in one mold",
+  "humanized": "the foods and numbers said in two plain sentences; the strategy's sum kept",
+  "trail": "x1207a: the Strategy A menu and strategy lines, read for the reader first"
+ },
+ "m4": {
+  "lineage": "neuro-de-armoring/POTASSIUM-MENU-SRC-X1207A",
+  "scope": "stretch",
+  "name": "Source line, menu sentences, strategy",
+  "text": "The Source: Food. Without a prescription, potassium pills in the US only go up to 99mg, about 2% of the target, because the FDA has tied larger doses of potassium chloride to injuries of the small bowel.\n\nThe Menu (The \"Shield\" Foods): A medium potato baked with the skin on gives you about 925mg, and a cup of cooked beet greens about 1,300mg. Salmon has about 1,000mg in half a fillet, a whole avocado has 700-900mg, and a cup of coconut water has about 600mg.\n\nThe Strategy: Eat 2 medium potatoes and 2 cups of cooked beet greens a day, which adds up to about 4,450mg. That gets you close to the target, and the rest comes from your other food.",
+  "chance": 0.5,
+  "tells": "as m3",
+  "human_tells": "as m3 (a model writes \"Salmon (per fillet): ~1,000mg\")",
+  "diagnosis": "the source line read AI with the list after it (0c0611b1)",
+  "humanized": "the menu as sentences in its place after the source line",
+  "trail": "x1207a: the Strategy A menu and strategy lines, read for the reader first"
+ }
+}
