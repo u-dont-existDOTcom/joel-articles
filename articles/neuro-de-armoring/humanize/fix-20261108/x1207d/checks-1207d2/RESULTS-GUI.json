@@ -1,0 +1,71 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "in1": {
+   "uuid": "4491aba3-a590-4ed1-b569-0a8f6f76ea75",
+   "at": "2026-12-07T17:28:27Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 144,
+   "windows": [
+    [
+     "Human",
+     "High",
+     53,
+     "DMSO (99.9%): Smell it, as in the Fog table below. We know from rat studies that at 0.5 to 1.5%, DMSO quickly turned down the signals coming through the NMDA and AMPA receptors, and the calcium they let in. It also kept glutamate from killing the cells (Lu & Mattson, 2001)."
+    ],
+    [
+     "Human",
+     "Low",
+     35,
+     "It's calmed anxious people too, as Ramírez & Luza found in 1967, when they injected it into the muscles of 42 psychiatric inpatients in Lima, nine of them with severe anxiety or obsessive-compulsive disorder."
+    ],
+    [
+     "Human",
+     "High",
+     56,
+     "The anxious ones said they felt calm from the first doses, and the acute cases went home sooner than 16 patients with similar diagnoses who got the usual treatments of the time, such as electroshock, insulin comas and tranquilizers, although there was no placebo, and the patients they were compared with weren't picked at random."
+    ]
+   ]
+  },
+  "in4": {
+   "uuid": "07d00480-791d-4a6e-bc6f-42923915f5be",
+   "at": "2026-12-07T17:28:37Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 160,
+   "windows": [
+    [
+     "Human",
+     "High",
+     11,
+     "DMSO (99.9%): Smell it, as in the Fog table below."
+    ],
+    [
+     "Human",
+     "Medium",
+     41,
+     "It quiets glutamate right at its receptors, at least in rat brain cells in a dish: at 0.5 to 1.5%, DMSO quickly turned down the signals coming through the NMDA and AMPA receptors, and the calcium they let in."
+    ],
+    [
+     "Human",
+     "High",
+     17,
+     "Those brain cells ended up surviving the excess glutamate that would normally kill them (Lu & Mattson, 2001)."
+    ],
+    [
+     "Human",
+     "Low",
+     35,
+     "It's calmed anxious people too, as Ramírez & Luza found in 1967, when they injected it into the muscles of 42 psychiatric inpatients in Lima, nine of them with severe anxiety or obsessive-compulsive disorder."
+    ],
+    [
+     "Human",
+     "High",
+     56,
+     "The anxious ones said they felt calm from the first doses, and the acute cases went home sooner than 16 patients with similar diagnoses who got the usual treatments of the time, such as electroshock, insulin comas and tranquilizers, although there was no placebo, and the patients they were compared with weren't picked at random."
+    ]
+   ]
+  }
+ }
+}

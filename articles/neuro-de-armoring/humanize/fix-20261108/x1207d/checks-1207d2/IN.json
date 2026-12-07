@@ -1,0 +1,26 @@
+{
+ "in1": {
+  "lineage": "neuro-de-armoring/DMSO-INTO-D14-IN1-X1207D",
+  "scope": "paragraph",
+  "name": "My d14 with one piece of his DMSO fix in: his \"We know from rat studies that\" for my claim line",
+  "text": "DMSO (99.9%): Smell it, as in the Fog table below. We know from rat studies that at 0.5 to 1.5%, DMSO quickly turned down the signals coming through the NMDA and AMPA receptors, and the calcium they let in. It also kept glutamate from killing the cells (Lu & Mattson, 2001). It's calmed anxious people too, as Ramírez & Luza found in 1967, when they injected it into the muscles of 42 psychiatric inpatients in Lima, nine of them with severe anxiety or obsessive-compulsive disorder. The anxious ones said they felt calm from the first doses, and the acute cases went home sooner than 16 patients with similar diagnoses who got the usual treatments of the time, such as electroshock, insulin comas and tranquilizers, although there was no placebo, and the patients they were compared with weren't picked at random.",
+  "chance": 0.45,
+  "tells": "the rest of d14 (two Low windows, a Medium)",
+  "human_tells": "the piece of his put in",
+  "diagnosis": "his fix reads High with any one change reverted (checks-1207d1); does one change of his lift my d14?",
+  "humanized": "d14 with only this piece of his",
+  "trail": "x1207d: minimal pairs on his DMSO fix"
+ },
+ "in4": {
+  "lineage": "neuro-de-armoring/DMSO-INTO-D14-IN4-X1207D",
+  "scope": "paragraph",
+  "name": "My d14 with one piece of his DMSO fix in: his outcome sentence for mine",
+  "text": "DMSO (99.9%): Smell it, as in the Fog table below. It quiets glutamate right at its receptors, at least in rat brain cells in a dish: at 0.5 to 1.5%, DMSO quickly turned down the signals coming through the NMDA and AMPA receptors, and the calcium they let in. Those brain cells ended up surviving the excess glutamate that would normally kill them (Lu & Mattson, 2001). It's calmed anxious people too, as Ramírez & Luza found in 1967, when they injected it into the muscles of 42 psychiatric inpatients in Lima, nine of them with severe anxiety or obsessive-compulsive disorder. The anxious ones said they felt calm from the first doses, and the acute cases went home sooner than 16 patients with similar diagnoses who got the usual treatments of the time, such as electroshock, insulin comas and tranquilizers, although there was no placebo, and the patients they were compared with weren't picked at random.",
+  "chance": 0.45,
+  "tells": "the rest of d14 (two Low windows, a Medium)",
+  "human_tells": "the piece of his put in",
+  "diagnosis": "his fix reads High with any one change reverted (checks-1207d1); does one change of his lift my d14?",
+  "humanized": "d14 with only this piece of his",
+  "trail": "x1207d: minimal pairs on his DMSO fix"
+ }
+}

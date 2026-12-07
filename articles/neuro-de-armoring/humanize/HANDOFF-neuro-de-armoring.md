@@ -18,6 +18,13 @@ From an account with Desktop Commander connected to the laptop: "Continue my neu
 
 ## START HERE
 
+- **2026-12-07, after his answers of 17:24 UTC (82a, 83 his DMSO fix, 84a); round `fix-20261108/x1207d/` (record
+  [RESULTS.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1207d/RESULTS.md)).** All three in (owner path; compare read read-1207e PASS); article f5482935. His DMSO
+  fix: Human High in one window (f3ebd644); minimal pairs mp1-mp5 all High, his evidence frame alone lifts my d14's rat
+  sentences to High (in1). Blind replays: rewrite AI 76%/71%, edit-only AI-Assisted 16%/AI 43%. Lesson neuro-2026-12-07a:
+  R-connect "Also", lint O85 (W140), his_fixes_brief way 49, regression case neuro-dmso-evidence-20261207 (open).
+  **Next**: the agmatine paragraph (six of mine AI 100%; try the edit-only way from its approved text), NAC (AI Medium
+  in the section), the sulforaphane line in the section; then a section check of the Shield.
 - **2026-12-07, after his "continue" of 16:58 UTC; round `fix-20261108/x1207c/` continued (record
   [RESULTS.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1207c/RESULTS.md)).** DMSO P86, read for the reader first (his way, memory 2026-12-07: fix it until
   it reads right, then check): d14 (`texts_x1207c.d14()`, bbcd03ac) says the 1967 outcome as the paper has it and reads

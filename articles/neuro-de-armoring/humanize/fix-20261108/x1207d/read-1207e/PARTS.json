@@ -1,0 +1,23 @@
+{
+ "rewrite": "/home/claude/repos/ja/articles/neuro-de-armoring/humanize/fix-20261108/x1207d/read-1207e-REWRITE.md",
+ "original": "articles/neuro-de-armoring/humanize/fix-20261108/x1207d/read-1207e-ORIGINAL.md",
+ "parts": [
+  {
+   "part": 1,
+   "rewrite_words": 261,
+   "original_words": 299,
+   "first": "The Glutamate Shield",
+   "last": "Scenario C, the Void",
+   "rewrite_blocks": [
+    0,
+    5
+   ],
+   "coverage": [
+    "7a65ab426cc4351f",
+    "75c17b143475ca1e",
+    "86302cb4a78326d4",
+    "dabc0ed77a7ec94b"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "summary": {
+  "readers_missing": [],
+  "totals": {
+   "1": {
+    "parsed": 3,
+    "total_line": 3
+   }
+  },
+  "findings": 2,
+  "by_severity": {
+   "1": 2
+  },
+  "by_kind": {
+   "vaguer": 2
+  },
+  "same_as_original": [
+   "F1.3"
+  ],
+  "owner_words": [
+   "F1.1"
+  ],
+  "not_found": [],
+  "paragraphs": 4,
+  "paragraphs_hit": {
+   "1": 2,
+   "2": 0,
+   "3": 0
+  }
+ },
+ "findings": [
+  {
+   "id": "F1.1",
+   "part": 1,
+   "now": "DMSO (99.9%): Smell it, as in the Fog table below. We know from rat studies that at a concentration of 0.5 to 1.5%, DMSO quickly turned down the glutamate signaling coming through the NMDA and AMPA receptors, and reduced the amount of calcium they let in.",
+   "published": "In rat brain cells in a dish, DMSO at 0.5 to 1.5% quickly turned down the signals glutamate sends through its NMDA and AMPA receptors, and the calcium they let in.",
+   "kind": "vaguer",
+   "severity": 1,
+   "why": "PUBLISHED said the cells were in a dish, and \"rat studies\" could be read as live rats, though the next sentence's \"Those brain cells\" says it was cells.",
+   "now_found": 1.0,
+   "now_blocks": [
+    3
+   ],
+   "where": [
+    "The Glutamate Shield, P3"
+   ],
+   "block_hashes": [
+    "86302cb4a78326d4"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    2
+   ],
+   "same_as_original": false,
+   "owner_words": true,
+   "origin": null,
+   "changes": [
+    {
+     "sha": "61778e80",
+     "date": "2026-11-14",
+     "subject": "neuro: SC-95b and his DMSO item in; SC-54 reads AI (question 14); lesson 14a",
+     "first_seen": true,
+     "text": "DMSO (99.9%): Smell it, as in the Fog table below. In rat brain cells in a dish, DMSO at 0.5 to 1.5% quickly turned down the signals glutamate sends through its NMDA and AMPA receptors, and the calcium they let in. It also kept glutamate from killing the cells (Lu & Mattson, 2001). Back in 1967, doctors in Lima injected it into the muscles of 42 psychiatric inpatients, and nine of them had severe anxiety or obsessive-compulsive disorder. Within days they grew calmer, and the acute cases went home sooner than 16 patients with similar diagnoses who got the usual treatments of the time, such as electroshock, insulin comas and tranquilizers (Ramírez & Luza, 1967). There was no placebo, though, and the patients they were compared with weren't picked at random."
+    }
+   ]
+  },
+  {
+   "id": "F1.2",
+   "part": 1,
+   "now": "First-Line Void Add-Ons: If the Void has a DAWS / D2-D3 burnout flavor, trial UMP before chasing more stimulation. If the Void is mainly sleep + serotonin bottleneck, trial 5-HTP at night. Do not start both together, and do not use either to force stronger psychedelic effects. If the Void is mostly fatigue and low stamina, cordyceps mushrooms give some people a gentle lift.",
+   "published": "The Void Bridge (Apathy / DAWS-pattern Void):Cordyceps mushrooms: A gentle vitality tool for some people, especially when the Void is mostly fatigue and low respiratory/mitochondrial drive.",
+   "kind": "vaguer",
+   "severity": 1,
+   "why": "\"low respiratory/mitochondrial drive\" named what kind of low energy cordyceps is for, and \"low stamina\" is only what the reader notices.",
+   "now_found": 1.0,
+   "now_blocks": [
+    5
+   ],
+   "where": [
+    "Scenario C, the Void, P1"
+   ],
+   "block_hashes": [
+    "dabc0ed77a7ec94b"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    3
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null,
+   "changes": [
+    {
+     "sha": "d28441f0",
+     "date": "2026-11-02",
+     "subject": "Hypnosis guide live in his post; his Pangram history's lessons (E321, E322, O53 to O58); neuro de-armoring registered with its fidelity chec",
+     "first_seen": true,
+     "text": "First-Line Void Add-Ons: If the Void has a DAWS / D2-D3 burnout flavor, trial UMP before chasing more stimulation. If the Void is mainly sleep + serotonin bottleneck, trial 5-HTP at night. Do not start both together, and do not use either to force stronger psychedelic effects."
+    }
+   ]
+  },
+  {
+   "id": "F1.3",
+   "part": 1,
+   "now": "Magnesium Glycinate: 400mg (Night). *The \"Plug\" for the anxiety channel.*",
+   "published": "Uridine Monophosphate: The more targeted option when the Void looks like dopamine-receptor burnout: low dreams, low visuals, high psychedelic tolerance, dopamine-agonist withdrawal history, or ketamine/LSD chasing. Use UMP as a 3–7 day morning trial with choline + DHA/EPA in place. Do not take it on the same day as a psychedelic trip.",
+   "kind": "lost",
+   "severity": 1,
+   "why": "The UMP and 5-HTP lines are gone from the Glutamate Shield, so a reader whose anxiety turns into the Void finds them only in Part 2, the timeline and Scenario C.",
+   "now_found": 1.0,
+   "now_blocks": [
+    1
+   ],
+   "where": [
+    "The Glutamate Shield, P1"
+   ],
+   "block_hashes": [
+    "7a65ab426cc4351f"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    4
+   ],
+   "same_as_original": true,
+   "owner_words": false,
+   "origin": {
+    "sha": null,
+    "date": null,
+    "subject": "as published"
+   },
+   "changes": [
+    {
+     "sha": "d28441f0",
+     "date": "2026-11-02",
+     "subject": "Hypnosis guide live in his post; his Pangram history's lessons (E321, E322, O53 to O58); neuro de-armoring registered with its fidelity chec",
+     "first_seen": true,
+     "text": "Magnesium Glycinate: 400mg (Night). The “Plug” for the anxiety channel."
+    }
+   ]
+  }
+ ]
+}
