@@ -83,7 +83,15 @@ In an emergency room, a scared and psychotic-feeling person will often get a ben
 
 ## "My Brain Feels Damaged"
 
-Don't dismiss someone who says their brain feels damaged just because they're high or can't explain what they feel in medical language, since something could really be going wrong in their brain. [DMSO](http://dmso.u-dont-exist.com/) is my first immediate remedy while I ask what the symptoms actually are. I usually know within about a minute whether it is helping. Smelling [humic acid ](http://humicacid.u-dont-exist.com)or tasting a tiny bit can also help a lot, in my experience, but I'm still collecting data from others. I give electrolytes to drink also, because magnesium (and then potassium) can be depleted by some drugs, especially MDMA and iboga, although I don't think just electrolytes would be sufficient to reverse damage already underway.
+Don't dismiss someone who says their brain feels damaged just because they're high or can't explain what they feel in medical language, since something could really be going wrong in their brain.
+
+1. **[DMSO](#§dmso) is the first thing** and it can be rubbed onto clean skin, but once it dries out it stops working. Smelling also works, but again, they need to keep smelling. The only way that seems to help continuously is oral ingestion, diluted in whatever drink (if they can handle the taste). I usually know within about a minute whether it is helping.
+2. **While the DMSO is working, ask them what they're actually feeling**, and don't say they're okay until you know enough to say it.
+3. **Also have them smell humic acid**; if that doesn't help, give them a 5mg lick of it. It can help a lot, in my experience, but I'm still collecting data from others. (See [humic acid evidence here](http://humicacid.u-dont-exist.com).) [Creatine](#§creatine-for-brain-and-bliss) and [vitamin B-12](#§methyl-b12-for-clarity) (especially methylated) are also helpful to smell. If you have my [Metta Sniffer](#§metta-sniffer-chill-love), that contains many of these + other beneficial ingredients. More info at [sniffrelax.com](http://sniffrelax.com). I find these work much better with ayahuasca, loveyhuasca, DMT and 5-MeO-DMT than with shrooms, iboga, or LSD, where they can still be somewhat helpful, but not nearly as amazing.
+4. **I give electrolytes to drink also**, because magnesium (and then potassium) can be depleted by some drugs, especially MDMA and iboga, although I don't think just electrolytes would be sufficient to reverse damage already underway.
+5. **If they took a psychedelic, use [*Ipomoea pes-caprae*](#§beach-morning-glory) to stop the trip.** I'd rather they lose the rest of the trip than risk their brain.
+6. **If it was MDMA, go to magnesium chloride and the other electrolytes instead** (see [MDMA: Magnesium Alarm](#§mdma-magnesium-alarm)).
+7. **Call medics while you do all this** for anything on the [Call Medics For](#§call-medics-for) list, or if you just can't get them stable.
 
 While the DMSO is working, check for [stroke warning signs](https://www.stroke.org/en/about-stroke/stroke-symptoms) that would trigger a call to medics:
 
@@ -98,15 +106,9 @@ While the DMSO is working, check for [stroke warning signs](https://www.stroke.o
 
 When they're too out of it to help you do the checks, or if the brain-damage feeling stays despite sufficient treatment, then you've done what you can do, and it's time to call for help.
 
-I believe, based on [my experience and those of others I've heard from, as well as the books I've read on this](http://dmso.u-dont-exist.com/), that DMSO works better for most acute brain damage than anything else readily available. The clinical evidence is incomplete, but it leans this way. In animals, when given after a stroke, [it shrank the area of the brain that died](https://pubmed.ncbi.nlm.nih.gov/15744247/) (which is a good thing). Some patients whose stroke came from a clot seemed to recover better on DMSO in [a human trial](https://pubmed.ncbi.nlm.nih.gov/11783757/), and doctors have used it in [a handful of patients](https://pubmed.ncbi.nlm.nih.gov/6462399/) to bring down dangerous pressure inside the skull. But more relevant to the drug overdose issue this article deals with, DMSO calms [NMDA- and AMPA-mediated excitotoxicity](https://pubmed.ncbi.nlm.nih.gov/11421595/) that kills brain cells, at least in rat brain cells in a dish.
-
 If someone is worried about a bleed, I'd probably skip DMSO, but it depends on how severe their issue is. It's not a powerful blood thinner like heparin, unless maybe injected; it's basically a dietary blood thinner. I've never had any issues with bleeding too much from consuming DMSO, and never heard of it either, but if bleeding is already a medical issue I'd want to think about that more. They can feel better on DMSO with a clot or a bleed still there. So if any of the checks above fail, call medics right away, before the window for treating a stroke closes.
 
-1. **[DMSO](#§dmso) is the first thing** and it can be rubbed onto clean skin, but once it dries out it stops working. Smelling also works, but again, they need to keep smelling. The only way that seems to help continuously is oral ingestion, diluted in whatever drink (if they can handle the taste). Also have them smell humic acid; if that doesn't help, give them a 5mg lick of it. (See [humic acid evidence here](http://humicacid.u-dont-exist.com).) [Creatine](#§creatine-for-brain-and-bliss) and [vitamin B-12](#§methyl-b12-for-clarity) (especially methylated) are also helpful to smell. If you have my [Metta Sniffer](#§metta-sniffer-chill-love), that contains many of these + other beneficial ingredients, although I find it works best with ayahuasca, loveyhuasca, DMT and 5-MeO-DMT. More info at [sniffrelax.com](http://sniffrelax.com).
-2. **While the DMSO is working, ask them what they're actually feeling**, and don't say they're okay until you know enough to say it.
-3. **If they took a psychedelic, use [*Ipomoea pes-caprae*](#§beach-morning-glory) to stop the trip.** I'd rather they lose the rest of the trip than risk their brain.
-4. **If it was MDMA, go to magnesium chloride and the other electrolytes instead** (see [MDMA: Magnesium Alarm](#§mdma-magnesium-alarm)).
-5. **Call medics while you do all this** for anything on the [Call Medics For](#§call-medics-for) list, or if you just can't get them stable.
+I believe, based on [my experience and those of others I've heard from, as well as the books I've read on this](http://dmso.u-dont-exist.com/), that DMSO works better for most acute brain damage than anything else readily available. The clinical evidence is incomplete, but it leans this way. In animals, when given after a stroke, [it shrank the area of the brain that died](https://pubmed.ncbi.nlm.nih.gov/15744247/) (which is a good thing). Some patients whose stroke came from a clot seemed to recover better on DMSO in [a human trial](https://pubmed.ncbi.nlm.nih.gov/11783757/), and doctors have used it in [a handful of patients](https://pubmed.ncbi.nlm.nih.gov/6462399/) to bring down dangerous pressure inside the skull. But more relevant to the drug overdose issue this article deals with, DMSO calms [NMDA- and AMPA-mediated excitotoxicity](https://pubmed.ncbi.nlm.nih.gov/11421595/) that kills brain cells, at least in rat brain cells in a dish.
 
 ## Active Seizure
 
@@ -284,6 +286,8 @@ Eating a couple of coffee cherries helps my nausea. It can make a trip blissful 
 ---
 
 ## Too Intense? Stabilizers
+
+I find that a number of my remedies, like smelling [creatine](#§creatine-for-brain-and-bliss), [B-12](#§methyl-b12-for-clarity), [humic/fulvic acid](#§humic-acid-for-the-brain), work much better with ayahuasca/loveyhuasca/DMT/5-MeO-DMT than with shrooms, iboga, or LSD, where they can still be somewhat helpful, but not nearly as amazing. Other remedies like [DMSO](#§dmso), [ocean water](#§ocean-water-calms), [beach morning glory](#§beach-morning-glory), [CBD isolate](#§cbd-isolate-simplest), are more universal. Although I still have to do more experiments to be sure, as I have not yet tried the humic, creatine, B-12 during an actual bad trip on the others. People tell me the [Metta Sniffer](#§metta-sniffer-chill-love) is great even sober, but I find it has by far the best effects with aya, loveyhuasca, DMT, 5-MeO-DMT.
 
 ### CBD Isolate: Simplest
 

@@ -8491,5 +8491,210 @@
   "diagnosis": "the section reads AI 100% as it stands (https://www.pangram.com/history/d2953f70-14e2-404c-9ff9-fafb35e1b0b5): B272 is three clipped clauses and B273 a four-word command; his own line after them read AI High 41 beside them",
   "first_fix": "this try",
   "narrowed": "B272 and B273; his line (R31-ALONE) is word for word, with the five-word Systema mention after it"
+ },
+ "mergeL": {
+  "lineage": "bad-trips My Brain Feels Damaged: the steps with the opening paragraph's remedy sentences merged in, seven steps, by themselves (h113a)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the merged steps read High alone",
+  "tells": [
+   "'I give electrolytes to drink also' as a step among commands (a change of voice)",
+   "seven items each opening in bold (uniform)"
+  ],
+  "human": [
+   "'I usually know within about a minute whether it is helping', where a model writes 'effects are typically noticeable quickly'",
+   "'where they can still be somewhat helpful, but not nearly as amazing', where a model writes 'with more modest results'"
+  ],
+  "humanized": "his sentences moved from the opening into the steps: \"within about a minute\" into the DMSO step, the humic acid caveat into a step for the things to smell, the electrolytes sentence as a step; \"DMSO is my first immediate remedy while I ask what the symptoms actually are\" dropped, since steps 1 and 2 say it; one sentence added from his comment on which substances the smelled remedies suit",
+  "diagnosis": "his comment on round 67's card BRAIN-ORDER: \"don't you think it's kinda weird how i'm explaining dmso twice right there? can we make this more organized like merging the info on the remedies from fist para into the steps\"",
+  "first_fix": "this merge",
+  "unchanged": "the steps of \"My Brain Feels Damaged\" as seven, built from his own sentences; not in the guide"
+ },
+ "mergeA": {
+  "lineage": "bad-trips My Brain Feels Damaged: the heading, the opening cut to its first sentence, the seven merged steps, then the checks (h113a)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the merged section reads High in place",
+  "tells": [
+   "'While the DMSO is working' in step 2 and again in the line after the steps",
+   "'I give electrolytes to drink also' as a step among commands"
+  ],
+  "human": [
+   "'but again, they need to keep smelling', where a model writes 'though the effect requires continued inhalation'",
+   "'but I\\'m still collecting data from others', where a model writes 'though more research is needed'"
+  ],
+  "humanized": "as mergeL; the opening keeps its first sentence",
+  "diagnosis": "his comment on round 67's card BRAIN-ORDER: \"don't you think it's kinda weird how i'm explaining dmso twice right there? can we make this more organized like merging the info on the remedies from fist para into the steps\"",
+  "first_fix": "this merge",
+  "unchanged": "the first half of \"My Brain Feels Damaged\" as it would read merged: heading, one-sentence opening, seven steps, B104 and the checks; not in the guide"
+ },
+ "stabP": {
+  "lineage": "bad-trips Too Intense? Stabilizers: his note on which remedies suit which substances, as a paragraph by itself (h113a)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.8,
+  "decides": "whether his note reads High alone",
+  "tells": [
+   "'Although I still have to do more experiments to be sure, as ...' (a sentence that starts with Although and has no main clause, his)"
+  ],
+  "human": [
+   "'but not nearly as amazing', where a model writes 'with less pronounced effects'",
+   "'People tell me the Metta Sniffer is great even sober', where a model writes 'Users report benefits even without psychedelics'"
+  ],
+  "humanized": "his own note word for word; capitals, spacing and the links are mine",
+  "diagnosis": "his text",
+  "first_fix": "none",
+  "unchanged": "his note of 2026-12-07 20:21 as a paragraph; not in the guide"
+ },
+ "stabS": {
+  "lineage": "bad-trips Too Intense? Stabilizers: the section's opening with his note as its first paragraph (h113a)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.7,
+  "decides": "whether his note reads High between the heading and CBD Isolate",
+  "tells": [
+   "'Although I still have to do more experiments to be sure' (his)",
+   "'meaning how rough the trip feels in the body' (a gloss, in the CBD paragraph)"
+  ],
+  "human": [
+   "'and I keep a jar of it around', where a model writes 'it is convenient to store'"
+  ],
+  "humanized": "as stabP",
+  "diagnosis": "his note on round 67: \"i find that a number of my remedies, like smelling creatine, b-12, humic/fulvic acid, work much better with ayahuasca/loveyhuasca/dmt/5-meo-dmt than with shrooms, iboga, or lsd ... Other remedies like DMSO, ocean water, beach morning glory, CBD isolate, are more universal.\"",
+  "first_fix": "none",
+  "unchanged": "the heading \"Too Intense? Stabilizers\", his note, then \"CBD Isolate: Simplest\" with its first two paragraphs; not in the guide"
+ },
+ "stabS0": {
+  "lineage": "bad-trips Too Intense? Stabilizers: the section's opening as it stands, a baseline (h113a)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.7,
+  "decides": "what the opening of the Stabilizers reads before his note",
+  "tells": [
+   "'meaning how rough the trip feels in the body' (a gloss)"
+  ],
+  "human": [
+   "'But hardly anybody has DMSO in the house', where a model writes 'DMSO is not commonly available'"
+  ],
+  "humanized": "nothing",
+  "diagnosis": "none known",
+  "first_fix": "none",
+  "unchanged": "\"Too Intense? Stabilizers\" as the guide has it: the heading, \"CBD Isolate: Simplest\" and its three paragraphs"
+ },
+ "aloneY1": {
+  "lineage": "bad-trips Alone at 3 a.m.: B272 and B273 as two longer sentences in a talking voice, his line and the Systema mention after it (h113b)",
+  "decides": "whether a talking voice (\"don't try to remember this whole guide\", \"somewhere annoying to get to\", \"your phone has one job\") lifts the section",
+  "tells": [
+   "'for exactly this' (a filler emphasis)",
+   "his line's two quoted affirmations"
+  ],
+  "human": [
+   "'put your keys somewhere annoying to get to', where a model writes 'the keys are away'",
+   "'After that your phone has one job', where a model writes 'use the phone only to'"
+  ],
+  "humanized": "B272 and B273 as two long sentences; the lamp, the keys, the note, the phone and the script all kept; \"prop up a note\" for \"is visible\"",
+  "unchanged": "\"Alone at 3 a.m.\": the heading, B272 and B273 reworded in a talking voice, then his line with \"Systema breathing helps here too.\"; not in the guide",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.3,
+  "diagnosis": "the section read AI 100% as it stands and in two plain rewordings (https://www.pangram.com/history/dd6421ee-5409-4276-80db-b688b14892be): short commands and two quoted affirmations, with nothing said the way a person talks",
+  "first_fix": "this try",
+  "narrowed": "B272 and B273; his line (R31-ALONE) is word for word"
+ },
+ "aloneY2": {
+  "lineage": "bad-trips Alone at 3 a.m.: as aloneY1 with the Systema mention at the end of my paragraph, his line last and untouched (one change from aloneY1) (h113b)",
+  "decides": "whether the five-word tag after his line was holding its window down",
+  "tells": [
+   "'for exactly this' (a filler emphasis)",
+   "his line's two quoted affirmations"
+  ],
+  "human": [
+   "'and keep Systema breathing going while you wait', where a model writes 'Systema breathing helps here too'"
+  ],
+  "humanized": "as aloneY1; the mention joins my last sentence",
+  "unchanged": "\"Alone at 3 a.m.\": the heading, B272 and B273 reworded with the mention at the end, then his line as it stands; not in the guide",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.3,
+  "diagnosis": "the section read AI 100% as it stands and in two plain rewordings (https://www.pangram.com/history/dd6421ee-5409-4276-80db-b688b14892be): short commands and two quoted affirmations, with nothing said the way a person talks",
+  "first_fix": "this try",
+  "narrowed": "B272 and B273; his line (R31-ALONE) is word for word"
+ },
+ "aloneY0": {
+  "lineage": "bad-trips Alone at 3 a.m.: the heading and my talking-voice paragraph without his line after it, a diagnosis (h113c)",
+  "scope": "heading",
+  "call": "AI",
+  "chance": 0.45,
+  "decides": "whether my paragraph reads Human without his line, which would mean his two quoted sentences are what turn the section",
+  "tells": [
+   "'for exactly this' (a filler emphasis)",
+   "a run of four commands in one sentence"
+  ],
+  "human": [
+   "'put your keys somewhere annoying to get to', where a model writes 'the keys are away'"
+  ],
+  "humanized": "as aloneY1, his line left out",
+  "diagnosis": "four wordings of B272 and B273 all read AI High with his line after them",
+  "first_fix": "this diagnosis",
+  "unchanged": "the heading \"Alone at 3 a.m.\" and my paragraph of aloneY1 alone; not in the guide, a diagnosis only"
+ },
+ "aloneHisCtx": {
+  "lineage": "bad-trips Alone at 3 a.m.: his own line with the heading and paragraph that follow it in the guide, a diagnosis (h113c)",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether his line reads AI beside the next section too, or only beside the 3 a.m. plan",
+  "tells": [
+   "'This feeling is allowed to move through. I can love the part of me that feels it.' (two quoted affirmations, his)"
+  ],
+  "human": [
+   "'on your solar plexus just under your chest', where a model writes 'on your belly'"
+  ],
+  "humanized": "nothing: his line as it stands",
+  "diagnosis": "his line read AI High 41 in a pair with \"Send the human-anchor script.\" (https://www.pangram.com/history/5f1503f2-358d-410b-9a5a-4e4b4396f0e6)",
+  "first_fix": "none: his words",
+  "unchanged": "R31-ALONE as the guide has it, then the next heading and paragraph of the guide as they stand"
+ },
+ "aloneZ1": {
+  "lineage": "bad-trips Alone at 3 a.m.: the 3 a.m. plan with a reason on each thing, his line and the Systema mention after it (h113d)",
+  "decides": "whether a reason on each item (the keys so driving isn't an option; the note since everything feels urgent) lifts it",
+  "tells": [
+   "'It starts with the room:' (a colon setup)",
+   "'not for posting or messaging an ex' (a not-for pair)"
+  ],
+  "human": [
+   "'so driving isn't an option', where a model writes 'the keys are away'",
+   "'since everything feels urgent at that hour', where a model writes 'to prevent impulsive decisions'"
+  ],
+  "humanized": "a reason joined to the keys, the note and the phone; \"you're the sitter of your own trip\" from the chapter's framing paragraph",
+  "unchanged": "\"Alone at 3 a.m.\": the heading, B272 and B273 reworded with reasons, then his line with the mention; not in the guide",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.3,
+  "diagnosis": "my talking-voice paragraph read AI High 93 with no line of his after it (https://www.pangram.com/history/dd5db376-780c-4824-8429-5f0c58758dbb): the plan as bare commands reads AI however it is voiced; the paragraphs of his that pass here give the reason with each thing (\"so get the car keys out of reach ... or pools of water for that matter\")",
+  "first_fix": "this try",
+  "narrowed": "B272 and B273; his line (R31-ALONE) is word for word, with the Systema mention after it"
+ },
+ "aloneZ2": {
+  "lineage": "bad-trips Alone at 3 a.m.: the 3 a.m. plan under one reason (\"not doing anything you can't undo before morning\"), his line and the Systema mention after it (h113d)",
+  "decides": "whether one reason for the whole plan, said first, lifts it",
+  "tells": [
+   "three commands in a row after 'So'",
+   "'and it's mostly about' (a hedge)"
+  ],
+  "human": [
+   "'and nobody's around', where a model writes 'when you are alone'",
+   "'not doing anything you can't undo before morning', where a model writes 'avoiding rash decisions'"
+  ],
+  "humanized": "one reason for the plan before its three items; every item kept",
+  "unchanged": "\"Alone at 3 a.m.\": the heading, B272 and B273 reworded under one reason, then his line with the mention; not in the guide",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.3,
+  "diagnosis": "my talking-voice paragraph read AI High 93 with no line of his after it (https://www.pangram.com/history/dd5db376-780c-4824-8429-5f0c58758dbb): the plan as bare commands reads AI however it is voiced; the paragraphs of his that pass here give the reason with each thing (\"so get the car keys out of reach ... or pools of water for that matter\")",
+  "first_fix": "this try",
+  "narrowed": "B272 and B273; his line (R31-ALONE) is word for word, with the Systema mention after it"
  }
 }

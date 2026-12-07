@@ -2677,14 +2677,15 @@
    "must_contain_exact": [
     "and it can be rubbed onto clean skin, but once it dries out it stops working. Smelling also works, but again, they need to keep smelling. The only way that seems to help continuously is oral ingestion, diluted in whatever drink (if they can handle the taste).",
     "(especially methylated) are also helpful to smell.",
-    "that contains many of these + other beneficial ingredients, although I find it works best with ayahuasca, loveyhuasca, DMT and 5-MeO-DMT."
+    "that contains many of these + other beneficial ingredients."
    ],
    "must_contain": [
     "[sniffrelax.com](http://sniffrelax.com)"
    ],
    "must_not_contain": [
     "DMSO](#§dmso) immediately."
-   ]
+   ],
+   "note": "2026-12-07, turn 112: on his word the step is now two (DMSO; the things to smell), and \"although I find it works best with ayahuasca, loveyhuasca, DMT and 5-MeO-DMT\" is replaced by his wider sentence of 20:21 about all the smelled remedies (t112-brain-merge)"
   },
   {
    "id": "t110-systema-his",
@@ -2770,12 +2771,13 @@
   },
   {
    "id": "t111-humic-stays",
-   "status": "applied",
+   "status": "superseded",
    "what": "The humic acid sentence stays in the opening of \"My Brain Feels Damaged\" (round 66, DUPES, rejected). It is cut only if he says so on round 67's card BRAIN-ORDER, where he can see step 1 under it",
    "joel": "2026-12-07 18:46 local, his round-66 export (review/r66/ANSWERS-R66-20261207-1846.json), card DUPES, rejected: \"i don't see step 1, where is that? why is everything so disorganized?\"",
    "must_contain": [
     "or tasting a tiny bit can also help a lot, in my experience, but I'm still collecting data from others."
-   ]
+   ],
+   "superseded_by": "t112-brain-merge (2026-12-07 20:21: he asked for the opening's remedy sentences to be merged into the steps; the caveat is in step 3)"
   },
   {
    "id": "t111-systema-mentions",
@@ -2788,6 +2790,52 @@
     "If they can follow along, [Systema breathing](#§systema-breathing) will help them calm down too.",
     "yin yoga, [Systema breathing](#§systema-breathing), meeting a friend for lunch",
     "slower breathing or [Systema breathing](#§systema-breathing), grounding,"
+   ]
+  },
+  {
+   "id": "t112-brain-order-approved",
+   "status": "applied",
+   "what": "\"My Brain Feels Damaged\" goes in the order a helper acts: the steps follow the opening, then the checks, when to call, the bleed caution, and the evidence last (round 67, BRAIN-ORDER, approved)",
+   "joel": "2026-12-07 20:21 local, his round-67 export (review/r67/ANSWERS-R67-20261207-2021.json), card BRAIN-ORDER, approved: \"ok the order is better\"",
+   "applied_by": "humanize/h91-20261201/apply_h112.py",
+   "must_contain": [
+    "is the first thing**",
+    "While the DMSO is working, check for",
+    "I believe, based on"
+   ],
+   "order": [
+    "they need to keep smelling",
+    "would trigger a call to medics",
+    "If someone is worried about a bleed",
+    "that DMSO works better for most acute brain damage"
+   ]
+  },
+  {
+   "id": "t112-brain-merge",
+   "status": "applied",
+   "what": "The remedy sentences of the section's opening are merged into the steps, on his word: the opening keeps its first sentence; \"I usually know within about a minute whether it is helping\" ends the DMSO step; the humic acid caveat is in the step for the things to smell, with his sentence of 20:21 on which substances they suit; \"I give electrolytes to drink also\" is a step; \"DMSO is my first immediate remedy while I ask what the symptoms actually are\" is dropped, since steps 1 and 2 say it. Seven steps, every one High alone (https://www.pangram.com/history/093e63b4-0789-42da-9f10-3f62782f431d) and in the section (https://www.pangram.com/history/ad80c828-661c-4a26-a0c5-22178fe4b700)",
+   "joel": "2026-12-07 20:21 local, his round-67 export (review/r67/ANSWERS-R67-20261207-2021.json), card BRAIN-ORDER, his comment: \"don't you think it's kinda weird how i'm explaining dmso twice right there? can we make this more organized like merging the info on the remedies from fist para into the steps\"",
+   "applied_by": "humanize/h91-20261201/apply_h112b.py",
+   "must_contain_exact": [
+    "I usually know within about a minute whether it is helping.",
+    "It can help a lot, in my experience, but I'm still collecting data from others.",
+    "I find these work much better with ayahuasca, loveyhuasca, DMT and 5-MeO-DMT than with shrooms, iboga, or LSD, where they can still be somewhat helpful, but not nearly as amazing.",
+    "because magnesium (and then potassium) can be depleted by some drugs, especially MDMA and iboga, although I don't think just electrolytes would be sufficient to reverse damage already underway."
+   ],
+   "must_not_contain": [
+    "is my first immediate remedy while I ask what the symptoms actually are"
+   ]
+  },
+  {
+   "id": "t112-remedy-note-his",
+   "status": "applied",
+   "what": "His note on which remedies suit which substances is the first paragraph of \"Too Intense? Stabilizers\", word for word; capitals, spacing and links mine. High 115 alone (https://www.pangram.com/history/6332011b-a3e6-4f1a-90a8-a7ba1586e194), High 276 in the section's opening (https://www.pangram.com/history/f25759db-444b-48f0-97ed-a439d7ae3a76)",
+   "joel": "2026-12-07 20:21 local, his round-67 export (review/r67/ANSWERS-R67-20261207-2021.json), card BRAIN-ORDER, his comment: \"btw i find that a number of my remedies, like smelling creatine, b-12, humic/fulvic acid, work much better with ayahuasca/loveyhuasca/dmt/5-meo-dmt than with shrooms, iboga, or lsd, where they can still be somewhat helpful, but not nearly as amazing. Other remedies like DMSO, ocean water, beach morning glory, CBD isolate, are more universal. Although I still have to do more experiments to be sure, as i have not yet tried the humic, creatine, b-12 during an actual bad trip on the others. People tell me the metta sniffer is great even sober, but i find it has by far the best effects with aya,loveyhuasca, dmt, 5-meo-dmt.\"",
+   "applied_by": "humanize/h91-20261201/apply_h112b.py",
+   "must_contain_exact": [
+    "work much better with ayahuasca/loveyhuasca/DMT/5-MeO-DMT than with shrooms, iboga, or LSD, where they can still be somewhat helpful, but not nearly as amazing.",
+    "are more universal. Although I still have to do more experiments to be sure, as I have not yet tried the humic, creatine, B-12 during an actual bad trip on the others.",
+    "is great even sober, but I find it has by far the best effects with aya, loveyhuasca, DMT, 5-MeO-DMT."
    ]
   }
  ]

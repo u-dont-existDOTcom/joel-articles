@@ -4306,6 +4306,36 @@
    ],
    "items": [],
    "recorded_utc": "2026-12-07T19:01Z"
+  },
+  {
+   "turn": "2026-12-07T20:21Z",
+   "lines_of_work": [
+    "bad trips guide"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "universal-dev-architecture main at ea2142c (unchanged, fetched at the start of the turn): suggested-fixes/joel-articles has 6 items, all already in docs/suggested-fixes-ledger.md; nothing new"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "origin/main merged at the start (0aa375e5: the neuro de-armoring lane's commits and articles/INDEX.json, no shared rule or tool changed) and fetched again before the push: nothing new; no open pull request or comment updated since 19:05 UTC"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "HANDOFF-bad-trips.md and OWNER-QUESTIONS.md unchanged by others since turn 111; his message of 20:21 local: round 67's export (BRAIN-ORDER approved with a request to merge and a note on remedies; SYSTEMA-MENTIONS answered) and his friend's answer on the kava tea and Ecklonia cava"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "no queued notifications; round 68's page published as an artifact of this account; Pangram checks ran in the built-in browser's background tab"
+    }
+   ],
+   "items": [],
+   "recorded_utc": "2026-12-07T20:36Z"
   }
  ]
 }
