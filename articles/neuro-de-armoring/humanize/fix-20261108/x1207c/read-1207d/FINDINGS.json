@@ -1,0 +1,56 @@
+{
+ "summary": {
+  "readers_missing": [],
+  "totals": {
+   "1": {
+    "parsed": 1,
+    "total_line": 1
+   }
+  },
+  "findings": 1,
+  "by_severity": {
+   "2": 1
+  },
+  "by_kind": {
+   "lost": 1
+  },
+  "same_as_original": [],
+  "owner_words": [],
+  "not_found": [],
+  "paragraphs": 1,
+  "paragraphs_hit": {
+   "1": 1,
+   "2": 1,
+   "3": 0
+  }
+ },
+ "findings": [
+  {
+   "id": "F1.1",
+   "part": 1,
+   "now": "The Strategy: Eat 2 medium potatoes and 2 cups of beet greens every single day. Beet greens also help with bile flow and digestion, so that's a win win, but some people are sensitive to oxalates, and beet greens are high in those, like spinach.",
+   "published": "This saturates your cells, lowering your “resting voltage” so you become physically harder to trigger.",
+   "kind": "lost",
+   "severity": 2,
+   "why": "PUBLISHED said why to eat the potatoes and greens (being harder to trigger), and NOW goes straight from the amounts to the side benefits of beet greens, so the main reason has to come from the paragraphs before.",
+   "now_found": 1.0,
+   "now_blocks": [
+    1
+   ],
+   "where": [
+    "Strategy A, potassium, P1"
+   ],
+   "block_hashes": [
+    "14718e9c2736120b"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    1
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null,
+   "changes": []
+  }
+ ]
+}

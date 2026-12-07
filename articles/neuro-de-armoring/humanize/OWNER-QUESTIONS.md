@@ -1,7 +1,7 @@
 # Neuro de-armoring: what I need from Joel
 
-Last updated 2026-12-07, after your "continue" of 00:47 UTC.
-**Open questions: 2** (80, 81). **For you to do**: nothing else.
+Last updated 2026-12-07, after your answers to 80 and 81 (01:40 UTC).
+**Open questions: 0.** **For you to do**: nothing.
 
 Colours: 🟣 a question for you; 🟠 something for you to do; 🔵 next or in progress; 🟢 done or decided.
 
@@ -10,43 +10,17 @@ can read and update it. Every file it points to is a link.
 
 ## Open questions
 
-**🟣 80. The potatoes in Strategy A**
-
-Your strategy line says "Eat 2 large potatoes and 2 cups of greens every single
-day", but the menu's ~925mg is a medium potato (USDA: a medium one baked with the skin, 173g, ~925mg; a large one,
-299g, ~1,600mg). Two medium potatoes and 2 cups of cooked beet greens come to ~4,450mg, close to your 4,700mg target;
-two large ones to ~5,800mg. And "greens" has to be beet greens for the ~1,300mg a cup (cooked spinach has ~840mg).
-So I'd make it "Eat 2 medium potatoes and 2 cups of beet greens every single day", with your list as it is.
-Your list reads AI Low in its stretch ([check](https://www.pangram.com/history/66454e45-d910-4bba-829a-fe5574d7fa19)),
-and my five rewrites of the menu, as a list and as sentences, all read AI 100% by themselves
-([the record](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1207a/RESULTS.md)), so only these words would change.
-
-- a) Yes: "Eat 2 medium potatoes and 2 cups of beet greens every single day", your list as it is.
-- b) Something else (say what).
-
-**🟣 81. The agmatine block in the Glutamate Shield**
-
-Its five lines (the dose, Best fit, Poor fit, Cycle rule,
-Timing rule) read AI High and give the reader rules with no reasons. This is what I'd put in their place, one
-paragraph that says each thing once and leans on your Governor paragraph, the Agmatine Warning and your Important
-conflict line for the why:
-
-> Agmatine Sulfate (Optional Trial): Try it when it's the hot, itchy, reactive kind of storm from [The Governor](https://ibogaqueen.substack.com/i/181671197/b-the-overheating-cpu-glutamate-excitotoxicity), especially with ruminating or compulsions, or if your body feels inflamed or has nerve pain. Start with 250–500mg in the morning or early afternoon for 3 days, and if it clearly helps and your mood doesn't go flat, go up to 500mg once or twice a day, but not over 1g a day. Don't use it if you're already numb, low-drive, depressed, dissociated or sedated, heading into the Void, or your blood pressure runs low, since it's a brake and can take you further down. Give it 7–14 days during the anxiety phase and then stop, unless it's unmistakably helping with storms and you're no flatter than before, and stop right away at any of the stop signs in [the Agmatine Warning at the top](https://ibogaqueen.substack.com/i/181671197/a-complete-guide-to-bio-de-armoring). On a D-Serine session day, skip it, or keep it at least 12–24 hours away from the session.
-
-The only new content is "since it's a brake and can take you further down", for why someone numb or with low blood
-pressure should skip it (the Governor and the Warning each say half of it); "DCS-style" is gone, as you took it out
-of the conflict line. Four versions of mine read AI 100%, even with your P84 right after it reading Human High in
-the same session ([the record](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1207b/RESULTS.md)), so this is the content for you to approve (your card C04),
-with its humanizing still on my list.
-
-- a) Put this in.
-- b) Keep the five lines as they are.
-- c) Something else (say what).
+None right now.
 
 ## For you to do
 
 Nothing right now.
 
+
+## Your answers to 80 and 81 (2026-12-07 01:40 UTC), and what I did
+
+- 🟢 **80a is in, with your note.** The strategy line now reads: "The Strategy: Eat 2 medium potatoes and 2 cups of beet greens every single day. Beet greens also help with bile flow and digestion, so that's a win win, but some people are sensitive to oxalates, and beet greens are high in those, like spinach. There are things you can do to process oxalates better, which I won't get deep into here, but my [gut article](http://gut.u-dont-exist.com/) touches on the gut bacteria that break them down." Your gut article mentions oxalates once, in its Plant foods item ("lack of oxalate-processing bacteria"), with no steps, so the line says what the reader finds there. Human High in one window ([check](https://www.pangram.com/history/72d3014a-2c25-47d4-a2f2-98e500b9233e)) once I cut my old sentence "That gets you close to the target, and the rest comes from your other food.", which read Human Low ([check](https://www.pangram.com/history/29de9493-a9a8-4423-87a8-e135530d0af7)); the menu right above gives the numbers. One thing I couldn't back up: I found no human study of beet greens and bile flow (the claim comes from naturopathic use of beets' betaine), so it stands as your claim, in your words.
+- 🟢 **81a is in**, as approved ([what went in](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1207c/APPLIED-X1207C.json)). It reads AI by itself, so its humanizing stays on my list.
 
 ## Your fix of the potassium paragraph (2026-12-06 22:58 UTC), and what it taught
 

@@ -1,0 +1,28 @@
+{
+ "s2": {
+  "lineage": "neuro-de-armoring/STRATEGY-LINE-X1207C",
+  "scope": "paragraph",
+  "name": "Strategy line, the Low sentence saying the sum",
+  "text": "The Strategy: Eat 2 medium potatoes and 2 cups of beet greens every single day. That's ~4,450mg, close to the target, and your other food covers the rest. Beet greens also help with bile flow and digestion, so that's a win win, but some people are sensitive to oxalates, and beet greens are high in those, like spinach. There are things you can do to process oxalates better, which I won't get deep into here, but my gut article touches on the gut bacteria that break them down.",
+  "chance": 0.6,
+  "tells": "\"close to the target\"",
+  "human_tells": "\"That's ~4,450mg\" (a model writes \"This provides approximately\")",
+  "diagnosis": "s1 Human with a Low window over my sentence \"That gets you close to the target, and the rest comes from your other food.\" (29de9493)",
+  "after_fix": "s1",
+  "humanized": "the sum said in his tilde style; one change",
+  "trail": "x1207c: the strategy line, its one Low window"
+ },
+ "s3": {
+  "lineage": "neuro-de-armoring/STRATEGY-LINE-J-X1207C",
+  "scope": "paragraph",
+  "name": "Strategy line, the Low sentence joined to the first",
+  "text": "The Strategy: Eat 2 medium potatoes and 2 cups of beet greens every single day, which gets you to ~4,450mg, close to the target, and your other food can cover the rest. Beet greens also help with bile flow and digestion, so that's a win win, but some people are sensitive to oxalates, and beet greens are high in those, like spinach. There are things you can do to process oxalates better, which I won't get deep into here, but my gut article touches on the gut bacteria that break them down.",
+  "chance": 0.55,
+  "tells": "\"close to the target\"",
+  "human_tells": "\"which gets you to ~4,450mg\" (a model writes \"This provides approximately\")",
+  "diagnosis": "s1 Human with a Low window over my sentence (29de9493)",
+  "after_fix": "s1",
+  "humanized": "the Low sentence joined to the strategy with the sum; one change",
+  "trail": "x1207c: the strategy line, its one Low window"
+ }
+}

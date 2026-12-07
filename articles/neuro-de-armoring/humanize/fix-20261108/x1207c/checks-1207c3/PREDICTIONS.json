@@ -1,0 +1,24 @@
+[
+ {
+  "key": "s4",
+  "name": "Strategy line without my Low sentence",
+  "lineage": "neuro-de-armoring/STRATEGY-LINE-X1207C",
+  "scope": "paragraph",
+  "words": 75,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "65999a34451c42e7f2bbd1eaeb1862da7467fc48ca884e3f36a4bc7ea6b27316"
+ },
+ {
+  "key": "s5",
+  "name": "Strategy line, the Low sentence in plainer words",
+  "lineage": "neuro-de-armoring/STRATEGY-LINE-J-X1207C",
+  "scope": "paragraph",
+  "words": 91,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "74de0bc55645c3690a9c37d839891da7055daece30ab8275f1cb3d41a3210235"
+ }
+]

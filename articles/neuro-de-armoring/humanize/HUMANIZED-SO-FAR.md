@@ -208,7 +208,7 @@ Avocado: ~700-900mg.
 
 Coconut Water: ~600mg per cup.
 
-The Strategy: Eat 2 large potatoes and 2 cups of greens every single day. That gets you close to the target, and the rest comes from your other food.
+The Strategy: Eat 2 medium potatoes and 2 cups of beet greens every single day. Beet greens also help with bile flow and digestion, so that's a win win, but some people are sensitive to oxalates, and beet greens are high in those, like spinach. There are things you can do to process oxalates better, which I won't get deep into here, but my [gut article](http://gut.u-dont-exist.com/) touches on the gut bacteria that break them down.
 
 If on Resilience Mode, Strategy B (Keto Diet): [***See my Keto Adaptation Guide for electrolytes.***](http://ketoflu.u-dont-exist.com/)
 
@@ -220,15 +220,7 @@ Function: In a Glutamate Storm, sulforaphane may help tie up some of the extra g
 
 NAC: 1.8g – 2.4g (divided doses). *Turns down glutamate release.*
 
-Agmatine Sulfate (Optional Trial): Start with 250–500mg in the morning or early afternoon for 3 days. If it clearly reduces the hot/itchy/reactive state without flattening mood, use 500mg once or twice daily. For this protocol, cap at 1g/day.
-
-Best fit: Glutamate Storm + rumination/compulsion + inflammatory or neuropathic "pain-y" body state.
-
-Poor fit: already numb, low-drive, depressed, dissociated, low blood pressure, sedated, or entering the Void.
-
-Cycle rule: use it as a 7–14 day anxiety-phase experiment, not a forever baseline, unless it is unmistakably helping acute glutamate storms without worsening flatness. Stop at any of the stop signs in [the Agmatine Warning at the top](https://ibogaqueen.substack.com/i/181671197/a-complete-guide-to-bio-de-armoring).
-
-Timing rule: avoid agmatine on D-Serine/DCS-style reconsolidation days, or keep it at least 12–24 hours away from the session.
+Agmatine Sulfate (Optional Trial): Try it when it's the hot, itchy, reactive kind of storm from [The Governor](https://ibogaqueen.substack.com/i/181671197/b-the-overheating-cpu-glutamate-excitotoxicity), especially with ruminating or compulsions, or if your body feels inflamed or has nerve pain. Start with 250–500mg in the morning or early afternoon for 3 days, and if it clearly helps and your mood doesn't go flat, go up to 500mg once or twice a day, but not over 1g a day. Don't use it if you're already numb, low-drive, depressed, dissociated or sedated, heading into the Void, or your blood pressure runs low, since it's a brake and can take you further down. Give it 7–14 days during the anxiety phase and then stop, unless it's unmistakably helping with storms and you're no flatter than before, and stop right away at any of the stop signs in [the Agmatine Warning at the top](https://ibogaqueen.substack.com/i/181671197/a-complete-guide-to-bio-de-armoring). On a D-Serine session day, skip it, or keep it at least 12–24 hours away from the session.
 
 Agmatine with psychedelics is more complicated, and I can't say to take it with them or not. People's reports differ: some say it makes a trip or roll stronger while capping the euphoria, others that it weakens it. A friend of mine finds it gives a lot of the introspective benefits he gets from iboga, and that the two go well together, although I haven't heard of that from others. I don't notice much from it myself, aside from, I think, a lower ceiling on euphoria. I wouldn't use it unless a trip gets too stormy, but you can try the combination to see if it's worthwhile for you. Everyone's different.
 

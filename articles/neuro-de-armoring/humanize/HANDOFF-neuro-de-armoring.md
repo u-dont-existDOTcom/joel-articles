@@ -18,6 +18,13 @@ From an account with Desktop Commander connected to the laptop: "Continue my neu
 
 ## START HERE
 
+- **2026-12-07, after his answers of 01:40 UTC (80a with a note on beet greens, 81a); round `fix-20261108/x1207c/`.**
+  Both in through the owner path (card C04), compare reads `read-1207c`, `read-1207d` PASS. The strategy line: 2 medium
+  potatoes and 2 cups of beet greens, then his note (bile flow and digestion, oxalates, his gut article's oxalate-processing
+  bacteria); my old sentence "That gets you close to the target ..." read Human Low (29de9493) and is cut: the line reads
+  Human High alone (72d3014a). The agmatine paragraph is in as approved and reads AI alone; its humanizing is mine.
+  Article 5f7be139. **Next**: the Glutamate Shield section check (checks-1207c4, predicted), then its windows: the
+  agmatine paragraph, DMSO P86 (opens on a study with no tie), the Void Bridge P90 and the UMP and 5-HTP lines.
 - **2026-12-07, after his "continue" of 00:47 UTC; rounds `fix-20261108/x1207a/` (the Strategy A menu, record
   [RESULTS.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1207a/RESULTS.md)) and `x1207b/` (the agmatine block, record [RESULTS.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1207b/RESULTS.md)).**
   Read for the reader: the strategy's "2 large potatoes" disagrees with the menu's medium-potato ~925mg (2 medium + 2 cups
