@@ -2992,6 +2992,41 @@
     }
    ],
    "recorded_utc": "2026-12-07T17:37Z"
+  },
+  {
+   "turn": "2026-12-07T18:47Z",
+   "lines_of_work": [
+    "neuro de-armoring"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "no new items (latest 2026-11-06-open-pull-request-outcomes.md, in the ledger); UDA main ea2142c, AGENTS.md and LESSON-INDEX unchanged"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "pull request 665 (this lane's) merged at 17:43 UTC; 666 (bad trips lane) merged; no new issue or review comments since 17:43 UTC"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "no edits by anyone else to this lane's handoff or questions page; the branch merged with main 1135947c"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "no queued notifications"
+    }
+   ],
+   "items": [
+    {
+     "item": "his 'don't stop until you need help' of 2026-12-07 18:47 UTC",
+     "outcome": "obvious corrections in (+1, NAC range, five run-together lines); Scenario A and the agmatine paragraph read AI after reading for the reader, so questions 85 and 86 ask his help, his way; 87 proposes a dedup"
+    }
+   ],
+   "recorded_utc": "2026-12-07T19:02Z"
   }
  ]
 }

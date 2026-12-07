@@ -120,7 +120,6 @@ The Fix ("The Jammer"): Memories require visual processing power to be restored.
 Tetris needs a phone or an app, so when you don't have one, you can use the "Color-Path Connect" method instead. It hasn't been tested the way Tetris has, but it's built on the same idea, because it makes your brain map 3D space, which competes with the visual "saving" of a traumatic memory. Counting and word games are tempting since you can do them anywhere too, but skip those, because in the lab a verbal quiz game after a trauma film led to more flashbacks ([Holmes, et al, 2010](https://pubmed.ncbi.nlm.nih.gov/21085661/)).
 
 How to play: As soon as your heart rate is back down after a trigger ([Scenario A](https://ibogaqueen.substack.com/i/181671197/scenario-a-the-glutamate-storm)'s Steps 1 and 2), pick a color, say blue, and find every blue thing in the room. Then draw a line between them in your head, from left to right, and once you've got them all, imagine them rotating, or picture each one changing shape ("That blue chair is now a blue cube"). Do this for 10–20 minutes, which is what "jams" the memory reconsolidation, the "saving" described just above.
-+1
 
 ## Part 2: Reducing Anxiety & Depression
 
@@ -184,7 +183,9 @@ Goal: Stabilize voltage to prevent the "Biological Crash" (Headaches/Panic).
 
 ### 1. Electrolytes (Choose Your Path)
 
-If on Crisis Mode, Strategy A (BHB Salts / Low-Sugar Diet):Sodium: Standard intake. DO NOT load extra salt (Risk of High Blood Pressure).
+If on Crisis Mode, Strategy A (BHB Salts / Low-Sugar Diet):
+
+Sodium: Standard intake. DO NOT load extra salt (Risk of High Blood Pressure).
 
 Potassium:
 
@@ -218,7 +219,7 @@ Sulforaphane from 1 cup of broccoli sprouts (which also contain the myrosinase n
 
 Function: In a Glutamate Storm, sulforaphane may help tie up some of the extra glutamate and clear the oxidative stress that comes with it. It does both by raising glutathione, an antioxidant your brain makes partly out of glutamate, so making more glutathione uses up some of the extra glutamate. A week of broccoli sprout extract was enough to raise people's glutathione, in their blood and in parts of their brains ([Sedlak, et al, 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC5981770/)). Sulforaphane may also help your cells break down worn-out proteins, which is the repair the keto weeks of Strategy B are for. It boosted both of the systems that do that, the proteasome and autophagy, in mice ([Liu, et al, 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC3997618/)).
 
-NAC: 1.8g – 2.4g (divided doses). *Turns down glutamate release.*
+NAC: 1.8–2.4g (divided doses). *Turns down glutamate release.*
 
 Agmatine Sulfate (Optional Trial): Try it when it's the hot, itchy, reactive kind of storm from [The Governor](https://ibogaqueen.substack.com/i/181671197/b-the-overheating-cpu-glutamate-excitotoxicity), especially with ruminating or compulsions, or if your body feels inflamed or has nerve pain. Start with 250–500mg in the morning or early afternoon for 3 days, and if it clearly helps and your mood doesn't go flat, go up to 500mg once or twice a day, but not over 1g a day. Don't use it if you're already numb, low-drive, depressed, dissociated or sedated, heading into the Void, or your blood pressure runs low, since it's a brake and can take you further down. Give it 7–14 days during the anxiety phase and then stop, unless it's unmistakably helping with storms and you're no flatter than before, and stop right away at any of the stop signs in [the Agmatine Warning at the top](https://ibogaqueen.substack.com/i/181671197/a-complete-guide-to-bio-de-armoring). On a D-Serine session day, skip it, or keep it at least 12–24 hours away from the session.
 
@@ -312,7 +313,11 @@ Warning: High doses of D-Serine damaged the kidneys in rat studies, so it carrie
 
 ## Part 5: THE TIMELINE (The 8-Week Path)
 
-Weeks 1–2: The Glutamate Storm (Anxiety Phase)Protocol:Self-care: Cold showers for anxiety, though hot showers might also help, so you can experiment, and many people find hot baths especially good for anxiety (especially with Epsom salt). *No hot showers if heart rate elevated or heart-rate-variability reduced.* My [breathwork page](http://breathwork.u-dont-exist.com/) can help a lot with anxiety and mood too.
+Weeks 1–2: The Glutamate Storm (Anxiety Phase)
+
+Protocol:
+
+Self-care: Cold showers for anxiety, though hot showers might also help, so you can experiment, and many people find hot baths especially good for anxiety (especially with Epsom salt). *No hot showers if heart rate elevated or heart-rate-variability reduced.* My [breathwork page](http://breathwork.u-dont-exist.com/) can help a lot with anxiety and mood too.
 
 Supplement daily:
 
@@ -326,13 +331,15 @@ If PS leaves you flat OR more wired, you're not a high-cortisol responder--drop 
 
 Fuel: BHB Salts (Strategy A) manage the initial fog. If you're the high-cortisol type, start PS first and add the salts once you know how PS sits; if not, take PQQ with the salts from the start.
 
-Rescue: "The Fire" + [Chantress Seba](https://www.youtube.com/channel/UCM9H6pHyg-J2eEZdX6wU_Dw) or other [music ](https://ibogaqueen.substack.com/p/some-of-my-favorite-music)+ Tetris/Color Path for acute attacks.
+Rescue: "The Fire" + [Chantress Seba](https://www.youtube.com/channel/UCM9H6pHyg-J2eEZdX6wU_Dw) or other [music](https://ibogaqueen.substack.com/p/some-of-my-favorite-music) + Tetris/Color Path for acute attacks.
 
-Weeks 3–7: The Void (Depression Phase)State: The anxiety mostly stops, but the world turns gray/boring.
+Weeks 3–7: The Void (Depression Phase)
+
+State: The anxiety mostly stops, but the world turns gray/boring.
 
 So you can tell what each new thing does, add them one at a time, starting with the UMP trial and working down the list below to the keto diet. 5-HTP could help your mood here, though iboga acts on serotonin too, so don't take 5-HTP at all while you're microdosing iboga or elliptica. There isn't enough data to say you should or shouldn't use UMP with any microdose, nor whether 5-HTP would be good with a mushroom microdose, so try those combos if you want and see how it feels. Mushrooms act on serotonin too, just not the way iboga does, so stop the 5-HTP if you get any of the stop signs [the 5-HTP section](https://ibogaqueen.substack.com/i/181671197/serotonin-bottleneck-pattern-5-htp-low-dose-p5p) lists. If you're too numb to tell how a combo feels, compare your sleep and dreams on the nights after a microdose day and a day without.
 
-Protocol:Reduce or stop phosphatidylserine here. This phase is low-drive and gray by design--you do *not* want to keep blunting cortisol in an already-flattened system, or you'll deepen the numbness. PS was for the anxiety phase; the Void phase needs the opposite. (If you never felt the wired/high-cortisol state in Weeks 1–2, you probably shouldn't have been on PS at all.)
+Protocol: Reduce or stop phosphatidylserine here. This phase is low-drive and gray by design--you do *not* want to keep blunting cortisol in an already-flattened system, or you'll deepen the numbness. PS was for the anxiety phase; the Void phase needs the opposite. (If you never felt the wired/high-cortisol state in Weeks 1–2, you probably shouldn't have been on PS at all.)
 
 Also stop agmatine here unless it is unmistakably helping acute glutamate storms without worsening flatness. The Void phase is already low-drive and gray; agmatine can over-brake the system in the same direction.
 

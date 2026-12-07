@@ -16,7 +16,7 @@ Built by `tools/humanization/pangram_ledger.py build` from `articles/neuro-de-ar
 | web app, his account, run by the lane in the desktop app's browser pane (E356) | 38 | 34 (89%) | 87% | 13% | 8% | 0.183 (base 0.114, 38) |
 | pangram-4.1-substack | 1 | 1 (100%) | 100% | 0% | 0% | 0.000 (base 0.000, 1) |
 | Pangram 4.1 (web app) | 21 | 11 (52%) | 48% | 52% | 90% | 0.212 (base 0.249, 21) |
-| Pangram 4.1 (web app, his account, in the desktop app's browser pane) | 716 | 508 (71%) | 53% | 47% | 43% | 0.212 (base 0.249, 716) |
+| Pangram 4.1 (web app, his account, in the desktop app's browser pane) | 728 | 515 (71%) | 54% | 46% | 43% | 0.212 (base 0.249, 728) |
 | Pangram 4.1 (web app, his account, Claude in Chrome in his browser) | 29 | 22 (76%) | 52% | 48% | 45% | 0.179 (base 0.250, 29) |
 
 ## pangram 4.1, the API (Joel's key, run on his laptop; E218)
@@ -243,27 +243,27 @@ Calibration:
 
 | window | calls | right | always AI would be | always Human would be | I said Human | Brier (base-rate Brier, calls with a chance) |
 |---|---|---|---|---|---|---|
-| the latest 50 | 50 | 27 (54%) | 68% | 32% | 70% | 0.224 (base 0.218, 50) |
-| the latest 100 | 100 | 67 (67%) | 57% | 43% | 70% | 0.214 (base 0.245, 100) |
-| all | 716 | 508 (71%) | 53% | 47% | 43% | 0.212 (base 0.249, 716) |
+| the latest 50 | 50 | 29 (58%) | 68% | 32% | 58% | 0.215 (base 0.218, 50) |
+| the latest 100 | 100 | 63 (63%) | 57% | 43% | 70% | 0.211 (base 0.245, 100) |
+| all | 728 | 515 (71%) | 54% | 46% | 43% | 0.212 (base 0.249, 728) |
 
 The boundary mix (what was checked; accuracy differs a lot between a paragraph and a section):
 
 | scope or kind | calls | right | always AI would be | always Human would be | I said Human | Brier (base-rate Brier, calls with a chance) |
 |---|---|---|---|---|---|---|
-| paragraph | 541 | 378 (70%) | 53% | 47% | 43% | 0.214 (base 0.249, 541) |
-| pair | 96 | 72 (75%) | 53% | 47% | 43% | 0.206 (base 0.249, 96) |
-| section | 22 | 16 (73%) | 36% | 64% | 73% | 0.211 (base 0.231, 22) |
+| paragraph | 547 | 382 (70%) | 53% | 47% | 43% | 0.214 (base 0.249, 547) |
+| pair | 100 | 73 (73%) | 55% | 45% | 44% | 0.208 (base 0.248, 100) |
+| section | 24 | 18 (75%) | 42% | 58% | 67% | 0.203 (base 0.243, 24) |
 | stretch | 57 | 42 (74%) | 61% | 39% | 37% | 0.199 (base 0.237, 57) |
 
 Calibration:
 
 | my chance of a 100% Human result | calls | mean chance | read Human |
 |---|---|---|---|
-| 0.2 to 0.4 | 191 | 0.31 | 29% |
-| 0.4 to 0.6 | 463 | 0.48 | 48% |
-| 0.6 to 0.8 | 117 | 0.64 | 82% |
-| 0.8 to 1.0 | 12 | 0.82 | 100% |
+| 0.2 to 0.4 | 197 | 0.31 | 28% |
+| 0.4 to 0.6 | 467 | 0.48 | 48% |
+| 0.6 to 0.8 | 118 | 0.64 | 81% |
+| 0.8 to 1.0 | 14 | 0.83 | 100% |
 
 ## Pangram 4.1 (web app, his account, Claude in Chrome in his browser)
 
@@ -289,11 +289,11 @@ Calibration:
 | 0.6 to 0.8 | 6 | 0.65 | 100% |
 | 0.8 to 1.0 | 1 | 0.80 | 100% |
 
-## Misses since the ledger (238)
+## Misses since the ledger (243)
 
 | cause | misses |
 |---|---|
-| not explained yet | 188 |
+| not explained yet | 193 |
 | shape | 27 |
 | register | 5 |
 | context | 2 |
@@ -317,11 +317,6 @@ The latest:
 
 | check | lineage, try | said | read | cause |
 |---|---|---|---|---|
-| [s3](https://www.pangram.com/history/b107cce2-2510-4733-b0b5-cd75340913ec) | neuro-de-armoring/STRATEGY-LINE-J-X1207C, 1 | Human | AI or mixed | **not explained yet** |
-| [sh1](https://www.pangram.com/history/ab780bdd-da16-4423-b68d-e206398bd7b2) | neuro-de-armoring/SHIELD-SECTION-X1207C, 1 | Human | AI or mixed | **not explained yet** |
-| [d4](https://www.pangram.com/history/b4067cc6-0b61-4770-8ecd-d4d8eefe19eb) | neuro-de-armoring/DMSO-P86-1967-X1207C, 2 | Human | AI or mixed | shape |
-| [d5](https://www.pangram.com/history/8b8689e7-25be-4520-a613-eb29b1c113ea) | neuro-de-armoring/DMSO-P86-RAT-X1207C, 3 | Human | AI or mixed | shape |
-| [d6](https://www.pangram.com/history/6811c199-64f1-473e-83db-7b08ea6114ae) | neuro-de-armoring/DMSO-P86-1967-X1207C, 3 | Human | AI or mixed | shape |
 | [d7](https://www.pangram.com/history/6da5479a-fa46-45e1-82e2-457700a7f765) | neuro-de-armoring/DMSO-P86-RAT-X1207C, 4 | Human | AI or mixed | shape |
 | [d8](https://www.pangram.com/history/c9421e1b-edc2-42c4-bd8c-a311bc6819a3) | neuro-de-armoring/DMSO-P86-1967-X1207C, 4 | Human | AI or mixed | shape |
 | [d10](https://www.pangram.com/history/4a0168b7-2a1e-4f0f-b33b-9276cbec775d) | neuro-de-armoring/DMSO-P86-1967-X1207C, 5 | Human | AI or mixed | shape |
@@ -332,6 +327,11 @@ The latest:
 | [d15](https://www.pangram.com/history/acc95757-c5c5-4a21-aa0a-f2c50837e324) | neuro-de-armoring/DMSO-P86-RAT-X1207C, 7 | Human | AI or mixed | shape |
 | [in1](https://www.pangram.com/history/4491aba3-a590-4ed1-b569-0a8f6f76ea75) | neuro-de-armoring/DMSO-INTO-D14-IN1-X1207D, 1 | AI | Human | **not explained yet** |
 | [in4](https://www.pangram.com/history/07d00480-791d-4a6e-bc6f-42923915f5be) | neuro-de-armoring/DMSO-INTO-D14-IN4-X1207D, 1 | AI | Human | **not explained yet** |
+| [n1](https://www.pangram.com/history/a60f535c-73f5-4636-9776-9f2c89fe952d) | neuro-de-armoring/SHIELD-NAC-X1207E, 1 | Human | AI or mixed | **not explained yet** |
+| [st2](https://www.pangram.com/history/046fd21c-6295-4b55-975b-2fadea449a75) | neuro-de-armoring/SCENARIO-A-STEP2-X1207E, 1 | AI | Human | **not explained yet** |
+| [st2n](https://www.pangram.com/history/a9fffb26-4adb-475c-9463-c2ac2d510fb1) | neuro-de-armoring/SCENARIO-A-STEP2-NOLABEL-X1207E, 1 | AI | Human | **not explained yet** |
+| [sa_s12](https://www.pangram.com/history/92ca7552-9c92-47ef-9689-1597cf9f4a7c) | neuro-de-armoring/SCENARIO-A-S12-X1207E, 1 | Human | AI or mixed | **not explained yet** |
+| [sa_s23](https://www.pangram.com/history/cc3a5f62-c6c0-40ad-97be-a0a2962dfd3e) | neuro-de-armoring/SCENARIO-A-S23-X1207E, 1 | Human | AI or mixed | **not explained yet** |
 
 ## Lineages still open (tries used of the cap)
 
@@ -693,7 +693,7 @@ The latest:
 | neuro-de-armoring/POTASSIUM-MENU-X1207A | stretch | 1 of 2 | AI |
 | neuro-de-armoring/POTASSIUM-MENU-SRC-X1207A | stretch | 1 of 2 | AI |
 | neuro-de-armoring/POTASSIUM-MENU-P-X1207A | pair | 3 of 10 | AI |
-| neuro-de-armoring/AGMATINE-A-X1207B | paragraph | 4 of 10 | AI |
+| neuro-de-armoring/AGMATINE-A-X1207B | paragraph | 5 of 10 | AI |
 | neuro-de-armoring/AGMATINE-B-X1207B | paragraph | 1 of 10 | AI |
 | neuro-de-armoring/SHIELD-SECTION-X1207C | section | 1 of 2 | Mixed |
 | neuro-de-armoring/DMSO-P86-RAT-X1207C | paragraph | 9 of 10 | Mixed |
@@ -702,4 +702,10 @@ The latest:
 | neuro-de-armoring/DMSO-REPLAY-REP2-X1207D | paragraph | 1 of 10 | Mixed |
 | neuro-de-armoring/DMSO-REPLAY-REP3-X1207D | paragraph | 1 of 10 | Mixed |
 | neuro-de-armoring/DMSO-REPLAY-REP4-X1207D | paragraph | 1 of 10 | Mixed |
+| neuro-de-armoring/SHIELD-NAC-X1207E | pair | 1 of 10 | Mixed |
+| neuro-de-armoring/VOID-ADDONS-X1207E | paragraph | 1 of 10 | AI |
+| neuro-de-armoring/SCENARIO-A-X1207E | section | 2 of 2 | AI |
+| neuro-de-armoring/SCENARIO-A-TOP-X1207E | pair | 1 of 10 | AI |
+| neuro-de-armoring/SCENARIO-A-S12-X1207E | pair | 1 of 10 | AI |
+| neuro-de-armoring/SCENARIO-A-S23-X1207E | pair | 1 of 10 | Mixed |
 

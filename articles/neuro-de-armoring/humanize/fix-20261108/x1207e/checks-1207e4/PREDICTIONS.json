@@ -1,0 +1,24 @@
+[
+ {
+  "key": "st2",
+  "name": "Scenario A Step 2 as in sa1, label on",
+  "lineage": "neuro-de-armoring/SCENARIO-A-STEP2-X1207E",
+  "scope": "paragraph",
+  "words": 59,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "5f081ffcdb49f850dd5f1c9882b038dbce9a0275e261c538428636f4d0a69a4c"
+ },
+ {
+  "key": "st2n",
+  "name": "Scenario A Step 2 as in sa1, label off",
+  "lineage": "neuro-de-armoring/SCENARIO-A-STEP2-NOLABEL-X1207E",
+  "scope": "paragraph",
+  "words": 54,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "757aa610d0f8eeea84b559ff0e9cc474193157bd968c70c6423b61616e4fdac2"
+ }
+]

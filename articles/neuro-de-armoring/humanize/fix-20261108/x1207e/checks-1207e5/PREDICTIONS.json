@@ -1,0 +1,35 @@
+[
+ {
+  "key": "sa_top",
+  "name": "Scenario A: symptoms, mechanism, the Perry-Sequence heading and the HRV line",
+  "lineage": "neuro-de-armoring/SCENARIO-A-TOP-X1207E",
+  "scope": "pair",
+  "words": 80,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "a7e36f05df9e4e3969c01944016b57f79a5c8146a66d7b112bd4dc49926356f5"
+ },
+ {
+  "key": "sa_s12",
+  "name": "Scenario A: Step 1 and Step 2",
+  "lineage": "neuro-de-armoring/SCENARIO-A-S12-X1207E",
+  "scope": "pair",
+  "words": 92,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "749dcb4f0cdcdc8f2f4a0317546285ee6d7aeeb44ce21be6fdf6a5b9bf3866de"
+ },
+ {
+  "key": "sa_s23",
+  "name": "Scenario A: Step 2 and Step 3",
+  "lineage": "neuro-de-armoring/SCENARIO-A-S23-X1207E",
+  "scope": "pair",
+  "words": 77,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "45356c2aa4c9860b731573e8fc491f2a871166821d58e2a9b5deadd97eae979f"
+ }
+]
