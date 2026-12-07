@@ -1,0 +1,56 @@
+{
+ "format": "joel-suggestion-review-answers-v1",
+ "review_id": "bad-trips-r67",
+ "title": "Bad Trips Guide, Round 67",
+ "git_file": "articles/bad-trips/review/r67/REVIEW-R67.html",
+ "article": {
+  "file": "articles/bad-trips/review/r67/PAGE-R67.md",
+  "sha256": "62932c9b464633ec98610e8f0b15460c5e77c1bad2ce8b817c8d54e4299033f3"
+ },
+ "built": "2026-12-07",
+ "generator": "suggestion_review.py 1.15 (2026-11-28)",
+ "exported_at": "2026-12-07T20:21:18.798Z",
+ "counts": {
+  "approved": 1,
+  "rejected": 0,
+  "revise": 0,
+  "pending": 1
+ },
+ "items": [
+  {
+   "id": "BRAIN-ORDER",
+   "type": "structure",
+   "title": "1. \"My Brain Feels Damaged\" in the order a helper acts",
+   "where": "the heading \"\"My Brain Feels Damaged\"\"",
+   "advice": "approve",
+   "status": "approved",
+   "your_version": "",
+   "comment": "ok the order is better but don't you think it's kinda weird how i'm explaining dmso twice right there? can we make this more organized like merging the info on the remedies from fist para into the steps. btw i find that a number of my remedies, like smelling creatine, b-12, humic/fulvic acid, work much better with ayahuasca/loveyhuasca/dmt/5-meo-dmt than with shrooms, iboga, or lsd, where they can still be somewhat helpful, but not nearly as amazing. Other remedies like DMSO, ocean water, beach morning glory, CBD isolate, are more universal. Although I still have to do more experiments to be sure, as i have not yet tried the humic, creatine, b-12 during an actual bad trip on the others. People tell me the metta sniffer is great even sober, but i find it has by far the best effects with aya,loveyhuasca, dmt, 5-meo-dmt. ",
+   "my_version": "## \"My Brain Feels Damaged\"\n\nDon't dismiss someone who says their brain feels damaged just because they're high or can't explain what they feel in medical language, since something could really be going wrong in their brain. DMSO is my first immediate remedy while I ask what the symptoms actually are. I usually know within about a minute whether it is helping. Smelling humic acid or tasting a tiny bit can also help a lot, in my experience, but I'm still collecting data from others. I give electrolytes to drink also, because magnesium (and then potassium) can be depleted by some drugs, especially MDMA and iboga, although I don't think just electrolytes would be sufficient to reverse damage already underway.\n\n1. DMSO is the first thing and it can be rubbed onto clean skin, but once it dries out it stops working. Smelling also works, but again, they need to keep smelling. The only way that seems to help continuously is oral ingestion, diluted in whatever drink (if they can handle the taste). Also have them smell humic acid; if that doesn't help, give them a 5mg lick of it. (See humic acid evidence here.) Creatine and vitamin B-12 (especially methylated) are also helpful to smell. If you have my Metta Sniffer, that contains many of these + other beneficial ingredients, although I find it works best with ayahuasca, loveyhuasca, DMT and 5-MeO-DMT. More info at sniffrelax.com.\n\n2. While the DMSO is working, ask them what they're actually feeling, and don't say they're okay until you know enough to say it.\n\n3. If they took a psychedelic, use Ipomoea pes-caprae to stop the trip. I'd rather they lose the rest of the trip than risk their brain.\n\n4. If it was MDMA, go to magnesium chloride and the other electrolytes instead (see MDMA: Magnesium Alarm).\n\n5. Call medics while you do all this for anything on the Call Medics For list, or if you just can't get them stable.\n\nWhile the DMSO is working, check for stroke warning signs that would trigger a call to medics:\n\n- First, are they unconscious or breathing abnormally?\n\n- Feel whether they're very hot.\n\n- Have them talk and smile. Is their speech slurred, or does one side of their face droop?\n\n- Ask them to hold both arms out in front of them, and see if one drifts down.\n\n- If you can safely hold them as they try, have them stand and walk a few steps to see if they keep their balance.\n\n- Wetting or soiling themselves is another sign to watch for.\n\n- Watch for a seizure, and for vomiting that keeps coming back.\n\n- Ask about a really bad headache or chest pain.\n\nWhen they're too out of it to help you do the checks, or if the brain-damage feeling stays despite sufficient treatment, then you've done what you can do, and it's time to call for help.\n\nIf someone is worried about a bleed, I'd probably skip DMSO, but it depends on how severe their issue is. It's not a powerful blood thinner like heparin, unless maybe injected; it's basically a dietary blood thinner. I've never had any issues with bleeding too much from consuming DMSO, and never heard of it either, but if bleeding is already a medical issue I'd want to think about that more. They can feel better on DMSO with a clot or a bleed still there. So if any of the checks above fail, call medics right away, before the window for treating a stroke closes.\n\nI believe, based on my experience and those of others I've heard from, as well as the books I've read on this, that DMSO works better for most acute brain damage than anything else readily available. The clinical evidence is incomplete, but it leans this way. In animals, when given after a stroke, it shrank the area of the brain that died (which is a good thing). Some patients whose stroke came from a clot seemed to recover better on DMSO in a human trial, and doctors have used it in a handful of patients to bring down dangerous pressure inside the skull. But more relevant to the drug overdose issue this article deals with, DMSO calms NMDA- and AMPA-mediated excitotoxicity that kills brain cells, at least in rat brain cells in a dish.",
+   "before": "\"My Brain Feels Damaged\"",
+   "history": [
+    {
+     "from": "pending",
+     "to": "approved",
+     "at": "2026-12-07T20:15:07.954Z"
+    }
+   ],
+   "updated": "2026-12-07T20:21:07.497Z"
+  },
+  {
+   "id": "SYSTEMA-MENTIONS",
+   "type": "answer",
+   "title": "2. Systema breathing, slipped in where the guide helps someone calm down",
+   "where": "Medical and Brain Rescue, P1",
+   "advice": "ask",
+   "status": "answered",
+   "question": "Four mentions are in, each linking the \"Systema Breathing\" heading, with no second explanation:\n- Medical and Brain Rescue, first paragraph (here): \"Whenever they're conscious, Systema breathing can also help them calm down, along with whatever else is recommended here. It's totally safe, free, and accessible to everyone.\" It covers the whole medical chapter, so the emergency lists stay as they are.\n- The First Five Minutes, after \"dim the lights\": \"If they can follow along, Systema breathing will help them calm down too.\"\n- Lingering Symptoms, Anxiety and fear: \"(like morning or bedtime yin yoga, Systema breathing, meeting a friend for lunch)\".\n- Lingering Symptoms, Somatic hyperarousal: \"slower breathing or Systema breathing\".\nAnything to change, or another place you want it? (a) fine as it is.\nNot in yet: Alone at 3 a.m. That section reads AI 100% as it stands and in two rewordings I tried with the mention in, so it goes in when the section is reworked, which is next.",
+   "your_version": "",
+   "comment": "a sure that's good, idk if there are other places it would be good in i haven't read the whole guid ein a while",
+   "my_version": "",
+   "before": "",
+   "history": [],
+   "updated": "2026-12-07T20:13:45.141Z"
+  }
+ ]
+}
