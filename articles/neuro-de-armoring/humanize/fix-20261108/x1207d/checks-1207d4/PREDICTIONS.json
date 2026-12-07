@@ -1,0 +1,24 @@
+[
+ {
+  "key": "rep3",
+  "name": "Blind replay (Fable), lesson 8 edit-only, version 3",
+  "lineage": "neuro-de-armoring/DMSO-REPLAY-REP3-X1207D",
+  "scope": "paragraph",
+  "words": 172,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "63fd306bf1dac8566ea945494df2035b855bc150c5b45f961fdee3728a521bbd"
+ },
+ {
+  "key": "rep4",
+  "name": "Blind replay (Fable), lesson 8 edit-only, version 4",
+  "lineage": "neuro-de-armoring/DMSO-REPLAY-REP4-X1207D",
+  "scope": "paragraph",
+  "words": 169,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "e67bc7e48303d01bd5b8351d187816a6de138fc15f864d131c85e51b75544f3b"
+ }
+]

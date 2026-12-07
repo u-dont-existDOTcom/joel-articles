@@ -1,0 +1,24 @@
+[
+ {
+  "key": "in1",
+  "name": "My d14 with one piece of his DMSO fix in: his \"We know from rat studies that\" for my claim line",
+  "lineage": "neuro-de-armoring/DMSO-INTO-D14-IN1-X1207D",
+  "scope": "paragraph",
+  "words": 140,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "2234330c25da0bc279c646821f5e08f2ef0a2b1188334c962572bd7e24b11fdd"
+ },
+ {
+  "key": "in4",
+  "name": "My d14 with one piece of his DMSO fix in: his outcome sentence for mine",
+  "lineage": "neuro-de-armoring/DMSO-INTO-D14-IN4-X1207D",
+  "scope": "paragraph",
+  "words": 156,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "c0e578bbcad0b849e716429bc9e936a5f7eeb5c30c1f350bacba3e0a35cd33c8"
+ }
+]

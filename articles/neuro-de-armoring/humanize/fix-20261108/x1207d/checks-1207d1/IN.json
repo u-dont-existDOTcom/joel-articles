@@ -1,0 +1,62 @@
+{
+ "mp1": {
+  "lineage": "neuro-de-armoring/DMSO-HIS-MP1-X1207D",
+  "scope": "paragraph",
+  "name": "His DMSO fix with one piece of mine back: my claim line before the study, his \"We know from rat studies that\" out",
+  "text": "DMSO (99.9%): Smell it, as in the Fog table below. It quiets glutamate right at its receptors, at least in rat brain cells in a dish: at a concentration of 0.5 to 1.5%, DMSO quickly turned down the glutamate signaling coming through the NMDA and AMPA receptors, and reduced the amount of calcium they let in. Those brain cells ended up surviving the excess glutamate that would normally kill them (Lu & Mattson, 2001). DMSO also calms anxious people, as Ramírez & Luza found in 1967, when they injected it into the muscles of 42 psychiatric inpatients in Lima, nine of them with severe anxiety or obsessive-compulsive disorder. The anxious ones said they felt calm from the first doses, and the acute cases went home sooner than 16 patients with similar diagnoses who got the usual treatments of the time, such as electroshock, insulin comas and tranquilizers, although there was no placebo, and the patients they were compared with weren't picked at random.",
+  "chance": 0.5,
+  "tells": "the piece of mine put back",
+  "human_tells": "the rest of his fix, e.g. \"Those brain cells ended up surviving\" (a model writes \"demonstrated neuroprotective effects\")",
+  "diagnosis": "minimal pair against his f3ebd644 (Human High, one window): does this change of his carry it?",
+  "humanized": "his paragraph with only this piece reverted",
+  "trail": "x1207d: minimal pairs on his DMSO fix"
+ },
+ "mp2": {
+  "lineage": "neuro-de-armoring/DMSO-HIS-MP2-X1207D",
+  "scope": "paragraph",
+  "name": "His DMSO fix with one piece of mine back: \"at 0.5 to 1.5%\" back for \"at a concentration of 0.5 to 1.5%\"",
+  "text": "DMSO (99.9%): Smell it, as in the Fog table below. We know from rat studies that at 0.5 to 1.5%, DMSO quickly turned down the glutamate signaling coming through the NMDA and AMPA receptors, and reduced the amount of calcium they let in. Those brain cells ended up surviving the excess glutamate that would normally kill them (Lu & Mattson, 2001). DMSO also calms anxious people, as Ramírez & Luza found in 1967, when they injected it into the muscles of 42 psychiatric inpatients in Lima, nine of them with severe anxiety or obsessive-compulsive disorder. The anxious ones said they felt calm from the first doses, and the acute cases went home sooner than 16 patients with similar diagnoses who got the usual treatments of the time, such as electroshock, insulin comas and tranquilizers, although there was no placebo, and the patients they were compared with weren't picked at random.",
+  "chance": 0.5,
+  "tells": "the piece of mine put back",
+  "human_tells": "the rest of his fix, e.g. \"Those brain cells ended up surviving\" (a model writes \"demonstrated neuroprotective effects\")",
+  "diagnosis": "minimal pair against his f3ebd644 (Human High, one window): does this change of his carry it?",
+  "humanized": "his paragraph with only this piece reverted",
+  "trail": "x1207d: minimal pairs on his DMSO fix"
+ },
+ "mp3": {
+  "lineage": "neuro-de-armoring/DMSO-HIS-MP3-X1207D",
+  "scope": "paragraph",
+  "name": "His DMSO fix with one piece of mine back: \"and the calcium they let in\" back, hanging on \"turned down\"",
+  "text": "DMSO (99.9%): Smell it, as in the Fog table below. We know from rat studies that at a concentration of 0.5 to 1.5%, DMSO quickly turned down the glutamate signaling coming through the NMDA and AMPA receptors, and the calcium they let in. Those brain cells ended up surviving the excess glutamate that would normally kill them (Lu & Mattson, 2001). DMSO also calms anxious people, as Ramírez & Luza found in 1967, when they injected it into the muscles of 42 psychiatric inpatients in Lima, nine of them with severe anxiety or obsessive-compulsive disorder. The anxious ones said they felt calm from the first doses, and the acute cases went home sooner than 16 patients with similar diagnoses who got the usual treatments of the time, such as electroshock, insulin comas and tranquilizers, although there was no placebo, and the patients they were compared with weren't picked at random.",
+  "chance": 0.5,
+  "tells": "the piece of mine put back",
+  "human_tells": "the rest of his fix, e.g. \"Those brain cells ended up surviving\" (a model writes \"demonstrated neuroprotective effects\")",
+  "diagnosis": "minimal pair against his f3ebd644 (Human High, one window): does this change of his carry it?",
+  "humanized": "his paragraph with only this piece reverted",
+  "trail": "x1207d: minimal pairs on his DMSO fix"
+ },
+ "mp4": {
+  "lineage": "neuro-de-armoring/DMSO-HIS-MP4-X1207D",
+  "scope": "paragraph",
+  "name": "His DMSO fix with one piece of mine back: \"It also kept glutamate from killing the cells\" back",
+  "text": "DMSO (99.9%): Smell it, as in the Fog table below. We know from rat studies that at a concentration of 0.5 to 1.5%, DMSO quickly turned down the glutamate signaling coming through the NMDA and AMPA receptors, and reduced the amount of calcium they let in. It also kept glutamate from killing the cells (Lu & Mattson, 2001). DMSO also calms anxious people, as Ramírez & Luza found in 1967, when they injected it into the muscles of 42 psychiatric inpatients in Lima, nine of them with severe anxiety or obsessive-compulsive disorder. The anxious ones said they felt calm from the first doses, and the acute cases went home sooner than 16 patients with similar diagnoses who got the usual treatments of the time, such as electroshock, insulin comas and tranquilizers, although there was no placebo, and the patients they were compared with weren't picked at random.",
+  "chance": 0.5,
+  "tells": "the piece of mine put back",
+  "human_tells": "the rest of his fix, e.g. \"Those brain cells ended up surviving\" (a model writes \"demonstrated neuroprotective effects\")",
+  "diagnosis": "minimal pair against his f3ebd644 (Human High, one window): does this change of his carry it?",
+  "humanized": "his paragraph with only this piece reverted",
+  "trail": "x1207d: minimal pairs on his DMSO fix"
+ },
+ "mp5": {
+  "lineage": "neuro-de-armoring/DMSO-HIS-MP5-X1207D",
+  "scope": "paragraph",
+  "name": "His DMSO fix with one piece of mine back: \"It's calmed anxious people too\" back for \"DMSO also calms anxious people\"",
+  "text": "DMSO (99.9%): Smell it, as in the Fog table below. We know from rat studies that at a concentration of 0.5 to 1.5%, DMSO quickly turned down the glutamate signaling coming through the NMDA and AMPA receptors, and reduced the amount of calcium they let in. Those brain cells ended up surviving the excess glutamate that would normally kill them (Lu & Mattson, 2001). It's calmed anxious people too, as Ramírez & Luza found in 1967, when they injected it into the muscles of 42 psychiatric inpatients in Lima, nine of them with severe anxiety or obsessive-compulsive disorder. The anxious ones said they felt calm from the first doses, and the acute cases went home sooner than 16 patients with similar diagnoses who got the usual treatments of the time, such as electroshock, insulin comas and tranquilizers, although there was no placebo, and the patients they were compared with weren't picked at random.",
+  "chance": 0.5,
+  "tells": "the piece of mine put back",
+  "human_tells": "the rest of his fix, e.g. \"Those brain cells ended up surviving\" (a model writes \"demonstrated neuroprotective effects\")",
+  "diagnosis": "minimal pair against his f3ebd644 (Human High, one window): does this change of his carry it?",
+  "humanized": "his paragraph with only this piece reverted",
+  "trail": "x1207d: minimal pairs on his DMSO fix"
+ }
+}

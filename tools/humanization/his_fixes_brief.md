@@ -529,6 +529,20 @@ that still reads the first way.
    heart" and "If you want to talk it through"; "even if you feel the pain fade" after "as long as they're fully
    alert"), and say which reader the section had been speaking to.
 
+49. **A claim joined to its study by a colon, the number unsaid, two objects on one verb.** My DMSO paragraph after 17
+   tries (every window Human, two Low), "It quiets glutamate right at its receptors, at least in rat brain cells in a
+   dish: at 0.5 to 1.5%, DMSO quickly turned down the signals coming through the NMDA and AMPA receptors, and the calcium
+   they let in. It also kept glutamate from killing the cells (...). It's calmed anxious people too, as Ramírez & Luza
+   found in 1967, ...", became his (2026-12-07, "83 fixed"; Human High, one window): "We know from rat studies that at
+   a concentration of 0.5 to 1.5%, DMSO quickly turned down the glutamate signaling coming through the NMDA and AMPA
+   receptors, and reduced the amount of calcium they let in. Those brain cells ended up surviving the excess glutamate
+   that would normally kill them (...). DMSO also calms anxious people, as Ramírez & Luza found in 1967, ...". He said
+   the link between the claim and its study in words, as something we know from the study, said what the number was,
+   gave the calcium its own verb, said what the cells' survival meant (the glutamate would normally kill them), named
+   DMSO for "It", and kept the rest of my paragraph word for word. His evidence frame alone lifted my rat sentences from
+   Low to High; told to edit only, a blind writer came within AI-Assisted 16%; told to rewrite, AI 76%
+   (articles/neuro-de-armoring/humanize/fix-20261108/x1207d/RESULTS.md).
+
 When the text is a rewrite of another, also mark every detail, reason or line it adds that the text it rewrites and its
 section don't already hold (lesson romance-2026-11-22f: a blind rewrite added "my month with a bad knee", a month he never
 gave; his rule: "don't confabulate things about my life").

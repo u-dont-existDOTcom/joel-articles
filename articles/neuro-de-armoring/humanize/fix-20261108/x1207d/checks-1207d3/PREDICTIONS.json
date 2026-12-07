@@ -1,0 +1,24 @@
+[
+ {
+  "key": "rep1",
+  "name": "Blind replay (Fable) of my d14 from the lessons, rep1",
+  "lineage": "neuro-de-armoring/DMSO-REPLAY-REP1-X1207D",
+  "scope": "paragraph",
+  "words": 177,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "afdd1607682b9aeb0bae48d921dc87bb1eb71534e7f4901a815cf845bc90bafd"
+ },
+ {
+  "key": "rep2",
+  "name": "Blind replay (Fable) of my d14 from the lessons, rep2",
+  "lineage": "neuro-de-armoring/DMSO-REPLAY-REP2-X1207D",
+  "scope": "paragraph",
+  "words": 188,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "ea938c65b8152867b9f09aeb6117bd137e5e57c90a7f5dcbc58a764325538d4b"
+ }
+]

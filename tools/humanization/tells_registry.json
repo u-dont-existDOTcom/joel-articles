@@ -3639,6 +3639,20 @@
    "rule": "O84",
    "level": "REVIEW",
    "example": "Potassium seems to help your brain too, since people who ate more of it and less salt in a diet trial ended up in a slightly better mood (Torres, et al, 2008)."
+  },
+  {
+   "id": "W140",
+   "tell": "a claim tied to its study by punctuation: a claim line, then a colon, then the study (\"It quiets glutamate right at its receptors, at least in rat brain cells in a dish: at 0.5 to 1.5%, DMSO ...\"), or a \"where\" clause (\"..., where DMSO made up 0.5 to 1.5% of the fluid and ...\"); his fix says the link in words, \"We know from rat studies that at a concentration of ...\" [REVIEW, rule R-connect, way 49; the regression case neuro-dmso-evidence-20261207 is the test]",
+   "kind": "mechanical",
+   "sources": [
+    {
+     "file": "articles/neuro-de-armoring/humanize/fix-20261108/x1207d/HIS-FIX-20261207-1724.md",
+     "quote": "83 fixed"
+    }
+   ],
+   "rule": "O85",
+   "level": "REVIEW",
+   "example": "It quiets glutamate right at its receptors, at least in rat brain cells in a dish: at 0.5 to 1.5%, DMSO quickly turned down the signals coming through the NMDA and AMPA receptors."
   }
  ]
 }

@@ -254,6 +254,138 @@
    ],
    "status": "open",
    "closes_when": "a fresh writer, given the lessons and his fixes brief without this paragraph's fix, rewrites the before so it reads Human High by itself in Pangram, keeping every fact, source and the order of points"
+  },
+  {
+   "id": "neuro-dmso-evidence-20261207",
+   "kind": "evidence paragraph: a claim line joined to its study by a colon, the second study tied by a bare 'It's ... too'; every window Human but Low over both study sentences after 17 tries",
+   "lane": "neuro-de-armoring",
+   "article": "neuro-de-armoring",
+   "paragraph": "Part 3, 2. The Glutamate Shield, DMSO",
+   "his_words": "83 fixed https://www.pangram.com/history/f3ebd644-f5c4-4c1c-9582-eeb63fa7c45e",
+   "his_words_at": "2026-12-07 17:24 UTC",
+   "his_words_file": "articles/neuro-de-armoring/humanize/fix-20261108/x1207d/HIS-FIX-20261207-1724.md",
+   "same_kind_before": [
+    "neuro-potassium-evidence-20261206 (his_fixes_brief.md way 47)"
+   ],
+   "context": "The Glutamate Shield (anxiety) lists what to take: sulforaphane, NAC, agmatine, magnesium, zinc and L-serine, then DMSO. The DMSO paragraph after this one says it is used routinely in stem cell transplants; the one after that gives the sheep studies of nebulized DMSO.",
+   "before": "DMSO (99.9%): Smell it, as in the Fog table below. It quiets glutamate right at its receptors, at least in rat brain cells in a dish: at 0.5 to 1.5%, DMSO quickly turned down the signals coming through the NMDA and AMPA receptors, and the calcium they let in. It also kept glutamate from killing the cells (Lu & Mattson, 2001). It's calmed anxious people too, as Ramírez & Luza found in 1967, when they injected it into the muscles of 42 psychiatric inpatients in Lima, nine of them with severe anxiety or obsessive-compulsive disorder. The anxious ones said they felt calm from the first doses, and the acute cases went home sooner than 16 patients with similar diagnoses who got the usual treatments of the time, such as electroshock, insulin comas and tranquilizers, although there was no placebo, and the patients they were compared with weren't picked at random.",
+   "before_check": "https://www.pangram.com/history/bbcd03ac-aef2-4a93-b5bf-12876646f9d6",
+   "before_result": "Human Written 2.5%: Human High 11; Human Low 41; Human Medium 11; Human Low 35; Human High 56",
+   "after": "DMSO (99.9%): Smell it, as in the Fog table below. We know from rat studies that at a concentration of 0.5 to 1.5%, DMSO quickly turned down the glutamate signaling coming through the NMDA and AMPA receptors, and reduced the amount of calcium they let in. Those brain cells ended up surviving the excess glutamate that would normally kill them (Lu & Mattson, 2001). DMSO also calms anxious people, as Ramírez & Luza found in 1967, when they injected it into the muscles of 42 psychiatric inpatients in Lima, nine of them with severe anxiety or obsessive-compulsive disorder. The anxious ones said they felt calm from the first doses, and the acute cases went home sooner than 16 patients with similar diagnoses who got the usual treatments of the time, such as electroshock, insulin comas and tranquilizers, although there was no placebo, and the patients they were compared with weren't picked at random.",
+   "after_check": "https://www.pangram.com/history/f3ebd644-f5c4-4c1c-9582-eeb63fa7c45e",
+   "after_result": "Human Written 0%: Human High 156",
+   "lint": {
+    "O85": {
+     "before_at_least": 1,
+     "after_at_most": 0
+    }
+   },
+   "minimal_pairs": [
+    {
+     "key": "mp1",
+     "what": "his fix with my claim line and colon back for \"We know from rat studies that\"",
+     "check": "https://www.pangram.com/history/57a627aa-4c15-4c9f-8755-91ab3dfc2f0b",
+     "headline": "Human Written",
+     "windows": "Human High 166"
+    },
+    {
+     "key": "mp2",
+     "what": "his fix with \"at 0.5 to 1.5%\" back for \"at a concentration of 0.5 to 1.5%\"",
+     "check": "https://www.pangram.com/history/8e269bf9-f08d-4023-8b97-9fb8b626024d",
+     "headline": "Human Written",
+     "windows": "Human High 153"
+    },
+    {
+     "key": "mp3",
+     "what": "his fix with \"and the calcium they let in\" back, hanging on \"turned down\"",
+     "check": "https://www.pangram.com/history/050eab49-b196-403a-a538-87e4c4765210",
+     "headline": "Human Written",
+     "windows": "Human High 153"
+    },
+    {
+     "key": "mp4",
+     "what": "his fix with \"It also kept glutamate from killing the cells\" back",
+     "check": "https://www.pangram.com/history/e2afee6e-e26d-4f02-830a-7093b8cb31ba",
+     "headline": "Human Written",
+     "windows": "Human High 150"
+    },
+    {
+     "key": "mp5",
+     "what": "his fix with \"It's calmed anxious people too\" back",
+     "check": "https://www.pangram.com/history/bd06d3df-b266-4c33-98e0-758fd013062d",
+     "headline": "Human Written",
+     "windows": "Human High 157"
+    },
+    {
+     "key": "in1",
+     "what": "my d14 with only his \"We know from rat studies that\" for my claim line and colon",
+     "check": "https://www.pangram.com/history/4491aba3-a590-4ed1-b569-0a8f6f76ea75",
+     "headline": "Human Written",
+     "windows": "Human High 53; Human Low 35; Human High 56"
+    },
+    {
+     "key": "in4",
+     "what": "my d14 with only his outcome sentence",
+     "check": "https://www.pangram.com/history/07d00480-791d-4a6e-bc6f-42923915f5be",
+     "headline": "Human Written",
+     "windows": "Human High 11; Human Medium 41; Human High 17; Human Low 35; Human High 56"
+    }
+   ],
+   "findings": [
+    "Any one of his changes taken out, his paragraph still reads Human High in one window (mp1 to mp5): it holds on several changes at once, none load-bearing alone.",
+    "Put into my d14 alone, his evidence frame ('We know from rat studies that' for my claim line and colon) lifts my two rat sentences from Human Low and Medium to one Human High window (in1); his outcome sentence alone lifts them only to Medium (in4).",
+    "The 1967 sentence stays Human Low in my d14 whatever the rat sentences say (in1, in4), but reads High with all of his rat changes in, even with my own 1967 tie back (mp5): the windows lean on each other.",
+    "A claim joined to its study by a 'where' clause read AI each of the three times I tried it (d3, d11, d15 in x1207c), and by a colon read Human Low: lint O85.",
+    "Blind replays: told to rewrite, a fresh writer made every move and read AI (76%, 71%; 180 and 192 words to his 156); told to edit only the words a lesson points at, it read AI-Assisted 16% and AI 43%. His fix changed a few phrases of my near miss and kept the rest; rewriting the whole paragraph loses what already read human."
+   ],
+   "replays": [
+    {
+     "key": "rep1",
+     "writer": "Fable, the seven lessons, none of his words from this paragraph",
+     "lesson": "lesson v1: say the link between claim and study in words; each object its own verb; say what a number is; say what an outcome means; name the subject",
+     "brief": "articles/neuro-de-armoring/humanize/fix-20261108/x1207d/BRIEF-REPLAY.txt",
+     "check": "https://www.pangram.com/history/e46554db-2d9a-4bd0-8026-80be3a4d63e9",
+     "headline": "AI Detected",
+     "ai": 0.762,
+     "windows": "Human Medium 11; AI-Assisted Medium 35; AI-Generated Low 45; AI-Assisted Medium 34; AI-Generated Low 11; AI-Generated Low 44",
+     "blind": true
+    },
+    {
+     "key": "rep2",
+     "writer": "Fable, the same brief, its second version",
+     "lesson": "lesson v1",
+     "brief": "articles/neuro-de-armoring/humanize/fix-20261108/x1207d/BRIEF-REPLAY.txt",
+     "check": "https://www.pangram.com/history/eeb3ebbf-4e6e-4a4f-9344-19dba1ffbf52",
+     "headline": "AI Detected",
+     "ai": 0.708,
+     "windows": "Human Medium 11; AI-Assisted Low 16; AI-Assisted Low 34; AI-Generated Low 33; AI-Assisted Low 9; AI-Assisted Medium 34; AI-Generated Low 55",
+     "blind": true
+    },
+    {
+     "key": "rep3",
+     "writer": "Fable, lesson 8 added: edit, don't rewrite",
+     "lesson": "lesson v2: v1 plus 'change only the words a lesson points at'",
+     "brief": "articles/neuro-de-armoring/humanize/fix-20261108/x1207d/BRIEF-REPLAY2.txt",
+     "check": "https://www.pangram.com/history/20509c0b-b1ad-4f58-9b19-db6b9272ef69",
+     "headline": "AI Assisted",
+     "ai": 0.156,
+     "windows": "Human High 11; Human Low 73; AI-Assisted Low 35; Human Medium 56",
+     "blind": true
+    },
+    {
+     "key": "rep4",
+     "writer": "Fable, lesson v2, its second version",
+     "lesson": "lesson v2",
+     "brief": "articles/neuro-de-armoring/humanize/fix-20261108/x1207d/BRIEF-REPLAY2.txt",
+     "check": "https://www.pangram.com/history/ce5d883e-5dfe-4810-bfbe-9b17d46610b0",
+     "headline": "AI Detected",
+     "ai": 0.433,
+     "windows": "Human High 11; AI-Generated Low 19; AI-Generated Medium 36; Human Low 15; AI-Assisted Low 35; Human Low 56",
+     "blind": true
+    }
+   ],
+   "status": "open",
+   "closes_when": "a fresh writer, given the lessons and his fixes brief without this paragraph's fix, rewrites the before so it reads Human High by itself in Pangram, keeping every fact, source and the order of points"
   }
  ]
 }
