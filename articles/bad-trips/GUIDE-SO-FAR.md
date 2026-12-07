@@ -88,7 +88,7 @@ Don't dismiss someone who says their brain feels damaged just because they're hi
 1. **[DMSO](#§dmso) is the first thing** and it can be rubbed onto clean skin, but once it dries out it stops working. Smelling also works, but again, they need to keep smelling. The only way that seems to help continuously is oral ingestion, diluted in whatever drink (if they can handle the taste). I usually know within about a minute whether it is helping.
 2. **While the DMSO is working, ask them what they're actually feeling**, and don't say they're okay until you know enough to say it.
 3. **Also have them smell humic acid**; if that doesn't help, give them a 5mg lick of it. It can help a lot, in my experience, but I'm still collecting data from others. (See [humic acid evidence here](http://humicacid.u-dont-exist.com).) [Creatine](#§creatine-for-brain-and-bliss) and [vitamin B-12](#§methyl-b12-for-clarity) (especially methylated) are also helpful to smell. If you have my [Metta Sniffer](#§metta-sniffer-chill-love), that contains many of these + other beneficial ingredients. More info at [sniffrelax.com](http://sniffrelax.com). I find these work much better with ayahuasca, loveyhuasca, DMT and 5-MeO-DMT than with shrooms, iboga, or LSD, where they can still be somewhat helpful, but not nearly as amazing.
-4. **I give electrolytes to drink also**, because magnesium (and then potassium) can be depleted by some drugs, especially MDMA and iboga, although I don't think just electrolytes would be sufficient to reverse damage already underway.
+4. **I'd give electrolytes to drink also**, because magnesium (and then potassium) can be depleted by some drugs, especially MDMA and iboga, although I don't think just electrolytes would be sufficient to reverse damage already underway.
 5. **If they took a psychedelic, use [*Ipomoea pes-caprae*](#§beach-morning-glory) to stop the trip.** I'd rather they lose the rest of the trip than risk their brain.
 6. **If it was MDMA, go to magnesium chloride and the other electrolytes instead** (see [MDMA: Magnesium Alarm](#§mdma-magnesium-alarm)).
 7. **Call medics while you do all this** for anything on the [Call Medics For](#§call-medics-for) list, or if you just can't get them stable.
@@ -548,13 +548,13 @@ So have **one calm person be the anchor** and take the lead. One person can only
 
 > I'm in an intense psychedelic or altered state and I need grounding. I don't need you to solve my life. Please stay with me, speak slowly, remind me where I am, and help me not make any big decisions until tomorrow.
 
-### Alone at 3 a.m.
+### Alone at 3 in the Morning
 
-The [triage app](https://ibogaqueen.com/1625-2/) has the stripped-down 3 a.m. plan. Once the lamp is on, the keys are away, and **"No big actions until morning"** is visible, use the phone only to reach a calm person or support service.
+The [triage app](https://ibogaqueen.com/1625-2/) has the stripped-down plan for when you find yourself in an overly intense altered state late at night with nobody around to help. Basically, start by turning a lamp on (unless it projects scary shadows on the wall!), putting the car keys out of reach, and maybe even sticking a **"No big actions until morning"** sign somewhere you'll see it.
 
-Send the human-anchor script.
+You'll find you can usually soothe yourself a lot easier than you might imagine. While practicing [Systema breathing](#§systema-breathing), try this: put one hand on your heart and the other just below it (on your solar plexus) and say to yourself: "I am a cosmic conduit for energies that need to move. I now effortlessly allow this feeling to rise and fall, while I love the part of me that feels it."
 
-While you wait, put one hand on your heart and the other on your solar plexus just under your chest, and say to yourself: "This feeling is allowed to move through. I can love the part of me that feels it."
+If you still need some extra help, dial up a calm friend (wait, that might not work at 3a.m., maybe try a [warm line](#§who-to-contact)), and if they need a little help to help you, send them the [human-anchor script](#§get-one-human-anchor).
 
 ## Helping? Anchor, Not Guru
 

@@ -8696,5 +8696,386 @@
   "diagnosis": "my talking-voice paragraph read AI High 93 with no line of his after it (https://www.pangram.com/history/dd5db376-780c-4824-8429-5f0c58758dbb): the plan as bare commands reads AI however it is voiced; the paragraphs of his that pass here give the reason with each thing (\"so get the car keys out of reach ... or pools of water for that matter\")",
   "first_fix": "this try",
   "narrowed": "B272 and B273; his line (R31-ALONE) is word for word, with the Systema mention after it"
+ },
+ "stepsI": {
+  "lineage": "bad-trips My Brain Feels Damaged: the seven steps with \"I'd give electrolytes\" (round 68, his word), as applied, by themselves (h114a)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.75,
+  "decides": "whether the steps still read High with his one-word change",
+  "tells": [
+   "seven items each opening in bold (uniform)"
+  ],
+  "human": [
+   "'I\\'d give electrolytes to drink also', where a model writes 'Provide electrolytes'",
+   "'but again, they need to keep smelling', where a model writes 'though the effect requires continued inhalation'"
+  ],
+  "humanized": "\"I give\" to \"I'd give\", his word; nothing else",
+  "diagnosis": "none: every step read High in mergeL (https://www.pangram.com/history/093e63b4-0789-42da-9f10-3f62782f431d)",
+  "first_fix": "none",
+  "unchanged": "the seven steps of \"My Brain Feels Damaged\" as the guide has them now (B144)"
+ },
+ "stepsISec": {
+  "lineage": "bad-trips My Brain Feels Damaged: the heading, opening, seven steps with \"I'd give\", and the checks, as applied (h114a)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.75,
+  "decides": "whether the first half of the section still reads High",
+  "tells": [
+   "'While the DMSO is working' in step 2 and again after the steps"
+  ],
+  "human": [
+   "'I\\'d give electrolytes to drink also', where a model writes 'Provide electrolytes'"
+  ],
+  "humanized": "as stepsI",
+  "diagnosis": "none: mergeA read High in every window (https://www.pangram.com/history/ad80c828-661c-4a26-a0c5-22178fe4b700)",
+  "first_fix": "none",
+  "unchanged": "the first half of \"My Brain Feels Damaged\" as the guide has it now: B102, B103, B144, B104, R38-BRAIN-LIST"
+ },
+ "aloneHisA": {
+  "lineage": "bad-trips Alone at 3 in the morning: his own version of the section as applied, by itself (h114a)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.85,
+  "decides": "whether the section as it went in reads as his check of it did (Human High 184)",
+  "tells": [
+   "'I now effortlessly allow this feeling to rise and fall' (an affirmation, his)"
+  ],
+  "human": [
+   "'(unless it projects scary shadows on the wall!)', where a model writes nothing: it walks the advice back",
+   "'(wait, that might not work at 3a.m., maybe try a warm line)', where a model writes 'reach out to a trusted friend or support line'",
+   "'and maybe even sticking a ... sign somewhere you\\'ll see it', where a model writes 'post a visible reminder'"
+  ],
+  "humanized": "his own version word for word; links and the note's bold are mine",
+  "diagnosis": "his text; his own check read Human High 184 in one window (https://www.pangram.com/history/68317008-65ed-4d26-97a7-e3e02d6a7875)",
+  "first_fix": "none",
+  "unchanged": "\"Alone at 3 in the morning\" as the guide has it now: the heading and his three paragraphs (B271, B272, B273, R31-ALONE)"
+ },
+ "aloneHisC": {
+  "lineage": "bad-trips Get One Human Anchor with Alone at 3 in the morning after it, as applied (h114a)",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether his section reads High after the section it belongs to, whose script read AI alone",
+  "tells": [
+   "'I don\\'t need you to solve my life. Please stay with me, speak slowly, remind me where I am' (the script: short requests in a row)",
+   "'One person in the room is what works.' (a flat opener)"
+  ],
+  "human": [
+   "'with somebody explaining what it all means while somebody else panics along with you', where a model writes 'multiple people can be overwhelming'",
+   "'(wait, that might not work at 3a.m., maybe try a warm line)', where a model writes 'reach out to a support line'"
+  ],
+  "humanized": "nothing in Get One Human Anchor; his section after it",
+  "diagnosis": "the script (B258) is on the list of what is left",
+  "first_fix": "none this check",
+  "unchanged": "\"Get One Human Anchor\" (B254, B255, B257, B258) and \"Alone at 3 in the morning\" as the guide has them now"
+ },
+ "leadPair": {
+  "lineage": "bad-trips Too Intense? Stabilizers: the sentence he asked for before the remedies that work best with ayahuasca and DMT, with the Metta Sniffer paragraph it would lead into (h114a)",
+  "scope": "pair",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether his sentence, with his experiments caveat as a second one, reads High before the sniffer paragraph",
+  "tells": [
+   "'The following remedies' (a signpost)",
+   "'definitely has many reports of working well' (his)"
+  ],
+  "human": [
+   "'even sober for anxiety', where a model writes 'in non-psychedelic contexts'",
+   "'so one you get from me now already has everything', where a model writes 'the current formula includes'"
+  ],
+  "humanized": "his sentence word for word (capitals and commas mine), then the caveat from his note of 20:21 with \"the others\" named",
+  "diagnosis": "his answer on round 68's card REMEDY-NOTE: \"perhaps instead of this paragraph, we could simply list the remedies that work more universally first, then have a sentence before the rest explaining that the following remedies work best with ayahuasca dmt, 5-meo-dmt. loveyhausca, altho the metta sniffer definitely has many reports of working well even sober for anxiety\"",
+  "first_fix": "this placement",
+  "unchanged": "the lead-in (two sentences of his) and the Metta Sniffer paragraph (B182) as it stands; the lead-in is not in the guide"
+ },
+ "leadSec": {
+  "lineage": "bad-trips Too Intense? Stabilizers: the end of the first group, the lead-in, and the Metta Sniffer section's opening, as they would read in his order (h114a)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the lead-in reads High between the last universal remedy and the Metta Sniffer",
+  "tells": [
+   "'The following remedies' (a signpost)"
+  ],
+  "human": [
+   "'even sober for anxiety', where a model writes 'in non-psychedelic contexts'"
+  ],
+  "humanized": "as leadPair",
+  "diagnosis": "his answer on round 68's card REMEDY-NOTE: \"perhaps instead of this paragraph, we could simply list the remedies that work more universally first, then have a sentence before the rest explaining that the following remedies work best with ayahuasca dmt, 5-meo-dmt. loveyhausca, altho the metta sniffer definitely has many reports of working well even sober for anxiety\"",
+  "first_fix": "this placement",
+  "unchanged": "the last paragraph before \"Need to Stop the Trip?\", the lead-in, then the Metta Sniffer heading and paragraph and the Humic Acid heading and first paragraph; an order that is not in the guide"
+ },
+ "anchG0": {
+  "lineage": "bad-trips Get One Human Anchor: the section as it stands, by itself, a baseline (h114b)",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.2,
+  "decides": "what the section reads alone before any change",
+  "tells": [
+   "'I need grounding. I don't need you to solve my life.' (therapy speak in the script)",
+   "'One person in the room is what works.' (a flat verdict as opener)",
+   "'If fatigue or logistics start getting to be too much' (abstract nouns as subjects)"
+  ],
+  "human": [
+   "'with somebody explaining what it all means while somebody else panics along with you', where a model writes 'multiple people can be overwhelming'"
+  ],
+  "humanized": "nothing",
+  "diagnosis": "with his own \"Alone at 3 in the morning\" after it, every window of \"Get One Human Anchor\" read AI and pulled the start of his section into an AI window (https://www.pangram.com/history/a6a12395-3fd2-4a53-b754-3894939c3cc8). His lesson of 22:31: \"pangram just hates generic therapy speak ... the solution here required thinking inside the therapy speak to walk back the stuff that might not make sense\"",
+  "first_fix": "the script and the abstract subjects",
+  "unchanged": "\"Get One Human Anchor\" as the guide has it: the heading, B254, B255, his label B257, the script B258"
+ },
+ "anchG1": {
+  "lineage": "bad-trips Get One Human Anchor: the two paragraphs and the script thought through from inside (who the calmest person is; the anchor \"worn out\"; \"even if I sound sure\"), by itself (h114b)",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether walking the advice back from inside, as he did in the section after it, lifts this one",
+  "tells": [
+   "'Just stay with me, talk slowly, remind me where I am' (requests in a row, still a script)",
+   "'They can only handle so much, though.' (a short turn)"
+  ],
+  "human": [
+   "'(the calmest one there, which isn't always the one who knows the most about psychedelics)', where a model writes nothing: it questions who the anchor should be",
+   "'even if I sound sure', where a model writes 'until tomorrow'"
+  ],
+  "humanized": "\"fatigue or logistics\" said as the anchor getting worn out; who the anchor is, in a bracket; the script without \"I need grounding\" and \"solve my life\", with \"when I lose track\" and \"even if I sound sure\"",
+  "diagnosis": "with his own \"Alone at 3 in the morning\" after it, every window of \"Get One Human Anchor\" read AI and pulled the start of his section into an AI window (https://www.pangram.com/history/a6a12395-3fd2-4a53-b754-3894939c3cc8). His lesson of 22:31: \"pangram just hates generic therapy speak ... the solution here required thinking inside the therapy speak to walk back the stuff that might not make sense\"",
+  "first_fix": "this try",
+  "unchanged": "\"Get One Human Anchor\": the heading, both paragraphs and the script reworded; his label as it is; not in the guide"
+ },
+ "anchG1b": {
+  "lineage": "bad-trips Get One Human Anchor: the two paragraphs reworded as in anchG1, the script as it stands (one change fewer than anchG1) (h114b)",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.25,
+  "decides": "whether the script alone holds the section at AI once the paragraphs are reworded",
+  "tells": [
+   "'I need grounding. I don't need you to solve my life.' (therapy speak in the script)"
+  ],
+  "human": [
+   "'(the calmest one there, which isn't always the one who knows the most about psychedelics)', where a model writes nothing"
+  ],
+  "humanized": "the paragraphs as in anchG1; the script untouched",
+  "diagnosis": "with his own \"Alone at 3 in the morning\" after it, every window of \"Get One Human Anchor\" read AI and pulled the start of his section into an AI window (https://www.pangram.com/history/a6a12395-3fd2-4a53-b754-3894939c3cc8). His lesson of 22:31: \"pangram just hates generic therapy speak ... the solution here required thinking inside the therapy speak to walk back the stuff that might not make sense\"",
+  "first_fix": "this try",
+  "unchanged": "\"Get One Human Anchor\": the heading, both paragraphs reworded, his label and the script as they stand; not in the guide"
+ },
+ "anchG1C": {
+  "lineage": "bad-trips Get One Human Anchor as in anchG1, with his \"Alone at 3 in the morning\" after it (h114b)",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether his section keeps its High reading after the reworded section",
+  "tells": [
+   "'Just stay with me, talk slowly, remind me where I am' (requests in a row)"
+  ],
+  "human": [
+   "'(wait, that might not work at 3a.m., maybe try a warm line)', where a model writes 'reach out to a support line'"
+  ],
+  "humanized": "as anchG1; his section as applied",
+  "diagnosis": "with his own \"Alone at 3 in the morning\" after it, every window of \"Get One Human Anchor\" read AI and pulled the start of his section into an AI window (https://www.pangram.com/history/a6a12395-3fd2-4a53-b754-3894939c3cc8). His lesson of 22:31: \"pangram just hates generic therapy speak ... the solution here required thinking inside the therapy speak to walk back the stuff that might not make sense\"",
+  "first_fix": "this try",
+  "unchanged": "\"Get One Human Anchor\" reworded as in anchG1 (not in the guide), then \"Alone at 3 in the morning\" as the guide has it"
+ },
+ "anchG2": {
+  "lineage": "bad-trips Get One Human Anchor: said to the reader the way his 3 a.m. section is (\"Basically\", a walked-back bracket in each paragraph and in the script), by itself (h114c)",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether more of his moves (an opener that talks, a bracket that questions the advice, a reason for the anchor tiring) lift it",
+  "tells": [
+   "'not zero and not five' (a neat pair)",
+   "'and they should do that right away if' (an instruction tacked on)"
+  ],
+  "human": [
+   "'(your best friend might be the one panicking)', where a model writes nothing: it questions who to pick",
+   "'(meaning help calming down, not a lecture)', where a model writes 'I need grounding'",
+   "'I don't need you to solve my life tonight', where a model writes 'I don't need solutions right now'"
+  ],
+  "humanized": "\"Basically you want\"; who the anchor should be, walked back in a bracket; \"fatigue or logistics\" as the anchor getting tired because it can go on for hours; \"grounding\" explained inside the script; \"even if I say I'm totally sure\"",
+  "diagnosis": "the section reads AI 100% as it stands (https://www.pangram.com/history/d4b1b69f-69a8-4ba6-b1a0-5d796b174818) and in a first try with one bracket and a reworded script (https://www.pangram.com/history/8210bd02-3bd3-4579-be77-ff14a9476b1c): every sentence is still advice said flat",
+  "first_fix": "this try",
+  "narrowed": "B254, B255 and the script B258; his label stays",
+  "unchanged": "\"Get One Human Anchor\": the heading, both paragraphs and the script reworded a second way; his label as it is; not in the guide"
+ },
+ "anchG3": {
+  "lineage": "bad-trips Get One Human Anchor: the two paragraphs merged into one of three sentences, the script as it stands, by itself (h114c)",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.25,
+  "decides": "whether the section is too many instructions and reads better merged and shorter, as the neuro lane's lesson of the same evening says",
+  "tells": [
+   "'I need grounding. I don't need you to solve my life.' (the script)",
+   "'(right away, if there's any risk of violence or self-harm)' (a safety clause in a bracket)"
+  ],
+  "human": [
+   "'in a crowd somebody starts explaining what it all means while somebody else panics along with you', where a model writes 'multiple people can be overwhelming'"
+  ],
+  "humanized": "B254 and B255 merged: the reason, then one sentence for the anchor and the backup; \"One person can only handle so much\" and \"fatigue or logistics\" taken out as said by \"too much for them\"",
+  "diagnosis": "the section reads AI 100% as it stands (https://www.pangram.com/history/d4b1b69f-69a8-4ba6-b1a0-5d796b174818) and in a first try with one bracket and a reworded script (https://www.pangram.com/history/8210bd02-3bd3-4579-be77-ff14a9476b1c): every sentence is still advice said flat",
+  "first_fix": "this try",
+  "narrowed": "B254 and B255; the label and the script as they stand",
+  "unchanged": "\"Get One Human Anchor\": the heading, one merged paragraph, his label and the script as they stand; not in the guide"
+ },
+ "anchH1": {
+  "lineage": "bad-trips Get One Human Anchor: each line reconsidered from inside the way his 3 a.m. section does it (on the phone, not only in the room; one more, not a crowd; blanks for what was taken and where), loose and softened, by itself (h115a)",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.3,
+  "decides": "whether reconsidering each piece of advice, in loose sentences, moves the section where four tight tries did not",
+  "tells": [
+   "'Please just stay with me, on the phone is fine, speak slowly, remind me where I am' (requests in a row, the post's own)",
+   "'Alone, a frightened or dead-certain mind tends to just keep circling the same thought' (a general statement about minds)",
+   "'get that help right away if there's any risk of violence or self-harm' (a stock safety clause)"
+  ],
+  "human": [],
+  "humanized": "\"in the room\" walked back to the phone, since the script is sent to someone who may be far away; \"one more calm adult\" held to one, since more is the crowd the first paragraph warns about; blanks in the script for what was taken and where, since a friend on the phone can't remind them where they are otherwise; \"even if I start begging you to\"; sentences loosened and softened",
+  "diagnosis": "four section tries read AI 100% (https://www.pangram.com/history/8210bd02-3bd3-4579-be77-ff14a9476b1c, https://www.pangram.com/history/05c339fe-ed7c-41c6-84f1-e40f647fd7e6, https://www.pangram.com/history/e337d39e-c5ba-4117-af28-59c43f11363c, https://www.pangram.com/history/4892e6cf-d007-4532-a5c6-e5cd7e5eab2f). With his section after it the windows split (https://www.pangram.com/history/5b031b03-14e3-4e07-bed8-90885a5489e8): the one sentence that questioned the advice in a bracket read Human Low, the tight advice sentences AI Medium, and the script's row of requests AI High. My tries were tight and balanced; his section is loose and wordy, softens (\"maybe even\", \"usually\"), and stops to reconsider what it just said",
+  "first_fix": "this try",
+  "narrowed": "B254, B255 and the script B258; his label and the heading stay",
+  "unchanged": "\"Get One Human Anchor\": both paragraphs and the script reworded a fifth way; his label and heading as they are; not in the guide"
+ },
+ "anchH1C": {
+  "lineage": "bad-trips Get One Human Anchor as in anchH1, with his \"Alone at 3 in the morning\" after it (h115a)",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "which windows of the reworded section still read AI in place, and whether his section keeps its High reading after it",
+  "tells": [
+   "'Please just stay with me, on the phone is fine, speak slowly, remind me where I am' (requests in a row, the post's own)",
+   "'get that help right away if there's any risk of violence or self-harm' (a stock safety clause)"
+  ],
+  "human": [
+   "'(wait, that might not work at 3a.m., maybe try a warm line)', where a model writes 'reach out to a support line'",
+   "'a little help to help you', where a model writes 'if they need guidance'"
+  ],
+  "humanized": "as anchH1; his section as applied",
+  "diagnosis": "four section tries read AI 100% (https://www.pangram.com/history/8210bd02-3bd3-4579-be77-ff14a9476b1c, https://www.pangram.com/history/05c339fe-ed7c-41c6-84f1-e40f647fd7e6, https://www.pangram.com/history/e337d39e-c5ba-4117-af28-59c43f11363c, https://www.pangram.com/history/4892e6cf-d007-4532-a5c6-e5cd7e5eab2f). With his section after it the windows split (https://www.pangram.com/history/5b031b03-14e3-4e07-bed8-90885a5489e8): the one sentence that questioned the advice in a bracket read Human Low, the tight advice sentences AI Medium, and the script's row of requests AI High. My tries were tight and balanced; his section is loose and wordy, softens (\"maybe even\", \"usually\"), and stops to reconsider what it just said",
+  "first_fix": "this try",
+  "unchanged": "\"Get One Human Anchor\" reworded as in anchH1 (not in the guide), then \"Alone at 3 in the morning\" as the guide has it"
+ },
+ "anchH2": {
+  "lineage": "bad-trips Get One Human Anchor: as anchH1, with the two Low windows reconsidered (a crisis professional is in practice a phone line; violence or self-harm doesn't wait for the anchor to tire; the script's requests split, each with its reason), by itself (h115b)",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.3,
+  "decides": "whether the section can read Human by itself, without his section after it",
+  "tells": [
+   "'When things get too intense, it usually helps a lot to have one calm person with you' (an opener any guide has)",
+   "'Alone, a frightened or dead-certain mind tends to just keep circling the same thought' (a general statement about minds)",
+   "'help me not make any big decisions until tomorrow' (the post's own request)"
+  ],
+  "human": [],
+  "humanized": "\"a crisis professional\" said as what it is at that hour, a phone line, with the link; the violence clause said as not waiting for the anchor to tire; the script's row of requests split in two sentences, each with its reason (\"since I can't follow much right now\", \"even if I keep asking\")",
+  "diagnosis": "the fifth try read Human in place with no AI window (https://www.pangram.com/history/9e969555-9318-44be-aa20-b4e8097b7696) and AI 100% by itself (https://www.pangram.com/history/0b5b8c1c-08ee-4ccb-b64a-53411637b26c). In place, two windows read Low: the second paragraph from 'Just keep in mind' to the stock safety clause, and the script's row of requests. Both are the lines I had not yet reconsidered from inside",
+  "first_fix": "anchH1",
+  "narrowed": "the second half of B255 and the second half of the script B258",
+  "unchanged": "\"Get One Human Anchor\": both paragraphs and the script reworded a sixth way; his label and heading as they are; not in the guide"
+ },
+ "anchH2C": {
+  "lineage": "bad-trips Get One Human Anchor as in anchH2, with his \"Alone at 3 in the morning\" after it (h115b)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether the two Low windows of anchH1C rise, and whether his first paragraph keeps a High window after the script",
+  "tells": [
+   "'help me not make any big decisions until tomorrow' (the post's own request)",
+   "'don't wait until they're worn out to get that help' (a safety instruction)"
+  ],
+  "human": [
+   "'(wait, that might not work at 3a.m., maybe try a warm line)', where a model writes 'reach out to a support line'",
+   "'a little help to help you', where a model writes 'if they need guidance'"
+  ],
+  "humanized": "as anchH2; his section as applied",
+  "diagnosis": "the fifth try read Human in place with no AI window (https://www.pangram.com/history/9e969555-9318-44be-aa20-b4e8097b7696) and AI 100% by itself (https://www.pangram.com/history/0b5b8c1c-08ee-4ccb-b64a-53411637b26c). In place, two windows read Low: the second paragraph from 'Just keep in mind' to the stock safety clause, and the script's row of requests. Both are the lines I had not yet reconsidered from inside",
+  "first_fix": "anchH1C",
+  "unchanged": "\"Get One Human Anchor\" reworded as in anchH2 (not in the guide), then \"Alone at 3 in the morning\" as the guide has it"
+ },
+ "anchH2P": {
+  "lineage": "bad-trips Get One Human Anchor: the heading and the two paragraphs of anchH2 without the script, a diagnosis (h115c)",
+  "scope": "pair",
+  "call": "AI",
+  "chance": 0.3,
+  "decides": "whether the two paragraphs read AI by themselves, or the script is what carries the by-itself reading",
+  "tells": [
+   "'When things get too intense, it usually helps a lot to have one calm person with you' (an opener any guide has)",
+   "'Alone, a frightened or dead-certain mind tends to just keep circling the same thought' (a general statement about minds)"
+  ],
+  "human": [],
+  "humanized": "as anchH2",
+  "diagnosis": "the sixth try reads Human in place, High but for one Medium sentence of the script (https://www.pangram.com/history/9d330ba2-2dd5-44c9-bb28-b9c86833f93b), and AI 100% by itself, every window (https://www.pangram.com/history/3d94dfab-74df-495f-9e7e-2b391ece72bb). The by-itself reading has not moved in six tries, and no check has yet split the paragraphs from the script",
+  "first_fix": "anchH2",
+  "unchanged": "the heading and the two paragraphs of the sixth try, without the label and script; not in the guide"
+ },
+ "anchH2S": {
+  "lineage": "bad-trips Get One Human Anchor: his label and the script of anchH2 without the paragraphs, a diagnosis (h115c)",
+  "scope": "pair",
+  "call": "AI",
+  "chance": 0.25,
+  "decides": "whether the script reads AI by itself",
+  "tells": [
+   "'help me not make any big decisions until tomorrow' (the post's own request)",
+   "'I need some help calming down' (a stock request)"
+  ],
+  "human": [],
+  "humanized": "as anchH2",
+  "diagnosis": "the sixth try reads Human in place, High but for one Medium sentence of the script (https://www.pangram.com/history/9d330ba2-2dd5-44c9-bb28-b9c86833f93b), and AI 100% by itself, every window (https://www.pangram.com/history/3d94dfab-74df-495f-9e7e-2b391ece72bb). The by-itself reading has not moved in six tries, and no check has yet split the paragraphs from the script",
+  "first_fix": "anchH2",
+  "unchanged": "his label and the script of the sixth try, without the paragraphs; not in the guide"
+ },
+ "anchH3": {
+  "lineage": "bad-trips Get One Human Anchor: as anchH2, with the tells I could still name fixed (being alone walked back to his next section; 'it's time to bring in' as who asks whom; the script's last request tied to tonight and morning), by itself (h115d)",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.3,
+  "decides": "whether the section reads Human by itself once the tells I can name are gone; if not, it goes to him",
+  "tells": [
+   "'So have one calm person be the anchor and take the lead' (an instruction said flat)",
+   "'Just keep in mind that one person can only handle so much' (a reminder any guide has)"
+  ],
+  "human": [],
+  "humanized": "\"Alone, a frightened or dead-certain mind ...\" said as what gets harder with nobody there to interrupt it, and walked back to his next section; \"isn't the answer either\" as \"usually worse than either, because\"; \"it's time to bring in\" as the anchor asking one more adult or calling; \"help me not make any big decisions until tomorrow\" as \"if I want to do anything big tonight, tell me it can wait until morning\"",
+  "diagnosis": "split, the sixth try's script reads AI 100% by itself (https://www.pangram.com/history/f86da45b-ccc3-4450-a4ea-c9e9055d2a66) and its two paragraphs AI 81% (https://www.pangram.com/history/023b3f86-ab6d-4251-a1be-bf795b98c4ba): only the opening sentence with its bracket read Human. The tells I could still name were the general statement about a mind alone, 'isn't the answer either', 'it's time to bring in', and the post's 'help me not make any big decisions until tomorrow'",
+  "first_fix": "anchH1",
+  "narrowed": "B254, B255 and the script B258; his label and the heading stay",
+  "unchanged": "\"Get One Human Anchor\": both paragraphs and the script reworded a seventh way; his label and heading as they are; not in the guide"
+ },
+ "anchH3C": {
+  "lineage": "bad-trips Get One Human Anchor as in anchH3, with his \"Alone at 3 in the morning\" after it (h115d)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the section keeps its High reading in place with the reworded lines, and whether the script's last sentence rises from Medium",
+  "tells": [
+   "'So have one calm person be the anchor and take the lead' (an instruction said flat)"
+  ],
+  "human": [
+   "'(wait, that might not work at 3a.m., maybe try a warm line)', where a model writes 'reach out to a support line'",
+   "'a little help to help you', where a model writes 'if they need guidance'"
+  ],
+  "humanized": "as anchH3; his section as applied",
+  "diagnosis": "split, the sixth try's script reads AI 100% by itself (https://www.pangram.com/history/f86da45b-ccc3-4450-a4ea-c9e9055d2a66) and its two paragraphs AI 81% (https://www.pangram.com/history/023b3f86-ab6d-4251-a1be-bf795b98c4ba): only the opening sentence with its bracket read Human. The tells I could still name were the general statement about a mind alone, 'isn't the answer either', 'it's time to bring in', and the post's 'help me not make any big decisions until tomorrow'",
+  "first_fix": "anchH1C",
+  "unchanged": "\"Get One Human Anchor\" reworded as in anchH3 (not in the guide), then \"Alone at 3 in the morning\" as the guide has it"
+ },
+ "aloneHisT": {
+  "lineage": "bad-trips Alone at 3 in the morning: his section with the heading in title case (\"Morning\"), the rule his headings follow, by itself (h115e)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.8,
+  "decides": "whether the capital his heading rule asks for changes the reading he got; if it reads the same, the capital goes in",
+  "tells": [
+   "'The triage app has the stripped-down plan' (a pointer sentence)"
+  ],
+  "human": [
+   "'(unless it projects scary shadows on the wall!)', where a model writes nothing after 'turn a lamp on'",
+   "'(wait, that might not work at 3a.m., maybe try a warm line)', where a model writes 'reach out to a support line'",
+   "'a little help to help you', where a model writes 'if they need guidance'"
+  ],
+  "humanized": "nothing of mine: his section word for word, one capital letter in the heading",
+  "diagnosis": "his section reads Human, High 184 in one window, with the heading as he typed it (https://www.pangram.com/history/8b0857ba-eb22-48bb-9859-1876015410bc); he said the heading read Medium until he changed it from \"3 a.m.\"",
+  "first_fix": "his own version",
+  "unchanged": "\"Alone at 3 in the morning\" as the guide has it, with \"Morning\" capitalised in the heading; the capital is not in the guide"
  }
 }

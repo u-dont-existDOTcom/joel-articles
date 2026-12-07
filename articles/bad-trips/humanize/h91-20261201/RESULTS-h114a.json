@@ -1,0 +1,80 @@
+{
+ "leadSec": [
+  "Human Written",
+  0,
+  302,
+  "Human, High, 302",
+  "2026-12-07T22:37:15Z",
+  "/089491e0-a1b0-4f3d-8a47-f4ac69bbbf10",
+  []
+ ],
+ "leadPair": [
+  "Human Written",
+  0,
+  219,
+  "Human, High, 219",
+  "2026-12-07T22:37:06Z",
+  "/b952a4f8-421c-4f91-9fca-a344d78e4fb0",
+  []
+ ],
+ "aloneHisC": [
+  "AI Detected",
+  0.71,
+  347,
+  "AI-Generated, Medium, 8; AI-Generated, High, 34; AI-Generated, Low, 20; AI-Generated, High, 71; AI-Generated, Medium, 9; AI-Generated, High, 92; AI-Generated, Low, 15; Human, High, 57; Human, Low, 41",
+  "2026-12-07T22:36:55Z",
+  "/a6a12395-3fd2-4a53-b754-3894939c3cc8",
+  [
+   "AI-Generated Medium (8 words): One person in the room is what works.",
+   "AI-Generated High (34 words): Alone, a frightened or dead-certain mind just circles the same thought, and a crowd can be worse than alone, with somebo ... ile somebody else panics along with you.",
+   "AI-Generated Low (20 words): So have one calm person be the anchor and take the lead. One person can only handle so much, though.",
+   "AI-Generated High (71 words): If fatigue or logistics start getting to be too much for the anchor, or keeping everyone from getting hurt does, bring i ... c or altered state and I need grounding.",
+   "AI-Generated Medium (9 words): I don't need you to solve my life.",
+   "AI-Generated High (92 words): Please stay with me, speak slowly, remind me where I am, and help me not make any big decisions until tomorrow.\n### Alon ... l morning\" sign somewhere you'll see it.",
+   "AI-Generated Low (15 words): You'll find you can usually soothe yourself a lot easier than you might imagine.",
+   "Human Low (41 words): If you still need some extra help, dial up a calm friend (wait, that might not work at 3a.m., maybe try a warm line), an ...  you, send them the human-anchor script."
+  ]
+ ],
+ "aloneHisA": [
+  "Human Written",
+  0,
+  184,
+  "Human, High, 184",
+  "2026-12-07T22:36:44Z",
+  "/8b0857ba-eb22-48bb-9859-1876015410bc",
+  []
+ ],
+ "stepsISec": [
+  "Human Written",
+  0,
+  460,
+  "Human, High, 39; Human, Medium, 1; Human, High, 63; Human, Medium, 1; Human, High, 26; Human, Medium, 1; Human, High, 102; Human, Medium, 1; Human, High, 37; Human, Medium, 1; Human, High, 27; Human, Medium, 1; Human, High, 17; Human, Medium, 1; Human, High, 142",
+  "2026-12-07T22:36:33Z",
+  "/58077cfb-a5c7-4a0c-8bf6-40d7fafb1a2d",
+  [
+   "Human Medium (1 words): 1.",
+   "Human Medium (1 words): 2.",
+   "Human Medium (1 words): 3.",
+   "Human Medium (1 words): 4.",
+   "Human Medium (1 words): 5.",
+   "Human Medium (1 words): 6.",
+   "Human Medium (1 words): 7."
+  ]
+ ],
+ "stepsI": [
+  "Human Written",
+  0,
+  303,
+  "Human, Medium, 1; Human, High, 63; Human, Medium, 1; Human, High, 26; Human, Medium, 1; Human, High, 102; Human, Medium, 1; Human, High, 37; Human, Medium, 1; Human, High, 27; Human, Medium, 1; Human, High, 42",
+  "2026-12-07T22:36:24Z",
+  "/012d3ace-43c6-46d0-af13-cbf50b7fc483",
+  [
+   "Human Medium (1 words): 1.",
+   "Human Medium (1 words): 2.",
+   "Human Medium (1 words): 3.",
+   "Human Medium (1 words): 4.",
+   "Human Medium (1 words): 5.",
+   "Human Medium (1 words): 6."
+  ]
+ ]
+}

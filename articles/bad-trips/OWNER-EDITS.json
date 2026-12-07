@@ -495,9 +495,9 @@
     "When nobody is available, use Fireside during its coverage hours"
    ],
    "must_contain_exact": [
-    "Their hours and services change, and some only work in one country.",
-    "Send the human-anchor script."
-   ]
+    "Their hours and services change, and some only work in one country."
+   ],
+   "note": "2026-12-07, turn 113: \"Send the human-anchor script.\" is no longer a line of its own; his version of the section ends \"send them the human-anchor script\" (t113-alone-his). The list of services is still not repeated there: \"warm line\" links Who to Contact."
   },
   {
    "id": "r13-anchor-opposite",
@@ -1048,13 +1048,14 @@
    "what": "his method where the guide is used in trouble: his version of the Alone at 3 a.m. line, the breath line's \"I can love the part of me that feels it.\", and \"train before you need it\" in the planning section; paranoia and derealization stay in the aftermath list (AFT-PLACE \"c\") (review/r31/apply_r31.py)",
    "joel": "2026-11-09 18:59 UTC (review/r31/ANSWERS-R31-20261109-1859.json): MW-ALONE revised with his version, MW-BREATH and MW-PREP approved, AFT-PLACE \"c\"",
    "must_contain": [
-    "While you wait, put one hand on your heart and the other on your solar plexus just under your chest",
+    "put one hand on your heart and the other just below it (on your solar plexus)",
     "whisper something like \"This is a wave, and I can love the part of me that feels it.\"",
     "And train before you need it, sending love to a frightening image"
    ],
    "changed": [
     "2026-11-29 (turn 84): the breath line joined to the long exhale it goes with (\"Exhale longer than you inhale for ten breaths, and as you breathe out, whisper something like ...\"); it read Medium by itself in every check until then; the Breath list Human High 148 (p-ground-breath-fix5, humanize/h90-20261129/apply_h90.py)"
-   ]
+   ],
+   "note": "2026-12-07, turn 113: the Alone at 3 a.m. line is his new version of the whole section (t113-alone-his); this check holds the hands and the solar plexus"
   },
   {
    "id": "r31-solar-plexus",
@@ -1338,12 +1339,13 @@
    "what": "My Brain Feels Damaged: his electrolytes sentence (\"I give electrolytes to drink also ... to reverse damage already underway\") and no vision check, the text of his check a0b8ac56 (review/r38/apply_r38b.py)",
    "joel": "2026-11-12 19:44 UTC: \"the changed vision thing made no sense (they are tripping, their vision should change...) and i clarified my electrolytes part\"",
    "must_contain_exact": [
-    "I give electrolytes to drink also",
+    "I'd give electrolytes to drink also",
     "sufficient to reverse damage already underway."
    ],
    "must_not_contain": [
     "Check if their vision has changed"
-   ]
+   ],
+   "note": "2026-12-07, turn 113: \"I give\" is \"I'd give\" on his word (t113-id-give)."
   },
   {
    "id": "r38b-call-seizure",
@@ -2836,6 +2838,40 @@
     "work much better with ayahuasca/loveyhuasca/DMT/5-MeO-DMT than with shrooms, iboga, or LSD, where they can still be somewhat helpful, but not nearly as amazing.",
     "are more universal. Although I still have to do more experiments to be sure, as I have not yet tried the humic, creatine, B-12 during an actual bad trip on the others.",
     "is great even sober, but I find it has by far the best effects with aya, loveyhuasca, DMT, 5-MeO-DMT."
+   ]
+  },
+  {
+   "id": "t113-alone-his",
+   "status": "applied",
+   "what": "\"Alone at 3 in the morning\" (the heading and its three paragraphs) is his own version, word for word, from round 68's teaching card. His check of it: Human, High 184 in one window (https://www.pangram.com/history/68317008-65ed-4d26-97a7-e3e02d6a7875). Mine on it: the triage app's link and the note's bold as they were, and links on \"Systema breathing\", \"warm line\" and \"human-anchor script\". Six wordings of mine had read AI 100%",
+   "joel": "2026-12-07 22:31 local, his round-68 export (review/r68/ANSWERS-R68-20261207-2231.json), card ALONE-TEACH, revise, his version; comment: \"this one was super tricky because even after i made it read better, pangram just hates generic therapy speak (generic stuff in general but esp generic therapy speak which AI has colonized). the solution here required thinking inside the therapy speak to walk back the stuff that might not make sense / the heading was also human medium until i changed it\"",
+   "applied_by": "humanize/h91-20261201/apply_h113.py",
+   "must_contain_exact": [
+    "### Alone at 3 in the Morning",
+    "has the stripped-down plan for when you find yourself in an overly intense altered state late at night with nobody around to help. Basically, start by turning a lamp on (unless it projects scary shadows on the wall!), putting the car keys out of reach, and maybe even sticking a",
+    "You'll find you can usually soothe yourself a lot easier than you might imagine.",
+    "\"I am a cosmic conduit for energies that need to move. I now effortlessly allow this feeling to rise and fall, while I love the part of me that feels it.\"",
+    "If you still need some extra help, dial up a calm friend (wait, that might not work at 3a.m., maybe try a",
+    "and if they need a little help to help you, send them the"
+   ],
+   "must_not_contain": [
+    "### Alone at 3 a.m.",
+    "Send the human-anchor script.\n",
+    "### Alone at 3 in the morning"
+   ],
+   "note": "2026-12-07, turn 113: the heading's \"Morning\" got its capital (humanize/h91-20261201/apply_h113b.py): his headings follow title case, and his section reads the same with it, Human, High 184 in one window (https://www.pangram.com/history/c1b88eb9-8079-4c7c-a192-800d0f395b46). He typed \"Alone at 3 in the morning\"; the capital is mine, under his rule, and he is told on round 69's page."
+  },
+  {
+   "id": "t113-id-give",
+   "status": "applied",
+   "what": "Step 4 of \"My Brain Feels Damaged\" says \"I'd give electrolytes to drink also\" (round 68, BRAIN-MERGE)",
+   "joel": "2026-12-07 22:31 local, his round-68 export (review/r68/ANSWERS-R68-20261207-2231.json), card BRAIN-MERGE: \"a change \\\"I give\\\" to \\\"I'd give\\\"\"",
+   "applied_by": "humanize/h91-20261201/apply_h113.py",
+   "must_contain": [
+    "**I'd give electrolytes to drink also**"
+   ],
+   "must_not_contain": [
+    "**I give electrolytes to drink also**"
    ]
   }
  ]

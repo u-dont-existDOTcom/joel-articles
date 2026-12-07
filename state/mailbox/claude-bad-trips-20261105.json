@@ -4336,6 +4336,36 @@
    ],
    "items": [],
    "recorded_utc": "2026-12-07T20:36Z"
+  },
+  {
+   "turn": "2026-12-07T22:31Z",
+   "lines_of_work": [
+    "bad trips guide"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "universal-dev-architecture at ea2142c, unchanged since this morning; suggested-fixes/joel-articles/ holds 6 items, all already in docs/suggested-fixes-ledger.md; nothing new"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "main at 7aa60e20 (pull request 670, the neuro lane's x1207f), merged at the start of the turn and read: R-human-tell (never name my own phrasing as a human tell), R-stuck-paragraph's new ask naming only the AI tells fixed, R-break-manual-march, ways 50 and 51 of his_fixes_brief.md, pangram_ledger.py's message; used this turn on card ANCHOR-TEACH. Main has not moved since. Ten open pull requests, none from this lane, none updated since 2026-11-26; no issue or comment since 20:20 UTC"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "HANDOFF-bad-trips.md and OWNER-QUESTIONS.md on main: last changed by this lane's turn 112 (bc0dea3d); no edit by anyone else"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "ReadNotifications: no queued notifications"
+    }
+   ],
+   "items": [],
+   "recorded_utc": "2026-12-07T23:11Z"
   }
  ]
 }

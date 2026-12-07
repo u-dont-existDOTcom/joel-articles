@@ -92,3 +92,12 @@ He confirmed the reading in section 2 ("11a yes exactly ... not just labeling st
 | 4, 5, 7, 8, 9, 12, 14 | Open, mine to rework, in the order of section 6. |
 
 [Turn 109's checks](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/humanize/h91-20261201/RESULTS-H109.md). [Turn 110's checks](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/humanize/h91-20261201/RESULTS-H110.md).
+
+## 9. Fates, turn 113
+
+| Row | Fate |
+| --- | --- |
+| 5, "fatigue or logistics" in Get One Human Anchor | On round 69's card ANCHOR-TEACH: "If the anchor is getting worn out or has too much else to deal with", inside my sixth try at the whole section, which reads [Human in place](https://www.pangram.com/history/9d330ba2-2dd5-44c9-bb28-b9c86833f93b) and [AI by itself](https://www.pangram.com/history/3d94dfab-74df-495f-9e7e-2b391ece72bb). |
+| 4, 7, 8, 9, 12, 14 | Open, mine to rework, in the order of section 6. |
+
+[Turn 113's checks](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/humanize/h91-20261201/RESULTS-H113.md).
