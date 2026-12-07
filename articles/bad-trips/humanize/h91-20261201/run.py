@@ -40,6 +40,10 @@ def texts(batch, keys):
 def predict(batch, keys):
     P = json.loads((HERE / 'PREDICT.json').read_text(encoding='utf-8'))
     rc = 0
+    short = [k for k in keys if len(plain((HERE / ('TEST-%s.txt' % k)).read_text(encoding='utf-8')).split()) < 50]
+    if short:
+        # (turn 110) the warning alone did not stop two predictions for texts the web app could never take
+        sys.exit('no prediction entered: under 50 words, which the web app will not take: ' + ', '.join(short))
     for k in keys:
         p = P[k]
         cmd = [sys.executable, 'tools/humanization/pangram_ledger.py', 'predict', L, '--lineage', p['lineage'], '--scope',

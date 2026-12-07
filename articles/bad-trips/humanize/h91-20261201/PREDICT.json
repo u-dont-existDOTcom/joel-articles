@@ -7607,5 +7607,585 @@
   "first_fix": "none",
   "unchanged": "his paragraph word for word as the guide has it now (B395), from his check 08079d67 of the whole section",
   "decides": "whether his first Demons paragraph reads Human High by itself, as it does in his check of the section; it is the one block of the section with no check of its own words"
+ },
+ "brainS0": {
+  "lineage": "bad-trips My Brain Feels Damaged: the five steps as they stood before his new step 1, a baseline (h111a)",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.15,
+  "decides": "what the steps read before his step 1 went in, so the change can be told from the list",
+  "tells": [
+   "'Do not manufacture reassurance from missing information.' (an X-does-not-Y slogan)",
+   "'At this point safety matters more than preserving the experience.' (stock, with 'matters')",
+   "'or when basic stability cannot be established' (abstract passive)"
+  ],
+  "human": [
+   "'take a 5mg lick of it', where a model writes 'take a small amount orally'"
+  ],
+  "humanized": "nothing: the steps as the guide had them until this turn",
+  "diagnosis": "steps 2, 3 and 5 are stock lines; step 1 is clipped commands",
+  "first_fix": "his own step 1 (round 65, WHO-BRAIN-STEPS)",
+  "unchanged": "the five steps of \"My Brain Feels Damaged\" as they stood on main before turn 110 (B144)"
+ },
+ "brainS1": {
+  "lineage": "bad-trips My Brain Feels Damaged: the five steps with his own step 1 (round 65, WHO-BRAIN-STEPS) as applied (h111a)",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.3,
+  "decides": "whether his step 1 lifts the list while steps 2 to 5 are unchanged",
+  "tells": [
+   "'Do not manufacture reassurance from missing information.' (an X-does-not-Y slogan)",
+   "'At this point safety matters more than preserving the experience.' (stock, with 'matters')",
+   "'or when basic stability cannot be established' (abstract passive)"
+  ],
+  "human": [
+   "'but again, they need to keep smelling', where a model writes 'though the effect requires continued inhalation'",
+   "'diluted in whatever drink (if they can handle the taste)', where a model writes 'diluted in a beverage of choice'"
+  ],
+  "humanized": "step 1 is his own version word for word, with links of mine; steps 2 to 5 untouched",
+  "diagnosis": "steps 2, 3 and 5 are still stock",
+  "first_fix": "rework steps 2, 3 and 5 with his reasons",
+  "unchanged": "the five steps as the guide has them now: step 1 his, steps 2 to 5 as before (B144)"
+ },
+ "brainA1": {
+  "lineage": "bad-trips My Brain Feels Damaged: his own step 1 by itself (h111a)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.75,
+  "decides": "whether his step reads Human High alone",
+  "tells": [
+   "'other beneficial ingredients' (a stock adjective, his)",
+   "'The only way that seems to help continuously is oral ingestion' (formal, his)"
+  ],
+  "human": [
+   "'but again, they need to keep smelling', where a model writes 'though the effect requires continued inhalation'",
+   "'if they can handle the taste', where a model writes 'if tolerated'",
+   "'many of these + other beneficial ingredients', where a model writes 'several of these along with other ingredients'"
+  ],
+  "humanized": "his own text; links, bold, one spelling and the bracket's stop are mine",
+  "diagnosis": "his text",
+  "first_fix": "none",
+  "unchanged": "his step 1 word for word as the guide has it now, without its number (B144, first item)"
+ },
+ "dupP0": {
+  "lineage": "bad-trips My Brain Feels Damaged: the opening paragraph as it stands, a baseline (h111a)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "what the opening paragraph reads before the humic acid sentence is cut from it",
+  "tells": [
+   "'since something could really be going wrong in their brain' (a since-clause tail)",
+   "'although I don\\'t think just electrolytes would be sufficient to reverse damage already underway' (formal)"
+  ],
+  "human": [
+   "'I usually know within about a minute whether it is helping', where a model writes 'effects are typically noticeable quickly'",
+   "'but I\\'m still collecting data from others', where a model writes 'though more research is needed'"
+  ],
+  "humanized": "nothing this turn",
+  "diagnosis": "none known",
+  "first_fix": "none",
+  "unchanged": "the opening paragraph of \"My Brain Feels Damaged\" as the guide has it (B103)"
+ },
+ "dupP1": {
+  "lineage": "bad-trips My Brain Feels Damaged: the opening paragraph without its humic acid sentence, which step 1 now says (one change from dupP0) (h111a)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the paragraph still reads Human with the sentence cut, for the card on what the section says twice",
+  "tells": [
+   "'since something could really be going wrong in their brain' (a since-clause tail)"
+  ],
+  "human": [
+   "'I usually know within about a minute whether it is helping', where a model writes 'effects are typically noticeable quickly'"
+  ],
+  "humanized": "one sentence of his cut; nothing reworded",
+  "diagnosis": "a cut can leave two sentences beginning with I side by side",
+  "first_fix": "none unless it reads lower",
+  "unchanged": "B103 as it stands with \"Smelling humic acid or tasting a tiny bit ... collecting data from others.\" removed; not in the guide"
+ },
+ "dupS1": {
+  "lineage": "bad-trips My Brain Feels Damaged: the five steps with the opening paragraph's caveat carried into step 1's bracket (one change from brainS1) (h111a)",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.3,
+  "decides": "whether the caveat in the bracket changes the list's reading",
+  "tells": [
+   "'Do not manufacture reassurance from missing information.' (an X-does-not-Y slogan)",
+   "'At this point safety matters more than preserving the experience.' (stock, with 'matters')",
+   "'or when basic stability cannot be established' (abstract passive)"
+  ],
+  "human": [
+   "'I\\'m still collecting data from others', where a model writes 'though more research is needed'"
+  ],
+  "humanized": "his clause moved from the opening paragraph into the bracket after the humic acid link",
+  "diagnosis": "steps 2, 3 and 5 are still stock",
+  "first_fix": "rework steps 2, 3 and 5",
+  "unchanged": "the five steps as applied, with \"; I'm still collecting data from others\" added inside step 1's bracket; not in the guide"
+ },
+ "sysHA": {
+  "lineage": "bad-trips Grounding Menu: the Systema Breathing subheading with his two paragraphs, by themselves (h111a)",
+  "scope": "heading",
+  "call": "Human",
+  "chance": 0.75,
+  "decides": "whether his explanation reads Human High under its heading",
+  "tells": [
+   "'It\\'s really amazing the kind of durable flow state this can produce instantly.' (enthusiasm, his)",
+   "'helping to relax all our thoughts and movements' (a participle tail, his)"
+  ],
+  "human": [
+   "'we even forget to breathe when we are focused on something \"more important.\"', where a model writes 'we often neglect our breathing when distracted'",
+   "'as priority number #1', where a model writes 'as the top priority'",
+   "'rather than hyperfocusing on whether you are breathing or not', where a model writes 'without becoming preoccupied with the breath'"
+  ],
+  "humanized": "his own two paragraphs from round 65's card SYSTEMA; the heading's two words and the link are mine",
+  "diagnosis": "his text",
+  "first_fix": "none",
+  "unchanged": "the heading \"Systema Breathing\" and his two paragraphs as the guide has them now (T110-SYS-H, T110-SYS-1, T110-SYS-2)"
+ },
+ "sysHS": {
+  "lineage": "bad-trips Grounding Menu: the Breath entry, the Systema Breathing subsection and the Music entry as applied (h111a)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the menu reads Human around the new subsection",
+  "tells": [
+   "'It\\'s really amazing the kind of durable flow state this can produce instantly.' (his)",
+   "'A predesigned emotional arc or an unfamiliar therapeutic playlist' (abstract nouns, the Music entry)"
+  ],
+  "human": [
+   "'whisper something like \"This is a wave, and I can love the part of me that feels it.\"', where a model writes 'repeat a calming affirmation'",
+   "'until you feel a slight hunger for air', where a model writes 'until mild air hunger develops'"
+  ],
+  "humanized": "the Systema item leaves the Breath list; his two paragraphs follow the list under a small heading",
+  "diagnosis": "a heading in the middle of labelled lists may get a window of its own",
+  "first_fix": "none unless a sentence reads below High",
+  "unchanged": "the Grounding Menu from \"Breath\" to the end of \"Music\" as the guide has it now (B301, B302, T110-SYS-H, T110-SYS-1, T110-SYS-2, B303, B304)"
+ },
+ "menuTS": {
+  "lineage": "bad-trips Grounding Menu: Music, Time, Human and Ordinary world with Time moved before Human (round 65, MENU-ORDER) as applied (h111a)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the menu's second half reads Human in his new order",
+  "tells": [
+   "'A predesigned emotional arc or an unfamiliar therapeutic playlist' (abstract nouns)",
+   "'since these states usually build to a peak and then change' (a since-clause)"
+  ],
+  "human": [
+   "'the most reactive person in your life can get you even more worked up', where a model writes 'avoid emotionally reactive individuals'",
+   "'write it down and leave it for tomorrow', where a model writes 'postpone major decisions'"
+  ],
+  "humanized": "two entries change places; no word changes",
+  "diagnosis": "none known: Music, Human and Time read High 143 in the old order",
+  "first_fix": "none",
+  "unchanged": "the Grounding Menu from \"Music\" to its end as the guide has it now, Time before Human (B303, B304, B309, B310, B307, B308, B311, B312)"
+ },
+ "mhS0": {
+  "lineage": "bad-trips Get Mental-Health Help If: the list as it stood, with the opening of the next section because the list is under 50 words, a baseline (h111a)",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "what the list reads before \"The person\" becomes \"You\"",
+  "tells": [
+   "'Psychosis-like symptoms outlast the acute state' (clinical compression)",
+   "'The trauma material is bigger than the room can hold' (a metaphor slogan)"
+  ],
+  "human": [
+   "'Sleep won\\'t return', where a model writes 'persistent insomnia'"
+  ],
+  "humanized": "nothing",
+  "diagnosis": "two of the six items are compressed or a slogan",
+  "first_fix": "say the last item plainly",
+  "unchanged": "\"Get Mental-Health Help If:\" as it stood on main before turn 110 (B96, B97) with the heading and first paragraph of \"Off the Healing Treadmill\""
+ },
+ "mhS1": {
+  "lineage": "bad-trips Get Mental-Health Help If: the list with \"You can't function afterward\" (round 65, WHO-MH-LIST) as applied, with the opening of the next section (one change from mhS0) (h111a)",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether the one-word change of reader moves the reading",
+  "tells": [
+   "'Psychosis-like symptoms outlast the acute state' (clinical compression)",
+   "'The trauma material is bigger than the room can hold' (a metaphor slogan)"
+  ],
+  "human": [
+   "'You can\\'t function afterward', where a model writes 'Functional impairment persists'"
+  ],
+  "humanized": "\"The person\" to \"You\", approved on his card",
+  "diagnosis": "two of the six items are compressed or a slogan",
+  "first_fix": "say the last item plainly",
+  "unchanged": "\"Get Mental-Health Help If:\" as the guide has it now (B96, B97) with the heading and first paragraph of \"Off the Healing Treadmill\""
+ },
+ "mhT0": {
+  "lineage": "bad-trips Get Mental-Health Help If: the list as it stood, with the heading and first paragraph of the next section because the list is under 50 words, a baseline (h111a, longer stretch)",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "what the list reads before \"The person\" becomes \"You\"",
+  "tells": [
+   "'Psychosis-like symptoms outlast the acute state' (clinical compression)",
+   "'The trauma material is bigger than the room can hold' (a metaphor slogan)"
+  ],
+  "human": [
+   "'Sleep won\\'t return', where a model writes 'persistent insomnia'"
+  ],
+  "humanized": "nothing",
+  "diagnosis": "two of the six items are compressed or a slogan",
+  "first_fix": "say the last item plainly",
+  "unchanged": "\"Get Mental-Health Help If:\" as it stood on main before turn 110 (B96, B97) with the heading and first paragraph of \"Off the Healing Treadmill\" (B347, B349)"
+ },
+ "mhT1": {
+  "lineage": "bad-trips Get Mental-Health Help If: the list with \"You can't function afterward\" (round 65, WHO-MH-LIST) as applied, with the heading and first paragraph of the next section (one change from mhS0) (h111a, longer stretch)",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether the one-word change of reader moves the reading",
+  "tells": [
+   "'Psychosis-like symptoms outlast the acute state' (clinical compression)",
+   "'The trauma material is bigger than the room can hold' (a metaphor slogan)"
+  ],
+  "human": [
+   "'You can\\'t function afterward', where a model writes 'Functional impairment persists'"
+  ],
+  "humanized": "\"The person\" to \"You\", approved on his card",
+  "diagnosis": "two of the six items are compressed or a slogan",
+  "first_fix": "say the last item plainly",
+  "unchanged": "\"Get Mental-Health Help If:\" as the guide has it now (B96, B97) with the heading and first paragraph of \"Off the Healing Treadmill\" (B347, B349)"
+ },
+ "stepsA": {
+  "lineage": "bad-trips My Brain Feels Damaged: the five steps, his step 1 with steps 2 to 5 said plainly to the helper (h111b)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether steps 2 to 5 read Human once their three stock lines are said plainly, in the voice of his step 1",
+  "tells": [
+   "'if any of the stroke checks above fail, if they're dangerously hot, if a seizure goes on or comes back, ...' (a long run of ifs, still a list of seven)",
+   "'instead' with a bracketed pointer (a tidy cross-reference)"
+  ],
+  "human": [
+   "'Don't tell them they're fine when you don't know that yet', where a model writes 'Do not manufacture reassurance from missing information'",
+   "'I'd rather they lose the rest of the trip than risk their brain', where a model writes 'At this point safety matters more than preserving the experience'",
+   "'or if you just can't get them stable', where a model writes 'or when basic stability cannot be established'"
+  ],
+  "humanized": "steps 2, 3 and 5: each slogan or abstract clause said as what to do and why; step 4 names the section it points to; every remedy, link and condition kept",
+  "diagnosis": "steps 2 to 5 read AI High in brainS1 (https://www.pangram.com/history/e5a99c91-b294-49d3-b6f1-d7794d26f4b9)",
+  "first_fix": "this try",
+  "unchanged": "the five steps: step 1 his own as applied this turn; steps 2 to 5 reworded by me; not in the guide",
+  "narrowed": "steps 2 to 5 only; step 1 read Human High 115 in the list"
+ },
+ "stepsB": {
+  "lineage": "bad-trips My Brain Feels Damaged: the five steps, his step 1 with steps 2 to 5 in the first person the Serotonin Syndrome steps use (h111b)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether \"I'd\" for steps 2 to 5, the voice of the guide's other emergency list, reads better than commands",
+  "tells": [
+   "'if one of the stroke checks above fails, if they're dangerously hot, ...' (a run of ifs)",
+   "five items each opening with a bold clause (uniform)"
+  ],
+  "human": [
+   "'and I wouldn't tell them they're fine before I know that', where a model writes 'Do not manufacture reassurance from missing information'",
+   "'since I'd rather they lose the trip than risk their brain', where a model writes 'safety matters more than preserving the experience'"
+  ],
+  "humanized": "steps 2 to 5 as what he would do, like \"I'd get them somewhere cool\" in the Serotonin Syndrome steps; every remedy, link and condition kept",
+  "diagnosis": "steps 2 to 5 read AI High in brainS1",
+  "first_fix": "this try",
+  "unchanged": "the five steps: step 1 his own as applied this turn; steps 2 to 5 reworded by me in the first person; not in the guide",
+  "narrowed": "steps 2 to 5 only"
+ },
+ "mhU1": {
+  "lineage": "bad-trips Get Mental-Health Help If: the list as applied with its last item said plainly (one change from mhT1) (h111b)",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether the figure in the last item is what holds the list below High",
+  "tells": [
+   "'Psychosis-like symptoms outlast the acute state' (clinical compression)",
+   "'Mania or suicidal thinking appears' (a noun phrase with a bare verb)"
+  ],
+  "human": [
+   "'more than you and the people around you can handle', where a model writes 'bigger than the room can hold'"
+  ],
+  "humanized": "the last item: \"The trauma material is bigger than the room can hold\" said as what it means",
+  "first_fix": "this try",
+  "unchanged": "\"Get Mental-Health Help If:\" as the guide has it now with its last item reworded, then the heading and first paragraph of \"Off the Healing Treadmill\"; not in the guide",
+  "scope": "section",
+  "diagnosis": "with \"You\" the list's window went from Human Medium (https://www.pangram.com/history/53cc0722-4ff6-423f-a1bc-95407581ea26) to AI Low (https://www.pangram.com/history/896c0686-3213-4a21-8ec3-6561bc1d2301)"
+ },
+ "mhU2": {
+  "lineage": "bad-trips Get Mental-Health Help If: the list with its first and last items said plainly (two changes from mhT1) (h111b)",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether the clinical first item and the figure in the last are what hold the list below High",
+  "tells": [
+   "'Mania or suicidal thinking appears' (a noun phrase with a bare verb)",
+   "'Panic won't settle' (clipped, parallel with 'Sleep won't return')"
+  ],
+  "human": [
+   "'days after the drug wore off', where a model writes 'outlast the acute state'",
+   "'sure of things nobody else believes', where a model writes 'delusional thinking persists'"
+  ],
+  "humanized": "first item: what psychosis-like symptoms are and when; last item said plainly",
+  "first_fix": "this try",
+  "unchanged": "\"Get Mental-Health Help If:\" with its first and last items reworded, then the heading and first paragraph of \"Off the Healing Treadmill\"; not in the guide",
+  "scope": "section",
+  "diagnosis": "with \"You\" the list's window went from Human Medium (https://www.pangram.com/history/53cc0722-4ff6-423f-a1bc-95407581ea26) to AI Low (https://www.pangram.com/history/896c0686-3213-4a21-8ec3-6561bc1d2301)"
+ },
+ "mhU3": {
+  "lineage": "bad-trips Get Mental-Health Help If: the list with its first, third and last items said plainly (three changes from mhT1) (h111b)",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether the third item too needs \"you\"",
+  "tells": [
+   "'Panic won't settle' (clipped, parallel with 'Sleep won't return')"
+  ],
+  "human": [
+   "'You feel manic, or you start thinking about suicide', where a model writes 'Mania or suicidal thinking appears'",
+   "'days after the drug wore off', where a model writes 'outlast the acute state'"
+  ],
+  "humanized": "first, third and last items said to \"you\" in plain words; \"Sleep won't return\" stays word for word (his lock)",
+  "first_fix": "this try",
+  "unchanged": "\"Get Mental-Health Help If:\" with three items reworded, then the heading and first paragraph of \"Off the Healing Treadmill\"; not in the guide",
+  "scope": "section",
+  "diagnosis": "with \"You\" the list's window went from Human Medium (https://www.pangram.com/history/53cc0722-4ff6-423f-a1bc-95407581ea26) to AI Low (https://www.pangram.com/history/896c0686-3213-4a21-8ec3-6561bc1d2301)"
+ },
+ "stepsSec": {
+  "lineage": "bad-trips My Brain Feels Damaged: the end of the section (call for help, the DMSO evidence, the bleed caution) with the five steps of stepsA (h111c)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the reworded steps read Human High after the paragraphs they follow, which the gate needs before they go in",
+  "tells": [
+   "'The clinical evidence is incomplete, but it leans this way.' (a balanced verdict, in the evidence paragraph)",
+   "'if any of the stroke checks above fail, if they're dangerously hot, ...' (a run of ifs)"
+  ],
+  "human": [
+   "'it's basically a dietary blood thinner', where a model writes 'it has mild anticoagulant properties'",
+   "'Don't tell them they're fine when you don't know that yet', where a model writes 'Do not manufacture reassurance from missing information'"
+  ],
+  "humanized": "steps 2 to 5 as in stepsA, which read Human with every step High alone (https://www.pangram.com/history/b47bfe4d-465d-4174-94f1-15b1141944bf)",
+  "diagnosis": "none known: the three paragraphs before the steps have passed alone",
+  "first_fix": "none unless a window reads below High",
+  "unchanged": "R38-BRAIN-2, B105 and B106 as the guide has them, then the five steps with step 1 his and steps 2 to 5 as in stepsA; the steps are not in the guide yet"
+ },
+ "frame3A": {
+  "lineage": "bad-trips Tripsitting Yourself or Others: the framing paragraph, its first and last sentences said as what the guide does and what to do about it, by itself (h111c)",
+  "call": "AI",
+  "chance": 0.45,
+  "decides": "whether the colon pair and the clipped close were what read below High",
+  "tells": [
+   "'whoever is tripping and whoever is sitting with them' (a balanced pair)",
+   "'take it as how to look after yourself' (a tidy close)"
+  ],
+  "human": [
+   "'and it switches between the two as it goes', where a model writes 'addressing each in turn'",
+   "'and you don't have one', where a model writes 'in the absence of a sitter'"
+  ],
+  "humanized": "first sentence: no colon, and it says the guide switches; last sentence: \"So when a section is talking to the sitter and you don't have one\"",
+  "unchanged": "the framing paragraph approved on round 65's card AUDIENCE with its first and last sentences reworded; his middle sentence word for word; not in the guide",
+  "scope": "paragraph",
+  "diagnosis": "in frame2A his middle sentence read High 40 and my first and last read Medium 15 and Low 17 (https://www.pangram.com/history/e06e2d5a-e84e-4d86-adcd-d6c2ad192ebe)",
+  "first_fix": "this try",
+  "narrowed": "the first and last sentences only; his sentence in the middle is untouched"
+ },
+ "frame4A": {
+  "lineage": "bad-trips Tripsitting Yourself or Others: the framing paragraph, its first sentence carrying on to say what follows from two readers, by itself (h111c)",
+  "call": "AI",
+  "chance": 0.45,
+  "decides": "whether keeping \"I wrote this for two people\" and joining the consequence to it reads High",
+  "tells": [
+   "'some parts say \"you\" to one and some to the other' (a balanced pair)",
+   "'are also yours to do, for yourself' (a clipped close)"
+  ],
+  "human": [
+   "'I wrote this for two people', where a model writes 'This guide addresses two audiences'"
+  ],
+  "humanized": "first sentence joined to its consequence with \"so\"; last sentence says the sitter's parts are the reader's own to do",
+  "unchanged": "the framing paragraph approved on round 65's card AUDIENCE with its first and last sentences reworded another way; his middle sentence word for word; not in the guide",
+  "scope": "paragraph",
+  "diagnosis": "in frame2A his middle sentence read High 40 and my first and last read Medium 15 and Low 17 (https://www.pangram.com/history/e06e2d5a-e84e-4d86-adcd-d6c2ad192ebe)",
+  "first_fix": "this try",
+  "narrowed": "the first and last sentences only; his sentence in the middle is untouched"
+ },
+ "stepsC": {
+  "lineage": "bad-trips My Brain Feels Damaged: the five steps, step 2 as one sentence and step 5 no longer echoing the sentence before the list (two changes from stepsA) (h111d)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether the two reworded steps still read High alone",
+  "tells": [
+   "'if you see any stroke sign, dangerous heat, a seizure that goes on or comes back, ...' (a list of seven in one sentence)"
+  ],
+  "human": [
+   "'and don't say they're okay until you know enough to say it', where a model writes 'Do not manufacture reassurance from missing information'",
+   "'or if you just can't get them stable', where a model writes 'or when basic stability cannot be established'"
+  ],
+  "humanized": "step 2: its two sentences joined; step 5: \"while you do all this\" for \"in parallel\", the stroke checks named as \"any stroke sign\", no run of ifs",
+  "diagnosis": "in stepsSec step 5 read AI High 48 right after \"So if any of the checks above fail, call medics right away\", which it echoed, and step 2's second sentence read AI Low 14 (https://www.pangram.com/history/9d6c973d-e786-4c0a-a38e-997eb7e4fafa)",
+  "first_fix": "this try",
+  "unchanged": "the five steps: step 1 his; steps 3 and 4 as in stepsA; steps 2 and 5 reworded again; not in the guide",
+  "narrowed": "steps 2 and 5"
+ },
+ "stepsSecC": {
+  "lineage": "bad-trips My Brain Feels Damaged: the end of the section with the five steps of stepsC (two changes from stepsSec) (h111d)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether steps 2 and 5 read High after the paragraphs they follow once step 5 stops echoing the sentence before the list",
+  "tells": [
+   "'if you see any stroke sign, dangerous heat, ...' (a list of seven)",
+   "'The clinical evidence is incomplete, but it leans this way.' (the evidence paragraph)"
+  ],
+  "human": [
+   "'and don't say they're okay until you know enough to say it', where a model writes 'Do not manufacture reassurance from missing information'"
+  ],
+  "humanized": "as stepsC",
+  "diagnosis": "in stepsSec step 5 read AI High 48 right after \"So if any of the checks above fail, call medics right away\", which it echoed, and step 2's second sentence read AI Low 14 (https://www.pangram.com/history/9d6c973d-e786-4c0a-a38e-997eb7e4fafa)",
+  "first_fix": "this try",
+  "unchanged": "R38-BRAIN-2, B105 and B106 as the guide has them, then the five steps of stepsC; the steps are not in the guide yet",
+  "narrowed": "steps 2 and 5"
+ },
+ "stepsD": {
+  "lineage": "bad-trips My Brain Feels Damaged: the five steps in the first person, step 5 no longer echoing the sentence before the list (one change from stepsB) (h111d)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether the first-person steps with the new step 5 read High alone",
+  "tells": [
+   "'for any stroke sign, dangerous heat, a seizure that goes on or comes back, ...' (a list of seven)"
+  ],
+  "human": [
+   "'and I wouldn't tell them they're fine before I know that', where a model writes 'Do not manufacture reassurance from missing information'"
+  ],
+  "humanized": "step 5: \"while doing all of this\" for \"in parallel\", \"any stroke sign\" for the echo",
+  "diagnosis": "in stepsSec step 5 read AI High 48 right after \"So if any of the checks above fail, call medics right away\", which it echoed, and step 2's second sentence read AI Low 14 (https://www.pangram.com/history/9d6c973d-e786-4c0a-a38e-997eb7e4fafa)",
+  "first_fix": "this try",
+  "unchanged": "the five steps: step 1 his; steps 2 to 4 as in stepsB; step 5 reworded; not in the guide",
+  "narrowed": "step 5"
+ },
+ "stepsSecD": {
+  "lineage": "bad-trips My Brain Feels Damaged: the end of the section with the five first-person steps of stepsD (h111d)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether the first-person steps read High after the paragraphs they follow",
+  "tells": [
+   "'for any stroke sign, dangerous heat, ...' (a list of seven)"
+  ],
+  "human": [
+   "'since I'd rather they lose the trip than risk their brain', where a model writes 'safety matters more than preserving the experience'"
+  ],
+  "humanized": "as stepsD",
+  "diagnosis": "in stepsSec step 5 read AI High 48 right after \"So if any of the checks above fail, call medics right away\", which it echoed, and step 2's second sentence read AI Low 14 (https://www.pangram.com/history/9d6c973d-e786-4c0a-a38e-997eb7e4fafa)",
+  "first_fix": "this try",
+  "unchanged": "R38-BRAIN-2, B105 and B106 as the guide has them, then the five steps of stepsD; the steps are not in the guide yet",
+  "narrowed": "steps 2 and 5"
+ },
+ "stepsE": {
+  "lineage": "bad-trips My Brain Feels Damaged: the five steps, step 5 pointing to the Call Medics For list in place of naming its conditions again (one change from stepsC) (h111e)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether a pointer to the guide's own list reads High where the recount did not",
+  "tells": [
+   "'for anything on the Call Medics For list' (a cross-reference)"
+  ],
+  "human": [
+   "'or if you just can't get them stable', where a model writes 'or when basic stability cannot be established'"
+  ],
+  "humanized": "step 5: the seven conditions, all in \"Call Medics For:\", become a link to that list",
+  "diagnosis": "step 5 read AI High in the section in three wordings, each a run of seven conditions (https://www.pangram.com/history/1472746f-938d-4171-8338-a55a6e148cb8); steps 2 to 4 read High there",
+  "first_fix": "this try",
+  "unchanged": "the five steps: step 1 his; steps 2 to 4 as in stepsC; step 5 a pointer; not in the guide",
+  "narrowed": "step 5"
+ },
+ "stepsSecE": {
+  "lineage": "bad-trips My Brain Feels Damaged: the end of the section with the five steps of stepsE (one change from stepsSecC) (h111e)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether the pointer reads High after the paragraphs the steps follow",
+  "tells": [
+   "'for anything on the Call Medics For list' (a cross-reference)",
+   "'The clinical evidence is incomplete, but it leans this way.' (the evidence paragraph)"
+  ],
+  "human": [
+   "'or if you just can't get them stable', where a model writes 'or when basic stability cannot be established'"
+  ],
+  "humanized": "as stepsE",
+  "diagnosis": "step 5 read AI High in the section in three wordings, each a run of seven conditions (https://www.pangram.com/history/1472746f-938d-4171-8338-a55a6e148cb8); steps 2 to 4 read High there",
+  "first_fix": "this try",
+  "unchanged": "R38-BRAIN-2, B105 and B106 as the guide has them, then the five steps of stepsE; the steps are not in the guide yet",
+  "narrowed": "step 5"
+ },
+ "stepsF": {
+  "lineage": "bad-trips My Brain Feels Damaged: the five steps, step 5 keeping its conditions in two uneven sentences (one change from stepsC) (h111e)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether the conditions can stay in the step if they are not one run",
+  "tells": [
+   "'if they get dangerously hot, collapse, have trouble breathing or bad chest pain' (still four in a row)"
+  ],
+  "human": [
+   "'The same goes for a seizure that won't stop or keeps coming back', where a model writes 'prolonged or repeated seizure'"
+  ],
+  "humanized": "step 5: the run of seven split, the seizure and \"can't get them stable\" in a sentence of their own",
+  "diagnosis": "step 5 read AI High in the section in three wordings, each a run of seven conditions (https://www.pangram.com/history/1472746f-938d-4171-8338-a55a6e148cb8); steps 2 to 4 read High there",
+  "first_fix": "this try",
+  "unchanged": "the five steps: step 1 his; steps 2 to 4 as in stepsC; step 5 in two sentences; not in the guide",
+  "narrowed": "step 5"
+ },
+ "stepsSecF": {
+  "lineage": "bad-trips My Brain Feels Damaged: the end of the section with the five steps of stepsF (one change from stepsSecC) (h111e)",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether the two-sentence step 5 reads High after \"So if any of the checks above fail, call medics right away\"",
+  "tells": [
+   "'if they get dangerously hot, collapse, have trouble breathing or bad chest pain' (four in a row, after a sentence that already says to call medics)"
+  ],
+  "human": [
+   "'The same goes for a seizure that won't stop or keeps coming back', where a model writes 'prolonged or repeated seizure'"
+  ],
+  "humanized": "as stepsF",
+  "diagnosis": "step 5 read AI High in the section in three wordings, each a run of seven conditions (https://www.pangram.com/history/1472746f-938d-4171-8338-a55a6e148cb8); steps 2 to 4 read High there",
+  "first_fix": "this try",
+  "unchanged": "R38-BRAIN-2, B105 and B106 as the guide has them, then the five steps of stepsF; the steps are not in the guide yet",
+  "narrowed": "step 5"
+ },
+ "stepsNow": {
+  "lineage": "bad-trips My Brain Feels Damaged: the five steps as they go in this turn: step 1 his, steps 2 to 4 reworded, step 5 as it was (h111f)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.1,
+  "decides": "what the list reads with step 5 still to be decided on his card",
+  "tells": [
+   "'Bring in medical help in parallel for objective neurological signs, dangerous heat, ...' (step 5, unchanged: it read AI High in every check)"
+  ],
+  "human": [
+   "'and don't say they're okay until you know enough to say it', where a model writes 'Do not manufacture reassurance from missing information'"
+  ],
+  "humanized": "steps 2 to 4 as in stepsE; step 5 untouched",
+  "diagnosis": "step 5 is a run of seven conditions that the section and the Call Medics For list already give",
+  "first_fix": "his answer on the card STEP5-POINTER",
+  "unchanged": "the five steps as the guide has them after this turn: step 1 his, steps 2 to 4 mine as tested in stepsE, step 5 as it stood (B144)"
+ },
+ "frame3S": {
+  "lineage": "bad-trips Tripsitting Yourself or Others: the chapter's opening with the framing paragraph of frame3A after it (h111f)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether the reworded framing paragraph reads High in place, which the gate needs before it replaces the approved wording",
+  "tells": [
+   "'whoever is tripping and whoever is sitting with them' (a balanced pair)"
+  ],
+  "human": [
+   "'and it switches between the two as it goes', where a model writes 'addressing each in turn'",
+   "'and you don't have one', where a model writes 'in the absence of a sitter'"
+  ],
+  "humanized": "as frame3A, which read Human High 87 in one window alone (https://www.pangram.com/history/2a7dc50c-2831-47b6-a819-958f57ef4d0d)",
+  "diagnosis": "the approved wording read High 77, Medium 15, High 40, Medium 17 in place (https://www.pangram.com/history/b80429d2-2bef-4e87-b4ad-548ee30479cb)",
+  "first_fix": "this try",
+  "unchanged": "the Tripsitting chapter's opening as the guide has it, with the framing paragraph's first and last sentences reworded as in frame3A; his middle sentence word for word; not in the guide"
  }
 }

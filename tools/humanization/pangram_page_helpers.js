@@ -57,3 +57,30 @@ window.__readC = async (items, maxPages) => {
   return out;
 };
 'helpers defined';
+
+// __readF: as __readC, and also returns, for each result, the windows that are not Human High with their words (added
+// 2026-12-07; it was defined only in the page until then, so a reload lost it). Result per key:
+// [headline, AI likelihood, words, "label, confidence, words; ...", "ISO time Z", "/uuid", [windows below Human High]].
+window.__readF = async (items, maxPages) => {
+  const want = {}; for (const [k, t, h] of items) want[h] = k;
+  const sha = async t => Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t)))).map(b => b.toString(16).padStart(2, '0')).join('');
+  const out = {};
+  let url = 'https://web.pangram.com/api/history-list/?limit=20&offset=0';
+  for (let p = 0; url && p < (maxPages || 3) && Object.keys(out).length < Object.keys(want).length; p++) {
+    const l = await fetch(url, {credentials: 'include'}).then(r => r.json());
+    const ds = await Promise.all((l.results || []).map(it => fetch('https://web.pangram.com/api/history/' + it.uuid + '/', {credentials: 'include'}).then(r => r.json()).then(d => [it, d])));
+    for (const [it, d] of ds) {
+      const k = want[await sha(d.prompt || '')];
+      if (!k || out[k]) continue;
+      const o = d.response.overall;
+      const n = (d.prompt || '').replace(/\n{2,}/g, '\n');
+      const words = w => { const s = n.slice(w.start_index, w.end_index).trim(); const x = s.startsWith((w.text || '').trim().slice(0, 30)) ? s : (w.text || '').trim() + '…'; return x.length > 170 ? x.slice(0, 120) + ' ... ' + x.slice(-40) : x; };
+      out[k] = [o.headline, Math.round(o.avg_ai_likelihood * 100) / 100, o.word_count,
+                (o.windows || []).map(w => w.label + ', ' + w.confidence + ', ' + w.word_count).join('; '),
+                new Date(it.timestamp).toISOString().slice(0, 19) + 'Z', '/' + it.uuid,
+                (o.windows || []).filter(w => !(w.label === 'Human' && w.confidence === 'High')).map(w => w.label + ' ' + w.confidence + ' (' + w.word_count + ' words): ' + words(w))];
+    }
+    url = l.next;
+  }
+  return out;
+};

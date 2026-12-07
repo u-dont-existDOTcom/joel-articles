@@ -1,0 +1,67 @@
+{
+ "stepsSecD": [
+  "Mostly Human Written",
+  0.07,
+  520,
+  "Human, High, 285; Human, Medium, 1; Human, High, 120; Human, Medium, 1; Human, High, 26; Human, Medium, 1; Human, High, 26; Human, Medium, 1; Human, High, 19; Human, Low, 1; AI-Generated, High, 39",
+  "2026-12-07T17:39:34Z",
+  "/e27b743b-3b8b-45ad-b237-b03f00adea7f",
+  [
+   "Human Medium (1 words): 1.",
+   "Human Medium (1 words): 2.",
+   "Human Medium (1 words): 3.",
+   "Human Medium (1 words): 4.",
+   "Human Low (1 words): 5.",
+   "AI-Generated High (39 words): I'd call medics while doing all of this for any stroke sign, dangerous heat, a seizure that goes on or comes back, troub ... collapse, or if I can't get them stable."
+  ]
+ ],
+ "stepsD": [
+  "AI Detected",
+  0.16,
+  235,
+  "Human, Low, 1; Human, Medium, 31; Human, High, 89; Human, Medium, 1; Human, High, 26; Human, Medium, 1; Human, High, 26; Human, Medium, 1; Human, High, 19; Human, Low, 1; AI-Generated, High, 39",
+  "2026-12-07T17:39:23Z",
+  "/d22db8af-ac24-4018-aa10-87c788e9e2bd",
+  [
+   "Human Low (1 words): 1.",
+   "Human Medium (31 words): DMSO is the first thing and it can be rubbed onto clean skin, but once it dries out it stops working. Smelling also works, but again, they need to keep smelling.",
+   "Human Medium (1 words): 2.",
+   "Human Medium (1 words): 3.",
+   "Human Medium (1 words): 4.",
+   "Human Low (1 words): 5.",
+   "AI-Generated High (39 words): I'd call medics while doing all of this for any stroke sign, dangerous heat, a seizure that goes on or comes back, troub ... collapse, or if I can't get them stable."
+  ]
+ ],
+ "stepsSecC": [
+  "Mostly Human Written",
+  0.07,
+  520,
+  "Human, High, 285; Human, Medium, 1; Human, High, 120; Human, Medium, 1; Human, High, 26; Human, Medium, 1; Human, High, 27; Human, Medium, 1; Human, High, 17; Human, Low, 1; AI-Generated, High, 40",
+  "2026-12-07T17:39:13Z",
+  "/1472746f-938d-4171-8338-a55a6e148cb8",
+  [
+   "Human Medium (1 words): 1.",
+   "Human Medium (1 words): 2.",
+   "Human Medium (1 words): 3.",
+   "Human Medium (1 words): 4.",
+   "Human Low (1 words): 5.",
+   "AI-Generated High (40 words): Call medics while you do all this if you see any stroke sign, dangerous heat, a seizure that goes on or comes back, trou ... e, or if you just can't get them stable."
+  ]
+ ],
+ "stepsC": [
+  "Human Written",
+  0,
+  235,
+  "Human, Low, 1; Human, High, 120; Human, Medium, 1; Human, High, 26; Human, Medium, 1; Human, High, 27; Human, Medium, 1; Human, High, 17; Human, Low, 1; Human, Medium, 40",
+  "2026-12-07T17:39:02Z",
+  "/2e48e223-1c35-4df0-b218-0a08ce71b170",
+  [
+   "Human Low (1 words): 1.",
+   "Human Medium (1 words): 2.",
+   "Human Medium (1 words): 3.",
+   "Human Medium (1 words): 4.",
+   "Human Low (1 words): 5.",
+   "Human Medium (40 words): Call medics while you do all this if you see any stroke sign, dangerous heat, a seizure that goes on or comes back, trou ... e, or if you just can't get them stable."
+  ]
+ ]
+}

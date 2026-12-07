@@ -238,14 +238,15 @@ Each point is made in one place, and what repeats or only fills space goes.
 - **Record:** 2026-11-28, audit card C06, approved.
 
 #### R-link-not-repeat | Point to the other section instead of saying it again
-- **Rule:** While working, look for places where a section should call out and link to another one, so the article doesn't repeat itself. A subject already covered is not brought back needlessly: where it fits, what is said about it stays with its first mention.
-- **Why:** Joel, saved preference: "you should always be looking to see whether a section should be calling out and linking to another one to avoid duplication, redundancy etc." Joel, 2026-11-23: "didn't you already mention magnesium? is there no way to keep it with the previous mention?"
+- **Rule:** While working, look for places where a section should call out and link to another one, so the article doesn't repeat itself. A subject already covered is not brought back needlessly: where it fits, what is said about it stays with its first mention. A practice or remedy of his that the article explains has a heading of its own, however small, so every other mention is a few words linked to that heading and never a second explanation. When a version of his goes in, each thing it says is looked up in the rest of the article the same turn: what is said nowhere else stays, a thing with its own section becomes a link, and what the same section already says goes to him as a card with the cut tested. A line that reads Human alone and AI in its section is read first as a repeat of what stands just before it.
+- **Why:** Joel, saved preference: "you should always be looking to see whether a section should be calling out and linking to another one to avoid duplication, redundancy etc." Joel, 2026-11-23: "didn't you already mention magnesium? is there no way to keep it with the previous mention?" Joel, 2026-12-07 17:15 local, on Systema breathing in the bad trips guide: "maybe you can make a little subheading for systema brewathing part so that if it's referenced elsewhere in the article it can point back to that anchor (i think it would hopefully be just minimally referenced in various places, no need for more explanations of it tho)" Joel, the same day, on his own rewrite of a step: "probably duplicating info in other places, ideally we can prevent that..."
+- **Example:** the last of the brain steps counted off seven conditions for calling medics right after "So if any of the checks above fail, call medics right away". Alone it read Human High; in the section it read AI High in three wordings; a link to the guide's Call Medics For list read High both ways (bad trips guide, turn 110).
 - **Checked by:** judgment.
 - **Stages:** sense
 - **Links:** goes with R-anchor-links; goes with R-shared-links-and-passages
 - **Replaces:** his saved preferences (second half); audit card C21; "everything about it goes with its first mention" in the fixes brief; lesson bad-trips-2026-11-23i
 - **Status:** active
-- **Record:** his saved preference; 2026-11-28, audit card C21, approved.
+- **Record:** his saved preference; 2026-11-28, audit card C21, approved; 2026-12-07, lessons bad-trips-2026-12-07e and f (a heading for a thing explained; his new version checked against the article).
 
 #### R-shared-links-and-passages | Across his Substack, one link per thing and one copy per shared passage
 - **Rule:** Whenever an article mentions something he has a reference link for, it links that link; an article that mentions another of his articles links it, and where it speaks of one part of that article, it links that part (the section's anchor), asking him when unsure which part; a passage several articles share is kept once. Where he gives the core of an explanation for a thing (what it is, in his words), every article that explains the thing says that core and links his page for it.
@@ -255,7 +256,7 @@ Each point is made in one place, and what repeats or only fills space goes.
 - **Links:** goes with R-link-not-repeat; goes with R-anchor-links
 - **Replaces:** his saved preferences
 - **Status:** open question: he is still deciding on a system to track this across the Substack. Until then, the links he has named are used wherever their subject comes up.
-- **Record:** his saved preference; 2026-11-28, links to the part meant (his message of 15:23 UTC).
+- **Record:** his saved preference; 2026-11-28, links to the part meant (his message of 15:23 UTC); 2026-12-07 17:15, his fuller explanation of Systema breathing (continuous breath through the nose, no forced timing or volume, breathing as priority so the parasympathetic nervous system takes over, breath and body as two streams of awareness) is in the bad trips guide under "Systema Breathing", and his page systema.innerself.love stays the link.
 
 ### 1.3 Lists
 

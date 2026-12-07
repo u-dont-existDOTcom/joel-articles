@@ -1,0 +1,136 @@
+{
+ "format": "joel-suggestion-review-answers-v1",
+ "review_id": "bad-trips-r65",
+ "title": "Bad Trips Guide, Round 65",
+ "git_file": "articles/bad-trips/review/r65/REVIEW-R65.html",
+ "article": {
+  "file": "articles/bad-trips/review/r65/PAGE-R65.md",
+  "sha256": "0a9de6a330a45ea581cdf83b0936dc55eb009dd572fb82f13721bcccea2fedf9"
+ },
+ "built": "2026-12-07",
+ "generator": "suggestion_review.py 1.15 (2026-11-28)",
+ "exported_at": "2026-12-07T17:15:47.852Z",
+ "counts": {
+  "approved": 4,
+  "rejected": 0,
+  "revise": 1,
+  "pending": 1
+ },
+ "items": [
+  {
+   "id": "WHO-BRAIN-STEPS",
+   "type": "addressee",
+   "title": "1. \"My Brain Feels Damaged\": the first step speaks to the wrong person",
+   "where": "\"My Brain Feels Damaged\", P13",
+   "advice": "approve",
+   "status": "revise",
+   "your_version": "DMSO is the first thing and it can be rubbed onto clean skin, but once it dries out it stops working. Smelling also works, but again, they need to keep smelling. The only way that seems to help continuously is oral ingestion, dilluted in whatever drink (if they can handle the taste). Also have them smell humic acid; if that doesn't help, give them a 5mg lick of it (See humic acid evidence here.). Creatine and vitamin B-12 (especially methylated) are also helpful to smell. If you have my Metta Sniffer, that contains many of these + other beneficial ingredients, although I find it works best with ayahuasca, loveyhuasca, DMT and 5-MeO-DMT. More info at sniffrelax.com",
+   "comment": "probably duplicating info in other places, ideally we can prevent that...",
+   "my_version": "DMSO immediately. Have them smell humic acid; if that doesn't help, give them a 5mg lick of it. (See humic acid evidence here.) Have them smell the Metta NMT sniffer (described in loveyhuasca guide).",
+   "before": "DMSO immediately. Smell humic acid; if that doesn't help, take a 5mg lick of it. (See humic acid evidence here.) Smell the Metta NMT sniffer (described in loveyhuasca guide).",
+   "history": [
+    {
+     "from": "pending",
+     "to": "revise",
+     "at": "2026-12-07T16:59:33.328Z"
+    }
+   ],
+   "updated": "2026-12-07T17:06:09.164Z"
+  },
+  {
+   "id": "WHO-CHEST",
+   "type": "addressee",
+   "title": "2. Chest Pain: the last line turns to the person in pain",
+   "where": "Chest Pain and Injury, P9",
+   "advice": "approve",
+   "status": "approved",
+   "your_version": "",
+   "comment": "",
+   "my_version": "Remember that DMSO can also block pain signals, so even if their pain fades, it could still be worth getting them a medical checkup later.",
+   "before": "Remember that DMSO can also block pain signals, so even if you feel the pain fade, it could still be worth having a medical checkup later.",
+   "history": [
+    {
+     "from": "pending",
+     "to": "approved",
+     "at": "2026-12-07T17:06:37.661Z"
+    }
+   ],
+   "updated": "2026-12-07T17:06:37.661Z"
+  },
+  {
+   "id": "AUDIENCE",
+   "type": "structure",
+   "title": "3. Two readers: how should the guide talk to them?",
+   "where": "Tripsitting Yourself or Others, P5",
+   "advice": "approve",
+   "status": "approved",
+   "your_version": "",
+   "comment": "",
+   "my_version": "I wrote this for two people: the one tripping and the one sitting with them. If you're tripping alone, you're both, because the tripper is also the sitter of their own trip, and can take the role of the inner adult caring for the inner child (my [Inner Child Therapy guide](http://innerchild.u-dont-exist.com) shows how). When a part talks to the sitter and nobody's sitting with you, do it for yourself.",
+   "before": "",
+   "history": [
+    {
+     "from": "pending",
+     "to": "approved",
+     "at": "2026-12-07T17:06:51.916Z"
+    }
+   ],
+   "updated": "2026-12-07T17:06:51.916Z"
+  },
+  {
+   "id": "SYSTEMA",
+   "type": "answer",
+   "title": "4. Systema breathing: your explanation, written in",
+   "where": "Grounding Menu, P11",
+   "advice": "ask",
+   "status": "answered",
+   "question": "This item is now your explanation, nearly word for word, with \"Or try\" in front like the Buteyko item, and the name links systema.innerself.love. It replaced \"Systema continuous partial breathing in coordination with relaxed movement and muscular detensioning is excellent for entering a flow state. It helps to watch a video on how to do it prior though, as it's a bit tricky to understand compared to simple reduced breathing.\"\nAnything to change? (a) fine as it is.\nThree things to look at. \"(the rest-and-digest side)\" is my gloss on \"parasympathetic\", for a reader who doesn't know the word. The video link is gone from the guide, since your page carries it. And \"relaxed movement and muscular detensioning\" and \"flow state\" are no longer said here: say if you want them back.",
+   "your_version": "",
+   "comment": "\nSystema breathing is more subtle to understand, but can be more relaxing and blissful also. The idea here is to keep your breath flowing continuously (inhaling through the nose), without forcing any timing or volume (it's not a breathwork exercise). Normally we put our breath in the back seat, and we even forget to breathe when we are focused on something \"more important.\" By putting breathing into the driver's seat, as priority number #1, the parasympathetic nervous system takes control automatically, helping to relax all our thoughts and movements. \n\nAs you breathe, imagine the breath going through and infusing into everything the body and mind do. Keep awareness of the breath and awareness of the body as disjoint awareness streams that interweave, rather than hyperfocusing on whether you are breathing or not. It's really amazing the kind of durable flow state this can produce instantly.",
+   "my_version": "",
+   "before": "",
+   "history": [],
+   "updated": "2026-12-07T17:15:21.243Z"
+  },
+  {
+   "id": "MENU-ORDER",
+   "type": "structure",
+   "title": "5. Grounding Menu: Time before Human, as your order now has it",
+   "where": "Grounding Menu, P19",
+   "advice": "approve",
+   "status": "approved",
+   "your_version": "",
+   "comment": "",
+   "my_version": "(move \"Time\" to just before \"Human\")",
+   "before": "",
+   "history": [
+    {
+     "from": "pending",
+     "to": "approved",
+     "at": "2026-12-07T17:15:33.346Z"
+    }
+   ],
+   "updated": "2026-12-07T17:15:33.346Z"
+  },
+  {
+   "id": "WHO-MH-LIST",
+   "type": "addressee",
+   "title": "6. Get Mental-Health Help If: \"The person\"",
+   "where": "Get Mental-Health Help If:, P4",
+   "advice": "approve",
+   "status": "approved",
+   "your_version": "",
+   "comment": "",
+   "my_version": "You can't function afterward",
+   "before": "The person can't function afterward",
+   "history": [
+    {
+     "from": "pending",
+     "to": "approved",
+     "at": "2026-12-07T17:15:44.747Z"
+    }
+   ],
+   "updated": "2026-12-07T17:15:44.747Z"
+  }
+ ]
+}
