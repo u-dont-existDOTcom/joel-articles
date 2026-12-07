@@ -102,10 +102,10 @@ I believe, based on [my experience and those of others I've heard from, as well 
 
 If someone is worried about a bleed, I'd probably skip DMSO, but it depends on how severe their issue is. It's not a powerful blood thinner like heparin, unless maybe injected; it's basically a dietary blood thinner. I've never had any issues with bleeding too much from consuming DMSO, and never heard of it either, but if bleeding is already a medical issue I'd want to think about that more. They can feel better on DMSO with a clot or a bleed still there. So if any of the checks above fail, call medics right away, before the window for treating a stroke closes.
 
-1. **[DMSO](#§dmso) immediately. Smell humic acid; if that doesn't help, take a 5mg lick of it.** (See [humic acid evidence here](http://humicacid.u-dont-exist.com).) **Smell the [Metta NMT sniffer](#§metta-sniffer-chill-love)** (described in [loveyhuasca guide](http://loveyhuasca.info)).
-2. **Ask what the symptoms actually are while the DMSO is being used.** Do not manufacture reassurance from missing information.
-3. **If this is a psychedelic, use [*Ipomoea pes-caprae*](#§beach-morning-glory) to stop the trip.** At this point safety matters more than preserving the experience.
-4. **If this is MDMA, move to magnesium chloride and [the broader electrolyte branch](#§mdma-magnesium-alarm) instead.**
+1. **[DMSO](#§dmso) is the first thing** and it can be rubbed onto clean skin, but once it dries out it stops working. Smelling also works, but again, they need to keep smelling. The only way that seems to help continuously is oral ingestion, diluted in whatever drink (if they can handle the taste). Also have them smell humic acid; if that doesn't help, give them a 5mg lick of it. (See [humic acid evidence here](http://humicacid.u-dont-exist.com).) [Creatine](#§creatine-for-brain-and-bliss) and [vitamin B-12](#§methyl-b12-for-clarity) (especially methylated) are also helpful to smell. If you have my [Metta Sniffer](#§metta-sniffer-chill-love), that contains many of these + other beneficial ingredients, although I find it works best with ayahuasca, loveyhuasca, DMT and 5-MeO-DMT. More info at [sniffrelax.com](http://sniffrelax.com).
+2. **While the DMSO is working, ask them what they're actually feeling**, and don't say they're okay until you know enough to say it.
+3. **If they took a psychedelic, use [*Ipomoea pes-caprae*](#§beach-morning-glory) to stop the trip.** I'd rather they lose the rest of the trip than risk their brain.
+4. **If it was MDMA, go to magnesium chloride and the other electrolytes instead** (see [MDMA: Magnesium Alarm](#§mdma-magnesium-alarm)).
 5. **Bring in medical help in parallel** for objective neurological signs, dangerous heat, prolonged or repeated seizure, breathing trouble, severe chest pain, collapse, or when basic stability cannot be established.
 
 ## Active Seizure
@@ -174,7 +174,7 @@ For steady chest pain that's mild, I'd just use DMSO + magnesium chloride on the
 - Any of the stroke signs from the [brain checks](#§my-brain-feels-damaged) above show up, like slurred speech or a drooping face.
 - They feel faint, or they collapse.
 
-Remember that DMSO can also block pain signals, so even if you feel the pain fade, it could still be worth having a medical checkup later.
+Remember that DMSO can also block pain signals, so even if their pain fades, it could still be worth getting them a medical checkup later.
 
 ## Swallowed Too Much?
 
@@ -457,6 +457,8 @@ Hello, Lovey Bunny! I hope you are presently well, and if not, I pray that you f
 
 This post collects my own experience and thinking, but I would be remiss not to point you toward the [Challenging Psychedelic Experiences Project](https://challengingpsychedelicexperiences.com/), which helps people understand the full risks and recover when they "gamble and lose" with psychedelics.
 
+I wrote this for two people: the one tripping and the one sitting with them. If you're tripping alone, you're both, because the tripper is also the sitter of their own trip, and can take the role of the inner adult caring for the inner child (my [Inner Child Therapy guide](http://innerchild.u-dont-exist.com) shows how). When a part talks to the sitter and nobody's sitting with you, do it for yourself.
+
 ## The First Five Minutes
 
 ![](https://substack-post-media.s3.amazonaws.com/public/images/944bef30-ca59-415b-a2e8-809a29ac2ba6_1122x1402.png)
@@ -501,8 +503,13 @@ A useful order for grounding starts with noticing [the environment](#§the-first
 
 - Exhale longer than you inhale for ten breaths, and as you breathe out, whisper something like "This is a wave, and I can love the part of me that feels it."
 - Or try Buteyko reduced breathing: breathe softly and slowly through the nose, taking in a little less air than you want, until you feel a slight hunger for air.
-- Or try [Systema breathing](https://systema.innerself.love): continuous, relaxed breathing, where you're not trying to breathe a certain way but ensuring the breathing doesn't stop, with the breath going through and infusing into everything the body and mind do. Keep awareness of the breath and awareness of the body as disjoint awareness streams that interweave. This helps put the parasympathetic nervous system (the rest-and-digest side) into the driver's seat.
 - If a breathing method has you hold your breath, don't push the holds while you're tripping or panicking. And stop if the fear gets worse, if you get dizzy or have chest pain, or if anything else worries you medically.
+
+#### Systema Breathing
+
+[Systema breathing](https://systema.innerself.love) is more subtle to understand, but can be more relaxing and blissful also. The idea here is to keep your breath flowing continuously (inhaling through the nose), without forcing any timing or volume (it's not a breathwork exercise). Normally we put our breath in the back seat, and we even forget to breathe when we are focused on something "more important." By putting breathing into the driver's seat, as priority number #1, the parasympathetic nervous system takes control automatically, helping to relax all our thoughts and movements.
+
+As you breathe, imagine the breath going through and infusing into everything the body and mind do. Keep awareness of the breath and awareness of the body as disjoint awareness streams that interweave, rather than hyperfocusing on whether you are breathing or not. It's really amazing the kind of durable flow state this can produce instantly.
 
 **Music**
 
@@ -510,14 +517,14 @@ A useful order for grounding starts with noticing [the environment](#§the-first
 - Try a steady drum rhythm for stabilization or grounding; try airy harp-like or meditative music when you want something gentler and spiritually uplifting.
 - Soothing meditative music, like that of Chantress Seba and others on my [music page](http://music.u-dont-exist.com/), can be very helpful.
 
-**Human**
-
-- If you want to talk it through, find someone calm (see [Get One Human Anchor](#§get-one-human-anchor) below), since the most reactive person in your life can get you even more worked up.
-
 **Time**
 
 - Remember it won't feel like this forever, since these states usually build to a peak and then change.
 - If you feel you have to make a big decision, write it down and leave it for tomorrow.
+
+**Human**
+
+- If you want to talk it through, find someone calm (see [Get One Human Anchor](#§get-one-human-anchor) below), since the most reactive person in your life can get you even more worked up.
 
 **Ordinary world**
 
@@ -839,8 +846,8 @@ When symptoms linger after a trip, people too often put everything into the "I'm
 - Sleep won't return
 - Mania or suicidal thinking appears
 - Panic won't settle
-- The person can't function afterward
-- The trauma material is bigger than the room can hold
+- You can't function afterward
+- The trauma that came up is more than you and the people around you can handle
 
 ## Off the Healing Treadmill
 

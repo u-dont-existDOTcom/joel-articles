@@ -4246,6 +4246,36 @@
    ],
    "items": [],
    "recorded_utc": "2026-12-07T02:02Z"
+  },
+  {
+   "turn": "2026-12-07T17:15Z",
+   "lines_of_work": [
+    "bad trips guide"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "universal-dev-architecture main at ea2142c (unchanged, fetched at the start of the turn; root AGENTS.md re-read): suggested-fixes/joel-articles has 6 items, all already in docs/suggested-fixes-ledger.md; nothing new"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "origin/main merged at the start (e024478c) and again before the push (e594838c): the neuro de-armoring lane's commits, which added way 49 to his_fixes_brief.md, a line to a rule on claims and their studies, a regression case and a test; read, no overlap with this turn's edits to R-link-not-repeat and R-shared-links-and-passages (the generated tree pages were rebuilt after the merge: 171 rules, 0 problems); no open pull request, issue or comment updated since 02:00 UTC"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "HANDOFF-bad-trips.md and OWNER-QUESTIONS.md unchanged by others since turn 109; his messages of 17:15 (round-65 export and the Systema subheading) and 17:24 (link sniffrelax.com though it isn't built)"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "no queued notifications; round 66's page published as an artifact of this account; Pangram checks ran in the built-in browser's background tab (the pane was hidden, his GitHub tab left in front)"
+    }
+   ],
+   "items": [],
+   "recorded_utc": "2026-12-07T17:52Z"
   }
  ]
 }

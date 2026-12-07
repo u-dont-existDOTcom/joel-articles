@@ -80,3 +80,15 @@ He confirmed the reading in section 2 ("11a yes exactly ... not just labeling st
 | 1, 4, 5, 7, 8, 9, 12, 13, 14 | Open, mine to rework, in the order of section 6. |
 
 [This turn's checks](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/humanize/h91-20261201/RESULTS-H108.md). [Round 64's page](https://claude.ai/artifact/VVhjQAiLMiDQswvzs6mTv7).
+
+## 8. Fates, turns 109 and 110
+
+| Row | Fate |
+| --- | --- |
+| 3, the order line | Done (turn 109): his own order paragraph. The menu's opening reads [Human: High 141, Medium 1, High 148](https://www.pangram.com/history/1d91ff41-e140-490a-a746-da2626c4be4d). |
+| 6, Helping? Anchor, Not Guru | His sentence closes the section (turn 109). The two paragraphs before it are still mine to rework; the section reads [AI 100%](https://www.pangram.com/history/b5807ffd-8fe9-47d4-abc9-c2cff0e98fd5). |
+| 1, the brain steps | Turn 110: step 1 is his own new version; steps 2 to 4 said plainly, each High alone and in the section ([check](https://www.pangram.com/history/8a68add0-3a53-46e1-9062-4e9f88fccea7)). Step 5 ("when basic stability cannot be established") is on round 66's card STEP5-POINTER. |
+| 13, "The trauma material is bigger than the room can hold" | Done (turn 110): "The trauma that came up is more than you and the people around you can handle". The list reads [Human, High 119 in one window](https://www.pangram.com/history/26d4d672-c58a-4aa7-a79d-14f96de88b72). |
+| 4, 5, 7, 8, 9, 12, 14 | Open, mine to rework, in the order of section 6. |
+
+[Turn 109's checks](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/humanize/h91-20261201/RESULTS-H109.md). [Turn 110's checks](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/humanize/h91-20261201/RESULTS-H110.md).

@@ -1153,10 +1153,11 @@
    ],
    "order": [
     "Or try Buteyko reduced breathing:",
-    "continuous, relaxed breathing, where you're not trying to breathe a certain way"
+    "is more subtle to understand, but can be more relaxing and blissful also"
    ],
    "superseded": [
-    "2026-12-07, turn 109: his Systema line is replaced by his new explanation (t109-systema-his: \"it is not like partial breathing\"); this check holds the Buteyko line"
+    "2026-12-07, turn 109: his Systema line is replaced by his new explanation (t109-systema-his: \"it is not like partial breathing\"); this check holds the Buteyko line",
+    "2026-12-07, turn 110: his explanation is now two paragraphs under the subheading \"Systema Breathing\", right after the Breath list (t110-systema-his); this check holds the Buteyko line and that his explanation comes after it"
    ]
   },
   {
@@ -1756,12 +1757,13 @@
    "joel": "2026-11-20 22:40 UTC: \"C1 a C2a C3 a C4 a\"",
    "applied_by": "humanize/h62-20261120/apply_c.py",
    "must_contain_exact": [
-    "Smell humic acid; if that doesn't help, take a 5mg lick of it."
+    "Also have them smell humic acid; if that doesn't help, give them a 5mg lick of it."
    ],
    "must_not_contain": [
     "Smell humic acid first",
     "Smell humic acid, take a 5mg lick of it."
-   ]
+   ],
+   "note": "2026-12-07, turn 110: the sentence is now his own from round 65 (t110-brain-step1-his); the smell still comes before the lick and DMSO before both"
   },
   {
    "id": "systema-video",
@@ -2652,7 +2654,7 @@
   },
   {
    "id": "t109-systema-his",
-   "status": "applied",
+   "status": "superseded",
    "what": "The Systema item of the Breath list is his explanation of 2026-12-07 nearly word for word, with \"Or try\" in front, a short gloss on \"parasympathetic\", and the name linked to systema.innerself.love, his page for it (the video link goes: his page carries it). The Breath list reads Human High 174 in one window (https://www.pangram.com/history/5447ebe8-6302-4339-ba6c-3f420a88ede3)",
    "joel": "2026-12-07 00:45 local (humanize/h91-20261201/HIS-MESSAGE-20261207-0045.md): \"it is not like \\\"partial breathing\\\" it's continuos relaxed breathing (not trying to breathe a certain way but ensuring breathing doesn't stop), with the breath going through and infusing into everything the body/mind does. keeping awareness of the breath and awareness of the body as disjoint awareness streams that interweave. this helps put the parasympathetic nervous system into the driver's seat. i have more info at systema.innerself.love so just link systema breathing to that\"",
    "applied_by": "humanize/h91-20261201/apply_h109.py",
@@ -2663,6 +2665,94 @@
    "must_not_contain": [
     "continuous partial breathing",
     "Nar2-nvomAk"
+   ],
+   "superseded_by": "t110-systema-his (2026-12-07 17:15: his longer explanation from round 65's card SYSTEMA, under a subheading)"
+  },
+  {
+   "id": "t110-brain-step1-his",
+   "status": "applied",
+   "what": "Step 1 of \"My Brain Feels Damaged\" (B144) is his own version from round 65's card WHO-BRAIN-STEPS, word for word. Mine on it: the links (DMSO, the humic acid evidence, creatine, B-12 and the sniffer to their sections, sniffrelax.com, which he said to link though the site isn't built yet), bold on its first words, \"dilluted\" spelled \"diluted\", the stop moved inside the bracket. Alone it reads Human, High 120 in one window (https://www.pangram.com/history/4a7cbdd7-363e-43e7-9bd2-6783bf8f3e3d)",
+   "joel": "2026-12-07 17:15 local, his round-65 export (review/r65/ANSWERS-R65-20261207-1715.json), card WHO-BRAIN-STEPS, \"revise\", his version; comment: \"probably duplicating info in other places, ideally we can prevent that...\"; and 17:24 local: \"sniffrelax isn't built yet but you can link it anyway\"",
+   "applied_by": "humanize/h91-20261201/apply_h110.py",
+   "must_contain_exact": [
+    "and it can be rubbed onto clean skin, but once it dries out it stops working. Smelling also works, but again, they need to keep smelling. The only way that seems to help continuously is oral ingestion, diluted in whatever drink (if they can handle the taste).",
+    "(especially methylated) are also helpful to smell.",
+    "that contains many of these + other beneficial ingredients, although I find it works best with ayahuasca, loveyhuasca, DMT and 5-MeO-DMT."
+   ],
+   "must_contain": [
+    "[sniffrelax.com](http://sniffrelax.com)"
+   ],
+   "must_not_contain": [
+    "DMSO](#§dmso) immediately."
+   ]
+  },
+  {
+   "id": "t110-systema-his",
+   "status": "applied",
+   "what": "Systema breathing in the Grounding Menu is his own two paragraphs from round 65's card SYSTEMA, word for word, under the subheading \"Systema Breathing\" (his message: a little subheading other mentions can point back to), right after the Breath list. Mine: the heading's two words and the link to systema.innerself.love on his first two words. The item it replaces is out of the Breath list. Under its heading it reads Human, High 150 in one window (https://www.pangram.com/history/eb1d0b03-4464-4127-9b72-28230e881607); the Breath entry, the subsection and Music read High 326 in one window (https://www.pangram.com/history/59d41e77-327f-437f-9dac-94feefa3aaad)",
+   "joel": "2026-12-07 17:15 local, his round-65 export (review/r65/ANSWERS-R65-20261207-1715.json), card SYSTEMA, his comment (the two paragraphs), and his message: \"maybe you can make a little subheading for systema brewathing part so that if it's referenced elsewhere in the article it can point back to that anchor (i think it would hopefully be just minimally referenced in various places, no need for more explanations of it tho)\"",
+   "applied_by": "humanize/h91-20261201/apply_h110.py",
+   "must_contain_exact": [
+    "is more subtle to understand, but can be more relaxing and blissful also. The idea here is to keep your breath flowing continuously (inhaling through the nose), without forcing any timing or volume (it's not a breathwork exercise). Normally we put our breath in the back seat, and we even forget to breathe when we are focused on something \"more important.\" By putting breathing into the driver's seat, as priority number #1, the parasympathetic nervous system takes control automatically, helping to relax all our thoughts and movements.",
+    "As you breathe, imagine the breath going through and infusing into everything the body and mind do. Keep awareness of the breath and awareness of the body as disjoint awareness streams that interweave, rather than hyperfocusing on whether you are breathing or not. It's really amazing the kind of durable flow state this can produce instantly."
+   ],
+   "must_contain": [
+    "#### Systema Breathing",
+    "[Systema breathing](https://systema.innerself.love)"
+   ],
+   "must_not_contain": [
+    "Or try [Systema breathing]",
+    "(the rest-and-digest side)"
+   ]
+  },
+  {
+   "id": "t110-frame-approved",
+   "status": "applied",
+   "what": "The framing paragraph for the guide's two readers, after the Tripsitting chapter's opening: his idea (the tripper is also the sitter of their own trip; the inner adult caring for the inner child, with his Inner Child Therapy guide linked), as he approved it on round 65's card AUDIENCE. In place it reads Human: High 77, Medium 15, High 40, Medium 17 (https://www.pangram.com/history/b80429d2-2bef-4e87-b4ad-548ee30479cb); the High 40 is his sentence, the two Medium are mine",
+   "joel": "2026-12-07 17:15 local, his round-65 export (review/r65/ANSWERS-R65-20261207-1715.json), card AUDIENCE, approved, no comment",
+   "applied_by": "humanize/h91-20261201/apply_h110.py",
+   "must_contain_exact": [
+    "I wrote this for two people: the one tripping and the one sitting with them. If you're tripping alone, you're both, because the tripper is also the sitter of their own trip, and can take the role of the inner adult caring for the inner child (my [Inner Child Therapy guide](http://innerchild.u-dont-exist.com) shows how). When a part talks to the sitter and nobody's sitting with you, do it for yourself."
+   ]
+  },
+  {
+   "id": "t110-chest-approved",
+   "status": "applied",
+   "what": "Chest Pain's last line says \"their pain\" and \"getting them a medical checkup\", like the rest of the section (round 65, WHO-CHEST). Same windows as before: High 51, Medium 11 (a list item above it), High 58 (https://www.pangram.com/history/6b51c83b-aee1-4f55-8aea-825c1543895b)",
+   "joel": "2026-12-07 17:15 local, his round-65 export (review/r65/ANSWERS-R65-20261207-1715.json), card WHO-CHEST, approved",
+   "applied_by": "humanize/h91-20261201/apply_h110.py",
+   "must_contain_exact": [
+    "so even if their pain fades, it could still be worth getting them a medical checkup later."
+   ],
+   "must_not_contain": [
+    "even if you feel the pain fade"
+   ]
+  },
+  {
+   "id": "t110-mh-you-approved",
+   "status": "applied",
+   "what": "\"Get Mental-Health Help If:\" says \"You can't function afterward\" (round 65, WHO-MH-LIST). With that change the list's window went from Human Medium to AI Low, so its last item is said plainly in the same turn (mine, tested: one High window of 119, https://www.pangram.com/history/26d4d672-c58a-4aa7-a79d-14f96de88b72)",
+   "joel": "2026-12-07 17:15 local, his round-65 export (review/r65/ANSWERS-R65-20261207-1715.json), card WHO-MH-LIST, approved",
+   "applied_by": "humanize/h91-20261201/apply_h110.py (the item), apply_h110b.py (the last item)",
+   "must_contain_exact": [
+    "- You can't function afterward\n"
+   ],
+   "must_not_contain": [
+    "The person can't function afterward"
+   ]
+  },
+  {
+   "id": "t110-menu-order-approved",
+   "status": "applied",
+   "what": "The Grounding Menu's Time entry comes before Human, the order his paragraph gives (round 65, MENU-ORDER). Music, Time, Human and Ordinary world read Human, High 224 in one window (https://www.pangram.com/history/3f0adfc5-5b20-42ee-adb1-d38feb2282dd)",
+   "joel": "2026-12-07 17:15 local, his round-65 export (review/r65/ANSWERS-R65-20261207-1715.json), card MENU-ORDER, approved",
+   "applied_by": "humanize/h91-20261201/apply_h110.py",
+   "must_contain": [
+    "Remember it won't feel like this forever"
+   ],
+   "order": [
+    "Remember it won't feel like this forever",
+    "If you want to talk it through, find someone calm"
    ]
   }
  ]
