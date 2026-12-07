@@ -75,7 +75,7 @@ Both groups are staffed by volunteers who are trained in talking with folks duri
 
 # Medical and Brain Rescue
 
-I'd [calm and stabilize the trip](#§too-intense-stabilizers) right where they are, as long as none of the signs on the [Call medics list](#§call-medics-for) above show up and I can keep them from getting hurt. Even from a severe trip, they can come down faster that way than after an ambulance ride and hours in an emergency room.
+I'd [calm and stabilize the trip](#§too-intense-stabilizers) right where they are, as long as none of the signs on the [Call medics list](#§call-medics-for) above show up and I can keep them from getting hurt. Even from a severe trip, they can come down faster that way than after an ambulance ride and hours in an emergency room. Whenever they're conscious, [Systema breathing](#§systema-breathing) can also help them calm down, along with whatever else is recommended here. It's totally safe, free, and accessible to everyone.
 
 In an emergency room, a scared and psychotic-feeling person will often get a benzodiazepine. Don't count on it helping with psychosis, since in some people it brings on a paradoxical reaction, with more agitation or fear. Antipsychotics may work better for psychosis, but they carry their own risks and interactions. The staff also often have no idea what was taken, if anything, so if you do end up there, tell them.
 
@@ -106,7 +106,7 @@ If someone is worried about a bleed, I'd probably skip DMSO, but it depends on h
 2. **While the DMSO is working, ask them what they're actually feeling**, and don't say they're okay until you know enough to say it.
 3. **If they took a psychedelic, use [*Ipomoea pes-caprae*](#§beach-morning-glory) to stop the trip.** I'd rather they lose the rest of the trip than risk their brain.
 4. **If it was MDMA, go to magnesium chloride and the other electrolytes instead** (see [MDMA: Magnesium Alarm](#§mdma-magnesium-alarm)).
-5. **Bring in medical help in parallel** for objective neurological signs, dangerous heat, prolonged or repeated seizure, breathing trouble, severe chest pain, collapse, or when basic stability cannot be established.
+5. **Call medics while you do all this** for anything on the [Call Medics For](#§call-medics-for) list, or if you just can't get them stable.
 
 ## Active Seizure
 
@@ -465,7 +465,7 @@ I wrote this for two people: the one tripping and the one sitting with them. If 
 
 Anything that could let someone hurt themselves in the next five minutes takes priority, so get the car keys out of reach and turn the stove off, and move them away from roads and balconies, or pools of water for that matter. Letting them move around is fine, and pacing can help, but keep them from taking more of any substance or getting into confrontations. And if they want to leave, have someone go with them. Put any weapons away and keep the person away from crowds and strangers. If they want to post their big revelation about the universe, or message an ex, take the phone.
 
-They're feeling overwhelmed, so dim the lights, and clear out the extra people around them.
+They're feeling overwhelmed, so dim the lights, and clear out the extra people around them. If they can follow along, [Systema breathing](#§systema-breathing) will help them calm down too.
 
 Sometimes it can be helpful to remind them where they are and what's happening, since a trip can make them lose track of the fact that they took a substance which has temporary effects.
 
@@ -831,14 +831,14 @@ Sometimes the blockage was medical or environmental rather than psychological. S
 
 When symptoms linger after a trip, people too often put everything into the "I'm broken" bucket, the way children sometimes give up at the slightest difficulty. While a professional can be called in to help at any point, self-diagnostics and basic fix strategies usually obviate the need for one. Try to find the underlying psychological or physical patterns driving the symptoms:
 
-- **Anxiety and fear:** with this pattern, it helps to first figure out what is providing the stimulation for the anxiety. CBT-style reality testing, checking the frightening thought against what's actually happening, is one way to do that which could be explored with a therapist if it persists, but can be done without one to start with. In general, it can help to have grounding/relaxing routines (like morning or bedtime yin yoga, meeting a friend for lunch).
+- **Anxiety and fear:** with this pattern, it helps to first figure out what is providing the stimulation for the anxiety. CBT-style reality testing, checking the frightening thought against what's actually happening, is one way to do that which could be explored with a therapist if it persists, but can be done without one to start with. In general, it can help to have grounding/relaxing routines (like morning or bedtime yin yoga, [Systema breathing](#§systema-breathing), meeting a friend for lunch).
 - **Sleep disturbance and nightmares:** I'd first ensure no more substances are being used, including "normal" ones like coffee, which some people become extra sensitive to after certain psychedelics (especially iboga). Pay attention to sleep hygiene, especially what you eat at what time, and what you might not be processing during the day which then grabs attention at night.
 - **Derealization and depersonalization (when the world, or you yourself, feel unreal):** Is it due to isolation? Rumination (which often goes along with isolation)? Peer and family support are crucial to combat those. Some things that tend to help are related to reconnecting with the feelings in your body: taking walks in nature (with bare feet for grounding to the Earth), doing gentle yin yoga, and [Somatic Experiencing](http://somatic.u-dont-exist.com/), a therapy that works through body sensations.
 - **Visual distortions/Hallucinogen Persisting Perception Disorder (HPPD)-like symptoms:** These can be long-lasting, and people often end up just getting used to it, but it helps to reduce stress and avoid any further use of psychedelics. I'd also try [DMSO](#§dmso), [niacin](#§niacin-flushes-trips-out), and other neuroprotective/restorative treatments.
 - **Social disconnection and shame:** The biggest thing here is if you can find one or two trusted people who won't judge you. Get whatever it is off your chest. If you can't find someone like that, talk to a therapist. You'd be surprised how many people have gone through something like this and come out the other side realizing it wasn't what they made it out to be, myself included. Check [my guide on shame](http://shame.u-dont-exist.com/) for more info.
 - **Existential shock:** This one's pretty normal if someone has a deep journey, especially one they weren't prepared for. It helps to go back one step to focus on loving kindness and sending love to the inner child before getting lost in a philosophical ocean. Finding others who've been through a similar experience could be helpful, or harmful, depending on which rabbit hole it was you fell into. I find reading the Buddhist suttas supremely helpful.
 - **Paranoia or psychosis-like beliefs:** Here we gotta be careful because this can spiral out of control and get dangerous quickly. I'd seek professional support while utilizing the relatively safe and natural antipsychotics mentioned in this guide, like DMSO, [syrian rue OIL](#§syrian-rue-oil-gentler), and niacin.
-- **Somatic hyperarousal:** This is not rumination, but more like akathisia, bodily restlessness. Try gentle movements (that yin yoga again!), slower breathing, grounding, and medical care if the symptoms are severe, unusual or longer-lasting than expected. I'd still go for my trusty relaxing herbs first, like [beach morning glory](#§beach-morning-glory), Syrian rue oil or the [Metta NMT sniffer](#§metta-sniffer-chill-love), and natural antipsychotics like DMSO and niacin.
+- **Somatic hyperarousal:** This is not rumination, but more like akathisia, bodily restlessness. Try gentle movements (that yin yoga again!), slower breathing or [Systema breathing](#§systema-breathing), grounding, and medical care if the symptoms are severe, unusual or longer-lasting than expected. I'd still go for my trusty relaxing herbs first, like [beach morning glory](#§beach-morning-glory), Syrian rue oil or the [Metta NMT sniffer](#§metta-sniffer-chill-love), and natural antipsychotics like DMSO and niacin.
 
 ## Get Mental-Health Help If:
 
