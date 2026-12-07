@@ -66,7 +66,7 @@
   },
   {
    "id": "q5-room-first",
-   "status": "applied",
+   "status": "superseded",
    "what": "Q-5 (a): room before body in all four places; the fourth place, the loop breaker, cut with the Fear/Panic Loop section by his round-28 answer (LOOP-ONCE, 2026-11-09 17:22 UTC: \"i thought i already merged it and cut that section\") | 2026-11-20: B415's line \"Then return to room, body, human, time, and love.\" went with his round-44 paragraph (r44-shadow-p7-his); room before body still holds in the Grounding Menu",
    "joel": "18:59: \"q-5 a\"",
    "must_contain": [
@@ -75,7 +75,8 @@
    "must_not_contain": [
     "body → room",
     "return to body, room"
-   ]
+   ],
+   "superseded_by": "t109-order-his (2026-12-07: his own order paragraph, with time before the person)"
   },
   {
    "id": "q7-charcoal-sentence",
@@ -591,7 +592,7 @@
   },
   {
    "id": "r15-helper-phrase",
-   "status": "applied",
+   "status": "superseded",
    "what": "r15 card HELPER-PHRASE approved, put in by review/apply-20261107/apply_rounds.py (answers: articles/bad-trips/review/r15/ANSWERS-R15-20261107-db.json)",
    "joel": "2026-11-07 12:08 UTC: \"in this case i approved every single suggestion you had from all those rounds\"",
    "must_not_contain": [
@@ -599,7 +600,8 @@
    ],
    "must_contain_exact": [
     "If it helps, you can say to yourself:"
-   ]
+   ],
+   "superseded_by": "t109-b83-his (2026-12-07: his own sentence in place of the paragraph)"
   },
   {
    "id": "r15-helper-grief-cut",
@@ -771,7 +773,7 @@
   },
   {
    "id": "h28-unhookable",
-   "status": "applied",
+   "status": "superseded",
    "what": "Demons, Jinn, Entities, and Shadow Forces, \"unhookable\": his round-22 move carried (\"This is not passivity. It is becoming unhookable.\" said as how it looks); read Human (High and Medium) after the Human base (5a5cb640); no card, the meaning kept (gate bad-trips-2026-11-07a); humanize/h28-20261107/apply_h28.py",
    "joel": "2026-11-07 12:08 UTC: \"you're asking me to approve things that are clearly good\"",
    "must_not_contain": [
@@ -779,7 +781,8 @@
    ],
    "must_contain_exact": [
     "It might look passive, but this is how you become unhookable."
-   ]
+   ],
+   "superseded_by": "t109-demons-his (2026-12-07: he took the sentence out in his check 08079d67)"
   },
   {
    "id": "h28-fruit-of-insight",
@@ -1089,8 +1092,7 @@
    "what": "the room-first order opens the Grounding Menu, after its first paragraph, without \"When the nervous system is on fire, love becomes practical first.\" (review/r32/apply_r32.py)",
    "joel": "2026-11-09 20:08 UTC (review/r32/ANSWERS-R32-20261109-2008.json, GROUND-ORDER, approved): \"we can remove the 2nd line about love becomes practical first\"",
    "must_contain": [
-    "Grounding is love becoming practical.",
-    "A useful order is **room → body → human → time → meaning**. Most people begin with meaning because the experience feels cosmic."
+    "Grounding is love becoming practical."
    ],
    "must_not_contain": [
     "love becomes practical first"
@@ -1098,10 +1100,13 @@
    "order": [
     "## Grounding Menu",
     "Grounding is love becoming practical.",
-    "A useful order is **room → body → human → time → meaning**"
+    "A useful order for grounding starts with noticing"
    ],
    "changed": [
     "2026-11-21 (turn 58): headings renamed by his round-47 picks (review/r47/apply_r47.py)"
+   ],
+   "superseded": [
+    "2026-12-07, turn 109: the order line itself is now his own paragraph (t109-order-his); this check holds the first line he kept"
    ]
   },
   {
@@ -1144,12 +1149,14 @@
    "what": "his Systema line in the Grounding Menu's Breath list, as he wrote it, right after the reduced-breathing line it compares itself with, which stays (named \"Buteyko reduced breathing\", his name for it) though MENU-CUTS had it (review/r33/apply_r33.py)",
    "joel": "2026-11-11 19:54 UTC (review/r33/ANSWERS-R33-20261111-1954.json, MENU-CUTS, approved): \"ok I would like to add next to Buteyko reduced breathing that Systema continuous partial breathing in coordination with relaxed movement and muscular detensioning is excellent for entering a flow state. It helps to watch a video on how to do it prior though, as it's a bit tricky to understand compared to simple reduced breathing.\"",
    "must_contain": [
-    "Systema continuous partial breathing in coordination with relaxed movement and muscular detensioning is excellent for entering a flow state. It helps to watch a video on how to do it prior though, as it's a bit tricky to understand compared to simple reduced breathing.",
     "Or try Buteyko reduced breathing:"
    ],
    "order": [
     "Or try Buteyko reduced breathing:",
-    "Systema continuous partial breathing"
+    "continuous, relaxed breathing, where you're not trying to breathe a certain way"
+   ],
+   "superseded": [
+    "2026-12-07, turn 109: his Systema line is replaced by his new explanation (t109-systema-his: \"it is not like partial breathing\"); this check holds the Buteyko line"
    ]
   },
   {
@@ -1689,8 +1696,11 @@
    "joel": "2026-11-20 18:20 UTC: \"why did you not check b yet? it's high conf hum ... i don't like always telling to go to a doctor, i would use this one ... and that's also high conf hum\"",
    "applied_by": "review/r45/ANSWERS-R45-20261120-1820.json (exported 2026-11-20 18:20:10 UTC), put in by review/r45/apply_r45.py",
    "must_contain_exact": [
-    "It might look passive, but this is how you become unhookable. When you meet a demon with love, the demon has nothing to hook into, since its hooks catch on hatred, fear, pride and grandiosity, not on love.",
+    "When you meet a demon with love, the demon has nothing to hook into, since its hooks catch on hatred, fear, pride and grandiosity, not on love.",
     "If someone's too overwhelmed to send love, because they're sick or too scared to think straight, help them get steady first. Turn the lights down, and get them whatever help they need. Once they can think straight again, you can teach them to send the demon love."
+   ],
+   "superseded": [
+    "2026-12-07, turn 109: he took \"It might look passive, but this is how you become unhookable.\" out in his check 08079d67 (t109-demons-his)"
    ]
   },
   {
@@ -1755,13 +1765,14 @@
   },
   {
    "id": "systema-video",
-   "status": "applied",
+   "status": "superseded",
    "what": "his Systema breathing line links the video he sent, on \"a video\" (the words as he wrote them)",
    "joel": "2026-11-20 22:40 UTC: \"best systema breathing vid i have seen so far: https://www.youtube.com/shorts/Nar2-nvomAk\"",
    "applied_by": "humanize/h62-20261120/apply_c.py",
    "must_contain_exact": [
     "[a video](https://www.youtube.com/shorts/Nar2-nvomAk)"
-   ]
+   ],
+   "superseded_by": "t109-systema-his (2026-12-07: \"just link systema breathing to that\", systema.innerself.love)"
   },
   {
    "id": "r47-headings",
@@ -2596,6 +2607,62 @@
     "Love removes hooks",
     "Practice being the space rather than the storm",
     "a small war is running inside consciousness"
+   ]
+  },
+  {
+   "id": "t109-order-his",
+   "status": "applied",
+   "what": "The Grounding Menu's order line (B252) is his own paragraph from round 64's card ORDER-LINE, word for word; his order puts time before connecting to a person. Two links of mine on his words: \"the environment\" to The First Five Minutes, \"the meaning of the experience\" to After the Storm. As applied the menu's opening reads Human, High 141 and High 148 (https://www.pangram.com/history/1d91ff41-e140-490a-a746-da2626c4be4d); it read AI 24% with the old line (https://www.pangram.com/history/f1590ded-b5ef-4489-8aea-ea475df5c924)",
+   "joel": "2026-12-07 00:45 local, his round-64 export (review/r64/ANSWERS-R64-20261207-0045.json), card ORDER-LINE, his comment",
+   "applied_by": "humanize/h91-20261201/apply_h109.py",
+   "must_contain_exact": [
+    "Then recognizing that time is passing and nothing happening now is permanent. Once reality is established to that degree, connect to someone who can help with co-regulation.",
+    "Most jump straight into the whirlpool of \"what does this mean?\" because the experience feels so extraordinary."
+   ],
+   "must_not_contain": [
+    "room → body → human → time → meaning"
+   ]
+  },
+  {
+   "id": "t109-b83-his",
+   "status": "applied",
+   "what": "The last paragraph of \"Helping? Anchor, Not Guru\" (B83) is his own sentence from round 64's card MANTRA-3X (Revise), word for word, in place of \"Stay present. If it helps, you can say to yourself: ... Can I send love to the one who's suffering?\". The section still reads AI 100% (https://www.pangram.com/history/b5807ffd-8fe9-47d4-abc9-c2cff0e98fd5): the two paragraphs before his are the editor's to rework",
+   "joel": "2026-12-07 00:45 local, his round-64 export (review/r64/ANSWERS-R64-20261207-0045.json), card MANTRA-3X, his version",
+   "applied_by": "humanize/h91-20261201/apply_h109.py",
+   "must_contain_exact": [
+    "Whether you're the tripper or the sitter, the task is to send love to the one who is suffering, in the ways they can best receive it."
+   ],
+   "must_not_contain": [
+    "Stay present.",
+    "I don't have to become it."
+   ]
+  },
+  {
+   "id": "t109-demons-his",
+   "status": "applied",
+   "what": "\"Demons, Jinn, and Entities\" is the text of his check https://www.pangram.com/history/08079d67-08b3-4943-a671-564e3e0d5d28 (Human, High 292, one window), word for word (apply_h109.py --check rebuilds its SHA-256, 53e87ab8...): his new first paragraph (\"because they loved to fight. Sending unconditional love is what they needed, but couldn't ask for.\") and \"It might look passive, but this is how you become unhookable.\" taken out",
+   "joel": "2026-12-07 00:45 local, his round-64 export (review/r64/ANSWERS-R64-20261207-0045.json), card DEMONS: \"a but i fixed the medium sections\"",
+   "applied_by": "humanize/h91-20261201/apply_h109.py",
+   "must_contain_exact": [
+    "I have faced demons and jinn during psychedelic and exorcism-type situations. The most important thing I discovered was that fighting them did not help, because they loved to fight. Sending unconditional love is what they needed, but couldn't ask for."
+   ],
+   "must_not_contain": [
+    "this is how you become unhookable"
+   ]
+  },
+  {
+   "id": "t109-systema-his",
+   "status": "applied",
+   "what": "The Systema item of the Breath list is his explanation of 2026-12-07 nearly word for word, with \"Or try\" in front, a short gloss on \"parasympathetic\", and the name linked to systema.innerself.love, his page for it (the video link goes: his page carries it). The Breath list reads Human High 174 in one window (https://www.pangram.com/history/5447ebe8-6302-4339-ba6c-3f420a88ede3)",
+   "joel": "2026-12-07 00:45 local (humanize/h91-20261201/HIS-MESSAGE-20261207-0045.md): \"it is not like \\\"partial breathing\\\" it's continuos relaxed breathing (not trying to breathe a certain way but ensuring breathing doesn't stop), with the breath going through and infusing into everything the body/mind does. keeping awareness of the breath and awareness of the body as disjoint awareness streams that interweave. this helps put the parasympathetic nervous system into the driver's seat. i have more info at systema.innerself.love so just link systema breathing to that\"",
+   "applied_by": "humanize/h91-20261201/apply_h109.py",
+   "must_contain": [
+    "[Systema breathing](https://systema.innerself.love)",
+    "disjoint awareness streams that interweave"
+   ],
+   "must_not_contain": [
+    "continuous partial breathing",
+    "Nar2-nvomAk"
    ]
   }
  ]

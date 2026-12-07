@@ -1,6 +1,6 @@
 {
- "built": "2026-12-06 23:36 UTC",
- "source_sha256": "6da5f1fb80fc9ee4170bebd8c0ffa5d6bb26b0ba5ecf80dc37cdddc633581b0f",
+ "built": "2026-12-07 02:00 UTC",
+ "source_sha256": "505712127b2d3bd6b426652071c4e892e7282e1b2b831631fc812f80f22fcf11",
  "stages": [
   {
    "id": "start",
@@ -289,6 +289,38 @@
        ],
        "status": "active",
        "anchor": "r-accurate-word--the-word-that-says-exactly-what-the-thing-does"
+      },
+      {
+       "id": "R-one-addressee",
+       "title": "\"You\" is one reader per section, and a switch is said",
+       "fields": {
+        "Rule": "Where an article has two readers (in the bad trips guide, the one tripping and the one looking after them), each section speaks to one of them as \"you\" and to the other as \"they\", from its first sentence to its last. A section that turns to the other reader says so where it turns (\"As the person helping, you ...\", \"If someone's too overwhelmed ..., help them ...\"). A sentence that would flip \"you\" inside a section is said about the same person the section was already speaking to. When work on an article begins, the editor notes who each section speaks to (R-gauge-audience), and reads for flips before anything goes to him; an article with two readers says once, near where they first mix, how its parts divide between them. In the bad trips guide that sentence is his: the one tripping is also the sitter of their own trip, the inner adult caring for the inner child.",
+        "Why": "Joel, 2026-12-07 00:45 local: \"i notice there is some drift sometimes wher eit seems like we move from talking to someone as if they are the tripper vs they are caring for the tripper, that makes the guide look really weird. let's re-read the whole thing and make sure to fix those places. this should also be a general repo rule for every article because i see it in other articles as well sometimes\"",
+        "Example": "bad-trips, the Grounding Menu: every entry speaks to the one tripping (\"Put one hand on your heart\", \"If you want to talk it through, find someone calm\") but Music, which spoke to the helper: \"Use music the person already knows and likes, if you can.\" Said to the same reader as the rest: \"Put on music you already know and like, if you can.\" And \"Chest Pain and Injury\" says \"they\" for the person in pain down to its last line, which had \"even if you feel the pain fade\".",
+        "Checked by": "the clause audit, item 11 (tools/humanization/clause_audit_brief.md); a fresh reader given tools/humanization/his_fixes_brief.md (way 48); a read of the whole article for it when work begins on one with two readers (the first: articles/bad-trips/humanize/h91-20261201/RESULTS-H109.md).",
+        "Stages": "start, sense, check",
+        "Links": "goes with R-one-person; builds on R-gauge-audience",
+        "Replaces": "nothing; lesson bad-trips-2026-12-07a",
+        "Status": "active",
+        "Record": "2026-12-07, his message of 00:45 local (articles/bad-trips/humanize/h91-20261201/HIS-MESSAGE-20261207-0045.md), lesson bad-trips-2026-12-07a."
+       },
+       "stages": [
+        "start",
+        "sense",
+        "check"
+       ],
+       "links": [
+        {
+         "rel": "goes with",
+         "to": "R-one-person"
+        },
+        {
+         "rel": "builds on",
+         "to": "R-gauge-audience"
+        }
+       ],
+       "status": "active",
+       "anchor": "r-one-addressee--you-is-one-reader-per-section-and-a-switch-is-said"
       },
       {
        "id": "R-one-person",
@@ -681,8 +713,8 @@
        "id": "R-shared-links-and-passages",
        "title": "Across his Substack, one link per thing and one copy per shared passage",
        "fields": {
-        "Rule": "Whenever an article mentions something he has a reference link for, it links that link; an article that mentions another of his articles links it, and where it speaks of one part of that article, it links that part (the section's anchor), asking him when unsure which part; a passage several articles share is kept once.",
-        "Why": "Joel, 2026-11-20: \"anytime i mention it in any article you already know to link that one, or if any article mentions another, it links that, or if there are things that should be like snippets that are the same in different articles we can store them once rather than twice\" Joel, 2026-11-28: \"for linking to other substack posts, if i'm specifcally talkinbg about one part of it, link to that part that's relevant (ask if unsure)\"",
+        "Rule": "Whenever an article mentions something he has a reference link for, it links that link; an article that mentions another of his articles links it, and where it speaks of one part of that article, it links that part (the section's anchor), asking him when unsure which part; a passage several articles share is kept once. Where he gives the core of an explanation for a thing (what it is, in his words), every article that explains the thing says that core and links his page for it.",
+        "Why": "Joel, 2026-11-20: \"anytime i mention it in any article you already know to link that one, or if any article mentions another, it links that, or if there are things that should be like snippets that are the same in different articles we can store them once rather than twice\" Joel, 2026-11-28: \"for linking to other substack posts, if i'm specifcally talkinbg about one part of it, link to that part that's relevant (ask if unsure)\" Joel, 2026-12-07 00:45 local, on Systema breathing: \"i have more info at systema.innerself.love so just link systema breathing to that as it will be up to date on my systema findings and explanations. that should also be propagated to any articel that talks about systema make sure the explanations share the common core and link to that.\"",
         "Checked by": "judgment.",
         "Stages": "sense, record",
         "Links": "goes with R-link-not-repeat; goes with R-anchor-links",
@@ -2393,6 +2425,26 @@
        "links": [],
        "status": "active",
        "anchor": "r-way-47--each-study-tucked-behind-a-small-connective-the-citation-trailing-the-inference-and-the-tie-left-out"
+      },
+      {
+       "id": "R-way-48",
+       "title": "\"You\" turns from one reader to the other inside a section",
+       "fields": {
+        "Rule": "In an article with two readers (the one in trouble and the one helping), a section speaks to one of them as \"you\" and the other as \"they\". His note, 2026-12-07: \"we move from talking to someone as if they are the tripper vs they are caring for the tripper, that makes the guide look really weird\".",
+        "Why": "From his fixes: the read against his fixes, way 48, with his words and examples there.",
+        "Checked by": "judgment: a fresh reader with the read against his fixes marks it before a check",
+        "Stages": "sense, humanize",
+        "Replaces": "tools/humanization/his_fixes_brief.md, way 48",
+        "Status": "active",
+        "Record": "way 48 of the read against his fixes (the full text, his words and examples: https://github.com/u-dont-existDOTcom/joel-articles/blob/main/tools/humanization/his_fixes_brief.md)"
+       },
+       "stages": [
+        "sense",
+        "humanize"
+       ],
+       "links": [],
+       "status": "active",
+       "anchor": "r-way-48--you-turns-from-one-reader-to-the-other-inside-a-section"
       },
       {
        "id": "R-read-against-his-fixes",
@@ -4969,7 +5021,7 @@
   }
  ],
  "counts": {
-  "B1": 94,
+  "B1": 96,
   "B2": 13,
   "B3": 28,
   "B4": 15,

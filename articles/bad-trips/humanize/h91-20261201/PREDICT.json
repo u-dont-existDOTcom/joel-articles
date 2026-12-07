@@ -7337,5 +7337,275 @@
   "first_fix": "none: the two paragraphs alone",
   "unchanged": "B295 as the guide has it now",
   "decides": "whether the order line reads AI because of its own words or because of the menu's opening around it, which reads AI as it stands (f1590ded, 24%)"
+ },
+ "ordHis": {
+  "call": "Human",
+  "chance": 0.55,
+  "scope": "section",
+  "lineage": "bad-trips Grounding Menu: the opening with his own order paragraph (round 64, ORDER-LINE) as applied (h110a)",
+  "tells": [
+   "'Grounding is love becoming practical. Choose one or two options rather than all of them.' read AI in every check of this opening (f1590ded and four more)",
+   "'Put one hand on your heart ...' read AI Low in each"
+  ],
+  "human": [
+   "'Most jump straight into the whirlpool of \"what does this mean?\" because the experience feels so extraordinary.', where a model writes 'Most people begin with meaning because the experience feels cosmic.'",
+   "'Once reality is established to that degree, connect to someone who can help with co-regulation.', an order with its reason, where a model writes arrows"
+  ],
+  "humanized": "his own paragraph from the card's comment box, word for word, in place of the order line; two links of mine on his words ('the environment', 'the meaning of the experience')",
+  "diagnosis": "his text in an opening that read AI",
+  "first_fix": "none: a confirmation as applied",
+  "unchanged": "B295 and the entries as the guide has them",
+  "decides": "whether his round-64 versions read the same as applied in their sections, and whether the Systema item made from his message of 2026-12-07 00:45 reads Human High in the Breath list before it goes in"
+ },
+ "ordHisA": {
+  "call": "Human",
+  "chance": 0.85,
+  "scope": "paragraph",
+  "lineage": "bad-trips Grounding Menu: his order paragraph by itself (h110a)",
+  "tells": [
+   "'Then noticing ... Then recognizing ... Then finally' is a run of sentence openers, his own"
+  ],
+  "human": [
+   "'the whirlpool of \"what does this mean?\"', where a model writes 'the search for meaning'",
+   "'nothing happening now is permanent', where a model writes 'this will pass'"
+  ],
+  "humanized": "his paragraph as he typed it on the card, with two links",
+  "diagnosis": "his text",
+  "first_fix": "none",
+  "unchanged": "his version as he sent it on round 64's card ORDER-LINE (the comment box), now B252 of the guide",
+  "decides": "whether his round-64 versions read the same as applied in their sections, and whether the Systema item made from his message of 2026-12-07 00:45 reads Human High in the Breath list before it goes in"
+ },
+ "sysS": {
+  "call": "Human",
+  "chance": 0.5,
+  "scope": "section",
+  "lineage": "bad-trips Grounding Menu: the same opening with the Systema item said from his message (one change from ordHis) (h110a)",
+  "tells": [
+   "the opening's first line",
+   "'This helps put the parasympathetic nervous system (the rest-and-digest side) into the driver's seat.' has a gloss of mine in brackets"
+  ],
+  "human": [
+   "'disjoint awareness streams that interweave', his words, where a model writes 'maintain awareness of both breath and body'",
+   "'not trying to breathe a certain way but ensuring the breathing doesn't stop', where a model writes 'breathe continuously without pauses'"
+  ],
+  "humanized": "his explanation of 2026-12-07 nearly word for word in place of 'Systema continuous partial breathing in coordination with relaxed movement and muscular detensioning ...': 'Or try' in front as the Buteyko item has it, the name linked to systema.innerself.love, a short gloss on 'parasympathetic'",
+  "diagnosis": "his own correction of a line that named it wrongly",
+  "first_fix": "his words in",
+  "unchanged": "every other line of ordHis",
+  "decides": "whether his round-64 versions read the same as applied in their sections, and whether the Systema item made from his message of 2026-12-07 00:45 reads Human High in the Breath list before it goes in"
+ },
+ "sysA": {
+  "call": "Human",
+  "chance": 0.6,
+  "scope": "paragraph",
+  "lineage": "bad-trips Grounding Menu: the Breath list with the Systema item said from his message, by itself (h110a)",
+  "tells": [
+   "'If a breathing method has you hold your breath ... or if anything else worries you medically.' ends on a catch-all caution"
+  ],
+  "human": [
+   "'disjoint awareness streams that interweave', his words, where a model writes 'maintain awareness of both breath and body'",
+   "'until you feel a slight hunger for air', where a model writes 'until comfortable'"
+  ],
+  "humanized": "the Systema item as in sysS; the other three items as the guide has them",
+  "diagnosis": "his correction",
+  "first_fix": "his words in",
+  "unchanged": "the other three items",
+  "decides": "whether his round-64 versions read the same as applied in their sections, and whether the Systema item made from his message of 2026-12-07 00:45 reads Human High in the Breath list before it goes in"
+ },
+ "anchorHis": {
+  "call": "AI",
+  "chance": 0.15,
+  "scope": "section",
+  "lineage": "bad-trips Helping? Anchor, Not Guru: the section with his own last paragraph (round 64, MANTRA-3X) as applied (h110a)",
+  "tells": [
+   "the Zendo sentence's four principles and 'calls for loving awareness' read AI High 99 in both earlier checks (8a37f401, 556cc2f1) and are unchanged"
+  ],
+  "human": [
+   "'in the ways they can best receive it', where a model writes 'with compassion'",
+   "'bro, you're purging ancestral karma' while somebody white-knuckles the carpet, where a model writes 'unhelpful interpretations'"
+  ],
+  "humanized": "his own sentence in place of the paragraph: 'Whether you're the tripper or the sitter, the task is to send love to the one who is suffering, in the ways they can best receive it.'",
+  "diagnosis": "his text after two paragraphs that read AI",
+  "first_fix": "none: a confirmation as applied",
+  "unchanged": "B280 and B82 as the guide has them",
+  "decides": "whether his round-64 versions read the same as applied in their sections, and whether the Systema item made from his message of 2026-12-07 00:45 reads Human High in the Breath list before it goes in"
+ },
+ "b83his": {
+  "call": "AI",
+  "chance": 0.3,
+  "scope": "paragraph",
+  "lineage": "bad-trips Helping? Anchor, Not Guru: his last paragraph with the one before it (h110a)",
+  "tells": [
+   "'calls for loving awareness' and 'are generally less helpful' in B82"
+  ],
+  "human": [
+   "'in the ways they can best receive it', where a model writes 'with compassion'"
+  ],
+  "humanized": "his sentence (27 words) with B82 as its neighbour, B82 as the guide has it",
+  "diagnosis": "his text beside a paragraph that reads AI",
+  "first_fix": "none",
+  "unchanged": "B82 as the guide has it",
+  "decides": "whether his round-64 versions read the same as applied in their sections, and whether the Systema item made from his message of 2026-12-07 00:45 reads Human High in the Breath list before it goes in"
+ },
+ "frameA": {
+  "call": "Human",
+  "chance": 0.65,
+  "scope": "paragraph",
+  "lineage": "bad-trips Tripsitting Yourself or Others: a framing paragraph for the two readers, by itself (h110b)",
+  "tells": [
+   "'you're both:' is a colon reveal",
+   "two balanced sentences, 'If you're tripping alone ...' and 'if you're sitting for someone ...'"
+  ],
+  "human": [
+   "'you are the sitter of your own trip', his idea in his words, where a model writes 'you can be your own guide'",
+   "'the inner adult caring for the inner child', his terms, where a model writes 'practice self-compassion'"
+  ],
+  "humanized": "his idea of 2026-12-07 00:45 written as one paragraph: who the guide's parts talk to, the tripper as the sitter of their own trip and the inner adult caring for the inner child (linked to his guide), and what a sitter does with the parts written to the tripper",
+  "diagnosis": "the guide switches between two readers without saying so",
+  "first_fix": "say it once, his way",
+  "unchanged": "nothing: a new paragraph, not in the guide",
+  "decides": "whether the framing paragraph for the guide's two readers (his idea of 2026-12-07) and two small who-is-you fixes read Human High alone and in their stretches, before they go on round 65's page as cards"
+ },
+ "frameS": {
+  "call": "Human",
+  "chance": 0.6,
+  "scope": "section",
+  "lineage": "bad-trips Tripsitting Yourself or Others: the chapter's opening with the framing paragraph after it (h110b)",
+  "tells": [
+   "the framing paragraph's colon reveal"
+  ],
+  "human": [
+   "'Hello, Lovey Bunny! I hope you are presently well, and if not, I pray that you feel well soon!', where a model writes 'Welcome'",
+   "'when they \"gamble and lose\" with psychedelics', where a model writes 'adverse experiences'"
+  ],
+  "humanized": "the framing paragraph of frameA after the chapter's own opening paragraphs, which are as the guide has them",
+  "diagnosis": "a new paragraph in his chapter opening",
+  "first_fix": "his idea in",
+  "unchanged": "the three opening paragraphs as the guide has them",
+  "decides": "whether the framing paragraph for the guide's two readers (his idea of 2026-12-07) and two small who-is-you fixes read Human High alone and in their stretches, before they go on round 65's page as cards"
+ },
+ "musS": {
+  "call": "Human",
+  "chance": 0.55,
+  "scope": "section",
+  "lineage": "bad-trips Grounding Menu: the Music, Human and Time entries with Music said to the one tripping (h110b)",
+  "tells": [
+   "'for stabilization or grounding' and 'spiritually uplifting'",
+   "'isn't worth forcing on yourself if you dislike it' is my wording"
+  ],
+  "human": [
+   "'like that of Chantress Seba and others on my music page', where a model writes 'calming playlists'",
+   "'since the most reactive person in your life can get you even more worked up', where a model writes 'choose a supportive person'"
+  ],
+  "humanized": "the Music entry's two lines turned from the helper ('the person') to the one tripping ('you'), as every other entry of the menu is; 'I wouldn't force ... on somebody who dislikes it' made 'isn't worth forcing on yourself if you dislike it'",
+  "diagnosis": "one entry of the menu speaks to the helper, the rest to the one tripping",
+  "first_fix": "turn it to you",
+  "unchanged": "the Human and Time entries and the third Music line",
+  "decides": "whether the framing paragraph for the guide's two readers (his idea of 2026-12-07) and two small who-is-you fixes read Human High alone and in their stretches, before they go on round 65's page as cards"
+ },
+ "musS0": {
+  "call": "Human",
+  "chance": 0.5,
+  "scope": "section",
+  "lineage": "bad-trips Grounding Menu: the Music, Human and Time entries as they stand, a baseline (h110b)",
+  "tells": [
+   "'for stabilization or grounding' and 'spiritually uplifting'"
+  ],
+  "human": [
+   "'like that of Chantress Seba and others on my music page', where a model writes 'calming playlists'"
+  ],
+  "humanized": "the three entries as the guide has them today, the baseline for musS (lesson bad-trips-2026-12-06k)",
+  "diagnosis": "baseline",
+  "first_fix": "none: a baseline",
+  "unchanged": "the guide word for word",
+  "decides": "whether the framing paragraph for the guide's two readers (his idea of 2026-12-07) and two small who-is-you fixes read Human High alone and in their stretches, before they go on round 65's page as cards"
+ },
+ "chestS": {
+  "call": "Human",
+  "chance": 0.5,
+  "scope": "section",
+  "lineage": "bad-trips Chest Pain and Injury: the last three blocks with the closing line said about them, not you (h110b)",
+  "tells": [
+   "the six-item list read Low and Medium by itself on its last check"
+  ],
+  "human": [
+   "'I'd just use DMSO + magnesium chloride on the chest, as long as they're fully alert', where a model writes 'consider topical application'"
+  ],
+  "humanized": "'even if you feel the pain fade, it could still be worth having a medical checkup later' made 'even if their pain fades, it could still be worth getting them a medical checkup later', since the section says 'they' for the person in pain",
+  "diagnosis": "the last line turns to the person in pain as you",
+  "first_fix": "keep it they",
+  "unchanged": "B124 and the list as the guide has them",
+  "decides": "whether the framing paragraph for the guide's two readers (his idea of 2026-12-07) and two small who-is-you fixes read Human High alone and in their stretches, before they go on round 65's page as cards"
+ },
+ "chestS0": {
+  "call": "Human",
+  "chance": 0.5,
+  "scope": "section",
+  "lineage": "bad-trips Chest Pain and Injury: the last three blocks as they stand, a baseline (h110b)",
+  "tells": [
+   "the six-item list read Low and Medium by itself on its last check"
+  ],
+  "human": [
+   "'I'd just use DMSO + magnesium chloride on the chest, as long as they're fully alert', where a model writes 'consider topical application'"
+  ],
+  "humanized": "the three blocks as the guide has them today, the baseline for chestS",
+  "diagnosis": "baseline",
+  "first_fix": "none: a baseline",
+  "unchanged": "the guide word for word",
+  "decides": "whether the framing paragraph for the guide's two readers (his idea of 2026-12-07) and two small who-is-you fixes read Human High alone and in their stretches, before they go on round 65's page as cards"
+ },
+ "frame2A": {
+  "call": "Human",
+  "chance": 0.6,
+  "scope": "paragraph",
+  "lineage": "bad-trips Tripsitting Yourself or Others: a second framing paragraph for the two readers, by itself (h110c)",
+  "tells": [
+   "'When a part talks to the sitter' is still talk about the guide's own parts"
+  ],
+  "human": [
+   "'you are the sitter of your own trip', his idea in his words, where a model writes 'you can be your own guide'",
+   "'the inner adult caring for the inner child', his terms, where a model writes 'practice self-compassion'"
+  ],
+  "humanized": "a rewrite, not a tweak (the first try's opening and closing sentences read Medium, Low and AI Low): said in his first person ('I wrote this for two people'), his sentence about the tripper as the sitter of their own trip nearly as he wrote it, and the closing as what to do ('do it for yourself')",
+  "diagnosis": "two sentences about the guide's parts read as a model's",
+  "first_fix": "say who it is for and what to do",
+  "unchanged": "nothing: a new paragraph, not in the guide",
+  "decides": "whether the framing paragraph for the guide's two readers (his idea of 2026-12-07) and two small who-is-you fixes read Human High alone and in their stretches, before they go on round 65's page as cards"
+ },
+ "frame2S": {
+  "call": "Human",
+  "chance": 0.5,
+  "scope": "section",
+  "lineage": "bad-trips Tripsitting Yourself or Others: the chapter's opening with the second framing paragraph after it (h110c)",
+  "tells": [
+   "'When a part talks to the sitter' is still talk about the guide's own parts"
+  ],
+  "human": [
+   "'Hello, Lovey Bunny! I hope you are presently well, and if not, I pray that you feel well soon!', where a model writes 'Welcome'",
+   "'when they \"gamble and lose\" with psychedelics', where a model writes 'adverse experiences'"
+  ],
+  "humanized": "a rewrite, not a tweak (the first try's opening and closing sentences read Medium, Low and AI Low): said in his first person ('I wrote this for two people'), his sentence about the tripper as the sitter of their own trip nearly as he wrote it, and the closing as what to do ('do it for yourself')",
+  "diagnosis": "two sentences about the guide's parts read as a model's",
+  "first_fix": "say who it is for and what to do",
+  "unchanged": "the three opening paragraphs as the guide has them",
+  "decides": "whether the framing paragraph for the guide's two readers (his idea of 2026-12-07) and two small who-is-you fixes read Human High alone and in their stretches, before they go on round 65's page as cards"
+ },
+ "dem395his": {
+  "call": "Human",
+  "chance": 0.75,
+  "scope": "paragraph",
+  "lineage": "bad-trips Demons, Jinn, and Entities: his first paragraph (B395) by itself, as applied from his check 08079d67 (h110d)",
+  "tells": [
+   "none of mine: the paragraph is his; 'The most important thing I discovered was that' is a long lead-in, his own"
+  ],
+  "human": [
+   "'because they loved to fight', where a model writes 'because resistance only strengthens them'",
+   "'what they needed, but couldn't ask for', where a model writes 'love disarms them'"
+  ],
+  "humanized": "his own rewrite of the paragraph, from the section he checked himself (08079d67, Human High 292 in one window)",
+  "diagnosis": "his text",
+  "first_fix": "none",
+  "unchanged": "his paragraph word for word as the guide has it now (B395), from his check 08079d67 of the whole section",
+  "decides": "whether his first Demons paragraph reads Human High by itself, as it does in his check of the section; it is the one block of the section with no check of its own words"
  }
 }

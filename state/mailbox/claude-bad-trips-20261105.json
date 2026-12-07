@@ -4216,6 +4216,36 @@
    ],
    "items": [],
    "recorded_utc": "2026-12-06T23:36Z"
+  },
+  {
+   "turn": "2026-12-07T00:45Z",
+   "lines_of_work": [
+    "bad trips guide"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "universal-dev-architecture main at ea2142c (unchanged, fetched again before the push): suggested-fixes/joel-articles has 6 items, all already in docs/suggested-fixes-ledger.md; nothing new"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "origin/main merged before the push (27100405): four commits, all the neuro de-armoring lane's (its article folder, articles/INDEX.json and its mailbox); no shared rule or tool changed, so way 48 and clause audit item 11 keep their numbers; open pull requests read through the REST API, none new since turn 108; no issue comments since 23:30 UTC"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "HANDOFF-bad-trips.md and OWNER-QUESTIONS.md unchanged by others since turn 108; his message of 00:45 local came with his round-64 export (four answers) and two requests (Systema breathing; who 'you' is); work/substack-system-20261202 read for which live posts mention Systema"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "no queued notifications; round 65's page published as an artifact of this account; the Pangram tab of the built-in browser was used in the background (the pane was hidden, his GitHub tab left in front)"
+    }
+   ],
+   "items": [],
+   "recorded_utc": "2026-12-07T02:02Z"
   }
  ]
 }

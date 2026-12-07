@@ -521,6 +521,14 @@ that still reads the first way.
    reader needs the step to an action. Write the fix in plain words close to his; a model's polished wording of the
    same moves read AI 100%.
 
+48. **"You" turns from one reader to the other inside a section.** In an article with two readers (the one in trouble
+   and the one helping), a section speaks to one of them as "you" and the other as "they". His note, 2026-12-07: "we
+   move from talking to someone as if they are the tripper vs they are caring for the tripper, that makes the guide
+   look really weird". Mark each sentence whose "you" or imperative is a different person from the section's first
+   "you" with no words saying the turn ("Use music the person already knows and likes" among "Put one hand on your
+   heart" and "If you want to talk it through"; "even if you feel the pain fade" after "as long as they're fully
+   alert"), and say which reader the section had been speaking to.
+
 When the text is a rewrite of another, also mark every detail, reason or line it adds that the text it rewrites and its
 section don't already hold (lesson romance-2026-11-22f: a blind rewrite added "my month with a bad knee", a month he never
 gave; his rule: "don't confabulate things about my life").

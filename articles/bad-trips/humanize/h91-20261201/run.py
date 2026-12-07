@@ -30,6 +30,11 @@ def texts(batch, keys):
     (HERE / ('TEXTS-%s.json' % batch)).write_text(json.dumps(out, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     for k, t in out.items():
         print(k, len(t.split()), 'words', hashlib.sha256(t.encode('utf-8')).hexdigest()[:12])
+        if len(t.split()) < 50:
+            # (turn 109) the web app's button stays disabled under 50 words ("Minimum 50 words required for accurate
+            # detection."): ordV4a (43 words) and dem395his (40) were predicted and could never be sent
+            print('  TOO SHORT for the web app (%d words, it takes 50 or more): do not predict it; check it inside its '
+                  'section, or with the paragraph next to it' % len(t.split()))
 
 
 def predict(batch, keys):
