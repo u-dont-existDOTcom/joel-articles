@@ -1,7 +1,7 @@
 # Neuro de-armoring: what I need from Joel
 
-Last updated 2026-12-07, after your answers of 21:32 UTC.
-**Open questions: 0**. **For you to do**: nothing.
+Last updated 2026-12-07, after your "keep going until you need my help" of 22:38 UTC.
+**Open questions: 4** (88 to 91), all four as cards in the whole article on [the marking page](https://claude.ai/artifact/9nENpt9AEJCB43a9Wy5jqn) ([the same cards on GitHub](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1207g/REVIEW-X1207G.md)). **For you to do**: nothing else.
 
 Colours: 🟣 a question for you; 🟠 something for you to do; 🔵 next or in progress; 🟢 done or decided.
 
@@ -11,7 +11,33 @@ whole article, on [the marking page](https://claude.ai/artifact/9nENpt9AEJCB43a9
 
 ## Open questions
 
-None right now.
+**🟣 88. Scenario C, your Scenario A way, with the shower reasons changed** (card W-SCEN-C)
+
+Its shower reasons don't hold as written ("repair proteins (HSPs/PI31)", "transport motors (p38 MAPK)"); what holds is cold water raising dopamine and noradrenaline, and hot baths lowering depression. The whole rewrite reads Human ([check](https://www.pangram.com/history/70eedf77-e311-43f8-9625-99074e67ff6b)).
+
+- a) Approve on the card.
+- b) Revise on the card.
+
+**🟣 89. What is "The Fire"?** (card Q-FIRE)
+
+The Weeks 1–2 rescue line names it first, but the article never says what it is, and neither does your published post.
+
+- a) Say what it is on the card.
+- b) Cut it.
+
+**🟣 90. Weeks 1–2, the lines after the supplement list** (card W-W12)
+
+I can't find any more AI tells here; the card says the ones I fixed. Can you help show me the tells I'm missing?
+
+- a) Revise on the card with your version.
+- b) Leave it for now.
+
+**🟣 91. Weeks 3–7, the PS stop and the UMP and 5-HTP trials** (card W-W37)
+
+With UMP's trip-day warning kept, every try reads AI. I can't find any more AI tells here; the card says the ones I fixed. Can you help show me the tells I'm missing?
+
+- a) Revise on the card with your version.
+- b) Leave it for now.
 
 ## For you to do
 

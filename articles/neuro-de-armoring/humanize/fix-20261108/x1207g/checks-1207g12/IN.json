@@ -1,0 +1,12 @@
+{
+ "gHot": {
+  "lineage": "neuro-de-armoring/TIMELINE-W37-TAIL-X1207G",
+  "scope": "paragraph",
+  "name": "Timeline Weeks 3-7, the hot showers and microdose paragraph by itself",
+  "text": "Hot showers can also help with the numbness, or you can use the hot and cold routine in Scenario C, which is stronger, as long as your heart rate isn't up and your HRV isn't down (see the red line there). Microdosing Tabernanthe elliptica or male iboga can help in this phase too, but only if your heart is OK, which you can find out with an ECG.",
+  "chance": 0.6,
+  "tells": "(read High inside the tail, 001c8b42)",
+  "humanized": "plain register; the second \"No hot showers\" line pointed to Scenario C's red line",
+  "trail": "x1207g: the apply gate checks a paragraph of 50 words or more by itself"
+ }
+}

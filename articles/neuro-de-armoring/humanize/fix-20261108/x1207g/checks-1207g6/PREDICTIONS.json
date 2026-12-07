@@ -1,0 +1,35 @@
+[
+ {
+  "key": "gC3f",
+  "name": "Scenario C add-ons, v6",
+  "lineage": "neuro-de-armoring/VOID-ADDONS-X1207E",
+  "scope": "paragraph",
+  "words": 103,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "06b572588213bf7c1116102915e13bfaffdadf455cd79e088bf90ee712ec430b"
+ },
+ {
+  "key": "gC6f",
+  "name": "Scenario C step 2, v4 with the doubled \"as\" fixed",
+  "lineage": "neuro-de-armoring/SCENARIO-C-STEPS-X1207G",
+  "scope": "paragraph",
+  "words": 116,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "see the ledger record",
+  "sha256": "386c281d5b3dbc0ae0ff1e1b8d3937fc4d0b9b25c162e6e7146a80dcc1a0bc84"
+ },
+ {
+  "key": "gT37fPS",
+  "name": "Timeline Weeks 3-7, PS and agmatine, v6",
+  "lineage": "neuro-de-armoring/TIMELINE-W37-PS-X1207G",
+  "scope": "paragraph",
+  "words": 78,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "827504776b3b98d367e05d32ea235e15fbcb1f6818fc7ea7d086121523d860c4"
+ }
+]

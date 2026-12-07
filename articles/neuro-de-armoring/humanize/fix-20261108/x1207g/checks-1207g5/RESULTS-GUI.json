@@ -1,0 +1,74 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "gT37ePS": {
+   "uuid": "4b064542-44e2-4e1d-a0be-67ff2d17187f",
+   "at": "2026-12-07T22:56:19Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 68,
+   "windows": [
+    [
+     "AI-Generated",
+     "Medium",
+     8,
+     "Reduce or stop taking PS in this phase."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     60,
+     "It lowers your cortisol, which helped when you were wired in Weeks 1–2, but now that you're low-drive and gray, lowering it more will only make you feel more numb. Agmatine can over-brake you in the same direction, so stop it here too, unless it's still clearly helping with acute storms (see the Glutamate Shield)."
+    ]
+   ]
+  },
+  "gC6e": {
+   "uuid": "1d5613d4-2c3d-4ec9-9cac-d4d9b378dcec",
+   "at": "2026-12-07T22:56:08Z",
+   "headline": "AI Detected",
+   "ai": 0.20454715192317963,
+   "words": 123,
+   "windows": [
+    [
+     "Human",
+     "High",
+     62,
+     "Step 2: If the showers aren't enough, you can microdose mushrooms or iboga (see the Nuclear Option for which ones and how much). Mushrooms like the Hillbilly or Mazatapec strains have a balanced, happy, and spiritual effect, and the psilocybin in them stimulates your serotonin 5-HT2A receptors, so it doesn't depend on the dopamine receptors that have gone numb."
+    ],
+    [
+     "Human",
+     "Medium",
+     20,
+     "If you're lacking discipline, male iboga is the one to try, because it activates your \"Inner Father\" (the Animus)."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     41,
+     "One spray of a male iboga nasal spray in the morning is about 150mg of bark, which is enough, and it lasts 12 hours. Just check all the dangerous iboga drug interactions in my full iboga guide before you take it."
+    ]
+   ]
+  },
+  "gC3e": {
+   "uuid": "33941bcc-27cc-4a31-ad1a-8fc2efb57e30",
+   "at": "2026-12-07T22:55:58Z",
+   "headline": "Human Written",
+   "ai": 3.961173836858345e-12,
+   "words": 106,
+   "windows": [
+    [
+     "Human",
+     "High",
+     85,
+     "UMP is the add-on to try before you start chasing more stimulation, if your Void matches the dopamine receptor burnout (DAWS) pattern described in the UMP section, with weak dreams and visuals and a high tolerance to psychedelics. If your Void is more related to poor sleep and a low mood that lacks warmth, try 5-HTP at night instead (see the 5-HTP section), although not at the same time as UMP, and neither of them is meant for making a trip stronger."
+    ],
+    [
+     "Human",
+     "Medium",
+     21,
+     "Cordyceps mushrooms are another option, if your Void is mostly fatigue and low stamina, since they give some people more energy."
+    ]
+   ]
+  }
+ }
+}

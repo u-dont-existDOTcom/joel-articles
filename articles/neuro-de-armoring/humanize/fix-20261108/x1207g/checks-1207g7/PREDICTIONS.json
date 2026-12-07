@@ -1,0 +1,57 @@
+[
+ {
+  "key": "gC45b",
+  "name": "Scenario C showers step, \"a kick\" said plainly",
+  "lineage": "neuro-de-armoring/SCENARIO-C-SHOWERS-X1207G",
+  "scope": "pair",
+  "words": 179,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "2245db94c13533add2370becc6dd83f2c7e09c7f10920f588f9bfc269a26b7d5"
+ },
+ {
+  "key": "gC3g",
+  "name": "Scenario C add-ons, v7",
+  "lineage": "neuro-de-armoring/VOID-ADDONS-X1207E",
+  "scope": "paragraph",
+  "words": 103,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "see the ledger record",
+  "sha256": "423bb3ae1bc3cba200991347f3ff8859e5439ee852bb5d61f1db70d9ddddcd30"
+ },
+ {
+  "key": "gC6g",
+  "name": "Scenario C step 2, v7",
+  "lineage": "neuro-de-armoring/SCENARIO-C-STEPS-X1207G",
+  "scope": "paragraph",
+  "words": 111,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "see the ledger record",
+  "sha256": "6b0a14373ac70a00feab1e93045857e71af4af9cb948fa85f6ca330e0d896276"
+ },
+ {
+  "key": "gT37gS",
+  "name": "Timeline Weeks 3-7, State line with the PS and agmatine stop",
+  "lineage": "neuro-de-armoring/TIMELINE-W37-PS-X1207G",
+  "scope": "paragraph",
+  "words": 62,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "136df4f62b3aa7d80dce8da8e07e8b73011d1e48dcb60b81b8f1837c9cb6bd19"
+ },
+ {
+  "key": "gTail",
+  "name": "Timeline Weeks 3-7 tail to Week 8+, plain",
+  "lineage": "neuro-de-armoring/TIMELINE-W37-TAIL-X1207G",
+  "scope": "stretch",
+  "words": 170,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "c6a1f26d93a8b8ee4a40a49eb85036fcc8c80983feb7171ed668a7193910a55c"
+ }
+]

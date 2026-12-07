@@ -1,0 +1,57 @@
+{
+ "gC12c": {
+  "lineage": "neuro-de-armoring/SCENARIO-C-TOP-X1207G",
+  "scope": "pair",
+  "name": "Scenario C symptoms and fix, v3 plain",
+  "text": "Symptoms: Numbness, boredom, or the urge to relapse. All this is related to DeltaFosB still holding the armor in place (see section C), which can leave you feeling \"dead\" inside.\n\nThe Fix: Use hot and cold showers to stimulate your dopamine and noradrenaline, and if that isn't enough, microdose mushrooms or iboga.",
+  "chance": 0.4,
+  "tells": "figures of speech and ', since' tails as the reasons (gC12, gC3b, gT12b, gT37b AI 100%)",
+  "humanized": "plain, literal words for what each thing does, his agmatine register ('may be especially helpful for', 'is related to'), no idioms",
+  "diagnosis": "gC12 (d4a817e5) AI: \"force a spark\", \"from a different direction\", a which-so chain",
+  "trail": "x1207g"
+ },
+ "gC3c": {
+  "lineage": "neuro-de-armoring/VOID-ADDONS-X1207E",
+  "scope": "paragraph",
+  "name": "Scenario C add-ons, v3 plain",
+  "text": "UMP is the add-on to try before you start chasing more stimulation, if your Void matches the dopamine receptor burnout (DAWS) pattern described in the UMP section, with weak dreams and visuals and a high tolerance to psychedelics. If your Void is more related to poor sleep and a low mood that lacks warmth, try 5-HTP at night instead (see the 5-HTP section). Avoid starting both at the same time, so that you can tell which one is helping, and don't use either of them to intensify a psychedelic trip. If the Void is mostly fatigue and low stamina, cordyceps mushrooms give some people a gentle lift.",
+  "chance": 0.35,
+  "tells": "figures of speech and ', since' tails as the reasons (gC12, gC3b, gT12b, gT37b AI 100%)",
+  "humanized": "plain, literal words for what each thing does, his agmatine register ('may be especially helpful for', 'is related to'), no idioms",
+  "diagnosis": "gC3b (2dd2f36c) AI 100%: reasons as since-tails and idioms (\"the better bet\")",
+  "trail": "x1207g"
+ },
+ "gC67c": {
+  "lineage": "neuro-de-armoring/SCENARIO-C-STEPS-X1207G",
+  "scope": "pair",
+  "name": "Scenario C steps 2 and 3, v3 plain",
+  "text": "Step 2: If the showers aren't enough, you can microdose Hillbilly or Mazatapec mushrooms, which are strains known for a balanced, happy, and spiritual effect, at 100-300mg a day. The psilocybin stimulates your 5-HT2A receptors, which bypasses the \"numb\" receptors.\n\nStep 3: If you're lacking discipline, try microdosing male iboga to activate your \"Inner Father.\" 1 spray of a male iboga nasal spray (equal to about 150mg of bark) in the morning is enough, as it lasts 12 hours. Make sure to check all the dangerous iboga drug interactions in my full iboga guide first.",
+  "chance": 0.4,
+  "tells": "figures of speech and ', since' tails as the reasons (gC12, gC3b, gT12b, gT37b AI 100%)",
+  "humanized": "plain, literal words for what each thing does, his agmatine register ('may be especially helpful for', 'is related to'), no idioms",
+  "diagnosis": "gC67 (8d1a7ee7): Human Low over Step 2's first sentence, AI from the dose on: the dose and Step 3 said as orders",
+  "trail": "x1207g"
+ },
+ "gT12c": {
+  "lineage": "neuro-de-armoring/TIMELINE-W12-PAIR-X1207G",
+  "scope": "pair",
+  "name": "Timeline Weeks 1-2, the PS line and the fuel paragraph, v3",
+  "text": "If PS leaves you feeling flat, or even more wired, that's a sign you're probably not a high-cortisol responder, so drop it.\n\nBHB salts (Strategy A) are for the brain fog at the beginning. If you're the high-cortisol type, start with the PS by itself, and add the salts once you know how the PS is affecting you. Otherwise, take PQQ along with the salts from the start.",
+  "chance": 0.4,
+  "tells": "figures of speech and ', since' tails as the reasons (gC12, gC3b, gT12b, gT37b AI 100%)",
+  "humanized": "plain, literal words for what each thing does, his agmatine register ('may be especially helpful for', 'is related to'), no idioms",
+  "trail": "x1207g; the stretch (two tries, 6574bbae, c56b3cca) narrowed to this pair; the rescue line waits on his answer about \"The Fire\""
+ },
+ "gT37c": {
+  "lineage": "neuro-de-armoring/TIMELINE-W37-TOP-X1207G",
+  "scope": "stretch",
+  "name": "Timeline Weeks 3-7, PS, UMP and 5-HTP lines, v3",
+  "text": "Reduce or stop taking PS here. PS blunts your cortisol, which helped with the wired feeling in the anxiety phase, but this phase is already low-drive and gray, so blunting it more would just deepen the numbness. (If you never felt that wired, high-cortisol state in Weeks 1–2, you probably shouldn't have been taking PS at all.) The same goes for agmatine, which puts a brake on the system in the same direction, so stop it too, unless it's still clearly helping with acute storms without making you any flatter.\n\nThe UMP trial comes first in this phase, if your Void looks like DAWS (see the UMP section for the dose, and keep your choline and DHA/EPA up). It shouldn't take more than 3 to 7 days to tell whether it's helping.\n\n5-HTP is next, if your Void looks more like a serotonin bottleneck, although you'll need to check the list of things you can't combine it with first (see the 5-HTP section, which also has the dose).",
+  "chance": 0.4,
+  "tells": "figures of speech and ', since' tails as the reasons (gC12, gC3b, gT12b, gT37b AI 100%)",
+  "humanized": "plain, literal words for what each thing does, his agmatine register ('may be especially helpful for', 'is related to'), no idioms",
+  "diagnosis": "gT37b (ee9f3281) AI 100%: since-tails",
+  "narrowed": "the same three lines, plain",
+  "trail": "x1207g"
+ }
+}

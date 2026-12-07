@@ -1,0 +1,57 @@
+[
+ {
+  "key": "gC12c",
+  "name": "Scenario C symptoms and fix, v3 plain",
+  "lineage": "neuro-de-armoring/SCENARIO-C-TOP-X1207G",
+  "scope": "pair",
+  "words": 52,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "fa653868b8a46860c89b6197f881715522c5276857aee9c63caead721841e9c9"
+ },
+ {
+  "key": "gC3c",
+  "name": "Scenario C add-ons, v3 plain",
+  "lineage": "neuro-de-armoring/VOID-ADDONS-X1207E",
+  "scope": "paragraph",
+  "words": 107,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "401c657be7a2a408c5ec0b5e9e7457e5bfeb8ecf7813283fd93abe2dc8a14538"
+ },
+ {
+  "key": "gC67c",
+  "name": "Scenario C steps 2 and 3, v3 plain",
+  "lineage": "neuro-de-armoring/SCENARIO-C-STEPS-X1207G",
+  "scope": "pair",
+  "words": 95,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "95d0cb84921f2ea281e1359ef61bf889f0c1cede707d284ed6205446bf5c42a5"
+ },
+ {
+  "key": "gT12c",
+  "name": "Timeline Weeks 1-2, the PS line and the fuel paragraph, v3",
+  "lineage": "neuro-de-armoring/TIMELINE-W12-PAIR-X1207G",
+  "scope": "pair",
+  "words": 68,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "d6ceaf1d0fd0fa05bb849ea5a06004905c448b077e7caa101f3ed3a2cd449507"
+ },
+ {
+  "key": "gT37c",
+  "name": "Timeline Weeks 3-7, PS, UMP and 5-HTP lines, v3",
+  "lineage": "neuro-de-armoring/TIMELINE-W37-TOP-X1207G",
+  "scope": "stretch",
+  "words": 168,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "69ee311d1547d083f7deabc3a55a5f8050330332738d4f6f70cdcbc46c71ad2a"
+ }
+]

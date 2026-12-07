@@ -1,0 +1,35 @@
+{
+ "gC45c": {
+  "lineage": "neuro-de-armoring/SCENARIO-C-SHOWERS-X1207G",
+  "scope": "pair",
+  "name": "Scenario C showers step, the claim inside its study sentence",
+  "text": "Step 1: Take a shower as hot as you can safely handle for 3 minutes, then turn it to max cold for 1 minute, and do that 3 times, always ending on cold. We know from a study where people sat in 14°C water for an hour that the cold raised their dopamine by 250% and their noradrenaline by 530% (Šrámek, et al, 2000), and a minute of cold is a smaller dose of the same thing. Heat seems to lift a low mood too, since in a small trial, depressed people who took 40°C baths twice a week were less depressed within 2 weeks than people given a sham treatment (Naumann, et al, 2017).\n\nBut if your heart rate is above your usual resting rate, or your HRV is down, skip the heat and stay with lukewarm-to-cold until your heart rate is back down to your usual resting rate, and under 90 BPM. Heat raises your heart rate the way exercise does, and that can reinforce the armor (see the Metabolic Red Line).",
+  "chance": 0.6,
+  "tells": "a 6-word claim sentence alone between long ones",
+  "humanized": "edit only: the claim folded into the study sentence (\"that the cold raised their dopamine\")",
+  "diagnosis": "gC4 and gC45b (93e3a846, d99c9547): Human Medium over that one short sentence both times",
+  "trail": "x1207g, from a near miss"
+ },
+ "gC3h": {
+  "lineage": "neuro-de-armoring/VOID-ADDONS-X1207E",
+  "scope": "paragraph",
+  "name": "Scenario C add-ons, v8",
+  "text": "UMP is the add-on to try before you start chasing more stimulation, if your Void matches the dopamine receptor burnout (DAWS) pattern described in the UMP section, with weak dreams and visuals and a high tolerance to psychedelics. If your Void is more related to poor sleep and a low mood that lacks warmth, try 5-HTP at night instead (see the 5-HTP section), although not at the same time as UMP, and neither of them is meant for making a trip stronger. Cordyceps mushrooms give some people more energy, which can help if your Void is mostly fatigue and low stamina.",
+  "chance": 0.5,
+  "tells": "the cordyceps sentence opening on its condition or a label",
+  "humanized": "edit only: what cordyceps does first, then who it helps",
+  "diagnosis": "gC3e Medium and gC3g Low over the cordyceps sentence (33941bcc, f7df8df7)",
+  "trail": "x1207g, from a near miss"
+ },
+ "gT37h": {
+  "lineage": "neuro-de-armoring/TIMELINE-W37-PS-X1207G",
+  "scope": "pair",
+  "name": "Timeline Weeks 3-7, the PS stop as one sentence, with the UMP line after it",
+  "text": "Since you're not wired anymore, you can reduce or stop the PS and the agmatine here, as they would only add to the numbness (see Part 2 and the Glutamate Shield), unless the agmatine is still clearly helping with acute storms.\n\nStart the UMP trial first in this phase if your Void looks like DAWS. The dose is in the UMP section, and you'll need to keep your choline and DHA/EPA up while you're on it. It shouldn't take more than 3 to 7 days to tell whether it's helping.",
+  "chance": 0.5,
+  "tells": "a paragraph that only gives orders",
+  "humanized": "one sentence, its reason first (\"Since you're not wired anymore\"), checked with the UMP line it now leads into (under 50 words alone)",
+  "diagnosis": "six tries AI as its own paragraph (last e00dca29)",
+  "trail": "x1207g"
+ }
+}

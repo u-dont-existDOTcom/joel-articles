@@ -1,0 +1,35 @@
+[
+ {
+  "key": "gC45c",
+  "name": "Scenario C showers step, the claim inside its study sentence",
+  "lineage": "neuro-de-armoring/SCENARIO-C-SHOWERS-X1207G",
+  "scope": "pair",
+  "words": 174,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "75900c4acd50c3e4c24880d5e05a141264733b0897d046cf9f0a468bbf1bd23a"
+ },
+ {
+  "key": "gC3h",
+  "name": "Scenario C add-ons, v8",
+  "lineage": "neuro-de-armoring/VOID-ADDONS-X1207E",
+  "scope": "paragraph",
+  "words": 101,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "7b5f6de1c7fabb7a5e1abac85a939135ed1b62a6c1c20a494654c5121b925667"
+ },
+ {
+  "key": "gT37h",
+  "name": "Timeline Weeks 3-7, the PS stop as one sentence, with the UMP line after it",
+  "lineage": "neuro-de-armoring/TIMELINE-W37-PS-X1207G",
+  "scope": "pair",
+  "words": 90,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "4888b77e7fa66a78c36f145b02701908e4fd4df6cd74cf1ede27bad683162371"
+ }
+]

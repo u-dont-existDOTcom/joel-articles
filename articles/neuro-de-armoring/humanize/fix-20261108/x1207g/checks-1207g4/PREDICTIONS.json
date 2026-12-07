@@ -1,0 +1,46 @@
+[
+ {
+  "key": "gC3d",
+  "name": "Scenario C add-ons, v4",
+  "lineage": "neuro-de-armoring/VOID-ADDONS-X1207E",
+  "scope": "paragraph",
+  "words": 113,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "33c5134b4c1605d4ca823971757e6c04888706714881747a22a05ee05c6fe9c5"
+ },
+ {
+  "key": "gC6d",
+  "name": "Scenario C step 2 merged, v4",
+  "lineage": "neuro-de-armoring/SCENARIO-C-STEPS-X1207G",
+  "scope": "paragraph",
+  "words": 116,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "33a81e720b1001206ff6f56a697a4132604f6c7ef6375782829f1de24f2fd00a"
+ },
+ {
+  "key": "gT37dPS",
+  "name": "Timeline Weeks 3-7, PS and agmatine, v4",
+  "lineage": "neuro-de-armoring/TIMELINE-W37-PS-X1207G",
+  "scope": "paragraph",
+  "words": 89,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "85211844d7fb8a61870b26acbbeff692586cfafd1a85a44dc991c02ae4707fab"
+ },
+ {
+  "key": "gT37dUH",
+  "name": "Timeline Weeks 3-7, UMP and 5-HTP, v4",
+  "lineage": "neuro-de-armoring/TIMELINE-W37-UMP5HTP-X1207G",
+  "scope": "pair",
+  "words": 89,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "ab37446773aa9643abb28a69dc388267382078ec0d93a9ffc25917290506b283"
+ }
+]

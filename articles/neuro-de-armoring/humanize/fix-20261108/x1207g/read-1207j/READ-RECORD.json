@@ -1,0 +1,56 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "articles/neuro-de-armoring/humanize/fix-20261108/x1207g/read-1207j-REWRITE.md",
+ "coverage": [
+  "ab866bb42e864642"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "ab866bb42e864642"
+   ],
+   "now": "Hot showers can also help with the numbness, and the hot and cold routine in Scenario C is the stronger option, but skip the heat in both if your heart rate is up or your HRV is down (see the Metabolic Red Line).",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.2",
+   "severity": 1,
+   "kind": "vaguer",
+   "block_hashes": [
+    "ab866bb42e864642"
+   ],
+   "now": "Hot showers can also help with the numbness, and the hot and cold routine in Scenario C is the stronger option, but skip the heat in both if your heart rate is up or your HRV is down (see the Metabolic Red Line).",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.3",
+   "severity": 1,
+   "kind": "vaguer",
+   "block_hashes": [
+    "ab866bb42e864642"
+   ],
+   "now": "Microdosing Tabernanthe elliptica or male iboga can help in this phase too, but only if your heart is OK, which you can find out with an ECG.",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "kept",
+   "severity 1: the hot and cold routine is all heat and cold, so skipping the heat leaves lukewarm-to-cold, as Scenario C's red line says",
+   1
+  ],
+  "F1.2": [
+   "kept",
+   "severity 1: HRV is spelled out and explained at the Metabolic Red Line, which the sentence links",
+   1
+  ],
+  "F1.3": [
+   "kept",
+   "severity 1: the published timeline's Weeks 3-7 steps are each tried one at a time (his paragraph above), so an option is what it is",
+   1
+  ]
+ }
+}

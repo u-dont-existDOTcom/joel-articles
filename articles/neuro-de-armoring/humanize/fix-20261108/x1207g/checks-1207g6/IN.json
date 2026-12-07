@@ -1,0 +1,35 @@
+{
+ "gC3f": {
+  "lineage": "neuro-de-armoring/VOID-ADDONS-X1207E",
+  "scope": "paragraph",
+  "name": "Scenario C add-ons, v6",
+  "text": "UMP is the add-on to try before you start chasing more stimulation, if your Void matches the dopamine receptor burnout (DAWS) pattern described in the UMP section, with weak dreams and visuals and a high tolerance to psychedelics. If your Void is more related to poor sleep and a low mood that lacks warmth, try 5-HTP at night instead (see the 5-HTP section), although not at the same time as UMP, and neither of them is meant for making a trip stronger. Some people also get more energy from cordyceps mushrooms, which can help if your Void is mostly fatigue and low stamina.",
+  "chance": 0.6,
+  "tells": "the cordyceps line as a label (\"another option\") with a since-tail",
+  "humanized": "edit only: the cordyceps sentence said from the people it helps",
+  "diagnosis": "gC3e (33941bcc) Human High then Medium over the cordyceps sentence",
+  "trail": "x1207g, from a near miss"
+ },
+ "gC6f": {
+  "lineage": "neuro-de-armoring/SCENARIO-C-STEPS-X1207G",
+  "scope": "paragraph",
+  "name": "Scenario C step 2, v4 with the doubled \"as\" fixed",
+  "text": "Step 2: If the showers aren't enough, you can microdose mushrooms or iboga (see the Nuclear Option for which ones and how much). Mushrooms like the Hillbilly or Mazatapec strains have a balanced, happy, and spiritual effect, and the psilocybin in them stimulates your serotonin 5-HT2A receptors, so it doesn't depend on the dopamine receptors that have gone numb. If you're lacking discipline, male iboga is the one to try, because it activates your \"Inner Father\" (the Animus). For that, 1 spray of a male iboga nasal spray (about 150mg of bark) in the morning is enough, since it lasts 12 hours, but check all the dangerous iboga drug interactions in my full iboga guide first.",
+  "chance": 0.55,
+  "tells": "two \"as\" clauses in the iboga half",
+  "humanized": "edit only from v4 (e9ef92dc): \"because\", \"since\"",
+  "diagnosis": "gC6e (1d5613d4) split the dose sentence and read AI Low there; v4 was the near miss",
+  "trail": "x1207g, from a near miss"
+ },
+ "gT37fPS": {
+  "lineage": "neuro-de-armoring/TIMELINE-W37-PS-X1207G",
+  "scope": "paragraph",
+  "name": "Timeline Weeks 3-7, PS and agmatine, v6",
+  "text": "By now the wired feeling from Weeks 1–2 should be mostly gone, so you can reduce or stop the PS. It lowers your cortisol, which is what helped with the wired feeling, but in a low-drive, gray phase like this one, lowering it more will only make you more numb. Agmatine puts the same kind of brake on your system, so unless it's still clearly helping with acute storms, you can stop that too (see the Glutamate Shield).",
+  "chance": 0.45,
+  "tells": "every version opened on the order \"Reduce or stop ...\"",
+  "humanized": "starts from where the reader is (the wired feeling mostly gone), then the order, then why",
+  "diagnosis": "gT37ePS (4b064542) AI 100%, a fourth time, with the repeats already cut",
+  "trail": "x1207g"
+ }
+}

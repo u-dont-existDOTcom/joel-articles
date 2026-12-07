@@ -1,0 +1,139 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "articles/neuro-de-armoring/humanize/fix-20261108/x1207g/read-1207i-REWRITE.md",
+ "coverage": [
+  "2b51ca9cc068cb71",
+  "368f18acacf18811",
+  "370b63f7140e37c2",
+  "57bcf4c2cc62ddbd",
+  "618c78efc03b3f6f",
+  "7555a4e34c6fcb25",
+  "cd32f0b551f835e4",
+  "e1730465d1e3edff",
+  "f94e3d5a23c087e5"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 2,
+   "kind": "lost",
+   "block_hashes": [
+    "370b63f7140e37c2"
+   ],
+   "now": "If PS leaves you feeling flat, or even more wired, that's a sign you're probably not a high-cortisol responder, so drop it.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.2",
+   "severity": 1,
+   "kind": "vaguer",
+   "block_hashes": [
+    "370b63f7140e37c2"
+   ],
+   "now": "If PS leaves you feeling flat, or even more wired, that's a sign you're probably not a high-cortisol responder, so drop it.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.3",
+   "severity": 2,
+   "kind": "lost",
+   "block_hashes": [
+    "cd32f0b551f835e4"
+   ],
+   "now": "Start the UMP trial first in this phase if your Void looks like DAWS.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.4",
+   "severity": 3,
+   "kind": "lost",
+   "block_hashes": [
+    "cd32f0b551f835e4"
+   ],
+   "now": "The dose is in the UMP section, and you'll need to keep your choline and DHA/EPA up while you're on it.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.5",
+   "severity": 2,
+   "kind": "lost",
+   "block_hashes": [
+    "cd32f0b551f835e4"
+   ],
+   "now": "It shouldn't take more than 3 to 7 days to tell whether it's helping.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.6",
+   "severity": 2,
+   "kind": "lost",
+   "block_hashes": [
+    "368f18acacf18811"
+   ],
+   "now": "After that, if your Void looks more like a serotonin bottleneck, you can trial 5-HTP, although first you'll need to check the list of things you can't combine it with in the 5-HTP section, where you'll also find the dose.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.7",
+   "severity": 2,
+   "kind": "unclear",
+   "block_hashes": [
+    "368f18acacf18811"
+   ],
+   "now": "After that, if your Void looks more like a serotonin bottleneck, you can trial 5-HTP, although first you'll need to check the list of things you can't combine it with in the 5-HTP section, where you'll also find the dose.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.8",
+   "severity": 2,
+   "kind": "unclear",
+   "block_hashes": [
+    "f94e3d5a23c087e5"
+   ],
+   "now": "Hot showers can also help with the numbness, or you can use the hot and cold routine in Scenario C, which is stronger, as long as your heart rate isn't up and your HRV isn't down (see the red line there).",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "not",
+   "Weeks 1-2's PS, fuel and rescue lines don't go in; the agmatine stop-sign line stays as published, and the 87a line goes to him on a card",
+   2
+  ],
+  "F1.2": [
+   "not",
+   "Weeks 1-2's PS line doesn't go in (with F1.1); the published rule stays",
+   1
+  ],
+  "F1.3": [
+   "not",
+   "the UMP and 5-HTP lines don't go in: their faithful versions, signs and warning kept, read AI (f88e6f8c, 7b318bed); they go to him on a card",
+   2
+  ],
+  "F1.4": [
+   "not",
+   "as F1.3; the trip-day warning stays as published, and every version offered keeps it",
+   3
+  ],
+  "F1.5": [
+   "not",
+   "as F1.3",
+   2
+  ],
+  "F1.6": [
+   "not",
+   "as F1.3",
+   2
+  ],
+  "F1.7": [
+   "not",
+   "as F1.3",
+   2
+  ],
+  "F1.8": [
+   "fixed",
+   "the ban now covers both showers and names the Metabolic Red Line: 'but skip the heat in both if your heart rate is up or your HRV is down (see the Metabolic Red Line)' (3f7f0eb2 Human High); read again in read-1207j",
+   2
+  ]
+ }
+}
