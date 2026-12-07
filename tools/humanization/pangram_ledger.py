@@ -35,10 +35,10 @@ its tries (ten for a paragraph, pair, heading or sentence, whatever its scores, 
 saying why more checks help; two for a section, stretch or whole article); a submission of the
 lineage has no result yet (recover it from Pangram's History, or `void` it if it was never sent); an earlier try of the
 lineage failed and no diagnosis is given; the last two results of the lineage were misses and neither is explained (stop and
-ask Joel: "I can't find AI tells here, and here are the human tells I see, but it doesn't pass. Can you explain?",
-naming as human tells only what a model tends not to write, each with what a model would write instead:
-tools/humanization/human_tells.md); a human tell quotes a phrase without saying what a model would write in its place
-(lesson neuro-2026-11-27g); or the
+ask Joel on the marking page, with the paragraph in the whole article: "I can't find any more AI tells here; these are the
+ones I fixed: ... can you help show me the tells I'm missing?", naming no human tells of your own (lesson
+neuro-2026-12-07b); a human tell given as evidence quotes a phrase and says what a model would write in its place
+(lesson neuro-2026-11-27g, tools/humanization/human_tells.md); or the
 same text (same SHA-256) was already submitted in the lineage (read the cached result instead). A forecast is never a
 reason to skip a check a rule requires, and the counter is the floor of the budget rule, not all of it: the rule's diagnosis
 and stop conditions still need a person's judgment.
@@ -359,8 +359,9 @@ def blocks(recs, lineage, scope, detector=None, after_fix=None, trail=None):
                                                'lineage only' if trail else ''))
     done = [p for p in line if p['result']]
     if len(done) >= 2 and all(is_miss(p) and not p['explain'] for p in done[-2:]):
-        out.append('the last two predictions of lineage %s missed and neither is explained: stop and ask Joel ("I can\'t find '
-                   'AI tells here, and here are the human tells I see, but it doesn\'t pass. Can you explain?")' % lineage)
+        out.append('the last two predictions of lineage %s missed and neither is explained: stop and ask Joel on the marking page, in '
+                   'the whole article ("I can\'t find any more AI tells here; these are the ones I fixed: ... can you help show me '
+                   'the tells I\'m missing?"), naming no human tells of your own (lesson neuro-2026-12-07b)' % lineage)
     return out
 
 

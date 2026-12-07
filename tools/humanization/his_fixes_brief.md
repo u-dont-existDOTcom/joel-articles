@@ -543,6 +543,29 @@ that still reads the first way.
    Low to High; told to edit only, a blind writer came within AI-Assisted 16%; told to rewrite, AI 76%
    (articles/neuro-de-armoring/humanize/fix-20261108/x1207d/RESULTS.md).
 
+50. **A protocol block that reads like a condensed instruction manual.** Scenario A, read for the reader by me (the
+   slogan said as its reason, the sigh explained, the steps given their why) and still AI 100% in every arrangement,
+   labels on or off. His fix (2026-12-07, question 85; Human High in one window): he "removed some stuff that didn't
+   belong, merged, clarified, and organizede the first part": the Perry-Sequence heading and the Reasoning Brain line,
+   which restate Part 1, went; the mechanism became one sentence naming both of Perry's approaches, "The Fix: Cool the
+   signaling down first, using Perry's heart rhythm & brainstem regulation approach, and then use his visual
+   distraction approach to jam the brain's reconsolidation process before this new trauma replay gets saved as another
+   trauma memory on top of the old ones"; the symptoms got their cause, "All this is related to your brain's signal
+   transmission firing too hot"; the step titles went, and the step that was only a heart-rate check stopped being a
+   step. He also put in his Systema line and reversed my wrong PS advice. "it really didn't read well so i'm surprised
+   you couldn't tell that." (articles/neuro-de-armoring/humanize/fix-20261108/x1207f/RESULTS.md)
+
+51. **An instruction paragraph packed with rules, an instruction said twice.** My agmatine paragraph, eight versions AI
+   100%. His fix (question 86; five steps, the last Human High in one window): every instruction written out for the
+   reader with its subject ("Try agmatine when your brain is experiencing ...", "This supplement may be especially
+   helpful for alleviating ...", "you can get more benefit by going up to 500mg once or twice a day, but don't go above
+   that", "Agmatine isn't a good idea if ...", "It's also contraindicated if your blood pressure runs low, since it could
+   lower that even more"), then the redundant instructions cut: the 12–24 hour alternative to skipping it on a D-Serine
+   day flipped it to Human, and the brake reason that restated the Warning took the last Low window to High; he split
+   it into two paragraphs. "the ai tells are that it looks like a condensed instruction manual and has lots of lists and
+   some redundancy, surprised you can't see that." Blind writers given these lessons cut and reordered but kept the
+   packed sentences, and read AI 100% (five tries).
+
 When the text is a rewrite of another, also mark every detail, reason or line it adds that the text it rewrites and its
 section don't already hold (lesson romance-2026-11-22f: a blind rewrite added "my month with a bad knee", a month he never
 gave; his rule: "don't confabulate things about my life").

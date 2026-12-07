@@ -636,7 +636,10 @@ def links_gate(a):
              'with --links-ok "where it comes from".' % text)
 
 
-CHOICE = re.compile(r'\*\*\d+[a-z]\*\*')   # "**12a** cut it; **12b** keep it": a lettered choice on a questions page
+CHOICE = re.compile(r'\*\*\d+[a-z]\*\*|^\s*- [a-z]\) \S')   # "**12a** cut it; **12b** keep it", or a "- a) Yes" line:
+# a lettered choice on a questions page. The second form is the one render_questions.py lays out ("**🟣 85. Title**" and
+# "- a) ..." under it); the gate missed it until 2026-12-07 (lesson neuro-2026-12-07b; Joel, 2026-12-07 21:32 UTC: "i
+# also don't know why you aren't showing me the cards in context of the whole article").
 
 
 def page_check(article, added_lines, changed_names, no_page=None):
@@ -649,7 +652,9 @@ def page_check(article, added_lines, changed_names, no_page=None):
     asked = [l.strip() for l in added_lines if CHOICE.search(l)]
     if not asked:
         return 'pass', ''
-    page = re.compile(r'^articles/%s/review/r\d+/REVIEW-R\d+\.(md|html|json)$' % re.escape(article))
+    # the round's page: review/rN/REVIEW-RN.* (the bad trips lane), or a REVIEW-*.{md,html,json} anywhere in the
+    # article's folder (the neuro lane builds its pages in its fix rounds, e.g. humanize/fix-20261108/dmso/REVIEW-X1113A)
+    page = re.compile(r'^articles/%s/(?:.+/)?REVIEW-[A-Z0-9-]+\.(md|html|json)$' % re.escape(article))
     if any(page.match(n) for n in changed_names):
         return 'pass', ''
     text = '\n'.join('  ' + l[:160] for l in asked[:6])
@@ -662,8 +667,12 @@ def page_gate(a):
     """Refuse a push whose questions page gains choices about the article's text with no marking page beside it."""
     if not a.article:
         return ''
-    q = 'articles/%s/OWNER-QUESTIONS.md' % a.article
-    diff = run(['git', 'diff', 'origin/main', '--', q], check=False).stdout.split('\n')
+    # wherever the lane keeps its questions page: articles/X/OWNER-QUESTIONS.md, or one folder down (the neuro, nibbana,
+    # inner signal and communities lanes); the gate read only the first and missed the neuro lane's 80 to 87
+    qs = [str(f.relative_to(REPO)) for f in sorted((REPO / 'articles' / a.article).glob('**/OWNER-QUESTIONS.md'))
+          if len(f.relative_to(REPO / 'articles' / a.article).parts) <= 3]
+    diff = run(['git', 'diff', 'origin/main', '--'] + (qs or ['articles/%s/OWNER-QUESTIONS.md' % a.article]),
+               check=False).stdout.split('\n')
     added = [l[1:] for l in diff if l.startswith('+') and not l.startswith('+++')]
     names = set(run(['git', 'diff', '--name-only', 'origin/main'], check=False).stdout.split('\n'))
     names |= set(run(['git', 'ls-files', '--others', '--exclude-standard'], check=False).stdout.split('\n'))

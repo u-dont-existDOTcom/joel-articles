@@ -386,6 +386,182 @@
    ],
    "status": "open",
    "closes_when": "a fresh writer, given the lessons and his fixes brief without this paragraph's fix, rewrites the before so it reads Human High by itself in Pangram, keeping every fact, source and the order of points"
+  },
+  {
+   "id": "neuro-scenario-a-manual-20261207",
+   "kind": "protocol block that reads like a condensed instruction manual: label lines, a heading and a slogan line that don't belong, short steps; every line read for the reader and still AI 100%",
+   "lane": "neuro-de-armoring",
+   "article": "neuro-de-armoring",
+   "paragraph": "Part 4, Scenario A: The \"Glutamate Storm\"",
+   "his_words": "85 ... removed some stuff that didn't belong, merged, clarified, and organizede the first part ... clarified and organized a bit more, now all human high ... it really didn't read well so i'm surprised you couldn't tell that",
+   "his_words_at": "2026-12-07 21:32 UTC",
+   "his_words_file": "articles/neuro-de-armoring/humanize/fix-20261108/x1207f/HIS-ANSWERS-20261207-2132.md",
+   "same_kind_before": [
+    "neuro-dmso-evidence-20261207 (edit only from a near miss)"
+   ],
+   "context": "Part 4, The Jammer (acute symptom management): Scenario A is what to do when a storm of anxiety, rage or flashbacks hits. Part 1 has already explained the Metabolic Red Line (a racing heart means the reasoning brain is offline) and section E, memory reconsolidation and the visual jamming game.",
+   "before": "Symptoms: Anxiety, rage, an \"itchy\" brain, racing thoughts, flashbacks.\n\nMechanism: Your brain is firing too hot, so you need to cool it down first, and then jam the reconsolidation before the memory gets saved again (see section E).\n\nThe Perry-Sequence (Rhythmic First, Visual Second)\n\nWhile your heart rate is up, or your heart-rate variability (HRV) is way down, your \"Reasoning Brain\" is offline (see the Metabolic Red Line), so the rhythm has to come before anything you would think through.\n\nStep 1: Rhythmic Regulation (Brainstem): For 5 minutes, do something rhythmic and repetitive, like walking, drumming on your thighs, or \"Therapeutic Sighing\" (two breaths in through the nose, then a long sigh out).\n\nStep 2: Check Your Baseline: Once your heart rate is back down to your usual resting rate, and under 90 BPM, your cortex is back online and can take on the jammer. Phosphatidylserine (PS, see Part 2) won't help in the moment like this, since it's a daily baseline that makes these storms hit less often and less hard.\n\nStep 3: Apply the Jammer: Now play Tetris or the Color-Path Connect game to overwrite the visual memory.",
+   "before_check": "https://www.pangram.com/history/adf38681-09b0-4b2d-9fb6-c568a6b0fcab",
+   "before_result": "AI Generated 100%: AI High 195",
+   "after": "Symptoms: Anxiety, rage, an \"itchy\" brain (not quite at ease but hard to explain), racing thoughts, or flashbacks. All this is related to your brain's signal transmission firing too hot. \n\nThe Fix: Cool the signaling down first, using Perry's heart rhythm & brainstem regulation approach, and then use his visual distraction approach to jam the brain's reconsolidation process before this new trauma replay gets saved as another trauma memory on top of the old ones (see section E).\n\nStep 1: For 5 minutes, do something rhythmic and repetitive, like walking, drumming on your thighs, or \"Therapeutic Sighing\" (two breaths in through the nose, then a long sigh out). [Systema breathing](systema.innerself.love) is my favorite, but it's almost deceptively simple, to the point that people often can't figure it out at first. \n\nOnce your heart rate is back down to your usual resting rate, and under 90 BPM, your cortex is back online and can take on the jammer. Phosphatidylserine (PS, see Part 2) or other relaxing supplements like DMSO can also help.\n\nStep 2: Apply the Jammer approach by playing Tetris or the Color-Path Connect game we described earlier, to overwrite the visual memory with something neutral.",
+   "after_check": "https://www.pangram.com/history/ef829e3e-a4a0-4415-8eaa-0457d5b6a94f",
+   "after_result": "Human Written: Human High 204",
+   "lint": {},
+   "minimal_pairs": [
+    {
+     "key": "bb6fca87",
+     "what": "his first pass: clarifications, his Systema line, the PS advice reversed; the heading, slogan line and labels still in",
+     "check": "https://www.pangram.com/history/bb6fca87-12df-4ca0-ab17-89b621e873fa",
+     "headline": "AI Generated",
+     "windows": "AI High 129; AI Low 27; AI High 65"
+    },
+    {
+     "key": "ca9b2565",
+     "what": "the Perry-Sequence heading and the Reasoning Brain line out, merged into 'The Fix', symptoms tied to their cause",
+     "check": "https://www.pangram.com/history/ca9b2565-21c5-4778-a64e-65b0d6afeb98",
+     "headline": "Human Written",
+     "windows": "Human Medium 18; High 60; Low 33; High 27; Medium 46; Low 19"
+    },
+    {
+     "key": "ef829e3e",
+     "what": "step titles out, the heart-rate check no longer a step, the jammer step says what it overwrites with",
+     "check": "https://www.pangram.com/history/ef829e3e-a4a0-4415-8eaa-0457d5b6a94f",
+     "headline": "Human Written",
+     "windows": "Human High 204"
+    }
+   ],
+   "findings": [
+    "Clarifying words and his own line didn't move it while the block kept its manual shape (bb6fca87, AI 100%).",
+    "Taking out the lines that didn't belong (a heading, a slogan line restating Part 1) and merging the mechanism into one 'Fix' sentence that names both approaches flipped it to Human (ca9b2565).",
+    "Dropping the step titles and the step that was only a check left one Human High window (ef829e3e).",
+    "Blind replays 0 of 2: the writer took the labels off and merged lines but kept the line his fix took out (the HRV and Reasoning Brain line, kept as 'the order to do this in') and the PS advice he reversed, which it couldn't know; it wrote nothing out the way his 'The Fix' sentence does ('before this new trauma replay gets saved as another trauma memory on top of the old ones')."
+   ],
+   "replays": [
+    {
+     "key": "rsa1",
+     "writer": "Fable, eight lessons, none of his words from this block",
+     "lesson": "lesson v1 (LESSONS-REPLAY.md)",
+     "brief": "articles/neuro-de-armoring/humanize/fix-20261108/x1207f/BRIEF-SA.txt",
+     "check": "https://www.pangram.com/history/c75ffaf8-82b0-4920-a095-34141f531f30",
+     "headline": "AI Generated",
+     "ai": 1,
+     "windows": "AI High 197",
+     "blind": true
+    },
+    {
+     "key": "rsa2",
+     "writer": "Fable, the same brief, its second version",
+     "lesson": "lesson v1",
+     "brief": "articles/neuro-de-armoring/humanize/fix-20261108/x1207f/BRIEF-SA.txt",
+     "check": "https://www.pangram.com/history/e9e7107a-15c2-4734-af8e-dc43d01ab853",
+     "headline": "AI Generated",
+     "ai": 1,
+     "windows": "AI High 187",
+     "blind": true
+    }
+   ],
+   "status": "open",
+   "closes_when": "a fresh writer, given the lessons and his fixes brief without this block's fix, edits the before so it reads Human High as a section in Pangram, keeping every step and fact"
+  },
+  {
+   "id": "neuro-agmatine-manual-20261207",
+   "kind": "instruction paragraph that reads like a condensed instruction manual: rules in a row, conditions packed in, a redundant alternative; eight of mine AI 100%",
+   "lane": "neuro-de-armoring",
+   "article": "neuro-de-armoring",
+   "paragraph": "Part 3, 2. The Glutamate Shield, agmatine",
+   "his_words": "86 ... the ai tells are that it looks like a condensed instruction manual and has lots of lists and some redundancy ... removed one little bit of redundant instruction at the end and it all flipped human ... removed a bit more redundancy in the human low middle section, now it's all human high",
+   "his_words_at": "2026-12-07 21:32 UTC",
+   "his_words_file": "articles/neuro-de-armoring/humanize/fix-20261108/x1207f/HIS-ANSWERS-20261207-2132.md",
+   "same_kind_before": [
+    "neuro-scenario-a-manual-20261207"
+   ],
+   "context": "The Glutamate Shield (anxiety) lists what to take: sulforaphane, NAC, then agmatine. Part 1's The Governor explains the hot, reactive storm agmatine is for; the Agmatine Warning at the top lists its stop signs; Scenario C is the Void.",
+   "before": "Agmatine Sulfate (Optional Trial): Try it when it's the hot, itchy, reactive kind of storm from The Governor, especially with ruminating or compulsions, or if your body feels inflamed or has nerve pain. Start with 250–500mg in the morning or early afternoon for 3 days, and if it clearly cools that hot, reactive feeling down and your mood doesn't go flat, go up to 500mg once or twice a day, but not over 1g a day. Don't use it if you're already numb, low-drive, depressed, dissociated or sedated, heading into the Void, or your blood pressure runs low, since it's a brake that can leave you flatter, and it lowers blood pressure too. Give it 7–14 days during the anxiety phase and then stop, unless it's unmistakably calming your storms and you're no flatter than before, and stop right away at any of the stop signs in the Agmatine Warning at the top. On a D-Serine session day, skip it, or keep it at least 12–24 hours away from the session.",
+   "before_check": "https://www.pangram.com/history/02c623a0-e64d-41b7-ad58-a09434b7c0ef",
+   "before_result": "AI Generated 100%: AI High 183",
+   "after": "Agmatine Sulfate (Optional Trial): Try agmatine when your brain is experiencing the hot, itchy, over-reactive kind of storm described in The Governor section. This supplement may be especially helpful for alleviating rumination or compulsions, or if you have nerve pain or inflammation in your body. Start with 250–500mg in the morning or early afternoon for 3 days, and if it clearly cools that hot, reactive feeling down, you can get more benefit by going up to 500mg once or twice a day, but don't go above that. \n\nAgmatine isn't a good idea if you're already feeling lack of motivation, depressed, dissociated or sedated (like in The Void section). It's also contraindicated if your blood pressure runs low, since it could lower that even more. Trial the agmatine for 7–14 days during the anxiety phase, although you can continue longer if it's still helping a lot. Stop right away at any of the stop signs in the Agmatine Warning at the top. On a D-Serine session day, skip agmatine.",
+   "after_check": "https://www.pangram.com/history/cc8635db-9123-48d4-87ae-755c493f1688",
+   "after_result": "Human Written: Human High 177",
+   "lint": {},
+   "minimal_pairs": [
+    {
+     "key": "e9bad925",
+     "what": "the subject named (\"Try agmatine when your brain is experiencing ...\")",
+     "check": "https://www.pangram.com/history/e9bad925-b00d-4c1f-8550-1a940ab7e5e0",
+     "headline": "AI Generated",
+     "windows": "AI-Generated High 190"
+    },
+    {
+     "key": "f3eef47d",
+     "what": "the skip list and blood pressure as their own sentences, \"This supplement may be especially helpful for alleviating ...\"",
+     "check": "https://www.pangram.com/history/f3eef47d-1e10-4455-ab20-066b1fd83098",
+     "headline": "AI Generated",
+     "windows": "AI-Generated Low 90; AI-Generated High 34; AI-Generated Low 15; AI-Generated Medium 57"
+    },
+    {
+     "key": "f2fdfa6d",
+     "what": "reasons said plainly (\"since it could lower that even more\"), \"Trial the agmatine ... although you can continue longer\"",
+     "check": "https://www.pangram.com/history/f2fdfa6d-57b3-4f78-801b-a54f2e5ad179",
+     "headline": "AI Detected",
+     "windows": "AI-Generated Low 24; Human Low 22; Human Medium 44; AI-Generated Low 40; Human Low 40; AI-Generated Low 16; AI-Generated Low 20"
+    },
+    {
+     "key": "66416190",
+     "what": "the redundant alternative at the end out (\", or keep it at least 12–24 hours away from the session\")",
+     "check": "https://www.pangram.com/history/66416190-7045-43ea-a796-a8b01c5dbfc8",
+     "headline": "Human Written",
+     "windows": "Human Low 24; Human High 66; Human Low 40; Human Medium 17; Human High 23; Human Medium 24"
+    },
+    {
+     "key": "cc8635db",
+     "what": "two paragraphs; the redundant reason in the middle out",
+     "check": "https://www.pangram.com/history/cc8635db-9123-48d4-87ae-755c493f1688",
+     "headline": "Human Written",
+     "windows": "Human High 177"
+    }
+   ],
+   "findings": [
+    "It held at AI until the redundant instructions went: the 12–24 hour alternative at the end (66416190 flipped it to Human) and the brake reason that restated the Warning (cc8635db, Human High).",
+    "Before that, naming the subject and saying the reasons plainly moved it from AI High to mixed AI Low and Human Low (f3eef47d, f2fdfa6d).",
+    "Blind replays 0 of 3. Told to keep every fact (v1), the writer kept the redundant instructions his fix cut; told they can go (v2), it cut them (the brake reason, one of the two D-Serine rules) and still read AI 100%: it kept the packed sentences ('go up to 500mg once or twice a day, but not over 1g a day'), where his are written out for the reader ('you can get more benefit by going up to 500mg once or twice a day, but don't go above that', 'Agmatine isn't a good idea if', 'although you can continue longer if it's still helping a lot')."
+   ],
+   "replays": [
+    {
+     "key": "rag1",
+     "writer": "Fable, eight lessons",
+     "lesson": "lesson v1",
+     "brief": "articles/neuro-de-armoring/humanize/fix-20261108/x1207f/BRIEF-AG.txt",
+     "check": "https://www.pangram.com/history/b513dfa0-48a2-4413-965a-f834c8e590a0",
+     "headline": "AI Generated",
+     "ai": 1,
+     "windows": "AI Medium 6; AI High 182",
+     "blind": true
+    },
+    {
+     "key": "rag2",
+     "writer": "Fable, the same brief, its second version",
+     "lesson": "lesson v1",
+     "brief": "articles/neuro-de-armoring/humanize/fix-20261108/x1207f/BRIEF-AG.txt",
+     "check": "https://www.pangram.com/history/f0543387-24b2-4185-b3b8-96448f4febab",
+     "headline": "AI Generated",
+     "ai": 1,
+     "windows": "AI High 202",
+     "blind": true
+    },
+    {
+     "key": "rag3",
+     "writer": "Fable, lesson v2: redundant instructions go even when true",
+     "lesson": "lesson v2 (LESSONS-REPLAY2.md)",
+     "brief": "/tmp/rep2/B2-neuro-agmatine-manual-20261207.txt (the prompt is in articles/neuro-de-armoring/humanize/fix-20261108/x1207f/REPLAY-OUT.md)",
+     "check": "https://www.pangram.com/history/d30e1303-bfac-49b7-81fe-4286fd63853d",
+     "headline": "AI Generated",
+     "ai": 1,
+     "windows": "AI High 158",
+     "blind": true
+    }
+   ],
+   "status": "open",
+   "closes_when": "a fresh writer, given the lessons and his fixes brief without this paragraph's fix, edits the before so it reads Human High by itself in Pangram, keeping every dose, condition and stop rule"
   }
  ]
 }

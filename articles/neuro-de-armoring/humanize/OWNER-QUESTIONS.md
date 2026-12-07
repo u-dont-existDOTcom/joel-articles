@@ -1,63 +1,30 @@
 # Neuro de-armoring: what I need from Joel
 
-Last updated 2026-12-07, after your "don't stop until you need help" of 18:47 UTC.
-**Open questions: 3** (85, 86, 87). **For you to do**: nothing else.
+Last updated 2026-12-07, after your answers of 21:32 UTC.
+**Open questions: 0**. **For you to do**: nothing.
 
 Colours: 🟣 a question for you; 🟠 something for you to do; 🔵 next or in progress; 🟢 done or decided.
 
 The master copy of this page is [this file in Git](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/neuro-de-armoring/humanize/OWNER-QUESTIONS.md), so a session in either of your accounts
-can read and update it. Every file it points to is a link.
+can read and update it. Every file it points to is a link. From now on every question also comes to you as a card in the
+whole article, on [the marking page](https://claude.ai/artifact/9nENpt9AEJCB43a9Wy5jqn).
 
 ## Open questions
 
-**🟣 85. Can you help with Scenario A?**
-
-I can't find any more AI tells here, and I see some human tells, like these: "drumming on your thighs" (yours); "jam the reconsolidation before the memory gets saved again"; "your cortex is back online and can take on the jammer"; the sigh said as what you do, "two breaths in through the nose, then a long sigh out". Can you help show me the tells I'm missing? This is my version, read for the reader first: "Anatomy overrides intellect" said as the reason it stands for, with a link to the Red Line; "Therapeutic Sighing" explained, since the article never says what it is; what the cortex can take on; the PS note as what the reader acts on.
-
-> Symptoms: Anxiety, rage, an "itchy" brain, racing thoughts, flashbacks.
->
-> Mechanism: Your brain is firing too hot, so you need to cool it down first, and then jam the reconsolidation before the memory gets saved again (see [section E](https://ibogaqueen.substack.com/i/181671197/e-the-save-button-memory-reconsolidation)).
->
-> The Perry-Sequence (Rhythmic First, Visual Second)
->
-> While your heart rate is up, or your heart-rate variability (HRV) is way down, your "Reasoning Brain" is offline (see [the Metabolic Red Line](https://ibogaqueen.substack.com/i/181671197/a-the-metabolic-red-line)), so the rhythm has to come before anything you would think through.
->
-> Step 1: Rhythmic Regulation (Brainstem): For 5 minutes, do something rhythmic and repetitive, like walking, drumming on your thighs, or "Therapeutic Sighing" (two breaths in through the nose, then a long sigh out).
->
-> Step 2: Check Your Baseline: Once your heart rate is back down to your usual resting rate, and under 90 BPM, your cortex is back online and can take on the jammer. Phosphatidylserine (PS, see Part 2) won't help in the moment like this, since it's a daily baseline that makes these storms hit less often and less hard.
->
-> Step 3: Apply the Jammer: Now play Tetris or the [Color-Path Connect game](https://ibogaqueen.substack.com/i/181671197/e-the-save-button-memory-reconsolidation) to overwrite the visual memory.
-
-Step 2 reads Human High by itself, with its label ([check](https://www.pangram.com/history/046fd21c-6295-4b55-975b-2fadea449a75)) or without it. But next to Step 1 it reads AI 100% ([check](https://www.pangram.com/history/92ca7552-9c92-47ef-9689-1597cf9f4a7c)), next to Step 3 AI 61%, and the whole block reads AI 100% ([check](https://www.pangram.com/history/adf38681-09b0-4b2d-9fb6-c568a6b0fcab)), even with every label taken off and the steps written as connected sentences ([check](https://www.pangram.com/history/e1ae5c8f-c040-4df6-b1ad-03def51949d2)). So it's my wording of the short lines, not the labels. Scenario C and the timeline are the same kind of block, so what you show me here I'll use on them ([the record](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1207e/RESULTS.md)).
-
-- a) I'll fix it (paste your version).
-- b) Leave it for now.
-
-**🟣 86. Can you help with the agmatine paragraph?**
-
-I can't find any more AI tells here, and I see some human tells, like these: "a brake that can leave you flatter, and it lowers blood pressure too"; "if it clearly cools that hot, reactive feeling down"; "On a D-Serine session day, skip it". Can you help show me the tells I'm missing? The article has it as you approved it (81a); this is that text with only its vague words made exact:
-
-> Agmatine Sulfate (Optional Trial): Try it when it's the hot, itchy, reactive kind of storm from [The Governor](https://ibogaqueen.substack.com/i/181671197/b-the-overheating-cpu-glutamate-excitotoxicity), especially with ruminating or compulsions, or if your body feels inflamed or has nerve pain. Start with 250–500mg in the morning or early afternoon for 3 days, and if it clearly cools that hot, reactive feeling down and your mood doesn't go flat, go up to 500mg once or twice a day, but not over 1g a day. Don't use it if you're already numb, low-drive, depressed, dissociated or sedated, heading into the Void, or your blood pressure runs low, since it's a brake that can leave you flatter, and it lowers blood pressure too. Give it 7–14 days during the anxiety phase and then stop, unless it's unmistakably calming your storms and you're no flatter than before, and stop right away at any of the stop signs in [the Agmatine Warning at the top](https://ibogaqueen.substack.com/i/181671197/a-complete-guide-to-bio-de-armoring). On a D-Serine session day, skip it, or keep it at least 12–24 hours away from the session.
-
-It reads AI 100% ([check](https://www.pangram.com/history/02c623a0-e64d-41b7-ad58-a09434b7c0ef)), like my seven other versions: two paragraphs, one lean one, one said as yours ("I'd"), one step by step the way your uridine and 5-HTP paragraphs go. Editing only what was wrong worked for DMSO because it started from a near miss; here there's none to start from.
-
-- a) I'll fix it (paste your version).
-- b) Leave it for now.
-
-**🟣 87. The timeline's agmatine add-on**
-
-The timeline's Weeks 1–2 line repeats the Shield paragraph's dose and cap in the older words ("only if it clearly reduces the hot/itchy/reactive state without flattening mood"), and reads AI by itself ([check](https://www.pangram.com/history/3ff3daf6-68b1-4cee-9577-64c8e03a6c39)). Only its last sentence says something the Shield doesn't: don't start agmatine on the same day as another change. I'd point to the Shield and keep that, with the reason the Weeks 3–7 line gives for going one at a time:
-
-> Optional add-on: agmatine, dosed as in [the Glutamate Shield](https://ibogaqueen.substack.com/i/181671197/2-the-glutamate-shield-anxiety). Don't add it on the same day you start PS, start D-Serine, change your NAC dose, begin keto, microdose, or start anything else major, so you can tell what each one does.
-
-- a) Yes, that line.
-- b) Something else (say what).
-- c) Keep the line as it is.
+None right now.
 
 ## For you to do
 
 Nothing right now.
 
+## Your answers to 85, 86 and 87 (2026-12-07 21:32 UTC), and what I did
+
+- 🟢 **Your Scenario A (85) is in**, Human High in one window ([check](https://www.pangram.com/history/ef829e3e-a4a0-4415-8eaa-0457d5b6a94f)), with PS back as something that helps in the moment, and your Systema line. The jamming game's step number now matches your steps.
+- 🟢 **Your agmatine paragraphs (86) are in**, Human High in one window ([check](https://www.pangram.com/history/cc8635db-9123-48d4-87ae-755c493f1688)).
+- 🟢 **87a is in.**
+- 🟢 **Your Systema link is in** as a plain link where the article asks a reader to calm down: the heart-rate step, the slow-breathing practice, the anxiety line, and the rescue line.
+- 🟢 **The whole article with these marked where they went**: [the marking page](https://claude.ai/artifact/9nENpt9AEJCB43a9Wy5jqn). The push check that should have sent my questions to you as cards in the whole article never fired for this lane (it looked for the wrong question form and the wrong folder); it does now, with a test.
+- 🔵 **What your fixes taught** ([the record](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1207f/RESULTS.md)): the AI tell is a condensed instruction manual, lists, packed rules and instructions said twice, and the fix is to take out what doesn't belong, merge, write each instruction out for the reader, and cut the redundant ones. When I'm stuck I now ask you with the AI tells I fixed, and no human tells of mine. A fresh writer given that lesson and the blocks as they stood before your fixes read AI 100% five times out of five: it cut and reordered but kept the packed sentences, and it couldn't know what you brought (the PS reversal, Systema, and your "before this new trauma replay gets saved as another trauma memory on top of the old ones"). Both cases stay open.
 
 ## Your answers to 82, 83 and 84 (2026-12-07 17:24 UTC), and what I did
 
