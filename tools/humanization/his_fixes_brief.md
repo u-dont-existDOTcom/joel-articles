@@ -566,6 +566,26 @@ that still reads the first way.
    some redundancy, surprised you can't see that." Blind writers given these lessons cut and reordered but kept the
    packed sentences, and read AI 100% (five tries).
 
+52. **Stock advice said flat, where he thinks inside it and walks back what wouldn't work.** A short list of safety
+   actions or a piece of therapy talk that any guide has ("turn a lamp on", "call a calm friend", "one person in the
+   room is what works") reads AI in any voice while each item is only stated. His fix of "Alone at 3 a.m." (2026-12-07;
+   Human High 184 in one window, where six wordings of mine read AI 100%): he said the situation where I had a label
+   ("the stripped-down plan for when you find yourself in an overly intense altered state late at night with nobody
+   around to help" for "the stripped-down 3 a.m. plan"), then took each piece of advice into that night and said where
+   it breaks: "start by turning a lamp on (unless it projects scary shadows on the wall!)", "dial up a calm friend
+   (wait, that might not work at 3a.m., maybe try a warm line)". The note became optional ("maybe even sticking a ...
+   sign somewhere you'll see it"), the script got its purpose ("if they need a little help to help you, send them the
+   human-anchor script"), and calming yourself came before calling anyone ("You'll find you can usually soothe yourself
+   a lot easier than you might imagine"). "pangram just hates generic therapy speak (generic stuff in general but esp
+   generic therapy speak which AI has colonized). the solution here required thinking inside the therapy speak to walk
+   back the stuff that might not make sense". Mark each instruction or reassurance that would fit any guide unchanged
+   and is only stated, and say what, for this reader in this state, hour and place, would make it not work or not make
+   sense. A bracket that restates or decorates the advice ("not zero and not five", "(meaning help calming down, not a
+   lecture)") is not this: on the section before his, four tries with such brackets read AI 100%, and the tries that
+   asked the real questions (the script is sent to someone far away, so "in the room" can't be the only way; "one more
+   calm adult" can't become the crowd the paragraph warns about) read Human High in place, though still AI by
+   themselves (articles/bad-trips/humanize/h91-20261201/RESULTS-H113.md).
+
 When the text is a rewrite of another, also mark every detail, reason or line it adds that the text it rewrites and its
 section don't already hold (lesson romance-2026-11-22f: a blind rewrite added "my month with a bad knee", a month he never
 gave; his rule: "don't confabulate things about my life").

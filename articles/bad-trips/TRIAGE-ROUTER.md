@@ -27,7 +27,7 @@ I wrote one and dropped it: its own window read [AI Medium](https://www.pangram.
 | You want the trip to end | [Need to Stop the Trip?](https://ibogaqueen.substack.com/i/170920118/need-to-stop-the-trip) | No |
 | You've just walked in on a frightened person | [The First Five Minutes](https://ibogaqueen.substack.com/i/170920118/the-first-five-minutes) | No |
 | Stuck in a loop, can't get out of your own head | [Grounding Menu](https://ibogaqueen.substack.com/i/170920118/grounding-menu) | No |
-| Alone at 3 a.m. | [Alone at 3 a.m.](https://ibogaqueen.substack.com/i/170920118/alone-at-3-am) | No |
+| Alone at 3 a.m. | [Alone at 3 in the Morning](https://ibogaqueen.substack.com/i/170920118/alone-at-3-in-the-morning) | No |
 | About to send the message, quit the job, confess everything | [No Rash Actions](https://ibogaqueen.substack.com/i/170920118/no-rash-actions) | No |
 | Grief, entities, abuse memories, dark thoughts | [Shadow Work](https://ibogaqueen.substack.com/i/170920118/shadow-work) | No |
 
@@ -52,18 +52,18 @@ anchors come from `SECTION-LINKS.json`, so they resolve once this guide is the p
 
 | What's happening | Open this | Medics now? |
 |---|---|---|
-| Breathing slow and shallow, lips blue or grey, hard to wake | [Call Medics For:](#call-medics-for) | Yes, now, and naloxone up a nostril if you have it |
-| A seizure | [Active Seizure](#active-seizure) | Yes if they took too much, nobody knows how much, or it passes 5 minutes |
-| Muscles gone rigid, or fever with jerking they can't stop, after an MAOI | [Serotonin Syndrome (SS)?](#serotonin-syndrome-ss) | Yes |
-| Chest pain, or a serious injury | [Chest Pain and Injury](#chest-pain-and-injury) | Yes if it's severe, spreading, or comes with sweating or faintness |
-| They swallowed too much of something | [Swallowed Too Much?](#swallowed-too-much) | Yes if they're getting worse by the minute |
-| Jaw clenched hard on MDMA | [MDMA: Magnesium Alarm](#mdma-magnesium-alarm) | Not yet: magnesium now, and watch the signs listed there |
-| "My brain is damaged" | ["My Brain Feels Damaged"](#my-brain-feels-damaged) | Yes if they can't do the checks there, or keep getting worse at them |
-| Talking about harm, or heading out the door | [If Someone Might Get Hurt](#if-someone-might-get-hurt) | Yes |
-| Too intense, but the body is fine | [Too Intense? Stabilizers](#too-intense-stabilizers) | No |
-| You want the trip to end | [Need to Stop the Trip?](#need-to-stop-the-trip) | No |
-| You've just walked in on a frightened person | [The First Five Minutes](#the-first-five-minutes) | No |
-| Stuck in a loop, can't get out of your own head | [Grounding Menu](#grounding-menu) | No |
-| Alone at 3 a.m. | [Alone at 3 a.m.](#alone-at-3-am) | No |
-| About to send the message, quit the job, confess everything | [No Rash Actions](#no-rash-actions) | No |
-| Grief, entities, abuse memories, dark thoughts | [Shadow Work](#shadow-work) | No |
+| Breathing slow and shallow, lips blue or grey, hard to wake | [Call Medics For:](#§call-medics-for) | Yes, now, and naloxone up a nostril if you have it |
+| A seizure | [Active Seizure](#§active-seizure) | Yes if they took too much, nobody knows how much, or it passes 5 minutes |
+| Muscles gone rigid, or fever with jerking they can't stop, after an MAOI | [Serotonin Syndrome (SS)?](#§serotonin-syndrome-ss) | Yes |
+| Chest pain, or a serious injury | [Chest Pain and Injury](#§chest-pain-and-injury) | Yes if it's severe, spreading, or comes with sweating or faintness |
+| They swallowed too much of something | [Swallowed Too Much?](#§swallowed-too-much) | Yes if they're getting worse by the minute |
+| Jaw clenched hard on MDMA | [MDMA: Magnesium Alarm](#§mdma-magnesium-alarm) | Not yet: magnesium now, and watch the signs listed there |
+| "My brain is damaged" | ["My Brain Feels Damaged"](#§my-brain-feels-damaged) | Yes if they can't do the checks there, or keep getting worse at them |
+| Talking about harm, or heading out the door | [If Someone Might Get Hurt](#§if-someone-might-get-hurt) | Yes |
+| Too intense, but the body is fine | [Too Intense? Stabilizers](#§too-intense-stabilizers) | No |
+| You want the trip to end | [Need to Stop the Trip?](#§need-to-stop-the-trip) | No |
+| You've just walked in on a frightened person | [The First Five Minutes](#§the-first-five-minutes) | No |
+| Stuck in a loop, can't get out of your own head | [Grounding Menu](#§grounding-menu) | No |
+| Alone at 3 a.m. | [Alone at 3 in the Morning](#§alone-at-3-in-the-morning) | No |
+| About to send the message, quit the job, confess everything | [No Rash Actions](#§no-rash-actions) | No |
+| Grief, entities, abuse memories, dark thoughts | [Shadow Work](#§shadow-work) | No |

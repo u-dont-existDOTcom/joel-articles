@@ -1,0 +1,71 @@
+{
+ "format": "joel-suggestion-review-answers-v1",
+ "review_id": "bad-trips-r68",
+ "title": "Bad Trips Guide, Round 68",
+ "git_file": "articles/bad-trips/review/r68/REVIEW-R68.html",
+ "article": {
+  "file": "articles/bad-trips/review/r68/PAGE-R68.md",
+  "sha256": "63033c2435505e556b8772a49602065f263c9ab4aa7de6c5bc911143171c7f70"
+ },
+ "built": "2026-12-07",
+ "generator": "suggestion_review.py 1.15 (2026-11-28)",
+ "exported_at": "2026-12-07T22:31:41.321Z",
+ "counts": {
+  "approved": 0,
+  "rejected": 0,
+  "revise": 1,
+  "pending": 2
+ },
+ "items": [
+  {
+   "id": "BRAIN-MERGE",
+   "type": "answer",
+   "title": "1. \"My Brain Feels Damaged\": the first paragraph's remedies, merged into the steps",
+   "where": "\"My Brain Feels Damaged\", P1",
+   "advice": "ask",
+   "status": "answered",
+   "question": "Merged as you asked (\"merging the info on the remedies from fist para into the steps\"). What went where:\n- The opening keeps its first sentence, \"Don't dismiss someone ...\".\n- \"I usually know within about a minute whether it is helping.\" now ends step 1, the DMSO step.\n- Step 2 is \"While the DMSO is working, ask them what they're actually feeling\", moved up to follow the DMSO step.\n- Step 3 is the things to smell. It has the opening's words on humic acid (\"It can help a lot, in my experience, but I'm still collecting data from others\") and one sentence from your new note: \"I find these work much better with ayahuasca, loveyhuasca, DMT and 5-MeO-DMT than with shrooms, iboga, or LSD, where they can still be somewhat helpful, but not nearly as amazing.\" That replaces \"although I find it works best with ayahuasca, loveyhuasca, DMT and 5-MeO-DMT\", which was about the sniffer only.\n- Step 4 is \"I give electrolytes to drink also ...\", word for word.\n- Gone: \"DMSO is my first immediate remedy while I ask what the symptoms actually are\", because steps 1 and 2 say it.\nAnything to change? (a) fine as it is.",
+   "your_version": "",
+   "comment": "a change \"I give\" to \"I'd give\"",
+   "my_version": "",
+   "before": "",
+   "history": [],
+   "updated": "2026-12-07T21:34:14.478Z"
+  },
+  {
+   "id": "REMEDY-NOTE",
+   "type": "answer",
+   "title": "2. Which remedies work with which substances: your note, written in here",
+   "where": "Too Intense? Stabilizers, P1",
+   "advice": "ask",
+   "status": "answered",
+   "question": "This paragraph is your note from round 67, word for word, with each remedy linked to its section. I put it here, at the top of the Stabilizers, because every remedy it names lives in this chapter (beach morning glory is just after, under \"Need to Stop the Trip?\").\nAnything to change? (a) fine as it is.\nTwo things to look at. \"on the others\" means shrooms, iboga and LSD, as I read it. And the Metta Sniffer section further down already says it helps \"even when they are sober and just anxious\" and does more on ayahuasca or loveyhuasca; your last sentence here says the same and adds DMT and 5-MeO-DMT. I left both. If you want it said once, tell me which place.",
+   "your_version": "",
+   "comment": "yes i want as much as possible said once... perhaps instead of this paragraph, we could simply list the remedies that work more universally first, then have a sentence before the rest explaining that the following remedies work best with ayahuasca dmt, 5-meo-dmt. loveyhausca, altho the metta sniffer definitely has many reports of working well even sober for anxiety",
+   "my_version": "",
+   "before": "",
+   "history": [],
+   "updated": "2026-12-07T21:37:10.250Z"
+  },
+  {
+   "id": "ALONE-TEACH",
+   "type": "teach",
+   "title": "3. Alone at 3 a.m.: the plan reads AI in every wording I tried",
+   "where": "Alone at 3 a.m., P1",
+   "advice": "edit",
+   "status": "revise",
+   "your_version": "### Alone at 3 in the morning\n\nThe triage app has the stripped-down plan for when you find yourself in an overly intense altered state late at night with nobody around to help. Basically, start by turning a lamp on (unless it projects scary shadows on the wall!), putting the car keys out of reach, and maybe even sticking a \"No big actions until morning\" sign somewhere you'll see it. \n\nYou'll find you can usually soothe yourself a lot easier than you might imagine. While practicing Systema breathing, try this: put one hand on your heart and the other just below it (on your solar plexus) and say to yourself: \"I am a cosmic conduit for energies that need to move. I now effortlessly allow this feeling to rise and fall, while I love the part of me that feels it.\" \n\nIf you still need some extra help, dial up a calm friend (wait, that might not work at 3a.m., maybe try a warm line), and if they need a little help to help you, send them the human-anchor script.",
+   "comment": "this one was super tricky because even after i made it read better, pangram just hates generic therapy speak (generic stuff in general but esp generic therapy speak which AI has colonized). the solution here required thinking inside the therapy speak to walk back the stuff that might not make sense\nthe heading was also human medium until i changed it\nhttps://www.pangram.com/history/68317008-65ed-4d26-97a7-e3e02d6a7875?ucc=fTJznbxsT1N&utm_source=pangram_share&utm_medium=copy_link",
+   "my_version": "The triage app has the stripped-down 3 a.m. plan. Once the lamp is on, the keys are away, and \"No big actions until morning\" is visible, use the phone only to reach a calm person or support service.",
+   "before": "The triage app has the stripped-down 3 a.m. plan. Once the lamp is on, the keys are away, and \"No big actions until morning\" is visible, use the phone only to reach a calm person or support service.",
+   "history": [
+    {
+     "from": "pending",
+     "to": "revise",
+     "at": "2026-12-07T21:37:24.050Z"
+    }
+   ],
+   "updated": "2026-12-07T22:31:27.358Z"
+  }
+ ]
+}

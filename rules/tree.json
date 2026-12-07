@@ -1,6 +1,6 @@
 {
- "built": "2026-12-07 21:44 UTC",
- "source_sha256": "2f6d7485f57230ea4b3c4f5beba1b7da01878694e0dbaea51adcbb8729716b78",
+ "built": "2026-12-07 23:11 UTC",
+ "source_sha256": "5e87f43544017d75afabff6dd05546038be65189af448cb6ec62bc9bb9bdac79",
  "stages": [
   {
    "id": "start",
@@ -575,9 +575,10 @@
         "Rule": "Each sentence earns its place by saying something about this situation: what this reader, in this state, does, sees or can expect. A stock line of reassurance or therapy talk that would fit any hard night unchanged (\"You don't have to decide tonight.\", \"Be gentle with yourself.\") is filler. The editor says it for this situation (who does what, when, with what from the text or the guide), and if it can't be said that way, it goes and the cut is listed. A caution, or a line he wrote, goes to him first (R-cuts-shown). A point any guide would make is not cut for that reason alone: where the reader needs it, it stays, said briefly, and the space and the weight go to what only this article has.",
         "Why": "Joel, 2026-12-06 15:24 local, on my cut of \"You don't have to decide tonight.\": \"yeah that's cookie cutter therapy speak. we should try to avoid that cookie cutter filler. if it can't be said specific to the situation it doesn't dserve its spot. make that a rule.\" Joel, 2026-12-06 23:15 local, on the Room entry cut from the Grounding Menu: \"we acn't ignore stuff just because any guide would mention it, but we should mostly focus on the unique value here not giving equal weight and time to the obvious stuff.\"",
         "Example": "bad-trips, \"Abuse Memories Surface?\": \"You don't have to decide tonight.\" added by itself to a paragraph that read Human High 111 (https://www.pangram.com/history/d05be6e2-3006-466f-94d4-3cbb5b03ab05) turned all 122 words AI High (https://www.pangram.com/history/7d78a808-5be7-4c56-937e-cf622545d391). What it means there is said by the sentences that name who, when and what: \"After you've slept, you can go back to what you wrote with a trauma-informed therapist, an integration specialist (...), or a grounded person you trust. With their help, you can start to work out what it was that you saw.\" The section with the line cut is in the guide as he checked it (https://www.pangram.com/history/02494ec5-733f-478e-b4d4-52ecab114184).",
-        "Checked by": "the clause audit, item 9 (tools/humanization/clause_audit_brief.md); a fresh reader given tools/humanization/his_fixes_brief.md (ways 42 and 44).",
+        "Also": "How a stock line gets said for the situation: think inside it. Take each piece of the advice and ask whether it would work, and make sense, for this reader, in this state, at this hour and in this place; where it wouldn't, say so, and say what to do then. The walked-back part changes what the reader does (a lamp that throws scary shadows stays off; at 3 a.m. the call goes to a warm line, since a friend is asleep). A bracket that only restates the advice, or decorates it, changes nothing and reads the same as the flat line. A new voice, or a reason tacked on each item, doesn't do it either. Joel, 2026-12-07 22:31 local, on his own version of \"Alone at 3 in the Morning\" after six wordings of mine read AI 100%: \"pangram just hates generic therapy speak (generic stuff in general but esp generic therapy speak which AI has colonized). the solution here required thinking inside the therapy speak to walk back the stuff that might not make sense\".",
+        "Checked by": "the clause audit, item 9 (tools/humanization/clause_audit_brief.md); a fresh reader given tools/humanization/his_fixes_brief.md (ways 42, 44 and 52).",
         "Stages": "sense, humanize",
-        "Links": "goes with R-cut-repeats; goes with R-ground; goes with R-cuts-shown",
+        "Links": "goes with R-cut-repeats; goes with R-ground; goes with R-cuts-shown; goes with R-no-hiding-paragraphs",
         "Replaces": "nothing; lesson bad-trips-2026-12-06b",
         "Status": "active",
         "Record": "2026-12-06, his message of 15:24 local, lesson bad-trips-2026-12-06b."
@@ -598,6 +599,10 @@
         {
          "rel": "goes with",
          "to": "R-cuts-shown"
+        },
+        {
+         "rel": "goes with",
+         "to": "R-no-hiding-paragraphs"
         }
        ],
        "status": "active",
@@ -1461,7 +1466,8 @@
        "fields": {
         "Rule": "Every link to a section of an article is catalogued, so a heading change fixes its links with no effort. A mention of a section links to it.",
         "Why": "Joel, saved preference: \"every time a heading changes, we have to fix the anchor links. make sure that's part of the protocol in joel-articles. so the anchor links should all be catalogued so this is automatic and easy.\"",
-        "Checked by": "the link tools warn about a broken section link.",
+        "Also": "The catalogue is brought in step with the article in every turn that changes a heading or a section link, and so is anything built from it (a router table, a contents list). Checking the article's own headings is not that check: the bad trips lane ran `section_links.py check` each turn, and its catalogue, last brought in step on 2026-11-27, lacked two new headings and 23 of the guide's links when his heading \"Alone at 3 in the morning\" replaced \"Alone at 3 a.m.\", and the triage router's row still pointed at the old anchor (lesson bad-trips-2026-12-07q).",
+        "Checked by": "`python3 tools/humanization/section_links.py links CATALOG --article ARTICLE.md` (every catalogued link lands, the article carries each, none uncatalogued); in the bad trips lane `python3 articles/bad-trips/tools/sync_section_links.py --check`, which also brings the triage router's rows in step.",
         "Stages": "sense, record",
         "Links": "goes with R-link-not-repeat",
         "Replaces": "his saved preferences (first half); lesson toc-2026-11-23",
@@ -2508,6 +2514,26 @@
        "links": [],
        "status": "active",
        "anchor": "r-way-51--an-instruction-paragraph-packed-with-rules-an-instruction-said-twice"
+      },
+      {
+       "id": "R-way-52",
+       "title": "Stock advice said flat, where he thinks inside it and walks back what wouldn't work",
+       "fields": {
+        "Rule": "A short list of safety actions or a piece of therapy talk that any guide has (\"turn a lamp on\", \"call a calm friend\", \"one person in the room is what works\") reads AI in any voice while each item is only stated. His fix of \"Alone at 3 a.m.\" (2026-12-07; Human High 184 in one window, where six wordings of mine read AI 100%): he said the situation where I had a label (\"the stripped-down plan for when you find yourself in an overly intense altered state late at night with nobody around to help\" for \"the stripped-down 3 a.m. plan\"), then took each piece of advice into that night and said where it ",
+        "Why": "From his fixes: the read against his fixes, way 52, with his words and examples there.",
+        "Checked by": "judgment: a fresh reader with the read against his fixes marks it before a check",
+        "Stages": "sense, humanize",
+        "Replaces": "tools/humanization/his_fixes_brief.md, way 52",
+        "Status": "active",
+        "Record": "way 52 of the read against his fixes (the full text, his words and examples: https://github.com/u-dont-existDOTcom/joel-articles/blob/main/tools/humanization/his_fixes_brief.md)"
+       },
+       "stages": [
+        "sense",
+        "humanize"
+       ],
+       "links": [],
+       "status": "active",
+       "anchor": "r-way-52--stock-advice-said-flat-where-he-thinks-inside-it-and-walks-back-what-wouldnt-work"
       },
       {
        "id": "R-read-against-his-fixes",
@@ -5085,7 +5111,7 @@
   }
  ],
  "counts": {
-  "B1": 99,
+  "B1": 100,
   "B2": 13,
   "B3": 28,
   "B4": 15,

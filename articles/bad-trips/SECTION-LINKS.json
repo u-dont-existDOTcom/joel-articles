@@ -3,7 +3,7 @@
   "base": "https://ibogaqueen.substack.com",
   "id": "170920118"
  },
- "source": "articles/bad-trips/GUIDE-SO-FAR.md rendered with python-markdown, 2026-11-21 (turn 58), after his round-47 headings; anchors as Substack makes them (section_links.slug), the four with brackets or ≠ UNCHECKED until read from his post; links read again from the guide 2026-11-25 (turn 69), every one in the same-post form \"#§slug\"",
+ "source": "articles/bad-trips/GUIDE-SO-FAR-blocks.json, by articles/bad-trips/tools/sync_section_links.py, which runs every turn; anchors as Substack makes them (section_links.slug)",
  "headings": [
   {
    "level": 1,
@@ -117,6 +117,11 @@
   },
   {
    "level": 3,
+   "text": "CBD Isolate: Simplest",
+   "anchor": "cbd-isolate-simplest"
+  },
+  {
+   "level": 3,
    "text": "Metta Sniffer: Chill Love 🫶🏿",
    "anchor": "metta-sniffer-chill-love"
   },
@@ -196,14 +201,19 @@
    "anchor": "grounding-menu"
   },
   {
+   "level": 4,
+   "text": "Systema Breathing",
+   "anchor": "systema-breathing"
+  },
+  {
    "level": 2,
    "text": "Get One Human Anchor",
    "anchor": "get-one-human-anchor"
   },
   {
    "level": 3,
-   "text": "Alone at 3 a.m.",
-   "anchor": "alone-at-3-am"
+   "text": "Alone at 3 in the Morning",
+   "anchor": "alone-at-3-in-the-morning"
   },
   {
    "level": 2,
@@ -344,7 +354,7 @@
   {
    "in": "Call Medics For:",
    "block": "B95",
-   "text": "The remedies below",
+   "text": "the remedies below",
    "href": "#§medical-and-brain-rescue"
   },
   {
@@ -366,16 +376,10 @@
    "href": "#§call-medics-for"
   },
   {
-   "in": "\"My Brain Feels Damaged\"",
-   "block": "R38-BRAIN-LIST",
-   "text": "seizure",
-   "href": "#§active-seizure"
-  },
-  {
-   "in": "\"My Brain Feels Damaged\"",
-   "block": "R38-BRAIN-LIST",
-   "text": "chest pain",
-   "href": "#§chest-pain-and-injury"
+   "in": "Medical and Brain Rescue",
+   "block": "B100",
+   "text": "Systema breathing",
+   "href": "#§systema-breathing"
   },
   {
    "in": "\"My Brain Feels Damaged\"",
@@ -386,7 +390,19 @@
   {
    "in": "\"My Brain Feels Damaged\"",
    "block": "B144",
-   "text": "Metta NMT sniffer",
+   "text": "Creatine",
+   "href": "#§creatine-for-brain-and-bliss"
+  },
+  {
+   "in": "\"My Brain Feels Damaged\"",
+   "block": "B144",
+   "text": "vitamin B-12",
+   "href": "#§methyl-b12-for-clarity"
+  },
+  {
+   "in": "\"My Brain Feels Damaged\"",
+   "block": "B144",
+   "text": "Metta Sniffer",
    "href": "#§metta-sniffer-chill-love"
   },
   {
@@ -398,8 +414,26 @@
   {
    "in": "\"My Brain Feels Damaged\"",
    "block": "B144",
-   "text": "the broader electrolyte branch",
+   "text": "MDMA: Magnesium Alarm",
    "href": "#§mdma-magnesium-alarm"
+  },
+  {
+   "in": "\"My Brain Feels Damaged\"",
+   "block": "B144",
+   "text": "Call Medics For",
+   "href": "#§call-medics-for"
+  },
+  {
+   "in": "\"My Brain Feels Damaged\"",
+   "block": "R38-BRAIN-LIST",
+   "text": "seizure",
+   "href": "#§active-seizure"
+  },
+  {
+   "in": "\"My Brain Feels Damaged\"",
+   "block": "R38-BRAIN-LIST",
+   "text": "chest pain",
+   "href": "#§chest-pain-and-injury"
   },
   {
    "in": "Seizure: What Else Helps",
@@ -486,6 +520,30 @@
    "href": "#§syrian-rue-oil-gentler"
   },
   {
+   "in": "My Acute Rescue Remedies",
+   "block": "B141",
+   "text": "the list to call medics for",
+   "href": "#§call-medics-for"
+  },
+  {
+   "in": "My Acute Rescue Remedies",
+   "block": "B141",
+   "text": "the brain checks",
+   "href": "#§my-brain-feels-damaged"
+  },
+  {
+   "in": "My Acute Rescue Remedies",
+   "block": "R59-GUT-DO",
+   "text": "the gut tools",
+   "href": "#§gut-toxin-and-die-off-tools"
+  },
+  {
+   "in": "Gut-Toxin & Die-Off Tools",
+   "block": "R59-GUT-COMMON",
+   "text": "the list to call medics for",
+   "href": "#§call-medics-for"
+  },
+  {
    "in": "ZeoCharge & Ferment",
    "block": "B154",
    "text": "activated charcoal",
@@ -502,6 +560,54 @@
    "block": "B165",
    "text": "ozonated zeolite and ferment",
    "href": "#§zeocharge-and-ferment"
+  },
+  {
+   "in": "Too Intense? Stabilizers",
+   "block": "T112-STAB",
+   "text": "creatine",
+   "href": "#§creatine-for-brain-and-bliss"
+  },
+  {
+   "in": "Too Intense? Stabilizers",
+   "block": "T112-STAB",
+   "text": "B-12",
+   "href": "#§methyl-b12-for-clarity"
+  },
+  {
+   "in": "Too Intense? Stabilizers",
+   "block": "T112-STAB",
+   "text": "humic/fulvic acid",
+   "href": "#§humic-acid-for-the-brain"
+  },
+  {
+   "in": "Too Intense? Stabilizers",
+   "block": "T112-STAB",
+   "text": "DMSO",
+   "href": "#§dmso"
+  },
+  {
+   "in": "Too Intense? Stabilizers",
+   "block": "T112-STAB",
+   "text": "ocean water",
+   "href": "#§ocean-water-calms"
+  },
+  {
+   "in": "Too Intense? Stabilizers",
+   "block": "T112-STAB",
+   "text": "beach morning glory",
+   "href": "#§beach-morning-glory"
+  },
+  {
+   "in": "Too Intense? Stabilizers",
+   "block": "T112-STAB",
+   "text": "CBD isolate",
+   "href": "#§cbd-isolate-simplest"
+  },
+  {
+   "in": "Too Intense? Stabilizers",
+   "block": "T112-STAB",
+   "text": "Metta Sniffer",
+   "href": "#§metta-sniffer-chill-love"
   },
   {
    "in": "Lime or EOs for Calm",
@@ -534,16 +640,82 @@
    "href": "#§beach-morning-glory"
   },
   {
+   "in": "The First Five Minutes",
+   "block": "B240",
+   "text": "Systema breathing",
+   "href": "#§systema-breathing"
+  },
+  {
+   "in": "Grounding Menu",
+   "block": "B252",
+   "text": "the environment",
+   "href": "#§the-first-five-minutes"
+  },
+  {
+   "in": "Grounding Menu",
+   "block": "B252",
+   "text": "the meaning of the experience",
+   "href": "#§after-the-storm"
+  },
+  {
    "in": "Grounding Menu",
    "block": "R33-SMELL-L",
    "text": "Too Intense? Stabilizers",
    "href": "#§too-intense-stabilizers"
   },
   {
+   "in": "Systema Breathing",
+   "block": "B308",
+   "text": "Get One Human Anchor",
+   "href": "#§get-one-human-anchor"
+  },
+  {
+   "in": "Alone at 3 in the Morning",
+   "block": "B273",
+   "text": "Systema breathing",
+   "href": "#§systema-breathing"
+  },
+  {
+   "in": "Alone at 3 in the Morning",
+   "block": "R31-ALONE",
+   "text": "warm line",
+   "href": "#§who-to-contact"
+  },
+  {
+   "in": "Alone at 3 in the Morning",
+   "block": "R31-ALONE",
+   "text": "human-anchor script",
+   "href": "#§get-one-human-anchor"
+  },
+  {
+   "in": "Abuse Memories Surface?",
+   "block": "B406",
+   "text": "Off the Healing Treadmill",
+   "href": "#§off-the-healing-treadmill"
+  },
+  {
+   "in": "Abuse Memories Surface?",
+   "block": "B408",
+   "text": "Who to Contact",
+   "href": "#§who-to-contact"
+  },
+  {
    "in": "Spiritual ≠ \"Ass-Kicking\"",
    "block": "B333",
    "text": "The triage above",
    "href": "#§when-to-get-outside-help"
+  },
+  {
+   "in": "After the Storm",
+   "block": "B428",
+   "text": "Off the Healing Treadmill",
+   "href": "#§off-the-healing-treadmill"
+  },
+  {
+   "in": "Lingering Symptoms?",
+   "block": "B426",
+   "text": "Systema breathing",
+   "href": "#§systema-breathing"
   },
   {
    "in": "Lingering Symptoms?",
@@ -566,6 +738,12 @@
   {
    "in": "Lingering Symptoms?",
    "block": "B426",
+   "text": "Systema breathing",
+   "href": "#§systema-breathing"
+  },
+  {
+   "in": "Lingering Symptoms?",
+   "block": "B426",
    "text": "beach morning glory",
    "href": "#§beach-morning-glory"
   },
@@ -574,36 +752,6 @@
    "block": "B426",
    "text": "Metta NMT sniffer",
    "href": "#§metta-sniffer-chill-love"
-  },
-  {
-   "in": "My Acute Rescue Remedies",
-   "block": "B141",
-   "text": "the list to call medics for",
-   "href": "#§call-medics-for"
-  },
-  {
-   "in": "My Acute Rescue Remedies",
-   "block": "B141",
-   "text": "the brain checks",
-   "href": "#§my-brain-feels-damaged"
-  },
-  {
-   "in": "My Acute Rescue Remedies",
-   "block": "R59-GUT-DO",
-   "text": "the gut tools",
-   "href": "#§gut-toxin-and-die-off-tools"
-  },
-  {
-   "in": "Gut-Toxin & Die-Off Tools",
-   "block": "R59-GUT-COMMON",
-   "text": "the list to call medics for",
-   "href": "#§call-medics-for"
-  },
-  {
-   "in": "Grounding Menu",
-   "block": "B308",
-   "text": "Get One Human Anchor",
-   "href": "#§get-one-human-anchor"
   }
  ],
  "unlinked_on_purpose": []
