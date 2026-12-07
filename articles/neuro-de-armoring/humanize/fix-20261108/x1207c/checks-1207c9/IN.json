@@ -1,0 +1,15 @@
+{
+ "d6": {
+  "lineage": "neuro-de-armoring/DMSO-P86-1967-X1207C",
+  "scope": "paragraph",
+  "name": "DMSO P86 from d5, the 1967 study tied",
+  "text": "DMSO (99.9%): Smell it, as in the Fog table below. It quiets glutamate right at its receptors, at least in rat brain cells in a dish: at 0.5 to 1.5%, DMSO quickly turned down the signals coming through the NMDA and AMPA receptors, and the calcium they let in. It also kept glutamate from killing the cells (Lu & Mattson, 2001). It's calmed anxious people too: back in 1967, doctors in Lima injected it into the muscles of 42 psychiatric inpatients, nine of them with severe anxiety or obsessive-compulsive disorder. Within days they grew calmer, and the acute cases went home sooner than 16 patients with similar diagnoses who got the usual treatments of the time, such as electroshock, insulin comas and tranquilizers (Ramírez & Luza, 1967), although there was no placebo, and the patients they were compared with weren't picked at random.",
+  "chance": 0.6,
+  "tells": "\"It also kept glutamate from killing the cells\" stands alone",
+  "human_tells": "\"It's calmed anxious people too\" (a model writes \"Early clinical evidence suggests\")",
+  "diagnosis": "d5 (8b8689e7) all Human, Low over the rat and 1967 sentences, Medium between; the 1967 tie helped both windows in d4 (b4067cc6)",
+  "after_fix": "d5",
+  "humanized": "the 1967 study tied to what it shows; one change from d5",
+  "trail": "x1207c: DMSO P86, each study tied to what it shows (R-connect, his potassium fix)"
+ }
+}

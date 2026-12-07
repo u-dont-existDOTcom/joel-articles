@@ -1,0 +1,24 @@
+[
+ {
+  "key": "d7",
+  "name": "DMSO P86 from d6, the short protection sentence joined",
+  "lineage": "neuro-de-armoring/DMSO-P86-RAT-X1207C",
+  "scope": "paragraph",
+  "words": 141,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "see the ledger record",
+  "sha256": "13e2b2b45c0e56c78fb33e2a3fa39019652739d69ca4734ebe47914b609220f6"
+ },
+ {
+  "key": "d8",
+  "name": "DMSO P86 from d6, the 1967 sentence with its own clause back",
+  "lineage": "neuro-de-armoring/DMSO-P86-1967-X1207C",
+  "scope": "paragraph",
+  "words": 144,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "8c891524165f1aa724809548290647be4198fcb8ef4d2e951ef81f66c025e8a9"
+ }
+]

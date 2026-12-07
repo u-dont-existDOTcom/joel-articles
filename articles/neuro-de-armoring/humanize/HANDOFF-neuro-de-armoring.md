@@ -23,8 +23,12 @@ From an account with Desktop Commander connected to the laptop: "Continue my neu
   potatoes and 2 cups of beet greens, then his note (bile flow and digestion, oxalates, his gut article's oxalate-processing
   bacteria); my old sentence "That gets you close to the target ..." read Human Low (29de9493) and is cut: the line reads
   Human High alone (72d3014a). The agmatine paragraph is in as approved and reads AI alone; its humanizing is mine.
-  Article 5f7be139. **Next**: the Glutamate Shield section check (checks-1207c4, predicted), then its windows: the
-  agmatine paragraph, DMSO P86 (opens on a study with no tie), the Void Bridge P90 and the UMP and 5-HTP lines.
+  Article 5f7be139. The Glutamate Shield section reads AI 49% (ab780bdd): AI High over the agmatine paragraph with the
+  start of his P84 and over the sulforaphane line, AI over the Void Bridge, UMP and 5-HTP lines. DMSO P86 went from AI to
+  every window Human in 12 tries (record [RESULTS.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1207c/RESULTS.md)): tie each study to what it shows, fold
+  the caveat in with "although". **Next**: start from d12 (`texts_x1207c.d12()`, 277c022b: Low over the rat and 1967
+  sentences, Medium over the short protection sentence); then the Void Bridge, UMP and 5-HTP lines; the agmatine
+  paragraph (six of mine AI 100%) waits for a causally new idea or goes to him as a stuck paragraph.
 - **2026-12-07, after his "continue" of 00:47 UTC; rounds `fix-20261108/x1207a/` (the Strategy A menu, record
   [RESULTS.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1207a/RESULTS.md)) and `x1207b/` (the agmatine block, record [RESULTS.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1207b/RESULTS.md)).**
   Read for the reader: the strategy's "2 large potatoes" disagrees with the menu's medium-potato ~925mg (2 medium + 2 cups

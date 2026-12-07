@@ -1,0 +1,28 @@
+{
+ "d11": {
+  "lineage": "neuro-de-armoring/DMSO-P86-RAT-X1207C",
+  "scope": "paragraph",
+  "name": "DMSO P86 from d10, the rat finding said his P88 way",
+  "text": "DMSO (99.9%): Smell it, as in the Fog table below. It's been shown to quiet glutamate right at its receptors in rat brain cells in a dish, where 0.5 to 1.5% DMSO quickly turned down the signals coming through the NMDA and AMPA receptors, and the calcium they let in. It also kept glutamate from killing the cells (Lu & Mattson, 2001). It's calmed anxious people too, as Ramírez & Luza found in 1967, when they injected it into the muscles of 42 psychiatric inpatients in Lima, nine of them with severe anxiety or obsessive-compulsive disorder. Within days they grew calmer, and the acute cases went home sooner than 16 patients with similar diagnoses who got the usual treatments of the time, such as electroshock, insulin comas and tranquilizers, although there was no placebo, and the patients they were compared with weren't picked at random.",
+  "chance": 0.45,
+  "tells": "\"they\" two ways",
+  "human_tells": "\"It's been shown to quiet glutamate right at its receptors\" (a model writes \"In vitro studies have demonstrated\")",
+  "diagnosis": "d10 (4a0168b7) Low over the rat sentence; his P88 \"has been shown to cut ... in sheep\" reads High",
+  "after_fix": "d10",
+  "humanized": "the finding said as his P88 says its sheep study; one change from d10",
+  "trail": "x1207c: DMSO P86, each study tied to what it shows (R-connect, his potassium fix)"
+ },
+ "d12": {
+  "lineage": "neuro-de-armoring/DMSO-P86-1967-X1207C",
+  "scope": "paragraph",
+  "name": "DMSO P86 from d10, \"they\" made the patients",
+  "text": "DMSO (99.9%): Smell it, as in the Fog table below. It quiets glutamate right at its receptors, at least in rat brain cells in a dish: at 0.5 to 1.5%, DMSO quickly turned down the signals coming through the NMDA and AMPA receptors, and the calcium they let in. It also kept glutamate from killing the cells (Lu & Mattson, 2001). It's calmed anxious people too, as Ramírez & Luza found in 1967, when they injected it into the muscles of 42 psychiatric inpatients in Lima, nine of them with severe anxiety or obsessive-compulsive disorder. Within days the patients grew calmer, and the acute cases went home sooner than 16 patients with similar diagnoses who got the usual treatments of the time, such as electroshock, insulin comas and tranquilizers, although there was no placebo, and the patients they were compared with weren't picked at random.",
+  "chance": 0.5,
+  "tells": "rat sentence as in d10",
+  "human_tells": "\"as Ramírez & Luza found in 1967\" (a model writes \"Early clinical evidence suggests\")",
+  "diagnosis": "d10 (4a0168b7) reads two ways: \"they\" the authors, then \"they\" the patients",
+  "after_fix": "d10",
+  "humanized": "the second \"they\" named; one change from d10",
+  "trail": "x1207c: DMSO P86, each study tied to what it shows (R-connect, his potassium fix)"
+ }
+}

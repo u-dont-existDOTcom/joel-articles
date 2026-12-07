@@ -1,0 +1,24 @@
+[
+ {
+  "key": "d9",
+  "name": "DMSO P86 from d6, Lu & Mattson named as the evidence",
+  "lineage": "neuro-de-armoring/DMSO-P86-RAT-X1207C",
+  "scope": "paragraph",
+  "words": 143,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "756304e9396cc1508c65f428a40d4a81cb2fe5529952c50ab5c8523410c192e0"
+ },
+ {
+  "key": "d10",
+  "name": "DMSO P86 from d6, Ramírez & Luza named as the evidence",
+  "lineage": "neuro-de-armoring/DMSO-P86-1967-X1207C",
+  "scope": "paragraph",
+  "words": 144,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "a07233829e3c2e3f84cb376f334336e74d6ff3e713c3c762ec552bb33f92b7ac"
+ }
+]

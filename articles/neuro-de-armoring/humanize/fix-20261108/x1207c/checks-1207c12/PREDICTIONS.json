@@ -1,0 +1,24 @@
+[
+ {
+  "key": "d11",
+  "name": "DMSO P86 from d10, the rat finding said his P88 way",
+  "lineage": "neuro-de-armoring/DMSO-P86-RAT-X1207C",
+  "scope": "paragraph",
+  "words": 145,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "a0828026e68d6efdf423a92bc6e46a319eb7c740508dce36522e6f22709edd63"
+ },
+ {
+  "key": "d12",
+  "name": "DMSO P86 from d10, \"they\" made the patients",
+  "lineage": "neuro-de-armoring/DMSO-P86-1967-X1207C",
+  "scope": "paragraph",
+  "words": 145,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "bc426888f39a19615771451823437dfb45622ba28937c476960296cca8421309"
+ }
+]

@@ -1,0 +1,28 @@
+{
+ "d4": {
+  "lineage": "neuro-de-armoring/DMSO-P86-1967-X1207C",
+  "scope": "paragraph",
+  "name": "DMSO P86 from d3, the 1967 study tied",
+  "text": "DMSO (99.9%): Smell it, as in the Fog table below. It quiets glutamate right at its receptors, at least in rat brain cells in a dish, where DMSO at 0.5 to 1.5% quickly turned down the signals glutamate sends through its NMDA and AMPA receptors, and the calcium they let in. It also kept glutamate from killing the cells (Lu & Mattson, 2001). It's calmed anxious people too: back in 1967, doctors in Lima injected it into the muscles of 42 psychiatric inpatients, nine of them with severe anxiety or obsessive-compulsive disorder. Within days they grew calmer, and the acute cases went home sooner than 16 patients with similar diagnoses who got the usual treatments of the time, such as electroshock, insulin comas and tranquilizers (Ramírez & Luza, 1967), although there was no placebo, and the patients they were compared with weren't picked at random.",
+  "chance": 0.55,
+  "tells": "\"It quiets glutamate ... receptors\" repeats",
+  "human_tells": "\"It's calmed anxious people too\" (a model writes \"Early clinical evidence suggests\")",
+  "diagnosis": "d3 (2ea3a80c) Human Low over \"It also kept ...\" and the 1967 sentence, which opens on a study with no tie",
+  "after_fix": "d3",
+  "humanized": "the 1967 study tied to what it shows; one change from d3",
+  "trail": "x1207c: DMSO P86, each study tied to what it shows (R-connect, his potassium fix)"
+ },
+ "d5": {
+  "lineage": "neuro-de-armoring/DMSO-P86-RAT-X1207C",
+  "scope": "paragraph",
+  "name": "DMSO P86 from d3, the rat sentence without its repeats",
+  "text": "DMSO (99.9%): Smell it, as in the Fog table below. It quiets glutamate right at its receptors, at least in rat brain cells in a dish: at 0.5 to 1.5%, DMSO quickly turned down the signals coming through the NMDA and AMPA receptors, and the calcium they let in. It also kept glutamate from killing the cells (Lu & Mattson, 2001). Back in 1967, doctors in Lima injected it into the muscles of 42 psychiatric inpatients, and nine of them had severe anxiety or obsessive-compulsive disorder. Within days they grew calmer, and the acute cases went home sooner than 16 patients with similar diagnoses who got the usual treatments of the time, such as electroshock, insulin comas and tranquilizers (Ramírez & Luza, 1967), although there was no placebo, and the patients they were compared with weren't picked at random.",
+  "chance": 0.5,
+  "tells": "\"Back in 1967\" opens on a study",
+  "human_tells": "\"at 0.5 to 1.5%, DMSO quickly turned down\" (a model writes \"In vitro studies have demonstrated\")",
+  "diagnosis": "d3 (2ea3a80c) AI-Assisted Medium over the rat sentence, with \"glutamate\" three times and \"receptors\" twice",
+  "after_fix": "d3",
+  "humanized": "the repeats out of the rat sentence, a colon for the \"where\" clause; one change from d3",
+  "trail": "x1207c: DMSO P86, each study tied to what it shows (R-connect, his potassium fix)"
+ }
+}
