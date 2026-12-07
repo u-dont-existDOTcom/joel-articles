@@ -1,0 +1,24 @@
+[
+ {
+  "key": "d4",
+  "name": "DMSO P86 from d3, the 1967 study tied",
+  "lineage": "neuro-de-armoring/DMSO-P86-1967-X1207C",
+  "scope": "paragraph",
+  "words": 145,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "see the ledger record",
+  "sha256": "e26122bdbb1f57577c7f97d942be94284eedcc8d029a3ee8c8c69fd31f72d7a8"
+ },
+ {
+  "key": "d5",
+  "name": "DMSO P86 from d3, the rat sentence without its repeats",
+  "lineage": "neuro-de-armoring/DMSO-P86-RAT-X1207C",
+  "scope": "paragraph",
+  "words": 139,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "857e0c6be5e0e773e7c5c21acc79e0be409f815fced61ab346dc83b8333c05ac"
+ }
+]

@@ -1,0 +1,24 @@
+[
+ {
+  "key": "d1",
+  "name": "DMSO P86, the rat-cell study tied to what it shows",
+  "lineage": "neuro-de-armoring/DMSO-P86-RAT-X1207C",
+  "scope": "paragraph",
+  "words": 141,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "8cd4884409d42e84a4eac56e9d30abbfdf4bc1896cbed2094393ca3fd2de2b1f"
+ },
+ {
+  "key": "d2",
+  "name": "DMSO P86, the 1967 study tied to what it shows",
+  "lineage": "neuro-de-armoring/DMSO-P86-1967-X1207C",
+  "scope": "paragraph",
+  "words": 135,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "7d90437705bc94afc909bfdbf56bf828b8c9b8604a811836c40acda1576d8e80"
+ }
+]
