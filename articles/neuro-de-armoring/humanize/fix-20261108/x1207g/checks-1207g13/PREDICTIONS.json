@@ -1,0 +1,24 @@
+[
+ {
+  "key": "gUHfix",
+  "name": "Timeline Weeks 3-7, UMP and 5-HTP with what the compare read found missing",
+  "lineage": "neuro-de-armoring/TIMELINE-W37-UMP5HTP-X1207G",
+  "scope": "pair",
+  "words": 149,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "c546f26667a1318c4d99f534e0f89163f3d2da53109e48e466d49a9801b1af7d"
+ },
+ {
+  "key": "gHotfix",
+  "name": "Timeline Weeks 3-7, the heat ban for both showers",
+  "lineage": "neuro-de-armoring/TIMELINE-W37-TAIL-X1207G",
+  "scope": "paragraph",
+  "words": 70,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "see the ledger record",
+  "sha256": "7c28127a7796786956d1b5456c6ffe393bdae32a9d355b6b7472e3f18552f508"
+ }
+]

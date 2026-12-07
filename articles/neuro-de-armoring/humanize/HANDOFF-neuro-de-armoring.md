@@ -18,6 +18,16 @@ From an account with Desktop Commander connected to the laptop: "Continue my neu
 
 ## START HERE
 
+- **2026-12-07, after his "keep going until you need my help" of 22:38 UTC; round `fix-20261108/x1207g/` (record
+  [RESULTS.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1207g/RESULTS.md)).** In: Weeks 3–7 from the hot showers to Week 8+, plain (3f7f0eb2, 001c8b42 Human High; compare
+  reads read-1207i, read-1207j; gate PASS); article 6b1eba11. Four cards on the marking page
+  (https://claude.ai/artifact/9nENpt9AEJCB43a9Wy5jqn, version 1796685340-d3e8, build_page_x1207g.py), questions 88–91:
+  **88** Scenario C his Scenario A way, shower reasons changed to Šrámek 2000 and Naumann 2017 (70eedf77 Human, High and
+  Medium); **89** what "The Fire" is; **90** Weeks 1–2 after the supplement list (the 87a line, a list, turns the PS and
+  fuel lines AI); **91** Weeks 3–7's PS stop and UMP/5-HTP lines (High without UMP's trip-day warning, AI with it). What
+  worked: the plain register, literal words with the subject named, no idioms or ", since" tails (five texts AI → Human
+  High). **Next**: his answers; the Weeks 3–7 State line (Human Low with the title, a1b239a0); the Aftermath (P129, P130
+  AI); the Shield's NAC and sulforaphane lines.
 - **2026-12-07, after his answers of 21:32 UTC (85 his Scenario A, 86 his agmatine, 87a, his Systema link); round
   `fix-20261108/x1207f/` (record [RESULTS.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1207f/RESULTS.md)).** All in through the owner path (apply_x1207f.py;
   compare read read-1207h PASS); article 64872215. His Scenario A Human High (ef829e3e), his agmatine Human High

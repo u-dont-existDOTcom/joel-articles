@@ -345,19 +345,15 @@ UMP trial if the Void looks like DAWS: 150–300mg UMP in the morning with food 
 
 5-HTP trial if the bottleneck looks serotonergic: 50mg at night for 2–3 nights, then 100mg if that clearly helped without side effects, for as long as it benefits you, with optional P5P 10–20mg in the morning. Best fit: poor sleep, low mood warmth, nighttime rumination, or TPH2-style serotonin synthesis bottleneck. Do not use with serotonergic medications/supplements, ayahuasca/harmalas, iboga, MDMA, DXM, or tramadol.
 
-Hot showers for the numbness, with [Scenario C](https://ibogaqueen.substack.com/i/181671197/scenario-c-the-void)'s hot and cold routine as the stronger option. *No hot showers if heart rate elevated or heart-rate-variability reduced*. Micro-dose Tabernanthe elliptica or Male Iboga (if heart is ok: an ECG is how to know).
+Hot showers can also help with the numbness, and the hot and cold routine in [Scenario C](https://ibogaqueen.substack.com/i/181671197/scenario-c-the-void) is the stronger option, but skip the heat in both if your heart rate is up or your HRV is down (see [the Metabolic Red Line](https://ibogaqueen.substack.com/i/181671197/a-the-metabolic-red-line)). Microdosing Tabernanthe elliptica or male iboga can help in this phase too, but only if your heart is OK, which you can find out with an ECG.
 
-Transition: Consider moving to Strategy B (Keto Diet) for long-term repair (Autophagy) now that the worst of the storm has passed.
+Since the worst of the storm has passed by now, this is also a good time to consider switching to Strategy B (the keto diet), which supports long-term repair through autophagy.
 
-Rescue:
+If you get foggy in this phase, inhale DMSO and drink BHB, and if you go numb, microdose Tabernanthe elliptica or female iboga, or Hillbilly or Mazatapec shrooms, or both.
 
-*If Foggy:* Inhale DMSO + Drink BHB.
+Week 8+: The Baseline State
 
-*If Numb:* Micro-dose Tabernanthe elliptica or Female Iboga, and/or Hillybilly/Mazatapec shrooms.
-
-Week 8+: The BaselineState: DeltaFosB degraded, if the animal timelines carry over.
-
-Maintenance: Cycle off NAC. Maintain metabolic flexibility (Low Carb/Seasonally Keto).
+By this point DeltaFosB should have degraded, if the animal timelines carry over. You can cycle off NAC now, and keep your metabolism flexible by eating low carb, and going keto for part of the year.
 
 ## The Aftermath: The Relational Vacuum
 

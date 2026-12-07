@@ -1,0 +1,35 @@
+[
+ {
+  "key": "gCall",
+  "name": "Scenario C as it would stand, the best version of each part",
+  "lineage": "neuro-de-armoring/SCENARIO-C-X1207G",
+  "scope": "section",
+  "words": 440,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "06f7e3a3184c0cb794be9da4e82c8a2ad24cf77f4e2f35aa3454c4486f4d5848"
+ },
+ {
+  "key": "gW37all",
+  "name": "Timeline Weeks 3-7 to Week 8+ as it would stand, with his paragraph",
+  "lineage": "neuro-de-armoring/TIMELINE-W37-ALL-X1207G",
+  "scope": "stretch",
+  "words": 460,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "107cceffff743e85b90631987bcd928844a5d7b316f255cb8ae55479d718255d"
+ },
+ {
+  "key": "gW12",
+  "name": "Timeline Weeks 1-2, the 87a line with the PS and fuel lines",
+  "lineage": "neuro-de-armoring/TIMELINE-W12-ADDON-X1207G",
+  "scope": "stretch",
+  "words": 109,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "77853aaa2a447072246590b02e87d12d477d6b602ef8977bf4dfff60edc1b2ef"
+ }
+]

@@ -1,0 +1,57 @@
+[
+ {
+  "key": "gC",
+  "name": "Scenario C, his Scenario A way",
+  "lineage": "neuro-de-armoring/SCENARIO-C-X1207G",
+  "scope": "section",
+  "words": 419,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "a620db9f57c542e74f61977006cbf6e66f1411b62cf46a6335c2a145ca273796"
+ },
+ {
+  "key": "gC3",
+  "name": "Scenario C add-ons, written out",
+  "lineage": "neuro-de-armoring/VOID-ADDONS-X1207E",
+  "scope": "paragraph",
+  "words": 87,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "e3a3b2ec9734a65930dc95be09d1112f019488d0690d34f46fed20af8251f583"
+ },
+ {
+  "key": "gC4",
+  "name": "Scenario C showers step and its red line",
+  "lineage": "neuro-de-armoring/SCENARIO-C-SHOWERS-X1207G",
+  "scope": "pair",
+  "words": 180,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "fd8bdfb7e5f0dc1681e5f9b27c3f455bc4cc5afa3bc7c3f165bf83a8d62530d0"
+ },
+ {
+  "key": "gT12",
+  "name": "Timeline Weeks 1-2, PS line to rescue",
+  "lineage": "neuro-de-armoring/TIMELINE-W12-X1207G",
+  "scope": "stretch",
+  "words": 85,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "216ca604672bdcef6590c891693e6db95efcb05516919476cdcecc5585339aec"
+ },
+ {
+  "key": "gT37",
+  "name": "Timeline Weeks 3-7 after his paragraph, to Week 8+",
+  "lineage": "neuro-de-armoring/TIMELINE-W37-X1207G",
+  "scope": "stretch",
+  "words": 275,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "007d4f95cec2da85a40dc2613125e3a26025e4c35f78efcac575a5c2990ae846"
+ }
+]

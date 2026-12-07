@@ -1,0 +1,44 @@
+{
+ "gC3d": {
+  "lineage": "neuro-de-armoring/VOID-ADDONS-X1207E",
+  "scope": "paragraph",
+  "name": "Scenario C add-ons, v4",
+  "text": "UMP is the add-on to try before you start chasing more stimulation, if your Void matches the dopamine receptor burnout (DAWS) pattern described in the UMP section, with weak dreams and visuals and a high tolerance to psychedelics. If your Void is more related to poor sleep and a low mood that lacks warmth, try 5-HTP at night instead (see the 5-HTP section). Don't start both at the same time, or you won't be able to tell which one is helping. Also, neither one should be used to intensify a psychedelic trip. For a Void that's mostly fatigue and low stamina, cordyceps mushrooms can also help, as they give some people more energy.",
+  "chance": 0.5,
+  "tells": "sentences chained with ', which ..., but ..., so ...'; rules in a row; Steps 2 and 3 repeating the Nuclear Option",
+  "humanized": "plain register (read High on gC12c, gT12c); short literal sentences; Steps 2-3 merged and pointed to the Nuclear Option",
+  "diagnosis": "gC3c (e5abbdc7): Human Low over the first two sentences, AI High over the two rules and \"a gentle lift\"",
+  "trail": "x1207g"
+ },
+ "gC6d": {
+  "lineage": "neuro-de-armoring/SCENARIO-C-STEPS-X1207G",
+  "scope": "paragraph",
+  "name": "Scenario C step 2 merged, v4",
+  "text": "Step 2: If the showers aren't enough, you can microdose mushrooms or iboga (see the Nuclear Option for which ones and how much). Mushrooms like the Hillbilly or Mazatapec strains have a balanced, happy, and spiritual effect, and the psilocybin in them stimulates your serotonin 5-HT2A receptors, so it doesn't depend on the dopamine receptors that have gone numb. If you're lacking discipline, male iboga is the one to try, as it activates your \"Inner Father\" (the Animus). For that, 1 spray of a male iboga nasal spray (about 150mg of bark) in the morning is enough, as it lasts 12 hours, but check all the dangerous iboga drug interactions in my full iboga guide first.",
+  "chance": 0.45,
+  "tells": "sentences chained with ', which ..., but ..., so ...'; rules in a row; Steps 2 and 3 repeating the Nuclear Option",
+  "humanized": "plain register (read High on gC12c, gT12c); short literal sentences; Steps 2-3 merged and pointed to the Nuclear Option",
+  "diagnosis": "gC67c (04324139) AI 100%: two order-steps that repeat the Nuclear Option",
+  "trail": "x1207g"
+ },
+ "gT37dPS": {
+  "lineage": "neuro-de-armoring/TIMELINE-W37-PS-X1207G",
+  "scope": "paragraph",
+  "name": "Timeline Weeks 3-7, PS and agmatine, v4",
+  "text": "Reduce or stop taking PS in this phase. It lowers your cortisol, and that was useful when you were wired in Weeks 1–2, but now you're already low-drive and gray, and lowering your cortisol more will only make you feel more numb. If you never felt wired or high-cortisol in Weeks 1–2, you probably shouldn't have been taking PS at all. Agmatine has a similar braking effect, so stop it here as well, unless it's still clearly helping with acute storms and you don't feel any flatter from it.",
+  "chance": 0.45,
+  "tells": "sentences chained with ', which ..., but ..., so ...'; rules in a row; Steps 2 and 3 repeating the Nuclear Option",
+  "humanized": "plain register (read High on gC12c, gT12c); short literal sentences; Steps 2-3 merged and pointed to the Nuclear Option",
+  "trail": "x1207g; the stretch (two tries, ee9f3281, 592ea26a) narrowed to its paragraphs"
+ },
+ "gT37dUH": {
+  "lineage": "neuro-de-armoring/TIMELINE-W37-UMP5HTP-X1207G",
+  "scope": "pair",
+  "name": "Timeline Weeks 3-7, UMP and 5-HTP, v4",
+  "text": "Start the UMP trial first in this phase if your Void looks like DAWS. The dose is in the UMP section, and you'll need to keep your choline and DHA/EPA up while you're on it. It shouldn't take more than 3 to 7 days to tell whether it's helping.\n\nAfter that, if your Void looks more like a serotonin bottleneck, you can trial 5-HTP, although first you'll need to check the list of things you can't combine it with in the 5-HTP section, where you'll also find the dose.",
+  "chance": 0.45,
+  "tells": "sentences chained with ', which ..., but ..., so ...'; rules in a row; Steps 2 and 3 repeating the Nuclear Option",
+  "humanized": "plain register (read High on gC12c, gT12c); short literal sentences; Steps 2-3 merged and pointed to the Nuclear Option",
+  "trail": "x1207g; narrowed from the stretch"
+ }
+}

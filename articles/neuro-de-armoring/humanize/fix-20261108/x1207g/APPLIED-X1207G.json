@@ -1,0 +1,17 @@
+{
+ "about": "Round x1207g's tested changes of mine into HUMANIZED-SO-FAR.md (2026-12-07, after his \"keep going until you need my\nhelp\" of 22:38 UTC): the Weeks 3-7 lines from the hot showers to Week 8+, each read Human High (the showers paragraph by\nitself, 3f7f0eb2; the rest in 001c8b42), the meaning kept, the typos \"Hillybilly\" and \"BaselineState\" fixed. A fresh\nreader read them beside the published lines (read-1207i): the one finding on them, the heat ban reading as covering only\nthe hot and cold routine (F1.8), is fixed in the version going in.",
+ "runs": [
+  {
+   "applied": [
+    {
+     "key": "w37",
+     "old": "Hot showers for the numbness, with [Scenario C](https://ibogaqueen.substack.com/i/181671197/scenario-c-the-void)'s hot and cold routine as the stronger option. *No hot showers if heart rate elevated or heart-rate-variability reduced*. Micro-dose Tabernanthe elliptica or Male Iboga (if heart is ok: an ECG is how to know).\n\nTransition: Consider moving to Strategy B (Keto Diet) for long-term repair (Autophagy) now that the worst of the storm has passed.\n\nRescue:\n\n*If Foggy:* Inhale DMSO + Drink BHB.\n\n*If Numb:* Micro-dose Tabernanthe elliptica or Female Iboga, and/or Hillybilly/Mazatapec shrooms.\n\nWeek 8+: The BaselineState: DeltaFosB degraded, if the animal timelines carry over.\n\nMaintenance: Cycle off NAC. Maintain metabolic flexibility (Low Carb/Seasonally Keto).",
+     "new": "Hot showers can also help with the numbness, and the hot and cold routine in [Scenario C](https://ibogaqueen.substack.com/i/181671197/scenario-c-the-void) is the stronger option, but skip the heat in both if your heart rate is up or your HRV is down (see [the Metabolic Red Line](https://ibogaqueen.substack.com/i/181671197/a-the-metabolic-red-line)). Microdosing Tabernanthe elliptica or male iboga can help in this phase too, but only if your heart is OK, which you can find out with an ECG.\n\nSince the worst of the storm has passed by now, this is also a good time to consider switching to Strategy B (the keto diet), which supports long-term repair through autophagy.\n\nIf you get foggy in this phase, inhale DMSO and drink BHB, and if you go numb, microdose Tabernanthe elliptica or female iboga, or Hillbilly or Mazatapec shrooms, or both.\n\nWeek 8+: The Baseline State\n\nBy this point DeltaFosB should have degraded, if the animal timelines carry over. You can cycle off NAC now, and keep your metabolism flexible by eating low carb, and going keto for part of the year."
+    }
+   ],
+   "before_sha256": "64872215746a8f6cc746cfb587837c99c9f0b60115c2bd090324fc68b1992d59",
+   "after_sha256": "6b1eba11a1d903ebe4ebdb9b2c1d2545bf3630cc2fabb2adb0a484cfc3fb845a",
+   "compare_gate": "PASS"
+  }
+ ]
+}

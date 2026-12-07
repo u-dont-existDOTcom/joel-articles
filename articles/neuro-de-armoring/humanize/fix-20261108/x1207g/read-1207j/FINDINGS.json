@@ -1,0 +1,108 @@
+{
+ "summary": {
+  "readers_missing": [],
+  "totals": {
+   "1": {
+    "parsed": 3,
+    "total_line": 3
+   }
+  },
+  "findings": 3,
+  "by_severity": {
+   "1": 3
+  },
+  "by_kind": {
+   "unclear": 1,
+   "vaguer": 2
+  },
+  "same_as_original": [],
+  "owner_words": [],
+  "not_found": [],
+  "paragraphs": 1,
+  "paragraphs_hit": {
+   "1": 1,
+   "2": 0,
+   "3": 0
+  }
+ },
+ "findings": [
+  {
+   "id": "F1.1",
+   "part": 1,
+   "now": "Hot showers can also help with the numbness, and the hot and cold routine in Scenario C is the stronger option, but skip the heat in both if your heart rate is up or your HRV is down (see the Metabolic Red Line).",
+   "published": "No hot showers if heart rate elevated or heart-rate-variability reduced.",
+   "kind": "unclear",
+   "severity": 1,
+   "why": "\"skip the heat in both\" makes the reader work out what \"both\" covers and what a hot shower with the heat skipped is, where PUBLISHED said plainly \"No hot showers\".",
+   "now_found": 1.0,
+   "now_blocks": [
+    1
+   ],
+   "where": [
+    "Part 5: THE TIMELINE (The 8-Week Path), Weeks 3–7 (the hot showers line), P1"
+   ],
+   "block_hashes": [
+    "ab866bb42e864642"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    1
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.2",
+   "part": 1,
+   "now": "Hot showers can also help with the numbness, and the hot and cold routine in Scenario C is the stronger option, but skip the heat in both if your heart rate is up or your HRV is down (see the Metabolic Red Line).",
+   "published": "No hot showers if heart rate elevated or heart-rate-variability reduced.",
+   "kind": "vaguer",
+   "severity": 1,
+   "why": "\"HRV\" replaces the spelled-out \"heart-rate-variability\" and isn't explained in this line, so a reader who doesn't know the abbreviation has to look elsewhere.",
+   "now_found": 1.0,
+   "now_blocks": [
+    1
+   ],
+   "where": [
+    "Part 5: THE TIMELINE (The 8-Week Path), Weeks 3–7 (the hot showers line), P1"
+   ],
+   "block_hashes": [
+    "ab866bb42e864642"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    1
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.3",
+   "part": 1,
+   "now": "Microdosing Tabernanthe elliptica or male iboga can help in this phase too, but only if your heart is OK, which you can find out with an ECG.",
+   "published": "Micro-dose Tabernanthe elliptica or Male Iboga (if heart is ok: an ECG is how to know).",
+   "kind": "vaguer",
+   "severity": 1,
+   "why": "PUBLISHED gives microdosing as a step of these weeks (\"Micro-dose ...\"), and NOW turns it into something that \"can help\", so the step reads as an option.",
+   "now_found": 1.0,
+   "now_blocks": [
+    1
+   ],
+   "where": [
+    "Part 5: THE TIMELINE (The 8-Week Path), Weeks 3–7 (the hot showers line), P1"
+   ],
+   "block_hashes": [
+    "ab866bb42e864642"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    1
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  }
+ ]
+}

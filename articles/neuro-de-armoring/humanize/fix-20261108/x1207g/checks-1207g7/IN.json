@@ -1,0 +1,56 @@
+{
+ "gC45b": {
+  "lineage": "neuro-de-armoring/SCENARIO-C-SHOWERS-X1207G",
+  "scope": "pair",
+  "name": "Scenario C showers step, \"a kick\" said plainly",
+  "text": "Step 1: Take a shower as hot as you can safely handle for 3 minutes, then turn it to max cold for 1 minute, and do that 3 times, always ending on cold. The cold water raises your dopamine. We know from a study where people sat in 14°C water for an hour that their dopamine went up by 250% and their noradrenaline by 530% (Šrámek, et al, 2000), and a minute of cold is a smaller dose of the same thing. Heat seems to lift a low mood too, since in a small trial, depressed people who took 40°C baths twice a week were less depressed within 2 weeks than people given a sham treatment (Naumann, et al, 2017).\n\nBut if your heart rate is above your usual resting rate, or your HRV is down, skip the heat and stay with lukewarm-to-cold until your heart rate is back down to your usual resting rate, and under 90 BPM. Heat raises your heart rate the way exercise does, and that can reinforce the armor (see the Metabolic Red Line).",
+  "chance": 0.6,
+  "tells": "\"gives your dopamine a kick\", a figure of speech",
+  "humanized": "edit only from the near miss: \"The cold water raises your dopamine.\"",
+  "diagnosis": "gC4 (93e3a846) Human High, Medium over that sentence",
+  "trail": "x1207g, from a near miss"
+ },
+ "gC3g": {
+  "lineage": "neuro-de-armoring/VOID-ADDONS-X1207E",
+  "scope": "paragraph",
+  "name": "Scenario C add-ons, v7",
+  "text": "UMP is the add-on to try before you start chasing more stimulation, if your Void matches the dopamine receptor burnout (DAWS) pattern described in the UMP section, with weak dreams and visuals and a high tolerance to psychedelics. If your Void is more related to poor sleep and a low mood that lacks warmth, try 5-HTP at night instead (see the 5-HTP section), although not at the same time as UMP, and neither of them is meant for making a trip stronger. If the Void is mostly fatigue and low stamina, cordyceps mushrooms can help too, since they give some people more energy.",
+  "chance": 0.55,
+  "tells": "the cordyceps line opening on a label (\"another option\")",
+  "humanized": "edit only from gC3e: the condition first, as the other two add-ons have it",
+  "diagnosis": "gC3e (33941bcc) High then Medium over the cordyceps sentence; gC3f (af91722c) flipped all to AI Low when that sentence opened on \"Some people\"",
+  "trail": "x1207g, from a near miss"
+ },
+ "gC6g": {
+  "lineage": "neuro-de-armoring/SCENARIO-C-STEPS-X1207G",
+  "scope": "paragraph",
+  "name": "Scenario C step 2, v7",
+  "text": "Step 2: If the showers aren't enough, you can microdose mushrooms or iboga (see the Nuclear Option for which ones and how much). Mushrooms like the Hillbilly or Mazatapec strains have a balanced, happy, and spiritual effect, and the psilocybin in them stimulates your serotonin 5-HT2A receptors, so it doesn't depend on the dopamine receptors that have gone numb. If you're lacking discipline, try male iboga, which activates your \"Inner Father\" (the Animus). 1 spray of a male iboga nasal spray (about 150mg of bark) in the morning is enough for that, as it lasts 12 hours, but check all the dangerous iboga drug interactions in my full iboga guide first.",
+  "chance": 0.55,
+  "tells": "\"is the one to try, as ...\", \"is enough, as ...\": two as-clauses",
+  "humanized": "edit only from gC6d: \"try male iboga, which activates ...\"",
+  "diagnosis": "gC6d (e9ef92dc) High then Medium over the iboga half; gC6f (4f6c5447) moved the Low earlier",
+  "trail": "x1207g, from a near miss"
+ },
+ "gT37gS": {
+  "lineage": "neuro-de-armoring/TIMELINE-W37-PS-X1207G",
+  "scope": "paragraph",
+  "name": "Timeline Weeks 3-7, State line with the PS and agmatine stop",
+  "text": "State: The anxiety mostly stops, but the world turns gray and boring, so this is the time to reduce or stop the PS, and the agmatine too, unless it's still clearly helping with acute storms. They both calm your system down, which you needed in Weeks 1–2, but now it would only deepen the numbness (see Part 2 and the Glutamate Shield).",
+  "chance": 0.45,
+  "tells": "a paragraph that only gives orders, opening on one",
+  "humanized": "the order joined to the State line, whose words are its reason",
+  "diagnosis": "five tries AI 100% (f4df2f74, 4b064542, eecdbade and the two stretches): each opened on the order with the reason after it",
+  "trail": "x1207g"
+ },
+ "gTail": {
+  "lineage": "neuro-de-armoring/TIMELINE-W37-TAIL-X1207G",
+  "scope": "stretch",
+  "name": "Timeline Weeks 3-7 tail to Week 8+, plain",
+  "text": "Hot showers can also help with the numbness, or you can use the hot and cold routine in Scenario C, which is stronger, as long as your heart rate isn't up and your HRV isn't down (see the red line there). Microdosing Tabernanthe elliptica or male iboga can help in this phase too, but only if your heart is OK, which you can find out with an ECG.\n\nSince the worst of the storm has passed by now, this is also a good time to consider switching to Strategy B (the keto diet), which supports long-term repair through autophagy.\n\nIf you get foggy in this phase, inhale DMSO and drink BHB, and if you go numb, microdose Tabernanthe elliptica or female iboga, or Hillbilly or Mazatapec shrooms, or both.\n\nWeek 8+: The Baseline State\n\nBy this point DeltaFosB should have degraded, if the animal timelines carry over. You can cycle off NAC now, and keep your metabolism flexible by eating low carb, and going keto for part of the year.",
+  "chance": 0.5,
+  "tells": "rule lines; \"consider moving to\"",
+  "humanized": "plain register, his \"if the animal timelines carry over\" kept",
+  "trail": "x1207g; gT37 (51e686da) read AI Medium/Low here, Human over the rescue line"
+ }
+}
