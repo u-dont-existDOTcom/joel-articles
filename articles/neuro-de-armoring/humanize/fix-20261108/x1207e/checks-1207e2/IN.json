@@ -1,0 +1,52 @@
+{
+ "c83": {
+  "lineage": "neuro-de-armoring/DMSO-HIS-ARTICLE-X1207E",
+  "scope": "paragraph",
+  "name": "His DMSO paragraph as it stands in the article",
+  "text": "DMSO (99.9%): Smell it, as in the Fog table below. We know from rat studies that at a concentration of 0.5 to 1.5%, DMSO quickly turned down the glutamate signaling coming through the NMDA and AMPA receptors, and reduced the amount of calcium they let in. Those brain cells ended up surviving the excess glutamate that would normally kill them (Lu & Mattson, 2001). DMSO also calms anxious people, as Ramírez & Luza found in 1967, when they injected it into the muscles of 42 psychiatric inpatients in Lima, nine of them with severe anxiety or obsessive-compulsive disorder. The anxious ones said they felt calm from the first doses, and the acute cases went home sooner than 16 patients with similar diagnoses who got the usual treatments of the time, such as electroshock, insulin comas and tranquilizers, although there was no placebo, and the patients they were compared with weren't picked at random.",
+  "chance": 0.85,
+  "tells": "none",
+  "human_tells": "\"Those brain cells ended up surviving\" (his) (a model writes \"demonstrated neuroprotective effects\")",
+  "diagnosis": "his check f3ebd644 is on his account; this puts the article's text on record",
+  "humanized": "his words",
+  "trail": "x1207e: the Glutamate Shield and Scenario C, paragraphs never checked as they stand",
+  "unchanged": "his DMSO paragraph (83, his fix f3ebd644) as it stands in the article"
+ },
+ "v1": {
+  "lineage": "neuro-de-armoring/VOID-ADDONS-X1207E",
+  "scope": "paragraph",
+  "name": "Scenario C add-ons line with cordyceps (82a), as it stands",
+  "text": "First-Line Void Add-Ons: If the Void has a DAWS / D2-D3 burnout flavor, trial UMP before chasing more stimulation. If the Void is mainly sleep + serotonin bottleneck, trial 5-HTP at night. Do not start both together, and do not use either to force stronger psychedelic effects. If the Void is mostly fatigue and low stamina, cordyceps mushrooms give some people a gentle lift.",
+  "chance": 0.3,
+  "tells": "\"flavor\", \"trial UMP\", \"Do not start both\"",
+  "human_tells": "\"cordyceps mushrooms give some people a gentle lift\" (a model writes \"may support energy levels\")",
+  "diagnosis": "never checked as it stands (82a went in on the owner path)",
+  "humanized": "as approved",
+  "trail": "x1207e: the Glutamate Shield and Scenario C, paragraphs never checked as they stand",
+  "unchanged": "Scenario C's add-ons line with cordyceps, as he approved it (82a), as it stands in the article"
+ },
+ "n1": {
+  "lineage": "neuro-de-armoring/SHIELD-NAC-X1207E",
+  "scope": "pair",
+  "name": "Sulforaphane Function paragraph and the NAC line with its range fixed",
+  "text": "Function: In a Glutamate Storm, sulforaphane may help tie up some of the extra glutamate and clear the oxidative stress that comes with it. It does both by raising glutathione, an antioxidant your brain makes partly out of glutamate, so making more glutathione uses up some of the extra glutamate. A week of broccoli sprout extract was enough to raise people's glutathione, in their blood and in parts of their brains (Sedlak, et al, 2018). Sulforaphane may also help your cells break down worn-out proteins, which is the repair the keto weeks of Strategy B are for. It boosted both of the systems that do that, the proteasome and autophagy, in mice (Liu, et al, 2014).\n\nNAC: 1.8–2.4g (divided doses). *Turns down glutamate release.*",
+  "chance": 0.6,
+  "tells": "the NAC label line",
+  "human_tells": "\"so making more glutathione uses up some of the extra glutamate\" (a model writes \"thereby reducing excitotoxicity\")",
+  "diagnosis": "in the section, AI Medium over the NAC line (ab780bdd), which has a spaced en dash (\"1.8g – 2.4g\")",
+  "humanized": "the range as the timeline has it, \"1.8–2.4g\"",
+  "trail": "x1207e: the Glutamate Shield and Scenario C, paragraphs never checked as they stand"
+ },
+ "p46": {
+  "lineage": "neuro-de-armoring/P46-PLUS1-X1207E",
+  "scope": "paragraph",
+  "name": "The jamming game paragraph without the stray \"+1\"",
+  "text": "How to play: As soon as your heart rate is back down after a trigger (Scenario A's Steps 1 and 2), pick a color, say blue, and find every blue thing in the room. Then draw a line between them in your head, from left to right, and once you've got them all, imagine them rotating, or picture each one changing shape (\"That blue chair is now a blue cube\"). Do this for 10–20 minutes, which is what \"jams\" the memory reconsolidation, the \"saving\" described just above.",
+  "chance": 0.85,
+  "tells": "none",
+  "human_tells": "\"pick a color, say blue\" (a model writes \"select a color\")",
+  "diagnosis": "852102b3: High 90 and Low over the stray \"+1\"",
+  "unchanged": "the jamming game paragraph as it stands, the stray \"+1\" from the published post taken out",
+  "trail": "x1207e: obvious corrections"
+ }
+}

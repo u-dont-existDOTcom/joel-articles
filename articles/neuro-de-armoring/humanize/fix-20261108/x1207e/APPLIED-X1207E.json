@@ -1,0 +1,68 @@
+{
+ "about": "Round x1207e's changes to HUMANIZED-SO-FAR.md, after his \"don't stop until you need help\" of 2026-12-07 18:47 UTC.\nEach change is (key, old, new, how it passes the gate): a check of mine that read Human High, or his standing rule.",
+ "runs": [
+  {
+   "applied": [
+    {
+     "key": "plus1",
+     "what": "the stray \"+1\" from the published post",
+     "gate": "p46 5342d3a0 Human High",
+     "old": "the \"saving\" described just above.\n+1",
+     "new": "the \"saving\" described just above."
+    },
+    {
+     "key": "nac-range",
+     "what": "spaced en dash in the NAC range",
+     "gate": "his standing rule on dashes (memory 2026-11, \"no everything should be the 2 dashes not em-dash\"; ranges as the timeline has them)",
+     "old": "NAC: 1.8g – 2.4g (divided doses). *Turns down glutamate release.*",
+     "new": "NAC: 1.8–2.4g (divided doses). *Turns down glutamate release.*"
+    }
+   ],
+   "before_sha256": "f54829358e17690120423098f2fd90ef26a46f28ca2dfb21daa67076621dd028",
+   "after_sha256": "e645e735a95baa7c012764419b720110117cd9a377dc206cab765bfb1e3edeb3",
+   "compare_gate": "PASS"
+  },
+  {
+   "applied": [
+    {
+     "key": "runon0",
+     "what": "words run together from the flattened post, or a broken link",
+     "gate": "his rule on obvious corrections",
+     "old": "If on Crisis Mode, Strategy A (BHB Salts / Low-Sugar Diet):Sodium: Standard intake.",
+     "new": "If on Crisis Mode, Strategy A (BHB Salts / Low-Sugar Diet):\n\nSodium: Standard intake."
+    },
+    {
+     "key": "runon1",
+     "what": "words run together from the flattened post, or a broken link",
+     "gate": "his rule on obvious corrections",
+     "old": "Weeks 1–2: The Glutamate Storm (Anxiety Phase)Protocol:Self-care:",
+     "new": "Weeks 1–2: The Glutamate Storm (Anxiety Phase)\n\nProtocol:\n\nSelf-care:"
+    },
+    {
+     "key": "runon2",
+     "what": "words run together from the flattened post, or a broken link",
+     "gate": "his rule on obvious corrections",
+     "old": "Weeks 3–7: The Void (Depression Phase)State:",
+     "new": "Weeks 3–7: The Void (Depression Phase)\n\nState:"
+    },
+    {
+     "key": "runon3",
+     "what": "words run together from the flattened post, or a broken link",
+     "gate": "his rule on obvious corrections",
+     "old": "Protocol:Reduce or stop phosphatidylserine here.",
+     "new": "Protocol: Reduce or stop phosphatidylserine here."
+    },
+    {
+     "key": "runon4",
+     "what": "words run together from the flattened post, or a broken link",
+     "gate": "his rule on obvious corrections",
+     "old": "[music ](https://ibogaqueen.substack.com/p/some-of-my-favorite-music)+ Tetris",
+     "new": "[music](https://ibogaqueen.substack.com/p/some-of-my-favorite-music) + Tetris"
+    }
+   ],
+   "before_sha256": "e645e735a95baa7c012764419b720110117cd9a377dc206cab765bfb1e3edeb3",
+   "after_sha256": "f8891d49272a83e9115918367710138ece0300864a03b93b84a129ea5072f25b",
+   "compare_gate": "PASS"
+  }
+ ]
+}

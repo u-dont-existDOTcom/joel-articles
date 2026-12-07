@@ -1,0 +1,14 @@
+{
+ "sa1": {
+  "lineage": "neuro-de-armoring/SCENARIO-A-X1207E",
+  "scope": "section",
+  "name": "Scenario A read for the reader: the slogan said as its reason, sighing explained, steps with their why",
+  "text": "Symptoms: Anxiety, rage, an \"itchy\" brain, racing thoughts, flashbacks.\n\nMechanism: Your brain is firing too hot, so you need to cool it down first, and then jam the reconsolidation before the memory gets saved again (see section E).\n\nThe Perry-Sequence (Rhythmic First, Visual Second)\n\nWhile your heart rate is up, or your heart-rate variability (HRV) is way down, your \"Reasoning Brain\" is offline (see the Metabolic Red Line), so the rhythm has to come before anything you would think through.\n\nStep 1: Rhythmic Regulation (Brainstem): For 5 minutes, do something rhythmic and repetitive, like walking, drumming on your thighs, or \"Therapeutic Sighing\" (two breaths in through the nose, then a long sigh out).\n\nStep 2: Check Your Baseline: Once your heart rate is back down to your usual resting rate, and under 90 BPM, your cortex is back online and can take on the jammer. Phosphatidylserine (PS, see Part 2) won't help in the moment like this, since it's a daily baseline that makes these storms hit less often and less hard.\n\nStep 3: Apply the Jammer: Now play Tetris or the Color-Path Connect game to overwrite the visual memory.",
+  "chance": 0.3,
+  "tells": "label lines (Symptoms:, Mechanism:, Step N:)",
+  "human_tells": "\"drumming on your thighs\" (his) and \"your cortex is back online and can take on the jammer\" (a model writes \"cognitive capacity is restored\")",
+  "diagnosis": "every line AI High in larger checks (dfbf2205, ad577c4d): a slogan for a reason, a term never explained, \"receptive\" to nothing said",
+  "humanized": "the slogan said as the reason it stands for with its link, the sigh explained, what the cortex can take on said, the PS note as what the reader acts on, steps said as the High-reading jamming paragraph does them",
+  "trail": "x1207e: Scenario A, read for the reader first"
+ }
+}

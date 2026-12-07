@@ -1,0 +1,46 @@
+[
+ {
+  "key": "c83",
+  "name": "His DMSO paragraph as it stands in the article",
+  "lineage": "neuro-de-armoring/DMSO-HIS-ARTICLE-X1207E",
+  "scope": "paragraph",
+  "words": 153,
+  "call": "Human",
+  "chance": 0.85,
+  "why": "see the ledger record",
+  "sha256": "3f156ebb25205974ec7662c5daa94a8e59a651316b6ca61094dc36cd70e6a953"
+ },
+ {
+  "key": "v1",
+  "name": "Scenario C add-ons line with cordyceps (82a), as it stands",
+  "lineage": "neuro-de-armoring/VOID-ADDONS-X1207E",
+  "scope": "paragraph",
+  "words": 64,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "1d077fb342478ebe8cf2ac87513cfee74d8154e14ab28f869c1099b95cb7125f"
+ },
+ {
+  "key": "n1",
+  "name": "Sulforaphane Function paragraph and the NAC line with its range fixed",
+  "lineage": "neuro-de-armoring/SHIELD-NAC-X1207E",
+  "scope": "pair",
+  "words": 124,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "eeae7081cd32bc2785ef47d4a53317c8e624a44731d157408e009459d8dde091"
+ },
+ {
+  "key": "p46",
+  "name": "The jamming game paragraph without the stray \"+1\"",
+  "lineage": "neuro-de-armoring/P46-PLUS1-X1207E",
+  "scope": "paragraph",
+  "words": 87,
+  "call": "Human",
+  "chance": 0.85,
+  "why": "see the ledger record",
+  "sha256": "322a64865e33ba0504b524f21d61bbfe9e2dc2a8361b6ed63187e59bced236e6"
+ }
+]

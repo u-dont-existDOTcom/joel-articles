@@ -18,6 +18,14 @@ From an account with Desktop Commander connected to the laptop: "Continue my neu
 
 ## START HERE
 
+- **2026-12-07, after his "don't stop until you need help" of 18:47 UTC; round `fix-20261108/x1207e/` (record
+  [RESULTS.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1207e/RESULTS.md)).** In: the stray "+1" after the jamming game (5342d3a0 High), the NAC range, five lines
+  the flattened post had run together (owner path, his rules). Checked: his DMSO as it stands High (fa3549f5); Scenario
+  C add-ons AI 100%; Scenario A read for the reader AI 100% though its Step 2 reads High alone (labels on or off), and
+  every short line beside it reads AI, labels off too: my wording of short protocol lines. The agmatine paragraph, edit
+  only, AI 100% (eight of mine now). Asked for help: questions **85** (Scenario A) and **86** (agmatine), his way; **87**
+  points the timeline's agmatine add-on to the Shield. **Next**: his answers; whatever 85 shows goes to Scenario C and
+  the timeline (14 left there); his own Medium sentences (P22, P30, P85) stay unless he says.
 - **2026-12-07, after his answers of 17:24 UTC (82a, 83 his DMSO fix, 84a); round `fix-20261108/x1207d/` (record
   [RESULTS.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1207d/RESULTS.md)).** All three in (owner path; compare read read-1207e PASS); article f5482935. His DMSO
   fix: Human High in one window (f3ebd644); minimal pairs mp1-mp5 all High, his evidence frame alone lifts my d14's rat

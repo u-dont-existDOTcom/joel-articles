@@ -1,0 +1,41 @@
+{
+ "sa_top": {
+  "lineage": "neuro-de-armoring/SCENARIO-A-TOP-X1207E",
+  "scope": "pair",
+  "name": "Scenario A: symptoms, mechanism, the Perry-Sequence heading and the HRV line",
+  "text": "Symptoms: Anxiety, rage, an \"itchy\" brain, racing thoughts, flashbacks.\n\nMechanism: Your brain is firing too hot, so you need to cool it down first, and then jam the reconsolidation before the memory gets saved again (see section E).\n\nThe Perry-Sequence (Rhythmic First, Visual Second)\n\nWhile your heart rate is up, or your heart-rate variability (HRV) is way down, your \"Reasoning Brain\" is offline (see the Metabolic Red Line), so the rhythm has to come before anything you would think through.",
+  "chance": 0.35,
+  "tells": "three short label lines in a row",
+  "human_tells": "\"jam the reconsolidation before the memory gets saved again\" (a model writes \"disrupt memory reconsolidation\")",
+  "diagnosis": "sa1 AI 100% (adf38681) though its Step 2 reads High alone (046fd21c): the short lines together carry it",
+  "humanized": "as sa1: the slogan said as its reason with its link",
+  "narrowed": "SCENARIO-A-STEP2-X1207E",
+  "trail": "x1207e: Scenario A narrowed: each short line inside a short text"
+ },
+ "sa_s12": {
+  "lineage": "neuro-de-armoring/SCENARIO-A-S12-X1207E",
+  "scope": "pair",
+  "name": "Scenario A: Step 1 and Step 2",
+  "text": "Step 1: Rhythmic Regulation (Brainstem): For 5 minutes, do something rhythmic and repetitive, like walking, drumming on your thighs, or \"Therapeutic Sighing\" (two breaths in through the nose, then a long sigh out).\n\nStep 2: Check Your Baseline: Once your heart rate is back down to your usual resting rate, and under 90 BPM, your cortex is back online and can take on the jammer. Phosphatidylserine (PS, see Part 2) won't help in the moment like this, since it's a daily baseline that makes these storms hit less often and less hard.",
+  "chance": 0.5,
+  "tells": "\"Step 1: Rhythmic Regulation (Brainstem):\"",
+  "human_tells": "\"drumming on your thighs\" (his) (a model writes \"engage in rhythmic activity\")",
+  "diagnosis": "Step 1 is under 50 words; Step 2 reads High alone (046fd21c)",
+  "humanized": "as sa1: the sigh explained",
+  "narrowed": "SCENARIO-A-STEP2-X1207E",
+  "trail": "x1207e: Scenario A narrowed: each short line inside a short text"
+ },
+ "sa_s23": {
+  "lineage": "neuro-de-armoring/SCENARIO-A-S23-X1207E",
+  "scope": "pair",
+  "name": "Scenario A: Step 2 and Step 3",
+  "text": "Step 2: Check Your Baseline: Once your heart rate is back down to your usual resting rate, and under 90 BPM, your cortex is back online and can take on the jammer. Phosphatidylserine (PS, see Part 2) won't help in the moment like this, since it's a daily baseline that makes these storms hit less often and less hard.\n\nStep 3: Apply the Jammer: Now play Tetris or the Color-Path Connect game to overwrite the visual memory.",
+  "chance": 0.5,
+  "tells": "\"Step 3: Apply the Jammer:\"",
+  "human_tells": "\"your cortex is back online and can take on the jammer\" (a model writes \"cognitive capacity is restored\")",
+  "diagnosis": "Step 3 is under 50 words; Step 2 reads High alone (046fd21c)",
+  "humanized": "as sa1: the game linked to where it is explained",
+  "narrowed": "SCENARIO-A-STEP2-X1207E",
+  "trail": "x1207e: Scenario A narrowed: each short line inside a short text"
+ }
+}

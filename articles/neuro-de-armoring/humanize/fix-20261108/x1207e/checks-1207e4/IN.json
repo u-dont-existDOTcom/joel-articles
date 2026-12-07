@@ -1,0 +1,27 @@
+{
+ "st2": {
+  "lineage": "neuro-de-armoring/SCENARIO-A-STEP2-X1207E",
+  "scope": "paragraph",
+  "name": "Scenario A Step 2 as in sa1, label on",
+  "text": "Step 2: Check Your Baseline: Once your heart rate is back down to your usual resting rate, and under 90 BPM, your cortex is back online and can take on the jammer. Phosphatidylserine (PS, see Part 2) won't help in the moment like this, since it's a daily baseline that makes these storms hit less often and less hard.",
+  "chance": 0.3,
+  "tells": "the label \"Step 2: Check Your Baseline:\"",
+  "human_tells": "\"your cortex is back online and can take on the jammer\" (a model writes \"cognitive capacity is restored\")",
+  "diagnosis": "sa1 AI 100% High (adf38681), narrowed to its one paragraph of 50 words or more",
+  "humanized": "what the cortex can take on said, the PS note as what the reader acts on",
+  "trail": "x1207e: Scenario A narrowed to Step 2, labels on and off"
+ },
+ "st2n": {
+  "lineage": "neuro-de-armoring/SCENARIO-A-STEP2-NOLABEL-X1207E",
+  "scope": "paragraph",
+  "name": "Scenario A Step 2 as in sa1, label off",
+  "text": "Once your heart rate is back down to your usual resting rate, and under 90 BPM, your cortex is back online and can take on the jammer. Phosphatidylserine (PS, see Part 2) won't help in the moment like this, since it's a daily baseline that makes these storms hit less often and less hard.",
+  "chance": 0.4,
+  "tells": "my wording",
+  "human_tells": "\"your cortex is back online and can take on the jammer\" (a model writes \"cognitive capacity is restored\")",
+  "diagnosis": "minimal pair with st2: does the label carry the AI reading?",
+  "humanized": "st2 without its label",
+  "decides": "whether the protocol blocks' labels go to him as a question, or my wording is the problem",
+  "trail": "x1207e: Scenario A narrowed to Step 2, labels on and off"
+ }
+}

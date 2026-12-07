@@ -1,0 +1,16 @@
+{
+ "sa2": {
+  "lineage": "neuro-de-armoring/SCENARIO-A-X1207E",
+  "scope": "section",
+  "name": "Scenario A without the label prefixes, the order said in words",
+  "text": "When a storm hits, you might feel anxiety, rage, an \"itchy\" brain, racing thoughts or flashbacks.\n\nYour brain is firing too hot, so you need to cool it down first, and then jam the reconsolidation before the memory gets saved again (see section E).\n\nWhile your heart rate is up, or your heart-rate variability (HRV) is way down, your \"Reasoning Brain\" is offline (see the Metabolic Red Line), so the rhythm has to come before anything you would think through.\n\nSo first, for 5 minutes, do something rhythmic and repetitive, like walking, drumming on your thighs, or \"Therapeutic Sighing\" (two breaths in through the nose, then a long sigh out).\n\nOnce your heart rate is back down to your usual resting rate, and under 90 BPM, your cortex is back online and can take on the jammer. Phosphatidylserine (PS, see Part 2) won't help in the moment like this, since it's a daily baseline that makes these storms hit less often and less hard.\n\nNow play Tetris or the Color-Path Connect game to overwrite the visual memory.",
+  "chance": 0.35,
+  "tells": "my wording of the steps",
+  "human_tells": "\"drumming on your thighs\" (his) (a model writes \"engage in rhythmic activity\")",
+  "diagnosis": "sa1 AI 100% (adf38681); narrowed: Step 2 reads High alone with or without its label (046fd21c, a9fffb26), but each short label line beside it reads AI (92ca7552, cc3a5f62, 79579804)",
+  "humanized": "sa1's wording with the label lines taken off and the order said in words (\"So first\", \"Once\", \"Now\")",
+  "narrowed": "SCENARIO-A-STEP2-X1207E, SCENARIO-A-STEP2-NOLABEL-X1207E, SCENARIO-A-TOP-X1207E, SCENARIO-A-S12-X1207E, SCENARIO-A-S23-X1207E",
+  "decides": "whether the protocol blocks' label lines go to him as a question",
+  "trail": "x1207e: Scenario A, read for the reader first"
+ }
+}
