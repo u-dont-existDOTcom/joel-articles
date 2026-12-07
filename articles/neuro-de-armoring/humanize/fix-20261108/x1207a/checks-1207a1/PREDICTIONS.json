@@ -1,0 +1,24 @@
+[
+ {
+  "key": "m1",
+  "name": "Menu and strategy, servings said, the sum said",
+  "lineage": "neuro-de-armoring/POTASSIUM-MENU-X1207A",
+  "scope": "stretch",
+  "words": 71,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "3895dd1bea227f999c493663503281f630470a7249cf8da8a2ed06bfe56fffd5"
+ },
+ {
+  "key": "m2",
+  "name": "The source line, then the menu and strategy",
+  "lineage": "neuro-de-armoring/POTASSIUM-MENU-SRC-X1207A",
+  "scope": "stretch",
+  "words": 108,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "9d846f27db9f86488f01f76891495ca42e3b48b9dae6fce36f7091d3f7586128"
+ }
+]

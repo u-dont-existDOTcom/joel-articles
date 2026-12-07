@@ -1,0 +1,26 @@
+{
+ "m1": {
+  "lineage": "neuro-de-armoring/POTASSIUM-MENU-X1207A",
+  "scope": "stretch",
+  "name": "Menu and strategy, servings said, the sum said",
+  "text": "The Menu (The \"Shield\" Foods):\n\nPotato, baked with the skin: ~925mg in a medium one.\n\nBeet greens, cooked: ~1,300mg a cup.\n\nSalmon: ~1,000mg in half a fillet.\n\nAvocado: ~700-900mg in a whole one.\n\nCoconut water: ~600mg a cup.\n\nThe Strategy: Eat 2 medium potatoes and 2 cups of cooked beet greens a day. That's about 4,450mg, which gets you close to the target, and the rest comes from your other food.",
+  "chance": 0.5,
+  "tells": "a list of food labels",
+  "human_tells": "\"That's about 4,450mg, which gets you close\" (a model writes \"This helps you reach your daily goal\")",
+  "diagnosis": "in the stretch check the menu and strategy read AI Low 59 (66454e45); the strategy's \"2 large potatoes\" disagreed with the menu's medium-potato number",
+  "humanized": "each item with its serving; medium potatoes in both lines; the greens named; the sum said",
+  "trail": "x1207a: the Strategy A menu and strategy lines, read for the reader first"
+ },
+ "m2": {
+  "lineage": "neuro-de-armoring/POTASSIUM-MENU-SRC-X1207A",
+  "scope": "stretch",
+  "name": "The source line, then the menu and strategy",
+  "text": "The Source: Food. Without a prescription, potassium pills in the US only go up to 99mg, about 2% of the target, because the FDA has tied larger doses of potassium chloride to injuries of the small bowel.\n\nThe Menu (The \"Shield\" Foods):\n\nPotato, baked with the skin: ~925mg in a medium one.\n\nBeet greens, cooked: ~1,300mg a cup.\n\nSalmon: ~1,000mg in half a fillet.\n\nAvocado: ~700-900mg in a whole one.\n\nCoconut water: ~600mg a cup.\n\nThe Strategy: Eat 2 medium potatoes and 2 cups of cooked beet greens a day. That's about 4,450mg, which gets you close to the target, and the rest comes from your other food.",
+  "chance": 0.5,
+  "tells": "a list of food labels",
+  "human_tells": "as m1 (a model writes \"This helps you reach your daily goal\")",
+  "diagnosis": "the menu in its place after the source line",
+  "humanized": "as m1, with the line before it",
+  "trail": "x1207a: the Strategy A menu and strategy lines, read for the reader first"
+ }
+}

@@ -1,0 +1,24 @@
+[
+ {
+  "key": "ag3",
+  "name": "Agmatine: who it is for, the dose, who should skip it and why",
+  "lineage": "neuro-de-armoring/AGMATINE-A-X1207B",
+  "scope": "paragraph",
+  "words": 132,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "e546f54c649f1fb7c7a6533a425c38a2cd72e3aee29e8e794dfb97ad695307d8"
+ },
+ {
+  "key": "ag4",
+  "name": "Agmatine: how long to stay on it and when not to take it, with the reason",
+  "lineage": "neuro-de-armoring/AGMATINE-B-X1207B",
+  "scope": "paragraph",
+  "words": 88,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "a3d25a047c82132cd01545fefea6c783a30f9f97feb0fe3ad864edf694454ef5"
+ }
+]
