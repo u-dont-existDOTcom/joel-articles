@@ -18,6 +18,15 @@ From an account with Desktop Commander connected to the laptop: "Continue my neu
 
 ## START HERE
 
+- **2026-12-07, after his "continue" of 16:58 UTC; round `fix-20261108/x1207c/` continued (record
+  [RESULTS.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1207c/RESULTS.md)).** DMSO P86, read for the reader first (his way, memory 2026-12-07: fix it until
+  it reads right, then check): d14 (`texts_x1207c.d14()`, bbcd03ac) says the 1967 outcome as the paper has it and reads
+  every window Human, 2.5% AI, Low over the rat and 1967 sentences, Medium between; 17 tries in all, and a "where" clause
+  tying a claim to its study read AI each time (d3, d11, d15). Not applied (gate). Three questions for him on the
+  page: **82** cut the Void Bridge's UMP and 5-HTP lines (they repeat Part 2, the timeline, Scenario C and the top
+  cautions) and move cordyceps to Scenario C; **83** help with DMSO, asked his way; **84** add zinc and L-serine to the
+  Shield, pointing to the timeline. **Next**: his answers; then the agmatine paragraph (six of mine AI 100%), NAC
+  (AI Medium in the section), the sulforaphane line in the section (AI High there, High alone).
 - **2026-12-07, after his answers of 01:40 UTC (80a with a note on beet greens, 81a); round `fix-20261108/x1207c/`.**
   Both in through the owner path (card C04), compare reads `read-1207c`, `read-1207d` PASS. The strategy line: 2 medium
   potatoes and 2 cups of beet greens, then his note (bile flow and digestion, oxalates, his gut article's oxalate-processing

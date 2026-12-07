@@ -38,6 +38,17 @@ Bridge, UMP and 5-HTP lines; Human High over the rest of DMSO and his experience
 | d11 | d10, the rat finding said "has been shown to" | 58% ([02fb6136](https://www.pangram.com/history/02fb6136-eb99-4db3-a1c9-ad5d6ed2c8b0)) |
 | d12 | d10, "they" made "the patients" (it read two ways) | 2.4%, d6's windows ([277c022b](https://www.pangram.com/history/277c022b-1429-4604-8fb2-1317e640d1eb)) |
 
-d12 is the next turn's start: every window Human, Low over the rat sentence and the 1967 sentence, Medium over the short
+| d13 | d12, the 1967 outcome as the paper has it ("the anxious ones said they felt calm"), "helped" for "calmed" | 7%, AI-Assisted Low over the 1967 sentence ([f79ced23](https://www.pangram.com/history/f79ced23-8b2d-4731-9e84-029254b1d2a6)) |
+| d14 | d12, the outcome as the paper has it, "calmed" kept | 2.5%, d6's windows ([bbcd03ac](https://www.pangram.com/history/bbcd03ac-aef2-4a93-b5bf-12876646f9d6)) |
+| d15 | d14, the 0.5 to 1.5% said as the share of the fluid, in a "where" clause | 63% ([acc95757](https://www.pangram.com/history/acc95757-c5c5-4a21-aa0a-f2c50837e324)) |
+| d16 | d14, the same in d14's colon shape | 13% ([417d698e](https://www.pangram.com/history/417d698e-554f-4829-9c53-78de3a7eab39)) |
+| d17 | d14, the sheep sentence's "has been shown to" frame | 10%, d6's windows ([b3d2cb46](https://www.pangram.com/history/b3d2cb46-99d2-464e-8a02-f0615c9c77be)) |
+
+d13 to d17 came after his "continue" of 2026-12-07 16:58 UTC, reading for the reader first: "the patients" after "nine
+of them" read two ways, so d14 says the paper's finding for the anxious ones. d14 is the best version that reads right:
+every window Human, 2.5% AI, Low over the rat sentence and the 1967 sentence, Medium over the short protection sentence.
+A "where" clause tying a claim to its study read AI each time (d3, d11, d15). It goes to him as question 83.
+
+Before that, d12 was the turn's start: every window Human, Low over the rat sentence and the 1967 sentence, Medium over the short
 protection sentence between them, so it stays out (the apply gate wants every window High). What moved it: the tie in
 front of each study, the lesson of his potassium fix, and the caveat folded into the sentence it qualifies.
