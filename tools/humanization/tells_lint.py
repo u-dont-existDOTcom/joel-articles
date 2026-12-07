@@ -1015,6 +1015,13 @@ STUDY_TUCKED = re.compile(r"\b(?:since\b|as\s+(?:\w+\s+){1,3}?(?:did|does|do|had
 CITE_END = re.compile(r"\((?:[^()]*?\b(?:et al|[A-Z][a-z]+)\b[^()]*?(?:19|20)\d\d[a-z]?)\)\s*[.!?]?[\"'\u201d]*\s*$")
 EVIDENCE_SAID = re.compile(r"\b(?:as (?:shown|evidenced|found|reported|seen)|(?:that|which) (?:showed|shows|found|finds|"
                            r"studied|followed|tested)|(?:was|were|been) shown|showed that|found that|shown by|evidence)\b", re.I)
+# O85 (Joel, 2026-12-07 17:24 UTC, his fix of the DMSO paragraph, question 83, after 17 tries of mine kept two Low windows):
+# a claim tied to its study by punctuation, a claim line then a colon ("It quiets glutamate right at its receptors, at
+# least in rat brain cells in a dish: at 0.5 to 1.5%, DMSO quickly ...") or a "where" clause (", where DMSO made up 0.5
+# to 1.5% of the fluid and ..."). He said the link in words: "We know from rat studies that at a concentration of ...".
+STUDY_PUNCT = re.compile(r"\b(?:in|among|with|on)\s+(?:[\w-]+\s+){0,4}?(?:rats?|mice|mouse|people|adults|patients|children|"
+                         r"volunteers|subjects|cells|neurons|sheep|dogs|animals|trials?|studies|study|dish|culture)\b"
+                         r"[^.:;!?]{0,40}?(?::\s+\S|,\s+where\b)", re.I)
 DOSE_SPEC = re.compile(r"^\W*[A-Z][\w'&/-]*(?:\s+[\w'&/()-]+){0,3}\s*:\s*(?:[^\s\d]\S*\s+){0,2}~?\d+(?:[.,]\d+)?\s*"
                        r"(?:[-–]\s*\d+(?:[.,]\d+)?\s*)?(?:mg|g|mcg|µg|ml|mL|IU)\b")
 PASSIVE = re.compile(r"\b(?:am|is|are|was|were|be|been|being|get|gets|got|gotten|getting)\s+(?:\w+ly\s+)?(?:being\s+)?"
@@ -1492,6 +1499,15 @@ def main():
                      'fix: "i keep fixing this kind of thing over and over"): say the study as the evidence ("as evidenced by '
                      'one diet trial that showed ...", "That was shown by ..., in a study of ..."), and do it in every '
                      'claim-and-study sentence of the paragraph, not one', s)
+            # O85 (rule R-connect, way 49 of his_fixes_brief.md; lesson neuro-2026-12-07a; Joel, 2026-12-07 17:24 UTC, "83
+            # fixed" with his DMSO paragraph): a claim joined to its study by a colon or a "where" clause. In minimal pairs
+            # his "We know from rat studies that" alone, in place of my claim line and colon, lifted my rat sentences from
+            # Human Low to High (articles/neuro-de-armoring/humanize/fix-20261108/x1207d/RESULTS.md); a "where" clause read
+            # AI each of the three times I tried it (d3, d11, d15). A REVIEW: say the link in words.
+            if STUDY_PUNCT.search(without_quotes(n)) and not EVIDENCE_SAID.search(n):
+                flag('REVIEW', 'O85 the claim is tied to its study by a colon or a "where" clause (Joel 2026-12-07, his DMSO '
+                     'fix: "We know from rat studies that at a concentration of 0.5 to 1.5%, DMSO quickly turned down ..."): '
+                     'say the link in words, "We know from ... that", "as shown in ...", "That was shown by ..."', s)
             # O83 (rules R-connect and R-payoff-first; Joel, 2026-11-28: "one classic fail eexample you keep making for some
             # reason is a sentence that begins, "In one trial on.." like out of nowhere"; Joel, 2026-12-06 20:55 UTC, on card
             # W-P73, refusing the card: "look at what you have there. "In a review..." where is that coming from? no

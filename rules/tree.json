@@ -1,6 +1,6 @@
 {
- "built": "2026-12-07 02:00 UTC",
- "source_sha256": "505712127b2d3bd6b426652071c4e892e7282e1b2b831631fc812f80f22fcf11",
+ "built": "2026-12-07 17:36 UTC",
+ "source_sha256": "251ab1fa4d73eb018acb2a21e3003d05c6046f85444f92f6c821ce1683099b2a",
  "stages": [
   {
    "id": "start",
@@ -114,7 +114,7 @@
        "fields": {
         "Rule": "The reader sees early how a sentence follows from the one before, and how paragraphs and ideas connect; this is judged by reading, not by where a link word sits. A sentence that starts \"In one trial on...\" out of nowhere is the failure he keeps finding. In his D-serine paragraph (2026-12-02), each sentence follows from the one before, most with a word that says how: \"Because ...\", \"And that receptor only opens once ...\", \"We only have therapy trials for D-cycloserine (DCS) though ...\", \"That's the reason ...\". In his Unlock paragraph (2026-12-02), the studies are tied to what they show before they come: \"we use \"System Reformats\" (Psychedelics and Iboga) which help new neurons, axons, and connections grow and regenerate.\"",
         "Why": "Joel, 2026-11-22: \"S2 doesn't follow from S1 ... what's connecting them? even \"So\" would connect\" Joel, 2026-11-28: \"one classic fail eexample you keep making for some reason is a sentence that begins, \"In one trial on..\" like out of nowhere, totally unexpected. whenever i read AI articles people publish it always takes like so long for me to understand anything becauuse of how disconnected it all is\" Joel, 2026-12-06 20:55 UTC, refusing to help with a teaching card whose evidence paragraph went on \"In a review of 16 children with leukemia whose ...\": \"i'm not helping you with the cards because you're not listening to the rules i already gave you. look at what you have there.\" Then, of \"In a review...\": \"where is that coming from? no introduction? why should i read? i'm done\" (lesson neuro-2026-12-06f)",
-        "Also": "in a paragraph that gives evidence, every claim-and-study sentence says its study as the evidence, and the paragraph says the step from a fact to what the reader does and the tie from a fact to what the article is working on. Joel, 2026-12-06, after fixing the potassium science paragraph himself: \"i keep fixing this kind of thing over and over\" (his version Human High in one window, f5a583af; mine AI-Assisted 50%, 816dce68). Minimal pairs: no one change of his lifted mine; the inference (\"and so it makes sense to balance ... by eating more potassium\"), the study said as evidence (\"as evidenced by one diet trial that showed\") and the tie (\"the stress hormone cortisol that we've been trying to reduce with this protocol\") carried it, with one more claim-and-study sentence said his way; the hedge, the nouns and the reader's-situation phrasing were noise. A fresh writer that made the same moves in its own polished words read AI every time (76%, 95%, 100%, 100%), so the regression case `neuro-potassium-evidence-20261206` (`tools/humanization/regression_cases.json`) stays open, and his plain wording is the model for the fix (way 47 of `his_fixes_brief.md`; lesson neuro-2026-12-06g).",
+        "Also": "the link between a claim and its study is said in words, as something we know from the study, never a claim line with a colon or a \"where\" clause before the study; and from a near miss, edit only what is wrong and keep the rest. Joel, 2026-12-07, question 83: \"83 fixed\", my DMSO paragraph's \"It quiets glutamate right at its receptors, at least in rat brain cells in a dish: at 0.5 to 1.5%, DMSO quickly turned down ...\" became \"We know from rat studies that at a concentration of 0.5 to 1.5%, DMSO quickly turned down ...\" (Human High; way 49; regression case neuro-dmso-evidence-20261207; lint O85).",
         "Checked by": "judgment, and since 2026-12-06 a pointer and a refusal: `tools/humanization/tells_lint.py` O83 points at a sentence of mine that opens on a study (\"In a review of ...\", \"In rat brain cells, ...\", \"When 9 healthy people took ...\"), and `suggestion_review.py` refuses a teaching card with one in its new words until its \"connect_ok\" names the words before it that tell the reader what the study shows and why it is here (lesson neuro-2026-12-06f: the judgment was skipped on the try that went on his card, twice in two cards). Since 2026-12-06 also O84, a study tucked behind \"since\", \"as ... did for\" or \"at least among\" with its citation trailing (a pointer: the regression case shows the lint can be satisfied by text that still reads AI).",
         "Stages": "sense, humanize",
         "Links": "builds on R-payoff-first; goes with R-reads-well-first",
@@ -2445,6 +2445,26 @@
        "links": [],
        "status": "active",
        "anchor": "r-way-48--you-turns-from-one-reader-to-the-other-inside-a-section"
+      },
+      {
+       "id": "R-way-49",
+       "title": "A claim joined to its study by a colon, the number unsaid, two objects on one verb",
+       "fields": {
+        "Rule": "My DMSO paragraph after 17 tries (every window Human, two Low), \"It quiets glutamate right at its receptors, at least in rat brain cells in a dish: at 0.5 to 1.5%, DMSO quickly turned down the signals coming through the NMDA and AMPA receptors, and the calcium they let in. It also kept glutamate from killing the cells (...).",
+        "Why": "From his fixes: the read against his fixes, way 49, with his words and examples there.",
+        "Checked by": "judgment: a fresh reader with the read against his fixes marks it before a check",
+        "Stages": "sense, humanize",
+        "Replaces": "tools/humanization/his_fixes_brief.md, way 49",
+        "Status": "active",
+        "Record": "way 49 of the read against his fixes (the full text, his words and examples: https://github.com/u-dont-existDOTcom/joel-articles/blob/main/tools/humanization/his_fixes_brief.md)"
+       },
+       "stages": [
+        "sense",
+        "humanize"
+       ],
+       "links": [],
+       "status": "active",
+       "anchor": "r-way-49--a-claim-joined-to-its-study-by-a-colon-the-number-unsaid-two-objects-on-one-verb"
       },
       {
        "id": "R-read-against-his-fixes",
@@ -5021,7 +5041,7 @@
   }
  ],
  "counts": {
-  "B1": 96,
+  "B1": 97,
   "B2": 13,
   "B3": 28,
   "B4": 15,
