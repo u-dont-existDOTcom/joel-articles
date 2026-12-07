@@ -1,0 +1,112 @@
+{
+ "summary": {
+  "readers_missing": [],
+  "totals": {
+   "1": {
+    "parsed": 3,
+    "total_line": 3
+   }
+  },
+  "findings": 3,
+  "by_severity": {
+   "1": 2,
+   "2": 1
+  },
+  "by_kind": {
+   "lost": 2,
+   "vaguer": 1
+  },
+  "same_as_original": [],
+  "owner_words": [],
+  "not_found": [],
+  "paragraphs": 13,
+  "paragraphs_hit": {
+   "1": 3,
+   "2": 1,
+   "3": 0
+  }
+ },
+ "findings": [
+  {
+   "id": "F1.1",
+   "part": 1,
+   "now": "The Fix: Cool the signaling down first, using Perry's heart rhythm & brainstem regulation approach, and then use his visual distraction approach to jam the brain's reconsolidation process before this new trauma replay gets saved as another trauma memory on top of the old ones (see section E).",
+   "published": "Anatomy overrides intellect. If your heart rate is elevated or heart-rate-variability (HRV) reduced significantly, your \"Reasoning Brain\" is offline.",
+   "kind": "lost",
+   "severity": 1,
+   "why": "Scenario A no longer says why the rhythm comes before the visual step (the reasoning brain is offline while the heart rate is up); the reader has it from the Metabolic Red Line and the line near the top.",
+   "now_found": 1.0,
+   "now_blocks": [
+    5
+   ],
+   "where": [
+    "Scenario A, P2"
+   ],
+   "block_hashes": [
+    "25ab69a36656aa13"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    6
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null,
+   "changes": []
+  },
+  {
+   "id": "F1.2",
+   "part": 1,
+   "now": "Once your heart rate is back down to your usual resting rate, and under 90 BPM, your cortex is back online and can take on the jammer. Phosphatidylserine (PS, see Part 2) or other relaxing supplements like DMSO can also help.",
+   "published": "Phosphatidylserine (PS, see Part 2) is a daily baseline agent that lowers how often and how hard these storms hit; it's not an in-the-moment tool.",
+   "kind": "vaguer",
+   "severity": 2,
+   "why": "PUBLISHED said PS is a daily baseline and not for the moment; NOW says it can help in the moment, a change of advice, and \"can also help\" doesn't say with what.",
+   "now_found": 1.0,
+   "now_blocks": [
+    7
+   ],
+   "where": [
+    "Scenario A, P4"
+   ],
+   "block_hashes": [
+    "ce38f8461d2a814f"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    8
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null,
+   "changes": []
+  },
+  {
+   "id": "F1.3",
+   "part": 1,
+   "now": "Agmatine isn't a good idea if you're already feeling a lack of motivation, depressed, dissociated or sedated (like in The Void section). It's also contraindicated if your blood pressure runs low, since it could lower that even more. Trial the agmatine for 7–14 days during the anxiety phase, although you can continue longer if it's still helping a lot. Stop right away at any of the stop signs in the Agmatine Warning at the top. On a D-Serine session day, skip agmatine.",
+   "published": "Agmatine Sulfate (Optional Trial): Try it when it's the hot, itchy, reactive kind of storm from The Governor, especially with ruminating or compulsions, or if your body feels inflamed or has nerve pain. Start with 250–500mg in the morning or early afternoon for 3 days, and if it clearly helps and your mood doesn't go flat, go up to 500mg once or twice a day, but not over 1g a day. Don't use it if you're already numb, low-drive, depressed, dissociated or sedated, heading into the Void, or your blood pressure runs low, since it's a brake and can take you further down. Give it 7–14 days during the anxiety phase and then stop, unless it's unmistakably helping with storms and you're no flatter than before, and stop right away at any of the stop signs in the Agmatine Warning at the top. On a D-Serine session day, skip it, or keep it at least 12–24 hours away from the session.",
+   "kind": "lost",
+   "severity": 1,
+   "why": "The option of taking agmatine 12–24 hours away from a D-Serine session is gone, and \"numb\" is gone from who should skip it.",
+   "now_found": 1.0,
+   "now_blocks": [
+    2
+   ],
+   "where": [
+    "The Glutamate Shield, P2"
+   ],
+   "block_hashes": [
+    "f3fc2ffa57c5c479"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    1
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null,
+   "changes": []
+  }
+ ]
+}

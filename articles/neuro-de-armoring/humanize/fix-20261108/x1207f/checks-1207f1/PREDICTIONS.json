@@ -1,0 +1,46 @@
+[
+ {
+  "key": "rsa1",
+  "name": "Blind replay of Scenario A, version 1",
+  "lineage": "neuro-de-armoring/SA-REPLAY-1-X1207F",
+  "scope": "section",
+  "words": 192,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "1ae3d45fb4504fb0cf8bd917b865006b9d114c53cdf322f0efdaee74dfbe6e45"
+ },
+ {
+  "key": "rsa2",
+  "name": "Blind replay of Scenario A, version 2",
+  "lineage": "neuro-de-armoring/SA-REPLAY-2-X1207F",
+  "scope": "section",
+  "words": 182,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "ebc61d2c30b3d3c394ba37c1834052dad275b08d57a14ec57eebd6d5daacec90"
+ },
+ {
+  "key": "rag1",
+  "name": "Blind replay of the agmatine paragraph, version 1",
+  "lineage": "neuro-de-armoring/AG-REPLAY-1-X1207F",
+  "scope": "paragraph",
+  "words": 177,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "c2fa9465313ba6c9d172ae3927e9d11231733eb56f5a1200021a42178778777c"
+ },
+ {
+  "key": "rag2",
+  "name": "Blind replay of the agmatine paragraph, version 2",
+  "lineage": "neuro-de-armoring/AG-REPLAY-2-X1207F",
+  "scope": "paragraph",
+  "words": 191,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "d01517fd8bdd8f4a5d63ac1a40e60a1f029c32d95b37f24f7a8ad0870610b5b1"
+ }
+]

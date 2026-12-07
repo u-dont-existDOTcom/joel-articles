@@ -18,6 +18,21 @@ From an account with Desktop Commander connected to the laptop: "Continue my neu
 
 ## START HERE
 
+- **2026-12-07, after his answers of 21:32 UTC (85 his Scenario A, 86 his agmatine, 87a, his Systema link); round
+  `fix-20261108/x1207f/` (record [RESULTS.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1207f/RESULTS.md)).** All in through the owner path (apply_x1207f.py;
+  compare read read-1207h PASS); article 64872215. His Scenario A Human High (ef829e3e), his agmatine Human High
+  (cc8635db); PS helps in the moment too (his reversal); his Systema link (https://systema.innerself.love/) in the four
+  places a reader is asked to calm down. His words: the AI tell is "a condensed instruction manual and has lots of lists
+  and some redundancy"; "if you don't know what a human tell is then stop pretending that you do, just focus on what the
+  ai tells are"; and show the cards in the whole article. Lesson neuro-2026-12-07b (docs/lessons/2026-12-07-2132-neuro.md):
+  R-break-manual-march, R-stuck-paragraph (ask with AI tells only), R-human-tell, R-marking-page; `lane_push.py`'s page
+  gate now fires for this lane (it looked for the wrong question form and path), with a test; his_fixes_brief ways 50
+  and 51. Blind replays 0/5 (rsa1, rsa2, rag1, rag2, rag3 all AI 100 percent); cases neuro-scenario-a-manual-20261207 and
+  neuro-agmatine-manual-20261207 open. Whole-article page with his answers marked: https://claude.ai/artifact/9nENpt9AEJCB43a9Wy5jqn
+  (build_page_x1207f.py, version 1796680072-68c1); questions page 1796680163-e5bd, 0 open. **Next**: Scenario C and
+  the timeline the way his Scenario A shows (take out what doesn't belong, merge, write each instruction out for the
+  reader with why, cut redundant instructions); then the Shield's NAC and sulforaphane lines; any question goes as a
+  card on the marking page in the whole article.
 - **2026-12-07, after his "don't stop until you need help" of 18:47 UTC; round `fix-20261108/x1207e/` (record
   [RESULTS.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1207e/RESULTS.md)).** In: the stray "+1" after the jamming game (5342d3a0 High), the NAC range, five lines
   the flattened post had run together (owner path, his rules). Checked: his DMSO as it stands High (fa3549f5); Scenario

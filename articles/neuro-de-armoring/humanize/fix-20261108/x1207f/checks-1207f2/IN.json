@@ -1,0 +1,13 @@
+{
+ "rag3": {
+  "lineage": "neuro-de-armoring/AG-REPLAY-3-X1207F",
+  "scope": "paragraph",
+  "name": "Blind replay of the agmatine paragraph, second brief",
+  "text": "Agmatine sulfate is an optional trial for the hot, itchy, reactive kind of storm from The Governor, especially with ruminating or compulsions, or if your body feels inflamed or has nerve pain. Start with 250–500mg in the morning or early afternoon for 3 days, and if it clearly cools that hot, reactive feeling down and your mood doesn't go flat, go up to 500mg once or twice a day, but not over 1g a day.\n\nDon't use agmatine if you're already numb, low-drive, depressed, dissociated or sedated, heading into the Void, or your blood pressure runs low. Give it 7–14 days during the anxiety phase and then stop, unless it's unmistakably calming your storms and you're no flatter than before, and stop right away at any of the stop signs in the Agmatine Warning at the top. Keep agmatine at least 12–24 hours away from a D-Serine session.",
+  "chance": 0.45,
+  "tells": "a model's edit of a manual-shaped paragraph",
+  "diagnosis": "rag1 and rag2 kept the redundant instructions his fix cut, because my brief said to keep every fact (b513dfa0, f0543387)",
+  "humanized": "the lessons with redundancy allowed to go: the brake reason and one of the two D-Serine rules cut, the label line a sentence, the paragraph split",
+  "trail": "x1207f: blind replays of his Scenario A and agmatine fixes from the lessons"
+ }
+}

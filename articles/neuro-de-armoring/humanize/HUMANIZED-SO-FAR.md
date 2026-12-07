@@ -26,7 +26,7 @@ My rule for now is to seek "Boring Love", meaning parallel play (like reading ne
 
 As you de-armor, you will feel naked and exposed, and you will assume everyone can see your anxiety, which they mostly can't. Nicholas Epley, [*Mindwise*](https://www.amazon.com/Mindwise-Misunderstand-Others-Think-Believe/dp/030774356X), calls this the "Illusion of Transparency."
 
-On top of that, you'll tend to think people are judging you, when really they're mostly just thinking about themselves. That's because when your brain is armored up, you project the nonsensical threat you feel onto others. So during this protocol, do not trust your social intuition: assume you are misreading every room, at least until your heart rate is back down to your usual resting rate, and under 90 BPM, since a racing heart means your reasoning brain is offline (see the ["Metabolic Red Line"](https://ibogaqueen.substack.com/i/181671197/a-the-metabolic-red-line) below).
+On top of that, you'll tend to think people are judging you, when really they're mostly just thinking about themselves. That's because when your brain is armored up, you project the nonsensical threat you feel onto others. So during this protocol, do not trust your social intuition: assume you are misreading every room, at least until your heart rate is back down to your usual resting rate, and under 90 BPM ([Systema breathing](https://systema.innerself.love/) helps), since a racing heart means your reasoning brain is offline (see the ["Metabolic Red Line"](https://ibogaqueen.substack.com/i/181671197/a-the-metabolic-red-line) below).
 
 I'm not advising lion's mane or ashwagandha, even though they're popular herbs for focus and stress, because some people report anhedonia (no joy or desire) and sexual dysfunction long after they stop taking them. Post-ashwa and post-lion's mane syndrome are rare, but we know about this phenomenon already from SSRIs and finasteride users, so if you're already on either herb, I'd quit it as soon as you notice any of that.
 
@@ -58,7 +58,7 @@ Neurological De-Armoring is about fixing the underpinnings, not redecorating. It
 
 The Anti-Breakthrough (Micro-Dosing): A brain stuck in alarm can often take in healing work for only a few seconds at a time, Perry finds. So for now we have to give up on the hour-long breakthrough that therapy aims for, since an hour spent working on the trauma itself overwhelms an armored nervous system more than it heals it. Instead, this protocol works in doses of a few seconds, which is another dimension of micro-dosing.
 
-In practice, I'd do something like 30 seconds of slow breathing, 20 times a day.
+In practice, I'd do something like 30 seconds of slow breathing or [Systema breathing](https://systema.innerself.love/), 20 times a day.
 
 ### Part 1: THE SCIENCE (Why We Do This)
 
@@ -119,7 +119,7 @@ The Fix ("The Jammer"): Memories require visual processing power to be restored.
 
 Tetris needs a phone or an app, so when you don't have one, you can use the "Color-Path Connect" method instead. It hasn't been tested the way Tetris has, but it's built on the same idea, because it makes your brain map 3D space, which competes with the visual "saving" of a traumatic memory. Counting and word games are tempting since you can do them anywhere too, but skip those, because in the lab a verbal quiz game after a trauma film led to more flashbacks ([Holmes, et al, 2010](https://pubmed.ncbi.nlm.nih.gov/21085661/)).
 
-How to play: As soon as your heart rate is back down after a trigger ([Scenario A](https://ibogaqueen.substack.com/i/181671197/scenario-a-the-glutamate-storm)'s Steps 1 and 2), pick a color, say blue, and find every blue thing in the room. Then draw a line between them in your head, from left to right, and once you've got them all, imagine them rotating, or picture each one changing shape ("That blue chair is now a blue cube"). Do this for 10–20 minutes, which is what "jams" the memory reconsolidation, the "saving" described just above.
+How to play: As soon as your heart rate is back down after a trigger ([Scenario A](https://ibogaqueen.substack.com/i/181671197/scenario-a-the-glutamate-storm)'s Step 1), pick a color, say blue, and find every blue thing in the room. Then draw a line between them in your head, from left to right, and once you've got them all, imagine them rotating, or picture each one changing shape ("That blue chair is now a blue cube"). Do this for 10–20 minutes, which is what "jams" the memory reconsolidation, the "saving" described just above.
 
 ## Part 2: Reducing Anxiety & Depression
 
@@ -221,7 +221,9 @@ Function: In a Glutamate Storm, sulforaphane may help tie up some of the extra g
 
 NAC: 1.8–2.4g (divided doses). *Turns down glutamate release.*
 
-Agmatine Sulfate (Optional Trial): Try it when it's the hot, itchy, reactive kind of storm from [The Governor](https://ibogaqueen.substack.com/i/181671197/b-the-overheating-cpu-glutamate-excitotoxicity), especially with ruminating or compulsions, or if your body feels inflamed or has nerve pain. Start with 250–500mg in the morning or early afternoon for 3 days, and if it clearly helps and your mood doesn't go flat, go up to 500mg once or twice a day, but not over 1g a day. Don't use it if you're already numb, low-drive, depressed, dissociated or sedated, heading into the Void, or your blood pressure runs low, since it's a brake and can take you further down. Give it 7–14 days during the anxiety phase and then stop, unless it's unmistakably helping with storms and you're no flatter than before, and stop right away at any of the stop signs in [the Agmatine Warning at the top](https://ibogaqueen.substack.com/i/181671197/a-complete-guide-to-bio-de-armoring). On a D-Serine session day, skip it, or keep it at least 12–24 hours away from the session.
+Agmatine Sulfate (Optional Trial): Try agmatine when your brain is experiencing the hot, itchy, over-reactive kind of storm described in [The Governor](https://ibogaqueen.substack.com/i/181671197/b-the-overheating-cpu-glutamate-excitotoxicity) section. This supplement may be especially helpful for alleviating rumination or compulsions, or if you have nerve pain or inflammation in your body. Start with 250–500mg in the morning or early afternoon for 3 days, and if it clearly cools that hot, reactive feeling down, you can get more benefit by going up to 500mg once or twice a day, but don't go above that.
+
+Agmatine isn't a good idea if you're already feeling a lack of motivation, depressed, dissociated or sedated (like in [The Void](https://ibogaqueen.substack.com/i/181671197/scenario-c-the-void) section). It's also contraindicated if your blood pressure runs low, since it could lower that even more. Trial the agmatine for 7–14 days during the anxiety phase, although you can continue longer if it's still helping a lot. Stop right away at any of the stop signs in [the Agmatine Warning at the top](https://ibogaqueen.substack.com/i/181671197/a-complete-guide-to-bio-de-armoring). On a [D-Serine session](https://ibogaqueen.substack.com/i/181671197/d-serine-sessions) day, skip agmatine.
 
 Agmatine with psychedelics is more complicated, and I can't say to take it with them or not. People's reports differ: some say it makes a trip or roll stronger while capping the euphoria, others that it weakens it. A friend of mine finds it gives a lot of the introspective benefits he gets from iboga, and that the two go well together, although I haven't heard of that from others. I don't notice much from it myself, aside from, I think, a lower ceiling on euphoria. I wouldn't use it unless a trip gets too stormy, but you can try the combination to see if it's worthwhile for you. Everyone's different.
 
@@ -255,19 +257,15 @@ Instructions: When the symptom wave hits, identify the Type and apply the Fix.
 
 ### Scenario A: The "Glutamate Storm"
 
-Symptoms: Anxiety, Rage, "Itchy" Brain, Racing Thoughts, Flashbacks.
+Symptoms: Anxiety, rage, an "itchy" brain (not quite at ease but hard to explain), racing thoughts, or flashbacks. All this is related to your brain's signal transmission firing too hot.
 
-Mechanism: The brain is firing too hot. You need to cool the system and jam the reconsolidation.
+The Fix: Cool the signaling down first, using Perry's heart rhythm & brainstem regulation approach, and then use his visual distraction approach to jam the brain's reconsolidation process before this new trauma replay gets saved as another trauma memory on top of the old ones (see [section E](https://ibogaqueen.substack.com/i/181671197/e-the-save-button-memory-reconsolidation)).
 
-The Perry-Sequence (Rhythmic First, Visual Second)
+Step 1: For 5 minutes, do something rhythmic and repetitive, like walking, drumming on your thighs, or "Therapeutic Sighing" (two breaths in through the nose, then a long sigh out). [Systema breathing](https://systema.innerself.love/) is my favorite, but it's almost deceptively simple, to the point that people often can't figure it out at first.
 
-Anatomy overrides intellect. If your heart rate is elevated or heart-rate-variability (HRV) reduced significantly, your "Reasoning Brain" is offline.
+Once your heart rate is back down to your usual resting rate, and under 90 BPM, your cortex is back online and can take on the jammer. Phosphatidylserine (PS, see Part 2) or other relaxing supplements like DMSO can also help.
 
-Step 1: Rhythmic Regulation (Brainstem): Perform 5 minutes of rhythmic, repetitive sensory input--walking, drumming on your thighs, or rhythmic "Therapeutic Sighing".
-
-Step 2: Check Your Baseline: Once your heart rate is back down to your usual resting rate, and under 90 BPM, your cerebral cortex is receptive. Phosphatidylserine (PS, see Part 2) is a daily baseline agent that lowers how often and how hard these storms hit; it's not an in-the-moment tool.
-
-Step 3: Apply the Jammer: Now use Tetris or the "Color-Path Connect" game to overwrite the visual memory
+Step 2: Apply the Jammer approach by playing Tetris or the [Color-Path Connect game](https://ibogaqueen.substack.com/i/181671197/e-the-save-button-memory-reconsolidation) we described earlier, to overwrite the visual memory with something neutral.
 
 [image 5](https://substackcdn.com/image/fetch/$s_!hkoq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6b6016a4-5f84-4559-b2e8-24a72d1175cb_1448x1086.png)
 
@@ -317,7 +315,7 @@ Weeks 1–2: The Glutamate Storm (Anxiety Phase)
 
 Protocol:
 
-Self-care: Cold showers for anxiety, though hot showers might also help, so you can experiment, and many people find hot baths especially good for anxiety (especially with Epsom salt). *No hot showers if heart rate elevated or heart-rate-variability reduced.* My [breathwork page](http://breathwork.u-dont-exist.com/) can help a lot with anxiety and mood too.
+Self-care: Cold showers for anxiety, though hot showers might also help, so you can experiment, and many people find hot baths especially good for anxiety (especially with Epsom salt). *No hot showers if heart rate elevated or heart-rate-variability reduced.* My [breathwork page](http://breathwork.u-dont-exist.com/) and [Systema breathing](https://systema.innerself.love/) can help a lot with anxiety and mood too.
 
 Supplement daily:
 
@@ -325,13 +323,13 @@ Phosphatidylserine (plain PS) about 800mg earlier in the day only if you fit the
 
 For the zinc, I'd use zinc carnosine, since it's better tolerated than other forms of zinc and also helps repair leaky gut ([Mahmood, et al, 2007](https://pmc.ncbi.nlm.nih.gov/articles/PMC1856764)). A standard dose is up to 75mg a day, which holds 16mg of elemental zinc, and if it causes nausea, take less at a time. Zinc can lower your copper over time, so I'd also take 1–2mg of elemental copper a day, as copper gluconate or citrate (not cupric oxide, which is poorly absorbed). For L-serine, I'd do 5–15g a day, depending how it feels. Higher doses bring more GI distress, though up to 30g a day has been used in trials for neurodegenerative conditions ([Levine, et al, 2017](https://doi.org/10.1080/21678421.2016.1221971)).
 
-Optional add-on: Agmatine Sulfate 250–500mg in the morning or early afternoon for 3 days, then increasing to 500mg once or twice daily only if it clearly reduces the hot/itchy/reactive state without flattening mood. Cap at 1g/day in this protocol. Do not add agmatine on the same day you start PS, start D-Serine, change NAC dose, begin keto, microdose, or introduce any other major variable.
+Optional add-on: agmatine, dosed as in [the Glutamate Shield](https://ibogaqueen.substack.com/i/181671197/2-the-glutamate-shield-anxiety). Don't add it on the same day you start PS, start D-Serine, change your NAC dose, begin keto, microdose, or start anything else major, so you can tell what each one does.
 
 If PS leaves you flat OR more wired, you're not a high-cortisol responder--drop it. If agmatine gives you any of its stop signs ([the Agmatine Warning at the top](https://ibogaqueen.substack.com/i/181671197/a-complete-guide-to-bio-de-armoring))--drop it.
 
 Fuel: BHB Salts (Strategy A) manage the initial fog. If you're the high-cortisol type, start PS first and add the salts once you know how PS sits; if not, take PQQ with the salts from the start.
 
-Rescue: "The Fire" + [Chantress Seba](https://www.youtube.com/channel/UCM9H6pHyg-J2eEZdX6wU_Dw) or other [music](https://ibogaqueen.substack.com/p/some-of-my-favorite-music) + Tetris/Color Path for acute attacks.
+Rescue: "The Fire" + [Systema breathing](https://systema.innerself.love/) + [Chantress Seba](https://www.youtube.com/channel/UCM9H6pHyg-J2eEZdX6wU_Dw) or other [music](https://ibogaqueen.substack.com/p/some-of-my-favorite-music) + Tetris/Color Path for acute attacks.
 
 Weeks 3–7: The Void (Depression Phase)
 

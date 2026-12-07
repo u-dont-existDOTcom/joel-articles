@@ -1,0 +1,68 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "/home/claude/repos/ja/articles/neuro-de-armoring/humanize/fix-20261108/x1207f/read-1207h-REWRITE.md",
+ "coverage": [
+  "217d0c81288b21b6",
+  "25ab69a36656aa13",
+  "25d5078ea13e652c",
+  "2cae523e4b5c6ce4",
+  "2f37439140fd82a0",
+  "5662e2d6be589e7f",
+  "846fe81724dbc2a3",
+  "8f65d9aa657a1c69",
+  "b5125788061627fe",
+  "bcf7915523d804ac",
+  "ce38f8461d2a814f",
+  "f1d19bfed94f1e6b",
+  "f3fc2ffa57c5c479"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 1,
+   "kind": "lost",
+   "block_hashes": [
+    "25ab69a36656aa13"
+   ],
+   "now": "The Fix: Cool the signaling down first, using Perry's heart rhythm & brainstem regulation approach, and then use his visual distraction approach to jam the brain's reconsolidation process before this new trauma replay gets saved as another trauma memory on top of the old ones (see section E).",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.2",
+   "severity": 2,
+   "kind": "vaguer",
+   "block_hashes": [
+    "ce38f8461d2a814f"
+   ],
+   "now": "Once your heart rate is back down to your usual resting rate, and under 90 BPM, your cortex is back online and can take on the jammer. Phosphatidylserine (PS, see Part 2) or other relaxing supplements like DMSO can also help.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.3",
+   "severity": 1,
+   "kind": "lost",
+   "block_hashes": [
+    "f3fc2ffa57c5c479"
+   ],
+   "now": "Agmatine isn't a good idea if you're already feeling a lack of motivation, depressed, dissociated or sedated (like in The Void section). It's also contraindicated if your blood pressure runs low, since it could lower that even more. Trial the agmatine for 7–14 days during the anxiety phase, although",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "his",
+   "his fix of Scenario A (85, ef829e3e): he 'removed some stuff that didn't belong, merged, clarified'; the reason is at the Metabolic Red Line and in the line near the top, which links it",
+   1
+  ],
+  "F1.2": [
+   "his",
+   "his correction (85): 'reversed the wrong advice about PS not helping in the moment (it does)'",
+   1
+  ],
+  "F1.3": [
+   "his",
+   "his fix of the agmatine paragraph (86, cc8635db): 'removed one little bit of redundant instruction at the end' and 'removed a bit more redundancy'",
+   1
+  ]
+ }
+}

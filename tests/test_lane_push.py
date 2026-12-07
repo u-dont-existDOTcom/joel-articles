@@ -226,6 +226,14 @@ class MarkingPageGate(unittest.TestCase):
         # another article's page doesn't count
         self.assertEqual(P.page_check('x', self.ASKED, {'articles/y/review/r64/REVIEW-R64.md'})[0], 'refuse')
 
+    def test_the_rendered_choice_form_and_a_page_in_a_fix_round(self):
+        # lesson neuro-2026-12-07b: "- a) ..." lines under a "**🟣 85. Title**" question, and the neuro lane's pages in
+        # its fix rounds
+        asked = ['- a) Yes, that line.', '- b) Keep the line as it is.']
+        self.assertEqual(P.page_check('x', asked, {'articles/x/humanize/OWNER-QUESTIONS.md'})[0], 'refuse')
+        self.assertEqual(P.page_check('x', asked, {'articles/x/humanize/fix-1/x1207f/REVIEW-X1207F.html'})[0], 'pass')
+        self.assertEqual(P.page_check('x', ['- a plain bullet, no choice'], set())[0], 'pass')
+
     def test_no_choices_or_a_reason_passes(self):
         self.assertEqual(P.page_check('x', ['- **2. Status, no question.** Fourteen blocks left.'], set())[0], 'pass')
         self.assertEqual(P.page_check('x', self.ASKED, set(), no_page='a question about his account, not the text')[0], 'ok')
