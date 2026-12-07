@@ -1,0 +1,81 @@
+{
+ "format": "joel-suggestion-review-answers-v1",
+ "review_id": "bad-trips-r66",
+ "title": "Bad Trips Guide, Round 66",
+ "git_file": "articles/bad-trips/review/r66/REVIEW-R66.html",
+ "article": {
+  "file": "articles/bad-trips/review/r66/PAGE-R66.md",
+  "sha256": "c48d195adbb1431b6af92782d9f7359714ddf9fad7132f526072db0c1c997bbe"
+ },
+ "built": "2026-12-07",
+ "generator": "suggestion_review.py 1.15 (2026-11-28)",
+ "exported_at": "2026-12-07T18:46:06.071Z",
+ "counts": {
+  "approved": 1,
+  "rejected": 1,
+  "revise": 0,
+  "pending": 1
+ },
+ "items": [
+  {
+   "id": "DUPES",
+   "type": "repeat",
+   "title": "1. \"My Brain Feels Damaged\": humic acid is said in the opening and again in step 1",
+   "where": "\"My Brain Feels Damaged\", P1",
+   "advice": "approve",
+   "status": "rejected",
+   "your_version": "",
+   "comment": "i don't see step 1, where is that? why is everything so disorganized? ",
+   "my_version": "Don't dismiss someone who says their brain feels damaged just because they're high or can't explain what they feel in medical language, since something could really be going wrong in their brain. DMSO is my first immediate remedy while I ask what the symptoms actually are. I usually know within about a minute whether it is helping. I give electrolytes to drink also, because magnesium (and then potassium) can be depleted by some drugs, especially MDMA and iboga, although I don't think just electrolytes would be sufficient to reverse damage already underway.",
+   "before": "Don't dismiss someone who says their brain feels damaged just because they're high or can't explain what they feel in medical language, since something could really be going wrong in their brain. DMSO is my first immediate remedy while I ask what the symptoms actually are. I usually know within about a minute whether it is helping. Smelling humic acid or tasting a tiny bit can also help a lot, in my experience, but I'm still collecting data from others. I give electrolytes to drink also, because magnesium (and then potassium) can be depleted by some drugs, especially MDMA and iboga, although I don't think just electrolytes would be sufficient to reverse damage already underway.",
+   "history": [
+    {
+     "from": "pending",
+     "to": "approved",
+     "at": "2026-12-07T18:39:24.874Z"
+    },
+    {
+     "from": "approved",
+     "to": "rejected",
+     "at": "2026-12-07T18:41:21.714Z"
+    }
+   ],
+   "updated": "2026-12-07T18:42:40.734Z"
+  },
+  {
+   "id": "STEP5-POINTER",
+   "type": "safety",
+   "title": "2. \"My Brain Feels Damaged\", step 5: point to your Call Medics For list",
+   "where": "\"My Brain Feels Damaged\", P17",
+   "advice": "approve",
+   "status": "approved",
+   "your_version": "",
+   "comment": "",
+   "my_version": "Call medics while you do all this for anything on the Call Medics For list, or if you just can't get them stable.",
+   "before": "Bring in medical help in parallel for objective neurological signs, dangerous heat, prolonged or repeated seizure, breathing trouble, severe chest pain, collapse, or when basic stability cannot be established.",
+   "history": [
+    {
+     "from": "pending",
+     "to": "approved",
+     "at": "2026-12-07T18:43:16.667Z"
+    }
+   ],
+   "updated": "2026-12-07T18:43:16.667Z"
+  },
+  {
+   "id": "SYSTEMA-HEADING",
+   "type": "answer",
+   "title": "3. Systema breathing: your two paragraphs, under a small heading",
+   "where": "the heading \"Systema Breathing\"",
+   "advice": "ask",
+   "status": "answered",
+   "question": "Your two paragraphs are in under a small heading (one size below \"Alone at 3 a.m.\"), so any other part of the guide can link here with the words \"Systema breathing\". The link to systema.innerself.love is on the first two words. The old item is out of the Breath list.\nAnything to change? (a) fine as it is.\nThree things to look at. Where it sits: right after the Breath list, so \"more subtle to understand\" follows the Buteyko line it compares with; the other place would be the end of the menu, with a one-line pointer in the Breath list. \"priority number #1\" is as you typed it. And nothing else in the guide mentions Systema breathing yet, so there was nothing to point here: if you want a short mention somewhere (Alone at 3 a.m., say, or \"slower breathing\" under Lingering Symptoms), tell me where.",
+   "your_version": "",
+   "comment": "yes i think systema breathing can help everywhere so anytime someone is conscious we can just slip in the link to the systema breathing to help them calm down, along with whatever else is recommended. it's totally safe, it's accessbile to everyone, free, etc. ",
+   "my_version": "",
+   "before": "",
+   "history": [],
+   "updated": "2026-12-07T18:45:07.064Z"
+  }
+ ]
+}

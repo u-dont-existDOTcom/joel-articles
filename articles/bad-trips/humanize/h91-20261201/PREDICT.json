@@ -8187,5 +8187,309 @@
   "diagnosis": "the approved wording read High 77, Medium 15, High 40, Medium 17 in place (https://www.pangram.com/history/b80429d2-2bef-4e87-b4ad-548ee30479cb)",
   "first_fix": "this try",
   "unchanged": "the Tripsitting chapter's opening as the guide has it, with the framing paragraph's first and last sentences reworded as in frame3A; his middle sentence word for word; not in the guide"
+ },
+ "brainNewA": {
+  "lineage": "bad-trips My Brain Feels Damaged in order of action: the heading, the opening without its humic acid sentence, the five steps, then the checks (h112a)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether the steps read High right under the opening, which says two of the same things, once the humic acid sentence is cut",
+  "tells": [
+   "'DMSO is my first immediate remedy' two lines above 'DMSO is the first thing' (a repeat in place)",
+   "'While the DMSO is working' in step 2 and again in the line after the steps"
+  ],
+  "human": [
+   "'I usually know within about a minute whether it is helping', where a model writes 'effects are typically noticeable quickly'",
+   "'but again, they need to keep smelling', where a model writes 'though the effect requires continued inhalation'"
+  ],
+  "humanized": "nothing reworded: the steps move up to follow the opening, and the opening loses the sentence step 1 says",
+  "diagnosis": "his comment on round 66: \"i don't see step 1, where is that? why is everything so disorganized?\"",
+  "first_fix": "this order",
+  "unchanged": "the first half of \"My Brain Feels Damaged\" as it would read with the steps (B144) moved up after the opening (B103, without its humic acid sentence), then B104 and the checks; not in the guide"
+ },
+ "brainNewA0": {
+  "lineage": "bad-trips My Brain Feels Damaged in order of action, the opening whole (one change from brainNewA) (h112a)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether the humic acid sentence, kept, holds the steps below High when they sit right under it",
+  "tells": [
+   "'Smelling humic acid or tasting a tiny bit' two lines above 'have them smell humic acid ... a 5mg lick' (a repeat in place)"
+  ],
+  "human": [
+   "'but I\\'m still collecting data from others', where a model writes 'though more research is needed'"
+  ],
+  "humanized": "nothing reworded: the steps move up to follow the opening",
+  "diagnosis": "as brainNewA",
+  "first_fix": "this order",
+  "unchanged": "the first half of \"My Brain Feels Damaged\" as it would read with the steps moved up after the opening as it stands (B103 whole), then B104 and the checks; not in the guide"
+ },
+ "brainNewB": {
+  "lineage": "bad-trips My Brain Feels Damaged in order of action: the checks, when to call, the bleed caution, then the evidence last (h112a)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether the second half reads High with the evidence paragraph after the bleed caution",
+  "tells": [
+   "'The clinical evidence is incomplete, but it leans this way.' (a balanced verdict)",
+   "'then you've done what you can do, and it's time to call for help' (a tidy close)"
+  ],
+  "human": [
+   "'it's basically a dietary blood thinner', where a model writes 'it has mild anticoagulant properties'",
+   "'(which is a good thing)', where a model writes nothing"
+  ],
+  "humanized": "nothing reworded: B106 and B105 change places",
+  "diagnosis": "as brainNewA",
+  "first_fix": "this order",
+  "unchanged": "the second half of \"My Brain Feels Damaged\" as it would read: the checks list, R38-BRAIN-2, B106, then B105; not in the guide"
+ },
+ "sysMedP": {
+  "lineage": "bad-trips Medical and Brain Rescue: the chapter's first paragraph with a Systema breathing mention in his words, by itself (h112a)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether two sentences made from his own words read High at the end of the paragraph",
+  "tells": [
+   "'It's totally safe, free, and accessible to everyone.' (a list of three)",
+   "'along with whatever else is recommended here' (vague)"
+  ],
+  "human": [
+   "'they can come down faster that way than after an ambulance ride and hours in an emergency room', where a model writes 'recovery is often quicker in a familiar setting'"
+  ],
+  "humanized": "two sentences added, made from his answer nearly word for word",
+  "unchanged": "B100 as it stands with two sentences added at its end; not in the guide",
+  "diagnosis": "his answer on round 66's card SYSTEMA-HEADING: \"anytime someone is conscious we can just slip in the link to the systema breathing to help them calm down, along with whatever else is recommended. it's totally safe, it's accessbile to everyone, free, etc.\"",
+  "first_fix": "this mention"
+ },
+ "sysMedS": {
+  "lineage": "bad-trips Medical and Brain Rescue: the chapter's opening with the Systema mention (h112a)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the mention reads High in the chapter's opening",
+  "tells": [
+   "'It's totally safe, free, and accessible to everyone.' (a list of three)"
+  ],
+  "human": [
+   "'Don't count on it helping with psychosis', where a model writes 'its efficacy for psychosis is limited'"
+  ],
+  "humanized": "as sysMedP",
+  "unchanged": "the heading \"Medical and Brain Rescue\", B100 with the two sentences, then B77; not in the guide",
+  "diagnosis": "his answer on round 66's card SYSTEMA-HEADING: \"anytime someone is conscious we can just slip in the link to the systema breathing to help them calm down, along with whatever else is recommended. it's totally safe, it's accessbile to everyone, free, etc.\"",
+  "first_fix": "this mention"
+ },
+ "sysMedS0": {
+  "lineage": "bad-trips Medical and Brain Rescue: the chapter's opening as it stands, a baseline (h112a)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.7,
+  "decides": "what the chapter's opening reads before the mention",
+  "tells": [
+   "'but they carry their own risks and interactions' (a stock caution)"
+  ],
+  "human": [
+   "'Don't count on it helping with psychosis', where a model writes 'its efficacy for psychosis is limited'"
+  ],
+  "humanized": "nothing",
+  "diagnosis": "none known",
+  "first_fix": "none",
+  "unchanged": "the heading \"Medical and Brain Rescue\", B100 and B77 as the guide has them"
+ },
+ "sysFiveP": {
+  "lineage": "bad-trips The First Five Minutes: the dim-the-lights paragraph with a Systema mention, with the paragraph after it because it is under 50 words (h112a)",
+  "scope": "pair",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether one added sentence reads High there",
+  "tells": [
+   "'will help them calm down too' (a plain add-on)"
+  ],
+  "human": [
+   "'clear out the extra people around them', where a model writes 'reduce the number of people present'"
+  ],
+  "humanized": "one sentence added",
+  "unchanged": "B240 with one sentence added, then B242 as it stands; not in the guide",
+  "diagnosis": "his answer on round 66's card SYSTEMA-HEADING: \"anytime someone is conscious we can just slip in the link to the systema breathing to help them calm down, along with whatever else is recommended. it's totally safe, it's accessbile to everyone, free, etc.\"",
+  "first_fix": "this mention"
+ },
+ "sysFiveS": {
+  "lineage": "bad-trips The First Five Minutes: its first five paragraphs with the Systema mention (h112a)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether the mention reads High in the section",
+  "tells": [
+   "'will help them calm down too' (a plain add-on)",
+   "'not the witch doctor guru who knows magic spells' (a figure, his)"
+  ],
+  "human": [
+   "'or pools of water for that matter', where a model writes 'and bodies of water'"
+  ],
+  "humanized": "as sysFiveP",
+  "unchanged": "B236, B240 with the sentence, B242, B244 and R27-PFA1; not in the guide",
+  "diagnosis": "his answer on round 66's card SYSTEMA-HEADING: \"anytime someone is conscious we can just slip in the link to the systema breathing to help them calm down, along with whatever else is recommended. it's totally safe, it's accessbile to everyone, free, etc.\"",
+  "first_fix": "this mention"
+ },
+ "sysFiveS0": {
+  "lineage": "bad-trips The First Five Minutes: its first five paragraphs as they stand, a baseline (h112a)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "what the stretch reads before the mention",
+  "tells": [
+   "'not the witch doctor guru who knows magic spells' (a figure, his)"
+  ],
+  "human": [
+   "'or pools of water for that matter', where a model writes 'and bodies of water'"
+  ],
+  "humanized": "nothing",
+  "diagnosis": "none known for these five",
+  "first_fix": "none",
+  "unchanged": "B236, B240, B242, B244 and R27-PFA1 as the guide has them"
+ },
+ "sysAloneP": {
+  "lineage": "bad-trips Alone at 3 a.m.: its last paragraph with a Systema mention, with the line before it because it is under 50 words (h112a)",
+  "scope": "pair",
+  "call": "AI",
+  "chance": 0.45,
+  "decides": "whether four added words read High after the line to say to yourself",
+  "tells": [
+   "'helps here too' (a tag sentence)",
+   "the paragraph read High 31 and Medium 10 as it stood"
+  ],
+  "human": [
+   "'This feeling is allowed to move through', where a model writes 'This too shall pass'"
+  ],
+  "humanized": "one short sentence added",
+  "unchanged": "B273, then R31-ALONE with one sentence added; not in the guide",
+  "diagnosis": "his answer on round 66's card SYSTEMA-HEADING: \"anytime someone is conscious we can just slip in the link to the systema breathing to help them calm down, along with whatever else is recommended. it's totally safe, it's accessbile to everyone, free, etc.\"",
+  "first_fix": "this mention"
+ },
+ "sysAloneS": {
+  "lineage": "bad-trips Alone at 3 a.m.: the section with the Systema mention (h112a)",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.2,
+  "decides": "whether the mention changes the section, whose first paragraph already reads AI",
+  "tells": [
+   "'The triage app has the stripped-down 3 a.m. plan.' (B272 read AI High 40)",
+   "'helps here too' (a tag sentence)"
+  ],
+  "human": [
+   "'Once the lamp is on, the keys are away', where a model writes 'After securing your environment'"
+  ],
+  "humanized": "as sysAloneP",
+  "unchanged": "the heading, B272, B273 and R31-ALONE with the sentence; not in the guide",
+  "diagnosis": "his answer on round 66's card SYSTEMA-HEADING: \"anytime someone is conscious we can just slip in the link to the systema breathing to help them calm down, along with whatever else is recommended. it's totally safe, it's accessbile to everyone, free, etc.\"",
+  "first_fix": "this mention"
+ },
+ "sysAloneS0": {
+  "lineage": "bad-trips Alone at 3 a.m.: the section as it stands, a baseline (h112a)",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.2,
+  "decides": "what the section reads before the mention",
+  "tells": [
+   "'The triage app has the stripped-down 3 a.m. plan.' (B272 read AI High 40)"
+  ],
+  "human": [
+   "'Once the lamp is on, the keys are away', where a model writes 'After securing your environment'"
+  ],
+  "humanized": "nothing",
+  "diagnosis": "B272 is on the list of what is left",
+  "first_fix": "rework B272",
+  "unchanged": "\"Alone at 3 a.m.\" as the guide has it: the heading, B272, B273, R31-ALONE"
+ },
+ "sysLingP": {
+  "lineage": "bad-trips Lingering Symptoms: the list with Systema breathing named in two items, by itself (h112a)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the two linked mentions read High inside his items",
+  "tells": [
+   "'CBT-style reality testing, checking the frightening thought against what\\'s actually happening' (a gloss in apposition)"
+  ],
+  "human": [
+   "'(that yin yoga again!)', where a model writes 'such as yoga'",
+   "'I\\'d still go for my trusty relaxing herbs first', where a model writes 'herbal remedies may also help'"
+  ],
+  "humanized": "\"Systema breathing\" added to the routines in the anxiety item and beside \"slower breathing\" in the last item",
+  "unchanged": "the Lingering Symptoms list (B426) with two mentions added; not in the guide",
+  "diagnosis": "his answer on round 66's card SYSTEMA-HEADING: \"anytime someone is conscious we can just slip in the link to the systema breathing to help them calm down, along with whatever else is recommended. it's totally safe, it's accessbile to everyone, free, etc.\"",
+  "first_fix": "this mention"
+ },
+ "sysLingS": {
+  "lineage": "bad-trips Lingering Symptoms: the section with the two Systema mentions (h112a)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether the mentions read High in the section",
+  "tells": [
+   "'self-diagnostics and basic fix strategies usually obviate the need for one' (formal, B425)"
+  ],
+  "human": [
+   "'the way children sometimes give up at the slightest difficulty', where a model writes 'catastrophizing'"
+  ],
+  "humanized": "as sysLingP",
+  "unchanged": "the heading, B425 and the list with two mentions added; not in the guide",
+  "diagnosis": "his answer on round 66's card SYSTEMA-HEADING: \"anytime someone is conscious we can just slip in the link to the systema breathing to help them calm down, along with whatever else is recommended. it's totally safe, it's accessbile to everyone, free, etc.\"",
+  "first_fix": "this mention"
+ },
+ "sysLingS0": {
+  "lineage": "bad-trips Lingering Symptoms: the section as it stands, a baseline (h112a)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "what the section reads before the mentions",
+  "tells": [
+   "'self-diagnostics and basic fix strategies usually obviate the need for one' (formal, B425)"
+  ],
+  "human": [
+   "'(that yin yoga again!)', where a model writes 'such as yoga'"
+  ],
+  "humanized": "nothing",
+  "diagnosis": "none known",
+  "first_fix": "none",
+  "unchanged": "\"Lingering Symptoms?\" as the guide has it: the heading, B425, B426"
+ },
+ "aloneX": {
+  "lineage": "bad-trips Alone at 3 a.m.: B272 and B273 joined into one plain paragraph, his line and the Systema mention after it (h112b)",
+  "decides": "whether saying the 3 a.m. plan as joined sentences lifts the section, his line included",
+  "tells": [
+   "'for exactly that' (a filler emphasis)",
+   "his line's two short quoted sentences, which read AI High beside the old B272"
+  ],
+  "human": [
+   "'Get a lamp on and put the keys away', where a model writes 'Once the lamp is on, the keys are away'",
+   "'After that, the phone is only for reaching a calm person', where a model writes 'use the phone only to reach'"
+  ],
+  "humanized": "B272 and B273 as one paragraph of three joined sentences; nothing added but \"If nobody is with you\"",
+  "unchanged": "\"Alone at 3 a.m.\": the heading, B272 and B273 reworded and joined, then his line with \"Systema breathing helps here too.\"; not in the guide",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.35,
+  "diagnosis": "the section reads AI 100% as it stands (https://www.pangram.com/history/d2953f70-14e2-404c-9ff9-fafb35e1b0b5): B272 is three clipped clauses and B273 a four-word command; his own line after them read AI High 41 beside them",
+  "first_fix": "this try",
+  "narrowed": "B272 and B273; his line (R31-ALONE) is word for word, with the five-word Systema mention after it"
+ },
+ "aloneX2": {
+  "lineage": "bad-trips Alone at 3 a.m.: B272 and B273 as what the app's plan starts with, his line and the Systema mention after it (h112b)",
+  "decides": "whether \"It starts with ..., and from then on ...\" reads better than three commands",
+  "tells": [
+   "'the stripped-down 3 a.m. plan' (kept from B272)",
+   "his line's two short quoted sentences"
+  ],
+  "human": [
+   "'When you're alone with it in the middle of the night', where a model writes 'If you find yourself alone'",
+   "'and from then on you use the phone only to', where a model writes 'use the phone only to'"
+  ],
+  "humanized": "B272 and B273 as two long sentences and one short; every item kept",
+  "unchanged": "\"Alone at 3 a.m.\": the heading, B272 and B273 reworded another way, then his line with \"Systema breathing helps here too.\"; not in the guide",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.35,
+  "diagnosis": "the section reads AI 100% as it stands (https://www.pangram.com/history/d2953f70-14e2-404c-9ff9-fafb35e1b0b5): B272 is three clipped clauses and B273 a four-word command; his own line after them read AI High 41 beside them",
+  "first_fix": "this try",
+  "narrowed": "B272 and B273; his line (R31-ALONE) is word for word, with the five-word Systema mention after it"
  }
 }

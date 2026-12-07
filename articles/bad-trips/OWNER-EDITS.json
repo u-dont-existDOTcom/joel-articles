@@ -2754,6 +2754,41 @@
     "Remember it won't feel like this forever",
     "If you want to talk it through, find someone calm"
    ]
+  },
+  {
+   "id": "t111-step5-approved",
+   "status": "applied",
+   "what": "Step 5 of \"My Brain Feels Damaged\" points to the Call Medics For list in place of naming the conditions again (round 66, STEP5-POINTER). The steps read Human with every step High alone (https://www.pangram.com/history/3b3b64dd-f6d0-4f78-9774-742eba037eeb) and in the section (https://www.pangram.com/history/8a68add0-3a53-46e1-9062-4e9f88fccea7)",
+   "joel": "2026-12-07 18:46 local, his round-66 export (review/r66/ANSWERS-R66-20261207-1846.json), card STEP5-POINTER, approved",
+   "applied_by": "humanize/h91-20261201/apply_h111.py",
+   "must_contain": [
+    "for anything on the [Call Medics For](#§call-medics-for) list, or if you just can't get them stable."
+   ],
+   "must_not_contain": [
+    "Bring in medical help in parallel"
+   ]
+  },
+  {
+   "id": "t111-humic-stays",
+   "status": "applied",
+   "what": "The humic acid sentence stays in the opening of \"My Brain Feels Damaged\" (round 66, DUPES, rejected). It is cut only if he says so on round 67's card BRAIN-ORDER, where he can see step 1 under it",
+   "joel": "2026-12-07 18:46 local, his round-66 export (review/r66/ANSWERS-R66-20261207-1846.json), card DUPES, rejected: \"i don't see step 1, where is that? why is everything so disorganized?\"",
+   "must_contain": [
+    "or tasting a tiny bit can also help a lot, in my experience, but I'm still collecting data from others."
+   ]
+  },
+  {
+   "id": "t111-systema-mentions",
+   "status": "applied",
+   "what": "Systema breathing mentioned, with a link to its heading and no second explanation, where the guide helps a conscious person calm down: the medical chapter's first paragraph (two sentences made from his answer), The First Five Minutes after \"dim the lights\", and two items of the Lingering Symptoms list. Each reads Human High alone and in its section (humanize/h91-20261201/RESULTS-H111.md)",
+   "joel": "2026-12-07 18:46 local, his round-66 export (review/r66/ANSWERS-R66-20261207-1846.json), card SYSTEMA-HEADING, his answer: \"yes i think systema breathing can help everywhere so anytime someone is conscious we can just slip in the link to the systema breathing to help them calm down, along with whatever else is recommended. it's totally safe, it's accessbile to everyone, free, etc.\"",
+   "applied_by": "humanize/h91-20261201/apply_h111b.py",
+   "must_contain": [
+    "Whenever they're conscious, [Systema breathing](#§systema-breathing) can also help them calm down, along with whatever else is recommended here. It's totally safe, free, and accessible to everyone.",
+    "If they can follow along, [Systema breathing](#§systema-breathing) will help them calm down too.",
+    "yin yoga, [Systema breathing](#§systema-breathing), meeting a friend for lunch",
+    "slower breathing or [Systema breathing](#§systema-breathing), grounding,"
+   ]
   }
  ]
 }
