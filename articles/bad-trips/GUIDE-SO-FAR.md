@@ -485,7 +485,7 @@ I actually get something like this regularly when I take a high dose of somethin
 
 Grounding is love becoming practical. Choose one or two options rather than all of them.
 
-A useful order is **room → body → human → time → meaning**. Most people begin with meaning because the experience feels cosmic.
+A useful order for grounding starts with noticing [the environment](#§the-first-five-minutes), and whether it can be more comfortable. Then noticing the body's feelings. Then recognizing that time is passing and nothing happening now is permanent. Once reality is established to that degree, connect to someone who can help with co-regulation. Then finally consider [the meaning of the experience](#§after-the-storm) from that grounded place, with support. Most jump straight into the whirlpool of "what does this mean?" because the experience feels so extraordinary.
 
 ![](https://substack-post-media.s3.amazonaws.com/public/images/296952b0-1468-44da-9878-093d82942785_1122x1402.png)
 
@@ -501,13 +501,13 @@ A useful order is **room → body → human → time → meaning**. Most people 
 
 - Exhale longer than you inhale for ten breaths, and as you breathe out, whisper something like "This is a wave, and I can love the part of me that feels it."
 - Or try Buteyko reduced breathing: breathe softly and slowly through the nose, taking in a little less air than you want, until you feel a slight hunger for air.
-- Systema continuous partial breathing in coordination with relaxed movement and muscular detensioning is excellent for entering a flow state. It helps to watch [a video](https://www.youtube.com/shorts/Nar2-nvomAk) on how to do it prior though, as it's a bit tricky to understand compared to simple reduced breathing.
+- Or try [Systema breathing](https://systema.innerself.love): continuous, relaxed breathing, where you're not trying to breathe a certain way but ensuring the breathing doesn't stop, with the breath going through and infusing into everything the body and mind do. Keep awareness of the breath and awareness of the body as disjoint awareness streams that interweave. This helps put the parasympathetic nervous system (the rest-and-digest side) into the driver's seat.
 - If a breathing method has you hold your breath, don't push the holds while you're tripping or panicking. And stop if the fear gets worse, if you get dizzy or have chest pain, or if anything else worries you medically.
 
 **Music**
 
-- Use music the person already knows and likes, if you can. I wouldn't force a predesigned emotional arc or an unfamiliar therapeutic playlist on somebody who dislikes it.
-- Try a steady drum rhythm for stabilization or grounding; try airy harp-like or meditative music when the person wants something gentler and spiritually uplifting.
+- Put on music you already know and like, if you can. A predesigned emotional arc or an unfamiliar therapeutic playlist isn't worth forcing on yourself if you dislike it.
+- Try a steady drum rhythm for stabilization or grounding; try airy harp-like or meditative music when you want something gentler and spiritually uplifting.
 - Soothing meditative music, like that of Chantress Seba and others on my [music page](http://music.u-dont-exist.com/), can be very helpful.
 
 **Human**
@@ -551,7 +551,7 @@ The Zendo Project, a harm-reduction group that offers peer support at festivals 
 
 Crying, grieving, remembering, or touching a genuine wound calls for loving awareness. Interrogation, analysis every thirty seconds, and "bro, you're purging ancestral karma" while somebody white-knuckles the carpet are generally less helpful.
 
-Stay present. If it helps, you can say to yourself: *This feeling is allowed to move through. I don't have to become it. I can love the part of me that feels it.* Or simply: *Can I send love to the one who's suffering?*
+Whether you're the tripper or the sitter, the task is to send love to the one who is suffering, in the ways they can best receive it.
 
 ### What to Do and Say
 
@@ -643,7 +643,7 @@ If they did permit touch, stop as soon as they say stop. Pulling away or freezin
 
 ## Demons, Jinn, and Entities
 
-I have faced demons and jinn during psychedelic and exorcism-type situations. The most important thing I discovered was that fighting them did not help. Sending love did.
+I have faced demons and jinn during psychedelic and exorcism-type situations. The most important thing I discovered was that fighting them did not help, because they loved to fight. Sending unconditional love is what they needed, but couldn't ask for.
 
 In one especially dramatic situation involving another person, the entity seemed to attack both of us psychically. I sent it love, and within a few seconds it left. The other person could not do that immediately. I had to show her how to send love to the demon that was attacking her: how to realize it was attacking because of its own lack of love, and to imagine it as needy. It took hours of practice before it worked, because she had never gone deeply into "Love Thy Enemy."
 
@@ -651,7 +651,7 @@ I don't have to settle whether these things are objectively real or internal for
 
 Sending love is difficult advice, since almost nobody can authentically love what terrifies them while they are terrified. So train before you need it, sending love to a frightening image, to someone you hate (without approving of what they did), to your shame and your body, to sickness and aging and fear and death, and to the inner child.
 
-It might look passive, but this is how you become unhookable. When you meet a demon with love, the demon has nothing to hook into, since its hooks catch on hatred, fear, pride and grandiosity, not on love.
+When you meet a demon with love, the demon has nothing to hook into, since its hooks catch on hatred, fear, pride and grandiosity, not on love.
 
 If someone's too overwhelmed to send love, because they're sick or too scared to think straight, help them get steady first. Turn the lights down, and get them whatever help they need. Once they can think straight again, you can teach them to send the demon love.
 

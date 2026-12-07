@@ -1,0 +1,91 @@
+{
+ "format": "joel-suggestion-review-answers-v1",
+ "review_id": "bad-trips-r64",
+ "title": "Bad Trips Guide, Round 64",
+ "git_file": "articles/bad-trips/review/r64/REVIEW-R64.html",
+ "article": {
+  "file": "articles/bad-trips/review/r64/PAGE-R64.md",
+  "sha256": "dd75c0db6bdcf09810033b26c6fd2f5d6abe0111af8f6460ecd49cf6d589ac5b"
+ },
+ "built": "2026-12-06",
+ "generator": "suggestion_review.py 1.15 (2026-11-28)",
+ "exported_at": "2026-12-07T00:45:55.498Z",
+ "counts": {
+  "approved": 0,
+  "rejected": 0,
+  "revise": 1,
+  "pending": 3
+ },
+ "items": [
+  {
+   "id": "ORDER-LINE",
+   "type": "question",
+   "title": "1. Grounding Menu: the order line, the room and the meaning",
+   "where": "Grounding Menu, P2",
+   "advice": "ask",
+   "status": "answered",
+   "question": "You picked 13b and asked whether the guide still covers the room and the meaning. It does, in other sections:\nThe room (the lights, the noise, who is in it) is in The First Five Minutes, the section before this one. What left this menu in round 33 was the post's Room entry (\"Name five ordinary objects. Look at one stable object and describe it plainly. Say: \"This is a wall. This is a blanket. This is my hand.\"\"), after your round-32 note called it boilerplate.\nThe meaning never had an entry here. No Rash Actions, If the Trip Feels Amazing and After the Storm deal with it.\nSo I would keep the line, say the arrows in words, and make \"the room\" and \"the meaning\" links to those sections: \"A useful order is the room, then the body, then a human, then time, and the meaning last. Most people begin with meaning because the experience feels cosmic.\"\n(a) that. (b) put a short Room entry back in the menu too: say what it should hold. Or write the line as you would say it.",
+   "your_version": "",
+   "comment": "A useful order for grounding starts with noticing the environment, and whether it can be more comfortable. Then noticing the body's feelings. Then recognizing that time is passing and nothing happening now is permanent. Once reality is established to that degree, connect to someone who can help with co-regulation. Then finally consider the meaning of the experience from that grounded place, with support. Most jump straight into the whirlpool of \"what does this mean?\" because the experience feels so extraordinary. ",
+   "my_version": "",
+   "before": "",
+   "history": [],
+   "updated": "2026-12-07T00:31:02.880Z"
+  },
+  {
+   "id": "MANTRA-3X",
+   "type": "repeat",
+   "title": "2. One line, said three times",
+   "where": "Grounding Menu, P9",
+   "advice": "approve",
+   "status": "revise",
+   "your_version": "Whether you're the tripper or the sitter, the task is to send love to the one who is suffering, in the ways they can best receive it. ",
+   "comment": "",
+   "my_version": "If it helps, you can say to yourself: Can I send love to the one who's suffering?",
+   "before": "Stay present. If it helps, you can say to yourself: This feeling is allowed to move through. I don't have to become it. I can love the part of me that feels it. Or simply: Can I send love to the one who's suffering?",
+   "history": [
+    {
+     "from": "pending",
+     "to": "approved",
+     "at": "2026-12-07T00:31:36.193Z"
+    },
+    {
+     "from": "approved",
+     "to": "revise",
+     "at": "2026-12-07T00:37:21.960Z"
+    }
+   ],
+   "updated": "2026-12-07T00:39:59.996Z"
+  },
+  {
+   "id": "GRATITUDE",
+   "type": "answer",
+   "title": "3. Gratitude: your answer, written in",
+   "where": "Hand on Heart, Gratitude, P3",
+   "advice": "ask",
+   "status": "answered",
+   "question": "This paragraph is now your answer, nearly word for word (\"As for gratitude,\" is mine, and so are the capitals). It replaced the post's: \"Gratitude comes like icing on the cake. Being thankful for every lesson, difficult experience, reprieve, heart opening, and moment of compassion can create a deep connection with the sacred. Never force gratitude. Let it bubble up gently.\" I also cut \"Sometimes that shifts the whole field.\" from the paragraph above it.\nAnything to change or put back? (a) fine as it is.\nOne to look at: \"Never force gratitude. Let it bubble up gently.\" is gone, since what you describe is saying thank you on purpose. Say if you want it back.",
+   "your_version": "",
+   "comment": "a",
+   "my_version": "",
+   "before": "",
+   "history": [],
+   "updated": "2026-12-07T00:40:53.266Z"
+  },
+  {
+   "id": "DEMONS",
+   "type": "answer",
+   "title": "4. Demons: what you showed her, written in",
+   "where": "Demons, Jinn, and Entities, P2",
+   "advice": "ask",
+   "status": "answered",
+   "question": "Your answer is in the story now: \"I had to show her how to send love to the demon that was attacking her: how to realize it was attacking because of its own lack of love, and to imagine it as needy.\" Out, all from the post: \"Hatred, fear, shame, pride, and rage make hooks. Love removes hooks.\"; \"The common mistake is fighting the terrifying thing with the energy it already consumes. Panic fights panic, hatred fights hatred, pride fights pride, and suddenly a small war is running inside consciousness.\"; \"Love is a better move, although\"; \"Practice being the space rather than the storm.\"\nAnything to change or put back? (a) fine as it is.\nOne sentence I left alone, from the version you checked on 20 November: \"It might look passive, but this is how you become unhookable.\" reads Medium (11 words) in the section, and High in that check.",
+   "your_version": "",
+   "comment": "a but i fixed the medium sections https://www.pangram.com/history/08079d67-08b3-4943-a671-564e3e0d5d28?ucc=fTJznbxsT1N&utm_source=pangram_share&utm_medium=copy_link",
+   "my_version": "",
+   "before": "",
+   "history": [],
+   "updated": "2026-12-07T00:45:51.277Z"
+  }
+ ]
+}

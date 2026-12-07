@@ -8,6 +8,8 @@
 // The page runs its timers only while a script call is waiting on it (2026-12-06: a batch left alone had clicked two of
 // five texts minutes later). Start __run without awaiting it, then poll window[name] with calls that wait, e.g.
 // `await new Promise(r => setTimeout(r, 30000)); JSON.stringify(window[name])`, until it ends with 'end'.
+// The web app takes no text under 50 words ("Minimum 50 words required for accurate detection."): its button stays
+// disabled and __run logs 'button not ready' (2026-12-07: texts of 43 and 40 words). Count the words before predicting.
 window.__run = async function(name, items) {
   window[name] = [];
   const log = m => window[name].push(m);
