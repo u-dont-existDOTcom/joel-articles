@@ -1,0 +1,21 @@
+{
+ "rewrite": "/home/claude/repos/ja/articles/neuro-de-armoring/humanize/fix-20261108/x1207c/read-1207c-REWRITE.md",
+ "original": "articles/neuro-de-armoring/humanize/fix-20261108/x1207c/read-1207c-ORIGINAL.md",
+ "parts": [
+  {
+   "part": 1,
+   "rewrite_words": 251,
+   "original_words": 150,
+   "first": "Strategy A, potassium",
+   "last": "The Glutamate Shield, agmatine",
+   "rewrite_blocks": [
+    0,
+    3
+   ],
+   "coverage": [
+    "ca5afb5e1de1cbc5",
+    "00ed8a222c023b53"
+   ]
+  }
+ ]
+}

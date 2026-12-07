@@ -1,0 +1,26 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "/home/claude/repos/ja/articles/neuro-de-armoring/humanize/fix-20261108/x1207c/read-1207d-REWRITE.md",
+ "coverage": [
+  "14718e9c2736120b"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 2,
+   "kind": "lost",
+   "block_hashes": [
+    "14718e9c2736120b"
+   ],
+   "now": "The Strategy: Eat 2 medium potatoes and 2 cups of beet greens every single day. Beet greens also help with bile flow and digestion, so that's a win win, but some people are sensitive to oxalates, and beet greens are high in those, like spinach.",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "not",
+   "the published reason is wrong: more potassium outside excitable cells moves their resting potential toward firing, not away (science review SC-115, Campese and Adenuga 2016, his answers X1108E of 2026-11-11); why to eat potassium is in The Science paragraph just before (mood, tiredness, thinking, the BHB salts' sodium), and the menu right above gives the amounts",
+   1
+  ]
+ }
+}

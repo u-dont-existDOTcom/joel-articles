@@ -1,0 +1,24 @@
+[
+ {
+  "key": "s2",
+  "name": "Strategy line, the Low sentence saying the sum",
+  "lineage": "neuro-de-armoring/STRATEGY-LINE-X1207C",
+  "scope": "paragraph",
+  "words": 88,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "55b90601263b976dea52cb2fa13dabf7f0ed8f0437fcedadf680cdfaf84b7e82"
+ },
+ {
+  "key": "s3",
+  "name": "Strategy line, the Low sentence joined to the first",
+  "lineage": "neuro-de-armoring/STRATEGY-LINE-J-X1207C",
+  "scope": "paragraph",
+  "words": 92,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "see the ledger record",
+  "sha256": "f381335db5e8fb624f9e47fb6dd86f6b83cb99cbfdb2a3cf0f2e3a99105ab904"
+ }
+]

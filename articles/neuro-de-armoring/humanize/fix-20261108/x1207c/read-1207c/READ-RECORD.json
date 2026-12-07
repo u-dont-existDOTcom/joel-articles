@@ -1,0 +1,57 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "/home/claude/repos/ja/articles/neuro-de-armoring/humanize/fix-20261108/x1207c/read-1207c-REWRITE.md",
+ "coverage": [
+  "00ed8a222c023b53",
+  "ca5afb5e1de1cbc5"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 2,
+   "kind": "lost",
+   "block_hashes": [
+    "ca5afb5e1de1cbc5"
+   ],
+   "now": "That gets you close to the target, and the rest comes from your other food.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.2",
+   "severity": 1,
+   "kind": "vaguer",
+   "block_hashes": [
+    "00ed8a222c023b53"
+   ],
+   "now": "Agmatine Sulfate (Optional Trial): Try it when it's the hot, itchy, reactive kind of storm from The Governor, especially with ruminating or compulsions, or if your body feels inflamed or has nerve pain.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.3",
+   "severity": 1,
+   "kind": "vaguer",
+   "block_hashes": [
+    "00ed8a222c023b53"
+   ],
+   "now": "Start with 250–500mg in the morning or early afternoon for 3 days, and if it clearly helps and your mood doesn't go flat, go up to 500mg once or twice a day, but not over 1g a day.",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "not",
+   "the published reason is wrong: more potassium outside excitable cells moves their resting potential toward firing, not away (science review SC-115, Campese and Adenuga 2016, his answers X1108E of 2026-11-11); the reason to eat potassium is said in The Science paragraph just before (mood, tiredness, thinking, the BHB salts' sodium)",
+   1
+  ],
+  "F1.2": [
+   "kept",
+   "his approval (81a) of this wording; the Governor paragraph it points to names the kind of storm, and the features are pluses there too",
+   1
+  ],
+  "F1.3": [
+   "kept",
+   "his approval (81a); the state is named in the sentence before; the clinician clause was already out of the article before this change, and the cap without it is the stricter rule",
+   1
+  ]
+ }
+}

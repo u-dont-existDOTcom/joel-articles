@@ -1,0 +1,47 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "s2": {
+   "uuid": "110267a2-3211-4c5b-890d-17f9d419910a",
+   "at": "2026-12-07T01:44:41Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 92,
+   "windows": [
+    [
+     "Human",
+     "Low",
+     30,
+     "The Strategy: Eat 2 medium potatoes and 2 cups of beet greens every single day. That's ~4,450mg, close to the target, and your other food covers the rest."
+    ],
+    [
+     "Human",
+     "Medium",
+     31,
+     "Beet greens also help with bile flow and digestion, so that's a win win, but some people are sensitive to oxalates, and beet greens are high in those, like spinach."
+    ],
+    [
+     "Human",
+     "High",
+     31,
+     "There are things you can do to process oxalates better, which I won't get deep into here, but my gut article touches on the gut bacteria that break them down."
+    ]
+   ]
+  },
+  "s3": {
+   "uuid": "b107cce2-2510-4733-b0b5-cd75340913ec",
+   "at": "2026-12-07T01:44:51Z",
+   "headline": "Human Written",
+   "ai": 0.0001,
+   "words": 95,
+   "windows": [
+    [
+     "Human",
+     "Low",
+     95,
+     "The Strategy: Eat 2 medium potatoes and 2 cups of beet greens every single day, which gets you to ~4,450mg, close to the target, and your other food can cover the rest. Beet greens also help with bile flow and digestion, so that's a win win, but some people are sensitive to oxalates, and beet greens are high in those, like spinach. There are things you can do to process oxalates better, which I won't get deep into here, but my gut article touches on the gut bacteria that break them down."
+    ]
+   ]
+  }
+ }
+}
