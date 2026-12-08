@@ -1,0 +1,46 @@
+{
+ "tTarget": {
+  "chance": 0.5,
+  "trail": "x1208f; after tShield1 (dc59a024)",
+  "lineage": "neuro-de-armoring/SHIELD-TARGET-X1208F",
+  "scope": "paragraph",
+  "name": "the Target rewritten, by itself",
+  "text": "The Target: Aim for 4,700mg of potassium a day, or more if you're losing it, as with diarrhea, a water pill that flushes it out, or an inherited condition that makes your kidneys pass too much of it (NIH, 2022; Cruz, et al, 2001). 4,700mg is the older official recommendation, higher than the Adequate Intake above but still far less than Stone Age diets had, and US food labels still use it for their Daily Value, so a label's \"% DV\" for potassium is how much of the 4,700mg that food gives you.",
+  "tells": "the who-needs-more reason trailing after the label facts (AI Low in b8a34e6e)",
+  "humanized": "the reason put first, with who needs more; the label facts after",
+  "diagnosis": "b8a34e6e; High in dc59a024"
+ },
+ "tMenu": {
+  "chance": 0.5,
+  "trail": "x1208f; after tShield1 (dc59a024)",
+  "lineage": "neuro-de-armoring/SHIELD-MENU-X1208F",
+  "scope": "pair",
+  "name": "the Menu as sentences, with his Strategy line",
+  "text": "The Menu: Beet greens have the most, about 1,300mg in a cup of them cooked. A salmon filet has about 1,000mg, and a potato baked with its skin about 925mg. An avocado has 700-900mg, and a cup of coconut water about 600mg.\n\nThe Strategy: Eat 2 medium potatoes and 2 cups of beet greens every single day. Beet greens also help with bile flow and digestion, so that's a win win, but some people are sensitive to oxalates, and beet greens are high in those, like spinach. There are things you can do to process oxalates better, which I won't get deep into here, but my gut article touches on the gut bacteria that break them down.",
+  "tells": "a label list of foods and amounts",
+  "humanized": "said as which foods have the most, in plain sentences",
+  "diagnosis": "b8a34e6e AI Medium and Low; High in dc59a024"
+ },
+ "tStratB": {
+  "chance": 0.5,
+  "trail": "x1208f; after tShield1 (dc59a024)",
+  "lineage": "neuro-de-armoring/SHIELD-STRATB-X1208F",
+  "scope": "pair",
+  "name": "his Strategy line with the Strategy B line v2",
+  "text": "The Strategy: Eat 2 medium potatoes and 2 cups of beet greens every single day. Beet greens also help with bile flow and digestion, so that's a win win, but some people are sensitive to oxalates, and beet greens are high in those, like spinach. There are things you can do to process oxalates better, which I won't get deep into here, but my gut article touches on the gut bacteria that break them down.\n\nIf you're in Resilience Mode, on Strategy B (the keto diet), you'll actually need to add salt, since the diet drains it, and my **Keto Adaptation Guide** says how much, along with what to do about the other electrolytes.",
+  "tells": "\"it goes the other way:\" a colon set-up",
+  "humanized": "what it means said straight: add salt, since the diet drains it",
+  "diagnosis": "dc59a024 AI Low over v1"
+ },
+ "tFunc": {
+  "chance": 0.5,
+  "trail": "x1208f; after tShield1 (dc59a024)",
+  "lineage": "neuro-de-armoring/SHIELD-FUNC-X1208F",
+  "scope": "paragraph",
+  "name": "the sulforaphane paragraph without its label, by itself",
+  "text": "Sulforaphane raises glutathione, an antioxidant your brain makes partly out of glutamate, so making more of it uses up some of the extra glutamate in a storm and clears the oxidative stress that comes with it. A week of broccoli sprout extract was enough to raise people's glutathione, in their blood and in parts of their brains (Sedlak, et al, 2018). It may also help your cells break down worn-out proteins, which is the repair the keto weeks of Strategy B are for, since it boosted both of the systems that do that, the proteasome and autophagy, in mice (Liu, et al, 2014).",
+  "tells": "a \"Function:\" label; the point after a may-help hedge",
+  "humanized": "the label cut; what it does to the extra glutamate first",
+  "diagnosis": "b8a34e6e AI Medium and Low; dc59a024 Low"
+ }
+}

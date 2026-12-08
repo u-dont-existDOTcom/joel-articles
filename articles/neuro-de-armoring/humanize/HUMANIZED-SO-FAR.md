@@ -187,25 +187,15 @@ The Science: When you're following Strategy A, the BHB salts you consume will br
 
 We don't know yet if extra potassium helps when you already get enough, but few of us are getting that much--only about 3 in 10 Americans reach even the official Adequate Intake of 2,600mg a day for women and 3,400mg for men ([Dietary Guidelines Advisory Committee, 2024](https://www.dietaryguidelines.gov/sites/default/files/2024-12/Part%20D_Ch%201_%20Data%20Analysis_FINAL_508.pdf)). Stone Age diets are estimated to have had more than 4 times the potassium we eat now ([Sebastian, et al, 2006](https://pubmed.ncbi.nlm.nih.gov/17275582/)), so eating closer to a paleo diet probably gets you more potassium than adding a couple of potatoes would, but the potatoes and greens in the menu below are the easy way to start.
 
-The Target: Aim for 4,700mg of potassium a day. That's the older official recommendation, higher than the Adequate Intake above but still far less than Stone Age diets had. US food labels use it for their Daily Value, so a label's "% DV" for potassium tells you how much of the 4,700mg a food gives you. You'll need more than that if you're losing potassium, as with diarrhea, a water pill that flushes it out, or an inherited condition that makes your kidneys pass too much of it ([NIH, 2022](https://ods.od.nih.gov/factsheets/Potassium-HealthProfessional/); [Cruz, et al, 2001](https://pubmed.ncbi.nlm.nih.gov/11168953/)).
+The Target: Aim for 4,700mg of potassium a day, or more if you're losing it, as with diarrhea, a water pill that flushes it out, or an inherited condition that makes your kidneys pass too much of it ([NIH, 2022](https://ods.od.nih.gov/factsheets/Potassium-HealthProfessional/); [Cruz, et al, 2001](https://pubmed.ncbi.nlm.nih.gov/11168953/)). 4,700mg is the older official recommendation, higher than the Adequate Intake above but still far less than Stone Age diets had, and US food labels still use it for their Daily Value, so a label's "% DV" for potassium is how much of the 4,700mg that food gives you.
 
 The Source: Food is the safest way to get it, because pure potassium chloride when undiluted can damage the small intestine, and too much of it at once, even diluted, can cause heart problems.
 
-The Menu (The "Shield" Foods):
-
-Potato (Baked with skin): ~925mg.
-
-Beet Greens (Cooked): ~1,300mg per cup.
-
-Salmon: ~1,000mg per filet.
-
-Avocado: ~700-900mg.
-
-Coconut Water: ~600mg per cup.
+The Menu: Beet greens have the most, about 1,300mg in a cup of them cooked. A salmon filet has about 1,000mg, and a potato baked with its skin about 925mg. An avocado has 700-900mg, and a cup of coconut water about 600mg.
 
 The Strategy: Eat 2 medium potatoes and 2 cups of beet greens every single day. Beet greens also help with bile flow and digestion, so that's a win win, but some people are sensitive to oxalates, and beet greens are high in those, like spinach. There are things you can do to process oxalates better, which I won't get deep into here, but my [gut article](http://gut.u-dont-exist.com/) touches on the gut bacteria that break them down.
 
-If you're in Resilience Mode, on Strategy B (the keto diet), your electrolytes work differently, and my [***Keto Adaptation Guide***](http://ketoflu.u-dont-exist.com/) covers them.
+If you're in Resilience Mode, on Strategy B (the keto diet), you'll actually need to add salt, since the diet drains it, and my [***Keto Adaptation Guide***](http://ketoflu.u-dont-exist.com/) says how much, along with what to do about the other electrolytes.
 
 ### 2. The Glutamate Shield (Anxiety):
 

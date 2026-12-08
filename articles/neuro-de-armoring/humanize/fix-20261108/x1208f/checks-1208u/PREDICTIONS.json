@@ -1,0 +1,46 @@
+[
+ {
+  "key": "tTarget",
+  "name": "the Target rewritten, by itself",
+  "lineage": "neuro-de-armoring/SHIELD-TARGET-X1208F",
+  "scope": "paragraph",
+  "words": 93,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "4bdc2200009ce7168b12a402406ec0e5ac43b7f2da8e4111d9ccf58ebfd3b0e1"
+ },
+ {
+  "key": "tMenu",
+  "name": "the Menu as sentences, with his Strategy line",
+  "lineage": "neuro-de-armoring/SHIELD-MENU-X1208F",
+  "scope": "pair",
+  "words": 117,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "8d6a2d7f7106fc2d3de70f674a4a3ad3177068efe1cefc49f83fdd8e3dca993e"
+ },
+ {
+  "key": "tStratB",
+  "name": "his Strategy line with the Strategy B line v2",
+  "lineage": "neuro-de-armoring/SHIELD-STRATB-X1208F",
+  "scope": "pair",
+  "words": 114,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "b7fbe1b77135e187fb61902df23c7c701295a3bed87fac79de9227eb47384208"
+ },
+ {
+  "key": "tFunc",
+  "name": "the sulforaphane paragraph without its label, by itself",
+  "lineage": "neuro-de-armoring/SHIELD-FUNC-X1208F",
+  "scope": "paragraph",
+  "words": 103,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "3e1fd6e6ec9812feaa383c4d9716b8cb54803b403069d46ae2df81e762c8c4dd"
+ }
+]

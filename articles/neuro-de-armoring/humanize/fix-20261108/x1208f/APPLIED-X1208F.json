@@ -1,0 +1,30 @@
+{
+ "about": "Round x1208f into HUMANIZED-SO-FAR.md: three of my Shield lines, after his answer to question 94 (every ~850-word part\nHigh): the Target with who needs more first (9608c6aa, Human High), the Menu as sentences (36b13832, Human High with his\nStrategy line) and the Strategy B line said straight (4ee0c27b, Human High with his Strategy line).",
+ "runs": [
+  {
+   "applied": [
+    {
+     "key": "target",
+     "old": "The Target: Aim for 4,700mg of potassium a day. That's the older official recommendation, higher than the Adequate Intake above but still far less than Stone Age diets had. US food labels use it for their Daily Value, so a label's \"% DV\" for potassium tells you how much of the 4,700mg a food gives you. You'll need more than that if you're losing potassium, as with diarrhea, a water pill that flushes it out, or an inherited condition that makes your kidneys pass too much of it ([NIH, 2022](https://ods.od.nih.gov/factsheets/Potassium-HealthProfessional/); [Cruz, et al, 2001](https://pubmed.ncbi.nlm.nih.gov/11168953/)).",
+     "new": "The Target: Aim for 4,700mg of potassium a day, or more if you're losing it, as with diarrhea, a water pill that flushes it out, or an inherited condition that makes your kidneys pass too much of it ([NIH, 2022](https://ods.od.nih.gov/factsheets/Potassium-HealthProfessional/); [Cruz, et al, 2001](https://pubmed.ncbi.nlm.nih.gov/11168953/)). 4,700mg is the older official recommendation, higher than the Adequate Intake above but still far less than Stone Age diets had, and US food labels still use it for their Daily Value, so a label's \"% DV\" for potassium is how much of the 4,700mg that food gives you.",
+     "his": false
+    },
+    {
+     "key": "menu",
+     "old": "The Menu (The \"Shield\" Foods):\n\nPotato (Baked with skin): ~925mg.\n\nBeet Greens (Cooked): ~1,300mg per cup.\n\nSalmon: ~1,000mg per filet.\n\nAvocado: ~700-900mg.\n\nCoconut Water: ~600mg per cup.",
+     "new": "The Menu: Beet greens have the most, about 1,300mg in a cup of them cooked. A salmon filet has about 1,000mg, and a potato baked with its skin about 925mg. An avocado has 700-900mg, and a cup of coconut water about 600mg.",
+     "his": false
+    },
+    {
+     "key": "stratb",
+     "old": "If you're in Resilience Mode, on Strategy B (the keto diet), your electrolytes work differently, and my [***Keto Adaptation Guide***](http://ketoflu.u-dont-exist.com/) covers them.",
+     "new": "If you're in Resilience Mode, on Strategy B (the keto diet), you'll actually need to add salt, since the diet drains it, and my [***Keto Adaptation Guide***](http://ketoflu.u-dont-exist.com/) says how much, along with what to do about the other electrolytes.",
+     "his": false
+    }
+   ],
+   "before_sha256": "930826d3cf443eff21001f22d564e406b4f9955b5f70933b7f8396248c1d654d",
+   "after_sha256": "db53f64b64eb6167fa755e17cccd6121f888200061184058a70eb9ae55e8ab3e",
+   "compare_gate": "PASS"
+  }
+ ]
+}

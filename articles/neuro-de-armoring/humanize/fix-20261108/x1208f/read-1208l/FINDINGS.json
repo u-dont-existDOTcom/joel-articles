@@ -1,0 +1,239 @@
+{
+ "summary": {
+  "readers_missing": [],
+  "totals": {
+   "1": {
+    "parsed": 8,
+    "total_line": 8
+   }
+  },
+  "findings": 8,
+  "by_severity": {
+   "1": 4,
+   "2": 2,
+   "3": 2
+  },
+  "by_kind": {
+   "vaguer": 1,
+   "unclear": 2,
+   "lost": 5
+  },
+  "same_as_original": [],
+  "owner_words": [],
+  "not_found": [],
+  "paragraphs": 5,
+  "paragraphs_hit": {
+   "1": 5,
+   "2": 3,
+   "3": 2
+  }
+ },
+ "findings": [
+  {
+   "id": "F1.1",
+   "part": 1,
+   "now": "The Target: Aim for 4,700mg of potassium a day, or more if you're losing it, as with diarrhea, a water pill that flushes it out, or an inherited condition that makes your kidneys pass too much of it (NIH, 2022; Cruz, et al, 2001).",
+   "published": "The Mandate: You must hit 4,700 mg of Potassium daily.",
+   "kind": "vaguer",
+   "severity": 1,
+   "why": "A strong rule (\"The Mandate: You must hit\") has become a softer aim (\"Aim for\"), so the reader no longer hears that the amount is required.",
+   "now_found": 1.0,
+   "now_blocks": [
+    1
+   ],
+   "where": [
+    "Part 3, the Shield: the potassium target, source, menu and strategy, and the Strategy B line, P1"
+   ],
+   "block_hashes": [
+    "93534ecd3ca41ad4"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    1
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.2",
+   "part": 1,
+   "now": "4,700mg is the older official recommendation, higher than the Adequate Intake above but still far less than Stone Age diets had, and US food labels still use it for their Daily Value, so a label's \"% DV\" for potassium is how much of the 4,700mg that food gives you.",
+   "published": "none",
+   "kind": "unclear",
+   "severity": 1,
+   "why": "\"the Adequate Intake above\" points to a figure this part doesn't give, and calling the target \"the older official recommendation\" without saying what replaced it leaves the reader guessing why to aim for the older number; the sentence also carries four points in one run.",
+   "now_found": 1.0,
+   "now_blocks": [
+    1
+   ],
+   "where": [
+    "Part 3, the Shield: the potassium target, source, menu and strategy, and the Strategy B line, P1"
+   ],
+   "block_hashes": [
+    "93534ecd3ca41ad4"
+   ],
+   "pub_found": null,
+   "pub_blocks": [],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.3",
+   "part": 1,
+   "now": "The Source: Food is the safest way to get it, because pure potassium chloride when undiluted can damage the small intestine, and too much of it at once, even diluted, can cause heart problems.",
+   "published": "The Source: Food Only. (Supplements are dangerous and limited to 99mg).",
+   "kind": "lost",
+   "severity": 2,
+   "why": "\"Food Only\" has become \"the safest way\", the word \"supplements\" is gone (a reader has to work out that \"pure potassium chloride\" means a supplement), and the 99mg limit on supplements is dropped.",
+   "now_found": 1.0,
+   "now_blocks": [
+    2
+   ],
+   "where": [
+    "Part 3, the Shield: the potassium target, source, menu and strategy, and the Strategy B line, P2"
+   ],
+   "block_hashes": [
+    "503e8595db64b0e2"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    2
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.4",
+   "part": 1,
+   "now": "The Menu: Beet greens have the most, about 1,300mg in a cup of them cooked. A salmon filet has about 1,000mg, and a potato baked with its skin about 925mg.",
+   "published": "Potato (Baked with skin): ~925 mg (The King of Potassium).",
+   "kind": "lost",
+   "severity": 1,
+   "why": "The potato's place as \"The King of Potassium\" is gone and beet greens are now named as having the most, so the reader no longer sees why the strategy is built on potatoes; the menu also no longer says these are the \"Shield\" foods.",
+   "now_found": 1.0,
+   "now_blocks": [
+    3
+   ],
+   "where": [
+    "Part 3, the Shield: the potassium target, source, menu and strategy, and the Strategy B line, P3"
+   ],
+   "block_hashes": [
+    "84beddc68b077875"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    4
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.5",
+   "part": 1,
+   "now": "The Strategy: Eat 2 medium potatoes and 2 cups of beet greens every single day.",
+   "published": "The Strategy: Eat 2 large potatoes and 2 cups of greens every single day.",
+   "kind": "lost",
+   "severity": 2,
+   "why": "\"2 large potatoes\" has become \"2 medium potatoes\", which changes the amount the step asks for.",
+   "now_found": 1.0,
+   "now_blocks": [
+    4
+   ],
+   "where": [
+    "Part 3, the Shield: the potassium target, source, menu and strategy, and the Strategy B line, P4"
+   ],
+   "block_hashes": [
+    "14718e9c2736120b"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    9
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.6",
+   "part": 1,
+   "now": "The Strategy: Eat 2 medium potatoes and 2 cups of beet greens every single day. Beet greens also help with bile flow and digestion, so that's a win win, but some people are sensitive to oxalates, and beet greens are high in those, like spinach.",
+   "published": "This saturates your cells, lowering your “resting voltage” so you become physically harder to trigger.",
+   "kind": "lost",
+   "severity": 3,
+   "why": "The reason for the strategy (it saturates your cells and lowers your \"resting voltage\" so you're physically harder to trigger) is dropped entirely, so \"also\" and \"win win\" now have no first benefit to add to.",
+   "now_found": 1.0,
+   "now_blocks": [
+    4
+   ],
+   "where": [
+    "Part 3, the Shield: the potassium target, source, menu and strategy, and the Strategy B line, P4"
+   ],
+   "block_hashes": [
+    "14718e9c2736120b"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    9
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.7",
+   "part": 1,
+   "now": "If you're in Resilience Mode, on Strategy B (the keto diet), you'll actually need to add salt, since the diet drains it, and my ***Keto Adaptation Guide*** says how much, along with what to do about the other electrolytes.",
+   "published": "If on Deep Fix, Strategy B (Keto Diet): ***See my Keto Adaptation Guide for electrolytes.***",
+   "kind": "lost",
+   "severity": 3,
+   "why": "The condition has changed from \"Deep Fix\" to \"Resilience Mode\", so the line now addresses a different group of readers than the published one did.",
+   "now_found": 1.0,
+   "now_blocks": [
+    5
+   ],
+   "where": [
+    "Part 3, the Shield: the potassium target, source, menu and strategy, and the Strategy B line, P5"
+   ],
+   "block_hashes": [
+    "abca2d30e24d9aac"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    10
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.8",
+   "part": 1,
+   "now": "If you're in Resilience Mode, on Strategy B (the keto diet), you'll actually need to add salt, since the diet drains it, and my ***Keto Adaptation Guide*** says how much, along with what to do about the other electrolytes.",
+   "published": "If on Deep Fix, Strategy B (Keto Diet): ***See my Keto Adaptation Guide for electrolytes.***",
+   "kind": "unclear",
+   "severity": 1,
+   "why": "\"actually\" signals a contrast with something this part never said about salt, and the line no longer says whether the potassium target and the potato-and-greens strategy still apply on keto.",
+   "now_found": 1.0,
+   "now_blocks": [
+    5
+   ],
+   "where": [
+    "Part 3, the Shield: the potassium target, source, menu and strategy, and the Strategy B line, P5"
+   ],
+   "block_hashes": [
+    "abca2d30e24d9aac"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    10
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  }
+ ]
+}
