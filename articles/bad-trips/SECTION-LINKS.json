@@ -217,8 +217,8 @@
   },
   {
    "level": 2,
-   "text": "Help by Anchoring, Not Guruing",
-   "anchor": "help-by-anchoring-not-guruing"
+   "text": "Anchoring, Not Guruing",
+   "anchor": "anchoring-not-guruing"
   },
   {
    "level": 3,
@@ -650,6 +650,12 @@
    "block": "R31-ALONE",
    "text": "human-anchor script",
    "href": "#§get-one-human-anchor"
+  },
+  {
+   "in": "No Rash Actions",
+   "block": "B316",
+   "text": "If the Trip Feels Amazing",
+   "href": "#§if-the-trip-feels-amazing"
   },
   {
    "in": "Abuse Memories Surface?",

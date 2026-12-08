@@ -556,7 +556,7 @@ You'll find you can usually soothe yourself a lot easier than you might imagine.
 
 If you still need some extra help, dial up a calm friend (wait, that might not work at 3a.m., maybe try a [warm line](#§who-to-contact)), and if they need a little help to help you, send them the [human-anchor script](#§get-one-human-anchor).
 
-## Help by Anchoring, Not Guruing
+## Anchoring, Not Guruing
 
 The Zendo Project, a harm-reduction group that offers peer support at festivals and other events to people having a hard time in an altered state, sums up its approach in four principles: creating a safe space, sitting with the person rather than guiding them, talking them through it rather than down from it, and remembering that difficult isn't necessarily bad.
 
@@ -581,17 +581,13 @@ Be brief and specific when speaking with emergency services. A sample script wou
 
 ## No Rash Actions
 
-An intense altered state can make everything feel final, cosmic, and urgent, and you might feel like you have to act right now. But more likely the urgency is just part of the state. It isn't safe to act on the urgency.
+When you're in an intense altered state, whatever you just saw can feel urgent, like you have to act on it right now. More likely the urgency is part of the state, and a quick test is whether you can still question the thought (more on that in [If the Trip Feels Amazing](#§if-the-trip-feels-amazing)).
 
-**Put yourself on an action lock: nothing life-changing for 24–72 hours.**
+**So put yourself on an action lock, and don't do anything life-changing for 24–72 hours.** Write it down so it's out of your head, and then get some sleep. Tomorrow you can go back over it with a grounded person once your head is clear.
+
+That goes double for anything that would harm someone (including yourself), or that the other person hasn't consented to.
 
 Until you have slept and eaten, maybe don't drive, travel, break up, make up, quit your job, confess everything, confront or accuse that list of people you've been meaning to... Think twice before sending whatever ridiculous message you're planning on to Judge Amos, posting that revelation you'll forget tomorrow, giving away your BMW, buying a new BMW. After you decide that you are permanently enlightened or permanently damaged, and you explained the whole universe to your parents in 42 seconds, you can still change your mind the next day.
-
-**Write it down, get some sleep, and go back over it with one grounded person once your head is clear.**
-
-Treat trip content first as **experience-content**, rather than fact-content. Because you saw it, it might feel like you have to act on it, and because it felt cosmic, obeying it might seem wise. But more likely you had an experience, and it can wait until the state has passed.
-
-**However true a revelation felt, it doesn't make it safe tonight for you to murder or assault someone, coerce them, cross their sexual boundaries, drive recklessly, or harm yourself.** If it tells you to do anything that would harm someone, or that the other person hasn't consented to, write it in the notebook and leave it there until you can go back over it with a clear head.
 
 ![](https://substack-post-media.s3.amazonaws.com/public/images/82a089c6-bd6f-4fa8-86ec-a359a5905538_1122x1402.png)
 

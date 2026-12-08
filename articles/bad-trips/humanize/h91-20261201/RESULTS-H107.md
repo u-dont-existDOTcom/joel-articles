@@ -120,3 +120,15 @@ He confirmed the reading in section 2 ("11a yes exactly ... not just labeling st
 | 4, 9, 12, 14 | Open, mine to rework, in the order of section 6. |
 
 [Turn 115's checks](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/humanize/h91-20261201/RESULTS-H115.md).
+
+## 12. Fates, turn 116
+
+| Row | Fate |
+| --- | --- |
+| 8, No Rash Actions | Done: his own version (round 71, card NORASH, revised). [Human, High 117 in one window](https://www.pangram.com/history/b08985a6-292c-499d-a6fc-139c69dfe52a), his check; the section with its heading and his list, [Human, High 219](https://www.pangram.com/history/ca03bc58-50f4-4229-8666-d53490b9f9d5). This read had missed its worst line, "it doesn't make it safe tonight for you to murder or assault someone": he cut it ("it sounds like you're saying it might be ok tomorrow to murder someone"). |
+| 9, Dealing With Sorrow | On round 72's card SORROW: the contrast said once. [AI 79%](https://www.pangram.com/history/1e572807-d21c-4e94-94c3-a2a07dd7eb97) as it stands, [Human: High 37, Medium 2, High 123](https://www.pangram.com/history/3a07aece-7b0e-49d8-adc9-43c7c67fe029) as on the card. |
+| 4, 7, 12, 14 | Open, mine to rework, in the order of section 6. |
+
+A row this read did not have: each warning read for what it allows (lesson bad-trips-2026-12-08h). Searched this turn; no other line of mine found.
+
+[Turn 116's checks](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/humanize/h91-20261201/RESULTS-H116.md).

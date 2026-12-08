@@ -133,7 +133,9 @@ FORMAT = 'joel-suggestion-review-v1'
 # receipt needed, a plain "ask_because", and a card on words that are only my reading is a note, not a refusal
 # 1.16: a heading typed in a "Your version" box is measured against the contents sidebar's room, and the box says whether
 # it fits and where it would be cut (rule R-title-length-marker; lesson bad-trips-2026-12-08g)
-GENERATOR = 'suggestion_review.py 1.16 (2026-12-08)'
+# 1.17: a paragraph that stands between two a card edits is in the card's Revise box too, in its place (lesson
+# bad-trips-2026-12-08i)
+GENERATOR = 'suggestion_review.py 1.17 (2026-12-08)'
 ID_OK = re.compile(r'^[A-Za-z0-9][A-Za-z0-9.\-]{0,80}$')
 # a Pangram result's page (2026-11-02, Joel on the hypnosis guide's cards: "why are you not giving me the pangram link so
 # i can see? always give me the links", and "you didn't check if your changes passed.. they didn't. don't waste my time")
@@ -1312,6 +1314,25 @@ def marker_html(s, ins, bl, types):
             % (esc(s['type']), leave, esc(s['id']), esc(s['id']), KIND_NAMES[ins['kind']], esc(ins['text'])))
 
 
+def between_edits(s, bl):
+    """The blocks with text that stand between two blocks a suggestion edits and that it leaves alone (lesson
+    bad-trips-2026-12-08i). Round 71's card NORASH edited the paragraphs on both sides of Joel's own list of don'ts; his
+    Revise box held only the edited ones, so the version he wrote in it had no place for his list, and where the list
+    goes had to be asked on the next page."""
+    ed = {e['block'] for e in s.get('edits', [])}
+    if len(ed) < 2:
+        return set()
+    return {i for i in range(min(ed), max(ed) + 1)
+            if i not in ed and bl[i].get('kind') not in ('embed', 'cut') and (bl[i].get('text') or '').strip()}
+
+
+def block_as_typed(b):
+    """A block's text the way he would type it in the box: a heading with its #s, a list item with its marker."""
+    if b.get('level'):
+        return '#' * b['level'] + ' ' + b['text']
+    return (b['marker'] + ' ' if b.get('marker') else '') + b['text']
+
+
 def proposed_text(s, bl):
     """The text his Revise box starts from: my version of every block the suggestion changes (for a stretch to edit, the
     paragraphs as they are now)."""
@@ -1330,8 +1351,18 @@ def proposed_text(s, bl):
     parts = []
     for ins in s.get('inserts', []):
         parts.append(('#' * int(ins['kind'][1]) + ' ' if ins['kind'] != 'p' else '') + ins['text'])
-    for e in s.get('edits', []):
-        parts.append(e['after'] if e['after'] else '(cut: %s)' % first_words(bl[e['block']]['text'], 10))
+    gap = between_edits(s, bl)
+    if gap:
+        # lesson bad-trips-2026-12-08i: what stands between two edited paragraphs is in the box too, in its place
+        after = {e['block']: e for e in s['edits']}
+        for i in sorted(set(after) | gap):
+            if i in after:
+                parts.append(after[i]['after'] if after[i]['after'] else '(cut: %s)' % first_words(bl[i]['text'], 10))
+            else:
+                parts.append(block_as_typed(bl[i]))
+    else:
+        for e in s.get('edits', []):
+            parts.append(e['after'] if e['after'] else '(cut: %s)' % first_words(bl[e['block']]['text'], 10))
     for mv in s.get('moves', []):
         parts.append('(move "%s" to just before "%s")' % (first_words(bl[mv['blocks'][0]]['text'], 8),
                                                          first_words(bl[mv['before']]['text'], 8) if mv['before'] < len(bl) else 'the end'))
@@ -1346,6 +1377,10 @@ def before_text(s, bl):
         if s.get('type') == 'teach':
             blocks |= {e['block'] for e in s.get('edits', [])}
         return '\n\n'.join(bl[i]['text'] for i in sorted(blocks))
+    gap = between_edits(s, bl)
+    if gap:
+        return '\n\n'.join(block_as_typed(bl[i]) if i in gap else bl[i]['text']
+                           for i in sorted({e['block'] for e in s['edits']} | gap))
     return '\n\n'.join(bl[e['block']]['text'] for e in s.get('edits', []))
 
 
