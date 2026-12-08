@@ -682,6 +682,166 @@
    "replays": [],
    "status": "open",
    "closes_when": "a fresh writer, given the lessons and his fixes brief without this section's fix, edits the before so it reads Human High by itself in Pangram, keeping the anchor, the backup, the help without waiting when someone could get hurt, and a script a friend can act on, and adding nothing about the author's life"
+  },
+  {
+   "lane": "neuro-de-armoring",
+   "article": "neuro-de-armoring",
+   "his_words_at": "2026-12-08 00:52 UTC",
+   "his_words_file": "articles/neuro-de-armoring/humanize/fix-20261108/x1207h/ANSWERS-X1207G-20261208-0052.json",
+   "lint": {},
+   "minimal_pairs": [],
+   "replays": [
+    {
+     "key": "rw121",
+     "writer": "Fable, lessons v3 (13 lessons), none of his words from this block",
+     "lesson": "LESSONS-REPLAY3.md",
+     "brief": "/tmp/B-neuro-w12-listicle-20261208.txt, as pasted in articles/neuro-de-armoring/humanize/fix-20261108/x1207h/replay/",
+     "check": "https://www.pangram.com/history/5c733b66-0e62-4fab-8b84-6a140c781178",
+     "headline": "AI Generated",
+     "windows": "AI High 159",
+     "blind": true
+    },
+    {
+     "key": "rw122",
+     "writer": "Fable, lessons v3 (13 lessons), none of his words from this block",
+     "lesson": "LESSONS-REPLAY3.md",
+     "brief": "/tmp/B-neuro-w12-listicle-20261208.txt, as pasted in articles/neuro-de-armoring/humanize/fix-20261108/x1207h/replay/",
+     "check": "https://www.pangram.com/history/ed616b90-c3f3-4e57-b23d-db3797d9e84e",
+     "headline": "AI Generated",
+     "windows": "AI Low 17; AI High 32; AI Medium 17; AI High 61; AI Medium 14",
+     "blind": true
+    }
+   ],
+   "status": "open",
+   "id": "neuro-w12-listicle-20261208",
+   "kind": "timeline lines in the wrong order, with a detailed list and a label the reader must decode; every version of mine AI",
+   "same_kind_before": [
+    "neuro-agmatine-manual-20261207"
+   ],
+   "paragraph": "Part 5, Weeks 1–2, the lines after the supplement list",
+   "his_words": "your organization was wrong, you had unnecessary detailed listicle, and some lack of clarity. i think you should have been able to fix all that.",
+   "context": "Weeks 1–2 (the anxiety phase) lists self-care, then the daily supplements: PS (phosphatidylserine) only for the high-cortisol profile, broccoli sprouts, magnesium, L-Serine, NAC, zinc. The Glutamate Shield section gives agmatine's dose and stop signs; Part 2 explains PS (it lowers cortisol) and who it is for; Strategy A is BHB salts for fuel; PQQ supports mitochondria.",
+   "before": "Optional add-on: agmatine, dosed as in the Glutamate Shield. Don't add it on the same day you start PS, start D-Serine, change your NAC dose, begin keto, microdose, or start anything else major, so you can tell what each one does.\n\nIf PS leaves you flat OR more wired, you're not a high-cortisol responder--drop it. If agmatine gives you any of its stop signs (the Agmatine Warning at the top)--drop it.\n\nFuel: BHB Salts (Strategy A) manage the initial fog. If you're the high-cortisol type, start PS first and add the salts once you know how PS sits; if not, take PQQ with the salts from the start.",
+   "before_check": "https://www.pangram.com/history/e7e69ee0-dd66-4446-ac95-76e02c42f5e0",
+   "before_result": "AI Generated 100%: AI Low 10, AI High 107",
+   "after": "Agmatine is an optional add-on in this phase, dosed as in the Glutamate Shield. If you add it, do it on a day when you're not starting any of the other suggestions, so you can tell what the agmatine itself is doing.\n\nBHB salts (Strategy A) are for the brain fog at the beginning. If you're the high-cortisol type, start with the PS by itself, and add the salts once you know how the PS is affecting you. Otherwise, take PQQ along with the salts from the start.\n\nIf PS leaves you feeling flat, or even more wired, that's a sign you're probably not mainly suffering from high-cortisol, or for whatever reason you just don't respond to PS, so drop it.",
+   "after_check": "https://www.pangram.com/history/414e1b6d-87d3-432b-920b-a5a996ea4cb5",
+   "after_result": "Human Written: Human High 129",
+   "findings": [
+    "His fix: the fuel line moved in front of the PS rule (the fuel line is where starting PS first is said), the list of what not to start on the same day became \"any of the other suggestions\", and \"you're not a high-cortisol responder\" became what it means about the reader.",
+    "Blind replays 0 of 2 (lessons v3). The writer reordered (one put the PS rule after the line that introduces PS) and named the kind of thing for the list, but wrote orders (\"Take BHB salts\", \"Stop taking agmatine\", \"If you do not have that profile, take PQQ\"), where his lines talk the reader through it (\"that's a sign you're probably not mainly suffering from high-cortisol, or for whatever reason you just don't respond to PS\")."
+   ],
+   "closes_when": "a fresh writer, given the lessons without this fix, edits the before so it reads Human High by itself, keeping every rule"
+  },
+  {
+   "lane": "neuro-de-armoring",
+   "article": "neuro-de-armoring",
+   "his_words_at": "2026-12-08 00:52 UTC",
+   "his_words_file": "articles/neuro-de-armoring/humanize/fix-20261108/x1207h/ANSWERS-X1207G-20261208-0052.json",
+   "lint": {},
+   "minimal_pairs": [
+    {
+     "key": "d06f2c3e",
+     "what": "his first try: the 3-to-7-day and choline lines as one long sentence, and \"The 5-HTP trial is next on the list\"",
+     "check": "https://www.pangram.com/history/d06f2c3e-c8b0-418a-bd6e-e05cbce2a69a",
+     "headline": "AI Detected",
+     "windows": "Human High 32, Human Low 35, AI Medium 60, AI High 44"
+    }
+   ],
+   "replays": [
+    {
+     "key": "rw371",
+     "writer": "Fable, lessons v3 (13 lessons), none of his words from this block",
+     "lesson": "LESSONS-REPLAY3.md",
+     "brief": "/tmp/B-neuro-w37-ps-ump-20261208.txt, as pasted in articles/neuro-de-armoring/humanize/fix-20261108/x1207h/replay/",
+     "check": "https://www.pangram.com/history/8c6a029f-d739-4283-b94b-08a05e34371b",
+     "headline": "AI Generated",
+     "windows": "AI Medium 12; AI High 277",
+     "blind": true
+    },
+    {
+     "key": "rw372",
+     "writer": "Fable, lessons v3 (13 lessons), none of his words from this block",
+     "lesson": "LESSONS-REPLAY3.md",
+     "brief": "/tmp/B-neuro-w37-ps-ump-20261208.txt, as pasted in articles/neuro-de-armoring/humanize/fix-20261108/x1207h/replay/",
+     "check": "https://www.pangram.com/history/8d1ae552-d386-4a2a-afcb-29e4b7320220",
+     "headline": "AI Detected",
+     "windows": "AI High 216; AI Medium 14; Human Low 19",
+     "blind": true
+    }
+   ],
+   "status": "open",
+   "id": "neuro-w37-ps-ump-20261208",
+   "kind": "timeline lines that repeat their sections' doses and lists, with a safety line that has to stay; every faithful version of mine AI",
+   "same_kind_before": [
+    "neuro-agmatine-manual-20261207",
+    "neuro-w12-listicle-20261208"
+   ],
+   "paragraph": "Part 5, Weeks 3–7, the PS stop and the UMP and 5-HTP trials",
+   "his_words": "also fixed some of the advice,s ome of which i had already fixed elsewhere",
+   "context": "Weeks 3–7 (the Void, a gray, low-drive depression phase) opens with the author's paragraph: add new things one at a time, starting with the UMP trial and working down the list to the keto diet. Part 2 has PS (lowers cortisol, for the wired anxiety phase) and sections for UMP (who it is for: the DAWS pattern; dose; it needs choline and DHA/EPA; old psychedelic doses can hit harder) and 5-HTP (who it is for, dose, what it can't be combined with). The Glutamate Shield gives agmatine.",
+   "before": "Protocol: Reduce or stop phosphatidylserine here. This phase is low-drive and gray by design--you do not want to keep blunting cortisol in an already-flattened system, or you'll deepen the numbness. PS was for the anxiety phase; the Void phase needs the opposite. (If you never felt the wired/high-cortisol state in Weeks 1–2, you probably shouldn't have been on PS at all.)\n\nAlso stop agmatine here unless it is unmistakably helping acute glutamate storms without worsening flatness. The Void phase is already low-drive and gray; agmatine can over-brake the system in the same direction.\n\nUMP trial if the Void looks like DAWS: 150–300mg UMP in the morning with food for 3–7 days, with choline + DHA/EPA in place. Best fit: low dreams, weak visuals, high psychedelic tolerance, dopamine-agonist withdrawal history, ketamine/LSD craving, or dopamine-hit chasing. Do not take UMP on the same day as a psychedelic trip, and assume old psychedelic doses may become too strong if sensitivity returns.\n\n5-HTP trial if the bottleneck looks serotonergic: 50mg at night for 2–3 nights, then 100mg if that clearly helped without side effects, for as long as it benefits you, with optional P5P 10–20mg in the morning. Best fit: poor sleep, low mood warmth, nighttime rumination, or TPH2-style serotonin synthesis bottleneck. Do not use with serotonergic medications/supplements, ayahuasca/harmalas, iboga, MDMA, DXM, or tramadol.",
+   "before_check": "https://www.pangram.com/history/bcc157a9-7126-4d6c-a7f4-4f1090ea08d0",
+   "before_result": "the UMP line by itself: AI High",
+   "after": "If you're not wired anymore, you can reduce or stop the PS and the agmatine here, as they would only add to the numbness (see Part 2 and the Glutamate Shield). You can still take either as needed for acute emotional storms.\n\nStart the UMP trial first in this Void phase if you have DAWS symptoms (the UMP section says who it's for, and the dose). 3 to 7 days of UMP should be enough to tell whether it's helping. It needs choline and DHA/EPA to work, so supplement those while you're on it. Keep in mind that your old dose of psychedelics may hit a lot harder if UMP is what your receptors needed to work correctly, so be careful to start low at first.\n\nOn the other hand, if your Void phase looks more like a serotonin bottleneck, you can trial 5-HTP at this point (see who it's for in the 5-HTP section, along with the dose and the list of things you can't combine it with).",
+   "after_check": "https://www.pangram.com/history/d92b65dd-29cb-4f5a-8586-f2656278d44d",
+   "after_result": "Human Written: Human High 178",
+   "findings": [
+    "From his first try (AI over the UMP and 5-HTP lines) to Human High: the long UMP sentence split into short ones, each with its reason (\"It needs choline and DHA/EPA to work, so supplement those while you're on it\"), \"emotional\" added to \"acute storms\", and the 5-HTP line said as the other case (\"On the other hand, if ... you can trial 5-HTP at this point\").",
+    "He also changed the advice: PS and agmatine can still be taken as needed for acute emotional storms, and UMP's warning became \"be careful to start low at first\".",
+    "Blind replays 0 of 2 (lessons v3). The writer kept the safety lists in full and said each line as an order (\"Do not take UMP on the same day\", \"Do not combine 5-HTP with\"); his lines are advice with their reason (\"It needs choline and DHA/EPA to work, so supplement those\", \"Keep in mind that ...\", \"On the other hand, if ...\"), and the lists stay in their sections."
+   ],
+   "closes_when": "a fresh writer, given the lessons without this fix, edits the before so it reads Human High by itself, keeping every rule and the safety line"
+  },
+  {
+   "lane": "neuro-de-armoring",
+   "article": "neuro-de-armoring",
+   "his_words_at": "2026-12-08 00:52 UTC",
+   "his_words_file": "articles/neuro-de-armoring/humanize/fix-20261108/x1207h/ANSWERS-X1207G-20261208-0052.json",
+   "lint": {},
+   "minimal_pairs": [],
+   "replays": [
+    {
+     "key": "rsc1",
+     "writer": "Fable, lessons v3 (13 lessons), none of his words from this block",
+     "lesson": "LESSONS-REPLAY3.md",
+     "brief": "/tmp/B-neuro-scenario-c-order-20261208.txt, as pasted in articles/neuro-de-armoring/humanize/fix-20261108/x1207h/replay/",
+     "check": "https://www.pangram.com/history/afd98e51-0fce-430d-98be-02c0a02a7c84",
+     "headline": "AI Generated",
+     "windows": "AI High 271; AI Medium 4; AI High 96; AI Medium 6",
+     "blind": true
+    },
+    {
+     "key": "rsc2",
+     "writer": "Fable, lessons v3 (13 lessons), none of his words from this block",
+     "lesson": "LESSONS-REPLAY3.md",
+     "brief": "/tmp/B-neuro-scenario-c-order-20261208.txt, as pasted in articles/neuro-de-armoring/humanize/fix-20261108/x1207h/replay/",
+     "check": "https://www.pangram.com/history/1e5eaf22-09b9-4334-900e-7219444747f2",
+     "headline": "AI Generated",
+     "windows": "AI High 406",
+     "blind": true
+    }
+   ],
+   "status": "open",
+   "id": "neuro-scenario-c-order-20261208",
+   "kind": "a protocol block whose steps were in the wrong order; mine read Human with Medium windows",
+   "same_kind_before": [
+    "neuro-scenario-a-manual-20261207"
+   ],
+   "paragraph": "Part 4, Scenario C: The \"Void\"",
+   "his_words": "reads better, clearer, and all human high",
+   "context": "Part 4 gives a scenario for each kind of symptom wave; Scenario A (anxiety) is the author's own: Symptoms, then \"The Fix:\" naming the approach, then Step 1, Step 2. Section C explains DeltaFosB holding the armor; Part 2 has UMP (the DAWS pattern) and 5-HTP sections; the Metabolic Red Line is about heart rate and HRV; the Nuclear Option lists mushroom strains and male iboga (Animus).",
+   "before": "Symptoms: Numbness, Boredom, \"I want to Relapse.\"\n\nMechanism: DeltaFosB is still holding the armor (see section C). You feel \"dead.\" You need to force a spark. We will utilize the science of hot and cold showers as a vascular pump, and plant medicine as needed:\n\nFirst-Line Void Add-Ons: If the Void has a DAWS / D2-D3 burnout flavor, trial UMP before chasing more stimulation. If the Void is mainly sleep + serotonin bottleneck, trial 5-HTP at night. Do not start both together, and do not use either to force stronger psychedelic effects. If the Void is mostly fatigue and low stamina, cordyceps mushrooms give some people a gentle lift.\n\nHot (3 Minutes): As hot as you can safely handle. This relaxes muscles and induces mild hyperthermia, signaling the body to start producing repair proteins (HSPs/PI31).\n\nThe Metabolic Red Line: If your resting heart rate is elevated or HRV reduced, do NOT use high heat yet. Heat mimics exercise and will raise your heart rate further, which can re-enforce your \"armor\". Stick to lukewarm-to-cold until your heart rate is back down to your usual resting rate, and under 90 BPM.\n\nCold (1 Minute): Turn it to max cold. This provides the acute stress spike needed to activate the transport motors (p38 MAPK).\n\nRepeat: Do this 3 times. Always end on cold.\n\nFun with fungi: If the showers aren't enough, you can microdose Hillbilly or Mazatapec (balanced, happy, spiritual) shroom strains (100-300mg daily). This stimulates 5-HT2A receptors to bypass the \"numb\" receptors.\n\nActivate the \"Inner Father\": If you are lacking discipline, try a male iboga nasal spray micro-dose. 1 spray (equal to about 150mg of bark) in the morning, as it lasts 12 hours. Make sure to check all the dangerous iboga drug interactions. Full iboga guide here.",
+   "before_check": "https://www.pangram.com/history/bfcea88b-39bc-404e-81f4-4b4540f01f85",
+   "before_result": "AI High over the Mechanism and add-ons",
+   "after": "Symptoms: If you feel numb, bored, or you have the urge to relapse, those can all be related to DeltaFosB still holding the armor in place (see section C), which can leave you feeling \"dead\" inside.\n\nThe Fix:\n\nStep 1: While many people feeling like this will tend to reach for a stimulant (even a healthy one like cordyceps mushrooms), UMP is the add-on to try first, if your Void matches the dopamine receptor burnout (DAWS) pattern described in the UMP section, with weak dreams and visuals and a high tolerance to psychedelics. If your Void is more related to poor sleep and a low mood that lacks warmth, try 5-HTP at night instead (see the 5-HTP section), although not at the same time as UMP.\n\nStep 2: Take a shower as hot as you can safely handle for 3 minutes, then turn it to max cold for 1 minute, and do that 3 times, always ending on cold. We know from a study where people sat in 14°C water for an hour that the cold raised their dopamine by 250% and their noradrenaline by 530% (Šrámek, et al, 2000), and a minute of cold is a smaller dose of the same thing. Heat seems to lift a low mood too, since in a small trial, depressed people who took 40°C baths twice a week were less depressed within 2 weeks than people given a sham treatment (Naumann, et al, 2017).\n\nBut if your heart rate is above your usual resting rate, or your HRV is down, skip the heat and stay with lukewarm-to-cold until your heart rate is back down to your usual resting rate, and under 90 BPM. Heat raises your heart rate the way exercise does, and that can reinforce the armor (see the Metabolic Red Line).\n\nStep 3: If the showers aren't enough, you can microdose mushrooms or iboga (see the Nuclear Option for which ones and how much). Mushrooms like the Hillbilly or Mazatapec strains have a balanced, happy, and spiritual effect, and the psilocybin in them stimulates your serotonin 5-HT2A receptors, so it doesn't depend so much on the dopamine receptors that have gone numb. If you're lacking discipline, try male iboga, which activates your \"Inner Father\" (the Animus). 1 spray of a male iboga nasal spray (about 150mg of bark) in the morning is enough for that, as it lasts 12 hours, but check all the dangerous iboga drug interactions in my full iboga guide first.",
+   "after_check": "https://www.pangram.com/history/15c82597-0323-41ab-a341-1a20e038f800",
+   "after_result": "Human Written: Human High 424",
+   "findings": [
+    "Mine (70eedf77) read Human, High and Medium windows; his Human High in one window: the symptoms as a sentence to the reader, the add-ons made Step 1 (what to try before reaching for a stimulant, cordyceps named as one), \"and neither of them is meant for making a trip stronger\" cut, the showers Step 2, plant medicine Step 3.",
+    "Blind replays 0 of 2 (lessons v3). Both kept every step as an order with the original's reasons, one numbering six steps; neither said the add-ons against what people reach for instead, which is what made his Step 1."
+   ],
+   "closes_when": "a fresh writer, given the lessons without this fix, edits the before so it reads Human High by itself in one window"
   }
  ]
 }

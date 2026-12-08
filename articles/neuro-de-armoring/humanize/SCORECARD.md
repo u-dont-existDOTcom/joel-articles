@@ -16,7 +16,7 @@ Built by `tools/humanization/pangram_ledger.py build` from `articles/neuro-de-ar
 | web app, his account, run by the lane in the desktop app's browser pane (E356) | 38 | 34 (89%) | 87% | 13% | 8% | 0.183 (base 0.114, 38) |
 | pangram-4.1-substack | 1 | 1 (100%) | 100% | 0% | 0% | 0.000 (base 0.000, 1) |
 | Pangram 4.1 (web app) | 21 | 11 (52%) | 48% | 52% | 90% | 0.212 (base 0.249, 21) |
-| Pangram 4.1 (web app, his account, in the desktop app's browser pane) | 776 | 549 (71%) | 54% | 46% | 43% | 0.212 (base 0.248, 776) |
+| Pangram 4.1 (web app, his account, in the desktop app's browser pane) | 784 | 557 (71%) | 54% | 46% | 43% | 0.211 (base 0.248, 784) |
 | Pangram 4.1 (web app, his account, Claude in Chrome in his browser) | 29 | 22 (76%) | 52% | 48% | 45% | 0.179 (base 0.250, 29) |
 
 ## pangram 4.1, the API (Joel's key, run on his laptop; E218)
@@ -243,9 +243,9 @@ Calibration:
 
 | window | calls | right | always AI would be | always Human would be | I said Human | Brier (base-rate Brier, calls with a chance) |
 |---|---|---|---|---|---|---|
-| the latest 50 | 50 | 35 (70%) | 64% | 36% | 46% | 0.215 (base 0.230, 50) |
-| the latest 100 | 100 | 63 (63%) | 66% | 34% | 53% | 0.216 (base 0.224, 100) |
-| all | 776 | 549 (71%) | 54% | 46% | 43% | 0.212 (base 0.248, 776) |
+| the latest 50 | 50 | 36 (72%) | 62% | 38% | 46% | 0.201 (base 0.236, 50) |
+| the latest 100 | 100 | 67 (67%) | 68% | 32% | 47% | 0.208 (base 0.218, 100) |
+| all | 784 | 557 (71%) | 54% | 46% | 43% | 0.211 (base 0.248, 784) |
 
 The boundary mix (what was checked; accuracy differs a lot between a paragraph and a section):
 
@@ -253,15 +253,16 @@ The boundary mix (what was checked; accuracy differs a lot between a paragraph a
 |---|---|---|---|---|---|---|
 | paragraph | 568 | 398 (70%) | 54% | 46% | 43% | 0.214 (base 0.249, 568) |
 | pair | 112 | 78 (70%) | 54% | 46% | 44% | 0.212 (base 0.248, 112) |
-| section | 28 | 22 (79%) | 46% | 54% | 61% | 0.202 (base 0.249, 28) |
-| stretch | 68 | 51 (75%) | 62% | 38% | 40% | 0.197 (base 0.236, 68) |
+| section | 30 | 24 (80%) | 50% | 50% | 57% | 0.194 (base 0.250, 30) |
+| stretch | 74 | 57 (77%) | 64% | 36% | 38% | 0.190 (base 0.232, 74) |
 
 Calibration:
 
 | my chance of a 100% Human result | calls | mean chance | read Human |
 |---|---|---|---|
-| 0.2 to 0.4 | 202 | 0.31 | 28% |
-| 0.4 to 0.6 | 510 | 0.48 | 47% |
+| 0.0 to 0.2 | 1 | 0.15 | 0% |
+| 0.2 to 0.4 | 208 | 0.31 | 27% |
+| 0.4 to 0.6 | 511 | 0.48 | 47% |
 | 0.6 to 0.8 | 124 | 0.64 | 81% |
 | 0.8 to 1.0 | 14 | 0.83 | 100% |
 
@@ -718,4 +719,11 @@ The latest:
 | neuro-de-armoring/TIMELINE-W37-PS-X1207G | pair | 5 of 10 | Mixed |
 | neuro-de-armoring/TIMELINE-W37-UMP5HTP-X1207G | pair | 3 of 10 | AI |
 | neuro-de-armoring/TIMELINE-W12-ADDON-X1207G | stretch | 2 of 2 | Mixed |
+| neuro-de-armoring/REPLAY-W12-X1207H-V1 | stretch | 1 of 2 | AI |
+| neuro-de-armoring/REPLAY-W12-X1207H-V2 | stretch | 1 of 2 | AI |
+| neuro-de-armoring/REPLAY-W37-X1207H-V1 | stretch | 1 of 2 | AI |
+| neuro-de-armoring/REPLAY-W37-X1207H-V2 | stretch | 1 of 2 | Mixed |
+| neuro-de-armoring/REPLAY-SC-X1207H-V1 | section | 1 of 2 | AI |
+| neuro-de-armoring/REPLAY-SC-X1207H-V2 | section | 1 of 2 | AI |
+| neuro-de-armoring/TIMELINE-W12-ASSTOOD-X1207H | stretch | 1 of 2 | AI |
 

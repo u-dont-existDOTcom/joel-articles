@@ -1,6 +1,6 @@
 {
- "built": "2026-12-08 00:43 UTC",
- "source_sha256": "aee8cf1d71f0c77ea2d3e7acf030c112227eb743078ec8f6c217556e8f51e5b8",
+ "built": "2026-12-08 01:03 UTC",
+ "source_sha256": "2c96f8422f9648909804585cb7f02f905b6a16f126118961210d4d7bb49f92ee",
  "stages": [
   {
    "id": "start",
@@ -1274,7 +1274,7 @@
        "title": "A manual-like march is broken by making each point read well",
        "fields": {
         "Rule": "A stretch that marches like a manual is broken up by making each point read well, keeping every point; that also reads closer to the style he wants. A question or an exclamation goes in where the thought has one, never as a first move because such things have read Human.",
-        "Also": "a block that reads like a condensed instruction manual (label lines, rules in a row, conditions packed in, an instruction said twice) is the AI tell even when each line reads clear: read it for whether it reads well, not only whether each point is clear, then take out what doesn't belong there, merge what belongs together, write it out as explanation, and cut the redundant instructions. Joel, 2026-12-07, on Scenario A and the agmatine paragraph after eight and six versions of mine read AI 100%: \"it really didn't read well so i'm surprised you couldn't tell that\" and \"the ai tells are that it looks like a condensed instruction manual and has lots of lists and some redundancy\" (ways 50 and 51; regression cases neuro-scenario-a-manual-20261207, neuro-agmatine-manual-20261207).",
+        "Also": "In the order the reader uses it, in plain words (lesson neuro-2026-12-08a; Joel, 2026-12-08 00:52 UTC, on my Weeks 1–2 lines: \"your organization was wrong, you had unnecessary detailed listicle, and some lack of clarity. i think you should have been able to fix all that.\"). A rule about something comes after the line that introduces it, and steps go in the order the reader takes them (his Scenario C made the add-ons Step 1, said against the stimulant people reach for instead); a list whose items only stand for a kind of thing becomes the kind (\"any of the other suggestions\"); a label the reader must act on is said as what it means about them; a long instruction sentence becomes short ones, each with its reason where the reader needs it. Plain, literal words with the subject named read Human High where my reasons as \", since ...\" tails and figures of speech read AI (neuro x1207g). Blind writers given these lessons still read AI 0 of 6 (x1207h): they wrote orders (\"Take ...\", \"Stop taking ...\", \"Do not ...\"), where his lines talk the reader through it as advice, with the reason in it (\"that's a sign you're probably ...\", \"It needs choline and DHA/EPA to work, so supplement those\", \"Keep in mind that ...\", \"On the other hand, if ...\"); that is the next lesson to test. His fixes: his_fixes_brief ways 54 to 56; regression cases neuro-w12-listicle-20261208, neuro-w37-ps-ump-20261208, neuro-scenario-c-order-20261208.",
         "Why": "Joel (old gate, no date recorded): \"i had to do a lot of work breaking up the therapy manual style which pangram hates, but the point is, it also reads closer to the style I want anyway\"",
         "Checked by": "judgment.",
         "Stages": "humanize",
@@ -2554,6 +2554,66 @@
        "links": [],
        "status": "active",
        "anchor": "r-way-53--a-general-statement-where-he-says-what-the-reader-feels-a-reminder-the-next-sentence-makes"
+      },
+      {
+       "id": "R-way-54",
+       "title": "Lines in the wrong order, a detailed list, a label the reader has to decode",
+       "fields": {
+        "Rule": "My Weeks 1-2 lines of the neuro de-armoring timeline, every version AI (27449da8, b8241ca3). His fix (2026-12-08, card W-W12; Human High in one window, 414e1b6d): the fuel line moved in front of the PS rule, since the fuel line is where starting PS first is said; the list of what not to start the same day (PS, D-Serine, a NAC dose change, keto, a microdose) became \"any of the other suggestions\"; and \"you're not a high-cortisol responder\" became what it means about the reader, \"you're probably not mainly suffering from high-cortisol, or for whatever reason you just don't respond to PS\". \"your o",
+        "Why": "From his fixes: the read against his fixes, way 54, with his words and examples there.",
+        "Checked by": "judgment: a fresh reader with the read against his fixes marks it before a check",
+        "Stages": "sense, humanize",
+        "Replaces": "tools/humanization/his_fixes_brief.md, way 54",
+        "Status": "active",
+        "Record": "way 54 of the read against his fixes (the full text, his words and examples: https://github.com/u-dont-existDOTcom/joel-articles/blob/main/tools/humanization/his_fixes_brief.md)"
+       },
+       "stages": [
+        "sense",
+        "humanize"
+       ],
+       "links": [],
+       "status": "active",
+       "anchor": "r-way-54--lines-in-the-wrong-order-a-detailed-list-a-label-the-reader-has-to-decode"
+      },
+      {
+       "id": "R-way-55",
+       "title": "A long instruction sentence split, each part with its reason",
+       "fields": {
+        "Rule": "My Weeks 3-7 PS, UMP and 5-HTP lines, AI with UMP's safety line kept. His first try read AI over the UMP and 5-HTP lines (d06f2c3e); his final, Human High in one window (d92b65dd): the UMP line in short sentences, each saying why (\"3 to 7 days of UMP should be enough to tell whether it's helping.",
+        "Why": "From his fixes: the read against his fixes, way 55, with his words and examples there.",
+        "Checked by": "judgment: a fresh reader with the read against his fixes marks it before a check",
+        "Stages": "sense, humanize",
+        "Replaces": "tools/humanization/his_fixes_brief.md, way 55",
+        "Status": "active",
+        "Record": "way 55 of the read against his fixes (the full text, his words and examples: https://github.com/u-dont-existDOTcom/joel-articles/blob/main/tools/humanization/his_fixes_brief.md)"
+       },
+       "stages": [
+        "sense",
+        "humanize"
+       ],
+       "links": [],
+       "status": "active",
+       "anchor": "r-way-55--a-long-instruction-sentence-split-each-part-with-its-reason"
+      },
+      {
+       "id": "R-way-56",
+       "title": "Steps put in the order the reader takes them",
+       "fields": {
+        "Rule": "My Scenario C read Human with Medium windows (70eedf77); his Human High in one window (15c82597): the symptoms as one sentence to the reader (\"If you feel numb, bored, or you have the urge to relapse, those can all be related to ...\"), the add-ons made Step 1, said against what people reach for instead (\"While many people feeling like this will tend to reach for a stimulant (even a healthy one like cordyceps mushrooms), UMP is the add-on to try first\"), the showers Step 2, plant medicine Step 3, and my \"neither of them is meant for making a trip stronger\" cut. (articles/neuro-de-armoring/human",
+        "Why": "From his fixes: the read against his fixes, way 56, with his words and examples there.",
+        "Checked by": "judgment: a fresh reader with the read against his fixes marks it before a check",
+        "Stages": "sense, humanize",
+        "Replaces": "tools/humanization/his_fixes_brief.md, way 56",
+        "Status": "active",
+        "Record": "way 56 of the read against his fixes (the full text, his words and examples: https://github.com/u-dont-existDOTcom/joel-articles/blob/main/tools/humanization/his_fixes_brief.md)"
+       },
+       "stages": [
+        "sense",
+        "humanize"
+       ],
+       "links": [],
+       "status": "active",
+       "anchor": "r-way-56--steps-put-in-the-order-the-reader-takes-them"
       },
       {
        "id": "R-read-against-his-fixes",
@@ -5133,7 +5193,7 @@
   }
  ],
  "counts": {
-  "B1": 101,
+  "B1": 104,
   "B2": 13,
   "B3": 28,
   "B4": 15,

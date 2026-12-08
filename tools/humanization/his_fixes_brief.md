@@ -607,6 +607,30 @@ that still reads the first way.
    paragraph: no one sentence is the tell, and a paragraph needs at least one sentence only he would write
    (articles/bad-trips/humanize/h91-20261201/RESULTS-H114.md).
 
+54. **Lines in the wrong order, a detailed list, a label the reader has to decode.** My Weeks 1-2 lines of the neuro
+   de-armoring timeline, every version AI (27449da8, b8241ca3). His fix (2026-12-08, card W-W12; Human High in one
+   window, 414e1b6d): the fuel line moved in front of the PS rule, since the fuel line is where starting PS first is said;
+   the list of what not to start the same day (PS, D-Serine, a NAC dose change, keto, a microdose) became "any of the
+   other suggestions"; and "you're not a high-cortisol responder" became what it means about the reader, "you're probably
+   not mainly suffering from high-cortisol, or for whatever reason you just don't respond to PS". "your organization was
+   wrong, you had unnecessary detailed listicle, and some lack of clarity. i think you should have been able to fix all
+   that." (articles/neuro-de-armoring/humanize/fix-20261108/x1207h/RESULTS.md)
+
+55. **A long instruction sentence split, each part with its reason.** My Weeks 3-7 PS, UMP and 5-HTP lines, AI with
+   UMP's safety line kept. His first try read AI over the UMP and 5-HTP lines (d06f2c3e); his final, Human High in one
+   window (d92b65dd): the UMP line in short sentences, each saying why ("3 to 7 days of UMP should be enough to tell
+   whether it's helping. It needs choline and DHA/EPA to work, so supplement those while you're on it."), and the 5-HTP
+   line as the other case ("On the other hand, if your Void phase looks more like a serotonin bottleneck, you can trial
+   5-HTP at this point"). He changed the advice too: PS and agmatine as needed for acute emotional storms, and "be
+   careful to start low at first". (articles/neuro-de-armoring/humanize/fix-20261108/x1207h/RESULTS.md)
+
+56. **Steps put in the order the reader takes them.** My Scenario C read Human with Medium windows (70eedf77); his
+   Human High in one window (15c82597): the symptoms as one sentence to the reader ("If you feel numb, bored, or you have
+   the urge to relapse, those can all be related to ..."), the add-ons made Step 1, said against what people reach for
+   instead ("While many people feeling like this will tend to reach for a stimulant (even a healthy one like cordyceps
+   mushrooms), UMP is the add-on to try first"), the showers Step 2, plant medicine Step 3, and my "neither of them is
+   meant for making a trip stronger" cut. (articles/neuro-de-armoring/humanize/fix-20261108/x1207h/RESULTS.md)
+
 When the text is a rewrite of another, also mark every detail, reason or line it adds that the text it rewrites and its
 section don't already hold (lesson romance-2026-11-22f: a blind rewrite added "my month with a bad knee", a month he never
 gave; his rule: "don't confabulate things about my life").

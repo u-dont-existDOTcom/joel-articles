@@ -1,0 +1,68 @@
+[
+ {
+  "key": "rw121",
+  "name": "blind replay of neuro-w12-listicle-20261208, version 1",
+  "lineage": "neuro-de-armoring/REPLAY-W12-X1207H-V1",
+  "scope": "stretch",
+  "words": 158,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "9790d673d5492dba8cc09de90d1da951bb6df466737c60bd8a7a0158a150f1bd"
+ },
+ {
+  "key": "rw122",
+  "name": "blind replay of neuro-w12-listicle-20261208, version 2",
+  "lineage": "neuro-de-armoring/REPLAY-W12-X1207H-V2",
+  "scope": "stretch",
+  "words": 139,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "48d59608d97c4ed1d017ce9adf98837cc3d86bf47cfb413343ed9b4e5b53fd1e"
+ },
+ {
+  "key": "rw371",
+  "name": "blind replay of neuro-w37-ps-ump-20261208, version 1",
+  "lineage": "neuro-de-armoring/REPLAY-W37-X1207H-V1",
+  "scope": "stretch",
+  "words": 274,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "6263007cc2c5cac4dd28b5ca605d2430f2ba70a2d77760ba1328d0e3044a9761"
+ },
+ {
+  "key": "rw372",
+  "name": "blind replay of neuro-w37-ps-ump-20261208, version 2",
+  "lineage": "neuro-de-armoring/REPLAY-W37-X1207H-V2",
+  "scope": "stretch",
+  "words": 235,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "8522ab9d6d5ef4018a19881ae3c471ebcc8c5ac2e346b36043a83c1f714e852d"
+ },
+ {
+  "key": "rsc1",
+  "name": "blind replay of neuro-scenario-c-order-20261208, version 1",
+  "lineage": "neuro-de-armoring/REPLAY-SC-X1207H-V1",
+  "scope": "section",
+  "words": 366,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "7d4b4d1af6559927e545ed846e6c13db13ea73e08b395606731381f00e163763"
+ },
+ {
+  "key": "rsc2",
+  "name": "blind replay of neuro-scenario-c-order-20261208, version 2",
+  "lineage": "neuro-de-armoring/REPLAY-SC-X1207H-V2",
+  "scope": "section",
+  "words": 395,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "e3e7f33d6bb7f519f841c4dba587e061fcdc5ff0509eed2c465e555cdf2ce949"
+ }
+]

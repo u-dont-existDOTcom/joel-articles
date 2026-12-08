@@ -1,47 +1,29 @@
 # Neuro de-armoring: what I need from Joel
 
-Last updated 2026-12-07, after your "keep going until you need my help" of 22:38 UTC.
-**Open questions: 4** (88 to 91), all four as cards in the whole article on [the marking page](https://claude.ai/artifact/9nENpt9AEJCB43a9Wy5jqn) ([the same cards on GitHub](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1207g/REVIEW-X1207G.md)). **For you to do**: nothing else.
+Last updated 2026-12-08, after your answers of 00:52 UTC.
+**Open questions: 0**. **For you to do**: nothing.
 
 Colours: 🟣 a question for you; 🟠 something for you to do; 🔵 next or in progress; 🟢 done or decided.
 
 The master copy of this page is [this file in Git](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/neuro-de-armoring/humanize/OWNER-QUESTIONS.md), so a session in either of your accounts
-can read and update it. Every file it points to is a link. From now on every question also comes to you as a card in the
-whole article, on [the marking page](https://claude.ai/artifact/9nENpt9AEJCB43a9Wy5jqn).
+can read and update it. Every file it points to is a link. Every question also comes to you as a card in the whole
+article, on [the marking page](https://claude.ai/artifact/9nENpt9AEJCB43a9Wy5jqn).
 
 ## Open questions
 
-**🟣 88. Scenario C, your Scenario A way, with the shower reasons changed** (card W-SCEN-C)
-
-Its shower reasons don't hold as written ("repair proteins (HSPs/PI31)", "transport motors (p38 MAPK)"); what holds is cold water raising dopamine and noradrenaline, and hot baths lowering depression. The whole rewrite reads Human ([check](https://www.pangram.com/history/70eedf77-e311-43f8-9625-99074e67ff6b)).
-
-- a) Approve on the card.
-- b) Revise on the card.
-
-**🟣 89. What is "The Fire"?** (card Q-FIRE)
-
-The Weeks 1–2 rescue line names it first, but the article never says what it is, and neither does your published post.
-
-- a) Say what it is on the card.
-- b) Cut it.
-
-**🟣 90. Weeks 1–2, the lines after the supplement list** (card W-W12)
-
-I can't find any more AI tells here; the card says the ones I fixed. Can you help show me the tells I'm missing?
-
-- a) Revise on the card with your version.
-- b) Leave it for now.
-
-**🟣 91. Weeks 3–7, the PS stop and the UMP and 5-HTP trials** (card W-W37)
-
-With UMP's trip-day warning kept, every try reads AI. I can't find any more AI tells here; the card says the ones I fixed. Can you help show me the tells I'm missing?
-
-- a) Revise on the card with your version.
-- b) Leave it for now.
+None right now.
 
 ## For you to do
 
 Nothing right now.
+
+## Your answers to 88, 89, 90 and 91 (2026-12-08 00:52 UTC), and what I did
+
+- 🟢 **Your Scenario C (88) is in**, Human High in one window ([check](https://www.pangram.com/history/15c82597-0323-41ab-a341-1a20e038f800)).
+- 🟢 **"The Fire" is now DMSO (or niacin if you can handle the heat flush) (89)**; Weeks 1–2 with it reads Human High ([check](https://www.pangram.com/history/9a34286e-a9ab-4494-bf73-8171c5d82ce1)).
+- 🟢 **Your Weeks 1–2 lines (90) are in**, Human High ([check](https://www.pangram.com/history/414e1b6d-87d3-432b-920b-a5a996ea4cb5)).
+- 🟢 **Your Weeks 3–7 lines (91) are in**, Human High ([check](https://www.pangram.com/history/d92b65dd-29cb-4f5a-8586-f2656278d44d)), "your have" made "you have".
+- 🔵 **What your fixes taught** ([the record](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1207h/RESULTS.md)): a rule after the line that introduces its subject, steps in the order the reader takes them, the kind of thing instead of a detailed list, a label said as what it means about the reader. Fresh writers given that read AI 6 times out of 6: they wrote orders, where your lines talk the reader through it as advice with the reason in it. That's the next lesson to test.
 
 ## Your answers to 85, 86 and 87 (2026-12-07 21:32 UTC), and what I did
 

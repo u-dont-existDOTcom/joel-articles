@@ -18,6 +18,18 @@ From an account with Desktop Commander connected to the laptop: "Continue my neu
 
 ## START HERE
 
+- **2026-12-08, after his answers of 00:52 UTC to cards 88–91; round `fix-20261108/x1207h/` (record
+  [RESULTS.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1207h/RESULTS.md)).** All in through the owner path (apply_x1207h.py; compare read read-1208a, 14 findings, all his
+  or not; gate PASS); article 475d9c6c. His Scenario C (15c82597), Weeks 1–2 (414e1b6d), Weeks 3–7 (d92b65dd), each Human
+  High; "The Fire" now "DMSO (or niacin if you can handle the heat flush)" (Weeks 1–2 with it Human High, 9a34286e). His
+  words on Weeks 1–2: "your organization was wrong, you had unnecessary detailed listicle, and some lack of clarity. i think
+  you should have been able to fix all that." Lesson neuro-2026-12-08a (docs/lessons/2026-12-08-0052-neuro.md): an Also note
+  on R-break-manual-march; his_fixes_brief ways 54–56; regression cases neuro-w12-listicle-20261208,
+  neuro-w37-ps-ump-20261208, neuro-scenario-c-order-20261208, blind replays 0/6 (they wrote orders; his lines are advice
+  with the reason in it: the next lesson). Whole-article page with his answers marked:
+  https://claude.ai/artifact/9nENpt9AEJCB43a9Wy5jqn (version 1796691824-302b); questions page 1796691841-383b, 0 open.
+  **Next**: test the advice-not-orders lesson on these three cases; the Weeks 3–7 State line (Human Low with the title,
+  a1b239a0); the Aftermath (P129, P130 AI); the Shield's NAC and sulforaphane lines.
 - **2026-12-07, after his "keep going until you need my help" of 22:38 UTC; round `fix-20261108/x1207g/` (record
   [RESULTS.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1207g/RESULTS.md)).** In: Weeks 3–7 from the hot showers to Week 8+, plain (3f7f0eb2, 001c8b42 Human High; compare
   reads read-1207i, read-1207j; gate PASS); article 6b1eba11. Four cards on the marking page
