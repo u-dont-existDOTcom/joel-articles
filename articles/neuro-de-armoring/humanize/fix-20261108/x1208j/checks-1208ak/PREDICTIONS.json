@@ -1,0 +1,24 @@
+[
+ {
+  "key": "tShield8",
+  "name": "the Shield part, headings without subtitles, my salt line v7",
+  "lineage": "neuro-de-armoring/SHIELD-PART-X1208J",
+  "scope": "section",
+  "words": 858,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "cfb3a982e302d32c751f116fc767296818f02a6ca70a10458f3eda37a38a60f8"
+ },
+ {
+  "key": "tShield9",
+  "name": "the Shield part, headings without subtitles, my salt line v5 (as the article has it)",
+  "lineage": "neuro-de-armoring/SHIELD-PART-X1208J-V5",
+  "scope": "section",
+  "words": 862,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "f983e068878d3daf76f54efa3ecb3ab012299fcf363e9fad401089668909f82c"
+ }
+]
