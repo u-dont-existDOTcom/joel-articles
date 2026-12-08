@@ -1,0 +1,17 @@
+{
+ "format": "joel-suggestion-review-answers-v1",
+ "review_id": "bad-trips-r73",
+ "title": "Bad Trips Guide, Round 73",
+ "git_file": "articles/bad-trips/review/r73/REVIEW-R73.html",
+ "article": {"file": "articles/bad-trips/review/r73/PAGE-R73.md", "sha256": "3135dfc58aa9aa646ffcac8a8deaaa99e5689a26f6c2ab2d86110701503a9d90"},
+ "built": "2026-12-08",
+ "generator": "suggestion_review.py 1.18 (2026-12-08)",
+ "exported_at": "2026-12-08T15:01:47.386Z",
+ "counts": {"approved": 1, "rejected": 0, "revise": 0, "pending": 1},
+ "note": "saved from his chat message of 2026-12-08 15:01 local; my_version and before of AMAZING are the page's own texts (the paragraph with the four thoughts joined, and as it stood) and are not repeated here",
+ "items": [
+  {"id": "AMAZING", "type": "plain", "title": "2. If the Trip Feels Amazing: the four short thoughts as one sentence", "where": "If the Trip Feels Amazing, P1", "advice": "approve", "status": "approved", "your_version": "", "comment": "",
+   "history": [{"from": "pending", "to": "approved", "at": "2026-12-08T15:01:41.474Z"}], "updated": "2026-12-08T15:01:41.474Z"},
+  {"id": "EXAMPLES", "type": "question", "title": "1. No Rash Actions no longer names what counts as life-changing", "where": "No Rash Actions, P2", "advice": "ask", "status": "answered", "your_version": "", "comment": "a", "history": [], "updated": "2026-12-08T15:01:15.413Z"}
+ ]
+}
