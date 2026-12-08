@@ -1,7 +1,7 @@
 # Neuro de-armoring: what I need from Joel
 
-Last updated 2026-12-08, after your "continue until you need me" of 13:48 UTC.
-**Open questions: 1** (94). The whole article is on [the marking page](https://claude.ai/artifact/9nENpt9AEJCB43a9Wy5jqn). **For you to do**: nothing else.
+Last updated 2026-12-08, after your answer to 94 (every ~850-word part High).
+**Open questions: 0.** The whole article is on [the marking page](https://claude.ai/artifact/9nENpt9AEJCB43a9Wy5jqn). **For you to do**: nothing.
 
 Colours: 🟣 a question for you; 🟠 something for you to do; 🔵 next or in progress; 🟢 done or decided.
 
@@ -11,17 +11,17 @@ article, on [the marking page](https://claude.ai/artifact/9nENpt9AEJCB43a9Wy5jqn
 
 ## Open questions
 
-**🟣 94. Which reading should the article be held to?**
-
-I read the whole article in 14 parts of about 850 words ([the record](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1208e/RESULTS.md)). Eight parts read Human; three read AI as a whole: the lion's mane and agmatine warnings ([check](https://www.pangram.com/history/98ad7296-4e5a-4bad-87d6-c06a0eeec60e)), Part 1's opening with the Metabolic Red Line ([check](https://www.pangram.com/history/86125c23-fc47-450e-91da-736c7d441afe)), and the Shield ([check](https://www.pangram.com/history/b8a34e6e-f104-4901-8694-03a27a6d4a20)). Lines that read Human High in their own checks, yours included (your lion's mane fix; The Target with your source line, [5e9622f0](https://www.pangram.com/history/5e9622f0-bff1-420f-9e78-518520743f47)), read AI or Low in these longer texts.
-
-- a) Hold every part of about 850 words to Human High too, your lines included (I'd ask before changing yours).
-- b) Keep the bar at each paragraph or pair in its own check, as now, and work only the parts that read AI as a whole.
-- c) Keep the bar as now; the article is done on it.
+None right now.
 
 ## For you to do
 
 Nothing else right now.
+
+## Your answer to 94 (every ~850-word part High), and what I did
+
+- 🟢 **The bar is now each part of about 850 words reading Human High as a whole**, and I'll ask before changing your lines.
+- 🟢 **The Shield, first pass**: three of my lines rewritten, each Human High by itself or with your Strategy line: The Target, with who needs more first ([check](https://www.pangram.com/history/9608c6aa-673a-4a6b-8606-6de010902993)); The Menu as plain sentences ([check](https://www.pangram.com/history/36b13832-3230-4d19-895d-1813741f8631)); the Strategy B line, "you'll actually need to add salt, since the diet drains it" ([check](https://www.pangram.com/history/4ee0c27b-14f7-4772-97ef-0083ae494f79)). In the Shield as a whole, the Target to your Strategy line now read as one High window ([check](https://www.pangram.com/history/dc59a024-e7c9-44e1-8160-80c8203955f0)).
+- 🔵 **Still below High in the Shield**: its opening (the salt line with your Science), your NAC and sprouts lines, my sulforaphane paragraph (AI by itself, [check](https://www.pangram.com/history/fe4f0017-3e4c-43e2-8aa2-33eaabc4e500)), and your agmatine dose line. Windows move when anything near them changes, so I'll fix mine first and bring yours as cards.
 
 ## Your answer to 93 (2026-12-08 13:11 UTC), and what I did
 

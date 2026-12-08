@@ -18,6 +18,11 @@ From an account with Desktop Commander connected to the laptop: "Continue my neu
 
 ## START HERE
 
+- **2026-12-08, his answer to 94: every ~850-word part Human High; ask before changing his lines. Round
+  `fix-20261108/x1208f/` (record [RESULTS.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1208f/RESULTS.md)).** In: The Target (9608c6aa), The Menu as sentences
+  (36b13832), the Strategy B line (4ee0c27b); read-1208l; article db53f64b. The Shield as a whole is still AI 24%
+  (dc59a024): its opening, his NAC/sprouts, my sulforaphane paragraph (AI by itself, fe4f0017), his agmatine dose.
+  Next: my sulforaphane paragraph; then cards for his Shield lines; then parts 2, 3, 1, 5, 6 of the x1208e read.
 - **2026-12-08, after his "continue until you need me" of 13:48 UTC; round `fix-20261108/x1208e/`
   (record [RESULTS.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1208e/RESULTS.md)).** The whole article (930826d3) read in 14 parts of ~850
   words (checks-1208s): 8 Human, 3 AI as a whole (part 2, the lion's mane and agmatine warnings, his fixes; part 3, Part

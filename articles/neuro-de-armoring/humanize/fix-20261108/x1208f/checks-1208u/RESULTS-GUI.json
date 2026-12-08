@@ -1,0 +1,77 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "tFunc": {
+   "uuid": "fe4f0017-3e4c-43e2-8aa2-33eaabc4e500",
+   "at": "2026-12-08T14:26:27Z",
+   "headline": "AI Detected",
+   "ai": 0.7521852850914001,
+   "words": 105,
+   "windows": [
+    [
+     "AI-Generated",
+     "Low",
+     36,
+     "Sulforaphane raises glutathione, an antioxidant your brain makes partly out of glutamate, so making more of it uses up some of the extra glutamate in a storm and clears the oxidative stress that comes with it."
+    ],
+    [
+     "Human",
+     "Low",
+     26,
+     "A week of broccoli sprout extract was enough to raise people's glutathione, in their blood and in parts of their brains (Sedlak, et al, 2018)."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     43,
+     "It may also help your cells break down worn-out proteins, which is the repair the keto weeks of Strategy B are for, since it boosted both of the systems that do that, the proteasome and autophagy, in mice (Liu, et al, 2014)."
+    ]
+   ]
+  },
+  "tStratB": {
+   "uuid": "4ee0c27b-14f7-4772-97ef-0083ae494f79",
+   "at": "2026-12-08T14:26:16Z",
+   "headline": "Human Written",
+   "ai": 1.5519679378890329e-21,
+   "words": 118,
+   "windows": [
+    [
+     "Human",
+     "High",
+     118,
+     "The Strategy: Eat 2 medium potatoes and 2 cups of beet greens every single day. Beet greens also help with bile flow and digestion, so that's a win win, but some people are sensitive to oxalates, and beet greens are high in those, like spinach. There are things you can do to process oxalates better, which I won't get deep into here, but my gut article touches on the gut bacteria that break them down.\n\nIf you're in Resilience Mode, on Strategy B (the keto diet), you'll actually need to add salt, since the diet drains it, and my **Keto Adaptation Guide** says how much, along with what to do about the other electrolytes"
+    ]
+   ]
+  },
+  "tMenu": {
+   "uuid": "36b13832-3230-4d19-895d-1813741f8631",
+   "at": "2026-12-08T14:26:05Z",
+   "headline": "Human Written",
+   "ai": 4.484155085839415e-44,
+   "words": 122,
+   "windows": [
+    [
+     "Human",
+     "High",
+     122,
+     "The Menu: Beet greens have the most, about 1,300mg in a cup of them cooked. A salmon filet has about 1,000mg, and a potato baked with its skin about 925mg. An avocado has 700-900mg, and a cup of coconut water about 600mg.\n\nThe Strategy: Eat 2 medium potatoes and 2 cups of beet greens every single day. Beet greens also help with bile flow and digestion, so that's a win win, but some people are sensitive to oxalates, and beet greens are high in those, like spinach. There are things you can do to process oxalates better, which I won't get deep into here, but my gut article touches on the gut bacteria that break them down"
+    ]
+   ]
+  },
+  "tTarget": {
+   "uuid": "9608c6aa-673a-4a6b-8606-6de010902993",
+   "at": "2026-12-08T14:25:54Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 97,
+   "windows": [
+    [
+     "Human",
+     "High",
+     97,
+     "The Target: Aim for 4,700mg of potassium a day, or more if you're losing it, as with diarrhea, a water pill that flushes it out, or an inherited condition that makes your kidneys pass too much of it (NIH, 2022; Cruz, et al, 2001). 4,700mg is the older official recommendation, higher than the Adequate Intake above but still far less than Stone Age diets had, and US food labels still use it for their Daily Value, so a label's \"% DV\" for potassium is how much of the 4,700mg that food gives you."
+    ]
+   ]
+  }
+ }
+}
