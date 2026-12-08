@@ -4546,6 +4546,36 @@
    ],
    "items": [],
    "recorded_utc": "2026-12-08T21:38Z"
+  },
+  {
+   "turn": "2026-12-08T22:03Z",
+   "lines_of_work": [
+    "bad trips guide"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "six items in suggested-fixes/joel-articles/, all in docs/suggested-fixes-ledger.md, none new; the architecture repo moved 4933566 to bb278e0 (the Owner Inbox template's question numbers and decided cards), nothing for this lane"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "main moved b87871a4 to 5423ac44 (pull request 686, the neuro de-armoring lane, with tools/humanization/questions_lint.py and its rule), merged into this branch; no new issues, comments or reviews since 21:40 UTC"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "no edits by others to this lane's handoff note, current state or owner questions since turn 119's push (pull request 685)"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "none queued"
+    }
+   ],
+   "items": [],
+   "recorded_utc": "2026-12-08T22:13Z"
   }
  ]
 }

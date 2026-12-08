@@ -8,7 +8,13 @@ lists and quotes kept as lists and quotes, since this guide has them. Pictures, 
 check reads text. Links, bold and italics become their plain text (ptext.plain). Quote marks are curled as Substack's
 editor curls them on paste (that lane's curl()). A part holds at most LIMIT characters (the extension reads 99,999, and the page adds its title and byline) of text and parts split before an
 h1, so each part is whole sections.
-Writes PAYLOAD-<P>.html, TEXT-<P>.txt (every block's text, which the paste's word check hashes) and PAYLOADS.json."""
+Writes PAYLOAD-<P>.html, TEXT-<P>.txt (every block's text, which the paste's word check hashes) and PAYLOADS.json.
+
+  python3 make_payload.py                          the guide as it stands: draft A
+  python3 make_payload.py --swaps SWAPS-B.json B   the guide with tries in place (block id -> new Markdown, or null to
+                                                   leave the block out): one part, draft B, PAYLOAD-B.html and TEXT-B.txt,
+                                                   added to PAYLOADS.json beside A (turn 120: the page in the app's browser
+                                                   had signed out, so the tries went to his free check in place)"""
 import hashlib
 import html
 import json
@@ -79,6 +85,14 @@ def convert(b):
 
 def main():
     blocks = json.loads(SRC.read_text(encoding='utf-8'))
+    letter, swaps = None, {}
+    if len(sys.argv) == 4 and sys.argv[1] == '--swaps':
+        swaps, letter = json.loads((HERE / sys.argv[2]).read_text(encoding='utf-8')), sys.argv[3]
+        ids = {b['id'] for b in blocks}
+        assert set(swaps) <= ids, set(swaps) - ids
+        blocks = [dict(b, md=swaps[b['id']], kind=b['kind'] if re.match(r'(- |\d+\. |#)', swaps[b['id']]) else 'p')
+                  if b['id'] in swaps else b for b in blocks if not (b['id'] in swaps and swaps[b['id']] is None)]
+        # a list block swapped for a paragraph becomes a paragraph (turn 120: the three lists came out empty)
     parts, cur, size = [], [], 0
     for b in blocks:
         c = convert(b)
@@ -92,8 +106,10 @@ def main():
         size += n
     parts.append(cur)
     out = []
+    if letter:
+        assert len(parts) == 1, 'a variant must fit one draft'
     for i, seq in enumerate(parts):
-        P = 'ABCDEF'[i]
+        P = letter or 'ABCDEF'[i]
         text = '\n\n'.join(t for _, ts in seq for t in ts) + '\n'
         body = ''.join(h for h, _ in seq)
         (HERE / ('PAYLOAD-%s.html' % P)).write_text(body, encoding='utf-8')
@@ -103,6 +119,10 @@ def main():
                     'chars': len(text), 'words': len(text.split()), 'blocks': len(seq),
                     'payload_sha256': hashlib.sha256(body.encode('utf-8')).hexdigest(),
                     'words_sha256': hashlib.sha256(words.encode('utf-8')).hexdigest()})
+    old = json.loads((HERE / 'PAYLOADS.json').read_text(encoding='utf-8')) if letter and (HERE / 'PAYLOADS.json').exists() else {}
+    if letter:
+        out[0]['swaps'] = sys.argv[2]
+        out = [p for p in old.get('parts', []) if p['part'] != letter] + out
     (HERE / 'PAYLOADS.json').write_text(json.dumps({'source': str(MD.relative_to(ROOT)),
                                                     'source_sha256': hashlib.sha256(MD.read_bytes()).hexdigest(),
                                                     'parts': out}, indent=1, ensure_ascii=False) + '\n', encoding='utf-8')

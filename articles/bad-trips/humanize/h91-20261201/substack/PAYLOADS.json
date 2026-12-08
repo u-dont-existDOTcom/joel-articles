@@ -12,6 +12,18 @@
    "blocks": 325,
    "payload_sha256": "a7dc1c72bed076e5f94a63d98cdc4d9d8862f8a32c092298a621306ef807d60c",
    "words_sha256": "f134513c74b95bd95d4c86f72cecf2f6f50bb6ee001d7c92ec2d87a3cb515a60"
+  },
+  {
+   "part": "B",
+   "title": "Bad trips guide, draft B (temp, delete after)",
+   "payload": "PAYLOAD-B.html",
+   "text": "TEXT-B.txt",
+   "chars": 97679,
+   "words": 17048,
+   "blocks": 322,
+   "payload_sha256": "0bb7e9d2b40446304c36691410106c89e9d3fe7eb844a0489a160b5960f666d4",
+   "words_sha256": "2e45a8b7d3b55c5c8091d97475e6199d27084a0955018635a0db73035ee80983",
+   "swaps": "SWAPS-B.json"
   }
  ]
 }
