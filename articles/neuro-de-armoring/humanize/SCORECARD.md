@@ -16,7 +16,7 @@ Built by `tools/humanization/pangram_ledger.py build` from `articles/neuro-de-ar
 | web app, his account, run by the lane in the desktop app's browser pane (E356) | 38 | 34 (89%) | 87% | 13% | 8% | 0.183 (base 0.114, 38) |
 | pangram-4.1-substack | 1 | 1 (100%) | 100% | 0% | 0% | 0.000 (base 0.000, 1) |
 | Pangram 4.1 (web app) | 21 | 11 (52%) | 48% | 52% | 90% | 0.212 (base 0.249, 21) |
-| Pangram 4.1 (web app, his account, in the desktop app's browser pane) | 825 | 583 (71%) | 54% | 46% | 45% | 0.212 (base 0.248, 825) |
+| Pangram 4.1 (web app, his account, in the desktop app's browser pane) | 839 | 591 (70%) | 54% | 46% | 46% | 0.213 (base 0.248, 839) |
 | Pangram 4.1 (web app, his account, Claude in Chrome in his browser) | 29 | 22 (76%) | 52% | 48% | 45% | 0.179 (base 0.250, 29) |
 
 ## pangram 4.1, the API (Joel's key, run on his laptop; E218)
@@ -243,9 +243,9 @@ Calibration:
 
 | window | calls | right | always AI would be | always Human would be | I said Human | Brier (base-rate Brier, calls with a chance) |
 |---|---|---|---|---|---|---|
-| the latest 50 | 50 | 34 (68%) | 56% | 44% | 72% | 0.216 (base 0.246, 50) |
-| the latest 100 | 100 | 69 (69%) | 60% | 40% | 59% | 0.215 (base 0.240, 100) |
-| all | 825 | 583 (71%) | 54% | 46% | 45% | 0.212 (base 0.248, 825) |
+| the latest 50 | 50 | 29 (58%) | 42% | 58% | 96% | 0.252 (base 0.244, 50) |
+| the latest 100 | 100 | 66 (66%) | 53% | 47% | 71% | 0.224 (base 0.249, 100) |
+| all | 839 | 591 (70%) | 54% | 46% | 46% | 0.213 (base 0.248, 839) |
 
 The boundary mix (what was checked; accuracy differs a lot between a paragraph and a section):
 
@@ -253,7 +253,7 @@ The boundary mix (what was checked; accuracy differs a lot between a paragraph a
 |---|---|---|---|---|---|---|
 | paragraph | 574 | 402 (70%) | 53% | 47% | 44% | 0.214 (base 0.249, 574) |
 | pair | 132 | 90 (68%) | 52% | 48% | 52% | 0.219 (base 0.250, 132) |
-| section | 34 | 28 (82%) | 50% | 50% | 56% | 0.193 (base 0.250, 34) |
+| section | 48 | 36 (75%) | 48% | 52% | 69% | 0.210 (base 0.250, 48) |
 | stretch | 85 | 63 (74%) | 66% | 34% | 41% | 0.192 (base 0.225, 85) |
 
 Calibration:
@@ -262,7 +262,7 @@ Calibration:
 |---|---|---|---|
 | 0.0 to 0.2 | 1 | 0.15 | 0% |
 | 0.2 to 0.4 | 214 | 0.31 | 26% |
-| 0.4 to 0.6 | 546 | 0.48 | 48% |
+| 0.4 to 0.6 | 560 | 0.48 | 48% |
 | 0.6 to 0.8 | 127 | 0.64 | 80% |
 | 0.8 to 1.0 | 14 | 0.83 | 100% |
 
@@ -290,11 +290,11 @@ Calibration:
 | 0.6 to 0.8 | 6 | 0.65 | 100% |
 | 0.8 to 1.0 | 1 | 0.80 | 100% |
 
-## Misses since the ledger (272)
+## Misses since the ledger (278)
 
 | cause | misses |
 |---|---|
-| not explained yet | 216 |
+| not explained yet | 222 |
 | shape | 31 |
 | register | 7 |
 | context | 2 |
@@ -318,12 +318,6 @@ The latest:
 
 | check | lineage, try | said | read | cause |
 |---|---|---|---|---|
-| [mNac](https://www.pangram.com/history/ef6fa855-aec7-49f0-add6-55bc4e8162c2) | neuro-de-armoring/SHIELD-NAC-X1208B, 1 | Human | AI or mixed | **not explained yet** |
-| [mElec](https://www.pangram.com/history/10aeb2bf-d63e-4560-bf56-f0880e47860b) | neuro-de-armoring/SHIELD-ELEC-X1208B, 1 | Human | AI or mixed | **not explained yet** |
-| [mJam](https://www.pangram.com/history/929a30b3-8846-4273-99e1-ecb558fa83cd) | neuro-de-armoring/JAMMER-INSTR-X1208B, 1 | Human | AI or mixed | **not explained yet** |
-| [mAft](https://www.pangram.com/history/e9d9bd2d-0d22-45b2-8191-df2f25a12de7) | neuro-de-armoring/AFTERMATH-X1208B, 1 | Human | AI or mixed | **not explained yet** |
-| [mNac2](https://www.pangram.com/history/54f069a0-0714-4b31-afa6-1e6054832fae) | neuro-de-armoring/SHIELD-NAC-X1208B, 2 | Human | AI or mixed | **not explained yet** |
-| [mElec2](https://www.pangram.com/history/8261ffe3-a0c4-42ae-97ea-7eea228fd78c) | neuro-de-armoring/SHIELD-ELEC-X1208B, 2 | Human | AI or mixed | **not explained yet** |
 | [mSource2](https://www.pangram.com/history/b652e90e-d225-49f9-9832-674581c455e3) | neuro-de-armoring/SHIELD-SOURCE-X1208B, 2 | Human | AI or mixed | **not explained yet** |
 | [mSulfB](https://www.pangram.com/history/3efdf57c-85e9-42c6-88a0-b1bca1ab0068) | neuro-de-armoring/SHIELD-SULF-X1208B, 2 | Human | AI or mixed | **not explained yet** |
 | [mSource3](https://www.pangram.com/history/90622d9e-2270-4cc0-9183-8e881e0a2b51) | neuro-de-armoring/SHIELD-SOURCE-X1208B, 3 | Human | AI or mixed | **not explained yet** |
@@ -333,6 +327,12 @@ The latest:
 | [kST2](https://www.pangram.com/history/7f2060db-54a4-46a8-991d-1df23aa4bff0) | neuro-de-armoring/W37-STATE-X1208D, 2 | Human | AI or mixed | **not explained yet** |
 | [kDS3a](https://www.pangram.com/history/6ccd702f-f8bb-421f-bf6a-9f5d4cdf7f0c) | neuro-de-armoring/DSERINE-ADV-X1208D, 2 | Human | AI or mixed | shape |
 | [kDP1](https://www.pangram.com/history/95b7ccd7-a60c-41a6-b991-217d270de076) | neuro-de-armoring/DSERINE-SECTION-X1208D, 3 | Human | AI or mixed | **not explained yet** |
+| [s01](https://www.pangram.com/history/6be241c0-e98d-463c-a212-299e15fd17b0) | neuro-de-armoring/SWEEP-X1208E-01, 1 | Human | AI or mixed | **not explained yet** |
+| [s02](https://www.pangram.com/history/98ad7296-4e5a-4bad-87d6-c06a0eeec60e) | neuro-de-armoring/SWEEP-X1208E-02, 1 | Human | AI or mixed | **not explained yet** |
+| [s03](https://www.pangram.com/history/86125c23-fc47-450e-91da-736c7d441afe) | neuro-de-armoring/SWEEP-X1208E-03, 1 | Human | AI or mixed | **not explained yet** |
+| [s05](https://www.pangram.com/history/0f90e2e0-b503-464c-9852-516104e507eb) | neuro-de-armoring/SWEEP-X1208E-05, 1 | Human | AI or mixed | **not explained yet** |
+| [s06](https://www.pangram.com/history/b0d2b5a4-94b7-40a4-9790-05c40f8f8a25) | neuro-de-armoring/SWEEP-X1208E-06, 1 | Human | AI or mixed | **not explained yet** |
+| [s10](https://www.pangram.com/history/b8a34e6e-f104-4901-8694-03a27a6d4a20) | neuro-de-armoring/SWEEP-X1208E-10, 1 | Human | AI or mixed | **not explained yet** |
 
 ## Lineages still open (tries used of the cap)
 
@@ -738,4 +738,10 @@ The latest:
 | neuro-de-armoring/JAMMER-INSTR-X1208B | stretch | 1 of 2 | Mixed |
 | neuro-de-armoring/AFTERMATH-X1208B | pair | 3 of 10 | Mixed |
 | neuro-de-armoring/DSERINE-ADV-X1208D | paragraph | 2 of 10 | Mixed |
+| neuro-de-armoring/SWEEP-X1208E-01 | section | 1 of 2 | Mixed |
+| neuro-de-armoring/SWEEP-X1208E-02 | section | 1 of 2 | Mixed |
+| neuro-de-armoring/SWEEP-X1208E-03 | section | 1 of 2 | Mixed |
+| neuro-de-armoring/SWEEP-X1208E-05 | section | 1 of 2 | Mixed |
+| neuro-de-armoring/SWEEP-X1208E-06 | section | 1 of 2 | Mixed |
+| neuro-de-armoring/SWEEP-X1208E-10 | section | 1 of 2 | Mixed |
 

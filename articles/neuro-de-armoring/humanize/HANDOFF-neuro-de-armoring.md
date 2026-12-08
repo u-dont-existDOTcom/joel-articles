@@ -18,6 +18,11 @@ From an account with Desktop Commander connected to the laptop: "Continue my neu
 
 ## START HERE
 
+- **2026-12-08, after his "continue until you need me" of 13:48 UTC; round `fix-20261108/x1208e/`
+  (record [RESULTS.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1208e/RESULTS.md)).** The whole article (930826d3) read in 14 parts of ~850
+  words (checks-1208s): 8 Human, 3 AI as a whole (part 2, the lion's mane and agmatine warnings, his fixes; part 3, Part
+  1's opening and the Metabolic Red Line; part 10, the Shield). Lines High in their own checks read AI or Low at this
+  scale, his included. Question 94 asks which scale the article is held to. Nothing changed in the article.
 - **2026-12-08, after his answer to card 93 of 13:11 UTC; round `fix-20261108/x1208d/`
   (record [RESULTS.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1208d/RESULTS.md)).** In: his potassium source line (his check 5e9622f0); the
   D-Serine section opening on the use line, with the condition, EMDR and the dose in it (b20047a0) and the myelin reason

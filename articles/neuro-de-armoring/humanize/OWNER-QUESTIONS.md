@@ -1,7 +1,7 @@
 # Neuro de-armoring: what I need from Joel
 
-Last updated 2026-12-08, after your answer to 93 of 13:11 UTC.
-**Open questions: 0.** The whole article is on [the marking page](https://claude.ai/artifact/9nENpt9AEJCB43a9Wy5jqn). **For you to do**: nothing.
+Last updated 2026-12-08, after your "continue until you need me" of 13:48 UTC.
+**Open questions: 1** (94). The whole article is on [the marking page](https://claude.ai/artifact/9nENpt9AEJCB43a9Wy5jqn). **For you to do**: nothing else.
 
 Colours: 🟣 a question for you; 🟠 something for you to do; 🔵 next or in progress; 🟢 done or decided.
 
@@ -11,7 +11,13 @@ article, on [the marking page](https://claude.ai/artifact/9nENpt9AEJCB43a9Wy5jqn
 
 ## Open questions
 
-None right now.
+**🟣 94. Which reading should the article be held to?**
+
+I read the whole article in 14 parts of about 850 words ([the record](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1208e/RESULTS.md)). Eight parts read Human; three read AI as a whole: the lion's mane and agmatine warnings ([check](https://www.pangram.com/history/98ad7296-4e5a-4bad-87d6-c06a0eeec60e)), Part 1's opening with the Metabolic Red Line ([check](https://www.pangram.com/history/86125c23-fc47-450e-91da-736c7d441afe)), and the Shield ([check](https://www.pangram.com/history/b8a34e6e-f104-4901-8694-03a27a6d4a20)). Lines that read Human High in their own checks, yours included (your lion's mane fix; The Target with your source line, [5e9622f0](https://www.pangram.com/history/5e9622f0-bff1-420f-9e78-518520743f47)), read AI or Low in these longer texts.
+
+- a) Hold every part of about 850 words to Human High too, your lines included (I'd ask before changing yours).
+- b) Keep the bar at each paragraph or pair in its own check, as now, and work only the parts that read AI as a whole.
+- c) Keep the bar as now; the article is done on it.
 
 ## For you to do
 
