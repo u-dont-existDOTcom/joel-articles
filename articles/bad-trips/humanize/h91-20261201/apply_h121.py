@@ -11,7 +11,10 @@ Way 62 (lesson bad-trips-2026-12-08p): each passage says why, or when you'd use 
 Not applied: B333 and B336 (my tries read no better, and B336's worse; WHOLE-CHECK-20261208-2223.json).
 Applied in turn 121: P1 and B366b ("The work is already done." joined to the sentence before), the two that passed alone and in
 the section (p1a: Human High 73; pl2: Human High 241 in one window). W1, W2b, W3 and B86 read AI in the web app (wc2, w12,
-b86a; wc3 for the next try) and are not in. Usage: python3 apply_h121.py KEY ...; --check prints without writing.
+b86a; wc3 for the next try) and are not in. Turn 122 ("continue until you need me"): B282b (What to Do and Say, Human High 75 in one window), FRAMEc (the
+framing paragraph joined, its repeated last sentence cut: Human High 133 in one window) and B86c (in its section, Human High
+102 in one window, where the guide's B86 read AI 54%; under 50 words alone, and every version read AI paired with his line).
+Usage: python3 apply_h121.py KEY ...; --check prints without writing.
 """
 import json, pathlib, sys
 
@@ -37,6 +40,12 @@ for k in keys:
         by['B86']['md'] = NEW['B86']
     elif k == 'B366b':
         by['B366b']['md'] = NEW['B366b']
+    elif k == 'B282b':
+        by['B282']['md'] = NEW['B282b']
+    elif k == 'FRAMEc':
+        by['T110-FRAME']['md'] = NEW['FRAMEc']
+    elif k == 'B86c':
+        by['B86']['md'] = NEW['B86c']
     else:
         sys.exit('unknown key ' + k)
 new = [b for b in blocks if b['id'] not in drop]
