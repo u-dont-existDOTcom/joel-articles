@@ -1,0 +1,162 @@
+{
+ "summary": {
+  "readers_missing": [],
+  "totals": {
+   "1": {
+    "parsed": 5,
+    "total_line": 5
+   }
+  },
+  "findings": 4,
+  "by_severity": {
+   "2": 2,
+   "1": 2
+  },
+  "by_kind": {
+   "lost": 4
+  },
+  "same_as_original": [
+   "F1.1"
+  ],
+  "owner_words": [],
+  "not_found": [],
+  "paragraphs": 6,
+  "paragraphs_hit": {
+   "1": 3,
+   "2": 2,
+   "3": 0
+  }
+ },
+ "findings": [
+  {
+   "id": "F1.1",
+   "part": 1,
+   "now": "The Strategy: Eat 2 medium potatoes and 2 cups of beet greens every single day.",
+   "published": "Goal: Stabilize voltage to prevent the \"Biological Crash\" (Headaches/Panic).",
+   "kind": "lost",
+   "severity": 2,
+   "why": "The Goal line is gone (one of the two cuts), so within this part \"The Strategy\" opens with nothing saying what the potatoes and beet greens are for (stable voltage, no crash with headaches or panic), unless the text just above it in the article already says so.",
+   "now_found": 1.0,
+   "now_blocks": [
+    1
+   ],
+   "where": [
+    "Part 3 (Electrolytes, the Glutamate Shield), Part 4's opening, and The Aftermath (the changed lines), P1"
+   ],
+   "block_hashes": [
+    "14718e9c2736120b"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    1
+   ],
+   "same_as_original": true,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.2",
+   "part": 1,
+   "now": "Zinc and L-Serine are the other two pieces of The Lock and The Repair, and you take them along with the magnesium (the timeline says which zinc, how much of each, and the copper to take with the zinc).",
+   "published": "Instructions: When the symptom wave hits, identify the Type and apply the Fix.",
+   "kind": "lost",
+   "severity": 2,
+   "why": "The Instructions line that followed this one is gone (the other cut), so NOW no longer tells the reader the step for Part 4: when a symptom wave hits, identify its Type and apply the matching Fix.",
+   "now_found": 1.0,
+   "now_blocks": [
+    4
+   ],
+   "where": [
+    "Part 3 (Electrolytes, the Glutamate Shield), Part 4's opening, and The Aftermath (the changed lines), P4"
+   ],
+   "block_hashes": [
+    "0301ccb8e09cd91c"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    6
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.3",
+   "part": 1,
+   "now": "Van der Kolk calls it interoception, the ability to \"feel\" your own body again, and if you've been numb for years, living in your head to avoid the pain in your chest, it can come as a shock.",
+   "published": "For years, you have likely been numb--living in your head to avoid the pain in your chest.",
+   "kind": "lost",
+   "severity": 1,
+   "why": "PUBLISHED tells the reader they have likely been numb for years; NOW turns that into an \"if\", so the point that this probably describes the reader is weakened.",
+   "now_found": 1.0,
+   "now_blocks": [
+    5
+   ],
+   "where": [
+    "Part 3 (Electrolytes, the Glutamate Shield), Part 4's opening, and The Aftermath (the changed lines), P5"
+   ],
+   "block_hashes": [
+    "f135ee66d625ae7b"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    7
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.4",
+   "part": 1,
+   "now": "You'll start to feel your heart beat, your gut churn, and the wind on your skin, and it's easy to mistake all that for anxiety.",
+   "published": "As the dopamine armor fades, you will feel your heart beat. You will feel your gut churn. You will feel the wind on your skin. Do not mistake this sensitivity for anxiety.",
+   "kind": "lost",
+   "severity": 2,
+   "why": "The direct instruction \"Do not mistake this sensitivity for anxiety\" has become an observation that the mistake is easy to make, and \"As the dopamine armor fades\" (the cause, and that the armor is dopamine armor) is dropped.",
+   "now_found": 1.0,
+   "now_blocks": [
+    6
+   ],
+   "where": [
+    "Part 3 (Electrolytes, the Glutamate Shield), Part 4's opening, and The Aftermath (the changed lines), P6"
+   ],
+   "block_hashes": [
+    "fd3649f81c06c41b"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    8
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.5",
+   "part": 1,
+   "now": "It's actually your body coming back to life, so try to welcome it when it happens.",
+   "published": "It is not a symptom of sickness; it is the symptom of coming back to life. Welcome it.",
+   "kind": "lost",
+   "severity": 1,
+   "why": "The contrast \"not a symptom of sickness\" is dropped, so NOW no longer reassures the reader that these sensations do not mean something is wrong.",
+   "now_found": 1.0,
+   "now_blocks": [
+    6
+   ],
+   "where": [
+    "Part 3 (Electrolytes, the Glutamate Shield), Part 4's opening, and The Aftermath (the changed lines), P6"
+   ],
+   "block_hashes": [
+    "fd3649f81c06c41b"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    8
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  }
+ ]
+}

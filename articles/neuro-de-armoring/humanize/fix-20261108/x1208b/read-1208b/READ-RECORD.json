@@ -1,0 +1,91 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "articles/neuro-de-armoring/humanize/fix-20261108/x1208b/read-1208b-REWRITE.md",
+ "coverage": [
+  "0301ccb8e09cd91c",
+  "14718e9c2736120b",
+  "ab95246d01521b97",
+  "b8509b41760739be",
+  "f135ee66d625ae7b",
+  "fd3649f81c06c41b"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 2,
+   "kind": "lost",
+   "block_hashes": [
+    "14718e9c2736120b"
+   ],
+   "now": "The Strategy: Eat 2 medium potatoes and 2 cups of beet greens every single day.",
+   "same_as_original": true
+  },
+  {
+   "id": "F1.2",
+   "severity": 2,
+   "kind": "lost",
+   "block_hashes": [
+    "0301ccb8e09cd91c"
+   ],
+   "now": "Zinc and L-Serine are the other two pieces of The Lock and The Repair, and you take them along with the magnesium (the timeline says which zinc, how much of each, and the copper to take with the zinc).",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.3",
+   "severity": 1,
+   "kind": "lost",
+   "block_hashes": [
+    "f135ee66d625ae7b"
+   ],
+   "now": "Van der Kolk calls it interoception, the ability to \"feel\" your own body again, and if you've been numb for years, living in your head to avoid the pain in your chest, it can come as a shock.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.4",
+   "severity": 2,
+   "kind": "lost",
+   "block_hashes": [
+    "fd3649f81c06c41b"
+   ],
+   "now": "You'll start to feel your heart beat, your gut churn, and the wind on your skin, and it's easy to mistake all that for anxiety.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.5",
+   "severity": 1,
+   "kind": "lost",
+   "block_hashes": [
+    "fd3649f81c06c41b"
+   ],
+   "now": "It's actually your body coming back to life, so try to welcome it when it happens.",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "not",
+   "a reading of the excerpt: in the article the Goal line sat at the top of Part 3, under the heading 'THE SHIELD (Flu-Proofing & Voltage Control)', which says what it is for; The Strategy follows the potassium science, target and menu",
+   2
+  ],
+  "F1.2": [
+   "not",
+   "in the article each scenario under Part 4's heading opens with its Symptoms and The Fix, which is the step the Instructions line gave",
+   2
+  ],
+  "F1.3": [
+   "kept",
+   "severity 1; the version with 'likely' back in read AI after it (fae58459)",
+   1
+  ],
+  "F1.4": [
+   "kept",
+   "the point holds: 'it's easy to mistake all that for anxiety. It's actually your body coming back to life'; the paragraph before says 'As the armor breaks down'; the version with the order and 'dopamine armor' back read AI (fae58459)",
+   2
+  ],
+  "F1.5": [
+   "kept",
+   "severity 1: 'It's actually your body coming back to life' is the reassurance",
+   1
+  ]
+ }
+}

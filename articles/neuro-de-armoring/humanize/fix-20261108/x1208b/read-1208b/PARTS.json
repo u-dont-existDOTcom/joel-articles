@@ -1,0 +1,25 @@
+{
+ "rewrite": "articles/neuro-de-armoring/humanize/fix-20261108/x1208b/read-1208b-REWRITE.md",
+ "original": "articles/neuro-de-armoring/humanize/fix-20261108/x1208b/read-1208b-ORIGINAL.md",
+ "parts": [
+  {
+   "part": 1,
+   "rewrite_words": 257,
+   "original_words": 251,
+   "first": "Part 3 (Electrolytes, the Glutamate Shield), Part 4's opening, and The Aftermath (the changed lines)",
+   "last": "Part 3 (Electrolytes, the Glutamate Shield), Part 4's opening, and The Aftermath (the changed lines)",
+   "rewrite_blocks": [
+    0,
+    6
+   ],
+   "coverage": [
+    "14718e9c2736120b",
+    "b8509b41760739be",
+    "ab95246d01521b97",
+    "0301ccb8e09cd91c",
+    "f135ee66d625ae7b",
+    "fd3649f81c06c41b"
+   ]
+  }
+ ]
+}

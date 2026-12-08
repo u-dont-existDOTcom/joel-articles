@@ -1,0 +1,35 @@
+[
+ {
+  "key": "mSulf3",
+  "name": "the sulforaphane line v3 with its Function paragraph",
+  "lineage": "neuro-de-armoring/SHIELD-SULF-X1208B",
+  "scope": "pair",
+  "words": 147,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "c576fcae644ea8bd8214c56373de61aa067d59bbb06fc9e588188d7c76e78330"
+ },
+ {
+  "key": "mSource3",
+  "name": "the target with the source line v3, one sentence",
+  "lineage": "neuro-de-armoring/SHIELD-SOURCE-X1208B",
+  "scope": "pair",
+  "words": 137,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "see the ledger record",
+  "sha256": "e392cecdd023b0e592a9ae11ce9eac440842a6909a5bd77437e781baa745e0a2"
+ },
+ {
+  "key": "mSalt",
+  "name": "the salt line v2 with the potassium science (the goal line cut)",
+  "lineage": "neuro-de-armoring/SHIELD-SALT-X1208B",
+  "scope": "pair",
+  "words": 210,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "53abf376bf187d245035b22d7ae1fc589e5dd680e6559ca67da0fe1de0f9db56"
+ }
+]

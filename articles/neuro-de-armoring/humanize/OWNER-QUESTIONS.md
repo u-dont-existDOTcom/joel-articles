@@ -1,7 +1,7 @@
 # Neuro de-armoring: what I need from Joel
 
-Last updated 2026-12-08, after your answers of 00:52 UTC.
-**Open questions: 0**. **For you to do**: nothing.
+Last updated 2026-12-08, after your "ok continue until you need my help as usual" of 01:24 UTC.
+**Open questions: 1** (92), as a card in the whole article on [the marking page](https://claude.ai/artifact/9nENpt9AEJCB43a9Wy5jqn). **For you to do**: nothing else.
 
 Colours: 🟣 a question for you; 🟠 something for you to do; 🔵 next or in progress; 🟢 done or decided.
 
@@ -11,11 +11,21 @@ article, on [the marking page](https://claude.ai/artifact/9nENpt9AEJCB43a9Wy5jqn
 
 ## Open questions
 
-None right now.
+**🟣 92. The Glutamate Shield's sulforaphane and NAC lines** (card W-SHIELD-SN)
+
+I can't find any more AI tells here; the card says the ones I fixed. Can you help show me the tells I'm missing? The NAC line read AI in three wordings, and it turns your agmatine paragraph after it AI too.
+
+- a) Revise on the card with your version.
+- b) Leave it for now.
 
 ## For you to do
 
-Nothing right now.
+Nothing else right now.
+
+## Since your answers of 00:52 UTC
+
+- 🟢 **In, each Human High:** the Aftermath ([check](https://www.pangram.com/history/1bfba8bb-6b06-4dd8-b3af-425339dd0f92)), the magnesium and zinc lines ([check](https://www.pangram.com/history/d2694484-edae-460c-bb2e-1164fbabed74)), Strategy B's line ([check](https://www.pangram.com/history/15b620e6-663e-48f0-855d-e08d7542fec0)). Cut: the Shield's "Goal:" line and the Jammer's "Instructions:" line ([the record](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1208b/RESULTS.md)).
+- 🔵 **The "advice, not orders" lesson, tested blind:** 0 of 6. The writer can't see what the rest of the article says, which is what your cuts rest on; the next test gives it the sections the block points to.
 
 ## Your answers to 88, 89, 90 and 91 (2026-12-08 00:52 UTC), and what I did
 

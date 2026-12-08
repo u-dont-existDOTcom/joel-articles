@@ -710,6 +710,26 @@
      "headline": "AI Generated",
      "windows": "AI Low 17; AI High 32; AI Medium 17; AI High 61; AI Medium 14",
      "blind": true
+    },
+    {
+     "key": "r4w121",
+     "writer": "Fable, lessons v4 (15 lessons), none of his words from this block",
+     "lesson": "articles/neuro-de-armoring/humanize/fix-20261108/x1208b/LESSONS-REPLAY4.md",
+     "brief": "/tmp/B4-neuro-w12-listicle-20261208.txt, read by the writer; output in articles/neuro-de-armoring/humanize/fix-20261108/x1208b/replay/",
+     "check": "https://www.pangram.com/history/7738435a-f29c-4ff7-9f86-7ec2e8f18cc6",
+     "headline": "AI Generated",
+     "windows": "AI High 185",
+     "blind": true
+    },
+    {
+     "key": "r4w122",
+     "writer": "Fable, lessons v4 (15 lessons), none of his words from this block",
+     "lesson": "articles/neuro-de-armoring/humanize/fix-20261108/x1208b/LESSONS-REPLAY4.md",
+     "brief": "/tmp/B4-neuro-w12-listicle-20261208.txt, read by the writer; output in articles/neuro-de-armoring/humanize/fix-20261108/x1208b/replay/",
+     "check": "https://www.pangram.com/history/56e09789-9fe9-45db-8d30-8fb8c1522bad",
+     "headline": "AI Generated",
+     "windows": "AI High 186",
+     "blind": true
     }
    ],
    "status": "open",
@@ -729,7 +749,8 @@
    "after_result": "Human Written: Human High 129",
    "findings": [
     "His fix: the fuel line moved in front of the PS rule (the fuel line is where starting PS first is said), the list of what not to start on the same day became \"any of the other suggestions\", and \"you're not a high-cortisol responder\" became what it means about the reader.",
-    "Blind replays 0 of 2 (lessons v3). The writer reordered (one put the PS rule after the line that introduces PS) and named the kind of thing for the list, but wrote orders (\"Take BHB salts\", \"Stop taking agmatine\", \"If you do not have that profile, take PQQ\"), where his lines talk the reader through it (\"that's a sign you're probably not mainly suffering from high-cortisol, or for whatever reason you just don't respond to PS\")."
+    "Blind replays 0 of 2 (lessons v3). The writer reordered (one put the PS rule after the line that introduces PS) and named the kind of thing for the list, but wrote orders (\"Take BHB salts\", \"Stop taking agmatine\", \"If you do not have that profile, take PQQ\"), where his lines talk the reader through it (\"that's a sign you're probably not mainly suffering from high-cortisol, or for whatever reason you just don't respond to PS\").",
+    "Blind replays with lessons v4 (advice, not orders; point to a linked section instead of repeating its list) 0 of 2, every window AI High. The writer turned each order into \"you can ...\" or \"it's worth ...\" (one version used \"it's worth\" four times) and kept every list and reason in full. Across 12 blind tries the writer sees only the block and a few lines of context, so it can't tell what the rest of the article already says, which is what his cuts rest on; the next test gives the writer the sections the block points to."
    ],
    "closes_when": "a fresh writer, given the lessons without this fix, edits the before so it reads Human High by itself, keeping every rule"
   },
@@ -768,6 +789,26 @@
      "headline": "AI Detected",
      "windows": "AI High 216; AI Medium 14; Human Low 19",
      "blind": true
+    },
+    {
+     "key": "r4w371",
+     "writer": "Fable, lessons v4 (15 lessons), none of his words from this block",
+     "lesson": "articles/neuro-de-armoring/humanize/fix-20261108/x1208b/LESSONS-REPLAY4.md",
+     "brief": "/tmp/B4-neuro-w37-ps-ump-20261208.txt, read by the writer; output in articles/neuro-de-armoring/humanize/fix-20261108/x1208b/replay/",
+     "check": "https://www.pangram.com/history/5aacb29e-9445-492d-b7a3-c0c6d044eed0",
+     "headline": "AI Generated",
+     "windows": "AI High 318",
+     "blind": true
+    },
+    {
+     "key": "r4w372",
+     "writer": "Fable, lessons v4 (15 lessons), none of his words from this block",
+     "lesson": "articles/neuro-de-armoring/humanize/fix-20261108/x1208b/LESSONS-REPLAY4.md",
+     "brief": "/tmp/B4-neuro-w37-ps-ump-20261208.txt, read by the writer; output in articles/neuro-de-armoring/humanize/fix-20261108/x1208b/replay/",
+     "check": "https://www.pangram.com/history/cef8dff1-ac5d-428e-9be5-865deac63cfc",
+     "headline": "AI Generated",
+     "windows": "AI High 308; AI Medium 7",
+     "blind": true
     }
    ],
    "status": "open",
@@ -789,7 +830,8 @@
    "findings": [
     "From his first try (AI over the UMP and 5-HTP lines) to Human High: the long UMP sentence split into short ones, each with its reason (\"It needs choline and DHA/EPA to work, so supplement those while you're on it\"), \"emotional\" added to \"acute storms\", and the 5-HTP line said as the other case (\"On the other hand, if ... you can trial 5-HTP at this point\").",
     "He also changed the advice: PS and agmatine can still be taken as needed for acute emotional storms, and UMP's warning became \"be careful to start low at first\".",
-    "Blind replays 0 of 2 (lessons v3). The writer kept the safety lists in full and said each line as an order (\"Do not take UMP on the same day\", \"Do not combine 5-HTP with\"); his lines are advice with their reason (\"It needs choline and DHA/EPA to work, so supplement those\", \"Keep in mind that ...\", \"On the other hand, if ...\"), and the lists stay in their sections."
+    "Blind replays 0 of 2 (lessons v3). The writer kept the safety lists in full and said each line as an order (\"Do not take UMP on the same day\", \"Do not combine 5-HTP with\"); his lines are advice with their reason (\"It needs choline and DHA/EPA to work, so supplement those\", \"Keep in mind that ...\", \"On the other hand, if ...\"), and the lists stay in their sections.",
+    "Blind replays with lessons v4 (advice, not orders; point to a linked section instead of repeating its list) 0 of 2, every window AI High. The writer turned each order into \"you can ...\" or \"it's worth ...\" (one version used \"it's worth\" four times) and kept every list and reason in full. Across 12 blind tries the writer sees only the block and a few lines of context, so it can't tell what the rest of the article already says, which is what his cuts rest on; the next test gives the writer the sections the block points to."
    ],
    "closes_when": "a fresh writer, given the lessons without this fix, edits the before so it reads Human High by itself, keeping every rule and the safety line"
   },
@@ -820,6 +862,26 @@
      "headline": "AI Generated",
      "windows": "AI High 406",
      "blind": true
+    },
+    {
+     "key": "r4sc1",
+     "writer": "Fable, lessons v4 (15 lessons), none of his words from this block",
+     "lesson": "articles/neuro-de-armoring/humanize/fix-20261108/x1208b/LESSONS-REPLAY4.md",
+     "brief": "/tmp/B4-neuro-scenario-c-order-20261208.txt, read by the writer; output in articles/neuro-de-armoring/humanize/fix-20261108/x1208b/replay/",
+     "check": "https://www.pangram.com/history/4f28901c-a70c-4b6b-86db-70551d60b0f4",
+     "headline": "AI Generated",
+     "windows": "AI High 402",
+     "blind": true
+    },
+    {
+     "key": "r4sc2",
+     "writer": "Fable, lessons v4 (15 lessons), none of his words from this block",
+     "lesson": "articles/neuro-de-armoring/humanize/fix-20261108/x1208b/LESSONS-REPLAY4.md",
+     "brief": "/tmp/B4-neuro-scenario-c-order-20261208.txt, read by the writer; output in articles/neuro-de-armoring/humanize/fix-20261108/x1208b/replay/",
+     "check": "https://www.pangram.com/history/81962dcf-f669-4605-b65b-cc504bf1178f",
+     "headline": "AI Generated",
+     "windows": "AI High 394",
+     "blind": true
     }
    ],
    "status": "open",
@@ -839,7 +901,8 @@
    "after_result": "Human Written: Human High 424",
    "findings": [
     "Mine (70eedf77) read Human, High and Medium windows; his Human High in one window: the symptoms as a sentence to the reader, the add-ons made Step 1 (what to try before reaching for a stimulant, cordyceps named as one), \"and neither of them is meant for making a trip stronger\" cut, the showers Step 2, plant medicine Step 3.",
-    "Blind replays 0 of 2 (lessons v3). Both kept every step as an order with the original's reasons, one numbering six steps; neither said the add-ons against what people reach for instead, which is what made his Step 1."
+    "Blind replays 0 of 2 (lessons v3). Both kept every step as an order with the original's reasons, one numbering six steps; neither said the add-ons against what people reach for instead, which is what made his Step 1.",
+    "Blind replays with lessons v4 (advice, not orders; point to a linked section instead of repeating its list) 0 of 2, every window AI High. The writer turned each order into \"you can ...\" or \"it's worth ...\" (one version used \"it's worth\" four times) and kept every list and reason in full. Across 12 blind tries the writer sees only the block and a few lines of context, so it can't tell what the rest of the article already says, which is what his cuts rest on; the next test gives the writer the sections the block points to."
    ],
    "closes_when": "a fresh writer, given the lessons without this fix, edits the before so it reads Human High by itself in one window"
   },

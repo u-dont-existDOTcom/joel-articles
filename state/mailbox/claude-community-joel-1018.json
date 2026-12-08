@@ -3140,6 +3140,41 @@
     }
    ],
    "recorded_utc": "2026-12-08T01:04Z"
+  },
+  {
+   "turn": "2026-12-08T01:24Z",
+   "lines_of_work": [
+    "neuro de-armoring"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "no new items (latest 2026-11-06-open-pull-request-outcomes.md, in the ledger); UDA main ea2142c, AGENTS.md and LESSON-INDEX unchanged"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "pull requests 674 (this lane's) and 675 (bad trips) merged; no new issue or review comments since 01:05 UTC"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "no edits by anyone else to this lane's handoff or questions page; main 6410fcf2f merged (the rules' built files rebuilt from TREE.md)"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "no queued notifications; the cloud environment restarted once mid-turn, files intact"
+    }
+   ],
+   "items": [
+    {
+     "item": "his 'ok continue until you need my help as usual' of 2026-12-08 01:24 UTC",
+     "outcome": "x1208b: the Aftermath, magnesium and zinc, Strategy B's line in (Human High); the Goal and Instructions lines cut; card 92 (the Shield's sulforaphane and NAC lines); lessons v4 blind 0/6"
+    }
+   ],
+   "recorded_utc": "2026-12-08T01:41Z"
   }
  ]
 }

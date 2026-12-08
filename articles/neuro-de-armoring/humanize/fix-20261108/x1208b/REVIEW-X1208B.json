@@ -1,0 +1,72 @@
+{
+ "format": "joel-suggestion-review-v1",
+ "review_id": "neuro-de-armoring-cards-20261208-x1208b",
+ "title": "Neuro De-Armoring, 8 December: one card, the Shield's sulforaphane and NAC lines",
+ "intro": [
+  "The whole article as it stands. In since your last answers: the Aftermath, the magnesium and zinc lines and Strategy B's line, written plainly (each Human High); the Shield's Goal line and the Jammer's Instructions line are cut, since the heading and the scenarios say what they said. One card: the sulforaphane and NAC lines, where my tries still read AI."
+ ],
+ "git_file": "articles/neuro-de-armoring/humanize/fix-20261108/x1208b/REVIEW-X1208B.html",
+ "article": {
+  "file": "articles/neuro-de-armoring/humanize/HUMANIZED-SO-FAR.md",
+  "sha256": "71590474ab660290f9b19080240521a195cb775c9a1bf677ac00b461186bd008"
+ },
+ "whole": {
+  "file": "articles/neuro-de-armoring/humanize/HUMANIZED-SO-FAR.md",
+  "sha256": "71590474ab660290f9b19080240521a195cb775c9a1bf677ac00b461186bd008"
+ },
+ "built": "2026-12-08T01:39:10Z",
+ "links": {
+  "guide": "https://ibogaqueen.substack.com/p/trauma-and-addiction-why-neurological",
+  "guide_label": "your live post",
+  "review": "https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1208b/REVIEW-X1208B.md"
+ },
+ "types": {
+  "teach": {
+   "label": "For you to teach me",
+   "about": "A text whose Pangram tries are spent below High: my best tested try, what it reads, and room for yours."
+  }
+ },
+ "suggestions": [
+  {
+   "id": "W-SHIELD-SN",
+   "type": "teach",
+   "advice": "approve",
+   "approve_label": "use my try anyway",
+   "title": "The Glutamate Shield's sulforaphane and NAC lines: my tries still read AI",
+   "whose": "model text (the post)",
+   "spans": [
+    {
+     "block": 107,
+     "start": 0,
+     "end": 87
+    },
+    {
+     "block": 109,
+     "start": 0,
+     "end": 60
+    }
+   ],
+   "edits": [
+    {
+     "block": 107,
+     "before": "Sulforaphane from 1 cup of broccoli sprouts (which also contain the myrosinase needed).",
+     "after": "Broccoli sprouts are the easy way to get sulforaphane, and about 1 cup a day is enough, since the sprouts also have the myrosinase enzyme your body needs to make it."
+    },
+    {
+     "block": 109,
+     "before": "NAC: 1.8–2.4g (divided doses). Turns down glutamate release.",
+     "after": "NAC (N-acetylcysteine) works on the glutamate side too, by turning down how much of it your neurons release, and you can take 1.8–2.4g a day, split up into a few doses."
+    }
+   ],
+   "what": "The two list lines said to the reader: where the sulforaphane comes from and how much, and what NAC does and its dose, split over the day.",
+   "why": "The sulforaphane line reads Human High in its own window ([the check](https://www.pangram.com/history/30307fbb-679e-4a3e-9a3f-dfe58679a470)), but the Function paragraph after it, which reads well by itself, breaks into Medium and Low windows with it. The NAC line read AI in three wordings, and it turns your agmatine paragraph after it AI too ([the check](https://www.pangram.com/history/ef6fa855-aec7-49f0-add6-55bc4e8162c2)).",
+   "reading": "As it stands: AI, inside a larger text ([the check](https://www.pangram.com/history/a60f535c-73f5-4636-9776-9f2c89fe952d)).",
+   "tested": "My NAC try with your agmatine paragraph: AI 100% ([the check](https://www.pangram.com/history/54f069a0-0714-4b31-afa6-1e6054832fae)); the sulforaphane try with its Function paragraph: Human, High, Medium and Low windows ([the check](https://www.pangram.com/history/30307fbb-679e-4a3e-9a3f-dfe58679a470)).",
+   "stays": "1 cup of broccoli sprouts with their myrosinase; NAC at 1.8–2.4g a day in divided doses; that it turns down glutamate release.",
+   "deciding": "I can't find any more AI tells here; these are the ones I fixed: the \"Sulforaphane from ...\" fragment; NAC as a label, a dose and a slogan (\"NAC: 1.8–2.4g (divided doses). Turns down glutamate release.\"); in my tries, \"you can take\" and \"the dose is\" orders, and NAC said as one more item with no lead-in from the sulforaphane before it. Can you help show me the tells I'm missing?",
+   "advice_note": "Revise with your version if you can; mine reads AI, so I wouldn't use it.",
+   "ask_because": "tries spent: the NAC line's last two tries missed and I can't say why (the ledger stops me there)",
+   "found_by": "The Glutamate Shield, 8 December (x1208b)"
+  }
+ ]
+}

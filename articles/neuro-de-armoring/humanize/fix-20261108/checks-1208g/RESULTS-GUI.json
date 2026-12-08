@@ -1,0 +1,38 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "mAft3": {
+   "uuid": "fae58459-7cda-42df-b36d-5e925c27955f",
+   "at": "2026-12-08T01:38:05Z",
+   "headline": "AI Detected",
+   "ai": 0.38704943656921387,
+   "words": 115,
+   "windows": [
+    [
+     "Human",
+     "High",
+     21,
+     "As the armor breaks down, you'll start to notice something that can be frightening at first, although it's beautiful."
+    ],
+    [
+     "Human",
+     "Low",
+     40,
+     "Van der Kolk calls it interoception, the ability to \"feel\" your own body again, and since you've likely been numb for years, living in your head to avoid the pain in your chest, it can come as a shock."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     22,
+     "As the dopamine armor fades, you'll start to feel your heart beat, your gut churn, and the wind on your skin"
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     32,
+     ". Try not to mistake this sensitivity for anxiety, because it isn't a sign that something's wrong. It's your body coming back to life, so welcome it when it happens"
+    ]
+   ]
+  }
+ }
+}
