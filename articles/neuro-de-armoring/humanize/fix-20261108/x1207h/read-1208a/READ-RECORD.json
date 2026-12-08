@@ -1,0 +1,233 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "articles/neuro-de-armoring/humanize/fix-20261108/x1207h/read-1208a-REWRITE.md",
+ "coverage": [
+  "2bdebe4f805e5870",
+  "40a321dbd56bf7af",
+  "607f1557640034ff",
+  "7f939b9149645827",
+  "a0f3defdafdec9be",
+  "ab8739d53bc2f708",
+  "b0c55a225e840794",
+  "b221180d343d0c35",
+  "bf12f3cae83be762",
+  "d379b70c6bc15995",
+  "e1730465d1e3edff",
+  "ef2be6d73bbedf7e",
+  "efb6c4ada8a23671"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 1,
+   "kind": "lost",
+   "block_hashes": [
+    "ef2be6d73bbedf7e"
+   ],
+   "now": "Symptoms: If you feel numb, bored, or you have the urge to relapse, those can all be related to DeltaFosB still holding the armor in place (see section C), which can leave you feeling \"dead\" inside.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.2",
+   "severity": 2,
+   "kind": "lost",
+   "block_hashes": [
+    "2bdebe4f805e5870"
+   ],
+   "now": "Step 1: While many people feeling like this will tend to reach for a stimulant (even a healthy one like cordyceps mushrooms), UMP is the add-on to try first, if your Void matches the dopamine receptor burnout (DAWS) pattern described in the UMP section, with weak dreams and visuals and a high tolera",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.3",
+   "severity": 2,
+   "kind": "lost",
+   "block_hashes": [
+    "2bdebe4f805e5870"
+   ],
+   "now": "If your Void is more related to poor sleep and a low mood that lacks warmth, try 5-HTP at night instead (see the 5-HTP section), although not at the same time as UMP.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.4",
+   "severity": 1,
+   "kind": "lost",
+   "block_hashes": [
+    "7f939b9149645827"
+   ],
+   "now": "Step 2: Take a shower as hot as you can safely handle for 3 minutes, then turn it to max cold for 1 minute, and do that 3 times, always ending on cold.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.5",
+   "severity": 1,
+   "kind": "vaguer",
+   "block_hashes": [
+    "bf12f3cae83be762"
+   ],
+   "now": "Step 3: If the showers aren't enough, you can microdose mushrooms or iboga (see the Nuclear Option for which ones and how much).",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.6",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "efb6c4ada8a23671"
+   ],
+   "now": "Agmatine is an optional add-on in this phase, dosed as in the Glutamate Shield.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.7",
+   "severity": 2,
+   "kind": "vaguer",
+   "block_hashes": [
+    "efb6c4ada8a23671"
+   ],
+   "now": "If you add it, do it on a day when you're not starting any of the other suggestions, so you can tell what the agmatine itself is doing.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.8",
+   "severity": 2,
+   "kind": "lost",
+   "block_hashes": [
+    "b221180d343d0c35"
+   ],
+   "now": "If PS leaves you feeling flat, or even more wired, that's a sign you're probably not mainly suffering from high-cortisol, or for whatever reason you just don't respond to PS, so drop it.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.9",
+   "severity": 1,
+   "kind": "lost",
+   "block_hashes": [
+    "a0f3defdafdec9be"
+   ],
+   "now": "Rescue: DMSO (or niacin if you can handle the heat flush) + Systema breathing + Chantress Seba or other music + Tetris/Color Path for acute attacks.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.10",
+   "severity": 2,
+   "kind": "vaguer",
+   "block_hashes": [
+    "ab8739d53bc2f708"
+   ],
+   "now": "If you're not wired anymore, you can reduce or stop the PS and the agmatine here, as they would only add to the numbness (see Part 2 and the Glutamate Shield).",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.11",
+   "severity": 2,
+   "kind": "lost",
+   "block_hashes": [
+    "ab8739d53bc2f708"
+   ],
+   "now": "You can still take either as needed for acute emotional storms.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.12",
+   "severity": 1,
+   "kind": "vaguer",
+   "block_hashes": [
+    "b0c55a225e840794"
+   ],
+   "now": "Start the UMP trial first in this Void phase if you have DAWS symptoms (the UMP section says who it's for, and the dose).",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.13",
+   "severity": 2,
+   "kind": "lost",
+   "block_hashes": [
+    "b0c55a225e840794"
+   ],
+   "now": "Keep in mind that your old dose of psychedelics may hit a lot harder if UMP is what your receptors needed to work correctly, so be careful to start low at first.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.14",
+   "severity": 1,
+   "kind": "vaguer",
+   "block_hashes": [
+    "607f1557640034ff"
+   ],
+   "now": "On the other hand, if your Void phase looks more like a serotonin bottleneck, you can trial 5-HTP at this point (see who it's for in the 5-HTP section, along with the dose and the list of things you can't combine it with).",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "his",
+   "his Scenario C; his Fix starts straight at Step 1",
+   1
+  ],
+  "F1.2": [
+   "his",
+   "his Scenario C names cordyceps as the stimulant people reach for, and makes UMP the one to try first",
+   2
+  ],
+  "F1.3": [
+   "his",
+   "his Scenario C keeps 'not at the same time as UMP' and drops the trip-strength line I had",
+   2
+  ],
+  "F1.4": [
+   "his",
+   "the shower reasons changed on card W-SCEN-C, which he revised and kept them in",
+   1
+  ],
+  "F1.5": [
+   "his",
+   "his Scenario C points to the Nuclear Option, which gives 100-300mg",
+   1
+  ],
+  "F1.6": [
+   "not",
+   "a reading of the excerpt, not the article: in the article the agmatine line sits in Weeks 1-2, after the supplement list, not after Scenario C",
+   1
+  ],
+  "F1.7": [
+   "his",
+   "his Weeks 1-2: 'your organization was wrong, you had unnecessary detailed listicle'",
+   2
+  ],
+  "F1.8": [
+   "his",
+   "his Weeks 1-2 version; the agmatine stop signs stay in his Glutamate Shield paragraph ('Stop right away at any of the stop signs in the Agmatine Warning at the top'), which the line before points to; said to him in the report",
+   2
+  ],
+  "F1.9": [
+   "his",
+   "his 'let's change the fire to: DMSO (or niacin if you can handle the heat flush)'; 'The Fire' is named nowhere else",
+   1
+  ],
+  "F1.10": [
+   "his",
+   "his Weeks 3-7; in the article 'here' follows the Weeks 3-7 heading and his paragraph about this phase",
+   2
+  ],
+  "F1.11": [
+   "his",
+   "his advice change: 'also fixed some of the advice'",
+   2
+  ],
+  "F1.12": [
+   "his",
+   "his Weeks 3-7, pointing to the UMP section for the dose",
+   1
+  ],
+  "F1.13": [
+   "his",
+   "his advice change; the rule not to take UMP on a trip day, and to start with a third of the old dose, stays at the top of the article",
+   2
+  ],
+  "F1.14": [
+   "his",
+   "his Weeks 3-7, pointing to the 5-HTP section",
+   1
+  ]
+ }
+}

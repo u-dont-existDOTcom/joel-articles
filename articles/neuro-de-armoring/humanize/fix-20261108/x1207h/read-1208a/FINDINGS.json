@@ -1,0 +1,396 @@
+{
+ "summary": {
+  "readers_missing": [],
+  "totals": {
+   "1": {
+    "parsed": 14,
+    "total_line": 14
+   }
+  },
+  "findings": 14,
+  "by_severity": {
+   "1": 7,
+   "2": 7
+  },
+  "by_kind": {
+   "lost": 8,
+   "vaguer": 5,
+   "unclear": 1
+  },
+  "same_as_original": [],
+  "owner_words": [],
+  "not_found": [],
+  "paragraphs": 13,
+  "paragraphs_hit": {
+   "1": 10,
+   "2": 5,
+   "3": 0
+  }
+ },
+ "findings": [
+  {
+   "id": "F1.1",
+   "part": 1,
+   "now": "Symptoms: If you feel numb, bored, or you have the urge to relapse, those can all be related to DeltaFosB still holding the armor in place (see section C), which can leave you feeling \"dead\" inside.",
+   "published": "You need to force a spark. We will utilize the science of hot and cold showers as a vascular pump, and plant medicine as needed:",
+   "kind": "lost",
+   "severity": 1,
+   "why": "NOW goes straight from the mechanism to \"The Fix:\" and no longer says what the fix is for (forcing a spark) or announces its two tools (showers, then plant medicine as needed).",
+   "now_found": 1.0,
+   "now_blocks": [
+    1
+   ],
+   "where": [
+    "Scenario C, and Part 5: THE TIMELINE, Weeks 1–2 and Weeks 3–7 (the changed lines), P1"
+   ],
+   "block_hashes": [
+    "ef2be6d73bbedf7e"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    2
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.2",
+   "part": 1,
+   "now": "Step 1: While many people feeling like this will tend to reach for a stimulant (even a healthy one like cordyceps mushrooms), UMP is the add-on to try first, if your Void matches the dopamine receptor burnout (DAWS) pattern described in the UMP section, with weak dreams and visuals and a high tolerance to psychedelics.",
+   "published": "If the Void is mostly fatigue and low stamina, cordyceps mushrooms give some people a gentle lift.",
+   "kind": "lost",
+   "severity": 2,
+   "why": "PUBLISHED offered cordyceps as a third option for a Void that is mostly fatigue and low stamina; NOW only names it as an example of the stimulant people wrongly reach for, so that option and its condition are gone.",
+   "now_found": 1.0,
+   "now_blocks": [
+    3
+   ],
+   "where": [
+    "Scenario C, and Part 5: THE TIMELINE, Weeks 1–2 and Weeks 3–7 (the changed lines), P3"
+   ],
+   "block_hashes": [
+    "2bdebe4f805e5870"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    3
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.3",
+   "part": 1,
+   "now": "If your Void is more related to poor sleep and a low mood that lacks warmth, try 5-HTP at night instead (see the 5-HTP section), although not at the same time as UMP.",
+   "published": "Do not start both together, and do not use either to force stronger psychedelic effects.",
+   "kind": "lost",
+   "severity": 2,
+   "why": "The warning not to use UMP or 5-HTP to force stronger psychedelic effects is dropped, and \"not at the same time as UMP\" after \"instead\" can be read as a time of day rather than \"don't start both together\".",
+   "now_found": 1.0,
+   "now_blocks": [
+    3
+   ],
+   "where": [
+    "Scenario C, and Part 5: THE TIMELINE, Weeks 1–2 and Weeks 3–7 (the changed lines), P3"
+   ],
+   "block_hashes": [
+    "2bdebe4f805e5870"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    3
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.4",
+   "part": 1,
+   "now": "Step 2: Take a shower as hot as you can safely handle for 3 minutes, then turn it to max cold for 1 minute, and do that 3 times, always ending on cold.",
+   "published": "This relaxes muscles and induces mild hyperthermia, signaling the body to start producing repair proteins (HSPs/PI31). / This provides the acute stress spike needed to activate the transport motors (p38 MAPK).",
+   "kind": "lost",
+   "severity": 1,
+   "why": "The two reasons PUBLISHED gave for the heat and the cold (repair proteins, then the stress spike that activates the transport motors) are gone, replaced by mood and dopamine studies that make a different point.",
+   "now_found": 1.0,
+   "now_blocks": [
+    4
+   ],
+   "where": [
+    "Scenario C, and Part 5: THE TIMELINE, Weeks 1–2 and Weeks 3–7 (the changed lines), P4"
+   ],
+   "block_hashes": [
+    "7f939b9149645827"
+   ],
+   "pub_found": 0.5,
+   "pub_blocks": [
+    4
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.5",
+   "part": 1,
+   "now": "Step 3: If the showers aren't enough, you can microdose mushrooms or iboga (see the Nuclear Option for which ones and how much).",
+   "published": "Fun with fungi: If the showers aren't enough, you can microdose Hillbilly or Mazatapec (balanced, happy, spiritual) shroom strains (100-300mg daily).",
+   "kind": "vaguer",
+   "severity": 1,
+   "why": "The mushroom dose (100-300mg daily) is replaced by a pointer to another section, while the iboga dose is still given a few lines later, so the reader has the amount for one and not the other.",
+   "now_found": 1.0,
+   "now_blocks": [
+    6
+   ],
+   "where": [
+    "Scenario C, and Part 5: THE TIMELINE, Weeks 1–2 and Weeks 3–7 (the changed lines), P6"
+   ],
+   "block_hashes": [
+    "bf12f3cae83be762"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    8
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.6",
+   "part": 1,
+   "now": "Agmatine is an optional add-on in this phase, dosed as in the Glutamate Shield.",
+   "published": "Optional add-on: agmatine, dosed as in the Glutamate Shield.",
+   "kind": "unclear",
+   "severity": 1,
+   "why": "\"this phase\" follows Step 3 of the Void fix, so it reads as the Void phase, yet three paragraphs later the reader is told to reduce or stop agmatine \"here\" because it adds to the numbness.",
+   "now_found": 1.0,
+   "now_blocks": [
+    7
+   ],
+   "where": [
+    "Scenario C, and Part 5: THE TIMELINE, Weeks 1–2 and Weeks 3–7 (the changed lines), P7"
+   ],
+   "block_hashes": [
+    "efb6c4ada8a23671"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    10
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.7",
+   "part": 1,
+   "now": "If you add it, do it on a day when you're not starting any of the other suggestions, so you can tell what the agmatine itself is doing.",
+   "published": "Don't add it on the same day you start PS, start D-Serine, change your NAC dose, begin keto, microdose, or start anything else major, so you can tell what each one does.",
+   "kind": "vaguer",
+   "severity": 2,
+   "why": "The concrete list (PS, D-Serine, a NAC dose change, keto, microdosing, anything else major) becomes \"the other suggestions\", which a reader can't pin down and which doesn't cover a dose change or things outside this passage.",
+   "now_found": 1.0,
+   "now_blocks": [
+    7
+   ],
+   "where": [
+    "Scenario C, and Part 5: THE TIMELINE, Weeks 1–2 and Weeks 3–7 (the changed lines), P7"
+   ],
+   "block_hashes": [
+    "efb6c4ada8a23671"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    10
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.8",
+   "part": 1,
+   "now": "If PS leaves you feeling flat, or even more wired, that's a sign you're probably not mainly suffering from high-cortisol, or for whatever reason you just don't respond to PS, so drop it.",
+   "published": "If agmatine gives you any of its stop signs (the Agmatine Warning at the top)--drop it.",
+   "kind": "lost",
+   "severity": 2,
+   "why": "The matching rule for agmatine (drop it at any of its stop signs, with the pointer to the Agmatine Warning) is gone from NOW.",
+   "now_found": 1.0,
+   "now_blocks": [
+    9
+   ],
+   "where": [
+    "Scenario C, and Part 5: THE TIMELINE, Weeks 1–2 and Weeks 3–7 (the changed lines), P9"
+   ],
+   "block_hashes": [
+    "b221180d343d0c35"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    11
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.9",
+   "part": 1,
+   "now": "Rescue: DMSO (or niacin if you can handle the heat flush) + Systema breathing + Chantress Seba or other music + Tetris/Color Path for acute attacks.",
+   "published": "Rescue: \"The Fire\" + Systema breathing + Chantress Seba or other music + Tetris/Color Path for acute attacks.",
+   "kind": "lost",
+   "severity": 1,
+   "why": "The named item \"The Fire\" is replaced by DMSO or niacin with no mention of the name, so a reader can't tell from this passage that it is the same thing, or find it in the article under that name.",
+   "now_found": 1.0,
+   "now_blocks": [
+    10
+   ],
+   "where": [
+    "Scenario C, and Part 5: THE TIMELINE, Weeks 1–2 and Weeks 3–7 (the changed lines), P10"
+   ],
+   "block_hashes": [
+    "a0f3defdafdec9be"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    13
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.10",
+   "part": 1,
+   "now": "If you're not wired anymore, you can reduce or stop the PS and the agmatine here, as they would only add to the numbness (see Part 2 and the Glutamate Shield).",
+   "published": "Protocol: Reduce or stop phosphatidylserine here. This phase is low-drive and gray by design--you do not want to keep blunting cortisol in an already-flattened system, or you'll deepen the numbness. PS was for the anxiety phase; the Void phase needs the opposite. (If you never felt the wired/high-cortisol state in Weeks 1–2, you probably shouldn't have been on PS at all.)",
+   "kind": "vaguer",
+   "severity": 2,
+   "why": "A firm instruction for the Void phase becomes a conditional \"you can\", \"here\" has nothing nearby to refer to, and the point that someone who was never wired in Weeks 1–2 shouldn't have been on PS at all is dropped.",
+   "now_found": 1.0,
+   "now_blocks": [
+    11
+   ],
+   "where": [
+    "Scenario C, and Part 5: THE TIMELINE, Weeks 1–2 and Weeks 3–7 (the changed lines), P11"
+   ],
+   "block_hashes": [
+    "ab8739d53bc2f708"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    14
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.11",
+   "part": 1,
+   "now": "You can still take either as needed for acute emotional storms.",
+   "published": "Also stop agmatine here unless it is unmistakably helping acute glutamate storms without worsening flatness.",
+   "kind": "lost",
+   "severity": 2,
+   "why": "PUBLISHED's narrow exception was for agmatine only, only if it unmistakably helps glutamate storms and doesn't worsen flatness; NOW gives an open as-needed permission for both PS and agmatine, with \"emotional\" for \"glutamate\" and no condition.",
+   "now_found": 1.0,
+   "now_blocks": [
+    11
+   ],
+   "where": [
+    "Scenario C, and Part 5: THE TIMELINE, Weeks 1–2 and Weeks 3–7 (the changed lines), P11"
+   ],
+   "block_hashes": [
+    "ab8739d53bc2f708"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    15
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.12",
+   "part": 1,
+   "now": "Start the UMP trial first in this Void phase if you have DAWS symptoms (the UMP section says who it's for, and the dose).",
+   "published": "UMP trial if the Void looks like DAWS: 150–300mg UMP in the morning with food for 3–7 days, with choline + DHA/EPA in place.",
+   "kind": "vaguer",
+   "severity": 1,
+   "why": "The dose and how to take it (150–300mg, in the morning, with food) are replaced by a pointer, and \"first\" doesn't say before what.",
+   "now_found": 1.0,
+   "now_blocks": [
+    12
+   ],
+   "where": [
+    "Scenario C, and Part 5: THE TIMELINE, Weeks 1–2 and Weeks 3–7 (the changed lines), P12"
+   ],
+   "block_hashes": [
+    "b0c55a225e840794"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    16
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.13",
+   "part": 1,
+   "now": "Keep in mind that your old dose of psychedelics may hit a lot harder if UMP is what your receptors needed to work correctly, so be careful to start low at first.",
+   "published": "Do not take UMP on the same day as a psychedelic trip, and assume old psychedelic doses may become too strong if sensitivity returns.",
+   "kind": "lost",
+   "severity": 2,
+   "why": "The rule not to take UMP on the same day as a psychedelic trip is gone; only the warning about old doses remains.",
+   "now_found": 1.0,
+   "now_blocks": [
+    12
+   ],
+   "where": [
+    "Scenario C, and Part 5: THE TIMELINE, Weeks 1–2 and Weeks 3–7 (the changed lines), P12"
+   ],
+   "block_hashes": [
+    "b0c55a225e840794"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    16
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.14",
+   "part": 1,
+   "now": "On the other hand, if your Void phase looks more like a serotonin bottleneck, you can trial 5-HTP at this point (see who it's for in the 5-HTP section, along with the dose and the list of things you can't combine it with).",
+   "published": "5-HTP trial if the bottleneck looks serotonergic: 50mg at night for 2–3 nights, then 100mg if that clearly helped without side effects, for as long as it benefits you, with optional P5P 10–20mg in the morning. Best fit: poor sleep, low mood warmth, nighttime rumination, or TPH2-style serotonin synthesis bottleneck. Do not use with serotonergic medications/supplements, ayahuasca/harmalas, iboga, MDMA, DXM, or tramadol.",
+   "kind": "vaguer",
+   "severity": 1,
+   "why": "The whole trial (starting dose, step up, P5P, best fit, and the named things not to combine it with, iboga among them though Step 3 just suggested iboga) is reduced to a pointer, so the passage no longer gives the steps or the warning itself.",
+   "now_found": 1.0,
+   "now_blocks": [
+    13
+   ],
+   "where": [
+    "Scenario C, and Part 5: THE TIMELINE, Weeks 1–2 and Weeks 3–7 (the changed lines), P13"
+   ],
+   "block_hashes": [
+    "607f1557640034ff"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    17
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  }
+ ]
+}

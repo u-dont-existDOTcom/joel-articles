@@ -3105,6 +3105,41 @@
     }
    ],
    "recorded_utc": "2026-12-07T23:16Z"
+  },
+  {
+   "turn": "2026-12-08T00:52Z",
+   "lines_of_work": [
+    "neuro de-armoring"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "no new items (latest 2026-11-06-open-pull-request-outcomes.md, in the ledger); UDA main ea2142c, AGENTS.md and LESSON-INDEX unchanged"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "pull requests 672 (this lane's) and 673 (bad trips) merged; no new issues, pull requests, issue or review comments since 00:52 UTC"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "no edits by anyone else to this lane's handoff or questions page; main 495b1ad3f merged"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "no queued notifications"
+    }
+   ],
+   "items": [
+    {
+     "item": "his answers of 2026-12-08 00:52 UTC to cards 88-91 (his Scenario C, The Fire as DMSO or niacin, his Weeks 1-2 and Weeks 3-7 lines)",
+     "outcome": "all in through the owner path (x1207h, compare read PASS); lesson neuro-2026-12-08a; blind replays 0/6, three regression cases open"
+    }
+   ],
+   "recorded_utc": "2026-12-08T01:04Z"
   }
  ]
 }
