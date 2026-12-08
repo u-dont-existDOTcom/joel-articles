@@ -6,7 +6,8 @@ lesson bad-trips-2026-12-08l: "When Talk Turns to Harm", four paragraphs of his 
 A section is a heading and every block under it up to the next heading of any level, images and embeds left out. Its
 words are counted on the text as Pangram gets it (humanize/h91-20261201/run.py, plain()). A check counts for a section
 when the ledger's SHA-256 of the checked text, which is of its test file's markdown, is the section's as the guide has
-it now.
+it now. His own checks count too: humanize/h91-20261201/HIS-CHECKS.json holds the text he checked and what Pangram read,
+matched with spaces at the ends of lines ignored (his of "When Talk Turns to Harm", 2026-12-08, left two).
 
   python3 articles/bad-trips/tools/section_checks.py                  the table (stdout), newest check per section
   python3 articles/bad-trips/tools/section_checks.py --texts BATCH    write TEST-sec<NN>.txt for every section of 50
@@ -54,6 +55,20 @@ def results():
     return out
 
 
+def norm_sha(text):
+    """SHA-256 of a text with spaces at line ends and at its ends taken off: how his checks are matched."""
+    return hashlib.sha256('\n'.join(x.rstrip() for x in text.strip().split('\n')).encode('utf-8')).hexdigest()
+
+
+def his_checks():
+    """normalized sha256 of a text he checked -> a result row in the ledger's shape."""
+    f = H91 / 'HIS-CHECKS.json'
+    out = {}
+    for c in (json.loads(f.read_text(encoding='utf-8'))['checks'] if f.exists() else []):
+        out[norm_sha(c['text'])] = dict(c, type='result', by='Joel')
+    return out
+
+
 def reading(r):
     w = r.get('windows')
     if isinstance(w, str):
@@ -83,10 +98,10 @@ def main():
     ap.add_argument('--texts')
     ap.add_argument('--md')
     a = ap.parse_args()
-    secs, res = sections(), results()
+    secs, res, his = sections(), results(), his_checks()
     rows, todo = [], []
     for s in secs:
-        r = res.get(s['sha'])
+        r = res.get(s['sha']) or his.get(norm_sha('\n\n'.join(s['md'])))
         if s['body'] == 0:
             state = 'no text of its own'
         elif s['words'] < 50:
@@ -95,7 +110,7 @@ def main():
             state = 'not checked whole'
             todo.append(s)
         else:
-            state = ('High' if high(r) else 'below High') + ' | ' + reading(r) + ' | ' + (r.get('link') or '')
+            state = ('High' if high(r) else 'below High') + ' | ' + reading(r) + (', his check' if r.get('by') else '') + ' | ' + (r.get('link') or '')
         rows.append((s, state))
     if a.texts:
         keys = []

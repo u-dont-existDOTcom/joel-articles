@@ -1,0 +1,21 @@
+{
+ "about": "His own Pangram checks of whole sections, with the text he checked, so tools/section_checks.py can count them. Each comes from his message (the file named in \"from\"); the reading is read from his Pangram history.",
+ "checks": [
+  {
+   "link": "https://www.pangram.com/history/1d85f85a-5548-4205-b989-aded18f4d914",
+   "at": "2026-12-08T21:19:56Z",
+   "from": "articles/bad-trips/review/r74/ANSWERS-R74-20261208-2127.json (card HARM, his version and comment)",
+   "section": "When Talk Turns to Harm",
+   "headline": "Human Written",
+   "likelihood": 0.0,
+   "windows": [
+    {
+     "label": "Human",
+     "confidence": "High",
+     "words": 275
+    }
+   ],
+   "text": "### When Talk Turns to Harm\n\nWhen somebody says, \"I am God, so I can kill,\" don't just nod along or assume it's a joke (unless it obviously is). Showing understanding is a good starting place to defuse the threat, because often the real issue is the person feels like nobody could possibly understand how they feel. We have a natural urge to stand up to delusions and threats, but we don't want to prove them right that this requires a fight. We can start from what they believe, like so: \"Yes, I know you are God. God is in everyone, so every body is sacred.\" \n\nOr I might say: \"It's wonderful if you are touching something divine. I always think of the apostle Paul when he said that God's peace surpasses all understanding. So it doesn't ask for violence as a test.\" \n\nIf the sweet talk fails, switch focus to calmly get anybody who might be a target away from the tripper (but not away from others who can defend them). Meanwhile, keep an eye on the exit options for yourself. The distressed tripper should not feel cornered or mocked. If a weapon is in their hand or close by, carefully assess the safety and practicality of removing it if doing so may result in escalation.\n\nIf it comes to calling emergency services, keep your request short and to the point. I might say something like, \"Someone here is in a mental-health crisis. They've threatened to hurt other people [and explain if they can get to a weapon]. Can you send people trained for a crisis, or an ambulance, to help calm them down?\""
+  }
+ ]
+}

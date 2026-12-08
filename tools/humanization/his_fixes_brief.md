@@ -698,6 +698,18 @@ that still reads the first way.
    included, and a colon followed by three words or fewer ("one simple signal: love is here."), and say which neighbor
    it joins (articles/bad-trips/humanize/h91-20261201/RESULTS-H117.md).
 
+62. **Instructions that never say why.** "When Talk Turns to Harm", four paragraphs of his own that each read High alone, read
+   AI 100% as a section, and 24 wording tries of mine kept it there. His fix (2026-12-08, round 74; Human, High 275 in one window,
+   https://www.pangram.com/history/1d85f85a-5548-4205-b989-aded18f4d914) put in why the advice works ("because often the real
+   issue is the person feels like nobody could possibly understand how they feel") and named the reader's first urge and why
+   it goes wrong ("We have a natural urge to stand up to delusions and threats, but we don't want to prove them right that this
+   requires a fight"). Without those two sentences his version read AI 100% in six windows
+   (https://www.pangram.com/history/e2e847b0-d4e4-4eb7-bbfb-3fcea867fa0c). He cut a second line to say, the examples of what
+   not to say, and two weapon sentences of three; two orders became the goal they serve ("The distressed tripper should not
+   feel cornered or mocked"). "pangram really hates the instruction manual style. that's ok because people also hate it. what
+   flips pangram human and reads better is to explain why we are giving these instructions while giving them ... ask questions
+   or answer questions in the process, show how the instructions might be unexpected, wrong, surprising."
+
 When the text is a rewrite of another, also mark every detail, reason or line it adds that the text it rewrites and its
 section don't already hold (lesson romance-2026-11-22f: a blind rewrite added "my month with a bad knee", a month he never
 gave; his rule: "don't confabulate things about my life").

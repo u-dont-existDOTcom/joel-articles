@@ -571,13 +571,13 @@ Whether you're the tripper or the sitter, the task is to send love to the one wh
 
 ### When Talk Turns to Harm
 
-When somebody says, "I am God, so I can kill," take it as a sign they could really hurt someone. To lead them back to not hurting anyone, start from what they believe, like the script below does: "Yes, I know you are God. God is in everyone, so every body is sacred." If instead you argue, that can make them dig in to prove they're God, so don't tell them "No you're not" or "That's delusional." And the other failing alternative, just nodding along, might let them think you're okay with them hurting someone.
+When somebody says, "I am God, so I can kill," don't just nod along or assume it's a joke (unless it obviously is). Showing understanding is a good starting place to defuse the threat, because often the real issue is the person feels like nobody could possibly understand how they feel. We have a natural urge to stand up to delusions and threats, but we don't want to prove them right that this requires a fight. We can start from what they believe, like so: "Yes, I know you are God. God is in everyone, so every body is sacred."
 
-Here are some other useful lines I might say: "It's wonderful if you are touching something divine. I always think of the apostle Paul when he said that God's peace surpasses all understanding. So it doesn't ask for violence as a test." and "Tonight the commandment we obey is no harm, no need to prove anything, no mission to complete other than to get some rest."
+Or I might say: "It's wonderful if you are touching something divine. I always think of the apostle Paul when he said that God's peace surpasses all understanding. So it doesn't ask for violence as a test."
 
-When they keep talking about doing harm to others, shift your focus from philosophy to safety. Create distance between the tripper and anybody who might be a target, while also keeping your own path to an exit. Don't block, or crowd them, and obviously don't threaten or mock them. Don't attempt to physically wrestle away a weapon. The only time you should consider physically removing the means of violence would be when it can be done without being noticed and turned into a target.
+If the sweet talk fails, switch focus to calmly get anybody who might be a target away from the tripper (but not away from others who can defend them). Meanwhile, keep an eye on the exit options for yourself. The distressed tripper should not feel cornered or mocked. If a weapon is in their hand or close by, carefully assess the safety and practicality of removing it if doing so may result in escalation.
 
-Be brief and specific when speaking with emergency services. A sample script would be, "Someone is in an altered-state or mental-health crisis. They have threatened to harm others, they may have access to weapons. Please send crisis-trained responders or EMS if available to help with de-escalation."
+If it comes to calling emergency services, keep your request short and to the point. I might say something like, "Someone here is in a mental-health crisis. They've threatened to hurt other people [and explain if they can get to a weapon]. Can you send people trained for a crisis, or an ambulance, to help calm them down?"
 
 ## No Rash Actions
 

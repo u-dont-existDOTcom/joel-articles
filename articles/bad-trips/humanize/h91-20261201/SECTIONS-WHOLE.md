@@ -1,6 +1,6 @@
 # The guide's sections, each checked whole
 
-64 sections; 8 checked whole and High, 4 checked whole and below High, 46 not checked whole yet, 6 too short or with no text of their own. A section is a heading and everything under it up to the next heading. A check counts only if its text is the section as the guide has it now, so a section that changes goes back to "not checked whole".
+64 sections; 9 checked whole and High, 3 checked whole and below High, 46 not checked whole yet, 6 too short or with no text of their own. A section is a heading and everything under it up to the next heading. A check counts only if its text is the section as the guide has it now, so a section that changes goes back to "not checked whole".
 
 | # | Section | Words | Whole-section check |
 | --- | --- | --- | --- |
@@ -48,7 +48,7 @@
 | 42 | Alone at 3 in the Morning | 180 | High: [Human, High 184](https://www.pangram.com/history/c1b88eb9-8079-4c7c-a192-800d0f395b46) |
 | 43 | Anchoring, Not Guruing | 117 | High: [Human, High 120](https://www.pangram.com/history/683693dd-20ca-41f9-b862-bd0d3d538419) |
 | 44 | What to Do and Say | 64 | below High: [Human, High 57 Medium 6](https://www.pangram.com/history/0c983f61-2bf6-40e4-a4be-2c81d638aa1e) |
-| 45 | When Talk Turns to Harm | 297 | below High: [AI 100%, AI High 311](https://www.pangram.com/history/149a9d0e-793f-477c-a678-9f1bdb632d57) |
+| 45 | When Talk Turns to Harm | 275 | High: [Human, High 275, his check](https://www.pangram.com/history/1d85f85a-5548-4205-b989-aded18f4d914) |
 | 46 | No Rash Actions | 121 | High: [Human, High 126](https://www.pangram.com/history/6fc4083a-2b02-4010-ad61-fa1c2867949c) |
 | 47 | If the Trip Feels Amazing | 427 | not checked whole |
 | 48 | Shadow Work | 88 | not checked whole |

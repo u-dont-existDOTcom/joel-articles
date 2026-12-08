@@ -1,0 +1,17 @@
+{
+ "source": "articles/bad-trips/GUIDE-SO-FAR.md",
+ "source_sha256": "560f266d8bf83f047005a73513e3b6b07385597e69b14164e7073eba4e2d3fe5",
+ "parts": [
+  {
+   "part": "A",
+   "title": "Bad trips guide, draft A (temp, delete after)",
+   "payload": "PAYLOAD-A.html",
+   "text": "TEXT-A.txt",
+   "chars": 97412,
+   "words": 16976,
+   "blocks": 325,
+   "payload_sha256": "a7dc1c72bed076e5f94a63d98cdc4d9d8862f8a32c092298a621306ef807d60c",
+   "words_sha256": "f134513c74b95bd95d4c86f72cecf2f6f50bb6ee001d7c92ec2d87a3cb515a60"
+  }
+ ]
+}
