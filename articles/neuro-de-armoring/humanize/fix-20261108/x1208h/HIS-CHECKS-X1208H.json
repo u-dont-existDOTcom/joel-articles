@@ -1,0 +1,25 @@
+{
+ "about": "His own Pangram check pasted with his answers of 2026-12-08 21:52 UTC (card W-SHIELD-CORT's comment box), read back from his account's history (web.pangram.com/api/history/<uuid>/) in the desktop app's browser pane at 21:5x UTC, before it logged out. The prompt is the text as he typed it (trailing spaces his). Fields as coverage.py reads them.",
+ "checks": [
+  {
+   "card": "W-SHIELD-CORT",
+   "step": "his version of the Science paragraph, in two paragraphs",
+   "link": "https://www.pangram.com/history/a34577f2-bcef-4332-a5c6-3487afa85d68",
+   "uuid": "a34577f2-bcef-4332-a5c6-3487afa85d68",
+   "at": "2026-12-08T21:51:39Z",
+   "headline": "Human Written",
+   "ai": 5.773576485250168e-30,
+   "words": 186,
+   "text": "The Science: When you're following Strategy A, the BHB salts you consume will bring their own sodium, which can push your blood pressure up, and so it makes sense to balance that additional sodium impact on your pressure by eating more potassium (Aburto, et al, 2013). \n\nPotassium also helps your brain, as evidenced by one diet trial that showed people who ate more potassium and less sodium ended up in a slightly better mood and less tired (Torres, et al, 2008). Potassium can even ease the mood and behavior problems brought on by corticosteroid drugs. Those drugs act like the stress hormone cortisol that we've been trying to reduce with this protocol. That was shown by Pariury, et al, in 2019, in a study of children with leukemia (13 out of 16 showed improvement). This lines up with folks online saying potassium helped them feel emotions again as well as avoid panic attacks. Thinking and memory tend to be better with more potassium as well, as shown in the Na, et al, 2022 diet study that followed 4,213 Chinese adults over age 50. ",
+   "text_sha256": "e6fe60614bce2a1575b52b04b3be718542f8a8536a2858ce9cf3224360c80f9a",
+   "windows": [
+    [
+     "Human",
+     "High",
+     186,
+     "The Science: When you're following Strategy A, the BHB salts you consume will bring their own sodium, which can push your blood pressure up, and so it makes sense to balance that additional sodium impact on your pressure by eating more potassium (Aburto, et al, 2013). \n\nPotassium also helps your brain, as evidenced by one diet trial that showed people who ate more potassium and less sodium ended up in a slightly better mood and less tired (Torres, et al, 2008). Potassium can even ease the mood and behavior problems brought on by corticosteroid drugs. Those drugs act like the stress hormone cortisol that we've been trying to reduce with this protocol. That was shown by Pariury, et al, in 2019, in a study of children with leukemia (13 out of 16 showed improvement). This lines up with folks online saying potassium helped them feel emotions again as well as avoid panic attacks. Thinking and memory tend to be better with more potassium as well, as shown in the Na, et al, 2022 diet study that followed 4,213 Chinese adults over age 50."
+    ]
+   ]
+  }
+ ]
+}

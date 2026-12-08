@@ -17,6 +17,11 @@ The checks:
   decisions, emrging and accepting changes, funny." The section was "For you to do (no decision needed)" and its two items
   were "Merge this turn's work" and "say "accept 13 and 14", or what to change".
 
+- no open question repeats a card on the marking page (it names a card's id, "card W-..."): the card is the question, in
+  the whole article, and the page only says how many cards wait there, with the link. Joel, 2026-12-08 21:53 UTC (the neuro
+  de-armoring page had questions 95-97 restating cards W-SHIELD-HEADS, W-SHIELD-DOSE and W-SHIELD-CORT): "don't give me
+  question that are just the same as the cards that's double the reading for me for no reason".
+
 render_questions.py runs this and refuses to write the page when it fails.
 Usage: python3 tools/questions_lint.py OWNER-QUESTIONS.md
 """
@@ -26,6 +31,7 @@ import sys
 ASKS = ('unless you say', 'say if', 'say otherwise', 'no answer needed', 'yours to write', 'yours to decide', 'fine by me',
         "if you'd rather", 'if you would rather', 'tell me if', 'let me know', 'your call', 'up to you')
 DECIDES = ('accept', 'decide', 'choose', 'which do you', 'or what to change', 'approve')
+CARD_ID = re.compile(r'\bcards?\s+(?:[A-Z][A-Z0-9]*-)+[A-Z0-9]+\b')
 QUOTED = re.compile(r'"[^"\n]*"|“[^”\n]*”|\([^()\n]*\?\)')
 
 
@@ -58,6 +64,11 @@ def problems(md):
         opts = re.findall(r'(?m)^- ([a-z])\) ', b)
         if len(opts) < 2:
             out.append('question %s has %d lettered options ("- a) ..."); a question needs at least two' % (n, len(opts)))
+        card = CARD_ID.search(b)
+        if card:
+            out.append('question %s repeats %s from the marking page: the card is the question, so say only how many cards '
+                       'wait there, with the link (Joel, 2026-12-08 21:53 UTC: "don\'t give me question that are just the '
+                       'same as the cards that\'s double the reading for me for no reason")' % (n, card.group(0)))
     todo_head = next((h for h in secs if h.startswith('For you to do')), None)
     if todo_head is not None:
         if 'no decision' in todo_head.lower():

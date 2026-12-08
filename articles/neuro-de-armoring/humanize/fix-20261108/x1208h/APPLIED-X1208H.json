@@ -1,0 +1,60 @@
+{
+ "about": "Round x1208h into HUMANIZED-SO-FAR.md: his answers of 2026-12-08 21:52 UTC (ANSWERS-X1208G-20261208-2152.json):\nW-SHIELD-HEADS approved (the Part 3 headings, and the five links to them on their new anchors), W-SHIELD-DOSE approved (my\nwording of his dose sentence, fa9ea817 Human High), and his own Science paragraph from W-SHIELD-CORT's comment (his check\na34577f2, Human High 186, one window).",
+ "runs": [
+  {
+   "headings": [
+    [
+     "## Part 3: THE SHIELD (Flu-Proofing & Voltage Control)",
+     "## Part 3: The Shield (Flu-Proofing & Voltage Control)"
+    ],
+    [
+     "### 1. Electrolytes (Choose Your Path)",
+     "### Electrolytes (Choose Your Path)"
+    ],
+    [
+     "### 2. The Glutamate Shield (Anxiety):",
+     "### The Glutamate Shield"
+    ],
+    [
+     "### 3. The \"Nuclear Option\" (Ethnobotanical)",
+     "### The \"Nuclear Option\" (Ethnobotanical)"
+    ]
+   ],
+   "anchors": [
+    [
+     "/1-electrolytes-choose-your-path)",
+     "/electrolytes-choose-your-path)"
+    ],
+    [
+     "(#2-the-glutamate-shield-anxiety)",
+     "(#the-glutamate-shield)"
+    ],
+    [
+     "/2-the-glutamate-shield-anxiety)",
+     "/the-glutamate-shield)"
+    ],
+    [
+     "/3-the-nuclear-option-ethnobotanical)",
+     "/the-nuclear-option-ethnobotanical)"
+    ]
+   ],
+   "applied": [
+    {
+     "key": "dose",
+     "old": "Agmatine Sulfate (Optional Trial): Try agmatine when your brain is experiencing the hot, itchy, over-reactive kind of storm described in [The Governor](https://ibogaqueen.substack.com/i/181671197/b-the-overheating-cpu-glutamate-excitotoxicity) section. This supplement may be especially helpful for alleviating rumination or compulsions, or if you have nerve pain or inflammation in your body. Start with 250–500mg in the morning or early afternoon for 3 days, and if it clearly cools that hot, reactive feeling down, you can get more benefit by going up to 500mg once or twice a day, but don't go above that.",
+     "new": "Agmatine Sulfate (Optional Trial): Try agmatine when your brain is experiencing the hot, itchy, over-reactive kind of storm described in [The Governor](https://ibogaqueen.substack.com/i/181671197/b-the-overheating-cpu-glutamate-excitotoxicity) section. This supplement may be especially helpful for alleviating rumination or compulsions, or if you have nerve pain or inflammation in your body. I'd start with 250–500mg in the morning or early afternoon for 3 days, and if it clearly cools that hot, reactive feeling down, 500mg once or twice a day can do more, but I wouldn't go above that.",
+     "his": "approved card W-SHIELD-DOSE"
+    },
+    {
+     "key": "science",
+     "old": "The Science: When you're following Strategy A, the BHB salts you consume will bring their own sodium, which can push your blood pressure up, and so it makes sense to balance that additional sodium impact on your pressure by eating more potassium ([Aburto, et al, 2013](https://pubmed.ncbi.nlm.nih.gov/23558164/)). Potassium also helps your brain, as evidenced by one diet trial that showed people who ate more potassium and less sodium ended up in a slightly better mood and less tired ([Torres, et al, 2008](https://pubmed.ncbi.nlm.nih.gov/18466657/)). Thinking and memory tend to be better with more potassium as well, as shown in the [Na, et al, 2022](https://doaj.org/article/335f413ec4a5414d8abb24b26101837e) diet study that followed 4,213 Chinese adults over 50. Potassium can even ease the mood and behavior problems brought on by corticosteroid drugs, which act like the stress hormone cortisol that we've been trying to reduce with this protocol. That was shown by [Pariury, et al, in 2019](https://pubmed.ncbi.nlm.nih.gov/31538841/), in a study of children with leukemia (13 out of 16 showed improvement). This lines up with folks online, who say potassium helped them [feel emotions again](https://www.reddit.com/r/POTS/comments/1go5xl1/did_anybody_notice_how_potassium_makes_you/), or tie their [panic attacks to low potassium](https://www.reddit.com/r/Anxietyhelp/comments/1d52hl6/low_potassium_an_issue_for_anyone/).",
+     "new": "The Science: When you're following Strategy A, the BHB salts you consume will bring their own sodium, which can push your blood pressure up, and so it makes sense to balance that additional sodium impact on your pressure by eating more potassium ([Aburto, et al, 2013](https://pubmed.ncbi.nlm.nih.gov/23558164/)).\n\nPotassium also helps your brain, as evidenced by one diet trial that showed people who ate more potassium and less sodium ended up in a slightly better mood and less tired ([Torres, et al, 2008](https://pubmed.ncbi.nlm.nih.gov/18466657/)). Potassium can even ease the mood and behavior problems brought on by corticosteroid drugs. Those drugs act like the stress hormone cortisol that we've been trying to reduce with this protocol. That was shown by [Pariury, et al, in 2019](https://pubmed.ncbi.nlm.nih.gov/31538841/), in a study of children with leukemia (13 out of 16 showed improvement). This lines up with folks online saying potassium helped them [feel emotions again](https://www.reddit.com/r/POTS/comments/1go5xl1/did_anybody_notice_how_potassium_makes_you/) as well as [avoid panic attacks](https://www.reddit.com/r/Anxietyhelp/comments/1d52hl6/low_potassium_an_issue_for_anyone/). Thinking and memory tend to be better with more potassium as well, as shown in the [Na, et al, 2022](https://doaj.org/article/335f413ec4a5414d8abb24b26101837e) diet study that followed 4,213 Chinese adults over age 50.",
+     "his": "his own words, card W-SHIELD-CORT"
+    }
+   ],
+   "before_sha256": "08c6707c7091c642e832cde7ba2e19c9c1276cb907aa567ab4e02ea2fdfc76f7",
+   "after_sha256": "92a3a3e9f269cc835755ddad40bff8cb3a5537aa0392bf77e3901a895d4ba187",
+   "compare_gate": "PASS"
+  }
+ ]
+}

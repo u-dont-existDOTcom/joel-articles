@@ -710,6 +710,17 @@ that still reads the first way.
    flips pangram human and reads better is to explain why we are giving these instructions while giving them ... ask questions
    or answer questions in the process, show how the instructions might be unexpected, wrong, surprising."
 
+63. **Two reasons in one paragraph, and the evidence out of the order it argues.** The neuro de-armoring potassium Science
+   paragraph, his own (f5a583af), read Medium over its corticosteroid sentence in all three reads of the Shield part, and my
+   split of that sentence read Medium too (https://www.pangram.com/history/b732baed-8990-4599-9c48-31c306661501). His fix
+   (2026-12-08, Human High 186 in one window, https://www.pangram.com/history/a34577f2-bcef-4332-a5c6-3487afa85d68) set the
+   reason that holds only on Strategy A (the BHB salts bring sodium, so balance it with potassium) apart as its own
+   paragraph; the brain evidence followed as the second, with my split of the steroid sentence kept, the forum line said
+   as what people report ("helped them feel emotions again as well as avoid panic attacks"), and the thinking-and-memory
+   study moved from before the steroid study to the end. Which change carried it is not tested. Mark a paragraph that gives
+   the reader two reasons for different readers (one for a strategy, one for everyone), and studies whose order doesn't
+   follow the point being argued.
+
 When the text is a rewrite of another, also mark every detail, reason or line it adds that the text it rewrites and its
 section don't already hold (lesson romance-2026-11-22f: a blind rewrite added "my month with a bad knee", a month he never
 gave; his rule: "don't confabulate things about my life").
