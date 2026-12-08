@@ -1,0 +1,14 @@
+{
+ "mpN": {
+  "scope": "pair",
+  "lineage": "neuro-de-armoring/SHIELD-HEAD2-MPN-X1208G",
+  "name": "\"### The Glutamate Shield for Anxiety\" (what the bracket said, in words) with his NAC and sprouts lines",
+  "text": "### The Glutamate Shield for Anxiety\n\nNAC (N-acetylcysteine) helps glutamate storms by turning down how much glutamate your neurons release. People generally don't take more than 1.8–2.4g NAC per day, split up into a few doses.\n\nBroccoli sprouts are the easy way to get sulforaphane. You can get enough of that by eating about a cup of the sprouts per day.",
+  "chance": 0.55,
+  "tells": "the bracketed one-word tag \"(Anxiety)\" said in words; no number, no colon",
+  "trail": "x1208g; mpH (no number, no bracket) Human High; mpJ (bracket, no number) AI 100%; mpK (number, no bracket) Human below High",
+  "humanized": "no new pass: his lines as he wrote them; only the heading changes, keeping what it tells the reader (anxiety)",
+  "unchanged": "HUMANIZED-SO-FAR.md db53f64b, Part 3",
+  "decides": "whether the heading can keep \"anxiety\" for the reader scanning the contents"
+ }
+}

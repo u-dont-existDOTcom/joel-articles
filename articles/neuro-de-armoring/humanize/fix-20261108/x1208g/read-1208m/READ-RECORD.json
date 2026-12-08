@@ -1,0 +1,87 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "articles/neuro-de-armoring/humanize/fix-20261108/x1208g/read-1208m-REWRITE.md",
+ "coverage": [
+  "0442c2d5927b6469",
+  "2df8a979a30bca53",
+  "a86e806d8405787b"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 1,
+   "kind": "lost",
+   "block_hashes": [
+    "2df8a979a30bca53"
+   ],
+   "now": "If you're in Crisis Mode, on Strategy A (BHB salts and a low-sugar diet), don't add any extra salt to your food, but eat more potassium.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.2",
+   "severity": 1,
+   "kind": "lost",
+   "block_hashes": [
+    "0442c2d5927b6469"
+   ],
+   "now": "Broccoli sprouts are the easy way to get sulforaphane. You can get enough of that by eating about a cup of the sprouts per day.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.3",
+   "severity": 1,
+   "kind": "lost",
+   "block_hashes": [
+    "a86e806d8405787b"
+   ],
+   "now": "In a glutamate storm, sulforaphane may help use up some of the extra glutamate, because it raises your glutathione, which your brain makes partly out of glutamate.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.4",
+   "severity": 2,
+   "kind": "lost",
+   "block_hashes": [
+    "a86e806d8405787b"
+   ],
+   "now": "Sulforaphane may also help with the repair we're going for in the keto weeks of Strategy B, because in mice it boosted both the proteasome and autophagy, which are how your cells break down their worn-out proteins (Liu, et al, 2014).",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.5",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "a86e806d8405787b"
+   ],
+   "now": "Sulforaphane may also help with the repair we're going for in the keto weeks of Strategy B, because in mice it boosted both the proteasome and autophagy, which are how your cells break down their worn-out proteins (Liu, et al, 2014).",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "not",
+   "his Science paragraph right after the line says it: the BHB salts bring their own sodium, which can push your blood pressure up",
+   1
+  ],
+  "F1.2": [
+   "his",
+   "the sprouts line is his own version from card W-SHIELD-SN (2026-12-08 12:10 UTC, x1208c/ANSWERS-X1208B-20261208-1210.json); he cut the myrosinase note"
+  ],
+  "F1.3": [
+   "kept",
+   "severity 1: Nrf2 went out in x1206e (compare read read-1206h); glutathione is the effect a reader can follow, and the paragraph says what it does",
+   1
+  ],
+  "F1.4": [
+   "not",
+   "the published claim didn't match its source: Liu, et al, 2014 found sulforaphane boosted proteasome and autophagy activity in mice; the point came back as the study shows it in x1206e (compare read read-1206h PASS), unchanged in substance since",
+   1
+  ],
+  "F1.5": [
+   "kept",
+   "severity 1: the sentence's own end says what the repair is, and the article calls the keto weeks the repair weeks (Part 2) and Strategy B long-term repair through autophagy (the timeline)",
+   1
+  ]
+ }
+}

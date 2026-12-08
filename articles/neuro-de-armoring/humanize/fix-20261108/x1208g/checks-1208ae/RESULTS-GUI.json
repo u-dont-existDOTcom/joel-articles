@@ -1,0 +1,74 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "nAgm": {
+   "uuid": "fa9ea817-f57a-4032-ae2a-f70e31b4b389",
+   "at": "2026-12-08T15:29:37Z",
+   "headline": "Human Written",
+   "ai": 6.5052941232507606e-24,
+   "words": 87,
+   "windows": [
+    [
+     "Human",
+     "High",
+     87,
+     "Agmatine Sulfate (Optional Trial): Try agmatine when your brain is experiencing the hot, itchy, over-reactive kind of storm described in The Governor section. This supplement may be especially helpful for alleviating rumination or compulsions, or if you have nerve pain or inflammation in your body. I'd start with 250–500mg in the morning or early afternoon for 3 days, and if it clearly cools that hot, reactive feeling down, 500mg once or twice a day can do more, but I wouldn't go above that."
+    ]
+   ]
+  },
+  "nCort": {
+   "uuid": "b732baed-8990-4599-9c48-31c306661501",
+   "at": "2026-12-08T15:29:25Z",
+   "headline": "Human Written",
+   "ai": 9.491268188055457e-11,
+   "words": 188,
+   "windows": [
+    [
+     "Human",
+     "High",
+     112,
+     "The Science: When you're following Strategy A, the BHB salts you consume will bring their own sodium, which can push your blood pressure up, and so it makes sense to balance that additional sodium impact on your pressure by eating more potassium (Aburto, et al, 2013). Potassium also helps your brain, as evidenced by one diet trial that showed people who ate more potassium and less sodium ended up in a slightly better mood and less tired (Torres, et al, 2008). Thinking and memory tend to be better with more potassium as well, as shown in the Na, et al, 2022 diet study that followed 4,213 Chinese adults over 50."
+    ],
+    [
+     "Human",
+     "Medium",
+     32,
+     "Potassium can even ease the mood and behavior problems that come with corticosteroid drugs. Those drugs act like the stress hormone cortisol that we've been trying to reduce with this protocol."
+    ],
+    [
+     "Human",
+     "High",
+     22,
+     "That was shown by Pariury, et al, in 2019, in a study of children with leukemia (13 out of 16 showed improvement)."
+    ],
+    [
+     "Human",
+     "Medium",
+     22,
+     "This lines up with folks online, who say potassium helped them feel emotions again, or tie their panic attacks to low potassium."
+    ]
+   ]
+  },
+  "nSalt": {
+   "uuid": "6e1c4cad-05f0-4cdc-a6ec-0568111b610e",
+   "at": "2026-12-08T15:29:15Z",
+   "headline": "Human Written",
+   "ai": 2.8038544251131337e-13,
+   "words": 216,
+   "windows": [
+    [
+     "Human",
+     "High",
+     194,
+     "If you're in Crisis Mode, on Strategy A (BHB salts and a low-sugar diet), don't add any extra salt to your food, but eat more potassium.\nThe Science: When you're following Strategy A, the BHB salts you consume will bring their own sodium, which can push your blood pressure up, and so it makes sense to balance that additional sodium impact on your pressure by eating more potassium (Aburto, et al, 2013). Potassium also helps your brain, as evidenced by one diet trial that showed people who ate more potassium and less sodium ended up in a slightly better mood and less tired (Torres, et al, 2008). Thinking and memory tend to be better with more potassium as well, as shown in the Na, et al, 2022 diet study that followed 4,213 Chinese adults over 50. Potassium can even ease the mood and behavior problems brought on by corticosteroid drugs, which act like the stress hormone cortisol that we've been trying to reduce with this protocol. That was shown by Pariury, et al, in 2019, in a study of children with leukemia (13 out of 16 showed improvement)."
+    ],
+    [
+     "Human",
+     "Medium",
+     22,
+     "This lines up with folks online, who say potassium helped them feel emotions again, or tie their panic attacks to low potassium."
+    ]
+   ]
+  }
+ }
+}

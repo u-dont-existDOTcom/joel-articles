@@ -1,0 +1,32 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "tFunc2": {
+   "uuid": "6278463d-b4e7-4558-8519-4bbcdcf7558c",
+   "at": "2026-12-08T15:09:29Z",
+   "headline": "AI Detected",
+   "ai": 0.7529329061508179,
+   "words": 123,
+   "windows": [
+    [
+     "AI-Generated",
+     "Low",
+     45,
+     "Sulforaphane may help in a glutamate storm by raising glutathione, an antioxidant your brain makes partly out of glutamate. Your brain uses up some of the extra glutamate to make that glutathione, and the glutathione then helps clear out the oxidative stress the storm causes."
+    ],
+    [
+     "Human",
+     "Low",
+     33,
+     "We know from a small study that a week of broccoli sprout extract was enough to raise the glutathione in people's blood and in parts of their brains (Sedlak, et al, 2018)."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     45,
+     "Sulforaphane may also help your cells break down their worn-out proteins, which is the repair the keto weeks of Strategy B are for. It boosted both of the systems cells use for that cleanup, the proteasome and autophagy, in mice (Liu, et al, 2014)."
+    ]
+   ]
+  }
+ }
+}

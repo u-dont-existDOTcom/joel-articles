@@ -1,0 +1,68 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "mpG": {
+   "uuid": "4ff1fedb-f66c-4e35-9b3b-d2a31d4697a5",
+   "at": "2026-12-08T15:19:45Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 65,
+   "windows": [
+    [
+     "AI-Generated",
+     "Low",
+     1,
+     "### 2."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     64,
+     "The Glutamate Shield (Anxiety)\nNAC (N-acetylcysteine) helps glutamate storms by turning down how much glutamate your neurons release. People generally don't take more than 1.8–2.4g NAC per day, split up into a few doses.\nBroccoli sprouts are the easy way to get sulforaphane. You can get enough of that by eating about a cup of the sprouts per day."
+    ]
+   ]
+  },
+  "mpF": {
+   "uuid": "e429e469-19d1-4f2b-8cd0-35c214dbaaa5",
+   "at": "2026-12-08T15:19:34Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 65,
+   "windows": [
+    [
+     "AI-Generated",
+     "Low",
+     1,
+     "### 2."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     64,
+     "The Glutamate Shield (Anxiety):\nNAC (N-acetylcysteine) helps glutamate storms by turning down how much glutamate your neurons release. People generally don't take more than 1.8–2.4g NAC per day, split up into a few doses.\nBroccoli sprouts are the easy way to get sulforaphane. You can get enough of that by eating about a cup of the sprouts per day."
+    ]
+   ]
+  },
+  "mpD": {
+   "uuid": "b8ee496c-280c-47e5-882c-a58e6fb54713",
+   "at": "2026-12-08T15:19:23Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 90,
+   "windows": [
+    [
+     "AI-Generated",
+     "Medium",
+     9,
+     "## Part 3: The Shield (Flu-Proofing & Voltage Control)\n### 1."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     81,
+     "Electrolytes (Choose Your Path)\nIf you're in Crisis Mode, on Strategy A (BHB salts and a low-sugar diet), don't add any extra salt, but you'll want to eat more potassium:\nThe Science: When you're following Strategy A, the BHB salts you consume will bring their own sodium, which can push your blood pressure up, and so it makes sense to balance that additional sodium impact on your pressure by eating more potassium (Aburto, et al, 2013)."
+    ]
+   ]
+  }
+ }
+}

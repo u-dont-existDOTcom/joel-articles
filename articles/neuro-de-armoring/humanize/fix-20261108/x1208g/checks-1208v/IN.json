@@ -1,0 +1,13 @@
+{
+ "tFunc2": {
+  "lineage": "neuro-de-armoring/SHIELD-FUNC-X1208F",
+  "scope": "paragraph",
+  "name": "the sulforaphane paragraph v2 (no label), by itself",
+  "text": "Sulforaphane may help in a glutamate storm by raising glutathione, an antioxidant your brain makes partly out of glutamate. Your brain uses up some of the extra glutamate to make that glutathione, and the glutathione then helps clear out the oxidative stress the storm causes. We know from a small study that a week of broccoli sprout extract was enough to raise the glutathione in people's blood and in parts of their brains (Sedlak, et al, 2018). Sulforaphane may also help your cells break down their worn-out proteins, which is the repair the keto weeks of Strategy B are for. It boosted both of the systems cells use for that cleanup, the proteasome and autophagy, in mice (Liu, et al, 2014).",
+  "chance": 0.55,
+  "tells": "none I can still name after the read; lint REVIEW only on the Liu sentence's two named systems (kept: autophagy ties it to the timeline)",
+  "humanized": "what it does in a storm first, then how; the hidden link said in its own sentence (the brain spends glutamate to make glutathione); the human study said as what we know (his DMSO frame), the blood-and-brain list as one place phrase; the repair line and its mouse study as they stood, \"that cleanup\" for \"that\"",
+  "diagnosis": "fe4f0017 (AI 75%): the effect folded into a \"so\" clause after the appositive (AI Low), the study sentence with nothing tying it to the claim (Human Low), the proteasome sentence joined with a \", since\" tail (AI High; way 47 and the x1207g note on \", since\" tails)",
+  "trail": "x1208g; his ways 39, 47, 49, 58"
+ }
+}

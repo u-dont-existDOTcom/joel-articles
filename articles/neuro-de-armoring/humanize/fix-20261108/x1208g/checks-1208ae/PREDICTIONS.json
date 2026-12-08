@@ -1,0 +1,35 @@
+[
+ {
+  "key": "nSalt",
+  "name": "my salt line v6 with his whole Science paragraph",
+  "lineage": "neuro-de-armoring/SHIELD-SALT-X1208B",
+  "scope": "pair",
+  "words": 210,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "719dee45fe0d9b574569d0b618f86e3f2c49daf530e494e4f479f5d323633dea"
+ },
+ {
+  "key": "nCort",
+  "name": "his Science paragraph with my suggestion for his corticosteroid sentence (for his card)",
+  "lineage": "neuro-de-armoring/SHIELD-CORT-HIS-X1208G",
+  "scope": "paragraph",
+  "words": 185,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "e24123cb407db51f098d55d065162909010986e910ab8ead8a16486e22735d76"
+ },
+ {
+  "key": "nAgm",
+  "name": "his agmatine paragraph with my suggestion for its dose sentence (for his card)",
+  "lineage": "neuro-de-armoring/SHIELD-DOSE-HIS-X1208G",
+  "scope": "paragraph",
+  "words": 83,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "89a8c713f6ee9ae54ebdab172101307608767d3a6faa47280bbc08567a0961fc"
+ }
+]

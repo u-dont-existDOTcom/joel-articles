@@ -1,0 +1,56 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "mpC": {
+   "uuid": "51b1806a-a6db-41dc-b613-a16fea5dd52e",
+   "at": "2026-12-08T15:18:01Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 60,
+   "windows": [
+    [
+     "AI-Generated",
+     "High",
+     60,
+     "## Part 3: THE SHIELD (Flu-Proofing & Voltage Control)\n### 1. Electrolytes (Choose Your Path)\nThe Science: When you're following Strategy A, the BHB salts you consume will bring their own sodium, which can push your blood pressure up, and so it makes sense to balance that additional sodium impact on your pressure by eating more potassium (Aburto, et al, 2013)."
+    ]
+   ]
+  },
+  "mpB": {
+   "uuid": "96397b8c-b3c9-40b0-8e54-23c3da5f0870",
+   "at": "2026-12-08T15:17:49Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 77,
+   "windows": [
+    [
+     "Human",
+     "High",
+     77,
+     "If you're in Crisis Mode, on Strategy A (BHB salts and a low-sugar diet), don't add any extra salt, but you'll want to eat more potassium:\nThe Science: When you're following Strategy A, the BHB salts you consume will bring their own sodium, which can push your blood pressure up, and so it makes sense to balance that additional sodium impact on your pressure by eating more potassium (Aburto, et al, 2013)."
+    ]
+   ]
+  },
+  "mpA": {
+   "uuid": "d14486d7-8f6e-4bad-88f1-5003c7aadf2b",
+   "at": "2026-12-08T15:17:38Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 90,
+   "windows": [
+    [
+     "AI-Generated",
+     "Medium",
+     9,
+     "## Part 3: THE SHIELD (Flu-Proofing & Voltage Control)\n### 1."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     81,
+     "Electrolytes (Choose Your Path)\nIf you're in Crisis Mode, on Strategy A (BHB salts and a low-sugar diet), don't add any extra salt, but you'll want to eat more potassium:\nThe Science: When you're following Strategy A, the BHB salts you consume will bring their own sodium, which can push your blood pressure up, and so it makes sense to balance that additional sodium impact on your pressure by eating more potassium (Aburto, et al, 2013)."
+    ]
+   ]
+  }
+ }
+}

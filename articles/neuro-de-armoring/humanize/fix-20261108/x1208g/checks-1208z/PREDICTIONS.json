@@ -1,0 +1,35 @@
+[
+ {
+  "key": "mpD",
+  "name": "mpA with the Part 3 heading in title case (\"The Shield\" for \"THE SHIELD\")",
+  "lineage": "neuro-de-armoring/SHIELD-OPEN-MPD-X1208G",
+  "scope": "pair",
+  "words": 87,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "68dd69652db29ebad7fd9260c961d3e46d4a1e734437739fdf8176fd5593ce63"
+ },
+ {
+  "key": "mpF",
+  "name": "the Glutamate Shield heading as it stands (trailing colon) with his NAC and sprouts lines",
+  "lineage": "neuro-de-armoring/SHIELD-HEAD2-MPF-X1208G",
+  "scope": "pair",
+  "words": 61,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "be3ee133ab5eb985546e9dc7608a92cb26d5fd331ea29bad72c0bf4957cf17aa"
+ },
+ {
+  "key": "mpG",
+  "name": "the same heading without its trailing colon, with his NAC and sprouts lines",
+  "lineage": "neuro-de-armoring/SHIELD-HEAD2-MPG-X1208G",
+  "scope": "pair",
+  "words": 61,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "8f6f086694e4a73cb2977d2cc90b8089c543ea31b3f164c9a4a6bdd54be11068"
+ }
+]

@@ -1,0 +1,18 @@
+{
+ "about": "Round x1208g into HUMANIZED-SO-FAR.md: my sulforaphane paragraph v3 (4c15bd09, Human High alone; in the Shield part\nHigh 27, Medium 19, High 76 with the headings as they stand, 8a75ad4f, and inside one High window of 675 words with the\nheading cards, 7493bf8b).",
+ "runs": [
+  {
+   "applied": [
+    {
+     "key": "func",
+     "old": "Function: In a Glutamate Storm, sulforaphane may help tie up some of the extra glutamate and clear the oxidative stress that comes with it. It does both by raising glutathione, an antioxidant your brain makes partly out of glutamate, so making more glutathione uses up some of the extra glutamate. A week of broccoli sprout extract was enough to raise people's glutathione, in their blood and in parts of their brains ([Sedlak, et al, 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC5981770/)). Sulforaphane may also help your cells break down worn-out proteins, which is the repair the keto weeks of Strategy B are for. It boosted both of the systems that do that, the proteasome and autophagy, in mice ([Liu, et al, 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC3997618/)).",
+     "new": "In a glutamate storm, sulforaphane may help use up some of the extra glutamate, because it raises your glutathione, which your brain makes partly out of glutamate. Glutathione is also an antioxidant, so it clears out some of the oxidative stress that all that glutamate causes. We know from a small study that a week of broccoli sprout extract was enough to raise the glutathione in people's blood and in parts of their brains ([Sedlak, et al, 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC5981770/)). Sulforaphane may also help with the repair we're going for in the keto weeks of Strategy B, because in mice it boosted both the proteasome and autophagy, which are how your cells break down their worn-out proteins ([Liu, et al, 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC3997618/)).",
+     "his": false
+    }
+   ],
+   "before_sha256": "db53f64b64eb6167fa755e17cccd6121f888200061184058a70eb9ae55e8ab3e",
+   "after_sha256": "08c6707c7091c642e832cde7ba2e19c9c1276cb907aa567ab4e02ea2fdfc76f7",
+   "compare_gate": "PASS"
+  }
+ ]
+}
