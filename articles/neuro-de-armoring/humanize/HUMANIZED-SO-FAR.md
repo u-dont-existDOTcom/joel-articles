@@ -179,8 +179,6 @@ For the repair weeks (Weeks 3–7 of [the timeline](https://ibogaqueen.substack.
 
 ## Part 3: THE SHIELD (Flu-Proofing & Voltage Control)
 
-Goal: Stabilize voltage to prevent the "Biological Crash" (Headaches/Panic).
-
 ### 1. Electrolytes (Choose Your Path)
 
 If on Crisis Mode, Strategy A (BHB Salts / Low-Sugar Diet):
@@ -211,7 +209,7 @@ Coconut Water: ~600mg per cup.
 
 The Strategy: Eat 2 medium potatoes and 2 cups of beet greens every single day. Beet greens also help with bile flow and digestion, so that's a win win, but some people are sensitive to oxalates, and beet greens are high in those, like spinach. There are things you can do to process oxalates better, which I won't get deep into here, but my [gut article](http://gut.u-dont-exist.com/) touches on the gut bacteria that break them down.
 
-If on Resilience Mode, Strategy B (Keto Diet): [***See my Keto Adaptation Guide for electrolytes.***](http://ketoflu.u-dont-exist.com/)
+If you're in Resilience Mode, on Strategy B (the keto diet), your electrolytes work differently, and my [***Keto Adaptation Guide***](http://ketoflu.u-dont-exist.com/) covers them.
 
 ### 2. The Glutamate Shield (Anxiety):
 
@@ -227,9 +225,9 @@ Agmatine isn't a good idea if you're already feeling a lack of motivation, depre
 
 Agmatine with psychedelics is more complicated, and I can't say to take it with them or not. People's reports differ: some say it makes a trip or roll stronger while capping the euphoria, others that it weakens it. A friend of mine finds it gives a lot of the introspective benefits he gets from iboga, and that the two go well together, although I haven't heard of that from others. I don't notice much from it myself, aside from, I think, a lower ceiling on euphoria. I wouldn't use it unless a trip gets too stormy, but you can try the combination to see if it's worthwhile for you. Everyone's different.
 
-Magnesium Glycinate: 400mg (Night). *The "Plug" for the anxiety channel.*
+Magnesium glycinate, 400mg at night, is the "Plug" for the anxiety channel: it's the magnesium in The Lock that plugs the NMDA doors.
 
-Zinc and L-Serine: the other two pieces of [The Lock and The Repair](https://ibogaqueen.substack.com/i/181671197/b-the-overheating-cpu-glutamate-excitotoxicity), taken with the magnesium. The [timeline](https://ibogaqueen.substack.com/i/181671197/part-5-the-timeline-the-8-week-path) says which zinc, how much of each, and the copper to take with the zinc.
+Zinc and L-Serine are the other two pieces of [The Lock and The Repair](https://ibogaqueen.substack.com/i/181671197/b-the-overheating-cpu-glutamate-excitotoxicity), and you take them along with the magnesium (the [timeline](https://ibogaqueen.substack.com/i/181671197/part-5-the-timeline-the-8-week-path) says which zinc, how much of each, and the copper to take with the zinc).
 
 DMSO (99.9%): Smell it, as in the Fog table below. We know from rat studies that at a concentration of 0.5 to 1.5%, DMSO quickly turned down the glutamate signaling coming through the NMDA and AMPA receptors, and reduced the amount of calcium they let in. Those brain cells ended up surviving the excess glutamate that would normally kill them ([Lu & Mattson, 2001](https://pubmed.ncbi.nlm.nih.gov/11421595/)). DMSO also calms anxious people, as [Ramírez & Luza](https://doi.org/10.1111/j.1749-6632.1967.tb34937.x) found in 1967, when they injected it into the muscles of 42 psychiatric inpatients in Lima, nine of them with severe anxiety or obsessive-compulsive disorder. The anxious ones said they felt calm from the first doses, and the acute cases went home sooner than 16 patients with similar diagnoses who got the usual treatments of the time, such as electroshock, insulin comas and tranquilizers, although there was no placebo, and the patients they were compared with weren't picked at random.
 
@@ -252,8 +250,6 @@ Tabernanthe elliptica ("bisexual" or "healer" iboga): an iboga cousin with many 
 Shrooms: Hillbilly or Mazatapec strains are some of the best (100-300mg, though some strains are much more potent).
 
 ## Part 4: THE JAMMER (Acute Symptom Management)
-
-Instructions: When the symptom wave hits, identify the Type and apply the Fix.
 
 ### Scenario A: The "Glutamate Storm"
 
@@ -349,6 +345,6 @@ By this point DeltaFosB should have degraded, if the animal timelines carry over
 
 ## The Aftermath: The Relational Vacuum
 
-As the armor decays, you will experience a frightening but beautiful side effect: Interoception. Van der Kolk describes this as the ability to "feel" your own body again. For years, you have likely been numb--living in your head to avoid the pain in your chest.
+As the armor breaks down, you'll start to notice something that can be frightening at first, although it's beautiful. Van der Kolk calls it interoception, the ability to "feel" your own body again, and if you've been numb for years, living in your head to avoid the pain in your chest, it can come as a shock.
 
-As the dopamine armor fades, you will feel your heart beat. You will feel your gut churn. You will feel the wind on your skin. Do not mistake this sensitivity for anxiety. It is not a symptom of sickness; it is the symptom of coming back to life. Welcome it.
+You'll start to feel your heart beat, your gut churn, and the wind on your skin, and it's easy to mistake all that for anxiety. It's actually your body coming back to life, so try to welcome it when it happens.

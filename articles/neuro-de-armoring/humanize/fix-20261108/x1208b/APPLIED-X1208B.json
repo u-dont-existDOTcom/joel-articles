@@ -1,0 +1,37 @@
+{
+ "about": "Round x1208b's tested changes of mine into HUMANIZED-SO-FAR.md (2026-12-08, after his \"ok continue until you need my\nhelp as usual\" of 01:24 UTC): the Aftermath (1bfba8bb), the magnesium and zinc lines (d2694484) and Strategy B's line\n(15b620e6), each Human High in one window, the meaning kept. Two lines of model text cut, each one the reader can lose:\nthe Shield's \"Goal: Stabilize voltage to prevent the \"Biological Crash\" (Headaches/Panic).\" (it restates the Part 3\nheading's \"Voltage Control\", and \"Biological Crash\" is used nowhere else; AI in every wording, 10aeb2bf, 8261ffe3) and\nthe Jammer's \"Instructions: When the symptom wave hits, identify the Type and apply the Fix.\" (the scenarios after it say\nwhat to do; AI, 929a30b3).",
+ "runs": [
+  {
+   "applied": [
+    {
+     "key": "aftermath",
+     "old": "As the armor decays, you will experience a frightening but beautiful side effect: Interoception. Van der Kolk describes this as the ability to \"feel\" your own body again. For years, you have likely been numb--living in your head to avoid the pain in your chest.\n\nAs the dopamine armor fades, you will feel your heart beat. You will feel your gut churn. You will feel the wind on your skin. Do not mistake this sensitivity for anxiety. It is not a symptom of sickness; it is the symptom of coming back to life. Welcome it.\n",
+     "new": "As the armor breaks down, you'll start to notice something that can be frightening at first, although it's beautiful. Van der Kolk calls it interoception, the ability to \"feel\" your own body again, and if you've been numb for years, living in your head to avoid the pain in your chest, it can come as a shock.\n\nYou'll start to feel your heart beat, your gut churn, and the wind on your skin, and it's easy to mistake all that for anxiety. It's actually your body coming back to life, so try to welcome it when it happens."
+    },
+    {
+     "key": "magzinc",
+     "old": "Magnesium Glycinate: 400mg (Night). *The \"Plug\" for the anxiety channel.*\n\nZinc and L-Serine: the other two pieces of [The Lock and The Repair](https://ibogaqueen.substack.com/i/181671197/b-the-overheating-cpu-glutamate-excitotoxicity), taken with the magnesium. The [timeline](https://ibogaqueen.substack.com/i/181671197/part-5-the-timeline-the-8-week-path) says which zinc, how much of each, and the copper to take with the zinc.",
+     "new": "Magnesium glycinate, 400mg at night, is the \"Plug\" for the anxiety channel: it's the magnesium in The Lock that plugs the NMDA doors.\n\nZinc and L-Serine are the other two pieces of [The Lock and The Repair](https://ibogaqueen.substack.com/i/181671197/b-the-overheating-cpu-glutamate-excitotoxicity), and you take them along with the magnesium (the [timeline](https://ibogaqueen.substack.com/i/181671197/part-5-the-timeline-the-8-week-path) says which zinc, how much of each, and the copper to take with the zinc)."
+    },
+    {
+     "key": "strategyb",
+     "old": "If on Resilience Mode, Strategy B (Keto Diet): [***See my Keto Adaptation Guide for electrolytes.***](http://ketoflu.u-dont-exist.com/)",
+     "new": "If you're in Resilience Mode, on Strategy B (the keto diet), your electrolytes work differently, and my [***Keto Adaptation Guide***](http://ketoflu.u-dont-exist.com/) covers them."
+    },
+    {
+     "key": "goal",
+     "old": "\n\nGoal: Stabilize voltage to prevent the \"Biological Crash\" (Headaches/Panic).\n\n",
+     "new": "\n\n"
+    },
+    {
+     "key": "jammer",
+     "old": "\n\nInstructions: When the symptom wave hits, identify the Type and apply the Fix.\n\n",
+     "new": "\n\n"
+    }
+   ],
+   "before_sha256": "475d9c6c47f613ae474f32fde55f474e10529b4cbacba45be305b11968bef943",
+   "after_sha256": "71590474ab660290f9b19080240521a195cb775c9a1bf677ac00b461186bd008",
+   "compare_gate": "PASS"
+  }
+ ]
+}

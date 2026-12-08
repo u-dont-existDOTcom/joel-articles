@@ -1,0 +1,156 @@
+[
+ {
+  "key": "r4w121",
+  "name": "blind replay v4 of neuro-w12-listicle-20261208, version 1",
+  "lineage": "neuro-de-armoring/REPLAY4-W12-X1208B-V1",
+  "scope": "stretch",
+  "words": 178,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "e3f11eb6f6cd605a201abf1bce62ece479b3944621fd1d17891e3a67e17ea317"
+ },
+ {
+  "key": "r4w122",
+  "name": "blind replay v4 of neuro-w12-listicle-20261208, version 2",
+  "lineage": "neuro-de-armoring/REPLAY4-W12-X1208B-V2",
+  "scope": "stretch",
+  "words": 182,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "d5165401e6f09681f3d033d94ab847f95774c3f0603e9ee6d87b91163440205d"
+ },
+ {
+  "key": "r4w371",
+  "name": "blind replay v4 of neuro-w37-ps-ump-20261208, version 1",
+  "lineage": "neuro-de-armoring/REPLAY4-W37-X1208B-V1",
+  "scope": "stretch",
+  "words": 301,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "4c7f82cddf88bdc76417562791922a22d82b42a0f0788156b6f108002c072544"
+ },
+ {
+  "key": "r4w372",
+  "name": "blind replay v4 of neuro-w37-ps-ump-20261208, version 2",
+  "lineage": "neuro-de-armoring/REPLAY4-W37-X1208B-V2",
+  "scope": "stretch",
+  "words": 298,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "9dfe303dd30f891ccca144b91c23a0d71ecd97df1bc2b96389a0fcba718d15d6"
+ },
+ {
+  "key": "r4sc1",
+  "name": "blind replay v4 of neuro-scenario-c-order-20261208, version 1",
+  "lineage": "neuro-de-armoring/REPLAY4-SC-X1208B-V1",
+  "scope": "section",
+  "words": 388,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "020ca3c3095c3a3afd6b46d7e6921c715c0878330c1f7de91ef8420bae197487"
+ },
+ {
+  "key": "r4sc2",
+  "name": "blind replay v4 of neuro-scenario-c-order-20261208, version 2",
+  "lineage": "neuro-de-armoring/REPLAY4-SC-X1208B-V2",
+  "scope": "section",
+  "words": 381,
+  "call": "AI",
+  "chance": 0.35,
+  "why": "see the ledger record",
+  "sha256": "2b6d449aada4c6ac68c55e1165b6e27583e20712eb7902addeb15c019eee38ca"
+ },
+ {
+  "key": "mSulf",
+  "name": "the sulforaphane line with its Function paragraph",
+  "lineage": "neuro-de-armoring/SHIELD-SULF-X1208B",
+  "scope": "pair",
+  "words": 145,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "d3791f358c5fa157cb9b7614b21dd90a12fd0683ccfe0795ca460e1ad7f7609a"
+ },
+ {
+  "key": "mNac",
+  "name": "the NAC line with the agmatine paragraph after it (his)",
+  "lineage": "neuro-de-armoring/SHIELD-NAC-X1208B",
+  "scope": "pair",
+  "words": 110,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "ac0d21aad52320d2d11ce1b3072575779c5f6346a36bac9d55bdb36ffe3b745f"
+ },
+ {
+  "key": "mMagZn",
+  "name": "the magnesium and zinc lines",
+  "lineage": "neuro-de-armoring/SHIELD-MAGZN-X1208B",
+  "scope": "pair",
+  "words": 62,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "8dd0441d16609d6f2e0af4323e7970b62a8c952d37ef782b8c2daa9b9f0dc9e9"
+ },
+ {
+  "key": "mElec",
+  "name": "the Shield's goal, Strategy A's salt line, and the potassium science",
+  "lineage": "neuro-de-armoring/SHIELD-ELEC-X1208B",
+  "scope": "stretch",
+  "words": 253,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "660b17cacccfb9ef23ee67fcf81a1332ade36bc754f8d7e2f9c46715de137547"
+ },
+ {
+  "key": "mSource",
+  "name": "the potassium source line with the target before it",
+  "lineage": "neuro-de-armoring/SHIELD-SOURCE-X1208B",
+  "scope": "pair",
+  "words": 139,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "b6aeab8d2fd79c7cbfb5471f538253f09e4e685af9b99590c2c61e2b4a316440"
+ },
+ {
+  "key": "mSB",
+  "name": "the strategy line and Strategy B's pointer",
+  "lineage": "neuro-de-armoring/SHIELD-SB-X1208B",
+  "scope": "pair",
+  "words": 97,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "826a3442e0ea2c0909f42d3bf705a7590dc4dc63bc4069d9b27c85782c4c4a99"
+ },
+ {
+  "key": "mJam",
+  "name": "the Jammer's instruction with his Scenario A symptoms and fix",
+  "lineage": "neuro-de-armoring/JAMMER-INSTR-X1208B",
+  "scope": "stretch",
+  "words": 106,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "c912664c90af459481731afbfcf62267c998ab63d42519fb04c39bab6a01d685"
+ },
+ {
+  "key": "mAft",
+  "name": "the Aftermath, plain",
+  "lineage": "neuro-de-armoring/AFTERMATH-X1208B",
+  "scope": "pair",
+  "words": 96,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "279f448f0e12e52d6d0ff69034d04f2b8348d340b3f92d7593e2f55db328c526"
+ }
+]

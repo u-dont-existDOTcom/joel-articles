@@ -1,0 +1,57 @@
+[
+ {
+  "key": "mNac2",
+  "name": "the NAC line v2 with his agmatine paragraph",
+  "lineage": "neuro-de-armoring/SHIELD-NAC-X1208B",
+  "scope": "pair",
+  "words": 118,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "19cc2e8209e875b929d7c85f677b85e36109cdaa365fea4a5b15d8bfe0b5a849"
+ },
+ {
+  "key": "mElec2",
+  "name": "the goal and salt lines v2 with the potassium science",
+  "lineage": "neuro-de-armoring/SHIELD-ELEC-X1208B",
+  "scope": "stretch",
+  "words": 232,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "ca35fb2cc5d88721efafddfe66e97afb8b71ff7a962be34ac15ffc8c5c43b3dc"
+ },
+ {
+  "key": "mSource2",
+  "name": "the target with the source line v2",
+  "lineage": "neuro-de-armoring/SHIELD-SOURCE-X1208B",
+  "scope": "pair",
+  "words": 142,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "5f91735bad625fb30a0dabd3b806dd2f2187139c433af6250c024f5cf1572c73"
+ },
+ {
+  "key": "mAft2",
+  "name": "the Aftermath v2",
+  "lineage": "neuro-de-armoring/AFTERMATH-X1208B",
+  "scope": "pair",
+  "words": 98,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "8ac1e3364d1c77be831738e6a9e5ad981e1f7c74696a57ad6b777859a5b1f748"
+ },
+ {
+  "key": "mSulfB",
+  "name": "Strategy B's line, the Shield heading and the sulforaphane line",
+  "lineage": "neuro-de-armoring/SHIELD-SULF-X1208B",
+  "scope": "stretch",
+  "words": 56,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "1f7103011d9c393ea5512ebbd3d02e4c90b40908f5872c222680b35169b3e3e7"
+ }
+]

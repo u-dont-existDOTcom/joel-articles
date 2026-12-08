@@ -18,6 +18,17 @@ From an account with Desktop Commander connected to the laptop: "Continue my neu
 
 ## START HERE
 
+- **2026-12-08, after his "ok continue until you need my help as usual" of 01:24 UTC; round `fix-20261108/x1208b/`
+  (record [RESULTS.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1208b/RESULTS.md)).** In, each Human High: the Aftermath (1bfba8bb), the magnesium and zinc lines (d2694484),
+  Strategy B's line (15b620e6); cut: the Shield's "Goal:" line and the Jammer's "Instructions:" line (compare read
+  read-1208b; gate PASS); article 71590474. Card 92 on the marking page (version 1796693956-3346): the Shield's
+  sulforaphane and NAC lines (NAC AI three times, and it turns his agmatine paragraph AI with it; the ledger stopped me).
+  Near: Strategy A's salt line (b7930afd, the science's last sentence Medium with it) and the potassium source line
+  (b4ac6f7a, Medium over its second "because"). Lessons v4 blind: 0/6 (the writer can't see the rest of the article; the
+  rule's Also note says the next test gives it the sections the block points to). Checks are in checks-1208d to
+  checks-1208g. **Next**: his answer to 92; the salt and source lines; the UMP section's stop-signs lines (P58, P59: in
+  his published post, his voice, so ask before changing); the D-Serine "Advanced tactic" line (AI Low; Part 4's D-serine
+  paragraph sounds like him); the blind test with the linked sections given.
 - **2026-12-08, after his answers of 00:52 UTC to cards 88–91; round `fix-20261108/x1207h/` (record
   [RESULTS.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1207h/RESULTS.md)).** All in through the owner path (apply_x1207h.py; compare read read-1208a, 14 findings, all his
   or not; gate PASS); article 475d9c6c. His Scenario C (15c82597), Weeks 1–2 (414e1b6d), Weeks 3–7 (d92b65dd), each Human
