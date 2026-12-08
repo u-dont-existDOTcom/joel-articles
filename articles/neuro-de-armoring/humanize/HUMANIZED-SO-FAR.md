@@ -16,7 +16,7 @@ This protocol is partly theoretical and partly based on experience reports. Ther
 
 This protocol has you smell DMSO for anxiety and brain fog. It's a solvent that goes straight through your skin and lungs into your blood, and it can carry in whatever else is in the bottle or on your skin. So you should use 99.9% Pharmaceutical Grade DMSO, ideally in a glass bottle, since it can leach chemicals out of some plastics. It's sold on Amazon and other sites (I've never had a bad batch). Before using it, wash any lotions or other products off your hands and nose. Your lungs need to be clean too, so if you're a smoker, breathe in only a little at a time, since it can pull the tar from your lungs into your blood, and stop if you feel weak right afterwards, which is the first sign of that (there's more on all this in my [full DMSO reference](http://dmso.u-dont-exist.com/)).
 
-You'll also be eating [a lot more potassium](https://ibogaqueen.substack.com/i/181671197/electrolytes-choose-your-path) than most people get, so consult a doctor first if you have kidney disease or heart conditions, or take a blood pressure drug that holds on to potassium. Those are the ACE inhibitors and ARBs, and with either kind, or with weak kidneys, potassium can build up in your blood.
+You'll also be eating [a lot more potassium](https://ibogaqueen.substack.com/i/181671197/electrolytes) than most people get, so consult a doctor first if you have kidney disease or heart conditions, or take a blood pressure drug that holds on to potassium. Those are the ACE inhibitors and ARBs, and with either kind, or with weak kidneys, potassium can build up in your blood.
 
 The plant medicines in this protocol are iboga (an African root bark) and psilocybin mushrooms. Both are illegal in many jurisdictions and carry risks, and iboga can be dangerous for your heart, so never combine iboga with most medications (especially heart & psych meds). If you take any medication, ask an AI whether it's one of them, since AI is pretty good at that (my full [iboga guide here](http://iboga.u-dont-exist.com/) lists some of them, and the iboga [microdosing protocol is here](http://ibogamicroprotocol.u-dont-exist.com/)). Ask the AI about the mushrooms too, since lithium, for one, has been tied to seizures when taken with psychedelics.
 
@@ -26,7 +26,7 @@ My rule for now is to seek "Boring Love", meaning parallel play (like reading ne
 
 As you de-armor, you will feel naked and exposed, and you will assume everyone can see your anxiety, which they mostly can't. Nicholas Epley, [*Mindwise*](https://www.amazon.com/Mindwise-Misunderstand-Others-Think-Believe/dp/030774356X), calls this the "Illusion of Transparency."
 
-On top of that, you'll tend to think people are judging you, when really they're mostly just thinking about themselves. That's because when your brain is armored up, you project the nonsensical threat you feel onto others. So during this protocol, do not trust your social intuition: assume you are misreading every room, at least until your heart rate is back down to your usual resting rate, and under 90 BPM ([Systema breathing](https://systema.innerself.love/) helps), since a racing heart means your reasoning brain is offline (see the ["Metabolic Red Line"](https://ibogaqueen.substack.com/i/181671197/a-the-metabolic-red-line) below).
+On top of that, you'll tend to think people are judging you, when really they're mostly just thinking about themselves. That's because when your brain is armored up, you project the nonsensical threat you feel onto others. So during this protocol, do not trust your social intuition: assume you are misreading every room, at least until your heart rate is back down to your usual resting rate, and under 90 BPM ([Systema breathing](https://systema.innerself.love/) helps), since a racing heart means your reasoning brain is offline (see the ["Metabolic Red Line"](https://ibogaqueen.substack.com/i/181671197/the-metabolic-red-line) below).
 
 I'm not advising lion's mane or ashwagandha, even though they're popular herbs for focus and stress, because some people report anhedonia (no joy or desire) and sexual dysfunction long after they stop taking them. Post-ashwa and post-lion's mane syndrome are rare, but we know about this phenomenon already from SSRIs and finasteride users, so if you're already on either herb, I'd quit it as soon as you notice any of that.
 
@@ -42,7 +42,7 @@ Uridine (the UMP in this protocol) doesn't raise serotonin, so its caution is a 
 
 ## Psychology is the Software; Biology is the Hardware.
 
-Have you done years of CBT or EMDR and yet you still get triggered and freeze or blow up? One reason to think about, is that standard therapy is trying to rewrite the "code" (your thoughts and behaviors), while the "motherboard" (the brain's physical structure and chemistry) is often overheating or damaged, and code doesn't run well on a motherboard like that. So to address that, I've designed this protocol to go after 5 specific neuro-biological problems ([A to E below](https://ibogaqueen.substack.com/i/181671197/part-1-the-science-why-we-do-this)) before you go working on the psychology (well, alongside).
+Have you done years of CBT or EMDR and yet you still get triggered and freeze or blow up? One reason to think about, is that standard therapy is trying to rewrite the "code" (your thoughts and behaviors), while the "motherboard" (the brain's physical structure and chemistry) is often overheating or damaged, and code doesn't run well on a motherboard like that. So to address that, I've designed this protocol to go after 5 specific neuro-biological problems ([Part 1 below](https://ibogaqueen.substack.com/i/181671197/part-1-the-science)) before you go working on the psychology (well, alongside).
 
 The "Underpinning" Principle: Bruce Perry compares treating trauma to building a house. Standard CBT & EMDR style therapies attempt to "decorate" the house (changing thoughts/behaviors in the Cortex) while the foundation (the Brainstem) is crumbling, and you can't hang curtains in a collapsing house.
 
@@ -60,9 +60,9 @@ The Anti-Breakthrough (Micro-Dosing): A brain stuck in alarm can often take in h
 
 In practice, I'd do something like 30 seconds of slow breathing or [Systema breathing](https://systema.innerself.love/), 20 times a day.
 
-### Part 1: THE SCIENCE (Why We Do This)
+### Part 1: The Science
 
-#### A. The Metabolic Red Line
+#### The Metabolic Red Line
 
 If you've tried to talk yourself out of a trigger and couldn't, it's because blood flow in your brain shifts away from the Cortex, which handles logic and reasoning, toward the Brainstem, the part that keeps you alive. That happens once your heart rate climbs above its usual resting rate, or the time between its beats varies less (a smartwatch shows both), and it lasts until you calm down. This protocol calls the point where that happens a "Metabolic Red Line" for the traumatized brain, and Perry calls the state past it "Fear".
 
@@ -70,7 +70,7 @@ If you try to process trauma while you're above this red line, you're adding to 
 
 Even under the line, the armor itself lowers your IQ, since thinking critically takes flexibility and armor makes you rigid. You could still function very well in a role that works with rigid thinking, like a police officer, a soldier or a bureaucrat, maybe even better than without the armor. But if the armor helps you perform that role, the role keeps reinforcing the armor.
 
-#### B. The "Overheating" CPU: Glutamate Excitotoxicity
+#### The "Overheating" CPU: Glutamate Excitotoxicity
 
 The Problem: Glutamate is the brain's main excitatory neurotransmitter, the signal that tells neurons to fire. Stress floods your brain with it, and your neurons fire too much, kind of like a voltage spike that makes a CPU overheat. In this protocol I call that a "Glutamate Storm".
 
@@ -78,7 +78,7 @@ The Mechanism: When glutamate floods into the neuron, it jams open the NMDA "doo
 
 The Secondary Signal Dial (GluD Receptors): While NMDA receptors are the main door calcium comes in through when glutamate fires, another door was recently discovered in the GluD receptors. What opens them is D-serine (one of the tools below) and GABA, the neurotransmitter that usually quiets down communication, not glutamate ([Wang, et al, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12520249/)).
 
-Why would D-serine make therapy work better? Because the learning that therapy depends on needs the NMDA receptor open to work. And that receptor only opens once D-serine (or glycine) fills a spot on it ([Wolosker, et al, 1999](https://pmc.ncbi.nlm.nih.gov/articles/PMC23961)). We only have therapy trials for D-cycloserine (DCS) though, which is a similar drug that works on the same spot. In 21 of those trials, with over 1,000 patients, DCS slightly improved outcomes to exposure therapy, where you face what you fear a little at a time ([Mataix-Cols, et al, 2017](https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2599177)). It also seems that DCS strengthens whatever you learn in a session, good or bad, so if you end a session overwhelmed, the fear is what gets locked in, and if you end it with the fear down, then that's what DCS (and maybe D-serine) helps lock in ([Smits, et al, 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3747985)). That's the reason the [D-Serine Sessions](https://ibogaqueen.substack.com/i/181671197/d-serine-sessions) below wait until you can stay under [the red line](https://ibogaqueen.substack.com/i/181671197/a-the-metabolic-red-line) through a whole session.
+Why would D-serine make therapy work better? Because the learning that therapy depends on needs the NMDA receptor open to work. And that receptor only opens once D-serine (or glycine) fills a spot on it ([Wolosker, et al, 1999](https://pmc.ncbi.nlm.nih.gov/articles/PMC23961)). We only have therapy trials for D-cycloserine (DCS) though, which is a similar drug that works on the same spot. In 21 of those trials, with over 1,000 patients, DCS slightly improved outcomes to exposure therapy, where you face what you fear a little at a time ([Mataix-Cols, et al, 2017](https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2599177)). It also seems that DCS strengthens whatever you learn in a session, good or bad, so if you end a session overwhelmed, the fear is what gets locked in, and if you end it with the fear down, then that's what DCS (and maybe D-serine) helps lock in ([Smits, et al, 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3747985)). That's the reason the [D-Serine Sessions](https://ibogaqueen.substack.com/i/181671197/d-serine-sessions) below wait until you can stay under [the red line](https://ibogaqueen.substack.com/i/181671197/the-metabolic-red-line) through a whole session.
 
 The Fix: The Brake (NAC): If you want less glutamate released into the synapse, NAC (N-acetylcysteine) is supposed to do that, although the way it works sounds backwards when you first hear it. That's because NAC feeds cystine to the support cells in your brain, and those cells take that cystine in by trading it for glutamate which they push out. That pushed-out glutamate stays outside the synapse though (in rats, at least), and out there it switches on receptors on the neuron which tell it to release less ([Moran, et al, 2005](https://pmc.ncbi.nlm.nih.gov/articles/PMC1413952)).
 
@@ -90,7 +90,7 @@ The Governor (Agmatine): Why would you need another brake if NAC already lowers 
 
 Important conflict: Serine can't help learning happen during an exposure therapy or EMDR session if you are also taking agmatine, since they work in opposite ways on the NMDA receptor. For exact timing between them, see [the Glutamate Shield section](#the-glutamate-shield).
 
-#### C. The "Hardened" Circuit: Dynorphin & DeltaFosB
+#### The "Hardened" Circuit: Dynorphin & DeltaFosB
 
 The Problem: If you're feeling apathetic, gray, no desire for anything, you might be in a neurochemical "Void" state caused by Dynorphin & DeltaFosB. That's because the brain releases dynorphin to suppress dopamine in order to protect from trauma's Glutamate Storm.  And as we know, dopamine is the neurotransmitter for motivation (by showing us what is important to pay attention to).
 Even though dynorphin clears relatively quickly, allowing us the motivation to learn, DeltaFosB keeps cementing our neural connections, preventing that learning from really "clicking" as durable insights. And because we're still reacting in the same maladaptive ways (same fears, etc), our psychology then asks for more DeltaFosB to keep the armor in place, in a vicious cycle. ([Nestler, 2008](https://pmc.ncbi.nlm.nih.gov/articles/PMC2607320); [Vialou, et al, 2010](https://pubmed.ncbi.nlm.nih.gov/20473292/); [Zhong, et al, 2023](https://pubmed.ncbi.nlm.nih.gov/37003493/)).
@@ -105,13 +105,13 @@ The Fix (The Unlock): DeltaFosB does fade on its own, but slowly, and the same f
 
 While the science is focused on some specific substances in certain psychedelics, like psilocybin and ibogaine, the reality is much more complicated. Each iboga tree and each mushroom strain (and phenotype) have different levels of different psychedelic alkaloids apart from the principal ones studied. You can learn more about the different types of iboga in [my iboga guide](http://iboga.u-dont-exist.com/). Aside from the different ibogas, I find [loveyhuasca](http://soma.u-dont-exist.com/) to be more clear-headed than shrooms and often more beneficial, although some shroom strains, like Orissa India, are much more therapeutic than others (like Golden Teacher, Penis Envy) in my experience. And part of the way these help, from my understanding, is their antiparasitic action. Each psychedelic, and even each mushroom strain seems to target a different subset of parasites, and there's an anecdote-based theory that physical parasites solidify mental and spiritual ones. I remember eating some B+ strain shrooms which people told me were very mild and gentle. For me it was the opposite, absolute hell, until a very large and strange parasite came out and then instantly I felt amazing. More recently, I've learned that the toxins released during the psychedelic parasite cleanse actually block a lot of the benefits that we can get from the experience. Binding those toxins or protecting the brain from them is crucial for max benefits. I explain my methods for doing so in my [Altered States Guide](http://badtrips.u-dont-exist.com/).
 
-#### D. The "Lagging" System: Toxicity & Hypometabolism (The Fog)
+#### The "Lagging" System: Toxicity & Hypometabolism
 
 The Problem: Part of "Brain Fog" may be a fuel problem. In brain scans of people with PTSD, some regions burn less glucose (sugar), and the less they burn, the worse their symptoms are ([Jeong, et al, 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6820768)).
 
 The Fix: If your brain is burning less sugar, give it ketones, which it can consume instead. Ketones work even when the brain isn't able to burn glucose efficiently, as in early Alzheimer's ([Cunnane, et al, 2016](https://www.frontiersin.org/journals/molecular-neuroscience/articles/10.3389/fnmol.2016.00053/text)). And [one man's Alzheimer's improved markedly](https://www.longecity.org/forum/viewtopic.php?t=1025608) on coconut oil, and later on a ketone drink ([Newport, et al, 2015](https://pubmed.ncbi.nlm.nih.gov/25301680/)). We've also got an early Parkinson's study with 5 people (no control group) who improved a lot after a month on a ketogenic diet ([VanItallie, et al, 2005](https://pubmed.ncbi.nlm.nih.gov/15728303/)). In a bigger randomized Parkinson's trial, people on keto got more relief from fatigue, thinking difficulty, and daytime sleepiness than those on a low-fat diet. Movement improved about the same on both ([Phillips, et al, 2018](https://pubmed.ncbi.nlm.nih.gov/30098269/)). And as for PQQ, it made mouse cells build more mitochondria, the parts of a cell that burn fuel ([Chowanadisai, et al, 2010](https://pmc.ncbi.nlm.nih.gov/articles/PMC2804159)), but that hasn't been shown in the human brain.
 
-#### E. The "Save Button": Memory Reconsolidation
+#### The "Save Button": Memory Reconsolidation
 
 The Problem: What's so bad about a flashback, besides how it feels? Every time you have one, your brain attempts to "save" the memory again, so each flashback often reinforces the emotional trauma loop.
 
@@ -173,19 +173,19 @@ There are two ketone strategies, and the one you use decides how you handle salt
 
 [image 3](https://substackcdn.com/image/fetch/$s_!8q8r!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fddfc5f6a-2896-48cf-a63e-f42157ac505e_641x420.png)
 
-For the repair weeks (Weeks 3–7 of [the timeline](https://ibogaqueen.substack.com/i/181671197/part-5-the-timeline-the-8-week-path)) you switch to Strategy B, the "Resilience Mode": a keto diet with carbs under 20g/day, so your liver makes the ketones itself. Your energy has to come from somewhere once the carbs are gone, and for your liver to make ketones, that energy has to be fat, so eat fat until you're full. A lot of people would rather fill up on lean protein like chicken breast, but you shouldn't: your body can only take so much of it, and past about a third of your calories, protein can make you sick ([Bilsborough & Mann, 2006](https://pubmed.ncbi.nlm.nih.gov/16779921/)), which is why the rest has to be fat. The switch often brings on the keto flu, so to avoid it, refer to my [Keto Adaptation Guide](http://ketoflu.u-dont-exist.com/). After the repair weeks (Week 8+), it's low carb, with keto seasons.
+For the repair weeks (Weeks 3–7 of [the timeline](https://ibogaqueen.substack.com/i/181671197/part-5-the-timeline)) you switch to Strategy B, the "Resilience Mode": a keto diet with carbs under 20g/day, so your liver makes the ketones itself. Your energy has to come from somewhere once the carbs are gone, and for your liver to make ketones, that energy has to be fat, so eat fat until you're full. A lot of people would rather fill up on lean protein like chicken breast, but you shouldn't: your body can only take so much of it, and past about a third of your calories, protein can make you sick ([Bilsborough & Mann, 2006](https://pubmed.ncbi.nlm.nih.gov/16779921/)), which is why the rest has to be fat. The switch often brings on the keto flu, so to avoid it, refer to my [Keto Adaptation Guide](http://ketoflu.u-dont-exist.com/). After the repair weeks (Week 8+), it's low carb, with keto seasons.
 
 [image 4](https://substackcdn.com/image/fetch/$s_!Gd-0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3f50e963-b7ee-4211-8c03-1748bbef3507_631x378.png)
 
-## Part 3: The Shield (Flu-Proofing & Voltage Control)
+## Part 3: The Shield
 
-### Electrolytes (Choose Your Path)
+### Electrolytes
 
 If you're in Crisis Mode, on Strategy A (BHB salts and a low-sugar diet), don't add any extra salt, but you'll want to eat more potassium:
 
 The Science: When you're following Strategy A, the BHB salts you consume will bring their own sodium, which can push your blood pressure up, and so it makes sense to balance that additional sodium impact on your pressure by eating more potassium ([Aburto, et al, 2013](https://pubmed.ncbi.nlm.nih.gov/23558164/)).
 
-Potassium also helps your brain, as evidenced by one diet trial that showed people who ate more potassium and less sodium ended up in a slightly better mood and less tired ([Torres, et al, 2008](https://pubmed.ncbi.nlm.nih.gov/18466657/)). Potassium can even ease the mood and behavior problems brought on by corticosteroid drugs. Those drugs act like the stress hormone cortisol that we've been trying to reduce with this protocol. That was shown by [Pariury, et al, in 2019](https://pubmed.ncbi.nlm.nih.gov/31538841/), in a study of children with leukemia (13 out of 16 showed improvement). This lines up with folks online saying potassium helped them [feel emotions again](https://www.reddit.com/r/POTS/comments/1go5xl1/did_anybody_notice_how_potassium_makes_you/) as well as [avoid panic attacks](https://www.reddit.com/r/Anxietyhelp/comments/1d52hl6/low_potassium_an_issue_for_anyone/). Thinking and memory tend to be better with more potassium as well, as shown in the [Na, et al, 2022](https://doaj.org/article/335f413ec4a5414d8abb24b26101837e) diet study that followed 4,213 Chinese adults over age 50.
+Potassium also helps your brain, as evidenced by one diet trial that showed people who ate more potassium and less sodium ended up in a slightly better mood and less tired ([Torres, et al, 2008](https://pubmed.ncbi.nlm.nih.gov/18466657/)). Potassium can even ease the mood and behavior problems brought on by corticosteroid drugs, which act like the stress hormone cortisol that we've been trying to reduce with this protocol. That was shown by [Pariury, et al, in 2019](https://pubmed.ncbi.nlm.nih.gov/31538841/), in a study of children with leukemia (13 out of 16 showed improvement). Folks online have noticed potassium's effect on mood too, saying it helped them [feel emotions again](https://www.reddit.com/r/POTS/comments/1go5xl1/did_anybody_notice_how_potassium_makes_you/) as well as [avoid panic attacks](https://www.reddit.com/r/Anxietyhelp/comments/1d52hl6/low_potassium_an_issue_for_anyone/). Thinking and memory tend to be better with more potassium as well, as shown in the [Na, et al, 2022](https://doaj.org/article/335f413ec4a5414d8abb24b26101837e) diet study that followed 4,213 Chinese adults over age 50.
 
 We don't know yet if extra potassium helps when you already get enough, but few of us are getting that much--only about 3 in 10 Americans reach even the official Adequate Intake of 2,600mg a day for women and 3,400mg for men ([Dietary Guidelines Advisory Committee, 2024](https://www.dietaryguidelines.gov/sites/default/files/2024-12/Part%20D_Ch%201_%20Data%20Analysis_FINAL_508.pdf)). Stone Age diets are estimated to have had more than 4 times the potassium we eat now ([Sebastian, et al, 2006](https://pubmed.ncbi.nlm.nih.gov/17275582/)), so eating closer to a paleo diet probably gets you more potassium than adding a couple of potatoes would, but the potatoes and greens in the menu below are the easy way to start.
 
@@ -207,7 +207,7 @@ Broccoli sprouts are the easy way to get sulforaphane. You can get enough of tha
 
 In a glutamate storm, sulforaphane may help use up some of the extra glutamate, because it raises your glutathione, which your brain makes partly out of glutamate. Glutathione is also an antioxidant, so it clears out some of the oxidative stress that all that glutamate causes. We know from a small study that a week of broccoli sprout extract was enough to raise the glutathione in people's blood and in parts of their brains ([Sedlak, et al, 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC5981770/)). Sulforaphane may also help with the repair we're going for in the keto weeks of Strategy B, because in mice it boosted both the proteasome and autophagy, which are how your cells break down their worn-out proteins ([Liu, et al, 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC3997618/)).
 
-Agmatine Sulfate (Optional Trial): Try agmatine when your brain is experiencing the hot, itchy, over-reactive kind of storm described in [The Governor](https://ibogaqueen.substack.com/i/181671197/b-the-overheating-cpu-glutamate-excitotoxicity) section. This supplement may be especially helpful for alleviating rumination or compulsions, or if you have nerve pain or inflammation in your body. I'd start with 250–500mg in the morning or early afternoon for 3 days, and if it clearly cools that hot, reactive feeling down, 500mg once or twice a day can do more, but I wouldn't go above that.
+Agmatine Sulfate (Optional Trial): Try agmatine when your brain is experiencing the hot, itchy, over-reactive kind of storm described in [The Governor](https://ibogaqueen.substack.com/i/181671197/the-overheating-cpu-glutamate-excitotoxicity) section. This supplement may be especially helpful for alleviating rumination or compulsions, or if you have nerve pain or inflammation in your body. I'd start with 250–500mg in the morning or early afternoon for 3 days, and if it clearly cools that hot, reactive feeling down, 500mg once or twice a day can do more, but I wouldn't go above that.
 
 Agmatine isn't a good idea if you're already feeling a lack of motivation, depressed, dissociated or sedated (like in [The Void](https://ibogaqueen.substack.com/i/181671197/scenario-c-the-void) section). It's also contraindicated if your blood pressure runs low, since it could lower that even more. Trial the agmatine for 7–14 days during the anxiety phase, although you can continue longer if it's still helping a lot. Stop right away at any of the stop signs in [the Agmatine Warning at the top](https://ibogaqueen.substack.com/i/181671197/a-complete-guide-to-bio-de-armoring). On a [D-Serine session](https://ibogaqueen.substack.com/i/181671197/d-serine-sessions) day, skip agmatine.
 
@@ -215,7 +215,7 @@ Agmatine with psychedelics is more complicated, and I can't say to take it with 
 
 Magnesium glycinate, 400mg at night, is the "Plug" for the anxiety channel: it's the magnesium in The Lock that plugs the NMDA doors.
 
-Zinc and L-Serine are the other two pieces of [The Lock and The Repair](https://ibogaqueen.substack.com/i/181671197/b-the-overheating-cpu-glutamate-excitotoxicity), and you take them along with the magnesium (the [timeline](https://ibogaqueen.substack.com/i/181671197/part-5-the-timeline-the-8-week-path) says which zinc, how much of each, and the copper to take with the zinc).
+Zinc and L-Serine are the other two pieces of [The Lock and The Repair](https://ibogaqueen.substack.com/i/181671197/the-overheating-cpu-glutamate-excitotoxicity), and you take them along with the magnesium (the [timeline](https://ibogaqueen.substack.com/i/181671197/part-5-the-timeline) says which zinc, how much of each, and the copper to take with the zinc).
 
 DMSO (99.9%): Smell it, as in the Fog table below. We know from rat studies that at a concentration of 0.5 to 1.5%, DMSO quickly turned down the glutamate signaling coming through the NMDA and AMPA receptors, and reduced the amount of calcium they let in. Those brain cells ended up surviving the excess glutamate that would normally kill them ([Lu & Mattson, 2001](https://pubmed.ncbi.nlm.nih.gov/11421595/)). DMSO also calms anxious people, as [Ramírez & Luza](https://doi.org/10.1111/j.1749-6632.1967.tb34937.x) found in 1967, when they injected it into the muscles of 42 psychiatric inpatients in Lima, nine of them with severe anxiety or obsessive-compulsive disorder. The anxious ones said they felt calm from the first doses, and the acute cases went home sooner than 16 patients with similar diagnoses who got the usual treatments of the time, such as electroshock, insulin comas and tranquilizers, although there was no placebo, and the patients they were compared with weren't picked at random.
 
@@ -237,19 +237,19 @@ Tabernanthe elliptica ("bisexual" or "healer" iboga): an iboga cousin with many 
 
 Shrooms: Hillbilly or Mazatapec strains are some of the best (100-300mg, though some strains are much more potent).
 
-## Part 4: THE JAMMER (Acute Symptom Management)
+## Part 4: The Jammer
 
 ### Scenario A: The "Glutamate Storm"
 
 Symptoms: Anxiety, rage, an "itchy" brain (not quite at ease but hard to explain), racing thoughts, or flashbacks. All this is related to your brain's signal transmission firing too hot.
 
-The Fix: Cool the signaling down first, using Perry's heart rhythm & brainstem regulation approach, and then use his visual distraction approach to jam the brain's reconsolidation process before this new trauma replay gets saved as another trauma memory on top of the old ones (see [section E](https://ibogaqueen.substack.com/i/181671197/e-the-save-button-memory-reconsolidation)).
+The Fix: Cool the signaling down first, using Perry's heart rhythm & brainstem regulation approach, and then use his visual distraction approach to jam the brain's reconsolidation process before this new trauma replay gets saved as another trauma memory on top of the old ones (see [the "Save Button" section](https://ibogaqueen.substack.com/i/181671197/the-save-button-memory-reconsolidation)).
 
 Step 1: For 5 minutes, do something rhythmic and repetitive, like walking, drumming on your thighs, or "Therapeutic Sighing" (two breaths in through the nose, then a long sigh out). [Systema breathing](https://systema.innerself.love/) is my favorite, but it's almost deceptively simple, to the point that people often can't figure it out at first.
 
 Once your heart rate is back down to your usual resting rate, and under 90 BPM, your cortex is back online and can take on the jammer. Phosphatidylserine (PS, see Part 2) or other relaxing supplements like DMSO can also help.
 
-Step 2: Apply the Jammer approach by playing Tetris or the [Color-Path Connect game](https://ibogaqueen.substack.com/i/181671197/e-the-save-button-memory-reconsolidation) we described earlier, to overwrite the visual memory with something neutral.
+Step 2: Apply the Jammer approach by playing Tetris or the [Color-Path Connect game](https://ibogaqueen.substack.com/i/181671197/the-save-button-memory-reconsolidation) we described earlier, to overwrite the visual memory with something neutral.
 
 [image 5](https://substackcdn.com/image/fetch/$s_!hkoq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6b6016a4-5f84-4559-b2e8-24a72d1175cb_1448x1086.png)
 
@@ -263,7 +263,7 @@ Mechanism: Hypometabolism (Low Fuel) or Toxicity (Static).
 
 ### Scenario C: The "Void"
 
-Symptoms: If you feel numb, bored, or you have the urge to relapse, those can all be related to DeltaFosB still holding the armor in place (see [section C](https://ibogaqueen.substack.com/i/181671197/c-the-hardened-circuit-dynorphin-and-deltafosb)), which can leave you feeling "dead" inside.
+Symptoms: If you feel numb, bored, or you have the urge to relapse, those can all be related to DeltaFosB still holding the armor in place (see [the "Hardened" Circuit section](https://ibogaqueen.substack.com/i/181671197/the-hardened-circuit-dynorphin-and-deltafosb)), which can leave you feeling "dead" inside.
 
 The Fix:
 
@@ -271,21 +271,21 @@ Step 1: While many people feeling like this will tend to reach for a stimulant (
 
 Step 2: Take a shower as hot as you can safely handle for 3 minutes, then turn it to max cold for 1 minute, and do that 3 times, always ending on cold. We know from a study where people sat in 14°C water for an hour that the cold raised their dopamine by 250% and their noradrenaline by 530% ([Šrámek, et al, 2000](https://pubmed.ncbi.nlm.nih.gov/10751106/)), and a minute of cold is a smaller dose of the same thing. Heat seems to lift a low mood too, since in a small trial, depressed people who took 40°C baths twice a week were less depressed within 2 weeks than people given a sham treatment ([Naumann, et al, 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5371197)).
 
-But if your heart rate is above your usual resting rate, or your HRV is down, skip the heat and stay with lukewarm-to-cold until your heart rate is back down to your usual resting rate, and under 90 BPM. Heat raises your heart rate the way exercise does, and that can reinforce the armor (see [the Metabolic Red Line](https://ibogaqueen.substack.com/i/181671197/a-the-metabolic-red-line)).
+But if your heart rate is above your usual resting rate, or your HRV is down, skip the heat and stay with lukewarm-to-cold until your heart rate is back down to your usual resting rate, and under 90 BPM. Heat raises your heart rate the way exercise does, and that can reinforce the armor (see [the Metabolic Red Line](https://ibogaqueen.substack.com/i/181671197/the-metabolic-red-line)).
 
 Step 3: If the showers aren't enough, you can microdose mushrooms or iboga (see [the Nuclear Option](https://ibogaqueen.substack.com/i/181671197/the-nuclear-option-ethnobotanical) for which ones and how much). Mushrooms like the Hillbilly or Mazatapec strains have a balanced, happy, and spiritual effect, and the psilocybin in them stimulates your serotonin 5-HT2A receptors, so it doesn't depend so much on the dopamine receptors that have gone numb. If you're lacking discipline, try male iboga, which activates your "Inner Father" (the Animus). 1 spray of a male iboga nasal spray (about 150mg of bark) in the morning is enough for that, as it lasts 12 hours, but check all the dangerous iboga drug interactions in my full [iboga guide](http://iboga.u-dont-exist.com/) first.
 
 ### D-Serine Sessions
 
-Use D-Serine for planned sessions where you need to "force" memory reconsolidation, once you can stay under [the red line](https://ibogaqueen.substack.com/i/181671197/a-the-metabolic-red-line) through one, whatever week you're in. It can help the changes from EMDR or a similar therapy last. [Best price from LifeLab](https://www.lifelabsupplements.com/d-serine). Take PQQ & Ketones first, then 700–1400mg of D-serine about 45 minutes later, on an empty stomach apart from those, and start the session about 45 minutes after that, so that your brain is fueled when the D-serine starts working.
+Use D-Serine for planned sessions where you need to "force" memory reconsolidation, once you can stay under [the red line](https://ibogaqueen.substack.com/i/181671197/the-metabolic-red-line) through one, whatever week you're in. It can help the changes from EMDR or a similar therapy last. [Best price from LifeLab](https://www.lifelabsupplements.com/d-serine). Take PQQ & Ketones first, then 700–1400mg of D-serine about 45 minutes later, on an empty stomach apart from those, and start the session about 45 minutes after that, so that your brain is fueled when the D-serine starts working.
 
-The idea is that D-serine facilitates the consolidation of the newly formed memory of how the anticipated negative consequences of the exposure to what you fear didn't actually happen. Some studies suggested that [DCS](https://ibogaqueen.substack.com/i/181671197/b-the-overheating-cpu-glutamate-excitotoxicity) (and maybe d-serine) is more effective at this when the practice exposure to what you fear ends on a positive note as opposed to a negative one. Again, all d-serine is doing is making it easier to consolidate the memory of the experience into a long-term memory.
+The idea is that D-serine facilitates the consolidation of the newly formed memory of how the anticipated negative consequences of the exposure to what you fear didn't actually happen. Some studies suggested that [DCS](https://ibogaqueen.substack.com/i/181671197/the-overheating-cpu-glutamate-excitotoxicity) (and maybe d-serine) is more effective at this when the practice exposure to what you fear ends on a positive note as opposed to a negative one. Again, all d-serine is doing is making it easier to consolidate the memory of the experience into a long-term memory.
 
 Use L-Serine for daily maintenance and background hardware support, since it gives your brain the building blocks for myelin.
 
 Warning: High doses of D-Serine damaged the kidneys in rat studies, so it carries a kidney caution, though kidney problems have been rare in human studies. Do not exceed 30mg/kg, even when that's less than the dose above, as it is for anyone under about 47kg (104lb), and ensure high water intake.
 
-## Part 5: THE TIMELINE (The 8-Week Path)
+## Part 5: The Timeline
 
 Weeks 1–2: The Glutamate Storm (Anxiety Phase)
 
@@ -319,7 +319,7 @@ Start the UMP trial first in this Void phase if you have DAWS symptoms ([the UMP
 
 On the other hand, if your Void phase looks more like a serotonin bottleneck, you can trial 5-HTP at this point (see who it's for in [the 5-HTP section](https://ibogaqueen.substack.com/i/181671197/serotonin-bottleneck-pattern-5-htp-low-dose-p5p), along with the dose and the list of things you can't combine it with).
 
-Hot showers can also help with the numbness, and the hot and cold routine in [Scenario C](https://ibogaqueen.substack.com/i/181671197/scenario-c-the-void) is the stronger option, but skip the heat in both if your heart rate is up or your HRV is down (see [the Metabolic Red Line](https://ibogaqueen.substack.com/i/181671197/a-the-metabolic-red-line)). Microdosing Tabernanthe elliptica or male iboga can help in this phase too, but only if your heart is OK, which you can find out with an ECG.
+Hot showers can also help with the numbness, and the hot and cold routine in [Scenario C](https://ibogaqueen.substack.com/i/181671197/scenario-c-the-void) is the stronger option, but skip the heat in both if your heart rate is up or your HRV is down (see [the Metabolic Red Line](https://ibogaqueen.substack.com/i/181671197/the-metabolic-red-line)). Microdosing Tabernanthe elliptica or male iboga can help in this phase too, but only if your heart is OK, which you can find out with an ECG.
 
 Since the worst of the storm has passed by now, this is also a good time to consider switching to Strategy B (the keto diet), which supports long-term repair through autophagy.
 

@@ -1,0 +1,79 @@
+[
+ {
+  "key": "hP1b",
+  "name": "Part 1 opening as it stands (THE SCIENCE (Why We Do This), A.)",
+  "lineage": "neuro-de-armoring/HEAD-P1-X1208K-NOW",
+  "scope": "section",
+  "words": 849,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "b201776b996c66022e738fd3ce0230702e08e9a243eab5c2ccb640d04751c4b5"
+ },
+ {
+  "key": "hP1a",
+  "name": "Part 1 opening, headings the approved way",
+  "lineage": "neuro-de-armoring/HEAD-P1-X1208K",
+  "scope": "section",
+  "words": 843,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "72d5e90e0d3663e7d32608dee3e023ce4f97eef5587301ccad349d382dbbb47b"
+ },
+ {
+  "key": "hP1Db",
+  "name": "C and D as they stand (letters, \"(The Fog)\")",
+  "lineage": "neuro-de-armoring/HEAD-P1D-X1208K-NOW",
+  "scope": "section",
+  "words": 837,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "605830dca8e6f748fc3af442c1236832c30f4132497759036b734e8f55ea004a"
+ },
+ {
+  "key": "hP1Da",
+  "name": "C and D, headings the approved way",
+  "lineage": "neuro-de-armoring/HEAD-P1D-X1208K",
+  "scope": "section",
+  "words": 833,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "see the ledger record",
+  "sha256": "b0bd202f82d37ea4b09010632537de2bd9c365c5ccb37ce826912a6fe714c243"
+ },
+ {
+  "key": "hP1Ea",
+  "name": "E, heading the approved way",
+  "lineage": "neuro-de-armoring/HEAD-P1E-X1208K",
+  "scope": "section",
+  "words": 437,
+  "call": "Human",
+  "chance": 0.65,
+  "why": "see the ledger record",
+  "sha256": "e784a6a25af919df04fe5479ca84d4006e9251699e81abfda4532b401bec7e9e"
+ },
+ {
+  "key": "hP4a",
+  "name": "Part 4, Scenarios A and B, heading the approved way",
+  "lineage": "neuro-de-armoring/HEAD-P4-X1208K",
+  "scope": "section",
+  "words": 229,
+  "call": "Human",
+  "chance": 0.7,
+  "why": "see the ledger record",
+  "sha256": "fa2515974ae969411dd257ca91de46ba8b91c4d095a0e9e7188abe4efd6f54f9"
+ },
+ {
+  "key": "hP5a",
+  "name": "Part 5, heading the approved way",
+  "lineage": "neuro-de-armoring/HEAD-P5-X1208K",
+  "scope": "section",
+  "words": 872,
+  "call": "Human",
+  "chance": 0.65,
+  "why": "see the ledger record",
+  "sha256": "cad1111086fbd4aaecaa7e86e9c01c14ee4c197073edc33c4f551dd88d7e6aa3"
+ }
+]

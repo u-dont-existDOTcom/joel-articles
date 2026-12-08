@@ -1,0 +1,25 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "articles/neuro-de-armoring/humanize/fix-20261108/x1208k/read-1208o-REWRITE.md",
+ "coverage": [
+  "49f256c2256abebb"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 1,
+   "kind": "vaguer",
+   "block_hashes": [
+    "49f256c2256abebb"
+   ],
+   "now": "Folks online have noticed potassium's effect on mood too, saying it helped them feel emotions again as well as avoid panic attacks.",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "his",
+   "his approval of card W-SHIELD-CORT2 (2026-12-08 23:31 UTC), whose before-and-after showed this wording; the reports still agree with the studies before them (\"too\")"
+  ]
+ }
+}
