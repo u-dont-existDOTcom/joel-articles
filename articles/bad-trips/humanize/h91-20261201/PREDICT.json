@@ -10845,5 +10845,234 @@
   "diagnosis": "pl1 read Human: High 175, Medium 5 on 'The work is already done.', High 60 (https://www.pangram.com/history/73b18cf9-7b46-4c9b-93b7-10cbafc9be8d)",
   "humanized": "as pl1, with 'because the work is already done' joined to the sentence before",
   "unchanged": "B366c as the guide has it; B366b is the guide's with one join; P1 is a try of mine"
+ },
+ "n1": {
+  "lineage": "bad-trips Who to Contact: his part of the section, the heading to his volunteers sentence, with nothing of mine after it (h123)",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether his part of the section reads Human by itself, so that the AI High 28 on his opening sentence in wc2 and wc3 came from my paragraphs after it",
+  "tells": [
+   "'Save the links below, ... while nothing is happening: the night somebody needs them is not the night to go searching.' a saying after a colon, and the same advice as the last sentence of the section before"
+  ],
+  "human": [
+   "'this is the line to call first if you want to speak on the phone with someone, although they also have texting', where a model writes 'Fireside Project offers phone and text support'"
+  ],
+  "first_fix": "n1",
+  "diagnosis": "his list and volunteers sentence read Human High in one window in his own check of 2026-12-02 (https://www.pangram.com/history/e4fe68b1-18e8-4526-87e6-773478e6c8f5), without the heading and his opening sentence; in wc2 and wc3 the heading and his opening read AI High 28 with my paragraphs after",
+  "humanized": "his words, not mine",
+  "unchanged": "the guide's B261 to B264b as they stand, all his"
+ },
+ "n2": {
+  "lineage": "bad-trips Who to Contact: my part as two short lists in his style, each with a sentence that says when you'd use them (h123)",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether my part reads Human by itself when written the way he fixed his own list: the condition first, you throughout, no I",
+  "tells": [
+   "two lists after colons",
+   "'it helps to go over what happened' a stock line"
+  ],
+  "human": [
+   "'If you prefer typing or you're not in the US, open up TripSit in your browser.' (his), where a model writes 'TripSit offers a text-based chat for those who prefer typing'"
+  ],
+  "first_fix": "wc1",
+  "diagnosis": "wc3 read AI 83% (https://www.pangram.com/history/26c0eff8-9cc9-47b1-8c1c-591746b861fe): my paragraphs AI High 126 and 92; I had put 'I'd' into a section that speaks to 'you', the switch he took out of his own list on 2026-12-02",
+  "humanized": "his list's moves (HIS-MESSAGE-20261202-2007.md): the condition first in each item, 'you' throughout and no 'I', no connective that answers nothing; each list opens with when you'd use it and why a general crisis line is still right",
+  "unchanged": "nothing else; a try of mine, not in the guide"
+ },
+ "n3": {
+  "lineage": "bad-trips Who to Contact: my part with the specifics a reader acts on, and one thing they wouldn't expect (h123)",
+  "scope": "pair",
+  "call": "AI",
+  "chance": 0.45,
+  "decides": "whether my part reads Human by itself once each line carries what to do and one judgment, the way his Fireside entry does, instead of describing the service",
+  "tells": [
+   "'it helps to go over what happened' a stock line (now 'you'll want to')",
+   "descriptions taken from the services' own pages"
+  ],
+  "human": [
+   "'this is the line to call first if you want to speak on the phone with someone, although they also have texting. The number is 623-473-7433' (his), where a model writes 'Fireside Project offers phone and text support'"
+  ],
+  "first_fix": "wc1",
+  "diagnosis": "n2, my part in his list style, read AI 79% (https://www.pangram.com/history/ce0f4746-2d25-4662-94b7-400a6750c162): only the opening line, the one with a reason, read Human Low; his part alone read Human (https://www.pangram.com/history/3d3e84a6-70dd-4960-99ce-9107b9ce7fa1)",
+  "humanized": "what to do first in each line (text HOME to 741741), a fact the reader wouldn't expect (988 takes substance crises, not only suicidal ones), a judgment like his (they know crises better than trips), 'you'll want to' for the payoff; facts from 988's and Crisis Text Line's pages",
+  "unchanged": "a try of mine, not in the guide; checked alone"
+ },
+ "b86b": {
+  "lineage": "bad-trips My Acute Rescue Remedies: B86 with its list of six as two pairs, and his R27-HIER after it (h121)",
+  "scope": "pair",
+  "call": "AI",
+  "chance": 0.45,
+  "decides": "whether B86 reads Human once it tells the reader what to do and why (check the body first, because the altered mind writes a story for a bad feeling) instead of only describing it",
+  "tells": [
+   "'Sometimes the mind isn't in a metaphysical crisis.' an X-isn't-Y opener",
+   "'writes cosmic horror to explain it' description with no instruction"
+  ],
+  "human": [
+   "'The hierarchy appears before the mystical sections because love doesn't require us to ignore the body.' (his), where a model writes 'Physical causes should be ruled out first'"
+  ],
+  "first_fix": "b86a",
+  "diagnosis": "b86a read AI High 62 (https://www.pangram.com/history/4af0bbf9-3ef0-4e6f-b28f-684d153c18e0)",
+  "humanized": "way 62: the instruction with its reason first ('Before you read a bad trip as a spiritual crisis, check the body, because ...'), then the signs as two pairs",
+  "unchanged": "his R27-HIER as the guide has it"
+ },
+ "fr2": {
+  "lineage": "bad-trips Tripsitting Yourself or Others: the chapter's opening with the second framing paragraph after it (h110c)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the framing paragraph's two Medium sentences read High with the label-and-colon gone and 'do it' said as what the guide tells the sitter",
+  "tells": [
+   "'I wrote this for two people: the one tripping and the one sitting with them.' a label and a colon",
+   "'When a part talks to the sitter ... do it for yourself' an 'it' with nothing clear to point at"
+  ],
+  "human": [
+   "'Hello, Lovey Bunny! I hope you are presently well, and if not, I pray that you feel well soon!' (his), where a model writes 'Welcome to this guide'"
+  ],
+  "first_fix": "fr2",
+  "diagnosis": "h110c read Human: High 77, Medium 15, High 40, Medium 17 (https://www.pangram.com/history/b80429d2-2bef-4e87-b4ad-548ee30479cb), the Mediums on those two sentences",
+  "humanized": "the first sentence without its label and colon; the last says what 'it' is (what the guide tells the sitter to do)",
+  "unchanged": "B227 to B232 as the guide has them; T110-FRAME's middle sentence"
+ },
+ "wd2": {
+  "lineage": "bad-trips What to Do and Say: the heading and its two items (h123)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the boundaries item reads High once it says why boundaries go without shaming and its two quoted sentences are one",
+  "tells": [
+   "'We are keeping every body safe.' a short sentence beside the one before (Medium 6)",
+   "an instruction with no reason"
+  ],
+  "human": [
+   "'whether less light would help, whether they'd rather have music or quiet' (his), where a model writes 'Offer environmental adjustments'"
+  ],
+  "first_fix": "wd2",
+  "diagnosis": "the section read Human: High 57, Medium 6 on 'We are keeping every body safe.' (https://www.pangram.com/history/0c983f61-2bf6-40e4-a4be-2c81d638aa1e)",
+  "humanized": "way 62: the reason (shaming makes people defend what they're doing); the two quoted sentences joined with 'because'",
+  "unchanged": "his first item as the guide has it"
+ },
+ "ih0": {
+  "lineage": "bad-trips If Someone Might Get Hurt: the section as the guide has it (h124)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how his section reads whole as it stands, before a card asks him to cut the line that his next section says again",
+  "tells": [
+   "'Outside the United States, identify the local emergency number and crisis line before you ever need them.' said again by the first sentence of Who to Contact"
+  ],
+  "human": [
+   "'They might just start heading out the door and get lost, hit by a car, drown, fall off a cliff, etc.' (his), where a model writes 'They may be at risk of accidental harm'"
+  ],
+  "first_fix": "ih0",
+  "diagnosis": "his free whole check read this last sentence with the first of Who to Contact as Likely human Low 42 (draft A) and Human Medium 17 (draft B)",
+  "humanized": "his words, as the guide has them",
+  "unchanged": "the section as the guide has it, all his"
+ },
+ "ih1": {
+  "lineage": "bad-trips If Someone Might Get Hurt: the section without its last sentence, which Who to Contact says again (h124)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether his section reads High whole without the sentence on saving local numbers, which Who to Contact's opening says with its reason, for a card that asks him which of the two to keep",
+  "tells": [
+   "the advice to save local numbers said twice, once here and once under the next heading"
+  ],
+  "human": [
+   "'They might just start heading out the door and get lost, hit by a car, drown, fall off a cliff, etc.' (his), where a model writes 'They may be at risk of accidental harm'"
+  ],
+  "first_fix": "ih1",
+  "diagnosis": "as ih0",
+  "humanized": "his words with his last sentence cut",
+  "unchanged": "his first three blocks and B278's first two sentences as the guide has them"
+ },
+ "fr3": {
+  "lineage": "bad-trips Tripsitting Yourself or Others: the chapter's opening with the second framing paragraph after it (h110c)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the framing paragraph reads High with its first sentence joined to the second and its last sentence, which says 'you're both' again, cut",
+  "tells": [
+   "'So wherever the guide tells the sitter what to do ... do it for yourself.' says again what 'you're both' says",
+   "'I wrote this both for the one tripping and for the one sitting with them.' a sentence about the guide standing alone"
+  ],
+  "human": [
+   "'Hello, Lovey Bunny! I hope you are presently well, and if not, I pray that you feel well soon!' (his), where a model writes 'Welcome to this guide'"
+  ],
+  "first_fix": "fr2",
+  "diagnosis": "fr2 read Human: High 77, Medium 15, High 40, Medium 20 (https://www.pangram.com/history/396d0d32-edf8-4379-b85b-b10fc46cf91b), the Mediums on the same two sentences as before my fix",
+  "humanized": "the first sentence joined to the second with 'and'; the last cut as overcompletion",
+  "unchanged": "B227 to B232 as the guide has them; the middle of T110-FRAME",
+  "after_fix": "a repeat cut (gate E378): the framing paragraph's last sentence says again what 'you're both' already says"
+ },
+ "ac0": {
+  "lineage": "bad-trips My Acute Rescue Remedies: the section's opening to his hierarchy line, as the guide has it (h124)",
+  "scope": "stretch",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "how B86 and his line read in their place as the guide has them, to tell whether my rewrites made it worse or the pair reads AI anyway",
+  "tells": [
+   "'Nausea, heat, exhaustion, dehydration, overstimulation, and sleep loss' a list of six"
+  ],
+  "human": [
+   "'The hierarchy appears before the mystical sections because love doesn't require us to ignore the body.' (his), where a model writes 'Physical causes should be ruled out first'"
+  ],
+  "first_fix": "ac0",
+  "diagnosis": "b86a and b86b, B86 with his line after it, both read AI High (https://www.pangram.com/history/68cc73a4-b72f-446d-9df7-85bed37afeeb)",
+  "humanized": "the guide's text",
+  "unchanged": "the section's opening as the guide has it"
+ },
+ "ac1": {
+  "lineage": "bad-trips My Acute Rescue Remedies: the section's opening to his hierarchy line, with B86 as an instruction and its reason (h124)",
+  "scope": "stretch",
+  "call": "AI",
+  "chance": 0.45,
+  "decides": "whether B86 as an instruction with its reason reads Human in its place, where the pair alone read AI",
+  "tells": [
+   "two pairs for the list of six"
+  ],
+  "human": [
+   "'The hierarchy appears before the mystical sections because love doesn't require us to ignore the body.' (his), where a model writes 'Physical causes should be ruled out first'"
+  ],
+  "first_fix": "ac1",
+  "diagnosis": "b86a and b86b, B86 with his line after it, both read AI High (https://www.pangram.com/history/68cc73a4-b72f-446d-9df7-85bed37afeeb)",
+  "humanized": "B86 as b86b: 'Before you read a bad trip as a spiritual crisis, check the body, because ...'",
+  "unchanged": "the section's opening as the guide has it, B86 apart"
+ },
+ "ac2": {
+  "lineage": "bad-trips My Acute Rescue Remedies: the section's opening to his hierarchy line, with B86 as an instruction and its reason (h124)",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether showing what the misreading feels like (nausea as something evil inside, heat or tiredness as the world ending) takes the last Medium window",
+  "tells": [
+   "'Nausea or being overheated gets read as a spiritual sign very quickly, and so does going too long without water or sleep.' a list of signs said flat"
+  ],
+  "human": [
+   "'The hierarchy appears before the mystical sections because love doesn't require us to ignore the body.' (his), where a model writes 'Physical causes should be ruled out first'"
+  ],
+  "first_fix": "ac1",
+  "diagnosis": "ac1 read Human: High 64, Medium 39 on my second sentence and his line (https://www.pangram.com/history/1ae1b277-541d-4c0b-b0a8-1f751fa1e893); the guide's version read AI 54% in place (https://www.pangram.com/history/65476498-765f-4fe2-8db8-c042189ba811)",
+  "humanized": "B86's second sentence shows what each bad feeling gets read as, instead of naming the signs",
+  "unchanged": "the section's opening as the guide has it, B86 apart"
+ },
+ "b86c": {
+  "lineage": "bad-trips My Acute Rescue Remedies: B86 with its list of six as two pairs, and his R27-HIER after it (h121)",
+  "scope": "pair",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether B86 as in ac2 reads High with only his line after it, the gate's other half (B86 alone is under the 50 words the web app takes)",
+  "tells": [
+   "'Sometimes the mind isn't in a metaphysical crisis.' an X-isn't-Y opener",
+   "'writes cosmic horror to explain it' description with no instruction"
+  ],
+  "human": [
+   "'The hierarchy appears before the mystical sections because love doesn't require us to ignore the body.' (his), where a model writes 'Physical causes should be ruled out first'"
+  ],
+  "first_fix": "b86a",
+  "diagnosis": "ac2, B86 with the misreading shown, read Human High 102 in one window in its place (https://www.pangram.com/history/7d48f213-c903-42a6-b4ce-9cddf6dd2388); b86b, the pair with my earlier version, read AI High",
+  "humanized": "as ac2",
+  "unchanged": "his R27-HIER as the guide has it"
  }
 }
