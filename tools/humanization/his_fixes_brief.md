@@ -660,6 +660,20 @@ that still reads the first way.
    joins a fact and its amount with "and"; and each "too" or "also" that ties a line to the one before instead of
    saying what it does (articles/neuro-de-armoring/humanize/fix-20261108/x1208c/RESULTS.md).
 
+59. **A warning with a clock on it that says the harm is fine later; a list of harms after the sentence that covers them.**
+   A section that tells the reader to wait 24 to 72 hours before acting on a revelation ended, in mine: "That goes double
+   for anything that would harm someone, or that the other person hasn't consented to. However true a revelation felt,
+   it's still not OK tonight to murder or assault someone, coerce them, cross their sexual boundaries, drive recklessly,
+   or harm yourself." (the guide before it: "it doesn't make it safe tonight for you to murder or assault someone").
+   His (2026-12-08; Human High 117 in one window, b08985a6): "That goes double for anything that would harm someone
+   (including yourself), or that the other person hasn't consented to." and nothing after it. His words: "it sounds like
+   you're saying it might be ok tomorrow to murder someone ... like maybe tomorrow it could be "safe" to murder them?"
+   The same fix joined two bold orders into his own sentences with their reasons: "Write it down so it's out of your head,
+   and then get some sleep. Tomorrow you can go back over it with a grounded person once your head is clear." For each
+   warning, say what it tells the reader is allowed, and when; mark any word that limits when ("tonight", "for now",
+   "yet", "until") or says how much ("safe", "wise") on a thing that is never OK; and mark a list of named cases after
+   a sentence that already covers them (articles/bad-trips/humanize/h91-20261201/RESULTS-H116.md).
+
 When the text is a rewrite of another, also mark every detail, reason or line it adds that the text it rewrites and its
 section don't already hold (lesson romance-2026-11-22f: a blind rewrite added "my month with a bad knee", a month he never
 gave; his rule: "don't confabulate things about my life").

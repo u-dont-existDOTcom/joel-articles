@@ -3653,6 +3653,20 @@
    "rule": "O85",
    "level": "REVIEW",
    "example": "It quiets glutamate right at its receptors, at least in rat brain cells in a dish: at 0.5 to 1.5%, DMSO quickly turned down the signals coming through the NMDA and AMPA receptors."
+  },
+  {
+   "id": "W141",
+   "tell": "a harm that is never OK, said with a word that limits when (\"it's still not OK tonight to murder or assault someone\", \"it doesn't make it safe tonight for you to ...\"): the limit says it may be OK outside it; his caution has no clock (\"That goes double for anything that would harm someone (including yourself), or that the other person hasn't consented to.\") [FAIL with OK, safe or the like in the sentence, REVIEW otherwise; rule R-what-it-allows, way 59]",
+   "kind": "mechanical",
+   "sources": [
+    {
+     "file": "docs/lessons/2026-12-08-1257-bad-trips.md",
+     "quote": "it sounds like you're saying it might be ok tomorrow to murder someone"
+    }
+   ],
+   "rule": "O86",
+   "level": "FAIL",
+   "example": "However true a revelation felt, it's still not OK tonight to murder or assault someone, coerce them, cross their sexual boundaries, drive recklessly, or harm yourself."
   }
  ]
 }

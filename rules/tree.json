@@ -1,6 +1,6 @@
 {
- "built": "2026-12-08 01:40 UTC",
- "source_sha256": "296ad8c4f397e01b9fd5561f94842c22ddfba153848a4a0bddd5fdebe2f6cdc5",
+ "built": "2026-12-08 13:20 UTC",
+ "source_sha256": "f3b9f91f726d7c9206b951a4cfb87b14ff0e7052c433de3c2c2c36b2ae2de4cf",
  "stages": [
   {
    "id": "start",
@@ -918,7 +918,8 @@
        "fields": {
         "Rule": "A caution a model wrote is also checked against what Joel himself has said on the subject and against its source. He is asked only when it contradicts those; whether it could hurt someone is not the test (R-few-cautions).",
         "Why": "Joel, 2026-11-25: \"i do not recommend calling poison control to see about giving charcoal\" Joel, 2026-11-28: \"there's always something that could hurt a reader.\"",
-        "Checked by": "judgment.",
+        "Also": "A caution is read for what it allows, before any pattern in it is changed and before any check. For each \"not\", \"don't\" and \"isn't safe\": what does the sentence say is OK, and when? A word that limits when (tonight, for now, yet, until) on something that is never OK says it can be OK once the limit is past, and a section's frame (wait and look again) is not carried onto harm. I reworded \"it doesn't make it safe tonight for you to murder or assault someone\" as \"it's still not OK tonight to murder or assault someone\", tested it (Human, High 234) and told him every item of the caution stayed. Joel, 2026-12-08 12:57: \"it sounds like you're saying it might be ok tomorrow to murder someone\". His caution is one sentence with no clock, \"That goes double for anything that would harm someone (including yourself), or that the other person hasn't consented to.\" (https://www.pangram.com/history/b08985a6-292c-499d-a6fc-139c69dfe52a, Human, High 117 in one window; lesson bad-trips-2026-12-08h).",
+        "Checked by": "the linter fails a sentence with a harm that is never OK, a word that limits when, and \"OK\", \"safe\" or the like, and flags the same without that word (`tools/humanization/tells_lint.py`, O86; `tests/test_scoped_never.py`). The reading for what a caution allows is judgment.",
         "Stages": "sense",
         "Links": "goes with R-few-cautions; goes with R-ask-when-needed",
         "Replaces": "audit card C08; \"For each instruction in a caution ... ask on the card\" in FIXING-AN-ARTICLE.md",
@@ -2637,6 +2638,46 @@
        "anchor": "r-way-57--a-second-sentence-that-says-the-first-again-as-examples-three-in-a-list-where-two-say-it"
       },
       {
+       "id": "R-way-58",
+       "title": "A dose said as an order or a permission; a detail only a chemist needs; the thing a reader acts on put second",
+       "fields": {
+        "Rule": "The neuro de-armoring Shield's two supplement lines, mine read AI in three wordings: \"Broccoli sprouts are the easy way to get sulforaphane, and about 1 cup a day is enough, since the sprouts also have the myrosinase enzyme your body needs to make it.\" and \"NAC (N-acetylcysteine) works on the glutamate side too, by turning down how much of it your neurons release, and you can take 1.8–2.4g a day, split up into a few doses.\" His (2026-12-08, Human High, 2e9d03bc): \"NAC (N-acetylcysteine) helps glutamate storms by turning down how much glutamate your neurons release. People generally don't take ",
+        "Why": "From his fixes: the read against his fixes, way 58, with his words and examples there.",
+        "Checked by": "judgment: a fresh reader with the read against his fixes marks it before a check",
+        "Stages": "sense, humanize",
+        "Replaces": "tools/humanization/his_fixes_brief.md, way 58",
+        "Status": "active",
+        "Record": "way 58 of the read against his fixes (the full text, his words and examples: https://github.com/u-dont-existDOTcom/joel-articles/blob/main/tools/humanization/his_fixes_brief.md)"
+       },
+       "stages": [
+        "sense",
+        "humanize"
+       ],
+       "links": [],
+       "status": "active",
+       "anchor": "r-way-58--a-dose-said-as-an-order-or-a-permission-a-detail-only-a-chemist-needs-the-thing-a-reader-acts-on-put-second"
+      },
+      {
+       "id": "R-way-59",
+       "title": "A warning with a clock on it that says the harm is fine later; a list of harms after the sentence that covers them",
+       "fields": {
+        "Rule": "A section that tells the reader to wait 24 to 72 hours before acting on a revelation ended, in mine: \"That goes double for anything that would harm someone, or that the other person hasn't consented to. However true a revelation felt, it's still not OK tonight to murder or assault someone, coerce them, cross their sexual boundaries, drive recklessly, or harm yourself.\" (the guide before it: \"it doesn't make it safe tonight for you to murder or assault someone\").",
+        "Why": "From his fixes: the read against his fixes, way 59, with his words and examples there.",
+        "Checked by": "judgment: a fresh reader with the read against his fixes marks it before a check",
+        "Stages": "sense, humanize",
+        "Replaces": "tools/humanization/his_fixes_brief.md, way 59",
+        "Status": "active",
+        "Record": "way 59 of the read against his fixes (the full text, his words and examples: https://github.com/u-dont-existDOTcom/joel-articles/blob/main/tools/humanization/his_fixes_brief.md)"
+       },
+       "stages": [
+        "sense",
+        "humanize"
+       ],
+       "links": [],
+       "status": "active",
+       "anchor": "r-way-59--a-warning-with-a-clock-on-it-that-says-the-harm-is-fine-later-a-list-of-harms-after-the-sentence-that-covers-them"
+      },
+      {
        "id": "R-read-against-his-fixes",
        "title": "The editor reads its own text against his fixes",
        "fields": {
@@ -4241,7 +4282,7 @@
         "Rule": "Editing suggestions go to Joel as the article itself, each suggestion highlighted where it applies and coloured by kind, with the suggestion, Approve, Reject and Revise, and a comment box. The page shows the whole article, not only the paragraphs asked about: a stretch is left out only when it would take a lot of space, never a single paragraph, and any cut is clearly marked. Lists of suggestions out of context are not the way, and he is never sent a data file to read. A question about the article's text is a suggestion too: it goes on the page as a card where its words are, the turn it is asked, never as a numbered item on the questions page alone. And every turn that changes the article or asks him about it gives him the page of the whole article as it stands, so he can read what he is deciding on. A card that rests on text somewhere else in the article shows that text on the card, in full, or shows the stretch as it would read; it never sends him to find it. Every card with a suggestion shows one version, my best try, and its \"Pangram on the suggestion\" line is that version's reading alone, said first in plain words (\"Human High, one window\"), with one reading for each part of a split; what else was tried is a sentence, never a list of every version.",
         "Also": "a question about the article's text is a card on the marking page too, in the whole article, never only an item on the questions page, which is the record. Joel, 2026-12-07: \"i also don't know why you aren't showing me the cards in context of the whole article, i was telling same thing to bad trips lane. it used to do that.\" The push gate missed the neuro lane's questions 80 to 87: it read only articles/X/OWNER-QUESTIONS.md and the \"**12a**\" form, and this lane keeps its page in humanize/ with \"- a)\" choices (lesson neuro-2026-12-07b).",
         "Why": "Joel, 2026-10-25: \"that was a good marking page save that so it's how we work in future editing work\" Joel, 2026-11-22: \"it would have helped if you just had the whole page so i could see the whole context, make that a rule from now on\" Joel, 2026-12-03, on a card whose reading line listed nine checks: \"it should tell me \"the suggestion is Human high\" because that's what pangram says about it to me\", and on another: \"you're supposed to say, \"Here's my best try: ... \" instead you give me a whole bunch of versions and i don't know what to click\" Joel, 2026-12-06 23:15 local, after 34 turns of numbered questions and no page: \"can you give me cards like you used to in context? what happened to that rule?\"; \"you used to give me on each turn the latest version to read, now you don't, why?\"; \"pls show me things in context as before\" Joel, 2026-12-07 18:46 local, on a card under a section's opening that spoke of \"step 1\", thirteen blocks below: \"i don't see step 1, where is that? why is everything so disorganized?\"",
-        "Checked by": "the marking-page tool blocks a page that doesn't name the whole article it shows.; from 2026-12-06 `lane_push.py` refuses a push that adds lettered choices to an article's OWNER-QUESTIONS.md with no marking page of that article in the same push (`page_gate`; `--no-page \"why\"` for a question that is not about the text); from 2026-12-03 `suggestion_review.py` refuses a \"Pangram on the suggestion\" line with more links than two for each part of the suggestion (a part's check and its second check)",
+        "Checked by": "the marking-page tool blocks a page that doesn't name the whole article it shows; from 2026-12-08 (generator 1.17) a card's Revise box and its \"before\" also hold any paragraph that stands between two the card edits, in its place, after round 71's card NORASH left his own list of don'ts out of the box he rewrote the section in (lesson bad-trips-2026-12-08i; `tests/test_between_edits.py`); from 2026-12-06 `lane_push.py` refuses a push that adds lettered choices to an article's OWNER-QUESTIONS.md with no marking page of that article in the same push (`page_gate`; `--no-page \"why\"` for a question that is not about the text); from 2026-12-03 `suggestion_review.py` refuses a \"Pangram on the suggestion\" line with more links than two for each part of the suggestion (a part's check and its second check)",
         "Stages": "show",
         "Links": "goes with R-after-shows-result",
         "Replaces": "his saved preferences; gates E265, E280 to E282; audit card LEFTOVERS (the numbered list in CLARITY-READ.md); lesson romance-2026-11-22a",
@@ -5214,7 +5255,7 @@
   }
  ],
  "counts": {
-  "B1": 105,
+  "B1": 107,
   "B2": 13,
   "B3": 28,
   "B4": 15,

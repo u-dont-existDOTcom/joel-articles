@@ -408,14 +408,14 @@
   {
    "id": "t17-pfa-next-cut",
    "status": "applied",
-   "what": "Psychological First Aid's last paragraph (B246) cut: its pointer is the next two sections' own headings, and protecting sleep and leaving the meaning until after sleep are said in No Rash Actions, When the Trip Feels Amazing and Give the Session a Beginning and an End (experiments/t17-room-cut/apply_t17b.py) [2026-12-06, turn 106: the sleep line this cut relies on is now his own wording of it, \"adhering to a normal sleep schedule should be prioritized over any mission\" (t106-two-questions-his); the check holds that instead of \"Sleep comes before mission.\"]",
+   "what": "Psychological First Aid's last paragraph (B246) cut: its pointer is the next two sections' own headings, and protecting sleep and leaving the meaning until after sleep are said in No Rash Actions, When the Trip Feels Amazing and Give the Session a Beginning and an End (experiments/t17-room-cut/apply_t17b.py) [2026-12-06, turn 106: the sleep line this cut relies on is now his own wording of it, \"adhering to a normal sleep schedule should be prioritized over any mission\" (t106-two-questions-his); the check holds that instead of \"Sleep comes before mission.\"] [2026-12-08, turn 116: the write-it-down line this cut relies on is now his own wording, \"Write it down so it's out of your head, and then get some sleep.\" (t116-norash-his)]",
    "joel": "2026-11-06 19:43 UTC: \"i'd say make the cuts regardless of pangram if it makes the guide read better, that was what we were supposed to do already prior\"",
    "must_not_contain": [
     "Then help them pick one safe thing to try with their body",
     "which the next two sections are about"
    ],
    "must_contain_exact": [
-    "**Write it down, get some sleep, and go back over it with one grounded person once your head is clear.**",
+    "Write it down so it's out of your head, and then get some sleep.",
     "adhering to a normal sleep schedule should be prioritized over any mission"
    ],
    "superseded": [
@@ -808,8 +808,8 @@
   },
   {
    "id": "h28-urgency-line",
-   "status": "applied",
-   "what": "No Rash Actions: Visions Are Not Commands, the urgency line: his round-22 move carried (\"Urgency does not make action safe.\" said as how the urgency feels, then \"But more likely\"; read Human, its window Low, after the Human base (3ea94994; 38% before)); no card, the meaning kept (gate bad-trips-2026-11-07a); humanize/h28-20261107/apply_h28b.py | 2026-12-02 (turn 95): this was my own fix carrying his move, not his words, and B316 read AI High by itself (3f185d05). The edit search moved it with two single edits - \"you might feel like\" for \"it might feel like\", and the last clause as its own sentence, \"It isn't safe to act on the urgency.\" - Human High 43 on a second check (fc03d206). His move is still there: how the urgency feels, then \"But more likely\"",
+   "status": "superseded",
+   "what": "No Rash Actions: Visions Are Not Commands, the urgency line: his round-22 move carried (\"Urgency does not make action safe.\" said as how the urgency feels, then \"But more likely\"; read Human, its window Low, after the Human base (3ea94994; 38% before)); no card, the meaning kept (gate bad-trips-2026-11-07a); humanize/h28-20261107/apply_h28b.py | 2026-12-02 (turn 95): this was my own fix carrying his move, not his words, and B316 read AI High by itself (3f185d05). The edit search moved it with two single edits - \"you might feel like\" for \"it might feel like\", and the last clause as its own sentence, \"It isn't safe to act on the urgency.\" - Human High 43 on a second check (fc03d206). His move is still there: how the urgency feels, then \"But more likely\" | 2026-12-08 (turn 116): superseded by his own version of No Rash Actions (round 71, card NORASH, revised; t116-norash-his)",
    "joel": "2026-11-07 12:08 UTC: \"you're asking me to approve things that are clearly good\"",
    "must_not_contain": [
     "Urgency does not make action safe."
@@ -820,8 +820,8 @@
   },
   {
    "id": "h28-experience-content",
-   "status": "applied",
-   "what": "No Rash Actions: Visions Are Not Commands, the experience-content paragraph: his round-22 move carried (its two denials said as what they might feel like, then \"But more likely\"; its own windows Human Low, Medium and Low after the Human base (948da7dc; 41% and 50% before)); no card, the meaning kept (gate bad-trips-2026-11-07a); humanize/h28-20261107/apply_h28b.py",
+   "status": "superseded",
+   "what": "No Rash Actions: Visions Are Not Commands, the experience-content paragraph: his round-22 move carried (its two denials said as what they might feel like, then \"But more likely\"; its own windows Human Low, Medium and Low after the Human base (948da7dc; 41% and 50% before)); no card, the meaning kept (gate bad-trips-2026-11-07a); humanize/h28-20261107/apply_h28b.py | 2026-12-08 (turn 116): superseded by his own version of No Rash Actions (round 71, card NORASH, revised; t116-norash-his)",
    "joel": "2026-11-07 12:08 UTC: \"you're asking me to approve things that are clearly good\"",
    "must_not_contain": [
     "\"I saw it\" does not create a duty to act."
@@ -932,7 +932,7 @@
     "Remember it won't feel like this forever, since these states usually build to a peak and then change.",
     "or how hard you pushed a practice.",
     "think through beforehand how it will start and end",
-    "go back over it with one grounded person once your head is clear"
+    "go back over it with a grounded person once your head is clear"
    ],
    "must_not_contain": [
     "until sober review",
@@ -941,7 +941,8 @@
     "before you take anything"
    ],
    "changed": [
-    "2026-11-29 (turn 84): the Time reminder says why to remember it, still without a drug (\"Remember it won't feel like this forever, since these states usually build to a peak and then change.\"), Human High 38 by itself (p-ground-time-fix3, humanize/h90-20261129/apply_h90.py)"
+    "2026-11-29 (turn 84): the Time reminder says why to remember it, still without a drug (\"Remember it won't feel like this forever, since these states usually build to a peak and then change.\"), Human High 38 by itself (p-ground-time-fix3, humanize/h90-20261129/apply_h90.py)",
+    "2026-12-08 (turn 116): the line is his own now, \"Tomorrow you can go back over it with a grounded person once your head is clear.\" (t116-norash-his), still without a drug"
    ]
   },
   {
@@ -1733,11 +1734,11 @@
   {
    "id": "c2-lock-two-clocks",
    "status": "applied",
-   "what": "C2 (a), item 12: No Rash Actions' lock line gives the longer clock, his list after it the shorter (\"Until you have slept and eaten\"); the night's lines elsewhere keep tomorrow or morning",
+   "what": "C2 (a), item 12: No Rash Actions' lock line gives the longer clock, his list after it the shorter (\"Until you have slept and eaten\"); the night's lines elsewhere keep tomorrow or morning | 2026-12-08 (turn 116): the lock line is said with a verb, as round 71's card had it and his version keeps (t116-norash-his); the longer clock stays in it and his list keeps the shorter one",
    "joel": "2026-11-20 22:40 UTC: \"C1 a C2a C3 a C4 a\"",
    "applied_by": "humanize/h62-20261120/apply_c.py",
    "must_contain_exact": [
-    "**Put yourself on an action lock: nothing life-changing for 24–72 hours.**"
+    "**So put yourself on an action lock, and don't do anything life-changing for 24–72 hours.**"
    ],
    "must_not_contain": [
     "Put yourself on a 24–72 hour action lock."
@@ -2928,7 +2929,7 @@
   {
    "id": "t115-helper-his",
    "status": "applied",
-   "what": "The opening of the helper section is his own version, word for word (round 70, card HELPER-TEACH, revised): the heading \"Help by Anchoring, Not Guruing\", the Zendo paragraph as it was, one sentence in place of the second paragraph, his last sentence. The karma line and \"loving awareness\" are his cut. Two tries of mine had read AI 87% and 86%; his reads Human, High 119 in one window (https://www.pangram.com/history/60e3e2b3-74ba-43fc-8b30-1a77d4ce8606). His heading is cut off in the contents sidebar (225.8px of 205); that is round 71's card HEAD-FIT",
+   "what": "The opening of the helper section is his own version, word for word (round 70, card HELPER-TEACH, revised): the heading \"Help by Anchoring, Not Guruing\", the Zendo paragraph as it was, one sentence in place of the second paragraph, his last sentence. The karma line and \"loving awareness\" are his cut. Two tries of mine had read AI 87% and 86%; his reads Human, High 119 in one window (https://www.pangram.com/history/60e3e2b3-74ba-43fc-8b30-1a77d4ce8606). His heading is cut off in the contents sidebar (225.8px of 205); that is round 71's card HEAD-FIT | 2026-12-08 12:57 local: he chose (a) on HEAD-FIT; the heading is \"Anchoring, Not Guruing\" (t116-head-fit)",
    "joel": "2026-12-08 01:00 local, his round-70 export (review/r70/ANSWERS-R70-20261208-0100.json), card HELPER-TEACH, revise, his version; comment: \"so you didn't see the tells? overcompletion, list of 3... you said u did see some tells and you didn't bother with them tho?\"",
    "applied_by": "humanize/h91-20261201/apply_h115.py",
    "must_contain_exact": [
@@ -2938,6 +2939,39 @@
     "purging ancestral karma",
     "calls for loving awareness",
     "white-knuckl"
+   ]
+  },
+  {
+   "id": "t116-head-fit",
+   "status": "applied",
+   "what": "The helper section's heading is \"Anchoring, Not Guruing\": his answer (a) on round 71's card HEAD-FIT, after his \"Help by Anchoring, Not Guruing\" turned out to be cut off in the contents sidebar (226px of 205). It fits (167px) and the section reads Human, High 120 in one window under it (https://www.pangram.com/history/683693dd-20ca-41f9-b862-bd0d3d538419)",
+   "joel": "2026-12-08 12:57 local, his round-71 export (review/r71/ANSWERS-R71-20261208-1257.json), card HEAD-FIT, answered: \"a\"",
+   "applied_by": "humanize/h91-20261201/apply_h116.py",
+   "must_contain_exact": [
+    "## Anchoring, Not Guruing"
+   ],
+   "must_not_contain": [
+    "## Help by Anchoring, Not Guruing",
+    "## Helping? Anchor, Not Guru"
+   ]
+  },
+  {
+   "id": "t116-norash-his",
+   "status": "applied",
+   "what": "No Rash Actions is his own version, word for word (round 71, card NORASH, revised): the card's first paragraph, which he kept; the lock and the notebook as one paragraph in his words; the caution as one sentence, with \"(including yourself)\". The sentence that named murder, assault and the rest is his cut, and so is the experience-content paragraph. His check of the three paragraphs: Human, High 117 in one window (https://www.pangram.com/history/b08985a6-292c-499d-a6fc-139c69dfe52a). His list of don'ts was not in the box he edited; it follows his three paragraphs, and round 72's card LIST-WHERE asks where he wants it",
+   "joel": "2026-12-08 12:57 local, his round-71 export (review/r71/ANSWERS-R71-20261208-1257.json), card NORASH, revise, his version; comment: \"it sounds like you're saying it might be ok tomorrow to murder someone / altho th previous version was even more insane, \\\"it doesn't make it safe tonight for you to murder someone\\\" ... like maybe tomorrow it could be \\\"safe\\\" to murder them? how does ai come up with this crap\"",
+   "applied_by": "humanize/h91-20261201/apply_h116.py",
+   "must_contain_exact": [
+    "More likely the urgency is part of the state, and a quick test is whether you can still question the thought",
+    "Write it down so it's out of your head, and then get some sleep. Tomorrow you can go back over it with a grounded person once your head is clear.",
+    "That goes double for anything that would harm someone (including yourself), or that the other person hasn't consented to."
+   ],
+   "must_not_contain": [
+    "safe tonight",
+    "not OK tonight",
+    "murder or assault someone",
+    "experience-content",
+    "It isn't safe to act on the urgency."
    ]
   }
  ]

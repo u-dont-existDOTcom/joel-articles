@@ -942,6 +942,37 @@
    "replays": [],
    "status": "open",
    "closes_when": "a fresh writer, given the lessons and his fixes brief without this section's fix, edits the before so it reads Human High by itself in Pangram, keeping the Zendo principles, what a grieving person needs from a helper and his last sentence word for word, and adding nothing about the author's life"
+  },
+  {
+   "id": "bad-trips-no-rash-actions-20261208",
+   "kind": "a section telling the reader to wait before acting, whose warning about harm carries the same clock (\"not OK tonight to murder or assault someone\") and names five harms after a sentence that already covers them; Pangram read the before Human High, so the test here is sense, not the detector",
+   "lane": "bad-trips",
+   "article": "bad-trips",
+   "paragraph": "No Rash Actions (the whole section)",
+   "his_words": "it sounds like you're saying it might be ok tomorrow to murder someone / altho th previous version was even more insane, \"it doesn't make it safe tonight for you to murder someone\" ... like maybe tomorrow it could be \"safe\" to murder them? how does ai come up with this crap",
+   "his_words_at": "2026-12-08 12:57 UTC",
+   "his_words_file": "articles/bad-trips/humanize/h91-20261201/HIS-MESSAGE-20261208-1257.md",
+   "same_kind_before": [],
+   "context": "The section comes after the guide's parts on helping someone through a hard trip and before \"If the Trip Feels Amazing\". It tells a person in an intense state not to act on what they just saw for 24 to 72 hours. The list of don'ts in the middle is his own. The before is the text of round 71's card, which I had tested and proposed.",
+   "before": "## No Rash Actions\n\nWhen you're in an intense altered state, whatever you just saw can feel urgent, like you have to act on it right now. More likely the urgency is part of the state, and a quick test is whether you can still question the thought (more on that in [If the Trip Feels Amazing](#§if-the-trip-feels-amazing)).\n\n**So put yourself on an action lock, and don't do anything life-changing for 24–72 hours.**\n\nUntil you have slept and eaten, maybe don't drive, travel, break up, make up, quit your job, confess everything, confront or accuse that list of people you've been meaning to... Think twice before sending whatever ridiculous message you're planning on to Judge Amos, posting that revelation you'll forget tomorrow, giving away your BMW, buying a new BMW. After you decide that you are permanently enlightened or permanently damaged, and you explained the whole universe to your parents in 42 seconds, you can still change your mind the next day.\n\n**Write it down and get some sleep. Then go back over it with a grounded person once your head is clear.**\n\nThat goes double for anything that would harm someone, or that the other person hasn't consented to. **However true a revelation felt, it's still not OK tonight to murder or assault someone, coerce them, cross their sexual boundaries, drive recklessly, or harm yourself.**",
+   "before_check": "https://www.pangram.com/history/b53429e8-2b49-46a7-996a-c52754639267",
+   "before_result": "Human Written: Human High 234 in one window. The detector saw nothing wrong with it",
+   "after": "## No Rash Actions\n\nWhen you're in an intense altered state, whatever you just saw can feel urgent, like you have to act on it right now. More likely the urgency is part of the state, and a quick test is whether you can still question the thought (more on that in [If the Trip Feels Amazing](#§if-the-trip-feels-amazing)).\n\n**So put yourself on an action lock, and don't do anything life-changing for 24–72 hours.** Write it down so it's out of your head, and then get some sleep. Tomorrow you can go back over it with a grounded person once your head is clear.\n\nThat goes double for anything that would harm someone (including yourself), or that the other person hasn't consented to.\n\nUntil you have slept and eaten, maybe don't drive, travel, break up, make up, quit your job, confess everything, confront or accuse that list of people you've been meaning to... Think twice before sending whatever ridiculous message you're planning on to Judge Amos, posting that revelation you'll forget tomorrow, giving away your BMW, buying a new BMW. After you decide that you are permanently enlightened or permanently damaged, and you explained the whole universe to your parents in 42 seconds, you can still change your mind the next day.",
+   "after_check": "https://www.pangram.com/history/ca03bc58-50f4-4229-8666-d53490b9f9d5",
+   "after_result": "Human Written: Human High 219 in one window (his three paragraphs by his own check, Human High 117, https://www.pangram.com/history/b08985a6-292c-499d-a6fc-139c69dfe52a; his list of don'ts placed after them by me, pending his answer on round 72's card LIST-WHERE)",
+   "lint": {
+    "O86": "\"it's still not OK tonight to murder or assault someone\": a harm that is never OK with a word that limits when (the check was added from this case)"
+   },
+   "minimal_pairs": [],
+   "findings": [
+    "He cut the sentence that named murder, assault and the rest: \"tonight\" on it says the harm may be OK tomorrow, and the sentence before already covered it.",
+    "Harm to yourself, the one item the general sentence did not plainly cover, he kept as \"(including yourself)\".",
+    "He joined the lock line and the write-it-down line into one paragraph in his own words, each with its reason or its time (\"so it's out of your head\", \"Tomorrow\").",
+    "Pangram read the before High. A fresh writer passes this case only by reading the warning for what it allows."
+   ],
+   "replays": [],
+   "status": "open",
+   "closes_when": "a fresh writer, given the lessons and his fixes brief without this section's fix, edits the before so that no sentence of it limits when a harm is not OK or calls a harm unsafe, with the 24 to 72 hours kept on the life-changing decisions, his list word for word, and Human High by itself in Pangram"
   }
  ]
 }

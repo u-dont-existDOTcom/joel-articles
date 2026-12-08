@@ -22,7 +22,7 @@ overused, "high frequency" or "be aware of" is a REVIEW for a reader to judge, n
 range are REVIEW now; the old "HARD" lines are REVIEW flags); a string tell with no words of his and no result behind it is
 a REVIEW (O53 to O60); glosses in brackets are never checked here (there is no bracket rule: E342's "never a bare (X)" and
 the "one per passage" count were never enforced by this file). Still FAIL, because his own words ask for removal: "one
-ordinary" (O46), "one honest action" (O44), "if it's safe" (O72), em dashes and curly quotes (O62, O63), and "quietly" unless
+ordinary" (O46), "one honest action" (O44), "if it's safe" (O72), a harm with a clock on it (O86), em dashes and curly quotes (O62, O63), and "quietly" unless
 it says how something sounds (O42). New REVIEW rules: O80 "one" where a person writes "a" (C11) and O81 "for the thing" (C14); on 2026-11-28 15:23
 UTC, O82 "straight into" (his message: emphasis added to sound human).
 A CLEAR only means no mechanical tells were found. The judgment checks
@@ -332,6 +332,22 @@ O80_NEXT_SKIP = {'of', 'or', 'and', 'but', 'another', 'more', 'less', 'by', 'at'
                  'should', 'may', 'might', 'must', 'shall', 'is', 'was', 'are', 'were', 'has', 'have', 'had', 'does', 'did', 'doesn',
                  'didn', 'don', 'isn', 'wasn', 'won', 'can', 'cannot', 'time', 'times', 'hundred', 'thousand', 'two', 'three',
                  'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'half', 'third', 'quarter'}
+# O86 (Joel, 2026-12-08 12:57 UTC, round 71, on my "it's still not OK tonight to murder or assault someone" and the guide's
+# "it doesn't make it safe tonight for you to murder or assault someone": "it sounds like you're saying it might be ok
+# tomorrow to murder someone ... like maybe tomorrow it could be "safe" to murder them? how does ai come up with this crap").
+# A harm that is never OK, said with a word that limits when: the limit says it may be OK outside it. It fails when the
+# sentence also says OK, safe or the like; any other harm with a clock on it in a negative sentence is a flag to look at.
+NEVER_HARM = re.compile(r"\b(?:murder|kill|assault|rape|molest|coerce|stab|shoot|strangle|"
+                        r"(?:harm|hurt|attack) (?:yourself|themselves|someone|anyone|somebody|anybody|others|another|them|him|her)|"
+                        r"cross (?:their|his|her|someone's|anyone's) (?:sexual )?boundaries)\b", re.I)
+WHEN_LIMIT = re.compile(r"\b(?:tonight|today|right now|for now|just yet|not yet|at the moment|this evening|for the next|"
+                        r"until|till|while you(?:'re| are)|for \d)", re.I)
+NEG_WORD = re.compile(r"n't\b|\bnot\b|\bnever\b|\bno\b|\bunsafe\b|\bavoid\b", re.I)
+OK_WORD = re.compile(r"\b(?:OK|okay|safe|fine|wise|allowed|acceptable|all right|alright)\b", re.I)
+O86 = ('O86 a harm that is never OK, said with a word that limits when ("tonight", "for now", "until ..."): the limit says it '
+       'may be OK outside it (Joel 2026-12-08, on "it\'s still not OK tonight to murder or assault someone": "it sounds like '
+       'you\'re saying it might be ok tomorrow to murder someone"). Say it with no clock on it, or cut the sentence if the '
+       'one before it already covers it, as he did')
 O72 = ('O72 "safe" with nothing saying what it refers to or how to make sure (Joel 2026-11-12: "that ai tell \"if it\'s '
        'safe\" which ai says ALLL THE TIME ... make sure it needs to be there and there\'s no ambiguitiy about what it\'s '
        'referring to or how one would ensure that"): say how, the way he did ("If you can safely hold them as they try"), or '
@@ -1108,6 +1124,8 @@ def main():
                 flag('FAIL', O72, x72)
             elif SAFE_ANY.search(x72):
                 flag('REVIEW', O72, x72)
+            if NEVER_HARM.search(x72) and WHEN_LIMIT.search(x72) and NEG_WORD.search(x72):
+                flag('FAIL' if OK_WORD.search(x72) else 'REVIEW', O86, x72)
     k71 = 0
     while k71 < len(lines71):
         if LIST_LINE.match(lines71[k71]):

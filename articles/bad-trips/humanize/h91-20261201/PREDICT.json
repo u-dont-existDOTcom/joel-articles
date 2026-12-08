@@ -9718,5 +9718,211 @@
   "diagnosis": "with \"hold off on\" the lock line read Medium 18 beside its paragraph (https://www.pangram.com/history/c9027ea9-2526-40d8-b8a6-924d505beebe); with \"don't do anything\" the same pair read High 75 in one window (https://www.pangram.com/history/dd1fce7b-c00f-4c7a-afc0-2b9bb809a91e). The two sections checked so far each had one of the two wordings I am keeping, never both",
   "first_fix": "nraV3",
   "unchanged": "the section as it goes on the card; not in the guide"
+ },
+ "nr2B": {
+  "scope": "section",
+  "tells": [
+   "'That goes double for' (a stock phrase of mine that he kept)"
+  ],
+  "human": [
+   "'giving away your BMW, buying a new BMW', where a model writes 'making major purchases'",
+   "'Write it down so it's out of your head', where a model writes 'Write it down'"
+  ],
+  "humanized": "his own version of the section from round 71's box: the lock and the notebook as one paragraph in his words, the caution as one sentence with '(including yourself)', the sentence naming murder cut",
+  "diagnosis": "his three paragraphs read Human, High 117 in one window by his check (https://www.pangram.com/history/b08985a6-292c-499d-a6fc-139c69dfe52a), without the heading and without his list, which was not in the box he edited",
+  "first_fix": "nraV3",
+  "lineage": "bad-trips No Rash Actions: his version of round 71, his list of don'ts after his three paragraphs, with the heading, as it goes in the guide (h118a)",
+  "call": "Human",
+  "chance": 0.75,
+  "decides": "whether his version reads High as a section with his list last, the order that keeps his three paragraphs together",
+  "unchanged": "the section as apply_h116.py puts it in the guide"
+ },
+ "nr2C": {
+  "scope": "section",
+  "tells": [
+   "'That goes double for' (a stock phrase of mine that he kept)"
+  ],
+  "human": [
+   "'giving away your BMW, buying a new BMW', where a model writes 'making major purchases'",
+   "'Write it down so it's out of your head', where a model writes 'Write it down'"
+  ],
+  "humanized": "his own version of the section from round 71's box: the lock and the notebook as one paragraph in his words, the caution as one sentence with '(including yourself)', the sentence naming murder cut",
+  "diagnosis": "his three paragraphs read Human, High 117 in one window by his check (https://www.pangram.com/history/b08985a6-292c-499d-a6fc-139c69dfe52a), without the heading and without his list, which was not in the box he edited",
+  "first_fix": "nraV3",
+  "lineage": "bad-trips No Rash Actions: his version of round 71 with his list between his first paragraph and the lock paragraph (h118a)",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether the list before the lock, ending the section on the caution, reads High: one of the placements to offer him",
+  "unchanged": "not in the guide; an order to offer on round 72"
+ },
+ "nr2A": {
+  "scope": "section",
+  "tells": [
+   "'That goes double for' (a stock phrase of mine that he kept)"
+  ],
+  "human": [
+   "'giving away your BMW, buying a new BMW', where a model writes 'making major purchases'",
+   "'Write it down so it's out of your head', where a model writes 'Write it down'"
+  ],
+  "humanized": "his own version of the section from round 71's box: the lock and the notebook as one paragraph in his words, the caution as one sentence with '(including yourself)', the sentence naming murder cut",
+  "diagnosis": "his three paragraphs read Human, High 117 in one window by his check (https://www.pangram.com/history/b08985a6-292c-499d-a6fc-139c69dfe52a), without the heading and without his list, which was not in the box he edited",
+  "first_fix": "nraV3",
+  "lineage": "bad-trips No Rash Actions: his version of round 71 with his list between the lock paragraph and the caution (h118a)",
+  "call": "Human",
+  "chance": 0.7,
+  "decides": "whether the list where it used to be, after the lock, reads High: one of the placements to offer him",
+  "unchanged": "not in the guide; an order to offer on round 72"
+ },
+ "nr2Bn": {
+  "scope": "stretch",
+  "tells": [
+   "'That goes double for' (a stock phrase of mine that he kept)"
+  ],
+  "human": [
+   "'giving away your BMW, buying a new BMW', where a model writes 'making major purchases'",
+   "'Write it down so it's out of your head', where a model writes 'Write it down'"
+  ],
+  "humanized": "his own version of the section from round 71's box: the lock and the notebook as one paragraph in his words, the caution as one sentence with '(including yourself)', the sentence naming murder cut",
+  "diagnosis": "his three paragraphs read Human, High 117 in one window by his check (https://www.pangram.com/history/b08985a6-292c-499d-a6fc-139c69dfe52a), without the heading and without his list, which was not in the box he edited",
+  "first_fix": "nraV3",
+  "lineage": "bad-trips No Rash Actions as it goes in the guide (his version, his list last) with If the Trip Feels Amazing's heading and first paragraph after it (h118a)",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether the section holds High with what follows it",
+  "unchanged": "the section and the next section's opening as the guide has them after apply_h116.py"
+ },
+ "sorV1": {
+  "scope": "section",
+  "first_fix": "sorV1",
+  "diagnosis": "the section reads AI 79% as it stands (https://www.pangram.com/history/1e572807-d21c-4e94-94c3-a2a07dd7eb97), AI on everything after the quote, and the same with 'The difference is enormous.' out (https://www.pangram.com/history/0b8a4eb0-339a-408a-9f40-0a9b35992e4c). Read for what it says twice: missing against sending love is said four times (his sentence, the quote, the paragraph on contraction, 'The difference is enormous.'), and 'without them coming back' twice (the paragraph, the list's first item)",
+  "human": [
+   "'it took me months of daily loveyhuasca after my ex-wife Bee left to understand it', where a model writes 'it took me a long time to learn this'",
+   "'send heart emojis to everybody', where a model writes 'share it indiscriminately'"
+  ],
+  "lineage": "bad-trips Dealing With Sorrow: the contrast said once (his sentence and the quote), the paragraph on contraction as one sentence on what missing is, the love-states lines as two, the list as it is (h118b)",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether saying the contrast once moves the section off AI 79% with the list unchanged",
+  "tells": [
+   "'Send love to' at the head of four items in a row",
+   "'the ashamed, angry, lonely, terrified, and exiled parts of you' (five adjectives)",
+   "'But it does more good where love is missing:' (a contrast frame after 'which is nice')"
+  ],
+  "humanized": "'Missing someone is a contraction ... Love can bless without grabbing.' and 'The difference is enormous.' as one sentence on what missing is; 'The mistake people often make ... it's nice. But the deepest utility is ...' as two sentences without 'mistake' and 'deepest utility'",
+  "unchanged": "not in the guide; a version for a card"
+ },
+ "sorV2": {
+  "scope": "section",
+  "first_fix": "sorV1",
+  "diagnosis": "the section reads AI 79% as it stands (https://www.pangram.com/history/1e572807-d21c-4e94-94c3-a2a07dd7eb97), AI on everything after the quote, and the same with 'The difference is enormous.' out (https://www.pangram.com/history/0b8a4eb0-339a-408a-9f40-0a9b35992e4c). Read for what it says twice: missing against sending love is said four times (his sentence, the quote, the paragraph on contraction, 'The difference is enormous.'), and 'without them coming back' twice (the paragraph, the list's first item)",
+  "human": [
+   "'it took me months of daily loveyhuasca after my ex-wife Bee left to understand it', where a model writes 'it took me a long time to learn this'",
+   "'send heart emojis to everybody', where a model writes 'share it indiscriminately'"
+  ],
+  "lineage": "bad-trips Dealing With Sorrow: as sorV1 with the list's items finishing the lead-in ('to send it where love is missing: to the person you miss ...'), no 'Send love to' four times (h118b)",
+  "call": "AI",
+  "chance": 0.45,
+  "decides": "whether the list without its repeated opening reads better than with it",
+  "tells": [
+   "'the ashamed, angry, lonely, terrified, and exiled parts of you' (five adjectives)",
+   "'But it does more good to send it where love is missing:' (a contrast frame after 'which is nice')"
+  ],
+  "humanized": "as sorV1, and the four 'Send love to' openings as items that finish the lead-in",
+  "unchanged": "not in the guide; a version for a card"
+ },
+ "sorPair": {
+  "first_fix": "sorV1",
+  "tells": [
+   "'Send love to' at the head of four items in a row",
+   "'the ashamed, angry, lonely, terrified, and exiled parts of you' (five adjectives)"
+  ],
+  "human": [
+   "'it took me months of daily loveyhuasca after my ex-wife Bee left to understand it', where a model writes 'it took me a long time to learn this'",
+   "'send heart emojis to everybody', where a model writes 'share it indiscriminately'"
+  ],
+  "humanized": "as sorV1: the contrast said once, one sentence on what missing is, the love-states lines as two",
+  "diagnosis": "sorV1 read Human, High 37, Medium 2 (the quote's first two words) and High 132 as a section (https://www.pangram.com/history/9ab320fd-d4a6-455e-a932-5340414e8453), from AI 79%; my two new paragraphs are 28 words each, under the 50 the page takes, so they are checked with his sentence before them and the list after",
+  "unchanged": "not in the guide; a version for round 72's card SORROW",
+  "scope": "stretch",
+  "lineage": "bad-trips Dealing With Sorrow: his Bee sentence, my two paragraphs and the list, without the heading, his opening and the quote (h118c)",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether my two paragraphs read High without his opening paragraph carrying the window"
+ },
+ "sorNext": {
+  "first_fix": "sorV1",
+  "tells": [
+   "'Send love to' at the head of four items in a row",
+   "'the ashamed, angry, lonely, terrified, and exiled parts of you' (five adjectives)"
+  ],
+  "human": [
+   "'it took me months of daily loveyhuasca after my ex-wife Bee left to understand it', where a model writes 'it took me a long time to learn this'",
+   "'send heart emojis to everybody', where a model writes 'share it indiscriminately'"
+  ],
+  "humanized": "as sorV1: the contrast said once, one sentence on what missing is, the love-states lines as two",
+  "diagnosis": "sorV1 read Human, High 37, Medium 2 (the quote's first two words) and High 132 as a section (https://www.pangram.com/history/9ab320fd-d4a6-455e-a932-5340414e8453), from AI 79%; my two new paragraphs are 28 words each, under the 50 the page takes, so they are checked with his sentence before them and the list after",
+  "unchanged": "not in the guide; a version for round 72's card SORROW",
+  "scope": "stretch",
+  "lineage": "bad-trips Dealing With Sorrow as sorV1 with Hand on Heart, Gratitude's heading and first paragraph after it (h118c)",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the section holds High with what follows it"
+ },
+ "sorNext2": {
+  "scope": "stretch",
+  "first_fix": "sorV1",
+  "lineage": "bad-trips Dealing With Sorrow as sorV1 with the whole of Hand on Heart, Gratitude after it, up to its video (h118d)",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the two sections read High together when the second is whole; sorNext stopped after its first paragraph and read AI 61%",
+  "tells": [
+   "'Send love to' at the head of four items in a row",
+   "'There's no need to manufacture loving thoughts, you're just giving the body one simple signal: love is here.' (the next section's line, approved by him in round 19, AI High in sorNext)"
+  ],
+  "human": [
+   "'it took me months of daily loveyhuasca after my ex-wife Bee left to understand it', where a model writes 'it took me a long time to learn this'",
+   "'you can be like Mr. Rogers and say \"Thank you, can you explain more about what you'd recommend?\"', where a model writes 'respond with curiosity'"
+  ],
+  "humanized": "as sorV1; the next section is as the guide has it, which he chose to keep (round 64, GRATITUDE: a)",
+  "diagnosis": "sorNext, the section with only the heading and first paragraph of Hand on Heart after it, read AI 61% (https://www.pangram.com/history/196cd150-ac8b-4070-b14e-07d0c84a2e9a) with the AI windows on that first paragraph and running back into the list and my sentence; Hand on Heart whole reads Human High 189 in one window (https://www.pangram.com/history/693a1883-64fc-463d-bd91-ea6052b76276), so the cut-off stretch may have been the cause",
+  "unchanged": "not in the guide; a check for round 72's card SORROW"
+ },
+ "sorV3": {
+  "first_fix": "sorV1",
+  "tells": [
+   "'Send love to' at the head of four items in a row",
+   "'the ashamed, angry, lonely, terrified, and exiled parts of you' (five adjectives)"
+  ],
+  "human": [
+   "'it took me months of daily loveyhuasca after my ex-wife Bee left to understand it', where a model writes 'it took me a long time to learn this'",
+   "'send heart emojis to everybody', where a model writes 'share it indiscriminately'"
+  ],
+  "humanized": "sorV1's sentence on what missing is ('there's a hunger and an ache to it, and under that the painful fantasy that ...') as 'Part of what hurts about missing someone is the fantasy that loving them means needing them to come back.': the pair and 'under that the painful fantasy' gone, the hurt left to the quote",
+  "diagnosis": "with the whole next section after it, sorV1 read 9% AI with that one sentence at AI Medium 28 (https://www.pangram.com/history/6c107ae9-882c-4a08-b428-6871cf727f4e); by itself as a section it read High 132 (https://www.pangram.com/history/9ab320fd-d4a6-455e-a932-5340414e8453). The sentence still said 'missing hurts' a second time, as 'a hunger and an ache', which the quote two lines up says",
+  "unchanged": "not in the guide; a version for round 72's card SORROW",
+  "scope": "section",
+  "lineage": "bad-trips Dealing With Sorrow: as sorV1 with the sentence on what missing is said as the fantasy alone (h118e)",
+  "call": "Human",
+  "chance": 0.7,
+  "decides": "whether the section keeps High with the shorter sentence"
+ },
+ "sorNext3": {
+  "first_fix": "sorV1",
+  "tells": [
+   "'Send love to' at the head of four items in a row",
+   "'the ashamed, angry, lonely, terrified, and exiled parts of you' (five adjectives)"
+  ],
+  "human": [
+   "'it took me months of daily loveyhuasca after my ex-wife Bee left to understand it', where a model writes 'it took me a long time to learn this'",
+   "'send heart emojis to everybody', where a model writes 'share it indiscriminately'"
+  ],
+  "humanized": "sorV1's sentence on what missing is ('there's a hunger and an ache to it, and under that the painful fantasy that ...') as 'Part of what hurts about missing someone is the fantasy that loving them means needing them to come back.': the pair and 'under that the painful fantasy' gone, the hurt left to the quote",
+  "diagnosis": "with the whole next section after it, sorV1 read 9% AI with that one sentence at AI Medium 28 (https://www.pangram.com/history/6c107ae9-882c-4a08-b428-6871cf727f4e); by itself as a section it read High 132 (https://www.pangram.com/history/9ab320fd-d4a6-455e-a932-5340414e8453). The sentence still said 'missing hurts' a second time, as 'a hunger and an ache', which the quote two lines up says",
+  "unchanged": "not in the guide; a version for round 72's card SORROW",
+  "scope": "stretch",
+  "lineage": "bad-trips Dealing With Sorrow as sorV3 with the whole of Hand on Heart, Gratitude after it (h118e)",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether the shorter sentence clears the AI Medium window sorV1 had in the two sections together"
  }
 }

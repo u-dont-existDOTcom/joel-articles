@@ -1,0 +1,56 @@
+{
+ "format": "joel-suggestion-review-answers-v1",
+ "review_id": "bad-trips-r71",
+ "title": "Bad Trips Guide, Round 71",
+ "git_file": "articles/bad-trips/review/r71/REVIEW-R71.html",
+ "article": {
+  "file": "articles/bad-trips/review/r71/PAGE-R71.md",
+  "sha256": "ddb79e8de514f6a6569fc7c9e9210e9ebb8342263cab278796be680b113f3742"
+ },
+ "built": "2026-12-08",
+ "generator": "suggestion_review.py 1.16 (2026-12-08)",
+ "exported_at": "2026-12-08T12:57:54.920Z",
+ "counts": {
+  "approved": 0,
+  "rejected": 0,
+  "revise": 1,
+  "pending": 1
+ },
+ "items": [
+  {
+   "id": "HEAD-FIT",
+   "type": "question",
+   "title": "1. \"Help by Anchoring, Not Guruing\" is cut off in the contents sidebar",
+   "where": "the heading \"Help by Anchoring, Not Guruing\"",
+   "advice": "ask",
+   "status": "answered",
+   "question": "Your heading is in. In the post's contents sidebar it would show as \"Help by Anchoring, Not Gu…\": it needs 226px and a heading of this level has 205.\n(a) \"Anchoring, Not Guruing\": fits, and keeps both your words. The section reads the same under it, [Human, High 120 in one window](https://www.pangram.com/history/683693dd-20ca-41f9-b862-bd0d3d538419).\n(b) Keep \"Help by Anchoring, Not Guruing\" and let the sidebar cut it.\n(c) Your own: type it in the box as \"## ...\" and the line under the box says whether it fits.",
+   "your_version": "",
+   "comment": "a",
+   "my_version": "",
+   "before": "",
+   "history": [],
+   "updated": "2026-12-08T12:57:51.683Z"
+  },
+  {
+   "id": "NORASH",
+   "type": "repeat",
+   "title": "2. No Rash Actions: each thing said once",
+   "where": "No Rash Actions, P1",
+   "advice": "approve",
+   "status": "revise",
+   "your_version": "When you're in an intense altered state, whatever you just saw can feel urgent, like you have to act on it right now. More likely the urgency is part of the state, and a quick test is whether you can still question the thought (more on that in If the Trip Feels Amazing).\n\nSo put yourself on an action lock, and don't do anything life-changing for 24–72 hours. Write it down so it's out of your head, and then get some sleep. Tomorrow you can go back over it with a grounded person once your head is clear.\n\nThat goes double for anything that would harm someone (including yourself), or that the other person hasn't consented to. ",
+   "comment": "it sounds like you're saying it might be ok tomorrow to murder someone\naltho th previous version was even more insane, \"it doesn't make it safe tonight for you to murder someone\" ... like maybe tomorrow it could be \"safe\" to murder them? how does ai come up with this crap\n\nhttps://www.pangram.com/history/b08985a6-292c-499d-a6fc-139c69dfe52a?ucc=fTJznbxsT1N&utm_source=pangram_share&utm_medium=copy_link",
+   "my_version": "When you're in an intense altered state, whatever you just saw can feel urgent, like you have to act on it right now. More likely the urgency is part of the state, and a quick test is whether you can still question the thought (more on that in If the Trip Feels Amazing).\n\nSo put yourself on an action lock, and don't do anything life-changing for 24–72 hours.\n\nWrite it down and get some sleep. Then go back over it with a grounded person once your head is clear.\n\n(cut: Treat trip content first as experience-content, rather than fact-content. Because …)\n\nThat goes double for anything that would harm someone, or that the other person hasn't consented to. However true a revelation felt, it's still not OK tonight to murder or assault someone, coerce them, cross their sexual boundaries, drive recklessly, or harm yourself.",
+   "before": "An intense altered state can make everything feel final, cosmic, and urgent, and you might feel like you have to act right now. But more likely the urgency is just part of the state. It isn't safe to act on the urgency.\n\nPut yourself on an action lock: nothing life-changing for 24–72 hours.\n\nWrite it down, get some sleep, and go back over it with one grounded person once your head is clear.\n\nTreat trip content first as experience-content, rather than fact-content. Because you saw it, it might feel like you have to act on it, and because it felt cosmic, obeying it might seem wise. But more likely you had an experience, and it can wait until the state has passed.\n\nHowever true a revelation felt, it doesn't make it safe tonight for you to murder or assault someone, coerce them, cross their sexual boundaries, drive recklessly, or harm yourself. If it tells you to do anything that would harm someone, or that the other person hasn't consented to, write it in the notebook and leave it there until you can go back over it with a clear head.",
+   "history": [
+    {
+     "from": "pending",
+     "to": "revise",
+     "at": "2026-12-08T12:29:05.298Z"
+    }
+   ],
+   "updated": "2026-12-08T12:57:37.691Z"
+  }
+ ]
+}

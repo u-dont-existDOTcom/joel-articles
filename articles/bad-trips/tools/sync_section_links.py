@@ -33,6 +33,8 @@ import section_links as SL  # noqa: E402
 # A heading's old words -> its words now, for the router's rows (the catalog follows the guide by itself).
 RENAMED = {
     'Alone at 3 a.m.': 'Alone at 3 in the Morning',   # his version of the section, 2026-12-07 22:31 local (round 68)
+    'Helping? Anchor, Not Guru': 'Anchoring, Not Guruing',          # his heading of round 70, shortened by his answer on round 71
+    'Help by Anchoring, Not Guruing': 'Anchoring, Not Guruing',     # (a) on card HEAD-FIT, 2026-12-08 12:57 local
 }
 LINK = re.compile(r'\[([^\]]+)\]\((#§[^)\s]+)\)')
 
