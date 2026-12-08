@@ -131,7 +131,9 @@ FORM_CSS = ROOT / 'project-sources' / 'review-form-controls.css'
 FORMAT = 'joel-suggestion-review-v1'
 # 1.14: a teaching card's box holds every paragraph it marks; 1.15: the rules audit of 2026-11-28 (cards C02, C12, C18): no
 # receipt needed, a plain "ask_because", and a card on words that are only my reading is a note, not a refusal
-GENERATOR = 'suggestion_review.py 1.15 (2026-11-28)'
+# 1.16: a heading typed in a "Your version" box is measured against the contents sidebar's room, and the box says whether
+# it fits and where it would be cut (rule R-title-length-marker; lesson bad-trips-2026-12-08g)
+GENERATOR = 'suggestion_review.py 1.16 (2026-12-08)'
 ID_OK = re.compile(r'^[A-Za-z0-9][A-Za-z0-9.\-]{0,80}$')
 # a Pangram result's page (2026-11-02, Joel on the hypnosis guide's cards: "why are you not giving me the pangram link so
 # i can see? always give me the links", and "you didn't check if your changes passed.. they didn't. don't waste my time")

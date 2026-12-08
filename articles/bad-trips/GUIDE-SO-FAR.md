@@ -556,11 +556,11 @@ You'll find you can usually soothe yourself a lot easier than you might imagine.
 
 If you still need some extra help, dial up a calm friend (wait, that might not work at 3a.m., maybe try a [warm line](#§who-to-contact)), and if they need a little help to help you, send them the [human-anchor script](#§get-one-human-anchor).
 
-## Helping? Anchor, Not Guru
+## Help by Anchoring, Not Guruing
 
 The Zendo Project, a harm-reduction group that offers peer support at festivals and other events to people having a hard time in an altered state, sums up its approach in four principles: creating a safe space, sitting with the person rather than guiding them, talking them through it rather than down from it, and remembering that difficult isn't necessarily bad.
 
-Crying, grieving, remembering, or touching a genuine wound calls for loving awareness. Interrogation, analysis every thirty seconds, and "bro, you're purging ancestral karma" while somebody white-knuckles the carpet are generally less helpful.
+When someone is grieving or touching an old wound, they don't need you to interpret it for them, nor pester them with a bunch of questions.
 
 Whether you're the tripper or the sitter, the task is to send love to the one who is suffering, in the ways they can best receive it.
 

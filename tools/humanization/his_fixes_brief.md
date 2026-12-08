@@ -631,6 +631,20 @@ that still reads the first way.
    mushrooms), UMP is the add-on to try first"), the showers Step 2, plant medicine Step 3, and my "neither of them is
    meant for making a trip stronger" cut. (articles/neuro-de-armoring/humanize/fix-20261108/x1207h/RESULTS.md)
 
+57. **A second sentence that says the first again as examples; three in a list where two say it.** Telling a helper
+   what a grieving person needs, mine was two sentences: "When someone is crying, grieving, or touching an old wound,
+   they don't need you to interpret it for them. Questions every thirty seconds don't help, and neither does "bro,
+   you're purging ancestral karma" while they're white-knuckling the carpet." The second says the first again as two
+   examples of what doesn't help, one of them a joke. His (2026-12-08; the section Human High 119 in one window, where
+   mine read AI 86%): "When someone is grieving or touching an old wound, they don't need you to interpret it for
+   them, nor pester them with a bunch of questions." He kept the one thing the second sentence added as five words in
+   the first, cut the joke and the paired negative with it, and made the list of three two. His words: "so you didn't
+   see the tells? overcompletion, list of 3...". Mark each sentence that gives examples of, or says again, what the
+   sentence before it told the reader, and say which few words of it are new; and each list of three where one item
+   is inside another ("crying" inside "grieving"). The same reading of a whole section, each thing said once, took
+   "No Rash Actions" from AI 92% to Human High 234 in one window, where changing a list's patterns with nothing said
+   twice read worse (articles/bad-trips/humanize/h91-20261201/RESULTS-H115.md).
+
 When the text is a rewrite of another, also mark every detail, reason or line it adds that the text it rewrites and its
 section don't already hold (lesson romance-2026-11-22f: a blind rewrite added "my month with a bad knee", a month he never
 gave; his rule: "don't confabulate things about my life").

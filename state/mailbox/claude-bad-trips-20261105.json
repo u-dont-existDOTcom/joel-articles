@@ -4396,6 +4396,36 @@
    ],
    "items": [],
    "recorded_utc": "2026-12-08T00:44Z"
+  },
+  {
+   "turn": "2026-12-08T01:00Z",
+   "lines_of_work": [
+    "bad trips guide"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "universal-dev-architecture still at ea2142c; suggested-fixes/joel-articles/ holds the same six items, all in docs/suggested-fixes-ledger.md"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "main moved from 495b1ad3 to 67c1baef: the neuro de-armoring lane's bc759b5c (his answers 88 to 91; lesson neuro-2026-12-08a; ways 54 to 56 of his_fixes_brief.md; three regression cases; an Also under R-break-manual-march) and pull request 674 (the community lane). Merged into this branch; this turn's way is 57. Ten pull requests open, none on this lane; no new issues since 22:00 UTC and no comments since 00:20 UTC"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "nobody else edited this lane's handoff, state or questions pages since turn 114"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "no queued notifications"
+    }
+   ],
+   "items": [],
+   "recorded_utc": "2026-12-08T01:33Z"
   }
  ]
 }

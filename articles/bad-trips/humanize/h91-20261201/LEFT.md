@@ -1,18 +1,17 @@
 # What is left (as of the ledger's last result): the guide's blocks below Human High or with no check of their words
 
-235 blocks of 8 words or more; 5 left.
+235 blocks of 8 words or more; 4 left.
 
-**The count is too low.** It goes by each block's own checks, and a section whose blocks all passed alone may never have been checked whole (lesson bad-trips-2026-12-06k). Sections known to read AI as a whole, as the guide has them: "Helping? Anchor, Not Guru" ([AI 100%](https://www.pangram.com/history/b5807ffd-8fe9-47d4-abc9-c2cff0e98fd5); two more tries in turn 114 read [AI 87%](https://www.pangram.com/history/01759dd6-2dd7-48cb-8dbf-11c9778205b5) and [AI 86%](https://www.pangram.com/history/90f45cb5-fc14-485c-9713-f4501ca5e693), so it is with him on round 70's card HELPER-TEACH) and "Dealing With Sorrow" ([AI 79%](https://www.pangram.com/history/1e572807-d21c-4e94-94c3-a2a07dd7eb97), every paragraph passed alone). Not in the list below and still work: the first paragraph of "Helping? Anchor, Not Guru" (B280), which reads High alone and AI in its section; the framing paragraph for the two readers, in as he approved it, reads Medium on my two sentences ([check](https://www.pangram.com/history/b80429d2-2bef-4e87-b4ad-548ee30479cb)). Fixed in turn 114: "Get One Human Anchor" is his own version and reads [Human, High 288 in one window](https://www.pangram.com/history/7369e921-150f-4383-a64f-d1a917a95984), and [High 472](https://www.pangram.com/history/a5131035-6b53-4492-bed6-5959331548c4) with "Alone at 3 in the Morning" after it; "Too Intense? Stabilizers" is in his order, and its opening, the CBD isolate section, reads [High 423 in one window](https://www.pangram.com/history/e453fb98-2607-4c61-be78-2818e1a1898d) with the iboga paragraph ending on his own words (its two Medium paragraphs of turn 112 read High there). The read of the whole guide for generic lines, with each finding's fate: [the turn-107 results page](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/humanize/h91-20261201/RESULTS-H107.md). The read for who "you" is: [the turn-109 results page](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/humanize/h91-20261201/RESULTS-H109.md).
+**The count is too low.** It goes by each block's own checks, and a section whose blocks all passed alone may never have been checked whole (lesson bad-trips-2026-12-06k). Sections known to read AI as a whole, as the guide has them: "No Rash Actions" ([AI 92%](https://www.pangram.com/history/30935b2f-b76b-4fa3-a8a5-d2ea2d60b484); with each thing said once it reads [Human, High 234 in one window](https://www.pangram.com/history/b53429e8-2b49-46a7-996a-c52754639267), which is with him on round 71's card NORASH) and "Dealing With Sorrow" ([AI 79%](https://www.pangram.com/history/1e572807-d21c-4e94-94c3-a2a07dd7eb97), every paragraph passed alone). In the list below: B282, the "What to Do and Say" list, reads [Human after his opening](https://www.pangram.com/history/359b5154-a29d-466f-8673-ecc6c80f56c5) with four short pieces at Medium or Low; my rewording of it read worse ([AI 87%](https://www.pangram.com/history/c51d810a-1854-48af-8692-e7b7a919bef0)) and is not in. Not in the list below and still work: the framing paragraph for the two readers, in as he approved it, reads Medium on my two sentences ([check](https://www.pangram.com/history/b80429d2-2bef-4e87-b4ad-548ee30479cb)). Fixed in turn 115: the helper section's opening is his own version under his heading "Help by Anchoring, Not Guruing". The read of the whole guide for generic lines, with each finding's fate: [the turn-107 results page](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/humanize/h91-20261201/RESULTS-H107.md).
 
 | Block | Section | Words | Why | Latest reading | Lineage | Keeps his words |
 |---|---|---|---|---|---|---|
-| B282 | What to Do and Say | 41 | AI window | AI-Generated High 10; AI-Generated Medium 4; AI-Generated High 22; AI-Generated  | bad-trips What to Do and Say: B282 as the guide has it (h94) | t16-room-cuts, t17-room-cut |
-| B82 | Helping? Anchor, Not Guru | 32 | AI window | AI-Generated Low 12; AI-Generated High 22; AI-Generated Low 28 | bad-trips Helping? Anchor, Not Guru: his last paragraph with |  |
 | R27-PFA2 | The First Five Minutes | 54 | AI window | AI-Generated High 56 | bad-trips The First Five Minutes: R27-PFA2 as the guide has  | r24-his-versions, r27-his-versions |
+| B282 | What to Do and Say | 41 | Low window | Human Medium 67; Human High 55; Human Medium 12; Human Low 3; Human Medium 5; Hu | bad-trips Help by Anchoring, Not Guruing: his own opening (r | t16-room-cuts, t17-room-cut |
 | R37-CHEST-2 | Chest Pain and Injury | 25 | Medium window | Human High 51; Human Medium 11; Human High 58 | bad-trips Chest Pain and Injury: the last three blocks with  | t110-chest-approved |
 | R37-CHEST-LIST | Chest Pain and Injury | 57 | Medium window | Human High 51; Human Medium 11; Human High 59 | bad-trips Chest Pain and Injury: the last three blocks as th | r37-teach-chest |
 
-## His own words, not work left (41 blocks)
+## His own words, not work left (42 blocks)
 
 Locked by an applied owner edit or the keep-as-is list: these stay as they are, whatever they read.
 
@@ -48,7 +47,8 @@ Locked by an applied owner edit or the keep-as-is list: these stay as they are, 
 | B415 | Shadow Thoughts | 114 | r44-shadow-p7-his |
 | B425 | Lingering Symptoms? | 61 | r44-aftermath-his |
 | B429 | After the Storm | 25 | t105-after-the-storm-his |
-| B83 | Helping? Anchor, Not Guru | 27 | t109-b83-his |
+| B82 | Help by Anchoring, Not Guruing | 26 | t115-helper-his |
+| B83 | Help by Anchoring, Not Guruing | 27 | t109-b83-his |
 | N-AN-Q1 | My Acute Rescue Remedies | 20 | K6 |
 | R27-HIER | My Acute Rescue Remedies | 16 | r27-his-versions |
 | R33-SMELL-L | Grounding Menu | 25 | r33-smell |
