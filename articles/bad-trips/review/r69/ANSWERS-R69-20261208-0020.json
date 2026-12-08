@@ -1,0 +1,66 @@
+{
+ "format": "joel-suggestion-review-answers-v1",
+ "review_id": "bad-trips-r69",
+ "title": "Bad Trips Guide, Round 69",
+ "git_file": "articles/bad-trips/review/r69/REVIEW-R69.html",
+ "article": {
+  "file": "articles/bad-trips/review/r69/PAGE-R69.md",
+  "sha256": "64a8c1347b78eda8a901c1e0f817fff73a2c3d9485474af2da4437ade9eda51c"
+ },
+ "built": "2026-12-07",
+ "generator": "suggestion_review.py 1.15 (2026-11-28)",
+ "exported_at": "2026-12-08T00:20:20.306Z",
+ "counts": {
+  "approved": 0,
+  "rejected": 0,
+  "revise": 2,
+  "pending": 0
+ },
+ "items": [
+  {
+   "id": "STAB-ORDER",
+   "type": "structure",
+   "title": "1. \"Too Intense? Stabilizers\": the remedies that work with most substances first, then one lead-in",
+   "where": "Too Intense? Stabilizers, P1",
+   "advice": "approve",
+   "status": "revise",
+   "your_version": "The following remedies are certainly worth a try with any difficult altered state, but they so far they seem to work best with ayahuasca, DMT, 5-MeO-DMT, loveyhuasca, although the Metta Sniffer definitely has many reports of working well even sober for anxiety. I still have to do more experiments to be sure, as I have not yet tried the humic, creatine, B-12 during an actual bad trip on shrooms, iboga, or LSD.",
+   "comment": "ok keep a note that i haven't tried mango leaf tea or lime or EOs with the other psychedelics yet, so i'm not sure about those. hopefully i can remember to try those before publishing this",
+   "my_version": "The following remedies work best with ayahuasca, DMT, 5-MeO-DMT, loveyhuasca, although the Metta Sniffer definitely has many reports of working well even sober for anxiety. I still have to do more experiments to be sure, as I have not yet tried the humic, creatine, B-12 during an actual bad trip on shrooms, iboga, or LSD.\n\n(cut: I find that a number of my remedies, like smelling …)\n\n(move \"Metta Sniffer: Chill Love 🫶🏿\" to just before \"---\")",
+   "before": "I find that a number of my remedies, like smelling creatine, B-12, humic/fulvic acid, work much better with ayahuasca/loveyhuasca/DMT/5-MeO-DMT than with shrooms, iboga, or LSD, where they can still be somewhat helpful, but not nearly as amazing. Other remedies like DMSO, ocean water, beach morning glory, CBD isolate, are more universal. Although I still have to do more experiments to be sure, as I have not yet tried the humic, creatine, B-12 during an actual bad trip on the others. People tell me the Metta Sniffer is great even sober, but I find it has by far the best effects with aya, loveyhuasca, DMT, 5-MeO-DMT.",
+   "history": [
+    {
+     "from": "pending",
+     "to": "approved",
+     "at": "2026-12-07T23:25:20.595Z"
+    },
+    {
+     "from": "approved",
+     "to": "revise",
+     "at": "2026-12-07T23:26:10.796Z"
+    }
+   ],
+   "updated": "2026-12-07T23:28:23.671Z"
+  },
+  {
+   "id": "ANCHOR-TEACH",
+   "type": "teach",
+   "title": "2. Get One Human Anchor: Human with your section after it, still AI by itself",
+   "where": "Get One Human Anchor, P1",
+   "advice": "approve",
+   "status": "revise",
+   "your_version": "When things get too intense, it usually helps a lot to have a calm person with you (in the room is best, but failing that, a voice on the phone can work). It's when you're alone that you tend to be more vulnerable to fear or \"inescapable conclusions.\" And when there's a whole group of people you can ironically feel alone in a crowd, or stuck with the loudest people by your side.\n\nSo have one calm person be the anchor and take the lead (ideally whoever is calmest, which isn't always the one who knows the most about psychedelics). If the anchor is getting worn out or has too much else to deal with, it's time to bring in one more calm adult to back them up (just one more though, or you're back to the crowd problem), or a crisis professional, which in practice mostly means one of the phone lines under Who to Contact. And if they can't keep everyone from getting hurt, or there's any risk of violence or self-harm, don't wait until they're worn out to get that help.\n\nThis is a script that you can use if you're in an altered state and need someone to help:\n\n\"Hi! I'm in an intense altered state at the moment, and I need someone calm to help me ground and regulate myself. You don't need special training, and I'm not asking you to solve my life, just please stay with me for a bit. My mind is going too fast, so please speak slowly. Remind me to breathe, and help me not make any drastic decisions.\"",
+   "comment": "first para : https://www.pangram.com/history/cf155377-07c2-4eb3-b148-72c8d154d855?ucc=fTJznbxsT1N&utm_source=pangram_share&utm_medium=copy_link\n\n2nd para https://www.pangram.com/history/0676f028-2ff5-4208-bb14-d4a6afeb5414?ucc=fTJznbxsT1N&utm_source=pangram_share&utm_medium=copy_link\n\n1st and 2nd together human high also: https://www.pangram.com/history/53be79a1-2bb3-4bf0-8c61-d245922d2ccf?ucc=fTJznbxsT1N&utm_source=pangram_share&utm_medium=copy_link\n\n3rd para\nhttps://www.pangram.com/history/f921c9c3-c131-4295-986b-aad8dae79aeb?ucc=fTJznbxsT1N&utm_source=pangram_share&utm_medium=copy_link\n",
+   "my_version": "When things get too intense, it usually helps a lot to have one calm person with you (in the room is best, but on the phone can work too if nobody calm lives close enough to come over). Alone, a frightened or dead-certain mind tends to just keep circling the same thought. A whole group of people isn't the answer either, since you usually end up with somebody explaining what it all means while somebody else panics along with you.\n\nSo have one calm person be the anchor and take the lead (ideally whoever is calmest, which isn't always the one who knows the most about psychedelics). Just keep in mind that one person can only handle so much. If the anchor is getting worn out or has too much else to deal with, it's time to bring in one more calm adult to back them up (just one more though, or you're back to the crowd problem), or a crisis professional, which in practice mostly means one of the phone lines under Who to Contact. And if they can't keep everyone from getting hurt, or there's any risk of violence or self-harm, don't wait until they're worn out to get that help.\n\nI'm in an intense psychedelic or altered state and I need some help calming down (I took ___ and I'm at ___). I don't need you to solve my life, even if I start begging you to. Please just stay with me (on the phone is fine) and speak slowly, since I can't follow much right now. Remind me where I am, even if I keep asking, and help me not make any big decisions until tomorrow.",
+   "before": "One person in the room is what works. Alone, a frightened or dead-certain mind just circles the same thought, and a crowd can be worse than alone, with somebody explaining what it all means while somebody else panics along with you.\n\nSo have one calm person be the anchor and take the lead. One person can only handle so much, though. If fatigue or logistics start getting to be too much for the anchor, or keeping everyone from getting hurt does, bring in one more calm adult or a crisis professional to back them up, and get that help right away if there's any risk of violence or self-harm.\n\nI'm in an intense psychedelic or altered state and I need grounding. I don't need you to solve my life. Please stay with me, speak slowly, remind me where I am, and help me not make any big decisions until tomorrow.",
+   "history": [
+    {
+     "from": "pending",
+     "to": "revise",
+     "at": "2026-12-07T23:28:46.513Z"
+    }
+   ],
+   "updated": "2026-12-08T00:20:08.728Z"
+  }
+ ]
+}

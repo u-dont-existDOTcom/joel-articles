@@ -460,8 +460,10 @@
     "A committee of frantic people rarely improves anyone's nervous system."
    ],
    "must_contain_exact": [
-    "bring in **one more calm adult or a crisis professional** to back them up, and get that help right away if there's any risk of violence or self-harm."
-   ]
+    "it's time to bring in **one more calm adult** to back them up (just one more though, or you're back to the crowd problem), or **a crisis professional**",
+    "or there's any risk of violence or self-harm, don't wait until they're worn out to get that help."
+   ],
+   "note": "2026-12-08, turn 114: the words that carry this in Get One Human Anchor are now his own version of the paragraph (t114-anchor-his): one more calm adult or a crisis professional, and help without waiting when anyone could get hurt."
   },
   {
    "id": "t19-recruit-once",
@@ -472,8 +474,10 @@
     "When you are the only helper and safety is slipping, recruit one additional calm adult or crisis professional."
    ],
    "must_contain_exact": [
-    "bring in **one more calm adult or a crisis professional** to back them up, and get that help right away if there's any risk of violence or self-harm."
-   ]
+    "it's time to bring in **one more calm adult** to back them up (just one more though, or you're back to the crowd problem), or **a crisis professional**",
+    "or there's any risk of violence or self-harm, don't wait until they're worn out to get that help."
+   ],
+   "note": "2026-12-08, turn 114: the words that carry this in Get One Human Anchor are now his own version of the paragraph (t114-anchor-his): one more calm adult or a crisis professional, and help without waiting when anyone could get hurt."
   },
   {
    "id": "t19-3am-movement-once",
@@ -501,7 +505,7 @@
   },
   {
    "id": "r13-anchor-opposite",
-   "status": "applied",
+   "status": "superseded",
    "what": "Get One Human Anchor's first paragraph: \"Others get worse because\" said as \"Other times it's the opposite:\" (round 13, card ANCHOR-OPPOSITE; review/r13/apply_r13.py) | superseded by the humanize pass's fix anchor-a1 (2026-11-11, turn 34; humanize/h43-20261111/apply_h43.py), which read Human after 38 tries of earlier wordings (https://www.pangram.com/history/3a3fd073-98e1-46ea-9e5d-342bd7c7ee67): the mirrored pair stays gone, said as what makes a trip worse | superseded again 2026-12-02 (turn 92; humanize/h91-20261201/apply_h92.py), which read Human High first try (https://www.pangram.com/history/e61e8087-5b9d-4d5a-bb65-e25c609fe0cf): the mirrored pair still gone, still said as what makes a trip worse - alone, and a crowd with somebody explaining while somebody else panics",
    "joel": "2026-11-07 00:01 UTC: round 13's export, ANCHOR-OPPOSITE approved (review/r13/ANSWERS-R13-20261107-0001.json)",
    "must_contain_exact": [
@@ -511,11 +515,14 @@
    "must_not_contain": [
     "Others get worse because too many people crowd in",
     "Many bad trips get worse because somebody is alone"
+   ],
+   "superseded": [
+    "2026-12-08: his own version of the whole section (t114-anchor-his; round 69, card ANCHOR-TEACH, revised)"
    ]
   },
   {
    "id": "r13-anchor-backup",
-   "status": "applied",
+   "status": "superseded",
    "what": "Get One Human Anchor's second paragraph said with its limit as an aside, the bold kept on the two people it names (round 13, card ANCHOR-BACKUP; review/r13/apply_r13.py) | superseded by the humanize pass's fix anchor-a1 (2026-11-11, turn 34; humanize/h43-20261111/apply_h43.py), which read Human after 38 tries of earlier wordings (https://www.pangram.com/history/3a3fd073-98e1-46ea-9e5d-342bd7c7ee67): the limit still an aside, the bold still on the two people it names",
    "joel": "2026-11-07 00:01 UTC: round 13's export, ANCHOR-BACKUP approved (review/r13/ANSWERS-R13-20261107-0001.json)",
    "must_contain_exact": [
@@ -524,6 +531,9 @@
    "must_not_contain": [
     "That is backup.",
     "Use **one calm human anchor as the lead**."
+   ],
+   "superseded": [
+    "2026-12-08: his own version of the whole section (t114-anchor-his; round 69, card ANCHOR-TEACH, revised)"
    ]
   },
   {
@@ -2830,7 +2840,7 @@
   },
   {
    "id": "t112-remedy-note-his",
-   "status": "applied",
+   "status": "superseded",
    "what": "His note on which remedies suit which substances is the first paragraph of \"Too Intense? Stabilizers\", word for word; capitals, spacing and links mine. High 115 alone (https://www.pangram.com/history/6332011b-a3e6-4f1a-90a8-a7ba1586e194), High 276 in the section's opening (https://www.pangram.com/history/f25759db-444b-48f0-97ed-a439d7ae3a76)",
    "joel": "2026-12-07 20:21 local, his round-67 export (review/r67/ANSWERS-R67-20261207-2021.json), card BRAIN-ORDER, his comment: \"btw i find that a number of my remedies, like smelling creatine, b-12, humic/fulvic acid, work much better with ayahuasca/loveyhuasca/dmt/5-meo-dmt than with shrooms, iboga, or lsd, where they can still be somewhat helpful, but not nearly as amazing. Other remedies like DMSO, ocean water, beach morning glory, CBD isolate, are more universal. Although I still have to do more experiments to be sure, as i have not yet tried the humic, creatine, b-12 during an actual bad trip on the others. People tell me the metta sniffer is great even sober, but i find it has by far the best effects with aya,loveyhuasca, dmt, 5-meo-dmt.\"",
    "applied_by": "humanize/h91-20261201/apply_h112b.py",
@@ -2838,6 +2848,9 @@
     "work much better with ayahuasca/loveyhuasca/DMT/5-MeO-DMT than with shrooms, iboga, or LSD, where they can still be somewhat helpful, but not nearly as amazing.",
     "are more universal. Although I still have to do more experiments to be sure, as I have not yet tried the humic, creatine, B-12 during an actual bad trip on the others.",
     "is great even sober, but I find it has by far the best effects with aya, loveyhuasca, DMT, 5-MeO-DMT."
+   ],
+   "superseded": [
+    "2026-12-08: the paragraph is cut on his word (round 68, REMEDY-NOTE: \"perhaps instead of this paragraph, we could simply list the remedies that work more universally first, then have a sentence before the rest\"; round 69, STAB-ORDER, approved then revised with his own lead-in): t114-stab-order-his. Its caveat lives on in the lead-in; \"much better ... than with shrooms, iboga, or LSD\" stays in step 3 of \"My Brain Feels Damaged\""
    ]
   },
   {
@@ -2872,6 +2885,44 @@
    ],
    "must_not_contain": [
     "**I give electrolytes to drink also**"
+   ]
+  },
+  {
+   "id": "t114-anchor-his",
+   "status": "applied",
+   "what": "\"Get One Human Anchor\" is his own version, word for word: both paragraphs, the sentence above the script (his new one, in place of his old label) and the script. Mine on it: the bold that was there (the anchor, who backs them up, the line above the script), the link on \"Who to Contact\", and the script kept as a quoted block with his quotation marks. His second paragraph is my sixth try's with one sentence cut (\"Just keep in mind that one person can only handle so much.\")",
+   "joel": "2026-12-08 00:20 local, his round-69 export (review/r69/ANSWERS-R69-20261208-0020.json), card ANCHOR-TEACH, revise, his version of both paragraphs, the label and the script; his checks: first paragraph Human High 73 (https://www.pangram.com/history/cf155377-07c2-4eb3-b148-72c8d154d855), second Human High 111 (https://www.pangram.com/history/0676f028-2ff5-4208-bb14-d4a6afeb5414), \"1st and 2nd together human high also\" (https://www.pangram.com/history/53be79a1-2bb3-4bf0-8c61-d245922d2ccf), the label and script Human High 85 (https://www.pangram.com/history/f921c9c3-c131-4295-986b-aad8dae79aeb)",
+   "applied_by": "humanize/h91-20261201/apply_h114.py",
+   "must_contain_exact": [
+    "When things get too intense, it usually helps a lot to have a calm person with you (in the room is best, but failing that, a voice on the phone can work). It's when you're alone that you tend to be more vulnerable to fear or \"inescapable conclusions.\" And when there's a whole group of people you can ironically feel alone in a crowd, or stuck with the loudest people by your side.",
+    "So have **one calm person be the anchor** and take the lead (ideally whoever is calmest, which isn't always the one who knows the most about psychedelics). If the anchor is getting worn out or has too much else to deal with,",
+    "This is a script that you can use if you're in an altered state and need someone to help:",
+    "\"Hi! I'm in an intense altered state at the moment, and I need someone calm to help me ground and regulate myself. You don't need special training, and I'm not asking you to solve my life, just please stay with me for a bit. My mind is going too fast, so please speak slowly. Remind me to breathe, and help me not make any drastic decisions.\""
+   ],
+   "must_not_contain": [
+    "One person in the room is what works.",
+    "Script for the person in the altered state:",
+    "and I need grounding.",
+    "Just keep in mind that one person can only handle so much",
+    "That is backup.",
+    "Use **one calm human anchor as the lead**.",
+    "Others get worse because too many people crowd in",
+    "Many bad trips get worse because somebody is alone"
+   ]
+  },
+  {
+   "id": "t114-stab-order-his",
+   "status": "applied",
+   "what": "\"Too Intense? Stabilizers\" in the order he asked for: CBD Isolate, DMSO, Syrian Rue Oil, Ocean Water, Shungite and Holy Water; then his lead-in (block T114-LEAD); then the Metta Sniffer, Humic Acid, Creatine, Methyl B12, Mango Leaf Tea, Lime or EOs. His paragraph at the top is cut on his word. The lead-in is his own version; one doubled word went (\"but they so far they seem\" is \"but so far they seem\") and the link on \"Metta Sniffer\" is mine. Where four remedies sit (Syrian rue oil and shungite/holy water in the first group, mango leaf tea and lime/EOs in the second) is my placing, which he let stand with a note that he hasn't tried mango leaf tea or lime/EOs with the other psychedelics yet (promise 44)",
+   "joel": "2026-12-08 00:20 local, his round-69 export (review/r69/ANSWERS-R69-20261208-0020.json), card STAB-ORDER, approved at 23:25 UTC and then revised with his own lead-in; comment: \"ok keep a note that i haven't tried mango leaf tea or lime or EOs with the other psychedelics yet, so i'm not sure about those. hopefully i can remember to try those before publishing this\"",
+   "applied_by": "humanize/h91-20261201/apply_h114.py",
+   "must_contain_exact": [
+    "The following remedies are certainly worth a try with any difficult altered state, but so far they seem to work best with ayahuasca, DMT, 5-MeO-DMT, loveyhuasca, although the",
+    "definitely has many reports of working well even sober for anxiety. I still have to do more experiments to be sure, as I have not yet tried the humic, creatine, B-12 during an actual bad trip on shrooms, iboga, or LSD."
+   ],
+   "must_not_contain": [
+    "I find that a number of my remedies",
+    "but they so far they seem"
    ]
   }
  ]

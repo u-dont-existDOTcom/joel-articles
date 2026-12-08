@@ -1,6 +1,6 @@
 {
- "built": "2026-12-07 23:11 UTC",
- "source_sha256": "5e87f43544017d75afabff6dd05546038be65189af448cb6ec62bc9bb9bdac79",
+ "built": "2026-12-08 00:43 UTC",
+ "source_sha256": "aee8cf1d71f0c77ea2d3e7acf030c112227eb743078ec8f6c217556e8f51e5b8",
  "stages": [
   {
    "id": "start",
@@ -576,7 +576,7 @@
         "Why": "Joel, 2026-12-06 15:24 local, on my cut of \"You don't have to decide tonight.\": \"yeah that's cookie cutter therapy speak. we should try to avoid that cookie cutter filler. if it can't be said specific to the situation it doesn't dserve its spot. make that a rule.\" Joel, 2026-12-06 23:15 local, on the Room entry cut from the Grounding Menu: \"we acn't ignore stuff just because any guide would mention it, but we should mostly focus on the unique value here not giving equal weight and time to the obvious stuff.\"",
         "Example": "bad-trips, \"Abuse Memories Surface?\": \"You don't have to decide tonight.\" added by itself to a paragraph that read Human High 111 (https://www.pangram.com/history/d05be6e2-3006-466f-94d4-3cbb5b03ab05) turned all 122 words AI High (https://www.pangram.com/history/7d78a808-5be7-4c56-937e-cf622545d391). What it means there is said by the sentences that name who, when and what: \"After you've slept, you can go back to what you wrote with a trauma-informed therapist, an integration specialist (...), or a grounded person you trust. With their help, you can start to work out what it was that you saw.\" The section with the line cut is in the guide as he checked it (https://www.pangram.com/history/02494ec5-733f-478e-b4d4-52ecab114184).",
         "Also": "How a stock line gets said for the situation: think inside it. Take each piece of the advice and ask whether it would work, and make sense, for this reader, in this state, at this hour and in this place; where it wouldn't, say so, and say what to do then. The walked-back part changes what the reader does (a lamp that throws scary shadows stays off; at 3 a.m. the call goes to a warm line, since a friend is asleep). A bracket that only restates the advice, or decorates it, changes nothing and reads the same as the flat line. A new voice, or a reason tacked on each item, doesn't do it either. Joel, 2026-12-07 22:31 local, on his own version of \"Alone at 3 in the Morning\" after six wordings of mine read AI 100%: \"pangram just hates generic therapy speak (generic stuff in general but esp generic therapy speak which AI has colonized). the solution here required thinking inside the therapy speak to walk back the stuff that might not make sense\".",
-        "Checked by": "the clause audit, item 9 (tools/humanization/clause_audit_brief.md); a fresh reader given tools/humanization/his_fixes_brief.md (ways 42, 44 and 52).",
+        "Checked by": "the clause audit, item 9 (tools/humanization/clause_audit_brief.md); a fresh reader given tools/humanization/his_fixes_brief.md (ways 42, 44, 52 and 53).",
         "Stages": "sense, humanize",
         "Links": "goes with R-cut-repeats; goes with R-ground; goes with R-cuts-shown; goes with R-no-hiding-paragraphs",
         "Replaces": "nothing; lesson bad-trips-2026-12-06b",
@@ -2536,6 +2536,26 @@
        "anchor": "r-way-52--stock-advice-said-flat-where-he-thinks-inside-it-and-walks-back-what-wouldnt-work"
       },
       {
+       "id": "R-way-53",
+       "title": "A general statement where he says what the reader feels; a reminder the next sentence makes",
+       "fields": {
+        "Rule": "In advice to a reader in trouble, my sentences had an abstract thing or a staged bystander as their subject: \"Alone, a frightened or dead-certain mind tends to just keep circling the same thought.\" and \"A whole group of people isn't the answer either, since you usually end up with somebody explaining what it all means while somebody else panics along with you.\" His (2026-12-08; the section Human High 288 in one window, where mine read AI 100% by itself): \"It's when you're alone that you tend to be more vulnerable to fear or \"inescapable conclusions.\"\" and \"And when there's a whole group of peo",
+        "Why": "From his fixes: the read against his fixes, way 53, with his words and examples there.",
+        "Checked by": "judgment: a fresh reader with the read against his fixes marks it before a check",
+        "Stages": "sense, humanize",
+        "Replaces": "tools/humanization/his_fixes_brief.md, way 53",
+        "Status": "active",
+        "Record": "way 53 of the read against his fixes (the full text, his words and examples: https://github.com/u-dont-existDOTcom/joel-articles/blob/main/tools/humanization/his_fixes_brief.md)"
+       },
+       "stages": [
+        "sense",
+        "humanize"
+       ],
+       "links": [],
+       "status": "active",
+       "anchor": "r-way-53--a-general-statement-where-he-says-what-the-reader-feels-a-reminder-the-next-sentence-makes"
+      },
+      {
        "id": "R-read-against-his-fixes",
        "title": "The editor reads its own text against his fixes",
        "fields": {
@@ -2622,6 +2642,7 @@
        "fields": {
         "Rule": "In an article a model drafted, the words are the model's unless they were his before the humanizing began. In wording he humanized himself, what he decided stays; the editor fixes the rest of that wording itself, tested, and it goes in like any tested change (R-tested-change-goes-in). He is asked only where the editor is unsure the fix still says what he was saying, or where a fix may only have made AI slop pass Pangram: passing that way is a sign the passage lacks the author's voice (R-slop-that-passed). It is never handed back to him as his words to fix.",
         "Why": "Joel, 2026-11-06: \"'my words' for an AI article, are not my words, unless those were human before we started humanizing ... otherwise it's AI words that i humanized\" and \"your job is to do the fixing, that's the whole point here\" Joel, 2026-11-28: \"right you only need to ask me if you're unsure if it still says what i was saying, OR if you think you might have just \"fixed\" some ai slop so it passes pangram, but it's an indicator that it lacks the author's voice.\"",
+        "Also": "Where a model's paragraph was drafted from a note of his, and a sentence of it reads below High, his own words for that sentence are the first thing to try: read the note again before writing anything new. In the bad trips guide's CBD isolate section, a paragraph drafted from his note ended \"... and I haven't worked out what decides which. The same person can get it one way in one session and the other way the next, so deep in an iboga trip CBD is a gamble.\" and its last sentence read Low at the end of its section (https://www.pangram.com/history/766d91e4-e55c-42bf-bb79-142262b03027). His note had said \"hard to understand how it affects each person differently each time\". With \"It's hard to understand how it affects each person differently each time.\" in place of the model's two clauses and its closing aphorism, the paragraph reads High by itself (https://www.pangram.com/history/3dfa7355-4893-4765-8716-6ea41ad5fb94) and the section High 423 in one window (https://www.pangram.com/history/e453fb98-2607-4c61-be78-2818e1a1898d); lesson bad-trips-2026-12-08c.",
         "Checked by": "judgment.",
         "Stages": "humanize, show",
         "Links": "goes with R-his-own-text-stays; goes with R-stuck-paragraph; goes with R-tested-change-goes-in; goes with R-slop-that-passed",
@@ -4036,7 +4057,8 @@
        "fields": {
         "Rule": "A paragraph with AI tells the editor can see is fixed, not shown to him. When no next fix is left and no other strategy is worth a try (R-keep-strategy), one or two paragraphs he could teach the most from go to him, each as the best faithful version with what was tried, naming the AI tells it fixed and saying plainly that it can't find more: \"I can't find any more AI tells here; these are the ones I fixed: ... can you help show me the tells I'm missing?\". It names no human tells: a phrase the editor wrote is never one (R-human-tell). The card shows one best try (R-marking-page).",
         "Why": "Joel, saved preference: \"why can't you fix them? why did you even show me these if you see AI tells in them? what is it you need help with?\" and \"for each thing you need help with, you always need to tell me\" Joel, 2026-12-07, after an ask that named my own phrases as human tells: \"if you don't know what a human tell is then stop pretending that you do, just focus on what the ai tells are.\"",
-        "Checked by": "judgment.",
+        "Also": "The ask is compared with the editor's own records before it goes. A phrase that the forecasts of the card's tries named as an AI tell, and that is still in the text the card shows, is fixed, or it is named on the card as a tell the editor still sees, with what its fix of it read. A card doesn't say it can find no more while one stands. Round 69's card on the bad trips guide's \"Get One Human Anchor\" said \"I can't find any more AI tells here\" about a try whose forecasts named seven of its phrases; his version cut or replaced four of them, among them \"Just keep in mind that one person can only handle so much\", which I had called \"a reminder any guide has\" and kept (lesson bad-trips-2026-12-08a).",
+        "Checked by": "`tools/humanization/named_tells.py LEDGER --text FILE` (exit 1 while a named tell is still in the text); the bad trips lane's page builder runs it on every teaching card and refuses the page when one is left unnamed. Elsewhere, judgment.",
         "Stages": "humanize, show",
         "Links": "builds on R-keep-strategy; builds on R-budget; goes with R-never-cut-important; goes with R-human-tell",
         "Replaces": "audit cards C05, C15, C20; AGENTS.md \"Ask him as soon as the first method is spent\"; gate E373; lesson bad-trips-2026-11-07c; his saved preferences (second half), 10",
@@ -5111,7 +5133,7 @@
   }
  ],
  "counts": {
-  "B1": 100,
+  "B1": 101,
   "B2": 13,
   "B3": 28,
   "B4": 15,

@@ -9077,5 +9077,314 @@
   "diagnosis": "his section reads Human, High 184 in one window, with the heading as he typed it (https://www.pangram.com/history/8b0857ba-eb22-48bb-9859-1876015410bc); he said the heading read Medium until he changed it from \"3 a.m.\"",
   "first_fix": "his own version",
   "unchanged": "\"Alone at 3 in the morning\" as the guide has it, with \"Morning\" capitalised in the heading; the capital is not in the guide"
+ },
+ "anchHisA": {
+  "lineage": "bad-trips Get One Human Anchor: his own version of the section (round 69), as applied, by itself (h116a)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.85,
+  "decides": "whether his version reads High by itself as applied, with heading, label and script together (he checked the paragraphs and the script apart)",
+  "tells": [
+   "'don't wait until they're worn out to get that help' (a safety instruction, kept from my try)"
+  ],
+  "human": [
+   "'(in the room is best, but failing that, a voice on the phone can work)', where a model writes 'in person or by phone'",
+   "'you can ironically feel alone in a crowd, or stuck with the loudest people by your side', where a model writes 'a crowd can be overwhelming'",
+   "'You don't need special training, and I'm not asking you to solve my life, just please stay with me for a bit', where a model writes 'I don't need you to fix anything'"
+  ],
+  "humanized": "nothing of mine beyond what he kept: his second paragraph is my sixth try's with one sentence cut",
+  "diagnosis": "my sixth try read AI 100% by itself (https://www.pangram.com/history/3d94dfab-74df-495f-9e7e-2b391ece72bb); his paragraphs read High 184 together (https://www.pangram.com/history/53be79a1-2bb3-4bf0-8c61-d245922d2ccf) and his label and script High 85 (https://www.pangram.com/history/f921c9c3-c131-4295-986b-aad8dae79aeb)",
+  "first_fix": "his own version",
+  "unchanged": "\"Get One Human Anchor\" as the guide has it: his own version, word for word"
+ },
+ "anchHisC": {
+  "lineage": "bad-trips Get One Human Anchor, his own version, with his \"Alone at 3 in the Morning\" after it, as applied (h116a)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.9,
+  "decides": "whether the two sections of his read High together where they stand",
+  "tells": [
+   "'don't wait until they're worn out to get that help' (a safety instruction, kept from my try)"
+  ],
+  "human": [
+   "'(in the room is best, but failing that, a voice on the phone can work)', where a model writes 'in person or by phone'",
+   "'you can ironically feel alone in a crowd, or stuck with the loudest people by your side', where a model writes 'a crowd can be overwhelming'",
+   "'You don't need special training, and I'm not asking you to solve my life, just please stay with me for a bit', where a model writes 'I don't need you to fix anything'",
+   "'(wait, that might not work at 3a.m., maybe try a warm line)', where a model writes 'reach out to a support line'"
+  ],
+  "humanized": "nothing of mine",
+  "diagnosis": "as anchHisA; his \"Alone at 3 in the Morning\" reads High 184 by itself (https://www.pangram.com/history/c1b88eb9-8079-4c7c-a192-800d0f395b46)",
+  "first_fix": "his own version",
+  "unchanged": "\"Get One Human Anchor\" and \"Alone at 3 in the Morning\" as the guide has them, both his own versions"
+ },
+ "leadHisPair": {
+  "lineage": "bad-trips Too Intense? Stabilizers: his own lead-in (round 69) with the Metta Sniffer paragraph it leads into, as applied (h116a)",
+  "scope": "pair",
+  "call": "Human",
+  "chance": 0.8,
+  "decides": "whether his lead-in reads High with the paragraph after it",
+  "tells": [
+   "'The following remedies are certainly worth a try with any difficult altered state' (an opener that points ahead)"
+  ],
+  "human": [
+   "'but so far they seem to work best with', where a model writes 'are most effective with'",
+   "'as I have not yet tried the humic, creatine, B-12 during an actual bad trip on shrooms, iboga, or LSD', where a model writes 'further research is needed'"
+  ],
+  "humanized": "nothing of mine: his sentence, one doubled word out",
+  "diagnosis": "my wording of the lead-in read High 219 with the same paragraph (https://www.pangram.com/history/b952a4f8-421c-4f91-9fca-a344d78e4fb0)",
+  "first_fix": "his own version",
+  "unchanged": "his lead-in as the guide has it, then the Metta Sniffer paragraph"
+ },
+ "leadHisSec": {
+  "lineage": "bad-trips Too Intense? Stabilizers: the end of Shungite, Holy Water, his lead-in, and the Metta Sniffer section's opening, as applied (h116a)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.8,
+  "decides": "whether his lead-in reads High where it sits, between the two groups",
+  "tells": [
+   "'The following remedies are certainly worth a try with any difficult altered state' (an opener that points ahead)"
+  ],
+  "human": [
+   "'but so far they seem to work best with', where a model writes 'are most effective with'",
+   "'as I have not yet tried the humic, creatine, B-12 during an actual bad trip on shrooms, iboga, or LSD', where a model writes 'further research is needed'"
+  ],
+  "humanized": "nothing of mine",
+  "diagnosis": "my wording of the lead-in read High 302 in the same place (https://www.pangram.com/history/089491e0-a1b0-4f3d-8a47-f4ac69bbbf10)",
+  "first_fix": "his own version",
+  "unchanged": "the guide as applied: B197, his lead-in, the Metta Sniffer heading, tag and paragraph, the Humic Acid heading and tag"
+ },
+ "stabOpen": {
+  "lineage": "bad-trips Too Intense? Stabilizers: the chapter's opening without his paragraph (the heading and CBD Isolate: Simplest), as applied, a baseline (h116a)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.85,
+  "decides": "which windows of the CBD isolate section read below High now that his paragraph no longer sits above them",
+  "tells": [
+   "'Eating it is the one way I wouldn't bother with' (a short paragraph that read Medium 34 before his paragraph was added)"
+  ],
+  "human": [
+   "'Buy it somewhere real though (not a gas station)', where a model writes 'buy from a reputable source'"
+  ],
+  "humanized": "nothing changed in these paragraphs",
+  "diagnosis": "before his paragraph went in, this opening read Medium 2, High 125, Medium 34, High 26, Medium 69 (https://www.pangram.com/history/6f6e0242-bada-4a11-a958-1b11752931d1); with it, High 276 in one window (https://www.pangram.com/history/f25759db-444b-48f0-97ed-a439d7ae3a76)",
+  "first_fix": "his own version",
+  "unchanged": "the chapter heading and the CBD isolate section as the guide has them; his paragraph above them is cut on his word"
+ },
+ "junc1": {
+  "lineage": "bad-trips Too Intense? Stabilizers: where CBD Isolate now meets DMSO (the last CBD paragraph, the DMSO heading and its first two paragraphs), as applied (h116a)",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.8,
+  "decides": "whether the new join between the two sections reads High",
+  "tells": [
+   "'It is also my primary emergency neuroprotectant when the problem feels like acute neurological damage' (a list of four conditions)"
+  ],
+  "human": [
+   "'so deep in an iboga trip CBD is a gamble', where a model writes 'so results may vary'"
+  ],
+  "humanized": "nothing changed in these paragraphs; only their order",
+  "diagnosis": "these sections read Human in their own sections before the move; the join is new",
+  "first_fix": "his own version",
+  "unchanged": "B180d, the DMSO heading, B200 and R39B-DMSO-1 as the guide has them"
+ },
+ "junc3": {
+  "lineage": "bad-trips Too Intense? Stabilizers: where Lime or EOs now ends the chapter and Need to Stop the Trip? begins, as applied (h116a)",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.8,
+  "decides": "whether the new join between the chapters reads High",
+  "tells": [
+   "'In my experience, beach morning glory is the ultimate sledgehammer' (an intensifier)"
+  ],
+  "human": [
+   "'Even just taking a lime and scratch & sniff the peel can be relaxing', where a model writes 'citrus peel can also be calming'"
+  ],
+  "humanized": "nothing changed in these paragraphs; only their order",
+  "diagnosis": "both sections read Human in their own sections before the move; the join is new",
+  "first_fix": "his own version",
+  "unchanged": "the Lime or EOs section, then the next chapter's heading, Beach Morning Glory's heading and first paragraph, as the guide has them"
+ },
+ "mpP2": {
+  "lineage": "bad-trips Get One Human Anchor: his second paragraph with my cut sentence put back (\"Just keep in mind that one person can only handle so much.\"), by itself, a minimal pair (h116b)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether that one sentence held the paragraph at AI",
+  "tells": [
+   "'Just keep in mind that one person can only handle so much' (a reminder any guide has, and the next sentence says it)"
+  ],
+  "human": [],
+  "humanized": "nothing: this is a diagnosis, not a candidate",
+  "diagnosis": "his version of the section reads High where mine read AI by itself; his second paragraph is mine with one sentence cut, and his first keeps my opening and replaces my other two sentences. A minimal pair puts one sentence of mine back to see what it does",
+  "first_fix": "none: a diagnosis",
+  "unchanged": "his second paragraph with one sentence of mine restored; not in the guide and not a candidate"
+ },
+ "mpP1s2": {
+  "lineage": "bad-trips Get One Human Anchor: his first paragraph with my second sentence in place of his (\"Alone, a frightened or dead-certain mind tends to just keep circling the same thought.\"), by itself, a minimal pair (h116b)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether my sentence with a mind as its subject holds his paragraph below High",
+  "tells": [
+   "'a frightened or dead-certain mind tends to just keep circling the same thought' (a general statement with a mind as its subject)"
+  ],
+  "human": [],
+  "humanized": "nothing: this is a diagnosis, not a candidate",
+  "diagnosis": "his version of the section reads High where mine read AI by itself; his second paragraph is mine with one sentence cut, and his first keeps my opening and replaces my other two sentences. A minimal pair puts one sentence of mine back to see what it does",
+  "first_fix": "none: a diagnosis",
+  "unchanged": "his first paragraph with one sentence of mine in place of his; not in the guide and not a candidate"
+ },
+ "mpP1s3": {
+  "lineage": "bad-trips Get One Human Anchor: his first paragraph with my third sentence in place of his (\"A whole group of people isn't the answer either, since you usually end up with somebody explaining ...\"), by itself, a minimal pair (h116b)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether my staged pair of people (one explaining, one panicking) holds his paragraph below High",
+  "tells": [
+   "'somebody explaining what it all means while somebody else panics along with you' (two people staged as a balanced pair)",
+   "'isn't the answer either' (a stock turn)"
+  ],
+  "human": [],
+  "humanized": "nothing: this is a diagnosis, not a candidate",
+  "diagnosis": "his version of the section reads High where mine read AI by itself; his second paragraph is mine with one sentence cut, and his first keeps my opening and replaces my other two sentences. A minimal pair puts one sentence of mine back to see what it does",
+  "first_fix": "none: a diagnosis",
+  "unchanged": "his first paragraph with one sentence of mine in place of his; not in the guide and not a candidate"
+ },
+ "cbdEnd": {
+  "lineage": "bad-trips CBD Isolate: Simplest, the iboga paragraph (B180d) ending on his own sentence, at the end of its section where its last sentence read Low (h116c)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.7,
+  "decides": "whether the section's last window rises from Low with his sentence in place of the model's closer",
+  "tells": [
+   "'Iboga does something strange with cannabinoids, CBD among them' (an aside set in commas)"
+  ],
+  "human": [
+   "'hard to understand how it affects each person differently each time', where a model writes 'effects vary between individuals'",
+   "'Buy it somewhere real though (not a gas station)', where a model writes 'buy from a reputable source'"
+  ],
+  "humanized": "the closer and \"and I haven't worked out what decides which\" replaced by his own sentence, \"It's hard to understand how it affects each person differently each time.\"; the aphorism \"CBD is a gamble\" goes, since the paragraph's first sentence says it",
+  "diagnosis": "at the end of the CBD isolate section the paragraph's last sentence read Low 27 (https://www.pangram.com/history/766d91e4-e55c-42bf-bb79-142262b03027): \"The same person can get it one way in one session and the other way the next, so deep in an iboga trip CBD is a gamble.\" It is a model's closer: a balanced pair, then an aphorism that says the first sentence again. With the DMSO section after it the paragraph read High (https://www.pangram.com/history/671a6594-b48b-4dfd-8cd2-5615f19af918). His own words for it (2026-12-02 00:45): \"hard to understand how it affects each person differently each time\"",
+  "first_fix": "this try",
+  "unchanged": "the chapter heading and the CBD isolate section as the guide has them, with B180d's last two clauses replaced; not in the guide yet"
+ },
+ "cbdJoin": {
+  "lineage": "bad-trips CBD Isolate: Simplest, the iboga paragraph (B180d) ending on his own sentence, with the DMSO section after it (h116c)",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.8,
+  "decides": "whether the paragraph keeps its High reading where it meets the DMSO section",
+  "tells": [
+   "'Iboga does something strange with cannabinoids, CBD among them' (an aside set in commas)"
+  ],
+  "human": [
+   "'hard to understand how it affects each person differently each time', where a model writes 'effects vary between individuals'",
+   "'Buy it somewhere real though (not a gas station)', where a model writes 'buy from a reputable source'"
+  ],
+  "humanized": "the closer and \"and I haven't worked out what decides which\" replaced by his own sentence, \"It's hard to understand how it affects each person differently each time.\"; the aphorism \"CBD is a gamble\" goes, since the paragraph's first sentence says it",
+  "diagnosis": "at the end of the CBD isolate section the paragraph's last sentence read Low 27 (https://www.pangram.com/history/766d91e4-e55c-42bf-bb79-142262b03027): \"The same person can get it one way in one session and the other way the next, so deep in an iboga trip CBD is a gamble.\" It is a model's closer: a balanced pair, then an aphorism that says the first sentence again. With the DMSO section after it the paragraph read High (https://www.pangram.com/history/671a6594-b48b-4dfd-8cd2-5615f19af918). His own words for it (2026-12-02 00:45): \"hard to understand how it affects each person differently each time\"",
+  "first_fix": "this try",
+  "unchanged": "B180d with its new ending, then the DMSO heading, B200 and R39B-DMSO-1 as the guide has them"
+ },
+ "cbdAlone": {
+  "lineage": "bad-trips CBD Isolate: Simplest, the iboga paragraph (B180d) ending on his own sentence, by itself (h116c)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the paragraph reads High by itself",
+  "tells": [
+   "'Iboga does something strange with cannabinoids, CBD among them' (an aside set in commas)"
+  ],
+  "human": [
+   "'hard to understand how it affects each person differently each time', where a model writes 'effects vary between individuals'"
+  ],
+  "humanized": "the closer and \"and I haven't worked out what decides which\" replaced by his own sentence, \"It's hard to understand how it affects each person differently each time.\"; the aphorism \"CBD is a gamble\" goes, since the paragraph's first sentence says it",
+  "diagnosis": "at the end of the CBD isolate section the paragraph's last sentence read Low 27 (https://www.pangram.com/history/766d91e4-e55c-42bf-bb79-142262b03027): \"The same person can get it one way in one session and the other way the next, so deep in an iboga trip CBD is a gamble.\" It is a model's closer: a balanced pair, then an aphorism that says the first sentence again. With the DMSO section after it the paragraph read High (https://www.pangram.com/history/671a6594-b48b-4dfd-8cd2-5615f19af918). His own words for it (2026-12-02 00:45): \"hard to understand how it affects each person differently each time\"",
+  "first_fix": "this try",
+  "unchanged": "B180d with its new ending, alone; not in the guide yet"
+ },
+ "hlpSec": {
+  "lineage": "bad-trips Helping? Anchor, Not Guru: the payoff first and \"you\"/\"they\" as subjects, his last sentence as it is, the section by itself (h116d)",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether the two paragraphs said from the helper's side lift the section, his own last sentence included",
+  "tells": [
+   "'sums it up in four principles: make the space safe, sit with the person rather than guiding them' (a list of four in one sentence)",
+   "'what they need from you is loving awareness' (an abstract noun as what to do)"
+  ],
+  "human": [
+   "'the task is to send love to the one who is suffering, in the ways they can best receive it', where a model writes 'offer compassionate presence'"
+  ],
+  "humanized": "the payoff first, in what the helper does (\"your job is to stay with them, not to steer the trip or explain it to them\"); the four principles as things to do; \"they\" and \"you\" as subjects where two abstract lists were; the karma line walked back from inside (even if you're right, it can wait), with the link to After the Storm",
+  "diagnosis": "the section reads AI 100% as it stands (https://www.pangram.com/history/b5807ffd-8fe9-47d4-abc9-c2cff0e98fd5): the Zendo sentence makes the reader wait 40 words for why they are reading it and lists four principles without saying what a helper does; the next paragraph has two abstract lists as its subjects (\"Crying, grieving, remembering, or touching a genuine wound calls for ...\"; \"Interrogation, analysis every thirty seconds, and ... are ...\"). His fix of Get One Human Anchor (2026-12-08) made \"you\" the subject where I had \"a frightened or dead-certain mind\", and his fix of the 3 a.m. section asked of each piece of advice where it stops working",
+  "first_fix": "this try",
+  "unchanged": "the heading and his last sentence as the guide has them; the two paragraphs before it reworded; not in the guide"
+ },
+ "hlp280": {
+  "lineage": "bad-trips Helping? Anchor, Not Guru: the first paragraph with the payoff first, by itself (h116d)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the first paragraph keeps the High reading it had by itself now that it opens on what the helper does",
+  "tells": [
+   "'sums it up in four principles: make the space safe, sit with the person rather than guiding them' (a list of four in one sentence)"
+  ],
+  "human": [],
+  "humanized": "the payoff first, in what the helper does (\"your job is to stay with them, not to steer the trip or explain it to them\"); the four principles as things to do; \"they\" and \"you\" as subjects where two abstract lists were; the karma line walked back from inside (even if you're right, it can wait), with the link to After the Storm",
+  "diagnosis": "the section reads AI 100% as it stands (https://www.pangram.com/history/b5807ffd-8fe9-47d4-abc9-c2cff0e98fd5): the Zendo sentence makes the reader wait 40 words for why they are reading it and lists four principles without saying what a helper does; the next paragraph has two abstract lists as its subjects (\"Crying, grieving, remembering, or touching a genuine wound calls for ...\"; \"Interrogation, analysis every thirty seconds, and ... are ...\"). His fix of Get One Human Anchor (2026-12-08) made \"you\" the subject where I had \"a frightened or dead-certain mind\", and his fix of the 3 a.m. section asked of each piece of advice where it stops working",
+  "first_fix": "this try",
+  "unchanged": "the first paragraph reworded, alone; not in the guide"
+ },
+ "hlp82": {
+  "lineage": "bad-trips Helping? Anchor, Not Guru: the second paragraph with \"they\" and \"you\" as subjects and the karma line walked back, by itself (h116d)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether the second paragraph, AI High in every earlier wording, reads Human with people as its subjects",
+  "tells": [
+   "'what they need from you is loving awareness' (an abstract noun as what to do)",
+   "'Interrogating them, analyzing it every thirty seconds, or telling them' (three in a row, the post's own)"
+  ],
+  "human": [],
+  "humanized": "the payoff first, in what the helper does (\"your job is to stay with them, not to steer the trip or explain it to them\"); the four principles as things to do; \"they\" and \"you\" as subjects where two abstract lists were; the karma line walked back from inside (even if you're right, it can wait), with the link to After the Storm",
+  "diagnosis": "the section reads AI 100% as it stands (https://www.pangram.com/history/b5807ffd-8fe9-47d4-abc9-c2cff0e98fd5): the Zendo sentence makes the reader wait 40 words for why they are reading it and lists four principles without saying what a helper does; the next paragraph has two abstract lists as its subjects (\"Crying, grieving, remembering, or touching a genuine wound calls for ...\"; \"Interrogation, analysis every thirty seconds, and ... are ...\"). His fix of Get One Human Anchor (2026-12-08) made \"you\" the subject where I had \"a frightened or dead-certain mind\", and his fix of the 3 a.m. section asked of each piece of advice where it stops working",
+  "first_fix": "this try",
+  "unchanged": "the second paragraph reworded, alone; not in the guide"
+ },
+ "hlpSec2": {
+  "lineage": "bad-trips Helping? Anchor, Not Guru: the first paragraph as it stands, the second as what doesn't help with the joke last, his last sentence as it is, the section by itself (h116e)",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether the second paragraph without its two abstract lists lifts the section",
+  "tells": [
+   "'sums up its approach in four principles: creating a safe space, sitting with the person rather than guiding them' (a list of four in one sentence)",
+   "'Questions every thirty seconds don't help, and neither does' (a paired negative)"
+  ],
+  "human": [
+   "'the task is to send love to the one who is suffering, in the ways they can best receive it', where a model writes 'offer compassionate presence'"
+  ],
+  "humanized": "the first paragraph as the guide has it; in the second, the three in a row is two plain clauses with the joke last, and \"calls for loving awareness\" goes, since his own sentence after it says what to do",
+  "diagnosis": "the first try read AI 87% as a section (https://www.pangram.com/history/01759dd6-2dd7-48cb-8dbf-11c9778205b5): my new first paragraph fell from High to Low by itself (https://www.pangram.com/history/2cd6fc33-2d3f-4011-adea-22c66906b23b), so the old one comes back; the second paragraph read AI High on the sentence with three things in a row as its subject (https://www.pangram.com/history/c6560df0-6a30-41fa-918d-b3d5678700f4). \"calls for loving awareness\" and his own next sentence (\"the task is to send love to the one who is suffering\") say one thing twice",
+  "first_fix": "hlpSec",
+  "unchanged": "the heading, the first paragraph and his last sentence as the guide has them; the second paragraph reworded; not in the guide"
+ },
+ "hlpPair2": {
+  "lineage": "bad-trips Helping? Anchor, Not Guru: the second paragraph as what doesn't help with the joke last, with his last sentence after it (h116e)",
+  "scope": "pair",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether the reworded second paragraph reads Human beside his sentence, where the guide's read AI in all three windows",
+  "tells": [
+   "'Questions every thirty seconds don't help, and neither does' (a paired negative)"
+  ],
+  "human": [
+   "'the task is to send love to the one who is suffering, in the ways they can best receive it', where a model writes 'offer compassionate presence'"
+  ],
+  "humanized": "the first paragraph as the guide has it; in the second, the three in a row is two plain clauses with the joke last, and \"calls for loving awareness\" goes, since his own sentence after it says what to do",
+  "diagnosis": "the first try read AI 87% as a section (https://www.pangram.com/history/01759dd6-2dd7-48cb-8dbf-11c9778205b5): my new first paragraph fell from High to Low by itself (https://www.pangram.com/history/2cd6fc33-2d3f-4011-adea-22c66906b23b), so the old one comes back; the second paragraph read AI High on the sentence with three things in a row as its subject (https://www.pangram.com/history/c6560df0-6a30-41fa-918d-b3d5678700f4). \"calls for loving awareness\" and his own next sentence (\"the task is to send love to the one who is suffering\") say one thing twice",
+  "first_fix": "hlpSec",
+  "unchanged": "the second paragraph reworded, then his last sentence as the guide has it; not in the guide"
  }
 }

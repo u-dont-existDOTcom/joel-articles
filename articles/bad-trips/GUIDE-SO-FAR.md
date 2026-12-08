@@ -287,8 +287,6 @@ Eating a couple of coffee cherries helps my nausea. It can make a trip blissful 
 
 ## Too Intense? Stabilizers
 
-I find that a number of my remedies, like smelling [creatine](#§creatine-for-brain-and-bliss), [B-12](#§methyl-b12-for-clarity), [humic/fulvic acid](#§humic-acid-for-the-brain), work much better with ayahuasca/loveyhuasca/DMT/5-MeO-DMT than with shrooms, iboga, or LSD, where they can still be somewhat helpful, but not nearly as amazing. Other remedies like [DMSO](#§dmso), [ocean water](#§ocean-water-calms), [beach morning glory](#§beach-morning-glory), [CBD isolate](#§cbd-isolate-simplest), are more universal. Although I still have to do more experiments to be sure, as I have not yet tried the humic, creatine, B-12 during an actual bad trip on the others. People tell me the [Metta Sniffer](#§metta-sniffer-chill-love) is great even sober, but I find it has by far the best effects with aya, loveyhuasca, DMT, 5-MeO-DMT.
-
 ### CBD Isolate: Simplest
 
 **[Tried by Me]**
@@ -301,41 +299,7 @@ If I wanted to turn a bad trip good instantly, I'd reach for DMSO over CBD, sinc
 
 If you take medications, check to see if they're safe with daily CBD, because it slows down some of the liver enzymes that clear other drugs out of you. One dose of CBD during an overly intense trip isn't as worrisome, as it tones the trip down long before clearance is the main problem, in my experience. The one study I found on this topic showed that when people were given [a big dose of CBD with a little THC in it](https://pmc.ncbi.nlm.nih.gov/articles/PMC11059946/), 4 liver enzymes slowed down metabolism of drugs, while the one that handles ibogaine didn't.
 
-The one trip where I don't know if CBD helps is an iboga trip gone bad. Iboga does something strange with cannabinoids, CBD among them, where some of the time it seems to kick them off their receptors, and then other times it's making them act more strongly instead, and I haven't worked out what decides which. The same person can get it one way in one session and the other way the next, so deep in an iboga trip CBD is a gamble.
-
-### Metta Sniffer: Chill Love 🫶🏿
-
-**[Tried by Me and Friends]**
-
-As explained in my [loveyhuasca guide](http://loveyhuasca.info), this little sniffer stick that you smell gives people 30-60 minutes (or more) of peace even when they are sober and just anxious. People tell me it's saved their life from crippling anxiety. I have a [survey here ](http://sniffersurvey.loveyhuasca.info)they can post at. But when I'm on ayahuasca or loveyhuasca, not only is it calming and nice, but actually opens my heart chakra considerably. Before this, loveyhuasca was kind of hit or miss for me on the love part. It turns regular ayahuasca into loveyhuasca even. You can get these directly from me. It's a bunch of stuff in the formula, and I've now added creatine and mango leaf tea to it, so one you get from me now already has everything. If you don't have one, three of the things in it you can buy directly on Amazon for super cheap right now, and they also work very well:
-
-### Humic Acid for the Brain
-
-**[Tried by Me and Friends]**
-
-As mentioned in my [humic acid note](http://humicacid.u-dont-exist.com), I've found if I take too much ayahuasca or loveyhuasca and I feel "out of it" and bad, simply smelling the humic acid powder fixes it pretty much instantly, even when many other remedies don't work so well. Licking a tiny bit like 5mg does even more, sending my brain into hyperfunctionality.
-
-### Creatine for Brain & Bliss
-
-**[Tried by Me]**
-
-I just discovered that smelling creatine (NOT snorting it, people keep thinking I mean snorting when I say smell) is incredible for brain health while high on psychedelics. Just hold the open container near your nose and breathe in gently: it's very blissful, and it fixes posture instantly. Like DMSO, it seems to strongly protect the brain from inflammation.
-
-### Methyl B12 for Clarity
-
-**[Tried by Me]**
-
-Smelling methyl B12 gives me instant mental clarity and dispels brain fog, and even if it's in a capsule, you can smell the capsule. The clarity can be almost overwhelming, though, hard to explain, like suddenly my eyes are so wide open, and I still have to check whether it's reducing the trip too.
-
-### Mango Leaf Tea: Chill Bliss
-
-**[Tried by Me and Friends]**
-
-Mango leaf tea is super relaxing and very blissful, so brew some and smell it while it's hot.
-
-### Lime or EOs for Calm
-
-If you don't have the [Metta NMT sniffer](#§metta-sniffer-chill-love), just use AUTHENTIC natural calming essential oils to smell, like rose geranium, jasmine, lemon/lime oils. Most of these oils are fake on Amazon so buy only directly from trusted essential oil vendors. It should not smell like a perfume. Even just taking a lime and scratch & sniff the peel can be relaxing.
+The one trip where I don't know if CBD helps is an iboga trip gone bad. Iboga does something strange with cannabinoids, CBD among them, where some of the time it seems to kick them off their receptors, and then other times it's making them act more strongly instead. It's hard to understand how it affects each person differently each time.
 
 ### [**DMSO**](http://dmso.u-dont-exist.com/)
 
@@ -409,6 +373,42 @@ Most sober people barely feel zeolite, but most people I have given the holy wat
 I have even watched the holy water calm a crying baby instantly, through touch alone, so it's not just placebo or the trip doing it.
 
 Earlier in my experiments, **I made the mistake of directly smelling ozone gas** during a psychedelic state. It made the experience much more intense, and I was becoming alarmed. I tried DMSO, but it didn't help. What helped immediately was the holy water. I don't recommend inhaling ozone, by the way! So if one doesn't work, try the other, since they help different kinds of overload.
+
+The following remedies are certainly worth a try with any difficult altered state, but so far they seem to work best with ayahuasca, DMT, 5-MeO-DMT, loveyhuasca, although the [Metta Sniffer](#§metta-sniffer-chill-love) definitely has many reports of working well even sober for anxiety. I still have to do more experiments to be sure, as I have not yet tried the humic, creatine, B-12 during an actual bad trip on shrooms, iboga, or LSD.
+
+### Metta Sniffer: Chill Love 🫶🏿
+
+**[Tried by Me and Friends]**
+
+As explained in my [loveyhuasca guide](http://loveyhuasca.info), this little sniffer stick that you smell gives people 30-60 minutes (or more) of peace even when they are sober and just anxious. People tell me it's saved their life from crippling anxiety. I have a [survey here ](http://sniffersurvey.loveyhuasca.info)they can post at. But when I'm on ayahuasca or loveyhuasca, not only is it calming and nice, but actually opens my heart chakra considerably. Before this, loveyhuasca was kind of hit or miss for me on the love part. It turns regular ayahuasca into loveyhuasca even. You can get these directly from me. It's a bunch of stuff in the formula, and I've now added creatine and mango leaf tea to it, so one you get from me now already has everything. If you don't have one, three of the things in it you can buy directly on Amazon for super cheap right now, and they also work very well:
+
+### Humic Acid for the Brain
+
+**[Tried by Me and Friends]**
+
+As mentioned in my [humic acid note](http://humicacid.u-dont-exist.com), I've found if I take too much ayahuasca or loveyhuasca and I feel "out of it" and bad, simply smelling the humic acid powder fixes it pretty much instantly, even when many other remedies don't work so well. Licking a tiny bit like 5mg does even more, sending my brain into hyperfunctionality.
+
+### Creatine for Brain & Bliss
+
+**[Tried by Me]**
+
+I just discovered that smelling creatine (NOT snorting it, people keep thinking I mean snorting when I say smell) is incredible for brain health while high on psychedelics. Just hold the open container near your nose and breathe in gently: it's very blissful, and it fixes posture instantly. Like DMSO, it seems to strongly protect the brain from inflammation.
+
+### Methyl B12 for Clarity
+
+**[Tried by Me]**
+
+Smelling methyl B12 gives me instant mental clarity and dispels brain fog, and even if it's in a capsule, you can smell the capsule. The clarity can be almost overwhelming, though, hard to explain, like suddenly my eyes are so wide open, and I still have to check whether it's reducing the trip too.
+
+### Mango Leaf Tea: Chill Bliss
+
+**[Tried by Me and Friends]**
+
+Mango leaf tea is super relaxing and very blissful, so brew some and smell it while it's hot.
+
+### Lime or EOs for Calm
+
+If you don't have the [Metta NMT sniffer](#§metta-sniffer-chill-love), just use AUTHENTIC natural calming essential oils to smell, like rose geranium, jasmine, lemon/lime oils. Most of these oils are fake on Amazon so buy only directly from trusted essential oil vendors. It should not smell like a perfume. Even just taking a lime and scratch & sniff the peel can be relaxing.
 
 ---
 
@@ -538,15 +538,15 @@ As you breathe, imagine the breath going through and infusing into everything th
 
 ## Get One Human Anchor
 
-One person in the room is what works. Alone, a frightened or dead-certain mind just circles the same thought, and a crowd can be worse than alone, with somebody explaining what it all means while somebody else panics along with you.
+When things get too intense, it usually helps a lot to have a calm person with you (in the room is best, but failing that, a voice on the phone can work). It's when you're alone that you tend to be more vulnerable to fear or "inescapable conclusions." And when there's a whole group of people you can ironically feel alone in a crowd, or stuck with the loudest people by your side.
 
-So have **one calm person be the anchor** and take the lead. One person can only handle so much, though. If fatigue or logistics start getting to be too much for the anchor, or keeping everyone from getting hurt does, bring in **one more calm adult or a crisis professional** to back them up, and get that help right away if there's any risk of violence or self-harm.
+So have **one calm person be the anchor** and take the lead (ideally whoever is calmest, which isn't always the one who knows the most about psychedelics). If the anchor is getting worn out or has too much else to deal with, it's time to bring in **one more calm adult** to back them up (just one more though, or you're back to the crowd problem), or **a crisis professional**, which in practice mostly means one of the phone lines under [Who to Contact](#§who-to-contact). And if they can't keep everyone from getting hurt, or there's any risk of violence or self-harm, don't wait until they're worn out to get that help.
 
 ![](https://substack-post-media.s3.amazonaws.com/public/images/2b8889eb-85e8-466f-99af-f71e48caeb61_1122x1402.png)
 
-**Script for the person in the altered state:**
+**This is a script that you can use if you're in an altered state and need someone to help:**
 
-> I'm in an intense psychedelic or altered state and I need grounding. I don't need you to solve my life. Please stay with me, speak slowly, remind me where I am, and help me not make any big decisions until tomorrow.
+> "Hi! I'm in an intense altered state at the moment, and I need someone calm to help me ground and regulate myself. You don't need special training, and I'm not asking you to solve my life, just please stay with me for a bit. My mind is going too fast, so please speak slowly. Remind me to breathe, and help me not make any drastic decisions."
 
 ### Alone at 3 in the Morning
 
