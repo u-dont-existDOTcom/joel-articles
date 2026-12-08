@@ -1,0 +1,18 @@
+{
+ "at": "2026-12-08T21:42:09Z",
+ "commit": "f4ea3dca68d8467a347518c2d4e5c7a24024bd97",
+ "why": "Joel, 2026-12-08 21:27 local: \"yeah we can do a whole article check for free taht should be cheaper...\". The whole guide as it stands after turn 119, for his Pangram extension.",
+ "how": "a new draft in the desktop app's built-in browser, where his Substack is signed in: title typed, body checked empty, the payload fetched from raw.githubusercontent.com at the commit and its SHA-256 checked, pasted as a clipboard event (the neuro lane's paste_payload_lane.js with this lane's title), the editor said Saved; the secret link made as tools/humanization/substack_secret_link.js does, never published",
+ "A": {
+  "title": "Bad trips guide, draft A (temp, delete after)",
+  "editor": "https://ibogaqueen.substack.com/publish/post/228475296",
+  "payload_sha256": "a7dc1c72bed076e5f94a63d98cdc4d9d8862f8a32c092298a621306ef807d60c",
+  "editor_words": 16981,
+  "words_match": false,
+  "editor_difference": "the bare address https://www.youtube.com/watch?v=bgVi5o_2v_w became a video embed, which the editor labels \"Double click to interact with video\"; no other word differs",
+  "rendered_check": "the secret link's page body: 16,975 words, 97,366 characters, the same words as TEXT-A.txt but for that one address, which shows as the video"
+ },
+ "pangram": "not run yet: the link went to him in the reply of turn 119 to open in his Brave with his extension",
+ "secret_links": "not recorded: anyone with one can read the draft",
+ "delete": "once his result is recorded (R-preview-link)"
+}

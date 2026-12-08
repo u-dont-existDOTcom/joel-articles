@@ -1,5 +1,5 @@
 {
- "built": "2026-12-08 21:38 UTC",
+ "built": "2026-12-08 22:13 UTC",
  "source_sha256": "70f249e23b4d7f41a14286164b743da508afbe752571a6407d59347f52574a15",
  "stages": [
   {
@@ -2739,6 +2739,26 @@
        "anchor": "r-way-62--instructions-that-never-say-why"
       },
       {
+       "id": "R-way-63",
+       "title": "Two reasons in one paragraph, and the evidence out of the order it argues",
+       "fields": {
+        "Rule": "The neuro de-armoring potassium Science paragraph, his own (f5a583af), read Medium over its corticosteroid sentence in all three reads of the Shield part, and my split of that sentence read Medium too (https://www.pangram.com/history/b732baed-8990-4599-9c48-31c306661501). His fix (2026-12-08, Human High 186 in one window, https://www.pangram.com/history/a34577f2-bcef-4332-a5c6-3487afa85d68) set the reason that holds only on Strategy A (the BHB salts bring sodium, so balance it with potassium) apart as its own paragraph; the brain evidence followed as the second, with my split of the steroid se",
+        "Why": "From his fixes: the read against his fixes, way 63, with his words and examples there.",
+        "Checked by": "judgment: a fresh reader with the read against his fixes marks it before a check",
+        "Stages": "sense, humanize",
+        "Replaces": "tools/humanization/his_fixes_brief.md, way 63",
+        "Status": "active",
+        "Record": "way 63 of the read against his fixes (the full text, his words and examples: https://github.com/u-dont-existDOTcom/joel-articles/blob/main/tools/humanization/his_fixes_brief.md)"
+       },
+       "stages": [
+        "sense",
+        "humanize"
+       ],
+       "links": [],
+       "status": "active",
+       "anchor": "r-way-63--two-reasons-in-one-paragraph-and-the-evidence-out-of-the-order-it-argues"
+      },
+      {
        "id": "R-read-against-his-fixes",
        "title": "The editor reads its own text against his fixes",
        "fields": {
@@ -5321,7 +5341,7 @@
   }
  ],
  "counts": {
-  "B1": 110,
+  "B1": 111,
   "B2": 13,
   "B3": 28,
   "B4": 15,

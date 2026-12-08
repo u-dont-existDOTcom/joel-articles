@@ -10668,5 +10668,62 @@
   "diagnosis": "the heading, the third paragraph in a talking voice and the last with its script in plainer words read Human, High 181 in one window (https://www.pangram.com/history/6ca6b96a-3b67-4d23-9ac7-aaf81c3e7651); the whole section with them reads AI 100% (https://www.pangram.com/history/f69a89a6-aa27-4b12-8028-f0c0e4c56046), also with his 'Tonight' line reworded (https://www.pangram.com/history/03d1f564-cc15-48ba-93df-f63adf5f0260). The linter flags the third paragraph's first sentence for making the reader wait for the advice",
   "unchanged": "not in the guide; a try on his own text, for a card",
   "humanized": "the third paragraph's first sentence with the advice first: 'I'd stop discussing God with them if they keep talking about doing harm to others after that, and start working on keeping people apart.'"
+ },
+ "wc1": {
+  "lineage": "bad-trips Who to Contact: the section with my three resource lists as paragraphs that say when and why to use each (h121)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether saying when and why to use each line (way 62) takes the section off AI, with his list and his volunteers sentence unchanged",
+  "tells": [
+   "three bold labels over one-line list items: a directory, the instruction-manual shape his way 62 names"
+  ],
+  "human": [
+   "'this is the line to call first if you want to speak on the phone with someone, although they also have texting', where a model writes 'Fireside Project offers phone and text support'"
+  ],
+  "first_fix": "wc1",
+  "diagnosis": "his free whole-guide check (https://www.pangram.com/feed/88d771f3-8118-413d-963a-4fe3847673fb, Mostly Human, 2% AI) read AI High 52 and AI High 83 on my three lists (B266, B268, B270) and AI Medium 16 on his volunteers sentence after his list; my lists say what each line is and never when you'd pick it",
+  "humanized": "the bold labels gone; each list a paragraph that says when you'd use the line, and what to expect from it",
+  "unchanged": "his B262, B263, B264 and B264b"
+ },
+ "pl1": {
+  "lineage": "bad-trips Plan a Trip or Ceremony: the opening with a reason for planning the end (h121)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether giving the reason for starting early takes the opening off AI High",
+  "tells": [
+   "'Rest and timing come first:' a label before a colon",
+   "'food, some normal company and most importantly, sleep' a list of three with an emphasis word",
+   "'how it will start and end, and what happens in between' overcompletion"
+  ],
+  "human": [
+   "'One woman I met in Kenya was going to take shrooms to fix her tobacco and marijuana addictions.', where a model writes 'Some people use psychedelics to address addictions'"
+  ],
+  "first_fix": "pl1",
+  "diagnosis": "his free whole-guide check read AI High 51 on B366a, the opening; it gives orders and the end it serves, but not why the end needs planning",
+  "humanized": "the why first (the ending is what people leave to chance; coming down tired and late, with everyone asleep), then the two orders",
+  "unchanged": "B366b and B366c"
+ },
+ "dB": {
+  "lineage": "bad-trips the whole guide, draft B: the guide after turn 119 with my tries in place (h121)",
+  "scope": "article",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether my rewrites read Human High in place, window by window: Who to Contact's three lists as paragraphs that say when to use each line (where draft A read AI High 52 and 83), Plan a Trip's opening with its reason (AI High 51), B86's list of six as two pairs (Low 33), B333's five-word sentence joined (Medium 5), B336's last sentence said plainly (Medium 12)",
+  "tells": [
+   "Who to Contact: three bold labels over one-line items, a directory that never says when you'd use a line",
+   "Plan a Trip: a label before a colon, a list of three with 'most importantly', 'start and end, and what happens in between'",
+   "B86: a list of six",
+   "B333: a sentence of five words",
+   "B336: 'without becoming it'"
+  ],
+  "human": [
+   "'One woman I met in Kenya was going to take shrooms to fix her tobacco and marijuana addictions.', where a model writes 'Some people use psychedelics to address addictions'"
+  ],
+  "first_fix": "dB",
+  "diagnosis": "his free check of draft A (https://www.pangram.com/feed/88d771f3-8118-413d-963a-4fe3847673fb): Mostly Human, 98% Human, 2% AI; the AI windows on my lists in Who to Contact and on Plan a Trip's opening; the page in the app's browser signed out, so the section checks h121a did not run and these go to his free check in place",
+  "humanized": "each change named in decides; everything else in the guide as it stands",
+  "unchanged": "every block not in substack/SWAPS-B.json"
  }
 }

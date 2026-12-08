@@ -1,0 +1,330 @@
+{
+ "check": "https://www.pangram.com/feed/88d771f3-8118-413d-963a-4fe3847673fb",
+ "by": "Joel, his Pangram extension (4.1), on the secret preview link of draft A",
+ "at": "2026-12-08T22:03Z",
+ "text": "substack/TEXT-A.txt at commit f4ea3dca (the guide after turn 119), as rendered: 16,975 words; the extension counted 17,273 with the page's title and byline",
+ "headline": "Mostly Human: 98% Human Written, 2% AI; \"AI-generated content appears at the start and end\"; 7 of 41 segments AI",
+ "forecast": "none written before the check (lesson bad-trips-2026-12-08s)",
+ "segments": [
+  {
+   "part": 1,
+   "label": "Human",
+   "confidence": "High",
+   "words": 506,
+   "text": "Quick Triage Web-App Version HERE ... (988 in USA).",
+   "where": "the guide's start through If Someone Might Get Hurt"
+  },
+  {
+   "part": 1,
+   "label": "Likely human",
+   "confidence": "Low",
+   "words": 42,
+   "text": "Outside the United States, identify the local emergency number ... the night somebody needs them is not the night to go searching.",
+   "where": "B278 (his) and B262 (his), across the heading Who to Contact"
+  },
+  {
+   "part": 1,
+   "label": "Human",
+   "confidence": "Medium",
+   "words": 12,
+   "text": "Their hours and services change, and some only work in one country.",
+   "where": "B262 (his)"
+  },
+  {
+   "part": 1,
+   "label": "Human",
+   "confidence": "High",
+   "words": 55,
+   "text": "During or soon after a psychedelic experience Fireside Project ... Their FAQ says they are U.S.",
+   "where": "B263, B264 (his)"
+  },
+  {
+   "part": 1,
+   "label": "Human",
+   "confidence": "Medium",
+   "words": 3,
+   "text": "only, for now.",
+   "where": "B264 (his); the extension split at \"U.S.\""
+  },
+  {
+   "part": 1,
+   "label": "Likely AI",
+   "confidence": "Low",
+   "words": 20,
+   "text": "TripSit live chat: If you prefer typing or you're not in the US, open up TripSit in your browser.",
+   "where": "B264 (his)"
+  },
+  {
+   "part": 1,
+   "label": "AI",
+   "confidence": "Medium",
+   "words": 16,
+   "text": "Both groups are staffed by volunteers who are trained in talking with folks during difficult trips.",
+   "where": "B264b (his)"
+  },
+  {
+   "part": 1,
+   "label": "AI",
+   "confidence": "High",
+   "words": 52,
+   "text": "Global crisis and emotional-support directories Find A Helpline: ... they get somebody talking with you quickly.",
+   "where": "B265, B266 (mine)"
+  },
+  {
+   "part": 1,
+   "label": "AI",
+   "confidence": "Medium",
+   "words": 2,
+   "text": "U.S.",
+   "where": "B267 (mine); the extension split at \"U.S.\""
+  },
+  {
+   "part": 1,
+   "label": "AI",
+   "confidence": "High",
+   "words": 83,
+   "text": "crisis chat and text 988 Suicide & Crisis Lifeline ... ICEERS Support Center: up to five online sessions ...",
+   "where": "B267 to B270 (mine)"
+  },
+  {
+   "part": 1,
+   "label": "Likely AI",
+   "confidence": "Low",
+   "words": 20,
+   "text": "CPEP online peer group: a free, confidential group ... meeting once a month.",
+   "where": "B270 (mine)"
+  },
+  {
+   "part": 2,
+   "label": "Human",
+   "confidence": "High",
+   "words": 1695,
+   "text": "Cheetah House: this is the one for trouble that started in meditation ...",
+   "where": ""
+  },
+  {
+   "part": 3,
+   "label": "Human",
+   "confidence": "High",
+   "words": 1680,
+   "text": "A token dose may not be enough to make the jaw release ...",
+   "where": ""
+  },
+  {
+   "part": 4,
+   "label": "Human",
+   "confidence": "High",
+   "words": 1109,
+   "text": "Serotonin syndrome comes from too much serotonin ...",
+   "where": ""
+  },
+  {
+   "part": 4,
+   "label": "Likely human",
+   "confidence": "Low",
+   "words": 33,
+   "text": "Nausea, heat, exhaustion, dehydration, overstimulation, and sleep loss all get read as spiritual signs very quickly. The hierarchy appears before the mystical sections because love doesn't require us to ignore the body.",
+   "where": "B86, My Acute Rescue Remedies (mine)"
+  },
+  {
+   "part": 5,
+   "label": "Human",
+   "confidence": "High",
+   "words": 888,
+   "text": "If a trip comes with diarrhea or nausea ...",
+   "where": ""
+  },
+  {
+   "part": 5,
+   "label": "Human",
+   "confidence": "Medium",
+   "words": 74,
+   "text": "I use glass for ozonating and storing it whenever I can. I don't treat charcoal and zeolite as interchangeable, ... I give zeolite, which leaves the trip alone.",
+   "where": "B157, ZeoCharge"
+  },
+  {
+   "part": 5,
+   "label": "Human",
+   "confidence": "High",
+   "words": 165,
+   "text": "Medicines bind to charcoal too ...",
+   "where": ""
+  },
+  {
+   "part": 5,
+   "label": "Human",
+   "confidence": "Medium",
+   "words": 18,
+   "text": "It comes as a white powder rather than an oil, and I keep a jar of it around.",
+   "where": "B180b, CBD Isolate (his, t85-cbd-isolate)"
+  },
+  {
+   "part": 6,
+   "label": "Human",
+   "confidence": "High",
+   "words": 1737,
+   "text": "Holding the open jar under my nose helps straight away ...",
+   "where": ""
+  },
+  {
+   "part": 7,
+   "label": "Human",
+   "confidence": "High",
+   "words": 1003,
+   "text": "It works more on the mind: when a trip gets crazy ...",
+   "where": ""
+  },
+  {
+   "part": 7,
+   "label": "Human",
+   "confidence": "Medium",
+   "words": 11,
+   "text": "I include it because most people can't get that plant.",
+   "where": "B211, Niacin \"Flushes\" Trips Out"
+  },
+  {
+   "part": 8,
+   "label": "Human",
+   "confidence": "High",
+   "words": 1060,
+   "text": "Niacin seems to act both like a natural benzodiazepine ...",
+   "where": ""
+  },
+  {
+   "part": 9,
+   "label": "Human",
+   "confidence": "High",
+   "words": 1689,
+   "text": "Breath Exhale longer than you inhale for ten breaths ...",
+   "where": ""
+  },
+  {
+   "part": 10,
+   "label": "Human",
+   "confidence": "High",
+   "words": 1711,
+   "text": "Is this pattern I'm in now something I've already learned about? ...",
+   "where": ""
+  },
+  {
+   "part": 11,
+   "label": "Human",
+   "confidence": "High",
+   "words": 379,
+   "text": "Once things were clear in black and white ...",
+   "where": ""
+  },
+  {
+   "part": 11,
+   "label": "Human",
+   "confidence": "Medium",
+   "words": 19,
+   "text": "Be kind to yourself or to whoever's going through it, because blaming anyone only makes the experience heavier.",
+   "where": "B330b, (Re)defining \"Bad Trip\" (his, r24)"
+  },
+  {
+   "part": 11,
+   "label": "Human",
+   "confidence": "High",
+   "words": 20,
+   "text": "Some say there's no such thing as a bad trip ...",
+   "where": ""
+  },
+  {
+   "part": 11,
+   "label": "Human",
+   "confidence": "Medium",
+   "words": 53,
+   "text": "But if you had no intention of doing shadow work today, you might feel unprepared and bewildered. ...",
+   "where": "B330c (his, r44-redefining-his)"
+  },
+  {
+   "part": 11,
+   "label": "Human",
+   "confidence": "High",
+   "words": 54,
+   "text": "It's like if someone throws a pile of garbage on some spot on the floor ...",
+   "where": ""
+  },
+  {
+   "part": 11,
+   "label": "Human",
+   "confidence": "Medium",
+   "words": 14,
+   "text": "Samsara, the cycle of existence, already offers no shortage of difficult experiences to process.",
+   "where": "B357 (his, r44-redefining-his)"
+  },
+  {
+   "part": 11,
+   "label": "Human",
+   "confidence": "High",
+   "words": 36,
+   "text": "For example, sometimes focusing on what we want shows us what's blocking ...",
+   "where": ""
+  },
+  {
+   "part": 11,
+   "label": "Human",
+   "confidence": "Medium",
+   "words": 5,
+   "text": "Suffering by itself fixes nobody.",
+   "where": "B333, Spiritual ≠ \"Ass-Kicking\""
+  },
+  {
+   "part": 11,
+   "label": "Human",
+   "confidence": "High",
+   "words": 93,
+   "text": "Suffering that yields insight requires enough clarity ...",
+   "where": ""
+  },
+  {
+   "part": 11,
+   "label": "Human",
+   "confidence": "Medium",
+   "words": 12,
+   "text": "We stop pretending, and we stay with the experience without becoming it.",
+   "where": "B336, Spiritual ≠ \"Ass-Kicking\""
+  },
+  {
+   "part": 11,
+   "label": "Human",
+   "confidence": "High",
+   "words": 228,
+   "text": "Doing those things in the room with that person ...",
+   "where": ""
+  },
+  {
+   "part": 11,
+   "label": "Human",
+   "confidence": "Medium",
+   "words": 28,
+   "text": "But the fruit of an insight is whether suffering goes down and love gets more available. Don't make huge decisions or diagnose yourself from an intense night.",
+   "where": "B430, After the Storm (his line, h28-fruit-of-insight)"
+  },
+  {
+   "part": 12,
+   "label": "Human",
+   "confidence": "High",
+   "words": 1471,
+   "text": "You don't need to assume every vision was literal ...",
+   "where": ""
+  },
+  {
+   "part": 12,
+   "label": "AI",
+   "confidence": "High",
+   "words": 51,
+   "text": "If you're planning a session, think through beforehand how it will start and end, and what happens in between. Rest and timing come first: ... most importantly, sleep.",
+   "where": "B366a, Plan a Trip or Ceremony"
+  },
+  {
+   "part": 13,
+   "label": "Human",
+   "confidence": "High",
+   "words": 708,
+   "text": "Set up the space you'll be in ...",
+   "where": ""
+  }
+ ]
+}
