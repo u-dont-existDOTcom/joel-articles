@@ -1,0 +1,41 @@
+# Bad Trips Guide, Round 74: every card
+
+The page's cards as text, in the order of the guide. Built 2026-12-08 from [the guide as it stands](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/GUIDE-SO-FAR.md), after every round answered so far. To answer, use the page; or write your answer under a card's name in a message to me.
+
+Round 74 (2026-12-08). Both your answers are in. The four thoughts in "If the Trip Feels Amazing" are one sentence: after "No Rash Actions" the two sections read [Human: High 373, Medium on the numeral "2.", High 199](https://www.pangram.com/history/1b70e1be-7170-4642-9159-daf84372ea83). "a" on the examples closes that one.
+
+Your export came through from the page, so its saving works. I have stopped looking for a fault there unless it happens again.
+
+"When Talk Turns to Harm" took twenty-four tries and still reads AI as a section. Card 1 shows what I found and my best try, and asks for your eye. Short version: no single change to a sentence moved it; your third paragraph reads AI as soon as the heading is over it; and the script for emergency services turns everything before it AI as long as it keeps its protocol words.
+
+[Which sections have been checked whole, and how each reads](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/humanize/h91-20261201/SECTIONS-WHOLE.md): 8 High, 4 below High, 46 not checked whole yet. [Every check of this turn](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/humanize/h91-20261201/RESULTS-H118.md). [The lesson](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/docs/lessons/2026-12-08-1501-bad-trips.md).
+
+## HARM: 1. When Talk Turns to Harm: every paragraph yours, AI 100% as a section (Teach me)
+
+*When Talk Turns to Harm, P1*
+
+**The paragraphs now:**
+
+> When somebody says, "I am God, so I can kill," take it as a sign they could really hurt someone. To lead them back to not hurting anyone, start from what they believe, like the script below does: "Yes, I know you are God. God is in everyone, so every body is sacred." If instead you argue, that can make them dig in to prove they're God, so don't tell them "No you're not" or "That's delusional." And the other failing alternative, just nodding along, might let them think you're okay with them hurting someone.
+
+> Here are some other useful lines I might say: "It's wonderful if you are touching something divine. I always think of the apostle Paul when he said that God's peace surpasses all understanding. So it doesn't ask for violence as a test." and "Tonight the commandment we obey is no harm, no need to prove anything, no mission to complete other than to get some rest."
+
+> When they keep talking about doing harm to others, shift your focus from philosophy to safety. Create distance between the tripper and anybody who might be a target, while also keeping your own path to an exit. Don't block, or crowd them, and obviously don't threaten or mock them. Don't attempt to physically wrestle away a weapon. The only time you should consider physically removing the means of violence would be when it can be done without being noticed and turned into a target.
+
+> Be brief and specific when speaking with emergency services. A sample script would be, "Someone is in an altered-state or mental-health crisis. They have threatened to harm others, they may have access to weapons. Please send crisis-trained responders or EMS if available to help with de-escalation."
+
+**What Pangram read:** The section as the guide has it: [AI 100% in one window](https://www.pangram.com/history/149a9d0e-793f-477c-a678-9f1bdb632d57). Its first two paragraphs by themselves: [Human, at Low and Medium](https://www.pangram.com/history/bfa7aad5-f5e1-492a-9504-4ed30ce322ab). Its last two: [AI 100%](https://www.pangram.com/history/6a91be3b-5ffb-4eec-bf27-98d796e8537d). Your third paragraph alone under the heading: [AI 100%](https://www.pangram.com/history/9f62ade3-6ff6-4fba-98fa-0f2d35810048), though it read High in your own check, which had no heading.
+
+**My tries, with what Pangram read:**
+
+My best try changes only the last two paragraphs:
+"If they keep talking about doing harm to others after that, I'd stop discussing God with them and start working on keeping people apart. I'd get anybody who might be a target to move away from the tripper, and I'd stay where I can still get to an exit myself. I wouldn't block or crowd the tripper, since they might feel attacked and fight, and obviously I wouldn't threaten or mock them. I also wouldn't try to wrestle a weapon away from them, and I'd only move it out of reach if I could do it without being noticed and turned into a target."
+"If it comes to calling emergency services, I'd be brief and specific with them. A sample script would be, "Someone here is in a mental-health crisis in an altered state. They've threatened to hurt other people, and they may be able to get to a weapon. Can you send people trained for a crisis, or an ambulance, to help calm them down?""
+Under the heading, those two read [Human, High 181 in one window](https://www.pangram.com/history/6ca6b96a-3b67-4d23-9ac7-aaf81c3e7651). After your first two paragraphs the section still reads [AI 100%](https://www.pangram.com/history/f69a89a6-aa27-4b12-8028-f0c0e4c56046).
+
+**What a fresh reader found:** No fresh reader read it: this session starts no agents unless you ask. Reading it myself for sense, three things. Nothing in the section says to call emergency services before the paragraph on how to speak with them; my try opens it with "If it comes to calling emergency services". The third paragraph is five orders with no reason in any; my try says them as what you would do and gives one reason, yours from the touch section ("they might feel attacked and fight"). And in two checks the AI windows begin at your line "Tonight the commandment we obey is no harm ..." ([one](https://www.pangram.com/history/a0f4c372-7e91-4370-9cb3-692d5203602e), [two](https://www.pangram.com/history/6bd0f452-c38e-4624-bd55-f459ae98d890)). I reworded its list of three ("no harm, no need to prove anything, no mission to complete") as two plain sentences, and the section read [AI 100%](https://www.pangram.com/history/03d1f564-cc15-48ba-93df-f63adf5f0260) as before, so I left the line as you wrote it. It does put "tonight" on harm, which you objected to in my caution; here it is a line said to someone in the moment.
+
+**Why it comes to you:** Twenty-four checks this turn, and every version of the whole section read AI 100%. I changed one thing at a time first (the two weapon sentences joined, the script's clauses joined, a link into the last paragraph, a reason added), and none of those moved it. Then I cut it in halves and pairs. Your first two paragraphs read Human by themselves and the last two read AI, so I rewrote the last two. They read High as a pair and AI as soon as your first two are above them, and without the last paragraph the section reads [AI 44%](https://www.pangram.com/history/6bd0f452-c38e-4624-bd55-f459ae98d890). The High of the pair is not solid either: with its first sentence turned round to put the advice first (the linter asked for that), the same two paragraphs read [AI 98%](https://www.pangram.com/history/1f3ab4c7-4bf0-4745-a5ba-151006d2e71c). So I have a pair that passes alone and no section that passes, and I can't see what in the whole Pangram is reading.
+
+**My advice:** Edit it: these are your words and I could not make the section read Human. These are the AI tells I fixed in my try: "shift your focus from philosophy to safety" (a from-to frame); "Don't attempt to physically wrestle away a weapon. The only time you should consider physically removing the means of violence would be when it can be done" (the weapon said twice, with a passive); five orders in a row with no reason; no link into the paragraph on emergency services; and "crisis-trained responders or EMS if available to help with de-escalation" (the words of a protocol in a script someone says aloud, which read AI quoted and unquoted). I also tried your "Tonight" line without its list of three, which changed nothing, so that line is yours as written. I can't find any more AI tells here. Can you help show me the tells I'm missing?
+

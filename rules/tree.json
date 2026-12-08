@@ -1,6 +1,6 @@
 {
- "built": "2026-12-08 14:19 UTC",
- "source_sha256": "7bbb51cbef071656610a2892bba725eb665387de1f0c7d3576930a44b8bd6d39",
+ "built": "2026-12-08 15:37 UTC",
+ "source_sha256": "dbe033531c7266eff99a5590a72d7378775b5a732409af0c57cdde7c5bf98335",
  "stages": [
   {
    "id": "start",
@@ -3977,12 +3977,13 @@
        "fields": {
         "Rule": "The try limit is there to stop blind tests. A paragraph gets up to about ten tries, each after the first with a named reason; a worse reading alone doesn't end it. Don't spend a try with no idea what to change. When hot on the trail, or when extra checks would teach something (his own fine-grained checks make the best paired examples), the budget stretches.",
         "Why": "Joel, 2026-11-20: \"so we shoudl raise the limit to 10 then? it seems like the point of the limit was to stop you from doing blind tests, but if your'e on the right track you should keep going\" Joel, 2026-11-28: \"don't even try if you have no idea what you're doing, but if you're hot on the trail and just need more budget then the budget should be flexible. sometimes i will spend more than 10 pangram calls myself because i'm trying to be granular enough to give you excellent minimal pair lessons, you can also use more pangram calls if that would help you learn\"",
+        "Also": "A section that reads AI in one window is located before it is reworded: its halves and its pairs are checked first, and the changes go where the reading turns. On the bad trips guide's \"When Talk Turns to Harm\", ten checks that each changed one thing in the whole section all read AI 100% and said nothing; two checks of its halves showed the first two paragraphs reading Human and the last two AI (https://www.pangram.com/history/bfa7aad5-f5e1-492a-9504-4ed30ce322ab, https://www.pangram.com/history/6a91be3b-5ffb-4eec-bf27-98d796e8537d). Twenty-four checks went on that one section in a turn, past this rule's ten, and it still reads AI whole (lesson bad-trips-2026-12-08m).",
         "Checked by": "the record of Pangram checks warns when a try has no reason; judgment on going past ten.",
         "Stages": "check, record",
         "Links": "goes with R-keep-strategy; comes before R-stuck-paragraph",
         "Replaces": "audit cards C05, C07; the budget file's six and ten; \"six is a hard maximum\"; the ledger's \"right track\" score test; the old gate's two-call budget; his saved preferences",
         "Status": "active",
-        "Record": "2026-11-28, audit cards C05 and C07, approved, with his notes: C05 quoted above; C07: \"maybe merge this with previous? in general merge any rules that could be merged\""
+        "Record": "2026-11-28, audit cards C05 and C07, approved, with his notes: C05 quoted above; C07: \"maybe merge this with previous? in general merge any rules that could be merged\" 2026-12-08, lesson bad-trips-2026-12-08m (halves and pairs before one-change checks)."
        },
        "stages": [
         "check",
@@ -4007,12 +4008,13 @@
        "fields": {
         "Rule": "A whole article, or half of one, is checked through a temporary Substack draft that he runs his Pangram extension on. The paid routes take sections of about five or six paragraphs at most.",
         "Why": "Joel, saved preference: \"that should be done the free way to not waste my pangram credits\" and \"we don't do whole article checks with pangram GUI ... you can do a section check in the GUI tho, like 5-6 paragraphs or so\"",
+        "Also": "Sections checked one after another add up to the article. A sweep whose words together come to half the article or more is told to him first with its cost in credits, and he picks the route: the free one, or the web app. The bad trips guide has 46 sections with no check of them whole, about 13,000 words and so about 130 credits (lesson bad-trips-2026-12-08o).",
         "Checked by": "the record of Pangram checks warns just over that size and blocks half an article or more.",
         "Stages": "check",
         "Links": "goes with R-preview-link; goes with R-run-own-checks",
         "Replaces": "audit card C07; gate E218; his saved preferences; the 1,200-word refusal",
         "Status": "active",
-        "Record": "2026-11-28, audit card C07, approved."
+        "Record": "2026-11-28, audit card C07, approved. 2026-12-08, lesson bad-trips-2026-12-08o."
        },
        "stages": [
         "check"
@@ -4063,12 +4065,13 @@
        "fields": {
         "Rule": "Paragraph and section checks are run by the lane itself in Pangram's web app with his account, without asking his OK each time and without handing them to him. The paid interface for programs isn't topped up unless a lane shows it really matters.",
         "Why": "Joel, saved preference: \"you don't need my ok each time to run the GUI pangram checks\" Joel, 2026-11-04: \"i'm not topping up the api unless you think it's really important because we have tons of gui credits still\"",
-        "Checked by": "judgment.",
+        "Also": "When his side panel shows something other than the Browser pane, the Pangram page is a background page and its timers fire about once a minute. Checks are then started with `__runNet` (waits paced by small requests for the site's icon) without waiting on the call, and read back with plain reads. Waits are never paced on Pangram's own API: it answered 429, \"Request was throttled\". The page can fetch a batch's texts from the repository's raw files on main, so they need not be pasted (lesson bad-trips-2026-12-08n).",
+        "Checked by": "`articles/bad-trips/humanize/h91-20261201/gui.py texts BATCH` prints the batch's words and credits and `gui.py spent [DAY]` the day's; `tools/humanization/pangram_page_helpers.js` holds `__runNet`. Saying the spend in the reply is judgment.",
         "Stages": "check",
         "Links": "goes with R-free-route-for-big-checks; goes with R-record-confidence",
         "Replaces": "gate E356; his saved preferences",
         "Status": "active",
-        "Record": "his saved preference."
+        "Record": "his saved preference. 2026-12-08, lessons bad-trips-2026-12-08n and o."
        },
        "stages": [
         "check"
@@ -4221,13 +4224,13 @@
        "fields": {
         "Rule": "A paragraph with AI tells the editor can see is fixed, not shown to him. When no next fix is left and no other strategy is worth a try (R-keep-strategy), one or two paragraphs he could teach the most from go to him, each as the best faithful version with what was tried, naming the AI tells it fixed and saying plainly that it can't find more: \"I can't find any more AI tells here; these are the ones I fixed: ... can you help show me the tells I'm missing?\". It names no human tells: a phrase the editor wrote is never one (R-human-tell). The card shows one best try (R-marking-page).",
         "Why": "Joel, saved preference: \"why can't you fix them? why did you even show me these if you see AI tells in them? what is it you need help with?\" and \"for each thing you need help with, you always need to tell me\" Joel, 2026-12-07, after an ask that named my own phrases as human tells: \"if you don't know what a human tell is then stop pretending that you do, just focus on what the ai tells are.\"",
-        "Also": "Naming a tell on the card is not enough: a named tell has a tried fix, a check of the text without it, and the cut is one of the fixes to try. A sentence the editor says reads AI wherever it is put is tried without. And the try that goes on a card is run through the linter first; each kind of flag is fixed or answered on the card. Round 70's card on the bad trips guide's helper section named two tells \"I still see\", had tried a fix for one, said of its second sentence that it \"reads AI, whatever I put around it\", and kept it; the try held a list of three and an \"X does not Y\" that `tells_lint.py` flags and that I had not run it on. Joel, 2026-12-08 01:00: \"so you didn't see the tells? overcompletion, list of 3... you said u did see some tells and you didn't bother with them tho?\" His version cut that sentence and made the three two; it reads Human, High 119 in one window (https://www.pangram.com/history/60e3e2b3-74ba-43fc-8b30-1a77d4ce8606) (lesson bad-trips-2026-12-08e).",
-        "Checked by": "`tools/humanization/named_tells.py LEDGER --text FILE` (exit 1 while a named tell is still in the text); the bad trips lane's page builder refuses a teaching card when a tell its tries' forecasts named is still in the card's text and no later try is without it, and lints every paragraph of mine a card proposes, a teaching card's try included (`tools/humanization/tells_lint.py`; each kind of flag fixed or answered in `lint_ok`). Elsewhere, judgment.",
+        "Also": "A lint flag on a try that already has a High reading is answered with that reading (`lint_ok`); if the text is changed for the flag, the changed text is checked again before it goes anywhere. On \"When Talk Turns to Harm\" the linter asked for the advice first (O65); the pair that read Human, High 181 (https://www.pangram.com/history/6ca6b96a-3b67-4d23-9ac7-aaf81c3e7651) read AI 98% with its first sentence turned round (https://www.pangram.com/history/1f3ab4c7-4bf0-4745-a5ba-151006d2e71c). The flag says where to look, and the check decides (lesson bad-trips-2026-12-08m).",
+        "Checked by": "`tools/humanization/named_tells.py LEDGER --text FILE` (exit 1 while a named tell is still in the text); the bad trips lane's page builder refuses a teaching card when a tell its tries' forecasts named is still in the card's text and no try made after it was first named is without it, and lints every paragraph of mine a card proposes, a teaching card's try included (`tools/humanization/tells_lint.py`; each kind of flag fixed or answered in `lint_ok`). Elsewhere, judgment.",
         "Stages": "humanize, show",
         "Links": "builds on R-keep-strategy; builds on R-budget; goes with R-never-cut-important; goes with R-human-tell",
         "Replaces": "audit cards C05, C15, C20; AGENTS.md \"Ask him as soon as the first method is spent\"; gate E373; lesson bad-trips-2026-11-07c; his saved preferences (second half), 10",
         "Status": "active",
-        "Record": "2026-11-28, audit card C05, approved. \"Changes approach when tries fail the same way\" is gone, after the rules check found it against his note on C01 (R-keep-strategy). 2026-12-03: \"the best faithful version\" is one try (R-marking-page, lesson neuro-2026-12-03a)."
+        "Record": "2026-11-28, audit card C05, approved. \"Changes approach when tries fail the same way\" is gone, after the rules check found it against his note on C01 (R-keep-strategy). 2026-12-03: \"the best faithful version\" is one try (R-marking-page, lesson neuro-2026-12-03a). 2026-12-08, lesson bad-trips-2026-12-08m (a lint flag against a High reading; the page builder counts a tried fix from the first time the tell was named)."
        },
        "stages": [
         "humanize",

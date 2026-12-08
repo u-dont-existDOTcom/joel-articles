@@ -2563,7 +2563,7 @@
   {
    "id": "t107-amazing-section-his",
    "status": "applied",
-   "what": "\"If the Trip Feels Amazing\", the whole section, as he rewrote and checked it (https://www.pangram.com/history/9c1bcfdd-b241-48d8-8674-97c01ca92ef1, Human, 446 words: High 246 and High 199; the one-word window between them is the numeral \"2.\", which he says to ignore). He said the section as it stood \"sounded super lame and generic\". Applied word for word: the first paragraph his (whether you can question your thoughts, the \"must\" and God argument, what tells grandiosity and mania from genuine spiritual insight), the label his, both questions his with his reason after each, and a closing paragraph of his where the old second item was. The label and the two questions keep the bold the guide gave them; the space after 'play out.\"' is dropped. What his rewrite teaches is in humanize/h91-20261201/HIS-MESSAGE-20261206-2052.md and docs/lessons/2026-12-06-2052-bad-trips.md",
+   "what": "\"If the Trip Feels Amazing\", the whole section, as he rewrote and checked it (https://www.pangram.com/history/9c1bcfdd-b241-48d8-8674-97c01ca92ef1, Human, 446 words: High 246 and High 199; the one-word window between them is the numeral \"2.\", which he says to ignore). He said the section as it stood \"sounded super lame and generic\". Applied word for word: the first paragraph his (whether you can question your thoughts, the \"must\" and God argument, what tells grandiosity and mania from genuine spiritual insight), the label his, both questions his with his reason after each, and a closing paragraph of his where the old second item was. The label and the two questions keep the bold the guide gave them; the space after 'play out.\"' is dropped. What his rewrite teaches is in humanize/h91-20261201/HIS-MESSAGE-20261206-2052.md and docs/lessons/2026-12-06-2052-bad-trips.md | 2026-12-08 (turn 118): in its first sentence the four quoted thoughts are one sentence, by his approval of round 73's card AMAZING (t118-amazing-joined)",
    "joel": "2026-12-06 20:52 local (humanize/h91-20261201/HIS-MESSAGE-20261206-2052.md): \"the whole section actually sounded super lame and generic, we need to check the guide for lame generic junk like that. i fixed it\"",
    "applied_by": "humanize/h91-20261201/apply_h107.py",
    "must_contain_exact": [
@@ -2974,7 +2974,7 @@
   {
    "id": "t117-list-cut",
    "status": "applied",
-   "what": "No Rash Actions' list of don'ts (\"Until you have slept and eaten, maybe don't drive, travel, break up ... you can still change your mind the next day.\") is cut, on his word. The section is his three paragraphs of round 71: Human, High 117 in one window by his check (https://www.pangram.com/history/b08985a6-292c-499d-a6fc-139c69dfe52a)",
+   "what": "No Rash Actions' list of don'ts (\"Until you have slept and eaten, maybe don't drive, travel, break up ... you can still change your mind the next day.\") is cut, on his word. The section is his three paragraphs of round 71: Human, High 117 in one window by his check (https://www.pangram.com/history/b08985a6-292c-499d-a6fc-139c69dfe52a) | 2026-12-08 15:01 local: on round 73's card EXAMPLES he answered \"a\": fine as it is, the guide need not name the acts",
    "joel": "2026-12-08 13:54 local, in the chat: \"card 1, cut that para\"; on round 72's page, saved to the page: \"cut this para\" (card LIST-WHERE)",
    "applied_by": "humanize/h91-20261201/apply_h117.py",
    "must_not_contain": [
@@ -3025,6 +3025,19 @@
    ],
    "must_not_contain": [
     "one simple signal: love is here"
+   ]
+  },
+  {
+   "id": "t118-amazing-joined",
+   "status": "applied",
+   "what": "If the Trip Feels Amazing, his first sentence: the four quoted thoughts as one sentence, \"I am God, I am chosen, everybody must hear this tonight, and I finally understand everything.\" (round 73, card AMAZING, approved). After No Rash Actions the two sections read Human: High 373, Medium 1 on the numeral \"2.\", High 199 (https://www.pangram.com/history/1b70e1be-7170-4642-9159-daf84372ea83); as four sentences two read Medium (https://www.pangram.com/history/a790daa3-b1e5-40ad-b43d-040a22a2f839)",
+   "joel": "2026-12-08 15:01 local, his round-73 export (review/r73/ANSWERS-R73-20261208-1501.json), card AMAZING, approved",
+   "applied_by": "humanize/h91-20261201/apply_h118.py",
+   "must_contain_exact": [
+    "\"I am God, I am chosen, everybody must hear this tonight, and I finally understand everything.\""
+   ],
+   "must_not_contain": [
+    "I am God. I am chosen."
    ]
   }
  ]

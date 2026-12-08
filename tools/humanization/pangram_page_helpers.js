@@ -84,3 +84,40 @@ window.__readF = async (items, maxPages) => {
   }
   return out;
 };
+
+// __runNet (2026-12-08): __run with its waits paced by small network requests instead of timers. When the Browser pane is
+// hidden (the owner has an artifact or a file open in the side panel), the page is a background page and its timers
+// fire about once a minute: __run then clicks one text a minute and a waiting call times out (a batch of three stalled
+// after its first click). Network callbacks are not held back, so this version keeps its pace, and it goes on running
+// after the call that started it returns. Start it without awaiting it and poll window[name] with plain reads.
+// Never pace the waits on Pangram's own API (web.pangram.com/api/...): a wait that polled the history list was answered
+// 429, "Request was throttled", after a few seconds. The site's icon is a static file and is not rate-limited.
+// The page can also fetch a batch's texts from the repository's raw files on main (raw.githubusercontent.com allows it),
+// so a pushed TEXTS-BATCH.json need not be pasted into the call.
+window.__sleepNet = async (ms) => {
+  const t = Date.now();
+  while (Date.now() - t < ms) { try { await fetch('https://www.pangram.com/favicon.ico?x=' + Math.random(), {cache: 'no-store'}); } catch (e) { await null; } }
+};
+window.__runNet = async function(name, items) {
+  window[name] = [];
+  const log = m => window[name].push(m);
+  const setter = Object.getOwnPropertyDescriptor(HTMLTextAreaElement.prototype, 'value').set;
+  const sha = async t => Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t)))).map(b => b.toString(16).padStart(2, '0')).join('');
+  const button = () => [...document.querySelectorAll('button[type=submit]')].find(b => /check for ai/i.test(b.innerText));
+  const wait = window.__sleepNet;
+  for (const [k, T, want] of items) {
+    for (let j = 0; j < 20 && !(button() && document.querySelector('textarea')); j++) await wait(500);
+    const ta = document.querySelector('textarea');
+    if (!ta) { log(k + ': no textarea'); break; }
+    setter.call(ta, T); ta.dispatchEvent(new Event('input', {bubbles: true}));
+    let b = null;
+    for (let j = 0; j < 30; j++) { await wait(500); b = button(); if (b && !b.disabled) break; }
+    const h = await sha(ta.value);
+    if (h !== want) { log(k + ': hash mismatch ' + h); break; }
+    if (!b || b.disabled) { log(k + ': button not ready'); break; }
+    try { sessionStorage.setItem(k, T); } catch (e) {}
+    b.click(); log(k + ': clicked');
+    await wait(10000);
+  }
+  log('end');
+};

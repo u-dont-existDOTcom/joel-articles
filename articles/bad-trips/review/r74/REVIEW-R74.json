@@ -1,0 +1,126 @@
+{
+ "format": "joel-suggestion-review-v1",
+ "review_id": "bad-trips-r74",
+ "title": "Bad Trips Guide, Round 74",
+ "intro": [
+  "Round 74 (2026-12-08). Both your answers are in. The four thoughts in \"If the Trip Feels Amazing\" are one sentence: after \"No Rash Actions\" the two sections read [Human: High 373, Medium on the numeral \"2.\", High 199](https://www.pangram.com/history/1b70e1be-7170-4642-9159-daf84372ea83). \"a\" on the examples closes that one.",
+  "Your export came through from the page, so its saving works. I have stopped looking for a fault there unless it happens again.",
+  "\"When Talk Turns to Harm\" took twenty-four tries and still reads AI as a section. Card 1 shows what I found and my best try, and asks for your eye. Short version: no single change to a sentence moved it; your third paragraph reads AI as soon as the heading is over it; and the script for emergency services turns everything before it AI as long as it keeps its protocol words.",
+  "[Which sections have been checked whole, and how each reads](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/humanize/h91-20261201/SECTIONS-WHOLE.md): 8 High, 4 below High, 46 not checked whole yet. [Every check of this turn](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/humanize/h91-20261201/RESULTS-H118.md). [The lesson](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/docs/lessons/2026-12-08-1501-bad-trips.md)."
+ ],
+ "git_file": "articles/bad-trips/review/r74/REVIEW-R74.html",
+ "article": {
+  "file": "articles/bad-trips/review/r74/PAGE-R74.md",
+  "sha256": "0a37d5c15714fa6dfc54b42eaba243f4e3534ad970df3c71e27b927fc092ad31"
+ },
+ "built": "2026-12-08",
+ "whole": {
+  "file": "articles/bad-trips/review/r74/PAGE-R74.md",
+  "sha256": "0a37d5c15714fa6dfc54b42eaba243f4e3534ad970df3c71e27b927fc092ad31"
+ },
+ "links": {
+  "guide": "https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/GUIDE-SO-FAR.md",
+  "guide_label": "the guide as it stands",
+  "check": "https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/review/r74/REVIEW-R74.md",
+  "review": "https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/review/r74/REVIEW-R74.md"
+ },
+ "types": {
+  "plain": {
+   "label": "Said plainly",
+   "about": "AI lines said plainly, each with its reason, the way he fixes his own windows"
+  },
+  "structure": {
+   "label": "Structure",
+   "about": "how the quick version and the long version split the guide, and where a part goes"
+  },
+  "repeat": {
+   "label": "Said twice",
+   "about": "a point the guide already makes elsewhere: one copy goes, the other stays"
+  },
+  "safety": {
+   "label": "Safety in one place",
+   "about": "a caution or call-for-help line said in several places, or one that changes nothing a reader does"
+  },
+  "question": {
+   "label": "Your call",
+   "about": "something only you can decide or know"
+  },
+  "sense": {
+   "label": "Says what it means",
+   "about": "a term explained where it is first used, or a word that says what to do"
+  },
+  "belief": {
+   "label": "Your belief back",
+   "about": "a sentence of your post that said why, cut in an earlier round, put back where it bears on what the reader does"
+  },
+  "method": {
+   "label": "Your method where it is used",
+   "about": "a line the guide already has, put where the reader uses it in trouble (your METHOD-WHERE answer, round 28)"
+  },
+  "notes": {
+   "label": "Your notes, placed",
+   "about": "what you sent in a comment, put where it belongs in the guide, as you sent it"
+  },
+  "typo": {
+   "label": "Typo",
+   "about": "a word in your own paragraph spelled differently from how you spell it elsewhere, with the fix in place"
+  },
+  "boilerplate": {
+   "label": "Boilerplate",
+   "about": "standard advice a model added that carries none of your method and no safety point a reader needs, shown as the section would read without it (your round-32 note)"
+  },
+  "quiz": {
+   "label": "Quiz",
+   "about": "my reading of my own sentences, written before any Pangram check, for you to score (your suggestion of 2026-11-21)"
+  },
+  "addressee": {
+   "label": "Who is \"you\"?",
+   "about": "a line that turns from the one tripping to the one helping, or back, inside a section that speaks to the other (your note of 2026-12-07)"
+  },
+  "answer": {
+   "label": "Your answer, written in",
+   "about": "what you told me in chat, fitted into the paragraph it belongs to and already in the guide: say if anything is off"
+  },
+  "teach": {
+   "label": "Teach me",
+   "about": "a paragraph that reads AI in every wording I tried, whose shape many stuck paragraphs share: how you would say it teaches me how to say them (you asked for these on 2026-11-07)"
+  }
+ },
+ "suggestions": [
+  {
+   "id": "HARM",
+   "type": "teach",
+   "advice": "edit",
+   "keep_label": "skip this one",
+   "whose": "he asked: Joel, 2026-11-08 17:22 UTC: \"give me your best tries and what would teach you the best and i'll do that\". The four paragraphs are his own words (his versions of 2026-11-20 and 2026-12-05); the try is mine",
+   "title": "1. When Talk Turns to Harm: every paragraph yours, AI 100% as a section",
+   "reading": "The section as the guide has it: [AI 100% in one window](https://www.pangram.com/history/149a9d0e-793f-477c-a678-9f1bdb632d57). Its first two paragraphs by themselves: [Human, at Low and Medium](https://www.pangram.com/history/bfa7aad5-f5e1-492a-9504-4ed30ce322ab). Its last two: [AI 100%](https://www.pangram.com/history/6a91be3b-5ffb-4eec-bf27-98d796e8537d). Your third paragraph alone under the heading: [AI 100%](https://www.pangram.com/history/9f62ade3-6ff6-4fba-98fa-0f2d35810048), though it read High in your own check, which had no heading.",
+   "tested": "My best try changes only the last two paragraphs:\n\"If they keep talking about doing harm to others after that, I'd stop discussing God with them and start working on keeping people apart. I'd get anybody who might be a target to move away from the tripper, and I'd stay where I can still get to an exit myself. I wouldn't block or crowd the tripper, since they might feel attacked and fight, and obviously I wouldn't threaten or mock them. I also wouldn't try to wrestle a weapon away from them, and I'd only move it out of reach if I could do it without being noticed and turned into a target.\"\n\"If it comes to calling emergency services, I'd be brief and specific with them. A sample script would be, \"Someone here is in a mental-health crisis in an altered state. They've threatened to hurt other people, and they may be able to get to a weapon. Can you send people trained for a crisis, or an ambulance, to help calm them down?\"\"\nUnder the heading, those two read [Human, High 181 in one window](https://www.pangram.com/history/6ca6b96a-3b67-4d23-9ac7-aaf81c3e7651). After your first two paragraphs the section still reads [AI 100%](https://www.pangram.com/history/f69a89a6-aa27-4b12-8028-f0c0e4c56046).",
+   "why": "Twenty-four checks this turn, and every version of the whole section read AI 100%. I changed one thing at a time first (the two weapon sentences joined, the script's clauses joined, a link into the last paragraph, a reason added), and none of those moved it. Then I cut it in halves and pairs. Your first two paragraphs read Human by themselves and the last two read AI, so I rewrote the last two. They read High as a pair and AI as soon as your first two are above them, and without the last paragraph the section reads [AI 44%](https://www.pangram.com/history/6bd0f452-c38e-4624-bd55-f459ae98d890). The High of the pair is not solid either: with its first sentence turned round to put the advice first (the linter asked for that), the same two paragraphs read [AI 98%](https://www.pangram.com/history/1f3ab4c7-4bf0-4745-a5ba-151006d2e71c). So I have a pair that passes alone and no section that passes, and I can't see what in the whole Pangram is reading.",
+   "sense": "No fresh reader read it: this session starts no agents unless you ask. Reading it myself for sense, three things. Nothing in the section says to call emergency services before the paragraph on how to speak with them; my try opens it with \"If it comes to calling emergency services\". The third paragraph is five orders with no reason in any; my try says them as what you would do and gives one reason, yours from the touch section (\"they might feel attacked and fight\"). And in two checks the AI windows begin at your line \"Tonight the commandment we obey is no harm ...\" ([one](https://www.pangram.com/history/a0f4c372-7e91-4370-9cb3-692d5203602e), [two](https://www.pangram.com/history/6bd0f452-c38e-4624-bd55-f459ae98d890)). I reworded its list of three (\"no harm, no need to prove anything, no mission to complete\") as two plain sentences, and the section read [AI 100%](https://www.pangram.com/history/03d1f564-cc15-48ba-93df-f63adf5f0260) as before, so I left the line as you wrote it. It does put \"tonight\" on harm, which you objected to in my caution; here it is a line said to someone in the moment.",
+   "advice_note": "Edit it: these are your words and I could not make the section read Human. These are the AI tells I fixed in my try: \"shift your focus from philosophy to safety\" (a from-to frame); \"Don't attempt to physically wrestle away a weapon. The only time you should consider physically removing the means of violence would be when it can be done\" (the weapon said twice, with a passive); five orders in a row with no reason; no link into the paragraph on emergency services; and \"crisis-trained responders or EMS if available to help with de-escalation\" (the words of a protocol in a script someone says aloud, which read AI quoted and unquoted). I also tried your \"Tonight\" line without its list of three, which changed nothing, so that line is yours as written. I can't find any more AI tells here. Can you help show me the tells I'm missing?",
+   "spans": [
+    {
+     "block": 326,
+     "start": 0,
+     "end": 511
+    },
+    {
+     "block": 327,
+     "start": 0,
+     "end": 365
+    },
+    {
+     "block": 328,
+     "start": 0,
+     "end": 485
+    },
+    {
+     "block": 329,
+     "start": 0,
+     "end": 300
+    }
+   ]
+  }
+ ]
+}
