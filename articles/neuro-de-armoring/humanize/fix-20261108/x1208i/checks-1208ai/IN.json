@@ -1,0 +1,13 @@
+{
+ "nSalt7": {
+  "scope": "pair",
+  "lineage": "neuro-de-armoring/SHIELD-SALT-X1208B",
+  "name": "my salt line v7 with his Science paragraph's first paragraph",
+  "text": "If you're in Crisis Mode, on Strategy A (BHB salts and a low-sugar diet), don't add any extra salt to your food.\n\nThe Science: When you're following Strategy A, the BHB salts you consume will bring their own sodium, which can push your blood pressure up, and so it makes sense to balance that additional sodium impact on your pressure by eating more potassium (Aburto, et al, 2013).",
+  "chance": 0.6,
+  "tells": "my line repeated his next paragraph (\"eat more potassium\", Strategy A named twice in two lines)",
+  "humanized": "cut to what only it says: no extra salt, for the reader on Strategy A, where the salt would go",
+  "diagnosis": "v5 (in the article) reads inside the part's AI Low opening window (3e4ac631); v6 (no colon) read High with his whole Science paragraph and Medium 22 over his last sentence (6e1c4cad), and the part's opening AI with it (a4f42b8b)",
+  "trail": "x1208i; his redundancy rule; way 57 (a second sentence that says the first again)"
+ }
+}

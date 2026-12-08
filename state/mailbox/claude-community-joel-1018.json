@@ -3381,6 +3381,41 @@
     }
    ],
    "recorded_utc": "2026-12-08T22:01Z"
+  },
+  {
+   "turn": "2026-12-08T22:15Z",
+   "lines_of_work": [
+    "neuro de-armoring"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "suggested-fixes/joel-articles/: no new items"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "no new issues or comments since 21:53 (the lane's own pull request merged)"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "only this lane's commits"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "ReadNotifications: none queued"
+    }
+   ],
+   "items": [
+    {
+     "item": "his message \"logged in\" (22:15 UTC)",
+     "outcome": "the pane's Pangram session works again; the part checked (x1208i)"
+    }
+   ],
+   "recorded_utc": "2026-12-08T22:20Z"
   }
  ]
 }
