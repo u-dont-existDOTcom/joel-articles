@@ -842,6 +842,43 @@
     "Blind replays 0 of 2 (lessons v3). Both kept every step as an order with the original's reasons, one numbering six steps; neither said the add-ons against what people reach for instead, which is what made his Step 1."
    ],
    "closes_when": "a fresh writer, given the lessons without this fix, edits the before so it reads Human High by itself in one window"
+  },
+  {
+   "id": "bad-trips-helper-opening-20261208",
+   "kind": "advice to a helper in two sentences where the second says the first again as examples (one a joke, in a paired negative), with a list of three whose items overlap; my second try of the turn, sent to him as stuck, AI 86% in its section",
+   "lane": "bad-trips",
+   "article": "bad-trips",
+   "paragraph": "Help by Anchoring, Not Guruing (the heading, the Zendo paragraph, the paragraph on what a grieving person needs, his last sentence)",
+   "his_words": "so you didn't see the tells? overcompletion, list of 3... you said u did see some tells and you didn't bother with them tho?",
+   "his_words_at": "2026-12-08 01:00 UTC",
+   "his_words_file": "articles/bad-trips/humanize/h91-20261201/HIS-MESSAGE-20261208-0100.md",
+   "same_kind_before": [
+    "bad-trips-anchor-section-20261208",
+    "bad-trips-alone-3am-therapy-speak-20261207"
+   ],
+   "context": "The section opens the part of the guide for someone helping a person in a hard trip. The Zendo paragraph gives four principles; the next paragraph says what a person who is grieving needs from the helper; the last sentence is his own. \"What to Do and Say\" follows with questions to ask. The before is the try round 70's card showed him, with the guide's heading.",
+   "before": "## Helping? Anchor, Not Guru\n\nThe Zendo Project, a harm-reduction group that offers peer support at festivals and other events to people having a hard time in an altered state, sums up its approach in four principles: creating a safe space, sitting with the person rather than guiding them, talking them through it rather than down from it, and remembering that difficult isn't necessarily bad.\n\nWhen someone is crying, grieving, or touching an old wound, they don't need you to interpret it for them. Questions every thirty seconds don't help, and neither does \"bro, you're purging ancestral karma\" while they're white-knuckling the carpet.\n\nWhether you're the tripper or the sitter, the task is to send love to the one who is suffering, in the ways they can best receive it.",
+   "before_check": "https://www.pangram.com/history/90f45cb5-fc14-485c-9713-f4501ca5e693",
+   "before_result": "AI Detected 86%: AI Medium 85, AI Low 23, then his last sentence at Human Low 28",
+   "after": "## Help by Anchoring, Not Guruing\n\nThe Zendo Project, a harm-reduction group that offers peer support at festivals and other events to people having a hard time in an altered state, sums up its approach in four principles: creating a safe space, sitting with the person rather than guiding them, talking them through it rather than down from it, and remembering that difficult isn't necessarily bad.\n\nWhen someone is grieving or touching an old wound, they don't need you to interpret it for them, nor pester them with a bunch of questions.\n\nWhether you're the tripper or the sitter, the task is to send love to the one who is suffering, in the ways they can best receive it.",
+   "after_check": "https://www.pangram.com/history/60e3e2b3-74ba-43fc-8b30-1a77d4ce8606",
+   "after_result": "Human Written: Human High 119 in one window (his own check; with \"What to Do and Say\" after it, Human with the heading and Zendo paragraph at Medium 67, https://www.pangram.com/history/359b5154-a29d-466f-8673-ecc6c80f56c5; under the heading \"Anchoring, Not Guruing\", High 120, https://www.pangram.com/history/683693dd-20ca-41f9-b862-bd0d3d538419)",
+   "lint": {
+    "B4/E15": "a list in the first sentence of the before (\"crying, grieving, or touching an old wound\")",
+    "X1": "\"Questions every thirty seconds don't help, and neither does ...\"",
+    "O79": "\"thirty seconds\" spelled out"
+   },
+   "minimal_pairs": [],
+   "findings": [
+    "He kept the Zendo paragraph word for word, with the four principles I had named on the card as a tell I still saw; the section reads High in one window with it. Naming a tell did not make it the problem.",
+    "He cut my second sentence, which the card itself said read AI wherever I put it, and kept the one thing it added as five words in the first (\"nor pester them with a bunch of questions\"). The fix I had not tried was the cut.",
+    "The list of three became two: \"crying\" was inside \"grieving\".",
+    "The linter flags the list and the \"X does not Y\" in the before. I had not run it on the try.",
+    "No minimal pairs were run: which of the list and the second sentence carried the AI reading is not known."
+   ],
+   "replays": [],
+   "status": "open",
+   "closes_when": "a fresh writer, given the lessons and his fixes brief without this section's fix, edits the before so it reads Human High by itself in Pangram, keeping the Zendo principles, what a grieving person needs from a helper and his last sentence word for word, and adding nothing about the author's life"
   }
  ]
 }

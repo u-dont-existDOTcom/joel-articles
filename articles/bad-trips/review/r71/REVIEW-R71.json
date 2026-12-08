@@ -1,0 +1,180 @@
+{
+ "format": "joel-suggestion-review-v1",
+ "review_id": "bad-trips-r71",
+ "title": "Bad Trips Guide, Round 71",
+ "intro": [
+  "Round 71 (2026-12-08). Your opening of the helper section is in, word for word, heading included: [Human, High 119 in one window](https://www.pangram.com/history/60e3e2b3-74ba-43fc-8b30-1a77d4ce8606), your check. With \"What to Do and Say\" after it, it reads [Human](https://www.pangram.com/history/359b5154-a29d-466f-8673-ecc6c80f56c5), with the heading and the Zendo paragraph at Medium there and four short pieces of the list at Medium or Low.",
+  "You are right on both counts. The repository's own linter flags the list of three and the paired \"doesn't ... neither does\" in the try I sent you, and I had not run it on the try. And I named two tells on the card and had tried a fix for only one of them. Both are checks the page builder now runs before a card can go: a named tell needs a tried fix, and my new text is linted ([the lesson](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/docs/lessons/2026-12-08-0100-bad-trips.md)).",
+  "Then I read \"No Rash Actions\" for overcompletion the way you read mine. It said three things twice. Said once, it goes from [AI 92%](https://www.pangram.com/history/30935b2f-b76b-4fa3-a8a5-d2ea2d60b484) to [High 234 in one window](https://www.pangram.com/history/b53429e8-2b49-46a7-996a-c52754639267): card 2. It takes out a paragraph and reworks a caution, so it waits for you.",
+  "One thing I tried and did not put in: I reworded the \"What to Do and Say\" list (its two labels said as sentences, its five questions in a row broken up, which the linter flags), and it read [AI 87%](https://www.pangram.com/history/c51d810a-1854-48af-8692-e7b7a919bef0), worse than the list as it is. Nothing in that list is said twice, so there was no repeat to take out, and changing its pattern did no good. The list stays as it is.",
+  "Card 1: your new heading is cut off in the contents sidebar. The box where you type now says whether a heading fits. [Every check of this turn](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/humanize/h91-20261201/RESULTS-H115.md)."
+ ],
+ "git_file": "articles/bad-trips/review/r71/REVIEW-R71.html",
+ "article": {
+  "file": "articles/bad-trips/review/r71/PAGE-R71.md",
+  "sha256": "ddb79e8de514f6a6569fc7c9e9210e9ebb8342263cab278796be680b113f3742"
+ },
+ "built": "2026-12-08",
+ "whole": {
+  "file": "articles/bad-trips/review/r71/PAGE-R71.md",
+  "sha256": "ddb79e8de514f6a6569fc7c9e9210e9ebb8342263cab278796be680b113f3742"
+ },
+ "links": {
+  "guide": "https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/GUIDE-SO-FAR.md",
+  "guide_label": "the guide as it stands",
+  "check": "https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/review/r71/REVIEW-R71.md",
+  "review": "https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/review/r71/REVIEW-R71.md"
+ },
+ "types": {
+  "plain": {
+   "label": "Said plainly",
+   "about": "AI lines said plainly, each with its reason, the way he fixes his own windows"
+  },
+  "structure": {
+   "label": "Structure",
+   "about": "how the quick version and the long version split the guide, and where a part goes"
+  },
+  "repeat": {
+   "label": "Said twice",
+   "about": "a point the guide already makes elsewhere: one copy goes, the other stays"
+  },
+  "safety": {
+   "label": "Safety in one place",
+   "about": "a caution or call-for-help line said in several places, or one that changes nothing a reader does"
+  },
+  "question": {
+   "label": "Your call",
+   "about": "something only you can decide or know"
+  },
+  "sense": {
+   "label": "Says what it means",
+   "about": "a term explained where it is first used, or a word that says what to do"
+  },
+  "belief": {
+   "label": "Your belief back",
+   "about": "a sentence of your post that said why, cut in an earlier round, put back where it bears on what the reader does"
+  },
+  "method": {
+   "label": "Your method where it is used",
+   "about": "a line the guide already has, put where the reader uses it in trouble (your METHOD-WHERE answer, round 28)"
+  },
+  "notes": {
+   "label": "Your notes, placed",
+   "about": "what you sent in a comment, put where it belongs in the guide, as you sent it"
+  },
+  "typo": {
+   "label": "Typo",
+   "about": "a word in your own paragraph spelled differently from how you spell it elsewhere, with the fix in place"
+  },
+  "boilerplate": {
+   "label": "Boilerplate",
+   "about": "standard advice a model added that carries none of your method and no safety point a reader needs, shown as the section would read without it (your round-32 note)"
+  },
+  "quiz": {
+   "label": "Quiz",
+   "about": "my reading of my own sentences, written before any Pangram check, for you to score (your suggestion of 2026-11-21)"
+  },
+  "addressee": {
+   "label": "Who is \"you\"?",
+   "about": "a line that turns from the one tripping to the one helping, or back, inside a section that speaks to the other (your note of 2026-12-07)"
+  },
+  "answer": {
+   "label": "Your answer, written in",
+   "about": "what you told me in chat, fitted into the paragraph it belongs to and already in the guide: say if anything is off"
+  },
+  "teach": {
+   "label": "Teach me",
+   "about": "a paragraph that reads AI in every wording I tried, whose shape many stuck paragraphs share: how you would say it teaches me how to say them (you asked for these on 2026-11-07)"
+  }
+ },
+ "suggestions": [
+  {
+   "id": "HEAD-FIT",
+   "type": "question",
+   "advice": "ask",
+   "title": "1. \"Help by Anchoring, Not Guruing\" is cut off in the contents sidebar",
+   "whose": "his own: the heading he typed in round 70's box, in the guide word for word",
+   "question": "Your heading is in. In the post's contents sidebar it would show as \"Help by Anchoring, Not Gu…\": it needs 226px and a heading of this level has 205.\n(a) \"Anchoring, Not Guruing\": fits, and keeps both your words. The section reads the same under it, [Human, High 120 in one window](https://www.pangram.com/history/683693dd-20ca-41f9-b862-bd0d3d538419).\n(b) Keep \"Help by Anchoring, Not Guruing\" and let the sidebar cut it.\n(c) Your own: type it in the box as \"## ...\" and the line under the box says whether it fits.",
+   "why": "You asked for \"some visible maker for 'your own words' where it would show me how long it can be\". The box on this page had none until now, so you could not have known. The heading before yours, \"Helping? Anchor, Not Guru\", fit.",
+   "advice_note": "(a): it fits, it keeps \"Anchoring\" and \"Guruing\", and the section reads the same under it.",
+   "spans": [
+    {
+     "block": 318,
+     "start": 0,
+     "end": 30
+    }
+   ]
+  },
+  {
+   "id": "NORASH",
+   "type": "repeat",
+   "advice": "approve",
+   "approve_label": "use it",
+   "title": "2. No Rash Actions: each thing said once",
+   "whose": "mine: the five paragraphs it changes are a model's wording of the post; his list of don'ts in the middle is his and is not touched",
+   "what": "The section said three things twice. Said once:\n- The urgency. \"It isn't safe to act on the urgency.\" said the first paragraph again, and \"Treat trip content first as experience-content ...\" said it a third time, four paragraphs down. Both go. The first paragraph now has you as its subject and your own test from the next section, \"whether you can still question the thought\", with the link.\n- \"Write it down and go back over it.\" The bold line said it, and the caution's last sentence said it again (\"write it in the notebook and leave it there until you can go back over it with a clear head\"). Now the caution follows the bold line with \"That goes double for ...\".\n- Smaller: \"final, cosmic, and urgent\" is \"urgent\"; the lock line has a verb where it had a colon; the bold line's three steps are two sentences; \"one grounded person\" is \"a grounded person\"; \"it doesn't make it safe tonight for you to\" is \"it's still not OK tonight to\".",
+   "why": "Your note on the helper section: \"so you didn't see the tells? overcompletion, list of 3...\". This is that reading done on a section I had not sent you yet, before asking you anything. The section read AI in every window but one, your list among them.",
+   "stays": "Your list of don'ts, word for word. The lock and its 24–72 hours. Every item of the caution: murder or assault, coercion, sexual boundaries, reckless driving, harm to yourself, and anything the other person hasn't consented to.",
+   "deciding": "What goes that you might want kept: the words \"experience-content\" and \"fact-content\", and the paragraph they led (\"Because you saw it, it might feel like you have to act on it ... But more likely you had an experience, and it can wait until the state has passed\"). Its point is the first paragraph's. And the caution no longer says \"write it in the notebook\" by itself; it leans on the bold line just above it.",
+   "advice_note": "Approve. Each part reads High by itself and the section reads High in one window; nothing a reader does is lost.",
+   "ask_because": "it takes out a paragraph that named a distinction of the post, and it reworks a caution",
+   "found_by": "reading the section for overcompletion, this turn",
+   "reading": "The section as the guide has it: [AI 92%](https://www.pangram.com/history/30935b2f-b76b-4fa3-a8a5-d2ea2d60b484), every window AI but one, with your list at AI Medium, Human Low and AI Low.",
+   "tested": "The section as it would read: [Human, High 234 in one window](https://www.pangram.com/history/b53429e8-2b49-46a7-996a-c52754639267). By themselves: the first paragraph [High 54](https://www.pangram.com/history/c709a8e2-1056-4ec1-a235-08f576fa9793); with the heading and lock line [High 75](https://www.pangram.com/history/dd1fce7b-c00f-4c7a-afc0-2b9bb809a91e); the bold line and the caution [High 66](https://www.pangram.com/history/d1aa21d0-2f01-4fa1-9a7f-dd947f15b76c).",
+   "edits": [
+    {
+     "block": 331,
+     "before": "An intense altered state can make everything feel final, cosmic, and urgent, and you might feel like you have to act right now. But more likely the urgency is just part of the state. It isn't safe to act on the urgency.",
+     "after": "When you're in an intense altered state, whatever you just saw can feel urgent, like you have to act on it right now. More likely the urgency is part of the state, and a quick test is whether you can still question the thought (more on that in If the Trip Feels Amazing)."
+    },
+    {
+     "block": 332,
+     "before": "Put yourself on an action lock: nothing life-changing for 24–72 hours.",
+     "after": "So put yourself on an action lock, and don't do anything life-changing for 24–72 hours."
+    },
+    {
+     "block": 334,
+     "before": "Write it down, get some sleep, and go back over it with one grounded person once your head is clear.",
+     "after": "Write it down and get some sleep. Then go back over it with a grounded person once your head is clear."
+    },
+    {
+     "block": 335,
+     "before": "Treat trip content first as experience-content, rather than fact-content. Because you saw it, it might feel like you have to act on it, and because it felt cosmic, obeying it might seem wise. But more likely you had an experience, and it can wait until the state has passed.",
+     "after": ""
+    },
+    {
+     "block": 336,
+     "before": "However true a revelation felt, it doesn't make it safe tonight for you to murder or assault someone, coerce them, cross their sexual boundaries, drive recklessly, or harm yourself. If it tells you to do anything that would harm someone, or that the other person hasn't consented to, write it in the notebook and leave it there until you can go back over it with a clear head.",
+     "after": "That goes double for anything that would harm someone, or that the other person hasn't consented to. However true a revelation felt, it's still not OK tonight to murder or assault someone, coerce them, cross their sexual boundaries, drive recklessly, or harm yourself."
+    }
+   ],
+   "spans": [
+    {
+     "block": 331,
+     "start": 0,
+     "end": 219
+    },
+    {
+     "block": 332,
+     "start": 0,
+     "end": 70
+    },
+    {
+     "block": 334,
+     "start": 0,
+     "end": 100
+    },
+    {
+     "block": 335,
+     "start": 0,
+     "end": 274
+    },
+    {
+     "block": 336,
+     "start": 0,
+     "end": 376
+    }
+   ]
+  }
+ ]
+}

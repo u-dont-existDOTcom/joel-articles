@@ -9386,5 +9386,337 @@
   "diagnosis": "the first try read AI 87% as a section (https://www.pangram.com/history/01759dd6-2dd7-48cb-8dbf-11c9778205b5): my new first paragraph fell from High to Low by itself (https://www.pangram.com/history/2cd6fc33-2d3f-4011-adea-22c66906b23b), so the old one comes back; the second paragraph read AI High on the sentence with three things in a row as its subject (https://www.pangram.com/history/c6560df0-6a30-41fa-918d-b3d5678700f4). \"calls for loving awareness\" and his own next sentence (\"the task is to send love to the one who is suffering\") say one thing twice",
   "first_fix": "hlpSec",
   "unchanged": "the second paragraph reworded, then his last sentence as the guide has it; not in the guide"
+ },
+ "hlpC0": {
+  "lineage": "bad-trips Help by Anchoring, Not Guruing: his own opening (round 70) with What to Do and Say after it as the guide has it, a baseline (h117a)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether his opening keeps its High reading with the list after it, and what the list reads there",
+  "tells": [
+   "'Set behavioral boundaries without humiliation' (a manual's label)",
+   "'\"Would less light help?\" \"Music or quiet?\" \"Closer or farther away?\"' (questions in a row)"
+  ],
+  "human": [
+   "'nor pester them with a bunch of questions', where a model writes 'or ask too many questions'",
+   "'the task is to send love to the one who is suffering, in the ways they can best receive it', where a model writes 'offer compassionate presence'"
+  ],
+  "humanized": "nothing: as applied",
+  "diagnosis": "his opening reads High 119 by itself (his check, https://www.pangram.com/history/60e3e2b3-74ba-43fc-8b30-1a77d4ce8606); the list after it reads AI by its own check",
+  "first_fix": "his own version",
+  "unchanged": "his four blocks as applied, then the What to Do and Say heading and list as the guide has them"
+ },
+ "wtdA": {
+  "lineage": "bad-trips What to Do and Say: the list's two labels said as sentences and its five questions given different shapes, after his opening (h117a)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether the list reads High in its section with its labels and its run of questions fixed",
+  "tells": [
+   "'We are keeping every body safe.' (a second line that says the first again; the post's, with his \"every body\")"
+  ],
+  "human": [
+   "'nor pester them with a bunch of questions', where a model writes 'or ask too many questions'",
+   "'the task is to send love to the one who is suffering, in the ways they can best receive it', where a model writes 'offer compassionate presence'"
+  ],
+  "humanized": "the two labels said as sentences to the helper; the five questions in a row as two quoted questions, one asked in words, and water offered; \"without humiliation\" as \"with respect\"",
+  "diagnosis": "the list reads AI by its own check (LEFT.md, B282). The linter and the generic sweep name its tells: two manual labels (\"Ask simple questions:\", \"Set behavioral boundaries without humiliation:\"), five questions in a row, and \"without ...ing\". His lesson of 01:00: \"so you didn't see the tells? overcompletion, list of 3... you said u did see some tells and you didn't bother with them tho?\"",
+  "first_fix": "this try",
+  "unchanged": "his four blocks as applied, the heading, and the list reworded with both lines of the boundary; not in the guide"
+ },
+ "wtdB": {
+  "lineage": "bad-trips What to Do and Say: as wtdA with the boundary's second line cut (\"We are keeping every body safe.\"), after his opening (h117a)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the boundary's second line, which says the first again, costs the list anything",
+  "tells": [
+   "'say it with respect' (an instruction about manner)"
+  ],
+  "human": [
+   "'nor pester them with a bunch of questions', where a model writes 'or ask too many questions'",
+   "'the task is to send love to the one who is suffering, in the ways they can best receive it', where a model writes 'offer compassionate presence'"
+  ],
+  "humanized": "the two labels said as sentences to the helper; the five questions in a row as two quoted questions, one asked in words, and water offered; \"without humiliation\" as \"with respect\"; the second line of the boundary cut as overcompletion",
+  "diagnosis": "the list reads AI by its own check (LEFT.md, B282). The linter and the generic sweep name its tells: two manual labels (\"Ask simple questions:\", \"Set behavioral boundaries without humiliation:\"), five questions in a row, and \"without ...ing\". His lesson of 01:00: \"so you didn't see the tells? overcompletion, list of 3... you said u did see some tells and you didn't bother with them tho?\"",
+  "first_fix": "this try",
+  "unchanged": "his four blocks as applied, the heading, and the list reworded with the boundary's second line cut; not in the guide"
+ },
+ "wtdAft": {
+  "lineage": "bad-trips What to Do and Say: the reworded list (both boundary lines) with When Talk Turns to Harm after it (h117a)",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the reworded list reads High beside the subsection after it",
+  "tells": [
+   "'We are keeping every body safe.' (a second line that says the first again)"
+  ],
+  "human": [
+   "'To lead them back to not hurting anyone, start from what they believe', where a model writes 'redirect them gently'"
+  ],
+  "humanized": "the two labels said as sentences to the helper; the five questions in a row as two quoted questions, one asked in words, and water offered; \"without humiliation\" as \"with respect\"",
+  "diagnosis": "the list reads AI by its own check (LEFT.md, B282). The linter and the generic sweep name its tells: two manual labels (\"Ask simple questions:\", \"Set behavioral boundaries without humiliation:\"), five questions in a row, and \"without ...ing\". His lesson of 01:00: \"so you didn't see the tells? overcompletion, list of 3... you said u did see some tells and you didn't bother with them tho?\"",
+  "first_fix": "this try",
+  "unchanged": "the heading and the reworded list, then When Talk Turns to Harm's heading and his first paragraph as the guide has them"
+ },
+ "nraBase": {
+  "lineage": "bad-trips No Rash Actions: the section as the guide has it, a baseline (h117a)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "what each paragraph of the section reads where it stands, before anything changes",
+  "tells": [
+   "'can make everything feel final, cosmic, and urgent' (a list of three)",
+   "'It isn't safe to act on the urgency.' (says the paragraph again)",
+   "'experience-content, rather than fact-content' (two labels)"
+  ],
+  "human": [
+   "'giving away your BMW, buying a new BMW', where a model writes 'making major purchases'"
+  ],
+  "humanized": "nothing: as it stands",
+  "diagnosis": "B316 and B320 passed alone on 2026-12-02; the section has not been checked whole since his list went in",
+  "first_fix": "none: a baseline",
+  "unchanged": "the section as the guide has it"
+ },
+ "nraNew": {
+  "lineage": "bad-trips No Rash Actions: the first paragraph with the later one merged into it, the caution that repeats it cut, the section by itself (h117a)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether the section reads High with its repeat merged and its list of three and labels gone",
+  "tells": [
+   "'What you saw was an experience first, and whether any of it is also a fact can wait' (a distinction stated)"
+  ],
+  "human": [
+   "'giving away your BMW, buying a new BMW', where a model writes 'making major purchases'"
+  ],
+  "humanized": "\"urgent\" out of the list, since \"you have to act right now\" says it; the caution that said the paragraph again cut; the later paragraph merged in: its one point (what you saw is an experience first) said without the labels",
+  "diagnosis": "row 8 of the generic sweep and the linter: \"final, cosmic, and urgent\" (a list of three whose third item the next clause says), \"It isn't safe to act on the urgency.\" (says the paragraph again, with \"safe\"), and a second paragraph four blocks down that makes the same move with \"But more likely\" and two hyphenated labels (\"experience-content\", \"fact-content\")",
+  "first_fix": "this try",
+  "unchanged": "the heading, the merged first paragraph, his lock line, his list, his bold line and the last paragraph; B320 merged away; not in the guide"
+ },
+ "nra316": {
+  "lineage": "bad-trips No Rash Actions: the merged first paragraph by itself (h117a)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether the merged paragraph reads High by itself",
+  "tells": [
+   "'What you saw was an experience first, and whether any of it is also a fact can wait' (a distinction stated)"
+  ],
+  "human": [],
+  "humanized": "\"urgent\" out of the list, since \"you have to act right now\" says it; the caution that said the paragraph again cut; the later paragraph merged in: its one point (what you saw is an experience first) said without the labels",
+  "diagnosis": "row 8 of the generic sweep and the linter: \"final, cosmic, and urgent\" (a list of three whose third item the next clause says), \"It isn't safe to act on the urgency.\" (says the paragraph again, with \"safe\"), and a second paragraph four blocks down that makes the same move with \"But more likely\" and two hyphenated labels (\"experience-content\", \"fact-content\")",
+  "first_fix": "this try",
+  "unchanged": "the merged first paragraph alone; not in the guide"
+ },
+ "nraV3": {
+  "lineage": "bad-trips No Rash Actions: each thing said once (the urgency; the lock; his list; write it down, with the caution joined to it), the section by itself (h117b)",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether the section reads Human once its three repeats are gone",
+  "tells": [
+   "'it doesn't make it OK tonight for you to murder or assault someone, coerce them, cross their sexual boundaries, drive recklessly, or harm yourself' (a caution with five items, kept whole)",
+   "'More likely the urgency is part of the state' (a claim with no test)"
+  ],
+  "human": [
+   "'giving away your BMW, buying a new BMW', where a model writes 'making major purchases'"
+  ],
+  "humanized": "each thing said once: the first paragraph is the urgency and that it passes; \"Treat trip content first as experience-content ...\" goes, since the first paragraph and the bold line say it; the last paragraph's notebook sentence joins the bold line it repeated, and its caution keeps every item; the bold line's three steps as two sentences, \"a grounded person\" for \"one grounded person\", and the caution's \"safe\" as \"OK\"",
+  "diagnosis": "the section reads AI 92% as it stands (https://www.pangram.com/history/30935b2f-b76b-4fa3-a8a5-d2ea2d60b484) and AI 88% with my first merge (https://www.pangram.com/history/1da45534-518f-4f8b-89ec-2a199dda641d), whose merged paragraph read AI 100% by itself (https://www.pangram.com/history/fc241821-be96-4e25-a0b5-a0193a01f52d): I had fixed the list of three and cut the repeated caution but added a third sentence that stated a distinction. Read for overcompletion the way he read the helper section, the section says three things twice: the urgency (its first paragraph and \"Treat trip content ...\"), \"it can wait\" (the same two), and \"write it down and go back over it\" (the bold line and the last paragraph)",
+  "first_fix": "nraNew",
+  "unchanged": "the heading, a two-sentence first paragraph, his lock line and list as they are, and the bold line with the caution joined to it; not in the guide"
+ },
+ "nraV3a": {
+  "lineage": "bad-trips No Rash Actions: the heading, the two-sentence first paragraph and the lock line after it (h117b)",
+  "scope": "pair",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether the first paragraph reads Human beside the line it leads to",
+  "tells": [
+   "'More likely the urgency is part of the state' (a claim with no test)"
+  ],
+  "human": [],
+  "humanized": "each thing said once: the first paragraph is the urgency and that it passes; \"Treat trip content first as experience-content ...\" goes, since the first paragraph and the bold line say it; the last paragraph's notebook sentence joins the bold line it repeated, and its caution keeps every item; the bold line's three steps as two sentences, \"a grounded person\" for \"one grounded person\", and the caution's \"safe\" as \"OK\"",
+  "diagnosis": "the section reads AI 92% as it stands (https://www.pangram.com/history/30935b2f-b76b-4fa3-a8a5-d2ea2d60b484) and AI 88% with my first merge (https://www.pangram.com/history/1da45534-518f-4f8b-89ec-2a199dda641d), whose merged paragraph read AI 100% by itself (https://www.pangram.com/history/fc241821-be96-4e25-a0b5-a0193a01f52d): I had fixed the list of three and cut the repeated caution but added a third sentence that stated a distinction. Read for overcompletion the way he read the helper section, the section says three things twice: the urgency (its first paragraph and \"Treat trip content ...\"), \"it can wait\" (the same two), and \"write it down and go back over it\" (the bold line and the last paragraph)",
+  "first_fix": "nraNew",
+  "unchanged": "the heading, the reworded first paragraph and the lock line as the guide has it (the paragraph is 38 words, under what the web app takes alone)"
+ },
+ "nraV3b": {
+  "lineage": "bad-trips No Rash Actions: the bold line as two sentences with the caution after it, the two by themselves (h117b)",
+  "scope": "pair",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether the joined paragraph reads Human by itself",
+  "tells": [
+   "'it doesn't make it OK tonight for you to murder or assault someone, coerce them, cross their sexual boundaries, drive recklessly, or harm yourself' (a caution with five items, kept whole)"
+  ],
+  "human": [],
+  "humanized": "each thing said once: the first paragraph is the urgency and that it passes; \"Treat trip content first as experience-content ...\" goes, since the first paragraph and the bold line say it; the last paragraph's notebook sentence joins the bold line it repeated, and its caution keeps every item; the bold line's three steps as two sentences, \"a grounded person\" for \"one grounded person\", and the caution's \"safe\" as \"OK\"",
+  "diagnosis": "the section reads AI 92% as it stands (https://www.pangram.com/history/30935b2f-b76b-4fa3-a8a5-d2ea2d60b484) and AI 88% with my first merge (https://www.pangram.com/history/1da45534-518f-4f8b-89ec-2a199dda641d), whose merged paragraph read AI 100% by itself (https://www.pangram.com/history/fc241821-be96-4e25-a0b5-a0193a01f52d): I had fixed the list of three and cut the repeated caution but added a third sentence that stated a distinction. Read for overcompletion the way he read the helper section, the section says three things twice: the urgency (its first paragraph and \"Treat trip content ...\"), \"it can wait\" (the same two), and \"write it down and go back over it\" (the bold line and the last paragraph)",
+  "first_fix": "nraNew",
+  "unchanged": "the bold line reworded and the caution paragraph with its notebook sentence replaced; not in the guide"
+ },
+ "nraPb": {
+  "lineage": "bad-trips No Rash Actions: the first paragraph as nraPa plus his test from the next section, with the heading and lock line (h117c)",
+  "scope": "pair",
+  "call": "AI",
+  "chance": 0.45,
+  "decides": "whether his own test (can you question the thought) lifts the first paragraph by itself",
+  "tells": [
+   "'Put yourself on an action lock: nothing life-changing for 24–72 hours' (a coined term and a colon, the line he approved)"
+  ],
+  "human": [],
+  "humanized": "the reader as the subject (\"When you're in an intense altered state, whatever you just saw can feel urgent\"); \"and it will pass when the state does\" cut as a second saying; and his own test from the next section added, linked (\"whether you can still question the thought\")",
+  "diagnosis": "with each thing said once the section reads Human, High but for one seven-word Medium (https://www.pangram.com/history/ab6cd5ab-4f20-455b-a8c4-078613271fce), where it read AI 92%; but its first paragraph with the lock line reads AI 100% by itself (https://www.pangram.com/history/d37833b8-2b3a-432f-b03b-97b1686fd253). In that paragraph the state is the subject (\"An intense altered state can make ...\"), and \"it will pass when the state does\" says \"part of the state\" again",
+  "first_fix": "nraV3",
+  "unchanged": "the heading, the first paragraph a third way, the lock line as the guide has it"
+ },
+ "nraSb": {
+  "lineage": "bad-trips No Rash Actions: the section with the first paragraph as in nraPb (h117c)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.7,
+  "decides": "whether the section keeps its High reading with his test in the first paragraph",
+  "tells": [
+   "'Put yourself on an action lock: nothing life-changing for 24–72 hours' (a coined term and a colon, the line he approved)"
+  ],
+  "human": [
+   "'giving away your BMW, buying a new BMW', where a model writes 'making major purchases'"
+  ],
+  "humanized": "the reader as the subject (\"When you're in an intense altered state, whatever you just saw can feel urgent\"); \"and it will pass when the state does\" cut as a second saying; and his own test from the next section added, linked (\"whether you can still question the thought\")",
+  "diagnosis": "with each thing said once the section reads Human, High but for one seven-word Medium (https://www.pangram.com/history/ab6cd5ab-4f20-455b-a8c4-078613271fce), where it read AI 92%; but its first paragraph with the lock line reads AI 100% by itself (https://www.pangram.com/history/d37833b8-2b3a-432f-b03b-97b1686fd253). In that paragraph the state is the subject (\"An intense altered state can make ...\"), and \"it will pass when the state does\" says \"part of the state\" again",
+  "first_fix": "nraV3",
+  "unchanged": "the section said once, first paragraph a third way; not in the guide"
+ },
+ "nraP1b": {
+  "lineage": "bad-trips No Rash Actions: the first paragraph with his test, by itself, without the heading or the lock line (h117d)",
+  "scope": "paragraph",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether the paragraph reads AI by itself or the heading and lock line carry that reading",
+  "tells": [
+   "'More likely the urgency is part of the state' (a claim)",
+   "'a quick test is whether you can still question the thought' (a pointer to another section)"
+  ],
+  "human": [],
+  "humanized": "as nraPb",
+  "diagnosis": "the section reads Human, High 232 in one window (https://www.pangram.com/history/7af5060d-7a93-43d1-ba86-c8b950cf67b2), and its heading, first paragraph and lock line read AI 100% by themselves (https://www.pangram.com/history/5fa74d83-e70e-43f7-b4e8-f4bb3c3313d7), the lock line at AI Medium. No check has had the paragraph without the lock line, or the lock line without its colon",
+  "first_fix": "nraV3",
+  "unchanged": "the first paragraph as in nraPb, alone; not in the guide"
+ },
+ "nraPc": {
+  "lineage": "bad-trips No Rash Actions: the heading, the first paragraph with his test, and the lock line with its colon said in words (h117d)",
+  "scope": "pair",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether the lock line's colon and missing verb are what hold the pair at AI",
+  "tells": [
+   "'More likely the urgency is part of the state' (a claim)"
+  ],
+  "human": [],
+  "humanized": "as nraPb; the lock line as \"So put yourself on an action lock, and don't do anything life-changing for 24–72 hours.\"",
+  "diagnosis": "the section reads Human, High 232 in one window (https://www.pangram.com/history/7af5060d-7a93-43d1-ba86-c8b950cf67b2), and its heading, first paragraph and lock line read AI 100% by themselves (https://www.pangram.com/history/5fa74d83-e70e-43f7-b4e8-f4bb3c3313d7), the lock line at AI Medium. No check has had the paragraph without the lock line, or the lock line without its colon",
+  "first_fix": "nraV3",
+  "unchanged": "the heading, the first paragraph as in nraPb, and the lock line reworded (his approved line; a change to it would go to him); not in the guide"
+ },
+ "nraSc": {
+  "lineage": "bad-trips No Rash Actions: the whole section said once, with the first paragraph carrying his test and the lock line without its colon (h117e)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.8,
+  "decides": "whether the section reads High with every piece that now reads High by itself",
+  "tells": [
+   "'That goes double for anything that would harm someone' (an idiom leading into the caution)"
+  ],
+  "human": [
+   "'giving away your BMW, buying a new BMW', where a model writes 'making major purchases'"
+  ],
+  "humanized": "as nraSb, with the lock line as \"So put yourself on an action lock, and don't do anything life-changing for 24–72 hours.\"",
+  "diagnosis": "the first paragraph reads High by itself (https://www.pangram.com/history/c709a8e2-1056-4ec1-a235-08f576fa9793) and with the reworded lock line (https://www.pangram.com/history/dd1fce7b-c00f-4c7a-afc0-2b9bb809a91e); with the lock line as the guide has it the same pair read AI 100% (https://www.pangram.com/history/5fa74d83-e70e-43f7-b4e8-f4bb3c3313d7): the colon and the verbless half were the tell",
+  "first_fix": "nraV3",
+  "unchanged": "the section as it would go on the card: heading, first paragraph, lock line reworded, his list as it is, the bold line as two sentences, the caution with its lead-in; not in the guide"
+ },
+ "hdA": {
+  "lineage": "bad-trips Help by Anchoring, Not Guruing: his opening under a heading that fits the contents sidebar (\"Anchoring, Not Guruing\"), by itself (h117f)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.75,
+  "decides": "whether his section reads the same under the shorter heading that fits the sidebar",
+  "tells": [
+   "'sums up its approach in four principles: creating a safe space, sitting with the person rather than guiding them' (four things listed in one sentence, which he kept)"
+  ],
+  "human": [
+   "'nor pester them with a bunch of questions', where a model writes 'or ask too many questions'"
+  ],
+  "humanized": "nothing: his text, with two words off the front of his heading",
+  "diagnosis": "his heading \"Help by Anchoring, Not Guruing\" is 225.8px in the contents sidebar's 205px and would be cut to \"Help by Anchoring, Not Gu…\"; \"Anchoring, Not Guruing\" (167.4px) fits. His section reads High 119 under his heading (https://www.pangram.com/history/60e3e2b3-74ba-43fc-8b30-1a77d4ce8606)",
+  "first_fix": "his own version",
+  "unchanged": "his three paragraphs as applied, under a shorter heading; the heading is not in the guide"
+ },
+ "nraSd": {
+  "lineage": "bad-trips No Rash Actions: the whole section said once, its two \"X does not Y\" lines said as what to do and what is so (h117g)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.8,
+  "decides": "whether the section keeps its High reading with the two lines the linter flagged fixed",
+  "tells": [
+   "'cross their sexual boundaries, drive recklessly, or harm yourself' (the end of the caution's five items, kept whole)"
+  ],
+  "human": [
+   "'giving away your BMW, buying a new BMW', where a model writes 'making major purchases'"
+  ],
+  "humanized": "\"don't do anything life-changing\" as \"hold off on anything life-changing\"; \"it doesn't make it OK tonight for you to\" as \"it's still not OK tonight to\"",
+  "diagnosis": "the section reads High 237 in one window (https://www.pangram.com/history/fad4f1bd-d309-4fec-831b-db3e7ed69737) and each part High by itself; the linter still flags two \"X does not Y\" lines in it, \"don't do anything life-changing\" and \"it doesn't make it OK tonight\", which he calls super AI, so each is said as what to do or what is so before the card goes",
+  "first_fix": "nraV3",
+  "unchanged": "the section as it goes on the card; not in the guide"
+ },
+ "nraPd": {
+  "lineage": "bad-trips No Rash Actions: the heading, the first paragraph and the lock line with \"hold off on\" (h117g)",
+  "scope": "pair",
+  "call": "Human",
+  "chance": 0.7,
+  "decides": "whether the lock line keeps the pair at High with \"hold off on\"",
+  "tells": [
+   "'cross their sexual boundaries, drive recklessly, or harm yourself' (the end of the caution's five items, kept whole)"
+  ],
+  "human": [],
+  "humanized": "\"don't do anything life-changing\" as \"hold off on anything life-changing\"; \"it doesn't make it OK tonight for you to\" as \"it's still not OK tonight to\"",
+  "diagnosis": "the section reads High 237 in one window (https://www.pangram.com/history/fad4f1bd-d309-4fec-831b-db3e7ed69737) and each part High by itself; the linter still flags two \"X does not Y\" lines in it, \"don't do anything life-changing\" and \"it doesn't make it OK tonight\", which he calls super AI, so each is said as what to do or what is so before the card goes",
+  "first_fix": "nraV3",
+  "unchanged": "the heading, the first paragraph and the lock line reworded; not in the guide"
+ },
+ "nraTd": {
+  "lineage": "bad-trips No Rash Actions: the bold line and the caution with \"it's still not OK tonight to\" (h117g)",
+  "scope": "pair",
+  "call": "Human",
+  "chance": 0.7,
+  "decides": "whether the caution keeps the pair at High in its new wording",
+  "tells": [
+   "'cross their sexual boundaries, drive recklessly, or harm yourself' (the end of the caution's five items, kept whole)"
+  ],
+  "human": [],
+  "humanized": "\"don't do anything life-changing\" as \"hold off on anything life-changing\"; \"it doesn't make it OK tonight for you to\" as \"it's still not OK tonight to\"",
+  "diagnosis": "the section reads High 237 in one window (https://www.pangram.com/history/fad4f1bd-d309-4fec-831b-db3e7ed69737) and each part High by itself; the linter still flags two \"X does not Y\" lines in it, \"don't do anything life-changing\" and \"it doesn't make it OK tonight\", which he calls super AI, so each is said as what to do or what is so before the card goes",
+  "first_fix": "nraV3",
+  "unchanged": "the bold line and the caution reworded; not in the guide"
+ },
+ "nraSf": {
+  "lineage": "bad-trips No Rash Actions: the section exactly as it goes on round 71's card (the lock line with \"don't do anything\", the caution with \"it's still not OK tonight to\") (h117h)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.85,
+  "decides": "whether the exact text of the card reads High as a section",
+  "tells": [
+   "'cross their sexual boundaries, drive recklessly, or harm yourself' (the end of the caution's five items, kept whole)"
+  ],
+  "human": [
+   "'giving away your BMW, buying a new BMW', where a model writes 'making major purchases'"
+  ],
+  "humanized": "the lock line as in nraSc, which read High beside its paragraph where \"hold off on\" read Medium; the caution as in nraSd",
+  "diagnosis": "with \"hold off on\" the lock line read Medium 18 beside its paragraph (https://www.pangram.com/history/c9027ea9-2526-40d8-b8a6-924d505beebe); with \"don't do anything\" the same pair read High 75 in one window (https://www.pangram.com/history/dd1fce7b-c00f-4c7a-afc0-2b9bb809a91e). The two sections checked so far each had one of the two wordings I am keeping, never both",
+  "first_fix": "nraV3",
+  "unchanged": "the section as it goes on the card; not in the guide"
  }
 }

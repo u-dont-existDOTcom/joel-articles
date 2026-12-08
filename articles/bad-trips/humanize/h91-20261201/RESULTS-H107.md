@@ -110,3 +110,13 @@ He confirmed the reading in section 2 ("11a yes exactly ... not just labeling st
 | 6, Helping? Anchor, Not Guru | Two more tries, AI 87% and 86% ([checks](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/humanize/h91-20261201/RESULTS-H114.md)); on round 70's card HELPER-TEACH for his version. |
 | 4, 7, 8, 9, 12, 14 | Open, mine to rework, in the order of section 6. |
 
+## 11. Fates, turn 115
+
+| Row | Fate |
+| --- | --- |
+| 6, the helper section | Done: his own version of its opening, under his heading "Help by Anchoring, Not Guruing". [Human, High 119 in one window](https://www.pangram.com/history/60e3e2b3-74ba-43fc-8b30-1a77d4ce8606), his check. |
+| 7, "Set behavioral boundaries without humiliation:" in What to Do and Say | Tried and not applied: the label said plainly ("If you have to draw a line, say it with respect:"), with the list's questions reworded, read [AI 87%](https://www.pangram.com/history/c51d810a-1854-48af-8692-e7b7a919bef0) where the list as it is reads [Human after his opening](https://www.pangram.com/history/359b5154-a29d-466f-8673-ecc6c80f56c5). Open. |
+| 8, No Rash Actions | On round 71's card NORASH: each thing said once, his own test in the first paragraph. [AI 92%](https://www.pangram.com/history/30935b2f-b76b-4fa3-a8a5-d2ea2d60b484) as it stands, [Human, High 234 in one window](https://www.pangram.com/history/b53429e8-2b49-46a7-996a-c52754639267) as on the card. |
+| 4, 9, 12, 14 | Open, mine to rework, in the order of section 6. |
+
+[Turn 115's checks](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/humanize/h91-20261201/RESULTS-H115.md).

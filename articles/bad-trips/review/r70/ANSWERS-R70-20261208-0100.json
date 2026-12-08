@@ -1,0 +1,41 @@
+{
+ "format": "joel-suggestion-review-answers-v1",
+ "review_id": "bad-trips-r70",
+ "title": "Bad Trips Guide, Round 70",
+ "git_file": "articles/bad-trips/review/r70/REVIEW-R70.html",
+ "article": {
+  "file": "articles/bad-trips/review/r70/PAGE-R70.md",
+  "sha256": "2f940bf21e8145084f06b67d933ca2bf651a2c8b2a093860da3b44607f9b5e1c"
+ },
+ "built": "2026-12-08",
+ "generator": "suggestion_review.py 1.15 (2026-11-28)",
+ "exported_at": "2026-12-08T01:00:01.100Z",
+ "counts": {
+  "approved": 0,
+  "rejected": 0,
+  "revise": 1,
+  "pending": 0
+ },
+ "items": [
+  {
+   "id": "HELPER-TEACH",
+   "type": "teach",
+   "title": "1. Helping? Anchor, Not Guru: two more tries with your last two lessons, still AI",
+   "where": "Helping? Anchor, Not Guru, P1",
+   "advice": "edit",
+   "status": "revise",
+   "your_version": "## Help by Anchoring, Not Guruing\n\nThe Zendo Project, a harm-reduction group that offers peer support at festivals and other events to people having a hard time in an altered state, sums up its approach in four principles: creating a safe space, sitting with the person rather than guiding them, talking them through it rather than down from it, and remembering that difficult isn't necessarily bad.\n\nWhen someone is grieving or touching an old wound, they don't need you to interpret it for them, nor pester them with a bunch of questions.\n\nWhether you're the tripper or the sitter, the task is to send love to the one who is suffering, in the ways they can best receive it.",
+   "comment": "so you didn't see the tells? overcompletion, list of 3... you said u did see some tells and you didn't bother with them tho?\nhttps://www.pangram.com/history/60e3e2b3-74ba-43fc-8b30-1a77d4ce8606?ucc=fTJznbxsT1N&utm_source=pangram_share&utm_medium=copy_link\n",
+   "my_version": "The Zendo Project, a harm-reduction group that offers peer support at festivals and other events to people having a hard time in an altered state, sums up its approach in four principles: creating a safe space, sitting with the person rather than guiding them, talking them through it rather than down from it, and remembering that difficult isn't necessarily bad.\n\nCrying, grieving, remembering, or touching a genuine wound calls for loving awareness. Interrogation, analysis every thirty seconds, and \"bro, you're purging ancestral karma\" while somebody white-knuckles the carpet are generally less helpful.",
+   "before": "The Zendo Project, a harm-reduction group that offers peer support at festivals and other events to people having a hard time in an altered state, sums up its approach in four principles: creating a safe space, sitting with the person rather than guiding them, talking them through it rather than down from it, and remembering that difficult isn't necessarily bad.\n\nCrying, grieving, remembering, or touching a genuine wound calls for loving awareness. Interrogation, analysis every thirty seconds, and \"bro, you're purging ancestral karma\" while somebody white-knuckles the carpet are generally less helpful.",
+   "history": [
+    {
+     "from": "pending",
+     "to": "revise",
+     "at": "2026-12-08T00:53:25.636Z"
+    }
+   ],
+   "updated": "2026-12-08T00:59:57.290Z"
+  }
+ ]
+}
