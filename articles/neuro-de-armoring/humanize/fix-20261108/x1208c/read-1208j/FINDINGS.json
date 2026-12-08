@@ -1,0 +1,187 @@
+{
+ "summary": {
+  "readers_missing": [],
+  "totals": {
+   "1": {
+    "parsed": 6,
+    "total_line": 6
+   }
+  },
+  "findings": 6,
+  "by_severity": {
+   "2": 2,
+   "3": 1,
+   "1": 3
+  },
+  "by_kind": {
+   "lost": 2,
+   "vaguer": 1,
+   "unclear": 3
+  },
+  "same_as_original": [],
+  "owner_words": [],
+  "not_found": [],
+  "paragraphs": 3,
+  "paragraphs_hit": {
+   "1": 2,
+   "2": 2,
+   "3": 1
+  }
+ },
+ "findings": [
+  {
+   "id": "F1.1",
+   "part": 1,
+   "now": "If you're in Crisis Mode, on Strategy A (BHB salts and a low-sugar diet), don't add any extra salt, but you'll want to eat more potassium:",
+   "published": "If on Quick Fix, Strategy A (BHB Salts / Standard Diet):Sodium: Standard intake. DO NOT load extra salt (Risk of High Blood Pressure).",
+   "kind": "lost",
+   "severity": 2,
+   "why": "The path is now called \"Crisis Mode\" with \"a low-sugar diet\" where PUBLISHED said \"Quick Fix\" with a \"Standard Diet\", and \"Sodium: Standard intake\" is gone, so a reader can't tell this is the same path or that their normal salt intake stays as it is.",
+   "now_found": 1.0,
+   "now_blocks": [
+    2
+   ],
+   "where": [
+    "1. Electrolytes (Choose Your Path), P1"
+   ],
+   "block_hashes": [
+    "5f97447db80d9a5f"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    2
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.2",
+   "part": 1,
+   "now": "If you're in Crisis Mode, on Strategy A (BHB salts and a low-sugar diet), don't add any extra salt, but you'll want to eat more potassium:",
+   "published": "The Mandate: You must hit 4,700 mg of Potassium daily.",
+   "kind": "vaguer",
+   "severity": 3,
+   "why": "The firm daily target of 4,700 mg has become \"eat more potassium\" with no amount anywhere in the part (the only figures left are the 2,600mg and 3,400mg Adequate Intake), so the reader no longer knows how much to aim for or that it was a must.",
+   "now_found": 1.0,
+   "now_blocks": [
+    2
+   ],
+   "where": [
+    "1. Electrolytes (Choose Your Path), P1"
+   ],
+   "block_hashes": [
+    "5f97447db80d9a5f"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    7
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.3",
+   "part": 1,
+   "now": "When you're following Strategy A, the BHB salts you consume will bring their own sodium, which can push your blood pressure up, and so it makes sense to balance that additional sodium impact on your pressure by eating more potassium (Aburto, et al, 2013).",
+   "published": "Sodium: Standard intake. DO NOT load extra salt (Risk of High Blood Pressure).",
+   "kind": "unclear",
+   "severity": 1,
+   "why": "\"balance that additional sodium impact on your pressure\" is a clumsy noun pile that a reader has to take apart, and \"your pressure\" for blood pressure adds to it.",
+   "now_found": 1.0,
+   "now_blocks": [
+    3
+   ],
+   "where": [
+    "1. Electrolytes (Choose Your Path), P2"
+   ],
+   "block_hashes": [
+    "2b357caef287c71b"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    2
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.4",
+   "part": 1,
+   "now": "Potassium also helps your brain, as evidenced by one diet trial that showed people who ate more potassium and less sodium ended up in a slightly better mood and less tired (Torres, et al, 2008).",
+   "published": "Goal: Install the “Brake Pads” for your nervous system. Mechanism: Potassium Channels (KCNQ). The Science: Your neurons have “brakes” called KCNQ channels that stop them from firing uncontrollably. These brakes run on Potassium ions. If you are low on potassium (common in high stress), your brakes fail. You can push the pedal (breathe), but the car won’t stop.",
+   "kind": "lost",
+   "severity": 2,
+   "why": "NOW no longer says anywhere that potassium is the nervous system's \"brakes\" (KCNQ channels), that low potassium is common under high stress, or that breathing won't calm you while potassium is low, so the reason this protocol needs potassium is replaced by general mood and memory findings.",
+   "now_found": 1.0,
+   "now_blocks": [
+    3
+   ],
+   "where": [
+    "1. Electrolytes (Choose Your Path), P2"
+   ],
+   "block_hashes": [
+    "2b357caef287c71b"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    4,
+    5,
+    6
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.5",
+   "part": 1,
+   "now": "Thinking and memory tend to be better with more potassium as well, as shown in the Na, et al, 2022 diet study that followed 4,213 Chinese adults over 50.",
+   "published": "none",
+   "kind": "unclear",
+   "severity": 1,
+   "why": "In a passage about sodium and potassium, \"the Na, et al, 2022 diet study\" reads at first as the symbol for sodium, not an author's name, and unlike the other citations it isn't in brackets.",
+   "now_found": 1.0,
+   "now_blocks": [
+    3
+   ],
+   "where": [
+    "1. Electrolytes (Choose Your Path), P2"
+   ],
+   "block_hashes": [
+    "2b357caef287c71b"
+   ],
+   "pub_found": null,
+   "pub_blocks": [],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.6",
+   "part": 1,
+   "now": "This lines up with folks online, who say potassium helped them feel emotions again, or tie their panic attacks to low potassium.",
+   "published": "none",
+   "kind": "unclear",
+   "severity": 1,
+   "why": "\"This\" follows a study of children with leukemia on corticosteroids, so the reader has to guess that it means the whole run of studies, and \"lines up with folks online\" has findings agreeing with people instead of with what they report.",
+   "now_found": 1.0,
+   "now_blocks": [
+    3
+   ],
+   "where": [
+    "1. Electrolytes (Choose Your Path), P2"
+   ],
+   "block_hashes": [
+    "2b357caef287c71b"
+   ],
+   "pub_found": null,
+   "pub_blocks": [],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  }
+ ]
+}

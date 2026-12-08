@@ -645,6 +645,21 @@ that still reads the first way.
    "No Rash Actions" from AI 92% to Human High 234 in one window, where changing a list's patterns with nothing said
    twice read worse (articles/bad-trips/humanize/h91-20261201/RESULTS-H115.md).
 
+58. **A dose said as an order or a permission; a detail only a chemist needs; the thing a reader acts on put second.**
+   The neuro de-armoring Shield's two supplement lines, mine read AI in three wordings: "Broccoli sprouts are the easy
+   way to get sulforaphane, and about 1 cup a day is enough, since the sprouts also have the myrosinase enzyme your body
+   needs to make it." and "NAC (N-acetylcysteine) works on the glutamate side too, by turning down how much of it your
+   neurons release, and you can take 1.8–2.4g a day, split up into a few doses." His (2026-12-08, Human High,
+   2e9d03bc): "NAC (N-acetylcysteine) helps glutamate storms by turning down how much glutamate your neurons release.
+   People generally don't take more than 1.8–2.4g NAC per day, split up into a few doses. / Broccoli sprouts are the
+   easy way to get sulforaphane. You can get enough of that by eating about a cup of the sprouts per day." He put NAC
+   first, said what it does for the reader's problem ("helps glutamate storms") before how, made each long sentence
+   two short ones, said the dose as what people do ("People generally don't take more than"), not "you can take", cut
+   the myrosinase reason, and dropped my "too" that tied NAC to the line before. Mark each dose given as an order or a
+   permission; each reason a reader doesn't need to act (an enzyme, a mechanism inside a mechanism); each sentence that
+   joins a fact and its amount with "and"; and each "too" or "also" that ties a line to the one before instead of
+   saying what it does (articles/neuro-de-armoring/humanize/fix-20261108/x1208c/RESULTS.md).
+
 When the text is a rewrite of another, also mark every detail, reason or line it adds that the text it rewrites and its
 section don't already hold (lesson romance-2026-11-22f: a blind rewrite added "my month with a bad knee", a month he never
 gave; his rule: "don't confabulate things about my life").

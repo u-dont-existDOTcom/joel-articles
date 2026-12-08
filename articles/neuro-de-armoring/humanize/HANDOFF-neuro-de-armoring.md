@@ -18,6 +18,14 @@ From an account with Desktop Commander connected to the laptop: "Continue my neu
 
 ## START HERE
 
+- **2026-12-08, after his answer to card 92 of 12:10 UTC; round `fix-20261108/x1208c/`
+  (record [RESULTS.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1208c/RESULTS.md)).** In: his NAC and sprouts lines (his check 2e9d03bc; in place with the Function
+  paragraph, 523265b3), and Strategy A's salt line, "don't add any extra salt, but you'll want to eat more potassium:"
+  (dbb2ab33; compare reads read-1208i and read-1208j; gate PASS); article bcd48d3f. Card 93 on the marking page (version
+  1796732639-492e): the potassium source line (lineage SHIELD-SOURCE-X1208B stopped: two unexplained misses). Lesson:
+  his_fixes_brief way 58. Next: his answer to 93; a blind replay of ways 54-58 that gives the writer the linked sections;
+  the UMP stop-sign lines (his voice, ask first), the D-Serine "Advanced tactic" line (AI Low), the Weeks 3-7 State line
+  (Human Low with its title).
 - **2026-12-08, after his "ok continue until you need my help as usual" of 01:24 UTC; round `fix-20261108/x1208b/`
   (record [RESULTS.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1208b/RESULTS.md)).** In, each Human High: the Aftermath (1bfba8bb), the magnesium and zinc lines (d2694484),
   Strategy B's line (15b620e6); cut: the Shield's "Goal:" line and the Jammer's "Instructions:" line (compare read

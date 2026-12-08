@@ -1,0 +1,24 @@
+[
+ {
+  "key": "jSN",
+  "name": "his NAC and sprouts lines with the Function paragraph after them, as they will stand",
+  "lineage": "neuro-de-armoring/SHIELD-HIS-ORDER-X1208C",
+  "scope": "stretch",
+  "words": 171,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "b3725506eebe692754abd269cfba15a8e363c310d041304a8f0d8f33355e68b2"
+ },
+ {
+  "key": "jSalt",
+  "name": "the salt line v3 with the potassium science",
+  "lineage": "neuro-de-armoring/SHIELD-SALT-X1208B",
+  "scope": "pair",
+  "words": 211,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "2adb7332f17dea6fd72e418abd4b69317d437be54dd3be1a7fa6dc11fc6fcb35"
+ }
+]

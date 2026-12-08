@@ -1,0 +1,13 @@
+{
+ "jSalt4": {
+  "lineage": "neuro-de-armoring/SHIELD-SALT-X1208B",
+  "scope": "pair",
+  "name": "the salt line with \"don't add any extra salt\", with the Science line",
+  "text": "If you're in Crisis Mode, on Strategy A (BHB salts and a low-sugar diet), don't add any extra salt, but you'll want to eat more potassium:\n\nThe Science: When you're following Strategy A, the BHB salts you consume will bring their own sodium, which can push your blood pressure up, and so it makes sense to balance that additional sodium impact on your pressure by eating more potassium (Aburto, et al, 2013). Potassium also helps your brain, as evidenced by one diet trial that showed people who ate more potassium and less sodium ended up in a slightly better mood and less tired (Torres, et al, 2008). Thinking and memory tend to be better with more potassium as well, as shown in the Na, et al, 2022 diet study that followed 4,213 Chinese adults over 50. Potassium can even ease the mood and behavior problems brought on by corticosteroid drugs, which act like the stress hormone cortisol that we've been trying to reduce with this protocol. That was shown by Pariury, et al, in 2019, in a study of children with leukemia (13 out of 16 showed improvement). This lines up with folks online, who say potassium helped them feel emotions again, or tie their panic attacks to low potassium.",
+  "chance": 0.5,
+  "tells": "(v2 High over it, Medium over the science's last sentence, b7930afd)",
+  "humanized": "edit only: \"you won't need any extra salt, but you'll want to eat more potassium\"",
+  "diagnosis": "mSalt (b7930afd) Human High 195 then Medium 22 over the science paragraph's last sentence",
+  "trail": "x1208c, from a near miss Then read-1208i F1.3: the verb back to a warning. The plain text, as jSalt was checked (jSalt2 went in with its link markup). jSalt3 read Human with two Medium windows in his Science lines (f2421f65); now \"don't add\"."
+ }
+}

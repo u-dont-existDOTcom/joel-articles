@@ -1,0 +1,102 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "articles/neuro-de-armoring/humanize/fix-20261108/x1208c/read-1208j-REWRITE.md",
+ "coverage": [
+  "2b357caef287c71b",
+  "5f97447db80d9a5f",
+  "8ff67b5fd15d81b2"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 2,
+   "kind": "lost",
+   "block_hashes": [
+    "5f97447db80d9a5f"
+   ],
+   "now": "If you're in Crisis Mode, on Strategy A (BHB salts and a low-sugar diet), don't add any extra salt, but you'll want to eat more potassium:",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.2",
+   "severity": 3,
+   "kind": "vaguer",
+   "block_hashes": [
+    "5f97447db80d9a5f"
+   ],
+   "now": "If you're in Crisis Mode, on Strategy A (BHB salts and a low-sugar diet), don't add any extra salt, but you'll want to eat more potassium:",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.3",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "2b357caef287c71b"
+   ],
+   "now": "When you're following Strategy A, the BHB salts you consume will bring their own sodium, which can push your blood pressure up, and so it makes sense to balance that additional sodium impact on your pressure by eating more potassium (Aburto, et al, 2013).",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.4",
+   "severity": 2,
+   "kind": "lost",
+   "block_hashes": [
+    "2b357caef287c71b"
+   ],
+   "now": "Potassium also helps your brain, as evidenced by one diet trial that showed people who ate more potassium and less sodium ended up in a slightly better mood and less tired (Torres, et al, 2008).",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.5",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "2b357caef287c71b"
+   ],
+   "now": "Thinking and memory tend to be better with more potassium as well, as shown in the Na, et al, 2022 diet study that followed 4,213 Chinese adults over 50.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.6",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "2b357caef287c71b"
+   ],
+   "now": "This lines up with folks online, who say potassium helped them feel emotions again, or tie their panic attacks to low potassium.",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "not",
+   "the article names Strategy A the \"Crisis Mode\", on \"a standard low-sugar diet\", where Part 2 sets the two paths out (as his published Part 2 does); \"don't add any extra salt\" is his \"Sodium: Standard intake. DO NOT load extra salt\"",
+   2
+  ],
+  "F1.2": [
+   "not",
+   "the 4,700mg target is in The Target paragraph after the Science, outside this excerpt: \"Aim for 4,700mg of potassium a day\"",
+   2
+  ],
+  "F1.3": [
+   "his",
+   "his own words in the Science paragraph (his answer of 2026-11-04 12:05 UTC, fix-20261104/cards/ANSWERS-20261104-1205.json)",
+   1
+  ],
+  "F1.4": [
+   "his",
+   "the Science paragraph is his own words (ANSWERS-20261104-1205.json); the KCNQ brakes went out in his version"
+  ],
+  "F1.5": [
+   "his",
+   "his own words in the Science paragraph (ANSWERS-20261104-1205.json)",
+   1
+  ],
+  "F1.6": [
+   "his",
+   "his own words in the Science paragraph (ANSWERS-20261104-1205.json)",
+   1
+  ]
+ }
+}

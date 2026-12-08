@@ -1,0 +1,263 @@
+{
+ "summary": {
+  "readers_missing": [],
+  "totals": {
+   "1": {
+    "parsed": 9,
+    "total_line": 9
+   }
+  },
+  "findings": 9,
+  "by_severity": {
+   "2": 4,
+   "3": 2,
+   "1": 3
+  },
+  "by_kind": {
+   "lost": 4,
+   "vaguer": 2,
+   "unclear": 3
+  },
+  "same_as_original": [],
+  "owner_words": [],
+  "not_found": [],
+  "paragraphs": 3,
+  "paragraphs_hit": {
+   "1": 3,
+   "2": 2,
+   "3": 1
+  }
+ },
+ "findings": [
+  {
+   "id": "F1.1",
+   "part": 1,
+   "now": "If you're in Crisis Mode, on Strategy A (BHB salts and a low-sugar diet), you won't need any extra salt, but you'll want to eat more potassium:",
+   "published": "If on Quick Fix, Strategy A (BHB Salts / Standard Diet):Sodium: Standard intake. DO NOT load extra salt (Risk of High Blood Pressure).",
+   "kind": "lost",
+   "severity": 2,
+   "why": "The path is named \"Crisis Mode\" where PUBLISHED called it \"Quick Fix\", so a reader who chose \"Quick Fix\" earlier can't be sure this line is for them (I could only read this part, so I can't tell whether the path was renamed everywhere).",
+   "now_found": 1.0,
+   "now_blocks": [
+    2
+   ],
+   "where": [
+    "1. Electrolytes (Choose Your Path), P1"
+   ],
+   "block_hashes": [
+    "d540802fa225aafd"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    2
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.2",
+   "part": 1,
+   "now": "If you're in Crisis Mode, on Strategy A (BHB salts and a low-sugar diet), you won't need any extra salt, but you'll want to eat more potassium:",
+   "published": "If on Quick Fix, Strategy A (BHB Salts / Standard Diet):Sodium: Standard intake. DO NOT load extra salt (Risk of High Blood Pressure).",
+   "kind": "lost",
+   "severity": 2,
+   "why": "Strategy A's diet is \"a low-sugar diet\" in NOW and \"Standard Diet\" in PUBLISHED, which is a different condition, and the instruction to keep sodium at \"Standard intake\" is gone.",
+   "now_found": 1.0,
+   "now_blocks": [
+    2
+   ],
+   "where": [
+    "1. Electrolytes (Choose Your Path), P1"
+   ],
+   "block_hashes": [
+    "d540802fa225aafd"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    2
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.3",
+   "part": 1,
+   "now": "If you're in Crisis Mode, on Strategy A (BHB salts and a low-sugar diet), you won't need any extra salt, but you'll want to eat more potassium:",
+   "published": "DO NOT load extra salt (Risk of High Blood Pressure).",
+   "kind": "vaguer",
+   "severity": 3,
+   "why": "A strong warning not to load extra salt because of the blood pressure risk has become \"you won't need any extra salt\", which reads as \"it's optional\" and no longer tells the reader that adding salt is risky.",
+   "now_found": 1.0,
+   "now_blocks": [
+    2
+   ],
+   "where": [
+    "1. Electrolytes (Choose Your Path), P1"
+   ],
+   "block_hashes": [
+    "d540802fa225aafd"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    2
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.4",
+   "part": 1,
+   "now": "If you're in Crisis Mode, on Strategy A (BHB salts and a low-sugar diet), you won't need any extra salt, but you'll want to eat more potassium:",
+   "published": "The Mandate: You must hit 4,700 mg of Potassium daily.",
+   "kind": "vaguer",
+   "severity": 3,
+   "why": "The concrete daily target of 4,700 mg, stated as a must, has become \"eat more potassium\" with no amount anywhere in NOW (the only figures are the official 2,600mg and 3,400mg, which NOW doesn't give as the goal).",
+   "now_found": 1.0,
+   "now_blocks": [
+    2
+   ],
+   "where": [
+    "1. Electrolytes (Choose Your Path), P1"
+   ],
+   "block_hashes": [
+    "d540802fa225aafd"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    7
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.5",
+   "part": 1,
+   "now": "The Science: When you're following Strategy A, the BHB salts you consume will bring their own sodium, which can push your blood pressure up, and so it makes sense to balance that additional sodium impact on your pressure by eating more potassium (Aburto, et al, 2013).",
+   "published": "Goal: Install the “Brake Pads” for your nervous system. Mechanism: Potassium Channels (KCNQ). The Science: Your neurons have “brakes” called KCNQ channels that stop them from firing uncontrollably. These brakes run on Potassium ions.",
+   "kind": "lost",
+   "severity": 2,
+   "why": "The goal (\"brake pads\" for the nervous system) and the KCNQ-channel explanation of why potassium calms neurons are gone, replaced by a blood-pressure reason and diet studies, so NOW no longer says how potassium acts on the nervous system.",
+   "now_found": 1.0,
+   "now_blocks": [
+    3
+   ],
+   "where": [
+    "1. Electrolytes (Choose Your Path), P2"
+   ],
+   "block_hashes": [
+    "2b357caef287c71b"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    4,
+    5,
+    6
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.6",
+   "part": 1,
+   "now": "The Science: When you're following Strategy A, the BHB salts you consume will bring their own sodium, which can push your blood pressure up, and so it makes sense to balance that additional sodium impact on your pressure by eating more potassium (Aburto, et al, 2013).",
+   "published": "none",
+   "kind": "unclear",
+   "severity": 1,
+   "why": "\"balance that additional sodium impact on your pressure\" is an awkward noun pile that a reader has to take apart to get \"offset what the extra sodium does to your blood pressure\".",
+   "now_found": 1.0,
+   "now_blocks": [
+    3
+   ],
+   "where": [
+    "1. Electrolytes (Choose Your Path), P2"
+   ],
+   "block_hashes": [
+    "2b357caef287c71b"
+   ],
+   "pub_found": null,
+   "pub_blocks": [],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.7",
+   "part": 1,
+   "now": "Potassium also helps your brain, as evidenced by one diet trial that showed people who ate more potassium and less sodium ended up in a slightly better mood and less tired (Torres, et al, 2008).",
+   "published": "If you are low on potassium (common in high stress), your brakes fail. You can push the pedal (breathe), but the car won’t stop.",
+   "kind": "lost",
+   "severity": 2,
+   "why": "NOW never says that low potassium is common under high stress, or that the breathing work won't calm you while you're low on it, which was the practical reason PUBLISHED gave for the potassium step.",
+   "now_found": 1.0,
+   "now_blocks": [
+    3
+   ],
+   "where": [
+    "1. Electrolytes (Choose Your Path), P2"
+   ],
+   "block_hashes": [
+    "2b357caef287c71b"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    6
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.8",
+   "part": 1,
+   "now": "This lines up with folks online, who say potassium helped them feel emotions again, or tie their panic attacks to low potassium.",
+   "published": "none",
+   "kind": "unclear",
+   "severity": 1,
+   "why": "\"This\" could be the leukemia study alone or all the studies before it, and \"lines up with folks online\" compares a finding with people instead of with what they report, so the reader has to work out what agrees with what.",
+   "now_found": 1.0,
+   "now_blocks": [
+    3
+   ],
+   "where": [
+    "1. Electrolytes (Choose Your Path), P2"
+   ],
+   "block_hashes": [
+    "2b357caef287c71b"
+   ],
+   "pub_found": null,
+   "pub_blocks": [],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.9",
+   "part": 1,
+   "now": "We don't know yet if extra potassium helps when you already get enough, but few of us are getting that much--only about 3 in 10 Americans reach even the official Adequate Intake of 2,600mg a day for women and 3,400mg for men (Dietary Guidelines Advisory Committee, 2024).",
+   "published": "none",
+   "kind": "unclear",
+   "severity": 1,
+   "why": "\"that much\" has no amount before it to point to (only \"enough\"), so the reader has to wait for the Adequate Intake figures to learn how much is meant.",
+   "now_found": 1.0,
+   "now_blocks": [
+    4
+   ],
+   "where": [
+    "1. Electrolytes (Choose Your Path), P3"
+   ],
+   "block_hashes": [
+    "8ff67b5fd15d81b2"
+   ],
+   "pub_found": null,
+   "pub_blocks": [],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  }
+ ]
+}
