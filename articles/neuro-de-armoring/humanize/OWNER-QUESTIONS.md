@@ -1,7 +1,7 @@
 # Neuro de-armoring: what I need from Joel
 
-Last updated 2026-12-08, after your "ok continue until you need my help as usual" of 01:24 UTC.
-**Open questions: 1** (92), as a card in the whole article on [the marking page](https://claude.ai/artifact/9nENpt9AEJCB43a9Wy5jqn). **For you to do**: nothing else.
+Last updated 2026-12-08, after your answer to 92 of 12:10 UTC.
+**Open questions: 1** (93), as a card in the whole article on [the marking page](https://claude.ai/artifact/9nENpt9AEJCB43a9Wy5jqn). **For you to do**: nothing else.
 
 Colours: 🟣 a question for you; 🟠 something for you to do; 🔵 next or in progress; 🟢 done or decided.
 
@@ -11,9 +11,9 @@ article, on [the marking page](https://claude.ai/artifact/9nENpt9AEJCB43a9Wy5jqn
 
 ## Open questions
 
-**🟣 92. The Glutamate Shield's sulforaphane and NAC lines** (card W-SHIELD-SN)
+**🟣 93. The potassium source line** (card W-SHIELD-SOURCE)
 
-I can't find any more AI tells here; the card says the ones I fixed. Can you help show me the tells I'm missing? The NAC line read AI in three wordings, and it turns your agmatine paragraph after it AI too.
+I can't find any more AI tells here; these are the ones I fixed: "The Source: Food." as a label and a one-word answer (said as "Food is the way to get it"), and the pill limit and the FDA's reason strung into one sentence (split in two). Can you help show me the tells I'm missing? As it stands it reads Human, Medium over "The Source: Food." ([check](https://www.pangram.com/history/90e90681-881f-49c9-a954-55421e95b182)); my best try reads High, then Medium over the FDA sentence ([check](https://www.pangram.com/history/b4ac6f7a-9c8f-4d3d-af7b-e0fd3cae1fad)).
 
 - a) Revise on the card with your version.
 - b) Leave it for now.
@@ -21,6 +21,12 @@ I can't find any more AI tells here; the card says the ones I fixed. Can you hel
 ## For you to do
 
 Nothing else right now.
+
+## Your answer to 92 (2026-12-08 12:10 UTC), and what I did
+
+- 🟢 **Your NAC and sprouts lines are in** as you wrote them (Human High, [your check](https://www.pangram.com/history/2e9d03bc-14dc-4416-bbc4-1ccb4d0f8baf); in place with the Function paragraph after them, Human High, [check](https://www.pangram.com/history/523265b3-e80b-43ab-88d9-48c58c2f99b0)). The double space before 1.8–2.4g is out. The Function paragraph now follows the sprouts line, since it says what sulforaphane does.
+- 🟢 **Strategy A's salt line**, written plainly: "If you're in Crisis Mode, on Strategy A (BHB salts and a low-sugar diet), don't add any extra salt, but you'll want to eat more potassium:" (Human High with the Science after it, [check](https://www.pangram.com/history/dbb2ab33-6e41-4fcf-b1e0-a7e8c3e0a477)). A fresh reader found my first try ("you won't need any extra salt") softer than your "DO NOT load extra salt", so it says "don't" again.
+- 🔵 **What your fix taught** ([the record](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1208c/RESULTS.md)): what NAC does for the reader's problem first, then how; each long sentence made two; the dose said as what people do, not "you can take"; the enzyme detail cut; no "too" tying a line to the one before.
 
 ## Since your answers of 00:52 UTC
 

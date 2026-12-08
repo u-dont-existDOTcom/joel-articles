@@ -1,0 +1,145 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "articles/neuro-de-armoring/humanize/fix-20261108/x1208c/read-1208i-REWRITE.md",
+ "coverage": [
+  "2b357caef287c71b",
+  "8ff67b5fd15d81b2",
+  "d540802fa225aafd"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 2,
+   "kind": "lost",
+   "block_hashes": [
+    "d540802fa225aafd"
+   ],
+   "now": "If you're in Crisis Mode, on Strategy A (BHB salts and a low-sugar diet), you won't need any extra salt, but you'll want to eat more potassium:",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.2",
+   "severity": 2,
+   "kind": "lost",
+   "block_hashes": [
+    "d540802fa225aafd"
+   ],
+   "now": "If you're in Crisis Mode, on Strategy A (BHB salts and a low-sugar diet), you won't need any extra salt, but you'll want to eat more potassium:",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.3",
+   "severity": 3,
+   "kind": "vaguer",
+   "block_hashes": [
+    "d540802fa225aafd"
+   ],
+   "now": "If you're in Crisis Mode, on Strategy A (BHB salts and a low-sugar diet), you won't need any extra salt, but you'll want to eat more potassium:",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.4",
+   "severity": 3,
+   "kind": "vaguer",
+   "block_hashes": [
+    "d540802fa225aafd"
+   ],
+   "now": "If you're in Crisis Mode, on Strategy A (BHB salts and a low-sugar diet), you won't need any extra salt, but you'll want to eat more potassium:",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.5",
+   "severity": 2,
+   "kind": "lost",
+   "block_hashes": [
+    "2b357caef287c71b"
+   ],
+   "now": "The Science: When you're following Strategy A, the BHB salts you consume will bring their own sodium, which can push your blood pressure up, and so it makes sense to balance that additional sodium impact on your pressure by eating more potassium (Aburto, et al, 2013).",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.6",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "2b357caef287c71b"
+   ],
+   "now": "The Science: When you're following Strategy A, the BHB salts you consume will bring their own sodium, which can push your blood pressure up, and so it makes sense to balance that additional sodium impact on your pressure by eating more potassium (Aburto, et al, 2013).",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.7",
+   "severity": 2,
+   "kind": "lost",
+   "block_hashes": [
+    "2b357caef287c71b"
+   ],
+   "now": "Potassium also helps your brain, as evidenced by one diet trial that showed people who ate more potassium and less sodium ended up in a slightly better mood and less tired (Torres, et al, 2008).",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.8",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "2b357caef287c71b"
+   ],
+   "now": "This lines up with folks online, who say potassium helped them feel emotions again, or tie their panic attacks to low potassium.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.9",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "8ff67b5fd15d81b2"
+   ],
+   "now": "We don't know yet if extra potassium helps when you already get enough, but few of us are getting that much--only about 3 in 10 Americans reach even the official Adequate Intake of 2,600mg a day for women and 3,400mg for men (Dietary Guidelines Advisory Committee, 2024).",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "not",
+   "the article names Strategy A the \"Crisis Mode\" where it sets the two paths out in Part 2 (his published Part 2 does too: Strategy A: The \"Crisis Mode\"); \"Quick Fix\" was the odd one out in his published line",
+   2
+  ],
+  "F1.2": [
+   "not",
+   "his published Part 2 says Strategy A is \"a standard low-sugar diet\"; the line before this round said \"Low-Sugar Diet\"; \"Standard intake\" of sodium is what not adding salt means",
+   2
+  ],
+  "F1.3": [
+   "fixed",
+   "the line now says \"don't add any extra salt\" (dbb2ab33, Human High), and the Science line right after it gives the reason: the BHB salts bring their own sodium, which can push your blood pressure up"
+  ],
+  "F1.4": [
+   "not",
+   "the 4,700mg target is in The Target paragraph that follows the Science: \"Aim for 4,700mg of potassium a day\"",
+   2
+  ],
+  "F1.5": [
+   "his",
+   "the Science paragraph is his own words (his answer of 2026-11-04 12:05 UTC, fix-20261104/cards/ANSWERS-20261104-1205.json); he replaced the KCNQ brakes with these studies"
+  ],
+  "F1.6": [
+   "his",
+   "his own words in the Science paragraph (ANSWERS-20261104-1205.json)",
+   1
+  ],
+  "F1.7": [
+   "his",
+   "the Science paragraph is his own words (ANSWERS-20261104-1205.json); the brakes/pedal lines went out with the KCNQ science in his version"
+  ],
+  "F1.8": [
+   "his",
+   "his own words in the Science paragraph (ANSWERS-20261104-1205.json)",
+   1
+  ],
+  "F1.9": [
+   "kept",
+   "severity 1: the Adequate Intake figures come in the same sentence",
+   1
+  ]
+ }
+}

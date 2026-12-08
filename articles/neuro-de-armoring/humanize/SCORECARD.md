@@ -16,7 +16,7 @@ Built by `tools/humanization/pangram_ledger.py build` from `articles/neuro-de-ar
 | web app, his account, run by the lane in the desktop app's browser pane (E356) | 38 | 34 (89%) | 87% | 13% | 8% | 0.183 (base 0.114, 38) |
 | pangram-4.1-substack | 1 | 1 (100%) | 100% | 0% | 0% | 0.000 (base 0.000, 1) |
 | Pangram 4.1 (web app) | 21 | 11 (52%) | 48% | 52% | 90% | 0.212 (base 0.249, 21) |
-| Pangram 4.1 (web app, his account, in the desktop app's browser pane) | 807 | 569 (71%) | 55% | 45% | 44% | 0.211 (base 0.248, 807) |
+| Pangram 4.1 (web app, his account, in the desktop app's browser pane) | 812 | 574 (71%) | 55% | 45% | 44% | 0.211 (base 0.248, 812) |
 | Pangram 4.1 (web app, his account, Claude in Chrome in his browser) | 29 | 22 (76%) | 52% | 48% | 45% | 0.179 (base 0.250, 29) |
 
 ## pangram 4.1, the API (Joel's key, run on his laptop; E218)
@@ -243,18 +243,18 @@ Calibration:
 
 | window | calls | right | always AI would be | always Human would be | I said Human | Brier (base-rate Brier, calls with a chance) |
 |---|---|---|---|---|---|---|
-| the latest 50 | 50 | 33 (66%) | 60% | 40% | 70% | 0.206 (base 0.240, 50) |
-| the latest 100 | 100 | 68 (68%) | 65% | 35% | 47% | 0.207 (base 0.228, 100) |
-| all | 807 | 569 (71%) | 55% | 45% | 44% | 0.211 (base 0.248, 807) |
+| the latest 50 | 50 | 34 (68%) | 56% | 44% | 72% | 0.207 (base 0.246, 50) |
+| the latest 100 | 100 | 70 (70%) | 65% | 35% | 49% | 0.205 (base 0.228, 100) |
+| all | 812 | 574 (71%) | 55% | 45% | 44% | 0.211 (base 0.248, 812) |
 
 The boundary mix (what was checked; accuracy differs a lot between a paragraph and a section):
 
 | scope or kind | calls | right | always AI would be | always Human would be | I said Human | Brier (base-rate Brier, calls with a chance) |
 |---|---|---|---|---|---|---|
 | paragraph | 568 | 398 (70%) | 54% | 46% | 43% | 0.214 (base 0.249, 568) |
-| pair | 125 | 84 (67%) | 54% | 46% | 49% | 0.217 (base 0.249, 125) |
+| pair | 129 | 88 (68%) | 52% | 48% | 50% | 0.218 (base 0.250, 129) |
 | section | 32 | 26 (81%) | 53% | 47% | 53% | 0.190 (base 0.249, 32) |
-| stretch | 82 | 61 (74%) | 67% | 33% | 39% | 0.191 (base 0.221, 82) |
+| stretch | 83 | 62 (75%) | 66% | 34% | 40% | 0.190 (base 0.224, 83) |
 
 Calibration:
 
@@ -262,8 +262,8 @@ Calibration:
 |---|---|---|---|
 | 0.0 to 0.2 | 1 | 0.15 | 0% |
 | 0.2 to 0.4 | 214 | 0.31 | 26% |
-| 0.4 to 0.6 | 528 | 0.48 | 47% |
-| 0.6 to 0.8 | 126 | 0.64 | 80% |
+| 0.4 to 0.6 | 533 | 0.48 | 48% |
+| 0.6 to 0.8 | 127 | 0.64 | 80% |
 | 0.8 to 1.0 | 14 | 0.83 | 100% |
 
 ## Pangram 4.1 (web app, his account, Claude in Chrome in his browser)

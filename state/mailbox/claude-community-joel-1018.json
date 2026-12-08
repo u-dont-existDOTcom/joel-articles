@@ -3175,6 +3175,41 @@
     }
    ],
    "recorded_utc": "2026-12-08T01:41Z"
+  },
+  {
+   "turn": "2026-12-08T12:10Z",
+   "lines_of_work": [
+    "neuro de-armoring"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "suggested-fixes/joel-articles: newest 2026-11-06-open-pull-request-outcomes.md, nothing new; AGENTS.md at ea2142c; his answer to card 92 (2026-12-08 12:10 UTC)"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "open issues and comments since 01:30 UTC: none"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "ReadNotifications: none queued"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "the Pangram pane (tab seed) open with its helpers"
+    }
+   ],
+   "items": [
+    {
+     "item": "card 92 (W-SHIELD-SN)",
+     "outcome": "his NAC and sprouts lines in, with the salt line (x1208c; article bcd48d3f); card 93, the potassium source line, on the marking page"
+    }
+   ],
+   "recorded_utc": "2026-12-08T12:24Z"
   }
  ]
 }

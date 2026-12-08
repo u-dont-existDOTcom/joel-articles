@@ -1,0 +1,24 @@
+{
+ "about": "His answer of 2026-12-08 12:10 UTC to card 92 into HUMANIZED-SO-FAR.md through the owner path (his NAC and sprouts\nlines, 2e9d03bc Human High; in place with the Function paragraph after them, 523265b3 Human High), and one tested change\nof mine: Strategy A's salt line cut to what the potassium science doesn't say, with the \"Potassium:\" label it led into\n(after read-1208i F1.3, \"don't add any extra salt\": dbb2ab33, Human High in one window with the Science line).",
+ "runs": [
+  {
+   "applied": [
+    {
+     "key": "nac_sprouts",
+     "old": "Sulforaphane from 1 cup of broccoli sprouts (which also contain the myrosinase needed).\n\nFunction: In a Glutamate Storm, sulforaphane may help tie up some of the extra glutamate and clear the oxidative stress that comes with it. It does both by raising glutathione, an antioxidant your brain makes partly out of glutamate, so making more glutathione uses up some of the extra glutamate. A week of broccoli sprout extract was enough to raise people's glutathione, in their blood and in parts of their brains ([Sedlak, et al, 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC5981770/)). Sulforaphane may also help your cells break down worn-out proteins, which is the repair the keto weeks of Strategy B are for. It boosted both of the systems that do that, the proteasome and autophagy, in mice ([Liu, et al, 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC3997618/)).\n\nNAC: 1.8–2.4g (divided doses). *Turns down glutamate release.*",
+     "new": "NAC (N-acetylcysteine) helps glutamate storms by turning down how much glutamate your neurons release. People generally don't take more than 1.8–2.4g NAC per day, split up into a few doses.\n\nBroccoli sprouts are the easy way to get sulforaphane. You can get enough of that by eating about a cup of the sprouts per day.\n\nFunction: In a Glutamate Storm, sulforaphane may help tie up some of the extra glutamate and clear the oxidative stress that comes with it. It does both by raising glutathione, an antioxidant your brain makes partly out of glutamate, so making more glutathione uses up some of the extra glutamate. A week of broccoli sprout extract was enough to raise people's glutathione, in their blood and in parts of their brains ([Sedlak, et al, 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC5981770/)). Sulforaphane may also help your cells break down worn-out proteins, which is the repair the keto weeks of Strategy B are for. It boosted both of the systems that do that, the proteasome and autophagy, in mice ([Liu, et al, 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC3997618/)).",
+     "his": true
+    },
+    {
+     "key": "salt",
+     "old": "If on Crisis Mode, Strategy A (BHB Salts / Low-Sugar Diet):\n\nSodium: Standard intake. DO NOT load extra salt (Risk of High Blood Pressure).\n\nPotassium:",
+     "new": "If you're in Crisis Mode, on Strategy A (BHB salts and a low-sugar diet), don't add any extra salt, but you'll want to eat more potassium:",
+     "his": false
+    }
+   ],
+   "before_sha256": "71590474ab660290f9b19080240521a195cb775c9a1bf677ac00b461186bd008",
+   "after_sha256": "bcd48d3f21dd77b93c2ec2119f6efc7178ee2c0acb85973e1e39703fb5746ed8",
+   "compare_gate": "PASS"
+  }
+ ]
+}
