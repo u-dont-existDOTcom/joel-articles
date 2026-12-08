@@ -66,5 +66,5 @@
 | 60 | Lingering Symptoms? | 587 | below High: [Human, Medium 2 High 598](https://www.pangram.com/history/2a288778-a55d-4b1a-8331-c06d98eeabe7) |
 | 61 | Get Mental-Health Help If: | 48 | under 50 words: Pangram's page takes 50 or more |
 | 62 | Off the Healing Treadmill | 598 | not checked whole |
-| 63 | Plan a Trip or Ceremony | 482 | not checked whole |
+| 63 | Plan a Trip or Ceremony | 504 | not checked whole |
 | 64 | Appendix: More Resources | 276 | not checked whole |

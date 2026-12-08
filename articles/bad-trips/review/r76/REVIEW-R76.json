@@ -1,0 +1,88 @@
+{
+ "format": "joel-suggestion-review-v1",
+ "review_id": "bad-trips-r76",
+ "title": "Bad Trips Guide, Round 76",
+ "intro": [
+  "Round 76 (2026-12-08). Your free check of draft B read [Human Written, 100%](https://www.pangram.com/feed/376136d6-cd77-4585-a3cd-30031f6d5f28). In the web app, two of my rewrites passed alone and in their section, and they are in: the opening of \"Plan a Trip or Ceremony\", now with the reason for planning the end ([Human, High 73 alone](https://www.pangram.com/history/d87ca5a2-9544-4cac-9fe3-bcaa3d5b26ae)), and \"The work is already done.\" joined to the sentence before it ([the section: Human, High 241](https://www.pangram.com/history/a9bd9874-3745-41fe-b932-0eaf7390e074)).",
+  "\"Who to Contact\" did not pass: by itself it reads AI in the web app in both my tries ([AI 84%](https://www.pangram.com/history/dbeafade-91cd-48b8-8a05-cbae68964041), [AI 83%](https://www.pangram.com/history/26c0eff8-9cc9-47b1-8c1c-591746b861fe)), though the whole check had read it Human. So the free check finds the places to work on, and the web app decides what goes in. [The lesson](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/docs/lessons/2026-12-08-2223-bad-trips.md). That section is the next work. There are no cards this round. [Your message with what each part did](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/humanize/h91-20261201/HIS-MESSAGE-20261208-2223.md)."
+ ],
+ "git_file": "articles/bad-trips/review/r76/REVIEW-R76.html",
+ "article": {
+  "file": "articles/bad-trips/review/r76/PAGE-R76.md",
+  "sha256": "11075ca14393afad0a41b14283ffad05757800d1db97642d647c944aac110f54"
+ },
+ "built": "2026-12-08",
+ "whole": {
+  "file": "articles/bad-trips/review/r76/PAGE-R76.md",
+  "sha256": "11075ca14393afad0a41b14283ffad05757800d1db97642d647c944aac110f54"
+ },
+ "links": {
+  "guide": "https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/GUIDE-SO-FAR.md",
+  "guide_label": "the guide as it stands",
+  "check": "https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/review/r76/REVIEW-R76.md",
+  "review": "https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/review/r76/REVIEW-R76.md"
+ },
+ "types": {
+  "plain": {
+   "label": "Said plainly",
+   "about": "AI lines said plainly, each with its reason, the way he fixes his own windows"
+  },
+  "structure": {
+   "label": "Structure",
+   "about": "how the quick version and the long version split the guide, and where a part goes"
+  },
+  "repeat": {
+   "label": "Said twice",
+   "about": "a point the guide already makes elsewhere: one copy goes, the other stays"
+  },
+  "safety": {
+   "label": "Safety in one place",
+   "about": "a caution or call-for-help line said in several places, or one that changes nothing a reader does"
+  },
+  "question": {
+   "label": "Your call",
+   "about": "something only you can decide or know"
+  },
+  "sense": {
+   "label": "Says what it means",
+   "about": "a term explained where it is first used, or a word that says what to do"
+  },
+  "belief": {
+   "label": "Your belief back",
+   "about": "a sentence of your post that said why, cut in an earlier round, put back where it bears on what the reader does"
+  },
+  "method": {
+   "label": "Your method where it is used",
+   "about": "a line the guide already has, put where the reader uses it in trouble (your METHOD-WHERE answer, round 28)"
+  },
+  "notes": {
+   "label": "Your notes, placed",
+   "about": "what you sent in a comment, put where it belongs in the guide, as you sent it"
+  },
+  "typo": {
+   "label": "Typo",
+   "about": "a word in your own paragraph spelled differently from how you spell it elsewhere, with the fix in place"
+  },
+  "boilerplate": {
+   "label": "Boilerplate",
+   "about": "standard advice a model added that carries none of your method and no safety point a reader needs, shown as the section would read without it (your round-32 note)"
+  },
+  "quiz": {
+   "label": "Quiz",
+   "about": "my reading of my own sentences, written before any Pangram check, for you to score (your suggestion of 2026-11-21)"
+  },
+  "addressee": {
+   "label": "Who is \"you\"?",
+   "about": "a line that turns from the one tripping to the one helping, or back, inside a section that speaks to the other (your note of 2026-12-07)"
+  },
+  "answer": {
+   "label": "Your answer, written in",
+   "about": "what you told me in chat, fitted into the paragraph it belongs to and already in the guide: say if anything is off"
+  },
+  "teach": {
+   "label": "Teach me",
+   "about": "a paragraph that reads AI in every wording I tried, whose shape many stuck paragraphs share: how you would say it teaches me how to say them (you asked for these on 2026-11-07)"
+  }
+ },
+ "suggestions": []
+}

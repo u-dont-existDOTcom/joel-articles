@@ -977,12 +977,13 @@ How many Pangram checks to spend and which way to run them.
 - **Rule:** A whole article, or half of one, is checked through a temporary Substack draft that he runs his Pangram extension on. The paid routes take sections of about five or six paragraphs at most.
 - **Why:** Joel, saved preference: "that should be done the free way to not waste my pangram credits" and "we don't do whole article checks with pangram GUI ... you can do a section check in the GUI tho, like 5-6 paragraphs or so"
 - **Also:** Sections checked one after another add up to the article. A sweep whose words together come to half the article or more is told to him first with its cost in credits, and he picks the route: the free one, or the web app. The bad trips guide has 46 sections with no check of them whole, about 13,000 words and so about 130 credits (lesson bad-trips-2026-12-08o).
+- **Also:** The free whole check finds the passages to work on; it does not clear them. Its windows run to hundreds or thousands of words, so a few AI sentences inside one barely move it: draft B read Human 100% with my "Who to Contact" rewrites inside Human High windows of 213 and 1,739 words, and the web app read the same section by itself AI 84% (https://www.pangram.com/history/dbeafade-91cd-48b8-8a05-cbae68964041). A change goes in only after its own check, High alone and in its section (lesson bad-trips-2026-12-08v).
 - **Checked by:** the record of Pangram checks warns just over that size and blocks half an article or more.
 - **Stages:** check
 - **Links:** goes with R-preview-link; goes with R-run-own-checks
 - **Replaces:** audit card C07; gate E218; his saved preferences; the 1,200-word refusal
 - **Status:** active
-- **Record:** 2026-11-28, audit card C07, approved. 2026-12-08, lesson bad-trips-2026-12-08o.
+- **Record:** 2026-11-28, audit card C07, approved. 2026-12-08, lesson bad-trips-2026-12-08o. 2026-12-08, lesson bad-trips-2026-12-08v (a free whole check finds, it does not clear).
 
 #### R-preview-link | For a Substack check, he gets a link he only has to open
 - **Rule:** The lane makes the temporary draft's secret preview link itself and gives it to him with whatever he needs to use it, so all he does is open it and run the check. Once the results are recorded, the lane deletes the drafts it made and says so.
