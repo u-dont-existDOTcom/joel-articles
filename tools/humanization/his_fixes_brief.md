@@ -586,6 +586,27 @@ that still reads the first way.
    calm adult" can't become the crowd the paragraph warns about) read Human High in place, though still AI by
    themselves (articles/bad-trips/humanize/h91-20261201/RESULTS-H113.md).
 
+53. **A general statement where he says what the reader feels; a reminder the next sentence makes.** In advice to a
+   reader in trouble, my sentences had an abstract thing or a staged bystander as their subject: "Alone, a frightened
+   or dead-certain mind tends to just keep circling the same thought." and "A whole group of people isn't the answer
+   either, since you usually end up with somebody explaining what it all means while somebody else panics along with
+   you." His (2026-12-08; the section Human High 288 in one window, where mine read AI 100% by itself): "It's when
+   you're alone that you tend to be more vulnerable to fear or "inescapable conclusions."" and "And when there's a whole
+   group of people you can ironically feel alone in a crowd, or stuck with the loudest people by your side." The reader
+   is the subject, and the sentence says what it is like for them. He cut "Just keep in mind that one person can only
+   handle so much.", which the next sentence ("If the anchor is getting worn out ...") makes anyway, said "a calm
+   person" for "one calm person", and shortened a bracket of mine to what he knows ("but failing that, a voice on the
+   phone can work" for "but on the phone can work too if nobody calm lives close enough to come over"). In a script the
+   reader sends to a friend, he wrote from both ends: what the friend needs to hear ("You don't need special training
+   ... just please stay with me for a bit"), then each thing asked after the sender's reason for it ("My mind is going
+   too fast, so please speak slowly"); and where a request could not work as written ("remind me where I am", to
+   someone on the phone), he replaced it ("Remind me to breathe") where I had patched it with blanks to fill in. Mark
+   each sentence of advice whose subject is a mind, a feeling, a group or "somebody" where the reader could be the
+   subject; each reminder or summing-up the sentence after it makes; and each request or instruction that has been
+   patched to work instead of replaced. Put back one at a time, each of my general sentences read High inside his
+   paragraph: no one sentence is the tell, and a paragraph needs at least one sentence only he would write
+   (articles/bad-trips/humanize/h91-20261201/RESULTS-H114.md).
+
 When the text is a rewrite of another, also mark every detail, reason or line it adds that the text it rewrites and its
 section don't already hold (lesson romance-2026-11-22f: a blind rewrite added "my month with a bad knee", a month he never
 gave; his rule: "don't confabulate things about my life").

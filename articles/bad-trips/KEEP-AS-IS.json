@@ -319,11 +319,11 @@
   {
    "id": "K33",
    "kind": "voice",
-   "quote": "Script for the person in the altered state:",
-   "what": "The label above the anchor script (B257). It is his own line from the published post (master.md), not mine to rewrite, and a Pangram reading of eight words that are a label decides nothing (his own rule, 2026-11-28 15:23 UTC: a Medium window that is \"just a heading or a word or phrase\" needn't hold a paragraph out). Recorded here in turn 94 after turn 92 found it still listed as work left.",
-   "joel": "his own text in the published post, 2026-10-03 version (articles/bad-trips/master.md)",
-   "when": "2026-10-03 (the post as imported 2026-11-03)",
-   "where": "master.md, Get One Human Anchor",
+   "quote": "This is a script that you can use if you're in an altered state and need someone to help:",
+   "what": "The sentence above the anchor script (B257). His own, twice over: until 2026-12-08 it was the published post's label, \"Script for the person in the altered state:\"; in his version of the whole section (round 69, card ANCHOR-TEACH) he replaced it with this sentence, which speaks to the one tripping. Not mine to rewrite.",
+   "joel": "his own version of the section, round 69 (review/r69/ANSWERS-R69-20261208-0020.json), checked by him with the script: Human High 85 (https://www.pangram.com/history/f921c9c3-c131-4295-986b-aad8dae79aeb)",
+   "when": "2026-12-08 00:20 local",
+   "where": "round 69, card ANCHOR-TEACH (his version)",
    "basis": "his own words"
   }
  ],
@@ -524,6 +524,15 @@
    "joel": "1. cut if duplicate stuff yeah.",
    "when": "2026-12-01 16:14 UTC",
    "where": "his message (humanize/h91-20261201/HIS-MESSAGE-20261201-1614.md), answering turn 84's question on OWNER-QUESTIONS.md",
+   "basis": "his answer"
+  },
+  {
+   "id": "C23",
+   "quote": "I find that a number of my remedies",
+   "what": "his paragraph at the top of Too Intense? Stabilizers (T112-STAB, his round-67 note on which remedies suit which substances), cut on his word once the chapter's order says it: the remedies that work with most substances first, then his lead-in before the rest",
+   "joel": "yes i want as much as possible said once... perhaps instead of this paragraph, we could simply list the remedies that work more universally first, then have a sentence before the rest explaining that the following remedies work best with ayahuasca dmt, 5-meo-dmt. loveyhausca",
+   "when": "2026-12-07 22:31 local (round 68, REMEDY-NOTE); the order approved 2026-12-07 23:25 UTC (round 69, STAB-ORDER)",
+   "where": "review/r68/ANSWERS-R68-20261207-2231.json and review/r69/ANSWERS-R69-20261208-0020.json",
    "basis": "his answer"
   }
  ]

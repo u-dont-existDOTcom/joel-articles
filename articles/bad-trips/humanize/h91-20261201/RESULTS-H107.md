@@ -101,3 +101,12 @@ He confirmed the reading in section 2 ("11a yes exactly ... not just labeling st
 | 4, 7, 8, 9, 12, 14 | Open, mine to rework, in the order of section 6. |
 
 [Turn 113's checks](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/humanize/h91-20261201/RESULTS-H113.md).
+
+## 10. Fates, turn 114
+
+| Row | Fate |
+| --- | --- |
+| 5, "fatigue or logistics" in Get One Human Anchor | Done: his own version of the section keeps "If the anchor is getting worn out or has too much else to deal with". The section reads [Human, High 288 in one window](https://www.pangram.com/history/7369e921-150f-4383-a64f-d1a917a95984). |
+| 6, Helping? Anchor, Not Guru | Two more tries, AI 87% and 86% ([checks](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/humanize/h91-20261201/RESULTS-H114.md)); on round 70's card HELPER-TEACH for his version. |
+| 4, 7, 8, 9, 12, 14 | Open, mine to rework, in the order of section 6. |
+

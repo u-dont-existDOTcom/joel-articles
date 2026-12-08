@@ -122,6 +122,26 @@
   },
   {
    "level": 3,
+   "text": "DMSO",
+   "anchor": "dmso"
+  },
+  {
+   "level": 3,
+   "text": "Syrian Rue Oil: Gentler",
+   "anchor": "syrian-rue-oil-gentler"
+  },
+  {
+   "level": 3,
+   "text": "Ocean Water Calms",
+   "anchor": "ocean-water-calms"
+  },
+  {
+   "level": 3,
+   "text": "Shungite, Holy Water",
+   "anchor": "shungite-holy-water"
+  },
+  {
+   "level": 3,
    "text": "Metta Sniffer: Chill Love 🫶🏿",
    "anchor": "metta-sniffer-chill-love"
   },
@@ -149,26 +169,6 @@
    "level": 3,
    "text": "Lime or EOs for Calm",
    "anchor": "lime-or-eos-for-calm"
-  },
-  {
-   "level": 3,
-   "text": "DMSO",
-   "anchor": "dmso"
-  },
-  {
-   "level": 3,
-   "text": "Syrian Rue Oil: Gentler",
-   "anchor": "syrian-rue-oil-gentler"
-  },
-  {
-   "level": 3,
-   "text": "Ocean Water Calms",
-   "anchor": "ocean-water-calms"
-  },
-  {
-   "level": 3,
-   "text": "Shungite, Holy Water",
-   "anchor": "shungite-holy-water"
   },
   {
    "level": 2,
@@ -562,60 +562,6 @@
    "href": "#§zeocharge-and-ferment"
   },
   {
-   "in": "Too Intense? Stabilizers",
-   "block": "T112-STAB",
-   "text": "creatine",
-   "href": "#§creatine-for-brain-and-bliss"
-  },
-  {
-   "in": "Too Intense? Stabilizers",
-   "block": "T112-STAB",
-   "text": "B-12",
-   "href": "#§methyl-b12-for-clarity"
-  },
-  {
-   "in": "Too Intense? Stabilizers",
-   "block": "T112-STAB",
-   "text": "humic/fulvic acid",
-   "href": "#§humic-acid-for-the-brain"
-  },
-  {
-   "in": "Too Intense? Stabilizers",
-   "block": "T112-STAB",
-   "text": "DMSO",
-   "href": "#§dmso"
-  },
-  {
-   "in": "Too Intense? Stabilizers",
-   "block": "T112-STAB",
-   "text": "ocean water",
-   "href": "#§ocean-water-calms"
-  },
-  {
-   "in": "Too Intense? Stabilizers",
-   "block": "T112-STAB",
-   "text": "beach morning glory",
-   "href": "#§beach-morning-glory"
-  },
-  {
-   "in": "Too Intense? Stabilizers",
-   "block": "T112-STAB",
-   "text": "CBD isolate",
-   "href": "#§cbd-isolate-simplest"
-  },
-  {
-   "in": "Too Intense? Stabilizers",
-   "block": "T112-STAB",
-   "text": "Metta Sniffer",
-   "href": "#§metta-sniffer-chill-love"
-  },
-  {
-   "in": "Lime or EOs for Calm",
-   "block": "R30-OILS2",
-   "text": "Metta NMT sniffer",
-   "href": "#§metta-sniffer-chill-love"
-  },
-  {
    "in": "DMSO",
    "block": "B201",
    "text": "holy water",
@@ -626,6 +572,18 @@
    "block": "B207",
    "text": "Active Seizure",
    "href": "#§active-seizure"
+  },
+  {
+   "in": "Shungite, Holy Water",
+   "block": "T114-LEAD",
+   "text": "Metta Sniffer",
+   "href": "#§metta-sniffer-chill-love"
+  },
+  {
+   "in": "Lime or EOs for Calm",
+   "block": "R30-OILS2",
+   "text": "Metta NMT sniffer",
+   "href": "#§metta-sniffer-chill-love"
   },
   {
    "in": "Beach Morning Glory",
@@ -668,6 +626,12 @@
    "block": "B308",
    "text": "Get One Human Anchor",
    "href": "#§get-one-human-anchor"
+  },
+  {
+   "in": "Get One Human Anchor",
+   "block": "B255",
+   "text": "Who to Contact",
+   "href": "#§who-to-contact"
   },
   {
    "in": "Alone at 3 in the Morning",

@@ -1,19 +1,18 @@
 # What is left (as of the ledger's last result): the guide's blocks below Human High or with no check of their words
 
-235 blocks of 8 words or more; 6 left.
+235 blocks of 8 words or more; 5 left.
 
-**The count is too low.** It goes by each block's own checks, and a section whose blocks all passed alone may never have been checked whole (lesson bad-trips-2026-12-06k). Sections known to read AI as a whole, as the guide has them: "Get One Human Anchor" ([AI 100%](https://www.pangram.com/history/d4b1b69f-69a8-4ba6-b1a0-5d796b174818) by itself, and [AI 71%](https://www.pangram.com/history/a6a12395-3fd2-4a53-b754-3894939c3cc8) with his "Alone at 3 in the Morning" after it, whose start it pulls into an AI window; my sixth try reads [Human in place](https://www.pangram.com/history/9d330ba2-2dd5-44c9-bb28-b9c86833f93b) and [AI by itself](https://www.pangram.com/history/3d94dfab-74df-495f-9e7e-2b391ece72bb), so it is with him on round 69's card ANCHOR-TEACH), "Helping? Anchor, Not Guru" ([AI 100%](https://www.pangram.com/history/b5807ffd-8fe9-47d4-abc9-c2cff0e98fd5)) and "Dealing With Sorrow" ([AI 79%](https://www.pangram.com/history/1e572807-d21c-4e94-94c3-a2a07dd7eb97), every paragraph passed alone). Not in the list below and still work: the two paragraphs of "Get One Human Anchor" (B254, B255), which passed alone in November and read AI in the section now; the framing paragraph for the two readers, in as he approved it, reads Medium on my two sentences ([check](https://www.pangram.com/history/b80429d2-2bef-4e87-b4ad-548ee30479cb)); two paragraphs of "CBD Isolate: Simplest" read Medium in the section's opening ([check](https://www.pangram.com/history/6f6e0242-bada-4a11-a958-1b11752931d1)). Fixed in turn 113, by him: "Alone at 3 in the Morning" is his own version and reads [Human, High 184 in one window](https://www.pangram.com/history/8b0857ba-eb22-48bb-9859-1876015410bc). The read of the whole guide for generic lines, with each finding's fate: [the turn-107 results page](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/humanize/h91-20261201/RESULTS-H107.md). The read for who "you" is: [the turn-109 results page](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/humanize/h91-20261201/RESULTS-H109.md).
+**The count is too low.** It goes by each block's own checks, and a section whose blocks all passed alone may never have been checked whole (lesson bad-trips-2026-12-06k). Sections known to read AI as a whole, as the guide has them: "Helping? Anchor, Not Guru" ([AI 100%](https://www.pangram.com/history/b5807ffd-8fe9-47d4-abc9-c2cff0e98fd5); two more tries in turn 114 read [AI 87%](https://www.pangram.com/history/01759dd6-2dd7-48cb-8dbf-11c9778205b5) and [AI 86%](https://www.pangram.com/history/90f45cb5-fc14-485c-9713-f4501ca5e693), so it is with him on round 70's card HELPER-TEACH) and "Dealing With Sorrow" ([AI 79%](https://www.pangram.com/history/1e572807-d21c-4e94-94c3-a2a07dd7eb97), every paragraph passed alone). Not in the list below and still work: the first paragraph of "Helping? Anchor, Not Guru" (B280), which reads High alone and AI in its section; the framing paragraph for the two readers, in as he approved it, reads Medium on my two sentences ([check](https://www.pangram.com/history/b80429d2-2bef-4e87-b4ad-548ee30479cb)). Fixed in turn 114: "Get One Human Anchor" is his own version and reads [Human, High 288 in one window](https://www.pangram.com/history/7369e921-150f-4383-a64f-d1a917a95984), and [High 472](https://www.pangram.com/history/a5131035-6b53-4492-bed6-5959331548c4) with "Alone at 3 in the Morning" after it; "Too Intense? Stabilizers" is in his order, and its opening, the CBD isolate section, reads [High 423 in one window](https://www.pangram.com/history/e453fb98-2607-4c61-be78-2818e1a1898d) with the iboga paragraph ending on his own words (its two Medium paragraphs of turn 112 read High there). The read of the whole guide for generic lines, with each finding's fate: [the turn-107 results page](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/humanize/h91-20261201/RESULTS-H107.md). The read for who "you" is: [the turn-109 results page](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/humanize/h91-20261201/RESULTS-H109.md).
 
 | Block | Section | Words | Why | Latest reading | Lineage | Keeps his words |
 |---|---|---|---|---|---|---|
-| B258 | Get One Human Anchor | 42 | AI window | AI-Generated High 153 | bad-trips Get One Human Anchor: the two paragraphs merged in |  |
 | B282 | What to Do and Say | 41 | AI window | AI-Generated High 10; AI-Generated Medium 4; AI-Generated High 22; AI-Generated  | bad-trips What to Do and Say: B282 as the guide has it (h94) | t16-room-cuts, t17-room-cut |
 | B82 | Helping? Anchor, Not Guru | 32 | AI window | AI-Generated Low 12; AI-Generated High 22; AI-Generated Low 28 | bad-trips Helping? Anchor, Not Guru: his last paragraph with |  |
 | R27-PFA2 | The First Five Minutes | 54 | AI window | AI-Generated High 56 | bad-trips The First Five Minutes: R27-PFA2 as the guide has  | r24-his-versions, r27-his-versions |
 | R37-CHEST-2 | Chest Pain and Injury | 25 | Medium window | Human High 51; Human Medium 11; Human High 58 | bad-trips Chest Pain and Injury: the last three blocks with  | t110-chest-approved |
 | R37-CHEST-LIST | Chest Pain and Injury | 57 | Medium window | Human High 51; Human Medium 11; Human High 59 | bad-trips Chest Pain and Injury: the last three blocks as th | r37-teach-chest |
 
-## His own words, not work left (39 blocks)
+## His own words, not work left (41 blocks)
 
 Locked by an applied owner edit or the keep-as-is list: these stay as they are, whatever they read.
 
@@ -27,7 +26,9 @@ Locked by an applied owner edit or the keep-as-is list: these stay as they are, 
 | B231 | Tripsitting Yourself or Others | 19 | K1 |
 | B236 | The First Five Minutes | 107 | r44-confront-his |
 | B242 | The First Five Minutes | 34 | r24-his-versions |
-| B257 | Get One Human Anchor | 8 | K33 |
+| B254 | Get One Human Anchor | 73 | t114-anchor-his |
+| B257 | Get One Human Anchor | 19 | t114-anchor-his |
+| B258 | Get One Human Anchor | 67 | t114-anchor-his |
 | B264b | Who to Contact | 16 | t93-contact-list-his |
 | B286 | When Talk Turns to Harm | 95 | r45-harm-his |
 | B295 | Grounding Menu | 15 | r27-his-versions |

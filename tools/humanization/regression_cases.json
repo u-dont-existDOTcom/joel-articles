@@ -614,6 +614,74 @@
    "replays": [],
    "status": "open",
    "closes_when": "a fresh writer, given the lessons and his fixes brief without this section's fix, edits the before so it reads Human High by itself in Pangram, keeping the lamp, the keys, the note, the call for help and the script, and adding nothing about the author's life"
+  },
+  {
+   "id": "bad-trips-anchor-section-20261208",
+   "kind": "advice to a reader in trouble with general statements as its sentences (a mind, a group, somebody), a reminder the next sentence makes, and a script patched to work; my sixth try, already made with his lesson of the day before, AI 100% by itself",
+   "lane": "bad-trips",
+   "article": "bad-trips",
+   "paragraph": "Get One Human Anchor (two paragraphs, the line above the script, the script)",
+   "his_words": "first para ... 2nd para ... 1st and 2nd together human high also ... 3rd para (his four checks, with his own version of the section; no other comment)",
+   "his_words_at": "2026-12-08 00:20 UTC",
+   "his_words_file": "articles/bad-trips/humanize/h91-20261201/HIS-MESSAGE-20261208-0020.md",
+   "same_kind_before": [
+    "bad-trips-alone-3am-therapy-speak-20261207"
+   ],
+   "context": "The section tells someone tripping too hard to get one calm person to stay with them, and gives a script to send that person. His next section, Alone at 3 in the Morning, is for when nobody is around; Who to Contact lists the phone lines. The before is my sixth try, which read Human High with his next section after it and AI by itself.",
+   "before": "## Get One Human Anchor\n\nWhen things get too intense, it usually helps a lot to have one calm person with you (in the room is best, but on the phone can work too if nobody calm lives close enough to come over). Alone, a frightened or dead-certain mind tends to just keep circling the same thought. A whole group of people isn't the answer either, since you usually end up with somebody explaining what it all means while somebody else panics along with you.\n\nSo have one calm person be the anchor and take the lead (ideally whoever is calmest, which isn't always the one who knows the most about psychedelics). Just keep in mind that one person can only handle so much. If the anchor is getting worn out or has too much else to deal with, it's time to bring in one more calm adult to back them up (just one more though, or you're back to the crowd problem), or a crisis professional, which in practice mostly means one of the phone lines under Who to Contact. And if they can't keep everyone from getting hurt, or there's any risk of violence or self-harm, don't wait until they're worn out to get that help.\n\nScript for the person in the altered state:\n\n> I'm in an intense psychedelic or altered state and I need some help calming down (I took ___ and I'm at ___). I don't need you to solve my life, even if I start begging you to. Please just stay with me (on the phone is fine) and speak slowly, since I can't follow much right now. Remind me where I am, even if I keep asking, and help me not make any big decisions until tomorrow.",
+   "before_check": "https://www.pangram.com/history/3d94dfab-74df-495f-9e7e-2b391ece72bb",
+   "before_result": "AI Generated 100% by itself: every window AI (with his next section after it, Human: High 286, Medium 20, High 184, https://www.pangram.com/history/9d330ba2-2dd5-44c9-bb28-b9c86833f93b)",
+   "after": "## Get One Human Anchor\n\nWhen things get too intense, it usually helps a lot to have a calm person with you (in the room is best, but failing that, a voice on the phone can work). It's when you're alone that you tend to be more vulnerable to fear or \"inescapable conclusions.\" And when there's a whole group of people you can ironically feel alone in a crowd, or stuck with the loudest people by your side.\n\nSo have one calm person be the anchor and take the lead (ideally whoever is calmest, which isn't always the one who knows the most about psychedelics). If the anchor is getting worn out or has too much else to deal with, it's time to bring in one more calm adult to back them up (just one more though, or you're back to the crowd problem), or a crisis professional, which in practice mostly means one of the phone lines under Who to Contact. And if they can't keep everyone from getting hurt, or there's any risk of violence or self-harm, don't wait until they're worn out to get that help.\n\nThis is a script that you can use if you're in an altered state and need someone to help:\n\n> \"Hi! I'm in an intense altered state at the moment, and I need someone calm to help me ground and regulate myself. You don't need special training, and I'm not asking you to solve my life, just please stay with me for a bit. My mind is going too fast, so please speak slowly. Remind me to breathe, and help me not make any drastic decisions.\"",
+   "after_check": "https://www.pangram.com/history/7369e921-150f-4383-a64f-d1a917a95984",
+   "after_result": "Human Written: Human High 288 in one window (with his next section after it, High 472, https://www.pangram.com/history/a5131035-6b53-4492-bed6-5959331548c4; his own checks of the parts, https://www.pangram.com/history/cf155377-07c2-4eb3-b148-72c8d154d855, https://www.pangram.com/history/0676f028-2ff5-4208-bb14-d4a6afeb5414, https://www.pangram.com/history/53be79a1-2bb3-4bf0-8c61-d245922d2ccf, https://www.pangram.com/history/f921c9c3-c131-4295-986b-aad8dae79aeb)",
+   "lint": {},
+   "minimal_pairs": [
+    {
+     "key": "mpP2",
+     "what": "his second paragraph with the one sentence he cut put back (\"Just keep in mind that one person can only handle so much.\"), by itself",
+     "check": "https://www.pangram.com/history/6485b4fa-2f2d-4794-99ef-7edb2521cd12",
+     "headline": "Human Written",
+     "windows": "Human High 28; Human Medium 12 (the sentence put back); Human High 91"
+    },
+    {
+     "key": "mpP1s2",
+     "what": "his first paragraph with my \"Alone, a frightened or dead-certain mind tends to just keep circling the same thought.\" in place of his second sentence, by itself",
+     "check": "https://www.pangram.com/history/93aa7882-b587-422f-9951-fff1d3c2b227",
+     "headline": "Human Written",
+     "windows": "Human High 73"
+    },
+    {
+     "key": "mpP1s3",
+     "what": "his first paragraph with my \"A whole group of people isn't the answer either, since you usually end up with somebody explaining ...\" in place of his third sentence, by itself",
+     "check": "https://www.pangram.com/history/d8af0d60-44e0-4373-8be9-b9bf3584e4bc",
+     "headline": "Human Written",
+     "windows": "Human High 79"
+    },
+    {
+     "key": "anchH2S",
+     "what": "mine: the old label and my script, without the paragraphs",
+     "check": "https://www.pangram.com/history/f86da45b-ccc3-4450-a4ea-c9e9055d2a66",
+     "headline": "AI Generated",
+     "windows": "AI-Generated High 89"
+    },
+    {
+     "key": "anchH2P",
+     "what": "mine: the heading and my two paragraphs, without the script",
+     "check": "https://www.pangram.com/history/023b3f86-ab6d-4251-a1be-bf795b98c4ba",
+     "headline": "AI Detected",
+     "windows": "Human Low 42; AI-Generated Low 15; AI-Generated Medium 29; AI-Generated Low 40; AI-Generated High 59; AI-Generated Medium 32"
+    }
+   ],
+   "findings": [
+    "He kept my second paragraph but for one sentence, a reminder the sentence after it makes anyway; put back, that sentence sits by itself at Medium (mpP2). My forecast had named it as a tell and I had kept it.",
+    "In the first paragraph he kept my opening and replaced two general statements with what the reader feels. Each of mine reads High when it is the only one of mine in his paragraph (mpP1s2, mpP1s3): no one sentence was the tell.",
+    "The script was the part of mine that read worst by itself (AI High 89). His is written from both ends: what the friend needs to hear, then each request after the sender's reason; the request that can't work on the phone is replaced, where I had patched it with blanks.",
+    "My card had said I could find no more AI tells; my own forecasts named seven phrases still in its text, and he cut or replaced four of them (tools/humanization/named_tells.py now checks this).",
+    "No blind replay has been run: the lane starts no agents unless he asks (promise 37 of articles/bad-trips/PROMISES.md)."
+   ],
+   "replays": [],
+   "status": "open",
+   "closes_when": "a fresh writer, given the lessons and his fixes brief without this section's fix, edits the before so it reads Human High by itself in Pangram, keeping the anchor, the backup, the help without waiting when someone could get hurt, and a script a friend can act on, and adding nothing about the author's life"
   }
  ]
 }
