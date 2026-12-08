@@ -1,0 +1,35 @@
+{
+ "nSalt": {
+  "trail": "x1208g; narrowing before the part's second try (tShield3 7493bf8b: opening AI High 89, corticosteroid sentence Medium 31, agmatine dose Low 44)",
+  "scope": "pair",
+  "lineage": "neuro-de-armoring/SHIELD-SALT-X1208B",
+  "name": "my salt line v6 with his whole Science paragraph",
+  "text": "If you're in Crisis Mode, on Strategy A (BHB salts and a low-sugar diet), don't add any extra salt to your food, but eat more potassium.\n\nThe Science: When you're following Strategy A, the BHB salts you consume will bring their own sodium, which can push your blood pressure up, and so it makes sense to balance that additional sodium impact on your pressure by eating more potassium (Aburto, et al, 2013). Potassium also helps your brain, as evidenced by one diet trial that showed people who ate more potassium and less sodium ended up in a slightly better mood and less tired (Torres, et al, 2008). Thinking and memory tend to be better with more potassium as well, as shown in the Na, et al, 2022 diet study that followed 4,213 Chinese adults over 50. Potassium can even ease the mood and behavior problems brought on by corticosteroid drugs, which act like the stress hormone cortisol that we've been trying to reduce with this protocol. That was shown by Pariury, et al, in 2019, in a study of children with leukemia (13 out of 16 showed improvement). This lines up with folks online, who say potassium helped them feel emotions again, or tie their panic attacks to low potassium.",
+  "chance": 0.6,
+  "tells": "the colon that pointed at a label the post had, \"you'll want to\" (a coach phrase)",
+  "humanized": "the instruction said plainly, ending on a period; where the salt would go said (\"to your food\")",
+  "diagnosis": "its five earlier tries read Human High in pairs; at the part scale the opening window (headings, this line, his Science opening) reads AI High though the same 89 words read High alone (mpL)"
+ },
+ "nCort": {
+  "trail": "x1208g; narrowing before the part's second try (tShield3 7493bf8b: opening AI High 89, corticosteroid sentence Medium 31, agmatine dose Low 44)",
+  "scope": "paragraph",
+  "lineage": "neuro-de-armoring/SHIELD-CORT-HIS-X1208G",
+  "name": "his Science paragraph with my suggestion for his corticosteroid sentence (for his card)",
+  "text": "The Science: When you're following Strategy A, the BHB salts you consume will bring their own sodium, which can push your blood pressure up, and so it makes sense to balance that additional sodium impact on your pressure by eating more potassium (Aburto, et al, 2013). Potassium also helps your brain, as evidenced by one diet trial that showed people who ate more potassium and less sodium ended up in a slightly better mood and less tired (Torres, et al, 2008). Thinking and memory tend to be better with more potassium as well, as shown in the Na, et al, 2022 diet study that followed 4,213 Chinese adults over 50. Potassium can even ease the mood and behavior problems that come with corticosteroid drugs. Those drugs act like the stress hormone cortisol that we've been trying to reduce with this protocol. That was shown by Pariury, et al, in 2019, in a study of children with leukemia (13 out of 16 showed improvement). This lines up with folks online, who say potassium helped them feel emotions again, or tie their panic attacks to low potassium.",
+  "chance": 0.6,
+  "tells": "three clauses nested one in the next",
+  "humanized": "the sentence split in two after \"drugs\"; his tie to the protocol word for word",
+  "unchanged": "his Science paragraph (his f5a583af) but for that sentence"
+ },
+ "nAgm": {
+  "trail": "x1208g; narrowing before the part's second try (tShield3 7493bf8b: opening AI High 89, corticosteroid sentence Medium 31, agmatine dose Low 44)",
+  "scope": "paragraph",
+  "lineage": "neuro-de-armoring/SHIELD-DOSE-HIS-X1208G",
+  "name": "his agmatine paragraph with my suggestion for its dose sentence (for his card)",
+  "text": "Agmatine Sulfate (Optional Trial): Try agmatine when your brain is experiencing the hot, itchy, over-reactive kind of storm described in The Governor section. This supplement may be especially helpful for alleviating rumination or compulsions, or if you have nerve pain or inflammation in your body. I'd start with 250–500mg in the morning or early afternoon for 3 days, and if it clearly cools that hot, reactive feeling down, 500mg once or twice a day can do more, but I wouldn't go above that.",
+  "chance": 0.6,
+  "tells": "the dose as an order (\"Start with\") and a permission (\"you can get more benefit by going up to\"), his way 58",
+  "humanized": "said as his own advice (\"I'd start with\", as in his zinc and L-serine lines); every number and the cap kept",
+  "unchanged": "his agmatine paragraph (cc8635db) but for that sentence"
+ }
+}

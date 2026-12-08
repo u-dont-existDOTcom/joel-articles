@@ -1,0 +1,38 @@
+{
+ "mpA": {
+  "scope": "pair",
+  "trail": "x1208g; minimal pairs on the part's opening window (AI High 81 in 8a75ad4f, High 199 in x1208e)",
+  "decides": "whether the headings, my salt line or his Science opening carry the opening window's AI reading",
+  "lineage": "neuro-de-armoring/SHIELD-OPEN-MPA-X1208G",
+  "name": "the opening window as the part cut it: both headings, my salt line, his Science's first sentence",
+  "text": "## Part 3: THE SHIELD (Flu-Proofing & Voltage Control)\n\n### 1. Electrolytes (Choose Your Path)\n\nIf you're in Crisis Mode, on Strategy A (BHB salts and a low-sugar diet), don't add any extra salt, but you'll want to eat more potassium:\n\nThe Science: When you're following Strategy A, the BHB salts you consume will bring their own sodium, which can push your blood pressure up, and so it makes sense to balance that additional sodium impact on your pressure by eating more potassium (Aburto, et al, 2013).",
+  "chance": 0.3,
+  "tells": "the window read AI High in 8a75ad4f: the two headings in the post's label style (\"THE SHIELD (Flu-Proofing & Voltage Control)\", \"Electrolytes (Choose Your Path)\"), my salt line's \"If you're in Crisis Mode, on Strategy A (...),\" frame and its colon",
+  "humanized": "no new pass: every line as it stands in the article (db53f64b): the headings as published, my salt line from x1208c (dbb2ab33, its humanizing there), his Science as he wrote it (f5a583af); a minimal pair taken from the part",
+  "unchanged": "HUMANIZED-SO-FAR.md db53f64b, Part 3 opening"
+ },
+ "mpB": {
+  "scope": "pair",
+  "trail": "x1208g; minimal pairs on the part's opening window (AI High 81 in 8a75ad4f, High 199 in x1208e)",
+  "decides": "whether the headings, my salt line or his Science opening carry the opening window's AI reading",
+  "lineage": "neuro-de-armoring/SHIELD-OPEN-MPB-X1208G",
+  "name": "the same without the headings: my salt line and his Science's first sentence",
+  "text": "If you're in Crisis Mode, on Strategy A (BHB salts and a low-sugar diet), don't add any extra salt, but you'll want to eat more potassium:\n\nThe Science: When you're following Strategy A, the BHB salts you consume will bring their own sodium, which can push your blood pressure up, and so it makes sense to balance that additional sodium impact on your pressure by eating more potassium (Aburto, et al, 2013).",
+  "chance": 0.55,
+  "tells": "the salt line's frame and colon (it read High in five pairs with his whole Science paragraph)",
+  "humanized": "no new pass: every line as it stands in the article (db53f64b): the headings as published, my salt line from x1208c (dbb2ab33, its humanizing there), his Science as he wrote it (f5a583af); a minimal pair taken from the part",
+  "unchanged": "HUMANIZED-SO-FAR.md db53f64b, Part 3 opening"
+ },
+ "mpC": {
+  "scope": "pair",
+  "trail": "x1208g; minimal pairs on the part's opening window (AI High 81 in 8a75ad4f, High 199 in x1208e)",
+  "decides": "whether the headings, my salt line or his Science opening carry the opening window's AI reading",
+  "lineage": "neuro-de-armoring/SHIELD-OPEN-MPC-X1208G",
+  "name": "the same without my salt line: both headings and his Science's first sentence",
+  "text": "## Part 3: THE SHIELD (Flu-Proofing & Voltage Control)\n\n### 1. Electrolytes (Choose Your Path)\n\nThe Science: When you're following Strategy A, the BHB salts you consume will bring their own sodium, which can push your blood pressure up, and so it makes sense to balance that additional sodium impact on your pressure by eating more potassium (Aburto, et al, 2013).",
+  "chance": 0.45,
+  "tells": "the two headings in the post's label style",
+  "humanized": "no new pass: every line as it stands in the article (db53f64b): the headings as published, my salt line from x1208c (dbb2ab33, its humanizing there), his Science as he wrote it (f5a583af); a minimal pair taken from the part",
+  "unchanged": "HUMANIZED-SO-FAR.md db53f64b, Part 3 opening"
+ }
+}

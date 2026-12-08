@@ -1,0 +1,35 @@
+[
+ {
+  "key": "mpA",
+  "name": "the opening window as the part cut it: both headings, my salt line, his Science's first sentence",
+  "lineage": "neuro-de-armoring/SHIELD-OPEN-MPA-X1208G",
+  "scope": "pair",
+  "words": 87,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "7539f4b8fa16bc55bf20927077b1298cb8cd74a1f707d400caa536d8e38d06a7"
+ },
+ {
+  "key": "mpB",
+  "name": "the same without the headings: my salt line and his Science's first sentence",
+  "lineage": "neuro-de-armoring/SHIELD-OPEN-MPB-X1208G",
+  "scope": "pair",
+  "words": 72,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "see the ledger record",
+  "sha256": "1b9bdfa3c965093bb9fb6c59572b4223bd8b20dc829aee15f378f7982ae5d5e3"
+ },
+ {
+  "key": "mpC",
+  "name": "the same without my salt line: both headings and his Science's first sentence",
+  "lineage": "neuro-de-armoring/SHIELD-OPEN-MPC-X1208G",
+  "scope": "pair",
+  "words": 61,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "ed6f3611056645b5fe40f7862b86e85849ea9b7764d10958c548fc42d55df438"
+ }
+]

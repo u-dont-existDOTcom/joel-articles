@@ -3315,6 +3315,37 @@
     }
    ],
    "recorded_utc": "2026-12-08T14:28Z"
+  },
+  {
+   "turn": "2026-12-08T14:59Z",
+   "lines_of_work": [
+    "neuro de-armoring"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "suggested-fixes/joel-articles/: no new items (newest 2026-11-06, already settled)"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "handoff and questions page: no edits by others since the last turn (git log: only this lane's commits)"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "ReadNotifications: none queued"
+    },
+    {
+     "place": "repo",
+     "status": "unreachable",
+     "failed": "GitHub API refused for this cloud session (add_repo denied by the session's auto-mode check)",
+     "retry": "from the laptop at the push, then first thing next turn"
+    }
+   ],
+   "items": [],
+   "recorded_utc": "2026-12-08T15:38Z"
   }
  ]
 }

@@ -1,0 +1,13 @@
+{
+ "tFunc3": {
+  "lineage": "neuro-de-armoring/SHIELD-FUNC-X1208F",
+  "scope": "paragraph",
+  "name": "the sulforaphane paragraph v3, by itself",
+  "text": "In a glutamate storm, sulforaphane may help use up some of the extra glutamate, because it raises your glutathione, which your brain makes partly out of glutamate. Glutathione is also an antioxidant, so it clears out some of the oxidative stress that all that glutamate causes. We know from a small study that a week of broccoli sprout extract was enough to raise the glutathione in people's blood and in parts of their brains (Sedlak, et al, 2018). Sulforaphane may also help with the repair we're going for in the keto weeks of Strategy B, because in mice it boosted both the proteasome and autophagy, which are how your cells break down their worn-out proteins (Liu, et al, 2014).",
+  "chance": 0.5,
+  "tells": "lint REVIEW: two long sentences (claim + because + which), kept as they read; no gloss in apposition left",
+  "humanized": "point first; each gloss said as the reason (one \"because\"); antioxidant in its own sentence with what it does to the storm; the protocol tie in his words (\"the repair we're going for\", as his \"that we've been trying to reduce with this protocol\"); mouse study as the reason",
+  "diagnosis": "tFunc2 (6278463d) and fe4f0017: both AI windows carry an appositive gloss and a tidy tie (\"which is the repair the keto weeks ... are for\"); explained in the ledger",
+  "trail": "x1208g; way 47 (appositive bridge where the article has a reason), way 60 (one \"because\")"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "mpN": {
+   "uuid": "b569a0f8-acf8-4559-b72a-3465d71c8d56",
+   "at": "2026-12-08T15:24:24Z",
+   "headline": "AI Generated",
+   "ai": 0.9998086094856262,
+   "words": 65,
+   "windows": [
+    [
+     "AI-Generated",
+     "Medium",
+     20,
+     "### The Glutamate Shield for Anxiety\nNAC (N-acetylcysteine) helps glutamate storms by turning down how much glutamate your neurons release."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     45,
+     "People generally don't take more than 1.8–2.4g NAC per day, split up into a few doses.\nBroccoli sprouts are the easy way to get sulforaphane. You can get enough of that by eating about a cup of the sprouts per day."
+    ]
+   ]
+  }
+ }
+}

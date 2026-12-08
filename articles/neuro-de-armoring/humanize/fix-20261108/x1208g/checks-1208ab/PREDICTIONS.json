@@ -1,0 +1,46 @@
+[
+ {
+  "key": "mpJ",
+  "name": "heading pair: no number, its bracketed subtitle kept",
+  "lineage": "neuro-de-armoring/SHIELD-HEAD2-MPJ-X1208G",
+  "scope": "pair",
+  "words": 60,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "404d0c31cd36be0cc17c979e42ff8552ca2e37b31f18787f127276a22a297ad6"
+ },
+ {
+  "key": "mpK",
+  "name": "heading pair: its number kept, no bracketed subtitle",
+  "lineage": "neuro-de-armoring/SHIELD-HEAD2-MPK-X1208G",
+  "scope": "pair",
+  "words": 60,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "05e44098117bf73efd17c8bb8a4dbb97602aa18156bb3e625a55c0255e9e553c"
+ },
+ {
+  "key": "mpL",
+  "name": "heading pair: no number, bracketed subtitles kept",
+  "lineage": "neuro-de-armoring/SHIELD-OPEN-MPL-X1208G",
+  "scope": "pair",
+  "words": 86,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "c4cc821a5c4a5eddee299624b88c4c92dcc1989666698008891103b45183898a"
+ },
+ {
+  "key": "mpM",
+  "name": "heading pair: the number kept, no bracketed subtitles",
+  "lineage": "neuro-de-armoring/SHIELD-OPEN-MPM-X1208G",
+  "scope": "pair",
+  "words": 80,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "b957a41b25914938ae89011441cec774581cfde557f5e2e17886dc699f0d568d"
+ }
+]

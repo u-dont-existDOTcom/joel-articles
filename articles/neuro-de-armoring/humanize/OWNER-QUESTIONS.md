@@ -1,7 +1,7 @@
 # Neuro de-armoring: what I need from Joel
 
-Last updated 2026-12-08, after your answer to 94 (every ~850-word part High).
-**Open questions: 0.** The whole article is on [the marking page](https://claude.ai/artifact/9nENpt9AEJCB43a9Wy5jqn). **For you to do**: nothing.
+Last updated 2026-12-08, after your "continue" of 14:59 UTC.
+**Open questions: 3** (95, 96, 97), each a card on [the marking page](https://claude.ai/artifact/9nENpt9AEJCB43a9Wy5jqn). **For you to do**: nothing else.
 
 Colours: 🟣 a question for you; 🟠 something for you to do; 🔵 next or in progress; 🟢 done or decided.
 
@@ -11,11 +11,39 @@ article, on [the marking page](https://claude.ai/artifact/9nENpt9AEJCB43a9Wy5jqn
 
 ## Open questions
 
-None right now.
+**🟣 95. Can the Shield's headings lose their section numbers and "(Anxiety)"?**
+
+Your NAC and sprouts lines read AI 100% under "2. The Glutamate Shield (Anxiety):" ([check](https://www.pangram.com/history/e429e469-19d1-4f2b-8cd0-35c214dbaaa5)), with or without the colon, and Human High under "The Glutamate Shield" ([check](https://www.pangram.com/history/a1a11fe9-f637-4517-b00d-1a40658a3e66)). With the numbers and "(Anxiety):" off and "THE SHIELD" in title case, the whole Shield part goes from AI 19% ([check](https://www.pangram.com/history/8a75ad4f-7be0-49de-8b86-154c539debed)) to AI 10% ([check](https://www.pangram.com/history/7493bf8b-56a4-4997-b0c5-443bee5e3ce2)). Headings change the contents and their anchors, so it's yours to say. It's card W-SHIELD-HEADS on [the marking page](https://claude.ai/artifact/9nENpt9AEJCB43a9Wy5jqn), in the whole article.
+
+- a) Approve the card's headings; I fix the five links to these sections and do the other Parts' headings the same way next.
+- b) Revise: write your own headings on the card.
+- c) Keep the headings as they are.
+
+**🟣 96. Can your agmatine dose sentence be said as your advice?**
+
+It reads Low in the whole part ([check](https://www.pangram.com/history/7493bf8b-56a4-4997-b0c5-443bee5e3ce2)). Said as "I'd start with ...", every number and the cap kept, your paragraph reads Human High ([check](https://www.pangram.com/history/fa9ea817-f57a-4032-ae2a-f70e31b4b389)). The cap becomes "I wouldn't go above that". It's card W-SHIELD-DOSE on [the marking page](https://claude.ai/artifact/9nENpt9AEJCB43a9Wy5jqn).
+
+- a) Approve my wording.
+- b) Revise it on the card.
+- c) Keep yours as it is.
+
+**🟣 97. What's the tell in your corticosteroid sentence?**
+
+It reads Medium in all three reads of the whole part, and my split of its three clauses read Medium too ([check](https://www.pangram.com/history/b732baed-8990-4599-9c48-31c306661501)). I can't find the tell; can you help show me? It's card W-SHIELD-CORT on [the marking page](https://claude.ai/artifact/9nENpt9AEJCB43a9Wy5jqn).
+
+- a) Tell me in the card's comment box what reads AI to you.
+- b) Write your version on the card.
+- c) Leave it as it is: a Medium window over your own sentence.
 
 ## For you to do
 
 Nothing else right now.
+
+## Your "continue" of 2026-12-08 14:59 UTC, and what I did
+
+- 🟢 **My sulforaphane paragraph is in**, rewritten point first: what it may do in a storm, then why (your brain makes glutathione partly out of glutamate), the antioxidant, the human study said as what we know, and the repair in the keto weeks with the mouse study as its reason. Human High by itself ([check](https://www.pangram.com/history/4c15bd09-730b-46d1-982f-6158da109f72)); two earlier tries read AI ([check](https://www.pangram.com/history/6278463d-b4e7-4558-8519-4bbcdcf7558c)): both had a definition tucked in after a comma and a tidy tie.
+- 🟢 **What the headings do**: minimal pairs on the Shield's opening read AI 100% with the post's numbered, bracketed headings ([check](https://www.pangram.com/history/d14486d7-8f6e-4bad-88f1-5003c7aadf2b)) and Human High without them ([check](https://www.pangram.com/history/96397b8c-b3c9-40b0-8e54-23c3da5f0870)); title case alone didn't change it ([check](https://www.pangram.com/history/b8ee496c-280c-47e5-882c-a58e6fb54713)). That's question 95.
+- 🔵 **Still mine in the Shield**: its opening (the headings with my salt line) reads AI in the whole part even with card 95 ([check](https://www.pangram.com/history/a4f42b8b-f227-41bc-8fad-7b64da4c3c9c)); my salt line without its colon didn't change that. Next after your answers.
 
 ## Your answer to 94 (every ~850-word part High), and what I did
 
