@@ -686,6 +686,18 @@ that still reads the first way.
    reader instead; and each "That's because" that explains the explanation before it
    (articles/neuro-de-armoring/humanize/fix-20261108/x1208d/RESULTS.md).
 
+61. **A sentence of two or three words.** A quote in a section on sorrow, mine as the post had it: "Missing hurts. Sending
+   love feels good." The section read Human with a Medium window on "Missing hurts." His (2026-12-08; Human High 168 in
+   one window, 2343e6fd): "Missing hurts, but sending love feels good." His words: "pangram doesn't like super short
+   sentences like 2-3 words or so". The same thing in a list of things to say, five quoted questions of one to four
+   words ("Would less light help?" "Music or quiet?" "Closer or farther away?" "Water?" "Need the bathroom?"), read
+   Medium and Low and pulled the paragraph before them to Medium; as one sentence ("Ask simple questions, like whether
+   less light would help, whether they'd rather have music or quiet, ...") the two sections read Human High in one
+   window (62c17224). With commas between the quoted questions they read worse (AI 40%, b11dc9cf): each still ended on
+   its own question mark. Mark every sentence of one to three words that stands beside other sentences, quoted ones
+   included, and a colon followed by three words or fewer ("one simple signal: love is here."), and say which neighbor
+   it joins (articles/bad-trips/humanize/h91-20261201/RESULTS-H117.md).
+
 When the text is a rewrite of another, also mark every detail, reason or line it adds that the text it rewrites and its
 section don't already hold (lesson romance-2026-11-22f: a blind rewrite added "my month with a bad knee", a month he never
 gave; his rule: "don't confabulate things about my life").

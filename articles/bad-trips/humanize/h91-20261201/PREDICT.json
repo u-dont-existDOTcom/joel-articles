@@ -9924,5 +9924,309 @@
   "call": "Human",
   "chance": 0.55,
   "decides": "whether the shorter sentence clears the AI Medium window sorV1 had in the two sections together"
+ },
+ "nr3": {
+  "scope": "section",
+  "first_fix": "nraV3",
+  "lineage": "bad-trips No Rash Actions: the section as it is after his cut of the list (the heading and his three paragraphs) (h119a)",
+  "call": "Human",
+  "chance": 0.85,
+  "decides": "whether the section reads High with its heading now that the list is gone",
+  "tells": [
+   "'That goes double for' (a stock phrase of mine that he kept)"
+  ],
+  "human": [
+   "'Write it down so it's out of your head', where a model writes 'Write it down'"
+  ],
+  "humanized": "his own version of round 71; the list of don'ts cut on his word (round 72, LIST-WHERE)",
+  "diagnosis": "his check of the three paragraphs without the heading read Human, High 117 in one window (https://www.pangram.com/history/b08985a6-292c-499d-a6fc-139c69dfe52a)",
+  "unchanged": "the section as apply_h117.py leaves it in the guide"
+ },
+ "nr3n": {
+  "scope": "stretch",
+  "first_fix": "nraV3",
+  "lineage": "bad-trips No Rash Actions after his cut of the list, with the whole of If the Trip Feels Amazing after it (h119a)",
+  "call": "Human",
+  "chance": 0.7,
+  "decides": "whether the two sections read High together; with the list between them the opening of the second read Medium 35 (25c46980)",
+  "tells": [
+   "'\"I am God. I am chosen. Everybody must hear this tonight. I finally understand everything.\"' (four sentences of two to five words in a row, in his own section; his note of 13:54 says Pangram does not like sentences of two or three words)"
+  ],
+  "human": [
+   "'Write it down so it's out of your head', where a model writes 'Write it down'"
+  ],
+  "humanized": "his own version of round 71; the list of don'ts cut on his word (round 72, LIST-WHERE)",
+  "diagnosis": "with his list before it, the heading of If the Trip Feels Amazing and its first two sentences read Human Medium 35 (https://www.pangram.com/history/25c46980-7df9-4b87-b525-32e536352840); the section by itself read High 246 and High 199 in his own check (9c1bcfdd)",
+  "unchanged": "both sections as the guide has them"
+ },
+ "nr3nJ": {
+  "scope": "stretch",
+  "first_fix": "nraV3",
+  "lineage": "bad-trips No Rash Actions and If the Trip Feels Amazing, with the four short thoughts in his first sentence joined by commas (h119a)",
+  "call": "Human",
+  "chance": 0.7,
+  "decides": "whether joining his four short quoted thoughts clears the Medium window; a change to his own text, to offer on a card only if it does",
+  "tells": [],
+  "human": [
+   "'Write it down so it's out of your head', where a model writes 'Write it down'"
+  ],
+  "humanized": "'\"I am God. I am chosen. Everybody must hear this tonight. I finally understand everything.\"' as one quoted sentence with commas",
+  "diagnosis": "with his list before it, the heading of If the Trip Feels Amazing and its first two sentences read Human Medium 35 (https://www.pangram.com/history/25c46980-7df9-4b87-b525-32e536352840); the section by itself read High 246 and High 199 in his own check (9c1bcfdd)",
+  "unchanged": "not in the guide; a version to offer him"
+ },
+ "hlp3": {
+  "scope": "stretch",
+  "first_fix": "hlp3J1",
+  "human": [
+   "'nor pester them with a bunch of questions', where a model writes 'or ask too many questions'",
+   "'We are keeping every body safe.', where a model writes 'Everyone here stays safe.'"
+  ],
+  "diagnosis": "his note of 13:54 on the quote in Dealing With Sorrow: 'pangram doesn't like super short sentences like 2-3 words or so'. This list's five quoted questions are one to four words each, and in the check of the list after his opening they were the short windows at Medium and Low (https://www.pangram.com/history/359b5154-a29d-466f-8673-ecc6c80f56c5)",
+  "lineage": "bad-trips Anchoring, Not Guruing and What to Do and Say as the guide has them, a baseline under the new heading (h119a)",
+  "call": "Human",
+  "chance": 0.7,
+  "decides": "the baseline for the two tries of the questions",
+  "tells": [
+   "'\"Music or quiet?\" \"Closer or farther away?\" \"Water?\"' (quoted questions of one to three words in a row)"
+  ],
+  "humanized": "nothing; the guide's text",
+  "unchanged": "the two sections as the guide has them"
+ },
+ "hlp3J1": {
+  "scope": "stretch",
+  "first_fix": "hlp3J1",
+  "human": [
+   "'nor pester them with a bunch of questions', where a model writes 'or ask too many questions'",
+   "'We are keeping every body safe.', where a model writes 'Everyone here stays safe.'"
+  ],
+  "diagnosis": "his note of 13:54 on the quote in Dealing With Sorrow: 'pangram doesn't like super short sentences like 2-3 words or so'. This list's five quoted questions are one to four words each, and in the check of the list after his opening they were the short windows at Medium and Low (https://www.pangram.com/history/359b5154-a29d-466f-8673-ecc6c80f56c5)",
+  "lineage": "bad-trips What to Do and Say: the five quoted questions joined into one sentence with commas and 'or', after his opening (h119a)",
+  "call": "Human",
+  "chance": 0.7,
+  "decides": "whether the questions read better as parts of one sentence, with their words kept",
+  "tells": [
+   "'\"Music or quiet?\", \"Closer or farther away?\", \"Water?\"' (still quoted questions of one to three words, now inside one sentence)"
+  ],
+  "humanized": "the five questions, each its own sentence, as items of one sentence: 'Ask simple questions like \"Would less light help?\", \"Music or quiet?\", ..., or \"Need the bathroom?\"'",
+  "unchanged": "not in the guide; a version for a card"
+ },
+ "hlp3J2": {
+  "scope": "stretch",
+  "first_fix": "hlp3J1",
+  "human": [
+   "'nor pester them with a bunch of questions', where a model writes 'or ask too many questions'",
+   "'We are keeping every body safe.', where a model writes 'Everyone here stays safe.'"
+  ],
+  "diagnosis": "his note of 13:54 on the quote in Dealing With Sorrow: 'pangram doesn't like super short sentences like 2-3 words or so'. This list's five quoted questions are one to four words each, and in the check of the list after his opening they were the short windows at Medium and Low (https://www.pangram.com/history/359b5154-a29d-466f-8673-ecc6c80f56c5)",
+  "lineage": "bad-trips What to Do and Say: the five questions said as one sentence without quotes ('like whether less light would help, whether they'd rather have music or quiet ...'), after his opening (h119a)",
+  "call": "AI",
+  "chance": 0.45,
+  "decides": "whether the questions said indirectly read better than quoted; my sentence is a packed list of five",
+  "tells": [
+   "'whether less light would help, whether they'd rather have music or quiet, whether you should come closer or move farther away, and whether they need water' (five items packed into one sentence)"
+  ],
+  "humanized": "the five quoted questions as one sentence of indirect questions",
+  "unchanged": "not in the guide; a version for a card"
+ },
+ "sorNext4": {
+  "scope": "stretch",
+  "first_fix": "sorV1",
+  "lineage": "bad-trips Dealing With Sorrow as it is in the guide now (the card with his quote as one sentence) with the whole of Hand on Heart, Gratitude after it (h119a)",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether the two sections read High together now; before his change the stretch read 3% AI on the next section's 'love is here' line",
+  "tells": [
+   "'There's no need to manufacture loving thoughts, you're just giving the body one simple signal: love is here.' (the next section's line, approved by him in round 19; AI Low in 6676328e)"
+  ],
+  "human": [
+   "'it took me months of daily loveyhuasca after my ex-wife Bee left to understand it', where a model writes 'it took me a long time to learn this'"
+  ],
+  "humanized": "his own change: the quote 'Missing hurts. Sending love feels good.' as one sentence, 'Missing hurts, but sending love feels good.'",
+  "diagnosis": "the section alone reads Human, High 168 in one window by his check (https://www.pangram.com/history/2343e6fd-a389-4762-8a48-390b829f0d14); with the next section whole, the version before his change read 3% AI with the one AI Low window on the next section's line (https://www.pangram.com/history/6676328e-3c10-45e8-a483-3cb770a8a7ca)",
+  "unchanged": "both sections as the guide has them"
+ },
+ "wtd1": {
+  "first_fix": "hlp3J1",
+  "human": [
+   "'We are keeping every body safe.', where a model writes 'Everyone here stays safe.'"
+  ],
+  "tells": [
+   "'whether less light would help, whether they'd rather have music or quiet, whether you should come closer or move farther away, and whether they need water' (five items packed into one sentence)"
+  ],
+  "humanized": "the five quoted questions of one to four words as one sentence of indirect questions",
+  "diagnosis": "after his opening, the list with the questions said this way read Human, High 183 in one window (https://www.pangram.com/history/62c17224-4648-4605-9a26-5d29084f9743), where the list as it stood read Medium 65, High 55, Medium 12, Low 3, Medium 5, High 21, Medium 6 (https://www.pangram.com/history/1b028032-d31d-4db4-aa89-b135e148d88f) and the questions joined by commas with their quotes kept read AI 40% (https://www.pangram.com/history/b11dc9cf-5ead-4699-b4a9-0c3ba9f89f15)",
+  "scope": "section",
+  "lineage": "bad-trips What to Do and Say by itself, its heading and the list with the questions as one indirect sentence (h119b)",
+  "call": "Human",
+  "chance": 0.7,
+  "decides": "whether the section reads High alone, which the gate asks before it goes in",
+  "unchanged": "the section as it would go in"
+ },
+ "wtd2": {
+  "first_fix": "hlp3J1",
+  "human": [
+   "'We are keeping every body safe.', where a model writes 'Everyone here stays safe.'"
+  ],
+  "tells": [
+   "'whether less light would help, whether they'd rather have music or quiet, whether you should come closer or move farther away, and whether they need water' (five items packed into one sentence)"
+  ],
+  "humanized": "the five quoted questions of one to four words as one sentence of indirect questions",
+  "diagnosis": "after his opening, the list with the questions said this way read Human, High 183 in one window (https://www.pangram.com/history/62c17224-4648-4605-9a26-5d29084f9743), where the list as it stood read Medium 65, High 55, Medium 12, Low 3, Medium 5, High 21, Medium 6 (https://www.pangram.com/history/1b028032-d31d-4db4-aa89-b135e148d88f) and the questions joined by commas with their quotes kept read AI 40% (https://www.pangram.com/history/b11dc9cf-5ead-4699-b4a9-0c3ba9f89f15)",
+  "scope": "stretch",
+  "lineage": "bad-trips What to Do and Say with the questions as one indirect sentence, and the whole of When Talk Turns to Harm after it (h119b)",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether it holds High with the next section whole",
+  "unchanged": "the list as it would go in; the next section as the guide has it"
+ },
+ "hh1": {
+  "first_fix": "hh1",
+  "human": [
+   "'you can be like Mr. Rogers and say \"Thank you, can you explain more about what you'd recommend?\"', where a model writes 'respond with curiosity'"
+  ],
+  "tells": [
+   "'with real heart magic' (a vague close on the paragraph after it, the post's)"
+  ],
+  "humanized": "'you're just giving the body one simple signal: love is here.' as 'since the hand on your heart is already telling your body that love is here': the colon and the three words after it gone, 'one simple signal' gone",
+  "diagnosis": "beside Dealing With Sorrow the line read AI Low 20 twice (https://www.pangram.com/history/6676328e-3c10-45e8-a483-3cb770a8a7ca, https://www.pangram.com/history/dee5f956-2338-4327-bedf-d4accc98cc8e); it ends on a colon and three words, 'love is here', the kind of short piece his note of 13:54 is about",
+  "scope": "section",
+  "lineage": "bad-trips Hand on Heart, Gratitude with the 'love is here' line said as one clause, the section by itself up to its video (h119b)",
+  "call": "Human",
+  "chance": 0.75,
+  "decides": "whether the section keeps its High reading with the line changed",
+  "unchanged": "the section as it would go in"
+ },
+ "sorNext5": {
+  "first_fix": "hh1",
+  "human": [
+   "'you can be like Mr. Rogers and say \"Thank you, can you explain more about what you'd recommend?\"', where a model writes 'respond with curiosity'"
+  ],
+  "tells": [
+   "'with real heart magic' (a vague close on the paragraph after it, the post's)"
+  ],
+  "humanized": "'you're just giving the body one simple signal: love is here.' as 'since the hand on your heart is already telling your body that love is here': the colon and the three words after it gone, 'one simple signal' gone",
+  "diagnosis": "beside Dealing With Sorrow the line read AI Low 20 twice (https://www.pangram.com/history/6676328e-3c10-45e8-a483-3cb770a8a7ca, https://www.pangram.com/history/dee5f956-2338-4327-bedf-d4accc98cc8e); it ends on a colon and three words, 'love is here', the kind of short piece his note of 13:54 is about",
+  "scope": "stretch",
+  "lineage": "bad-trips Dealing With Sorrow as the guide has it and Hand on Heart, Gratitude with the 'love is here' line said as one clause (h119b)",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether the two sections read High together once the line that read AI Low between them is changed",
+  "unchanged": "Dealing With Sorrow as the guide has it; the next section as it would go in"
+ },
+ "harm0": {
+  "first_fix": "hlp3J1",
+  "tells": [
+   "'shift your focus from philosophy to safety' (a from-X-to-Y frame, the post's)",
+   "'Don't block, or crowd them, and obviously don't threaten or mock them. Don't attempt to physically wrestle away a weapon.' (three don'ts in a row)"
+  ],
+  "human": [
+   "'I always think of the apostle Paul when he said that God's peace surpasses all understanding', where a model writes 'true peace doesn't require proof'"
+  ],
+  "humanized": "nothing; the guide's text",
+  "diagnosis": "What to Do and Say with the questions as one indirect sentence read Human by itself (https://www.pangram.com/history/0c983f61-2bf6-40e4-a4be-2c81d638aa1e) and AI 100% in one window of 374 words with the whole of When Talk Turns to Harm after it (https://www.pangram.com/history/34bc9b7a-374b-4380-81f9-fa64ddad35bc); no check holds that section whole by itself, or after the list as the guide has it",
+  "scope": "section",
+  "lineage": "bad-trips When Talk Turns to Harm, the section as the guide has it, by itself, a baseline (h119c)",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether the section reads AI by itself, which would be what turned the stretch AI",
+  "unchanged": "the section as the guide has it"
+ },
+ "wtd2base": {
+  "first_fix": "hlp3J1",
+  "tells": [
+   "'shift your focus from philosophy to safety' (a from-X-to-Y frame, the post's)",
+   "'Don't block, or crowd them, and obviously don't threaten or mock them. Don't attempt to physically wrestle away a weapon.' (three don'ts in a row)"
+  ],
+  "human": [
+   "'I always think of the apostle Paul when he said that God's peace surpasses all understanding', where a model writes 'true peace doesn't require proof'"
+  ],
+  "humanized": "nothing; the guide's text",
+  "diagnosis": "What to Do and Say with the questions as one indirect sentence read Human by itself (https://www.pangram.com/history/0c983f61-2bf6-40e4-a4be-2c81d638aa1e) and AI 100% in one window of 374 words with the whole of When Talk Turns to Harm after it (https://www.pangram.com/history/34bc9b7a-374b-4380-81f9-fa64ddad35bc); no check holds that section whole by itself, or after the list as the guide has it",
+  "scope": "stretch",
+  "lineage": "bad-trips What to Do and Say as the guide has it with the whole of When Talk Turns to Harm after it, a baseline (h119c)",
+  "call": "AI",
+  "chance": 0.35,
+  "decides": "whether the stretch read AI before my change to the questions, or because of it",
+  "unchanged": "both sections as the guide has them"
+ },
+ "harmA": {
+  "scope": "section",
+  "first_fix": "harmA",
+  "tells": [],
+  "human": [
+   "'I always think of the apostle Paul when he said that God's peace surpasses all understanding', where a model writes 'true peace doesn't require proof'",
+   "'they may have access to weapons', where a model writes 'there may be safety concerns'"
+  ],
+  "humanized": "nothing of mine; his four paragraphs with one left out, to find which of them turns the section",
+  "diagnosis": "the section, every paragraph of it his own words and each read Human High by itself in his own checks (a2f4be55, c72a8434, 15a8c40e, 29f98727), reads AI 100% in one window of 311 words as a whole (https://www.pangram.com/history/149a9d0e-793f-477c-a678-9f1bdb632d57)",
+  "unchanged": "not in the guide; a test",
+  "lineage": "bad-trips When Talk Turns to Harm without its first paragraph (the \"I am God, so I can kill\" script) (h119d)",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "which paragraph, if any one, turns the whole section AI"
+ },
+ "harmB": {
+  "scope": "section",
+  "first_fix": "harmA",
+  "tells": [],
+  "human": [
+   "'I always think of the apostle Paul when he said that God's peace surpasses all understanding', where a model writes 'true peace doesn't require proof'",
+   "'they may have access to weapons', where a model writes 'there may be safety concerns'"
+  ],
+  "humanized": "nothing of mine; his four paragraphs with one left out, to find which of them turns the section",
+  "diagnosis": "the section, every paragraph of it his own words and each read Human High by itself in his own checks (a2f4be55, c72a8434, 15a8c40e, 29f98727), reads AI 100% in one window of 311 words as a whole (https://www.pangram.com/history/149a9d0e-793f-477c-a678-9f1bdb632d57)",
+  "unchanged": "not in the guide; a test",
+  "lineage": "bad-trips When Talk Turns to Harm without its second paragraph (his other lines to say) (h119d)",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "which paragraph, if any one, turns the whole section AI"
+ },
+ "harmC": {
+  "scope": "section",
+  "first_fix": "harmA",
+  "tells": [],
+  "human": [
+   "'I always think of the apostle Paul when he said that God's peace surpasses all understanding', where a model writes 'true peace doesn't require proof'",
+   "'they may have access to weapons', where a model writes 'there may be safety concerns'"
+  ],
+  "humanized": "nothing of mine; his four paragraphs with one left out, to find which of them turns the section",
+  "diagnosis": "the section, every paragraph of it his own words and each read Human High by itself in his own checks (a2f4be55, c72a8434, 15a8c40e, 29f98727), reads AI 100% in one window of 311 words as a whole (https://www.pangram.com/history/149a9d0e-793f-477c-a678-9f1bdb632d57)",
+  "unchanged": "not in the guide; a test",
+  "lineage": "bad-trips When Talk Turns to Harm without its third paragraph (shift from philosophy to safety) (h119d)",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "which paragraph, if any one, turns the whole section AI"
+ },
+ "harmD": {
+  "scope": "section",
+  "first_fix": "harmA",
+  "tells": [],
+  "human": [
+   "'I always think of the apostle Paul when he said that God's peace surpasses all understanding', where a model writes 'true peace doesn't require proof'",
+   "'they may have access to weapons', where a model writes 'there may be safety concerns'"
+  ],
+  "humanized": "nothing of mine; his four paragraphs with one left out, to find which of them turns the section",
+  "diagnosis": "the section, every paragraph of it his own words and each read Human High by itself in his own checks (a2f4be55, c72a8434, 15a8c40e, 29f98727), reads AI 100% in one window of 311 words as a whole (https://www.pangram.com/history/149a9d0e-793f-477c-a678-9f1bdb632d57)",
+  "unchanged": "not in the guide; a test",
+  "lineage": "bad-trips When Talk Turns to Harm without its last paragraph (the script for emergency services) (h119d)",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "which paragraph, if any one, turns the whole section AI"
+ },
+ "harmNoH": {
+  "scope": "section",
+  "first_fix": "harmA",
+  "tells": [],
+  "human": [
+   "'I always think of the apostle Paul when he said that God's peace surpasses all understanding', where a model writes 'true peace doesn't require proof'",
+   "'they may have access to weapons', where a model writes 'there may be safety concerns'"
+  ],
+  "humanized": "nothing of mine; his four paragraphs with one left out, to find which of them turns the section",
+  "diagnosis": "the section, every paragraph of it his own words and each read Human High by itself in his own checks (a2f4be55, c72a8434, 15a8c40e, 29f98727), reads AI 100% in one window of 311 words as a whole (https://www.pangram.com/history/149a9d0e-793f-477c-a678-9f1bdb632d57)",
+  "unchanged": "not in the guide; a test",
+  "lineage": "bad-trips When Talk Turns to Harm all four paragraphs without the heading (h119d)",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "which paragraph, if any one, turns the whole section AI"
  }
 }

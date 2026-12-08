@@ -1,17 +1,16 @@
 # What is left (as of the ledger's last result): the guide's blocks below Human High or with no check of their words
 
-233 blocks of 8 words or more; 4 left.
+232 blocks of 8 words or more; 3 left.
 
-**The count is too low.** It goes by each block's own checks, and a section whose blocks all passed alone may never have been checked whole (lesson bad-trips-2026-12-06k). One section is known to read AI as a whole, as the guide has it: "Dealing With Sorrow" ([AI 79%](https://www.pangram.com/history/1e572807-d21c-4e94-94c3-a2a07dd7eb97), every paragraph passed alone); with its contrast said once it reads [Human: High 37, Medium 2, High 123](https://www.pangram.com/history/3a07aece-7b0e-49d8-adc9-43c7c67fe029), which is with him on round 72's card SORROW. In the list below: B282, the "What to Do and Say" list, reads [Human after his opening](https://www.pangram.com/history/359b5154-a29d-466f-8673-ecc6c80f56c5) with four short pieces at Medium or Low; my rewording of it read worse ([AI 87%](https://www.pangram.com/history/c51d810a-1854-48af-8692-e7b7a919bef0)) and is not in. Not in the list below and still work: the framing paragraph for the two readers, in as he approved it, reads Medium on my two sentences ([check](https://www.pangram.com/history/b80429d2-2bef-4e87-b4ad-548ee30479cb)); and "There's no need to manufacture loving thoughts ..." in "Hand on Heart, Gratitude", a line he approved, reads AI Low beside the section before it ([check](https://www.pangram.com/history/6676328e-3c10-45e8-a483-3cb770a8a7ca)) though its own section reads [High whole](https://www.pangram.com/history/693a1883-64fc-463d-bd91-ea6052b76276). Fixed in turn 116: "No Rash Actions" is his own version ([Human, High 219 in one window](https://www.pangram.com/history/ca03bc58-50f4-4229-8666-d53490b9f9d5) with its heading and his list). The read of the whole guide for generic lines, with each finding's fate: [the turn-107 results page](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/humanize/h91-20261201/RESULTS-H107.md).
+**The count is too low.** It goes by each block's own checks, and a section whose blocks all passed alone may never have been checked whole (lesson bad-trips-2026-12-06k). One section is known to read AI as a whole: "When Talk Turns to Harm" ([AI 100% in one window](https://www.pangram.com/history/149a9d0e-793f-477c-a678-9f1bdb632d57)), though each of its four paragraphs is his own and read Human High by itself; found in turn 117 and not yet worked on. Not every section has had a check of it whole (promise 45). Not in the list below and still work: "We are keeping every body safe." in "What to Do and Say" reads [Medium 6 by itself](https://www.pangram.com/history/0c983f61-2bf6-40e4-a4be-2c81d638aa1e); two lines of the list in "Dealing With Sorrow" read [Medium beside the next section](https://www.pangram.com/history/78c205bb-1938-458b-b255-ad8c25868949) though the section reads [High 168 alone](https://www.pangram.com/history/2343e6fd-a389-4762-8a48-390b829f0d14); the framing paragraph for the two readers reads Medium on my two sentences ([check](https://www.pangram.com/history/b80429d2-2bef-4e87-b4ad-548ee30479cb)). Fixed in turn 117: "Dealing With Sorrow" ([Human, High 168](https://www.pangram.com/history/2343e6fd-a389-4762-8a48-390b829f0d14), his check), the questions of "What to Do and Say" ([Human, High 183 after his opening](https://www.pangram.com/history/62c17224-4648-4605-9a26-5d29084f9743)), and the "love is here" line of "Hand on Heart, Gratitude" ([Human, High 192](https://www.pangram.com/history/4c281232-529a-4614-9384-5442b6dad26c)). The read of the whole guide for generic lines, with each finding's fate: [the turn-107 results page](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/humanize/h91-20261201/RESULTS-H107.md).
 
 | Block | Section | Words | Why | Latest reading | Lineage | Keeps his words |
 |---|---|---|---|---|---|---|
 | R27-PFA2 | The First Five Minutes | 54 | AI window | AI-Generated High 56 | bad-trips The First Five Minutes: R27-PFA2 as the guide has  | r24-his-versions, r27-his-versions |
-| B282 | What to Do and Say | 41 | Low window | Human Medium 67; Human High 55; Human Medium 12; Human Low 3; Human Medium 5; Hu | bad-trips Help by Anchoring, Not Guruing: his own opening (r | t16-room-cuts, t17-room-cut |
 | R37-CHEST-2 | Chest Pain and Injury | 25 | Medium window | Human High 51; Human Medium 11; Human High 58 | bad-trips Chest Pain and Injury: the last three blocks with  | t110-chest-approved |
 | R37-CHEST-LIST | Chest Pain and Injury | 57 | Medium window | Human High 51; Human Medium 11; Human High 59 | bad-trips Chest Pain and Injury: the last three blocks as th | r37-teach-chest |
 
-## His own words, not work left (41 blocks)
+## His own words, not work left (43 blocks)
 
 Locked by an applied owner edit or the keep-as-is list: these stay as they are, whatever they read.
 
@@ -34,7 +33,9 @@ Locked by an applied owner edit or the keep-as-is list: these stay as they are, 
 | B321 | No Rash Actions | 19 | t116-norash-his |
 | B330c | (Re)defining "Bad Trip" | 108 | r44-redefining-his |
 | B357 | (Re)defining "Bad Trip" | 43 | r44-redefining-his |
-| B383 | Dealing With Sorrow | 14 | h28-deepest-utility |
+| B378 | Dealing With Sorrow | 8 | t117-sorrow-his |
+| B380 | Dealing With Sorrow | 19 | t117-sorrow-his |
+| B382 | Dealing With Sorrow | 27 | t117-sorrow-his |
 | B391 | Ask Before You Touch | 71 | r45-touch-his |
 | B392 | Ask Before You Touch | 73 | r45-touch-his |
 | B395 | Demons, Jinn, and Entities | 40 | t109-demons-his |

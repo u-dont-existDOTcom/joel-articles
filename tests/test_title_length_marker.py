@@ -24,6 +24,23 @@ class TitleLengthMarker(unittest.TestCase):
         for px in room.values():
             self.assertIn(str(px), SIDEBAR)
 
+    def test_the_page_says_how_many_cards_it_has_and_lists_them(self):
+        # lesson bad-trips-2026-12-08k (Joel, 2026-12-08 13:54: "the cards page said 1 card but it must have had 2"): the bar
+        # counted suggestions and questions apart and never said the number of cards
+        for needle in ('id="cardIndex"', 'id="cardsLeft"', 'function cardIndex(', "' cards') + ' answered'", 'You can still copy or save'):
+            self.assertIn(needle, TEMPLATE)
+        self.assertNotIn("' decided · '", TEMPLATE)
+        self.assertNotIn("asks + ' questions answered'", TEMPLATE)
+
+    def test_links_in_a_plain_introduction_are_links(self):
+        import sys
+        sys.path.insert(0, str(ROOT / 'tools' / 'humanization'))
+        import suggestion_review as R
+        out = R.intro_html('Your check: [Human, High 117](https://www.pangram.com/history/b08985a6-292c-499d-a6fc-139c69dfe52a).')
+        self.assertIn('<a href="https://www.pangram.com/history/b08985a6-292c-499d-a6fc-139c69dfe52a"', out)
+        self.assertNotIn('](https', out)
+        self.assertEqual(R.intro_html('Click <b>Copy my answers</b> when done.'), 'Click <b>Copy my answers</b> when done.')
+
     def test_the_box_says_fits_or_cut(self):
         self.assertIn('fits the contents sidebar', TEMPLATE)
         self.assertIn('would cut this heading off', TEMPLATE)
