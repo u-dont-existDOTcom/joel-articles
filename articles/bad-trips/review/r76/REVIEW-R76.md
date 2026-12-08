@@ -1,0 +1,8 @@
+# Bad Trips Guide, Round 76: every card
+
+The page's cards as text, in the order of the guide. Built 2026-12-08 from [the guide as it stands](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/GUIDE-SO-FAR.md), after every round answered so far. To answer, use the page; or write your answer under a card's name in a message to me.
+
+Round 76 (2026-12-08). Your free check of draft B read [Human Written, 100%](https://www.pangram.com/feed/376136d6-cd77-4585-a3cd-30031f6d5f28). In the web app, two of my rewrites passed alone and in their section, and they are in: the opening of "Plan a Trip or Ceremony", now with the reason for planning the end ([Human, High 73 alone](https://www.pangram.com/history/d87ca5a2-9544-4cac-9fe3-bcaa3d5b26ae)), and "The work is already done." joined to the sentence before it ([the section: Human, High 241](https://www.pangram.com/history/a9bd9874-3745-41fe-b932-0eaf7390e074)).
+
+"Who to Contact" did not pass: by itself it reads AI in the web app in both my tries ([AI 84%](https://www.pangram.com/history/dbeafade-91cd-48b8-8a05-cbae68964041), [AI 83%](https://www.pangram.com/history/26c0eff8-9cc9-47b1-8c1c-591746b861fe)), though the whole check had read it Human. So the free check finds the places to work on, and the web app decides what goes in. [The lesson](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/docs/lessons/2026-12-08-2223-bad-trips.md). That section is the next work. There are no cards this round. [Your message with what each part did](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/humanize/h91-20261201/HIS-MESSAGE-20261208-2223.md).
+

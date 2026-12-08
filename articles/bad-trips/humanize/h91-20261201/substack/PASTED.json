@@ -10,9 +10,22 @@
   "editor_words": 16981,
   "words_match": false,
   "editor_difference": "the bare address https://www.youtube.com/watch?v=bgVi5o_2v_w became a video embed, which the editor labels \"Double click to interact with video\"; no other word differs",
-  "rendered_check": "the secret link's page body: 16,975 words, 97,366 characters, the same words as TEXT-A.txt but for that one address, which shows as the video"
+  "rendered_check": "the secret link's page body: 16,975 words, 97,366 characters, the same words as TEXT-A.txt but for that one address, which shows as the video",
+  "deleted": "2026-12-08 turn 120, after his result was recorded (DELETE answered 200; the draft then answered 404)",
+  "pangram": "his extension: Mostly Human, 98% Human, 2% AI (https://www.pangram.com/feed/88d771f3-8118-413d-963a-4fe3847673fb); WHOLE-CHECK-20261208-2203.json"
  },
  "pangram": "not run yet: the link went to him in the reply of turn 119 to open in his Brave with his extension",
  "secret_links": "not recorded: anyone with one can read the draft",
- "delete": "once his result is recorded (R-preview-link)"
+ "delete": "once his result is recorded (R-preview-link)",
+ "B": {
+  "title": "Bad trips guide, draft B (temp, delete after)",
+  "editor": "https://ibogaqueen.substack.com/publish/post/228479380",
+  "commit": "50dc5ebee237d6778b597f69369404ec5e400da2",
+  "payload_sha256": "0bb7e9d2b40446304c36691410106c89e9d3fe7eb844a0489a160b5960f666d4",
+  "swaps": "SWAPS-B.json",
+  "rendered_check": "the secret link's page body: 17,047 words, 97,633 characters, the same words as TEXT-B.txt but for the YouTube address, which shows as the video",
+  "pangram": "his extension: Human Written, 100% (https://www.pangram.com/feed/376136d6-cd77-4585-a3cd-30031f6d5f28); WHOLE-CHECK-20261208-2223.json",
+  "delete": "once his result is recorded",
+  "deleted": "2026-12-08 turn 121, after his result was recorded (DELETE answered 200; the draft then answered 404)"
+ }
 }

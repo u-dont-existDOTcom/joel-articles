@@ -1,0 +1,129 @@
+{
+ "check": "https://www.pangram.com/feed/376136d6-cd77-4585-a3cd-30031f6d5f28",
+ "by": "Joel, his Pangram extension (4.1), on the secret preview link of draft B",
+ "at": "2026-12-08T22:23Z",
+ "text": "substack/TEXT-B.txt at commit 50dc5ebe: the guide after turn 119 with substack/SWAPS-B.json in place; 17,047 words rendered, 17,350 counted by the extension",
+ "headline": "Human Written, 100%: \"We believe that this entire text is human-written.\" \"A single AI-generated segment\"",
+ "forecast": "PREDICT.json key dB: Human at 0.6 (the record refused it as an article check; lesson bad-trips-2026-12-08s)",
+ "parts": {
+  "1": "Human High 506, Human Medium 17, Human High 213, Human Medium 14",
+  "2": "Human High 1739",
+  "3": "Human High 1730",
+  "4": "Human High 1679",
+  "5": "Human High 394, Human Medium 31, Human High 134, Human Medium 18",
+  "6": "Human High 1342, Human Medium 7",
+  "7": "Human High 1477, Human Medium 11",
+  "8": "Human High 1697",
+  "9": "Human High 1736",
+  "10": "Human High 1346, Human Medium 31, Likely human Low 19, Human High 20, Human Medium 17, Likely human Low 36, Human High 54, Human Medium 14, Human High 36, Human Medium 24, Human High 42, Human Medium 16, Likely human Low 20, Likely AI Low 22, Likely AI Low 20",
+  "11": "Human High 194, Likely human Low 14, Likely human Low 28, Likely human Low 20",
+  "12": "Human High 1631",
+  "13": "Human High 529"
+ },
+ "below_high": [
+  {
+   "reading": "Human Medium 17",
+   "text": "Outside the United States, identify the local emergency number and crisis line before you ever need them.",
+   "where": "B278 (his), the line his B262 says again after the heading"
+  },
+  {
+   "reading": "Human Medium 14",
+   "text": "For a hard trip that hasn't gone that far, Fireside knows trips better.",
+   "where": "my W2: cut (his Fireside line already says it)"
+  },
+  {
+   "reading": "Human Medium 31",
+   "text": "Medicines bind to charcoal too, so I'd think twice before giving it to someone who depends on one, and I'd tell any medics who come that charcoal was taken.",
+   "where": "B157 area, ZeoCharge"
+  },
+  {
+   "reading": "Human Medium 18",
+   "text": "It comes as a white powder rather than an oil, and I keep a jar of it around.",
+   "where": "B180b (his)"
+  },
+  {
+   "reading": "Human Medium 7",
+   "text": "I noticed it in Kenya and Florida.",
+   "where": "remedies, first person"
+  },
+  {
+   "reading": "Human Medium 11",
+   "text": "I include it because most people can't get that plant.",
+   "where": "B211"
+  },
+  {
+   "reading": "Human Medium 31",
+   "text": "Old painful memories could have been triggered, or you may have gone in with a fearful or unloving mindset, or the setting or people around you could have fed into it.",
+   "where": "(Re)defining \"Bad Trip\""
+  },
+  {
+   "reading": "Likely human Low 19",
+   "text": "Be kind to yourself or to whoever's going through it, because blaming anyone only makes the experience heavier.",
+   "where": "B330b (his)"
+  },
+  {
+   "reading": "Human Medium 17",
+   "text": "But if you had no intention of doing shadow work today, you might feel unprepared and bewildered.",
+   "where": "B330c (his)"
+  },
+  {
+   "reading": "Likely human Low 36",
+   "text": "And even though every difficult experience can be a learning or healing opportunity, it still makes sense to first reduce the trauma the trip itself is causing, so we can address what was already there underneath.",
+   "where": "B330c (his)"
+  },
+  {
+   "reading": "Human Medium 14",
+   "text": "Samsara, the cycle of existence, already offers no shortage of difficult experiences to process.",
+   "where": "B357 (his)"
+  },
+  {
+   "reading": "Human Medium 24",
+   "text": "But suffering by itself fixes nobody, and it only yields insight when there's enough clarity of mind and heart to learn from it.",
+   "where": "my B333 try: not applied"
+  },
+  {
+   "reading": "Human Medium 16",
+   "text": "When we're practicing, we say love is here too, and then we act on it.",
+   "where": "B336"
+  },
+  {
+   "reading": "Likely human Low 20",
+   "text": "We make the room safer for that person in the corner, and we call for help if they need it.",
+   "where": "B336"
+  },
+  {
+   "reading": "Likely AI Low 22",
+   "text": "We stop pretending everything is fine, and we feel what's happening while still noticing that we're the one feeling it.",
+   "where": "my B336 try: worse than the original (Human Medium 12); not applied"
+  },
+  {
+   "reading": "Likely AI Low 20",
+   "text": "Doing those things in the room with that person is how we make tripsitting, shadow work and the path practical.",
+   "where": "the line after B336, High in draft A"
+  },
+  {
+   "reading": "Likely human Low 14",
+   "text": "It can feel like the more cosmic the story sounds, the bigger the insight.",
+   "where": "After the Storm"
+  },
+  {
+   "reading": "Likely human Low 28",
+   "text": "But the fruit of an insight is whether suffering goes down and love gets more available. Don't make huge decisions or diagnose yourself from an intense night.",
+   "where": "B430 (his line)"
+  },
+  {
+   "reading": "Likely human Low 20",
+   "text": "You don't need to assume every vision was literal, nor that anything you realized is actually true (or false).",
+   "where": "After the Storm"
+  }
+ ],
+ "my_tries": {
+  "W1 (Find A Helpline)": "in a Human High window of 213 words, with his B262 to B264b",
+  "W2 (988, Crisis Text Line)": "its sentence on Fireside read Human Medium 14 (cut); the rest in Human High windows",
+  "W3 (after a trip)": "in a Human High window of 1739 words",
+  "P1 (Plan a Trip's opening)": "in a Human High window of 1631 words",
+  "B86": "in a Human High window of 1679 words",
+  "B333": "Human Medium 24 (it was Medium 5 as a five-word sentence in draft A): not applied",
+  "B336": "Likely AI Low 22, and the line after it Likely AI Low 20 (draft A: Human Medium 12, then High): not applied"
+ }
+}

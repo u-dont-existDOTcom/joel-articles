@@ -10725,5 +10725,125 @@
   "diagnosis": "his free check of draft A (https://www.pangram.com/feed/88d771f3-8118-413d-963a-4fe3847673fb): Mostly Human, 98% Human, 2% AI; the AI windows on my lists in Who to Contact and on Plan a Trip's opening; the page in the app's browser signed out, so the section checks h121a did not run and these go to his free check in place",
   "humanized": "each change named in decides; everything else in the guide as it stands",
   "unchanged": "every block not in substack/SWAPS-B.json"
+ },
+ "wc2": {
+  "human": [
+   "'this is the line to call first if you want to speak on the phone with someone, although they also have texting', where a model writes 'Fireside Project offers phone and text support'"
+  ],
+  "unchanged": "his B262, B263, B264, B264b",
+  "lineage": "bad-trips Who to Contact: the section with my three resource lists as paragraphs that say when to use each line (h121)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.75,
+  "decides": "whether the section reads Human High by itself with the Medium sentence cut, so the three paragraphs can go in",
+  "tells": [
+   "'For a hard trip that hasn't gone that far, Fireside knows trips better.' said what his Fireside line says (cut here)"
+  ],
+  "first_fix": "wc1",
+  "diagnosis": "his free check of draft B, the guide with my tries in place (https://www.pangram.com/feed/376136d6-cd77-4585-a3cd-30031f6d5f28): Human Written 100%; in it W1 and W3 sat in Human High windows, his lines beside them rose to High, and the sentence on Fireside in W2 read Human Medium 14; cut, since his list already says Fireside is the line to call first",
+  "humanized": "as wc1, with the sentence on Fireside cut from W2"
+ },
+ "w12": {
+  "human": [
+   "'this is the line to call first if you want to speak on the phone with someone, although they also have texting', where a model writes 'Fireside Project offers phone and text support'"
+  ],
+  "unchanged": "nothing else",
+  "lineage": "bad-trips Who to Contact: my paragraphs on Find A Helpline and on 988 and Crisis Text Line, alone (h121)",
+  "scope": "pair",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether my two new paragraphs read High by themselves (each is under 60 words, so they go as a pair)",
+  "tells": [],
+  "first_fix": "w12",
+  "diagnosis": "his free check of draft B, the guide with my tries in place (https://www.pangram.com/feed/376136d6-cd77-4585-a3cd-30031f6d5f28): Human Written 100%",
+  "humanized": "each opens on when you'd use the line"
+ },
+ "w3a": {
+  "human": [
+   "'this is the line to call first if you want to speak on the phone with someone, although they also have texting', where a model writes 'Fireside Project offers phone and text support'"
+  ],
+  "unchanged": "nothing else",
+  "lineage": "bad-trips Who to Contact: my paragraph on support after a trip, alone (h121)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether my paragraph on support after a trip reads High by itself",
+  "tells": [
+   "'is the one' ending the Cheetah House sentence"
+  ],
+  "first_fix": "w3a",
+  "diagnosis": "his free check of draft B, the guide with my tries in place (https://www.pangram.com/feed/376136d6-cd77-4585-a3cd-30031f6d5f28): Human Written 100%; this paragraph sat in a Human High window of 1739 words",
+  "humanized": "opens on when you'd need it (a trip that keeps coming back), then each service with who it suits"
+ },
+ "b86a": {
+  "lineage": "bad-trips My Acute Rescue Remedies: B86 with its list of six as two pairs, and his R27-HIER after it (h121)",
+  "scope": "pair",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether B86 with two pairs for the list of six reads High with his line after it",
+  "tells": [
+   "a list of six symptoms said flat"
+  ],
+  "human": [
+   "'The hierarchy appears before the mystical sections because love doesn't require us to ignore the body.', where a model writes 'Physical causes should be ruled out first'"
+  ],
+  "first_fix": "b86a",
+  "diagnosis": "his whole check of draft A read Likely human Low 33 on B86's last sentence and his line after it; in draft B the area sat in a Human High window of 1679 words",
+  "humanized": "the list of six as two pairs",
+  "unchanged": "his R27-HIER"
+ },
+ "wc3": {
+  "lineage": "bad-trips Who to Contact: the section with my three resource lists as paragraphs that say when to use each line (h121)",
+  "scope": "section",
+  "call": "AI",
+  "chance": 0.4,
+  "decides": "whether the section reads Human in the web app once my paragraphs stop sharing one shape and one of them answers a question the reader has, in a talking voice",
+  "tells": [
+   "three paragraphs of one shape (where, name, what it is)",
+   "packed details: texts or chat as well as calls, all text including WhatsApp, free and confidential, meeting once a month",
+   "no voice in my paragraphs where his Fireside line talks"
+  ],
+  "human": [
+   "'this is the line to call first if you want to speak on the phone with someone, although they also have texting', where a model writes 'Fireside Project offers phone and text support'"
+  ],
+  "first_fix": "wc1",
+  "diagnosis": "wc2 read AI 84% (https://www.pangram.com/history/dbeafade-91cd-48b8-8a05-cbae68964041): AI High 138 on my paragraphs, AI High 28 on his opening sentence under the heading, AI Medium 36 on his TripSit line and volunteers sentence; the extension had read the same text Human High inside its long windows",
+  "humanized": "'I'd' advice voice in two paragraphs; the third opens on a question ('And after it's over?'); fewer details per sentence; the three no longer one shape",
+  "unchanged": "his B262, B263, B264, B264b",
+  "narrowed": "bad-trips Who to Contact: my paragraphs on Find A Helpline and on 988 and Crisis Text Line, alone (h121); bad-trips Who to Contact: my paragraph on support after a trip, alone (h121)"
+ },
+ "p1a": {
+  "lineage": "bad-trips Plan a Trip or Ceremony: P1, the opening with a reason for planning the end, alone (h121)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether P1 reads High by itself, the gate's other half after pl1 read it High in its section",
+  "tells": [
+   "'since the ending is the part people tend to leave to chance' a claim about people in general"
+  ],
+  "human": [
+   "'One woman I met in Kenya was going to take shrooms to fix her tobacco and marijuana addictions.' (the section's next paragraph but one), where a model writes 'Some people use psychedelics to address addictions'"
+  ],
+  "first_fix": "pl1",
+  "diagnosis": "pl1 read Human: High 175, Medium 5 on 'The work is already done.', High 60 (https://www.pangram.com/history/73b18cf9-7b46-4c9b-93b7-10cbafc9be8d)",
+  "humanized": "as pl1",
+  "unchanged": "a try of mine for B366a, not in the guide; checked alone"
+ },
+ "pl2": {
+  "lineage": "bad-trips Plan a Trip or Ceremony: the opening with a reason for planning the end (h121)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.7,
+  "decides": "whether joining the five-word sentence 'The work is already done.' to the one before takes the section's last Medium window",
+  "tells": [
+   "'The work is already done.' a sentence of five words beside longer ones"
+  ],
+  "human": [
+   "'One woman I met in Kenya was going to take shrooms to fix her tobacco and marijuana addictions.', where a model writes 'Some people use psychedelics to address addictions'"
+  ],
+  "first_fix": "pl1",
+  "diagnosis": "pl1 read Human: High 175, Medium 5 on 'The work is already done.', High 60 (https://www.pangram.com/history/73b18cf9-7b46-4c9b-93b7-10cbafc9be8d)",
+  "humanized": "as pl1, with 'because the work is already done' joined to the sentence before",
+  "unchanged": "B366c as the guide has it; B366b is the guide's with one join; P1 is a try of mine"
  }
 }
