@@ -566,7 +566,7 @@ Whether you're the tripper or the sitter, the task is to send love to the one wh
 
 ### What to Do and Say
 
-- Ask simple questions: "Would less light help?" "Music or quiet?" "Closer or farther away?" "Water?" (in small sips) "Need the bathroom?"
+- Ask simple questions, like whether less light would help, whether they'd rather have music or quiet, whether you should come closer or move farther away, and whether they need water (in small sips) or the bathroom.
 - Set behavioral boundaries without humiliation: "I won't help anybody hurt themselves or another person. We are keeping every body safe."
 
 ### When Talk Turns to Harm
@@ -586,8 +586,6 @@ When you're in an intense altered state, whatever you just saw can feel urgent, 
 **So put yourself on an action lock, and don't do anything life-changing for 24–72 hours.** Write it down so it's out of your head, and then get some sleep. Tomorrow you can go back over it with a grounded person once your head is clear.
 
 That goes double for anything that would harm someone (including yourself), or that the other person hasn't consented to.
-
-Until you have slept and eaten, maybe don't drive, travel, break up, make up, quit your job, confess everything, confront or accuse that list of people you've been meaning to... Think twice before sending whatever ridiculous message you're planning on to Judge Amos, posting that revelation you'll forget tomorrow, giving away your BMW, buying a new BMW. After you decide that you are permanently enlightened or permanently damaged, and you explained the whole universe to your parents in 42 seconds, you can still change your mind the next day.
 
 ![](https://substack-post-media.s3.amazonaws.com/public/images/82a089c6-bd6f-4fa8-86ec-a359a5905538_1122x1402.png)
 
@@ -613,17 +611,13 @@ Begin with my [Inner Child Therapy guide](http://innerchild.u-dont-exist.com) an
 
 I once found a pamphlet helpful on sorrow, although it was too "ultimate" and Advaita for my taste. I now think focusing on love is more helpful than focusing on missing somebody or something.
 
-> *Missing hurts. [Sending love](http://love.u-dont-exist.com/) feels good.*
+> *Missing hurts, but [sending love](http://love.u-dont-exist.com/) feels good.*
 
 This sounds almost embarrassingly obvious, but it took me months of daily loveyhuasca after my ex-wife Bee left to understand it.
 
-Missing someone is a contraction. There's a hunger and an ache to it, it keeps circling back to you, and there's the painful fantasy that loving them means needing them to come back. Sending love is different. Sending love is pleasure in itself, even when the person is gone. Love can bless without grabbing.
+Part of what hurts about missing someone is the fantasy that loving them means needing them to come back.
 
-The difference is enormous.
-
-The mistake people often make in love states is simply enjoying the love--or sending heart emojis to everybody. That can feel like the whole point, and it's nice.
-
-But the deepest utility is sending love to the places where love is missing.
+In love states, people often just enjoy the love, or send heart emojis to everybody, which is nice. But it does more good where love is missing:
 
 - Send love to the person you miss without demanding that they come back.
 - Send love to the part of you still waiting for them.
@@ -632,7 +626,7 @@ But the deepest utility is sending love to the places where love is missing.
 
 ## Hand on Heart, Gratitude
 
-A hand on the heart can change the direction of a trip, especially when the problem is emotional contraction, grief, fear, or loneliness. There's no need to manufacture loving thoughts, you're just giving the body one simple signal: love is here.
+A hand on the heart can change the direction of a trip, especially when the problem is emotional contraction, grief, fear, or loneliness. There's no need to manufacture loving thoughts, since the hand on your heart is already telling your body that love is here.
 
 Put one hand on the heart and the other on the solar plexus just below it, sending love to the inner child. Once love reaches the inner child, send it toward all beings suffering now. Recognizing that you are not the only one suffering can open awareness in a liberating way, with real heart magic.
 

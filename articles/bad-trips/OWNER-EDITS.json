@@ -356,11 +356,11 @@
   {
    "id": "t16-room-cuts",
    "status": "applied",
-   "what": "the room stretch says each thing once (experiments/t16-answers/apply_t16.py): B240 keeps its reason and two acts; water, the hand on the shoulder and speaking slowly go (the Do list, Touch, Consent, and Compassion, Get One Human Anchor); the music paragraph B241 goes (the Grounding Menu's Music, the Do and Don't lists); the sips move to the Do list's \"Water?\"",
+   "what": "the room stretch says each thing once (experiments/t16-answers/apply_t16.py): B240 keeps its reason and two acts; water, the hand on the shoulder and speaking slowly go (the Do list, Touch, Consent, and Compassion, Get One Human Anchor); the music paragraph B241 goes (the Grounding Menu's Music, the Do and Don't lists); the sips move to the Do list's \"Water?\" [2026-12-08, turn 117: the five quoted questions this cut relies on are one sentence of indirect questions now (t117-questions-one-sentence); the sips and the bathroom are still said there]",
    "joel": "2026-11-06 19:43 UTC: \"i'd say make the cuts regardless of pangram if it makes the guide read better, that was what we were supposed to do already prior\"",
    "must_contain_exact": [
     "They're feeling overwhelmed, so dim the lights, and clear out the extra people around them.",
-    "\"Closer or farther away?\" \"Water?\" (in small sips)"
+    "whether they need water (in small sips) or the bathroom"
    ],
    "must_not_contain": [
     "suggest they sip it rather than chug",
@@ -389,7 +389,7 @@
   {
    "id": "t17-room-cut",
    "status": "applied",
-   "what": "the room paragraph (B238) cut, its points said in their own places (Why Bad Trips Tend to Happen, the fixes line, the Do and Don't lists, Get One Human Anchor, Touch, Consent, and Compassion); what only it said moved to the Do list (B282): \"Need the bathroom?\" and moving anyone they're wary of (experiments/t17-room-cut/apply_t17.py) | the Do list line it moved there cut in round 33 (HELPER-CUTS, his approval of 2026-11-11 19:54 UTC (review/r33/ANSWERS-R33-20261111-1954.json)",
+   "what": "the room paragraph (B238) cut, its points said in their own places (Why Bad Trips Tend to Happen, the fixes line, the Do and Don't lists, Get One Human Anchor, Touch, Consent, and Compassion); what only it said moved to the Do list (B282): \"Need the bathroom?\" and moving anyone they're wary of (experiments/t17-room-cut/apply_t17.py) | the Do list line it moved there cut in round 33 (HELPER-CUTS, his approval of 2026-11-11 19:54 UTC (review/r33/ANSWERS-R33-20261111-1954.json) [2026-12-08, turn 117: the five quoted questions this cut relies on are one sentence of indirect questions now (t117-questions-one-sentence); the sips and the bathroom are still said there]",
    "joel": "2026-11-06 19:43 UTC: \"i'd say make the cuts regardless of pangram if it makes the guide read better, that was what we were supposed to do already prior\"",
    "must_not_contain": [
     "A lot of what looks like a deep psychedelic crisis",
@@ -398,7 +398,7 @@
     "Then look at the room. Is the light too bright?"
    ],
    "must_contain_exact": [
-    "\"Closer or farther away?\" \"Water?\" (in small sips) \"Need the bathroom?\""
+    "whether they need water (in small sips) or the bathroom"
    ],
    "order": [
     "or message an ex, take the phone.",
@@ -694,8 +694,8 @@
   },
   {
    "id": "r19-sorrow-missing",
-   "status": "applied",
-   "what": "r19 card SORROW-MISSING approved, put in by review/apply-20261107/apply_rounds.py (answers: articles/bad-trips/review/r19/ANSWERS-R19-20261107-1206.json)",
+   "status": "superseded",
+   "what": "r19 card SORROW-MISSING approved, put in by review/apply-20261107/apply_rounds.py (answers: articles/bad-trips/review/r19/ANSWERS-R19-20261107-1206.json) | 2026-12-08 (turn 117): superseded by round 72's card SORROW with his own change to the quote (t117-sorrow-his): the paragraph is one sentence on the fantasy, and \"Missing someone is a contraction.\" is gone with his approval",
    "joel": "2026-11-07 12:08 UTC: \"in this case i approved every single suggestion you had from all those rounds\"",
    "must_not_contain": [
     "Missing is contraction:"
@@ -706,8 +706,8 @@
   },
   {
    "id": "r19-hand-signal",
-   "status": "applied",
-   "what": "r19 card HAND-SIGNAL approved, put in by review/apply-20261107/apply_rounds.py (answers: articles/bad-trips/review/r19/ANSWERS-R19-20261107-1206.json)",
+   "status": "superseded",
+   "what": "r19 card HAND-SIGNAL approved, put in by review/apply-20261107/apply_rounds.py (answers: articles/bad-trips/review/r19/ANSWERS-R19-20261107-1206.json) | 2026-12-08 (turn 117): superseded by t117-love-is-here: the line ended on a colon and three words and read AI Low beside the section before it",
    "joel": "2026-11-07 12:08 UTC: \"in this case i approved every single suggestion you had from all those rounds\"",
    "must_not_contain": [
     "The point is not to manufacture loving thoughts."
@@ -752,13 +752,10 @@
   {
    "id": "r21-amz-danger-once",
    "status": "applied",
-   "what": "r21 card AMZ-DANGER-ONCE approved, put in by review/apply-20261107/apply_rounds.py (answers: articles/bad-trips/review/r21/ANSWERS-R21-20261107-db.json); superseded at 22:38 UTC by his own version of the list (r23-teach-donts), where the grand purchase is \"buying a new BMW\"",
+   "what": "r21 card AMZ-DANGER-ONCE approved, put in by review/apply-20261107/apply_rounds.py (answers: articles/bad-trips/review/r21/ANSWERS-R21-20261107-db.json); superseded at 22:38 UTC by his own version of the list (r23-teach-donts), where the grand purchase is \"buying a new BMW\" | 2026-12-08 (turn 117): he cut the list of don'ts from No Rash Actions (t117-list-cut), so the grand purchase is no longer named anywhere; the danger list this card took out of the amazing-trip section stays out. Round 73's card EXAMPLES asks whether he wants a line of examples back",
    "joel": "2026-11-07 12:08 UTC: \"in this case i approved every single suggestion you had from all those rounds\"",
    "must_not_contain": [
     "The danger may be action rather than panic"
-   ],
-   "must_contain_exact": [
-    "buying a new BMW"
    ]
   },
   {
@@ -845,8 +842,8 @@
   },
   {
    "id": "h28-deepest-utility",
-   "status": "applied",
-   "what": "Dealing With Sorrow, the deepest utility: his round-22 move carried (\"That is nice, but it is not the deepest utility.\" said as how it feels; the next line starts with \"But\"; the two lines read Human Low after the Human base (5f70db5e; 83% before, with the Send love list, which still reads AI Low)); no card, the meaning kept (gate bad-trips-2026-11-07a); humanize/h28-20261107/apply_h28b.py",
+   "status": "superseded",
+   "what": "Dealing With Sorrow, the deepest utility: his round-22 move carried (\"That is nice, but it is not the deepest utility.\" said as how it feels; the next line starts with \"But\"; the two lines read Human Low after the Human base (5f70db5e; 83% before, with the Send love list, which still reads AI Low)); no card, the meaning kept (gate bad-trips-2026-11-07a); humanize/h28-20261107/apply_h28b.py | 2026-12-08 (turn 117): superseded by round 72's card SORROW (t117-sorrow-his): the two love-states lines are one paragraph that leads into the list, without \"the deepest utility\"",
    "joel": "2026-11-07 12:08 UTC: \"you're asking me to approve things that are clearly good\"",
    "must_not_contain": [
     "it is not the deepest utility"
@@ -872,8 +869,8 @@
   },
   {
    "id": "r23-teach-donts",
-   "status": "applied",
-   "what": "No Rash Actions' list of don'ts: his own version from round 23's card TEACH-DONTS, as he sent it (Pangram history e1537940, Human High alone; its paragraph Human High after the Human base, f14f541b); humanize/h30-20261107/apply_r23.py (answers: review/r23/ANSWERS-R23-20261107-2238.json)",
+   "status": "superseded",
+   "what": "No Rash Actions' list of don'ts: his own version from round 23's card TEACH-DONTS, as he sent it (Pangram history e1537940, Human High alone; its paragraph Human High after the Human base, f14f541b); humanize/h30-20261107/apply_r23.py (answers: review/r23/ANSWERS-R23-20261107-2238.json) | 2026-12-08 (turn 117): superseded by his own cut of the list (t117-list-cut): \"card 1, cut that para\"",
    "joel": "2026-11-07 22:38 UTC: \"high conf human on first try. seems like you didn't even try to make it less like a massive robotic compressed list.\"",
    "must_not_contain": [
     "confront anybody, accuse anybody, send the message, post the revelation"
@@ -1734,7 +1731,7 @@
   {
    "id": "c2-lock-two-clocks",
    "status": "applied",
-   "what": "C2 (a), item 12: No Rash Actions' lock line gives the longer clock, his list after it the shorter (\"Until you have slept and eaten\"); the night's lines elsewhere keep tomorrow or morning | 2026-12-08 (turn 116): the lock line is said with a verb, as round 71's card had it and his version keeps (t116-norash-his); the longer clock stays in it and his list keeps the shorter one",
+   "what": "C2 (a), item 12: No Rash Actions' lock line gives the longer clock, his list after it the shorter (\"Until you have slept and eaten\"); the night's lines elsewhere keep tomorrow or morning | 2026-12-08 (turn 116): the lock line is said with a verb, as round 71's card had it and his version keeps (t116-norash-his); the longer clock stays in it and his list keeps the shorter one | 2026-12-08 (turn 117): his list, which had the shorter clock, is cut by him (t117-list-cut); the lock sentence keeps the longer one",
    "joel": "2026-11-20 22:40 UTC: \"C1 a C2a C3 a C4 a\"",
    "applied_by": "humanize/h62-20261120/apply_c.py",
    "must_contain_exact": [
@@ -2958,7 +2955,7 @@
   {
    "id": "t116-norash-his",
    "status": "applied",
-   "what": "No Rash Actions is his own version, word for word (round 71, card NORASH, revised): the card's first paragraph, which he kept; the lock and the notebook as one paragraph in his words; the caution as one sentence, with \"(including yourself)\". The sentence that named murder, assault and the rest is his cut, and so is the experience-content paragraph. His check of the three paragraphs: Human, High 117 in one window (https://www.pangram.com/history/b08985a6-292c-499d-a6fc-139c69dfe52a). His list of don'ts was not in the box he edited; it follows his three paragraphs, and round 72's card LIST-WHERE asks where he wants it",
+   "what": "No Rash Actions is his own version, word for word (round 71, card NORASH, revised): the card's first paragraph, which he kept; the lock and the notebook as one paragraph in his words; the caution as one sentence, with \"(including yourself)\". The sentence that named murder, assault and the rest is his cut, and so is the experience-content paragraph. His check of the three paragraphs: Human, High 117 in one window (https://www.pangram.com/history/b08985a6-292c-499d-a6fc-139c69dfe52a). His list of don'ts was not in the box he edited; it follows his three paragraphs, and round 72's card LIST-WHERE asks where he wants it | 2026-12-08 13:54 local: on LIST-WHERE he said to cut the list (t117-list-cut); the section is his three paragraphs",
    "joel": "2026-12-08 12:57 local, his round-71 export (review/r71/ANSWERS-R71-20261208-1257.json), card NORASH, revise, his version; comment: \"it sounds like you're saying it might be ok tomorrow to murder someone / altho th previous version was even more insane, \\\"it doesn't make it safe tonight for you to murder someone\\\" ... like maybe tomorrow it could be \\\"safe\\\" to murder them? how does ai come up with this crap\"",
    "applied_by": "humanize/h91-20261201/apply_h116.py",
    "must_contain_exact": [
@@ -2972,6 +2969,62 @@
     "murder or assault someone",
     "experience-content",
     "It isn't safe to act on the urgency."
+   ]
+  },
+  {
+   "id": "t117-list-cut",
+   "status": "applied",
+   "what": "No Rash Actions' list of don'ts (\"Until you have slept and eaten, maybe don't drive, travel, break up ... you can still change your mind the next day.\") is cut, on his word. The section is his three paragraphs of round 71: Human, High 117 in one window by his check (https://www.pangram.com/history/b08985a6-292c-499d-a6fc-139c69dfe52a)",
+   "joel": "2026-12-08 13:54 local, in the chat: \"card 1, cut that para\"; on round 72's page, saved to the page: \"cut this para\" (card LIST-WHERE)",
+   "applied_by": "humanize/h91-20261201/apply_h117.py",
+   "must_not_contain": [
+    "Judge Amos",
+    "giving away your BMW",
+    "Until you have slept and eaten, maybe don't drive"
+   ]
+  },
+  {
+   "id": "t117-sorrow-his",
+   "status": "applied",
+   "what": "Dealing With Sorrow is round 72's card SORROW with his own change: the quote as one sentence, \"Missing hurts, but sending love feels good.\" (his check of the whole section, Human, High 168 in one window, https://www.pangram.com/history/2343e6fd-a389-4762-8a48-390b829f0d14; the card's version with the quote as two sentences read High 37, Medium 2 on \"Missing hurts.\", High 123). The paragraph on contraction is one sentence on the fantasy; \"The difference is enormous.\" and \"the deepest utility\" are gone; the two love-states lines lead into the list",
+   "joel": "2026-12-08 13:54 local, in the chat: \"card 2, pangram doesn't like super short sentences like 2-3 words or so. fixed: https://www.pangram.com/history/2343e6fd-a389-4762-8a48-390b829f0d14\"",
+   "applied_by": "humanize/h91-20261201/apply_h117.py",
+   "must_contain_exact": [
+    "> *Missing hurts, but [sending love](http://love.u-dont-exist.com/) feels good.*",
+    "Part of what hurts about missing someone is the fantasy that loving them means needing them to come back.",
+    "In love states, people often just enjoy the love, or send heart emojis to everybody, which is nice. But it does more good where love is missing:"
+   ],
+   "must_not_contain": [
+    "The difference is enormous.",
+    "Love can bless without grabbing",
+    "the deepest utility",
+    "Missing someone is a contraction."
+   ]
+  },
+  {
+   "id": "t117-questions-one-sentence",
+   "status": "applied",
+   "what": "What to Do and Say: the five quoted questions of one to four words are one sentence of indirect questions, mine, from his note on super short sentences. After his opening the two sections read Human, High 183 in one window (https://www.pangram.com/history/62c17224-4648-4605-9a26-5d29084f9743), from Medium 65, High 55, Medium 12, Low 3, Medium 5, High 21, Medium 6 (https://www.pangram.com/history/1b028032-d31d-4db4-aa89-b135e148d88f); by itself the section reads Human, High 57 and Medium 6 on \"We are keeping every body safe.\" (https://www.pangram.com/history/0c983f61-2bf6-40e4-a4be-2c81d638aa1e). Not asked first: the post's wording, tested, and told to him in the reply and on round 73's page",
+   "joel": "2026-12-08 13:54 local: \"pangram doesn't like super short sentences like 2-3 words or so\"; 2026-11-07 12:08 UTC: \"you're asking me to approve things that are clearly good\"",
+   "applied_by": "humanize/h91-20261201/apply_h117b.py",
+   "must_contain_exact": [
+    "whether less light would help, whether they'd rather have music or quiet"
+   ],
+   "must_not_contain": [
+    "\"Music or quiet?\""
+   ]
+  },
+  {
+   "id": "t117-love-is-here",
+   "status": "applied",
+   "what": "Hand on Heart, Gratitude: \"you're just giving the body one simple signal: love is here.\" is \"since the hand on your heart is already telling your body that love is here.\", mine, from his note on super short sentences (a colon and three words). The section reads Human, High 192 in one window (https://www.pangram.com/history/4c281232-529a-4614-9384-5442b6dad26c); after Dealing With Sorrow the stretch reads Human with no AI window (https://www.pangram.com/history/78c205bb-1938-458b-b255-ad8c25868949), where the line read AI Low (https://www.pangram.com/history/dee5f956-2338-4327-bedf-d4accc98cc8e). Not asked first: a line of mine he approved in round 19 with every card of those rounds, tested, and told to him",
+   "joel": "2026-12-08 13:54 local: \"pangram doesn't like super short sentences like 2-3 words or so\"",
+   "applied_by": "humanize/h91-20261201/apply_h117b.py",
+   "must_contain_exact": [
+    "since the hand on your heart is already telling your body that love is here."
+   ],
+   "must_not_contain": [
+    "one simple signal: love is here"
    ]
   }
  ]

@@ -112,9 +112,9 @@ class RegistryShape(unittest.TestCase):
         # practice nobody could keep exactly) from his neuro de-armoring cards of 2026-11-27 22:59 UTC (neuro-2026-11-27s to v);
         # W135 (O80, "one" where a person writes "a") and W136 (O81, "for the thing") from his rules-audit answers of 2026-11-28
         # (cards C11 and C14); W137 (O82, "straight into") from his message of 2026-11-28 15:23 UTC
-        self.assertEqual(len(ids), 235)   # W141, O86 a harm that is never OK said with a clock on it (Joel, 2026-12-08 12:57 UTC); W140, O85 a claim tied to its study by a colon or a where clause (Joel, 2026-12-07 17:24 UTC); W139, O84 a study tucked behind a connective (Joel, 2026-12-06 22:58 UTC); W138, O83 a study opens the sentence out of nowhere (Joel, 2026-12-06 20:55 UTC); J94, a line that could be said in any situation (Joel, 2026-12-06 15:24 local); W137, O82 "straight into" (Joel, 2026-11-28 15:23 UTC)
+        self.assertEqual(len(ids), 236)   # W142, O87 a sentence of one to three words (Joel, 2026-12-08 13:54 UTC); W141, O86 a harm that is never OK said with a clock on it (Joel, 2026-12-08 12:57 UTC); W140, O85 a claim tied to its study by a colon or a where clause (Joel, 2026-12-07 17:24 UTC); W139, O84 a study tucked behind a connective (Joel, 2026-12-06 22:58 UTC); W138, O83 a study opens the sentence out of nowhere (Joel, 2026-12-06 20:55 UTC); J94, a line that could be said in any situation (Joel, 2026-12-06 15:24 local); W137, O82 "straight into" (Joel, 2026-11-28 15:23 UTC)
         self.assertEqual(len(set(ids)), len(ids))
-        self.assertEqual(sum(t['kind'] == 'mechanical' for t in TELLS), 141)   # W141, O86; W140, O85; W139, O84; W138, O83
+        self.assertEqual(sum(t['kind'] == 'mechanical' for t in TELLS), 142)   # W142, O87; W141, O86; W140, O85; W139, O84; W138, O83
         for t in TELLS:
             with self.subTest(id=t['id']):
                 self.assertIn(t['kind'], ('mechanical', 'judgment'))

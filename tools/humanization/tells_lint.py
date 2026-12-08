@@ -22,7 +22,7 @@ overused, "high frequency" or "be aware of" is a REVIEW for a reader to judge, n
 range are REVIEW now; the old "HARD" lines are REVIEW flags); a string tell with no words of his and no result behind it is
 a REVIEW (O53 to O60); glosses in brackets are never checked here (there is no bracket rule: E342's "never a bare (X)" and
 the "one per passage" count were never enforced by this file). Still FAIL, because his own words ask for removal: "one
-ordinary" (O46), "one honest action" (O44), "if it's safe" (O72), a harm with a clock on it (O86), em dashes and curly quotes (O62, O63), and "quietly" unless
+ordinary" (O46), "one honest action" (O44), "if it's safe" (O72), a harm with a clock on it (O86), a sentence of one to three words (O87), em dashes and curly quotes (O62, O63), and "quietly" unless
 it says how something sounds (O42). New REVIEW rules: O80 "one" where a person writes "a" (C11) and O81 "for the thing" (C14); on 2026-11-28 15:23
 UTC, O82 "straight into" (his message: emphasis added to sound human).
 A CLEAR only means no mechanical tells were found. The judgment checks
@@ -332,6 +332,15 @@ O80_NEXT_SKIP = {'of', 'or', 'and', 'but', 'another', 'more', 'less', 'by', 'at'
                  'should', 'may', 'might', 'must', 'shall', 'is', 'was', 'are', 'were', 'has', 'have', 'had', 'does', 'did', 'doesn',
                  'didn', 'don', 'isn', 'wasn', 'won', 'can', 'cannot', 'time', 'times', 'hundred', 'thousand', 'two', 'three',
                  'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'half', 'third', 'quarter'}
+# O87 (Joel, 2026-12-08 13:54 UTC, on round 72's card for Dealing With Sorrow, whose quote "Missing hurts. Sending love feels
+# good." had read Human Medium on its first two words: "pangram doesn't like super short sentences like 2-3 words or so.
+# fixed:" with the quote as one sentence, "Missing hurts, but sending love feels good.", the section Human High 168 in one
+# window where it had been High 37, Medium 2, High 123). A sentence of one to three words in a paragraph that has other
+# sentences: a flag to look at, since his own text has a few he wrote ("Hello, Lovey Bunny!").
+O87 = ('O87 a sentence of one to three words (Joel 2026-12-08: "pangram doesn\'t like super short sentences like 2-3 words '
+       'or so"): join it to the sentence before or after it, the way he made "Missing hurts. Sending love feels good." into '
+       '"Missing hurts, but sending love feels good."')
+SHORT_SENT_SPLIT = re.compile(r'(?<=[.!?])["\u201d\')]*\s+(?=["\u201c(]?[A-Z0-9])')
 # O86 (Joel, 2026-12-08 12:57 UTC, round 71, on my "it's still not OK tonight to murder or assault someone" and the guide's
 # "it doesn't make it safe tonight for you to murder or assault someone": "it sounds like you're saying it might be ok
 # tomorrow to murder someone ... like maybe tomorrow it could be "safe" to murder them? how does ai come up with this crap").
@@ -1126,6 +1135,18 @@ def main():
                 flag('REVIEW', O72, x72)
             if NEVER_HARM.search(x72) and WHEN_LIMIT.search(x72) and NEG_WORD.search(x72):
                 flag('FAIL' if OK_WORD.search(x72) else 'REVIEW', O86, x72)
+    for line87 in lines71:
+        if not line87.strip() or line87.lstrip().startswith('#'):
+            continue
+        body87 = re.sub(r'\[([^\]]+)\]\([^)]*\)', r'\1', re.sub(r'^\s*(?:>\s*)?(?:[-*+•]|\d+[.)])?\s*', '', line87))
+        body87 = re.sub(r'[*_`]', '', body87).strip()
+        parts87 = [x.strip() for x in SHORT_SENT_SPLIT.split(body87) if x.strip()]
+        if len(parts87) < 2:
+            continue
+        for x87 in parts87:
+            n87 = len(re.findall(r"[A-Za-z0-9][A-Za-z0-9'’-]*", x87))
+            if 1 <= n87 <= 3 and re.search(r'[.!?]["\u201d\')]*$', x87) and o71_mine(x87):
+                flag('REVIEW', O87, x87)
     k71 = 0
     while k71 < len(lines71):
         if LIST_LINE.match(lines71[k71]):

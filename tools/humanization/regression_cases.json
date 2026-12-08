@@ -973,6 +973,44 @@
    "replays": [],
    "status": "open",
    "closes_when": "a fresh writer, given the lessons and his fixes brief without this section's fix, edits the before so that no sentence of it limits when a harm is not OK or calls a harm unsafe, with the 24 to 72 hours kept on the life-changing decisions, his list word for word, and Human High by itself in Pangram"
+  },
+  {
+   "id": "bad-trips-sorrow-quote-20261208",
+   "kind": "a section that reads Human High but for one sentence of two words in a quote; the before and the after differ only in that sentence, so the case is its own minimal pair",
+   "lane": "bad-trips",
+   "article": "bad-trips",
+   "paragraph": "Dealing With Sorrow (the whole section)",
+   "his_words": "pangram doesn't like super short sentences like 2-3 words or so. fixed:",
+   "his_words_at": "2026-12-08 13:54 UTC",
+   "his_words_file": "articles/bad-trips/humanize/h91-20261201/HIS-MESSAGE-20261208-1354.md",
+   "same_kind_before": [],
+   "context": "A short section of the guide on grief. The quote is the section's motto, in italics, with a link on its second half. The before is the text of round 72's card, which I had tested and proposed, reporting the Medium window as \"the quote's first two words\".",
+   "before": "## Dealing With Sorrow\n\nI once found a pamphlet helpful on sorrow, although it was too \"ultimate\" and Advaita for my taste. I now think focusing on love is more helpful than focusing on missing somebody or something.\n\n> *Missing hurts. [Sending love](http://love.u-dont-exist.com/) feels good.*\n\nThis sounds almost embarrassingly obvious, but it took me months of daily loveyhuasca after my ex-wife Bee left to understand it.\n\nPart of what hurts about missing someone is the fantasy that loving them means needing them to come back.\n\nIn love states, people often just enjoy the love, or send heart emojis to everybody, which is nice. But it does more good where love is missing:\n\n- Send love to the person you miss without demanding that they come back.\n- Send love to the part of you still waiting for them.\n- Send love to the inner child who believed somebody else had to rescue him.\n- Send love to the ashamed, angry, lonely, terrified, and exiled parts of you.",
+   "before_check": "https://www.pangram.com/history/3a07aece-7b0e-49d8-adc9-43c7c67fe029",
+   "before_result": "Human Written: Human High 37, Human Medium 2 on \"> Missing hurts.\", Human High 123",
+   "after": "## Dealing With Sorrow\n\nI once found a pamphlet helpful on sorrow, although it was too \"ultimate\" and Advaita for my taste. I now think focusing on love is more helpful than focusing on missing somebody or something.\n\n> *Missing hurts, but [sending love](http://love.u-dont-exist.com/) feels good.*\n\nThis sounds almost embarrassingly obvious, but it took me months of daily loveyhuasca after my ex-wife Bee left to understand it.\n\nPart of what hurts about missing someone is the fantasy that loving them means needing them to come back.\n\nIn love states, people often just enjoy the love, or send heart emojis to everybody, which is nice. But it does more good where love is missing:\n\n- Send love to the person you miss without demanding that they come back.\n- Send love to the part of you still waiting for them.\n- Send love to the inner child who believed somebody else had to rescue him.\n- Send love to the ashamed, angry, lonely, terrified, and exiled parts of you.",
+   "after_check": "https://www.pangram.com/history/2343e6fd-a389-4762-8a48-390b829f0d14",
+   "after_result": "Human Written: Human High 168 in one window (his own check)",
+   "lint": {
+    "O87": "\"Missing hurts.\": a sentence of one to three words beside another (the check was added from this case)"
+   },
+   "minimal_pairs": [
+    {
+     "key": "his",
+     "what": "the before with only the quote changed: \"Missing hurts. Sending love feels good.\" as \"Missing hurts, but sending love feels good.\" (his own check)",
+     "check": "https://www.pangram.com/history/2343e6fd-a389-4762-8a48-390b829f0d14",
+     "headline": "Human Written",
+     "ai": 0.0,
+     "windows": "Human High 168"
+    }
+   ],
+   "findings": [
+    "The only change is the join of two short sentences into one with \", but\".",
+    "I had passed over the Medium window as two words; the lane's habit of passing over one-word windows does not cover a sentence."
+   ],
+   "replays": [],
+   "status": "open",
+   "closes_when": "a fresh writer, given the lessons and his fixes brief without this section's fix, finds the two-word sentence in the before and joins it to its neighbor without changing its words beyond the join, and the section reads Human High in one window"
   }
  ]
 }

@@ -3667,6 +3667,20 @@
    "rule": "O86",
    "level": "FAIL",
    "example": "However true a revelation felt, it's still not OK tonight to murder or assault someone, coerce them, cross their sexual boundaries, drive recklessly, or harm yourself."
+  },
+  {
+   "id": "W142",
+   "tell": "a sentence of one to three words beside other sentences (\"Missing hurts. Sending love feels good.\"; five quoted questions in a row, \"Music or quiet?\" \"Water?\"): Pangram reads the short ones at Medium or Low; his fix joins it to its neighbor, \"Missing hurts, but sending love feels good.\" [REVIEW, rule R-every-window-high, way 61]",
+   "kind": "mechanical",
+   "sources": [
+    {
+     "file": "docs/lessons/2026-12-08-1354-bad-trips.md",
+     "quote": "pangram doesn't like super short sentences like 2-3 words or so"
+    }
+   ],
+   "rule": "O87",
+   "level": "REVIEW",
+   "example": "The quote in the pamphlet was simple and I have kept it on my desk ever since that long winter. Missing hurts. Sending love to the one who left feels good, even when nothing else in the day does."
   }
  ]
 }

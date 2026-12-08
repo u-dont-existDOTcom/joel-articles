@@ -135,7 +135,10 @@ FORMAT = 'joel-suggestion-review-v1'
 # it fits and where it would be cut (rule R-title-length-marker; lesson bad-trips-2026-12-08g)
 # 1.17: a paragraph that stands between two a card edits is in the card's Revise box too, in its place (lesson
 # bad-trips-2026-12-08i)
-GENERATOR = 'suggestion_review.py 1.17 (2026-12-08)'
+# 1.18: the bar says how many cards the page has and how many are answered, the cards are listed by name under the
+# introduction and (the unanswered ones) in the save panel, and links in a plain-text introduction are links (lesson
+# bad-trips-2026-12-08k)
+GENERATOR = 'suggestion_review.py 1.18 (2026-12-08)'
 ID_OK = re.compile(r'^[A-Za-z0-9][A-Za-z0-9.\-]{0,80}$')
 # a Pangram result's page (2026-11-02, Joel on the hypnosis guide's cards: "why are you not giving me the pangram link so
 # i can see? always give me the links", and "you didn't check if your changes passed.. they didn't. don't waste my time")
@@ -1268,7 +1271,7 @@ def page(review, md, bl):
     tpl = TEMPLATE.read_text(encoding='utf-8')
     legend = ''.join('<button type="button" class="chip t-%s" data-filter-type="%s" aria-pressed="true" title="%s">%s <span class="n" data-count-type="%s"></span></button>'
                      % (esc(k), esc(k), esc(v['about']), esc(v['label']), esc(k)) for k, v in types.items())
-    intro = ''.join('<p>%s</p>' % x for x in review.get('intro', []))
+    intro = ''.join('<p>%s</p>' % intro_html(x) for x in review.get('intro', []))
     out = (tpl.replace('__TITLE__', esc(review['title']))
               .replace('__INTRO__', intro)
               .replace('__LEGEND__', legend)
@@ -1331,6 +1334,13 @@ def block_as_typed(b):
     if b.get('level'):
         return '#' * b['level'] + ' ' + b['text']
     return (b['marker'] + ' ' if b.get('marker') else '') + b['text']
+
+
+def intro_html(x):
+    """An introduction paragraph as it goes on the page. One written with HTML tags (older pages: <b>, <a>) goes in as it
+    is. One written as plain text has its links made links he can click: until 1.18 a "[name](https://...)" in the
+    introduction showed on the page as those brackets (the bad trips pages of rounds 66 to 72)."""
+    return x if re.search(r'<[a-zA-Z/][^>]*>', x) else linked(x)
 
 
 def proposed_text(s, bl):

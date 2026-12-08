@@ -132,3 +132,16 @@ He confirmed the reading in section 2 ("11a yes exactly ... not just labeling st
 A row this read did not have: each warning read for what it allows (lesson bad-trips-2026-12-08h). Searched this turn; no other line of mine found.
 
 [Turn 116's checks](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/humanize/h91-20261201/RESULTS-H116.md).
+
+## 13. Fates, turn 117
+
+| Row | Fate |
+| --- | --- |
+| 9, Dealing With Sorrow | Done: round 72's card with his own change to the quote. [Human, High 168 in one window](https://www.pangram.com/history/2343e6fd-a389-4762-8a48-390b829f0d14), his check. |
+| 7, What to Do and Say | The list's cause was its five questions of one to four words, not its label: as one sentence the two sections read [Human, High 183 in one window](https://www.pangram.com/history/62c17224-4648-4605-9a26-5d29084f9743). In the guide. The label "Set behavioral boundaries without humiliation:" stays; its line "We are keeping every body safe." reads Medium 6 by itself. |
+| 8, No Rash Actions | His list of don'ts cut on his word; the section is his three paragraphs, [Human, High 126](https://www.pangram.com/history/6fc4083a-2b02-4010-ad61-fa1c2867949c). |
+| 4, 12, 14 | Open, mine to rework, in the order of section 6. |
+
+Not a row of this read: "When Talk Turns to Harm" reads [AI 100%](https://www.pangram.com/history/149a9d0e-793f-477c-a678-9f1bdb632d57) as a whole though every paragraph is his own.
+
+[Turn 117's checks](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/humanize/h91-20261201/RESULTS-H117.md).
