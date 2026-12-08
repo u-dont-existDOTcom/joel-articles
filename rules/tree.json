@@ -1,6 +1,6 @@
 {
- "built": "2026-12-08 15:37 UTC",
- "source_sha256": "dbe033531c7266eff99a5590a72d7378775b5a732409af0c57cdde7c5bf98335",
+ "built": "2026-12-08 21:38 UTC",
+ "source_sha256": "70f249e23b4d7f41a14286164b743da508afbe752571a6407d59347f52574a15",
  "stages": [
   {
    "id": "start",
@@ -616,12 +616,13 @@
         "Rule": "Where the article tells the reader what to do, what to hold off on or what their state is, it gives the reason, and the reason is one the reader can try for themselves in the state they are in. A label from outside (\"Psychiatrists call thoughts like these grandiosity\"), the rule from the section before said again (\"so keep the lock on for the same 24–72 hours\"), a slogan (\"Bliss is not proof of safety\") or the list of signs any leaflet gives is generic even when it is about this very situation: it tells the reader what somebody else concluded about them and gives them nothing to do with their own thought. Before writing such a line, the editor looks for how he reasons about that very thing, in the article and in his other guides (a story of his, what he says to the person, the test he uses), and says the reason that way. Where the article holds none, the editor asks him one pointed question; it doesn't fill the place with a standard line or invent a reason for him (R-no-invented-life). What he leaves open stays open (a vision may be a real insight; his test tells which). Emergency checklists are the exception: there the short instruction is the right form. A passage like this can read Human High, so Pangram doesn't find it; a read of the whole article does.",
         "Why": "Joel, 2026-12-06 20:52 local, on my version of a section that read Human: \"the whole section actually sounded super lame and generic, we need to check the guide for lame generic junk like that. i fixed it\" Joel, 2026-12-06 23:15 local, confirming this reading: \"yes exactly. ... it's like ok psychiatrists or someone calls this something, how does that impact anyone? we're looking for actually how to test things, what makes sense, think it through, what to do... not just labeling stuff as if it solves everything.\"",
         "Example": "bad-trips, \"If the Trip Feels Amazing\". Mine (Human; High 23, Medium 12, High 24, Medium 27, High 81; https://www.pangram.com/history/79ed4656-7b68-4520-9b21-46c09a6fac78): \"Psychiatrists call thoughts like these grandiosity, and they're one of the signs of mania, along with feeling rested on three hours of sleep. Feeling this good will make you want to wave off anyone who tries to ground you, so keep the lock on for the same 24–72 hours.\" His: \"The important thing is whether you can question your thoughts. ... If everyone \"must\" do something, what happens when reality hits and they don't do it? That's what happens in daily life, so if God isn't able to handle that, that's not a very powerful God. What happens when someone says your ideas are wrong, can you listen and consider their points? That's what differentiates grandiosity and mania from genuine spiritual insight.\" And where the guide had \"Have I slept?\" with a rule, his gives the reason turned on the reader's own aim: \"everyone needs to get deep restorative sleep, so what is the mission worth if it can't even accomplish that first?\" (https://www.pangram.com/history/9c1bcfdd-b241-48d8-8674-97c01ca92ef1, Human, High 246 and High 199). The guide already showed how he reasons with such a thought (he asks the commanding voice for its timeline in The First Five Minutes; \"Yes, I know you are God. God is in everyone\" in When Talk Turns to Harm), and I had brought a clinical frame from outside it.",
+        "Also": "A section of instructions says why while it gives them. Where the reader's first urge would be wrong, the section names the urge and says why it goes wrong, which answers the question the reader is about to ask. Joel, 2026-12-08 21:27 local: \"pangram really hates the instruction manual style. that's ok because people also hate it. what flips pangram human and reads better is to explain why we are giving these instructions while giving them ... so we need to ask questions or answer questions in the process, show how the instructions might be unexpected, wrong, surprising, that kind of thing.\" His \"When Talk Turns to Harm\" read Human, High 275 in one window (https://www.pangram.com/history/1d85f85a-5548-4205-b989-aded18f4d914); the same text without its two \"why\" sentences (\"because often the real issue is the person feels like nobody could possibly understand how they feel\"; \"We have a natural urge to stand up to delusions and threats, but we don't want to prove them right that this requires a fight\") read AI 100% in six windows (https://www.pangram.com/history/e2e847b0-d4e4-4eb7-bbfb-3fcea867fa0c). Way 62 in tools/humanization/his_fixes_brief.md; lesson bad-trips-2026-12-08p.",
         "Checked by": "the clause audit, item 10 (tools/humanization/clause_audit_brief.md); a fresh reader given tools/humanization/his_fixes_brief.md (way 46); a read of the whole article for it when he asks (the first: articles/bad-trips/humanize/h91-20261201/RESULTS-H107.md).",
         "Stages": "sense, humanize",
         "Links": "builds on R-specific-or-cut; goes with R-ground; goes with R-slop-that-passed; goes with R-no-invented-life; goes with R-few-cautions",
         "Replaces": "nothing; lesson bad-trips-2026-12-06i",
         "Status": "active",
-        "Record": "2026-12-06, his message of 20:52 local (articles/bad-trips/humanize/h91-20261201/HIS-MESSAGE-20261206-2052.md), lesson bad-trips-2026-12-06i. He confirmed the reading on 2026-12-06 23:15 local (\"11a yes exactly\"; articles/bad-trips/humanize/h91-20261201/HIS-MESSAGE-20261206-2315.md)."
+        "Record": "2026-12-06, his message of 20:52 local (articles/bad-trips/humanize/h91-20261201/HIS-MESSAGE-20261206-2052.md), lesson bad-trips-2026-12-06i. He confirmed the reading on 2026-12-06 23:15 local (\"11a yes exactly\"; articles/bad-trips/humanize/h91-20261201/HIS-MESSAGE-20261206-2315.md). 2026-12-08, his round-74 answer (articles/bad-trips/humanize/h91-20261201/HIS-MESSAGE-20261208-2127.md), lesson bad-trips-2026-12-08p (a section of instructions says why while it gives them)."
        },
        "stages": [
         "sense",
@@ -2718,6 +2719,26 @@
        "anchor": "r-way-61--a-sentence-of-two-or-three-words"
       },
       {
+       "id": "R-way-62",
+       "title": "Instructions that never say why",
+       "fields": {
+        "Rule": "\"When Talk Turns to Harm\", four paragraphs of his own that each read High alone, read AI 100% as a section, and 24 wording tries of mine kept it there. His fix (2026-12-08, round 74; Human, High 275 in one window, https://www.pangram.com/history/1d85f85a-5548-4205-b989-aded18f4d914) put in why the advice works (\"because often the real issue is the person feels like nobody could possibly understand how they feel\") and named the reader's first urge and why it goes wrong (\"We have a natural urge to stand up to delusions and threats, but we don't want to prove them right that this requires a fight",
+        "Why": "From his fixes: the read against his fixes, way 62, with his words and examples there.",
+        "Checked by": "judgment: a fresh reader with the read against his fixes marks it before a check",
+        "Stages": "sense, humanize",
+        "Replaces": "tools/humanization/his_fixes_brief.md, way 62",
+        "Status": "active",
+        "Record": "way 62 of the read against his fixes (the full text, his words and examples: https://github.com/u-dont-existDOTcom/joel-articles/blob/main/tools/humanization/his_fixes_brief.md)"
+       },
+       "stages": [
+        "sense",
+        "humanize"
+       ],
+       "links": [],
+       "status": "active",
+       "anchor": "r-way-62--instructions-that-never-say-why"
+      },
+      {
        "id": "R-read-against-his-fixes",
        "title": "The editor reads its own text against his fixes",
        "fields": {
@@ -4224,13 +4245,13 @@
        "fields": {
         "Rule": "A paragraph with AI tells the editor can see is fixed, not shown to him. When no next fix is left and no other strategy is worth a try (R-keep-strategy), one or two paragraphs he could teach the most from go to him, each as the best faithful version with what was tried, naming the AI tells it fixed and saying plainly that it can't find more: \"I can't find any more AI tells here; these are the ones I fixed: ... can you help show me the tells I'm missing?\". It names no human tells: a phrase the editor wrote is never one (R-human-tell). The card shows one best try (R-marking-page).",
         "Why": "Joel, saved preference: \"why can't you fix them? why did you even show me these if you see AI tells in them? what is it you need help with?\" and \"for each thing you need help with, you always need to tell me\" Joel, 2026-12-07, after an ask that named my own phrases as human tells: \"if you don't know what a human tell is then stop pretending that you do, just focus on what the ai tells are.\"",
-        "Also": "A lint flag on a try that already has a High reading is answered with that reading (`lint_ok`); if the text is changed for the flag, the changed text is checked again before it goes anywhere. On \"When Talk Turns to Harm\" the linter asked for the advice first (O65); the pair that read Human, High 181 (https://www.pangram.com/history/6ca6b96a-3b67-4d23-9ac7-aaf81c3e7651) read AI 98% with its first sentence turned round (https://www.pangram.com/history/1f3ab4c7-4bf0-4745-a5ba-151006d2e71c). The flag says where to look, and the check decides (lesson bad-trips-2026-12-08m).",
+        "Also": "A section that still reads AI after its wording has been changed is read for whether any line in it says why, before another wording try. Where none does, the next try adds the why where the reader would ask it, most often at the top, beside the first instruction. On \"When Talk Turns to Harm\" 24 wording tries of mine left it at AI 100%; his version, with two sentences saying why, read Human, High 275 (https://www.pangram.com/history/1d85f85a-5548-4205-b989-aded18f4d914) (lesson bad-trips-2026-12-08p).",
         "Checked by": "`tools/humanization/named_tells.py LEDGER --text FILE` (exit 1 while a named tell is still in the text); the bad trips lane's page builder refuses a teaching card when a tell its tries' forecasts named is still in the card's text and no try made after it was first named is without it, and lints every paragraph of mine a card proposes, a teaching card's try included (`tools/humanization/tells_lint.py`; each kind of flag fixed or answered in `lint_ok`). Elsewhere, judgment.",
         "Stages": "humanize, show",
         "Links": "builds on R-keep-strategy; builds on R-budget; goes with R-never-cut-important; goes with R-human-tell",
         "Replaces": "audit cards C05, C15, C20; AGENTS.md \"Ask him as soon as the first method is spent\"; gate E373; lesson bad-trips-2026-11-07c; his saved preferences (second half), 10",
         "Status": "active",
-        "Record": "2026-11-28, audit card C05, approved. \"Changes approach when tries fail the same way\" is gone, after the rules check found it against his note on C01 (R-keep-strategy). 2026-12-03: \"the best faithful version\" is one try (R-marking-page, lesson neuro-2026-12-03a). 2026-12-08, lesson bad-trips-2026-12-08m (a lint flag against a High reading; the page builder counts a tried fix from the first time the tell was named)."
+        "Record": "2026-11-28, audit card C05, approved. \"Changes approach when tries fail the same way\" is gone, after the rules check found it against his note on C01 (R-keep-strategy). 2026-12-03: \"the best faithful version\" is one try (R-marking-page, lesson neuro-2026-12-03a). 2026-12-08, lesson bad-trips-2026-12-08m (a lint flag against a High reading; the page builder counts a tried fix from the first time the tell was named). 2026-12-08, lesson bad-trips-2026-12-08p (a stuck section is read for whether it says why)."
        },
        "stages": [
         "humanize",
@@ -5300,7 +5321,7 @@
   }
  ],
  "counts": {
-  "B1": 109,
+  "B1": 110,
   "B2": 13,
   "B3": 28,
   "B4": 15,

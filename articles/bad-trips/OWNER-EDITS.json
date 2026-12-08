@@ -1670,13 +1670,14 @@
   },
   {
    "id": "r45-harm-his",
-   "status": "applied",
+   "status": "superseded",
    "what": "When What They Say Turns Toward Harm, his first paragraph (round 45, TEACH-HARM-GOD; his check a2f4be55, Human High 100): the script line in quotes, starting from what they believe, the two mistakes as the alternatives",
    "joel": "2026-11-20 17:54 UTC: \"your script was not in quotes and it didn't start from what they knew. i fixed that ... fixed the connectivity issue ... fixed the final connectivity issue, now all hum high\"",
    "applied_by": "review/r45/ANSWERS-R45-20261120-1820.json (exported 2026-11-20 18:20:10 UTC), put in by review/r45/apply_r45.py",
    "must_contain_exact": [
     "When somebody says, \"I am God, so I can kill,\" take it as a sign they could really hurt someone. To lead them back to not hurting anyone, start from what they believe, like the script below does: \"Yes, I know you are God. God is in everyone, so every body is sacred.\" If instead you argue, that can make them dig in to prove they're God, so don't tell them \"No you're not\" or \"That's delusional.\" And the other failing alternative, just nodding along, might let them think you're okay with them hurting someone."
-   ]
+   ],
+   "superseded": "his own newer version of the whole section (round 74, card HARM, revised, 2026-12-08 21:27 local): t119-harm-his, which keeps \"start from what they believe\" and the script line, and says why. His check: Human, High 275 in one window (https://www.pangram.com/history/1d85f85a-5548-4205-b989-aded18f4d914)"
   },
   {
    "id": "r45-harm-script-out",
@@ -2442,7 +2443,7 @@
   },
   {
    "id": "h99-b291-his",
-   "status": "applied",
+   "status": "superseded",
    "what": "B291, what to do when the tripper keeps talking about harming others, in his own words. My version read AI High; his reads Human 0%, one window, 84 words (https://www.pangram.com/history/15a8c40e-9f15-48d0-921f-0246384f9caa). Applied word for word. What each of his changes fixed is in humanize/h91-20261201/HIS-MESSAGE-20261205-0217.md",
    "joel": "2026-12-05 02:17 local (humanize/h91-20261201/HIS-MESSAGE-20261205-0217.md): \"i fixed b291 easily, you were failing to apply the same old rules as always. stop using passive voice, connect the agent to the actions, and make connections more direct between the ideas/sentences\"",
    "applied_by": "humanize/h91-20261201/apply_h99.py",
@@ -2455,11 +2456,12 @@
    "must_not_contain": [
     "When talk of harm continues",
     "Quietly remove means"
-   ]
+   ],
+   "superseded": "his own newer version of the whole section (round 74, card HARM, revised, 2026-12-08 21:27 local): t119-harm-his. His check of it: Human, High 275 in one window (https://www.pangram.com/history/1d85f85a-5548-4205-b989-aded18f4d914)"
   },
   {
    "id": "h99-b293-his",
-   "status": "applied",
+   "status": "superseded",
    "what": "B293, the script for emergency services, in his own words. My version read AI High; his reads Human 0%, one window, 46 words (https://www.pangram.com/history/29f98727-75d4-4f28-8e87-0bbaa0acce80). Applied word for word; he named weapons where my version had a placeholder",
    "joel": "2026-12-05 02:17 local (humanize/h91-20261201/HIS-MESSAGE-20261205-0217.md): \"for b293 you had redundancy and overcompression\"",
    "applied_by": "humanize/h91-20261201/apply_h99.py",
@@ -2471,11 +2473,12 @@
    "must_not_contain": [
     "[means if known]",
     "needs a medical or mental-health crisis response"
-   ]
+   ],
+   "superseded": "his own newer version of the whole section (round 74, card HARM, revised, 2026-12-08 21:27 local): t119-harm-his. His check of it: Human, High 275 in one window (https://www.pangram.com/history/1d85f85a-5548-4205-b989-aded18f4d914)"
   },
   {
    "id": "h100-b289-his",
-   "status": "applied",
+   "status": "superseded",
    "what": "B289, the other lines to say to someone who believes they are God, in his own words. My version and both turn-99 rewrites read AI High; his reads Human High, one window, 69 words (https://www.pangram.com/history/c72a8434-3cd2-4439-8843-fec495920aef). Applied word for word. What each change fixed is in humanize/h91-20261201/HIS-MESSAGE-20261205-1710.md",
    "joel": "2026-12-05 17:10 local (humanize/h91-20261201/HIS-MESSAGE-20261205-1710.md): \"so this version is once again doing the same thing of making it active voice ... it needed some expansion anyway as the compression made it sound AI. and I added a reference to what Paul said as it sounded relevant and grounded it in something from the real world (ai pretty much never grounds things)\"",
    "applied_by": "humanize/h91-20261201/apply_h100.py",
@@ -2487,7 +2490,8 @@
    "must_not_contain": [
     "Divine doesn't need a violent test",
     "no proof, no mission, sleep first"
-   ]
+   ],
+   "superseded": "his own newer version of the whole section (round 74, card HARM, revised, 2026-12-08 21:27 local): t119-harm-his. His check of it: Human, High 275 in one window (https://www.pangram.com/history/1d85f85a-5548-4205-b989-aded18f4d914)"
   },
   {
    "id": "h101-b278-his",
@@ -3038,6 +3042,24 @@
    ],
    "must_not_contain": [
     "I am God. I am chosen."
+   ]
+  },
+  {
+   "id": "t119-harm-his",
+   "status": "applied",
+   "what": "When Talk Turns to Harm is his own version, word for word, the spaces after two closing quotes taken off (round 74, card HARM, revised). It says why while it tells you what to do: \"because often the real issue is the person feels like nobody could possibly understand how they feel\" and \"We have a natural urge to stand up to delusions and threats, but we don't want to prove them right that this requires a fight.\" His \"Tonight the commandment ...\" line, the examples of arguing (\"No you're not\"), and the old weapon sentences are his cuts. His check: Human, High 275 in one window (https://www.pangram.com/history/1d85f85a-5548-4205-b989-aded18f4d914); without the two sentences that say why, AI 100% in six windows (https://www.pangram.com/history/e2e847b0-d4e4-4eb7-bbfb-3fcea867fa0c)",
+   "joel": "2026-12-08 21:27 local, his round-74 export (review/r74/ANSWERS-R74-20261208-2127.json), card HARM, revise, his version; comment: \"alll high conf human ... pangram really hates the instruction manual style. that's ok because people also hate it. what flips pangram human and reads better is to explain why we are giving these instructions while giving them ... there was also some redundancy and overcompletion. \\\"We have a natural urge to stand up to delusions and threats, but \\\" really helped\"",
+   "applied_by": "humanize/h91-20261201/apply_h119.py",
+   "must_contain_exact": [
+    "When somebody says, \"I am God, so I can kill,\" don't just nod along or assume it's a joke (unless it obviously is). Showing understanding is a good starting place to defuse the threat, because often the real issue is the person feels like nobody could possibly understand how they feel. We have a natural urge to stand up to delusions and threats, but we don't want to prove them right that this requires a fight. We can start from what they believe, like so: \"Yes, I know you are God. God is in everyone, so every body is sacred.\"",
+    "Or I might say: \"It's wonderful if you are touching something divine. I always think of the apostle Paul when he said that God's peace surpasses all understanding. So it doesn't ask for violence as a test.\"",
+    "If the sweet talk fails, switch focus to calmly get anybody who might be a target away from the tripper (but not away from others who can defend them). Meanwhile, keep an eye on the exit options for yourself. The distressed tripper should not feel cornered or mocked. If a weapon is in their hand or close by, carefully assess the safety and practicality of removing it if doing so may result in escalation.",
+    "If it comes to calling emergency services, keep your request short and to the point. I might say something like, \"Someone here is in a mental-health crisis. They've threatened to hurt other people [and explain if they can get to a weapon]. Can you send people trained for a crisis, or an ambulance, to help calm them down?\""
+   ],
+   "must_not_contain": [
+    "Tonight the commandment we obey",
+    "shift your focus from philosophy to safety",
+    "crisis-trained responders or EMS"
    ]
   }
  ]
