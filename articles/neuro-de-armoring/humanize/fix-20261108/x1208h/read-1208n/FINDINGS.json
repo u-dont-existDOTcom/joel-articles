@@ -1,0 +1,169 @@
+{
+ "summary": {
+  "readers_missing": [],
+  "totals": {
+   "1": {
+    "parsed": 4,
+    "total_line": 4
+   }
+  },
+  "findings": 4,
+  "by_severity": {
+   "2": 2,
+   "1": 2
+  },
+  "by_kind": {
+   "lost": 2,
+   "vaguer": 2
+  },
+  "same_as_original": [],
+  "owner_words": [
+   "F1.1"
+  ],
+  "not_found": [],
+  "paragraphs": 3,
+  "paragraphs_hit": {
+   "1": 2,
+   "2": 2,
+   "3": 0
+  }
+ },
+ "findings": [
+  {
+   "id": "F1.1",
+   "part": 1,
+   "now": "The Science: When you're following Strategy A, the BHB salts you consume will bring their own sodium, which can push your blood pressure up, and so it makes sense to balance that additional sodium impact on your pressure by eating more potassium (Aburto, et al, 2013).",
+   "published": "The Science: Your neurons have “brakes” called KCNQ channels that stop them from firing uncontrollably. These brakes run on Potassium ions. If you are low on potassium (common in high stress), your brakes fail. You can push the pedal (breathe), but the car won’t stop.",
+   "kind": "lost",
+   "severity": 2,
+   "why": "The published reason for potassium (it runs the KCNQ \"brakes\" that stop neurons firing uncontrollably) is gone; NOW gives a blood-pressure reason instead.",
+   "now_found": 1.0,
+   "now_blocks": [
+    1
+   ],
+   "where": [
+    "Part 3, the Shield: the Science paragraphs (his rewrite) and the agmatine dose paragraph, P1"
+   ],
+   "block_hashes": [
+    "7d3c882eb79105ed"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    1
+   ],
+   "same_as_original": false,
+   "owner_words": true,
+   "origin": {
+    "sha": "d7358f0c",
+    "date": "2026-12-06",
+    "subject": "Neuro de-armoring: his potassium fix taken apart, a regression case for evidence paragraphs, the stretch in (x1206g)"
+   },
+   "changes": []
+  },
+  {
+   "id": "F1.2",
+   "part": 1,
+   "now": "I'd start with 250–500mg in the morning or early afternoon for 3 days, and if it clearly cools that hot, reactive feeling down, 500mg once or twice a day can do more, but I wouldn't go above that.",
+   "published": "If it clearly reduces the hot/itchy/reactive state without flattening mood, use 500 mg once or twice daily.",
+   "kind": "lost",
+   "severity": 2,
+   "why": "The condition \"without flattening mood\" is no longer part of the step up.",
+   "now_found": 1.0,
+   "now_blocks": [
+    3
+   ],
+   "where": [
+    "Part 3, the Shield: the Science paragraphs (his rewrite) and the agmatine dose paragraph, P3"
+   ],
+   "block_hashes": [
+    "6c5b8997f04ca18e"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    2
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null,
+   "changes": [
+    {
+     "sha": "2fcceec5",
+     "date": "2026-12-07",
+     "subject": "Neuro de-armoring: his Scenario A (85), agmatine (86), 87a and Systema links in; lesson neuro-2026-12-07b, page gate fixed (x1207f)",
+     "first_seen": true,
+     "text": "Agmatine Sulfate (Optional Trial): Try agmatine when your brain is experiencing the hot, itchy, over-reactive kind of storm described in The Governor section. This supplement may be especially helpful for alleviating rumination or compulsions, or if you have nerve pain or inflammation in your body. Start with 250–500mg in the morning or early afternoon for 3 days, and if it clearly cools that hot, reactive feeling down, you can get more benefit by going up to 500mg once or twice a day, but don't go above that."
+    }
+   ]
+  },
+  {
+   "id": "F1.3",
+   "part": 1,
+   "now": "I'd start with 250–500mg in the morning or early afternoon for 3 days, and if it clearly cools that hot, reactive feeling down, 500mg once or twice a day can do more, but I wouldn't go above that.",
+   "published": "For this protocol, cap at 1 g/day unless clinician-supervised.",
+   "kind": "vaguer",
+   "severity": 1,
+   "why": "A stated cap with its exception (\"unless clinician-supervised\") has become the writer's own advice not to go higher.",
+   "now_found": 1.0,
+   "now_blocks": [
+    3
+   ],
+   "where": [
+    "Part 3, the Shield: the Science paragraphs (his rewrite) and the agmatine dose paragraph, P3"
+   ],
+   "block_hashes": [
+    "6c5b8997f04ca18e"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    2
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null,
+   "changes": [
+    {
+     "sha": "2fcceec5",
+     "date": "2026-12-07",
+     "subject": "Neuro de-armoring: his Scenario A (85), agmatine (86), 87a and Systema links in; lesson neuro-2026-12-07b, page gate fixed (x1207f)",
+     "first_seen": true,
+     "text": "Agmatine Sulfate (Optional Trial): Try agmatine when your brain is experiencing the hot, itchy, over-reactive kind of storm described in The Governor section. This supplement may be especially helpful for alleviating rumination or compulsions, or if you have nerve pain or inflammation in your body. Start with 250–500mg in the morning or early afternoon for 3 days, and if it clearly cools that hot, reactive feeling down, you can get more benefit by going up to 500mg once or twice a day, but don't go above that."
+    }
+   ]
+  },
+  {
+   "id": "F1.4",
+   "part": 1,
+   "now": "I'd start with 250–500mg in the morning or early afternoon for 3 days, and if it clearly cools that hot, reactive feeling down, 500mg once or twice a day can do more, but I wouldn't go above that.",
+   "published": "If it clearly reduces the hot/itchy/reactive state without flattening mood, use 500 mg once or twice daily.",
+   "kind": "vaguer",
+   "severity": 1,
+   "why": "\"can do more\" doesn't say more of what; the line before it in the previous version said \"more benefit\".",
+   "now_found": 1.0,
+   "now_blocks": [
+    3
+   ],
+   "where": [
+    "Part 3, the Shield: the Science paragraphs (his rewrite) and the agmatine dose paragraph, P3"
+   ],
+   "block_hashes": [
+    "6c5b8997f04ca18e"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    2
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null,
+   "changes": [
+    {
+     "sha": "2fcceec5",
+     "date": "2026-12-07",
+     "subject": "Neuro de-armoring: his Scenario A (85), agmatine (86), 87a and Systema links in; lesson neuro-2026-12-07b, page gate fixed (x1207f)",
+     "first_seen": true,
+     "text": "Agmatine Sulfate (Optional Trial): Try agmatine when your brain is experiencing the hot, itchy, over-reactive kind of storm described in The Governor section. This supplement may be especially helpful for alleviating rumination or compulsions, or if you have nerve pain or inflammation in your body. Start with 250–500mg in the morning or early afternoon for 3 days, and if it clearly cools that hot, reactive feeling down, you can get more benefit by going up to 500mg once or twice a day, but don't go above that."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+# Neuro De-Armoring, 8 December: your three Shield answers are in; no open cards
+
+The whole article as it stands. In since your answers: the Part 3 headings as the card had them ("Part 3: The Shield (Flu-Proofing & Voltage Control)", "Electrolytes (Choose Your Path)", "The Glutamate Shield", and the Nuclear Option heading without its number), with the five links to them on their new anchors; your agmatine dose sentence in my wording, as you approved it; and your Science paragraph as you wrote it, in two paragraphs, with its links back on the same words (your check, Human High: [a34577f2](https://www.pangram.com/history/a34577f2-bcef-4332-a5c6-3487afa85d68)). The link to the r/Anxietyhelp thread, where people tie their panic attacks to low potassium, now sits on your "avoid panic attacks". No cards are open.
+

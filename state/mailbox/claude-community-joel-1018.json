@@ -3346,6 +3346,41 @@
    ],
    "items": [],
    "recorded_utc": "2026-12-08T15:38Z"
+  },
+  {
+   "turn": "2026-12-08T21:53Z",
+   "lines_of_work": [
+    "neuro de-armoring"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "suggested-fixes/joel-articles/: no new items"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "from his laptop at 21:3x: no new issues or comments; the lane's open pull request of 2026-11-05 (DeltaFosB claims) still open, outcome next turn"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "handoff and questions page: only this lane's commits since 14:59"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "ReadNotifications: none queued"
+    }
+   ],
+   "items": [
+    {
+     "item": "his answers of 21:52 UTC (cards 95-97) and his correction on questions repeating cards",
+     "outcome": "all three in (x1208h); questions_lint refuses a question that repeats a card"
+    }
+   ],
+   "recorded_utc": "2026-12-08T22:01Z"
   }
  ]
 }

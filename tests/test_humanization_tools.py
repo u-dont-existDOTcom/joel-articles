@@ -1735,6 +1735,18 @@ class ClickableLinks(unittest.TestCase):
         miscount = good.replace('Open questions: 1.', 'Open questions: 0.')
         self.assertTrue(any('header says 0' in p for p in questions_lint.problems(miscount)))
 
+    def test_the_questions_lint_refuses_a_question_that_repeats_a_card(self):
+        """Joel, 2026-12-08 21:53 UTC, on questions 95-97 of the neuro de-armoring page, each restating a card of the marking
+        page: "don't give me question that are just the same as the cards that's double the reading for me for no reason"."""
+        sys.path.insert(0, str(ROOT / 'articles' / 'intentional-communities' / 'candidate' / 'tools'))
+        import questions_lint
+        head = '# Q\n\nLast updated today. **Open questions: 1.**\n\n'
+        repeat = (head + '## Open questions\n\n**🟣 95. Can the headings go?** It\'s card W-SHIELD-HEADS on the marking page.\n'
+                  '- a) yes\n- b) no\n\n## Decided\n\n- 🟢 done\n')
+        self.assertTrue(any('repeats card W-SHIELD-HEADS' in p for p in questions_lint.problems(repeat)))
+        own = repeat.replace("It's card W-SHIELD-HEADS on the marking page.", 'Which reading holds the article?')
+        self.assertEqual(questions_lint.problems(own), [])
+
     def test_the_questions_lint_finds_a_decision_under_for_you_to_do(self):
         """Joel, 2026-10-17 02:07 UTC: "now you say for me to do (no decision needed) then ask me to make 2 decisions, emrging
         and accepting changes, funny." """
