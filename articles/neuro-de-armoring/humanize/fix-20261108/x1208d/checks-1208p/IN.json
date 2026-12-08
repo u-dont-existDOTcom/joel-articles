@@ -1,0 +1,24 @@
+{
+ "kDS4": {
+  "chance": 0.5,
+  "trail": "x1208d; after kDS3a (6ccd702f), explained: the opening said again the use line's condition",
+  "lineage": "neuro-de-armoring/DSERINE-SECTION-X1208D",
+  "scope": "section",
+  "name": "the D-Serine section v4: the condition in the use line, the opening only the EMDR point",
+  "text": "### D-Serine Sessions\n\nTherapies like EMDR try to change how a memory feels, and taking D-serine before a de-armoring session can help that change stick, which is why it gets called a \"memory (re)consolidator.\"\n\nThe idea is that D-serine facilitates the consolidation of the newly formed memory of how the anticipated negative consequences of the exposure to what you fear didn't actually happen. Some studies suggested that DCS (and maybe d-serine) is more effective at this when the practice exposure to what you fear ends on a positive note as opposed to a negative one. Again, all d-serine is doing is making it easier to consolidate the memory of the experience into a long-term memory.\n\nUse L-Serine for daily maintenance and background hardware support, since it gives your brain the building blocks for myelin.\n\nD-Serine is the advanced step. Use it for planned sessions where you need to \"force\" memory reconsolidation, once you can stay under the red line through one, whatever week you're in. Best price from LifeLab. Take PQQ & Ketones first, then 700–1400mg of D-serine about 45 minutes later, on an empty stomach apart from those, and start the session about 45 minutes after that, so that your brain is fueled when the D-serine starts working.\n\nWarning: High doses of D-Serine damaged the kidneys in rat studies, so it carries a kidney caution, though kidney problems have been rare in human studies. Do not exceed 30mg/kg, even when that's less than the dose above, as it is for anyone under about 47kg (104lb), and ensure high water intake.",
+  "tells": "the opening repeated the use line",
+  "humanized": "each thing said once, in the line about it",
+  "diagnosis": "kDS3a 6ccd702f"
+ },
+ "kDU4": {
+  "chance": 0.5,
+  "trail": "x1208d; after kDS3a (6ccd702f), explained: the opening said again the use line's condition",
+  "lineage": "neuro-de-armoring/DSERINE-USE-X1208D",
+  "scope": "paragraph",
+  "name": "the D-Serine use line v4 by itself",
+  "text": "D-Serine is the advanced step. Use it for planned sessions where you need to \"force\" memory reconsolidation, once you can stay under the red line through one, whatever week you're in. Best price from LifeLab. Take PQQ & Ketones first, then 700–1400mg of D-serine about 45 minutes later, on an empty stomach apart from those, and start the session about 45 minutes after that, so that your brain is fueled when the D-serine starts working.",
+  "tells": "as kDU3",
+  "humanized": "the condition from the opening added",
+  "diagnosis": "kDU3 78d43948 High"
+ }
+}

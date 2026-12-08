@@ -189,7 +189,7 @@ We don't know yet if extra potassium helps when you already get enough, but few 
 
 The Target: Aim for 4,700mg of potassium a day. That's the older official recommendation, higher than the Adequate Intake above but still far less than Stone Age diets had. US food labels use it for their Daily Value, so a label's "% DV" for potassium tells you how much of the 4,700mg a food gives you. You'll need more than that if you're losing potassium, as with diarrhea, a water pill that flushes it out, or an inherited condition that makes your kidneys pass too much of it ([NIH, 2022](https://ods.od.nih.gov/factsheets/Potassium-HealthProfessional/); [Cruz, et al, 2001](https://pubmed.ncbi.nlm.nih.gov/11168953/)).
 
-The Source: Food. Without a prescription, potassium pills in the US only go up to 99mg, about 2% of the target, because the FDA has tied larger doses of potassium chloride to injuries of the small bowel.
+The Source: Food is the safest way to get it, because pure potassium chloride when undiluted can damage the small intestine, and too much of it at once, even diluted, can cause heart problems.
 
 The Menu (The "Shield" Foods):
 
@@ -285,13 +285,11 @@ Step 3: If the showers aren't enough, you can microdose mushrooms or iboga (see 
 
 ### D-Serine Sessions
 
-Advanced tactic: The D-Serine Memory Re-consolidator, for a planned session once you can stay under [the red line](https://ibogaqueen.substack.com/i/181671197/a-the-metabolic-red-line) through one, whatever the week. While L-Serine provides the building blocks for myelin, taking D-Serine (700mg–1400mg) on an empty stomach (no meal; the PQQ and ketones are fine) before a de-armoring session acts as a "memory (re)consolidator" which can cement the benefits of therapies like EMDR which aim to rewire the affective tone of memories.
+Use D-Serine for planned sessions where you need to "force" memory reconsolidation, once you can stay under [the red line](https://ibogaqueen.substack.com/i/181671197/a-the-metabolic-red-line) through one, whatever week you're in. It can help the changes from EMDR or a similar therapy last. [Best price from LifeLab](https://www.lifelabsupplements.com/d-serine). Take PQQ & Ketones first, then 700–1400mg of D-serine about 45 minutes later, on an empty stomach apart from those, and start the session about 45 minutes after that, so that your brain is fueled when the D-serine starts working.
 
 The idea is that D-serine facilitates the consolidation of the newly formed memory of how the anticipated negative consequences of the exposure to what you fear didn't actually happen. Some studies suggested that [DCS](https://ibogaqueen.substack.com/i/181671197/b-the-overheating-cpu-glutamate-excitotoxicity) (and maybe d-serine) is more effective at this when the practice exposure to what you fear ends on a positive note as opposed to a negative one. Again, all d-serine is doing is making it easier to consolidate the memory of the experience into a long-term memory.
 
-Use L-Serine for daily maintenance and background hardware support.
-
-Use D-Serine for planned sessions where you need to "force" memory reconsolidation. [Best price from LifeLab](https://www.lifelabsupplements.com/d-serine). Take PQQ & Ketones first, the D-serine about 45 minutes later, and start the session about 45 minutes after that, so that your brain is fueled when the D-serine starts working.
+Use L-Serine for daily maintenance and background hardware support, since it gives your brain the building blocks for myelin.
 
 Warning: High doses of D-Serine damaged the kidneys in rat studies, so it carries a kidney caution, though kidney problems have been rare in human studies. Do not exceed 30mg/kg, even when that's less than the dose above, as it is for anyone under about 47kg (104lb), and ensure high water intake.
 
@@ -319,7 +317,7 @@ Rescue: DMSO (or niacin if you can handle the heat flush) + [Systema breathing](
 
 Weeks 3–7: The Void (Depression Phase)
 
-State: The anxiety mostly stops, but the world turns gray/boring.
+The anxiety mostly stops in these weeks, but the world can turn gray and boring.
 
 So you can tell what each new thing does, add them one at a time, starting with the UMP trial and working down the list below to the keto diet. 5-HTP could help your mood here, though iboga acts on serotonin too, so don't take 5-HTP at all while you're microdosing iboga or elliptica. There isn't enough data to say you should or shouldn't use UMP with any microdose, nor whether 5-HTP would be good with a mushroom microdose, so try those combos if you want and see how it feels. Mushrooms act on serotonin too, just not the way iboga does, so stop the 5-HTP if you get any of the stop signs [the 5-HTP section](https://ibogaqueen.substack.com/i/181671197/serotonin-bottleneck-pattern-5-htp-low-dose-p5p) lists. If you're too numb to tell how a combo feels, compare your sleep and dreams on the nights after a microdose day and a day without.
 

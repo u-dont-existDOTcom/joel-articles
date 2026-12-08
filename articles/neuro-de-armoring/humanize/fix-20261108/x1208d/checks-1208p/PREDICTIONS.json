@@ -1,0 +1,24 @@
+[
+ {
+  "key": "kDS4",
+  "name": "the D-Serine section v4: the condition in the use line, the opening only the EMDR point",
+  "lineage": "neuro-de-armoring/DSERINE-SECTION-X1208D",
+  "scope": "section",
+  "words": 261,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "f643f5ef4a53c2353618e9021ea0530052042f8fdebf9afca1344921d75ba401"
+ },
+ {
+  "key": "kDU4",
+  "name": "the D-Serine use line v4 by itself",
+  "lineage": "neuro-de-armoring/DSERINE-USE-X1208D",
+  "scope": "paragraph",
+  "words": 75,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "8fc8a4b8c6f142d2bb5e26f0349267cfb3edfaff44e89fea48cda90081124219"
+ }
+]

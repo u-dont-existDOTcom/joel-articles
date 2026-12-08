@@ -1,0 +1,41 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "kDU3": {
+   "uuid": "78d43948-cc83-4f27-af01-d464b2578529",
+   "at": "2026-12-08T13:18:22Z",
+   "headline": "Human Written",
+   "ai": 2.115299948990066e-25,
+   "words": 59,
+   "windows": [
+    [
+     "Human",
+     "High",
+     59,
+     "Use D-Serine for planned sessions where you need to \"force\" memory reconsolidation. Best price from LifeLab. Take PQQ & Ketones first, then 700–1400mg of D-serine about 45 minutes later, on an empty stomach apart from those, and start the session about 45 minutes after that, so that your brain is fueled when the D-serine starts working."
+    ]
+   ]
+  },
+  "kDS3a": {
+   "uuid": "6ccd702f-f8bb-421f-bf6a-9f5d4cdf7f0c",
+   "at": "2026-12-08T13:18:11Z",
+   "headline": "AI Detected",
+   "ai": 0.9606373310089111,
+   "words": 57,
+   "windows": [
+    [
+     "AI-Generated",
+     "Low",
+     25,
+     "D-serine is an advanced step, for a planned session once you can stay under the red line through one, whatever week you're in."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     32,
+     "Therapies like EMDR try to change how a memory feels, and taking D-serine before the session can help that change stick, which is why it gets called a \"memory (re)consolidator.\""
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,24 @@
+[
+ {
+  "key": "kDU5",
+  "name": "the D-Serine use line v5 by itself",
+  "lineage": "neuro-de-armoring/DSERINE-USE-X1208D",
+  "scope": "paragraph",
+  "words": 70,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "67a385a500ad4d1d7fc629afeaff9e4b1e1a01f78857dc6f0cd4b0126ad25520"
+ },
+ {
+  "key": "kDP1",
+  "name": "the D-Serine opening v4 with his idea paragraph",
+  "lineage": "neuro-de-armoring/DSERINE-SECTION-X1208D",
+  "scope": "pair",
+  "words": 112,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "33cedc6a043d47b5ceed33b13b1cca1b704e82c9289feade39aa3076e98b98ef"
+ }
+]

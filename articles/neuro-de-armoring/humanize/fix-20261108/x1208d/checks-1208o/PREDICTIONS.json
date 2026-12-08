@@ -1,0 +1,24 @@
+[
+ {
+  "key": "kDS3a",
+  "name": "the D-Serine opening v3 by itself",
+  "lineage": "neuro-de-armoring/DSERINE-ADV-X1208D",
+  "scope": "paragraph",
+  "words": 53,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "9c4c646ac01695e994a00696ebd0f63ad32621e4435e53519d88f245ce3b0f72"
+ },
+ {
+  "key": "kDU3",
+  "name": "the D-Serine steps with the dose and the empty stomach in the step",
+  "lineage": "neuro-de-armoring/DSERINE-USE-X1208D",
+  "scope": "paragraph",
+  "words": 56,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "833207fd82466d75f565c16d98d6ae9be5550584d76977be3e26a74ad1901235"
+ }
+]

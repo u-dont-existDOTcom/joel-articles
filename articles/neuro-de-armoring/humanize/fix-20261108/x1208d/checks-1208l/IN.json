@@ -1,0 +1,46 @@
+{
+ "kDS1": {
+  "chance": 0.5,
+  "trail": "x1208d, the D-Serine and Weeks 3-7 lines left below High",
+  "lineage": "neuro-de-armoring/DSERINE-ADV-X1208D",
+  "scope": "paragraph",
+  "name": "the D-Serine opening, plain, v1",
+  "text": "D-serine is an advanced step, for a planned session once you can stay under the red line through one, whatever week you're in. It can help the benefits of a therapy like EMDR stick, since those therapies try to change how a memory feels, and D-serine acts as a \"memory (re)consolidator.\" L-serine is different, it gives your brain the building blocks for myelin. People take 700–1400mg of D-serine before a de-armoring session, on an empty stomach, so no meal, though the PQQ and ketones are fine.",
+  "tells": "a label and a coined name as the first sentence; a While-contrast; the dose in parentheses; two which-clauses; \"affective tone\"",
+  "humanized": "label said as what it is (\"an advanced step\"); what it does for the reader before how to take it; the dose said as what people take; the L-serine contrast as its own sentence",
+  "diagnosis": "as it stands AI Low (d499a345, without the red-line clause)"
+ },
+ "kDS2": {
+  "chance": 0.5,
+  "trail": "x1208d, the D-Serine and Weeks 3-7 lines left below High",
+  "lineage": "neuro-de-armoring/DSERINE-ADV-X1208D",
+  "scope": "paragraph",
+  "name": "the D-Serine opening, plain, v2 (shorter sentences)",
+  "text": "D-serine is an advanced step. It's for a planned session, once you can stay under the red line through one, whatever week you're in. Therapies like EMDR try to change how a memory feels, and D-serine can help that change stick, as a \"memory (re)consolidator.\" L-serine does something else: it gives your brain the building blocks for myelin. People take 700–1400mg of D-serine on an empty stomach before a de-armoring session. That means no meal, but the PQQ and ketones are fine.",
+  "tells": "as kDS1",
+  "humanized": "as kDS1, each long sentence made two",
+  "diagnosis": "as kDS1"
+ },
+ "kST1": {
+  "chance": 0.5,
+  "trail": "x1208d, the D-Serine and Weeks 3-7 lines left below High",
+  "lineage": "neuro-de-armoring/W37-STATE-X1208D",
+  "scope": "stretch",
+  "name": "Weeks 3-7 title, the state line plain v1, and his next paragraph",
+  "text": "Weeks 3–7: The Void (Depression Phase)\n\nThe anxiety mostly stops in these weeks, but the world can turn gray and boring.\n\nSo you can tell what each new thing does, add them one at a time, starting with the UMP trial and working down the list below to the keto diet. 5-HTP could help your mood here, though iboga acts on serotonin too, so don't take 5-HTP at all while you're microdosing iboga or elliptica. There isn't enough data to say you should or shouldn't use UMP with any microdose, nor whether 5-HTP would be good with a mushroom microdose, so try those combos if you want and see how it feels. Mushrooms act on serotonin too, just not the way iboga does, so stop the 5-HTP if you get any of the stop signs the 5-HTP section lists. If you're too numb to tell how a combo feels, compare your sleep and dreams on the nights after a microdose day and a day without.",
+  "tells": "a \"State:\" label; a slash",
+  "humanized": "the label said as what happens",
+  "diagnosis": "as it stands Human Low with the title (a1b239a0, dd60c279)"
+ },
+ "kST2": {
+  "chance": 0.5,
+  "trail": "x1208d, the D-Serine and Weeks 3-7 lines left below High",
+  "lineage": "neuro-de-armoring/W37-STATE-X1208D",
+  "scope": "stretch",
+  "name": "Weeks 3-7 title, the state line plain v2, and his next paragraph",
+  "text": "Weeks 3–7: The Void (Depression Phase)\n\nBy now the anxiety has mostly stopped, but the world may start to feel gray and boring.\n\nSo you can tell what each new thing does, add them one at a time, starting with the UMP trial and working down the list below to the keto diet. 5-HTP could help your mood here, though iboga acts on serotonin too, so don't take 5-HTP at all while you're microdosing iboga or elliptica. There isn't enough data to say you should or shouldn't use UMP with any microdose, nor whether 5-HTP would be good with a mushroom microdose, so try those combos if you want and see how it feels. Mushrooms act on serotonin too, just not the way iboga does, so stop the 5-HTP if you get any of the stop signs the 5-HTP section lists. If you're too numb to tell how a combo feels, compare your sleep and dreams on the nights after a microdose day and a day without.",
+  "tells": "as kST1",
+  "humanized": "as kST1, \"By now\" tying it to the weeks before",
+  "diagnosis": "as kST1"
+ }
+}

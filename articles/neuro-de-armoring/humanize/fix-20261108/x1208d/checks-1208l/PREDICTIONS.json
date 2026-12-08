@@ -1,0 +1,24 @@
+[
+ {
+  "key": "kDS1",
+  "name": "the D-Serine opening, plain, v1",
+  "lineage": "neuro-de-armoring/DSERINE-ADV-X1208D",
+  "scope": "paragraph",
+  "words": 86,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "3d8d25804ba7a54be9270441d057f935bf0642b4acd223febbfc9264ca2b1d6f"
+ },
+ {
+  "key": "kST1",
+  "name": "Weeks 3-7 title, the state line plain v1, and his next paragraph",
+  "lineage": "neuro-de-armoring/W37-STATE-X1208D",
+  "scope": "stretch",
+  "words": 165,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "3289c8a8ecacb89c20c80ac8b6f2995686ed541dc4855c4a61aed790e54ba69c"
+ }
+]

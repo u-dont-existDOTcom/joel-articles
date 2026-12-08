@@ -1,7 +1,7 @@
 # Neuro de-armoring: what I need from Joel
 
-Last updated 2026-12-08, after your answer to 92 of 12:10 UTC.
-**Open questions: 1** (93), as a card in the whole article on [the marking page](https://claude.ai/artifact/9nENpt9AEJCB43a9Wy5jqn). **For you to do**: nothing else.
+Last updated 2026-12-08, after your answer to 93 of 13:11 UTC.
+**Open questions: 0.** The whole article is on [the marking page](https://claude.ai/artifact/9nENpt9AEJCB43a9Wy5jqn). **For you to do**: nothing.
 
 Colours: 🟣 a question for you; 🟠 something for you to do; 🔵 next or in progress; 🟢 done or decided.
 
@@ -11,16 +11,18 @@ article, on [the marking page](https://claude.ai/artifact/9nENpt9AEJCB43a9Wy5jqn
 
 ## Open questions
 
-**🟣 93. The potassium source line** (card W-SHIELD-SOURCE)
-
-I can't find any more AI tells here; these are the ones I fixed: "The Source: Food." as a label and a one-word answer (said as "Food is the way to get it"), and the pill limit and the FDA's reason strung into one sentence (split in two). Can you help show me the tells I'm missing? As it stands it reads Human, Medium over "The Source: Food." ([check](https://www.pangram.com/history/90e90681-881f-49c9-a954-55421e95b182)); my best try reads High, then Medium over the FDA sentence ([check](https://www.pangram.com/history/b4ac6f7a-9c8f-4d3d-af7b-e0fd3cae1fad)).
-
-- a) Revise on the card with your version.
-- b) Leave it for now.
+None right now.
 
 ## For you to do
 
 Nothing else right now.
+
+## Your answer to 93 (2026-12-08 13:11 UTC), and what I did
+
+- 🟢 **Your potassium source line is in** as you wrote it, Human High with The Target before it ([your check](https://www.pangram.com/history/5e9622f0-bff1-420f-9e78-518520743f47)).
+- 🟢 **The D-Serine section** now opens on how to use it: "Use D-Serine for planned sessions where you need to "force" memory reconsolidation, once you can stay under the red line through one, whatever week you're in. It can help the changes from EMDR or a similar therapy last." The dose and the empty stomach are in the step where you take it, and the myelin reason is in the L-serine line. The "Advanced tactic" label is gone, since the red-line condition says what it meant. Human High ([check](https://www.pangram.com/history/b20047a0-1a47-4c5c-832c-68f530fa5276), [check](https://www.pangram.com/history/50666372-1c0f-42d1-8e15-f0fb002bfc76)).
+- 🟢 **Weeks 3–7's "State:" line** said plainly: "The anxiety mostly stops in these weeks, but the world can turn gray and boring." Human High with your next paragraph ([check](https://www.pangram.com/history/41fd2ba9-33bc-4d6a-8f78-1a33fd7cc979)).
+- 🔵 **What your fix taught** ([the record](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1208d/RESULTS.md)): give the reason as what it does to the reader's body, not as a rule, its number and the agency behind it.
 
 ## Your answer to 92 (2026-12-08 12:10 UTC), and what I did
 
