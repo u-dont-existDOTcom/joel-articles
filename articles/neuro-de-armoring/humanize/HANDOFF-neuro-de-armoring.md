@@ -18,6 +18,12 @@ From an account with Desktop Commander connected to the laptop: "Continue my neu
 
 ## START HERE
 
+- **2026-12-08, after his answer to card 93 of 13:11 UTC; round `fix-20261108/x1208d/`
+  (record [RESULTS.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1208d/RESULTS.md)).** In: his potassium source line (his check 5e9622f0); the
+  D-Serine section opening on the use line, with the condition, EMDR and the dose in it (b20047a0) and the myelin reason
+  in the L-serine line (50666372); Weeks 3-7's state line said plainly (41fd2ba9). Compare read read-1208k; gate PASS;
+  article 930826d3. No open cards (marking page version 1796736434-8b3b). Lesson: way 60. Next: the blind test of ways
+  54-60 with the linked sections given; the UMP stop-sign lines (his voice, ask first); a whole-article read.
 - **2026-12-08, after his answer to card 92 of 12:10 UTC; round `fix-20261108/x1208c/`
   (record [RESULTS.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/claude/community-joel-1018/articles/neuro-de-armoring/humanize/fix-20261108/x1208c/RESULTS.md)).** In: his NAC and sprouts lines (his check 2e9d03bc; in place with the Function
   paragraph, 523265b3), and Strategy A's salt line, "don't add any extra salt, but you'll want to eat more potassium:"

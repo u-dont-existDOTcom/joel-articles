@@ -1,0 +1,181 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "articles/neuro-de-armoring/humanize/fix-20261108/x1208d/read-1208k-REWRITE.md",
+ "coverage": [
+  "1606ca80da5dc463",
+  "1b34442ceda9dbcd",
+  "3e5571648d241206",
+  "53bbaef34740623e",
+  "6da0d209be33af7b",
+  "8ab3f65b486b6d9d",
+  "cc912c2578c976eb"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "3e5571648d241206"
+   ],
+   "now": "Use D-Serine for planned sessions where you need to \"force\" memory reconsolidation, once you can stay under the red line through one, whatever week you're in.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.2",
+   "severity": 1,
+   "kind": "vaguer",
+   "block_hashes": [
+    "3e5571648d241206"
+   ],
+   "now": "It can help the changes from EMDR or a similar therapy last.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.3",
+   "severity": 1,
+   "kind": "vaguer",
+   "block_hashes": [
+    "3e5571648d241206"
+   ],
+   "now": "Take PQQ & Ketones first, then 700–1400mg of D-serine about 45 minutes later, on an empty stomach apart from those, and start the session about 45 minutes after that, so that your brain is fueled when the D-serine starts working.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.4",
+   "severity": 2,
+   "kind": "lost",
+   "block_hashes": [
+    "cc912c2578c976eb"
+   ],
+   "now": "The idea is that D-serine facilitates the consolidation of the newly formed memory of how the anticipated negative consequences of the exposure to what you fear didn't actually happen.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.5",
+   "severity": 2,
+   "kind": "unclear",
+   "block_hashes": [
+    "cc912c2578c976eb"
+   ],
+   "now": "Some studies suggested that DCS (and maybe d-serine) is more effective at this when the practice exposure to what you fear ends on a positive note as opposed to a negative one.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.6",
+   "severity": 2,
+   "kind": "lost",
+   "block_hashes": [
+    "53bbaef34740623e"
+   ],
+   "now": "Warning: High doses of D-Serine damaged the kidneys in rat studies, so it carries a kidney caution, though kidney problems have been rare in human studies.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.7",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "53bbaef34740623e"
+   ],
+   "now": "Do not exceed 30mg/kg, even when that's less than the dose above, as it is for anyone under about 47kg (104lb), and ensure high water intake.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.8",
+   "severity": 1,
+   "kind": "vaguer",
+   "block_hashes": [
+    "1b34442ceda9dbcd"
+   ],
+   "now": "The anxiety mostly stops in these weeks, but the world can turn gray and boring.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.9",
+   "severity": 2,
+   "kind": "lost",
+   "block_hashes": [
+    "1606ca80da5dc463"
+   ],
+   "now": "So you can tell what each new thing does, add them one at a time, starting with the UMP trial and working down the list below to the keto diet.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.10",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "1606ca80da5dc463"
+   ],
+   "now": "5-HTP could help your mood here, though iboga acts on serotonin too, so don't take 5-HTP at all while you're microdosing iboga or elliptica.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.11",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "1606ca80da5dc463"
+   ],
+   "now": "If you're too numb to tell how a combo feels, compare your sleep and dreams on the nights after a microdose day and a day without.",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "not",
+   "in the article \"the red line\" is a link to the Metabolic Red Line section that defines it; \"through one\" follows \"planned sessions\"",
+   1
+  ],
+  "F1.2": [
+   "kept",
+   "severity 1: his idea paragraph right after says what D-serine does for the memory; \"a similar therapy\" covers the therapies like EMDR that his line named",
+   1
+  ],
+  "F1.3": [
+   "kept",
+   "severity 1: the GluD reason went out in an earlier round; the Part 2 GluD paragraph says what D-serine does there",
+   1
+  ],
+  "F1.4": [
+   "not",
+   "the evidence is in Part 2, a few screens up: \"Why would D-serine make therapy work better?\" gives the DCS exposure-therapy trials (Mataix-Cols, et al, 2017) and what DCS locks in; this section links to it",
+   2
+  ],
+  "F1.5": [
+   "not",
+   "in the article \"DCS\" is a link to the Part 2 section that spells it out (\"D-cycloserine (DCS) ... a similar drug that works on the same spot\")",
+   2
+  ],
+  "F1.6": [
+   "his",
+   "the warning paragraph is his own words (his answer of 2026-11-04 12:05 UTC, fix-20261104/cards/ANSWERS-20261104-1205.json), unchanged this round"
+  ],
+  "F1.7": [
+   "his",
+   "his own words in the warning (ANSWERS-20261104-1205.json)",
+   1
+  ],
+  "F1.8": [
+   "kept",
+   "severity 1: \"mostly\" was in the line before this round; \"can\" because not everyone's world turns gray in these weeks",
+   1
+  ],
+  "F1.9": [
+   "not",
+   "the PS taper is two paragraphs on in Weeks 3–7: \"If you're not wired anymore, you can reduce or stop the PS and the agmatine here, as they would only add to the numbness\"",
+   2
+  ],
+  "F1.10": [
+   "his",
+   "his own words (his answer of 2026-11-23 20:11 UTC, x1123a/ANSWERS-X1123A-20261123-2011.json), unchanged this round",
+   1
+  ],
+  "F1.11": [
+   "his",
+   "his own words (x1123a/ANSWERS-X1123A-20261123-2011.json), unchanged this round",
+   1
+  ]
+ }
+}

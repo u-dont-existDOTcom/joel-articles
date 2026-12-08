@@ -3210,6 +3210,41 @@
     }
    ],
    "recorded_utc": "2026-12-08T12:24Z"
+  },
+  {
+   "turn": "2026-12-08T13:11Z",
+   "lines_of_work": [
+    "neuro de-armoring"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "suggested-fixes/joel-articles: newest 2026-11-06-open-pull-request-outcomes.md, nothing new; his answer to card 93 (2026-12-08 13:11 UTC)"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "open issues and comments since 12:10 UTC: none"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "ReadNotifications: none queued"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "the Pangram pane (tab seed) open with its helpers"
+    }
+   ],
+   "items": [
+    {
+     "item": "card 93 (W-SHIELD-SOURCE)",
+     "outcome": "his source line in, with the D-Serine section and the Weeks 3-7 state line (x1208d; article 930826d3); no open cards"
+    }
+   ],
+   "recorded_utc": "2026-12-08T13:27Z"
   }
  ]
 }

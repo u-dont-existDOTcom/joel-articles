@@ -1,0 +1,314 @@
+{
+ "summary": {
+  "readers_missing": [],
+  "totals": {
+   "1": {
+    "parsed": 11,
+    "total_line": 11
+   }
+  },
+  "findings": 11,
+  "by_severity": {
+   "1": 7,
+   "2": 4
+  },
+  "by_kind": {
+   "unclear": 5,
+   "vaguer": 3,
+   "lost": 3
+  },
+  "same_as_original": [],
+  "owner_words": [],
+  "not_found": [],
+  "paragraphs": 7,
+  "paragraphs_hit": {
+   "1": 5,
+   "2": 3,
+   "3": 0
+  }
+ },
+ "findings": [
+  {
+   "id": "F1.1",
+   "part": 1,
+   "now": "Use D-Serine for planned sessions where you need to \"force\" memory reconsolidation, once you can stay under the red line through one, whatever week you're in.",
+   "published": "Use D-Serine for acute sessions where you need to “force” memory reconsolidation.",
+   "kind": "unclear",
+   "severity": 1,
+   "why": "\"the red line\" is not explained anywhere in this part and \"through one\" makes the reader work out that \"one\" is a session, so the new condition only lands if the red line was defined earlier in the article.",
+   "now_found": 1.0,
+   "now_blocks": [
+    2
+   ],
+   "where": [
+    "D-Serine Sessions, P1"
+   ],
+   "block_hashes": [
+    "3e5571648d241206"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    5
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.2",
+   "part": 1,
+   "now": "It can help the changes from EMDR or a similar therapy last.",
+   "published": "While L-Serine provides the building blocks for myelin, taking D-Serine (700mg–1400mg) on an empty stomach 45 minutes before a de-armoring session acts as a “memory (re)consolidator” which can cement the benefits of therapies like EMDR which aim to rewire the affective tone of memories.",
+   "kind": "vaguer",
+   "severity": 1,
+   "why": "PUBLISHED said which kind of therapy (ones that aim to rewire the affective tone of memories) and what D-serine does there (acts as a memory reconsolidator); NOW says only \"EMDR or a similar therapy\" and \"help the changes last\".",
+   "now_found": 1.0,
+   "now_blocks": [
+    2
+   ],
+   "where": [
+    "D-Serine Sessions, P1"
+   ],
+   "block_hashes": [
+    "3e5571648d241206"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    2
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.3",
+   "part": 1,
+   "now": "Take PQQ & Ketones first, then 700–1400mg of D-serine about 45 minutes later, on an empty stomach apart from those, and start the session about 45 minutes after that, so that your brain is fueled when the D-serine starts working.",
+   "published": "You should take it 45 minutes or so after taking PQQ & Ketones so that your brain is fueled when the GluD dial is turned down.",
+   "kind": "vaguer",
+   "severity": 1,
+   "why": "The reason for fueling first was specific in PUBLISHED (the GluD dial is turned down); \"when the D-serine starts working\" no longer says why the brain needs fuel at that moment.",
+   "now_found": 1.0,
+   "now_blocks": [
+    2
+   ],
+   "where": [
+    "D-Serine Sessions, P1"
+   ],
+   "block_hashes": [
+    "3e5571648d241206"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    5
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.4",
+   "part": 1,
+   "now": "The idea is that D-serine facilitates the consolidation of the newly formed memory of how the anticipated negative consequences of the exposure to what you fear didn't actually happen.",
+   "published": "D-serine has shown efficacy in studies where it was used to augment exposure therapy for treating a variety of conditions such as social anxiety, PTSD, and fear of public speaking. The idea is that it facilitates the consolidation of the newly formed memory of how the anticipated negative consequences of the exposure to what you fear didn’t actually happen.",
+   "kind": "lost",
+   "severity": 2,
+   "why": "NOW drops the sentence that D-serine worked in studies augmenting exposure therapy (social anxiety, PTSD, fear of public speaking), so \"The idea is\" and \"the exposure to what you fear\" arrive with nothing before them about exposure therapy, and the evidence claim is gone.",
+   "now_found": 1.0,
+   "now_blocks": [
+    3
+   ],
+   "where": [
+    "D-Serine Sessions, P2"
+   ],
+   "block_hashes": [
+    "cc912c2578c976eb"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    3
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.5",
+   "part": 1,
+   "now": "Some studies suggested that DCS (and maybe d-serine) is more effective at this when the practice exposure to what you fear ends on a positive note as opposed to a negative one.",
+   "published": "Some studies ssuggested that d-serine is more effective at this when the practice exposure to what you fear ends on a positive note as opposed to a negative one.",
+   "kind": "unclear",
+   "severity": 2,
+   "why": "\"DCS\" is never spelled out or explained in this part, so a reader does not know what it is or why a finding about it bears on d-serine, and the claim about d-serine itself is now only a \"maybe\".",
+   "now_found": 1.0,
+   "now_blocks": [
+    3
+   ],
+   "where": [
+    "D-Serine Sessions, P2"
+   ],
+   "block_hashes": [
+    "cc912c2578c976eb"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    3
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.6",
+   "part": 1,
+   "now": "Warning: High doses of D-Serine damaged the kidneys in rat studies, so it carries a kidney caution, though kidney problems have been rare in human studies.",
+   "published": "Warning: Direct D-Serine carries a higher renal (kidney) load than L-Serine. Do not exceed 30mg/kg and ensure high water intake. This risk is compounded by the higher renal load caused by a keto diet or high protein intake.",
+   "kind": "lost",
+   "severity": 2,
+   "why": "NOW drops the point that a keto diet or high protein intake compounds the kidney risk (the keto diet is on the list a few lines later), and drops the contrast with L-Serine.",
+   "now_found": 1.0,
+   "now_blocks": [
+    5
+   ],
+   "where": [
+    "D-Serine Sessions, P4"
+   ],
+   "block_hashes": [
+    "53bbaef34740623e"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    6
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.7",
+   "part": 1,
+   "now": "Do not exceed 30mg/kg, even when that's less than the dose above, as it is for anyone under about 47kg (104lb), and ensure high water intake.",
+   "published": "Do not exceed 30mg/kg and ensure high water intake.",
+   "kind": "unclear",
+   "severity": 1,
+   "why": "\"the dose above\" is a range (700–1400mg), and the 47kg figure only matches its top end, so a reader has to work out which dose is meant, and the two inserted clauses push \"ensure high water intake\" far from \"Do not\".",
+   "now_found": 1.0,
+   "now_blocks": [
+    5
+   ],
+   "where": [
+    "D-Serine Sessions, P4"
+   ],
+   "block_hashes": [
+    "53bbaef34740623e"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    6
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.8",
+   "part": 1,
+   "now": "The anxiety mostly stops in these weeks, but the world can turn gray and boring.",
+   "published": "State: The anxiety stops, but the world turns gray/boring.",
+   "kind": "vaguer",
+   "severity": 1,
+   "why": "A flat description of the phase (\"stops\", \"turns\") has become hedged twice (\"mostly stops\", \"can turn\"), so it reads as a possibility where PUBLISHED said what the phase is like.",
+   "now_found": 1.0,
+   "now_blocks": [
+    7
+   ],
+   "where": [
+    "D-Serine Sessions, P6"
+   ],
+   "block_hashes": [
+    "1b34442ceda9dbcd"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    7
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.9",
+   "part": 1,
+   "now": "So you can tell what each new thing does, add them one at a time, starting with the UMP trial and working down the list below to the keto diet.",
+   "published": "Protocol:Taper off Phosphatidylserine here. This phase is low-drive and gray by design — you do not want to keep blunting cortisol in an already-flattened system, or you’ll deepen the numbness. PS was for the anxiety phase; the Void phase needs the opposite. (If you never felt the wired/high-cortisol state in Weeks 1–2, you probably shouldn’t have been on PS at all.)",
+   "kind": "lost",
+   "severity": 2,
+   "why": "The whole Phosphatidylserine instruction (taper off here, why, and the note for people who never felt wired) is absent from NOW's opening of this phase, which starts instead with different advice; unless it sits in the list below, which this part doesn't show, the step is gone.",
+   "now_found": 1.0,
+   "now_blocks": [
+    8
+   ],
+   "where": [
+    "D-Serine Sessions, P7"
+   ],
+   "block_hashes": [
+    "1606ca80da5dc463"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    8
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.10",
+   "part": 1,
+   "now": "5-HTP could help your mood here, though iboga acts on serotonin too, so don't take 5-HTP at all while you're microdosing iboga or elliptica.",
+   "published": "none",
+   "kind": "unclear",
+   "severity": 1,
+   "why": "\"iboga acts on serotonin too\" assumes the reader already knows 5-HTP raises serotonin and that they may be microdosing iboga or elliptica, neither of which this part has said, so the \"though ... so\" reasoning has to be guessed.",
+   "now_found": 1.0,
+   "now_blocks": [
+    8
+   ],
+   "where": [
+    "D-Serine Sessions, P7"
+   ],
+   "block_hashes": [
+    "1606ca80da5dc463"
+   ],
+   "pub_found": null,
+   "pub_blocks": [],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.11",
+   "part": 1,
+   "now": "If you're too numb to tell how a combo feels, compare your sleep and dreams on the nights after a microdose day and a day without.",
+   "published": "none",
+   "kind": "unclear",
+   "severity": 1,
+   "why": "\"a day without\" could mean without the microdose or without the supplement being combined with it, and comparing microdose days with non-microdose days would not show what the combo adds.",
+   "now_found": 1.0,
+   "now_blocks": [
+    8
+   ],
+   "where": [
+    "D-Serine Sessions, P7"
+   ],
+   "block_hashes": [
+    "1606ca80da5dc463"
+   ],
+   "pub_found": null,
+   "pub_blocks": [],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  }
+ ]
+}

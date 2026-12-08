@@ -1,0 +1,26 @@
+{
+ "rewrite": "articles/neuro-de-armoring/humanize/fix-20261108/x1208d/read-1208k-REWRITE.md",
+ "original": "articles/neuro-de-armoring/humanize/fix-20261108/x1208d/read-1208k-ORIGINAL.md",
+ "parts": [
+  {
+   "part": 1,
+   "rewrite_words": 399,
+   "original_words": 325,
+   "first": "The D-Serine section, and the opening of Weeks 3–7 in the timeline",
+   "last": "The D-Serine section, and the opening of Weeks 3–7 in the timeline",
+   "rewrite_blocks": [
+    0,
+    8
+   ],
+   "coverage": [
+    "3e5571648d241206",
+    "cc912c2578c976eb",
+    "6da0d209be33af7b",
+    "53bbaef34740623e",
+    "8ab3f65b486b6d9d",
+    "1b34442ceda9dbcd",
+    "1606ca80da5dc463"
+   ]
+  }
+ ]
+}

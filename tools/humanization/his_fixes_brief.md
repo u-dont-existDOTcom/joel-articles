@@ -674,6 +674,18 @@ that still reads the first way.
    "yet", "until") or says how much ("safe", "wise") on a thing that is never OK; and mark a list of named cases after
    a sentence that already covers them (articles/bad-trips/humanize/h91-20261201/RESULTS-H116.md).
 
+60. **A reason given as a rule, a number and an agency, where the reader needs what it does to them.** The neuro
+   de-armoring potassium source line, mine (High, then Medium over the FDA sentence; two other wordings Low): "The Source:
+   Food is the way to get it, because without a prescription, potassium pills in the US only go up to 99mg, about 2% of
+   the target. That's because the FDA has tied larger doses of potassium chloride to injuries of the small bowel." His
+   (2026-12-08, Human High with the paragraph before it, 5e9622f0): "The Source: Food is the safest way to get it,
+   because pure potassium chloride when undiluted can damage the small intestine, and too much of it at once, even
+   diluted, can cause heart problems." He dropped the chain (a rule, its number, a percentage, the agency, its finding)
+   and said the reason as what the stuff can do to the reader's body, with one "because"; "safest" says why food wins.
+   Mark each reason that reaches the reader through a regulation, a limit or an agency, and say what it does to the
+   reader instead; and each "That's because" that explains the explanation before it
+   (articles/neuro-de-armoring/humanize/fix-20261108/x1208d/RESULTS.md).
+
 When the text is a rewrite of another, also mark every detail, reason or line it adds that the text it rewrites and its
 section don't already hold (lesson romance-2026-11-22f: a blind rewrite added "my month with a bad knee", a month he never
 gave; his rule: "don't confabulate things about my life").

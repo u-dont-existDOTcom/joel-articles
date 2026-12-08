@@ -1,0 +1,30 @@
+{
+ "about": "His answer of 2026-12-08 13:11 UTC to card 93 into HUMANIZED-SO-FAR.md through the owner path: his potassium source\nline (his check 5e9622f0, with The Target before it: Human High in one window); and two tested changes of mine: the\nD-Serine section opening on the use line, with the EMDR point, the red-line condition and the dose in it (b20047a0, Human\nHigh) and the myelin reason in the L-serine line (50666372, Human High with his idea paragraph), and the Weeks 3-7\n\"State:\" line said plainly (41fd2ba9, Human High in one window with his next paragraph).",
+ "runs": [
+  {
+   "applied": [
+    {
+     "key": "source",
+     "old": "The Source: Food. Without a prescription, potassium pills in the US only go up to 99mg, about 2% of the target, because the FDA has tied larger doses of potassium chloride to injuries of the small bowel.",
+     "new": "The Source: Food is the safest way to get it, because pure potassium chloride when undiluted can damage the small intestine, and too much of it at once, even diluted, can cause heart problems.",
+     "his": true
+    },
+    {
+     "key": "dserine",
+     "old": "Advanced tactic: The D-Serine Memory Re-consolidator, for a planned session once you can stay under [the red line](https://ibogaqueen.substack.com/i/181671197/a-the-metabolic-red-line) through one, whatever the week. While L-Serine provides the building blocks for myelin, taking D-Serine (700mg–1400mg) on an empty stomach (no meal; the PQQ and ketones are fine) before a de-armoring session acts as a \"memory (re)consolidator\" which can cement the benefits of therapies like EMDR which aim to rewire the affective tone of memories.\n\nThe idea is that D-serine facilitates the consolidation of the newly formed memory of how the anticipated negative consequences of the exposure to what you fear didn't actually happen. Some studies suggested that [DCS](https://ibogaqueen.substack.com/i/181671197/b-the-overheating-cpu-glutamate-excitotoxicity) (and maybe d-serine) is more effective at this when the practice exposure to what you fear ends on a positive note as opposed to a negative one. Again, all d-serine is doing is making it easier to consolidate the memory of the experience into a long-term memory.\n\nUse L-Serine for daily maintenance and background hardware support.\n\nUse D-Serine for planned sessions where you need to \"force\" memory reconsolidation. [Best price from LifeLab](https://www.lifelabsupplements.com/d-serine). Take PQQ & Ketones first, the D-serine about 45 minutes later, and start the session about 45 minutes after that, so that your brain is fueled when the D-serine starts working.",
+     "new": "Use D-Serine for planned sessions where you need to \"force\" memory reconsolidation, once you can stay under [the red line](https://ibogaqueen.substack.com/i/181671197/a-the-metabolic-red-line) through one, whatever week you're in. It can help the changes from EMDR or a similar therapy last. [Best price from LifeLab](https://www.lifelabsupplements.com/d-serine). Take PQQ & Ketones first, then 700–1400mg of D-serine about 45 minutes later, on an empty stomach apart from those, and start the session about 45 minutes after that, so that your brain is fueled when the D-serine starts working.\n\nThe idea is that D-serine facilitates the consolidation of the newly formed memory of how the anticipated negative consequences of the exposure to what you fear didn't actually happen. Some studies suggested that [DCS](https://ibogaqueen.substack.com/i/181671197/b-the-overheating-cpu-glutamate-excitotoxicity) (and maybe d-serine) is more effective at this when the practice exposure to what you fear ends on a positive note as opposed to a negative one. Again, all d-serine is doing is making it easier to consolidate the memory of the experience into a long-term memory.\n\nUse L-Serine for daily maintenance and background hardware support, since it gives your brain the building blocks for myelin.",
+     "his": false
+    },
+    {
+     "key": "state",
+     "old": "State: The anxiety mostly stops, but the world turns gray/boring.",
+     "new": "The anxiety mostly stops in these weeks, but the world can turn gray and boring.",
+     "his": false
+    }
+   ],
+   "before_sha256": "bcd48d3f21dd77b93c2ec2119f6efc7178ee2c0acb85973e1e39703fb5746ed8",
+   "after_sha256": "930826d3cf443eff21001f22d564e406b4f9955b5f70933b7f8396248c1d654d",
+   "compare_gate": "PASS"
+  }
+ ]
+}
