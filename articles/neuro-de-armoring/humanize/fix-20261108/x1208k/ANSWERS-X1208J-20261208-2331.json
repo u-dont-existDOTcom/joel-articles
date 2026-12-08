@@ -1,0 +1,44 @@
+{
+ "format": "joel-suggestion-review-answers-v1",
+ "review_id": "neuro-de-armoring-cards-20261208-x1208j",
+ "title": "Neuro De-Armoring, 8 December: two cards on the Shield (headings without subtitles; your corticosteroid sentences)",
+ "git_file": "articles/neuro-de-armoring/humanize/fix-20261108/x1208j/REVIEW-X1208J.html",
+ "article": {
+  "file": "articles/neuro-de-armoring/humanize/HUMANIZED-SO-FAR.md",
+  "sha256": "92a3a3e9f269cc835755ddad40bff8cb3a5537aa0392bf77e3901a895d4ba187"
+ },
+ "built": "2026-12-08T22:51:22Z",
+ "generator": "suggestion_review.py 1.18 (2026-12-08)",
+ "exported_at": "2026-12-08T23:31:42.568Z",
+ "counts": {"approved": 2, "rejected": 0, "revise": 0, "pending": 0},
+ "items": [
+  {
+   "id": "W-SHIELD-BARE",
+   "type": "headings",
+   "title": "The Shield's two headings without their bracketed subtitles: the part reads Human, 0% AI",
+   "where": "the heading \"Part 3: The Shield (Flu-Proofing & Voltage Control)\"",
+   "advice": "approve",
+   "status": "approved",
+   "your_version": "",
+   "comment": "",
+   "my_version": "Part 3: The Shield\n\nElectrolytes",
+   "before": "Part 3: The Shield (Flu-Proofing & Voltage Control)\n\nElectrolytes (Choose Your Path)",
+   "history": [{"from": "pending", "to": "approved", "at": "2026-12-08T23:31:23.877Z"}],
+   "updated": "2026-12-08T23:31:23.877Z"
+  },
+  {
+   "id": "W-SHIELD-CORT2",
+   "type": "yours",
+   "title": "Your corticosteroid and folks-online sentences: Medium in the part; this way the whole part is one Human High window",
+   "where": "Electrolytes (Choose Your Path), P3",
+   "advice": "approve",
+   "status": "approved",
+   "your_version": "",
+   "comment": "",
+   "my_version": "Potassium also helps your brain, as evidenced by one diet trial that showed people who ate more potassium and less sodium ended up in a slightly better mood and less tired (Torres, et al, 2008). Potassium can even ease the mood and behavior problems brought on by corticosteroid drugs, which act like the stress hormone cortisol that we've been trying to reduce with this protocol. That was shown by Pariury, et al, in 2019, in a study of children with leukemia (13 out of 16 showed improvement). Folks online have noticed potassium's effect on mood too, saying it helped them feel emotions again as well as avoid panic attacks. Thinking and memory tend to be better with more potassium as well, as shown in the Na, et al, 2022 diet study that followed 4,213 Chinese adults over age 50.",
+   "before": "Potassium also helps your brain, as evidenced by one diet trial that showed people who ate more potassium and less sodium ended up in a slightly better mood and less tired (Torres, et al, 2008). Potassium can even ease the mood and behavior problems brought on by corticosteroid drugs. Those drugs act like the stress hormone cortisol that we've been trying to reduce with this protocol. That was shown by Pariury, et al, in 2019, in a study of children with leukemia (13 out of 16 showed improvement). This lines up with folks online saying potassium helped them feel emotions again as well as avoid panic attacks. Thinking and memory tend to be better with more potassium as well, as shown in the Na, et al, 2022 diet study that followed 4,213 Chinese adults over age 50.",
+   "history": [{"from": "pending", "to": "approved", "at": "2026-12-08T23:31:38.150Z"}],
+   "updated": "2026-12-08T23:31:38.150Z"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+[
+ {
+  "key": "ref1",
+  "name": "paragraph with reference 1 fixed",
+  "lineage": "neuro-de-armoring/REF1-X1208K",
+  "scope": "paragraph",
+  "words": 89,
+  "call": "Human",
+  "chance": 0.7,
+  "why": "see the ledger record",
+  "sha256": "2c66f319da9f2a0450ff1bbe32671ec181f07afcbb7c1b19848467dc6b6d7c3e"
+ },
+ {
+  "key": "ref3p",
+  "name": "reference 3 fixed, with the paragraphs after it",
+  "lineage": "neuro-de-armoring/REF3P-X1208K",
+  "scope": "pair",
+  "words": 128,
+  "call": "Human",
+  "chance": 0.65,
+  "why": "see the ledger record",
+  "sha256": "0d39fd224e3cbddbb21dcfb7fff5aaf3871e3faf7220f75af440ab64477e1d0b"
+ },
+ {
+  "key": "ref2p",
+  "name": "reference 2 fixed, with the paragraph before it",
+  "lineage": "neuro-de-armoring/REF2P-X1208K",
+  "scope": "pair",
+  "words": 80,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "4ec73e47e049067d1dccfe6a970fa0ad91c5042a1080ce6a2a5938101816a7d2"
+ }
+]

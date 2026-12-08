@@ -1,0 +1,28 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "articles/neuro-de-armoring/humanize/fix-20261108/x1208k/read-1208p-REWRITE.md",
+ "coverage": [
+  "7a618bbf5587f5c7",
+  "a7bb3593ce4d0a28",
+  "e60c330f5fc736b0"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 1,
+   "kind": "vaguer",
+   "block_hashes": [
+    "e60c330f5fc736b0"
+   ],
+   "now": "So to address that, I've designed this protocol to go after 5 specific neuro-biological problems (Part 1 below) before you go working on the psychology (well, alongside).",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "kept",
+   "the letters are off the Part 1 subheadings (his approval of W-SHIELD-BARE, 2026-12-08 23:31 UTC), so A to E would point at nothing; Part 1 below holds exactly the five problems, one subheading each",
+   "1"
+  ]
+ }
+}

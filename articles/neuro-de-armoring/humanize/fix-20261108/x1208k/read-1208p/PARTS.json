@@ -1,0 +1,22 @@
+{
+ "rewrite": "articles/neuro-de-armoring/humanize/fix-20261108/x1208k/read-1208p-REWRITE.md",
+ "original": "articles/neuro-de-armoring/humanize/fix-20261108/x1208k/read-1208p-ORIGINAL.md",
+ "parts": [
+  {
+   "part": 1,
+   "rewrite_words": 177,
+   "original_words": 174,
+   "first": "Psychology is the Software; Biology is the Hardware.",
+   "last": "Scenario C: The \"Void\"",
+   "rewrite_blocks": [
+    0,
+    5
+   ],
+   "coverage": [
+    "e60c330f5fc736b0",
+    "a7bb3593ce4d0a28",
+    "7a618bbf5587f5c7"
+   ]
+  }
+ ]
+}

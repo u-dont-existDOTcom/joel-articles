@@ -1,0 +1,122 @@
+{
+ "about": "Round x1208k into HUMANIZED-SO-FAR.md: his answers of 2026-12-08 23:31 UTC (ANSWERS-X1208J-20261208-2331.json):\nW-SHIELD-BARE approved (the Part 3 and Electrolytes headings without their bracketed subtitles; the Electrolytes link on\nits new anchor), W-SHIELD-CORT2 approved (try C on his corticosteroid and folks-online sentences, 465e9c37 one Human High\nwindow in the part, 952b068e Human High alone); and, as W-SHIELD-BARE said, the other Parts' headings the same way (Part 1\nand its A to E, Part 4, Part 5), each checked in its part (checks-1208ap), with their links on the new anchors.",
+ "runs": [
+  {
+   "headings": [
+    [
+     "## Part 3: The Shield (Flu-Proofing & Voltage Control)",
+     "## Part 3: The Shield"
+    ],
+    [
+     "### Electrolytes (Choose Your Path)",
+     "### Electrolytes"
+    ],
+    [
+     "### Part 1: THE SCIENCE (Why We Do This)",
+     "### Part 1: The Science"
+    ],
+    [
+     "#### A. The Metabolic Red Line",
+     "#### The Metabolic Red Line"
+    ],
+    [
+     "#### B. The \"Overheating\" CPU: Glutamate Excitotoxicity",
+     "#### The \"Overheating\" CPU: Glutamate Excitotoxicity"
+    ],
+    [
+     "#### C. The \"Hardened\" Circuit: Dynorphin & DeltaFosB",
+     "#### The \"Hardened\" Circuit: Dynorphin & DeltaFosB"
+    ],
+    [
+     "#### D. The \"Lagging\" System: Toxicity & Hypometabolism (The Fog)",
+     "#### The \"Lagging\" System: Toxicity & Hypometabolism"
+    ],
+    [
+     "#### E. The \"Save Button\": Memory Reconsolidation",
+     "#### The \"Save Button\": Memory Reconsolidation"
+    ],
+    [
+     "## Part 4: THE JAMMER (Acute Symptom Management)",
+     "## Part 4: The Jammer"
+    ],
+    [
+     "## Part 5: THE TIMELINE (The 8-Week Path)",
+     "## Part 5: The Timeline"
+    ]
+   ],
+   "anchors": [
+    [
+     "/electrolytes-choose-your-path)",
+     "/electrolytes)"
+    ],
+    [
+     "/part-1-the-science-why-we-do-this)",
+     "/part-1-the-science)"
+    ],
+    [
+     "/a-the-metabolic-red-line)",
+     "/the-metabolic-red-line)"
+    ],
+    [
+     "/b-the-overheating-cpu-glutamate-excitotoxicity)",
+     "/the-overheating-cpu-glutamate-excitotoxicity)"
+    ],
+    [
+     "/c-the-hardened-circuit-dynorphin-and-deltafosb)",
+     "/the-hardened-circuit-dynorphin-and-deltafosb)"
+    ],
+    [
+     "/d-the-lagging-system-toxicity-and-hypometabolism-the-fog)",
+     "/the-lagging-system-toxicity-and-hypometabolism)"
+    ],
+    [
+     "/e-the-save-button-memory-reconsolidation)",
+     "/the-save-button-memory-reconsolidation)"
+    ],
+    [
+     "/part-4-the-jammer-acute-symptom-management)",
+     "/part-4-the-jammer)"
+    ],
+    [
+     "/part-5-the-timeline-the-8-week-path)",
+     "/part-5-the-timeline)"
+    ]
+   ],
+   "applied": [
+    {
+     "key": "cort",
+     "old": "Potassium can even ease the mood and behavior problems brought on by corticosteroid drugs. Those drugs act like the stress hormone cortisol that we've been trying to reduce with this protocol. That was shown by [Pariury, et al, in 2019](https://pubmed.ncbi.nlm.nih.gov/31538841/), in a study of children with leukemia (13 out of 16 showed improvement). This lines up with folks online saying potassium helped them [feel emotions again](https://www.reddit.com/r/POTS/comments/1go5xl1/did_anybody_notice_how_potassium_makes_you/) as well as [avoid panic attacks](https://www.reddit.com/r/Anxietyhelp/comments/1d52hl6/low_potassium_an_issue_for_anyone/).",
+     "new": "Potassium can even ease the mood and behavior problems brought on by corticosteroid drugs, which act like the stress hormone cortisol that we've been trying to reduce with this protocol. That was shown by [Pariury, et al, in 2019](https://pubmed.ncbi.nlm.nih.gov/31538841/), in a study of children with leukemia (13 out of 16 showed improvement). Folks online have noticed potassium's effect on mood too, saying it helped them [feel emotions again](https://www.reddit.com/r/POTS/comments/1go5xl1/did_anybody_notice_how_potassium_makes_you/) as well as [avoid panic attacks](https://www.reddit.com/r/Anxietyhelp/comments/1d52hl6/low_potassium_an_issue_for_anyone/).",
+     "his": "approved card W-SHIELD-CORT2"
+    }
+   ],
+   "before_sha256": "92a3a3e9f269cc835755ddad40bff8cb3a5537aa0392bf77e3901a895d4ba187",
+   "after_sha256": "5d38d765dbecd1e5a2ca84a6601b46257cd74539e72eea125886b34ed443bd71",
+   "compare_gate": "PASS"
+  },
+  {
+   "references": [
+    [
+     "([A to E below](https://ibogaqueen.substack.com/i/181671197/part-1-the-science))",
+     "([Part 1 below](https://ibogaqueen.substack.com/i/181671197/part-1-the-science))"
+    ],
+    [
+     "(see [section E](https://ibogaqueen.substack.com/i/181671197/the-save-button-memory-reconsolidation))",
+     "(see [the \"Save Button\" section](https://ibogaqueen.substack.com/i/181671197/the-save-button-memory-reconsolidation))"
+    ],
+    [
+     "(see [section C](https://ibogaqueen.substack.com/i/181671197/the-hardened-circuit-dynorphin-and-deltafosb))",
+     "(see [the \"Hardened\" Circuit section](https://ibogaqueen.substack.com/i/181671197/the-hardened-circuit-dynorphin-and-deltafosb))"
+    ]
+   ],
+   "checks": [
+    "6af7b1d7",
+    "b48ca7a4",
+    "6748fc72"
+   ],
+   "before_sha256": "5d38d765dbecd1e5a2ca84a6601b46257cd74539e72eea125886b34ed443bd71",
+   "after_sha256": "75654b13336fe29527d23f3eed00de0468d893028ccc15fc9ca1340f4f97feaf",
+   "compare_gate": "PASS"
+  }
+ ]
+}

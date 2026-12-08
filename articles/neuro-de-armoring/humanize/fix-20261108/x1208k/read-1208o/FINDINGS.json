@@ -1,0 +1,55 @@
+{
+ "summary": {
+  "readers_missing": [],
+  "totals": {
+   "1": {
+    "parsed": 1,
+    "total_line": 1
+   }
+  },
+  "findings": 1,
+  "by_severity": {
+   "1": 1
+  },
+  "by_kind": {
+   "vaguer": 1
+  },
+  "same_as_original": [],
+  "owner_words": [],
+  "not_found": [],
+  "paragraphs": 1,
+  "paragraphs_hit": {
+   "1": 1,
+   "2": 0,
+   "3": 0
+  }
+ },
+ "findings": [
+  {
+   "id": "F1.1",
+   "part": 1,
+   "now": "Folks online have noticed potassium's effect on mood too, saying it helped them feel emotions again as well as avoid panic attacks.",
+   "published": "This lines up with folks online saying potassium helped them feel emotions again as well as avoid panic attacks.",
+   "kind": "vaguer",
+   "severity": 1,
+   "why": "\"effect on mood\" groups avoiding panic attacks under mood, which is a little loose, though \"too\" keeps the point that the reports agree with the studies before it.",
+   "now_found": 1.0,
+   "now_blocks": [
+    1
+   ],
+   "where": [
+    "Part 3, the Shield: the potassium-and-brain paragraph (card W-SHIELD-CORT2), P1"
+   ],
+   "block_hashes": [
+    "49f256c2256abebb"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    1
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  }
+ ]
+}
