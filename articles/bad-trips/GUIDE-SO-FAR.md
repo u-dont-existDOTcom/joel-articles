@@ -221,7 +221,7 @@ This hierarchy is for acute situations, including emergencies--not merely uncomf
 
 In general it's good to try all these things in very low, increasing doses before they are needed in crisis.
 
-Sometimes the mind isn't in a metaphysical crisis. The body feels awful and the altered mind writes cosmic horror to explain it. Nausea, heat, exhaustion, dehydration, overstimulation, and sleep loss all get read as spiritual signs very quickly.
+Before you read a bad trip as a spiritual crisis, check the body, because an altered mind will write a cosmic story to explain a bad feeling. Nausea can feel like something evil inside you, and being too hot or too tired can feel like the world ending.
 
 The hierarchy appears before the mystical sections because love doesn't require us to ignore the body.
 
@@ -461,7 +461,7 @@ Hello, Lovey Bunny! I hope you are presently well, and if not, I pray that you f
 
 This post collects my own experience and thinking, but I would be remiss not to point you toward the [Challenging Psychedelic Experiences Project](https://challengingpsychedelicexperiences.com/), which helps people understand the full risks and recover when they "gamble and lose" with psychedelics.
 
-I wrote this for two people: the one tripping and the one sitting with them. If you're tripping alone, you're both, because the tripper is also the sitter of their own trip, and can take the role of the inner adult caring for the inner child (my [Inner Child Therapy guide](http://innerchild.u-dont-exist.com) shows how). When a part talks to the sitter and nobody's sitting with you, do it for yourself.
+I wrote this both for the one tripping and for the one sitting with them, and if you're tripping alone, you're both, because the tripper is also the sitter of their own trip, and can take the role of the inner adult caring for the inner child (my [Inner Child Therapy guide](http://innerchild.u-dont-exist.com) shows how).
 
 ## The First Five Minutes
 
@@ -567,7 +567,7 @@ Whether you're the tripper or the sitter, the task is to send love to the one wh
 ### What to Do and Say
 
 - Ask simple questions, like whether less light would help, whether they'd rather have music or quiet, whether you should come closer or move farther away, and whether they need water (in small sips) or the bathroom.
-- Set behavioral boundaries without humiliation: "I won't help anybody hurt themselves or another person. We are keeping every body safe."
+- Set behavioral boundaries kindly, since shaming people tends to make them defend whatever they're doing: "I won't help anybody hurt themselves or another person, because we're keeping every body safe."
 
 ### When Talk Turns to Harm
 

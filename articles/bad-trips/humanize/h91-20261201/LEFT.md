@@ -59,6 +59,6 @@ Locked by an applied owner edit or the keep-as-is list: these stay as they are, 
 | R43-SHADOW-LIGHT | Shadow Thoughts | 54 | r43-shadow-his |
 | R43-SHADOW-PRESSURE | Shadow Thoughts | 68 | r43-shadow-his |
 | R50-NALOXONE | Call Medics For: | 98 | r50-naloxone |
-| T110-FRAME | Tripsitting Yourself or Others | 69 | t110-frame-approved |
+| T110-FRAME | Tripsitting Yourself or Others | 54 | t110-frame-approved |
 | T110-SYS-1 | Systema Breathing | 89 | t110-systema-his |
 | T110-SYS-2 | Systema Breathing | 56 | t110-systema-his |

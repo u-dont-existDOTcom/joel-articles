@@ -1,12 +1,12 @@
 # The guide's sections, each checked whole
 
-64 sections; 9 checked whole and High, 3 checked whole and below High, 46 not checked whole yet, 6 too short or with no text of their own. A section is a heading and everything under it up to the next heading. A check counts only if its text is the section as the guide has it now, so a section that changes goes back to "not checked whole".
+64 sections; 10 checked whole and High, 2 checked whole and below High, 46 not checked whole yet, 6 too short or with no text of their own. A section is a heading and everything under it up to the next heading. A check counts only if its text is the section as the guide has it now, so a section that changes goes back to "not checked whole".
 
 | # | Section | Words | Whole-section check |
 | --- | --- | --- | --- |
 | 1 | When to Get Outside Help | 6 | no text of its own |
 | 2 | Call Medics For: | 379 | not checked whole |
-| 3 | If Someone Might Get Hurt | 157 | not checked whole |
+| 3 | If Someone Might Get Hurt | 157 | below High: [Human, High 144 Medium 17](https://www.pangram.com/history/f9776e82-dfce-4620-a370-867ea3772baa) |
 | 4 | Who to Contact | 317 | not checked whole |
 | 5 | Medical and Brain Rescue | 158 | High: [Human, High 162](https://www.pangram.com/history/0dd838ab-5963-4b0f-8dd4-d07abe1e1dcf) |
 | 6 | "My Brain Feels Damaged" | 725 | not checked whole |
@@ -18,7 +18,7 @@
 | 12 | Serotonin Syndrome (SS)? | 118 | not checked whole |
 | 13 | How to Check for SS | 127 | not checked whole |
 | 14 | Act Now on SS | 1069 | not checked whole |
-| 15 | My Acute Rescue Remedies | 254 | High: [Human, High 263](https://www.pangram.com/history/a550e2df-bf06-4f06-baf5-8c7d9357b296) |
+| 15 | My Acute Rescue Remedies | 264 | not checked whole |
 | 16 | Remedies Needing Caution | 181 | not checked whole |
 | 17 | Gut-Toxin & Die-Off Tools | 151 | not checked whole |
 | 18 | [ZeoCharge](https://ibogaqueen.substack.com/p/here-is-why-everyone-should-use-zeocharge) & Ferment | 381 | not checked whole |
@@ -40,14 +40,14 @@
 | 34 | Need to Stop the Trip? | 6 | no text of its own |
 | 35 | Beach Morning Glory | 319 | not checked whole |
 | 36 | Niacin "Flushes" Trips Out | 200 | not checked whole |
-| 37 | Tripsitting Yourself or Others | 146 | below High: [Human, High 77 Medium 15 High 40 Medium 17](https://www.pangram.com/history/b80429d2-2bef-4e87-b4ad-548ee30479cb) |
+| 37 | Tripsitting Yourself or Others | 131 | High: [Human, High 133](https://www.pangram.com/history/21c41407-56af-465c-9814-1ef5479e69fa) |
 | 38 | The First Five Minutes | 602 | not checked whole |
 | 39 | Grounding Menu | 248 | not checked whole |
 | 40 | Systema Breathing | 374 | not checked whole |
 | 41 | Get One Human Anchor | 275 | High: [Human, High 288](https://www.pangram.com/history/7369e921-150f-4383-a64f-d1a917a95984) |
 | 42 | Alone at 3 in the Morning | 180 | High: [Human, High 184](https://www.pangram.com/history/c1b88eb9-8079-4c7c-a192-800d0f395b46) |
 | 43 | Anchoring, Not Guruing | 117 | High: [Human, High 120](https://www.pangram.com/history/683693dd-20ca-41f9-b862-bd0d3d538419) |
-| 44 | What to Do and Say | 64 | below High: [Human, High 57 Medium 6](https://www.pangram.com/history/0c983f61-2bf6-40e4-a4be-2c81d638aa1e) |
+| 44 | What to Do and Say | 74 | High: [Human, High 75](https://www.pangram.com/history/78257656-eb78-4748-96bc-36d794cd12c8) |
 | 45 | When Talk Turns to Harm | 275 | High: [Human, High 275, his check](https://www.pangram.com/history/1d85f85a-5548-4205-b989-aded18f4d914) |
 | 46 | No Rash Actions | 121 | High: [Human, High 126](https://www.pangram.com/history/6fc4083a-2b02-4010-ad61-fa1c2867949c) |
 | 47 | If the Trip Feels Amazing | 427 | not checked whole |
