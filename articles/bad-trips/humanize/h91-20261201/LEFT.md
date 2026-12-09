@@ -41,8 +41,8 @@ Locked by an applied owner edit or the keep-as-is list: these stay as they are, 
 | B293 | When Talk Turns to Harm | 58 | t119-harm-his |
 | B295 | Grounding Menu | 15 | r27-his-versions |
 | B321 | No Rash Actions | 19 | t116-norash-his |
-| B330c | (Re)defining "Bad Trip" | 108 | r44-redefining-his |
-| B357 | (Re)defining "Bad Trip" | 43 | r44-redefining-his |
+| B330c | (Re)defining "Bad Trip" | 72 | r44-redefining-his |
+| B357 | (Re)defining "Bad Trip" | 44 | r44-redefining-his |
 | B378 | Dealing With Sorrow | 8 | t117-sorrow-his |
 | B380 | Dealing With Sorrow | 19 | t117-sorrow-his |
 | B382 | Dealing With Sorrow | 27 | t117-sorrow-his |
