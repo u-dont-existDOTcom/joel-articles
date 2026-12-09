@@ -1,0 +1,18 @@
+{
+ "source": "articles/neuro-de-armoring/humanize/HUMANIZED-SO-FAR.md",
+ "source_sha256": "c107a9cd408405e992c3bd4131ed05705bdda57c2b64233480aa68318aee757c",
+ "parts": [
+  {
+   "part": "A",
+   "title": "Neuro de-armoring, draft A (temp, delete after)",
+   "payload": "PAYLOAD-A.html",
+   "text": "TEXT-A.txt",
+   "chars": 59818,
+   "words": 10201,
+   "blocks": 160,
+   "headings": 25,
+   "payload_sha256": "69c55c7b145e30176d4d98510981d2bca5492575794b78c1e43ace2714d572b8",
+   "words_sha256": "6c593f377f19d332b1c378bc25e4009d939e691c6a625ee44e9100f1a1539949"
+  }
+ ]
+}
