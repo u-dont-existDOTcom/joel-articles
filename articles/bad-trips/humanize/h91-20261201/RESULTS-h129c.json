@@ -1,0 +1,26 @@
+{
+ "ch6": [
+  "Human Written",
+  0,
+  97,
+  "Human, High, 77; Human, Medium, 20",
+  "2026-12-09T01:56:15Z",
+  "/4f3d9f12-1c73-48a9-bb3e-e853230a72ee",
+  [
+   "Human Medium (20 words): If the trip is going fine and only the gut feels bad, I give zeolite, which leaves the trip alone."
+  ]
+ ],
+ "ch5": [
+  "AI Detected",
+  0.31,
+  104,
+  "Human, High, 45; Human, Medium, 20; Human, Low, 5; AI-Generated, Low, 34",
+  "2026-12-09T01:56:04Z",
+  "/bf809103-f015-45c6-9d93-f597ec408d94",
+  [
+   "Human Medium (20 words): If the trip is going fine and only the gut feels bad, I give zeolite, which leaves the trip alone.",
+   "Human Low (5 words): Medicines bind to charcoal too.",
+   "AI-Generated Low (34 words): That's the point in an overdose, but if they're on seizure or heart pills they need, I'd think twice, and I'd tell any medics who come that charcoal was taken."
+  ]
+ ]
+}
