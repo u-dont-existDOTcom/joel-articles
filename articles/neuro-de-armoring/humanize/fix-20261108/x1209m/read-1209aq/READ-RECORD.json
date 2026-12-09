@@ -1,0 +1,26 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "articles/neuro-de-armoring/humanize/fix-20261108/x1209m/read-1209aq-REWRITE.md",
+ "coverage": [
+  "8e020d571159d3dd"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 1,
+   "kind": "lost",
+   "block_hashes": [
+    "8e020d571159d3dd"
+   ],
+   "now": "A lot of people would rather fill up on lean protein like chicken breast, but you shouldn't: your body can only take so much of it, and past about a third of your calories, protein can make you sick (Bilsborough & Mann, 2006), which is why the rest has to be fat.",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "kept",
+   "an earlier change, not this round's: his card SC-97 (round x1108c, fix-20261108/sci-p23/REVIEW-X1108C.md) put in the reason the protein studies give in place of gluconeogenesis; this round adds only his keto observation",
+   "1"
+  ]
+ }
+}

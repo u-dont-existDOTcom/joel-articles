@@ -1,0 +1,68 @@
+{
+ "summary": {
+  "readers_missing": [],
+  "totals": {
+   "1": {
+    "parsed": 1,
+    "total_line": 1
+   }
+  },
+  "findings": 1,
+  "by_severity": {
+   "1": 1
+  },
+  "by_kind": {
+   "lost": 1
+  },
+  "same_as_original": [],
+  "owner_words": [],
+  "not_found": [],
+  "paragraphs": 1,
+  "paragraphs_hit": {
+   "1": 1,
+   "2": 0,
+   "3": 0
+  }
+ },
+ "findings": [
+  {
+   "id": "F1.1",
+   "part": 1,
+   "now": "A lot of people would rather fill up on lean protein like chicken breast, but you shouldn't: your body can only take so much of it, and past about a third of your calories, protein can make you sick (Bilsborough & Mann, 2006), which is why the rest has to be fat.",
+   "published": "Do not rely on lean protein alone (chicken breast), or your body will convert the protein to sugar (Gluconeogenesis), keeping you out of ketosis.",
+   "kind": "lost",
+   "severity": 1,
+   "why": "The published reason (gluconeogenesis keeps you out of ketosis) is gone; NOW gives a different reason. The instruction itself (don't fill up on lean protein, eat fat) stays and is clear.\n\nThe two new sentences (his keto observation after the keto flu line) read straight through: \"Once you're through it\" points back to the keto flu, and \"in that way: they take the edge off\" says what the opiate comparison means. No other place where NOW is harder to follow than PUBLISHED.",
+   "now_found": 1.0,
+   "now_blocks": [
+    1
+   ],
+   "where": [
+    "Strategy B, the keto diet, P1"
+   ],
+   "block_hashes": [
+    "8e020d571159d3dd"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    2
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": {
+    "sha": "9223b159",
+    "date": "2026-12-09",
+    "subject": "Merge pull request #730 from u-dont-existDOTcom/claude/neuro-x1209h (lane auto-merge)"
+   },
+   "changes": [
+    {
+     "sha": "9223b159",
+     "date": "2026-12-09",
+     "subject": "Merge pull request #730 from u-dont-existDOTcom/claude/neuro-x1209h (lane auto-merge)",
+     "first_seen": true,
+     "text": "For the repair weeks (Weeks 3–7 of the timeline) you switch to Strategy B, the \"Resilience Mode\": a keto diet with carbs under 20g/day, so your liver makes the ketones itself. Your energy has to come from somewhere once the carbs are gone, and for your liver to make ketones, that energy has to be fat, so eat fat until you're full. A lot of people would rather fill up on lean protein like chicken breast, but you shouldn't: your body can only take so much of it, and past about a third of your calories, protein can make you sick (Bilsborough & Mann, 2006), which is why the rest has to be fat. The switch often brings on the keto flu, so to avoid it, refer to my Keto Adaptation Guide. After the repair weeks (Week 8+), it's low carb, with keto seasons."
+    }
+   ]
+  }
+ ]
+}
