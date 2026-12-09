@@ -1,0 +1,317 @@
+{
+ "post": {
+  "base": "https://ibogaqueen.substack.com",
+  "id": "181671197"
+ },
+ "source": "the post's body as UPDATE-PLAN.json (round x1209k) put it in, updated 2026-12-09 19:00 UTC; every same-post link read on the live page as landing (same_post_links.js)",
+ "headings": [
+  {
+   "level": 1,
+   "text": "Introduction",
+   "anchor": "introduction"
+  },
+  {
+   "level": 1,
+   "text": "The “Biological Resilience” Protocol",
+   "anchor": "the-biological-resilience-protocol"
+  },
+  {
+   "level": 3,
+   "text": "A Complete Guide to Bio-De-Armoring",
+   "anchor": "a-complete-guide-to-bio-de-armoring"
+  },
+  {
+   "level": 2,
+   "text": "Psychology is the Software; Biology is the Hardware.",
+   "anchor": "psychology-is-the-software-biology-is-the-hardware"
+  },
+  {
+   "level": 3,
+   "text": "Part 1: The Science",
+   "anchor": "part-1-the-science"
+  },
+  {
+   "level": 4,
+   "text": "The Metabolic Red Line",
+   "anchor": "the-metabolic-red-line"
+  },
+  {
+   "level": 4,
+   "text": "The “Overheating” CPU: Glutamate Excitotoxicity",
+   "anchor": "the-overheating-cpu-glutamate-excitotoxicity"
+  },
+  {
+   "level": 4,
+   "text": "The “Hardened” Circuit: Dynorphin & DeltaFosB",
+   "anchor": "the-hardened-circuit-dynorphin-and-deltafosb"
+  },
+  {
+   "level": 4,
+   "text": "The “Lagging” System: Toxicity & Hypometabolism",
+   "anchor": "the-lagging-system-toxicity-and-hypometabolism"
+  },
+  {
+   "level": 4,
+   "text": "The “Save Button”: Memory Reconsolidation",
+   "anchor": "the-save-button-memory-reconsolidation"
+  },
+  {
+   "level": 2,
+   "text": "Part 2: Reducing Anxiety & Depression",
+   "anchor": "part-2-reducing-anxiety-and-depression"
+  },
+  {
+   "level": 3,
+   "text": "Dopamine Receptor Burnout / DAWS Pattern: Uridine Monophosphate",
+   "anchor": "dopamine-receptor-burnout-daws-pattern-uridine-monophosphate"
+  },
+  {
+   "level": 3,
+   "text": "Serotonin Bottleneck Pattern: 5-HTP + Low-Dose P5P",
+   "anchor": "serotonin-bottleneck-pattern-5-htp-low-dose-p5p"
+  },
+  {
+   "level": 3,
+   "text": "Fixing ATP Signaling if Cortisol Isn’t High",
+   "anchor": "fixing-atp-signaling-if-cortisol-isnt-high"
+  },
+  {
+   "level": 2,
+   "text": "Part 3: The Shield",
+   "anchor": "part-3-the-shield"
+  },
+  {
+   "level": 3,
+   "text": "Electrolytes",
+   "anchor": "electrolytes"
+  },
+  {
+   "level": 3,
+   "text": "The Glutamate Shield",
+   "anchor": "the-glutamate-shield"
+  },
+  {
+   "level": 3,
+   "text": "The “Nuclear Option” (Ethnobotanical)",
+   "anchor": "the-nuclear-option-ethnobotanical"
+  },
+  {
+   "level": 2,
+   "text": "Part 4: The Jammer",
+   "anchor": "part-4-the-jammer"
+  },
+  {
+   "level": 3,
+   "text": "Scenario A: The “Glutamate Storm”",
+   "anchor": "scenario-a-the-glutamate-storm"
+  },
+  {
+   "level": 3,
+   "text": "Scenario B: The “Fog”",
+   "anchor": "scenario-b-the-fog"
+  },
+  {
+   "level": 3,
+   "text": "Scenario C: The “Void”",
+   "anchor": "scenario-c-the-void"
+  },
+  {
+   "level": 3,
+   "text": "D-Serine Sessions",
+   "anchor": "d-serine-sessions"
+  },
+  {
+   "level": 2,
+   "text": "Part 5: The Timeline",
+   "anchor": "part-5-the-timeline"
+  },
+  {
+   "level": 2,
+   "text": "The Aftermath: The Relational Vacuum",
+   "anchor": "the-aftermath-the-relational-vacuum"
+  }
+ ],
+ "links": [
+  {
+   "in": "A Complete Guide to Bio-De-Armoring",
+   "text": "a lot more potassium",
+   "href": "#§electrolytes"
+  },
+  {
+   "in": "A Complete Guide to Bio-De-Armoring",
+   "text": "“Metabolic Red Line”",
+   "href": "#§the-metabolic-red-line"
+  },
+  {
+   "in": "A Complete Guide to Bio-De-Armoring",
+   "text": "the 5-HTP section",
+   "href": "#§serotonin-bottleneck-pattern-5-htp-low-dose-p5p"
+  },
+  {
+   "in": "A Complete Guide to Bio-De-Armoring",
+   "text": "Scott’s",
+   "href": "#§dopamine-receptor-burnout-daws-pattern-uridine-monophosphate"
+  },
+  {
+   "in": "Psychology is the Software; Biology is the Hardware.",
+   "text": "Part 1 below",
+   "href": "#§part-1-the-science"
+  },
+  {
+   "in": "The “Overheating” CPU: Glutamate Excitotoxicity",
+   "text": "D-Serine Sessions",
+   "href": "#§d-serine-sessions"
+  },
+  {
+   "in": "The “Overheating” CPU: Glutamate Excitotoxicity",
+   "text": "the red line",
+   "href": "#§the-metabolic-red-line"
+  },
+  {
+   "in": "The “Overheating” CPU: Glutamate Excitotoxicity",
+   "text": "the Glutamate Shield section",
+   "href": "#§the-glutamate-shield"
+  },
+  {
+   "in": "The “Save Button”: Memory Reconsolidation",
+   "text": "Scenario A",
+   "href": "#§scenario-a-the-glutamate-storm"
+  },
+  {
+   "in": "Part 2: Reducing Anxiety & Depression",
+   "text": "the uridine section below",
+   "href": "#§dopamine-receptor-burnout-daws-pattern-uridine-monophosphate"
+  },
+  {
+   "in": "Fixing ATP Signaling if Cortisol Isn’t High",
+   "text": "the “Hardened” Circuit section",
+   "href": "#§the-hardened-circuit-dynorphin-and-deltafosb"
+  },
+  {
+   "in": "Fixing ATP Signaling if Cortisol Isn’t High",
+   "text": "Electrolytes",
+   "href": "#§electrolytes"
+  },
+  {
+   "in": "Fixing ATP Signaling if Cortisol Isn’t High",
+   "text": "the timeline",
+   "href": "#§part-5-the-timeline"
+  },
+  {
+   "in": "The Glutamate Shield",
+   "text": "The Governor",
+   "href": "#§the-overheating-cpu-glutamate-excitotoxicity"
+  },
+  {
+   "in": "The Glutamate Shield",
+   "text": "The Void",
+   "href": "#§scenario-c-the-void"
+  },
+  {
+   "in": "The Glutamate Shield",
+   "text": "the Agmatine Warning at the top",
+   "href": "#§a-complete-guide-to-bio-de-armoring"
+  },
+  {
+   "in": "The Glutamate Shield",
+   "text": "D-Serine session",
+   "href": "#§d-serine-sessions"
+  },
+  {
+   "in": "The Glutamate Shield",
+   "text": "The Lock and The Repair",
+   "href": "#§the-overheating-cpu-glutamate-excitotoxicity"
+  },
+  {
+   "in": "The Glutamate Shield",
+   "text": "timeline",
+   "href": "#§part-5-the-timeline"
+  },
+  {
+   "in": "Scenario A: The “Glutamate Storm”",
+   "text": "the “Save Button” section",
+   "href": "#§the-save-button-memory-reconsolidation"
+  },
+  {
+   "in": "Scenario A: The “Glutamate Storm”",
+   "text": "Color-Path Connect game",
+   "href": "#§the-save-button-memory-reconsolidation"
+  },
+  {
+   "in": "Scenario C: The “Void”",
+   "text": "the “Hardened” Circuit section",
+   "href": "#§the-hardened-circuit-dynorphin-and-deltafosb"
+  },
+  {
+   "in": "Scenario C: The “Void”",
+   "text": "the UMP section",
+   "href": "#§dopamine-receptor-burnout-daws-pattern-uridine-monophosphate"
+  },
+  {
+   "in": "Scenario C: The “Void”",
+   "text": "the 5-HTP section",
+   "href": "#§serotonin-bottleneck-pattern-5-htp-low-dose-p5p"
+  },
+  {
+   "in": "Scenario C: The “Void”",
+   "text": "the Metabolic Red Line",
+   "href": "#§the-metabolic-red-line"
+  },
+  {
+   "in": "Scenario C: The “Void”",
+   "text": "the Nuclear Option",
+   "href": "#§the-nuclear-option-ethnobotanical"
+  },
+  {
+   "in": "D-Serine Sessions",
+   "text": "the red line",
+   "href": "#§the-metabolic-red-line"
+  },
+  {
+   "in": "D-Serine Sessions",
+   "text": "DCS",
+   "href": "#§the-overheating-cpu-glutamate-excitotoxicity"
+  },
+  {
+   "in": "Part 5: The Timeline",
+   "text": "the Glutamate Shield",
+   "href": "#§the-glutamate-shield"
+  },
+  {
+   "in": "Part 5: The Timeline",
+   "text": "the 5-HTP section",
+   "href": "#§serotonin-bottleneck-pattern-5-htp-low-dose-p5p"
+  },
+  {
+   "in": "Part 5: The Timeline",
+   "text": "Part 2",
+   "href": "#§part-2-reducing-anxiety-and-depression"
+  },
+  {
+   "in": "Part 5: The Timeline",
+   "text": "the Glutamate Shield",
+   "href": "#§the-glutamate-shield"
+  },
+  {
+   "in": "Part 5: The Timeline",
+   "text": "the UMP section",
+   "href": "#§dopamine-receptor-burnout-daws-pattern-uridine-monophosphate"
+  },
+  {
+   "in": "Part 5: The Timeline",
+   "text": "the 5-HTP section",
+   "href": "#§serotonin-bottleneck-pattern-5-htp-low-dose-p5p"
+  },
+  {
+   "in": "Part 5: The Timeline",
+   "text": "Scenario C",
+   "href": "#§scenario-c-the-void"
+  },
+  {
+   "in": "Part 5: The Timeline",
+   "text": "the Metabolic Red Line",
+   "href": "#§the-metabolic-red-line"
+  }
+ ],
+ "unlinked_on_purpose": []
+}

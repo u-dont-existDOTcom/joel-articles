@@ -113,3 +113,20 @@ below"), so the table is the section's fix:
 > 6. The Shipping | Vascular Pump (Shower) | The Ignition. 3 min hot / 1 min cold, 3 rounds, ending on cold. Skip the heat if your heart rate is up or your HRV is down.
 > 7. The Tuner (Plant) | Male Iboga Spray | The Tuner. 1 spray (about 150mg of bark) in the morning; it lasts 12 hours. For brain fog, helplessness and relapse. (Contraindicated for heart conditions, dangerous drug interactions)
 > Give me the finished image, not a description.
+
+## What came back
+
+ChatGPT (his account, Chat mode) made each in its own chat; each was read line by line against the instruction and the
+original, then saved from the built-in browser into his claude-acceptance-transfer/handoffs folder (his choice) and
+staged from there with ChatGPT's SHA-256. The files: [core map](pictures/neuro-core-map-x1209k.png),
+[storm table](pictures/neuro-storm-table-x1209k.png), [fog table](pictures/neuro-fog-table-x1209k.png);
+[UPLOADED.json](UPLOADED.json) maps each old file to its new one and its chat.
+
+| Picture | Result |
+|---|---|
+| Core map ([chat](https://chatgpt.com/c/6b199d2a-2fec-83e9-840c-049b56446875)) | All four changes in, word for word; the rest redrawn (11.6% of pixels differ, spread over the whole picture, as an image model redraws) and every other line reads as before, 1122 by 1402 as the original. |
+| Storm table ([chat](https://chatgpt.com/c/6b199d50-4260-83ea-9925-d96edcf8a138)) | The eight rows word for word. The first version had a straight opening and a curly closing quote mark in the title; asked once, the second has the same marks throughout. 1448 by 1086. |
+| Fog table ([chat](https://chatgpt.com/c/6b199d71-fbc8-83ea-a70c-3b8251928598)) | The seven rows word for word. The first version set the last two rows' text, and the digits in "1 spray", "150mg" and "12 hours", in other fonts; asked once, the second has one font throughout. 1958 by 803. |
+
+All three went up to Substack from the repository copies (upload_pictures.js; each read back with the same SHA-256) and
+into the post inside its own picture blocks (update.js), at 19:00 UTC.
