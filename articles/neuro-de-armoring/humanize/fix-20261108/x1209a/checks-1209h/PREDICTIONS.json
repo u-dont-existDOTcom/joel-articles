@@ -1,0 +1,35 @@
+[
+ {
+  "key": "r6",
+  "name": "R5 with the reader read fixes (R6)",
+  "lineage": "neuro-de-armoring/P032-X1209A",
+  "scope": "paragraph",
+  "words": 130,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "see the ledger record",
+  "sha256": "9f72a24708b7f03a3c52a2d59616e5db4c7e4a53a1550dca964ee2c89cf4ca38"
+ },
+ {
+  "key": "partR6",
+  "name": "Part 1 opening with R6, his P033 as it stands",
+  "lineage": "neuro-de-armoring/SEC-P1OPEN-X1209A-R6",
+  "scope": "section",
+  "words": 879,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "4a161250e81eb7cff4ceb6e8ef8cf1ffe0ffda62de797af9cc44aa4e745374e0"
+ },
+ {
+  "key": "partR6Q5",
+  "name": "Part 1 opening with R6 and Q5",
+  "lineage": "neuro-de-armoring/SEC-P1OPEN-X1209A-R6Q5",
+  "scope": "section",
+  "words": 885,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "see the ledger record",
+  "sha256": "a5447e5522ff10dd5369b68f0e247692dd604daa2f46a7684ac0027d7e9ef65a"
+ }
+]

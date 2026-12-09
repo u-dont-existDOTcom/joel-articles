@@ -1,0 +1,57 @@
+[
+ {
+  "key": "r1",
+  "name": "P032 reordered: experience, why, the name, how to tell (R1)",
+  "lineage": "neuro-de-armoring/P032-X1209A",
+  "scope": "paragraph",
+  "words": 104,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "see the ledger record",
+  "sha256": "f1a447502fbb759a9d1c8798838ce69389da89d09f80f4b797a62b91c1dc9cde"
+ },
+ {
+  "key": "r2",
+  "name": "P032 in its order, glosses as clauses (R2)",
+  "lineage": "neuro-de-armoring/P032-X1209A-B",
+  "scope": "paragraph",
+  "words": 95,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "6f7d27f2d5d1e8fb514a63451dd79b65466b8a45788207738ce778b00d187ae0"
+ },
+ {
+  "key": "q1",
+  "name": "P033 with my IQ sentence saying its study as evidence (Q1); his catecholamine sentence as it is",
+  "lineage": "neuro-de-armoring/P033-X1209A",
+  "scope": "paragraph",
+  "words": 108,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "a2660f14c9019ebe3a1b54111bf0ff9651d65659f95a8a1f2330a678a2deec97"
+ },
+ {
+  "key": "partR1Q1",
+  "name": "Part 1 opening with R1 and Q1",
+  "lineage": "neuro-de-armoring/SEC-P1OPEN-X1209A",
+  "scope": "section",
+  "words": 859,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "b19f02fce3a014beb6124e2a01573296ca186812b446e4af6a97cba0653971c4"
+ },
+ {
+  "key": "partR2Q1",
+  "name": "Part 1 opening with R2 and Q1",
+  "lineage": "neuro-de-armoring/SEC-P1OPEN-X1209A-B",
+  "scope": "section",
+  "words": 850,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "dea502185ab99f10a037bbd1f728efe9aa7752898d7fda3b5cb87175e2aab1e5"
+ }
+]

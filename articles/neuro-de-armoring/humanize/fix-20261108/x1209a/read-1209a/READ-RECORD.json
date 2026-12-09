@@ -1,0 +1,53 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "articles/neuro-de-armoring/humanize/fix-20261108/x1209a/read-1209a-REWRITE.md",
+ "coverage": [
+  "c571bfd6a872c16f"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "c571bfd6a872c16f"
+   ],
+   "now": "Part of why a few seconds works better than an hour is what this protocol calls the \"Metabolic Red Line\" for a traumatized brain.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.2",
+   "severity": 1,
+   "kind": "vaguer",
+   "block_hashes": [
+    "c571bfd6a872c16f"
+   ],
+   "now": "If you've tried to talk yourself out of a trigger and couldn't, it's because you were past that line, and blood flow in your brain had shifted away from the Cortex, where you do your reasoning, toward the Brainstem, the part that keeps you alive (Perry calls the state past the line \"Fear\").",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.3",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "c571bfd6a872c16f"
+   ],
+   "now": "You can see the line on a smartwatch, since you're past it once your heart rate climbs above its usual resting rate, or once the time between its beats varies less, and you stay past it until you calm down.",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "fixed",
+   "R6 says how: a longer session tends to push you past the line"
+  ],
+  "F1.2": [
+   "fixed",
+   "R6 defines the line as the point where blood flow shifts"
+  ],
+  "F1.3": [
+   "fixed",
+   "R6 says the heart-rate test as the main clause, the smartwatch in brackets as before"
+  ]
+ }
+}

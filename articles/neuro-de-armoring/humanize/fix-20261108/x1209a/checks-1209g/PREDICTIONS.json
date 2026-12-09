@@ -1,0 +1,24 @@
+[
+ {
+  "key": "q5",
+  "name": "P033 with his first sentence tied to R5 (Q5)",
+  "lineage": "neuro-de-armoring/P033-X1209A",
+  "scope": "paragraph",
+  "words": 108,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "0efb5361a782746a44b744e75b7d8af1d47d31b30a90d1f700a872c1c4abba6d"
+ },
+ {
+  "key": "partR5Q5",
+  "name": "Part 1 opening with R5 and Q5",
+  "lineage": "neuro-de-armoring/SEC-P1OPEN-X1209A-R5Q5",
+  "scope": "section",
+  "words": 872,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "23bca9f527eb3d7772ec845317a67000f93d4a42f58b87bab7f5b3dc7c2a72ea"
+ }
+]

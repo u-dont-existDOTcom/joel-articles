@@ -1,0 +1,24 @@
+[
+ {
+  "key": "r8",
+  "name": "R6 with its short line given the smartwatch (R8)",
+  "lineage": "neuro-de-armoring/P032-X1209A",
+  "scope": "paragraph",
+  "words": 134,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "94d3be30b4dbd54c4a7ffb0b15f2cf487ee5f362fa024c2d34aa0cb71ebe34d3"
+ },
+ {
+  "key": "partR8",
+  "name": "Part 1 opening with R8, his P033 as it stands",
+  "lineage": "neuro-de-armoring/SEC-P1OPEN-X1209A-R8",
+  "scope": "section",
+  "words": 883,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "see the ledger record",
+  "sha256": "df98b37e4aa0f6bf55644ed1db624cf5afdac44208c52f10318e6089bc78c64c"
+ }
+]

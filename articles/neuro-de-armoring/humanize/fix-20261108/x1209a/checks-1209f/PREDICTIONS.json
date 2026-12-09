@@ -1,0 +1,24 @@
+[
+ {
+  "key": "q4",
+  "name": "P033 with his catecholamine sentence in the order it happens, ending on the armor (Q4)",
+  "lineage": "neuro-de-armoring/P033-X1209A",
+  "scope": "paragraph",
+  "words": 108,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "d6aa7d6ede5e4a93735cbad0dca613fecc522ca79c2fac76a49346e7101681df"
+ },
+ {
+  "key": "partR5Q4",
+  "name": "Part 1 opening with R5 and Q4",
+  "lineage": "neuro-de-armoring/SEC-P1OPEN-X1209A-R5",
+  "scope": "section",
+  "words": 872,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "375e2fe3516f96ea1360c4db213b946ff72d726cca2ac57cd01369c886784cf4"
+ }
+]

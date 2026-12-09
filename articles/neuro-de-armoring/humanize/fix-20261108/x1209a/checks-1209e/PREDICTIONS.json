@@ -1,0 +1,35 @@
+[
+ {
+  "key": "r5",
+  "name": "P032 opened on the tie to the few seconds at a time (R5)",
+  "lineage": "neuro-de-armoring/P032-X1209A",
+  "scope": "paragraph",
+  "words": 117,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "see the ledger record",
+  "sha256": "893bb3f3100747be1e4957bf444939a2dd8913d50e323feb6c8e155be351a5b0"
+ },
+ {
+  "key": "partR5",
+  "name": "Part 1 opening with R5",
+  "lineage": "neuro-de-armoring/SEC-P1OPEN-X1209A-R5",
+  "scope": "section",
+  "words": 866,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "06fd1074a6e5a4eb175706d521387aebe35e9c96beae796a2ee8cc098da53517"
+ },
+ {
+  "key": "dNoP032",
+  "name": "the part as it stands without P032 (diagnosis)",
+  "lineage": "neuro-de-armoring/MP-P1HEAD-X1209A-D",
+  "scope": "section",
+  "words": 749,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "0fb2d966573f55f04fe60707314aa846c730eae2ada18346dd449658b32d37ff"
+ }
+]
