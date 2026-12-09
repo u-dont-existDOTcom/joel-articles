@@ -1,0 +1,28 @@
+# Neuro De-Armoring, 9 December: one card (your agmatine numbness paragraph)
+
+The whole article as it stands, your lion's mane sentence in. One card: your agmatine numbness paragraph, the last window below High in the warnings, with my best tested try. With it, the stretch from the Boring Love paragraph through the agmatine warnings reads as one Human High window but for the first sentence where the check starts ([d0abcb87](https://www.pangram.com/history/d0abcb87-39e2-401c-bd3b-725fed6da344)).
+
+## W-AGM-NUMB: Your agmatine numbness paragraph, with the reader's first thought answered: the whole warnings stretch reads Human High
+
+**As it stands:**
+
+> Agmatine can leave some folks flat and numb, according to reports online (although in the human studies we've only seen stomach problems), so stop it right away if you notice you're flatter or more depressed than before you started. I wouldn't push through that signal, because a few people say the numbness hung on for weeks after they quit, so it's not like one of those side effects that you'd only feel at first. Also stop if agmatine winds you up instead (more irritable, can't sleep), or you get dizziness, palpitations, nausea, loose stools or stronger cravings.
+
+**My best try:**
+
+> Agmatine can leave some folks emotionally flat and numb, according to reports online (although in the human studies we've only seen stomach problems), so stop it right away if you notice you're flatter or more depressed than before you started. You might expect the numbness to pass once your body gets used to agmatine, as a lot of side effects do, but I wouldn't push through it, because a few people say it hung on for weeks after they stopped taking agmatine. Also stop if agmatine winds you up instead (more irritable, can't sleep), or you get dizziness (it can lower your blood pressure), palpitations, nausea, loose stools or stronger cravings.
+
+**Pangram on it:** With this paragraph, the same stretch: Human 0% AI, one Human High window of 592 words; below High only its first sentence, "My rule for now ...", Medium 24, where the check starts with nothing before it ([the check](https://www.pangram.com/history/d0abcb87-39e2-401c-bd3b-725fed6da344)).
+
+**What it says:** Your second sentence, "I wouldn't push through that signal", said the first sentence's "stop it right away" again; what it adds is the reason, and the reason answers a thought the paragraph never named: that a side effect felt at first passes once your body gets used to a supplement. So the sentence now names that thought and answers it with your "I wouldn't push through it" and your reason. Three words a reader could take two ways are said plainly: "numb" as "emotionally ... numb" (not a body sensation), "after they quit" as "after they stopped taking agmatine" (in a protocol on addiction, "quit" reads as quitting a drug), and one word for the symptom ("the flatness" and "the numbness" read as two things). Dizziness gets your own reason from the Glutamate Shield's agmatine paragraph ("it could lower that even more"), as "(it can lower your blood pressure)".
+
+**Why:** In the stretch from Boring Love through the agmatine warnings, your paragraph read AI Low 38 over "I wouldn't push through that signal ..." and Low 24 over "Also stop if ..." ([6e27e751](https://www.pangram.com/history/6e27e751-9acb-4bb2-8af4-991c01dcde52)). Each step above was checked in that same stretch: naming the reader's thought took the AI window off ([03d901b9](https://www.pangram.com/history/03d901b9-fca7-4e37-a378-5166dc5e895d), 0% AI); "emotionally" and "stopped taking it" put your first sentence inside the High window ([26bc9dff](https://www.pangram.com/history/26bc9dff-6595-4c79-9bf7-b6af4364f9a3)); one word for the symptom put the second there too ([9dc46ece](https://www.pangram.com/history/9dc46ece-5509-495c-ae4c-829d1a22ca01)); the blood-pressure reason put the last ([d0abcb87](https://www.pangram.com/history/d0abcb87-39e2-401c-bd3b-725fed6da344): one Human High window of 592 words from the Exciting Love sentence to the end of this paragraph). What made it worse: your last sentence said as "does the opposite" ([8a984e34](https://www.pangram.com/history/8a984e34-821d-4d65-be34-1b37f815215e), AI Low 28), or as "the opposite of the brake it's meant to be" ([4917f4e9](https://www.pangram.com/history/4917f4e9-b301-4beb-b3ca-b0ec4ff00aa9), AI High 35), and the order said once inside the if-sentence ([820a6f98](https://www.pangram.com/history/820a6f98-a5f5-4147-9394-e03c3563695a), AI Medium 86).
+
+**As it stands, Pangram:** As it stands, after the paragraphs before it: AI Low 38 over your second sentence, Human Low 24 over your last ([the check](https://www.pangram.com/history/6e27e751-9acb-4bb2-8af4-991c01dcde52)).
+
+**What stays:** every stop sign (flatter or more depressed, wound up, irritable, can't sleep, dizziness, palpitations, nausea, loose stools, stronger cravings), "stop it right away", the online reports against the human studies' stomach problems, your "I wouldn't push through it" and "a few people say ... hung on for weeks".
+
+**What you're deciding:** Whether these words still say what you meant. Two things only you can say: whether "emotionally flat and numb" is the numbness you meant, and whether the blood-pressure reason belongs beside dizziness here as well as in the Glutamate Shield. "Stronger cravings" stays as you wrote it: "stronger drug cravings" read worse ([4e298a5e](https://www.pangram.com/history/4e298a5e-06c6-44f1-a124-31e0d7f4e1ac)), and I don't know which cravings you meant.
+
+**My advice:** Approve, or revise it.
+

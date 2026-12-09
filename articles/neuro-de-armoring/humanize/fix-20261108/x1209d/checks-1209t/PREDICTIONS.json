@@ -1,0 +1,24 @@
+[
+ {
+  "key": "T4",
+  "name": "his agmatine numbness paragraph, try T4, in the boundary part",
+  "lineage": "neuro-de-armoring/NUMB-X1209D",
+  "scope": "section",
+  "words": 576,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "from T1: 'emotionally flat and numb' and 'after they stopped taking it', the two phrases a reader could take two ways",
+  "sha256": "814b36f4f8f003da524d8fd3d6310ff8fbf04fd42c338b0324923c527e3bd196"
+ },
+ {
+  "key": "T4a",
+  "name": "his agmatine numbness paragraph, try T4a, in the boundary part",
+  "lineage": "neuro-de-armoring/NUMB-X1209D-EMO",
+  "scope": "section",
+  "words": 574,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "minimal pair: T1 with 'emotionally' only",
+  "sha256": "c9f98342690426e4733655c59f5b5867474643e2f8bbab10bda8639c899a2b4e"
+ }
+]
