@@ -1,0 +1,35 @@
+[
+ {
+  "key": "X1",
+  "name": "s01 without the potassium caution (diagnostic, not a candidate)",
+  "lineage": "neuro-de-armoring/S01-NOK-DIAG",
+  "scope": "section",
+  "words": 727,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "diagnostic: the DMSO caution as it stands with nothing after it but the plant medicines; decides whether the neighbour makes the carrying sentence read AI",
+  "sha256": "ee83453997e55ae1de753b9944675ae2a381381c12de018ac98dfa13c000a115"
+ },
+ {
+  "key": "F1",
+  "name": "s01 with the DMSO caution as F1 (each reason with its instruction)",
+  "lineage": "neuro-de-armoring/S01-DMSO-F1",
+  "scope": "section",
+  "words": 782,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "causally different: no sentence about what DMSO is; each reason goes with what the reader does ('Buy ... because anything else in the bottle goes into your blood along with it'; 'wash ..., because DMSO takes what's on your skin into your blood the same way')",
+  "sha256": "7b71a4bb7dd940f0faa743c875e6b8bf8b407012f588092246638cfc6e92ac81"
+ },
+ {
+  "key": "F1K2",
+  "name": "s01 with F1 and K2 (both cautions as they would go in)",
+  "lineage": "neuro-de-armoring/S01-BOTH-F1K2",
+  "scope": "section",
+  "words": 796,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "F1 with K2, the best potassium so far (Medium 73, no Low), as they would go in together",
+  "sha256": "277be6be272d88cb35860ae435f53a2a88c609f127fe5f261c1c50998d29219e"
+ }
+]

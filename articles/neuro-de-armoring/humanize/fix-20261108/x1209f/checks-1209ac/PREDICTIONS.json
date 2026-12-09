@@ -1,0 +1,24 @@
+[
+ {
+  "key": "K6",
+  "name": "s01 with the potassium caution as K6, DMSO as it stands",
+  "lineage": "neuro-de-armoring/S01-K-K6",
+  "scope": "section",
+  "words": 786,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "potassium, 4th try: its islanded definition sentence joined to the order it explains, in his Shield wording",
+  "sha256": "ebe8f866ef3452ee17ccf151bc2d8c3ba588f166c67999f50885ad8e01d46a28"
+ },
+ {
+  "key": "K7",
+  "name": "s01 with the potassium caution as K7, DMSO as it stands",
+  "lineage": "neuro-de-armoring/S01-K-K7",
+  "scope": "section",
+  "words": 797,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "K6 with why a heart condition is on the list, in parentheses",
+  "sha256": "a3960b3cfcaf4fb5cc6194975a13f4ba0f9f972a7cfe335b241f617948243df1"
+ }
+]

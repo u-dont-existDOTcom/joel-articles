@@ -1,0 +1,24 @@
+[
+ {
+  "key": "M1",
+  "name": "s01 with the potassium caution after the plant medicines (M1)",
+  "lineage": "neuro-de-armoring/S01-K-M1",
+  "scope": "section",
+  "words": 785,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "position test: the potassium caution as it stands, moved after the plant medicines, so the two cautions don't stand side by side as a list",
+  "sha256": "128de97d6c4a44d47ae340d4ad08c4ece1daae7e21bfec36ce71d4900dbc6efd"
+ },
+ {
+  "key": "M2",
+  "name": "s01 with the potassium caution after the plant medicines (M2)",
+  "lineage": "neuro-de-armoring/S01-K-M2",
+  "scope": "section",
+  "words": 797,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "position test with K7, the best potassium wording so far (Human Low 71)",
+  "sha256": "a3e33ba2b5526f24d9bd274c5c3c22403a9a3385b282a4f009aed404666f2f4f"
+ }
+]
