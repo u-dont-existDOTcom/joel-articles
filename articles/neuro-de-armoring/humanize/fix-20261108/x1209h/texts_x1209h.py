@@ -228,3 +228,21 @@ A6 = A5.replace(PERRY_OLD, PERRY_NEW)
 _q6 = A6.split('\n\n')
 _k = [n for n, x in enumerate(_q6) if PERRY_NEW in x][0]
 PERRY_CHECK = plain('\n\n'.join(_q6[_k - 1:_k + 1]))
+
+
+# --- checks-1209au: fifteen of the changed paragraphs read High by themselves, or High with only his own known Medium
+# lines beside them (W07 his D-serine question, W13 his sprouts lines in the pair, W14 his "Everyone's different.").
+# W06, the Mechanism paragraph with "floods the synapse" and "behavior": Medium 13 over its Boyle sentence (it read one
+# High window of 156 before, 318dc1e1). W15, Scenario B's labels in a 61-word cut: AI High (they read inside a High window
+# of 920 in s12, 3dbec166). Round: W06a (the synapse fix, "behaviour" kept) and W06c (the Boyle sentence said with the
+# animals as the subject) separate the two; S12Q, s12 as A5 has it, is the part check for the Dissociation fix.
+B38_OLD = 'and anxious behavior drops in animals'
+W06C_NEW = 'and animals behave less anxiously'
+def mech(t):
+    (p,) = [x for x in t.split('\n\n') if x.startswith('The Mechanism: When glutamate floods')]
+    return plain(p)
+W06A = mech(A5.replace(B38_OLD, 'and anxious behaviour drops in animals'))
+W06C = mech(A5.replace(B38_OLD, W06C_NEW))
+_q5 = A5.split('\n\n')
+S12Q = plain('\n\n'.join(_q5[[n for n, x in enumerate(_q5) if x.startswith('Tabernanthe elliptica')][0]:
+                            [n for n, x in enumerate(_q5) if x.startswith('Use L-Serine for daily maintenance')][0] + 1]))

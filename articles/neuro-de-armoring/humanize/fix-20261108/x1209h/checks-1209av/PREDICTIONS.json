@@ -1,0 +1,35 @@
+[
+ {
+  "key": "W06a",
+  "name": "Mechanism: synapse fix, \"behaviour\" kept",
+  "lineage": "neuro-de-armoring/X1209H-SENSE-W06A",
+  "scope": "paragraph",
+  "words": 153,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "minimal pair: which change moved the Medium",
+  "sha256": "3b729b6560ad9072e699d8e1100539d523fbb04d00a414c130f07a3b88825c4e"
+ },
+ {
+  "key": "W06c",
+  "name": "Mechanism: synapse fix, the Boyle sentence with the animals as subject",
+  "lineage": "neuro-de-armoring/X1209H-SENSE-W06C",
+  "scope": "paragraph",
+  "words": 152,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "the Boyle sentence said plainly, the animals doing the behaving",
+  "sha256": "244e7fde8765993c0cb1bd85434616331a0b8e50c550ef12f6f5bf5f62e32a8a"
+ },
+ {
+  "key": "S12Q",
+  "name": "s12 as A5 has it (Dissociation, D-serine)",
+  "lineage": "neuro-de-armoring/X1209H-S12Q",
+  "scope": "section",
+  "words": 912,
+  "call": "Human",
+  "chance": 0.75,
+  "why": "the part check for the Scenario B label fix (--section-ok)",
+  "sha256": "57eb80eb42e88c66e67606577058899876c7f70dacd58e117c7fefec3992d508"
+ }
+]
