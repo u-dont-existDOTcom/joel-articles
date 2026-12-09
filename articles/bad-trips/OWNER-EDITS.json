@@ -1657,12 +1657,12 @@
   {
    "id": "r44-redefining-his",
    "status": "applied",
-   "what": "(Re)defining \"Bad Trip\", his two paragraphs (round 44, EDIT-REDEFINING; his check a03b5901, Human High 155)",
+   "what": "(Re)defining \"Bad Trip\", his two paragraphs (round 44, EDIT-REDEFINING; his check a03b5901, Human High 155); round 79 (card REDEF, approved 2026-12-09 01:24 local) cut its third sentence and joined \"Samsara\" with \"since\", see t128-redef",
    "joel": "2026-11-20 13:46 UTC: \"removed the ai tell word \"ordinary\" (it's on your linter right?) and now it's all high conf human\"",
    "applied_by": "review/r44/ANSWERS-R44-20261120-1353.json (exported 2026-11-20 13:53:52 UTC), put in by review/r44/apply_r44.py",
    "must_contain_exact": [
-    "Some say there's no such thing as a bad trip, because it's all a doorway to shadow work. But if you had no intention of doing shadow work today, you might feel unprepared and bewildered. And even though every difficult experience can be a learning or healing opportunity, it still makes sense to first reduce the trauma the trip itself is causing, so we can address what was already there underneath. It's like if someone throws a pile of garbage on some spot on the floor we forgot to clean... well, thanks for showing me that spot, but now I have to clean up the new mess first.",
-    "And we could practice to see that spot on the floor without such a crude pointer. Samsara, the cycle of existence, already offers no shortage of difficult experiences to process. For example, sometimes focusing on what we want shows us what's blocking it:"
+    "Some say there's no such thing as a bad trip, because it's all a doorway to shadow work. But if you had no intention of doing shadow work today, you might feel unprepared and bewildered. It's like if someone throws a pile of garbage on some spot on the floor we forgot to clean... well, thanks for showing me that spot, but now I have to clean up the new mess first.",
+    "And we could practice to see that spot on the floor without such a crude pointer, since samsara, the cycle of existence, already offers no shortage of difficult experiences to process. For example, sometimes focusing on what we want shows us what's blocking it:"
    ],
    "must_not_contain": [
     "Samsara, the cycle of ordinary existence"
@@ -3090,6 +3090,20 @@
     "Global crisis and emotional-support directories",
     "Integration and post-experience support",
     "U.S. crisis chat and text"
+   ]
+  },
+  {
+   "id": "t128-redef",
+   "status": "applied",
+   "what": "His (Re)defining \"Bad Trip\": \"Be kind...\" joined to the sentence before it with \"so ... since\", the sentence his garbage-on-the-floor picture says again cut, and \"Samsara...\" joined to its sentence with \"since\" (round 79, card REDEF, approved). The section reads Human, High 261 in one window (https://www.pangram.com/history/6f749caf-e468-413b-a7d1-af5f67ac7a1b); as it stood, Medium 19 and Medium 36 (https://www.pangram.com/history/c7dfc4b5-6e37-4136-b8d3-cb97ca3ab1b0)",
+   "joel": "2026-12-09 01:24 local, round 79's export (review/r79/ANSWERS-R79-20261209-0124.json): REDEF approved",
+   "applied_by": "humanize/h91-20261201/apply_h128.py",
+   "must_contain_exact": [
+    "Old painful memories could have been triggered, or you may have gone in with a fearful or unloving mindset, or the setting or people around you could have fed into it, so be kind to yourself or to whoever's going through it, since blaming anyone only makes the experience heavier.",
+    "And we could practice to see that spot on the floor without such a crude pointer, since samsara, the cycle of existence, already offers no shortage of difficult experiences to process."
+   ],
+   "must_not_contain": [
+    "And even though every difficult experience can be a learning or healing opportunity, it still makes sense to first reduce the trauma the trip itself is causing, so we can address what was already there underneath."
    ]
   }
  ]

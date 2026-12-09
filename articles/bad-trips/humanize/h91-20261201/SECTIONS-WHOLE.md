@@ -1,6 +1,6 @@
 # The guide's sections, each checked whole
 
-64 sections; 15 checked whole and High, 2 checked whole and below High, 41 not checked whole yet, 6 too short or with no text of their own. A section is a heading and everything under it up to the next heading. A check counts only if its text is the section as the guide has it now, so a section that changes goes back to "not checked whole".
+64 sections; 16 checked whole and High, 1 checked whole and below High, 41 not checked whole yet, 6 too short or with no text of their own. A section is a heading and everything under it up to the next heading. A check counts only if its text is the section as the guide has it now, so a section that changes goes back to "not checked whole".
 
 | # | Section | Words | Whole-section check |
 | --- | --- | --- | --- |
@@ -59,7 +59,7 @@
 | 53 | Abuse Memories Surface? | 324 | not checked whole |
 | 54 | Shadow Thoughts | 359 | not checked whole |
 | 55 | The Joker Poem | 496 | not checked whole |
-| 56 | (Re)defining "Bad Trip" | 289 | below High: [Human, High 121 Medium 19 High 37 Medium 36 High 82](https://www.pangram.com/history/c7dfc4b5-6e37-4136-b8d3-cb97ca3ab1b0) |
+| 56 | (Re)defining "Bad Trip" | 255 | High: [Human, High 261](https://www.pangram.com/history/6f749caf-e468-413b-a7d1-af5f67ac7a1b) |
 | 57 | Spiritual ≠ "Ass-Kicking" | 151 | not checked whole |
 | 58 | The Feel-Good Bypass | 191 | not checked whole |
 | 59 | After the Storm | 261 | High: [Human, High 269](https://www.pangram.com/history/04702f43-65ae-4f87-a548-f7dd62d05836) |

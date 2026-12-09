@@ -157082,7 +157082,7 @@
         },
         "current_state": {
           "path": "articles/bad-trips/CURRENT-STATE.md",
-          "sha256": "02810a2dd6051dcf0eeac95368ca369feff51923d1aea86b6b15b05396e6c2c0"
+          "sha256": "a4861cdfd54241520a41872e147059f7526792c91d059ce44f2ed030b942e503"
         }
       },
       "review": {
@@ -157111,7 +157111,7 @@
         },
         {
           "path": "articles/bad-trips/HANDOFF-bad-trips.md",
-          "sha256": "f4a55febb3e8b9895e55bcd6b07b4d9ddb50cd57c3e460f45ed744077e190989",
+          "sha256": "45d7553b0ad85098f22f6cb37467980afc2b6b0207ebe22f461b4caa3c529e48",
           "role": "humanization_working_record"
         },
         {
@@ -157121,7 +157121,7 @@
         },
         {
           "path": "articles/bad-trips/OWNER-QUESTIONS.md",
-          "sha256": "88ba6a667ed8e46a72fb3d9ce393c0692d0bc2531317389f36196358cbd17d06",
+          "sha256": "8a239722ca3b3443e45668620d9ce011a35a1c45c64770d68fc131b7cdf09d35",
           "role": "owner_questions_page"
         },
         {
@@ -157266,17 +157266,17 @@
         },
         {
           "path": "articles/bad-trips/GUIDE-SO-FAR-blocks.json",
-          "sha256": "1370933d1c5daac56d34c57807e6023118fb5da21cf69d4756dced6b9087fca6",
+          "sha256": "a724058d8616bb893ebb0b4fee805b8c99fa92e2580798f270217ed7f429f316",
           "role": "humanization_working_record"
         },
         {
           "path": "articles/bad-trips/GUIDE-SO-FAR.md",
-          "sha256": "c004440c2d60ea1f7b51967e71f2d030b08180a288a7120b17786a77ccb1d403",
+          "sha256": "a36a9298d6780453f349b73704b77434bde8b4ad5fb47d24ddeff330e40e3aeb",
           "role": "humanization_working_record"
         },
         {
           "path": "articles/bad-trips/OWNER-EDITS.json",
-          "sha256": "f73a5be74e8901b4a0d94c61de374113fa331fd32f33cd60cf7bf523ce4953bb",
+          "sha256": "789a0de3f4608a2050e88ec9ab8293e3f5d05b98ad7f97b57429bb5a046be350",
           "role": "owner_edits_ledger"
         },
         {
@@ -180031,7 +180031,7 @@
         },
         {
           "path": "articles/bad-trips/PROMISES.md",
-          "sha256": "de773e2c5e62ee07c8043380ea4b5e4c2560fe51d27db136cbfa60997455338b",
+          "sha256": "19d527687a3a8e038d1ba2ad4a4709cabd2c36cde8de1c07d6a8f2a4b42a0143",
           "role": "humanization_working_record"
         },
         {
@@ -184331,7 +184331,7 @@
         },
         {
           "path": "articles/bad-trips/humanize/h91-20261201/LEFT.md",
-          "sha256": "f991b31c3b3d39f91225a9fd0b9e55d18b79235ee12137848752723561b6c3e9",
+          "sha256": "ea3b473f584c385301f286e40801e22c986f2aad45cbcd74a5989d2dd263441c",
           "role": "humanization_working_record"
         },
         {
@@ -190916,7 +190916,7 @@
         },
         {
           "path": "articles/bad-trips/humanize/h91-20261201/SECTIONS-WHOLE.md",
-          "sha256": "8a4645a2b56966699cf3fec31c3945f0d1a5737f8d0775fb35f48672084c49b3",
+          "sha256": "6299e5112263621c944b57a2ba759503a5737a4dfa830994b7566a1ce0e2a714",
           "role": "humanization_working_record"
         },
         {
@@ -191802,6 +191802,61 @@
         {
           "path": "articles/bad-trips/review/r79/cards_r79.py",
           "sha256": "21eaa3873c1a597ff6ce342b196e6a05c9a5feec53604a06e429ac78d5feba49",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/bad-trips/humanize/h91-20261201/HIS-MESSAGE-20261209-0124.md",
+          "sha256": "4f7d881b86fdd9c6386b0085c3a28dbe0b81275bc114051be879366d917099d6",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/bad-trips/humanize/h91-20261201/apply_h128.py",
+          "sha256": "211846bdd0cf0d4bdb32361e2bca8aaa3f2074263ac7ca550af4863a3ed35c6f",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/bad-trips/review/r79/ANSWERS-R79-20261209-0124.json",
+          "sha256": "947a1a35d208376480a5f6f21c91e5e56d08bc80c5f60935afac77adbd72fe67",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/bad-trips/review/r80/PAGE-R80-map.json",
+          "sha256": "870dd210b7e530a8e6fcedf190bba4ecb670d9526076d50bfaf28704947b3043",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/bad-trips/review/r80/PAGE-R80.md",
+          "sha256": "5dcd5ebf6d2ef4f407fbb17548cd016bbbaf735ca2673ccd476b52489380dc65",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/bad-trips/review/r80/REVIEW-R80.artifact.html",
+          "sha256": "819744f54480e0a28378d64e7c24a480548409fbd96fd035b8a3300775e76746",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/bad-trips/review/r80/REVIEW-R80.html",
+          "sha256": "1004b73b0d1512dbdd1672a312ad10e0aa3a9c8d9fe37157c079c2c3dd19aa33",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/bad-trips/review/r80/REVIEW-R80.json",
+          "sha256": "6a50d3fe2dbaa52f9683c7c391a4965a836639aeba7b9c2fa420db0e792fc453",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/bad-trips/review/r80/REVIEW-R80.md",
+          "sha256": "2dce89a310ddbe2f70283778358b472a9347ea04e76def9f6eb27afc1ad824ce",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/bad-trips/review/r80/build_r80.py",
+          "sha256": "c882762c59984b54f926fa936d8a03499dbacf8cbfc98e92101856381776798e",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/bad-trips/review/r80/cards_r80.py",
+          "sha256": "0a30aa3bfb4d2ca53e2f28c354831084117193fdefcfefe1798165ef4ce2cdd1",
           "role": "humanization_working_record"
         }
       ]
