@@ -1,6 +1,6 @@
 **Mouse over to the left of this article to see the Table of Contents menu.**
 
-[image 1](https://substackcdn.com/image/fetch/$s_!ynMU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff12376e5-68be-420d-8489-5dd9ceae39b3_1122x1402.png)
+[image 1](https://substack-post-media.s3.amazonaws.com/public/images/30d76854-0bbf-4cc5-a7da-409ceb62441a_1122x1402.png)
 
 # Introduction
 
@@ -251,13 +251,13 @@ Once your heart rate is back down to your usual resting rate, and under 90 BPM, 
 
 Step 2: Apply the Jammer approach by playing Tetris or the [Color-Path Connect game](https://ibogaqueen.substack.com/i/181671197/the-save-button-memory-reconsolidation) we described earlier, to overwrite the visual memory with something neutral.
 
-[image 5](https://substackcdn.com/image/fetch/$s_!hkoq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6b6016a4-5f84-4559-b2e8-24a72d1175cb_1448x1086.png)
+[image 5](https://substack-post-media.s3.amazonaws.com/public/images/5df074ca-addb-47c7-8157-4a9041ecde80_1448x1086.png)
 
 ### Scenario B: The "Fog"
 
 Symptoms: Confusion, dissociation, low energy, "lagging." All this can come from your brain running low on fuel, or from toxins putting "static" on its signals.
 
-[image 6](https://substackcdn.com/image/fetch/$s_!YOD5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8be815a7-daf4-4c23-b19c-e9081c7b3ca8_725x298.png)
+[image 6](https://substack-post-media.s3.amazonaws.com/public/images/60f73450-c0c1-499a-9ac0-8ed50d5e983e_1958x803.png)
 
 ### Scenario C: The "Void"
 
