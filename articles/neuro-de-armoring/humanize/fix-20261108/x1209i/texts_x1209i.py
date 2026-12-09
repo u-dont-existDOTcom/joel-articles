@@ -81,3 +81,22 @@ def sb(mech):
     i = [n for n, x in enumerate(q) if x.startswith('Tabernanthe elliptica')][0]
     j = [n for n, x in enumerate(q) if x.startswith('Warning: High doses of D-Serine')][0]
     return t, plain('\n\n'.join(q[i:j + 1]))
+
+
+# --- checks-1209ax: B1 (000aa829) Low 18 and B2 (33ab761d) Low 27 over the Mechanism sentence: worse than the label's
+# Medium 7. B3 follows his Scenario A, which has no Mechanism label: its Symptoms line ends on what they come from ("All
+# this is related to your brain's signal transmission firing too hot."). So Scenario B's two labels become one Symptoms
+# block in that shape, the list in sentence case like Scenario A's. B4: B3 without the term in brackets.
+SB_B3 = ('Symptoms: Confusion, dissociation, low energy, "lagging." All this can come from your brain running low on fuel '
+         '(hypometabolism), or from toxins putting "static" on its signals.')
+SB_B4 = ('Symptoms: Confusion, dissociation, low energy, "lagging." All this can come from your brain running low on fuel, '
+         'or from toxins putting "static" on its signals.')
+
+
+def sb2(block):
+    t = A2.replace(SB_SYM_OLD + '\n\n' + SB_MECH_OLD, block)
+    assert t != A2
+    q = t.split('\n\n')
+    i = [n for n, x in enumerate(q) if x.startswith('Tabernanthe elliptica')][0]
+    j = [n for n, x in enumerate(q) if x.startswith('Warning: High doses of D-Serine')][0]
+    return t, plain('\n\n'.join(q[i:j + 1]))

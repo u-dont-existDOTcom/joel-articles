@@ -1,0 +1,59 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane); High windows' texts omitted",
+ "results": {
+  "B2": {
+   "uuid": "33ab761d-c619-4763-9161-1f30a022b0ff",
+   "at": "2026-12-09T16:49:58Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 1015,
+   "windows": [
+    [
+     "Human",
+     "High",
+     299,
+     ""
+    ],
+    [
+     "Human",
+     "Low",
+     27,
+     "Mechanism: Either your brain is running low on fuel (hypometabolism), or toxins are putting \"static\" on its signals. For the fuel side, see the \"Lagging\" System"
+    ],
+    [
+     "Human",
+     "High",
+     689,
+     ""
+    ]
+   ]
+  },
+  "B1": {
+   "uuid": "000aa829-8097-4998-9b3a-3fa3e703155a",
+   "at": "2026-12-09T16:49:49Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 1006,
+   "windows": [
+    [
+     "Human",
+     "High",
+     299,
+     ""
+    ],
+    [
+     "Human",
+     "Low",
+     18,
+     "Mechanism: Either your brain is running low on fuel (hypometabolism), or toxins are putting \"static\" on its signals."
+    ],
+    [
+     "Human",
+     "High",
+     689,
+     ""
+    ]
+   ]
+  }
+ }
+}
