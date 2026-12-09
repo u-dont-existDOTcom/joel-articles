@@ -1,0 +1,15 @@
+{
+ "about": "The keto table remade on 2026-12-09 (round x1209m, after his message of 20:35 UTC, \"yes to both\"): his sentence added at the end of the Inflammation row's Cons cell (\"Social Friction.\"), every other word, the bold lead words, the layout and the colours as in x1209l. Made in the same ChatGPT chat as x1209l (his account, Chat mode); checked word for word against x1209l's picture; saved by him from the built-in browser into claude-acceptance-transfer/handoffs and staged from there with ChatGPT's SHA-256; uploaded with x1209l/upload_pictures.js (sha b89b896e) from the repository copy at d062ad94 served by jsDelivr, and the uploaded file read back has the same SHA-256.",
+ "replaced": {
+  "27a4b5f1-b93b-46b2-ab58-db2e44b70449_1672x941.png": {
+   "what": "Keto diet pros and cons (image 4, under Strategy B)",
+   "new_file": "dda63cef-93bd-4880-962f-b846e5156404_1672x941.png",
+   "new_url": "https://substack-post-media.s3.amazonaws.com/public/images/dda63cef-93bd-4880-962f-b846e5156404_1672x941.png",
+   "width": 1672, "height": 941, "bytes": 1761817, "type": "image/png",
+   "sha256": "82a04fb0956073be86b8f23c16ac2bc035121f9ce78fce9c3ad22db6302a9646",
+   "repo_file": "pictures/neuro-keto-table-x1209m.png",
+   "added_sentence": "Your thinking gets much clearer, but less generous: you start calling people out on their BS.",
+   "chatgpt_chat": "https://chatgpt.com/c/6b19b214-0b3c-83e9-ba50-8467ee7352b2"
+  }
+ }
+}
