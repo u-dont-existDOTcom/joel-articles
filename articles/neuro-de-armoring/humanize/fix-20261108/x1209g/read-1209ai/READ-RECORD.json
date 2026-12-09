@@ -1,0 +1,27 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "articles/neuro-de-armoring/humanize/fix-20261108/x1209g/read-1209ai-REWRITE.md",
+ "coverage": [
+  "5a74e84e0693769e",
+  "ba937a5bae23190c"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "5a74e84e0693769e"
+   ],
+   "now": "and you stay past the line until you calm down.",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "kept",
+   "the last clause was already in the sentence before the join; splitting it off again would bring back the short line that read Medium 11 (5d67f1f5), and the whole part now reads one High window of 906 (c99115fc)",
+   "1"
+  ]
+ }
+}

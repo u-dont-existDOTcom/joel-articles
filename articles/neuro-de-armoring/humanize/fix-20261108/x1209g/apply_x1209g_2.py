@@ -7,7 +7,11 @@
        paragraph (W-P69) say; that paragraph then reads inside a High window of 417
        (https://www.pangram.com/history/a651de9a-7cb2-4e0f-a447-e68e16c584bc)
 
-  python3 articles/neuro-de-armoring/humanize/fix-20261108/x1209g/apply_x1209g_2.py [--write]
+  RL   s03's "You'll know you've crossed it by your heart rate." joined to the sentence that says when (R7, one High window
+       of 906 over s03)
+  PSD  s07's "Why 800mg? Because that's the dose" said as a fact (D1)
+
+  python3 articles/neuro-de-armoring/humanize/fix-20261108/x1209g/apply_x1209g_2.py [--third] [--write]
 """
 import hashlib, json, pathlib, sys
 HERE = pathlib.Path(__file__).resolve().parent
@@ -15,15 +19,19 @@ H = HERE.parents[1]
 sys.path.insert(0, str(HERE))
 import texts_x1209g as T  # noqa: E402
 ARTICLE = H / 'HUMANIZED-SO-FAR.md'
-KEYS = ['P2', 'HTP']
+THIRD = '--third' in sys.argv  # RL and PSD, after P2 and HTP (a13f2d34)
+KEYS = ['RL', 'PSD'] if THIRD else ['P2', 'HTP']
+BASE = T.A3 if THIRD else T.A2
 CHECKS = {'P2': 'https://www.pangram.com/history/08b42821-2976-4dc7-a239-9c8ee5480c4e',
-          'HTP': 'https://www.pangram.com/history/a651de9a-7cb2-4e0f-a447-e68e16c584bc'}
+          'HTP': 'https://www.pangram.com/history/a651de9a-7cb2-4e0f-a447-e68e16c584bc',
+          'RL': 'https://www.pangram.com/history/c99115fc-d573-4078-a1b9-b203b5e606de',
+          'PSD': 'https://www.pangram.com/history/0289f88e-3260-4329-a3ac-426ec5f975a1'}
 
 
 def main(write):
     text = ARTICLE.read_text(encoding='utf-8'); before = hashlib.sha256(text.encode('utf-8')).hexdigest()
-    assert text == T.A2, 'the article changed since the first x1209g changes'
-    after_text = T.fixed(KEYS, T.A2)
+    assert text == BASE, 'the article changed since this stage was pinned'
+    after_text = T.fixed(KEYS, BASE)
     after = hashlib.sha256(after_text.encode('utf-8')).hexdigest()
     print(before[:8], '->', after[:8])
     if not write:
