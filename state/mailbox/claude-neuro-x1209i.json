@@ -1,0 +1,41 @@
+{
+ "about": "Each turn's mailbox check (tools/humanization/lane_mailbox.py; AGENTS.md, \"Suggested fixes from other projects\"). Newest last.",
+ "places": {
+  "uda-lane": "this repository's lane in universal-dev-architecture (suggested-fixes/joel-articles/), against docs/suggested-fixes-ledger.md",
+  "repo": "new issues and pull requests here, and new comments and reviews on any of them, replies on our own included",
+  "notes": "edits others made to the lane's handoff notes and owner questions pages since its last turn",
+  "runtime": "the messages the session's runtime queued for it"
+ },
+ "checks": [
+  {
+   "turn": "2026-12-09T16:38Z",
+   "lines_of_work": [
+    "neuro de-armoring x1209i"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "6 items in suggested-fixes/joel-articles, all already in docs/suggested-fixes-ledger.md; nothing new"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "since 16:15 UTC: #733 (this lane) merged; bad-trips lane PRs merged; no new issues, comments or reviews for this lane"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "main at 20e7e5e9: no edits by others to the neuro handoff or questions page"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "his answers of 16:38 UTC to the x1209h page (W-PERRY, W-SLIP-DCS, W-SLIP-NAC approved, W-SLIP-NAC with his note to switch the Shield's P2 and P3, his check c2cb0a7a; W-SLIP-WHETHER revised without 'Everyone's different.'); no other queued messages"
+    }
+   ],
+   "items": [],
+   "recorded_utc": "2026-12-09T16:38Z"
+  }
+ ]
+}

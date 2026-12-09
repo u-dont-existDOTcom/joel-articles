@@ -234,6 +234,10 @@ that still reads the first way.
    over 10 on a woman's magazine sex quiz consistently") and then the point the paragraph is for, which the next one
    acts on ("But it's important for partners to be on the same page about how the sex is helping their relationship
    overall."; lesson romance-2026-11-23i).
+   Also (neuro de-armoring, 2026-12-09): his own "Everyone's different." at the end of his agmatine-and-psychedelics
+   paragraph read Medium 3 in every check, and I held it as his line that stays unless he says. Offered a slip in the
+   same paragraph on a card, he cut it: "everyone's different was overcompletion plus too short". A line of his that
+   matches this way goes on a card with the cut; holding it as his, with no card, never asks him.
 
 19. **Three of a kind, or a question inside another.** A list of three items, clauses or short sentences ("We're twin
    flames. She knows my motives. I'm Lord Krishna."), a list of category words ("share a home, raise children, support
@@ -333,6 +337,14 @@ that still reads the first way.
    That is no reason to ask him for his experience to get past Pangram: Pangram doesn't need it, and the tries come first
    (lesson somatic-2026-11-27a; Joel, 2026-11-27: "there's no need for me to give you some kind of human experience,
    that's not what pangram requires").
+   Also (neuro de-armoring, 2026-12-09): a line that says how to get a thing, placed before the paragraph that says what
+   the thing is and does. My sulforaphane paragraph went in after his "Broccoli sprouts are the easy way to get
+   sulforaphane. ..." and nobody re-read the order, the word-for-sense readers included. His note: "p2 should be switched
+   with p3 that's why it makes no sense" (his check, the sprouts lines after the sulforaphane paragraph, one Human High
+   window of 147, https://www.pangram.com/history/c2cb0a7a-cf3c-460f-8843-a9323b59b8ad). The signal was there: in a
+   short check his sprouts lines read Medium 9 and Low 16 (3647f5dd). After a paragraph is rewritten or moved, re-read
+   the paragraphs before it for a term they use that it now explains later. A fresh writer given this way and the three
+   paragraphs, not his fix, made the same move.
 
 29. **A list item away from what it belongs with.** An item at the end of a list that is really about the thing before
    the list, or a word like "other" with nothing nearby that it is other than. His "not to mention potential muscle

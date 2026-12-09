@@ -1,0 +1,111 @@
+{
+ "format": "joel-suggestion-review-answers-v1",
+ "review_id": "neuro-de-armoring-cards-20261209-x1209h",
+ "title": "Neuro De-Armoring, 9 December: four cards (Perry in your Scenario A, three slips in your paragraphs)",
+ "git_file": "articles/neuro-de-armoring/humanize/fix-20261108/x1209h/REVIEW-X1209H.html",
+ "article": {
+  "file": "articles/neuro-de-armoring/humanize/HUMANIZED-SO-FAR.md",
+  "sha256": "c131ddbd1e9460842af2862319a1d5afda7d8c6d9ab585e0f4ad1ba336ec5950"
+ },
+ "built": "2026-12-09T16:11:21Z",
+ "generator": "suggestion_review.py 1.18 (2026-12-08)",
+ "exported_at": "2026-12-09T16:38:19.455Z",
+ "counts": {
+  "approved": 3,
+  "rejected": 0,
+  "revise": 1,
+  "pending": 0
+ },
+ "items": [
+  {
+   "id": "W-PERRY",
+   "type": "yours",
+   "title": "Your Scenario A Fix credits the Tetris-style visual method to Perry",
+   "where": "Scenario A: The \"Glutamate Storm\", P2",
+   "advice": "approve",
+   "status": "approved",
+   "your_version": "",
+   "comment": "",
+   "my_version": "The Fix: Cool the signaling down first, using Perry's heart rhythm & brainstem regulation approach, and then use a visual distraction approach to jam the brain's reconsolidation process before this new trauma replay gets saved as another trauma memory on top of the old ones (see the \"Save Button\" section).",
+   "before": "The Fix: Cool the signaling down first, using Perry's heart rhythm & brainstem regulation approach, and then use his visual distraction approach to jam the brain's reconsolidation process before this new trauma replay gets saved as another trauma memory on top of the old ones (see the \"Save Button\" section).",
+   "history": [
+    {
+     "from": "pending",
+     "to": "approved",
+     "at": "2026-12-09T16:38:04.230Z"
+    }
+   ],
+   "updated": "2026-12-09T16:38:04.230Z"
+  },
+  {
+   "id": "W-SLIP-DCS",
+   "type": "yours",
+   "title": "A preposition in your D-serine paragraph",
+   "where": "The \"Overheating\" CPU: Glutamate Excitotoxicity, P4",
+   "advice": "approve",
+   "status": "approved",
+   "your_version": "",
+   "comment": "",
+   "my_version": "Why would D-serine make therapy work better? Because the learning that therapy depends on needs the NMDA receptor open to work. And that receptor only opens once D-serine (or glycine) fills a spot on it (Wolosker, et al, 1999). We only have therapy trials for D-cycloserine (DCS) though, which is a similar drug that works on the same spot. In 21 of those trials, with over 1,000 patients, DCS slightly improved outcomes of exposure therapy, where you face what you fear a little at a time (Mataix-Cols, et al, 2017). It also seems that DCS strengthens whatever you learn in a session, good or bad, so if you end a session overwhelmed, the fear is what gets locked in, and if you end it with the fear down, then that's what DCS (and maybe D-serine) helps lock in (Smits, et al, 2013). That's the reason the D-Serine Sessions below wait until you can stay under the red line through a whole session.",
+   "before": "Why would D-serine make therapy work better? Because the learning that therapy depends on needs the NMDA receptor open to work. And that receptor only opens once D-serine (or glycine) fills a spot on it (Wolosker, et al, 1999). We only have therapy trials for D-cycloserine (DCS) though, which is a similar drug that works on the same spot. In 21 of those trials, with over 1,000 patients, DCS slightly improved outcomes to exposure therapy, where you face what you fear a little at a time (Mataix-Cols, et al, 2017). It also seems that DCS strengthens whatever you learn in a session, good or bad, so if you end a session overwhelmed, the fear is what gets locked in, and if you end it with the fear down, then that's what DCS (and maybe D-serine) helps lock in (Smits, et al, 2013). That's the reason the D-Serine Sessions below wait until you can stay under the red line through a whole session.",
+   "history": [
+    {
+     "from": "pending",
+     "to": "approved",
+     "at": "2026-12-09T16:33:20.544Z"
+    }
+   ],
+   "updated": "2026-12-09T16:33:20.544Z"
+  },
+  {
+   "id": "W-SLIP-NAC",
+   "type": "yours",
+   "title": "A missing \"with\" in your NAC line",
+   "where": "The Glutamate Shield, P1",
+   "advice": "approve",
+   "status": "approved",
+   "your_version": "NAC (N-acetylcysteine) helps with glutamate storms by turning down how much glutamate your neurons release. People generally don't take more than 1.8–2.4g NAC per day, split up into a few doses.",
+   "comment": "p2 should be switched with p3 that's why it makes no sense: https://www.pangram.com/history/c2cb0a7a-cf3c-460f-8843-a9323b59b8ad?ucc=fTJznbxsT1N&utm_source=pangram_share&utm_medium=copy_link",
+   "my_version": "NAC (N-acetylcysteine) helps with glutamate storms by turning down how much glutamate your neurons release. People generally don't take more than 1.8–2.4g NAC per day, split up into a few doses.",
+   "before": "NAC (N-acetylcysteine) helps glutamate storms by turning down how much glutamate your neurons release. People generally don't take more than 1.8–2.4g NAC per day, split up into a few doses.",
+   "history": [
+    {
+     "from": "pending",
+     "to": "approved",
+     "at": "2026-12-09T16:33:32.123Z"
+    },
+    {
+     "from": "approved",
+     "to": "revise",
+     "at": "2026-12-09T16:34:23.069Z"
+    },
+    {
+     "from": "revise",
+     "to": "approved",
+     "at": "2026-12-09T16:35:41.769Z"
+    }
+   ],
+   "updated": "2026-12-09T16:36:31.928Z"
+  },
+  {
+   "id": "W-SLIP-WHETHER",
+   "type": "yours",
+   "title": "A missing \"whether\" in your agmatine-and-psychedelics paragraph",
+   "where": "The Glutamate Shield, P6",
+   "advice": "approve",
+   "status": "revise",
+   "your_version": "Agmatine with psychedelics is more complicated, and I can't say whether to take it with them or not. People's reports differ: some say it makes a trip or roll stronger while capping the euphoria, others that it weakens it. A friend of mine finds it gives a lot of the introspective benefits he gets from iboga, and that the two go well together, although I haven't heard of that from others. I don't notice much from it myself, aside from, I think, a lower ceiling on euphoria. I wouldn't use it unless a trip gets too stormy, but you can try the combination to see if it's worthwhile for you. ",
+   "comment": "everyone's different was overcompletion plus too short",
+   "my_version": "Agmatine with psychedelics is more complicated, and I can't say whether to take it with them or not. People's reports differ: some say it makes a trip or roll stronger while capping the euphoria, others that it weakens it. A friend of mine finds it gives a lot of the introspective benefits he gets from iboga, and that the two go well together, although I haven't heard of that from others. I don't notice much from it myself, aside from, I think, a lower ceiling on euphoria. I wouldn't use it unless a trip gets too stormy, but you can try the combination to see if it's worthwhile for you. Everyone's different.",
+   "before": "Agmatine with psychedelics is more complicated, and I can't say to take it with them or not. People's reports differ: some say it makes a trip or roll stronger while capping the euphoria, others that it weakens it. A friend of mine finds it gives a lot of the introspective benefits he gets from iboga, and that the two go well together, although I haven't heard of that from others. I don't notice much from it myself, aside from, I think, a lower ceiling on euphoria. I wouldn't use it unless a trip gets too stormy, but you can try the combination to see if it's worthwhile for you. Everyone's different.",
+   "history": [
+    {
+     "from": "pending",
+     "to": "revise",
+     "at": "2026-12-09T16:37:29.813Z"
+    }
+   ],
+   "updated": "2026-12-09T16:37:41.097Z"
+  }
+ ]
+}
