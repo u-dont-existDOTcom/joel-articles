@@ -123684,7 +123684,7 @@
         },
         {
           "path": "articles/neuro-de-armoring/humanize/pangram-ledger.jsonl",
-          "sha256": "355eb3497024029665e1774fd7cb871afb01824d65cc96b9ee5114d9f11b7b49",
+          "sha256": "91d13451285951da452c13e9113f6729ee07b1ab18ecb234b2ad54f5f51c253b",
           "role": "humanization_working_record"
         },
         {
@@ -159450,6 +159450,51 @@
         {
           "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1209j/substack/paste_payload_lane.js",
           "sha256": "d52e971987f9499db3f874259a8f7ceac90760788725f2d921b048550ef166e0",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1209j/live/LIVE-EDITOR-20261209.html",
+          "sha256": "93f2d6b06e7134853a5fca61a5c0b1c115aaee641354b4dbccdaa20c5de268d2",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1209j/live/LIVE-LEADS-20261209.json",
+          "sha256": "cb5d948ee5f74b33bd3717cba5caea85dc4b7b0fcdfbb32f688ee4415f829afa",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1209j/live/MERGE-REPORT.json",
+          "sha256": "d22cfdf31ccc1ddfe067dd0a4faf36ee0500890e47462bf033b5a767efb5e65d",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1209j/live/UPDATE-PLAN.json",
+          "sha256": "921072fb7cd1e5476c407a38ecbe9e0030f8ac8d5b0a47d9ca64514dc556dc51",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1209j/live/make_update.py",
+          "sha256": "18dc1196ce53859ada50dfb93135371e3528dfcad1da943c4afbeb0dd13ac599",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1209j/live/update.js",
+          "sha256": "fa4ca10fed3e7547befa8031564a1c8c9d32f4ab660aefa4cc554e205febed33",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1209j/whole/TEXT-RENDERED.txt",
+          "sha256": "535c9bc096484aebdd9b715a4d53a2420c519ac5959cb5f56d1ed879e67a21dc",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1209j/whole/WINDOWS-FROM-HISTORY.json",
+          "sha256": "0d0c890e78ba692b46313e3b3270a3b6d497f3ef454109bb1453d0186d683963",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1209j/whole/correct_windows.py",
+          "sha256": "8fcfa20d0f12a38f4020b6b50398a6599456d341e500d6030059d90cf1baaeac",
           "role": "humanization_working_record"
         }
       ]
