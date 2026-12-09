@@ -253,9 +253,7 @@ Step 2: Apply the Jammer approach by playing Tetris or the [Color-Path Connect g
 
 ### Scenario B: The "Fog"
 
-Symptoms: Confusion, Disassociation, Low Energy, "Lagging."
-
-Mechanism: Hypometabolism (Low Fuel) or Toxicity (Static).
+Symptoms: Confusion, dissociation, low energy, "lagging." All this can come from your brain running low on fuel, or from toxins putting "static" on its signals.
 
 [image 6](https://substackcdn.com/image/fetch/$s_!YOD5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8be815a7-daf4-4c23-b19c-e9081c7b3ca8_725x298.png)
 

@@ -32,6 +32,20 @@
    "before_sha256": "c131ddbd1e9460842af2862319a1d5afda7d8c6d9ab585e0f4ad1ba336ec5950",
    "after_sha256": "61b3c8f05ffc572fb77b3e5ee1f83f4502d7602454eb31c36d48ada9cb68d94b",
    "compare_gate": "pending reads"
+  },
+  {
+   "applied": [
+    {
+     "key": "B4",
+     "old": "Symptoms: Confusion, Disassociation, Low Energy, \"Lagging.\"\n\nMechanism: Hypometabolism (Low Fuel) or Toxicity (Static).",
+     "new": "Symptoms: Confusion, dissociation, low energy, \"lagging.\" All this can come from your brain running low on fuel, or from toxins putting \"static\" on its signals.",
+     "whose": "mine (the published labels)",
+     "check": "https://www.pangram.com/history/939c0f03-dda4-4ce4-9b7d-458d8526f4b9"
+    }
+   ],
+   "gate": "apply_gate passed",
+   "before_sha256": "61b3c8f05ffc572fb77b3e5ee1f83f4502d7602454eb31c36d48ada9cb68d94b",
+   "after_sha256": "c107a9cd408405e992c3bd4131ed05705bdda57c2b64233480aa68318aee757c"
   }
  ]
 }
