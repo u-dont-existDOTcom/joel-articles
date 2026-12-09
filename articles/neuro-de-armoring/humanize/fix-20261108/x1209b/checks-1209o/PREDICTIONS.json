@@ -1,0 +1,35 @@
+[
+ {
+  "key": "bNow",
+  "name": "the boundary part as it stands",
+  "lineage": "neuro-de-armoring/BOUND-X1209B-NOW",
+  "scope": "section",
+  "words": 561,
+  "call": "AI",
+  "chance": 0.3,
+  "why": "see the ledger record",
+  "sha256": "d10c91ef3821c27a85fba389de7621c67a7a4d5a088a003edf2e91509b42032a"
+ },
+ {
+  "key": "bT1",
+  "name": "his lion's mane paragraph tied back (\"As for supplements,\") and his agmatine intro tied to the drug list",
+  "lineage": "neuro-de-armoring/BOUND-X1209B-T1",
+  "scope": "section",
+  "words": 573,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "36fe9bf16b18f997e46f900ccbd008ed808c70a672633c90a3d922673cbcee81"
+ },
+ {
+  "key": "bT2",
+  "name": "his agmatine intro tied to the drug list only",
+  "lineage": "neuro-de-armoring/BOUND-X1209B-T2",
+  "scope": "section",
+  "words": 570,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "7b15d8f56b841a9cee5890cfbff275919d0d81cf160f541da1b98d738817a969"
+ }
+]
