@@ -1,0 +1,3 @@
+### A Complete Guide to Bio-De-Armoring
+
+Agmatine can leave some folks flat and numb, according to reports online (although in the human studies we've only seen stomach problems), so stop it right away if you notice you're flatter or more depressed than before you started. I wouldn't push through that signal, because a few people say the numbness hung on for weeks after they quit, so it's not like one of those side effects that you'd only feel at first. Also stop if agmatine winds you up instead (more irritable, can't sleep), or you get dizziness, palpitations, nausea, loose stools or stronger cravings.

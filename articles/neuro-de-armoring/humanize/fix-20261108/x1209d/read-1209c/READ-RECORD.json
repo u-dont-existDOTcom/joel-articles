@@ -1,0 +1,26 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "articles/neuro-de-armoring/humanize/fix-20261108/x1209d/read-1209c-REWRITE.md",
+ "coverage": [
+  "df94dfd11946445f"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "df94dfd11946445f"
+   ],
+   "now": "Also stop if agmatine winds you up instead (more irritable, can't sleep), or you get dizziness (it can lower your blood pressure), palpitations, nausea, loose stools or stronger cravings.",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "kept",
+   "agmatine is the sentence's subject and the blood-pressure reason is the article's own (the Glutamate Shield's agmatine paragraph), so the reading that the dizziness lowers it doesn't survive the parenthesis; he approved these words as they stand (W-AGM-NUMB, 12:41 UTC), and naming agmatine there again would make four in three sentences",
+   "1"
+  ]
+ }
+}

@@ -79,3 +79,13 @@ Three of about ten tries spent on each. Next, a causally different test before a
 caution taken out (does the DMSO sentence read AI on its own?), and the potassium caution beside his own Shield sentence,
 which says the same (W-P73): one of the two could point to the other, his call, on a card if it helps. Not applied;
 article 578a3441.
+
+## W-AGM-NUMB applied (2026-12-09, his answer of 12:41 UTC, pasted at 12:42)
+
+Approved as it stands (ANSWERS-X1209D-20261209-1242.json). In with apply_x1209d.py: article 578a3441 -> efb2da08. My
+compare read beside his paragraph (read-1209c): one finding, severity 1, kept (the "it" in "(it can lower your blood
+pressure)" sits after "dizziness"; agmatine is the sentence's subject). The boundary part of the article as it is now is
+word for word the text checked as T9 (42728bf6): Human 0% AI, one Human High window of 592 words
+([d0abcb87](https://www.pangram.com/history/d0abcb87-39e2-401c-bd3b-725fed6da344)). The marking page now shows the
+article with no open cards (version 1796820358-199e; REVIEW-X1209E.md). The s01 tries above don't touch this paragraph and
+hold for efb2da08.
