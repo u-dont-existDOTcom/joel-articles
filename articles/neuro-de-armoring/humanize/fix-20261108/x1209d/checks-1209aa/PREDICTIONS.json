@@ -1,0 +1,35 @@
+[
+ {
+  "key": "E2",
+  "name": "s01 (introduction and disclaimers) with E2",
+  "lineage": "neuro-de-armoring/S01-DMSO-E2",
+  "scope": "section",
+  "words": 786,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "my DMSO sentences, 3rd try: the reader takes things in (not DMSO bringing them), 'into your blood' once, the lotion left to the washing sentence",
+  "sha256": "430fdf4e0c451260cc9ee1ab7b85000f2fceb4039ac860d9b08418d9900cb29a"
+ },
+ {
+  "key": "K3",
+  "name": "s01 (introduction and disclaimers) with K3",
+  "lineage": "neuro-de-armoring/S01-K-K3",
+  "scope": "section",
+  "words": 785,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "my potassium caution, 3rd try: one sentence, all three cases, one reason ('because potassium can build up in your blood and throw off your heart rhythm')",
+  "sha256": "c72ec06223696fb6339fd3b3b321b2123808b31864239b8477b5e63b6aa3325d"
+ },
+ {
+  "key": "B3",
+  "name": "s01 (introduction and disclaimers) with B3",
+  "lineage": "neuro-de-armoring/S01-BOTH-3",
+  "scope": "section",
+  "words": 786,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "E2 and K3 together, as they would go into the article",
+  "sha256": "83c1ebb59ae5b021a3735749fbaa627b24d66d5734bb96c652f72067b8b69849"
+ }
+]

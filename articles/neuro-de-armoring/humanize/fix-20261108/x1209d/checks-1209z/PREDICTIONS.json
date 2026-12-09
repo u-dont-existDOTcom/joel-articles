@@ -1,0 +1,35 @@
+[
+ {
+  "key": "E1",
+  "name": "s01 (introduction and disclaimers) with E1",
+  "lineage": "neuro-de-armoring/S01-DMSO-E1",
+  "scope": "section",
+  "words": 799,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "my DMSO sentences, 2nd try: what the carrying means for the reader's own bottle and hands ('if your bottle isn't pure, or you've got lotion on your hands'), then what to buy; 'straight through' out; the bottle/DMSO 'it' named",
+  "sha256": "c80e9c3cbf3cf26800087bef66db0a41fd7c3d3b723fb9092659e75db6efeea7"
+ },
+ {
+  "key": "K2",
+  "name": "s01 (introduction and disclaimers) with K2",
+  "lineage": "neuro-de-armoring/S01-K-K2",
+  "scope": "section",
+  "words": 799,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "my potassium caution, 2nd try: built on his own Shield sentence (W-P73), the reader's own case first, and the reason a heart condition is on the list",
+  "sha256": "2c58df150365c5d23f93480123f887cc8d77583ea93b27d51dddc41fc2a3d4d7"
+ },
+ {
+  "key": "B2",
+  "name": "s01 (introduction and disclaimers) with B2",
+  "lineage": "neuro-de-armoring/S01-BOTH-2",
+  "scope": "section",
+  "words": 813,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "E1 and K2 together, to see whether the two cautions still pull each other down",
+  "sha256": "44fae6614faf282f62fa7ed8920cd499c6d066994a007537d909570c80ecdf74"
+ }
+]
