@@ -1,0 +1,35 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane); window texts shortened with '...'",
+ "results": {
+  "S3P": {
+   "uuid": "8b7b492c-845f-41d5-b01b-7dce48f7fc55",
+   "at": "2026-12-09T14:23:27Z",
+   "headline": "Human Written",
+   "ai": 0.0,
+   "words": 619,
+   "windows": [
+    [
+     "Human",
+     "High",
+     619,
+     "Side effects / stop signs: ... salt, but you'll want to eat more potassium:"
+    ]
+   ]
+  },
+  "S4P": {
+   "uuid": "251480cb-0fa8-45e3-879f-08717ac04f5d",
+   "at": "2026-12-09T14:23:36Z",
+   "headline": "Human Written",
+   "ai": 0.0,
+   "words": 617,
+   "windows": [
+    [
+     "Human",
+     "High",
+     617,
+     "Side effects / stop signs: ... salt, but you'll want to eat more potassium:"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,35 @@
+[
+ {
+  "key": "P0",
+  "name": "s04 opening as it stands, across s03/s04",
+  "lineage": "neuro-de-armoring/X1209G-S04-BOUND",
+  "scope": "section",
+  "words": 421,
+  "call": "Human",
+  "chance": 0.7,
+  "why": "the Medium 40 sits on the part's start (lesson neuro-2026-12-09c)",
+  "sha256": "5678ba8751addb2416955876f784266ab5986e521614ba055909e2bcbf9a92bd"
+ },
+ {
+  "key": "P1",
+  "name": "s04 opening, the Problem said payoff first",
+  "lineage": "neuro-de-armoring/X1209G-S04",
+  "scope": "section",
+  "words": 419,
+  "call": "Human",
+  "chance": 0.65,
+  "why": "what stress does to you first, then what glutamate is (way 11, the means before the payoff)",
+  "sha256": "e154796dcb628ee4c23bc9aacd12ceb7ab01e7e47dcf3af4beade573243f5a37"
+ },
+ {
+  "key": "H1",
+  "name": "s08 with my repeated don't-combine line cut",
+  "lineage": "neuro-de-armoring/X1209G-S08",
+  "scope": "section",
+  "words": 766,
+  "call": "Human",
+  "chance": 0.7,
+  "why": "the line said a third time what the top warnings and his stop-signs paragraph say (way 66)",
+  "sha256": "39949473b5f1439eb8f2b8fb19008180b21361d8a6fbb7acca0d0bb4d80220c9"
+ }
+]

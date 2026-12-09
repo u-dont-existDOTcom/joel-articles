@@ -1,0 +1,108 @@
+{
+ "summary": {
+  "readers_missing": [],
+  "totals": {
+   "1": {
+    "parsed": 3,
+    "total_line": 3
+   }
+  },
+  "findings": 3,
+  "by_severity": {
+   "1": 3
+  },
+  "by_kind": {
+   "unclear": 2,
+   "vaguer": 1
+  },
+  "same_as_original": [],
+  "owner_words": [],
+  "not_found": [],
+  "paragraphs": 5,
+  "paragraphs_hit": {
+   "1": 3,
+   "2": 0,
+   "3": 0
+  }
+ },
+ "findings": [
+  {
+   "id": "F1.1",
+   "part": 1,
+   "now": "Waiting a few minutes won't make you miss the window, because in the lab, people didn't start Tetris until 10 minutes after the reminder, and it still cut their flashbacks.",
+   "published": "How to play:Pick a color (e.g., Blue).",
+   "kind": "unclear",
+   "severity": 1,
+   "why": "\"the window\" and \"the reminder\" lean on The Fix paragraph two paragraphs up (\"the critical window after a flashback\", \"a reminder of a day-old memory followed by Tetris\"); a reader who skipped straight to How to play would have to look back once, and the published version had neither sentence, so nothing it said is lost.",
+   "now_found": 1.0,
+   "now_blocks": [
+    2
+   ],
+   "where": [
+    "The Save Button: the Color-Path game, P2"
+   ],
+   "block_hashes": [
+    "a773f2638c5cf896"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    2
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.2",
+   "part": 1,
+   "now": "You can get those ketones two ways, and they're opposites when it comes to salt (see Electrolytes in the Shield).",
+   "published": "KETONE DECISION: You must choose your fuel strategy. This determines your electrolyte protocol.",
+   "kind": "vaguer",
+   "severity": 1,
+   "why": "The published line says the choice decides the whole electrolyte protocol; the rewrite names only salt, though the Shield's Electrolytes section it points to also changes potassium and the other electrolytes by strategy. The pointer carries the rest, so a reader who follows it loses nothing.",
+   "now_found": 1.0,
+   "now_blocks": [
+    5
+   ],
+   "where": [
+    "Fixing ATP Signaling: the ketone strategies, P2"
+   ],
+   "block_hashes": [
+    "6015df72017839a9"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    6
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  },
+  {
+   "id": "F1.3",
+   "part": 1,
+   "now": "then 700–1400mg of D-serine (Best price from LifeLab) about 45 minutes later",
+   "published": "Best price from LifeLab.",
+   "kind": "unclear",
+   "severity": 1,
+   "why": "His link words keep their capital B inside the bracket, which reads as a label more than a phrase; the meaning (where to buy it cheapest) is clear and the words are his.",
+   "now_found": 1.0,
+   "now_blocks": [
+    7
+   ],
+   "where": [
+    "D-Serine Sessions, P1"
+   ],
+   "block_hashes": [
+    "f3aeff11781b40b6"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    9
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  }
+ ]
+}
