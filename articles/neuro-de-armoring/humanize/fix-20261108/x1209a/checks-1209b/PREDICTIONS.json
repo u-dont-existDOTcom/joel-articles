@@ -1,0 +1,35 @@
+[
+ {
+  "key": "r3",
+  "name": "P032 as a question answered, the inference said, the test as what the reader gets (R3)",
+  "lineage": "neuro-de-armoring/P032-X1209A",
+  "scope": "paragraph",
+  "words": 111,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "ab6f2477a9c1b7954916b384bfe5bce95bc758d83272a68b5fa962df2c8eeced"
+ },
+ {
+  "key": "secRL",
+  "name": "the Red Line section as it stands, alone (diagnosis)",
+  "lineage": "neuro-de-armoring/SEC-REDLINE-X1209A-NOW",
+  "scope": "section",
+  "words": 270,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "2de09fb03db64c6d1ac174ccbbf80c458e2f27225f2b470dc187ff6c6a80c91b"
+ },
+ {
+  "key": "secPsy",
+  "name": "the Psychology section as it stands, alone (diagnosis)",
+  "lineage": "neuro-de-armoring/SEC-PSY-X1209A-NOW",
+  "scope": "section",
+  "words": 566,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "see the ledger record",
+  "sha256": "bfbcd985941a680ff6dd78fb7fc4ef6eaa3d3b209854bd41ebbed1b01c3411dc"
+ }
+]

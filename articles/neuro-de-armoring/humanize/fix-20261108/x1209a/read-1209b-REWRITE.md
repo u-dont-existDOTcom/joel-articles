@@ -1,0 +1,3 @@
+## The Metabolic Red Line
+
+Part of why a few seconds works better than an hour is that a longer session tends to push you past what this protocol calls the "Metabolic Red Line" for a traumatized brain. If you've tried to talk yourself out of a trigger and couldn't, it's because you were past that line, the point where blood flow in your brain shifts away from the Cortex, where you do your reasoning, toward the Brainstem, the part that keeps you alive (Perry calls the state past the line "Fear"). You'll know you've crossed it by your heart rate. You're past the line once it climbs above its usual resting rate, or once the time between its beats varies less (a smartwatch shows both), and you stay past it until you calm down.

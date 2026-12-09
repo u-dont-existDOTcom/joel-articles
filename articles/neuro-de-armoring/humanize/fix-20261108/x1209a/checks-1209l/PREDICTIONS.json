@@ -1,0 +1,24 @@
+[
+ {
+  "key": "r6b",
+  "name": "R6 with the fresh read fixes F1.2, F1.3 (R6b)",
+  "lineage": "neuro-de-armoring/P032-X1209A",
+  "scope": "paragraph",
+  "words": 132,
+  "call": "Human",
+  "chance": 0.65,
+  "why": "see the ledger record",
+  "sha256": "c1a24d0195be2dd984402a9f2af5e040ed1fb44c7f66ddcf779759c6adbed29f"
+ },
+ {
+  "key": "partR6b",
+  "name": "Part 1 opening with R6b, his P033 as it stands",
+  "lineage": "neuro-de-armoring/SEC-P1OPEN-X1209A-R6B",
+  "scope": "section",
+  "words": 881,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "see the ledger record",
+  "sha256": "949c922e780e9a6b05afdf2fa4afe3e80de6e4157d678c2a0c856aac1ec65a71"
+ }
+]

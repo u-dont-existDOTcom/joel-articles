@@ -1,0 +1,24 @@
+[
+ {
+  "key": "r6c",
+  "name": "R6 with \"it\" as \"your pulse\" (R6c)",
+  "lineage": "neuro-de-armoring/P032-X1209A",
+  "scope": "paragraph",
+  "words": 131,
+  "call": "Human",
+  "chance": 0.65,
+  "why": "see the ledger record",
+  "sha256": "68d3688f042a12d53c0bef92a33a70e1035b9dfce97e3725e3aa9c7d9b8cab6b"
+ },
+ {
+  "key": "partR6c",
+  "name": "Part 1 opening with R6c, his P033 as it stands",
+  "lineage": "neuro-de-armoring/SEC-P1OPEN-X1209A-R6C",
+  "scope": "section",
+  "words": 880,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "0006568ec85dc3202e24262a8bce4458f3162d515f75e6b6da755d3cbc7a37b4"
+ }
+]

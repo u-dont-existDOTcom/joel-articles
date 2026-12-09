@@ -1,0 +1,24 @@
+[
+ {
+  "key": "partR3Q1",
+  "name": "Part 1 opening with R3 and Q1",
+  "lineage": "neuro-de-armoring/SEC-P1OPEN-X1209A",
+  "scope": "section",
+  "words": 866,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "d0e4f5bf235e73eeda434367ffae10422569ce922961c508d242df55b2f3eb66"
+ },
+ {
+  "key": "partR3",
+  "name": "Part 1 opening with R3, P033 as it stands",
+  "lineage": "neuro-de-armoring/SEC-P1OPEN-X1209A-R3",
+  "scope": "section",
+  "words": 860,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "25b4a7c2be56758ca4aa31056c4e52d73ecf2074da5bfa45647b6d28c16dbb65"
+ }
+]

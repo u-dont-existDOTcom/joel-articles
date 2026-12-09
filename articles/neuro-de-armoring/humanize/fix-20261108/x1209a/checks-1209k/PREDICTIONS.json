@@ -1,0 +1,24 @@
+[
+ {
+  "key": "r9",
+  "name": "R6 with the short line as the reader question (R9)",
+  "lineage": "neuro-de-armoring/P032-X1209A",
+  "scope": "paragraph",
+  "words": 132,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "4373b685fb928ec5434561b049b47a2beb877f54f216cc259c6c9891eb83ccd3"
+ },
+ {
+  "key": "partR9",
+  "name": "Part 1 opening with R9, his P033 as it stands",
+  "lineage": "neuro-de-armoring/SEC-P1OPEN-X1209A-R9",
+  "scope": "section",
+  "words": 881,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "see the ledger record",
+  "sha256": "dc35e1fbe8aac310e3c3e56a8f75bed1967f03398884dc702c0a8e81756fdc3a"
+ }
+]

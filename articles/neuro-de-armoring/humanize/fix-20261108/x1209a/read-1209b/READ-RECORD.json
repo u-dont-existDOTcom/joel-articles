@@ -1,0 +1,56 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "articles/neuro-de-armoring/humanize/fix-20261108/x1209a/read-1209b-REWRITE.md",
+ "coverage": [
+  "7e00b662bc1bb1d1"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "7e00b662bc1bb1d1"
+   ],
+   "now": "Part of why a few seconds works better than an hour is that a longer session tends to push you past what this protocol calls the \"Metabolic Red Line\" for a traumatized brain.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.2",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "7e00b662bc1bb1d1"
+   ],
+   "now": "If you've tried to talk yourself out of a trigger and couldn't, it's because you were past that line, the point where blood flow in your brain shifts away from the Cortex, where you do your reasoning, toward the Brainstem, the part that keeps you alive (Perry calls the state past the line \"Fear\").",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.3",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "7e00b662bc1bb1d1"
+   ],
+   "now": "You'll know you've crossed it by your heart rate. You're past the line once it climbs above its usual resting rate, or once the time between its beats varies less (a smartwatch shows both), and you stay past it until you calm down.",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "kept",
+   "in the article the section before it ends on the Anti-Breakthrough (doses of a few seconds against the hour-long breakthrough), which is what the opening points back to; the reader saw the paragraph alone",
+   "1"
+  ],
+  "F1.2": [
+   "kept",
+   "the two \"where\"s have different jobs (the point where blood flow shifts; the Cortex where you reason); a version with \"the part you reason with\" read two Medium windows and a Low in the part (b6bfed33)",
+   "1"
+  ],
+  "F1.3": [
+   "kept",
+   "the sentence before names the heart rate, and only a heart rate climbs above its usual resting rate; with \"your heart rate\" (b6bfed33) or \"your pulse\" (37f85286) the part read worse than with \"it\" (5d67f1f5)",
+   "1"
+  ]
+ }
+}

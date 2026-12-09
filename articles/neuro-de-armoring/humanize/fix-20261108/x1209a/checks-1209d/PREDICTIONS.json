@@ -1,0 +1,35 @@
+[
+ {
+  "key": "dNoP1",
+  "name": "the part as it stands without the Part 1 heading line",
+  "lineage": "neuro-de-armoring/MP-P1HEAD-X1209A-A",
+  "scope": "section",
+  "words": 837,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "b9a19ee364e8200ffb2b05ce6a0ef1669ec1333505b820571cf12698e3a5572b"
+ },
+ {
+  "key": "dH2",
+  "name": "the part as it stands, Part 1 at the level of Parts 2 to 5",
+  "lineage": "neuro-de-armoring/MP-P1HEAD-X1209A-B",
+  "scope": "section",
+  "words": 842,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "see the ledger record",
+  "sha256": "a8e2c9291dd1465c46e9734f3f05aad1acd3b3a8bef87539a5e346655512698b"
+ },
+ {
+  "key": "dNoHash",
+  "name": "the part as it stands, headings without # marks",
+  "lineage": "neuro-de-armoring/MP-P1HEAD-X1209A-C",
+  "scope": "section",
+  "words": 838,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "see the ledger record",
+  "sha256": "b156d1ed14be2639d944efed6f7cca222b64ebc066a63596998ba78adae82ced"
+ }
+]

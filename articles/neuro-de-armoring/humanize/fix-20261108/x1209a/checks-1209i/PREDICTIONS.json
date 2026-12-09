@@ -1,0 +1,24 @@
+[
+ {
+  "key": "r7",
+  "name": "R6 with its short line joined (R7)",
+  "lineage": "neuro-de-armoring/P032-X1209A",
+  "scope": "paragraph",
+  "words": 131,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "e48a606a6b726e33633c81f88c0627446a13633909af3d5a903ae54371f91547"
+ },
+ {
+  "key": "partR7",
+  "name": "Part 1 opening with R7, his P033 as it stands",
+  "lineage": "neuro-de-armoring/SEC-P1OPEN-X1209A-R6",
+  "scope": "section",
+  "words": 880,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "dc6e2deab2d2555248e04c8e77df13c8473bd86abb1545520619a3fc71a24b5d"
+ }
+]
