@@ -39,3 +39,13 @@ def article_after():
 
 
 A2 = article_after()
+
+# After L1 (the paragraph by itself: one Human High window, 155261d0) and L2 (the section: AI Low and Medium over the
+# paragraph's first two sentences, unchanged ones, Human Medium over the new sentence, Human Low over Strategy B's first,
+# 3a824066): L3 is the section as it stood (the baseline: were those windows there before?), and V2 says the
+# recommendation in its own sentence, in his register ("I'd"), with the reason after it.
+SECTION_OLD = '\n\n'.join([HEAD.lstrip('# ')] + [plain(x) for x in (ATP, SA, SB)])
+NEW_END_V2 = ('Amazon reviews do show many folks noting increased mental clarity, though. But if you don\'t notice much from '
+              "the salts right away, I'd still try the real keto diet (Strategy B, below) before giving up on ketones.")
+SA_V2 = SA[:-len(OLD_END)] + NEW_END_V2
+SECTION_V2 = '\n\n'.join([HEAD.lstrip('# ')] + [plain(x) for x in (ATP, SA_V2, SB)])
