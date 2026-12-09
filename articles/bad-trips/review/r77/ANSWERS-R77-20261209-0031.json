@@ -1,0 +1,61 @@
+{
+ "format": "joel-suggestion-review-answers-v1",
+ "review_id": "bad-trips-r77",
+ "title": "Bad Trips Guide, Round 77",
+ "git_file": "articles/bad-trips/review/r77/REVIEW-R77.html",
+ "article": {
+  "file": "articles/bad-trips/review/r77/PAGE-R77.md",
+  "sha256": "b154315c7739a50b0f41ac2a98d6cccaafa4947557cd69b9c63b4dd195f69bd2"
+ },
+ "built": "2026-12-08",
+ "generator": "suggestion_review.py 1.18 (2026-12-08)",
+ "exported_at": "2026-12-09T00:31:31.077Z",
+ "counts": {
+  "approved": 1,
+  "rejected": 0,
+  "revise": 1,
+  "pending": 0
+ },
+ "items": [
+  {
+   "id": "LOCAL-TWICE",
+   "type": "repeat",
+   "title": "1. If Someone Might Get Hurt: saving local numbers is said here and again under the next heading",
+   "where": "If Someone Might Get Hurt, P3",
+   "advice": "approve",
+   "status": "approved",
+   "your_version": "",
+   "comment": "",
+   "my_version": "If there's immediate danger, like a medical emergency, someone with a weapon or an actual crime happening, call local emergency services (911 in the United States). There's usually a separate number to call for mental-health crisis guidance, de-escalation, and connection to local resources when no immediate physical emergency exists (988 in USA).",
+   "before": "If there's immediate danger, like a medical emergency, someone with a weapon or an actual crime happening, call local emergency services (911 in the United States). There's usually a separate number to call for mental-health crisis guidance, de-escalation, and connection to local resources when no immediate physical emergency exists (988 in USA). Outside the United States, identify the local emergency number and crisis line before you ever need them.",
+   "history": [
+    {
+     "from": "pending",
+     "to": "approved",
+     "at": "2026-12-08T23:32:10.511Z"
+    }
+   ],
+   "updated": "2026-12-08T23:32:10.511Z"
+  },
+  {
+   "id": "CONTACT",
+   "type": "teach",
+   "title": "2. Who to Contact: my part reads AI in the web app in four forms",
+   "where": "Who to Contact, P6",
+   "advice": "edit",
+   "status": "revise",
+   "your_version": "## Who to Contact\n\nSave the links below, including hotline numbers local to you, before you need them. Their hours and services change, and some only work in one country.\n\nSpecifically focusing on help during or soon after a psychedelic experience:\n\n- Fireside Project: this is the line to call first if you want to speak on the phone with someone, although they also have texting. The number is 623-473-7433, 11 a.m. to 11 p.m. Pacific time, every day. Their FAQ says they are U.S. only, for now.\n- TripSit live chat: If you prefer typing or you're not in the US, open up TripSit in your browser.\n\nBoth groups are staffed by volunteers who are trained in talking with folks during difficult trips.\n\nFor integrating the lessons from trips, or handling difficult after-effects (more on that in Lingering Symptoms?), it helps to go over what happened with someone who knows these experiences. The ICEERS Support Center offers up to 5 free online sessions with trained professionals. If you'd rather hear from regular people who've been through similar journeys, the CPEP online peer group is free and confidential, meeting once a month. And if the trouble started in meditation rather than on a drug, Cheetah House is the one to consult, and they also have peer support groups and chats.\n\nFor more general mental health crises or if you can't reach the above services:\n\nOutside the US, Find A Helpline lists the free helplines (mostly for crises but also some warm lines for general support) in your own country, and most of them take texts or chat as well as calls.\n\nIn the US, the 988 Suicide & Crisis Lifeline is for when somebody is suicidal or in a mental-health crisis: call or text 988, or use the chat on their site. If talking out loud feels impossible, Crisis Text Line is all text, including WhatsApp, and it lists partner lines in Canada, the UK and Ireland.",
+   "comment": "https://www.pangram.com/history/eaeb8e34-15ca-4cc5-8be3-838bfb869c8a?ucc=fTJznbxsT1N&utm_source=pangram_share&utm_medium=copy_link",
+   "my_version": "Global crisis and emotional-support directories\n\nFind A Helpline: if you want a helpline in your own country, this directory lists the free ones, most of them reachable by phone, text, online chat or WhatsApp. They are general crisis lines rather than psychedelic ones, and they get somebody talking with you quickly.\n\nU.S. crisis chat and text\n\n988 Suicide & Crisis Lifeline: in the US, call or text 988, or use the chat on their site, if somebody is suicidal or in a mental-health crisis.\n\nCrisis Text Line: if you would rather type than talk, this one is text, chat and WhatsApp, and it lists partner text lines for Canada, the UK and Ireland.\n\nIntegration and post-experience support\n\nICEERS Support Center: up to five online sessions with trained professionals, free, to go over what happened.\n\nCPEP online peer group: a free, confidential group for people dealing with a hard psychedelic experience, meeting once a month.\n\nCheetah House: this is the one for trouble that started in meditation rather than on a drug, with consultations, support groups, and peer support by chat.",
+   "before": "Global crisis and emotional-support directories\n\nFind A Helpline: if you want a helpline in your own country, this directory lists the free ones, most of them reachable by phone, text, online chat or WhatsApp. They are general crisis lines rather than psychedelic ones, and they get somebody talking with you quickly.\n\nU.S. crisis chat and text\n\n988 Suicide & Crisis Lifeline: in the US, call or text 988, or use the chat on their site, if somebody is suicidal or in a mental-health crisis.\n\nCrisis Text Line: if you would rather type than talk, this one is text, chat and WhatsApp, and it lists partner text lines for Canada, the UK and Ireland.\n\nIntegration and post-experience support\n\nICEERS Support Center: up to five online sessions with trained professionals, free, to go over what happened.\n\nCPEP online peer group: a free, confidential group for people dealing with a hard psychedelic experience, meeting once a month.\n\nCheetah House: this is the one for trouble that started in meditation rather than on a drug, with consultations, support groups, and peer support by chat.",
+   "history": [
+    {
+     "from": "pending",
+     "to": "revise",
+     "at": "2026-12-09T00:31:04.738Z"
+    }
+   ],
+   "updated": "2026-12-09T00:31:21.662Z"
+  }
+ ]
+}

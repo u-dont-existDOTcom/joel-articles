@@ -2496,15 +2496,12 @@
   {
    "id": "h101-b278-his",
    "status": "applied",
-   "what": "B278, which emergency number to call, in his own words; the guide's link on \"crisis line\" kept. My version and three rewrites read AI High; his reads Human High, one window, 73 words (https://www.pangram.com/history/6cce2a8e-2d18-440f-ba86-8f08a61aa613). What it fixed: humanize/h91-20261201/HIS-MESSAGE-20261205-1800.md",
+   "what": "B278, which emergency number to call, in his own words; the guide's link on \"crisis line\" kept. My version and three rewrites read AI High; his reads Human High, one window, 73 words (https://www.pangram.com/history/6cce2a8e-2d18-440f-ba86-8f08a61aa613). What it fixed: humanize/h91-20261201/HIS-MESSAGE-20261205-1800.md | 2026-12-09 turn 123: its last sentence cut, as he approved on round 77 (t125-local-once)",
    "joel": "2026-12-05 18:00 local (humanize/h91-20261201/HIS-MESSAGE-20261205-1800.md): \"i fixed b278, it was mostly just not bringing th e point home fast enough as usual\"",
    "applied_by": "humanize/h91-20261201/apply_h101.py",
    "must_contain_exact": [
     "If there's immediate danger, like a medical emergency, someone with a weapon or an actual crime happening, call local emergency services (911 in the United States).",
     "There's usually a separate number to call for mental-health crisis guidance, de-escalation, and connection to local resources when no immediate physical emergency exists (988 in USA)."
-   ],
-   "must_contain": [
-    "Outside the United States, identify the local emergency number and [crisis line](#§who-to-contact) before you ever need them."
    ],
    "must_not_contain": [
     "Use local emergency services (911 in the United States) for immediate danger"
@@ -3060,6 +3057,39 @@
     "Tonight the commandment we obey",
     "shift your focus from philosophy to safety",
     "crisis-trained responders or EMS"
+   ]
+  },
+  {
+   "id": "t125-local-once",
+   "status": "applied",
+   "what": "The last sentence of \"If Someone Might Get Hurt\" (\"Outside the United States, identify the local emergency number and crisis line before you ever need them.\") is cut, since Who to Contact opens with the same advice; he approved round 77's card LOCAL-TWICE. The section without it: Human, High 144 in one window (https://www.pangram.com/history/e5fa4c03-67bc-4889-8a47-96f591f9cf82)",
+   "joel": "2026-12-09 00:31 local, round 77's export (review/r77/ANSWERS-R77-20261209-0031.json): LOCAL-TWICE approved",
+   "applied_by": "humanize/h91-20261201/apply_h125.py",
+   "must_contain_exact": [
+    "If there's immediate danger, like a medical emergency, someone with a weapon or an actual crime happening, call local emergency services (911 in the United States). There's usually a separate number to call for mental-health crisis guidance, de-escalation, and connection to local resources when no immediate physical emergency exists (988 in USA)."
+   ],
+   "must_not_contain": [
+    "identify the local emergency number and [crisis line]"
+   ]
+  },
+  {
+   "id": "t125-contact-his",
+   "status": "applied",
+   "what": "Who to Contact is his own version, word for word, with the links back on the names and his two lead-in lines bold as the labels they replace (round 77, card CONTACT, revised). His order: the trip lines, then help afterward, then the general crisis lines as the fallback. His check: Human, High 334 in one window (https://www.pangram.com/history/eaeb8e34-15ca-4cc5-8be3-838bfb869c8a); my four forms of the part after his list had read AI",
+   "joel": "2026-12-09 00:31 local, round 77's export (review/r77/ANSWERS-R77-20261209-0031.json): CONTACT revise with his version; comment: his check's link",
+   "applied_by": "humanize/h91-20261201/apply_h125.py",
+   "must_contain_exact": [
+    "Save the links below, including hotline numbers local to you, before you need them. Their hours and services change, and some only work in one country.",
+    "For integrating the lessons from trips, or handling difficult after-effects (more on that in [Lingering Symptoms?](#§lingering-symptoms)), it helps to go over what happened with someone who knows these experiences. The [ICEERS Support Center](https://www.iceers.org/en/support-and-integration/) offers up to 5 free online sessions with trained professionals. If you'd rather hear from regular people who've been through similar journeys, the [CPEP online peer group](https://challengingpsychedelicexperiences.com/online-support-group/) is free and confidential, meeting once a month. And if the trouble started in meditation rather than on a drug, [Cheetah House](https://www.cheetahhouse.org/cheetah-house-resources) is the one to consult, and they also have peer support groups and chats.",
+    "Outside the US, [Find A Helpline](https://findahelpline.com/) lists the free helplines (mostly for crises but also some warm lines for general support) in your own country, and most of them take texts or chat as well as calls.",
+    "In the US, the [988 Suicide & Crisis Lifeline](https://988lifeline.org/) is for when somebody is suicidal or in a mental-health crisis: call or text 988, or use the chat on their site. If talking out loud feels impossible, [Crisis Text Line](https://www.crisistextline.org/) is all text, including WhatsApp, and it lists partner lines in Canada, the UK and Ireland.",
+    "Specifically focusing on help during or soon after a psychedelic experience:",
+    "For more general mental health crises or if you can't reach the above services:"
+   ],
+   "must_not_contain": [
+    "Global crisis and emotional-support directories",
+    "Integration and post-experience support",
+    "U.S. crisis chat and text"
    ]
   }
  ]

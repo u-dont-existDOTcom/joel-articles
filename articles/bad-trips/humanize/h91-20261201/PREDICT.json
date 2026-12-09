@@ -11074,5 +11074,22 @@
   "diagnosis": "ac2, B86 with the misreading shown, read Human High 102 in one window in its place (https://www.pangram.com/history/7d48f213-c903-42a6-b4ce-9cddf6dd2388); b86b, the pair with my earlier version, read AI High",
   "humanized": "as ac2",
   "unchanged": "his R27-HIER as the guide has it"
+ },
+ "dC": {
+  "lineage": "bad-trips the whole guide, draft C: the guide as it stands after turn 123 (h125)",
+  "scope": "article",
+  "call": "Human",
+  "chance": 0.85,
+  "decides": "what still reads below Human High in the whole guide after the turns of 2026-12-08: the AI windows of draft A (Who to Contact, Plan a Trip's opening) are fixed by his version and by tested changes; the Medium windows on his own lines and in (Re)defining \"Bad Trip\" are expected to remain",
+  "tells": [
+   "the Medium windows of drafts A and B on his lines (B157, B180b, B211, B330b, B330c, B357, B430) and on B333 and B336"
+  ],
+  "human": [
+   "'One woman I met in Kenya was going to take shrooms to fix her tobacco and marijuana addictions.', where a model writes 'Some people use psychedelics to address addictions'"
+  ],
+  "first_fix": "dC",
+  "diagnosis": "draft A read Mostly Human, 98% (https://www.pangram.com/feed/88d771f3-8118-413d-963a-4fe3847673fb); draft B, with tries in place, Human 100% (https://www.pangram.com/feed/376136d6-cd77-4585-a3cd-30031f6d5f28); since then his Who to Contact and five tested changes are in",
+  "humanized": "none for this check: it is the guide as it stands",
+  "unchanged": "the whole guide"
  }
 }

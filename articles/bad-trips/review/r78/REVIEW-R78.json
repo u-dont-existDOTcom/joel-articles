@@ -1,0 +1,89 @@
+{
+ "format": "joel-suggestion-review-v1",
+ "review_id": "bad-trips-r78",
+ "title": "Bad Trips Guide, Round 78",
+ "intro": [
+  "Round 78 (2026-12-09). Both your answers are in. The line said twice is cut, and \"Who to Contact\" is your version word for word, with the links back on the names ([your check: Human, High 334](https://www.pangram.com/history/eaeb8e34-15ca-4cc5-8be3-838bfb869c8a)).",
+  "Your version kept most of my sentences and changed the order: trip lines, then help afterward, then the general crisis lines as the fallback, each group opening on who it is for. My 988 paragraph reads High unchanged in your order, so the section's structure was the problem, not the sentences I kept rewriting. That is now way 64 in the brief. [The lesson](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/docs/lessons/2026-12-09-0031-bad-trips.md).",
+  "No cards this round. The next step is your free check of the whole guide as it stands (draft C); the link is in my reply. [Your message with what each part did](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/humanize/h91-20261201/HIS-MESSAGE-20261209-0031.md)."
+ ],
+ "git_file": "articles/bad-trips/review/r78/REVIEW-R78.html",
+ "article": {
+  "file": "articles/bad-trips/review/r78/PAGE-R78.md",
+  "sha256": "1831c9010f3813abb1250936cacf023b8e8b7adafa8c04c7bc30da8729afe644"
+ },
+ "built": "2026-12-09",
+ "whole": {
+  "file": "articles/bad-trips/review/r78/PAGE-R78.md",
+  "sha256": "1831c9010f3813abb1250936cacf023b8e8b7adafa8c04c7bc30da8729afe644"
+ },
+ "links": {
+  "guide": "https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/GUIDE-SO-FAR.md",
+  "guide_label": "the guide as it stands",
+  "check": "https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/review/r78/REVIEW-R78.md",
+  "review": "https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/review/r78/REVIEW-R78.md"
+ },
+ "types": {
+  "plain": {
+   "label": "Said plainly",
+   "about": "AI lines said plainly, each with its reason, the way he fixes his own windows"
+  },
+  "structure": {
+   "label": "Structure",
+   "about": "how the quick version and the long version split the guide, and where a part goes"
+  },
+  "repeat": {
+   "label": "Said twice",
+   "about": "a point the guide already makes elsewhere: one copy goes, the other stays"
+  },
+  "safety": {
+   "label": "Safety in one place",
+   "about": "a caution or call-for-help line said in several places, or one that changes nothing a reader does"
+  },
+  "question": {
+   "label": "Your call",
+   "about": "something only you can decide or know"
+  },
+  "sense": {
+   "label": "Says what it means",
+   "about": "a term explained where it is first used, or a word that says what to do"
+  },
+  "belief": {
+   "label": "Your belief back",
+   "about": "a sentence of your post that said why, cut in an earlier round, put back where it bears on what the reader does"
+  },
+  "method": {
+   "label": "Your method where it is used",
+   "about": "a line the guide already has, put where the reader uses it in trouble (your METHOD-WHERE answer, round 28)"
+  },
+  "notes": {
+   "label": "Your notes, placed",
+   "about": "what you sent in a comment, put where it belongs in the guide, as you sent it"
+  },
+  "typo": {
+   "label": "Typo",
+   "about": "a word in your own paragraph spelled differently from how you spell it elsewhere, with the fix in place"
+  },
+  "boilerplate": {
+   "label": "Boilerplate",
+   "about": "standard advice a model added that carries none of your method and no safety point a reader needs, shown as the section would read without it (your round-32 note)"
+  },
+  "quiz": {
+   "label": "Quiz",
+   "about": "my reading of my own sentences, written before any Pangram check, for you to score (your suggestion of 2026-11-21)"
+  },
+  "addressee": {
+   "label": "Who is \"you\"?",
+   "about": "a line that turns from the one tripping to the one helping, or back, inside a section that speaks to the other (your note of 2026-12-07)"
+  },
+  "answer": {
+   "label": "Your answer, written in",
+   "about": "what you told me in chat, fitted into the paragraph it belongs to and already in the guide: say if anything is off"
+  },
+  "teach": {
+   "label": "Teach me",
+   "about": "a paragraph that reads AI in every wording I tried, whose shape many stuck paragraphs share: how you would say it teaches me how to say them (you asked for these on 2026-11-07)"
+  }
+ },
+ "suggestions": []
+}

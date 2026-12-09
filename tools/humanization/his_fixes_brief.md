@@ -721,6 +721,14 @@ that still reads the first way.
    the reader two reasons for different readers (one for a strategy, one for everyone), and studies whose order doesn't
    follow the point being argued.
 
+64. **A list of services in the wrong order.** "Who to Contact" in the bad trips guide: my part after his trip lines
+   read AI in four forms (paragraphs, a talking voice, short lists in his style, specifics; 2026-12-08). His version
+   (2026-12-09, Human High 334 in one window, https://www.pangram.com/history/eaeb8e34-15ca-4cc5-8be3-838bfb869c8a)
+   kept most of my sentences and changed the structure: the order follows the reader (trip lines, then help afterward,
+   then general crisis lines as the fallback), and each group opens on who it is for and when ("For more general mental
+   health crises or if you can't reach the above services:"). He cut a saying after a colon and a sentence that
+   reassured past what was asked. My 988 paragraph, AI Low 56 in a pair, reads High unchanged in his order.
+
 When the text is a rewrite of another, also mark every detail, reason or line it adds that the text it rewrites and its
 section don't already hold (lesson romance-2026-11-22f: a blind rewrite added "my month with a bad knee", a month he never
 gave; his rule: "don't confabulate things about my life").
