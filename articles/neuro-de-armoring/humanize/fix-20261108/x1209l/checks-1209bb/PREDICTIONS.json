@@ -1,0 +1,24 @@
+[
+ {
+  "key": "L3",
+  "name": "Fixing ATP Signaling section as it stood (baseline)",
+  "lineage": "neuro-de-armoring/X1209L-ATP-BASE",
+  "scope": "section",
+  "words": 372,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "the AI windows in L2 sit on Strategy A's first two sentences, which are unchanged and read High in his whole check; label-led sentences ('Strategy A, the \"Crisis Mode\", is for when')",
+  "sha256": "2f0e47f4d4e398fd8c8f9bd265968eb0126392432c7120a01c26c87531152d45"
+ },
+ {
+  "key": "L4",
+  "name": "the section with V2 (the recommendation in its own sentence, 'I'd still try')",
+  "lineage": "neuro-de-armoring/X1209L-ATP-V2",
+  "scope": "section",
+  "words": 398,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "L2's new sentence read Medium as one long chain ('though not everyone feels it, so if ..., try ... before you write off')",
+  "sha256": "f63d81747451cdc3e901dd0e9f4e7b38ced920ff4769bfddc76999654cfe4541"
+ }
+]
