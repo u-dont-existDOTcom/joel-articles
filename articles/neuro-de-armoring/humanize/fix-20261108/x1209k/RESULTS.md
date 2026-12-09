@@ -17,7 +17,7 @@ recorded with every window's text ([record_whole.py](record_whole.py)).
 - **Rule [R-section-pictures](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/rules/TREE.md#r-section-pictures)**
   (branch 1.1, with R-contradictions-check), and lesson
   [neuro-2026-12-09i](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/docs/lessons/2026-12-09-1811-neuro.md),
-  on main at 18:3x UTC (pull request 745).
+  on main with pull request 749 (the first push, 745, left the shared files out: `lane_push.py` stages them only with `--add`).
 - **The six pictures, read against the article**: [PICTURES-X1209K.md](PICTURES-X1209K.md). Three updated in ChatGPT
   and in the post: the core map (four lines: the ethnobotanicals line said "legal", the electrolytes caution left out
   the blood pressure drugs, the DMSO line, and a quote put in Perry's mouth that the article doesn't), the Scenario A
