@@ -1,0 +1,293 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane); window texts shortened with '...' (the full texts are in texts/ and the history)",
+ "results": {
+  "LAG0": {
+   "uuid": "fb990cf8-d8f2-46fa-aa8d-ab6047136b56",
+   "at": "2026-12-09T13:58:30Z",
+   "headline": "Human Written",
+   "ai": 3.03e-14,
+   "words": 547,
+   "windows": [
+    [
+     "Human",
+     "High",
+     343,
+     "The Fix (The Unlock): DeltaFosB does fade ... my Altered States Guide."
+    ],
+    [
+     "Human",
+     "Medium",
+     60,
+     "#### The \"Lagging\" System ... The Problem: Part of \"Brain Fog\" may be a fuel problem. ... The Fix: If your brain is burning less sugar, give it ketones, which it can consume instead."
+    ],
+    [
+     "Human",
+     "High",
+     144,
+     "Ketones work even when ... the human brain."
+    ]
+   ]
+  },
+  "LAG1": {
+   "uuid": "07877fea-eaff-4392-add2-ab91edadef7f",
+   "at": "2026-12-09T13:58:41Z",
+   "headline": "AI Detected",
+   "ai": 0.1334,
+   "words": 564,
+   "windows": [
+    [
+     "Human",
+     "High",
+     343,
+     "The Fix (The Unlock): ... my Altered States Guide."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     60,
+     "#### The \"Lagging\" System ... The Problem: When your thinking feels slow and foggy, like a computer that's lagging, ... (Jeong, et al, 2019)."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     17,
+     "The Fix: If your brain is burning less sugar, give it ketones, which it can consume instead."
+    ],
+    [
+     "Human",
+     "High",
+     100,
+     "Ketones work even when ... than those on a low-fat diet."
+    ],
+    [
+     "Human",
+     "Medium",
+     11,
+     "Movement improved about the same on both (Phillips, et al, 2018)."
+    ],
+    [
+     "Human",
+     "Low",
+     33,
+     "And as for PQQ, ... the human brain."
+    ]
+   ]
+  },
+  "COL0": {
+   "uuid": "a34bd1c5-8cbe-4524-8fb3-df440e41d7fb",
+   "at": "2026-12-09T13:58:51Z",
+   "headline": "AI Detected",
+   "ai": 0.6411,
+   "words": 371,
+   "windows": [
+    [
+     "Human",
+     "Low",
+     88,
+     "#### The \"Save Button\" ... and the memory flashes back less often."
+    ],
+    [
+     "Human",
+     "Medium",
+     25,
+     "In the lab, a reminder of a day-old memory followed by Tetris ... (James, et al, 2015)."
+    ],
+    [
+     "Human",
+     "Low",
+     23,
+     "Tetris needs a phone or an app, so ... \"Color-Path Connect\" method instead."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     35,
+     "It hasn't been tested the way Tetris has, but it's built on the same idea, because ..."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     36,
+     "Counting and word games are tempting ... (Holmes, et al, 2010)."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     88,
+     "How to play: As soon as your heart rate is back down ... the \"saving\" described just above."
+    ],
+    [
+     "AI-Generated",
+     "Medium",
+     40,
+     "## Part 2: Reducing Anxiety & Depression ... Before ketones and before D-Serine, deal with cortisol directly, ..."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     36,
+     "The most useful nutrient I've found for that is Phosphatidylserine (PS), ..."
+    ]
+   ]
+  },
+  "COL1": {
+   "uuid": "f85f7ca6-aa1a-461d-abc9-4a5e91c59364",
+   "at": "2026-12-09T13:59:02Z",
+   "headline": "AI Detected",
+   "ai": 0.7408,
+   "words": 402,
+   "windows": [
+    [
+     "AI-Generated",
+     "Low",
+     40,
+     "#### The \"Save Button\" ... The Problem: What's so bad about a flashback ..."
+    ],
+    [
+     "Human",
+     "Low",
+     48,
+     "The Fix (\"The Jammer\"): Memories require visual processing power ..."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     25,
+     "In the lab, a reminder of a day-old memory followed by Tetris ..."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     64,
+     "You won't always have Tetris on hand ... It's an untested cousin of Tetris: ..."
+    ],
+    [
+     "AI-Generated",
+     "Medium",
+     36,
+     "Counting and word games are tempting ..."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     98,
+     "How to play: Start once your heart rate is back down ... the way Tetris has you turn its blocks around."
+    ],
+    [
+     "AI-Generated",
+     "Medium",
+     15,
+     "Keep it up for 10–20 minutes (in the lab, people played Tetris for 12)."
+    ],
+    [
+     "Human",
+     "Low",
+     40,
+     "## Part 2: Reducing Anxiety & Depression ... Before ketones and before D-Serine ..."
+    ],
+    [
+     "AI-Generated",
+     "High",
+     36,
+     "The most useful nutrient I've found for that is Phosphatidylserine (PS), ..."
+    ]
+   ]
+  },
+  "STR0": {
+   "uuid": "a93fb178-52dc-4bf9-b26b-7097e50540ea",
+   "at": "2026-12-09T13:59:14Z",
+   "headline": "Human Written",
+   "ai": 4.79e-11,
+   "words": 477,
+   "windows": [
+    [
+     "Human",
+     "High",
+     217,
+     "Avoid mixing 5-HTP ... That's only three people, but it's part of much broader research."
+    ],
+    [
+     "Human",
+     "Medium",
+     68,
+     "There are two ketone strategies, and the one you use decides how you handle salt, ... standard low-sugar diet."
+    ],
+    [
+     "Human",
+     "High",
+     42,
+     "In trials, ketone esters ... increased mental clarity, though."
+    ],
+    [
+     "Human",
+     "Medium",
+     35,
+     "image 3 / For the repair weeks (Weeks 3–7 of the timeline) you switch to Strategy B, ... makes the ketones itself."
+    ],
+    [
+     "Human",
+     "High",
+     115,
+     "Your energy has to come from somewhere ... keto seasons."
+    ]
+   ]
+  },
+  "STR1": {
+   "uuid": "aa92689f-97c2-4cf3-bd99-b0339cb3dac6",
+   "at": "2026-12-09T13:59:26Z",
+   "headline": "Human Written",
+   "ai": 4.16e-15,
+   "words": 473,
+   "windows": [
+    [
+     "Human",
+     "High",
+     323,
+     "Avoid mixing 5-HTP ... In a case series (Calabrese, et al, 2024) ... You can get those ketones two ways ... increased mental clarity, though."
+    ],
+    [
+     "Human",
+     "Medium",
+     35,
+     "image 3 / For the repair weeks (Weeks 3–7 of the timeline) you switch to Strategy B, ... makes the ketones itself."
+    ],
+    [
+     "Human",
+     "High",
+     115,
+     "Your energy has to come from somewhere ... keto seasons."
+    ]
+   ]
+  },
+  "DSR0": {
+   "uuid": "e452531d-7907-4930-b3fe-95fa2a15b925",
+   "at": "2026-12-09T13:59:38Z",
+   "headline": "Human Written",
+   "ai": 1.25e-20,
+   "words": 312,
+   "windows": [
+    [
+     "Human",
+     "High",
+     312,
+     "Step 3: If the showers ... building blocks for myelin."
+    ]
+   ]
+  },
+  "DSR1": {
+   "uuid": "87d70123-e6d8-4cd2-9cd0-35c0b74c596a",
+   "at": "2026-12-09T13:59:46Z",
+   "headline": "Human Written",
+   "ai": 5.98e-22,
+   "words": 319,
+   "windows": [
+    [
+     "Human",
+     "High",
+     319,
+     "Step 3: If the showers ... building blocks for myelin."
+    ]
+   ]
+  }
+ }
+}
