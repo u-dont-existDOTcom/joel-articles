@@ -1,0 +1,59 @@
+{
+ "about": "The six post pictures replaced on 2026-12-09 (turn 132): old file -> the new picture's Substack upload, its bytes and SHA-256 (the same as the repo file), the block it sits in, and the ChatGPT chat it came from (his account). make_post.py takes each new picture's node from the old one's editor HTML with the file and bytes swapped.",
+ "replaced": {
+  "fcb02067-8041-4f0d-aaa5-8ccf8cd48531_1122x1402.png": {
+   "block": "B92",
+   "new_file": "db5c90f4-a7b7-43a8-ba56-db1ca56b2df6_1122x1402.png",
+   "new_url": "https://substack-post-media.s3.amazonaws.com/public/images/db5c90f4-a7b7-43a8-ba56-db1ca56b2df6_1122x1402.png",
+   "bytes": 2355114,
+   "sha256": "5a273900945b3eff46583cdb234629b121b65d86b18db94df094fcb81bd1f3e7",
+   "repo_file": "new-fcb02067.png",
+   "chatgpt_chat": "https://chatgpt.com/c/6b197bcc-5b54-83e9-a4e9-28d8b278ddcd"
+  },
+  "d463e09a-821b-4254-aa6b-0b1d770c3b80_1122x1402.png": {
+   "block": "B101",
+   "new_file": "0390bce0-70f6-49f7-a93d-a0d125e47d28_1122x1402.png",
+   "new_url": "https://substack-post-media.s3.amazonaws.com/public/images/0390bce0-70f6-49f7-a93d-a0d125e47d28_1122x1402.png",
+   "bytes": 2975646,
+   "sha256": "1644a6b580636f22f54e686b564965a256f52798087ac23a83e6f696c244153b",
+   "repo_file": "new-d463e09a.png",
+   "chatgpt_chat": "https://chatgpt.com/c/6b197c1a-7db0-83ea-be14-4b1dc18175d3"
+  },
+  "283c878b-0957-4893-a932-b6704c0e5442_1122x1402.png": {
+   "block": "B228",
+   "new_file": "7c4e8e70-be51-4a87-bcbb-0333e9b73de6_1122x1402.png",
+   "new_url": "https://substack-post-media.s3.amazonaws.com/public/images/7c4e8e70-be51-4a87-bcbb-0333e9b73de6_1122x1402.png",
+   "bytes": 2062308,
+   "sha256": "b326bbe024491a136b35ce605dfd84dc858e60d24b926e87bb0f407d714dc917",
+   "repo_file": "new-283c878b.png",
+   "chatgpt_chat": "https://chatgpt.com/c/6b197bc9-de50-83ea-b2df-64af5194c140"
+  },
+  "944bef30-ca59-415b-a2e8-809a29ac2ba6_1122x1402.png": {
+   "block": "B235",
+   "new_file": "a7d6ef9b-e5cd-4984-8a46-75be9f71c722_1122x1402.png",
+   "new_url": "https://substack-post-media.s3.amazonaws.com/public/images/a7d6ef9b-e5cd-4984-8a46-75be9f71c722_1122x1402.png",
+   "bytes": 3069869,
+   "sha256": "be9196c140ef158f6c07cc13eb503744b66f7bd766cc41a577b084de3c521390",
+   "repo_file": "new-944bef30.png",
+   "chatgpt_chat": "https://chatgpt.com/c/6b197ae6-f814-83ea-b1ec-0643c6af8fb3"
+  },
+  "82a089c6-bd6f-4fa8-86ec-a359a5905538_1122x1402.png": {
+   "block": "B322",
+   "new_file": "3c44341a-b37b-454e-be3f-a4c992d818ab_1122x1402.png",
+   "new_url": "https://substack-post-media.s3.amazonaws.com/public/images/3c44341a-b37b-454e-be3f-a4c992d818ab_1122x1402.png",
+   "bytes": 2876578,
+   "sha256": "1e2aa32d38ee754407dd4f87d497bc82b9f6d08079dfd438f8f072086ee81947",
+   "repo_file": "new-82a089c6.png",
+   "chatgpt_chat": "https://chatgpt.com/c/6b197b50-5cfc-83ea-b8fe-3b414a6e6a77"
+  },
+  "287aef23-c49e-4977-a360-504aa2b632e4_1122x1402.png": {
+   "block": "B421",
+   "new_file": "a4922bdf-bff7-4f0f-8a69-03f970894177_1122x1402.png",
+   "new_url": "https://substack-post-media.s3.amazonaws.com/public/images/a4922bdf-bff7-4f0f-8a69-03f970894177_1122x1402.png",
+   "bytes": 2957929,
+   "sha256": "c574141d3380442c6176b6b13b7bdc419172d37416190e833bdcdf17e885cdc5",
+   "repo_file": "new-287aef23.png",
+   "chatgpt_chat": "https://chatgpt.com/c/6b197b61-e024-83ea-862a-38e0ec740c24"
+  }
+ }
+}

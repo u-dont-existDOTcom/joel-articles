@@ -5,7 +5,7 @@ to finish". This is that list for this lane, kept the way [the contents lane kee
 a promise goes on it the turn it is made, by him or by me, in the words it was made in. Every turn, before the reply, each
 open one is read again: done (with where to see it), still open (with the next step), or dropped (only on his word).
 
-Last read through: 2026-12-09, at the end of turn 131.
+Last read through: 2026-12-09, at the end of turn 132.
 
 ## Open
 

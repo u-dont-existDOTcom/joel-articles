@@ -10,7 +10,7 @@
 
 # When to Get Outside Help
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/fcb02067-8041-4f0d-aaa5-8ccf8cd48531_1122x1402.png)
+![](https://substack-post-media.s3.amazonaws.com/public/images/db5c90f4-a7b7-43a8-ba56-db1ca56b2df6_1122x1402.png)
 
 ## Call Medics For:
 
@@ -74,7 +74,7 @@ I'd [calm and stabilize the trip](#§too-intense-stabilizers) right where they a
 
 In an emergency room, a scared and psychotic-feeling person will often get a benzodiazepine. Don't count on it helping with psychosis, since in some people it brings on a paradoxical reaction, with more agitation or fear. Antipsychotics may work better for psychosis, but they carry their own risks and interactions. The staff also often have no idea what was taken, if anything, so if you do end up there, tell them.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d463e09a-821b-4254-aa6b-0b1d770c3b80_1122x1402.png)
+![](https://substack-post-media.s3.amazonaws.com/public/images/0390bce0-70f6-49f7-a93d-a0d125e47d28_1122x1402.png)
 
 ## "My Brain Feels Damaged"
 
@@ -448,7 +448,7 @@ Other forms of vitamin B3 seem less reliable than niacin for relaxation. Niacina
 
 # Tripsitting Yourself or Others
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/283c878b-0957-4893-a932-b6704c0e5442_1122x1402.png)
+![](https://substack-post-media.s3.amazonaws.com/public/images/7c4e8e70-be51-4a87-bcbb-0333e9b73de6_1122x1402.png)
 
 [YouTube video 1aBjoARwlOY](https://www.youtube.com/watch?v=1aBjoARwlOY)
 
@@ -462,7 +462,7 @@ I wrote this both for the one tripping and for the one sitting with them, and if
 
 ## The First Five Minutes
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/944bef30-ca59-415b-a2e8-809a29ac2ba6_1122x1402.png)
+![](https://substack-post-media.s3.amazonaws.com/public/images/a7d6ef9b-e5cd-4984-8a46-75be9f71c722_1122x1402.png)
 
 Anything that could let someone hurt themselves in the next five minutes takes priority, so get the car keys out of reach and turn the stove off, and move them away from roads and balconies, or pools of water for that matter. Letting them move around is fine, and pacing can help, but keep them from taking more of any substance or getting into confrontations. And if they want to leave, have someone go with them. Put any weapons away and keep the person away from crowds and strangers. If they want to post their big revelation about the universe, or message an ex, take the phone.
 
@@ -584,7 +584,7 @@ When you're in an intense altered state, whatever you just saw can feel urgent, 
 
 That goes double for anything that would harm someone (including yourself), or that the other person hasn't consented to.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/82a089c6-bd6f-4fa8-86ec-a359a5905538_1122x1402.png)
+![](https://substack-post-media.s3.amazonaws.com/public/images/3c44341a-b37b-454e-be3f-a4c992d818ab_1122x1402.png)
 
 ## If the Trip Feels Amazing
 
@@ -816,7 +816,7 @@ It's tempting to go back in after a rough night and fix it with another ceremony
 
 Sometimes the blockage was medical or environmental rather than psychological. Sometimes there's a change in one's outward life that's needed in addition to inner change.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/287aef23-c49e-4977-a360-504aa2b632e4_1122x1402.png)
+![](https://substack-post-media.s3.amazonaws.com/public/images/a4922bdf-bff7-4f0f-8a69-03f970894177_1122x1402.png)
 
 ## Lingering Symptoms?
 
