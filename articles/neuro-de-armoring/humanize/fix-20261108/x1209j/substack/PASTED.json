@@ -1,0 +1,18 @@
+{
+ "at": "2026-12-09T17:22:49Z",
+ "commit": "a2671fceb5ce4c1c88d23c9680a6d7f33ba1b822",
+ "why": "Joel, 2026-12-09 17:13 UTC: \"yes\" to updating his post after a free whole-article check. The whole article as it stands (HUMANIZED-SO-FAR.md c107a9cd), checked free by his extension; prediction ND1209-whole#1329.",
+ "how": "the same draft as 4 and 6 November (223532178), in the desktop app's built-in browser where his Substack is signed in: title checked, body cleared with real keystrokes (ctrl+a, Delete) and checked empty, the payload fetched from raw.githubusercontent.com at the commit and its SHA-256 checked, pasted by this folder's paste_payload_lane.js; saved, unpublished; the secret link made (substack_secret_link.js's checks, cache key nd-whole-20261209-1725) and its rendered text checked (substack_rendered_check.js).",
+ "first_paste": "17:18 UTC, payload 69c55c7b (commit 01a8f4f3), still carried the editor's placeholder line for the video (\"Double click to interact with video\"), which the 6 November record said the next payload should leave out; make_payload.py now drops it (EDITOR_STRINGS) and the draft was cleared and pasted again. That link was never given out.",
+ "A": {
+  "title": "Neuro de-armoring, draft A (temp, delete after)",
+  "editor": "https://ibogaqueen.substack.com/publish/post/223532178",
+  "payload_sha256": "4033165015979ef805c7f317822d58a6352847c02a89b331c841f0d084b1be02",
+  "editor_words": 10195,
+  "words_match": true,
+  "rendered_check": "134 lines, 58,792 characters, SHA-256 535c9bc0..., equal to the payload's text (substack_check_text.py) with his line break in the dynorphin paragraph read as a space, as Substack renders it (whole/TEXT-RENDERED.txt, 10,079 words)"
+ },
+ "pangram": "his extension, on the secret link given to him in chat at 17:26 UTC; result not in yet",
+ "secret_links": "not recorded: anyone with one can read the draft",
+ "delete": "his to delete once the result is recorded (E204)"
+}

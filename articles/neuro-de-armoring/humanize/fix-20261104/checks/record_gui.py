@@ -44,6 +44,16 @@ def main():
                                                      'detector': got['detector'], 'at': r['at']})
         # windows as dicts, with each window's text (2026-11-23: as strings, apply_gate.py and the near-miss rule in
         # pangram_ledger.py read no windows at all, and the 5-HTP warning's Human High check was refused)
+        # 2026-12-09 (x1209j): a window read back as [label, confidence, words, start, end] (the history's indices, to keep
+        # the readback short) takes its text from the checked text itself, DIR/texts/KEY.txt, each paragraph break as one
+        # newline, as Pangram counts them; a window recorded without its text left the whole-article gate blind to the
+        # windows a later check had cleared (x1209j/whole/correct_windows.py)
+        src = D / 'texts' / (p['key'] + '.txt')
+        one = src.read_text(encoding='utf-8').replace('\n\n', '\n') if src.exists() else None
+        for w in r['windows']:
+            if len(w) == 5 and isinstance(w[3], int):
+                assert one is not None, ('no text to slice for', p['key'])
+                w[3:] = [one[w[3]:w[4]]]
         rec['windows'] = [{'label': w[0].replace('AI-Generated', 'AI'), 'confidence': w[1], 'words': w[2], 'text': w[3]}
                           for w in r['windows']]
         out.append(rec)
