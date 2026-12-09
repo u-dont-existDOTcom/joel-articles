@@ -1,0 +1,27 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "articles/neuro-de-armoring/humanize/fix-20261108/x1209h/read-1209ak-REWRITE.md",
+ "coverage": [
+  "bb1a14ee4a95ccb8",
+  "ee86dbb21ce36495"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "bb1a14ee4a95ccb8"
+   ],
+   "now": "I haven't seen this game tested in a lab, but it should work the same way Tetris does",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "kept",
+   "the untested point was already in the approved text; said in the first person the way his own UMP fix says a source; named to him in the turn's report so he can change it if he'd rather not say it as his",
+   "1"
+  ]
+ }
+}
