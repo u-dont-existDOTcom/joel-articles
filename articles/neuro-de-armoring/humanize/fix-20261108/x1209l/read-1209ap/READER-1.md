@@ -1,0 +1,3 @@
+Read sentence by sentence beside the published text. Every point the published lines made is still there: you choose between two fuel strategies, the choice sets your electrolytes ("opposites when it comes to salt", with the pointer to Electrolytes), and Strategy A means a standard low-sugar diet with BHB salts drunk to clear the fog. NOW adds why the salts in a crisis (the diet takes a few days), the trial and review evidence, and his recommendation with its reason; each follows from the sentence before it. The last sentence is long (it holds the reason and the recommendation) but reads straight through, with no "it" or "this" left unclear. No place where NOW is harder to follow than PUBLISHED.
+
+TOTAL: 0
