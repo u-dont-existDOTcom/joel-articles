@@ -1,0 +1,24 @@
+[
+ {
+  "key": "B3",
+  "name": "s12 with Scenario B in his Scenario A shape (B3)",
+  "lineage": "neuro-de-armoring/X1209I-SB-B3",
+  "scope": "section",
+  "words": 977,
+  "call": "Human",
+  "chance": 0.65,
+  "why": "his Scenario A's shape: the Symptoms line ends on what they come from, no Mechanism label",
+  "sha256": "5dfa03867a71e739ef2870c875a2cbf851fd897065996e99be236e972a00491e"
+ },
+ {
+  "key": "B4",
+  "name": "s12 with Scenario B in his Scenario A shape (B4)",
+  "lineage": "neuro-de-armoring/X1209I-SB-B4",
+  "scope": "section",
+  "words": 976,
+  "call": "Human",
+  "chance": 0.65,
+  "why": "his Scenario A's shape: the Symptoms line ends on what they come from, no Mechanism label",
+  "sha256": "5a9db4848d43e8d7fb5a24c19ffdb3b7f0db946e04f630fb97b40a0632a07164"
+ }
+]
