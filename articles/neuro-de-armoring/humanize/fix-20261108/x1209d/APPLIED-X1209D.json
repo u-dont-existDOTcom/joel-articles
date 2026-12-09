@@ -1,0 +1,18 @@
+{
+ "about": "Round x1209d into HUMANIZED-SO-FAR.md: card W-AGM-NUMB, approved by him at 2026-12-09 12:41 UTC (pasted in chat at 12:42,\nx1209d/ANSWERS-X1209D-20261209-1242.json): his agmatine numbness paragraph as my tested try T9 (the boundary part with it,\nd0abcb87: Human 0% AI, one Human High window of 592 words).",
+ "runs": [
+  {
+   "applied": [
+    {
+     "key": "AGM-NUMB",
+     "old": "Agmatine can leave some folks flat and numb, according to reports online (although in the human studies we've only seen stomach problems), so stop it right away if you notice you're flatter or more depressed than before you started. I wouldn't push through that signal, because a few people say the numbness hung on for weeks after they quit, so it's not like one of those side effects that you'd only feel at first. Also stop if agmatine winds you up instead (more irritable, can't sleep), or you get dizziness, palpitations, nausea, loose stools or stronger cravings.",
+     "new": "Agmatine can leave some folks emotionally flat and numb, according to reports online (although in the human studies we've only seen stomach problems), so stop it right away if you notice you're flatter or more depressed than before you started. You might expect the numbness to pass once your body gets used to agmatine, as a lot of side effects do, but I wouldn't push through it, because a few people say it hung on for weeks after they stopped taking agmatine. Also stop if agmatine winds you up instead (more irritable, can't sleep), or you get dizziness (it can lower your blood pressure), palpitations, nausea, loose stools or stronger cravings.",
+     "his": "his paragraph (x1123c); card W-AGM-NUMB approved"
+    }
+   ],
+   "before_sha256": "578a3441dcc9b1551b0c48485cb106439662051e7f4ac70df4d54c11869d25b4",
+   "after_sha256": "efb2da08c7b33b24df1cac516c812fd9e724250147db1270fac51f277be0bf8c",
+   "compare_gate": "PASS"
+  }
+ ]
+}

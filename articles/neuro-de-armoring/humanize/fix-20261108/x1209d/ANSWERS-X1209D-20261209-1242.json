@@ -1,0 +1,10 @@
+{
+ "format": "joel-suggestion-review-answers-v1",
+ "review_id": "neuro-de-armoring-cards-20261209-x1209d",
+ "git_file": "articles/neuro-de-armoring/humanize/fix-20261108/x1209d/REVIEW-X1209D.html",
+ "article": {"file": "articles/neuro-de-armoring/humanize/HUMANIZED-SO-FAR.md", "sha256": "578a3441dcc9b1551b0c48485cb106439662051e7f4ac70df4d54c11869d25b4"},
+ "exported_at": "2026-12-09T12:42:07.086Z",
+ "counts": {"approved": 1, "rejected": 0, "revise": 0, "pending": 0},
+ "items": [{"id": "W-AGM-NUMB", "status": "approved", "your_version": "", "comment": "", "history": [{"from": "pending", "to": "approved", "at": "2026-12-09T12:41:59.410Z"}], "updated": "2026-12-09T12:41:59.411Z"}],
+ "note": "his answer, pasted in chat at 12:42 UTC; the card's my_version is texts_x1209d.TRIES['T9']"
+}
