@@ -1,0 +1,24 @@
+[
+ {
+  "part": 1,
+  "blocks": [
+   0,
+   68
+  ],
+  "words": 5075,
+  "part_file": "articles/neuro-de-armoring/humanize/fix-20261108/x1209h/sense-read/parts/PART-1.md",
+  "read_file": "articles/neuro-de-armoring/humanize/fix-20261108/x1209h/sense-read/reads/READ-1.json",
+  "task": "Read articles/neuro-de-armoring/humanize/fix-20261108/x1209h/sense-read/BRIEF.md, then articles/neuro-de-armoring/humanize/fix-20261108/x1209h/sense-read/parts/PART-1.md, and write articles/neuro-de-armoring/humanize/fix-20261108/x1209h/sense-read/reads/READ-1.json as the brief says."
+ },
+ {
+  "part": 2,
+  "blocks": [
+   69,
+   167
+  ],
+  "words": 5123,
+  "part_file": "articles/neuro-de-armoring/humanize/fix-20261108/x1209h/sense-read/parts/PART-2.md",
+  "read_file": "articles/neuro-de-armoring/humanize/fix-20261108/x1209h/sense-read/reads/READ-2.json",
+  "task": "Read articles/neuro-de-armoring/humanize/fix-20261108/x1209h/sense-read/BRIEF.md, then articles/neuro-de-armoring/humanize/fix-20261108/x1209h/sense-read/parts/PART-2.md, and write articles/neuro-de-armoring/humanize/fix-20261108/x1209h/sense-read/reads/READ-2.json as the brief says."
+ }
+]

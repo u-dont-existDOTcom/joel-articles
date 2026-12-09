@@ -1,0 +1,462 @@
+[
+ {
+  "block": 10,
+  "text": "or take a blood pressure drug that holds on to potassium",
+  "kind": "meaningless",
+  "what": "The drug doesn't hold on to potassium; it makes your body hold on to it (the kidneys keep it), which is why potassium builds up.",
+  "fix": "or take a blood pressure drug that makes your body hold on to potassium",
+  "confidence": "likely",
+  "readers": [
+   1
+  ],
+  "reports": [
+   {
+    "reader": 1,
+    "kind": "meaningless",
+    "what": "The drug doesn't hold on to potassium; it makes your body hold on to it (the kidneys keep it), which is why potassium builds up.",
+    "fix": "or take a blood pressure drug that makes your body hold on to potassium",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 13,
+  "text": "Nicholas Epley, *Mindwise*, calls this",
+  "kind": "broken",
+  "what": "The book title stands as an appositive to Epley, as if Mindwise were another name for him; an \"in\" is missing.",
+  "fix": "Nicholas Epley, in *Mindwise*, calls this",
+  "confidence": "likely",
+  "readers": [
+   1
+  ],
+  "reports": [
+   {
+    "reader": 1,
+    "kind": "broken",
+    "what": "The book title stands as an appositive to Epley, as if Mindwise were another name for him; an \"in\" is missing.",
+    "fix": "Nicholas Epley, in *Mindwise*, calls this",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 15,
+  "text": "from SSRIs and finasteride users",
+  "kind": "broken",
+  "what": "The pair mixes drugs (SSRIs) with people (finasteride users); the phenomenon is known from users of both.",
+  "fix": "from SSRI and finasteride users",
+  "confidence": "likely",
+  "readers": [
+   1
+  ],
+  "reports": [
+   {
+    "reader": 1,
+    "kind": "broken",
+    "what": "The pair mixes drugs (SSRIs) with people (finasteride users); the phenomenon is known from users of both.",
+    "fix": "from SSRI and finasteride users",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 22,
+  "text": "One reason to think about, is that",
+  "kind": "slip",
+  "what": "A stray comma splits the subject from its verb.",
+  "fix": "One reason to think about is that",
+  "confidence": "likely",
+  "readers": [
+   1
+  ],
+  "reports": [
+   {
+    "reader": 1,
+    "kind": "slip",
+    "what": "A stray comma splits the subject from its verb.",
+    "fix": "One reason to think about is that",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 27,
+  "text": "so it's a vicious cycle as both create the other",
+  "kind": "broken",
+  "what": "\"both create the other\" doesn't parse; a two-way cycle is \"each creates the other\".",
+  "fix": "so it's a vicious cycle as each creates the other",
+  "confidence": "likely",
+  "readers": [
+   1
+  ],
+  "reports": [
+   {
+    "reader": 1,
+    "kind": "broken",
+    "what": "\"both create the other\" doesn't parse; a two-way cycle is \"each creates the other\".",
+    "fix": "so it's a vicious cycle as each creates the other",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 38,
+  "text": "When glutamate floods into the neuron, it jams open",
+  "kind": "wrong-word",
+  "what": "Glutamate doesn't go into the neuron; it floods the synapse and opens the NMDA doors from outside, and it is calcium that floods in, as the same sentence says.",
+  "fix": "When glutamate floods the synapse, it jams open",
+  "confidence": "likely",
+  "readers": [
+   1
+  ],
+  "reports": [
+   {
+    "reader": 1,
+    "kind": "wrong-word",
+    "what": "Glutamate doesn't go into the neuron; it floods the synapse and opens the NMDA doors from outside, and it is calcium that floods in, as the same sentence says.",
+    "fix": "When glutamate floods the synapse, it jams open",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 38,
+  "text": "and anxious behaviour drops in animals",
+  "kind": "slip",
+  "what": "British spelling \"behaviour\" where the article spells it \"behaviors\" elsewhere (blocks 22 and 23).",
+  "fix": "and anxious behavior drops in animals",
+  "confidence": "likely",
+  "readers": [
+   1
+  ],
+  "reports": [
+   {
+    "reader": 1,
+    "kind": "slip",
+    "what": "British spelling \"behaviour\" where the article spells it \"behaviors\" elsewhere (blocks 22 and 23).",
+    "fix": "and anxious behavior drops in animals",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 40,
+  "text": "DCS slightly improved outcomes to exposure therapy",
+  "kind": "wrong-word",
+  "what": "Wrong preposition: the trials improved the outcomes of exposure therapy, not outcomes \"to\" it.",
+  "fix": "DCS slightly improved outcomes of exposure therapy",
+  "confidence": "likely",
+  "readers": [
+   1
+  ],
+  "reports": [
+   {
+    "reader": 1,
+    "kind": "wrong-word",
+    "what": "Wrong preposition: the trials improved the outcomes of exposure therapy, not outcomes \"to\" it.",
+    "fix": "DCS slightly improved outcomes of exposure therapy",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 47,
+  "text": "in a vicious cycle. (Nestler, 2008;",
+  "kind": "slip",
+  "what": "The full stop comes before the citation, leaving the citation outside any sentence with a second full stop after it.",
+  "fix": "in a vicious cycle (Nestler, 2008;",
+  "confidence": "likely",
+  "readers": [
+   1
+  ],
+  "reports": [
+   {
+    "reader": 1,
+    "kind": "slip",
+    "what": "The full stop comes before the citation, leaving the citation outside any sentence with a second full stop after it.",
+    "fix": "in a vicious cycle (Nestler, 2008;",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 47,
+  "text": "in order to protect from trauma's Glutamate Storm",
+  "kind": "broken",
+  "what": "\"protect\" has no object: the brain protects itself (or you) from the storm.",
+  "fix": "in order to protect itself from trauma's Glutamate Storm",
+  "confidence": "likely",
+  "readers": [
+   1
+  ],
+  "reports": [
+   {
+    "reader": 1,
+    "kind": "broken",
+    "what": "\"protect\" has no object: the brain protects itself (or you) from the storm.",
+    "fix": "in order to protect itself from trauma's Glutamate Storm",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 48,
+  "text": "If you have tried SSRIs (antidepressants) and failed, you are not crazy",
+  "kind": "wrong-word",
+  "what": "\"and failed\" makes the reader the one who failed, the opposite of the label's point that the meds failed you.",
+  "fix": "If you have tried SSRIs (antidepressants) and they failed, you are not crazy",
+  "confidence": "likely",
+  "readers": [
+   1
+  ],
+  "reports": [
+   {
+    "reader": 1,
+    "kind": "wrong-word",
+    "what": "\"and failed\" makes the reader the one who failed, the opposite of the label's point that the meds failed you.",
+    "fix": "If you have tried SSRIs (antidepressants) and they failed, you are not crazy",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 48,
+  "text": "Why Standard Meds Failed You If you have tried",
+  "kind": "slip",
+  "what": "The run-in label has no colon, unlike every other run-in label (\"The Problem:\", \"The Fix:\"), so it runs straight into the sentence.",
+  "fix": "Why Standard Meds Failed You: If you have tried",
+  "confidence": "likely",
+  "readers": [
+   1
+  ],
+  "reports": [
+   {
+    "reader": 1,
+    "kind": "slip",
+    "what": "The run-in label has no colon, unlike every other run-in label (\"The Problem:\", \"The Fix:\"), so it runs straight into the sentence.",
+    "fix": "Why Standard Meds Failed You: If you have tried",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 52,
+  "text": "Each psychedelic, and even each mushroom strain seems",
+  "kind": "slip",
+  "what": "The aside opened by a comma is never closed, so \"strain seems\" runs together.",
+  "fix": "Each psychedelic, and even each mushroom strain, seems",
+  "confidence": "likely",
+  "readers": [
+   1
+  ],
+  "reports": [
+   {
+    "reader": 1,
+    "kind": "slip",
+    "what": "The aside opened by a comma is never closed, so \"strain seems\" runs together.",
+    "fix": "Each psychedelic, and even each mushroom strain, seems",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 58,
+  "text": "Memories require visual processing power to be restored.",
+  "kind": "wrong-word",
+  "what": "The point is that a recalled memory is saved again (\"re-stored\", as the \"save\" metaphor says), not repaired or brought back, which is what \"restored\" says.",
+  "fix": "Memories require visual processing power to be re-stored.",
+  "confidence": "likely",
+  "readers": [
+   1
+  ],
+  "reports": [
+   {
+    "reader": 1,
+    "kind": "wrong-word",
+    "what": "The point is that a recalled memory is saved again (\"re-stored\", as the \"save\" metaphor says), not repaired or brought back, which is what \"restored\" says.",
+    "fix": "Memories require visual processing power to be re-stored.",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 64,
+  "text": "nothing else in this protocol here helped him",
+  "kind": "broken",
+  "what": "\"this\" and \"here\" do the same job twice.",
+  "fix": "nothing else in this protocol helped him",
+  "confidence": "likely",
+  "readers": [
+   1
+  ],
+  "reports": [
+   {
+    "reader": 1,
+    "kind": "broken",
+    "what": "\"this\" and \"here\" do the same job twice.",
+    "fix": "nothing else in this protocol helped him",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 101,
+  "text": "NAC (N-acetylcysteine) helps glutamate storms by turning down",
+  "kind": "broken",
+  "what": "Literally NAC \"helps\" the storms (makes them worse); \"with\" is missing, or the verb should be one like \"calms\".",
+  "fix": "NAC (N-acetylcysteine) helps with glutamate storms by turning down",
+  "confidence": "likely",
+  "readers": [
+   2
+  ],
+  "reports": [
+   {
+    "reader": 2,
+    "kind": "broken",
+    "what": "Literally NAC \"helps\" the storms (makes them worse); \"with\" is missing, or the verb should be one like \"calms\".",
+    "fix": "NAC (N-acetylcysteine) helps with glutamate storms by turning down",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 106,
+  "text": "and I can't say to take it with them or not",
+  "kind": "broken",
+  "what": "\"whether\" is missing, so the sentence reads as if he can't tell you to take it.",
+  "fix": "and I can't say whether to take it with them or not",
+  "confidence": "likely",
+  "readers": [
+   2
+  ],
+  "reports": [
+   {
+    "reader": 2,
+    "kind": "broken",
+    "what": "\"whether\" is missing, so the sentence reads as if he can't tell you to take it.",
+    "fix": "and I can't say whether to take it with them or not",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 112,
+  "text": "my brain feels crystal clean and super blissed out",
+  "kind": "wrong-word",
+  "what": "The idiom is \"crystal clear\"; \"crystal clean\" reads like the eye filling in the wrong word, unless he means \"clean\" on purpose.",
+  "fix": "my brain feels crystal clear and super blissed out",
+  "confidence": "likely",
+  "readers": [
+   2
+  ],
+  "reports": [
+   {
+    "reader": 2,
+    "kind": "wrong-word",
+    "what": "The idiom is \"crystal clear\"; \"crystal clean\" reads like the eye filling in the wrong word, unless he means \"clean\" on purpose.",
+    "fix": "my brain feels crystal clear and super blissed out",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 122,
+  "text": "and then use his visual distraction approach to jam the brain's reconsolidation process",
+  "kind": "slip",
+  "what": "\"his\" credits the Tetris-style visual distraction method to Perry, whose approach is the rhythm and brainstem regulation one; the Tetris method is usually credited to Emily Holmes's group, so check this against the \"Save Button\" section and use \"a\" if Perry isn't its source.",
+  "fix": "and then use a visual distraction approach to jam the brain's reconsolidation process",
+  "confidence": "likely",
+  "readers": [
+   2
+  ],
+  "reports": [
+   {
+    "reader": 2,
+    "kind": "slip",
+    "what": "\"his\" credits the Tetris-style visual distraction method to Perry, whose approach is the rhythm and brainstem regulation one; the Tetris method is usually credited to Emily Holmes's group, so check this against the \"Save Button\" section and use \"a\" if Perry isn't its source.",
+    "fix": "and then use a visual distraction approach to jam the brain's reconsolidation process",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 128,
+  "text": "Symptoms: Confusion, Disassociation, Low Energy",
+  "kind": "slip",
+  "what": "The clinical term is \"dissociation\", which the article itself uses (\"dissociated\" in block 105); \"disassociation\" means separating things, not the symptom.",
+  "fix": "Symptoms: Confusion, Dissociation, Low Energy",
+  "confidence": "likely",
+  "readers": [
+   2
+  ],
+  "reports": [
+   {
+    "reader": 2,
+    "kind": "slip",
+    "what": "The clinical term is \"dissociation\", which the article itself uses (\"dissociated\" in block 105); \"disassociation\" means separating things, not the symptom.",
+    "fix": "Symptoms: Confusion, Dissociation, Low Energy",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 140,
+  "text": "Again, all d-serine is doing is making it easier",
+  "kind": "slip",
+  "what": "Same lowercase \"d-serine\" as earlier in the block.",
+  "fix": "Again, all D-serine is doing is making it easier",
+  "confidence": "likely",
+  "readers": [
+   2
+  ],
+  "reports": [
+   {
+    "reader": 2,
+    "kind": "slip",
+    "what": "Same lowercase \"d-serine\" as earlier in the block.",
+    "fix": "Again, all D-serine is doing is making it easier",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 140,
+  "text": "Some studies suggested that DCS (and maybe d-serine) is more effective",
+  "kind": "slip",
+  "what": "Lowercase \"d-serine\" where the article everywhere else writes \"D-serine\" (the D is the isomer's name, not a lowercase letter).",
+  "fix": "Some studies suggested that DCS (and maybe D-serine) is more effective",
+  "confidence": "likely",
+  "readers": [
+   2
+  ],
+  "reports": [
+   {
+    "reader": 2,
+    "kind": "slip",
+    "what": "Lowercase \"d-serine\" where the article everywhere else writes \"D-serine\" (the D is the isomer's name, not a lowercase letter).",
+    "fix": "Some studies suggested that DCS (and maybe D-serine) is more effective",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 146,
+  "text": "many people find hot baths especially good for anxiety (especially with Epsom salt)",
+  "kind": "broken",
+  "what": "\"especially\" is used twice in a row in one sentence where it was meant once.",
+  "fix": "many people find hot baths good for anxiety, especially with Epsom salt",
+  "confidence": "likely",
+  "readers": [
+   2
+  ],
+  "reports": [
+   {
+    "reader": 2,
+    "kind": "broken",
+    "what": "\"especially\" is used twice in a row in one sentence where it was meant once.",
+    "fix": "many people find hot baths good for anxiety, especially with Epsom salt",
+    "confidence": "likely"
+   }
+  ]
+ }
+]
