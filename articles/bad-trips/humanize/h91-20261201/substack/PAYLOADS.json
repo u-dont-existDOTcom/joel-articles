@@ -1,6 +1,6 @@
 {
  "source": "articles/bad-trips/GUIDE-SO-FAR.md",
- "source_sha256": "560f266d8bf83f047005a73513e3b6b07385597e69b14164e7073eba4e2d3fe5",
+ "source_sha256": "c004440c2d60ea1f7b51967e71f2d030b08180a288a7120b17786a77ccb1d403",
  "parts": [
   {
    "part": "A",
@@ -24,6 +24,18 @@
    "payload_sha256": "0bb7e9d2b40446304c36691410106c89e9d3fe7eb844a0489a160b5960f666d4",
    "words_sha256": "2e45a8b7d3b55c5c8091d97475e6199d27084a0955018635a0db73035ee80983",
    "swaps": "SWAPS-B.json"
+  },
+  {
+   "part": "C",
+   "title": "Bad trips guide, draft C (temp, delete after)",
+   "payload": "PAYLOAD-C.html",
+   "text": "TEXT-C.txt",
+   "chars": 97463,
+   "words": 17002,
+   "blocks": 323,
+   "payload_sha256": "38038daa858180b771b2918014d978a35179fff9c919a85c59622e4514a2c286",
+   "words_sha256": "092508604b8dc4f69fa1cdc8580c615cf801cd20504721ac3f90cc54c81e1169",
+   "swaps": "SWAPS-C.json"
   }
  ]
 }

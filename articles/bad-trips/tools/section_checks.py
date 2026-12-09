@@ -56,8 +56,12 @@ def results():
 
 
 def norm_sha(text):
-    """SHA-256 of a text with spaces at line ends and at its ends taken off: how his checks are matched."""
-    return hashlib.sha256('\n'.join(x.rstrip() for x in text.strip().split('\n')).encode('utf-8')).hexdigest()
+    """SHA-256 of a text's plain words, markup and spaces at line ends taken off: how his checks are matched. He checks
+    plain text from the page; the guide has links and bold (his Who to Contact, 2026-12-09)."""
+    sys.path.insert(0, str(ART.parents[1] / 'articles' / 'intentional-communities' / 'candidate' / 'fix-20261014'))
+    from ptext import plain
+    t = plain(text).replace('**', '')
+    return hashlib.sha256(' '.join(t.split()).encode('utf-8')).hexdigest()
 
 
 def his_checks():
