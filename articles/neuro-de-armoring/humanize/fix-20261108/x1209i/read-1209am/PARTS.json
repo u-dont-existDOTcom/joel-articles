@@ -1,0 +1,22 @@
+{
+ "rewrite": "articles/neuro-de-armoring/humanize/fix-20261108/x1209i/read-1209am-REWRITE.md",
+ "original": "articles/neuro-de-armoring/humanize/fix-20261108/x1209i/read-1209am-ORIGINAL.md",
+ "parts": [
+  {
+   "part": 1,
+   "rewrite_words": 304,
+   "original_words": 248,
+   "first": "The Glutamate Shield: sulforaphane and sprouts",
+   "last": "Scenario A: the Fix",
+   "rewrite_blocks": [
+    0,
+    5
+   ],
+   "coverage": [
+    "81ce7a5ad4b2844e",
+    "f89f3a400f39f533",
+    "5f8334d98ad7a3d5"
+   ]
+  }
+ ]
+}
