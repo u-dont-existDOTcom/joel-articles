@@ -1,0 +1,43 @@
+{
+ "about": "Each turn's mailbox check (tools/humanization/lane_mailbox.py; AGENTS.md, \"Suggested fixes from other projects\"). Newest last.",
+ "places": {
+  "uda-lane": "this repository's lane in universal-dev-architecture (suggested-fixes/joel-articles/), against docs/suggested-fixes-ledger.md",
+  "repo": "new issues and pull requests here, and new comments and reviews on any of them, replies on our own included",
+  "notes": "edits others made to the lane's handoff notes and owner questions pages since its last turn",
+  "runtime": "the messages the session's runtime queued for it"
+ },
+ "checks": [
+  {
+   "turn": "2026-12-09T01:45Z",
+   "lines_of_work": [
+    "neuro de-armoring x1209c"
+   ],
+   "places": [
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "main at 849214cc (#698): no edits by others to the handoff or the questions page"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "his answers export pasted at 01:45 UTC (saved as x1209c/ANSWERS-X1209B-20261209-0145.json); no other queued messages"
+    },
+    {
+     "place": "uda-lane",
+     "status": "unreachable",
+     "failed": "not retried: add_repo and WebFetch of universal-dev-architecture were refused by the session's permission check (2026-12-08 22:38 UTC)",
+     "retry": "next turn, from a session that can attach UDA"
+    },
+    {
+     "place": "repo",
+     "status": "unreachable",
+     "failed": "gh: the session's GH_TOKEN is invalid, so issues, pull requests and comments could not be listed",
+     "retry": "next turn"
+    }
+   ],
+   "items": [],
+   "recorded_utc": "2026-12-09T01:51Z"
+  }
+ ]
+}

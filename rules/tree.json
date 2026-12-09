@@ -1,5 +1,5 @@
 {
- "built": "2026-12-09 01:26 UTC",
+ "built": "2026-12-09 01:48 UTC",
  "source_sha256": "63a10c7ce94d27b6b5c0ab7b17f555808a471d906c49091f02dbea6be98216e6",
  "stages": [
   {
@@ -2779,6 +2779,26 @@
        "anchor": "r-way-64--a-list-of-services-in-the-wrong-order"
       },
       {
+       "id": "R-way-65",
+       "title": "A condition whose main clause doesn't answer it",
+       "fields": {
+        "Rule": "My card's opening for his lion's mane warning (2026-12-09), \"If you take lion's mane or ashwagandha for focus or stress, or you're thinking about it, I'm not advising either herb here, because ...\": the reader the \"if\" names already takes them, and \"I'm not advising\" them doesn't follow from that. His fix kept the condition and made the main clause answer it: \"..., or you're thinking about it, I need to pass along a warning, because ...\" (Human High 85 alone, https://www.pangram.com/history/dd1c6965-27dc-430c-8d17-44d2ee4f59b5).",
+        "Why": "From his fixes: the read against his fixes, way 65, with his words and examples there.",
+        "Checked by": "judgment: a fresh reader with the read against his fixes marks it before a check",
+        "Stages": "sense, humanize",
+        "Replaces": "tools/humanization/his_fixes_brief.md, way 65",
+        "Status": "active",
+        "Record": "way 65 of the read against his fixes (the full text, his words and examples: https://github.com/u-dont-existDOTcom/joel-articles/blob/main/tools/humanization/his_fixes_brief.md)"
+       },
+       "stages": [
+        "sense",
+        "humanize"
+       ],
+       "links": [],
+       "status": "active",
+       "anchor": "r-way-65--a-condition-whose-main-clause-doesnt-answer-it"
+      },
+      {
        "id": "R-read-against-his-fixes",
        "title": "The editor reads its own text against his fixes",
        "fields": {
@@ -5361,7 +5381,7 @@
   }
  ],
  "counts": {
-  "B1": 112,
+  "B1": 113,
   "B2": 13,
   "B3": 28,
   "B4": 15,

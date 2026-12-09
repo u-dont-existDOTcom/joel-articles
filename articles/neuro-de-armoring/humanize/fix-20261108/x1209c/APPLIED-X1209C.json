@@ -1,0 +1,18 @@
+{
+ "about": "Round x1209c into HUMANIZED-SO-FAR.md: his own version of the lion's mane first sentence, from his answer of 2026-12-09\n01:45 UTC to card W-LMA-WHO (his check dd1c6965, Human High 85; in the boundary part 6e27e751, inside a High window of\n518 words).",
+ "runs": [
+  {
+   "applied": [
+    {
+     "key": "LMA",
+     "old": "I'm not advising lion's mane or ashwagandha, even though they're popular herbs for focus and stress, because some people report anhedonia (no joy or desire) and sexual dysfunction long after they stop taking them.",
+     "new": "If you take lion's mane or ashwagandha for focus or stress, or you're thinking about it, I need to pass along a warning, because some people report anhedonia (no joy or desire) and sexual dysfunction long after they stop taking them.",
+     "his": "his own words, card W-LMA-WHO revised"
+    }
+   ],
+   "before_sha256": "6d14f286490184650ac7af17d41d4ba08cd27d8019411fda13eaff8bd3d83219",
+   "after_sha256": "578a3441dcc9b1551b0c48485cb106439662051e7f4ac70df4d54c11869d25b4",
+   "compare_gate": "PASS"
+  }
+ ]
+}
