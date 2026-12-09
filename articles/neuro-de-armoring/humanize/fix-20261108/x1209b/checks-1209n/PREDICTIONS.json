@@ -1,0 +1,145 @@
+[
+ {
+  "key": "s01",
+  "name": "sweep part s01",
+  "lineage": "neuro-de-armoring/SWEEP-X1209B-s01",
+  "scope": "section",
+  "words": 785,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "x1208e 6.9%",
+  "sha256": "e242a089749918d7af101644a96c4c76d6ef77e042e97959eab533d63b1c0978"
+ },
+ {
+  "key": "s02",
+  "name": "sweep part s02",
+  "lineage": "neuro-de-armoring/SWEEP-X1209B-s02",
+  "scope": "section",
+  "words": 592,
+  "call": "AI",
+  "chance": 0.25,
+  "why": "x1208e AI 26%",
+  "sha256": "ceadf3aef0831d7d05ec2d0af166d7c824f45bd063aea40a9486e37cbea40071"
+ },
+ {
+  "key": "s04",
+  "name": "sweep part s04",
+  "lineage": "neuro-de-armoring/SWEEP-X1209B-s04",
+  "scope": "section",
+  "words": 784,
+  "call": "Human",
+  "chance": 0.7,
+  "why": "x1208e 0%",
+  "sha256": "748d81585e0aab911d5a8118080ed96b33ed494c6e6045ec6a573fd2ea085bc5"
+ },
+ {
+  "key": "s05",
+  "name": "sweep part s05",
+  "lineage": "neuro-de-armoring/SWEEP-X1209B-s05",
+  "scope": "section",
+  "words": 826,
+  "call": "AI",
+  "chance": 0.45,
+  "why": "x1208e 5.3%; D heading changed since",
+  "sha256": "f37acb184d8ff1854aa088152eff5e61c7a9880c5d2e6b33726e7a0fcfba7d54"
+ },
+ {
+  "key": "s06",
+  "name": "sweep part s06",
+  "lineage": "neuro-de-armoring/SWEEP-X1209B-s06",
+  "scope": "section",
+  "words": 437,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "x1208e 2.3%; E heading changed since",
+  "sha256": "e784a6a25af919df04fe5479ca84d4006e9251699e81abfda4532b401bec7e9e"
+ },
+ {
+  "key": "s07",
+  "name": "sweep part s07",
+  "lineage": "neuro-de-armoring/SWEEP-X1209B-s07",
+  "scope": "section",
+  "words": 828,
+  "call": "Human",
+  "chance": 0.7,
+  "why": "x1208e 0%",
+  "sha256": "90c72abdccb2cd842608e740d9233b966c25957dd7b62ca04f7695188be12223"
+ },
+ {
+  "key": "s08",
+  "name": "sweep part s08",
+  "lineage": "neuro-de-armoring/SWEEP-X1209B-s08",
+  "scope": "section",
+  "words": 801,
+  "call": "Human",
+  "chance": 0.7,
+  "why": "x1208e 0%",
+  "sha256": "701a76c056dec3b7fe9ccac183165e761a69f329c673be56ba79879e92a20d71"
+ },
+ {
+  "key": "s09",
+  "name": "sweep part s09",
+  "lineage": "neuro-de-armoring/SWEEP-X1209B-s09",
+  "scope": "section",
+  "words": 559,
+  "call": "Human",
+  "chance": 0.7,
+  "why": "x1208e 0%",
+  "sha256": "3897ffb2de5aa456d1d10fe62ffcc02e84e712b0888d24be0c0d32484a53e0d9"
+ },
+ {
+  "key": "s10",
+  "name": "sweep part s10",
+  "lineage": "neuro-de-armoring/SWEEP-X1209B-s10",
+  "scope": "section",
+  "words": 864,
+  "call": "Human",
+  "chance": 0.65,
+  "why": "x1208j: the Shield part one window High with C",
+  "sha256": "9b9a23475a7b5f711314664bd8738171f89b37c3e18f97baa81865a14a157f31"
+ },
+ {
+  "key": "s11",
+  "name": "sweep part s11",
+  "lineage": "neuro-de-armoring/SWEEP-X1209B-s11",
+  "scope": "section",
+  "words": 819,
+  "call": "Human",
+  "chance": 0.65,
+  "why": "x1208e 0%",
+  "sha256": "2165c16b8eb41f95c7e83ba9b7be4992a488982b55b2bbaff2d8a8b8918bb09f"
+ },
+ {
+  "key": "s12",
+  "name": "sweep part s12",
+  "lineage": "neuro-de-armoring/SWEEP-X1209B-s12",
+  "scope": "section",
+  "words": 806,
+  "call": "Human",
+  "chance": 0.65,
+  "why": "x1208e 0%",
+  "sha256": "400466fbc464b6222702c7fa07f25f6f9a20e6e8cc1f15b91a91b67108c9983f"
+ },
+ {
+  "key": "s13",
+  "name": "sweep part s13",
+  "lineage": "neuro-de-armoring/SWEEP-X1209B-s13",
+  "scope": "section",
+  "words": 809,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "x1208e 0%; Part 5 heading changed",
+  "sha256": "32a7f459f58f01c0f3186dff1c6da4053e4470a1de8c058aaadda6ad6f308092"
+ },
+ {
+  "key": "s14",
+  "name": "sweep part s14",
+  "lineage": "neuro-de-armoring/SWEEP-X1209B-s14",
+  "scope": "section",
+  "words": 319,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "x1208e 0%",
+  "sha256": "92c3fe0719f373d72f5a83d0ffe17431db455ac74c34e069645139e8f6967d84"
+ }
+]
