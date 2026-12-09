@@ -1,0 +1,35 @@
+[
+ {
+  "key": "rpAlone",
+  "name": "the blind rewrite of my L2 paragraph from ways 9 and 65, alone",
+  "lineage": "neuro-de-armoring/REPLAY-LMA-X1209C",
+  "scope": "paragraph",
+  "words": 78,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "see the ledger record",
+  "sha256": "9249c5f6ff6772f9fbac805aebf394774a32a6e8f03a1c1b06580e15ac5557e3"
+ },
+ {
+  "key": "rpBound",
+  "name": "the blind rewrite after the paragraph before it (the boundary part)",
+  "lineage": "neuro-de-armoring/REPLAY-LMA-X1209C-B",
+  "scope": "section",
+  "words": 568,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "see the ledger record",
+  "sha256": "7a1a0fc1d9c4d74545d30989e5c8b45f314b9ff9f98355af51c67cc63926610d"
+ },
+ {
+  "key": "hisBound",
+  "name": "his version in the boundary part, as the article will have it",
+  "lineage": "neuro-de-armoring/BOUND-X1209C-HIS",
+  "scope": "section",
+  "words": 568,
+  "call": "Human",
+  "chance": 0.65,
+  "why": "see the ledger record",
+  "sha256": "db56c6ce5aca1c014d496a986d0a2f9d70d09d880f73174ae89f0134f217d843"
+ }
+]

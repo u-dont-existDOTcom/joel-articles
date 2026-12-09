@@ -729,6 +729,17 @@ that still reads the first way.
    health crises or if you can't reach the above services:"). He cut a saying after a colon and a sentence that
    reassured past what was asked. My 988 paragraph, AI Low 56 in a pair, reads High unchanged in his order.
 
+65. **A condition whose main clause doesn't answer it.** My card's opening for his lion's mane warning (2026-12-09), "If
+   you take lion's mane or ashwagandha for focus or stress, or you're thinking about it, I'm not advising either herb
+   here, because ...": the reader the "if" names already takes them, and "I'm not advising" them doesn't follow from that.
+   His fix kept the condition and made the main clause answer it: "..., or you're thinking about it, I need to pass along
+   a warning, because ..." (Human High 85 alone, https://www.pangram.com/history/dd1c6965-27dc-430c-8d17-44d2ee4f59b5).
+   Joel: "your version doesn't exactly make sense... "if you take... i'm not advising" to take... like it doesn't follow.
+   but pangram likes it because it's engaging the reader, saying something depending on them", and "you should have
+   caught that in the sense check tho". Opening on whom the advice is for (way 9) is what Pangram read as Human, so a
+   Human reading doesn't clear the sentence. Mark an "If ..." or "When ..." sentence whose main clause isn't what that
+   reader, in that case, would be told next; read it as the reader the condition names.
+
 When the text is a rewrite of another, also mark every detail, reason or line it adds that the text it rewrites and its
 section don't already hold (lesson romance-2026-11-22f: a blind rewrite added "my month with a bad knee", a month he never
 gave; his rule: "don't confabulate things about my life").

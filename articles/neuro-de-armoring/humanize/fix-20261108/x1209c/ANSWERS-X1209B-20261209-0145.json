@@ -1,0 +1,46 @@
+{
+ "format": "joel-suggestion-review-answers-v1",
+ "review_id": "neuro-de-armoring-cards-20261209-x1209b",
+ "title": "Neuro De-Armoring, 9 December: the whole article reads Human but two parts; one card (your lion's mane sentence)",
+ "git_file": "articles/neuro-de-armoring/humanize/fix-20261108/x1209b/REVIEW-X1209B.html",
+ "article": {
+  "file": "articles/neuro-de-armoring/humanize/HUMANIZED-SO-FAR.md",
+  "sha256": "6d14f286490184650ac7af17d41d4ba08cd27d8019411fda13eaff8bd3d83219"
+ },
+ "built": "2026-12-09T01:21:46Z",
+ "generator": "suggestion_review.py 1.18 (2026-12-08)",
+ "exported_at": "2026-12-09T01:45:42.461Z",
+ "counts": {
+  "approved": 0,
+  "rejected": 0,
+  "revise": 1,
+  "pending": 0
+ },
+ "items": [
+  {
+   "id": "W-LMA-WHO",
+   "type": "yours",
+   "title": "Your lion's mane sentence, opened on whom it's for: the warnings around it read Human High",
+   "where": "A Complete Guide to Bio-De-Armoring, P9",
+   "advice": "approve",
+   "status": "revise",
+   "your_version": "If you take lion's mane or ashwagandha for focus or stress, or you're thinking about it, I'm not advising either herb here, because some people report anhedonia (no joy or desire) and sexual dysfunction long after they stop taking them. Post-ashwa and post-lion's mane syndrome are rare, but we know about this phenomenon already from SSRIs and finasteride users, so if you're already on either herb, I'd quit it as soon as you notice any of that.",
+   "comment": "interesting, this supports the reader engagement pattern. you almost kinda hacked your way through this, your version doesn't exactly make sense... \"if you take... i'm not advising\" to take... like it doesn't follow. but pangram likes it because it's engaging the reader, saying something depending on them.\n\ni fixed it for sense, still high conf human https://www.pangram.com/history/dd1c6965-27dc-430c-8d17-44d2ee4f59b5?ucc=fTJznbxsT1N&utm_source=pangram_share&utm_medium=copy_link\n\nyou should have caught that in the sense check tho",
+   "my_version": "If you take lion's mane or ashwagandha for focus or stress, or you're thinking about it, I'm not advising either herb here, because some people report anhedonia (no joy or desire) and sexual dysfunction long after they stop taking them. Post-ashwa and post-lion's mane syndrome are rare, but we know about this phenomenon already from SSRIs and finasteride users, so if you're already on either herb, I'd quit it as soon as you notice any of that.",
+   "before": "I'm not advising lion's mane or ashwagandha, even though they're popular herbs for focus and stress, because some people report anhedonia (no joy or desire) and sexual dysfunction long after they stop taking them. Post-ashwa and post-lion's mane syndrome are rare, but we know about this phenomenon already from SSRIs and finasteride users, so if you're already on either herb, I'd quit it as soon as you notice any of that.",
+   "history": [
+    {
+     "from": "pending",
+     "to": "approved",
+     "at": "2026-12-09T01:40:15.812Z"
+    },
+    {
+     "from": "approved",
+     "to": "revise",
+     "at": "2026-12-09T01:41:24.350Z"
+    }
+   ],
+   "updated": "2026-12-09T01:45:39.320Z"
+  }
+ ]
+}
