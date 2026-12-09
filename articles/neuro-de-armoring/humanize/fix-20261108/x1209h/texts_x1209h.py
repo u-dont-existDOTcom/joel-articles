@@ -105,3 +105,39 @@ def solo(start):
 FIX = solo('The Fix ("The Jammer")')
 K1 = FIX + '\n\n' + solo('Tetris works, but')
 K2 = K1 + '\n\n' + solo('How to play: It\'s tempting')
+
+
+# --- checks-1209ar: K1 (ae004466) with The Fix before it, the Color-Path paragraph's first sentence reads High but the
+# rest Low 108; K2 (134055a8) "Waiting a few minutes ..." still Medium 32. So --section-ok doesn't hold: the paragraphs need
+# fixing. V1 (the Color-Path paragraph): the untested point said the way his UMP fix says a source ("it isn't shown in the
+# studies I've seen": here, "I haven't seen this game tested in a lab"), the reason as what keeps what busy, no colon; the
+# counting sentence says what goes wrong in the reader's terms ("they keep the wrong part of your memory busy"). V2 (How to
+# play): the window sentence opens on the reader's worry and names what "the window" and "the reminder" were ("your chance
+# to jam the memory", "reminders of the film", James 2015: stills from the films).
+COL_A = solo_md = None
+_ps = A2.split('\n\n')
+COLA_OLD = [p for p in _ps if p.startswith('Tetris works, but')][0]
+COLB_OLD = [p for p in _ps if p.startswith('How to play: It\'s tempting')][0]
+V1_OLD = ('It hasn\'t been tested in a lab the way Tetris has, so we\'re going on the idea behind Tetris: you map out the room '
+          'around you in 3D in your head, and while your visual memory is busy doing that, it can\'t put as much into '
+          '"saving" the flashback\'s pictures. You might think counting or a word game would do the same job, since you can '
+          'play those anywhere too, but they don\'t keep your visual memory busy, and in the lab, people who played a verbal '
+          'quiz game after watching a trauma film ended up with more flashbacks')
+V1_NEW = ('I haven\'t seen this game tested in a lab, but it should work the same way Tetris does, since mapping the room '
+          'in 3D in your head keeps your visual memory busy, and while it\'s busy, it can\'t put as much into "saving" the '
+          'flashback\'s pictures. You might think counting or a word game would work too, since you can do those anywhere, '
+          'but they keep the wrong part of your memory busy, and in one lab study, people who played a verbal quiz game '
+          'after watching a trauma film had more flashbacks afterwards')
+V2_OLD = ('Waiting a few minutes won\'t make you miss the window, because in the lab, people didn\'t start Tetris until 10 '
+          'minutes after the reminder, and it still cut their flashbacks.')
+V2_NEW = ('You won\'t miss your chance to jam the memory by waiting a few minutes, since in the lab, people only started '
+          'Tetris 10 minutes after seeing reminders of the film, and it still cut their flashbacks.')
+assert V1_OLD in COLA_OLD and V2_OLD in COLB_OLD
+COLA_NEW = COLA_OLD.replace(V1_OLD, V1_NEW)
+COLB_NEW = COLB_OLD.replace(V2_OLD, V2_NEW)
+A3 = A2.replace(COLA_OLD, COLA_NEW).replace(COLB_OLD, COLB_NEW)
+VS = plain('\n\n'.join([FIX, COLA_NEW, COLB_NEW]))
+_q = A3.split('\n\n')
+_i = [n for n, x in enumerate(_q) if x.startswith('While the science is focused')][0]
+_j = [n for n, x in enumerate(_q) if x.startswith("Who it's for:")][0]
+VB = plain('\n\n'.join(_q[_i:_j + 1]))

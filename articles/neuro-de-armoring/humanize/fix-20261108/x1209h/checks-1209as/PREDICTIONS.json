@@ -1,0 +1,46 @@
+[
+ {
+  "key": "V1",
+  "name": "Color-Path paragraph by itself, V1",
+  "lineage": "neuro-de-armoring/X1209H-V1",
+  "scope": "paragraph",
+  "words": 121,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "K1 Low 108 over its second and third sentences",
+  "sha256": "77bf82c769b024510a7f1a2503207f917f54a5197ef443f61cdc83dd2161b422"
+ },
+ {
+  "key": "V2",
+  "name": "How to play by itself, V2",
+  "lineage": "neuro-de-armoring/X1209H-V2",
+  "scope": "paragraph",
+  "words": 139,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "Q02 Low 32, K2 Medium 32 over the window sentence",
+  "sha256": "951e1b68e1232b6ee7b7c4d81189839ef2b7eb65300b0359ada52d6a9af7e09f"
+ },
+ {
+  "key": "VS",
+  "name": "The Fix + V1 + V2",
+  "lineage": "neuro-de-armoring/X1209H-VS",
+  "scope": "section",
+  "words": 330,
+  "call": "Human",
+  "chance": 0.65,
+  "why": "the Save Button section's three paragraphs with V1 and V2",
+  "sha256": "e5a8cea9d5e7f7c70da946a5073c3ca1ab33b15bf3f44be300c8f45d277709db"
+ },
+ {
+  "key": "VB",
+  "name": "the ~1000-word part with V1 and V2",
+  "lineage": "neuro-de-armoring/X1209H-VB",
+  "scope": "section",
+  "words": 990,
+  "call": "Human",
+  "chance": 0.65,
+  "why": "part scale, as C5",
+  "sha256": "7d77427e65b9aec6e8a68b29bbe8c639388daf2495bdbf1a7fd9a8333a0f3488"
+ }
+]
