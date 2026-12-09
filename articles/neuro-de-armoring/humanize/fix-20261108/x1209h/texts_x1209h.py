@@ -159,3 +159,72 @@ A4 = A3.replace(COLA_NEW, COLA_NEW2)
 _q = A4.split('\n\n')
 VB2 = plain('\n\n'.join(_q[[n for n, x in enumerate(_q) if x.startswith('While the science is focused')][0]:
                            [n for n, x in enumerate(_q) if x.startswith("Who it's for:")][0] + 1]))
+
+
+# --- The word-for-sense read (sense-read/, SKILL.md "Word-for-sense read before publication"), on c81296d0 (A4): two
+# fresh readers found all six planted errors (score: 6/6) and 23 findings besides. Fixed here, each with the fewest words:
+# slips (a typo, a missing or doubled word, punctuation, a case) go in, his rule ("no need to ask me for obvious
+# corrections"); the wrong words in model text are corrected (R-accurate-word). Left: block 112's "crystal clean" (his DMSO
+# experience; "clean" fits what he says DMSO does, so not a slip), block 122's "his visual distraction approach" (his
+# Scenario A credits the visual method to Perry: a question for him, on a card).
+SLIPS = [
+    ('b10', 'or take a blood pressure drug that holds on to potassium', 'or take a blood pressure drug that makes your body hold on to potassium'),
+    ('b13', 'Nicholas Epley, [*Mindwise*]', 'Nicholas Epley, in [*Mindwise*]'),
+    ('b15', 'from SSRIs and finasteride users', 'from SSRI and finasteride users'),
+    ('b22', 'One reason to think about, is that', 'One reason to think about is that'),
+    ('b27', 'as both create the other', 'as each creates the other'),
+    ('b38a', 'When glutamate floods into the neuron, it jams open', 'When glutamate floods the synapse, it jams open'),
+    ('b38b', 'anxious behaviour drops', 'anxious behavior drops'),
+    ('b40', 'improved outcomes to exposure therapy', 'improved outcomes of exposure therapy'),
+    ('b47a', 'in a vicious cycle. ([Nestler, 2008]', 'in a vicious cycle ([Nestler, 2008]'),
+    ('b47b', 'in order to protect from trauma\'s Glutamate Storm', 'in order to protect itself from trauma\'s Glutamate Storm'),
+    ('b48', 'Why Standard Meds Failed You If you have tried SSRIs (antidepressants) and failed,',
+     'Why Standard Meds Failed You: If you have tried SSRIs (antidepressants) and they failed,'),
+    ('b52', 'Each psychedelic, and even each mushroom strain seems', 'Each psychedelic, and even each mushroom strain, seems'),
+    ('b58', 'Memories require visual processing power to be restored.', 'Memories require visual processing power to be stored again.'),
+    ('b64', 'nothing else in this protocol here helped him', 'nothing else in this protocol helped him'),
+    ('b101', 'helps glutamate storms by turning down', 'helps with glutamate storms by turning down'),
+    ('b106', 'I can\'t say to take it with them or not', 'I can\'t say whether to take it with them or not'),
+    ('b128', 'Symptoms: Confusion, Disassociation, Low Energy', 'Symptoms: Confusion, Dissociation, Low Energy'),
+    ('b140a', '(and maybe d-serine) is more effective', '(and maybe D-serine) is more effective'),
+    ('b140b', 'Again, all d-serine is doing', 'Again, all D-serine is doing'),
+    ('b146', 'many people find hot baths especially good for anxiety (especially with Epsom salt)',
+     'many people find hot baths good for anxiety, especially with Epsom salt'),
+]
+
+
+def slipped(t=None):
+    t = t or A4
+    for key, old, new in SLIPS:
+        assert t.count(old) == 1, key
+        t = t.replace(old, new)
+    return t
+
+
+A5 = slipped()
+
+
+def changed_paras():
+    """Each changed paragraph as the article will have it (a block under 50 words with the block after it)."""
+    old, new = A4.split('\n\n'), A5.split('\n\n')
+    assert len(old) == len(new)
+    out = []
+    for i, (o, n) in enumerate(zip(old, new)):
+        if o != n:
+            txt = plain(n)
+            if len(txt.split()) < 50:
+                txt = txt + '\n\n' + plain(new[i + 1])
+            out.append((i, n, txt))
+    return out
+
+
+# The card W-PERRY: his Scenario A Fix credits the visual method to Perry ("using Perry's heart rhythm & brainstem
+# regulation approach, and then use his visual distraction approach"). Perry's model is regulate first with patterned,
+# rhythmic activity, then relate, then reason (his own NMT materials; the Penn State and Suffolk summaries); the Tetris
+# method is from the lab of the studies the Save Button section cites (James 2015, Holmes 2010). My try: "a" for "his".
+PERRY_OLD = 'and then use his visual distraction approach to jam'
+PERRY_NEW = 'and then use a visual distraction approach to jam'
+A6 = A5.replace(PERRY_OLD, PERRY_NEW)
+_q6 = A6.split('\n\n')
+_k = [n for n, x in enumerate(_q6) if PERRY_NEW in x][0]
+PERRY_CHECK = plain('\n\n'.join(_q6[_k - 1:_k + 1]))
