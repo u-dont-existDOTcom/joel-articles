@@ -1,0 +1,116 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "L5": {
+   "uuid": "ac919449-9037-4ed0-8f09-1c42b7d7433f",
+   "at": "2026-12-09T19:40:16Z",
+   "headline": "AI Detected",
+   "ai": 0.2491,
+   "words": 423,
+   "windows": [
+    [
+     "Human",
+     "High",
+     136,
+     0,
+     754
+    ],
+    [
+     "Human",
+     "Low",
+     22,
+     754,
+     872
+    ],
+    [
+     "AI-Generated",
+     "High",
+     39,
+     872,
+     1083
+    ],
+    [
+     "Human",
+     "High",
+     31,
+     1083,
+     1253
+    ],
+    [
+     "Human",
+     "Medium",
+     11,
+     1253,
+     1328
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     69,
+     1328,
+     1673
+    ],
+    [
+     "Human",
+     "High",
+     115,
+     1673,
+     2254
+    ]
+   ]
+  },
+  "L6": {
+   "uuid": "701e0c54-4ccc-4d48-bf1d-3338e91bf51d",
+   "at": "2026-12-09T19:40:25Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 131,
+   "windows": [
+    [
+     "Human",
+     "High",
+     131,
+     0,
+     711
+    ]
+   ]
+  },
+  "L7": {
+   "uuid": "0a233a3e-5f64-443c-9509-b756639e7c95",
+   "at": "2026-12-09T19:40:36Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 156,
+   "windows": [
+    [
+     "Human",
+     "High",
+     73,
+     0,
+     363
+    ],
+    [
+     "Human",
+     "Medium",
+     52,
+     363,
+     627
+    ],
+    [
+     "Human",
+     "High",
+     18,
+     627,
+     719
+    ],
+    [
+     "Human",
+     "Medium",
+     13,
+     719,
+     787
+    ]
+   ]
+  }
+ }
+}

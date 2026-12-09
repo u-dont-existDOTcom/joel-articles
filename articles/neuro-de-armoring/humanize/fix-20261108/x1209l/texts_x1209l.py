@@ -70,3 +70,33 @@ SB_V3 = SB.replace(
     'liver makes the ketones itself.').replace('For the repair weeks (Weeks 3', 'Once you\'re into the repair weeks (Weeks 3')
 assert SB_V3 != SB and SB_V3.startswith("Once you're into the repair weeks") and 'which is a real keto diet' in SB_V3
 SECTION_V3 = '\n\n'.join([HEAD.lstrip('# ')] + [plain(x) for x in (ATP, SA_V3, SB_V3)])
+
+# L5 (ac919449): V3 in the section read worse, Strategy A's crisis sentence AI High and the recommendation with Strategy
+# B's first sentence AI Low 69; by themselves, Strategy A V3 one High window (701e0c54) and Strategy B V3 two Medium
+# (0a233a3e). Naming the situation first didn't help: the sentence is still a bare instruction (you drink X, which
+# brings Y, while you keep Z). V4 says why, the way his fixes do (way: explain the why while giving the instruction):
+# why the salts in a crisis (a keto diet takes a few days to get your liver making ketones), why try the diet if the
+# salts don't help (the ketones from one drink are back to baseline within 3-4 hours, Stubbs, et al, 2017, the paper the
+# old BHB table's "3-4 hours" comes from), and Strategy B picks up the "few days" (R-connect).
+STUBBS = 'https://pmc.ncbi.nlm.nih.gov/articles/PMC5670148/'
+SA_V4 = SA_V3.replace(
+    'If you\'re in a crisis and need the fog to lift fast, Strategy A (the "Crisis Mode") has you drink BHB '
+    '(beta-hydroxybutyrate) salts, which bring their own sodium, while you keep eating a standard low-sugar diet.',
+    'In a crisis, when you need the fog to lift fast, you can\'t wait the few days it takes a keto diet to get your liver '
+    'making ketones, so Strategy A (the "Crisis Mode") has you drink BHB (beta-hydroxybutyrate) salts instead, which bring '
+    'their own sodium, while you keep eating a standard low-sugar diet.').replace(
+    'But if you don\'t notice much from the salts right away, I\'d still try the real keto diet (Strategy B, below) before '
+    'giving up on ketones.',
+    'But the ketones from one drink of the salts are gone from your blood within 3–4 hours ([Stubbs, et al, 2017](' + STUBBS +
+    ')), and a keto diet keeps them up all day, so if you don\'t notice much from the salts right away, I\'d still try the '
+    'real keto diet (Strategy B, below) before giving up on ketones.')
+assert SA_V4.count('few days it takes a keto diet') == 1 and SA_V4.count('Stubbs, et al, 2017') == 1
+SB_V4 = SB.replace(
+    'For the repair weeks (Weeks 3–7 of [the timeline]',
+    'For the repair weeks (Weeks 3–7 of [the timeline]').replace(
+    ') you switch to Strategy B, the "Resilience Mode": a keto diet with carbs under 20g/day, so your liver makes the '
+    'ketones itself.',
+    '), when you have those few days to spare, you switch to Strategy B, the "Resilience Mode", a real keto diet with '
+    'carbs under 20g a day, so your liver makes the ketones itself.')
+assert SB_V4 != SB and 'those few days to spare' in SB_V4
+SECTION_V4 = '\n\n'.join([HEAD.lstrip('# ')] + [plain(x) for x in (ATP, SA_V4, SB_V4)])
