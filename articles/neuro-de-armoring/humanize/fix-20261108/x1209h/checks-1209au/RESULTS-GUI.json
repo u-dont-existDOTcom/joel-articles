@@ -1,0 +1,311 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane); High windows' texts omitted, the rest cut at 140 characters",
+ "results": {
+  "W18": {
+   "uuid": "a1ef0a6b-7ec1-41ea-9739-16b6ac7f433c",
+   "at": "2026-12-09T15:59:09Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 82,
+   "windows": [
+    [
+     "Human",
+     "High",
+     82,
+     ""
+    ]
+   ]
+  },
+  "W17": {
+   "uuid": "aa298d4a-45f8-408f-a880-b77e512de1cf",
+   "at": "2026-12-09T15:58:58Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 56,
+   "windows": [
+    [
+     "Human",
+     "High",
+     56,
+     ""
+    ]
+   ]
+  },
+  "W16": {
+   "uuid": "99dd0e66-2dad-4fab-946d-702c49c406fb",
+   "at": "2026-12-09T15:58:48Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 86,
+   "windows": [
+    [
+     "Human",
+     "High",
+     86,
+     ""
+    ]
+   ]
+  },
+  "W15": {
+   "uuid": "51ccf8ec-eee1-4a00-b649-3b5faaf92e0c",
+   "at": "2026-12-09T15:58:37Z",
+   "headline": "AI Generated",
+   "ai": 1,
+   "words": 61,
+   "windows": [
+    [
+     "AI-Generated",
+     "High",
+     59,
+     "### Scenario B: The \"Fog\"\nSymptoms: Confusion, Dissociation, Low Energy, \"Lagging.\"\nMechanism: Hypometabolism (Low Fuel) or Toxicity (Static"
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     2,
+     "The Fix:"
+    ]
+   ]
+  },
+  "W14": {
+   "uuid": "1b752c3d-26ce-4598-b0ec-d92b3121d98e",
+   "at": "2026-12-09T15:58:27Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 119,
+   "windows": [
+    [
+     "Human",
+     "High",
+     116,
+     ""
+    ],
+    [
+     "Human",
+     "Medium",
+     3,
+     "Everyone's different."
+    ]
+   ]
+  },
+  "W13": {
+   "uuid": "3647f5dd-c615-412e-8393-dc44ad574d81",
+   "at": "2026-12-09T15:58:16Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 61,
+   "windows": [
+    [
+     "Human",
+     "High",
+     36,
+     ""
+    ],
+    [
+     "Human",
+     "Medium",
+     9,
+     "Broccoli sprouts are the easy way to get sulforaphane."
+    ],
+    [
+     "Human",
+     "Low",
+     16,
+     "You can get enough of that by eating about a cup of the sprouts per day."
+    ]
+   ]
+  },
+  "W12": {
+   "uuid": "c11bf66c-2317-4fa8-baba-889f955e0ee0",
+   "at": "2026-12-09T15:58:04Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 123,
+   "windows": [
+    [
+     "Human",
+     "High",
+     123,
+     ""
+    ]
+   ]
+  },
+  "W11": {
+   "uuid": "e3590554-e2be-463d-afed-d6fed0f2e63c",
+   "at": "2026-12-09T15:57:54Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 74,
+   "windows": [
+    [
+     "Human",
+     "High",
+     74,
+     ""
+    ]
+   ]
+  },
+  "W10": {
+   "uuid": "e13fd41b-d3ca-4d94-83f9-d4032f0e8568",
+   "at": "2026-12-09T15:57:43Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 235,
+   "windows": [
+    [
+     "Human",
+     "High",
+     235,
+     ""
+    ]
+   ]
+  },
+  "W09": {
+   "uuid": "8dd30096-1fe5-4d66-8708-95577cc7cc18",
+   "at": "2026-12-09T15:57:32Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 73,
+   "windows": [
+    [
+     "Human",
+     "High",
+     73,
+     ""
+    ]
+   ]
+  },
+  "W08": {
+   "uuid": "51b484ed-fb61-4d96-81a4-7a1bd8c788ec",
+   "at": "2026-12-09T15:57:21Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 132,
+   "windows": [
+    [
+     "Human",
+     "High",
+     132,
+     ""
+    ]
+   ]
+  },
+  "W07": {
+   "uuid": "81b08cbd-a7c9-42b7-bed1-4866f811d5b7",
+   "at": "2026-12-09T15:57:11Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 171,
+   "windows": [
+    [
+     "Human",
+     "Medium",
+     8,
+     "Why would D-serine make therapy work better?"
+    ],
+    [
+     "Human",
+     "High",
+     163,
+     ""
+    ]
+   ]
+  },
+  "W06": {
+   "uuid": "f309e850-5b0d-42e2-873f-0319fd7d0ea5",
+   "at": "2026-12-09T15:57:00Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 155,
+   "windows": [
+    [
+     "Human",
+     "High",
+     142,
+     ""
+    ],
+    [
+     "Human",
+     "Medium",
+     13,
+     "Block the NMDA receptors there, and anxious behavior drops in animals (Boyle, 2013)."
+    ]
+   ]
+  },
+  "W05": {
+   "uuid": "c0e06e14-3a14-4c89-ab88-06e5a27afc55",
+   "at": "2026-12-09T15:56:50Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 76,
+   "windows": [
+    [
+     "Human",
+     "High",
+     76,
+     ""
+    ]
+   ]
+  },
+  "W04": {
+   "uuid": "0bcef671-e09e-41da-9f11-b3631d99f368",
+   "at": "2026-12-09T15:56:38Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 93,
+   "windows": [
+    [
+     "Human",
+     "High",
+     93,
+     ""
+    ]
+   ]
+  },
+  "W03": {
+   "uuid": "57157a51-ca19-4b96-8481-dedbedb5d059",
+   "at": "2026-12-09T15:56:29Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 85,
+   "windows": [
+    [
+     "Human",
+     "High",
+     85,
+     ""
+    ]
+   ]
+  },
+  "W02": {
+   "uuid": "c5df9941-6107-41df-aae2-275e4cd92afc",
+   "at": "2026-12-09T15:56:17Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 127,
+   "windows": [
+    [
+     "Human",
+     "High",
+     127,
+     ""
+    ]
+   ]
+  },
+  "W01": {
+   "uuid": "d65437c8-dcc2-4d9c-a096-da1f8c95e17b",
+   "at": "2026-12-09T15:56:05Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 62,
+   "windows": [
+    [
+     "Human",
+     "High",
+     62,
+     ""
+    ]
+   ]
+  }
+ }
+}
