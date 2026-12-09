@@ -100,3 +100,19 @@ SB_V4 = SB.replace(
     'carbs under 20g a day, so your liver makes the ketones itself.')
 assert SB_V4 != SB and 'those few days to spare' in SB_V4
 SECTION_V4 = '\n\n'.join([HEAD.lstrip('# ')] + [plain(x) for x in (ATP, SA_V4, SB_V4)])
+
+# L8 (23d2a98e): the section with V4, one Human High window of 474. L9 (5d5d35b4): Strategy A V4 by itself, one High
+# window of 180. L10 (93c56dcd): Strategy B V4 by itself, its new opening High, but two unchanged sentences below High,
+# as in V3 by itself: the protein sentence Low 52 ("but you shouldn't: ..., which is why the rest has to be fat", a
+# colon-explanation and a repeat of the sentence before it, R-cut-repeats) and the last line Medium 13 (a short line
+# alone, way 18). They read High in the section and the whole article, but a paragraph doesn't pass by hiding in its
+# section (his rule), so V5 fixes them: the repeat cut and "you shouldn't:" gone, the last line said as what you do.
+SB_V5 = SB_V4.replace(
+    'but you shouldn\'t: your body can only take so much of it, and past about a third of your calories, protein can make '
+    'you sick ([Bilsborough & Mann, 2006]',
+    'but your body can only take so much of it, and past about a third of your calories, protein can make you sick '
+    '([Bilsborough & Mann, 2006]').replace('), which is why the rest has to be fat.', ').').replace(
+    'After the repair weeks (Week 8+), it\'s low carb, with keto seasons.',
+    'Once the repair weeks are over (Week 8+), you can ease off to low carb, with keto seasons.')
+assert SB_V5.count('which is why the rest') == 0 and 'ease off to low carb' in SB_V5 and "you shouldn't" not in SB_V5
+SECTION_V5 = '\n\n'.join([HEAD.lstrip('# ')] + [plain(x) for x in (ATP, SA_V4, SB_V5)])

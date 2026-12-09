@@ -1,0 +1,74 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane)",
+ "results": {
+  "L8": {
+   "uuid": "23d2a98e-234e-40b5-8839-f5366ce45e54",
+   "at": "2026-12-09T19:44:46Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 474,
+   "windows": [
+    [
+     "Human",
+     "High",
+     474,
+     0,
+     2507
+    ]
+   ]
+  },
+  "L9": {
+   "uuid": "5d5d35b4-b94c-49d6-86c9-9415bca427ed",
+   "at": "2026-12-09T19:44:58Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 180,
+   "windows": [
+    [
+     "Human",
+     "High",
+     180,
+     0,
+     948
+    ]
+   ]
+  },
+  "L10": {
+   "uuid": "93c56dcd-92f9-4711-b02f-d2aefcc089d8",
+   "at": "2026-12-09T19:45:08Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 158,
+   "windows": [
+    [
+     "Human",
+     "High",
+     75,
+     0,
+     379
+    ],
+    [
+     "Human",
+     "Low",
+     52,
+     379,
+     643
+    ],
+    [
+     "Human",
+     "High",
+     18,
+     643,
+     735
+    ],
+    [
+     "Human",
+     "Medium",
+     13,
+     735,
+     803
+    ]
+   ]
+  }
+ }
+}
