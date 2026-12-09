@@ -1,6 +1,6 @@
 {
- "built": "2026-12-09 01:48 UTC",
- "source_sha256": "63a10c7ce94d27b6b5c0ab7b17f555808a471d906c49091f02dbea6be98216e6",
+ "built": "2026-12-09 02:00 UTC",
+ "source_sha256": "531d101cab2a37be7016475a891f5e2d8f794a19722f2a178be7eed70b41cdf8",
  "stages": [
   {
    "id": "start",
@@ -4089,7 +4089,7 @@
        "fields": {
         "Rule": "A whole article, or half of one, is checked through a temporary Substack draft that he runs his Pangram extension on. The paid routes take sections of about five or six paragraphs at most.",
         "Why": "Joel, saved preference: \"that should be done the free way to not waste my pangram credits\" and \"we don't do whole article checks with pangram GUI ... you can do a section check in the GUI tho, like 5-6 paragraphs or so\"",
-        "Also": "The free whole check finds the passages to work on; it does not clear them. Its windows run to hundreds or thousands of words, so a few AI sentences inside one barely move it: draft B read Human 100% with my \"Who to Contact\" rewrites inside Human High windows of 213 and 1,739 words, and the web app read the same section by itself AI 84% (https://www.pangram.com/history/dbeafade-91cd-48b8-8a05-cbae68964041). A change goes in only after its own check, High alone and in its section (lesson bad-trips-2026-12-08v).",
+        "Also": "In the other direction, the web app agreed with a free check that read the guide Human 100% (draft C). The 41 sections never checked whole, about 13,100 words and 131 credits, each read Human Written, 0% AI, by itself. Their few Medium windows were list numbers, headings and three sentences (lesson bad-trips-2026-12-09e).",
         "Checked by": "the record of Pangram checks warns just over that size and blocks half an article or more.",
         "Stages": "check",
         "Links": "goes with R-preview-link; goes with R-run-own-checks",

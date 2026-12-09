@@ -1,0 +1,47 @@
+{
+ "tc2": [
+  "Human Written",
+  0,
+  154,
+  "Human, High, 154",
+  "2026-12-09T01:54:49Z",
+  "/50468593-b683-476b-8292-bd89503cb2e4",
+  []
+ ],
+ "tc1": [
+  "Human Written",
+  0,
+  153,
+  "Human, High, 140; Human, Medium, 13",
+  "2026-12-09T01:54:39Z",
+  "/25f8a7f2-52eb-47ec-a112-916415ca343e",
+  [
+   "Human Medium (13 words): Never touch them in a sexual way, even if they ask you to."
+  ]
+ ],
+ "ch4": [
+  "AI Detected",
+  0.33,
+  107,
+  "Human, High, 45; Human, Medium, 20; AI-Generated, Low, 42",
+  "2026-12-09T01:54:27Z",
+  "/40466cac-7062-4b63-b3e2-02534a046f90",
+  [
+   "Human Medium (20 words): If the trip is going fine and only the gut feels bad, I give zeolite, which leaves the trip alone.",
+   "AI-Generated Low (42 words): Medicines bind to charcoal too, so I'd think twice before giving it to someone who depends on one, and I'd tell any medi ... lso soak up anything they give by mouth."
+  ]
+ ],
+ "ch3": [
+  "AI Detected",
+  0.43,
+  111,
+  "Human, High, 30; Human, Medium, 15; Human, Low, 20; AI-Generated, High, 46",
+  "2026-12-09T01:54:17Z",
+  "/d12dd325-44e4-4ce5-885c-a926ac830b5b",
+  [
+   "Human Medium (15 words): So if someone took too much, or the gut itself is toxic, I give charcoal.",
+   "Human Low (20 words): If the trip is going fine and only the gut feels bad, I give zeolite, which leaves the trip alone.",
+   "AI-Generated High (46 words): Charcoal soaks up medicines too, so for someone on a pill they can't miss, like seizure or heart medication, I'd think t ... lso soak up anything they give by mouth."
+  ]
+ ]
+}

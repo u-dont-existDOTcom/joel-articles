@@ -12052,5 +12052,143 @@
   "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read this section inside Human High windows only; long High windows can hide AI (lesson bad-trips-2026-12-08v), and it was never checked whole in the web app",
   "humanized": "the guide's text",
   "unchanged": "the section as the guide has it"
+ },
+ "ch1": {
+  "scope": "section",
+  "decides": "whether B162, read Medium 31 at the end of its section in the web app (sec19), reads High once it stands with the sentence it qualifies",
+  "lineage": "bad-trips section Activated Charcoal, with B162 joined to the paragraph before it (h129)",
+  "call": "Human",
+  "chance": 0.55,
+  "tells": [
+   "B162 stands alone as a closing caution paragraph: 'Medicines bind to charcoal too, so I'd think twice before giving it to someone who depends on one'"
+  ],
+  "human": [
+   "'I give charcoal' (his practice in the first person, where a model writes 'charcoal can be used')"
+  ],
+  "first_fix": "ch1",
+  "diagnosis": "sec19 (https://www.pangram.com/history/59c19d50-b3d3-460f-a80b-763e47ce0e32) read High 65 then Medium 31 on B162, my sentence of h79, which stands as its own closing paragraph; his REDEF section cleared two Mediums when sentences standing apart were joined to what they answer (lesson bad-trips-2026-12-09d)",
+  "humanized": "B162 joined to the end of the paragraph before it, words unchanged",
+  "unchanged": "every word"
+ },
+ "ch2": {
+  "scope": "section",
+  "decides": "whether B162, read Medium 31 at the end of its section in the web app (sec19), reads High once it stands with the sentence it qualifies",
+  "lineage": "bad-trips section Activated Charcoal, with B162's caution placed after 'I give charcoal' (h129)",
+  "call": "Human",
+  "chance": 0.6,
+  "tells": [
+   "B162 stands alone as a closing caution paragraph: 'Medicines bind to charcoal too, so I'd think twice before giving it to someone who depends on one'"
+  ],
+  "human": [
+   "'I give charcoal' (his practice in the first person, where a model writes 'charcoal can be used')"
+  ],
+  "first_fix": "ch2",
+  "diagnosis": "sec19 (https://www.pangram.com/history/59c19d50-b3d3-460f-a80b-763e47ce0e32) read B162 Medium 31 at the end of its section; the caution qualifies 'I give charcoal', so it moves next to it, with 'charcoal' said once as 'it'",
+  "humanized": "B162 moved after 'I give charcoal', 'Medicines bind to charcoal too' becoming 'Medicines bind to it too'",
+  "unchanged": "the other sentences"
+ },
+ "ch3": {
+  "lineage": "bad-trips section Activated Charcoal, B162 said with the medicines named and why medics need to know (h129)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether B162 reads High when it names which medicines and says why medics need to know",
+  "tells": [
+   "'I'd think twice before giving it to someone who depends on one' a hedged caution about an unnamed group",
+   "'I'd tell any medics who come that charcoal was taken' an instruction with no why (way 62)"
+  ],
+  "human": [
+   "'I give charcoal' (first person, where a model writes 'charcoal can be used')"
+  ],
+  "first_fix": "ch3",
+  "diagnosis": "sec19 read B162 Medium 31 (https://www.pangram.com/history/59c19d50-b3d3-460f-a80b-763e47ce0e32); joined to the paragraph before it, the same Medium 31 (ch1, https://www.pangram.com/history/4a5fa620-f3e7-4e16-bd74-33f27f2ccb7d); moved after 'I give charcoal', Low 51 (ch2): the sentence itself reads as a model's caution",
+  "humanized": "B162 rewritten: the medicines it means named (seizure or heart medication), the hedge kept as 'I'd think twice', the medics line given its reason",
+  "unchanged": "the section's other sentences"
+ },
+ "ch4": {
+  "lineage": "bad-trips section Activated Charcoal, B162 with why medics need to know (h129)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.8,
+  "decides": "whether giving B162's medics line its reason alone clears the Medium",
+  "tells": [
+   "'I'd think twice before giving it to someone who depends on one' a hedged caution about an unnamed group",
+   "'I'd tell any medics who come that charcoal was taken' an instruction with no why (way 62)"
+  ],
+  "human": [
+   "'I give charcoal' (first person, where a model writes 'charcoal can be used')"
+  ],
+  "first_fix": "ch4",
+  "diagnosis": "sec19 read B162 Medium 31 (https://www.pangram.com/history/59c19d50-b3d3-460f-a80b-763e47ce0e32); joined to the paragraph before it, the same Medium 31 (ch1, https://www.pangram.com/history/4a5fa620-f3e7-4e16-bd74-33f27f2ccb7d); moved after 'I give charcoal', Low 51 (ch2): the sentence itself reads as a model's caution",
+  "humanized": "B162 with ', since it would also soak up anything they give by mouth' added",
+  "unchanged": "every other word"
+ },
+ "tc1": {
+  "lineage": "bad-trips section Ask Before You Touch, his hug sentence joined to the next (h129)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether joining his hug sentence to the holding sentence clears its Medium",
+  "tells": [
+   "'A hug can be too much when they're already overwhelmed.' a short general claim standing apart from the sentence it leads into"
+  ],
+  "human": [
+   "'they might feel attacked and fight you' (his blunt consequence, where a model writes 'this may cause distress')"
+  ],
+  "first_fix": "tc1",
+  "diagnosis": "sec51 read his 'A hug can be too much when they're already overwhelmed.' Medium 11 (https://www.pangram.com/history/95f84045-46ac-46a8-98f7-d5363f3b868f) between his question and his 'And if you hold them...'; his check of the two paragraphs read High 149 (39cd2ecf) before the heading became 'Ask Before You Touch'",
+  "humanized": "'overwhelmed. And if you hold them' becomes 'overwhelmed, and if you hold them'",
+  "unchanged": "every word of his but the join"
+ },
+ "tc2": {
+  "lineage": "bad-trips section Ask Before You Touch, his hug sentence joined with 'Even' (h129)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether 'Even a hug' and the join clear the Medium",
+  "tells": [
+   "'A hug can be too much when they're already overwhelmed.' a short general claim standing apart from the sentence it leads into"
+  ],
+  "human": [
+   "'they might feel attacked and fight you' (his blunt consequence, where a model writes 'this may cause distress')"
+  ],
+  "first_fix": "tc2",
+  "diagnosis": "sec51 read his 'A hug can be too much when they're already overwhelmed.' Medium 11 (https://www.pangram.com/history/95f84045-46ac-46a8-98f7-d5363f3b868f) between his question and his 'And if you hold them...'; his check of the two paragraphs read High 149 (39cd2ecf) before the heading became 'Ask Before You Touch'",
+  "humanized": "'A hug can be too much ... overwhelmed. And if you hold them' becomes 'Even a hug can be too much ... overwhelmed, and if you hold them'",
+  "unchanged": "every word of his but the join and 'Even'"
+ },
+ "ch5": {
+  "lineage": "bad-trips section Activated Charcoal, B162 with the overdose contrast (h129)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.7,
+  "decides": "whether the caution reads High when it says why binding is wanted in an overdose and not with needed pills",
+  "tells": [
+   "'I'd think twice before giving it to someone who depends on one' a hedged caution about an unnamed group"
+  ],
+  "human": [
+   "'I give charcoal' (first person, where a model writes 'charcoal can be used')"
+  ],
+  "first_fix": "ch5",
+  "diagnosis": "B162 read Medium 31 as it stands (sec19, ch1); with a since-clause reason it read AI (ch3 AI High 46, ch4 AI Low 42: https://www.pangram.com/history/40466cac-7062-4b63-b3e2-02534a046f90)",
+  "humanized": "B162: 'Medicines bind to charcoal too. That's the point in an overdose, but if they're on seizure or heart pills they need, I'd think twice, ...'",
+  "unchanged": "the other paragraphs"
+ },
+ "ch6": {
+  "lineage": "bad-trips section Activated Charcoal, B162 folded into the two paragraphs (h129)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.7,
+  "decides": "whether the caution reads High folded into the sentences it qualifies, with no closing paragraph",
+  "tells": [
+   "'I'd think twice before giving it to someone who depends on one' a hedged caution about an unnamed group"
+  ],
+  "human": [
+   "'I give charcoal' (first person, where a model writes 'charcoal can be used')"
+  ],
+  "first_fix": "ch6",
+  "diagnosis": "B162 read Medium 31 as it stands (sec19, ch1); with a since-clause reason it read AI (ch3 AI High 46, ch4 AI Low 42: https://www.pangram.com/history/40466cac-7062-4b63-b3e2-02534a046f90)",
+  "humanized": "'or take out a medicine someone depends on' added to the first paragraph; 'though I'd think twice ... and I'd tell any medics who come that it was taken' added after 'I give charcoal'; B162 gone",
+  "unchanged": "the zeolite sentence and the heading"
  }
 }
