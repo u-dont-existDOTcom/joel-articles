@@ -36,8 +36,8 @@
 | 30 | Humic Acid for the Brain | 70 | High: [Human, High 71](https://www.pangram.com/history/6fa3f21b-9bea-4c86-8d9b-93339155e0d6) |
 | 31 | Creatine for Brain & Bliss | 68 | High: [Human, High 67](https://www.pangram.com/history/ed90616d-3a6e-406c-b7e5-b673c8022a7e) |
 | 32 | Methyl B12 for Clarity | 62 | High: [Human, High 63](https://www.pangram.com/history/9513bff1-2c80-4a72-9b1a-3da6c010794e) |
-| 33 | Mango Leaf Tea: Chill Bliss | 29 | under 50 words: Pangram's page takes 50 or more |
-| 34 | Lime or EOs for Calm | 67 | High: [Human, High 67](https://www.pangram.com/history/55d8f526-0d4c-467f-9bdb-a23bb9e6eb0d) |
+| 33 | Mango Leaf Tea: Chill Bliss | 49 | under 50 words: Pangram's page takes 50 or more |
+| 34 | Lime or EOs for Calm | 98 | High: [Human, High 98](https://www.pangram.com/history/6e09297d-ff24-419a-bf2e-8461adc48262) |
 | 35 | Need to Stop the Trip? | 6 | no text of its own |
 | 36 | Beach Morning Glory | 319 | High: [Human, High 325](https://www.pangram.com/history/773e1702-8408-4494-932f-fa5a93529443) |
 | 37 | Niacin "Flushes" Trips Out | 200 | High: [Human, High 201](https://www.pangram.com/history/f88f64fb-6ca3-4a11-bdad-213227251ee7) |
@@ -67,6 +67,6 @@
 | 61 | Lingering Symptoms? | 587 | below High: [Human, Medium 2 High 598](https://www.pangram.com/history/2a288778-a55d-4b1a-8331-c06d98eeabe7) |
 | 62 | Get Mental-Health Help If: | 48 | under 50 words: Pangram's page takes 50 or more |
 | 63 | Off the Healing Treadmill | 598 | High: [Human, High 612](https://www.pangram.com/history/a4579c81-9c0d-4d67-bdcb-4c3ebd6eadf9) |
-| 64 | Plan a Trip or Ceremony | 504 | High: [Human, High 517](https://www.pangram.com/history/64954c4e-7782-43f8-8616-7d4dd76e6276) |
+| 64 | Plan a Trip or Ceremony | 568 | High: [Human, High 582](https://www.pangram.com/history/1f09b96f-6da8-4cb0-80df-b37f4c61036d) |
 | 65 | The Next Things I'm Trying | 100 | High: [Human, High 108](https://www.pangram.com/history/5d0d6320-be06-4232-a076-81424d265abc) |
 | 66 | Appendix: More Resources | 276 | High: [Human, High 273](https://www.pangram.com/history/6db3f352-eedb-4203-a004-6553d35cd414) |

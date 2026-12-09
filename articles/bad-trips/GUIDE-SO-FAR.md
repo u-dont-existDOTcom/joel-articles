@@ -399,11 +399,11 @@ Smelling methyl B12 gives me instant mental clarity and dispels brain fog, and e
 
 **[Tried by Me and Friends]**
 
-Mango leaf tea is super relaxing and very blissful, so brew some and smell it while it's hot.
+Mango leaf tea is super relaxing and very blissful, so brew some and smell it while it's hot. I know it works well with ayahuasca and loveyhuasca, and trying it with other psychedelics is on my to-do list.
 
 ### Lime or EOs for Calm
 
-If you don't have the [Metta NMT sniffer](#§metta-sniffer-chill-love), just use AUTHENTIC natural calming essential oils to smell, like rose geranium, jasmine, lemon/lime oils. Most of these oils are fake on Amazon so buy only directly from trusted essential oil vendors. It should not smell like a perfume. Even just taking a lime and scratch & sniff the peel can be relaxing.
+If you don't have the [Metta NMT sniffer](#§metta-sniffer-chill-love), just use AUTHENTIC natural calming essential oils to smell, like rose geranium, jasmine, lemon/lime oils. Most of these oils are fake on Amazon so buy only directly from trusted essential oil vendors. It should not smell like a perfume. Even just taking a lime and scratch & sniff the peel can be relaxing. I know lime and these oils work well with ayahuasca and loveyhuasca too, and many people have reported various pleasant essential oils (and agua de florida) helpful with psychedelics in general.
 
 ---
 
@@ -868,7 +868,7 @@ One woman I met in Kenya was going to take shrooms to fix her tobacco and mariju
 
 If you're taking a psychoactive drug, though, know what you're taking and roughly how much, and look up what it mixes badly with and any medical concerns. If you've taken this amount before, that's a good starting place to understand how it could affect you this time, although people's sensitivities can vary from one session to the next, sometimes quite dramatically. If you've never taken this dose or done this type of meditation this intensely before, make sure you're not jumping into the deep end all at once.
 
-Supplements count too: berberine, for one, [slows down some of the liver enzymes](https://link.springer.com/doi/10.1007/s00228-011-1108-2) that clear drugs out of you.
+Many people know that grapefruit can inhibit drug metabolism (making drugs stronger). The same goes for some supplements, like [berberine](https://link.springer.com/doi/10.1007/s00228-011-1108-2), and high dose cannabinoids. And cannabinoids are stored in fat, so it's hard to know for how long they are a factor to consider. On the other hand, cannabinoids (especially [CBD](#§cbd-isolate-simplest) and CBG) can also reduce psychedelic effects, and lower doses can even protect from MDMA neurotoxicity. But one friend had an apparent MDMA overdose as a result of using too much cannabis.
 
 During the experience, the sitter (the sober person with you, not literally someone sitting on your face!) keeps you safe and offers you choices if relevant.
 

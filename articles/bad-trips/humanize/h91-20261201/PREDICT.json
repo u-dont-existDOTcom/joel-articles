@@ -12036,20 +12036,19 @@
   "unchanged": "the section as the guide has it"
  },
  "sec64": {
-  "lineage": "bad-trips section Appendix: More Resources, whole, as the guide has it (h128)",
+  "lineage": "bad-trips section Plan a Trip or Ceremony, whole, as the guide has it (h131)",
   "scope": "section",
   "call": "Human",
-  "chance": 0.75,
-  "decides": "whether the section, never checked whole, reads Human High in the web app as the guide has it",
+  "chance": 0.9,
+  "decides": "whether the section reads High whole as the guide has it now, for the section table",
   "tells": [
-   "O19 a list: 'Other alternatives to standard mental-health care are listed at [alternativementalhealth'",
-   "O72 \"safe\" with nothing saying what it refers to or how to make: 'We will provide a safe place for your explorations, and will be available to assist you'"
+   "none the lint names beyond the earlier checks"
   ],
   "human": [
-   "the resource list's notes in his voice ('Here is my \"answer.\"'), where a model writes a neutral list of links"
+   "his first-person lines ('I know ... work well with ayahuasca and loveyhuasca', 'one friend had an apparent MDMA overdose'), where a model writes general advice"
   ],
   "first_fix": "sec64",
-  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read this section inside Human High windows only; long High windows can hide AI (lesson bad-trips-2026-12-08v), and it was never checked whole in the web app",
+  "diagnosis": "his berberine paragraph in place; pt1 read High 597 with the image line in the text (fda3f8bc), so this is the section as the table hashes it",
   "humanized": "the guide's text",
   "unchanged": "the section as the guide has it"
  },
@@ -12225,5 +12224,109 @@
   "diagnosis": "new text; his words from his message kept nearly whole",
   "humanized": "his message set as a section",
   "unchanged": "new text, not yet in the guide: his message of 2026-12-09 13:03 about what he is still trying, nearly word for word"
+ },
+ "ml1": {
+  "lineage": "bad-trips sections Mango Leaf Tea and Lime or EOs, with his round-83 answer (h131)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.85,
+  "decides": "whether his answer on what he tried them with reads High in the two short sections, checked together (the mango section alone is under 50 words)",
+  "tells": [
+   "'I know it works well with ayahuasca and loveyhuasca, and trying it with other psychedelics is on my to-do list' a to-do aside of mine in his words"
+  ],
+  "human": [
+   "'many people have reported various pleasant essential oils (and agua de florida) helpful with psychedelics in general' (his loose phrasing, where a model writes 'are often reported to be helpful')"
+  ],
+  "first_fix": "ml1",
+  "diagnosis": "his round-83 comment, nearly word for word, added at the end of each section's paragraph",
+  "humanized": "his comment split between the two sections",
+  "unchanged": "the two sections as the guide has them, plus his comment"
+ },
+ "be1": {
+  "lineage": "bad-trips Plan a Trip berberine paragraph, his round-83 version (h131)",
+  "scope": "paragraph",
+  "call": "Human",
+  "chance": 0.85,
+  "decides": "whether his berberine paragraph, with two typos fixed and two links, reads High alone",
+  "tells": [
+   "'The same goes for some supplements, like berberine, and high dose cannabinoids' a list-like sentence"
+  ],
+  "human": [
+   "'But one friend had an apparent MDMA overdose as a result of using too much cannabis' (his friend's case, where a model writes a general caution)"
+  ],
+  "first_fix": "be1",
+  "diagnosis": "his comment on round 83's BERBERINE-WAIT, word for word but 'how for how long' and 'neurotoxicty'",
+  "humanized": "his paragraph with the berberine study linked on 'berberine' and CBD linked to its section",
+  "unchanged": "his version as he wrote it in the comment, two typos fixed"
+ },
+ "pt1": {
+  "lineage": "bad-trips section Plan a Trip or Ceremony, with his berberine paragraph (h131)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.8,
+  "decides": "whether Plan a Trip reads High whole with his berberine paragraph in place of the one-line warning",
+  "tells": [
+   "'If you're taking a psychoactive drug, though, know what you're taking and roughly how much' an instruction stack"
+  ],
+  "human": [
+   "'not literally someone sitting on your face!' (his joke, where a model writes a definition)"
+  ],
+  "first_fix": "pt1",
+  "diagnosis": "the section read High 517 whole as the guide had it (https://www.pangram.com/history/64954c4e-7782-43f8-8616-7d4dd76e6276); his paragraph replaces the berberine line",
+  "humanized": "the guide's section with his berberine paragraph",
+  "unchanged": "the section as the guide has it but B366d1"
+ },
+ "sec34": {
+  "lineage": "bad-trips section Lime or EOs for Calm, whole, as the guide has it (h131)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.9,
+  "decides": "whether the section reads High whole as the guide has it now, for the section table",
+  "tells": [
+   "none the lint names beyond the earlier checks"
+  ],
+  "human": [
+   "his first-person lines ('I know ... work well with ayahuasca and loveyhuasca', 'one friend had an apparent MDMA overdose'), where a model writes general advice"
+  ],
+  "first_fix": "sec34",
+  "diagnosis": "his round-83 answer at the end of the paragraph",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "rt1": {
+  "lineage": "bad-trips post top: his web-app link and the triage router's 15 rows as a list (h131)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the router, as the list Substack can hold, reads Human at the top of the post",
+  "tells": [
+   "15 parallel rows 'X: [Section]. Medics now? ...' a uniform list a model would build",
+   "'Medics now? No.' repeated"
+  ],
+  "human": [
+   "'naloxone up a nostril if you have it' (blunt and specific, where a model writes 'administer naloxone')"
+  ],
+  "first_fix": "rt1",
+  "diagnosis": "the router of turn 88 (TRIAGE-ROUTER.md, his choice of 2026-12-02), never checked as a list; Substack has no tables",
+  "humanized": "the 15 rows as list items, the table's three columns in each",
+  "unchanged": "new text for the post: his web-app link, then the router's rows as TRIAGE-ROUTER.md has them, as a list"
+ },
+ "rt2": {
+  "lineage": "bad-trips post top: his web-app link and the triage router's 15 rows as a list (h131)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the router, as the list Substack can hold, reads Human at the top of the post",
+  "tells": [
+   "15 parallel rows 'X: [Section]. Medics now? ...' a uniform list a model would build",
+   "'Medics now? No.' repeated"
+  ],
+  "human": [
+   "'naloxone up a nostril if you have it' (blunt and specific, where a model writes 'administer naloxone')"
+  ],
+  "first_fix": "rt2",
+  "diagnosis": "the router of turn 88 (TRIAGE-ROUTER.md, his choice of 2026-12-02), never checked as a list; Substack has no tables",
+  "humanized": "the 15 rows as list items, the table's three columns in each",
+  "unchanged": "new text for the post: his web-app link, then the router's rows as TRIAGE-ROUTER.md has them, as a list"
  }
 }
