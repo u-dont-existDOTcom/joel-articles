@@ -27,5 +27,16 @@
   "pangram": "his extension: Human Written, 100% (https://www.pangram.com/feed/376136d6-cd77-4585-a3cd-30031f6d5f28); WHOLE-CHECK-20261208-2223.json",
   "delete": "once his result is recorded",
   "deleted": "2026-12-08 turn 121, after his result was recorded (DELETE answered 200; the draft then answered 404)"
+ },
+ "C": {
+  "title": "Bad trips guide, draft C (temp, delete after)",
+  "editor": "https://ibogaqueen.substack.com/publish/post/228494373",
+  "commit": "38b87cb08dfbc085d4bfde3266d99a6498e7b1f6",
+  "payload_sha256": "38038daa858180b771b2918014d978a35179fff9c919a85c59622e4514a2c286",
+  "swaps": "SWAPS-C.json (none: the guide as it stands after turn 123)",
+  "rendered_check": "the secret link's page body: 17,001 words, 97,417 characters, the same words as TEXT-C.txt but for the YouTube address, which shows as the video",
+  "pangram": "his extension: Human Written, 100% (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4); WHOLE-CHECK-20261209-0045.json",
+  "delete": "once his result is recorded",
+  "deleted": "2026-12-09 turn 124, after his result was recorded (DELETE answered 200; the draft then answered 404)"
  }
 }

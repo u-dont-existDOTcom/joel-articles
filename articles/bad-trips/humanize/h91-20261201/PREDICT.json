@@ -11091,5 +11091,231 @@
   "diagnosis": "draft A read Mostly Human, 98% (https://www.pangram.com/feed/88d771f3-8118-413d-963a-4fe3847673fb); draft B, with tries in place, Human 100% (https://www.pangram.com/feed/376136d6-cd77-4585-a3cd-30031f6d5f28); since then his Who to Contact and five tested changes are in",
   "humanized": "none for this check: it is the guide as it stands",
   "unchanged": "the whole guide"
+ },
+ "st0": {
+  "lineage": "bad-trips the end of the MDMA section into Plan a Trip's opening, as the guide has it (h126)",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the web app, given the text before the heading as the extension reads it, also reads P1 AI there",
+  "tells": [
+   "'since the ending is the part people tend to leave to chance' a claim about people in general"
+  ],
+  "human": [
+   "'You flail around for a bit then terrified, you go back to holding on to the wall and begging to get out.' (his), where a model writes 'This can be overwhelming without preparation'"
+  ],
+  "first_fix": "st0",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read P1 AI High 27, Likely AI Low 19, Medium 27 after his line 'So I think these approaches complement each other greatly.' (Medium 9), where the web app read P1 High alone and in its section starting at the heading",
+  "humanized": "the guide's text",
+  "unchanged": "his B355 and B366b; P1 as the guide has it"
+ },
+ "st1": {
+  "lineage": "bad-trips the end of the MDMA section into Plan a Trip's opening, with P1 saying what goes wrong at the end (h126)",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether P1 without its claim about people, saying instead what a late, tired ending does, reads High after his paragraph",
+  "tells": [
+   "'can turn a good trip into a lonely one' a turn of phrase"
+  ],
+  "human": [
+   "'You flail around for a bit then terrified, you go back to holding on to the wall and begging to get out.' (his), where a model writes 'This can be overwhelming without preparation'"
+  ],
+  "first_fix": "st1",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read P1 AI High 27, Likely AI Low 19, Medium 27 after his line 'So I think these approaches complement each other greatly.' (Medium 9), where the web app read P1 High alone and in its section starting at the heading",
+  "humanized": "'plan how it will end as carefully as how it will start'; the reason as what happens (a lonely comedown) instead of what people tend to do",
+  "unchanged": "his B355 and B366b"
+ },
+ "st2": {
+  "lineage": "bad-trips the end of the MDMA section into Plan a Trip's opening, as the guide has it (h126)",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether P1's third sentence reads High with a concrete evening (a real meal with somebody who isn't tripping, a full night's sleep) instead of 'time afterward to eat and be around somebody normal'",
+  "tells": [
+   "'So don't begin depleted, and start earlier in the day, so there's still time afterward ...' two 'so's and a general picture of the evening"
+  ],
+  "human": [
+   "'You flail around for a bit then terrified, you go back to holding on to the wall and begging to get out.' (his), where a model writes 'This can be overwhelming without preparation'"
+  ],
+  "first_fix": "st0",
+  "diagnosis": "st0 read Human: High 193, Medium 27 on P1's third sentence, High 103 (https://www.pangram.com/history/30697274-e090-41a6-a85f-e172400e02a8); the extension read the same sentence Medium 27 in draft C",
+  "humanized": "P1's third sentence with a concrete evening and one 'so'",
+  "unchanged": "his B355 and B366b; P1's first two sentences"
+ },
+ "sp0": {
+  "lineage": "bad-trips Spiritual ≠ \"Ass-Kicking\": B333 to B337 as the guide has them (h126)",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "how the stretch around my B336 reads in the web app, as the guide has it",
+  "tells": [
+   "'We stop pretending, and we stay with the experience without becoming it.' a summing-up after the two things done"
+  ],
+  "human": [
+   "'Bypassing reaches for an ultimate view--\"we are all One,\" \"I don't exist,\"' (his), where a model writes 'Spiritual bypassing uses abstract ideas to avoid feelings'"
+  ],
+  "first_fix": "sp0",
+  "diagnosis": "his free checks read B336's last sentence Human Medium 12 in drafts A and C; my rewrite of it read Likely AI Low 22 in draft B and pulled B337 down",
+  "humanized": "the guide's text",
+  "unchanged": "B333 to B337 as the guide has them"
+ },
+ "sp1": {
+  "lineage": "bad-trips Spiritual ≠ \"Ass-Kicking\": B333 to B337 with B336's summing-up sentence cut (h126)",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether cutting B336's last sentence, which sums up what the two before it did, takes its Medium window (overcompletion, lesson x)",
+  "tells": [
+   "'We stop pretending, and we stay with the experience without becoming it.' a summing-up after the two things done"
+  ],
+  "human": [
+   "'Bypassing reaches for an ultimate view--\"we are all One,\" \"I don't exist,\"' (his), where a model writes 'Spiritual bypassing uses abstract ideas to avoid feelings'"
+  ],
+  "first_fix": "sp1",
+  "diagnosis": "his free checks read B336's last sentence Human Medium 12 in drafts A and C; my rewrite of it read Likely AI Low 22 in draft B and pulled B337 down",
+  "humanized": "B336 without 'We stop pretending, and we stay with the experience without becoming it.'",
+  "unchanged": "B333 to B335 and B337 as the guide has them",
+  "after_fix": "a repeat cut (gate E378): the sentence sums up what the two before it say"
+ },
+ "st3": {
+  "lineage": "bad-trips the end of the MDMA section into Plan a Trip's opening, with P1's concrete evening and a reason for deciding ahead (h126)",
+  "scope": "stretch",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether giving the reason for deciding ahead ('since that's a hard call to make from inside the trip') takes the Medium off B366b's first sentence, with P1e before it",
+  "tells": [
+   "'Set up the space you'll be in, and decide ahead of time what would make you call for outside help.' an order with no reason (Medium 21 in st2)"
+  ],
+  "human": [
+   "'You flail around for a bit then terrified, you go back to holding on to the wall and begging to get out.' (his), where a model writes 'This can be overwhelming without preparation'"
+  ],
+  "first_fix": "st3",
+  "diagnosis": "st2 read Human: High 225 (P1e in it), Medium 21 on B366b's first sentence, High 82 (https://www.pangram.com/history/a47954ac-02d7-4fea-9e66-d5952e68643c)",
+  "humanized": "P1e, and B366b's first sentence with its reason (way 62)",
+  "unchanged": "his B355; the rest of B366b"
+ },
+ "sec18": {
+  "lineage": "bad-trips section ZeoCharge, whole, as the guide has it (h127)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether the line the extension read Medium in drafts A, B and C also reads below High in the web app, in its section as the guide has it",
+  "tells": [
+   "the extension's Medium window on 'I use glass for ozonating and storing it whenever I can. I don't treat charcoal and zeolite as interchangeable ...' (Medium 105)"
+  ],
+  "human": [
+   "the section's first-person lines (his), where a model writes general advice"
+  ],
+  "first_fix": "sec18",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read 'I use glass for ozonating and storing it whenever I can. I don't treat charcoal and zeolite as interchangeable ...' (Medium 105); the extension read my B336 Medium too, and the web app read its stretch High 152",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec23": {
+  "lineage": "bad-trips section CBD Isolate: Simplest, whole, as the guide has it (h127)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether the line the extension read Medium in drafts A, B and C also reads below High in the web app, in its section as the guide has it",
+  "tells": [
+   "the extension's Medium window on 'It comes as a white powder rather than an oil, and I keep a jar of it around.' (Medium 18)"
+  ],
+  "human": [
+   "the section's first-person lines (his), where a model writes general advice"
+  ],
+  "first_fix": "sec23",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read 'It comes as a white powder rather than an oil, and I keep a jar of it around.' (Medium 18); the extension read my B336 Medium too, and the web app read its stretch High 152",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec36": {
+  "lineage": "bad-trips section Niacin \"Flushes\" Trips Out, whole, as the guide has it (h127)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether the line the extension read Medium in drafts A, B and C also reads below High in the web app, in its section as the guide has it",
+  "tells": [
+   "the extension's Medium window on 'I include it because most people can't get that plant.' (Medium 11)"
+  ],
+  "human": [
+   "the section's first-person lines (his), where a model writes general advice"
+  ],
+  "first_fix": "sec36",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read 'I include it because most people can't get that plant.' (Medium 11); the extension read my B336 Medium too, and the web app read its stretch High 152",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec56": {
+  "lineage": "bad-trips section (Re)defining \"Bad Trip\", whole, as the guide has it (h127)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether the line the extension read Medium in drafts A, B and C also reads below High in the web app, in its section as the guide has it",
+  "tells": [
+   "the extension's Medium window on 'Be kind to yourself or to whoever's going through it ...' (Medium 19), 'And even though every difficult experience can be ...' (Medium 36), 'Samsara, the cycle of existence ...' (Medium 14)"
+  ],
+  "human": [
+   "the section's first-person lines (his), where a model writes general advice"
+  ],
+  "first_fix": "sec56",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read 'Be kind to yourself or to whoever's going through it ...' (Medium 19), 'And even though every difficult experience can be ...' (Medium 36), 'Samsara, the cycle of existence ...' (Medium 14); the extension read my B336 Medium too, and the web app read its stretch High 152",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec59": {
+  "lineage": "bad-trips section After the Storm, whole, as the guide has it (h127)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether the line the extension read Medium in drafts A, B and C also reads below High in the web app, in its section as the guide has it",
+  "tells": [
+   "the extension's Medium window on 'Don't make huge decisions or diagnose yourself from an intense night.' (Medium 12)"
+  ],
+  "human": [
+   "the section's first-person lines (his), where a model writes general advice"
+  ],
+  "first_fix": "sec59",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read 'Don't make huge decisions or diagnose yourself from an intense night.' (Medium 12); the extension read my B336 Medium too, and the web app read its stretch High 152",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec56b": {
+  "lineage": "bad-trips section (Re)defining \"Bad Trip\", whole, without the sentence his garbage picture says again (h127)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.55,
+  "decides": "whether his section reads High without 'And even though every difficult experience can be ... underneath.', which the garbage-on-the-floor picture after it says again, for a card",
+  "tells": [
+   "'And even though every difficult experience can be a learning or healing opportunity, it still makes sense to first reduce the trauma ...' said again by the picture after it",
+   "'Be kind to yourself or to whoever's going through it, because blaming anyone only makes the experience heavier.' (Medium 19)"
+  ],
+  "human": [
+   "the section's first-person lines (his), where a model writes general advice"
+  ],
+  "first_fix": "sec56b",
+  "diagnosis": "sec56 read Human: High 121, Medium 19, High 37, Medium 36, High 82 (https://www.pangram.com/history/c7dfc4b5-6e37-4136-b8d3-cb97ca3ab1b0)",
+  "humanized": "his sentence cut, since the picture after it carries the point (lesson x)",
+  "unchanged": "the rest of the section, his",
+  "after_fix": "a repeat cut (gate E378): the garbage picture says what the sentence says"
+ },
+ "sec56c": {
+  "lineage": "bad-trips section (Re)defining \"Bad Trip\", whole, without the repeated sentence and with its two Medium sentences joined to the ones before (h127)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.5,
+  "decides": "whether joining 'Be kind ...' and 'Samsara ...' to the sentences before them, with the link said ('so', 'since'), takes the last two Medium windows",
+  "tells": [
+   "'Be kind to yourself or to whoever's going through it, because ...' an instruction set apart from the causes it answers",
+   "'Samsara, the cycle of existence, already offers ...' a sentence set apart from the point it supports"
+  ],
+  "human": [
+   "the section's first-person lines (his), where a model writes general advice"
+  ],
+  "first_fix": "sec56b",
+  "diagnosis": "sec56b read Human: High 121, Medium 19 on 'Be kind ...', High 91, Medium 14 on 'Samsara ...', High 14 (https://www.pangram.com/history/621177c8-a84a-4c8a-9158-6c10f03bddde)",
+  "humanized": "as sec56b, and 'Be kind' joined with 'so', 'Samsara' joined with 'since'",
+  "unchanged": "the rest of the section, his",
+  "after_fix": "a repeat cut (gate E378): the garbage picture says what the sentence says"
  }
 }
