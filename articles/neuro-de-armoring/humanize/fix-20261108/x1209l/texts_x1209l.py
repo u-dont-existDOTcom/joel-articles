@@ -49,3 +49,24 @@ NEW_END_V2 = ('Amazon reviews do show many folks noting increased mental clarity
               "the salts right away, I'd still try the real keto diet (Strategy B, below) before giving up on ketones.")
 SA_V2 = SA[:-len(OLD_END)] + NEW_END_V2
 SECTION_V2 = '\n\n'.join([HEAD.lstrip('# ')] + [plain(x) for x in (ATP, SA_V2, SB)])
+
+# L3 (baseline, 16499854): the same weak windows were there before the change: Strategy A's first sentence Human Low, its
+# label-led second ("Strategy A, the "Crisis Mode", is for when ...: you drink ...") AI Low, Strategy B's first ("... you
+# switch to Strategy B, the "Resilience Mode": a keto diet ...") Human Low. His whole check read them High (another
+# segmentation), so no check had shown them until now. L4 (c64455a9): V2's own sentence Human Medium. V3 fixes the
+# three: the reader's situation first and the strategy's name after it (payoff first, no label-then-colon), the two
+# strategies tied by the same words ("real keto diet"), and V2's recommendation kept.
+SA_V3 = SA_V2.replace(
+    'Strategy A, the "Crisis Mode", is for when you\'re in a crisis and need the fog to lift fast: you drink BHB '
+    '(beta-hydroxybutyrate) salts, which bring their own sodium, and keep eating a standard low-sugar diet.',
+    'If you\'re in a crisis and need the fog to lift fast, Strategy A (the "Crisis Mode") has you drink BHB '
+    '(beta-hydroxybutyrate) salts, which bring their own sodium, while you keep eating a standard low-sugar diet.').replace(
+    'and they\'re opposites when it comes to salt', 'and the two are opposites when it comes to salt')
+assert SA_V3 != SA_V2 and SA_V3.count('Strategy A (the "Crisis Mode")') == 1 and 'the two are opposites' in SA_V3
+SB_V3 = SB.replace(
+    'you switch to Strategy B, the "Resilience Mode": a keto diet with carbs under 20g/day, so your liver makes the '
+    'ketones itself.',
+    'you\'d switch to Strategy B, the "Resilience Mode", which is a real keto diet with carbs under 20g a day, so your '
+    'liver makes the ketones itself.').replace('For the repair weeks (Weeks 3', 'Once you\'re into the repair weeks (Weeks 3')
+assert SB_V3 != SB and SB_V3.startswith("Once you're into the repair weeks") and 'which is a real keto diet' in SB_V3
+SECTION_V3 = '\n\n'.join([HEAD.lstrip('# ')] + [plain(x) for x in (ATP, SA_V3, SB_V3)])

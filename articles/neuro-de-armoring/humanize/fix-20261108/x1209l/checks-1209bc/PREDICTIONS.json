@@ -1,0 +1,35 @@
+[
+ {
+  "key": "L5",
+  "name": "the section with V3 (both openings reworked)",
+  "lineage": "neuro-de-armoring/X1209L-ATP-V3",
+  "scope": "section",
+  "words": 407,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "the baseline's weak windows sat on two label-then-colon sentences ('Strategy A, the \"Crisis Mode\", is for when ...: you drink', '... Strategy B, the \"Resilience Mode\": a keto diet ...') and the opening teaser",
+  "sha256": "7efa9afec0f5b1b16235d04919f7ce16404da41836d4e4675fe9a984389f7556"
+ },
+ {
+  "key": "L6",
+  "name": "Strategy A V3 by itself",
+  "lineage": "neuro-de-armoring/X1209L-SA",
+  "scope": "paragraph",
+  "words": 126,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "the apply gate's check by itself",
+  "sha256": "71382b6c572d39b008316051bd09d1f51102063b845a322d4d69feb3d3007e46"
+ },
+ {
+  "key": "L7",
+  "name": "Strategy B V3 by itself",
+  "lineage": "neuro-de-armoring/X1209L-SB",
+  "scope": "paragraph",
+  "words": 151,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "the apply gate's check by itself; the rest of the paragraph read High in every check",
+  "sha256": "c682e9acf395f5412d19341d267b15c9205be25a1a7ace0f4adafb8e744499ae"
+ }
+]
