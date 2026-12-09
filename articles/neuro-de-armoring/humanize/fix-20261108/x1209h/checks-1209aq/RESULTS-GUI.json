@@ -1,0 +1,173 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane); High windows' texts omitted, the rest shortened with '...'",
+ "results": {
+  "Q10": {
+   "uuid": "f7b37d88-7818-4f78-bc2d-8c2d5ebc3c44",
+   "at": "2026-12-09T15:28:14Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 161,
+   "windows": [
+    [
+     "Human",
+     "High",
+     161,
+     ""
+    ]
+   ]
+  },
+  "Q09": {
+   "uuid": "f6ab506a-807a-45ee-920e-c0758d2d35cb",
+   "at": "2026-12-09T15:28:03Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 189,
+   "windows": [
+    [
+     "Human",
+     "High",
+     189,
+     ""
+    ]
+   ]
+  },
+  "Q08": {
+   "uuid": "db1ca623-6e8e-4377-b8ef-729e1e641ed5",
+   "at": "2026-12-09T15:27:52Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 130,
+   "windows": [
+    [
+     "Human",
+     "High",
+     130,
+     ""
+    ]
+   ]
+  },
+  "Q07": {
+   "uuid": "318dc1e1-3d21-47a8-a99e-7da16d8ade7d",
+   "at": "2026-12-09T15:27:42Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 156,
+   "windows": [
+    [
+     "Human",
+     "High",
+     156,
+     ""
+    ]
+   ]
+  },
+  "Q06": {
+   "uuid": "aa5186d6-6a76-48a9-9f92-21211235ace1",
+   "at": "2026-12-09T15:27:31Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 58,
+   "windows": [
+    [
+     "Human",
+     "High",
+     58,
+     ""
+    ]
+   ]
+  },
+  "Q05": {
+   "uuid": "0cb6561b-e995-474c-9ce1-3f13e47c5d2b",
+   "at": "2026-12-09T15:27:20Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 93,
+   "windows": [
+    [
+     "Human",
+     "High",
+     93,
+     ""
+    ]
+   ]
+  },
+  "Q04": {
+   "uuid": "8797c587-0270-4101-b0f1-1b1e777eef27",
+   "at": "2026-12-09T15:27:09Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 102,
+   "windows": [
+    [
+     "Human",
+     "High",
+     102,
+     ""
+    ]
+   ]
+  },
+  "Q03": {
+   "uuid": "4619fd15-69f8-4ab5-8da7-8ddbfecaf543",
+   "at": "2026-12-09T15:26:59Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 128,
+   "windows": [
+    [
+     "Human",
+     "High",
+     128,
+     ""
+    ]
+   ]
+  },
+  "Q02": {
+   "uuid": "55eafcc3-93cd-4a90-8d18-e8689b7cc840",
+   "at": "2026-12-09T15:26:49Z",
+   "headline": "Mostly Human Written",
+   "ai": 0.0164,
+   "words": 140,
+   "windows": [
+    [
+     "Human",
+     "High",
+     41,
+     ""
+    ],
+    [
+     "Human",
+     "Low",
+     32,
+     "Waiting a few minutes won't make you miss the window, because in the lab, people didn't st ...  reminder, and it still cut their flashbacks."
+    ],
+    [
+     "Human",
+     "High",
+     67,
+     ""
+    ]
+   ]
+  },
+  "Q01": {
+   "uuid": "1fd9d8db-4576-4130-91cc-0245ca1ca33a",
+   "at": "2026-12-09T15:26:37Z",
+   "headline": "AI Assisted",
+   "ai": 0.5,
+   "words": 134,
+   "windows": [
+    [
+     "AI-Assisted",
+     "Low",
+     26,
+     "Tetris works, but you won't always have it with you when a flashback hits, and that's what the \"Color-Path Connect\" game is for."
+    ],
+    [
+     "AI-Assisted",
+     "Medium",
+     108,
+     "It hasn't been tested in a lab the way Tetris has, so we're going on the idea behind Tetri ... p with more flashbacks (Holmes, et al, 2010)."
+    ]
+   ]
+  }
+ }
+}
