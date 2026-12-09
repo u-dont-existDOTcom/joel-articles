@@ -1,0 +1,24 @@
+[
+ {
+  "key": "L1",
+  "name": "Strategy A with his recommendation (real keto if the salts don't help right away)",
+  "lineage": "neuro-de-armoring/X1209L-SA",
+  "scope": "paragraph",
+  "words": 126,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "the new clause is a long joined sentence of mine in his register ('before you write off ketones'); the rest of the paragraph read High in the whole check",
+  "sha256": "46de7ad81537cd4df16f86f29576eaa497c50164bc11836e5a2a5d4c8d4467d9"
+ },
+ {
+  "key": "L2",
+  "name": "Fixing ATP Signaling section with the new Strategy A",
+  "lineage": "neuro-de-armoring/X1209L-ATP",
+  "scope": "section",
+  "words": 400,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "the section read High throughout in his whole check (e4f88e52); one sentence changes",
+  "sha256": "664b71ef47759689b3bce5a828ec8511782327d114817122608f3790ae822ec4"
+ }
+]
