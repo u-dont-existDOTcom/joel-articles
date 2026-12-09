@@ -1,0 +1,24 @@
+[
+ {
+  "key": "S3P",
+  "name": "s09 with STR3: his hedge and point kept, the example named",
+  "lineage": "neuro-de-armoring/X1209G-S09P-STR3",
+  "scope": "section",
+  "words": 600,
+  "call": "Human",
+  "chance": 0.65,
+  "why": "his \"That's only three people, but it's part of much broader research\" with what that research is",
+  "sha256": "01c94851a404e562fddaeacf73a617900fdb8cb3c45777813decdb3dfd3e8066"
+ },
+ {
+  "key": "S4P",
+  "name": "s09 with STR4: his point kept, joined to the finding",
+  "lineage": "neuro-de-armoring/X1209G-S09P-STR4",
+  "scope": "section",
+  "words": 599,
+  "call": "Human",
+  "chance": 0.65,
+  "why": "the case series said as one; his point joined with \"and that's part of\", the example named",
+  "sha256": "9697facce480f44cfbff0b7941ed1563f5248331547ce3e75977b3b1363868fd"
+ }
+]

@@ -1,0 +1,35 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane); window texts shortened with '...'",
+ "results": {
+  "C5": {
+   "uuid": "e1d74702-de1a-4e41-a747-600e5716e8ff",
+   "at": "2026-12-09T14:19:13Z",
+   "headline": "Human Written",
+   "ai": 0.0,
+   "words": 1026,
+   "windows": [
+    [
+     "Human",
+     "High",
+     1026,
+     "While the science is focused ... PS lowering acute stress hormones is weaker."
+    ]
+   ]
+  },
+  "C6": {
+   "uuid": "094976a1-7454-4ad3-a371-78e392a1db33",
+   "at": "2026-12-09T14:19:24Z",
+   "headline": "Human Written",
+   "ai": 0.0,
+   "words": 1018,
+   "windows": [
+    [
+     "Human",
+     "High",
+     1018,
+     "While the science is focused ... PS lowering acute stress hormones is weaker."
+    ]
+   ]
+  }
+ }
+}
