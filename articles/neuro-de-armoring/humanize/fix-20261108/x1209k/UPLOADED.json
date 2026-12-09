@@ -1,0 +1,32 @@
+{
+ "about": "The three post pictures remade on 2026-12-09 (round x1209k, rule R-section-pictures): old file -> the new picture's Substack upload (POST /api/v1/image with the post's id, from the repository copy at f8f4db07, upload_pictures.js), its bytes and SHA-256 (the repo file's, and the uploaded file read back has the same), and the ChatGPT chat it came from (his account, Chat mode). Each was saved from the built-in browser into his claude-acceptance-transfer/handoffs folder (his choice, 18:5x UTC) and staged from there; each staged copy has the SHA-256 of ChatGPT's file.",
+ "replaced": {
+  "f12376e5-68be-420d-8489-5dd9ceae39b3_1122x1402.png": {
+   "what": "The Biological Resilience Protocol, core map (image 1, at the top)",
+   "new_file": "30d76854-0bbf-4cc5-a7da-409ceb62441a_1122x1402.png",
+   "new_url": "https://substack-post-media.s3.amazonaws.com/public/images/30d76854-0bbf-4cc5-a7da-409ceb62441a_1122x1402.png",
+   "width": 1122, "height": 1402, "bytes": 2319627, "type": "image/png",
+   "sha256": "de0bcd15381d9c936d550d66a489d48b644691f6162088217d11d1abcb37937b",
+   "repo_file": "pictures/neuro-core-map-x1209k.png",
+   "chatgpt_chat": "https://chatgpt.com/c/6b199d2a-2fec-83e9-840c-049b56446875"
+  },
+  "6b6016a4-5f84-4559-b2e8-24a72d1175cb_1448x1086.png": {
+   "what": "Scenario A: The \"Glutamate Storm\" table (image 5)",
+   "new_file": "5df074ca-addb-47c7-8157-4a9041ecde80_1448x1086.png",
+   "new_url": "https://substack-post-media.s3.amazonaws.com/public/images/5df074ca-addb-47c7-8157-4a9041ecde80_1448x1086.png",
+   "width": 1448, "height": 1086, "bytes": 1648562, "type": "image/png",
+   "sha256": "0feb00c3747bc622f90e7cba53b366af99afc960f193b7e006707b8668ed8cbf",
+   "repo_file": "pictures/neuro-storm-table-x1209k.png",
+   "chatgpt_chat": "https://chatgpt.com/c/6b199d50-4260-83ea-9925-d96edcf8a138"
+  },
+  "8be815a7-daf4-4c23-b19c-e9081c7b3ca8_725x298.png": {
+   "what": "Scenario B: The \"Fog\" table (image 6)",
+   "new_file": "60f73450-c0c1-499a-9ac0-8ed50d5e983e_1958x803.png",
+   "new_url": "https://substack-post-media.s3.amazonaws.com/public/images/60f73450-c0c1-499a-9ac0-8ed50d5e983e_1958x803.png",
+   "width": 1958, "height": 803, "bytes": 1615632, "type": "image/png",
+   "sha256": "2feb6aad4a392fefdf7a2f03b7b1a9bdcc80dac13daabfe09d320bba32e8b4db",
+   "repo_file": "pictures/neuro-fog-table-x1209k.png",
+   "chatgpt_chat": "https://chatgpt.com/c/6b199d71-fbc8-83ea-a70c-3b8251928598"
+  }
+ }
+}
