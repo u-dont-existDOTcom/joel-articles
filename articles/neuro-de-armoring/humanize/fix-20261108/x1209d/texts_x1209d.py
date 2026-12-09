@@ -73,3 +73,35 @@ def bound(t):
     i = [k for k, p in enumerate(ps) if p.startswith('My rule for now is to seek')][0]
     j = [k for k, p in enumerate(ps) if p.startswith('Uridine and 5-HTP are in this protocol')][0]
     return plain('\n\n'.join(ps[i:j]))
+
+
+# s01 (x1209b's first part: the introduction and the disclaimers), read in be0abfbf: AI Low 30 over my DMSO "solvent ...
+# straight through" sentence, Medium 23 over its ", since it can leach" sentence, Medium 37 and Low 22 over my potassium
+# caution. Both paragraphs are mine (x1125a, x1126c).
+DMSO_OLD = ("This protocol has you smell DMSO for anxiety and brain fog. It's a solvent that goes straight through your skin and "
+            "lungs into your blood, and it can carry in whatever else is in the bottle or on your skin. So you should use 99.9% "
+            "Pharmaceutical Grade DMSO, ideally in a glass bottle, since it can leach chemicals out of some plastics.")
+# "straight through" is emphasis (his "straight into" tell); the purity follows from the carrying, so the tie is said
+# ("That's why"); the ", since" tail made a "because" with DMSO named (the "it" could be the bottle).
+DMSO_D1 = ("This protocol has you smell DMSO for anxiety and brain fog. DMSO is a solvent that soaks through your skin and the "
+           "lining of your lungs into your blood, and it takes whatever else is in the bottle or on your skin along with it. "
+           "That's why you want 99.9% Pharmaceutical Grade DMSO, in a glass bottle if you can get one, because DMSO can pull "
+           "chemicals out of some plastics.")
+K_OLD = ("than most people get, so consult a doctor first if you have kidney disease or heart conditions, or take a blood "
+         "pressure drug that holds on to potassium. Those are the ACE inhibitors and ARBs, and with either kind, or with weak "
+         "kidneys, potassium can build up in your blood.")
+# The reason first, said as what happens (kidneys clear the extra; weak ones and these drugs don't), and why a heart
+# condition is on the list (too much potassium throws off the heart's rhythm); then whom it's for and what to do.
+K_K1 = ("than most people get. Healthy kidneys clear out the extra, but weak kidneys can't keep up, and blood pressure drugs "
+        "that hold on to potassium (the ACE inhibitors and ARBs) slow that clearing down too, so potassium can build up in "
+        "your blood and throw off your heart rhythm. If you have kidney disease or a heart condition, or take one of those "
+        "drugs, check with a doctor first.")
+assert A.count(DMSO_OLD) == 1 and A.count(K_OLD) == 1
+
+
+def s01(t=None):
+    t = t or A
+    ps = t.split('\n\n')
+    j = [k for k, p in enumerate(ps) if p.startswith("If you take lion's mane")][0]
+    i = 1 if ps[0].strip() == '![image 1]' or plain(ps[0]).strip() == 'image 1' else 0
+    return plain('\n\n'.join(ps[i:j]))

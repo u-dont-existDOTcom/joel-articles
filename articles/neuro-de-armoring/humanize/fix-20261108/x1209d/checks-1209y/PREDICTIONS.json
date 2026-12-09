@@ -1,0 +1,35 @@
+[
+ {
+  "key": "D1",
+  "name": "s01 (introduction and disclaimers) with D1",
+  "lineage": "neuro-de-armoring/S01-DMSO-X1209D-B",
+  "scope": "section",
+  "words": 794,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "my DMSO sentences: the emphasis 'straight through' out, the purity tied to the carrying ('That's why'), the ', since' tail a 'because' with DMSO named",
+  "sha256": "f5b2fbb5d09aa49aff2af09e2fcff5a3a14551c01f56462c98fab26bfe3c5278"
+ },
+ {
+  "key": "K1",
+  "name": "s01 (introduction and disclaimers) with K1",
+  "lineage": "neuro-de-armoring/S01-K-X1209D-B",
+  "scope": "section",
+  "words": 804,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "my potassium caution: the reason first (kidneys clear the extra; weak ones and these drugs don't), why a heart condition is listed, then whom it's for",
+  "sha256": "8d8f17fb6a6262e55e00a5cd1af4b1f2cd81465bb88820bd935222a2c07586b2"
+ },
+ {
+  "key": "B",
+  "name": "s01 (introduction and disclaimers) with B",
+  "lineage": "neuro-de-armoring/S01-BOTH-X1209D-B",
+  "scope": "section",
+  "words": 813,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "D1 and K1 together",
+  "sha256": "6ded6fc3a8cde328730631daadde2dc21ce727fe82cef134e101101fb42c19f8"
+ }
+]

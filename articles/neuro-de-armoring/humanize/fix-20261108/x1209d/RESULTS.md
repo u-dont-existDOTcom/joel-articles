@@ -38,3 +38,21 @@ the order into a long if-sentence (T3).
 
 At 02:10 UTC his laptop dropped off the bridge for a few minutes (the browser pane and Claude in Chrome unreachable); the
 checks ran once it was back.
+
+## s01, my DMSO and potassium cautions (checks-1209y)
+
+x1209b's first part (be0abfbf, 2.9% AI) had AI Low 30 over my DMSO "solvent ... straight through" sentence, Medium 23 over
+its ", since it can leach" sentence, and Medium 37 and Low 22 over my potassium caution. Both paragraphs are mine (x1125a,
+x1126c). I said each caution's reason as its tie, the way R-connect asks; both read worse:
+
+| try | change | result | link |
+|---|---|---|---|
+| D1 | "DMSO is a solvent that soaks through your skin and the lining of your lungs into your blood, and it takes whatever else ... along with it. That's why you want 99.9% ..., because DMSO can pull chemicals out of some plastics." | AI 13.6%: AI High 34, AI Medium 28 over these sentences; the unchanged potassium paragraph AI Low 59 | [7422b92d](https://www.pangram.com/history/7422b92d-82ee-436d-ad4f-d9bd3b9cc7dc) |
+| K1 | "... than most people get. Healthy kidneys clear out the extra, but weak kidneys can't keep up, and blood pressure drugs ... slow that clearing down too, so potassium can build up in your blood and throw off your heart rhythm. If you have kidney disease ..., check with a doctor first." | AI 10.7%: AI High 46 over the kidney sentence; the unchanged DMSO "solvent" sentence AI High 30 | [8bf753c2](https://www.pangram.com/history/8bf753c2-ee0a-4bcd-a28b-b31dc43a4513) |
+| B | both | AI 24.4% | [5da9baa9](https://www.pangram.com/history/5da9baa9-c888-418f-bf79-f9f1d55c0e89) |
+
+What it shows: a reason said as a textbook mechanism ("X is a solvent that ...", "Healthy kidneys clear out the extra")
+reads AI however well it ties, and the two cautions pull each other down (each unchanged one read worse beside the other's
+rewrite). The next try, by his way 62: say what the reader would not expect and does next, in the reader's own terms, e.g.
+that DMSO takes the lotion on your hands into your blood with it, rather than what kind of chemical it is; and the
+potassium reason as what it means for the reader who has weak kidneys or takes those drugs. Not applied; article 578a3441.
