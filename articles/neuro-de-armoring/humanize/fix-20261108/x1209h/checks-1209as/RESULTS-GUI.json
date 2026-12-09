@@ -1,0 +1,71 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane); High windows' texts omitted, the rest shortened with '...'",
+ "results": {
+  "VB": {
+   "uuid": "deb3720f-895b-48ff-97d6-00cfe39442d1",
+   "at": "2026-12-09T15:35:30Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 1025,
+   "windows": [
+    [
+     "Human",
+     "High",
+     1025,
+     ""
+    ]
+   ]
+  },
+  "VS": {
+   "uuid": "8656164a-c370-497d-b665-09fbcf0d31a7",
+   "at": "2026-12-09T15:35:19Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 346,
+   "windows": [
+    [
+     "Human",
+     "High",
+     346,
+     ""
+    ]
+   ]
+  },
+  "V2": {
+   "uuid": "8d9d9a5e-b45b-476b-a6e3-bd835f93acf4",
+   "at": "2026-12-09T15:35:09Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 145,
+   "windows": [
+    [
+     "Human",
+     "High",
+     145,
+     ""
+    ]
+   ]
+  },
+  "V1": {
+   "uuid": "311b6e16-6779-4515-b2e4-2ec95a2d948a",
+   "at": "2026-12-09T15:34:58Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 128,
+   "windows": [
+    [
+     "Human",
+     "High",
+     76,
+     ""
+    ],
+    [
+     "Human",
+     "Medium",
+     52,
+     "You might think counting or a word game would work too, since you can do those anywhere, b ...  flashbacks afterwards (Holmes, et al, 2010)."
+    ]
+   ]
+  }
+ }
+}
