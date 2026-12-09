@@ -95,3 +95,13 @@ SOLO_STARTS = ['Tetris works, but', 'How to play: It\'s tempting', 'If your cort
 def solo(start):
     (p,) = [x for x in A2.split('\n\n') if x.startswith(start)]
     return plain(p)
+
+
+# --- checks-1209aq: Q03 to Q10 each one Human High window by itself. Q01, the Color-Path paragraph, AI-Assisted 50% alone
+# (1fd9d8db): it opens on "Tetris works", which points at the lab result in The Fix paragraph just before it. Q02, How to
+# play, Low 32 alone over "Waiting a few minutes won't make you miss the window, because ... after the reminder ..."
+# (55eafcc3): "the window" and "the reminder" are The Fix's. The gate's --section-ok is for exactly this; K1 and K2 check
+# that the paragraphs read High with the paragraph they point at, and nothing more.
+FIX = solo('The Fix ("The Jammer")')
+K1 = FIX + '\n\n' + solo('Tetris works, but')
+K2 = K1 + '\n\n' + solo('How to play: It\'s tempting')

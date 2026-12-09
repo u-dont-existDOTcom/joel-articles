@@ -1,0 +1,24 @@
+[
+ {
+  "key": "K1",
+  "name": "The Fix + the Color-Path paragraph",
+  "lineage": "neuro-de-armoring/X1209H-K1",
+  "scope": "pair",
+  "words": 196,
+  "call": "Human",
+  "chance": 0.7,
+  "why": "the paragraph with the one it points at (\"Tetris works\" = the Fix's lab result)",
+  "sha256": "999972670359f18bd38528c8eb2b10866ec3ab7f7095e32660d03ada2f1f423d"
+ },
+ {
+  "key": "K2",
+  "name": "The Fix + Color-Path + How to play",
+  "lineage": "neuro-de-armoring/X1209G-K2",
+  "scope": "section",
+  "words": 329,
+  "call": "Human",
+  "chance": 0.7,
+  "why": "How to play with the paragraph its \"window\" and \"reminder\" point at",
+  "sha256": "e8610bd844411962da14a3fe025cc997a12b5eae08cecf74e4b71389e496e59a"
+ }
+]
