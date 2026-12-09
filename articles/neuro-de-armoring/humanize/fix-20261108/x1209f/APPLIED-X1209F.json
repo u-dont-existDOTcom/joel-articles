@@ -1,0 +1,18 @@
+{
+ "about": "Round x1209f into HUMANIZED-SO-FAR.md: my potassium caution moved after the plant medicines in the top disclaimer, its\nwords as they stand. Tested: s01 and the two paragraphs after it read one Human High window of 980 words (e3c8a1a1); as it\nstands, s01 read 2.9% AI with AI Low 30 on the DMSO caution and Medium 37 / Low 22 on the potassium caution (be0abfbf).",
+ "runs": [
+  {
+   "applied": [
+    {
+     "key": "K-MOVE",
+     "moved": "You'll also be eating [a lot more potassium](https://ibogaqueen.substack.com/i/181671197/electrolytes) than most people get, so consult a doctor first if you have kidney disease or heart conditions, or take a blood pressure drug that holds on to potassium. Those are the ACE inhibitors and ARBs, and with either kind, or with weak kidneys, potassium can build up in your blood.",
+     "after": "the plant medicines paragraph",
+     "whose": "mine (x1125a, x1126c)",
+     "check": "https://www.pangram.com/history/e3c8a1a1-ba98-40e9-ae61-8bd8a484c3e5"
+    }
+   ],
+   "before_sha256": "efb2da08c7b33b24df1cac516c812fd9e724250147db1270fac51f277be0bf8c",
+   "after_sha256": "bef7b66cb5934a04e4739d015eca5875575a9f9a1634a3bcccd044374ec47dd0"
+  }
+ ]
+}
