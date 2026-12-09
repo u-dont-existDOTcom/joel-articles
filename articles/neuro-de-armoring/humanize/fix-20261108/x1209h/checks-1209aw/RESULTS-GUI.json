@@ -1,0 +1,32 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane); High windows' texts omitted",
+ "results": {
+  "S12R": {
+   "uuid": "a65b0147-5e84-44c0-b4c3-a14eb68676ba",
+   "at": "2026-12-09T16:09:27Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 995,
+   "windows": [
+    [
+     "Human",
+     "High",
+     299,
+     ""
+    ],
+    [
+     "Human",
+     "Medium",
+     7,
+     "Mechanism: Hypometabolism (Low Fuel) or Toxicity (Static)."
+    ],
+    [
+     "Human",
+     "High",
+     689,
+     ""
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "format": "joel-suggestion-review-v1",
+ "review_id": "neuro-de-armoring-cards-20261209-x1209h",
+ "title": "Neuro De-Armoring, 9 December: four cards (Perry in your Scenario A, three slips in your paragraphs)",
+ "intro": [
+  "The whole article as it stands: your UMP fix in, and the slips from the word-for-sense read fixed. Four cards, all in your own words: who the visual distraction method comes from, and three slips the apply gate won't let in without your yes."
+ ],
+ "git_file": "articles/neuro-de-armoring/humanize/fix-20261108/x1209h/REVIEW-X1209H.html",
+ "article": {
+  "file": "articles/neuro-de-armoring/humanize/HUMANIZED-SO-FAR.md",
+  "sha256": "c131ddbd1e9460842af2862319a1d5afda7d8c6d9ab585e0f4ad1ba336ec5950"
+ },
+ "whole": {
+  "file": "articles/neuro-de-armoring/humanize/HUMANIZED-SO-FAR.md",
+  "sha256": "c131ddbd1e9460842af2862319a1d5afda7d8c6d9ab585e0f4ad1ba336ec5950"
+ },
+ "built": "2026-12-09T16:11:21Z",
+ "links": {
+  "guide": "https://ibogaqueen.substack.com/p/trauma-and-addiction-why-neurological",
+  "guide_label": "your live post",
+  "review": "https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/neuro-de-armoring/humanize/fix-20261108/x1209h/REVIEW-X1209H.md"
+ },
+ "types": {
+  "yours": {
+   "label": "Written by you",
+   "about": "A line you wrote yourself: my change to approve, reject or revise."
+  }
+ },
+ "suggestions": [
+  {
+   "id": "W-PERRY",
+   "type": "yours",
+   "advice": "approve",
+   "approve_label": "use \"a\"",
+   "title": "Your Scenario A Fix credits the Tetris-style visual method to Perry",
+   "whose": "his own: his Scenario A (x1207f, card 85)",
+   "spans": [
+    {
+     "block": 122,
+     "start": 113,
+     "end": 144
+    }
+   ],
+   "edits": [
+    {
+     "block": 122,
+     "before": "The Fix: Cool the signaling down first, using Perry's heart rhythm & brainstem regulation approach, and then use his visual distraction approach to jam the brain's reconsolidation process before this new trauma replay gets saved as another trauma memory on top of the old ones (see the \"Save Button\" section).",
+     "after": "The Fix: Cool the signaling down first, using Perry's heart rhythm & brainstem regulation approach, and then use a visual distraction approach to jam the brain's reconsolidation process before this new trauma replay gets saved as another trauma memory on top of the old ones (see the \"Save Button\" section)."
+    }
+   ],
+   "what": "One word: \"his visual distraction approach\" becomes \"a visual distraction approach\". The \"his\" points back to Perry, but the visual method (Tetris, or the Color-Path game) comes from the lab behind the studies the \"Save Button\" section cites (James 2015, Holmes 2010); Perry's model is to regulate first with patterned, rhythmic activity, then relate, then reason, which is your Step 1.",
+   "why": "A fresh reader of the word-for-sense read flagged it (block 122). Perry's own materials and summaries of his model describe the sequence regulate, relate, reason, with rhythm for the first step, and nothing on visual interference with memory.",
+   "reading": "As it stands it reads Human High in its part ([cb5225e9](https://www.pangram.com/history/cb5225e9-2987-4872-8628-60579ae06003)).",
+   "tested": "With \"a\", the Symptoms line and this Fix line checked together: one Human High window of 82 words ([a1ef0a6b](https://www.pangram.com/history/a1ef0a6b-7ec1-41ea-9739-16b6ac7f433c)).",
+   "stays": "every other word, Perry's heart rhythm and brainstem regulation approach for Step 1, the pointer to the \"Save Button\" section.",
+   "deciding": "Whether you meant to credit the visual method to Perry. If you know of Perry using it, reject this.",
+   "advice_note": "Approve.",
+   "ask_because": "it is your own paragraph, and the change takes a claim about a person out of it",
+   "found_by": "The word-for-sense read of 9 December (x1209h/sense-read)"
+  },
+  {
+   "id": "W-SLIP-DCS",
+   "type": "yours",
+   "advice": "approve",
+   "approve_label": "fix it",
+   "title": "A preposition in your D-serine paragraph",
+   "whose": "his own paragraph",
+   "spans": [
+    {
+     "block": 40,
+     "start": 403,
+     "end": 440
+    }
+   ],
+   "edits": [
+    {
+     "block": 40,
+     "before": "Why would D-serine make therapy work better? Because the learning that therapy depends on needs the NMDA receptor open to work. And that receptor only opens once D-serine (or glycine) fills a spot on it (Wolosker, et al, 1999). We only have therapy trials for D-cycloserine (DCS) though, which is a similar drug that works on the same spot. In 21 of those trials, with over 1,000 patients, DCS slightly improved outcomes to exposure therapy, where you face what you fear a little at a time (Mataix-Cols, et al, 2017). It also seems that DCS strengthens whatever you learn in a session, good or bad, so if you end a session overwhelmed, the fear is what gets locked in, and if you end it with the fear down, then that's what DCS (and maybe D-serine) helps lock in (Smits, et al, 2013). That's the reason the D-Serine Sessions below wait until you can stay under the red line through a whole session.",
+     "after": "Why would D-serine make therapy work better? Because the learning that therapy depends on needs the NMDA receptor open to work. And that receptor only opens once D-serine (or glycine) fills a spot on it (Wolosker, et al, 1999). We only have therapy trials for D-cycloserine (DCS) though, which is a similar drug that works on the same spot. In 21 of those trials, with over 1,000 patients, DCS slightly improved outcomes of exposure therapy, where you face what you fear a little at a time (Mataix-Cols, et al, 2017). It also seems that DCS strengthens whatever you learn in a session, good or bad, so if you end a session overwhelmed, the fear is what gets locked in, and if you end it with the fear down, then that's what DCS (and maybe D-serine) helps lock in (Smits, et al, 2013). That's the reason the D-Serine Sessions below wait until you can stay under the red line through a whole session."
+    }
+   ],
+   "what": "A slip the word-for-sense read found: \"improved outcomes of exposure therapy\" for \"improved outcomes to exposure therapy\".",
+   "why": "Your rule is that obvious corrections just go in, but the apply gate holds this one: checked by itself, the paragraph with the fix reads High except for a line of yours that already read below High there.",
+   "reading": "As it stands, in its part: your \"Because the learning ...\" Medium 14, the rest High ([710633a0](https://www.pangram.com/history/710633a0-e4be-47f4-a385-ef36e3cf270a)).",
+   "tested": "With the fix: High 163, and your question \"Why would D-serine make therapy work better?\" Medium 8 ([81b08cbd](https://www.pangram.com/history/81b08cbd-a7c9-42b7-bed1-4866f811d5b7)).",
+   "stays": "every other word of the paragraph.",
+   "deciding": "Only whether \"of\" says what you meant.",
+   "advice_note": "Approve.",
+   "ask_because": "it is your own paragraph, and the gate needs your yes for it",
+   "found_by": "The word-for-sense read of 9 December (x1209h/sense-read)"
+  },
+  {
+   "id": "W-SLIP-NAC",
+   "type": "yours",
+   "advice": "approve",
+   "approve_label": "fix it",
+   "title": "A missing \"with\" in your NAC line",
+   "whose": "his own paragraph",
+   "spans": [
+    {
+     "block": 101,
+     "start": 23,
+     "end": 45
+    }
+   ],
+   "edits": [
+    {
+     "block": 101,
+     "before": "NAC (N-acetylcysteine) helps glutamate storms by turning down how much glutamate your neurons release. People generally don't take more than 1.8–2.4g NAC per day, split up into a few doses.",
+     "after": "NAC (N-acetylcysteine) helps with glutamate storms by turning down how much glutamate your neurons release. People generally don't take more than 1.8–2.4g NAC per day, split up into a few doses."
+    }
+   ],
+   "what": "A slip the word-for-sense read found: \"helps with glutamate storms\" for \"helps glutamate storms\".",
+   "why": "Your rule is that obvious corrections just go in, but the apply gate holds this one: checked by itself, the paragraph with the fix reads High except for a line of yours that already read below High there.",
+   "reading": "As it stands, the Shield part reads one Human High window ([465e9c37](https://www.pangram.com/history/465e9c37-6c03-4894-9d8b-a3626e3150fe)).",
+   "tested": "With the fix and your sprouts lines after it: the NAC line High 36, your sprouts lines Medium 9 and Low 16 in this short check ([3647f5dd](https://www.pangram.com/history/3647f5dd-c615-412e-8393-dc44ad574d81); in the Shield part they read High).",
+   "stays": "every other word of the paragraph.",
+   "deciding": "Only whether \"helps with\" says what you meant (\"helps glutamate storms\" says it makes them worse).",
+   "advice_note": "Approve.",
+   "ask_because": "it is your own paragraph, and the gate needs your yes for it",
+   "found_by": "The word-for-sense read of 9 December (x1209h/sense-read)"
+  },
+  {
+   "id": "W-SLIP-WHETHER",
+   "type": "yours",
+   "advice": "approve",
+   "approve_label": "fix it",
+   "title": "A missing \"whether\" in your agmatine-and-psychedelics paragraph",
+   "whose": "his own paragraph",
+   "spans": [
+    {
+     "block": 106,
+     "start": 52,
+     "end": 91
+    }
+   ],
+   "edits": [
+    {
+     "block": 106,
+     "before": "Agmatine with psychedelics is more complicated, and I can't say to take it with them or not. People's reports differ: some say it makes a trip or roll stronger while capping the euphoria, others that it weakens it. A friend of mine finds it gives a lot of the introspective benefits he gets from iboga, and that the two go well together, although I haven't heard of that from others. I don't notice much from it myself, aside from, I think, a lower ceiling on euphoria. I wouldn't use it unless a trip gets too stormy, but you can try the combination to see if it's worthwhile for you. Everyone's different.",
+     "after": "Agmatine with psychedelics is more complicated, and I can't say whether to take it with them or not. People's reports differ: some say it makes a trip or roll stronger while capping the euphoria, others that it weakens it. A friend of mine finds it gives a lot of the introspective benefits he gets from iboga, and that the two go well together, although I haven't heard of that from others. I don't notice much from it myself, aside from, I think, a lower ceiling on euphoria. I wouldn't use it unless a trip gets too stormy, but you can try the combination to see if it's worthwhile for you. Everyone's different."
+    }
+   ],
+   "what": "A slip the word-for-sense read found: \"I can't say whether to take it with them or not\" for \"I can't say to take it with them or not\".",
+   "why": "Your rule is that obvious corrections just go in, but the apply gate holds this one: checked by itself, the paragraph with the fix reads High except for a line of yours that already read below High there.",
+   "reading": "As it stands, in its part: your \"Everyone's different.\" Medium 3, the rest High ([69bec4a8](https://www.pangram.com/history/69bec4a8-da8b-4228-b548-fa2c09cc61b1)).",
+   "tested": "With the fix: High 116, your \"Everyone's different.\" Medium 3 ([1b752c3d](https://www.pangram.com/history/1b752c3d-26ce-4598-b0ec-d92b3121d98e)).",
+   "stays": "every other word of the paragraph.",
+   "deciding": "Only whether \"whether\" says what you meant.",
+   "advice_note": "Approve.",
+   "ask_because": "it is your own paragraph, and the gate needs your yes for it",
+   "found_by": "The word-for-sense read of 9 December (x1209h/sense-read)"
+  }
+ ]
+}
