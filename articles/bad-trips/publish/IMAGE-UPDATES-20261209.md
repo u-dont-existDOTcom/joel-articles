@@ -70,9 +70,13 @@ ChatGPT gave each picture back at the original's size, 1122 by 1402. Each one wa
 | --- | --- |
 | The First Five Minutes | "situation" fixed. Only the subtitle changed (0.9% of pixels, nearly all in the subtitle). |
 | If It's True, It Survives Breakfast | "IF IT'S TRUE" fixed. The rest is redrawn so closely that every line reads the same. |
-| After the Storm | The apostrophe after "not" removed. ChatGPT edited this one with code rather than redrawing it, so only the mark changed. The original also had a stray tick after "out" in the same banner. I asked for that one to go too. |
+| After the Storm | The apostrophe after "not" removed. ChatGPT edited this one with code rather than redrawing it, so only the mark changed. The original also had a stray tick after "out" in the same banner, and ChatGPT took that out too when I asked. |
 | Shadow Work & Tripsitting | The Inner Signal box is now "AFTER THE STORM" with the guide's advice, no logo, no link. The footer reads BADTRIPS.U-DONT-EXIST.COM. Every other box reads word for word as before. |
 | When This Is an Emergency | The seizure, breathing and overheating bullets now say what the guide says. Everything else reads as before. |
 | Acute Rescue Map | The seizure call, the charcoal and poison control lines, and the ambulance line now say what the guide says. The picture is redrawn, and every other line reads as before. |
 
 The new files: [The First Five Minutes](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/publish/images-20261209/new-944bef30.png), [Breakfast](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/publish/images-20261209/new-82a089c6.png), [After the Storm](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/publish/images-20261209/new-287aef23.png), [Shadow Work & Tripsitting](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/publish/images-20261209/new-283c878b.png), [Emergency](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/publish/images-20261209/new-fcb02067.png), [Acute Rescue Map](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/publish/images-20261209/new-d463e09a.png).
+
+## In the post
+
+The six went up to Substack from these files (the SHA-256 of each matches), and only those six pictures were changed in the post, so your ToC line and every word stayed as they were. The post was updated at 16:18:38 UTC with no email. The live post has its 14 pictures in order, with the six new ones in place and none of the six old files. [UPLOADED.json](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/publish/images-20261209/UPLOADED.json) lists each old file with its new one and the ChatGPT chat it came from.

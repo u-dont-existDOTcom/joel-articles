@@ -36,6 +36,11 @@ for c in src.find_all(class_='captioned-image-container'):
     im = c.find('img')
     a = json.loads(im.get('data-attrs') or '{}') if im else {}
     IMG[a.get('src', '').rsplit('/', 1)[-1]] = str(c)
+# 2026-12-09 turn 132: six pictures replaced (publish/IMAGE-UPDATES-20261209.md); each new one's node is the old one's,
+# with the file name and size swapped (the editor carries src, internalRedirect and the srcset by file name)
+for old, v in json.loads((ART / 'publish/images-20261209/UPLOADED.json').read_text(encoding='utf-8'))['replaced'].items():
+    h = IMG[old].replace(old, v['new_file'])
+    IMG[v['new_file']] = re.sub(r'(&quot;bytes&quot;:|"bytes":)\d+', lambda m: m.group(1) + str(v['bytes']), h)
 for c in src.find_all(class_='youtube-wrap'):
     VID[json.loads(c.get('data-attrs'))['videoId']] = str(c)
 
