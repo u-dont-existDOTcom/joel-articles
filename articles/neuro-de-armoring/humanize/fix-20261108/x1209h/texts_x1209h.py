@@ -197,7 +197,11 @@ SLIPS = [
 # the fix (W07 his W-P30 question, W13 his sprouts lines, W14 his "Everyone's different."). They go to him on the page as
 # cards (obvious corrections, but the gate needs his yes), not in through a side door.
 HIS3 = ('b40', 'b101', 'b106')
-GATED = [x for x in SLIPS if x[0] not in HIS3]
+# Held too: b128, "Dissociation" for "Disassociation". With the right word, Scenario B's Mechanism label reads Medium 7 in
+# s12 (S12Q be144bf9, S12R a65b0147; with the misspelling the part read High, 3dbec166), and the gate holds it. The right
+# word stays the aim (R-accurate-word); the next step is Scenario B's labels said so they read High with it.
+HELD = HIS3 + ('b128',)
+GATED = [x for x in SLIPS if x[0] not in HELD]
 
 
 def slipped(t=None, slips=None):

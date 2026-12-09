@@ -40,6 +40,131 @@
    "gate": "apply_gate passed for V1b, V2 and x1209g's paragraphs Q03-Q10 by themselves",
    "before_sha256": "e55f79547c56301d78aeefbdce9b2ac13f74e2911c9c7e445be5039f82bdc3cd",
    "after_sha256": "c81296d0646bb59ef29992607b9ba527db944ea0fe71b0b0da0e1e4267904f26"
+  },
+  {
+   "applied": [
+    {
+     "key": "b10",
+     "old": "or take a blood pressure drug that holds on to potassium",
+     "new": "or take a blood pressure drug that makes your body hold on to potassium",
+     "why": "word-for-sense read (sense-read/FINDINGS-RAW.json)"
+    },
+    {
+     "key": "b13",
+     "old": "Nicholas Epley, [*Mindwise*]",
+     "new": "Nicholas Epley, in [*Mindwise*]",
+     "why": "word-for-sense read (sense-read/FINDINGS-RAW.json)"
+    },
+    {
+     "key": "b15",
+     "old": "from SSRIs and finasteride users",
+     "new": "from SSRI and finasteride users",
+     "why": "word-for-sense read (sense-read/FINDINGS-RAW.json)"
+    },
+    {
+     "key": "b22",
+     "old": "One reason to think about, is that",
+     "new": "One reason to think about is that",
+     "why": "word-for-sense read (sense-read/FINDINGS-RAW.json)"
+    },
+    {
+     "key": "b27",
+     "old": "as both create the other",
+     "new": "as each creates the other",
+     "why": "word-for-sense read (sense-read/FINDINGS-RAW.json)"
+    },
+    {
+     "key": "b38a",
+     "old": "When glutamate floods into the neuron, it jams open",
+     "new": "When glutamate floods the synapse, it jams open",
+     "why": "word-for-sense read (sense-read/FINDINGS-RAW.json)"
+    },
+    {
+     "key": "b38b",
+     "old": "and anxious behaviour drops in animals",
+     "new": "and animals behave less anxiously",
+     "why": "word-for-sense read (sense-read/FINDINGS-RAW.json)"
+    },
+    {
+     "key": "b47a",
+     "old": "in a vicious cycle. ([Nestler, 2008]",
+     "new": "in a vicious cycle ([Nestler, 2008]",
+     "why": "word-for-sense read (sense-read/FINDINGS-RAW.json)"
+    },
+    {
+     "key": "b47b",
+     "old": "in order to protect from trauma's Glutamate Storm",
+     "new": "in order to protect itself from trauma's Glutamate Storm",
+     "why": "word-for-sense read (sense-read/FINDINGS-RAW.json)"
+    },
+    {
+     "key": "b48",
+     "old": "Why Standard Meds Failed You If you have tried SSRIs (antidepressants) and failed,",
+     "new": "Why Standard Meds Failed You: If you have tried SSRIs (antidepressants) and they failed,",
+     "why": "word-for-sense read (sense-read/FINDINGS-RAW.json)"
+    },
+    {
+     "key": "b52",
+     "old": "Each psychedelic, and even each mushroom strain seems",
+     "new": "Each psychedelic, and even each mushroom strain, seems",
+     "why": "word-for-sense read (sense-read/FINDINGS-RAW.json)"
+    },
+    {
+     "key": "b58",
+     "old": "Memories require visual processing power to be restored.",
+     "new": "Memories require visual processing power to be stored again.",
+     "why": "word-for-sense read (sense-read/FINDINGS-RAW.json)"
+    },
+    {
+     "key": "b64",
+     "old": "nothing else in this protocol here helped him",
+     "new": "nothing else in this protocol helped him",
+     "why": "word-for-sense read (sense-read/FINDINGS-RAW.json)"
+    },
+    {
+     "key": "b140a",
+     "old": "(and maybe d-serine) is more effective",
+     "new": "(and maybe D-serine) is more effective",
+     "why": "word-for-sense read (sense-read/FINDINGS-RAW.json)"
+    },
+    {
+     "key": "b140b",
+     "old": "Again, all d-serine is doing",
+     "new": "Again, all D-serine is doing",
+     "why": "word-for-sense read (sense-read/FINDINGS-RAW.json)"
+    },
+    {
+     "key": "b146",
+     "old": "many people find hot baths especially good for anxiety (especially with Epsom salt)",
+     "new": "many people find hot baths good for anxiety, especially with Epsom salt",
+     "why": "word-for-sense read (sense-read/FINDINGS-RAW.json)"
+    }
+   ],
+   "held": [
+    {
+     "key": "b40",
+     "old": "improved outcomes to exposure therapy",
+     "new": "improved outcomes of exposure therapy"
+    },
+    {
+     "key": "b101",
+     "old": "helps glutamate storms by turning down",
+     "new": "helps with glutamate storms by turning down"
+    },
+    {
+     "key": "b106",
+     "old": "I can't say to take it with them or not",
+     "new": "I can't say whether to take it with them or not"
+    },
+    {
+     "key": "b128",
+     "old": "Symptoms: Confusion, Disassociation, Low Energy",
+     "new": "Symptoms: Confusion, Dissociation, Low Energy"
+    }
+   ],
+   "gate": "apply_gate passed for every changed paragraph by itself (checks-1209au)",
+   "before_sha256": "c81296d0646bb59ef29992607b9ba527db944ea0fe71b0b0da0e1e4267904f26",
+   "after_sha256": "c131ddbd1e9460842af2862319a1d5afda7d8c6d9ab585e0f4ad1ba336ec5950"
   }
  ]
 }

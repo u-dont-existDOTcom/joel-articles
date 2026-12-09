@@ -33,5 +33,33 @@ Article now **c81296d0**. Every part checked since it last changed reads Human w
 below High, his own words, which stay unless he says: his D-serine Q&A in s04 (W-P30, Medium 14), "Everyone's different."
 in s11 (Medium 3).
 
-Next: the word-for-sense read of the whole article (SKILL.md, "Word-for-sense read before publication"), then the post
-update once he says go.
+## The word-for-sense read (sense-read/)
+
+Two fresh readers, one part each (about 5,100 words), found all six planted errors (score: 6/6, read complete) and 23
+findings besides. The non-word net (NONWORDS.json) added one: "behaviour" in a US-spelled article. Each finding read in
+place:
+
+- **In, through the apply gate** (apply_x1209h_3.py; c81296d0 -> **c131ddbd**), each changed paragraph checked by itself
+  (checks-1209au): "a blood pressure drug that makes your body hold on to potassium"; "Nicholas Epley, in Mindwise"; "SSRI
+  and finasteride users"; a stray comma; "each creates the other"; "When glutamate floods the synapse" (it doesn't flood
+  into the neuron) with "and animals behave less anxiously" (the first wording kept a Medium 13 over the Boyle sentence,
+  W06 and W06a; W06c one High window, [35e90abb](https://www.pangram.com/history/35e90abb-393c-426a-86b9-9f2846b6e271));
+  a full stop moved after its citation; "to protect itself from"; "Why Standard Meds Failed You:" and "and they failed"
+  (the reader didn't fail); a closing comma; "to be stored again" for "restored" (the Fix means saved again);
+  "nothing else in this protocol helped him"; "D-serine" twice; "hot baths good for anxiety, especially with Epsom salt".
+  Compare read read-1209al: no finding; gate PASS.
+- **Held for his yes**, on the marking page: three slips in his own paragraphs, which the apply gate holds because their
+  checks show his own Medium lines beside the fix ("outcomes of exposure therapy", "helps with glutamate storms", "I can't
+  say whether to take it"), and **W-PERRY**: his Scenario A credits the visual distraction method to Perry, whose model is
+  regulate with rhythm, then relate, then reason; my change "a" for "his" reads one High window
+  ([a1ef0a6b](https://www.pangram.com/history/a1ef0a6b-7ec1-41ea-9739-16b6ac7f433c)).
+- **Held, mine to fix next**: "Dissociation" for "Disassociation" in Scenario B. With the right word, the Mechanism label
+  under it reads Medium 7 in s12 ([a65b0147](https://www.pangram.com/history/a65b0147-5e84-44c0-b4c3-a14eb68676ba)); with
+  the misspelling the part read High. The right word stays the aim; Scenario B's labels need saying so they read High
+  with it.
+- **Left as he wrote it**: "my brain feels crystal clean" (his DMSO experience; "clean" fits what he says DMSO does).
+
+Marking page: https://claude.ai/artifact/9nENpt9AEJCB43a9Wy5jqn (version 1796832693-4594), four cards:
+[REVIEW-X1209H.md](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/neuro-de-armoring/humanize/fix-20261108/x1209h/REVIEW-X1209H.md).
+
+Next: his answers to the four cards; Scenario B's labels with "Dissociation"; then the post update once he says go.
