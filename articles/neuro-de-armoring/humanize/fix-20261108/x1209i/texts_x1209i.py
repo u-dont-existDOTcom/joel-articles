@@ -57,3 +57,27 @@ def article_after():
     assert t.count('\n\n' + SPROUTS + '\n\n') == 1 and t.count(SULF) == 1
     t = t.replace('\n\n' + SPROUTS + '\n\n', '\n\n').replace(SULF, SULF_NEW)
     return t
+
+
+# --- Scenario B, after his answers (article 61b3c8f0, A2). x1209h held "Dissociation" for "Disassociation": with the
+# right word the Mechanism label under it reads Medium 7 in s12 (a65b0147). Scenario B is two labels with no sentence:
+# "Symptoms: ..." and "Mechanism: Hypometabolism (Low Fuel) or Toxicity (Static)." B1 keeps the Symptoms line with the
+# right word and says the Mechanism as a sentence a reader can follow (what each term means for them). B2 adds where the
+# article says what to do about the fuel side (the "Lagging" System section), since Scenario B, unlike A and C, has no Fix.
+A2 = article_after()
+SB_SYM_OLD = 'Symptoms: Confusion, Disassociation, Low Energy, "Lagging."'
+SB_SYM_NEW = 'Symptoms: Confusion, Dissociation, Low Energy, "Lagging."'
+SB_MECH_OLD = 'Mechanism: Hypometabolism (Low Fuel) or Toxicity (Static).'
+SB_MECH_B1 = ('Mechanism: Either your brain is running low on fuel (hypometabolism), or toxins are putting "static" on its '
+              'signals.')
+SB_MECH_B2 = ('Mechanism: Either your brain is running low on fuel (hypometabolism), or toxins are putting "static" on its '
+              'signals. For the fuel side, see the ['
+              '"Lagging" System section](https://ibogaqueen.substack.com/i/181671197/the-lagging-system-toxicity-and-hypometabolism).')
+
+
+def sb(mech):
+    t = A2.replace(SB_SYM_OLD, SB_SYM_NEW).replace(SB_MECH_OLD, mech)
+    q = t.split('\n\n')
+    i = [n for n, x in enumerate(q) if x.startswith('Tabernanthe elliptica')][0]
+    j = [n for n, x in enumerate(q) if x.startswith('Warning: High doses of D-Serine')][0]
+    return t, plain('\n\n'.join(q[i:j + 1]))

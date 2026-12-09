@@ -1,0 +1,24 @@
+[
+ {
+  "key": "B1",
+  "name": "s12 with Scenario B: Dissociation, the Mechanism said as a sentence the reader can follow",
+  "lineage": "neuro-de-armoring/X1209I-SB-B1",
+  "scope": "section",
+  "words": 975,
+  "call": "Human",
+  "chance": 0.65,
+  "why": "the Mechanism said as a sentence the reader can follow",
+  "sha256": "e3eec391a7fd504e8bf7d95e5fb6e58de9e4c6f5813fbda1fb68fe37f634d57f"
+ },
+ {
+  "key": "B2",
+  "name": "s12 with Scenario B: Dissociation, B1 and where the article says what to do about the fuel side",
+  "lineage": "neuro-de-armoring/X1209I-SB-B2",
+  "scope": "section",
+  "words": 984,
+  "call": "Human",
+  "chance": 0.65,
+  "why": "B1 and where the article says what to do about the fuel side",
+  "sha256": "707eda3748bd61baaffd579159e699764400a9ce40f86cc4bfd06dd65c685159"
+ }
+]
