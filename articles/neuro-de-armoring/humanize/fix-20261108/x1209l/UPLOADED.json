@@ -1,0 +1,23 @@
+{
+ "about": "The two ketone tables remade on 2026-12-09 (round x1209l, after his message of 19:25 UTC): old file -> the new picture's Substack upload (POST /api/v1/image with the post's id, upload_pictures.js, from the repository copy at 96c9a4f5 served by jsDelivr: raw.githubusercontent.com failed to fetch the pictures in the browser pane that evening), its bytes and SHA-256 (the repo file's; the uploaded file read back has the same), and the ChatGPT chat it came from (his account, Chat mode). Each was saved by him from the built-in browser into claude-acceptance-transfer/handoffs and staged from there with ChatGPT's SHA-256.",
+ "replaced": {
+  "ddfc5f6a-2896-48cf-a63e-f42157ac505e_641x420.png": {
+   "what": "BHB salts pros and cons (image 3, under Strategy A)",
+   "new_file": "2df2c627-e6ac-45ef-947a-4e919653885e_1550x1014.png",
+   "new_url": "https://substack-post-media.s3.amazonaws.com/public/images/2df2c627-e6ac-45ef-947a-4e919653885e_1550x1014.png",
+   "width": 1550, "height": 1014, "bytes": 1771329, "type": "image/png",
+   "sha256": "594047e8140dd439e91f678b405f7004a10001629c365c5c309a51abcc4f614d",
+   "repo_file": "pictures/neuro-bhb-table-x1209l.png",
+   "chatgpt_chat": "https://chatgpt.com/c/6b19b1f6-f648-83e9-b13b-db4951eed6b5"
+  },
+  "3f50e963-b7ee-4211-8c03-1748bbef3507_631x378.png": {
+   "what": "Keto diet pros and cons (image 4, under Strategy B)",
+   "new_file": "27a4b5f1-b93b-46b2-ab58-db2e44b70449_1672x941.png",
+   "new_url": "https://substack-post-media.s3.amazonaws.com/public/images/27a4b5f1-b93b-46b2-ab58-db2e44b70449_1672x941.png",
+   "width": 1672, "height": 941, "bytes": 1684553, "type": "image/png",
+   "sha256": "3d9a124c192709aa4664d1da6199ba9e30113e668facd77087dec3f93cd862b0",
+   "repo_file": "pictures/neuro-keto-table-x1209l.png",
+   "chatgpt_chat": "https://chatgpt.com/c/6b19b214-0b3c-83e9-ba50-8467ee7352b2"
+  }
+ }
+}
