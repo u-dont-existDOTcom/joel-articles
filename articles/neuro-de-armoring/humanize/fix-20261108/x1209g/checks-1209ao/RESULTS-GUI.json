@@ -1,0 +1,86 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane); window texts shortened with '...'",
+ "results": {
+  "F1": {
+   "uuid": "34d5d1e2-db6f-4b7c-a8c2-51b004ff6ca3",
+   "at": "2026-12-09T14:45:09Z",
+   "headline": "Human Written",
+   "ai": 0.0,
+   "words": 445,
+   "windows": [
+    [
+     "Human",
+     "High",
+     445,
+     "If you try to process trauma ... (Wang, et al, 2025)."
+    ]
+   ]
+  },
+  "E0": {
+   "uuid": "f9700dd8-a803-40b6-b87d-b11048cfc5b5",
+   "at": "2026-12-09T14:45:20Z",
+   "headline": "Human Written",
+   "ai": 0.0,
+   "words": 496,
+   "windows": [
+    [
+     "Human",
+     "High",
+     155,
+     "The Lock (Zinc/Magnesium): ... (more risk, but also more benefit)."
+    ],
+    [
+     "Human",
+     "Medium",
+     14,
+     "The Governor (Agmatine): Why would you need another brake if NAC already lowers glutamate?"
+    ],
+    [
+     "Human",
+     "High",
+     327,
+     "Because sometimes the problem ... For exact timing between them, see the Glutamate Shield section. ... sexual dysfunction."
+    ]
+   ]
+  },
+  "U1": {
+   "uuid": "17df40ae-87d7-494e-9533-fb5e3600e908",
+   "at": "2026-12-09T14:45:32Z",
+   "headline": "Human Written",
+   "ai": 0.0,
+   "words": 822,
+   "windows": [
+    [
+     "Human",
+     "High",
+     315,
+     "The tool: Uridine monophosphate (UMP). ... changes the signal."
+    ],
+    [
+     "Human",
+     "Low",
+     31,
+     "Side effects / stop signs: If UMP leaves you with a headache ... the \"choline headache\"."
+    ],
+    [
+     "Human",
+     "High",
+     40,
+     "That isn't shown in the studies I've seen, ... from diet alone."
+    ],
+    [
+     "Human",
+     "Medium",
+     19,
+     "Stop taking it if you get insomnia, ... or loose stools."
+    ],
+    [
+     "Human",
+     "High",
+     417,
+     "Vivid dreams ... more vivid or memorable."
+    ]
+   ]
+  }
+ }
+}
