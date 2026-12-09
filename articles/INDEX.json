@@ -158527,7 +158527,7 @@
         },
         "current_state": {
           "path": "articles/bad-trips/CURRENT-STATE.md",
-          "sha256": "51e4eb080a70009ff69ece603b6aa9e3ae6dc407e2c570c3a2f917a064d82cff"
+          "sha256": "78e9ec2f049ac274dca9c6a70390c22a17b239cb0b7fc6b237e5e5e3ed65a4bb"
         }
       },
       "review": {
@@ -158556,7 +158556,7 @@
         },
         {
           "path": "articles/bad-trips/HANDOFF-bad-trips.md",
-          "sha256": "975bf029cefc7291304bebc898ea2d404a8205d5de09ad3b1fc4fb627d67fa1d",
+          "sha256": "12132444fbe0a7c185446ffb85ae9dc8f8318b9c49423df9afb92a1b6138da96",
           "role": "humanization_working_record"
         },
         {
@@ -158566,7 +158566,7 @@
         },
         {
           "path": "articles/bad-trips/OWNER-QUESTIONS.md",
-          "sha256": "19730eef46a2105c1b6fb6999958014cf72436670c7810437ae88581d17143f4",
+          "sha256": "972b31267bfa28a771123a2ec048db92055a10ccf62f6ceff2cb54cf8e80b3d0",
           "role": "owner_questions_page"
         },
         {
@@ -158721,7 +158721,7 @@
         },
         {
           "path": "articles/bad-trips/OWNER-EDITS.json",
-          "sha256": "e81325b44826b90b36ec575a8a2239bb67a9f0c069dc6b731614bbb83108ba0e",
+          "sha256": "b7802ad94c27ee707181017739aa50f9fb200d506854665e94a4e179270b24ca",
           "role": "owner_edits_ledger"
         },
         {
@@ -181476,7 +181476,7 @@
         },
         {
           "path": "articles/bad-trips/PROMISES.md",
-          "sha256": "a06d6a3caebe46d56f2f1287a152da42f160a04298dd5d307fcab10084a7e9e8",
+          "sha256": "f7652aed7c49fa9bd515a270bba57e264bcd094709f99741596db4bddc803759",
           "role": "humanization_working_record"
         },
         {
@@ -193957,6 +193957,16 @@
         {
           "path": "articles/bad-trips/review/r84/cards_r84.py",
           "sha256": "20f1397b97e3da8681dd9753e9a116de200018ff397616ca80222c4fb64a461c",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/bad-trips/humanize/h91-20261201/HIS-MESSAGE-20261209-1437.md",
+          "sha256": "37d17e43987815bf03047c180b56db27ebb8bfaf53ff013c8108f0d05b3d52cd",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/bad-trips/review/r84/ANSWERS-R84-20261209-1437.json",
+          "sha256": "8fbaeb9d11902116daa7ad2bde99964d4af988d8825b43e835bd61d364d2a905",
           "role": "humanization_working_record"
         }
       ]
