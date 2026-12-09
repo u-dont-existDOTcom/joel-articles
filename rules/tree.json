@@ -1,6 +1,6 @@
 {
- "built": "2026-12-09 15:08 UTC",
- "source_sha256": "bcd63d7eb9d7dbc81ccaf224abaea32a92add36d577e7a7749ebff713c195000",
+ "built": "2026-12-09 16:13 UTC",
+ "source_sha256": "245f8ef2533aa4d1bce0d1b2e4cef05e14bcbe1d9e9e2dc8c008dcba678dff0f",
  "stages": [
   {
    "id": "start",
@@ -1489,6 +1489,31 @@
        ],
        "status": "active",
        "anchor": "r-anchor-links--links-to-sections-are-catalogued-and-fixed-when-a-heading-changes"
+      },
+      {
+       "id": "R-toc-hint",
+       "title": "A long Substack post says at the top where its contents menu is",
+       "fields": {
+        "Rule": "A long post on Substack, one with enough headings that Substack gives it a contents menu, has a bold line at the top, under any link that opens the post, telling readers to mouse over to the left to see the Table of Contents menu. His line on the bad trips guide is the model: \"Mouse over to the left of this guide to see the Table of Contents menu.\", with \"article\" or \"guide\" to fit the post. A lane adds it the next time it updates a long post of his that lacks it, and puts it in a new long post before it goes out; the post's source file in Git gets it too, so a whole-post update keeps it.",
+        "Why": "Joel, 2026-12-09 15:58 local, after adding it to the bad trips guide himself: \"i updated the guide with a hint at the top to mouse over to the left to see toc menu. we should add that to any long article bc people don't generally know about that on substack, it's hard to see unless youmouse over\"",
+        "Checked by": "judgment; the lane reads the top of the live post before it updates it.",
+        "Stages": "show",
+        "Links": "goes with R-anchor-links",
+        "Replaces": "nothing",
+        "Status": "active",
+        "Record": "2026-12-09, bad trips lane, turn 132: his line read back from the live post and put in the guide's source (`articles/bad-trips/humanize/h91-20261201/apply_h132.py`)."
+       },
+       "stages": [
+        "show"
+       ],
+       "links": [
+        {
+         "rel": "goes with",
+         "to": "R-anchor-links"
+        }
+       ],
+       "status": "active",
+       "anchor": "r-toc-hint--a-long-substack-post-says-at-the-top-where-its-contents-menu-is"
       }
      ]
     },
@@ -2817,6 +2842,26 @@
        "links": [],
        "status": "active",
        "anchor": "r-way-66--a-sentence-that-makes-a-point-the-section-already-made"
+      },
+      {
+       "id": "R-way-67",
+       "title": "A symptom given only its name; what you treat listed with what you stop for; a benefit said as a hope",
+       "fields": {
+        "Rule": "My UMP paragraphs in the neuro de-armoring article (2026-12-09): \"Side effects / stop signs: In practice, the most common problem is the \"choline headache\", or a spaced-out kind of brain fog. ... Other stop signs include insomnia, ...\" named the symptom, and with \"Other stop signs\" counted it a reason to stop, though the trial paragraph before it treats it with more choline; and \"Vivid dreams and increased sensitivity to psychedelics are the hoped-for benefits of UMP\".",
+        "Why": "From his fixes: the read against his fixes, way 67, with his words and examples there.",
+        "Checked by": "judgment: a fresh reader with the read against his fixes marks it before a check",
+        "Stages": "sense, humanize",
+        "Replaces": "tools/humanization/his_fixes_brief.md, way 67",
+        "Status": "active",
+        "Record": "way 67 of the read against his fixes (the full text, his words and examples: https://github.com/u-dont-existDOTcom/joel-articles/blob/main/tools/humanization/his_fixes_brief.md)"
+       },
+       "stages": [
+        "sense",
+        "humanize"
+       ],
+       "links": [],
+       "status": "active",
+       "anchor": "r-way-67--a-symptom-given-only-its-name-what-you-treat-listed-with-what-you-stop-for-a-benefit-said-as-a-hope"
       },
       {
        "id": "R-read-against-his-fixes",
@@ -5401,7 +5446,7 @@
   }
  ],
  "counts": {
-  "B1": 114,
+  "B1": 116,
   "B2": 13,
   "B3": 28,
   "B4": 15,

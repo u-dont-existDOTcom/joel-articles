@@ -532,6 +532,16 @@ Headings and the table of contents, read the way a reader scans them.
 - **Status:** active
 - **Record:** his saved preference.
 
+#### R-toc-hint | A long Substack post says at the top where its contents menu is
+- **Rule:** A long post on Substack, one with enough headings that Substack gives it a contents menu, has a bold line at the top, under any link that opens the post, telling readers to mouse over to the left to see the Table of Contents menu. His line on the bad trips guide is the model: "Mouse over to the left of this guide to see the Table of Contents menu.", with "article" or "guide" to fit the post. A lane adds it the next time it updates a long post of his that lacks it, and puts it in a new long post before it goes out; the post's source file in Git gets it too, so a whole-post update keeps it.
+- **Why:** Joel, 2026-12-09 15:58 local, after adding it to the bad trips guide himself: "i updated the guide with a hint at the top to mouse over to the left to see toc menu. we should add that to any long article bc people don't generally know about that on substack, it's hard to see unless youmouse over"
+- **Checked by:** judgment; the lane reads the top of the live post before it updates it.
+- **Stages:** show
+- **Links:** goes with R-anchor-links
+- **Replaces:** nothing
+- **Status:** active
+- **Record:** 2026-12-09, bad trips lane, turn 132: his line read back from the live post and put in the guide's source (`articles/bad-trips/humanize/h91-20261201/apply_h132.py`).
+
 ### 1.8 How his fixes differ from my drafts
 
 The ways Joel's fixes read differently from the drafts he fixed, and how the editor uses them.
