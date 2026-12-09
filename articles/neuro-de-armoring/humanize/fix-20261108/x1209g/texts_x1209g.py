@@ -228,3 +228,25 @@ COL5B = ('How to play: It\'s tempting to start the moment the flashback ends, bu
          'the lab, people played Tetris for 12).')
 COL6B = COL5B.replace(' (in the lab, people played Tetris for 12).', '.')
 FIXES.update({'COL5': [(COL1_OLD, COL3A), (COL2_OLD, COL5B)], 'COL6': [(COL1_OLD, COL3A), (COL2_OLD, COL6B)]})
+
+
+# --- checks-1209aj: C5 (e1d74702) and C6 (094976a1) each one Human High window over the whole cut; COL5 goes in.
+# The compare read beside his published post found that "part of much broader research" is his published point
+# (master.md: "Calabrese, et al (2024) have shown in one study that's part of much broader research that ketones and
+# reduced carbohydrate intake are highly effective for anxiety, depression, and other mental illnesses"), which STR1
+# dropped. STR3 and STR4 keep his point and name the article's own example of that research (the PTSD case reports).
+STR3_NEW = swap(STR1_OLD,
+                'That\'s only three people, but it\'s part of much broader research.',
+                'That\'s only three people, but it\'s part of much broader research on keto for mental illness, like the PTSD '
+                'case reports in [the "Hardened" Circuit section]'
+                '(https://ibogaqueen.substack.com/i/181671197/the-hardened-circuit-dynorphin-and-deltafosb).')
+STR4_NEW = swap(STR1_OLD,
+                'In [Calabrese, et al (2024)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11182043/), three adults on a '
+                'ketogenic diet all went into full remission of depression and anxiety within a few months. That\'s only '
+                'three people, but it\'s part of much broader research.',
+                'In a [case series](https://pmc.ncbi.nlm.nih.gov/articles/PMC11182043/) (Calabrese, et al, 2024), three '
+                'adults on a ketogenic diet all went into full remission of depression and anxiety within a few months, '
+                'and that\'s part of much broader research on keto for mental illness, like the PTSD case reports in '
+                '[the "Hardened" Circuit section]'
+                '(https://ibogaqueen.substack.com/i/181671197/the-hardened-circuit-dynorphin-and-deltafosb).')
+FIXES.update({'STR3': [(STR1_OLD, STR3_NEW), (STR2_OLD, STR2_NEW)], 'STR4': [(STR1_OLD, STR4_NEW), (STR2_OLD, STR2_NEW)]})
