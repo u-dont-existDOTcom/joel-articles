@@ -1,0 +1,24 @@
+[
+ {
+  "key": "P2",
+  "name": "s04 opening, the reader's state first",
+  "lineage": "neuro-de-armoring/X1209G-S04",
+  "scope": "section",
+  "words": 428,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "the reader's own state opens it; plain verbs",
+  "sha256": "597f5377cc36eace7516e0836a6816a8a7a0757b80b72155285b90451584b8e0"
+ },
+ {
+  "key": "P3",
+  "name": "P2 with the Glutamate Storm name joined on",
+  "lineage": "neuro-de-armoring/X1209G-S04-P3",
+  "scope": "section",
+  "words": 428,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "minimal pair with P2: the short naming line joined (way 18)",
+  "sha256": "1b769383fe9d7e4601df19aeb8f3d6cde55dda98ad3c3cdaf31b675eda03be02"
+ }
+]
