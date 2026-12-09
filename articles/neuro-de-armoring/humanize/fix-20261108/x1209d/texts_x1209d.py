@@ -105,3 +105,30 @@ def s01(t=None):
     j = [k for k, p in enumerate(ps) if p.startswith("If you take lion's mane")][0]
     i = 1 if ps[0].strip() == '![image 1]' or plain(ps[0]).strip() == 'image 1' else 0
     return plain('\n\n'.join(ps[i:j]))
+
+
+# Round x1209e (2026-12-09, after his "Réessayez avec le navigateur intégré" of 12:35 UTC): the next try at s01's two
+# cautions, by his way 62 and his W-LMA-WHO note ("pangram likes it because it's engaging the reader, saying something
+# depending on them"): what the carrying means for the reader's own bottle and hands, said before what to buy; the
+# potassium caution modelled on his own Shield sentence (W-P73), with the reason the heart condition is on the list.
+DMSO_E1 = ("This protocol has you smell DMSO for anxiety and brain fog. DMSO gets through your skin and lungs into your blood, "
+           "and it brings along anything mixed into it or sitting on your skin, so if your bottle isn't pure, or you've got "
+           "lotion on your hands or nose, that goes into your blood too. You'll want 99.9% Pharmaceutical Grade DMSO, then, "
+           "ideally in a glass bottle, since DMSO can leach chemicals out of some plastics.")
+K_K2 = ("than most people get, so if you have kidney disease or take a blood pressure drug that holds on to potassium, like an "
+        "ACE inhibitor or an ARB, ask your doctor first, since in both cases potassium can build up in your blood. Ask too if "
+        "you have a heart condition, since too much potassium in your blood can throw off your heart rhythm.")
+
+# From E1 (beb4a2eb: "You'll want 99.9% ..." now inside High 111; AI Medium 46 left on "DMSO gets through ... brings along
+# ... that goes into your blood too"): DMSO was the one doing things (his W-COG-SEC note: Pangram reads a thing doing what
+# a person does like an abstract agent), "into your blood" was said twice, and "lotion on your hands" said again what the
+# washing sentence says. The reader is the one who takes things in, and the lotion is left to the washing sentence.
+DMSO_E2 = ("This protocol has you smell DMSO for anxiety and brain fog. When you smell it, you also take in whatever else is in "
+           "the bottle or on your skin, because DMSO carries other things through your skin and lungs into your blood. You'll "
+           "want 99.9% Pharmaceutical Grade DMSO, then, ideally in a glass bottle, since DMSO can leach chemicals out of some "
+           "plastics.")
+# From K2 (ec03e736: the potassium caution one Medium 73, no Low): two ", since" tails, and the heart condition in a
+# sentence of its own; one sentence names all three cases and the one reason that covers them.
+K_K3 = ("than most people get, so if you have kidney disease or a heart condition, or take a blood pressure drug that holds "
+        "on to potassium, like an ACE inhibitor or an ARB, ask your doctor first, because potassium can build up in your blood "
+        "and throw off your heart rhythm.")

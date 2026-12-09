@@ -1,0 +1,41 @@
+{
+ "about": "Each turn's mailbox check (tools/humanization/lane_mailbox.py; AGENTS.md, \"Suggested fixes from other projects\"). Newest last.",
+ "places": {
+  "uda-lane": "this repository's lane in universal-dev-architecture (suggested-fixes/joel-articles/), against docs/suggested-fixes-ledger.md",
+  "repo": "new issues and pull requests here, and new comments and reviews on any of them, replies on our own included",
+  "notes": "edits others made to the lane's handoff notes and owner questions pages since its last turn",
+  "runtime": "the messages the session's runtime queued for it"
+ },
+ "checks": [
+  {
+   "turn": "2026-12-09T12:35Z",
+   "lines_of_work": [
+    "neuro de-armoring x1209e"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "6 items in suggested-fixes/joel-articles, all already in docs/suggested-fixes-ledger.md; nothing new"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "since 02:30 UTC: #702 (this lane) merged; no new issues, comments or reviews"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "main at 6fe81119: no edits by others to the handoff or the questions page; the marking page's store has no answer on W-AGM-NUMB (read 12:37 UTC)"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "his message of 12:35 UTC (retry with the built-in browser); no other queued messages"
+    }
+   ],
+   "items": [],
+   "recorded_utc": "2026-12-09T12:42Z"
+  }
+ ]
+}

@@ -56,3 +56,26 @@ reads AI however well it ties, and the two cautions pull each other down (each u
 rewrite). The next try, by his way 62: say what the reader would not expect and does next, in the reader's own terms, e.g.
 that DMSO takes the lotion on your hands into your blood with it, rather than what kind of chemical it is; and the
 potassium reason as what it means for the reader who has weak kidneys or takes those drugs. Not applied; article 578a3441.
+
+## s01 again, 2026-12-09 after his "Réessayez avec le navigateur intégré" of 12:35 UTC (checks-1209z, checks-1209aa)
+
+The browser pane was back and signed in, and his W-AGM-NUMB answer wasn't in yet, so the next tries at my two cautions
+ran there, by way 62 and his W-LMA-WHO note (say what it means for the reader, depending on them). s01 as it stands:
+2.9% AI ([be0abfbf](https://www.pangram.com/history/be0abfbf), x1209b).
+
+| try | change | result | the changed text reads | link |
+|---|---|---|---|---|
+| E1 | DMSO: "... so if your bottle isn't pure, or you've got lotion on your hands or nose, that goes into your blood too. You'll want 99.9% ..., then, ..." | 4.9% | AI Medium 46 on the carrying sentence; the buying sentence now in High 111 | [beb4a2eb](https://www.pangram.com/history/beb4a2eb-c9b4-4721-9e3a-76d2471ab1a0) |
+| K2 | potassium, on his own Shield sentence (W-P73): "... ask your doctor first, since in both cases ... Ask too if you have a heart condition, since too much potassium ... can throw off your heart rhythm." | 3.1% | Medium 73, no Low or AI (as it stands: Medium 37 and Low 22) | [ec03e736](https://www.pangram.com/history/ec03e736-f82b-4b12-a596-e255c7405872) |
+| B2 | E1 and K2 | 4.8% | AI High 46 on E1's sentence, Medium 73 | [aaf071eb](https://www.pangram.com/history/aaf071eb-313d-47c5-94bb-35d7e84067d6) |
+| E2 | DMSO with the reader as the one taking things in: "When you smell it, you also take in whatever else is in the bottle or on your skin, because DMSO carries ..." | 10.1% | AI High 31; the unchanged potassium AI Low 59 | [239b8091](https://www.pangram.com/history/239b8091-24b8-4ef3-abd5-9011c0cfb77d) |
+| K3 | potassium in one sentence with one reason ("because potassium can build up in your blood and throw off your heart rhythm") | 9.9% | AI High 59 | [d6a595d6](https://www.pangram.com/history/d6a595d6-a237-492d-959f-4131703ee5c4) |
+| B3 | E2 and K3 | 10.2% | AI High 31 and 59 | [2ddde45a](https://www.pangram.com/history/2ddde45a-2f31-4164-a347-1037bfb00a52) |
+
+Best so far: K2 for the potassium caution (no window below Medium), E1 for DMSO's buying sentence; DMSO's carrying
+sentence has read AI in all five wordings (as it stands, D1, E1, E2, and in K1's run). The two cautions also move each
+other: an unchanged one reads worse beside the other's rewrite (D1, E2), so the block, not one sentence, may be the unit.
+Three of about ten tries spent on each. Next, a causally different test before another wording: s01 with the potassium
+caution taken out (does the DMSO sentence read AI on its own?), and the potassium caution beside his own Shield sentence,
+which says the same (W-P73): one of the two could point to the other, his call, on a card if it helps. Not applied;
+article 578a3441.
