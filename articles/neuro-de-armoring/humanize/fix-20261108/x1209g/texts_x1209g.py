@@ -275,3 +275,16 @@ S08P = ('The tool: Uridine monophosphate (UMP)', 'Start lower and do the trial')
 
 def at2(bounds, keys):
     return plain(cut(*bounds, fixed(keys, A2)))
+
+
+# --- checks-1209al: P0 (9c67f509) as it stands across s03/s04: AI Low 45 over the heading and Problem; P1 (d0bec976)
+# Human Medium 43 there, the "Glutamate Storm" line now inside a High window. H1 (a651de9a): the "Who this is for"
+# paragraph inside a High window of 417 with my line cut; HTP goes in. P2, from P1: the reader's own state first ("When
+# you're under stress"), the plain verbs back ("gets flooded", "end up firing"); P3, P2 with the "Glutamate Storm" name
+# joined on (way 18: a short line after the sentence it names).
+P2_NEW = ("The Problem: When you're under stress, your brain gets flooded with glutamate, the signal that tells your "
+          "neurons to fire (it's the brain's main excitatory neurotransmitter), and so your neurons end up firing too much, "
+          "kind of like a voltage spike that makes a CPU overheat.")
+P3_OLD = P1_OLD + ' In this protocol I call that a "Glutamate Storm".'
+P3_NEW = P2_NEW[:-1] + ', which in this protocol I call a "Glutamate Storm".'
+FIXES.update({'P2': [(P1_OLD, P2_NEW)], 'P3': [(P3_OLD, P3_NEW)]})

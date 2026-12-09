@@ -1,0 +1,128 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane); window texts shortened with '...'",
+ "results": {
+  "P0": {
+   "uuid": "9c67f509-6c58-456a-8616-205f475f00cd",
+   "at": "2026-12-09T14:29:28Z",
+   "headline": "AI Detected",
+   "ai": 0.1093,
+   "words": 428,
+   "windows": [
+    [
+     "Human",
+     "High",
+     171,
+     "If you try to process trauma ... keeps reinforcing the armor."
+    ],
+    [
+     "AI-Generated",
+     "Low",
+     45,
+     "#### The \"Overheating\" CPU ... The Problem: Glutamate is the brain's ... makes a CPU overheat."
+    ],
+    [
+     "Human",
+     "Medium",
+     9,
+     "In this protocol I call that a \"Glutamate Storm\"."
+    ],
+    [
+     "Human",
+     "High",
+     92,
+     "The Mechanism: ... which is kind of common sense."
+    ],
+    [
+     "Human",
+     "Medium",
+     6,
+     "What does all that feel like?"
+    ],
+    [
+     "Human",
+     "High",
+     105,
+     "Although popular neuroscience ... (Wang, et al, 2025)."
+    ]
+   ]
+  },
+  "P1": {
+   "uuid": "d0bec976-dd01-4095-b809-d8587a73bfb0",
+   "at": "2026-12-09T14:29:38Z",
+   "headline": "Human Written",
+   "ai": 0.0,
+   "words": 426,
+   "windows": [
+    [
+     "Human",
+     "High",
+     171,
+     "If you try to process trauma ... keeps reinforcing the armor."
+    ],
+    [
+     "Human",
+     "Medium",
+     43,
+     "#### The \"Overheating\" CPU ... The Problem: Stress floods your brain ... makes a CPU overheat."
+    ],
+    [
+     "Human",
+     "High",
+     101,
+     "In this protocol I call that a \"Glutamate Storm\". The Mechanism: ... common sense."
+    ],
+    [
+     "Human",
+     "Medium",
+     6,
+     "What does all that feel like?"
+    ],
+    [
+     "Human",
+     "High",
+     105,
+     "Although popular neuroscience ... (Wang, et al, 2025)."
+    ]
+   ]
+  },
+  "H1": {
+   "uuid": "a651de9a-7cb2-4e0f-a447-e68e16c584bc",
+   "at": "2026-12-09T14:29:47Z",
+   "headline": "Human Written",
+   "ai": 0.0,
+   "words": 811,
+   "windows": [
+    [
+     "Human",
+     "High",
+     315,
+     "The tool: Uridine monophosphate (UMP). ... changes the signal."
+    ],
+    [
+     "Human",
+     "Medium",
+     22,
+     "Side effects / stop signs: In practice, the most common problem is the \"choline headache\", or a spaced-out kind of brain fog."
+    ],
+    [
+     "Human",
+     "High",
+     40,
+     "That isn't shown in the studies I've seen, ... from diet alone."
+    ],
+    [
+     "Human",
+     "Medium",
+     17,
+     "Other stop signs include insomnia, jitteriness, ... or loose stools."
+    ],
+    [
+     "Human",
+     "High",
+     417,
+     "Vivid dreams and increased sensitivity ... more vivid or memorable."
+    ]
+   ]
+  }
+ }
+}
