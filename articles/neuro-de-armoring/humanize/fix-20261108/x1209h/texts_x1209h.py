@@ -141,3 +141,21 @@ _q = A3.split('\n\n')
 _i = [n for n, x in enumerate(_q) if x.startswith('While the science is focused')][0]
 _j = [n for n, x in enumerate(_q) if x.startswith("Who it's for:")][0]
 VB = plain('\n\n'.join(_q[_i:_j + 1]))
+
+
+# --- checks-1209as: V2 (8d9d9a5e) one High window of 145 by itself; VS (8656164a) one High window of 346; VB (deb3720f)
+# one High window of 1025. V1 (311b6e16) High 76 and Medium 52 over its counting sentence, three clauses on "since",
+# "but" and "and". V1b says it in his way-14 frame ("While it's natural ..., the problem is ...") and puts the study in a
+# sentence of its own, with "actually" for the surprise (it backfires).
+V1B_OLD = ('You might think counting or a word game would work too, since you can do those anywhere, but they keep the wrong '
+           'part of your memory busy, and in one lab study, people who played a verbal quiz game after watching a trauma '
+           'film had more flashbacks afterwards')
+V1B_NEW = ('While it\'s natural to reach for counting or a word game instead, since you can do those anywhere, the problem is '
+           'they keep the wrong part of your memory busy. In one lab study, people who played a verbal quiz game after '
+           'watching a trauma film actually had more flashbacks afterwards')
+assert V1B_OLD in COLA_NEW
+COLA_NEW2 = COLA_NEW.replace(V1B_OLD, V1B_NEW)
+A4 = A3.replace(COLA_NEW, COLA_NEW2)
+_q = A4.split('\n\n')
+VB2 = plain('\n\n'.join(_q[[n for n, x in enumerate(_q) if x.startswith('While the science is focused')][0]:
+                           [n for n, x in enumerate(_q) if x.startswith("Who it's for:")][0] + 1]))
