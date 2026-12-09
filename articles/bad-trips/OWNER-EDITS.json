@@ -2343,11 +2343,11 @@
   {
    "id": "t85-prep-interactions",
    "status": "applied",
-   "what": "Plan a Trip or Ceremony: a new paragraph after B366d on daily meds and supplements that slow the liver enzymes clearing drugs (berberine: three enzymes after two weeks, CYP2D6 among them, the one that breaks down ibogaine; grapefruit juice: about three times the oral ketamine in the blood). The berberine warning for a smelled berberine entry waits with that entry (UNINCORPORATED-IDEAS.md). Draft in humanize/h91-20261201/DRAFTS.md, waiting for its Pangram check. 2026-12-02: he cut the paragraphs as off topic and asked for a mention only; one sentence is in after B366d",
+   "what": "Plan a Trip or Ceremony: a new paragraph after B366d on daily meds and supplements that slow the liver enzymes clearing drugs (berberine: three enzymes after two weeks, CYP2D6 among them, the one that breaks down ibogaine; grapefruit juice: about three times the oral ketamine in the blood). The berberine warning for a smelled berberine entry waits with that entry (UNINCORPORATED-IDEAS.md). Draft in humanize/h91-20261201/DRAFTS.md, waiting for its Pangram check. 2026-12-02: he cut the paragraphs as off topic and asked for a mention only; one sentence is in after B366d; 2026-12-09: his own paragraph replaced the one sentence (t131-berberine-his)",
    "joel": "2026-12-01 16:14 UTC (humanize/h91-20261201/HIS-MESSAGE-20261201-1614.md): \"let's also warn people about not eating some of these things like esp berberine can inhibit liver enzymes\" and \"we shoudl also warn people about whatever supplements and meds they take and grapefruit and stuff like that in the preparation section, i guess we already mention interactions somewhere right\"",
    "applied_by": "humanize/h91-20261201/apply_h91e.py",
    "must_contain_exact": [
-    "Supplements count too: berberine, for one,"
+    "The same goes for some supplements, like berberine, and high dose cannabinoids."
    ],
    "must_not_contain": [
     "Grapefruit juice",
@@ -2420,11 +2420,13 @@
   },
   {
    "id": "t88-berberine-wait-is-his",
-   "status": "pending",
-   "what": "the waiting time after berberine before a session is his line, not mine. He is writing it himself; when he gives it, it goes in his words and stays intact, and nothing of mine replaces it. I don't write the days to wait or how much the exposure changes (see the handoff, turn 87)",
+   "status": "applied",
+   "what": "the waiting time after berberine before a session is his line, not mine. He is writing it himself; when he gives it, it goes in his words and stays intact, and nothing of mine replaces it. I don't write the days to wait or how much the exposure changes (see the handoff, turn 87); 2026-12-09 14:07 local, round 83 BERBERINE-WAIT: his paragraph (grapefruit, berberine, cannabinoids, his friend) replaced the one-line warning, with no waiting time, see t131-berberine-his",
    "joel": "2026-12-02 15:19 UTC (humanize/h91-20261201/HIS-MESSAGE-20261202-1519.md): \"ok well i will say wait a few days after berberine, you don't have to writing anything yourself\"",
    "applied_by": "",
-   "must_contain_exact": [],
+   "must_contain_exact": [
+    "Many people know that grapefruit can inhibit drug metabolism (making drugs stronger)."
+   ],
    "must_not_contain": [],
    "waits_for": "his line for how long to wait after berberine, in his words; nothing of mine goes in its place"
   },
@@ -3149,6 +3151,28 @@
    "must_contain_exact": [
     "# The Next Things I'm Trying",
     "Modified citrus pectin works for the gut, but it doesn't seem to reduce the toxins in the brain from the gut"
+   ]
+  },
+  {
+   "id": "t131-berberine-his",
+   "status": "applied",
+   "what": "His berberine paragraph in Plan a Trip, word for word but two typos (\"how for how long\", \"neurotoxicty\"), the study linked on \"berberine\" and CBD linked to its section; High 84 alone (https://www.pangram.com/history/fec5e4cf-a45c-4aca-b89d-edf4c974b237), the section High 582 (https://www.pangram.com/history/1f09b96f-6da8-4cb0-80df-b37f4c61036d)",
+   "joel": "2026-12-09 14:07 local, round 83's export (review/r83/ANSWERS-R83-20261209-1407.json): BERBERINE-WAIT, his paragraph as the comment",
+   "applied_by": "humanize/h91-20261201/apply_h131.py",
+   "must_contain_exact": [
+    "Many people know that grapefruit can inhibit drug metabolism (making drugs stronger).",
+    "But one friend had an apparent MDMA overdose as a result of using too much cannabis."
+   ]
+  },
+  {
+   "id": "t131-untried-his",
+   "status": "applied",
+   "what": "His UNTRIED answer split between Mango Leaf Tea and Lime or EOs: what he tried them with (ayahuasca and loveyhuasca), the to-do once, and what others report (agua de florida); the two sections High 148 together (https://www.pangram.com/history/0463006b-b31e-4f72-9dc9-f139515fe11a), Lime or EOs High 98 whole (https://www.pangram.com/history/6e09297d-ff24-419a-bf2e-8461adc48262)",
+   "joel": "2026-12-09 14:07 local, round 83's export (review/r83/ANSWERS-R83-20261209-1407.json): UNTRIED, \"they are on my todo list, i just know they work well with ayahuasca and loveyhuasca but many people have reported various pleasant essential oils (and agua de florida) helpful with psychedelics in general.\"",
+   "applied_by": "humanize/h91-20261201/apply_h131.py",
+   "must_contain_exact": [
+    "I know it works well with ayahuasca and loveyhuasca, and trying it with other psychedelics is on my to-do list.",
+    "many people have reported various pleasant essential oils (and agua de florida) helpful with psychedelics in general."
    ]
   }
  ]
