@@ -1,0 +1,35 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane); High windows' texts omitted",
+ "results": {
+  "VB2": {
+   "uuid": "453d271a-0a71-4fa9-a53a-2739e82c0b74",
+   "at": "2026-12-09T15:40:31Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 1029,
+   "windows": [
+    [
+     "Human",
+     "High",
+     1029,
+     ""
+    ]
+   ]
+  },
+  "V1b": {
+   "uuid": "a29f31b4-61d1-4f5f-9211-5e855a5ad320",
+   "at": "2026-12-09T15:40:20Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 132,
+   "windows": [
+    [
+     "Human",
+     "High",
+     132,
+     ""
+    ]
+   ]
+  }
+ }
+}
