@@ -1,0 +1,24 @@
+[
+ {
+  "key": "R7",
+  "name": "s03 with the Red Line's short line joined",
+  "lineage": "neuro-de-armoring/P032-X1209G",
+  "scope": "section",
+  "words": 868,
+  "call": "Human",
+  "chance": 0.65,
+  "why": "the short line joined to the sentence that explains it (way 18)",
+  "sha256": "c5c913ef44a8173556d2b849359684a37328ddcd0b363271e562d466bd6817e3"
+ },
+ {
+  "key": "D1",
+  "name": "s07 with \"Why 800mg?\" said as a fact",
+  "lineage": "neuro-de-armoring/X1209G-S07",
+  "scope": "section",
+  "words": 972,
+  "call": "Human",
+  "chance": 0.7,
+  "why": "a question where a fact would do (way 44)",
+  "sha256": "9df2882d33f65840254da757fa8ba578831f40ba07a60604d54a74f1d72136bb"
+ }
+]

@@ -1,0 +1,21 @@
+{
+ "rewrite": "articles/neuro-de-armoring/humanize/fix-20261108/x1209g/read-1209ah-REWRITE.md",
+ "original": "articles/neuro-de-armoring/humanize/fix-20261108/x1209g/read-1209ah-ORIGINAL.md",
+ "parts": [
+  {
+   "part": 1,
+   "rewrite_words": 204,
+   "original_words": 99,
+   "first": "The Overheating CPU: the Problem",
+   "last": "Serotonin Bottleneck: who this is for",
+   "rewrite_blocks": [
+    0,
+    3
+   ],
+   "coverage": [
+    "d6a01ea0b31851be",
+    "3a5e314b11e1fa82"
+   ]
+  }
+ ]
+}

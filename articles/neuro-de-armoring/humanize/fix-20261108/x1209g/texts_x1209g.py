@@ -258,8 +258,7 @@ FIXES.update({'STR3': [(STR1_OLD, STR3_NEW), (STR2_OLD, STR2_NEW)], 'STR4': [(ST
 # Problem said payoff first (what stress does to you, then what glutamate is; way 11). s08's "And don't take it with
 # anything else that raises serotonin ..." (Medium 36) says a third time what the top warnings (with the full drug list)
 # and his stop-signs paragraph in s09 (W-P69, his) both say (way 66): cut.
-A2 = (HERE.parents[1] / 'HUMANIZED-SO-FAR.md').read_text(encoding='utf-8')
-assert A2 == fixed(['COL5', 'STR4', 'DSR']), 'the article is x1209g\'s first changes'
+A2 = fixed(['COL5', 'STR4', 'DSR'])  # the article after x1209g's first changes (11c0d388)
 P1_OLD = ("The Problem: Glutamate is the brain's main excitatory neurotransmitter, the signal that tells neurons to fire. "
           "Stress floods your brain with it, and your neurons fire too much, kind of like a voltage spike that makes a CPU "
           "overheat.")
@@ -288,3 +287,27 @@ P2_NEW = ("The Problem: When you're under stress, your brain gets flooded with g
 P3_OLD = P1_OLD + ' In this protocol I call that a "Glutamate Storm".'
 P3_NEW = P2_NEW[:-1] + ', which in this protocol I call a "Glutamate Storm".'
 FIXES.update({'P2': [(P1_OLD, P2_NEW)], 'P3': [(P3_OLD, P3_NEW)]})
+
+
+# --- checks-1209am: P2 (08b42821) and P3 (b11a2419) both put s04's Problem line inside a Human High window of 326; P2
+# goes in (the "Glutamate Storm" name keeps its own sentence; P3's join made a 52-word sentence for no gain). HTP in too
+# (article 11c0d388 -> a13f2d34; compare read read-1209ah, gate PASS). Round 8 (checks-1209an): the last two windows in
+# my own text. s03's "You'll know you've crossed it by your heart rate." (Medium 11, P032, 9 of 10 tries spent; way 18:
+# a short line before the sentence that explains it): joined, the heart rate the subject of the sentence that says when.
+# s07's "Why 800mg?" (Medium 2, way 44: a question where a fact would do): the reason said as a fact.
+A3 = fixed(['P2', 'HTP'], A2)  # the article after x1209g's second changes (a13f2d34)
+RL_OLD = ("You'll know you've crossed it by your heart rate. You're past the line once it climbs above its usual resting "
+          "rate, or once the time between its beats varies less")
+RL_NEW = ("You'll know you've crossed it when your heart rate climbs above its usual resting rate, or when the time "
+          "between its beats varies less")
+RL_OLD2 = "(a smartwatch shows both), and you stay past it until you calm down."
+RL_NEW2 = "(a smartwatch shows both), and you stay past the line until you calm down."
+PS_OLD = "Dose: Take about 800mg of plain PS a day, earlier in the day. Why 800mg? Because that's the dose"
+PS_NEW = "Dose: Take about 800mg of plain PS a day, earlier in the day. That's the dose"
+FIXES.update({'RL': [(RL_OLD, RL_NEW), (RL_OLD2, RL_NEW2)], 'PSD': [(PS_OLD, PS_NEW)]})
+S03P = ('## Psychology is the Software', '#### The "Overheating" CPU')
+S07P = ('## Part 2: Reducing Anxiety', 'The tool: Uridine monophosphate (UMP)')
+
+
+def at3(bounds, keys):
+    return plain(cut(*bounds, fixed(keys, A3)))
