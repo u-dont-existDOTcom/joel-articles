@@ -1,13 +1,13 @@
 # The guide's sections, each checked whole
 
-64 sections; 10 checked whole and High, 2 checked whole and below High, 46 not checked whole yet, 6 too short or with no text of their own. A section is a heading and everything under it up to the next heading. A check counts only if its text is the section as the guide has it now, so a section that changes goes back to "not checked whole".
+64 sections; 12 checked whole and High, 1 checked whole and below High, 45 not checked whole yet, 6 too short or with no text of their own. A section is a heading and everything under it up to the next heading. A check counts only if its text is the section as the guide has it now, so a section that changes goes back to "not checked whole".
 
 | # | Section | Words | Whole-section check |
 | --- | --- | --- | --- |
 | 1 | When to Get Outside Help | 6 | no text of its own |
 | 2 | Call Medics For: | 379 | not checked whole |
-| 3 | If Someone Might Get Hurt | 157 | below High: [Human, High 144 Medium 17](https://www.pangram.com/history/f9776e82-dfce-4620-a370-867ea3772baa) |
-| 4 | Who to Contact | 317 | not checked whole |
+| 3 | If Someone Might Get Hurt | 140 | High: [Human, High 144](https://www.pangram.com/history/e5fa4c03-67bc-4889-8a47-96f591f9cf82) |
+| 4 | Who to Contact | 327 | High: [Human, High 334, his check](https://www.pangram.com/history/eaeb8e34-15ca-4cc5-8be3-838bfb869c8a) |
 | 5 | Medical and Brain Rescue | 158 | High: [Human, High 162](https://www.pangram.com/history/0dd838ab-5963-4b0f-8dd4-d07abe1e1dcf) |
 | 6 | "My Brain Feels Damaged" | 725 | not checked whole |
 | 7 | Active Seizure | 246 | not checked whole |

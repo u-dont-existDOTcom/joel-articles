@@ -1,6 +1,6 @@
 {
- "built": "2026-12-09 01:00 UTC",
- "source_sha256": "7584c1eeb2ab872bbcf75a184ff9c15b51457bd6b33a7df92fb3cff4956775a1",
+ "built": "2026-12-09 01:01 UTC",
+ "source_sha256": "63a10c7ce94d27b6b5c0ab7b17f555808a471d906c49091f02dbea6be98216e6",
  "stages": [
   {
    "id": "start",
@@ -616,13 +616,13 @@
         "Rule": "Where the article tells the reader what to do, what to hold off on or what their state is, it gives the reason, and the reason is one the reader can try for themselves in the state they are in. A label from outside (\"Psychiatrists call thoughts like these grandiosity\"), the rule from the section before said again (\"so keep the lock on for the same 24–72 hours\"), a slogan (\"Bliss is not proof of safety\") or the list of signs any leaflet gives is generic even when it is about this very situation: it tells the reader what somebody else concluded about them and gives them nothing to do with their own thought. Before writing such a line, the editor looks for how he reasons about that very thing, in the article and in his other guides (a story of his, what he says to the person, the test he uses), and says the reason that way. Where the article holds none, the editor asks him one pointed question; it doesn't fill the place with a standard line or invent a reason for him (R-no-invented-life). What he leaves open stays open (a vision may be a real insight; his test tells which). Emergency checklists are the exception: there the short instruction is the right form. A passage like this can read Human High, so Pangram doesn't find it; a read of the whole article does.",
         "Why": "Joel, 2026-12-06 20:52 local, on my version of a section that read Human: \"the whole section actually sounded super lame and generic, we need to check the guide for lame generic junk like that. i fixed it\" Joel, 2026-12-06 23:15 local, confirming this reading: \"yes exactly. ... it's like ok psychiatrists or someone calls this something, how does that impact anyone? we're looking for actually how to test things, what makes sense, think it through, what to do... not just labeling stuff as if it solves everything.\"",
         "Example": "bad-trips, \"If the Trip Feels Amazing\". Mine (Human; High 23, Medium 12, High 24, Medium 27, High 81; https://www.pangram.com/history/79ed4656-7b68-4520-9b21-46c09a6fac78): \"Psychiatrists call thoughts like these grandiosity, and they're one of the signs of mania, along with feeling rested on three hours of sleep. Feeling this good will make you want to wave off anyone who tries to ground you, so keep the lock on for the same 24–72 hours.\" His: \"The important thing is whether you can question your thoughts. ... If everyone \"must\" do something, what happens when reality hits and they don't do it? That's what happens in daily life, so if God isn't able to handle that, that's not a very powerful God. What happens when someone says your ideas are wrong, can you listen and consider their points? That's what differentiates grandiosity and mania from genuine spiritual insight.\" And where the guide had \"Have I slept?\" with a rule, his gives the reason turned on the reader's own aim: \"everyone needs to get deep restorative sleep, so what is the mission worth if it can't even accomplish that first?\" (https://www.pangram.com/history/9c1bcfdd-b241-48d8-8674-97c01ca92ef1, Human, High 246 and High 199). The guide already showed how he reasons with such a thought (he asks the commanding voice for its timeline in The First Five Minutes; \"Yes, I know you are God. God is in everyone\" in When Talk Turns to Harm), and I had brought a clinical frame from outside it.",
-        "Also": "A section of instructions says why while it gives them. Where the reader's first urge would be wrong, the section names the urge and says why it goes wrong, which answers the question the reader is about to ask. Joel, 2026-12-08 21:27 local: \"pangram really hates the instruction manual style. that's ok because people also hate it. what flips pangram human and reads better is to explain why we are giving these instructions while giving them ... so we need to ask questions or answer questions in the process, show how the instructions might be unexpected, wrong, surprising, that kind of thing.\" His \"When Talk Turns to Harm\" read Human, High 275 in one window (https://www.pangram.com/history/1d85f85a-5548-4205-b989-aded18f4d914); the same text without its two \"why\" sentences (\"because often the real issue is the person feels like nobody could possibly understand how they feel\"; \"We have a natural urge to stand up to delusions and threats, but we don't want to prove them right that this requires a fight\") read AI 100% in six windows (https://www.pangram.com/history/e2e847b0-d4e4-4eb7-bbfb-3fcea867fa0c). Way 62 in tools/humanization/his_fixes_brief.md; lesson bad-trips-2026-12-08p.",
+        "Also": "A list of resources is ordered by the reader's path, and each group opens on who it is for and when, which is the group's reason. His \"Who to Contact\" (2026-12-09): trip lines, then help afterward, then general crisis lines \"if you can't reach the above services\"; Human, High 334 in one window (https://www.pangram.com/history/eaeb8e34-15ca-4cc5-8be3-838bfb869c8a), where my four forms of the same services in another order read AI. Way 64; lesson bad-trips-2026-12-09a.",
         "Checked by": "the clause audit, item 10 (tools/humanization/clause_audit_brief.md); a fresh reader given tools/humanization/his_fixes_brief.md (way 46); a read of the whole article for it when he asks (the first: articles/bad-trips/humanize/h91-20261201/RESULTS-H107.md).",
         "Stages": "sense, humanize",
         "Links": "builds on R-specific-or-cut; goes with R-ground; goes with R-slop-that-passed; goes with R-no-invented-life; goes with R-few-cautions",
         "Replaces": "nothing; lesson bad-trips-2026-12-06i",
         "Status": "active",
-        "Record": "2026-12-06, his message of 20:52 local (articles/bad-trips/humanize/h91-20261201/HIS-MESSAGE-20261206-2052.md), lesson bad-trips-2026-12-06i. He confirmed the reading on 2026-12-06 23:15 local (\"11a yes exactly\"; articles/bad-trips/humanize/h91-20261201/HIS-MESSAGE-20261206-2315.md). 2026-12-08, his round-74 answer (articles/bad-trips/humanize/h91-20261201/HIS-MESSAGE-20261208-2127.md), lesson bad-trips-2026-12-08p (a section of instructions says why while it gives them)."
+        "Record": "2026-12-06, his message of 20:52 local (articles/bad-trips/humanize/h91-20261201/HIS-MESSAGE-20261206-2052.md), lesson bad-trips-2026-12-06i. He confirmed the reading on 2026-12-06 23:15 local (\"11a yes exactly\"; articles/bad-trips/humanize/h91-20261201/HIS-MESSAGE-20261206-2315.md). 2026-12-08, his round-74 answer (articles/bad-trips/humanize/h91-20261201/HIS-MESSAGE-20261208-2127.md), lesson bad-trips-2026-12-08p (a section of instructions says why while it gives them). 2026-12-09, lesson bad-trips-2026-12-09a (a list of resources ordered by the reader's path)."
        },
        "stages": [
         "sense",
@@ -2757,6 +2757,26 @@
        "links": [],
        "status": "active",
        "anchor": "r-way-63--two-reasons-in-one-paragraph-and-the-evidence-out-of-the-order-it-argues"
+      },
+      {
+       "id": "R-way-64",
+       "title": "A list of services in the wrong order",
+       "fields": {
+        "Rule": "\"Who to Contact\" in the bad trips guide: my part after his trip lines read AI in four forms (paragraphs, a talking voice, short lists in his style, specifics; 2026-12-08). His version (2026-12-09, Human High 334 in one window, https://www.pangram.com/history/eaeb8e34-15ca-4cc5-8be3-838bfb869c8a) kept most of my sentences and changed the structure: the order follows the reader (trip lines, then help afterward, then general crisis lines as the fallback), and each group opens on who it is for and when (\"For more general mental health crises or if you can't reach the above services:\").",
+        "Why": "From his fixes: the read against his fixes, way 64, with his words and examples there.",
+        "Checked by": "judgment: a fresh reader with the read against his fixes marks it before a check",
+        "Stages": "sense, humanize",
+        "Replaces": "tools/humanization/his_fixes_brief.md, way 64",
+        "Status": "active",
+        "Record": "way 64 of the read against his fixes (the full text, his words and examples: https://github.com/u-dont-existDOTcom/joel-articles/blob/main/tools/humanization/his_fixes_brief.md)"
+       },
+       "stages": [
+        "sense",
+        "humanize"
+       ],
+       "links": [],
+       "status": "active",
+       "anchor": "r-way-64--a-list-of-services-in-the-wrong-order"
       },
       {
        "id": "R-read-against-his-fixes",
@@ -5341,7 +5361,7 @@
   }
  ],
  "counts": {
-  "B1": 111,
+  "B1": 112,
   "B2": 13,
   "B3": 28,
   "B4": 15,
