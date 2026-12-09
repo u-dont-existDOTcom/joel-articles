@@ -210,3 +210,21 @@ COL3B = ('How to play: It\'s tempting to start the moment the flashback ends, bu
          'or picture each one changing shape ("That blue chair is now a blue cube"). That\'s the part most like Tetris, '
          'which has you turning shapes around the whole time.')
 FIXES.update({'COL3': [(COL1_OLD, COL3A), (COL2_OLD, COL3B)], 'COL4': [(COL1_OLD, COL2A), (COL2_OLD, COL3B)]})
+
+
+# --- checks-1209ai: C3 (bd4ebb4b) lifts the untested line into a High window of 632; left: Medium 95 over the counting
+# sentence and How to play's first sentence, Low 32 over "You won't miss the window by waiting, since ... so give the game
+# 10-20 minutes." (two conclusions on one reason), Low 16 over the closing "That's the part most like Tetris ..." (a
+# summing-up line at the end, way 6). C4 (7884f368, COL2's first paragraph) keeps the Medium 16: COL3A's tie is what
+# lifted it. COL5, from COL3: the first sentence's reason said plainly (you can't concentrate with your heart racing);
+# the window reason its own sentence, its one conclusion first; the minutes on the step they time; no closing line.
+COL5B = ('How to play: It\'s tempting to start the moment the flashback ends, but calm your heart rate down first '
+         '([Scenario A](https://ibogaqueen.substack.com/i/181671197/scenario-a-the-glutamate-storm)\'s Step 1), because '
+         'the game takes concentration, and that\'s hard to come by with your heart racing. Waiting a few minutes won\'t '
+         'make you miss the window, because in the lab, people didn\'t start Tetris until 10 minutes after the reminder, '
+         'and it still cut their flashbacks. Pick a color, say blue, find every blue thing in the room, and connect them in '
+         'your head with a line, going from left to right. Once you\'ve found them all, imagine the whole set rotating, or '
+         'picture each one changing shape ("That blue chair is now a blue cube"), and keep at it for 10–20 minutes (in '
+         'the lab, people played Tetris for 12).')
+COL6B = COL5B.replace(' (in the lab, people played Tetris for 12).', '.')
+FIXES.update({'COL5': [(COL1_OLD, COL3A), (COL2_OLD, COL5B)], 'COL6': [(COL1_OLD, COL3A), (COL2_OLD, COL6B)]})

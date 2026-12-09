@@ -1,0 +1,24 @@
+[
+ {
+  "key": "C5",
+  "name": "COL5 at part scale",
+  "lineage": "neuro-de-armoring/X1209G-BIG-COL5",
+  "scope": "section",
+  "words": 989,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "the three windows C3 left, each fixed for the reader",
+  "sha256": "223a43e8ca55cec722988497922f7b0c487d411e9bd5ab1feaff431acf82cc63"
+ },
+ {
+  "key": "C6",
+  "name": "COL5 without the lab minutes",
+  "lineage": "neuro-de-armoring/X1209G-BIG-COL6",
+  "scope": "section",
+  "words": 981,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "minimal pair with C5: the \"(in the lab, people played Tetris for 12)\" bracket",
+  "sha256": "0a54ca70a8e3419b666b66cc22f703d84a46841e0ce16114b35125985c0d4e1b"
+ }
+]
