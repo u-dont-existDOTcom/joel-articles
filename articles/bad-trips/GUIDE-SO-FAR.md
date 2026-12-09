@@ -1,5 +1,7 @@
 [**Quick Triage Web-App Version HERE**](https://ibogaqueen.com/1625-2/)
 
+**Mouse over to the left of this guide to see the Table of Contents menu.**
+
 ---
 
 ![](https://substack-post-media.s3.amazonaws.com/public/images/3dde0b96-2031-4962-92b7-c5e7a143e1f7_1122x1402.png)

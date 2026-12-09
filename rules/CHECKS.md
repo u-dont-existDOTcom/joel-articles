@@ -1,6 +1,6 @@
 # Rule tree: the build's checks
 
-Built 2026-12-09 15:08 UTC from `rules/TREE.md` (SHA-256 bcd63d7eb9d7).
+Built 2026-12-09 16:13 UTC from `rules/TREE.md` (SHA-256 245f8ef2533a).
 
 ## Problems
 

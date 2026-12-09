@@ -3175,6 +3175,16 @@
     "I know it works well with ayahuasca and loveyhuasca, and trying it with other psychedelics is on my to-do list.",
     "many people have reported various pleasant essential oils (and agua de florida) helpful with psychedelics in general."
    ]
+  },
+  {
+   "id": "t132-toc-hint",
+   "status": "applied",
+   "what": "His ToC hint at the top of the post, under the web-app link, in bold; he put it in the live post himself, and the guide's source now has it so a whole-post update keeps it",
+   "joel": "2026-12-09 15:58 local: \"i updated the guide with a hint at the top to mouse over to the left to see toc menu. we should add that to any long article bc people don't generally know about that on substack, it's hard to see unless youmouse over\"",
+   "applied_by": "humanize/h91-20261201/apply_h132.py",
+   "must_contain_exact": [
+    "Mouse over to the left of this guide to see the Table of Contents menu."
+   ]
   }
  ]
 }
