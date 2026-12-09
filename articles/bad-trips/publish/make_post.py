@@ -28,6 +28,7 @@ from bs4 import BeautifulSoup
 ART = pathlib.Path('articles/bad-trips')
 HERE = ART / 'publish'
 STAMP = sys.argv[1]
+NO_ROUTER = '--no-router' in sys.argv  # 2026-12-09 14:21: the router read AI 100% (b37b664e) after it went live; the post goes back to the guide alone
 blocks = json.loads((ART / 'GUIDE-SO-FAR-blocks.json').read_text(encoding='utf-8'))
 src = BeautifulSoup((ART / 'source/owner-editor-20261103.html').read_text(encoding='utf-8'), 'html.parser')
 IMG, VID = {}, {}
@@ -115,7 +116,7 @@ def block(kind, md):
 
 for b in blocks:
     block(b['kind'], b['md'])
-    if b['id'] == 'B0':
+    if b['id'] == 'B0' and not NO_ROUTER:
         block('ul', router_md)
 (HERE / ('POST-%s.html' % STAMP)).write_text('\n'.join(html_out) + '\n', encoding='utf-8')
 (HERE / ('POST-%s-blocks.json' % STAMP)).write_text(json.dumps({'router_md': router_md, 'blocks': plan}, ensure_ascii=False, indent=0) + '\n', encoding='utf-8')

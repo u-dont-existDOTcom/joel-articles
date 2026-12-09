@@ -1,0 +1,9 @@
+{
+ "post": "https://ibogaqueen.substack.com/p/shadow-work-and-tripsitting-yourself (post 170920118)",
+ "asked": "Joel, 2026-12-09 14:07 local: \"you can update the post and the web app\"",
+ "before": "The editor held his post of 3 November block for block (576 blocks, parsed from source/owner-editor-20261103.html with the editor's own schema): no change of his since then was lost.",
+ "update_1": {"at": "2026-12-09T14:21:17Z", "html": "publish/POST-20261209.html (sha256 64e5457ba73b5d770c9791ba02671b39fbcf08062f890ffb3a9ff2649d21a93f, commit f7ade7cb)", "what": "the guide with the triage router's 15 rows as a list under his web-app link; title date 3 Oct -> 9 Dec, version 5.5 kept", "checks": "the editor, its saved draft and the live post equal POST-20261209-blocks.json (472 blocks); 180 links; the 14 pictures and 4 videos are the post's own nodes, carried; all 82 in-post links land on a heading id on the rendered page"},
+ "router_reading": "AI Generated, AI High in every row (https://www.pangram.com/history/b37b664e-0174-4b9e-bfb4-88279957f728), read after update_1 went live",
+ "update_2": {"at": "2026-12-09T14:22:50Z", "what": "the router's list taken out again: the post is the guide alone (publish/POST-20261209b.html, sha256 41de62ccd66be5ecfdf8d0ad01007c0768f3493aead32d0817f4a3027e5b37f2)", "checks": "the live post equals the plan without the router's 15 items (457 blocks)"},
+ "email": "The update dialog offered no email (its only option, 'Schedule time to publish', off); the post page's email_sent_at for this update is null."
+}
