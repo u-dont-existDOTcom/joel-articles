@@ -1,0 +1,90 @@
+[
+ {
+  "key": "LAG0",
+  "name": "the Lagging System heading and Problem as it stands, across its boundary",
+  "lineage": "neuro-de-armoring/X1209G-LAG-BOUND",
+  "scope": "section",
+  "words": 534,
+  "call": "Human",
+  "chance": 0.75,
+  "why": "as it stands, read with what comes before and after it (lesson neuro-2026-12-09c)",
+  "sha256": "a7a298830136ea02891ef451a0e9ef3a06a797224a39f5bf93bdaf1a6d41d3f3"
+ },
+ {
+  "key": "LAG1",
+  "name": "the Lagging System heading and Problem, fixed for the reader, across its boundary",
+  "lineage": "neuro-de-armoring/X1209G-LAG",
+  "scope": "section",
+  "words": 550,
+  "call": "Human",
+  "chance": 0.7,
+  "why": "read for the reader first against his fixes brief (see texts_x1209g.py notes: ways 4, 9, 13, 18, 36, 62, 66)",
+  "sha256": "02497bb86bd9d8dfee8de7e1e8b9f39c2146adc28ab6263d22ecfc6e6bd3f86a"
+ },
+ {
+  "key": "COL0",
+  "name": "the Color-Path lines as it stands, across its boundary",
+  "lineage": "neuro-de-armoring/X1209G-COL-BOUND",
+  "scope": "section",
+  "words": 358,
+  "call": "Human",
+  "chance": 0.75,
+  "why": "as it stands, read with what comes before and after it (lesson neuro-2026-12-09c)",
+  "sha256": "c71d11122875d3cd221f9138d96de1668494d7352d24e0c5a2cf46cb933c1228"
+ },
+ {
+  "key": "COL1",
+  "name": "the Color-Path lines, fixed for the reader, across its boundary",
+  "lineage": "neuro-de-armoring/X1209G-COL",
+  "scope": "section",
+  "words": 388,
+  "call": "Human",
+  "chance": 0.7,
+  "why": "read for the reader first against his fixes brief (see texts_x1209g.py notes: ways 4, 9, 13, 18, 36, 62, 66)",
+  "sha256": "22f644409262a5053da1bbb4cf6bcf6ab65ead16d2f7af8b87fdaabc72ce794d"
+ },
+ {
+  "key": "STR0",
+  "name": "the Calabrese and two-strategies lines as it stands, across its boundary",
+  "lineage": "neuro-de-armoring/X1209G-STR-BOUND",
+  "scope": "section",
+  "words": 456,
+  "call": "Human",
+  "chance": 0.75,
+  "why": "as it stands, read with what comes before and after it (lesson neuro-2026-12-09c)",
+  "sha256": "9319dd3e0a2cea6e11ad9fc2602acd33bd57c760be4b00a884773458081d2cf8"
+ },
+ {
+  "key": "STR1",
+  "name": "the Calabrese and two-strategies lines, fixed for the reader, across its boundary",
+  "lineage": "neuro-de-armoring/X1209G-STR",
+  "scope": "section",
+  "words": 455,
+  "call": "Human",
+  "chance": 0.7,
+  "why": "read for the reader first against his fixes brief (see texts_x1209g.py notes: ways 4, 9, 13, 18, 36, 62, 66)",
+  "sha256": "1eb6c6fdef81b9abd9ecc43fdd9df181b8035bd93f60d136f7d0c6e6e81f6cec"
+ },
+ {
+  "key": "DSR0",
+  "name": "the D-Serine EMDR line as it stands, across its boundary",
+  "lineage": "neuro-de-armoring/X1209G-DSR-BOUND",
+  "scope": "section",
+  "words": 298,
+  "call": "Human",
+  "chance": 0.75,
+  "why": "as it stands, read with what comes before and after it (lesson neuro-2026-12-09c)",
+  "sha256": "60e0c418d992a3dc34a46d380354ce30017b78681cb43172a9257b9e931b2b01"
+ },
+ {
+  "key": "DSR1",
+  "name": "the D-Serine EMDR line, fixed for the reader, across its boundary",
+  "lineage": "neuro-de-armoring/X1209G-DSR",
+  "scope": "section",
+  "words": 304,
+  "call": "Human",
+  "chance": 0.7,
+  "why": "read for the reader first against his fixes brief (see texts_x1209g.py notes: ways 4, 9, 13, 18, 36, 62, 66)",
+  "sha256": "b98ad6f77cdbfc1cc0ea993c475523492fea70b72ff2b901930e6aa1d24b3f0e"
+ }
+]
