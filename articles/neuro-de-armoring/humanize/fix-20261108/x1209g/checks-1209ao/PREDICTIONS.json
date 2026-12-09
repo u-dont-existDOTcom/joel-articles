@@ -1,0 +1,35 @@
+[
+ {
+  "key": "F1",
+  "name": "s04 opening with \"What does all that feel like?\" joined to its answer",
+  "lineage": "neuro-de-armoring/X1209G-FEEL",
+  "scope": "section",
+  "words": 436,
+  "call": "Human",
+  "chance": 0.65,
+  "why": "a short question where the answer would do (ways 18, 44)",
+  "sha256": "e797ce090a1ef95071bb5c6b1f9b6e0c40dc5ad296dd3a56145daed262f3250e"
+ },
+ {
+  "key": "E0",
+  "name": "s04's end across into s05, as it stands",
+  "lineage": "neuro-de-armoring/X1209G-S04END-BOUND",
+  "scope": "section",
+  "words": 478,
+  "call": "Human",
+  "chance": 0.7,
+  "why": "his \"For exact timing\" line read Medium 15 with the next heading at the part's end (lesson neuro-2026-12-09c)",
+  "sha256": "e4f880494814e2c45b736aab3acc913b66e652b72101fe25d8782d46c5ab7f36"
+ },
+ {
+  "key": "U1",
+  "name": "s08 with my try at his UMP stop-signs lines",
+  "lineage": "neuro-de-armoring/X1209G-UMP",
+  "scope": "section",
+  "words": 776,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "the reader's situation first (way 13); the list said as what to do (way 44)",
+  "sha256": "ee3223dd42a20ec77c3c9a9efe44c4ab57ee76eb0d925fcce45a089c20ef3f3f"
+ }
+]

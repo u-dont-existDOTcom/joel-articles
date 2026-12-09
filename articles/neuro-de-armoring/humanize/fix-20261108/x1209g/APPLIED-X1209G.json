@@ -61,6 +61,33 @@
    ],
    "before_sha256": "11c0d38821333f75c9a7090ffbad7a9160418bfef9e1f1cedff2ddcc2b23a16c",
    "after_sha256": "a13f2d3425f888e34ad84f550b273579dadd6b0107aae0e2fb4ee1dfcc6cb26e"
+  },
+  {
+   "applied": [
+    {
+     "key": "RL",
+     "before": "You'll know you've crossed it by your heart rate. You're past the line once it climbs above its usual resting rate, or once the time between its beats varies less",
+     "after": "You'll know you've crossed it when your heart rate climbs above its usual resting rate, or when the time between its beats varies less",
+     "whose": "mine",
+     "check": "https://www.pangram.com/history/c99115fc-d573-4078-a1b9-b203b5e606de"
+    },
+    {
+     "key": "RL",
+     "before": "(a smartwatch shows both), and you stay past it until you calm down.",
+     "after": "(a smartwatch shows both), and you stay past the line until you calm down.",
+     "whose": "mine",
+     "check": "https://www.pangram.com/history/c99115fc-d573-4078-a1b9-b203b5e606de"
+    },
+    {
+     "key": "PSD",
+     "before": "Dose: Take about 800mg of plain PS a day, earlier in the day. Why 800mg? Because that's the dose",
+     "after": "Dose: Take about 800mg of plain PS a day, earlier in the day. That's the dose",
+     "whose": "mine",
+     "check": "https://www.pangram.com/history/0289f88e-3260-4329-a3ac-426ec5f975a1"
+    }
+   ],
+   "before_sha256": "a13f2d3425f888e34ad84f550b273579dadd6b0107aae0e2fb4ee1dfcc6cb26e",
+   "after_sha256": "465c4930def88df14501477e7da72344d7241f8b25ee684e3541c484a824f1ec"
   }
  ]
 }

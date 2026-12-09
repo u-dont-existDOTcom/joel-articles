@@ -311,3 +311,32 @@ S07P = ('## Part 2: Reducing Anxiety', 'The tool: Uridine monophosphate (UMP)')
 
 def at3(bounds, keys):
     return plain(cut(*bounds, fixed(keys, A3)))
+
+
+# --- checks-1209an: R7 (c99115fc) s03 one High window of 906; D1 (0289f88e) the PS dose inside High 858 (a Medium 5 over
+# ". The tool: Uridine monophosphate (UMP)", a fragment that reads inside High 315 in s08, a651de9a). RL and PSD in
+# (a13f2d34 -> 465c4930; compare read read-1209ai, gate PASS). Every window below High left in the sweep is now in his
+# words, but one: "What does all that feel like?" (Medium 6), my sentence in SC-37, which he approved (x1108a). Round 9
+# (checks-1209ao): F1 joins it to the sentence that answers it (ways 18, 44); E0 checks his "For exact timing between
+# them, see the Glutamate Shield section." (Medium 15, W-P35, his) across the s04/s05 boundary, since its window ran into
+# the next heading at the part's end; U1 is my try at his UMP stop-signs lines (Medium 22, 17; his, published and in his
+# answers) for a card: the reader's situation first (way 13), the list said as what to do (way 44).
+A4 = fixed(['RL', 'PSD'], A3)  # the article after x1209g's third changes (465c4930)
+FEEL_OLD = ("What does all that feel like? Although popular neuroscience doesn't communicate this well, neurotransmitters "
+            "affect different brain regions differently.")
+FEEL_NEW = ("What all that feels like depends on where in the brain it happens, because neurotransmitters affect different "
+            "brain regions differently, although popular neuroscience doesn't communicate this well.")
+UMP_OLD = ('Side effects / stop signs: In practice, the most common problem is the "choline headache", or a spaced-out kind '
+           'of brain fog.')
+UMP_NEW = ('Side effects / stop signs: If UMP leaves you with a headache or a spaced-out kind of brain fog, you\'ve hit the '
+           'most common problem in practice, the "choline headache".')
+UMP_OLD2 = ('Other stop signs include insomnia, jitteriness, racing thoughts, irritability, emotional flatness, nausea, '
+            'stomach cramps, or loose stools.')
+UMP_NEW2 = ('Stop taking it if you get insomnia, jitteriness, racing thoughts, irritability, emotional flatness, nausea, '
+            'stomach cramps, or loose stools.')
+FIXES.update({'FEEL': [(FEEL_OLD, FEEL_NEW)], 'UMP': [(UMP_OLD, UMP_NEW), (UMP_OLD2, UMP_NEW2)]})
+S04E = ('The Lock (Zinc/Magnesium)', 'Why Standard Meds Failed You')
+
+
+def at4(bounds, keys):
+    return plain(cut(*bounds, fixed(keys, A4)))

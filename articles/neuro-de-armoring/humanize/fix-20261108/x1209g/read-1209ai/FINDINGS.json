@@ -1,0 +1,55 @@
+{
+ "summary": {
+  "readers_missing": [],
+  "totals": {
+   "1": {
+    "parsed": 1,
+    "total_line": 1
+   }
+  },
+  "findings": 1,
+  "by_severity": {
+   "1": 1
+  },
+  "by_kind": {
+   "unclear": 1
+  },
+  "same_as_original": [],
+  "owner_words": [],
+  "not_found": [],
+  "paragraphs": 2,
+  "paragraphs_hit": {
+   "1": 1,
+   "2": 0,
+   "3": 0
+  }
+ },
+ "findings": [
+  {
+   "id": "F1.1",
+   "part": 1,
+   "now": "and you stay past the line until you calm down.",
+   "published": "when the resting heart rate is elevated or heart-rate-variability reduced (a state of “Fear”)",
+   "kind": "unclear",
+   "severity": 1,
+   "why": "The joined sentence opens on how you'll know you've crossed the line and ends on how long you stay past it, a second point carried by \"and\"; it reads on without a stumble, and both signs the published line gives (a raised heart rate, a lower heart-rate variability) are there.",
+   "now_found": 1.0,
+   "now_blocks": [
+    1
+   ],
+   "where": [
+    "The Metabolic Red Line, P1"
+   ],
+   "block_hashes": [
+    "5a74e84e0693769e"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    1
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane); window texts shortened with '...'",
+ "results": {
+  "R7": {
+   "uuid": "c99115fc-d573-4078-a1b9-b203b5e606de",
+   "at": "2026-12-09T14:40:12Z",
+   "headline": "Human Written",
+   "ai": 0.0,
+   "words": 906,
+   "windows": [
+    [
+     "Human",
+     "High",
+     906,
+     "## Psychology is the Software ... the role keeps reinforcing the armor."
+    ]
+   ]
+  },
+  "D1": {
+   "uuid": "0289f88e-3260-4329-a3ac-426ec5f975a1",
+   "at": "2026-12-09T14:40:23Z",
+   "headline": "Human Written",
+   "ai": 0.0,
+   "words": 1008,
+   "windows": [
+    [
+     "Human",
+     "High",
+     858,
+     "## Part 2 ... trying to force dopamine hits with ketamine"
+    ],
+    [
+     "Human",
+     "Medium",
+     5,
+     ". / The tool: Uridine monophosphate (UMP)"
+    ],
+    [
+     "Human",
+     "High",
+     145,
+     ". No study shows that \"UMP cures DAWS\" ... anecdotes like Scott's"
+    ]
+   ]
+  }
+ }
+}

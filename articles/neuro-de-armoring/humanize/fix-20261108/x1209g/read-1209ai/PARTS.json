@@ -1,0 +1,21 @@
+{
+ "rewrite": "articles/neuro-de-armoring/humanize/fix-20261108/x1209g/read-1209ai-REWRITE.md",
+ "original": "articles/neuro-de-armoring/humanize/fix-20261108/x1209g/read-1209ai-ORIGINAL.md",
+ "parts": [
+  {
+   "part": 1,
+   "rewrite_words": 306,
+   "original_words": 82,
+   "first": "The Metabolic Red Line",
+   "last": "Phosphatidylserine: the dose",
+   "rewrite_blocks": [
+    0,
+    3
+   ],
+   "coverage": [
+    "5a74e84e0693769e",
+    "ba937a5bae23190c"
+   ]
+  }
+ ]
+}
