@@ -26,6 +26,9 @@ SRC = ROOT / 'articles/neuro-de-armoring/humanize/HUMANIZED-SO-FAR.md'
 TITLE = 'Neuro de-armoring, draft A (temp, delete after)'
 OPENERS = set('([{—–-/')
 IMAGE = re.compile(r'^\[image \d+\]\(\S+\)$')
+# Substack editor strings, not his text (STATUS.md, 2026-11-06): they stay in the article as the places the video and the
+# poll sit, and the payload leaves them out (x1209j: the first payload of this round still had the video's line).
+EDITOR_STRINGS = {'Double click to interact with video', '+1'}
 
 
 def curl(s):
@@ -48,7 +51,7 @@ def blocks(md):
     out = []
     for b in re.split(r'\n\s*\n', re.sub(r'<!--.*?-->', '', md, flags=re.S)):
         b = b.strip()
-        if not b or IMAGE.match(b):
+        if not b or IMAGE.match(b) or b in EDITOR_STRINGS:
             continue
         if b.startswith('#'):
             out.append(('h', len(b.split(' ')[0]), curl(plain(b))))
