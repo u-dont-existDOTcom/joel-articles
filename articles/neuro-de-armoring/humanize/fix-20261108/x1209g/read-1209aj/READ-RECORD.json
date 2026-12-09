@@ -1,0 +1,26 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "articles/neuro-de-armoring/humanize/fix-20261108/x1209g/read-1209aj-REWRITE.md",
+ "coverage": [
+  "12b496b124829989"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "12b496b124829989"
+   ],
+   "now": "What all that feels like depends on where in the brain it happens, because neurotransmitters affect different brain regions differently, although popular neuroscience doesn't communicate this well.",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "kept",
+   "the clause qualifies the point just before it, which is what \"this\" names; the paragraph reads one High window across s03/s04 (34d5d1e2)",
+   "1"
+  ]
+ }
+}

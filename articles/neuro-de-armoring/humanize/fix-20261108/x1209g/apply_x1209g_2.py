@@ -11,7 +11,9 @@
        of 906 over s03)
   PSD  s07's "Why 800mg? Because that's the dose" said as a fact (D1)
 
-  python3 articles/neuro-de-armoring/humanize/fix-20261108/x1209g/apply_x1209g_2.py [--third] [--write]
+  python3 articles/neuro-de-armoring/humanize/fix-20261108/x1209g/apply_x1209g_2.py [--third | --fourth] [--write]
+
+  FEEL s04's "What does all that feel like?" (mine, SC-37) folded into the sentence that answers it (F1, one High window of 445)
 """
 import hashlib, json, pathlib, sys
 HERE = pathlib.Path(__file__).resolve().parent
@@ -20,12 +22,14 @@ sys.path.insert(0, str(HERE))
 import texts_x1209g as T  # noqa: E402
 ARTICLE = H / 'HUMANIZED-SO-FAR.md'
 THIRD = '--third' in sys.argv  # RL and PSD, after P2 and HTP (a13f2d34)
-KEYS = ['RL', 'PSD'] if THIRD else ['P2', 'HTP']
-BASE = T.A3 if THIRD else T.A2
+FOURTH = '--fourth' in sys.argv  # FEEL, after RL and PSD (465c4930)
+KEYS = ['FEEL'] if FOURTH else ['RL', 'PSD'] if THIRD else ['P2', 'HTP']
+BASE = T.A4 if FOURTH else T.A3 if THIRD else T.A2
 CHECKS = {'P2': 'https://www.pangram.com/history/08b42821-2976-4dc7-a239-9c8ee5480c4e',
           'HTP': 'https://www.pangram.com/history/a651de9a-7cb2-4e0f-a447-e68e16c584bc',
           'RL': 'https://www.pangram.com/history/c99115fc-d573-4078-a1b9-b203b5e606de',
-          'PSD': 'https://www.pangram.com/history/0289f88e-3260-4329-a3ac-426ec5f975a1'}
+          'PSD': 'https://www.pangram.com/history/0289f88e-3260-4329-a3ac-426ec5f975a1',
+          'FEEL': 'https://www.pangram.com/history/34d5d1e2-db6f-4b7c-a8c2-51b004ff6ca3'}
 
 
 def main(write):

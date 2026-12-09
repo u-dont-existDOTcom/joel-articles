@@ -1,0 +1,55 @@
+{
+ "summary": {
+  "readers_missing": [],
+  "totals": {
+   "1": {
+    "parsed": 1,
+    "total_line": 1
+   }
+  },
+  "findings": 1,
+  "by_severity": {
+   "1": 1
+  },
+  "by_kind": {
+   "unclear": 1
+  },
+  "same_as_original": [],
+  "owner_words": [],
+  "not_found": [],
+  "paragraphs": 1,
+  "paragraphs_hit": {
+   "1": 1,
+   "2": 0,
+   "3": 0
+  }
+ },
+ "findings": [
+  {
+   "id": "F1.1",
+   "part": 1,
+   "now": "What all that feels like depends on where in the brain it happens, because neurotransmitters affect different brain regions differently, although popular neuroscience doesn't communicate this well.",
+   "published": "Subjectively, this feels like anxiety, rage, or an “itchy brain.”",
+   "kind": "unclear",
+   "severity": 1,
+   "why": "The \"although\" clause comes last, after the reason, so \"this\" has to reach back past it to the point about brain regions; it still lands on that point, and the next sentence gives the feelings the published line names (anxiety, rage). The published \"itchy brain\" left this paragraph in an earlier round (SC-37, which he approved), not in this change.",
+   "now_found": 1.0,
+   "now_blocks": [
+    1
+   ],
+   "where": [
+    "The Overheating CPU: the Mechanism, P1"
+   ],
+   "block_hashes": [
+    "12b496b124829989"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    1
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  }
+ ]
+}

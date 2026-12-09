@@ -88,6 +88,19 @@
    ],
    "before_sha256": "a13f2d3425f888e34ad84f550b273579dadd6b0107aae0e2fb4ee1dfcc6cb26e",
    "after_sha256": "465c4930def88df14501477e7da72344d7241f8b25ee684e3541c484a824f1ec"
+  },
+  {
+   "applied": [
+    {
+     "key": "FEEL",
+     "before": "What does all that feel like? Although popular neuroscience doesn't communicate this well, neurotransmitters affect different brain regions differently.",
+     "after": "What all that feels like depends on where in the brain it happens, because neurotransmitters affect different brain regions differently, although popular neuroscience doesn't communicate this well.",
+     "whose": "mine",
+     "check": "https://www.pangram.com/history/34d5d1e2-db6f-4b7c-a8c2-51b004ff6ca3"
+    }
+   ],
+   "before_sha256": "465c4930def88df14501477e7da72344d7241f8b25ee684e3541c484a824f1ec",
+   "after_sha256": "b91871099d928deb5c3fbbacda9b51b2d10f869e52049337a938080b592d3c88"
   }
  ]
 }
