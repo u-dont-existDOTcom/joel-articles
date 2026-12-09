@@ -751,6 +751,23 @@ that still reads the first way.
    rewording a sentence that reads below High, look in its section for the same point said earlier, and keep only
    what it adds, joined to that earlier sentence.
 
+67. **A symptom given only its name; what you treat listed with what you stop for; a benefit said as a hope.** My UMP
+   paragraphs in the neuro de-armoring article (2026-12-09): "Side effects / stop signs: In practice, the most common
+   problem is the "choline headache", or a spaced-out kind of brain fog. ... Other stop signs include insomnia, ..." named
+   the symptom, and with "Other stop signs" counted it a reason to stop, though the trial paragraph before it treats it
+   with more choline; and "Vivid dreams and increased sensitivity to psychedelics are the hoped-for benefits of UMP". My
+   try that only opened on the reader ("If UMP leaves you with a headache ..., you've hit the most common problem in
+   practice, the "choline headache"") read worse, Low 31 (https://www.pangram.com/history/17df40ae-87d7-494e-9533-fb5e3600e908).
+   His fix (one Human High window of 830 words with the 5-HTP section after it,
+   https://www.pangram.com/history/63141ff3-7da6-4c73-ba83-b970afde4053): the label says the distinction ("Common side
+   effects vs stop signs"); the symptom is tied to what it shows ("If UMP leaves you with a headache or brain fog, that
+   indicates choline depletion"); where the claim comes from is said ("reported in forums fairly often, even though it
+   isn't shown in the studies I've seen"); the stop list opens on the act and gives one relation between its items ("Stop
+   taking UMP if you get racing thoughts or jitteriness (which can lead to insomnia), ..."); and the benefits become the
+   sign the reader checks ("Remember that UMP *should* produce more vivid dreams ... if it's working"). Mark a symptom
+   given only its name, a list that puts what the reader treats beside what they stop for, a vague source ("In practice")
+   where the source is known, and a benefit said as a hope where the reader can use it as a check.
+
 When the text is a rewrite of another, also mark every detail, reason or line it adds that the text it rewrites and its
 section don't already hold (lesson romance-2026-11-22f: a blind rewrite added "my month with a bad knee", a month he never
 gave; his rule: "don't confabulate things about my life").
