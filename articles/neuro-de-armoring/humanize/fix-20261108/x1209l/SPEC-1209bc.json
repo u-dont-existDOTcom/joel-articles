@@ -1,0 +1,35 @@
+{
+ "L5": {
+  "humanized": "Strategy A and B's openings with the reader's situation first and the strategy's name after it; the recommendation as its own sentence ('I'd still try the real keto diet ... before giving up on ketones')",
+  "text": "Fixing ATP Signaling if Cortisol Isn't High\n\nIf your cortisol is normal or low, low ATP signaling in the brain might be what's behind your anxiety or depression. Recent neuroscience (Tian-Ming Gao, et al, 2025) has shown in male mice that anxiety and depression are a result of reduced hippocampal astrocyte ATP release. So I'd trial 20mg of PQQ in the morning to boost ATP, with ketones, which your neurons can still burn for energy when they're struggling to burn sugar. In a case series (Calabrese, et al, 2024), three adults on a ketogenic diet all went into full remission of depression and anxiety within a few months, and that's part of much broader research on keto for mental illness, like the PTSD case reports in the \"Hardened\" Circuit section.\n\nYou can get those ketones two ways, and the two are opposites when it comes to salt (see Electrolytes in the Shield). If you're in a crisis and need the fog to lift fast, Strategy A (the \"Crisis Mode\") has you drink BHB (beta-hydroxybutyrate) salts, which bring their own sodium, while you keep eating a standard low-sugar diet. In trials, ketone esters, salts and MCT oil improved thinking a little against a placebo, from a single dose as well as over two weeks or more (Bonnechère, et al, 2026). Amazon reviews do show many folks noting increased mental clarity, though. But if you don't notice much from the salts right away, I'd still try the real keto diet (Strategy B, below) before giving up on ketones.\n\nOnce you're into the repair weeks (Weeks 3–7 of the timeline) you'd switch to Strategy B, the \"Resilience Mode\", which is a real keto diet with carbs under 20g a day, so your liver makes the ketones itself. Your energy has to come from somewhere once the carbs are gone, and for your liver to make ketones, that energy has to be fat, so eat fat until you're full. A lot of people would rather fill up on lean protein like chicken breast, but you shouldn't: your body can only take so much of it, and past about a third of your calories, protein can make you sick (Bilsborough & Mann, 2006), which is why the rest has to be fat. The switch often brings on the keto flu, so to avoid it, refer to my Keto Adaptation Guide. After the repair weeks (Week 8+), it's low carb, with keto seasons.",
+  "lineage": "neuro-de-armoring/X1209L-ATP-V3",
+  "name": "the section with V3 (both openings reworked)",
+  "chance": 0.5,
+  "scope": "section",
+  "why": "the baseline's weak windows sat on two label-then-colon sentences ('Strategy A, the \"Crisis Mode\", is for when ...: you drink', '... Strategy B, the \"Resilience Mode\": a keto diet ...') and the opening teaser",
+  "diagnosis": "label first, the reader's situation after; fixed by putting the situation first",
+  "decides": "whether V3 goes in"
+ },
+ "L6": {
+  "humanized": "Strategy A and B's openings with the reader's situation first and the strategy's name after it; the recommendation as its own sentence ('I'd still try the real keto diet ... before giving up on ketones')",
+  "text": "You can get those ketones two ways, and the two are opposites when it comes to salt (see Electrolytes in the Shield). If you're in a crisis and need the fog to lift fast, Strategy A (the \"Crisis Mode\") has you drink BHB (beta-hydroxybutyrate) salts, which bring their own sodium, while you keep eating a standard low-sugar diet. In trials, ketone esters, salts and MCT oil improved thinking a little against a placebo, from a single dose as well as over two weeks or more (Bonnechère, et al, 2026). Amazon reviews do show many folks noting increased mental clarity, though. But if you don't notice much from the salts right away, I'd still try the real keto diet (Strategy B, below) before giving up on ketones.",
+  "lineage": "neuro-de-armoring/X1209L-SA",
+  "name": "Strategy A V3 by itself",
+  "chance": 0.6,
+  "scope": "paragraph",
+  "why": "the apply gate's check by itself",
+  "diagnosis": "L1 read the first version High alone",
+  "decides": "whether Strategy A V3 passes the gate"
+ },
+ "L7": {
+  "humanized": "Strategy A and B's openings with the reader's situation first and the strategy's name after it; the recommendation as its own sentence ('I'd still try the real keto diet ... before giving up on ketones')",
+  "text": "Once you're into the repair weeks (Weeks 3–7 of the timeline) you'd switch to Strategy B, the \"Resilience Mode\", which is a real keto diet with carbs under 20g a day, so your liver makes the ketones itself. Your energy has to come from somewhere once the carbs are gone, and for your liver to make ketones, that energy has to be fat, so eat fat until you're full. A lot of people would rather fill up on lean protein like chicken breast, but you shouldn't: your body can only take so much of it, and past about a third of your calories, protein can make you sick (Bilsborough & Mann, 2006), which is why the rest has to be fat. The switch often brings on the keto flu, so to avoid it, refer to my Keto Adaptation Guide. After the repair weeks (Week 8+), it's low carb, with keto seasons.",
+  "lineage": "neuro-de-armoring/X1209L-SB",
+  "name": "Strategy B V3 by itself",
+  "chance": 0.6,
+  "scope": "paragraph",
+  "why": "the apply gate's check by itself; the rest of the paragraph read High in every check",
+  "diagnosis": "only the first sentence changes",
+  "decides": "whether Strategy B V3 passes the gate"
+ }
+}
