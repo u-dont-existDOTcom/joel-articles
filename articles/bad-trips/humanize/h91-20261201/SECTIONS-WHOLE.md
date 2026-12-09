@@ -1,6 +1,6 @@
 # The guide's sections, each checked whole
 
-64 sections; 12 checked whole and High, 1 checked whole and below High, 45 not checked whole yet, 6 too short or with no text of their own. A section is a heading and everything under it up to the next heading. A check counts only if its text is the section as the guide has it now, so a section that changes goes back to "not checked whole".
+64 sections; 15 checked whole and High, 2 checked whole and below High, 41 not checked whole yet, 6 too short or with no text of their own. A section is a heading and everything under it up to the next heading. A check counts only if its text is the section as the guide has it now, so a section that changes goes back to "not checked whole".
 
 | # | Section | Words | Whole-section check |
 | --- | --- | --- | --- |
@@ -21,12 +21,12 @@
 | 15 | My Acute Rescue Remedies | 264 | not checked whole |
 | 16 | Remedies Needing Caution | 181 | not checked whole |
 | 17 | Gut-Toxin & Die-Off Tools | 151 | not checked whole |
-| 18 | [ZeoCharge](https://ibogaqueen.substack.com/p/here-is-why-everyone-should-use-zeocharge) & Ferment | 381 | not checked whole |
+| 18 | [ZeoCharge](https://ibogaqueen.substack.com/p/here-is-why-everyone-should-use-zeocharge) & Ferment | 381 | High: [Human, High 394](https://www.pangram.com/history/c8d7fac6-bfaa-49e6-be26-35ff2b7e7848) |
 | 19 | Activated Charcoal | 94 | not checked whole |
 | 20 | Nausea Smoothers | 29 | under 50 words: Pangram's page takes 50 or more |
 | 21 | [Coffee Cherry](http://coffeecherry.u-dont-exist.com/), Brain Too | 75 | not checked whole |
 | 22 | Too Intense? Stabilizers | 4 | no text of its own |
-| 23 | CBD Isolate: Simplest | 407 | not checked whole |
+| 23 | CBD Isolate: Simplest | 407 | High: [Human, High 420](https://www.pangram.com/history/3fc04ede-5167-4386-93e4-ba699a77ca02) |
 | 24 | [**DMSO**](http://dmso.u-dont-exist.com/) | 669 | not checked whole |
 | 25 | Syrian Rue Oil: Gentler | 277 | not checked whole |
 | 26 | Ocean Water Calms | 156 | not checked whole |
@@ -39,7 +39,7 @@
 | 33 | Lime or EOs for Calm | 67 | not checked whole |
 | 34 | Need to Stop the Trip? | 6 | no text of its own |
 | 35 | Beach Morning Glory | 319 | not checked whole |
-| 36 | Niacin "Flushes" Trips Out | 200 | not checked whole |
+| 36 | Niacin "Flushes" Trips Out | 200 | High: [Human, High 201](https://www.pangram.com/history/f88f64fb-6ca3-4a11-bdad-213227251ee7) |
 | 37 | Tripsitting Yourself or Others | 131 | High: [Human, High 133](https://www.pangram.com/history/21c41407-56af-465c-9814-1ef5479e69fa) |
 | 38 | The First Five Minutes | 602 | not checked whole |
 | 39 | Grounding Menu | 248 | not checked whole |
@@ -59,10 +59,10 @@
 | 53 | Abuse Memories Surface? | 324 | not checked whole |
 | 54 | Shadow Thoughts | 359 | not checked whole |
 | 55 | The Joker Poem | 496 | not checked whole |
-| 56 | (Re)defining "Bad Trip" | 289 | not checked whole |
+| 56 | (Re)defining "Bad Trip" | 289 | below High: [Human, High 121 Medium 19 High 37 Medium 36 High 82](https://www.pangram.com/history/c7dfc4b5-6e37-4136-b8d3-cb97ca3ab1b0) |
 | 57 | Spiritual ≠ "Ass-Kicking" | 151 | not checked whole |
 | 58 | The Feel-Good Bypass | 191 | not checked whole |
-| 59 | After the Storm | 261 | High: [Human, High 269](https://www.pangram.com/history/e221fa94-4d3b-4486-8e8b-b769e045b2b1) |
+| 59 | After the Storm | 261 | High: [Human, High 269](https://www.pangram.com/history/04702f43-65ae-4f87-a548-f7dd62d05836) |
 | 60 | Lingering Symptoms? | 587 | below High: [Human, Medium 2 High 598](https://www.pangram.com/history/2a288778-a55d-4b1a-8331-c06d98eeabe7) |
 | 61 | Get Mental-Health Help If: | 48 | under 50 words: Pangram's page takes 50 or more |
 | 62 | Off the Healing Treadmill | 598 | not checked whole |
