@@ -1,0 +1,59 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane); High windows' texts omitted",
+ "results": {
+  "B4": {
+   "uuid": "78a8a054-564b-4600-82f6-0010a4352d00",
+   "at": "2026-12-09T16:54:22Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 1007,
+   "windows": [
+    [
+     "Human",
+     "High",
+     1007,
+     ""
+    ]
+   ]
+  },
+  "B3": {
+   "uuid": "23f297d0-925b-4202-8fcf-814fd33dd197",
+   "at": "2026-12-09T16:54:12Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 1008,
+   "windows": [
+    [
+     "Human",
+     "High",
+     102,
+     ""
+    ],
+    [
+     "Human",
+     "Medium",
+     13,
+     "All this is related to your brain's signal transmission firing too hot."
+    ],
+    [
+     "Human",
+     "High",
+     184,
+     ""
+    ],
+    [
+     "Human",
+     "Low",
+     20,
+     "All this can come from your brain running low on fuel (hypometabolism), or from toxins putting \"static\" on its signals."
+    ],
+    [
+     "Human",
+     "High",
+     689,
+     ""
+    ]
+   ]
+  }
+ }
+}

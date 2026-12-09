@@ -1,0 +1,13 @@
+[
+ {
+  "key": "PB4",
+  "name": "Scenario B (B4) with Scenario C's symptoms",
+  "lineage": "neuro-de-armoring/X1209I-SB-PAIR",
+  "scope": "pair",
+  "words": 63,
+  "call": "Human",
+  "chance": 0.65,
+  "why": "the apply gate's check for a block under 50 words",
+  "sha256": "3563863d99a912eb6c502cc1f699107c10d0ab39f4df1a8d37905aa99a40e546"
+ }
+]
