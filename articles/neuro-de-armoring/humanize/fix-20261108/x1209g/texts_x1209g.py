@@ -130,3 +130,55 @@ if __name__ == '__main__':
         for f in (0, 1):
             x = check(k, f)
             print(k, f, len(x.split()))
+
+
+# --- checks-1209ag (results in checks-1209ag/RESULTS.md): DSR0 and DSR1 one Human High window each; STR1 lifts the
+# Calabrese and strategies lines into a High window of 323, leaving Medium 35 over "image 3" and Strategy B's first
+# sentence; LAG1's simile reads AI High 60 (worse than LAG0's Medium 60); COL0 and COL1 both read AI (64%, 74%) in a cut
+# from the Save Button heading to Part 2's PS paragraph, which reads AI High at the cut's end though High in s07.
+# Round 2 (checks-1209ah): one ~850-word cut from the "While the science" paragraph to Part 2's "Who it's for", so neither
+# the Lagging heading nor Part 2's opening sits at a cut's edge.
+BIG = ('While the science is focused', "Who it's for:")
+
+# LAG2: the Fix's first sentence said the Problem again ("If your brain is burning less sugar", way 66); joined to the
+# sentence after it, which gives the reason ketones help.
+LAG_FIX_OLD = ("The Fix: If your brain is burning less sugar, give it ketones, which it can consume instead. Ketones work even "
+               "when the brain isn't able to burn glucose efficiently, as in early Alzheimer's")
+LAG_FIX_NEW = ("The Fix: Give your brain ketones instead, which it can burn even when it can't burn glucose efficiently, as "
+               "in early Alzheimer's")
+# LAG3: the Problem's short first line joined to its evidence, no simile.
+LAG3_OLD = 'The Problem: Part of "Brain Fog" may be a fuel problem. In brain scans of people with PTSD, some regions burn'
+LAG3_NEW = ('The Problem: Part of "Brain Fog" may be a fuel problem, which shows up in brain scans of people with PTSD, '
+            'where some regions burn')
+
+# COL2: in the plain register his fixes show (x1207g: literal words with the subject named, no idioms, no ", since"
+# tails; his 2026-12-08 rule: say why while giving the instruction). Facts as COL1, plus "a racing heart means your
+# reasoning brain is offline", the article's own words in its introduction.
+COL2A = ('Tetris works, but you won\'t always have it with you when a flashback hits, and that\'s what the "Color-Path '
+         'Connect" game is for. Nobody has tested it in a lab, but it works on the same idea as Tetris. You map out the '
+         'room around you in 3D in your head, and while your visual memory is busy doing that, it can\'t put as much into '
+         '"saving" the flashback\'s pictures. You might think counting or a word game would do the same job, since you can '
+         'play those anywhere too, but they don\'t keep your visual memory busy, and in the lab, people who played a verbal '
+         'quiz game after watching a trauma film ended up with more flashbacks '
+         '([Holmes, et al, 2010](https://pubmed.ncbi.nlm.nih.gov/21085661/)).')
+COL2B = ('How to play: Get your heart rate back down first '
+         '([Scenario A](https://ibogaqueen.substack.com/i/181671197/scenario-a-the-glutamate-storm)\'s Step 1), because '
+         'the game takes concentration, and a racing heart means your reasoning brain is offline. Then pick a color, say '
+         'blue, and find every blue thing in the room. Connect them in your head with a line, going from left to right. '
+         'Once you\'ve found them all, imagine the whole set of blue things rotating, or picture each one changing shape '
+         '("That blue chair is now a blue cube"), which is the part most like Tetris, where you\'re turning the shapes '
+         'around. Keep this up for 10–20 minutes, about as long as people played Tetris in the lab (12 minutes).')
+FIXES.update({'LAG2': [(LAG_FIX_OLD, LAG_FIX_NEW)], 'LAG3': [(LAG3_OLD, LAG3_NEW)],
+              'COL2': [(COL1_OLD, COL2A), (COL2_OLD, COL2B)]})
+
+
+def big(keys):
+    return plain(cut(*BIG, fixed(keys)))
+
+
+def strip_image(t, n):
+    return t.replace('\n\nimage %d\n\n' % n, '\n\n')
+
+
+S09P = ('Side effects / stop signs: The most dangerous', "If you're in Crisis Mode, on Strategy A")
+S12P = ('Tabernanthe elliptica', 'Use L-Serine for daily maintenance')

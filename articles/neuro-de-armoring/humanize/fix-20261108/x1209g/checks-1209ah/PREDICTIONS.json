@@ -1,0 +1,79 @@
+[
+ {
+  "key": "B0",
+  "name": "Lagging to Part 2 as it stands (~850 words)",
+  "lineage": "neuro-de-armoring/X1209G-BIG-BOUND",
+  "scope": "section",
+  "words": 905,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "as it stands, no edge on the Lagging heading or Part 2",
+  "sha256": "f03a246bec1e0f7e27382df7b925b3dfc65a90330ee2591bc01f95e0cc753897"
+ },
+ {
+  "key": "B1",
+  "name": "LAG2 + COL2",
+  "lineage": "neuro-de-armoring/X1209G-BIG",
+  "scope": "section",
+  "words": 956,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "COL2: plain register, the why with each step (ways 62, 36, 49); LAG2: the Fix's restatement joined (way 66)",
+  "sha256": "96f770a82914223000c97a55ee9b16d15b473380c7183eb0f157dc845ad16826"
+ },
+ {
+  "key": "B2",
+  "name": "COL2 only",
+  "lineage": "neuro-de-armoring/X1209G-BIG-COL",
+  "scope": "section",
+  "words": 967,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "COL2 alone, to separate it from LAG2",
+  "sha256": "b8192b33e196de8662c19b95daa6c4b4de37b5f3a49908fa8429fd185edbe70e"
+ },
+ {
+  "key": "B3",
+  "name": "LAG3 + LAG2 + COL2",
+  "lineage": "neuro-de-armoring/X1209G-BIG-L3",
+  "scope": "section",
+  "words": 960,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "LAG3: the Problem's short first line joined to its evidence (way 18), no simile",
+  "sha256": "dfb61f02840c1a35c94bef89ad11b949e20d1def22bc0b2e0dbff2eba847360a"
+ },
+ {
+  "key": "S2",
+  "name": "STR1 without the image 3 placeholder",
+  "lineage": "neuro-de-armoring/X1209G-STR-NOIMG",
+  "scope": "section",
+  "words": 453,
+  "call": "Human",
+  "chance": 0.75,
+  "why": "diagnostic: is the Medium 35 over \"image 3\" + Strategy B's first sentence the placeholder?",
+  "sha256": "7acb3e10374fc411d1b0803821d54d8e491c399f3a2ea8e76db0b01d971ba983"
+ },
+ {
+  "key": "S09P",
+  "name": "s09 with STR1, into Part 3's opening",
+  "lineage": "neuro-de-armoring/X1209G-S09P",
+  "scope": "section",
+  "words": 591,
+  "call": "Human",
+  "chance": 0.7,
+  "why": "part scale, across s09/s10 (lesson neuro-2026-12-09c)",
+  "sha256": "3dc02cc854583e7c9b828ac1d58ff437bdb5683f4cb663f6de0f88200c8c3188"
+ },
+ {
+  "key": "S12P",
+  "name": "s12 with DSR1",
+  "lineage": "neuro-de-armoring/X1209G-S12P",
+  "scope": "section",
+  "words": 912,
+  "call": "Human",
+  "chance": 0.75,
+  "why": "part scale",
+  "sha256": "e4faa32fd697bd828d710a99bb5f5429d82eaa2da3303e5b4775480241f3c316"
+ }
+]
