@@ -3,8 +3,9 @@ and tested at part scale; the fourth (the Lagging opening) reads High at part sc
 
   COL5  the Color-Path lines: C5, one Human High window of 1026 words from "While the science" to Part 2's "Who it's for"
         (https://www.pangram.com/history/e1d74702-de1a-4e41-a747-600e5716e8ff); as they stand, 9.0% AI there (1f6a479c)
-  STR   the Calabrese and two-strategies lines: S09P, one Human High window of 608 words over s09 into Part 3
-        (https://www.pangram.com/history/9cf8a358-932c-4459-a40b-697cf2e90516)
+  STR4  the Calabrese and two-strategies lines, his published point ("part of much broader research") kept with the
+        article's own example: S4P, one Human High window of 617 words over s09 into Part 3
+        (https://www.pangram.com/history/251480cb-0fa8-45e3-879f-08717ac04f5d)
   DSR   the D-Serine opening: S12P, Human High 920 over s12, Medium 20 on the cut's last line only
         (https://www.pangram.com/history/3dbec166-e2b3-4a46-a99f-3f52b3a6673a); DSR0 and DSR1 each one High window
 
@@ -16,9 +17,9 @@ H = HERE.parents[1]
 sys.path.insert(0, str(HERE))
 import texts_x1209g as T  # noqa: E402
 ARTICLE = H / 'HUMANIZED-SO-FAR.md'
-KEYS = ['COL5', 'STR', 'DSR']
+KEYS = ['COL5', 'STR4', 'DSR']
 CHECKS = {'COL5': 'https://www.pangram.com/history/e1d74702-de1a-4e41-a747-600e5716e8ff',
-          'STR': 'https://www.pangram.com/history/9cf8a358-932c-4459-a40b-697cf2e90516',
+          'STR4': 'https://www.pangram.com/history/251480cb-0fa8-45e3-879f-08717ac04f5d',
           'DSR': 'https://www.pangram.com/history/3dbec166-e2b3-4a46-a99f-3f52b3a6673a'}
 
 

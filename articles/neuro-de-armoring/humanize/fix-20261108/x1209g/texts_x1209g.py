@@ -250,3 +250,28 @@ STR4_NEW = swap(STR1_OLD,
                 '[the "Hardened" Circuit section]'
                 '(https://ibogaqueen.substack.com/i/181671197/the-hardened-circuit-dynorphin-and-deltafosb).')
 FIXES.update({'STR3': [(STR1_OLD, STR3_NEW), (STR2_OLD, STR2_NEW)], 'STR4': [(STR1_OLD, STR4_NEW), (STR2_OLD, STR2_NEW)]})
+
+
+# --- Round 6 (checks-1209al), after COL5, STR4 and DSR1 went in (article 11c0d388): the other windows below High in my
+# own text from x1209b's sweep. s04's opening (Medium 40, "The Problem: Glutamate is the brain's main excitatory
+# neurotransmitter ...") sits on the part's start, so first across the s03/s04 boundary as it stands, and with the
+# Problem said payoff first (what stress does to you, then what glutamate is; way 11). s08's "And don't take it with
+# anything else that raises serotonin ..." (Medium 36) says a third time what the top warnings (with the full drug list)
+# and his stop-signs paragraph in s09 (W-P69, his) both say (way 66): cut.
+A2 = (HERE.parents[1] / 'HUMANIZED-SO-FAR.md').read_text(encoding='utf-8')
+assert A2 == fixed(['COL5', 'STR4', 'DSR']), 'the article is x1209g\'s first changes'
+P1_OLD = ("The Problem: Glutamate is the brain's main excitatory neurotransmitter, the signal that tells neurons to fire. "
+          "Stress floods your brain with it, and your neurons fire too much, kind of like a voltage spike that makes a CPU "
+          "overheat.")
+P1_NEW = ("The Problem: Stress floods your brain with glutamate, the brain's main excitatory neurotransmitter (the signal "
+          "that tells neurons to fire), and your neurons fire too much, kind of like a voltage spike that makes a CPU "
+          "overheat.")
+HTP_OLD = (" And don't take it with anything else that raises serotonin, like most antidepressants or MDMA, since together "
+           "they can cause serotonin syndrome, a dangerous overload of serotonin (the warnings at the top list those drugs).")
+FIXES.update({'P1': [(P1_OLD, P1_NEW)], 'HTP': [(HTP_OLD, '')]})
+S04B = ('If you try to process trauma while', 'The Secondary Signal Dial')
+S08P = ('The tool: Uridine monophosphate (UMP)', 'Start lower and do the trial')
+
+
+def at2(bounds, keys):
+    return plain(cut(*bounds, fixed(keys, A2)))
