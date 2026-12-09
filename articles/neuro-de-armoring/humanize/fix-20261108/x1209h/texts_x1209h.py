@@ -174,7 +174,7 @@ SLIPS = [
     ('b22', 'One reason to think about, is that', 'One reason to think about is that'),
     ('b27', 'as both create the other', 'as each creates the other'),
     ('b38a', 'When glutamate floods into the neuron, it jams open', 'When glutamate floods the synapse, it jams open'),
-    ('b38b', 'anxious behaviour drops', 'anxious behavior drops'),
+    ('b38b', 'and anxious behaviour drops in animals', 'and animals behave less anxiously'),  # W06c (35e90abb): one High window; W06 and W06a kept a Medium 13 there
     ('b40', 'improved outcomes to exposure therapy', 'improved outcomes of exposure therapy'),
     ('b47a', 'in a vicious cycle. ([Nestler, 2008]', 'in a vicious cycle ([Nestler, 2008]'),
     ('b47b', 'in order to protect from trauma\'s Glutamate Storm', 'in order to protect itself from trauma\'s Glutamate Storm'),
@@ -193,9 +193,16 @@ SLIPS = [
 ]
 
 
-def slipped(t=None):
+# The apply gate holds three slips in his own paragraphs: their checks by themselves show his own known Medium lines beside
+# the fix (W07 his W-P30 question, W13 his sprouts lines, W14 his "Everyone's different."). They go to him on the page as
+# cards (obvious corrections, but the gate needs his yes), not in through a side door.
+HIS3 = ('b40', 'b101', 'b106')
+GATED = [x for x in SLIPS if x[0] not in HIS3]
+
+
+def slipped(t=None, slips=None):
     t = t or A4
-    for key, old, new in SLIPS:
+    for key, old, new in (slips or GATED):
         assert t.count(old) == 1, key
         t = t.replace(old, new)
     return t
@@ -236,13 +243,15 @@ PERRY_CHECK = plain('\n\n'.join(_q6[_k - 1:_k + 1]))
 # High window of 156 before, 318dc1e1). W15, Scenario B's labels in a 61-word cut: AI High (they read inside a High window
 # of 920 in s12, 3dbec166). Round: W06a (the synapse fix, "behaviour" kept) and W06c (the Boyle sentence said with the
 # animals as the subject) separate the two; S12Q, s12 as A5 has it, is the part check for the Dissociation fix.
-B38_OLD = 'and anxious behavior drops in animals'
-W06C_NEW = 'and animals behave less anxiously'
-def mech(t):
-    (p,) = [x for x in t.split('\n\n') if x.startswith('The Mechanism: When glutamate floods')]
-    return plain(p)
-W06A = mech(A5.replace(B38_OLD, 'and anxious behaviour drops in animals'))
-W06C = mech(A5.replace(B38_OLD, W06C_NEW))
+# (W06a and W06c were built from A5 with "anxious behavior drops in animals"; A5 now has W06c's wording, from SLIPS.)
 _q5 = A5.split('\n\n')
 S12Q = plain('\n\n'.join(_q5[[n for n, x in enumerate(_q5) if x.startswith('Tabernanthe elliptica')][0]:
                             [n for n, x in enumerate(_q5) if x.startswith('Use L-Serine for daily maintenance')][0] + 1]))
+
+
+# --- checks-1209av: W06c (35e90abb) one High window (its wording now in SLIPS); W06a kept Medium 13, so the synapse fix,
+# not the spelling, moved it. S12Q (be144bf9): the Dissociation line inside High 299; Medium 7 over the Mechanism label (a
+# phrase) and Medium 20 over the L-Serine line at the cut's end. S12R runs past it, to the kidney warning.
+_q5 = A5.split('\n\n')
+S12R = plain('\n\n'.join(_q5[[n for n, x in enumerate(_q5) if x.startswith('Tabernanthe elliptica')][0]:
+                            [n for n, x in enumerate(_q5) if x.startswith('Warning: High doses of D-Serine')][0] + 1]))

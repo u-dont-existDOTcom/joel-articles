@@ -1,0 +1,74 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane); High windows' texts omitted",
+ "results": {
+  "S12Q": {
+   "uuid": "be144bf9-9673-412e-bc64-4924126bf619",
+   "at": "2026-12-09T16:04:26Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 940,
+   "windows": [
+    [
+     "Human",
+     "High",
+     299,
+     ""
+    ],
+    [
+     "Human",
+     "Medium",
+     7,
+     "Mechanism: Hypometabolism (Low Fuel) or Toxicity (Static)."
+    ],
+    [
+     "Human",
+     "High",
+     614,
+     ""
+    ],
+    [
+     "Human",
+     "Medium",
+     20,
+     "Use L-Serine for daily maintenance and background hardware support, since it gives your brain the building blocks for myelin."
+    ]
+   ]
+  },
+  "W06c": {
+   "uuid": "35e90abb-393c-426a-86b9-9f2846b6e271",
+   "at": "2026-12-09T16:04:14Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 154,
+   "windows": [
+    [
+     "Human",
+     "High",
+     154,
+     ""
+    ]
+   ]
+  },
+  "W06a": {
+   "uuid": "de043725-7a7a-4ee6-9624-780a82413e6a",
+   "at": "2026-12-09T16:04:05Z",
+   "headline": "Human Written",
+   "ai": 0,
+   "words": 155,
+   "windows": [
+    [
+     "Human",
+     "High",
+     142,
+     ""
+    ],
+    [
+     "Human",
+     "Medium",
+     13,
+     "Block the NMDA receptors there, and anxious behaviour drops in animals (Boyle, 2013)."
+    ]
+   ]
+  }
+ }
+}
