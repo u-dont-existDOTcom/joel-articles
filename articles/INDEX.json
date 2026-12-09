@@ -123684,7 +123684,7 @@
         },
         {
           "path": "articles/neuro-de-armoring/humanize/pangram-ledger.jsonl",
-          "sha256": "2d0f6cea1fe09e40f45d8c1d62f73e9d744b1897b47b3367b8e93f918695ff7c",
+          "sha256": "f603d968e64442205ab39b4ffa5ae883a91bd44cdc6fa1dbe024c51a7de026e9",
           "role": "humanization_working_record"
         },
         {
@@ -158229,7 +158229,7 @@
         },
         {
           "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1209g/SPEC-1209am.json",
-          "sha256": "bdadb67106effea6da0db47e176be2d68e2db67cafa8ab495b22cc1f80c80e1e",
+          "sha256": "066d4b4d2127e3fb1cb76b0935655651821377570f29eefcebf1e686fcc4e919",
           "role": "humanization_working_record"
         },
         {
@@ -158245,6 +158245,26 @@
         {
           "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1209g/checks-1209am/texts/P2.txt",
           "sha256": "597f5377cc36eace7516e0836a6816a8a7a0757b80b72155285b90451584b8e0",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1209g/checks-1209am/ITEMS.js",
+          "sha256": "cc1cd2d466237c954ca9f90e0879ef8eb12934c1ee8e9ac12b1ae98c5ae430ff",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1209g/checks-1209am/PREDICTIONS.json",
+          "sha256": "3e5000631645acafafa66d5781dd0ea7364843380a41a7eafb3da6f1400e61cd",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1209g/checks-1209am/TEXTS.json",
+          "sha256": "f9e5c1ceb4cbe6c98a37b1849551b0f6b7c6206f9541f973342b3eec0189410e",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/fix-20261108/x1209g/checks-1209am/texts/P3.txt",
+          "sha256": "1b769383fe9d7e4601df19aeb8f3d6cde55dda98ad3c3cdaf31b675eda03be02",
           "role": "humanization_working_record"
         }
       ]
