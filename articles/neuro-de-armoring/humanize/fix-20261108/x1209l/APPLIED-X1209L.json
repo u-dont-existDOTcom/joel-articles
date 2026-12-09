@@ -1,0 +1,19 @@
+{
+ "round": "x1209l",
+ "runs": [
+  {
+   "applied": [
+    {
+     "key": "SA-V4",
+     "old": "You can get those ketones two ways, and they're opposites when it comes to salt (see [Electrolytes](https://ibogaqueen.substack.com/i/181671197/electrolytes) in the Shield). Strategy A, the \"Crisis Mode\", is for when you're in a crisis and need the fog to lift fast: you drink BHB (beta-hydroxybutyrate) salts, which bring their own sodium, and keep eating a standard low-sugar diet. In trials, ketone esters, salts and MCT oil improved thinking a little against a placebo, from a single dose as well as over two weeks or more ([Bonnechère, et al, 2026](https://pubmed.ncbi.nlm.nih.gov/42063954/)). Amazon reviews do show many folks noting increased mental clarity, though.",
+     "new": "You can get those ketones two ways, and the two are opposites when it comes to salt (see [Electrolytes](https://ibogaqueen.substack.com/i/181671197/electrolytes) in the Shield). In a crisis, when you need the fog to lift fast, you can't wait the few days it takes a keto diet to get your liver making ketones, so Strategy A (the \"Crisis Mode\") has you drink BHB (beta-hydroxybutyrate) salts instead, which bring their own sodium, while you keep eating a standard low-sugar diet. In trials, ketone esters, salts and MCT oil improved thinking a little against a placebo, from a single dose as well as over two weeks or more ([Bonnechère, et al, 2026](https://pubmed.ncbi.nlm.nih.gov/42063954/)). Amazon reviews do show many folks noting increased mental clarity, though. But the ketones from one drink of the salts are gone from your blood within 3–4 hours ([Stubbs, et al, 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5670148/)), and a keto diet keeps them up all day, so if you don't notice much from the salts right away, I'd still try the real keto diet (Strategy B, below) before giving up on ketones.",
+     "whose": "mine, with his recommendation (his message of 19:25 UTC)",
+     "check": "https://www.pangram.com/history/5d5d35b4-b94c-49d6-86c9-9415bca427ed"
+    }
+   ],
+   "gate": "apply_gate passed",
+   "before_sha256": "880f0b080b354e018042b9b6f551f40de860acdab746890fe38b18c2d69b9327",
+   "after_sha256": "1db568696003b83660490f546cf94bc86cd707036f1b6c4b8e7174f90f6568fa"
+  }
+ ]
+}
