@@ -1,0 +1,35 @@
+[
+ {
+  "key": "L8",
+  "name": "the section with V4 (the reasons given)",
+  "lineage": "neuro-de-armoring/X1209L-ATP-V4",
+  "scope": "section",
+  "words": 459,
+  "call": "Human",
+  "chance": 0.5,
+  "why": "V3 kept bare instructions ('you drink X, which brings Y, while you keep Z'); his fixes give the why with the instruction",
+  "sha256": "1605a18f882192bc5a67665a45b16f930a650e32054a2cfe81a2b035fffbb3f6"
+ },
+ {
+  "key": "L9",
+  "name": "Strategy A V4 by itself",
+  "lineage": "neuro-de-armoring/X1209L-SA",
+  "scope": "paragraph",
+  "words": 174,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "the apply gate's check by itself",
+  "sha256": "6d022de1ab57b770c58bfb26e231fc3a88cdf83deedae26fda5b50ce9b673b3f"
+ },
+ {
+  "key": "L10",
+  "name": "Strategy B V4 by itself",
+  "lineage": "neuro-de-armoring/X1209L-SB",
+  "scope": "paragraph",
+  "words": 155,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "V3 by itself had two Medium windows (0a233a3e); V4's opening ties back to Strategy A ('when you have those few days to spare')",
+  "sha256": "d3678e2a1998e249ef540e8555467991fce6da31698ff604084ff3fa64568f81"
+ }
+]
