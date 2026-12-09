@@ -1,0 +1,59 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane); window texts shortened with '...'",
+ "results": {
+  "P2": {
+   "uuid": "08b42821-2976-4dc7-a239-9c8ee5480c4e",
+   "at": "2026-12-09T14:35:30Z",
+   "headline": "Human Written",
+   "ai": 0.0,
+   "words": 437,
+   "windows": [
+    [
+     "Human",
+     "High",
+     326,
+     "If you try to process trauma ... which is kind of common sense."
+    ],
+    [
+     "Human",
+     "Medium",
+     6,
+     "What does all that feel like?"
+    ],
+    [
+     "Human",
+     "High",
+     105,
+     "Although popular neuroscience ... (Wang, et al, 2025)."
+    ]
+   ]
+  },
+  "P3": {
+   "uuid": "b11a2419-9ff1-45f1-b08a-2bf7f193e8e7",
+   "at": "2026-12-09T14:35:41Z",
+   "headline": "Human Written",
+   "ai": 0.0,
+   "words": 437,
+   "windows": [
+    [
+     "Human",
+     "High",
+     326,
+     "If you try to process trauma ... which is kind of common sense."
+    ],
+    [
+     "Human",
+     "Medium",
+     6,
+     "What does all that feel like?"
+    ],
+    [
+     "Human",
+     "High",
+     105,
+     "Although popular neuroscience ... (Wang, et al, 2025)."
+    ]
+   ]
+  }
+ }
+}

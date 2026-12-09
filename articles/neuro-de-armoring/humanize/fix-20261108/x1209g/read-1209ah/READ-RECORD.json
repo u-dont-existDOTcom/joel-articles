@@ -1,0 +1,27 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "articles/neuro-de-armoring/humanize/fix-20261108/x1209g/read-1209ah-REWRITE.md",
+ "coverage": [
+  "3a5e314b11e1fa82",
+  "d6a01ea0b31851be"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 1,
+   "kind": "lost",
+   "block_hashes": [
+    "3a5e314b11e1fa82"
+   ],
+   "now": "I'd avoid casually experimenting with 5-HTP if you're agitated or manic, as it could sometimes push that further.",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "kept",
+   "the caution is in the same section two paragraphs on, in his own words (W-P69), and in the top warnings with the full drug list; my cut line said it a third time (way 66), and with it cut the paragraph reads inside a High window (a651de9a)",
+   "1"
+  ]
+ }
+}

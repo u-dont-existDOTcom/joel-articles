@@ -41,6 +41,26 @@
    ],
    "before_sha256": "bef7b66cb5934a04e4739d015eca5875575a9f9a1634a3bcccd044374ec47dd0",
    "after_sha256": "11c0d38821333f75c9a7090ffbad7a9160418bfef9e1f1cedff2ddcc2b23a16c"
+  },
+  {
+   "applied": [
+    {
+     "key": "P2",
+     "before": "The Problem: Glutamate is the brain's main excitatory neurotransmitter, the signal that tells neurons to fire. Stress floods your brain with it, and your neurons fire too much, kind of like a voltage spike that makes a CPU overheat.",
+     "after": "The Problem: When you're under stress, your brain gets flooded with glutamate, the signal that tells your neurons to fire (it's the brain's main excitatory neurotransmitter), and so your neurons end up firing too much, kind of like a voltage spike that makes a CPU overheat.",
+     "whose": "mine",
+     "check": "https://www.pangram.com/history/08b42821-2976-4dc7-a239-9c8ee5480c4e"
+    },
+    {
+     "key": "HTP",
+     "before": " And don't take it with anything else that raises serotonin, like most antidepressants or MDMA, since together they can cause serotonin syndrome, a dangerous overload of serotonin (the warnings at the top list those drugs).",
+     "after": "",
+     "whose": "mine",
+     "check": "https://www.pangram.com/history/a651de9a-7cb2-4e0f-a447-e68e16c584bc"
+    }
+   ],
+   "before_sha256": "11c0d38821333f75c9a7090ffbad7a9160418bfef9e1f1cedff2ddcc2b23a16c",
+   "after_sha256": "a13f2d3425f888e34ad84f550b273579dadd6b0107aae0e2fb4ee1dfcc6cb26e"
   }
  ]
 }
