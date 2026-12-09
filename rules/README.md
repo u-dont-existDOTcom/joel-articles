@@ -2,13 +2,13 @@
 
 Every rule the editor follows on Joel's articles, once, in a branch named for what it protects: the reader first, his words next, passing Pangram after those (hacks last), then working with Joel and how the lanes work. Where an older file says otherwise, this tree wins (AGENTS.md). Why this shape: [BRAINSTORM.md](BRAINSTORM.md).
 
-The source is [TREE.md](TREE.md); `python3 rules/build_tree.py` checks it and writes this page, [tree.json](tree.json) and the view. Built 2026-12-09 16:13 UTC; checks: [CHECKS.md](CHECKS.md).
+The source is [TREE.md](TREE.md); `python3 rules/build_tree.py` checks it and writes this page, [tree.json](tree.json) and the view. Built 2026-12-09 19:08 UTC; checks: [CHECKS.md](CHECKS.md).
 
 ```mermaid
 flowchart LR
   T(("The rules"))
-  T --> B1["1 For the reader (116)"]
-  B1 --> G1_1["1.1 Make sense (16)"]
+  T --> B1["1 For the reader (117)"]
+  B1 --> G1_1["1.1 Make sense (17)"]
   B1 --> G1_2["1.2 Say it once (6)"]
   B1 --> G1_3["1.3 Lists (3)"]
   B1 --> G1_4["1.4 Cautions and safety (4)"]
@@ -59,6 +59,7 @@ Rules that make an article easy and worthwhile to read; they come before anythin
 - [Quotation marks where a "said" word wouldn't parse without them](TREE.md#r-quote-what-is-said--quotation-marks-where-a-said-word-wouldnt-parse-without-them)
 - [What he says in chat is fitted to the article](TREE.md#r-fit-his-chat-words--what-he-says-in-chat-is-fitted-to-the-article)
 - [Every article is checked for statements that can't both hold](TREE.md#r-contradictions-check--every-article-is-checked-for-statements-that-cant-both-hold)
+- [A picture that sums up a section says what the section says now](TREE.md#r-section-pictures--a-picture-that-sums-up-a-section-says-what-the-section-says-now)
 - [A close word-by-word read for sense before a post](TREE.md#r-close-read--a-close-word-by-word-read-for-sense-before-a-post)
 
 ### 1.2 Say it once

@@ -178,6 +178,16 @@ The reader always knows what is being said, why they are reading it, and how it 
 - **Status:** active
 - **Record:** unchanged.
 
+#### R-section-pictures | A picture that sums up a section says what the section says now
+- **Rule:** Before a post is updated, every picture in it that sums up a section or the whole article (an infographic, a map, a table, a chart) is read line by line against the text as it reads now. A line the text no longer says, says differently or contradicts (a dose, a step, a name, a claim, a typo) is changed in the picture with ChatGPT, at chatgpt.com in the browser, in his account. Each picture gets its own chat with the original attached, and the instruction names each change and asks to keep everything else exactly as it is. The result is checked line by line against the instruction and against the original, and goes into the post in place of the old file. A picture that sums up nothing (a meme, a photo) is left alone. The record lists each picture, what changed and why.
+- **Why:** Joel, 2026-12-09 18:11 local: "also make sure the image in the article is updated, that shoul dbe a repo rule if there are images that sum up sections check to make sure they are still accurate if not edit them in chatgpt.com on your browser"
+- **Checked by:** judgment; the lane reads each picture against the text before it updates the post.
+- **Stages:** sense, show
+- **Links:** goes with R-contradictions-check
+- **Replaces:** nothing
+- **Status:** active
+- **Record:** 2026-12-09, neuro de-armoring lane, round x1209k (`articles/neuro-de-armoring/humanize/fix-20261108/x1209k/`). The route is the bad trips lane's of the same day (`articles/bad-trips/publish/IMAGE-UPDATES-20261209.md`).
+
 #### R-close-read | A close word-by-word read for sense before a post
 - **Rule:** Before an article goes into his post, every word is read for sense, to catch a real word standing where another belongs. An obvious wrong word is fixed and he is told; a word whose intended meaning is unclear goes to him. The read is tested with planted errors, as it is now.
 - **Why:** Joel, 2026-11-03: "do we have more nonsense in here (from emulate i guess)? how are you not catching this?" and "make sure this closer reading is also part of the general joel-articles skill"
