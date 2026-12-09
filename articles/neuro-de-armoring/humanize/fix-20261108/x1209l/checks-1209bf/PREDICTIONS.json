@@ -1,0 +1,24 @@
+[
+ {
+  "key": "L13",
+  "name": "the section with Strategy A V4 and Strategy B as it stands",
+  "lineage": "neuro-de-armoring/X1209L-ATP-SA4",
+  "scope": "section",
+  "words": 448,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "Strategy A V4 read High alone and in its section with B V4/V5; the baseline section had B's first sentence Human Low (16499854)",
+  "sha256": "44ebe523cf8101392557cb39a6ed58a756daf254a6850c8f61692e615e94b3c7"
+ },
+ {
+  "key": "L14",
+  "name": "Strategy B as it stands, by itself",
+  "lineage": "neuro-de-armoring/X1209L-SB0",
+  "scope": "paragraph",
+  "words": 144,
+  "call": "AI",
+  "chance": 0.4,
+  "why": "every reworked Strategy B read below High alone on its unchanged middle and end",
+  "sha256": "8102324d45a87b0e61d9e9e074155c65d591fabe1ad008ee8f1d8e460c98eabd"
+ }
+]

@@ -116,3 +116,10 @@ SB_V5 = SB_V4.replace(
     'Once the repair weeks are over (Week 8+), you can ease off to low carb, with keto seasons.')
 assert SB_V5.count('which is why the rest') == 0 and 'ease off to low carb' in SB_V5 and "you shouldn't" not in SB_V5
 SECTION_V5 = '\n\n'.join([HEAD.lstrip('# ')] + [plain(x) for x in (ATP, SA_V4, SB_V5)])
+
+# L11 (d6b8af7f): Strategy B V5 by itself read worse (AI 48%: the protein sentence, the keto flu line and the last line
+# AI Low), though its section with Strategy A V4 is one High window of 467 (L12, 908afa56). Strategy B by itself has
+# read below High in every version (V3 0a233a3e, V4 93c56dcd, V5), always on its unchanged middle and end. L13 checks
+# the section with Strategy A V4 and Strategy B as it stands (the change he asked for is in Strategy A); L14 checks
+# Strategy B as it stands by itself, to see what was there before this round.
+SECTION_SA4_SB0 = '\n\n'.join([HEAD.lstrip('# ')] + [plain(x) for x in (ATP, SA_V4, SB)])
