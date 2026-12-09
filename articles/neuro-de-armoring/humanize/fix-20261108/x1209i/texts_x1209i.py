@@ -100,3 +100,13 @@ def sb2(block):
     i = [n for n, x in enumerate(q) if x.startswith('Tabernanthe elliptica')][0]
     j = [n for n, x in enumerate(q) if x.startswith('Warning: High doses of D-Serine')][0]
     return t, plain('\n\n'.join(q[i:j + 1]))
+
+
+# --- checks-1209ay: B4 (78a8a054) one Human High window of 1007 over s12; B3 (23f297d0) Low 20 over its sentence with the
+# bracketed term (and his Scenario A line Medium 13 beside it). B4 goes in. Its block is under 50 words, so the gate's
+# check is the pair: B4 with the Scenario C symptoms paragraph after it (the image placeholder between left out).
+A3, _ = sb2(SB_B4)
+_q3 = A3.split('\n\n')
+_b = [n for n, x in enumerate(_q3) if x == SB_B4][0]
+_c = [n for n, x in enumerate(_q3) if x.startswith('Symptoms: If you feel numb')][0]
+PAIR_B4 = plain(SB_B4) + '\n\n' + plain(_q3[_c])

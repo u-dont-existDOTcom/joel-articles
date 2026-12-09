@@ -1,0 +1,13 @@
+{
+ "PB4": {
+  "text": "Symptoms: Confusion, dissociation, low energy, \"lagging.\" All this can come from your brain running low on fuel, or from toxins putting \"static\" on its signals.\n\nSymptoms: If you feel numb, bored, or you have the urge to relapse, those can all be related to DeltaFosB still holding the armor in place (see the \"Hardened\" Circuit section), which can leave you feeling \"dead\" inside.",
+  "lineage": "neuro-de-armoring/X1209I-SB-PAIR",
+  "name": "Scenario B (B4) with Scenario C's symptoms",
+  "chance": 0.65,
+  "scope": "pair",
+  "why": "the apply gate's check for a block under 50 words",
+  "diagnosis": "B4 one High window of 1007 in s12 (78a8a054)",
+  "decides": "whether B4 passes the gate",
+  "humanized": "Scenario B's two labels made one Symptoms block in his Scenario A shape, no bracketed term"
+ }
+}
