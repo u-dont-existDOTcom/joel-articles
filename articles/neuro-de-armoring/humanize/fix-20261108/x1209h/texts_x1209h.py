@@ -79,3 +79,19 @@ def his_cut(t):
 
 
 BLIND = his_cut(A.replace(SE_OLD, BLIND_SE).replace(REM_OLD, BLIND_REM))
+
+
+# --- checks-1209ap: BL1 (720a503b) one Human High window of 868 (the blind writer, from way 67 alone); S02P (01935403)
+# one High window of 749; S04P (710633a0) High 277, Medium 14 over his W-P30 "Because the learning ...", High 669.
+# x1209g's apply scripts never called apply_gate (gate bad-trips-2026-11-12l: a paragraph of mine goes in only when a check
+# of it by itself read Human High in every window, or with --section-ok when it points at what only its section has).
+# They went in on part checks only. checks-1209aq: each of x1209g's paragraphs by itself, as the article now has it.
+SOLO_STARTS = ['Tetris works, but', 'How to play: It\'s tempting', 'If your cortisol is normal or low',
+               'You can get those ketones two ways', 'Use D-Serine for planned sessions',
+               'The Problem: When you\'re under stress', 'The Mechanism: When glutamate floods',
+               'Part of why a few seconds works better', 'Dose: Take about 800mg', 'Who this is for: 5-HTP is not']
+
+
+def solo(start):
+    (p,) = [x for x in A2.split('\n\n') if x.startswith(start)]
+    return plain(p)

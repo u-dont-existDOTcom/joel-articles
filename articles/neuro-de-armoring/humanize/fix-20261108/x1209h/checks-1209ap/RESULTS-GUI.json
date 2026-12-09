@@ -1,0 +1,62 @@
+{
+ "detector": "Pangram 4.1 (web app, his account, in the desktop app's browser pane); window texts shortened with '...'",
+ "results": {
+  "BL1": {
+   "uuid": "720a503b-60d6-4c3d-923c-eeab86252212",
+   "at": "2026-12-09T15:23:00Z",
+   "headline": "Human Written",
+   "ai": 0.0,
+   "words": 868,
+   "windows": [
+    [
+     "Human",
+     "High",
+     868,
+     "The tool: Uridine monophosphate (UMP). ... more vivid or memorable."
+    ]
+   ]
+  },
+  "S02P": {
+   "uuid": "01935403-2476-4fbd-a792-bbe40cb67b4b",
+   "at": "2026-12-09T15:23:11Z",
+   "headline": "Human Written",
+   "ai": 0.0,
+   "words": 749,
+   "windows": [
+    [
+     "Human",
+     "High",
+     749,
+     "On top of that, you'll tend to think ... which are the benefits you're hoping for."
+    ]
+   ]
+  },
+  "S04P": {
+   "uuid": "710633a0-e4be-47f4-a385-ef36e3cf270a",
+   "at": "2026-12-09T15:23:22Z",
+   "headline": "Human Written",
+   "ai": 0.0,
+   "words": 960,
+   "windows": [
+    [
+     "Human",
+     "High",
+     277,
+     "The Problem: When you're under stress ... Why would D-serine make therapy work better?"
+    ],
+    [
+     "Human",
+     "Medium",
+     14,
+     "Because the learning that therapy depends on needs the NMDA receptor open to work."
+    ],
+    [
+     "Human",
+     "High",
+     669,
+     "And that receptor only opens once D-serine ... Zhong, et al, 2023)."
+    ]
+   ]
+  }
+ }
+}

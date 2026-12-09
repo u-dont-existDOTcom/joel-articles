@@ -27,13 +27,13 @@ for key, p in spec.items():
     f = D / 'texts' / (key + '.txt')
     f.write_text(t, encoding='utf-8')
     texts[key] = t
-    rows.append({'key': key, 'name': p['name'], 'lineage': p['lineage'], 'scope': 'section', 'words': len(t.split()),
+    rows.append({'key': key, 'name': p['name'], 'lineage': p['lineage'], 'scope': p.get('scope', 'section'), 'words': len(t.split()),
                  'call': call, 'chance': p['chance'], 'why': p['why'], 'sha256': sha})
     items.append([key, t, sha])
     if (key, sha) in done:
         continue
     subprocess.run([sys.executable, str(ROOT / 'tools' / 'humanization' / 'pangram_ledger.py'), 'predict', str(LEDGER),
-                    '--lineage', p['lineage'], '--scope', 'section', '--text', str(f), '--call', call,
+                    '--lineage', p['lineage'], '--scope', p.get('scope', 'section'), '--text', str(f), '--call', call,
                     '--chance', str(p['chance']), '--key', key, '--batch', D.name, '--detector', DETECTOR,
                     '--tells', p['why'], '--diagnosis', p['diagnosis'], '--decides', p['decides']]
                    + sum(([('--' + o), str(p[o])] for o in ('trail', 'first-fix', 'his', 'after-fix', 'humanized') if p.get(o)), []),
