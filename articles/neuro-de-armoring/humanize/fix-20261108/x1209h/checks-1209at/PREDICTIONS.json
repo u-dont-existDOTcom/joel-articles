@@ -1,0 +1,24 @@
+[
+ {
+  "key": "V1b",
+  "name": "Color-Path paragraph by itself, V1b",
+  "lineage": "neuro-de-armoring/X1209H-V1",
+  "scope": "paragraph",
+  "words": 124,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "V1's Medium 52 over the counting sentence",
+  "sha256": "119b7dfa2d1759efe5613f21a4eaefddad96c708d2eb8e98b0d2b1faf703c6f4"
+ },
+ {
+  "key": "VB2",
+  "name": "the ~1000-word part with V1b and V2",
+  "lineage": "neuro-de-armoring/X1209H-VB2",
+  "scope": "section",
+  "words": 993,
+  "call": "Human",
+  "chance": 0.65,
+  "why": "part scale",
+  "sha256": "0200c8ac20d0cc3d0ec1ddd8f41568d47d576bc3f0693e812e3f2ef8252bd93b"
+ }
+]
