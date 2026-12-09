@@ -11317,5 +11317,740 @@
   "humanized": "as sec56b, and 'Be kind' joined with 'so', 'Samsara' joined with 'since'",
   "unchanged": "the rest of the section, his",
   "after_fix": "a repeat cut (gate E378): the garbage picture says what the sentence says"
+ },
+ "sec02": {
+  "lineage": "bad-trips section Call Medics For:, whole, as the guide has it (h128)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether the section, never checked whole, reads Human High in the web app as the guide has it",
+  "tells": [
+   "B1 finished principle: 'But naloxone can wear off before the opioid does, so call medics even if it works to wak'",
+   "B4/E15 list or packed sentence: '- Breathing that gets slow and shallow, or any trouble breathing - Lips that turn blue o'"
+  ],
+  "human": [
+   "the section's specifics (names, amounts, places), where a model writes general advice"
+  ],
+  "first_fix": "sec02",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read this section inside Human High windows only; long High windows can hide AI (lesson bad-trips-2026-12-08v), and it was never checked whole in the web app",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec06": {
+  "lineage": "bad-trips section \"My Brain Feels Damaged\", whole, as the guide has it (h128)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether the section, never checked whole, reads Human High in the web app as the guide has it",
+  "tells": [
+   "B11 tic: 'DMSO is the first thing and it can be rubbed onto clean skin, but once it dries out it s'",
+   "B4/E15 list or packed sentence: 'I find these work much better with ayahuasca, loveyhuasca, DMT and 5-MeO-DMT than with s'"
+  ],
+  "human": [
+   "'I usually know within about a minute whether it is helping.' (first person, a particular)"
+  ],
+  "first_fix": "sec06",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read this section inside Human High windows only; long High windows can hide AI (lesson bad-trips-2026-12-08v), and it was never checked whole in the web app",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec07": {
+  "lineage": "bad-trips section Active Seizure, whole, as the guide has it (h128)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether the section, never checked whole, reads Human High in the web app as the guide has it",
+  "tells": [
+   "B4/E15 list or packed sentence: '- Move any dangerous objects away from them, especially anything hard or sharp. - Don't'",
+   "B7 short landing at paragraph end: 'Time the seizure, and while it lasts:'"
+  ],
+  "human": [
+   "the section's specifics (names, amounts, places), where a model writes general advice"
+  ],
+  "first_fix": "sec07",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read this section inside Human High windows only; long High windows can hide AI (lesson bad-trips-2026-12-08v), and it was never checked whole in the web app",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec08": {
+  "lineage": "bad-trips section Seizure: What Else Helps, whole, as the guide has it (h128)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether the section, never checked whole, reads Human High in the web app as the guide has it",
+  "tells": [
+   "B1 finished principle: 'Seizures come in all different types, and we have no study on whether CBD could be a res'",
+   "B4/E15 list or packed sentence: 'When overstimulation is what sets it off, a cool, quiet, dark and comfortable space can'"
+  ],
+  "human": [
+   "'I'd also try sniffing humic/fulvic acid powder, although that's just a hunch based on the effects I notice so far.' (first person, a particular)"
+  ],
+  "first_fix": "sec08",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read this section inside Human High windows only; long High windows can hide AI (lesson bad-trips-2026-12-08v), and it was never checked whole in the web app",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec10": {
+  "lineage": "bad-trips section Chest Pain and Injury, whole, as the guide has it (h128)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether the section, never checked whole, reads Human High in the web app as the guide has it",
+  "tells": [
+   "B1 finished principle: 'Most heart attacks come from a clot blocking an artery, so it's a good sign that DMSO al'",
+   "B4/E15 list or packed sentence: '- The pain is worsening. - Hard movement (like dancing or climbing) brought it on. - It'"
+  ],
+  "human": [
+   "'## Chest Pain and Injury  DMSO is also my first remedy for many injuries and some chest pain.' (first person, a particular)"
+  ],
+  "first_fix": "sec10",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read this section inside Human High windows only; long High windows can hide AI (lesson bad-trips-2026-12-08v), and it was never checked whole in the web app",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec11": {
+  "lineage": "bad-trips section Swallowed Too Much?, whole, as the guide has it (h128)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether the section, never checked whole, reads Human High in the web app as the guide has it",
+  "tells": [
+   "B11 tic: 'The usual advice says it's only useful within an hour of the drug overdose, but that's n'",
+   "B4/E15 list or packed sentence: 'Figure out how much of what was swallowed and how long ago, then see what the body is do'"
+  ],
+  "human": [
+   "'But I wouldn't ask Poison Control about charcoal.' (first person, a particular)"
+  ],
+  "first_fix": "sec11",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read this section inside Human High windows only; long High windows can hide AI (lesson bad-trips-2026-12-08v), and it was never checked whole in the web app",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec09": {
+  "lineage": "bad-trips section MDMA: Magnesium Alarm, whole, as the guide has it (h128)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether the section, never checked whole, reads Human High in the web app as the guide has it",
+  "tells": [
+   "B1 finished principle: 'For that they can take some San Pedro cactus or mescaline, which is way way safer, and s'",
+   "B2 contrast: 'It's not like \"I don't feel like dancing\", it's like \"I can barely move\", couch lock.'"
+  ],
+  "human": [
+   "'## MDMA: Magnesium Alarm  With MDMA, I treat jaw tension as the earliest warning that the body needs more magnesium.' (first person, a particular)"
+  ],
+  "first_fix": "sec09",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read this section inside Human High windows only; long High windows can hide AI (lesson bad-trips-2026-12-08v), and it was never checked whole in the web app",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec12": {
+  "lineage": "bad-trips section Serotonin Syndrome (SS)?, whole, as the guide has it (h128)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.75,
+  "decides": "whether the section, never checked whole, reads Human High in the web app as the guide has it",
+  "tells": [
+   "B1 finished principle: 'But the rescue measures in those other branches do not necessarily treat it, so check fo'",
+   "B4/E15 list or packed sentence: 'That includes ayahuasca and other MAOI brews (or any other MAOI), MDMA, DXM cough syrup'"
+  ],
+  "human": [
+   "the section's specifics (names, amounts, places), where a model writes general advice"
+  ],
+  "first_fix": "sec12",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read this section inside Human High windows only; long High windows can hide AI (lesson bad-trips-2026-12-08v), and it was never checked whole in the web app",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec13": {
+  "lineage": "bad-trips section How to Check for SS, whole, as the guide has it (h128)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.75,
+  "decides": "whether the section, never checked whole, reads Human High in the web app as the guide has it",
+  "tells": [
+   "B4/E15 list or packed sentence: '- Spontaneous clonus: involuntary rhythmic muscle spasms, with no stimulation needed to'",
+   "O19 a list: 'Spontaneous clonus: involuntary rhythmic muscle spasms, with no stimulation needed to se'"
+  ],
+  "human": [
+   "the section's specifics (names, amounts, places), where a model writes general advice"
+  ],
+  "first_fix": "sec13",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read this section inside Human High windows only; long High windows can hide AI (lesson bad-trips-2026-12-08v), and it was never checked whole in the web app",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec14": {
+  "lineage": "bad-trips section Act Now on SS, whole, as the guide has it (h128)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether the section, never checked whole, reads Human High in the web app as the guide has it",
+  "tells": [
+   "B1 finished principle: 'And while you wait, call poison control if you don't know what was mixed, as they might'",
+   "B11 tic: 'Since a seizure is one of the main dangers while you wait, I'd use DMSO, which seems to'"
+  ],
+  "human": [
+   "'Serotonin syndrome comes from too much serotonin, so I'd stop anything suspected of adding more (serotonergic substances).' (first person, a particular)"
+  ],
+  "first_fix": "sec14",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read this section inside Human High windows only; long High windows can hide AI (lesson bad-trips-2026-12-08v), and it was never checked whole in the web app",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec15": {
+  "lineage": "bad-trips section My Acute Rescue Remedies, whole, as the guide has it (h128)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the section, never checked whole, reads Human High in the web app as the guide has it",
+  "tells": [
+   "B4/E15 list or packed sentence: 'If a trip comes with diarrhea or nausea, a toxic heaviness or a dirty body-feeling, or j'",
+   "E41 coach phrase: 'You don't need to try to tell which is from what.'"
+  ],
+  "human": [
+   "'# My Acute Rescue Remedies  This hierarchy is for acute situations, including emergencies--not merely uncomfortable trips.' (first person, a particular)"
+  ],
+  "first_fix": "sec15",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read 'Before you read a bad trip as a spiritual crisis, check the body, beca...' Human Medium 27 in this section",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec16": {
+  "lineage": "bad-trips section Remedies Needing Caution, whole, as the guide has it (h128)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether the section, never checked whole, reads Human High in the web app as the guide has it",
+  "tells": [
+   "B4/E15 list or packed sentence: 'Humic acid when eaten can put me in a hyperintelligent state, which from the outside may'",
+   "B5 announces the paragraph: 'For me, that combination brought on hellishly intense psychosis-like and autism-like sta'"
+  ],
+  "human": [
+   "'Smelling it doesn't make me hyperintelligent, though, and it feels relaxing and very good for brain health, so I'd start with that.' (first person, a particular)"
+  ],
+  "first_fix": "sec16",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read this section inside Human High windows only; long High windows can hide AI (lesson bad-trips-2026-12-08v), and it was never checked whole in the web app",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec17": {
+  "lineage": "bad-trips section Gut-Toxin & Die-Off Tools, whole, as the guide has it (h128)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.75,
+  "decides": "whether the section, never checked whole, reads Human High in the web app as the guide has it",
+  "tells": [
+   "B4/E15 list or packed sentence: 'The gut tools are the first things I would use, even preventively on the come-up (while'",
+   "O25 \"even\" or \"actually\", 1 in my text: 'The gut tools are the first things I would use, even preventively on the come-up (while'"
+  ],
+  "human": [
+   "the section's specifics (names, amounts, places), where a model writes general advice"
+  ],
+  "first_fix": "sec17",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read this section inside Human High windows only; long High windows can hide AI (lesson bad-trips-2026-12-08v), and it was never checked whole in the web app",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec19": {
+  "lineage": "bad-trips section Activated Charcoal, whole, as the guide has it (h128)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.75,
+  "decides": "whether the section, never checked whole, reads Human High in the web app as the guide has it",
+  "tells": [
+   "O65 the point waits for the end of the sentence: 'If the trip is going fine and only the gut feels bad, I give zeolite, which leaves the t'"
+  ],
+  "human": [
+   "'So if someone took too much, or the gut itself is toxic, I give charcoal.' (first person, a particular)"
+  ],
+  "first_fix": "sec19",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read this section inside Human High windows only; long High windows can hide AI (lesson bad-trips-2026-12-08v), and it was never checked whole in the web app",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec21": {
+  "lineage": "bad-trips section Coffee Cherry, Brain Too, whole, as the guide has it (h128)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.75,
+  "decides": "whether the section, never checked whole, reads Human High in the web app as the guide has it",
+  "tells": [
+   "B3 short knock-down: 'It may also extend the trip.'"
+  ],
+  "human": [
+   "'### Coffee Cherry, Brain Too  Tried by Me and Friends]  Eating a couple of coffee cherries helps my nausea.' (first person, a particular)"
+  ],
+  "first_fix": "sec21",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read this section inside Human High windows only; long High windows can hide AI (lesson bad-trips-2026-12-08v), and it was never checked whole in the web app",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec24": {
+  "lineage": "bad-trips section DMSO, whole, as the guide has it (h128)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether the section, never checked whole, reads Human High in the web app as the guide has it",
+  "tells": [
+   "B1 finished principle: 'Children's brains may be at risk from DMSO, though: it killed brain cells in mice up to'",
+   "B11 tic: 'When I nebulize it, within a minute, my brain feels crystal clean and super blissed out'"
+  ],
+  "human": [
+   "'### DMSO  DMSO is another stabilizer I use when a trip becomes too intense and I don't want to abort it.' (first person, a particular)"
+  ],
+  "first_fix": "sec24",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read this section inside Human High windows only; long High windows can hide AI (lesson bad-trips-2026-12-08v), and it was never checked whole in the web app",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec25": {
+  "lineage": "bad-trips section Syrian Rue Oil: Gentler, whole, as the guide has it (h128)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether the section, never checked whole, reads Human High in the web app as the guide has it",
+  "tells": [
+   "B1 finished principle: 'However, if vaping the whole seeds, I would not assume there's no MAOI effect (even thou'",
+   "B4/E15 list or packed sentence: 'Within some minutes of the seeds soaking in oil (if it's hot, or maybe an hour if it's w'"
+  ],
+  "human": [
+   "'In my experience there's no MAOI effect in Syrian rue extracted with oil (it won't activate DMT, rather it reduces DMT's effects).' (first person, a particular)"
+  ],
+  "first_fix": "sec25",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read this section inside Human High windows only; long High windows can hide AI (lesson bad-trips-2026-12-08v), and it was never checked whole in the web app",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec26": {
+  "lineage": "bad-trips section Ocean Water Calms, whole, as the guide has it (h128)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.75,
+  "decides": "whether the section, never checked whole, reads Human High in the web app as the guide has it",
+  "tells": [
+   "B4/E15 list or packed sentence: 'It feels grounding and cooling, and there's something organizing about it too that I don'",
+   "E41 coach phrase: 'You can also buy Quinton Medical Seawater, which has a number of health benefits when us'"
+  ],
+  "human": [
+   "'### Ocean Water Calms  Tried by Me and Friends]  Ocean water is one of the simplest and strangest stabilizers I have found.' (first person, a particular)"
+  ],
+  "first_fix": "sec26",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read this section inside Human High windows only; long High windows can hide AI (lesson bad-trips-2026-12-08v), and it was never checked whole in the web app",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec27": {
+  "lineage": "bad-trips section Shungite, Holy Water, whole, as the guide has it (h128)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether the section, never checked whole, reads Human High in the web app as the guide has it",
+  "tells": [
+   "B1 finished principle: 'Most sober people barely feel zeolite, but most people I have given the holy water to fi'",
+   "B4/E15 list or packed sentence: 'When a trip gets too intense, smelling shungite powder calms it down for me, as well as'"
+  ],
+  "human": [
+   "'Shungite powder is cheap on Amazon, though I haven't tried smelling the crystal yet.' (first person, a particular)"
+  ],
+  "first_fix": "sec27",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read this section inside Human High windows only; long High windows can hide AI (lesson bad-trips-2026-12-08v), and it was never checked whole in the web app",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec28": {
+  "lineage": "bad-trips section Metta Sniffer: Chill Love 🫶🏿, whole, as the guide has it (h128)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether the section, never checked whole, reads Human High in the web app as the guide has it",
+  "tells": [
+   "B1 finished principle: 'People tell me it's saved their life from crippling anxiety.'",
+   "B2 contrast: 'But when I'm on ayahuasca or loveyhuasca, not only is it calming and nice, but actually'"
+  ],
+  "human": [
+   "'I have a survey here they can post at.' (first person, a particular)"
+  ],
+  "first_fix": "sec28",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read this section inside Human High windows only; long High windows can hide AI (lesson bad-trips-2026-12-08v), and it was never checked whole in the web app",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec29": {
+  "lineage": "bad-trips section Humic Acid for the Brain, whole, as the guide has it (h128)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.75,
+  "decides": "whether the section, never checked whole, reads Human High in the web app as the guide has it",
+  "tells": [
+   "B4/E15 list or packed sentence: 'As mentioned in my humic acid note, I've found if I take too much ayahuasca or loveyhuas'",
+   "O14 two repeated \"and\"s or \"or\"s in one stretch: 'As mentioned in my humic acid note, I've found if I take too much ayahuasca or loveyhuas'"
+  ],
+  "human": [
+   "'Licking a tiny bit like 5mg does even more, sending my brain into hyperfunctionality.' (first person, a particular)"
+  ],
+  "first_fix": "sec29",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read this section inside Human High windows only; long High windows can hide AI (lesson bad-trips-2026-12-08v), and it was never checked whole in the web app",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec30": {
+  "lineage": "bad-trips section Creatine for Brain & Bliss, whole, as the guide has it (h128)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.75,
+  "decides": "whether the section, never checked whole, reads Human High in the web app as the guide has it",
+  "tells": [
+   "none the lint names"
+  ],
+  "human": [
+   "the section's specifics (names, amounts, places), where a model writes general advice"
+  ],
+  "first_fix": "sec30",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read this section inside Human High windows only; long High windows can hide AI (lesson bad-trips-2026-12-08v), and it was never checked whole in the web app",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec31": {
+  "lineage": "bad-trips section Methyl B12 for Clarity, whole, as the guide has it (h128)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.75,
+  "decides": "whether the section, never checked whole, reads Human High in the web app as the guide has it",
+  "tells": [
+   "B1 finished principle: 'Smelling methyl B12 gives me instant mental clarity and dispels brain fog, and even if i'",
+   "B4/E15 list or packed sentence: 'The clarity can be almost overwhelming, though, hard to explain, like suddenly my eyes a'"
+  ],
+  "human": [
+   "the section's specifics (names, amounts, places), where a model writes general advice"
+  ],
+  "first_fix": "sec31",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read this section inside Human High windows only; long High windows can hide AI (lesson bad-trips-2026-12-08v), and it was never checked whole in the web app",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec33": {
+  "lineage": "bad-trips section Lime or EOs for Calm, whole, as the guide has it (h128)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.75,
+  "decides": "whether the section, never checked whole, reads Human High in the web app as the guide has it",
+  "tells": [
+   "B1 finished principle: 'Most of these oils are fake on Amazon so buy only directly from trusted essential oil ve'",
+   "B4/E15 list or packed sentence: 'If you don't have the Metta NMT sniffer, just use AUTHENTIC natural calming essential oi'"
+  ],
+  "human": [
+   "the section's specifics (names, amounts, places), where a model writes general advice"
+  ],
+  "first_fix": "sec33",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read this section inside Human High windows only; long High windows can hide AI (lesson bad-trips-2026-12-08v), and it was never checked whole in the web app",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec35": {
+  "lineage": "bad-trips section Beach Morning Glory, whole, as the guide has it (h128)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether the section, never checked whole, reads Human High in the web app as the guide has it",
+  "tells": [
+   "B1 finished principle: 'People can find it growing in some places, under names like railroad vine.'",
+   "B4/E15 list or packed sentence: 'Eating a whole leaf can easily end the trip and, in my experience, may keep you from tri'"
+  ],
+  "human": [
+   "'### Beach Morning Glory  In my experience, beach morning glory is the ultimate sledgehammer for stopping a psychedelic trip cold and fast.' (first person, a particular)"
+  ],
+  "first_fix": "sec35",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read this section inside Human High windows only; long High windows can hide AI (lesson bad-trips-2026-12-08v), and it was never checked whole in the web app",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec38": {
+  "lineage": "bad-trips section The First Five Minutes, whole, as the guide has it (h128)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether the section, never checked whole, reads Human High in the web app as the guide has it",
+  "tells": [
+   "B2 contrast: 'While many interpretations are possible, a therapeutic one would not be that they're bei'",
+   "B4/E15 list or packed sentence: 'Anything that could let someone hurt themselves in the next five minutes takes priority,'"
+  ],
+  "human": [
+   "'I said, \"I agree, that makes sense as a Buddhist, and I'd like to leave those behind at some point, especially money.' (first person, a particular)"
+  ],
+  "first_fix": "sec38",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read this section inside Human High windows only; long High windows can hide AI (lesson bad-trips-2026-12-08v), and it was never checked whole in the web app",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec39": {
+  "lineage": "bad-trips section Grounding Menu, whole, as the guide has it (h128)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether the section, never checked whole, reads Human High in the web app as the guide has it",
+  "tells": [
+   "B1 finished principle: 'Most jump straight into the whirlpool of \"what does this mean?\" because the experience f'",
+   "B2 contrast: 'Choose one or two options rather than all of them.'"
+  ],
+  "human": [
+   "the section's specifics (names, amounts, places), where a model writes general advice"
+  ],
+  "first_fix": "sec39",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read this section inside Human High windows only; long High windows can hide AI (lesson bad-trips-2026-12-08v), and it was never checked whole in the web app",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec40": {
+  "lineage": "bad-trips section Systema Breathing, whole, as the guide has it (h128)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether the section, never checked whole, reads Human High in the web app as the guide has it",
+  "tells": [
+   "B2 contrast: 'Keep awareness of the breath and awareness of the body as disjoint awareness streams tha'",
+   "B4/E15 list or packed sentence: 'By putting breathing into the driver's seat, as priority number #1, the parasympathetic'"
+  ],
+  "human": [
+   "'- Soothing meditative music, like that of Chantress Seba and others on my music page, can be very helpful.' (first person, a particular)"
+  ],
+  "first_fix": "sec40",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read this section inside Human High windows only; long High windows can hide AI (lesson bad-trips-2026-12-08v), and it was never checked whole in the web app",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec47": {
+  "lineage": "bad-trips section If the Trip Feels Amazing, whole, as the guide has it (h128)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether the section, never checked whole, reads Human High in the web app as the guide has it",
+  "tells": [
+   "B1 finished principle: 'Most people don't practice this in daily life, and then when their thoughts get super po'",
+   "B2 contrast: 'It doesn't mean that everyone has to understand you for your experience to be valid for'"
+  ],
+  "human": [
+   "'How much and how deeply have I slept?' (first person, a particular)"
+  ],
+  "first_fix": "sec47",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read this section inside Human High windows only; long High windows can hide AI (lesson bad-trips-2026-12-08v), and it was never checked whole in the web app",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec48": {
+  "lineage": "bad-trips section Shadow Work, whole, as the guide has it (h128)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether the section, never checked whole, reads Human High in the web app as the guide has it",
+  "tells": [
+   "B1 finished principle: 'Most negative mind-states aren't some error in your philosophy, they're just young parts'",
+   "B2 contrast: 'Most negative mind-states aren't some error in your philosophy, they're just young parts'"
+  ],
+  "human": [
+   "'Begin with my Inner Child Therapy guide and app, and my Self-Hypnosis guide and app.' (first person, a particular)"
+  ],
+  "first_fix": "sec48",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read this section inside Human High windows only; long High windows can hide AI (lesson bad-trips-2026-12-08v), and it was never checked whole in the web app",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec49": {
+  "lineage": "bad-trips section Dealing With Sorrow, whole, as the guide has it (h128)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether the section, never checked whole, reads Human High in the web app as the guide has it",
+  "tells": [
+   "B4/E15 list or packed sentence: 'In love states, people often just enjoy the love, or send heart emojis to everybody, whi'",
+   "B7 short landing at paragraph end: '> Missing hurts, but sending love feels good.'"
+  ],
+  "human": [
+   "'I once found a pamphlet helpful on sorrow, although it was too \"ultimate\" and Advaita for my taste.' (a model writes a neutral recommendation with no taste of its own)"
+  ],
+  "first_fix": "sec49",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read this section inside Human High windows only; long High windows can hide AI (lesson bad-trips-2026-12-08v), and it was never checked whole in the web app",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec51": {
+  "lineage": "bad-trips section Ask Before You Touch, whole, as the guide has it (h128)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether the section, never checked whole, reads Human High in the web app as the guide has it",
+  "tells": [
+   "B1 finished principle: 'Never touch them in a sexual way, even if they ask you to.'",
+   "E23 paragraph of instructions: 'If they did permit touch, stop as soon as they say stop. Pulling away or freezing means'"
+  ],
+  "human": [
+   "the section's specifics (names, amounts, places), where a model writes general advice"
+  ],
+  "first_fix": "sec51",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read this section inside Human High windows only; long High windows can hide AI (lesson bad-trips-2026-12-08v), and it was never checked whole in the web app",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec52": {
+  "lineage": "bad-trips section Demons, Jinn, and Entities, whole, as the guide has it (h128)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether the section, never checked whole, reads Human High in the web app as the guide has it",
+  "tells": [
+   "B4/E15 list or packed sentence: 'So train before you need it, sending love to a frightening image, to someone you hate (w'",
+   "E125 list of three: 'fear, pride and grandiosity'"
+  ],
+  "human": [
+   "'## Demons, Jinn, and Entities  I have faced demons and jinn during psychedelic and exorcism-type situations.' (first person, a particular)"
+  ],
+  "first_fix": "sec52",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read this section inside Human High windows only; long High windows can hide AI (lesson bad-trips-2026-12-08v), and it was never checked whole in the web app",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec53": {
+  "lineage": "bad-trips section Abuse Memories Surface?, whole, as the guide has it (h128)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether the section, never checked whole, reads Human High in the web app as the guide has it",
+  "tells": [
+   "B4/E15 list or packed sentence: 'When you see or remember something terrible that someone did, like abusing or betraying'",
+   "E125 list of three: 'or symbolically, or literally, or it could be only partly true, or'"
+  ],
+  "human": [
+   "the section's specifics (names, amounts, places), where a model writes general advice"
+  ],
+  "first_fix": "sec53",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read this section inside Human High windows only; long High windows can hide AI (lesson bad-trips-2026-12-08v), and it was never checked whole in the web app",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec54": {
+  "lineage": "bad-trips section Shadow Thoughts, whole, as the guide has it (h128)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether the section, never checked whole, reads Human High in the web app as the guide has it",
+  "tells": [
+   "B4/E15 list or packed sentence: 'That might be because you're trying to ignore it, and the subconscious is wise enough to'",
+   "B7 short landing at paragraph end: 'My pamphlet on already-perfect goes further into this.'"
+  ],
+  "human": [
+   "'I am not repeating the simplistic Hermetic claim that opposites are required to understand anything.' (first person, a particular)"
+  ],
+  "first_fix": "sec54",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read this section inside Human High windows only; long High windows can hide AI (lesson bad-trips-2026-12-08v), and it was never checked whole in the web app",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec55": {
+  "lineage": "bad-trips section The Joker Poem, whole, as the guide has it (h128)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether the section, never checked whole, reads Human High in the web app as the guide has it",
+  "tells": [
+   "B4/E15 list or packed sentence: '> At the centre > of the spinning circle > sits the joker > with a mirror > in his hand,'",
+   "E125 list of three: 'knew the wrong from right, > you drew the line, and cut it fine'"
+  ],
+  "human": [
+   "the section's specifics (names, amounts, places), where a model writes general advice"
+  ],
+  "first_fix": "sec55",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read this section inside Human High windows only; long High windows can hide AI (lesson bad-trips-2026-12-08v), and it was never checked whole in the web app",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec57": {
+  "lineage": "bad-trips section Spiritual ≠ \"Ass-Kicking\", whole, as the guide has it (h128)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the section, never checked whole, reads Human High in the web app as the guide has it",
+  "tells": [
+   "B2 contrast: 'This is one side of the difference between spiritual bypassing and spiritual practice:'",
+   "B4/E15 list or packed sentence: 'Bypassing reaches for an ultimate view--\"we are all One,\" \"I don't exist,\" \"this is all'"
+  ],
+  "human": [
+   "the section's specifics (names, amounts, places), where a model writes general advice"
+  ],
+  "first_fix": "sec57",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read 'We stop pretending, and we stay with the experience without becoming i...' Human Medium 12 in this section",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec58": {
+  "lineage": "bad-trips section The Feel-Good Bypass, whole, as the guide has it (h128)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.65,
+  "decides": "whether the section, never checked whole, reads Human High in the web app as the guide has it",
+  "tells": [
+   "B4/E15 list or packed sentence: 'I wish everybody could keep shadow work inside the safer rooms of meditation, therapy, j'",
+   "E125 list of three: 'journaling, prayer, and honest conversation.'"
+  ],
+  "human": [
+   "'I am definitely one of them, and Buddha also said meditation should generally feel good.' (first person, a particular)"
+  ],
+  "first_fix": "sec58",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read this section inside Human High windows only; long High windows can hide AI (lesson bad-trips-2026-12-08v), and it was never checked whole in the web app",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec62": {
+  "lineage": "bad-trips section Off the Healing Treadmill, whole, as the guide has it (h128)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the section, never checked whole, reads Human High in the web app as the guide has it",
+  "tells": [
+   "B4/E15 list or packed sentence: 'If the trip is so crazy that you can't believe it a few days later, chances are, like me'",
+   "B5 announces the paragraph: 'Here's a reddit poster who talks about going through tremendous pain with MDMA as she un'"
+  ],
+  "human": [
+   "'That happened to me at first when I started with ayahuasca.' (first person, a particular)"
+  ],
+  "first_fix": "sec62",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read 'So I think these approaches complement each other greatly....' Human Medium 9 in this section",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec63": {
+  "lineage": "bad-trips section Plan a Trip or Ceremony, whole, as the guide has it (h128)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.6,
+  "decides": "whether the section, never checked whole, reads Human High in the web app as the guide has it",
+  "tells": [
+   "B2 contrast: 'Once somebody is already in trouble, return to the triage app instead of trying to impro'",
+   "B4/E15 list or packed sentence: 'Go in curious about what might come up, along with gentle intentions, not harboring dema'"
+  ],
+  "human": [
+   "'One woman I met in Kenya was going to take shrooms to fix her tobacco and marijuana addictions.' (first person, a particular)"
+  ],
+  "first_fix": "sec63",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read 'If you're planning a session, think through beforehand how it will sta...' AI High 27; 'Starting tired, or late at night, means coming down when you're alread...' Likely AI Low 19; 'So don't begin depleted, and start earlier in the day, so there's stil...' Human Medium 27 in this section",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
+ },
+ "sec64": {
+  "lineage": "bad-trips section Appendix: More Resources, whole, as the guide has it (h128)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.75,
+  "decides": "whether the section, never checked whole, reads Human High in the web app as the guide has it",
+  "tells": [
+   "O19 a list: 'Other alternatives to standard mental-health care are listed at [alternativementalhealth'",
+   "O72 \"safe\" with nothing saying what it refers to or how to make: 'We will provide a safe place for your explorations, and will be available to assist you'"
+  ],
+  "human": [
+   "the resource list's notes in his voice ('Here is my \"answer.\"'), where a model writes a neutral list of links"
+  ],
+  "first_fix": "sec64",
+  "diagnosis": "his free check of draft C (https://www.pangram.com/feed/b55cfe0d-5b39-4298-afed-defbc2de85c4) read this section inside Human High windows only; long High windows can hide AI (lesson bad-trips-2026-12-08v), and it was never checked whole in the web app",
+  "humanized": "the guide's text",
+  "unchanged": "the section as the guide has it"
  }
 }
