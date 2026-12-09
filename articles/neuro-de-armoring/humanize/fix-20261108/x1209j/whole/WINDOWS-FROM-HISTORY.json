@@ -1,0 +1,13 @@
+{
+ "read": "2026-12-09, from https://web.pangram.com/api/history/<uuid>/ (response_payload.windows: label, confidence, word_count, start_index, end_index) in the desktop app's browser pane, his account",
+ "checks": {
+  "neuro-de-armoring/X1209H-SENSE-W12#1313": {"uuid": "c11bf66c-2317-4fa8-baba-889f955e0ee0", "prompt_chars": 693,
+   "windows": [["Human", "High", 123, 0, 693]]},
+  "neuro-de-armoring/X1209G-LAG-BOUND#1250": {"uuid": "fb990cf8-d8f2-46fa-aa8d-ab6047136b56", "prompt_chars": 3241,
+   "windows": [["Human", "High", 343, 0, 2097], ["Human", "Medium", 60, 2097, 2450], ["Human", "High", 144, 2450, 3237]]},
+  "neuro-de-armoring/X1209G-BIG-COL6#1268": {"uuid": "094976a1-7454-4ad3-a371-78e392a1db33", "prompt_chars": 5792,
+   "windows": [["Human", "High", 1018, 0, 5780]]},
+  "neuro-de-armoring/X1209H-V1#1300": {"uuid": "a29f31b4-61d1-4f5f-9211-5e855a5ad320", "prompt_chars": 676,
+   "windows": [["Human", "High", 132, 0, 676]]}
+ }
+}
