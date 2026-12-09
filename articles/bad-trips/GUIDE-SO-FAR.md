@@ -258,11 +258,13 @@ Zeolite binds metals, which is part of why it is used for heavy-metal removal, s
 
 ### Activated Charcoal
 
-I don't treat charcoal and zeolite as interchangeable, because drugs bind to activated charcoal as well as gut toxins, so it can flatten or reduce a trip.
+I don't treat charcoal and zeolite as interchangeable, because drugs bind to activated charcoal as well as gut toxins, so it can flatten or reduce a trip (and if medics come, it can bind to whatever they give by mouth also).
 
-So if someone took too much, or the gut itself is toxic, I give charcoal. If the trip is going fine and only the gut feels bad, I give [zeolite](#§zeocharge-and-ferment), which leaves the trip alone.
+So if the trip is too intense and the gut feels toxic, I give charcoal. If they don't want to reduce the trip, but just fix the gut, I give [zeolite](#§zeocharge-and-ferment).
 
-Medicines bind to charcoal too, so I'd think twice before giving it to someone who depends on one, and I'd tell any medics who come that charcoal was taken.
+### Microsomal Toxin Binder
+
+I'd tell anyone about Global Healing's [Microsomal Toxin Binder](https://globalhealing.com/products/toxin-binder-detox). It has ozonated activated charcoal (and C60), humic and fulvic acid, broccoli sprouts, chlorophyllin, and "superconductive, biophotonic liquid gold". I'm not sure if it's the woo-woo gold in there or what, but smelling it and eating it both feel amazing for the brain, although it doesn't help the gut.
 
 ---
 
@@ -629,7 +631,7 @@ As for gratitude, in a hard trip I find that if I say "thank you" to the difficu
 
 ### Ask Before You Touch
 
-Ask before you touch someone who's tripping, even to put your hand on their heart: **"Would respectful touch help, or would you rather have space?"** A hug can be too much when they're already overwhelmed. And if you hold them in a way that prevents their movement, they might feel attacked and fight you. If they'd rather have space, sit about six feet away and only talk if they want to.
+Ask before you touch someone who's tripping, even to put your hand on their heart: **"Would respectful touch help, or would you rather have space?"** Even a hug can be too much when they're already overwhelmed, and if you hold them in a way that prevents their movement, they might feel attacked and fight you. If they'd rather have space, sit about six feet away and only talk if they want to.
 
 If they did permit touch, stop as soon as they say stop. Pulling away or freezing means stop too, since they might be too overwhelmed to tell you to stop. Ask again whenever you can't tell what they want. Be honest with yourself about why you want to touch them, and hold off if it's mostly to calm yourself down. Never touch them in a sexual way, even if they ask you to.
 
@@ -875,6 +877,14 @@ As the experience winds down, give it some closure. Stop adding stimulation (I r
 Jot down anything you want to remember before you forget, and let your body know the session is over with some gentle massage. Keep the rest of the day free, and the next morning too if possible, since your brain is still in a vulnerable, flexible, "plastic" state, and the goal is not to cement in worse new patterns than what you had before!
 
 Use this sequence for planned sessions. Once somebody is already in trouble, return to the [triage app](https://ibogaqueen.com/1625-2/) instead of trying to improve the ceremony plan.
+
+# The Next Things I'm Trying
+
+There are still times when zeolite doesn't seem to fix the gut, so I'm still looking for other things that help it without reducing the trip.
+
+Modified citrus pectin works for the gut, but it doesn't seem to reduce the toxins in the brain from the gut, so I'm not sure it's worth recommending yet. ChatGPT thinks regular pectin may work even better than the modified kind, but I haven't tried regular yet.
+
+I'm also in the middle of experiments with vitamin C, glutamine and zinc carnosine, and I'll add what I find here.
 
 ---
 

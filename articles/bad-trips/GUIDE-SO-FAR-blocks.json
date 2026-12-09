@@ -608,19 +608,25 @@
  {
   "id": "B160",
   "kind": "p",
-  "md": "I don't treat charcoal and zeolite as interchangeable, because drugs bind to activated charcoal as well as gut toxins, so it can flatten or reduce a trip.",
+  "md": "I don't treat charcoal and zeolite as interchangeable, because drugs bind to activated charcoal as well as gut toxins, so it can flatten or reduce a trip (and if medics come, it can bind to whatever they give by mouth also).",
   "text": null
  },
  {
   "id": "B161",
   "kind": "p",
-  "md": "So if someone took too much, or the gut itself is toxic, I give charcoal. If the trip is going fine and only the gut feels bad, I give [zeolite](#§zeocharge-and-ferment), which leaves the trip alone.",
+  "md": "So if the trip is too intense and the gut feels toxic, I give charcoal. If they don't want to reduce the trip, but just fix the gut, I give [zeolite](#§zeocharge-and-ferment).",
   "text": null
  },
  {
-  "id": "B162",
+  "id": "B162a",
+  "kind": "h3",
+  "md": "### Microsomal Toxin Binder",
+  "text": null
+ },
+ {
+  "id": "B162b",
   "kind": "p",
-  "md": "Medicines bind to charcoal too, so I'd think twice before giving it to someone who depends on one, and I'd tell any medics who come that charcoal was taken.",
+  "md": "I'd tell anyone about Global Healing's [Microsomal Toxin Binder](https://globalhealing.com/products/toxin-binder-detox). It has ozonated activated charcoal (and C60), humic and fulvic acid, broccoli sprouts, chlorophyllin, and \"superconductive, biophotonic liquid gold\". I'm not sure if it's the woo-woo gold in there or what, but smelling it and eating it both feel amazing for the brain, although it doesn't help the gut.",
   "text": null
  },
  {
@@ -1650,7 +1656,7 @@
  {
   "id": "B391",
   "kind": "p",
-  "md": "Ask before you touch someone who's tripping, even to put your hand on their heart: **\"Would respectful touch help, or would you rather have space?\"** A hug can be too much when they're already overwhelmed. And if you hold them in a way that prevents their movement, they might feel attacked and fight you. If they'd rather have space, sit about six feet away and only talk if they want to.",
+  "md": "Ask before you touch someone who's tripping, even to put your hand on their heart: **\"Would respectful touch help, or would you rather have space?\"** Even a hug can be too much when they're already overwhelmed, and if you hold them in a way that prevents their movement, they might feel attacked and fight you. If they'd rather have space, sit about six feet away and only talk if they want to.",
   "text": null
  },
  {
@@ -2088,6 +2094,30 @@
   "id": "B370",
   "kind": "p",
   "md": "Use this sequence for planned sessions. Once somebody is already in trouble, return to the [triage app](https://ibogaqueen.com/1625-2/) instead of trying to improve the ceremony plan.",
+  "text": null
+ },
+ {
+  "id": "B370a",
+  "kind": "h1",
+  "md": "# The Next Things I'm Trying",
+  "text": null
+ },
+ {
+  "id": "B370b",
+  "kind": "p",
+  "md": "There are still times when zeolite doesn't seem to fix the gut, so I'm still looking for other things that help it without reducing the trip.",
+  "text": null
+ },
+ {
+  "id": "B370c",
+  "kind": "p",
+  "md": "Modified citrus pectin works for the gut, but it doesn't seem to reduce the toxins in the brain from the gut, so I'm not sure it's worth recommending yet. ChatGPT thinks regular pectin may work even better than the modified kind, but I haven't tried regular yet.",
+  "text": null
+ },
+ {
+  "id": "B370d",
+  "kind": "p",
+  "md": "I'm also in the middle of experiments with vitamin C, glutamine and zinc carnosine, and I'll add what I find here.",
   "text": null
  },
  {

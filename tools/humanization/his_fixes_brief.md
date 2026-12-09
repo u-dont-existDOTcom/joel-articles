@@ -740,6 +740,17 @@ that still reads the first way.
    Human reading doesn't clear the sentence. Mark an "If ..." or "When ..." sentence whose main clause isn't what that
    reader, in that case, would be told next; read it as the reader the condition names.
 
+66. **A sentence that makes a point the section already made.** The bad trips guide's "Activated Charcoal" (2026-12-09):
+   my closing line "Medicines bind to charcoal too, so I'd think twice ..." read Medium 31, and six rewordings read the same,
+   worse or AI, since each kept the point that the first sentence already makes ("drugs bind to activated charcoal").
+   I took the Medium for an effect of the section's end (lesson bad-trips-2026-12-09f). His fix (Human High 76 in one
+   window, https://www.pangram.com/history/d9b6600b-aeb2-4b56-b942-fc7e8b14ec27) put the one new part, medics, in a
+   parenthesis on that first sentence ("(and if medics come, it can bind to whatever they give by mouth also)") and
+   said the choice the way the reader meets it ("if the trip is too intense and the gut feels toxic ... If they don't
+   want to reduce the trip, but just fix the gut"). Joel: "it was redundant that's why it was not high conf". Before
+   rewording a sentence that reads below High, look in its section for the same point said earlier, and keep only
+   what it adds, joined to that earlier sentence.
+
 When the text is a rewrite of another, also mark every detail, reason or line it adds that the text it rewrites and its
 section don't already hold (lesson romance-2026-11-22f: a blind rewrite added "my month with a bad knee", a month he never
 gave; his rule: "don't confabulate things about my life").

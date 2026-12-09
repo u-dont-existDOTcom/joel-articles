@@ -44,14 +44,20 @@ def sections():
 
 
 def results():
-    """sha256 of a checked text -> its newest result row of the ledger."""
-    out = {}
+    """sha256 of a checked text -> its newest result row of the ledger. Each result is also keyed by the plain words of
+    its forecast's text (norm_sha), so a check of a section's words counts once the guide's copy carries links or bold:
+    Pangram is sent plain text either way (the Microsomal Toxin Binder, 2026-12-09: checked plain, linked in the guide)."""
+    out, texts = {}, {}
     for line in (ART / 'humanize' / 'pangram-ledger.jsonl').read_text(encoding='utf-8').splitlines():
         if not line.strip():
             continue
         r = json.loads(line)
+        if r.get('type') == 'prediction' and r.get('text'):
+            texts[r['id']] = r['text']
         if r.get('type') == 'result' and r.get('sha256'):
             out[r['sha256']] = r
+            if r.get('prediction') in texts:
+                out['plain:' + norm_sha(texts[r['prediction']])] = r
     return out
 
 
@@ -105,7 +111,7 @@ def main():
     secs, res, his = sections(), results(), his_checks()
     rows, todo = [], []
     for s in secs:
-        r = res.get(s['sha']) or his.get(norm_sha('\n\n'.join(s['md'])))
+        r = res.get(s['sha']) or res.get('plain:' + norm_sha('\n\n'.join(s['md']))) or his.get(norm_sha('\n\n'.join(s['md'])))
         if s['body'] == 0:
             state = 'no text of its own'
         elif s['words'] < 50:

@@ -12190,5 +12190,40 @@
   "diagnosis": "B162 read Medium 31 as it stands (sec19, ch1); with a since-clause reason it read AI (ch3 AI High 46, ch4 AI Low 42: https://www.pangram.com/history/40466cac-7062-4b63-b3e2-02534a046f90)",
   "humanized": "'or take out a medicine someone depends on' added to the first paragraph; 'though I'd think twice ... and I'd tell any medics who come that it was taken' added after 'I give charcoal'; B162 gone",
   "unchanged": "the zeolite sentence and the heading"
+ },
+ "bn1": {
+  "lineage": "bad-trips new section Microsomal Toxin Binder, from his message of 2026-12-09 13:03 (h130)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.7,
+  "decides": "whether the binder section, written from his message in his words, reads Human High as a section",
+  "tells": [
+   "the ingredient list: 'ozonated activated charcoal (and C60), humic and fulvic acid, broccoli sprouts, chlorophyllin, and \"superconductive, biophotonic liquid gold\"' (two lists of three by the lint)"
+  ],
+  "human": [
+   "'I'm not sure if it's the woo-woo gold in there or what' (his doubt in his words, where a model writes 'the formula may support')"
+  ],
+  "first_fix": "bn1",
+  "diagnosis": "new text; his words from his message kept nearly whole, the ingredient list as he gave it",
+  "humanized": "his message set as a section",
+  "unchanged": "new text, not yet in the guide: his message of 2026-12-09 13:03 about the binder, nearly word for word"
+ },
+ "nx1": {
+  "lineage": "bad-trips new section The Next Things I'm Trying, from his message of 2026-12-09 13:03 (h130)",
+  "scope": "section",
+  "call": "Human",
+  "chance": 0.7,
+  "decides": "whether the next-things section, written from his message in his words, reads Human High as a section",
+  "tells": [
+   "'I'll add what I find here' a promise to update",
+   "'vitamin C, glutamine and zinc carnosine' a list of three"
+  ],
+  "human": [
+   "'ChatGPT thinks regular pectin may work even better than the modified kind, but I haven't tried regular yet' (his own untested lead, where a model writes a recommendation)"
+  ],
+  "first_fix": "nx1",
+  "diagnosis": "new text; his words from his message kept nearly whole",
+  "humanized": "his message set as a section",
+  "unchanged": "new text, not yet in the guide: his message of 2026-12-09 13:03 about what he is still trying, nearly word for word"
  }
 }
