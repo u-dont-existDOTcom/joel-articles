@@ -1,0 +1,24 @@
+{
+ "about": "Round x1209h into HUMANIZED-SO-FAR.md: his own version of the UMP section's last two paragraphs, from his message of\n2026-12-09 15:14 UTC (his check 63141ff3, one Human High window of 830 words over them and the 5-HTP section after).",
+ "runs": [
+  {
+   "applied": [
+    {
+     "key": "UMP-SE",
+     "old": "Side effects / stop signs: In practice, the most common problem is the \"choline headache\", or a spaced-out kind of brain fog. That isn't shown in the studies I've seen, but the likely reason is that UMP speeds up neuronal and synaptic membrane synthesis, which places a higher demand on choline than what people may normally get from diet alone. Other stop signs include insomnia, jitteriness, racing thoughts, irritability, emotional flatness, nausea, stomach cramps, or loose stools.",
+     "new": "Common side effects vs stop signs: If UMP leaves you with a headache or brain fog, that indicates choline depletion. And choline depletion with UMP is reported in forums fairly often, even though it isn't shown in the studies I've seen, but the likely reason why UMP would deplete choline is that UMP speeds up neuronal and synaptic membrane synthesis, which are both processes that use up choline fast. Stop taking UMP if you get racing thoughts or jitteriness (which can lead to insomnia), irritability, emotional flatness, nausea, stomach cramps, or loose stools.",
+     "his": "his own words"
+    },
+    {
+     "key": "UMP-REM",
+     "old": "Vivid dreams and increased sensitivity to psychedelics are the hoped-for benefits of UMP. That means you should not take the old high doses of your psychedelic at first, as it might hit you way harder than you expected.",
+     "new": "Remember that UMP *should* produce more vivid dreams and increased sensitivity to psychedelics if it's working. That means you should not take the old high doses of your psychedelic at first, as it might hit you way harder than you expected.",
+     "his": "his own words"
+    }
+   ],
+   "before_sha256": "b91871099d928deb5c3fbbacda9b51b2d10f869e52049337a938080b592d3c88",
+   "after_sha256": "e55f79547c56301d78aeefbdce9b2ac13f74e2911c9c7e445be5039f82bdc3cd",
+   "compare_gate": "PASS"
+  }
+ ]
+}

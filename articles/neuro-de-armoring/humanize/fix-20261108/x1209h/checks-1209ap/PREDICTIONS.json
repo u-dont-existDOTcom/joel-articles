@@ -1,0 +1,35 @@
+[
+ {
+  "key": "BL1",
+  "name": "blind rewrite of the UMP paragraphs from way 67",
+  "lineage": "neuro-de-armoring/X1209H-UMP-BLIND",
+  "scope": "section",
+  "words": 822,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "a Fable writer given way 67 without its example",
+  "sha256": "6ba3704a5c3dc3431ad0b3860d35dc730bf8919a25585b23367a234e503ea8ce"
+ },
+ {
+  "key": "S02P",
+  "name": "s02 (the warnings) as the article has it now",
+  "lineage": "neuro-de-armoring/X1209H-S02P",
+  "scope": "section",
+  "words": 703,
+  "call": "Human",
+  "chance": 0.75,
+  "why": "part scale since W-AGM-NUMB and x1209f's move; from the paragraph before its start",
+  "sha256": "ec8bf18cb339cf1a9439baf3768c61b04bb8ba6f45d28c8b79d1a7cf34db0b40"
+ },
+ {
+  "key": "S04P",
+  "name": "s04 (the Overheating CPU) as the article has it now",
+  "lineage": "neuro-de-armoring/X1209H-S04P",
+  "scope": "section",
+  "words": 927,
+  "call": "Human",
+  "chance": 0.7,
+  "why": "part scale since P2 and FEEL",
+  "sha256": "c31a459aef4cc97073e42bd99401e9aad8b7e161627d45251de4ff076dac7095"
+ }
+]

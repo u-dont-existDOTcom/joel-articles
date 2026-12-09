@@ -149,9 +149,9 @@ Scott added a standard dose of UMP, and within a day his ketamine/LSD cravings a
 
 Do a trial with 150-300mg Uridine, in the morning with food. It shouldn't take more than 3 to 7 days to get an idea of whether or not it's beneficial. Keep your Omega-3's up, especially DHA and EPA. Make sure you have sufficient Choline - from eggs, Phosphatidylcholine, CDP-choline, etc, whichever works best for you. Don't start the uridine at the same time as starting some other major variable (like 5-HTP, Agmatine, D-serine, Keto diet, Iboga, Shrooms, LSD, Ketamine, etc), since the point is to see whether uridine itself changes the signal.
 
-Side effects / stop signs: In practice, the most common problem is the "choline headache", or a spaced-out kind of brain fog. That isn't shown in the studies I've seen, but the likely reason is that UMP speeds up neuronal and synaptic membrane synthesis, which places a higher demand on choline than what people may normally get from diet alone. Other stop signs include insomnia, jitteriness, racing thoughts, irritability, emotional flatness, nausea, stomach cramps, or loose stools.
+Common side effects vs stop signs: If UMP leaves you with a headache or brain fog, that indicates choline depletion. And choline depletion with UMP is reported in forums fairly often, even though it isn't shown in the studies I've seen, but the likely reason why UMP would deplete choline is that UMP speeds up neuronal and synaptic membrane synthesis, which are both processes that use up choline fast. Stop taking UMP if you get racing thoughts or jitteriness (which can lead to insomnia), irritability, emotional flatness, nausea, stomach cramps, or loose stools.
 
-Vivid dreams and increased sensitivity to psychedelics are the hoped-for benefits of UMP. That means you should not take the old high doses of your psychedelic at first, as it might hit you way harder than you expected.
+Remember that UMP *should* produce more vivid dreams and increased sensitivity to psychedelics if it's working. That means you should not take the old high doses of your psychedelic at first, as it might hit you way harder than you expected.
 
 ### Serotonin Bottleneck Pattern: 5-HTP + Low-Dose P5P
 
