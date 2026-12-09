@@ -1,0 +1,55 @@
+{
+ "summary": {
+  "readers_missing": [],
+  "totals": {
+   "1": {
+    "parsed": 1,
+    "total_line": 1
+   }
+  },
+  "findings": 1,
+  "by_severity": {
+   "1": 1
+  },
+  "by_kind": {
+   "lost": 1
+  },
+  "same_as_original": [],
+  "owner_words": [],
+  "not_found": [],
+  "paragraphs": 1,
+  "paragraphs_hit": {
+   "1": 1,
+   "2": 0,
+   "3": 0
+  }
+ },
+ "findings": [
+  {
+   "id": "F1.1",
+   "part": 1,
+   "now": "All this can come from your brain running low on fuel, or from toxins putting \"static\" on its signals.",
+   "published": "Mechanism: Hypometabolism (Low Fuel) or Toxicity (Static).",
+   "kind": "lost",
+   "severity": 1,
+   "why": "The terms \"hypometabolism\" and \"toxicity\" are gone from Scenario B; what they mean is said in plain words, and the terms stay in the \"Lagging\" System section's heading, where the article explains the fuel problem. A reader who wants the term finds it there.",
+   "now_found": 1.0,
+   "now_blocks": [
+    1
+   ],
+   "where": [
+    "Scenario B: the Fog, P1"
+   ],
+   "block_hashes": [
+    "d5c36be6b6ae557b"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    2
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null
+  }
+ ]
+}

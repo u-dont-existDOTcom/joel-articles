@@ -1,0 +1,26 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "articles/neuro-de-armoring/humanize/fix-20261108/x1209i/read-1209an-REWRITE.md",
+ "coverage": [
+  "d5c36be6b6ae557b"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 1,
+   "kind": "lost",
+   "block_hashes": [
+    "d5c36be6b6ae557b"
+   ],
+   "now": "All this can come from your brain running low on fuel, or from toxins putting \"static\" on its signals.",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "kept",
+   "the plain meaning is what the reader acts on; with the term in brackets the line read Low 20 (23f297d0), without it Scenario B reads one High window in s12 (78a8a054); the terms stay in the Lagging System heading",
+   "1"
+  ]
+ }
+}
