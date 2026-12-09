@@ -1,0 +1,125 @@
+{
+ "format": "joel-suggestion-review-v1",
+ "review_id": "bad-trips-r82",
+ "title": "Bad Trips Guide, Round 82",
+ "intro": [
+  "Round 82 (2026-12-09). In: your \"Even a hug\" (TOUCH) and your Activated Charcoal as you checked it, [High 76 in one window](https://www.pangram.com/history/d9b6600b-aeb2-4b56-b942-fc7e8b14ec27). The repeat you found is lesson h, which also says my \"end of the section\" reading was wrong.",
+  "Two new sections from your message are in, each in your words and High on its first check. The cards show where they sit. Pangram: 2 checks of mine this turn, about 2 credits; 70 left at your last check. [What each part did](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/humanize/h91-20261201/HIS-MESSAGE-20261209-1303.md). [The lesson](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/docs/lessons/2026-12-09-1303-bad-trips.md)."
+ ],
+ "git_file": "articles/bad-trips/review/r82/REVIEW-R82.html",
+ "article": {
+  "file": "articles/bad-trips/review/r82/PAGE-R82.md",
+  "sha256": "628e3605244ab920a0cc47bdabcbd90a625c7f10ddb409cf9a5aa017d6a8fe5d"
+ },
+ "built": "2026-12-09",
+ "whole": {
+  "file": "articles/bad-trips/review/r82/PAGE-R82.md",
+  "sha256": "628e3605244ab920a0cc47bdabcbd90a625c7f10ddb409cf9a5aa017d6a8fe5d"
+ },
+ "links": {
+  "guide": "https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/GUIDE-SO-FAR.md",
+  "guide_label": "the guide as it stands",
+  "check": "https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/review/r82/REVIEW-R82.md",
+  "review": "https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/bad-trips/review/r82/REVIEW-R82.md"
+ },
+ "types": {
+  "plain": {
+   "label": "Said plainly",
+   "about": "AI lines said plainly, each with its reason, the way he fixes his own windows"
+  },
+  "structure": {
+   "label": "Structure",
+   "about": "how the quick version and the long version split the guide, and where a part goes"
+  },
+  "repeat": {
+   "label": "Said twice",
+   "about": "a point the guide already makes elsewhere: one copy goes, the other stays"
+  },
+  "safety": {
+   "label": "Safety in one place",
+   "about": "a caution or call-for-help line said in several places, or one that changes nothing a reader does"
+  },
+  "question": {
+   "label": "Your call",
+   "about": "something only you can decide or know"
+  },
+  "sense": {
+   "label": "Says what it means",
+   "about": "a term explained where it is first used, or a word that says what to do"
+  },
+  "belief": {
+   "label": "Your belief back",
+   "about": "a sentence of your post that said why, cut in an earlier round, put back where it bears on what the reader does"
+  },
+  "method": {
+   "label": "Your method where it is used",
+   "about": "a line the guide already has, put where the reader uses it in trouble (your METHOD-WHERE answer, round 28)"
+  },
+  "notes": {
+   "label": "Your notes, placed",
+   "about": "what you sent in a comment, put where it belongs in the guide, as you sent it"
+  },
+  "typo": {
+   "label": "Typo",
+   "about": "a word in your own paragraph spelled differently from how you spell it elsewhere, with the fix in place"
+  },
+  "boilerplate": {
+   "label": "Boilerplate",
+   "about": "standard advice a model added that carries none of your method and no safety point a reader needs, shown as the section would read without it (your round-32 note)"
+  },
+  "quiz": {
+   "label": "Quiz",
+   "about": "my reading of my own sentences, written before any Pangram check, for you to score (your suggestion of 2026-11-21)"
+  },
+  "addressee": {
+   "label": "Who is \"you\"?",
+   "about": "a line that turns from the one tripping to the one helping, or back, inside a section that speaks to the other (your note of 2026-12-07)"
+  },
+  "answer": {
+   "label": "Your answer, written in",
+   "about": "what you told me in chat, fitted into the paragraph it belongs to and already in the guide: say if anything is off"
+  },
+  "teach": {
+   "label": "Teach me",
+   "about": "a paragraph that reads AI in every wording I tried, whose shape many stuck paragraphs share: how you would say it teaches me how to say them (you asked for these on 2026-11-07)"
+  }
+ },
+ "suggestions": [
+  {
+   "id": "BINDER",
+   "type": "answer",
+   "advice": "ask",
+   "title": "1. Microsomal Toxin Binder, after Activated Charcoal",
+   "whose": "his own: his message of 2026-12-09 13:03, nearly word for word; the opening \"I'd tell anyone about\" is mine",
+   "question": "It sits right after Activated Charcoal, with the name linked to the page you gave. Anything off? Two things I can't know: since it has activated charcoal in it, does it flatten a trip the way plain charcoal does? And the product page I could read calls it \"Toxin Binder\" and lists Himalayan shilajit rather than humic and fulvic acid by name, so do you want the name and the list as you gave them? (a) fine as it is.",
+   "why": "Your message: \"i want to tell people for sure about the Global Healing brand Microsomal Toxin Binder\".",
+   "stays": "[Human, High 67 in one window](https://www.pangram.com/history/a3dc0223-7bbb-4537-af4e-4a5aec9aa544), heading and paragraph.",
+   "advice_note": "(a), or tell me what to change.",
+   "spans": [
+    {
+     "block": 162,
+     "start": 0,
+     "end": 63
+    }
+   ]
+  },
+  {
+   "id": "NEXT",
+   "type": "answer",
+   "advice": "ask",
+   "title": "2. The Next Things I'm Trying, before the appendix",
+   "whose": "his own: his message of 2026-12-09 13:03, nearly word for word",
+   "question": "It is the last section before \"Appendix: More Resources\", after Plan a Trip or Ceremony. It keeps your \"ChatGPT thinks regular pectin may work even better\". Anything off? (a) fine as it is.",
+   "why": "Your message: \"maybe just put a section at the bottom for 'the next things I'm trying'\".",
+   "stays": "[Human, High 108 in one window](https://www.pangram.com/history/5d0d6320-be06-4232-a076-81424d265abc).",
+   "advice_note": "(a), or tell me what to change.",
+   "spans": [
+    {
+     "block": 454,
+     "start": 0,
+     "end": 62
+    }
+   ]
+  }
+ ]
+}

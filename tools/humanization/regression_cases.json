@@ -1100,6 +1100,33 @@
    "replays": [],
    "status": "open",
    "closes_when": "a fresh writer, given the lessons and his fixes brief without this section's fix, reorders the before by the reader's path with a lead-in per group, keeps every service and fact, and the section reads Human High in one window"
+  },
+  {
+   "id": "bad-trips-charcoal-redundant-20261209",
+   "kind": "a closing caution that repeats the section's first point, read below High in every rewording that kept the repeat, and High once the new part was folded into the first sentence",
+   "lane": "bad-trips",
+   "article": "bad-trips",
+   "paragraph": "Activated Charcoal (the whole section)",
+   "his_words": "i fixed the charcoal section it was redundant that's why it was not high conf",
+   "his_words_at": "2026-12-09 13:03 UTC",
+   "his_words_file": "articles/bad-trips/humanize/h91-20261201/HIS-MESSAGE-20261209-1303.md",
+   "same_kind_before": [
+    "way 52 (stock advice said flat)",
+    "way 62 (instructions that never say why)"
+   ],
+   "context": "The charcoal/zeolite choice in the guide's gut-toxin tools. My B162 said medicines bind to charcoal too, after the first sentence said drugs bind to it.",
+   "before": "Medicines bind to charcoal too, so I'd think twice before giving it to someone who depends on one, and I'd tell any medics who come that charcoal was taken.",
+   "before_check": "https://www.pangram.com/history/59c19d50-b3d3-460f-a80b-763e47ce0e32",
+   "before_result": "Human, High 65, Medium 31 (the section)",
+   "after": "I don't treat charcoal and zeolite as interchangeable, because drugs bind to activated charcoal as well as gut toxins, so it can flatten or reduce a trip (and if medics come, it can bind to whatever they give by mouth also).",
+   "after_check": "https://www.pangram.com/history/d9b6600b-aeb2-4b56-b942-fc7e8b14ec27",
+   "after_result": "Human, High 76 in one window (the section, his)",
+   "findings": "Six rewordings that kept the repeat read Medium, Low or AI (h129a to h129c); folding it into the sentences it qualifies moved the Medium. Only cutting the repeat cleared it.",
+   "minimal_pairs": [],
+   "replays": [],
+   "lint": "tells_lint.py has no flag for a point said twice in a section",
+   "closes_when": "a check of a section's sentences against its earlier points flags B162 before any rewording",
+   "status": "open"
   }
  ]
 }

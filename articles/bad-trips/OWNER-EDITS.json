@@ -1693,11 +1693,11 @@
   {
    "id": "r45-touch-his",
    "status": "applied",
-   "what": "Touch, Consent, and Compassion, his two paragraphs (round 45, TEACH-TOUCH; his check 39cd2ecf, Human High 149): \"respectful touch\", holding down said as what it does, \"If they did permit touch, ...\"",
+   "what": "Touch, Consent, and Compassion, his two paragraphs (round 45, TEACH-TOUCH; his check 39cd2ecf, Human High 149): \"respectful touch\", holding down said as what it does, \"If they did permit touch, ...\"; round 81 (card TOUCH, approved 2026-12-09 12:43 UTC) added \"Even\" and joined the hug sentence to the next, see t130-touch",
    "joel": "2026-11-20 18:14 UTC: \"adding \"respectful\" ... made the request clearer ... explained hold them down better, that lfipped it all human ... i fixed the lead-in, now it's all high conf\"",
    "applied_by": "review/r45/ANSWERS-R45-20261120-1820.json (exported 2026-11-20 18:20:10 UTC), put in by review/r45/apply_r45.py",
    "must_contain_exact": [
-    "Ask before you touch someone who's tripping, even to put your hand on their heart: **\"Would respectful touch help, or would you rather have space?\"** A hug can be too much when they're already overwhelmed. And if you hold them in a way that prevents their movement, they might feel attacked and fight you. If they'd rather have space, sit about six feet away and only talk if they want to.",
+    "Ask before you touch someone who's tripping, even to put your hand on their heart: **\"Would respectful touch help, or would you rather have space?\"** Even a hug can be too much when they're already overwhelmed, and if you hold them in a way that prevents their movement, they might feel attacked and fight you. If they'd rather have space, sit about six feet away and only talk if they want to.",
     "If they did permit touch, stop as soon as they say stop. Pulling away or freezing means stop too, since they might be too overwhelmed to tell you to stop. Ask again whenever you can't tell what they want. Be honest with yourself about why you want to touch them, and hold off if it's mostly to calm yourself down. Never touch them in a sexual way, even if they ask you to."
    ]
   },
@@ -2142,14 +2142,14 @@
   {
    "id": "r61-answers",
    "status": "applied",
-   "what": "his round-61 answers: TEACH-B155 his version of B155, whole (his checks: Human High 65 by itself, 00eb45f1; Human High 133 with B158, 54b91410); CHARCOAL-WORDS \"a\", Activated Charcoal as it read Human High 94 (ae42aae9) and his rule for lines whose only warning word is no caution (FIDELITY-KEYS-R61.json, not_cautions); FROM-POST read as (a): the 5g line stays out, and the rubbing is with zeolite mixed in water (review/r61/RESULTS-R61.md)",
+   "what": "his round-61 answers: TEACH-B155 his version of B155, whole (his checks: Human High 65 by itself, 00eb45f1; Human High 133 with B158, 54b91410); CHARCOAL-WORDS \"a\", Activated Charcoal as it read Human High 94 (ae42aae9) and his rule for lines whose only warning word is no caution (FIDELITY-KEYS-R61.json, not_cautions); FROM-POST read as (a): the 5g line stays out, and the rubbing is with zeolite mixed in water (review/r61/RESULTS-R61.md); his Activated Charcoal of 2026-12-09 13:03 replaced the section, see t130-charcoal-his",
    "joel": "2026-11-27 15:34 UTC: his round-61 export (articles/bad-trips/review/r61/ANSWERS-R61-20261127-1534.json)",
    "applied_by": "humanize/h79-20261126/apply_h79.py charcoal; review/r61/apply_r61.py",
    "must_contain_exact": [
     "In my experiments, zeolite must have its pores cleaned correctly, or else it's useless.",
     "I use powdered zeolite rather than nano-liquid zeolite, because there's almost nothing in that liquid, and it's generally not cleaned either.",
     "Only one brand of zeolite I tried actually worked without needing to be ozonated, although that brand didn't have the best lab results for metals.",
-    "I don't treat charcoal and zeolite as interchangeable, because drugs bind to activated charcoal as well as gut toxins, so it can flatten or reduce a trip."
+    "I don't treat charcoal and zeolite as interchangeable, because drugs bind to activated charcoal as well as gut toxins, so it can flatten or reduce a trip (and if medics come, it can bind to whatever they give by mouth also)."
    ],
    "must_not_contain": [
     "If the zeolite dose at 5g",
@@ -3104,6 +3104,51 @@
    ],
    "must_not_contain": [
     "And even though every difficult experience can be a learning or healing opportunity, it still makes sense to first reduce the trauma the trip itself is causing, so we can address what was already there underneath."
+   ]
+  },
+  {
+   "id": "t130-touch",
+   "status": "applied",
+   "what": "His Ask Before You Touch: \"Even a hug can be too much when they're already overwhelmed, and if you hold them\" (round 81, card TOUCH, approved); High 154 in one window (https://www.pangram.com/history/50468593-b683-476b-8292-bd89503cb2e4)",
+   "joel": "2026-12-09 13:03 local, his message with round 81's export (review/r81/ANSWERS-R81-20261209-1303.json): TOUCH approved",
+   "applied_by": "humanize/h91-20261201/apply_h130.py",
+   "must_contain_exact": [
+    "Even a hug can be too much when they're already overwhelmed, and if you hold them"
+   ]
+  },
+  {
+   "id": "t130-charcoal-his",
+   "status": "applied",
+   "what": "His Activated Charcoal as he checked it (Human High 76 in one window: https://www.pangram.com/history/d9b6600b-aeb2-4b56-b942-fc7e8b14ec27); my B162 cut by him (\"it was redundant\"); the link on \"zeolite\" kept",
+   "joel": "2026-12-09 13:03 local, his message: \"i fixed the charcoal section it was redundant that's why it was not high conf\"",
+   "applied_by": "humanize/h91-20261201/apply_h130.py",
+   "must_contain_exact": [
+    "I don't treat charcoal and zeolite as interchangeable, because drugs bind to activated charcoal as well as gut toxins, so it can flatten or reduce a trip (and if medics come, it can bind to whatever they give by mouth also).",
+    "So if the trip is too intense and the gut feels toxic, I give charcoal. If they don't want to reduce the trip, but just fix the gut, I give"
+   ],
+   "must_not_contain": [
+    "Medicines bind to charcoal too, so I'd think twice"
+   ]
+  },
+  {
+   "id": "t130-binder",
+   "status": "applied",
+   "what": "New section Microsomal Toxin Binder from his message, his words nearly whole (High 67: https://www.pangram.com/history/a3dc0223-7bbb-4537-af4e-4a5aec9aa544); on round 82's page to say if anything is off",
+   "joel": "2026-12-09 13:03 local, his message: \"i want to tell people for sure about the Global Healing brand Microsomal Toxin Binder ... smelling it and eating it both feel amazing for the brain (altho it doesn't help the gut)\"",
+   "applied_by": "humanize/h91-20261201/apply_h130.py",
+   "must_contain_exact": [
+    "I'm not sure if it's the woo-woo gold in there or what, but smelling it and eating it both feel amazing for the brain, although it doesn't help the gut."
+   ]
+  },
+  {
+   "id": "t130-next",
+   "status": "applied",
+   "what": "New section The Next Things I'm Trying before the appendix, from his message (High 108: https://www.pangram.com/history/5d0d6320-be06-4232-a076-81424d265abc); on round 82's page to say if anything is off",
+   "joel": "2026-12-09 13:03 local, his message: \"maybe just put a section at the bottom for 'the next things I'm trying'\"",
+   "applied_by": "humanize/h91-20261201/apply_h130.py",
+   "must_contain_exact": [
+    "# The Next Things I'm Trying",
+    "Modified citrus pectin works for the gut, but it doesn't seem to reduce the toxins in the brain from the gut"
    ]
   }
  ]
