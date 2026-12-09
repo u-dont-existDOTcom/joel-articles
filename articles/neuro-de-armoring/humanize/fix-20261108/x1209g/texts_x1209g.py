@@ -182,3 +182,31 @@ def strip_image(t, n):
 
 S09P = ('Side effects / stop signs: The most dangerous', "If you're in Crisis Mode, on Strategy A")
 S12P = ('Tabernanthe elliptica', 'Use L-Serine for daily maintenance')
+
+
+# --- checks-1209ah: at part scale the Lagging opening reads High as it stands (B0, 1f6a479c: inside a High window of 575),
+# so its Low window was the part's edge: no change (LAG1, LAG2, LAG3 each made it worse or no better). STR1 reads one High
+# window over s09 into Part 3 (S09P, 9cf8a358); DSR1 one High window of 920 over s12 (S12P, 3dbec166). COL2 lifts the
+# Color-Path lines from AI to Human (B2, aab96a66) with Medium 16 ("Nobody has tested it in a lab, but it works on the same
+# idea as Tetris."), Medium 30 (How to play's first sentence), Medium 55 (the connect and rotate lines), Low 19 (the
+# minutes). COL3, from COL2: the untested caveat tied to what follows from it ("so we're going on the idea behind
+# Tetris", way 36: no hedge standing alone); How to play opens on the reader's urge to start at once (way 14) and answers
+# it with the lab's timing (James 2015: Tetris began after a 10-minute filler task and ran 12 minutes, the APS release
+# and the MRC CBU blog), the minutes joined to that reason; the short connect line joined to the line before it (way 18);
+# the rotate step ends on why it's there.
+COL3A = ('Tetris works, but you won\'t always have it with you when a flashback hits, and that\'s what the "Color-Path '
+         'Connect" game is for. It hasn\'t been tested in a lab the way Tetris has, so we\'re going on the idea behind '
+         'Tetris: you map out the room around you in 3D in your head, and while your visual memory is busy doing that, it '
+         'can\'t put as much into "saving" the flashback\'s pictures. You might think counting or a word game would do the '
+         'same job, since you can play those anywhere too, but they don\'t keep your visual memory busy, and in the lab, '
+         'people who played a verbal quiz game after watching a trauma film ended up with more flashbacks '
+         '([Holmes, et al, 2010](https://pubmed.ncbi.nlm.nih.gov/21085661/)).')
+COL3B = ('How to play: It\'s tempting to start the moment the flashback ends, but get your heart rate back down first '
+         '([Scenario A](https://ibogaqueen.substack.com/i/181671197/scenario-a-the-glutamate-storm)\'s Step 1), because '
+         'the game takes concentration, and a racing heart means your reasoning brain is offline. You won\'t miss the '
+         'window by waiting, since in the lab, people started Tetris 10 minutes after the reminder and then played for '
+         '12, so give the game 10–20 minutes. Pick a color, say blue, find every blue thing in the room, and connect them '
+         'in your head with a line, going from left to right. Once you\'ve found them all, imagine the whole set rotating, '
+         'or picture each one changing shape ("That blue chair is now a blue cube"). That\'s the part most like Tetris, '
+         'which has you turning shapes around the whole time.')
+FIXES.update({'COL3': [(COL1_OLD, COL3A), (COL2_OLD, COL3B)], 'COL4': [(COL1_OLD, COL2A), (COL2_OLD, COL3B)]})

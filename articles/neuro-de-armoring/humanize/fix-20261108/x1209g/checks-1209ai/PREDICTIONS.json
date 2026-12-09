@@ -1,0 +1,24 @@
+[
+ {
+  "key": "C3",
+  "name": "COL3 (both paragraphs) at part scale",
+  "lineage": "neuro-de-armoring/X1209G-BIG-COL3",
+  "scope": "section",
+  "words": 990,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "the four windows B2 left, each fixed for the reader",
+  "sha256": "721495e82eaa72c7397bff583cc3de9b922aa9bcd40499533440e1ff4f0566e4"
+ },
+ {
+  "key": "C4",
+  "name": "COL2's first paragraph with COL3's How to play",
+  "lineage": "neuro-de-armoring/X1209G-BIG-COL4",
+  "scope": "section",
+  "words": 987,
+  "call": "Human",
+  "chance": 0.55,
+  "why": "minimal pair with C3: what the How to play rewrite does alone",
+  "sha256": "3c2a446693cf2ab38a09a071ddca3fd27eec60057827a2c2891fdde481203e15"
+ }
+]
