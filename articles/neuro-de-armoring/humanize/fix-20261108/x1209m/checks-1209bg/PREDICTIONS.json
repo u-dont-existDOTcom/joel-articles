@@ -1,0 +1,24 @@
+[
+ {
+  "key": "M1",
+  "name": "Strategy B with his keto observation, by itself",
+  "lineage": "neuro-de-armoring/X1209M-SB",
+  "scope": "paragraph",
+  "words": 202,
+  "call": "Human",
+  "chance": 0.65,
+  "why": "the new lines are his own words ('think much clearer, but in a less generous way', 'calling people out on their BS', 'a bit like opiates'); Strategy B by itself read one High window unchanged (eb7e975a)",
+  "sha256": "d4d434204c72c92abf0c9a7b25deb5ab6dd22ae08b81aca4c4d8bfb12610f8a2"
+ },
+ {
+  "key": "M2",
+  "name": "the Fixing ATP Signaling section with it",
+  "lineage": "neuro-de-armoring/X1209M-ATP",
+  "scope": "section",
+  "words": 506,
+  "call": "Human",
+  "chance": 0.6,
+  "why": "the section read one High window of 464 before (36ca840b)",
+  "sha256": "07321a24a4fdb00f71a93c50d2dd25df2d3c86cab6758baddebff6dbd695afea"
+ }
+]

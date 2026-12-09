@@ -1,0 +1,41 @@
+{
+ "about": "Each turn's mailbox check (tools/humanization/lane_mailbox.py; AGENTS.md, \"Suggested fixes from other projects\"). Newest last.",
+ "places": {
+  "uda-lane": "this repository's lane in universal-dev-architecture (suggested-fixes/joel-articles/), against docs/suggested-fixes-ledger.md",
+  "repo": "new issues and pull requests here, and new comments and reviews on any of them, replies on our own included",
+  "notes": "edits others made to the lane's handoff notes and owner questions pages since its last turn",
+  "runtime": "the messages the session's runtime queued for it"
+ },
+ "checks": [
+  {
+   "turn": "2026-12-09T20:35Z",
+   "lines_of_work": [
+    "neuro de-armoring x1209m"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "6 items in suggested-fixes/joel-articles, all already in docs/suggested-fixes-ledger.md; nothing new"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "since 19:25 UTC: this lane's #751 to #759 merged; no new issues, comments or reviews for this lane"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "main: no edits by others to the neuro handoff or questions page"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "his message of 20:35 UTC: 'yes to both' (his keto observation into Strategy B and into the keto table's Social Friction row); no other queued messages"
+    }
+   ],
+   "items": [],
+   "recorded_utc": "2026-12-09T20:36Z"
+  }
+ ]
+}
