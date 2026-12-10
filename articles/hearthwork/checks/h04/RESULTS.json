@@ -1,0 +1,26 @@
+{
+ "hw-B004-t12": [
+  "Human Written",
+  0,
+  84,
+  "Human, High, 22; Human, Low, 38; Human, Medium, 24",
+  "/699c7bfe-25f6-4343-a1e5-fda8dbc71174",
+  "Human"
+ ],
+ "hw-B004-t11": [
+  "AI Detected",
+  0.74,
+  82,
+  "Human, Low, 22; AI-Generated, High, 36; AI-Generated, Low, 24",
+  "/19086fe1-99a8-4f62-a7af-1e32b7337eef",
+  "AI"
+ ],
+ "hw-B004-t10": [
+  "Human Written",
+  0,
+  89,
+  "Human, High, 89",
+  "/fda2005d-143e-4483-be37-265b86e81016",
+  "Human"
+ ]
+}

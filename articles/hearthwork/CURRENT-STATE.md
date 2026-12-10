@@ -13,11 +13,14 @@ Humanize "Hearthwork is the Path to Global Healing" and bring it in line with th
 
 ## Current checkpoint
 
-Lane registered; baseline batch of the live text built (`checks/base/TEXTS-BATCH.json`, 24 section checks).
+2026-12-10 14:05 UTC: baseline done (all AI but the opening note); guide catch-up in the working text; B004-B006 humanized at Human High; B007 on teaching card T1 after nine AI wordings. Marking page `review/REVIEW-20261210.html` (cards also in `review/REVIEW-20261210.md`).
 
 ## Completed
 
 - Source saved and converted; lane registered in `articles/INDEX.json` and `ARTICLE-META-MAP.md`.
+- Baseline: `checks/base/RESULTS.json`.
+- Guide catch-up: `ALIGNED.md`, `ALIGNMENT-20261210.md` (27 changes, 1 move).
+- Working text: `HUMANIZED-SO-FAR.md` (catch-up without forgiveness, plus B004-B006 humanized); results in `checks/RESULTS-20261210.md`.
 
 ## Evidence / artifacts
 
@@ -26,9 +29,9 @@ Lane registered; baseline batch of the live text built (`checks/base/TEXTS-BATCH
 
 ## Remaining
 
-1. Baseline results into the ledger; list the AI and below-High windows.
-2. Guide catch-up (`ALIGNED.md`, `work/align_20261210.py`, reasons in `ALIGNMENT-20261210.md`).
-3. Humanize paragraph by paragraph, each checked by itself; the one or two paragraphs he could teach the most from go to him on the marking page.
+1. His answers on cards T1, C1, C2, C3; then B007 from his fix, and the rest of the article paragraph by paragraph from B008 (each checked alone), the way his fix shows.
+2. A KEEP-AS-IS list (his coinages pl/ork and clienting, the "MAPS-trained dark empaths" and "icing on the cake" jokes, "That's us.").
+3. The sidebar headings pass, and the contradictions check, before anything goes in the post.
 
 ## Blockers / unresolved
 
@@ -36,4 +39,4 @@ Lane registered; baseline batch of the live text built (`checks/base/TEXTS-BATCH
 
 ## Next safe action
 
-Run the baseline batch in the Pangram web app and record its results.
+Read his answers on the 2026-12-10 marking page; meanwhile humanize B008 onward in the same way.
