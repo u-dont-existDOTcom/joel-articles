@@ -780,6 +780,26 @@ that still reads the first way.
    given only its name, a list that puts what the reader treats beside what they stop for, a vague source ("In practice")
    where the source is known, and a benefit said as a hope where the reader can use it as a check.
 
+68. **A list of options that all fail, rebuilt as scenes or jokes, where his fix kept the frame.** The Hearthwork post's
+   "Most of us respond in one of three ways. We people-please, stay available, get exhausted, and begin resenting the
+   person. ..." (2026-12-10): nine wordings of mine read AI, every one rebuilt away from the original (an If opener, a
+   question, one joined run, three small scenes like "you want to throw it in a lake", no verdict line); the best was
+   AI Medium 60 (https://www.pangram.com/history/12a51f97-7fae-4c66-918b-f4f0f06b7626). His fix (Human High 74 in one
+   window, https://www.pangram.com/history/d75922df-13ec-45b3-a2b6-26db1fba7865) kept the original's frame and its
+   verdict line, and changed how each item is said: "Most of us respond to this role of therapist-by-default either by
+   people-pleasing (which causes exhaustion and eventually resentment), or by becoming colder/more distant, maybe
+   responding a day later instead of immediately. Or we straight up refuse to play the role for our friend and then we
+   feel guilty about that and then we client about that to another friend. None of these is a real winning strategy for
+   either party." The consequence goes in a bracket on its item, not a clause of its own; the vague item gets one small,
+   real behaviour ("responding a day later instead of immediately"), not an image; the last item runs on with "and then
+   ... and then" to a turn that uses the article's own word ("we client about that to another friend"); and the frame
+   names what is being responded to ("this role of therapist-by-default"), not how many ways there are; the verdict is a
+   plain idiom ("a real winning strategy"). Tested blind the same day: a fresh writer given this way without his text
+   kept "in one of three ways:", a clever example and a contrived turn, and read AI Medium
+   (articles/hearthwork/checks/replay-20261210/RESULTS.md). Mark a list paragraph whose rewrite traded the
+   original's frame for scenes, jokes or a new form, and an item whose example is an image where a small real act would
+   do.
+
 When the text is a rewrite of another, also mark every detail, reason or line it adds that the text it rewrites and its
 section don't already hold (lesson romance-2026-11-22f: a blind rewrite added "my month with a bad knee", a month he never
 gave; his rule: "don't confabulate things about my life").

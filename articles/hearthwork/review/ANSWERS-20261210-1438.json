@@ -1,0 +1,101 @@
+{
+ "format": "joel-suggestion-review-answers-v1",
+ "review_id": "hearthwork-20261210",
+ "title": "Hearthwork: the first teaching card and the guide catch-up",
+ "git_file": "articles/hearthwork/review/REVIEW-20261210.html",
+ "article": {
+  "file": "articles/hearthwork/HUMANIZED-SO-FAR.md",
+  "sha256": "602063cebc194c8f885b2d5550e1cc4ceb90df7a850ece440f9db2f794a6d2e4"
+ },
+ "built": "2026-12-10",
+ "generator": "suggestion_review.py 1.18 (2026-12-08)",
+ "exported_at": "2026-12-10T14:38:10.786Z",
+ "counts": {
+  "approved": 3,
+  "rejected": 0,
+  "revise": 1,
+  "pending": 0
+ },
+ "items": [
+  {
+   "id": "T1",
+   "type": "teach",
+   "title": "The three usual responses",
+   "where": "When somebody quietly turns you into their therapist, P4",
+   "advice": "edit",
+   "status": "revise",
+   "your_version": "Most of us respond to this role of therapist-by-default either by people-pleasing (which causes exhaustion and eventually resentment), or by becoming colder/more distant, maybe responding a day later instead of immediately. Or we straight up refuse to play the role for our friend and then we feel guilty about that and then we client about that to another friend. None of these is a real winning strategy for either party.",
+   "comment": "https://www.pangram.com/history/d75922df-13ec-45b3-a2b6-26db1fba7865?ucc=fTJznbxsT1N&utm_source=pangram_share&utm_medium=copy_link",
+   "my_version": "Most of us respond in one of three ways. We people-please, stay available, get exhausted, and begin resenting the person. We become colder so fewer people come near us. Or we refuse once and feel guilty for the next three weeks. None of these responses gives either person what they actually wanted.",
+   "before": "Most of us respond in one of three ways. We people-please, stay available, get exhausted, and begin resenting the person. We become colder so fewer people come near us. Or we refuse once and feel guilty for the next three weeks. None of these responses gives either person what they actually wanted.",
+   "history": [
+    {
+     "from": "pending",
+     "to": "revise",
+     "at": "2026-12-10T14:36:52.501Z"
+    }
+   ],
+   "updated": "2026-12-10T14:36:58.405Z"
+  },
+  {
+   "id": "C1",
+   "type": "guide",
+   "title": "Borrowing the love, as the guide says",
+   "where": "On possession and unbound entities, P3",
+   "advice": "approve",
+   "status": "approved",
+   "your_version": "",
+   "comment": "",
+   "my_version": "The difficulty is that most people cannot reach genuine love in that state. They can say loving words, perform a technique, or imagine sending light. The entity is operating deeper than the performance. To love powerfully outward, you first need some real love for your own inner child, even if at first you borrow it from God, or whatever loving presence fits your tradition, and send it down to your frightened little one. Reparenting builds the capacity to love in a form real enough to dissolve hostile energy.",
+   "before": "The difficulty is that most people cannot reach genuine love in that state. They can say loving words, perform a technique, or imagine sending light. The entity is operating deeper than the performance. To love powerfully outward, you have to first have developed deep love for your own inner child. Reparenting builds the capacity to love in a form real enough to dissolve hostile energy.",
+   "history": [
+    {
+     "from": "pending",
+     "to": "approved",
+     "at": "2026-12-10T14:38:02.426Z"
+    }
+   ],
+   "updated": "2026-12-10T14:38:02.427Z"
+  },
+  {
+   "id": "C2",
+   "type": "guide",
+   "title": "Name RC before the heading uses it",
+   "where": "the heading \"What RC gave me—and what it left out\"",
+   "advice": "approve",
+   "status": "approved",
+   "your_version": "",
+   "comment": "",
+   "my_version": "What Re-evaluation Counseling gave me",
+   "before": "What RC gave me—and what it left out",
+   "history": [
+    {
+     "from": "pending",
+     "to": "approved",
+     "at": "2026-12-10T14:37:05.758Z"
+    }
+   ],
+   "updated": "2026-12-10T14:37:05.758Z"
+  },
+  {
+   "id": "C3",
+   "type": "guide",
+   "title": "Forgiveness, as the guide has it now",
+   "where": "A note on forgiveness, P1",
+   "advice": "approve",
+   "status": "approved",
+   "your_version": "",
+   "comment": "",
+   "my_version": "Healing eventually needs forgiveness, of the people who hurt your little one and of yourself, but it can’t be put on a schedule. Forced forgiveness gets you spiritual bypassing, an enlightened-looking act with the wound gone underground, and you don’t have to forgive first to get safe, set boundaries, or hold someone accountable. Resentment held indefinitely, though, keeps the wound active and your little one organized around it. Inquiry works better: *how did this harm-doer become someone who could do this? What was their inner child carrying? What wound was being passed through them when they hurt me?*\n\nUnderstanding does not erase responsibility. Boundaries remain. Legal and relational consequences remain. Keeping away from them for good can be right too, and you can still forgive them from over there. The person who caused harm is still accountable. The inquiry allows you to see that hurt people hurt people and that, given the totality of conditioning, their action was what their nature was going to produce. When that understanding lands deeply enough, the frame that made forgiveness feel like a betrayal of the wounded self dissolves. Forgiveness arrives without being commanded.\n\nPeople who cannot extend this understanding outward usually struggle to extend it inward. Self-forgiveness follows the same path, with four practical steps: **responsibility, remorse, rectify, release.** Own what you did (only what was really yours) and its impact. Let the violation of your own values register. Repair what can still be repaired and prevent repetition where possible. Then stop holding yourself hostage after the responsibility has been faced.",
+   "before": "Healing eventually requires forgiveness of the people who hurt the inner child and forgiveness of oneself. Anger held indefinitely keeps the wound active and begins organizing the person around it. Forced forgiveness creates spiritual bypassing. Inquiry works better: how did this harm-doer become someone who could do this? What was their inner child carrying? What wound was being passed through them when they hurt me?\n\nUnderstanding does not erase responsibility. Boundaries remain. Legal and relational consequences remain. The person who caused harm is still accountable. The inquiry allows you to see that hurt people hurt people and that, given the totality of conditioning, their action was what their nature was going to produce. When that understanding lands deeply enough, the frame that made forgiveness feel like a betrayal of the wounded self dissolves. Forgiveness arrives without being commanded.\n\nPeople who cannot extend this understanding outward usually struggle to extend it inward. Self-forgiveness follows the same path, with four practical steps: **responsibility, remorse, rectify, release.** Name what you did and its impact. Let the violation of your own values register. Repair what can still be repaired and prevent repetition where possible. Then stop holding yourself hostage after the responsibility has been faced.",
+   "history": [
+    {
+     "from": "pending",
+     "to": "approved",
+     "at": "2026-12-10T14:38:08.058Z"
+    }
+   ],
+   "updated": "2026-12-10T14:38:08.058Z"
+  }
+ ]
+}

@@ -21,13 +21,13 @@ People probably keep picking you because they can feel that you won’t fall apa
 I call this *clienting*, and the person doing it usually has no idea they’ve turned you into their counselor. So what’s the harm, if they needed to talk? Well, a friend would eventually ask how you’re doing, and a therapist gets an hour that ends, some training and a paycheck, which is what keeps both people in therapy clear on what they’re there for. With clienting you get nothing back and no end in sight, and the friendship can slowly sour, and it often doesn’t even help the person unloading very much, since there’s no agreed time for it, or anybody whose job it really is.
 
 <!-- B007 -->
-Most of us respond in one of three ways. We people-please, stay available, get exhausted, and begin resenting the person. We become colder so fewer people come near us. Or we refuse once and feel guilty for the next three weeks. None of these responses gives either person what they actually wanted.
+Most of us respond to this role of therapist-by-default either by people-pleasing (which causes exhaustion and eventually resentment), or by becoming colder/more distant, maybe responding a day later instead of immediately. Or we straight up refuse to play the role for our friend and then we feel guilty about that and then we client about that to another friend. None of these is a real winning strategy for either party.
 
 <!-- B008 -->
 ## Give the care an actual container
 
 <!-- B009 -->
-Now imagine that you and the person who keeps clienting on you agree to do this deliberately. You meet on a schedule, the roles are explicit, and each of you gets the same amount of time. Outside that hour, you’re friends again, and you can say no without wondering whether you’ve abandoned somebody in crisis. The care becomes mutual, and the listening usually gets better because both people know what the hour is for.
+Now imagine you both agree to do this on purpose, you and the person who keeps clienting on you. You’d set a time to meet (weekly works well), and split it evenly, with one person talking and the other listening and then switching. Then outside that hour you can just be friends again, and say no to a late-night call without wondering if you’ve abandoned somebody in crisis. Both of you get cared for that way, and the listening usually gets better, since you both know what the hour is for.
 
 <!-- B010 -->
 This is peer counseling. I’ve been calling my synthesis **Hearthwork**: the home fire, the slow gathering place, the warm center where people know one another across time. Hearth is older than therapy and older than the state. Most cultures have had some version of it. Hearthwork is my attempt to rebuild that capacity deliberately, using methods available now and without pretending we still live in the village that once supplied it automatically.
@@ -65,7 +65,7 @@ You can stop here if this is already enough. The rest of the essay makes the lon
 ---
 
 <!-- B021 -->
-# What RC gave me—and what it left out
+# What Re-evaluation Counseling gave me
 
 <!-- B022 -->
 I spent years as a young adult inside [Re-evaluation Counseling](http://rc.org/), one of the older peer-counseling traditions. It has been operating since the 1950s. Switching between client and counselor, giving equal time, offering attention without interpretation, and allowing the body’s natural discharge processes were the most important psychological methods I had encountered. RC taught me to listen. It gave me somewhere to put the weight of my own life. It cost nothing and depended on no professional. I am genuinely grateful for it.
@@ -222,7 +222,7 @@ A few years ago, a friend I’ll call H. went through something Western therapy 
 Exorcism-style resistance often makes these moments worse. Hostility meets hostility and feeds the same field from both sides. What I knew, and what I slowly guided H. toward over several hours, was that *love is the actual remedy*. Love is the highest power. Entities flee from it or transform inside it, no matter how overwhelming they seemed a moment earlier.
 
 <!-- B070 -->
-The difficulty is that most people cannot reach genuine love in that state. They can say loving words, perform a technique, or imagine sending light. The entity is operating deeper than the performance. *To love powerfully outward, you have to first have developed deep love for your own inner child.* Reparenting builds the capacity to love in a form real enough to dissolve hostile energy.
+The difficulty is that most people cannot reach genuine love in that state. They can say loving words, perform a technique, or imagine sending light. The entity is operating deeper than the performance. *To love powerfully outward, you first need some real love for your own inner child*, even if at first you borrow it from God, or whatever loving presence fits your tradition, and send it down to your frightened little one. Reparenting builds the capacity to love in a form real enough to dissolve hostile energy.
 
 <!-- B071 -->
 H. already had some self-love practice, so my redirection wasn’t entirely foreign. It still took hours because the foundation wasn’t fully developed. Somebody with no reparenting practice might understand the instruction perfectly and have no access to the state it requires.
@@ -261,13 +261,13 @@ Direct confrontation still matters under acute injustice. Long-term transformati
 ## A note on forgiveness
 
 <!-- B083 -->
-Healing eventually requires forgiveness of the people who hurt the inner child and forgiveness of oneself. Anger held indefinitely keeps the wound active and begins organizing the person around it. Forced forgiveness creates spiritual bypassing. Inquiry works better: *how did this harm-doer become someone who could do this? What was their inner child carrying? What wound was being passed through them when they hurt me?*
+Healing eventually needs forgiveness, of the people who hurt your little one and of yourself, but it can’t be put on a schedule. Forced forgiveness gets you spiritual bypassing, an enlightened-looking act with the wound gone underground, and you don’t have to forgive first to get safe, set boundaries, or hold someone accountable. Resentment held indefinitely, though, keeps the wound active and your little one organized around it. Inquiry works better: *how did this harm-doer become someone who could do this? What was their inner child carrying? What wound was being passed through them when they hurt me?*
 
 <!-- B084 -->
-Understanding does not erase responsibility. Boundaries remain. Legal and relational consequences remain. The person who caused harm is still accountable. The inquiry allows you to see that hurt people hurt people and that, given the totality of conditioning, their action was what their nature was going to produce. When that understanding lands deeply enough, the frame that made forgiveness feel like a betrayal of the wounded self dissolves. Forgiveness arrives without being commanded.
+Understanding does not erase responsibility. Boundaries remain. Legal and relational consequences remain. Keeping away from them for good can be right too, and you can still forgive them from over there. The person who caused harm is still accountable. The inquiry allows you to see that hurt people hurt people and that, given the totality of conditioning, their action was what their nature was going to produce. When that understanding lands deeply enough, the frame that made forgiveness feel like a betrayal of the wounded self dissolves. Forgiveness arrives without being commanded.
 
 <!-- B085 -->
-People who cannot extend this understanding outward usually struggle to extend it inward. Self-forgiveness follows the same path, with four practical steps: **responsibility, remorse, rectify, release.** Name what you did and its impact. Let the violation of your own values register. Repair what can still be repaired and prevent repetition where possible. Then stop holding yourself hostage after the responsibility has been faced.
+People who cannot extend this understanding outward usually struggle to extend it inward. Self-forgiveness follows the same path, with four practical steps: **responsibility, remorse, rectify, release.** Own what you did (only what was really yours) and its impact. Let the violation of your own values register. Repair what can still be repaired and prevent repetition where possible. Then stop holding yourself hostage after the responsibility has been faced.
 
 <!-- B086 -->
 Premature forgiveness is one trap. Permanent resentment is the other. Stay with the inquiry and let the seeing develop. When it truly lands, the forgiveness has already happened.
