@@ -794,7 +794,8 @@ that still reads the first way.
    real behaviour ("responding a day later instead of immediately"), not an image; the last item runs on with "and then
    ... and then" to a turn that uses the article's own word ("we client about that to another friend"); and the frame
    names what is being responded to ("this role of therapist-by-default"), not how many ways there are; the verdict is a
-   plain idiom ("a real winning strategy"). Tested blind the same day: a fresh writer given this way without his text
+   plain idiom ("a real winning strategy"). The bracket is what fit that one item; it is not a form for every paragraph
+   (Joel, 2026-12-10 14:49 UTC: "don't generalize that every paragraph should contain parentheticlas btw"). Tested blind the same day: a fresh writer given this way without his text
    kept "in one of three ways:", a clever example and a contrived turn, and read AI Medium
    (articles/hearthwork/checks/replay-20261210/RESULTS.md). Mark a list paragraph whose rewrite traded the
    original's frame for scenes, jokes or a new form, and an item whose example is an image where a small real act would

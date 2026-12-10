@@ -30,16 +30,16 @@ Most of us respond to this role of therapist-by-default either by people-pleasin
 Now imagine you both agree to do this on purpose, you and the person who keeps clienting on you. You’d set a time to meet (weekly works well), and split it evenly, with one person talking and the other listening and then switching. Then outside that hour you can just be friends again, and say no to a late-night call without wondering if you’ve abandoned somebody in crisis. Both of you get cared for that way, and the listening usually gets better, since you both know what the hour is for.
 
 <!-- B010 -->
-This is peer counseling. I’ve been calling my synthesis **Hearthwork**: the home fire, the slow gathering place, the warm center where people know one another across time. Hearth is older than therapy and older than the state. Most cultures have had some version of it. Hearthwork is my attempt to rebuild that capacity deliberately, using methods available now and without pretending we still live in the village that once supplied it automatically.
+What I’ve just described is peer counseling, and my own mix of it I’ve been calling **Hearthwork**, after the hearth, the fire at the center of a home where people gathered and got to know each other over years. People sat around fires like that long before there were therapists, or even governments, and most cultures have had their own version. Most of us don’t live in a village where that just happens anymore, so Hearthwork is my attempt to bring it back on purpose, using the methods we have now.
 
 <!-- B011 -->
-The basic premise is: Equal time. Attention without interpretation, advice, or fixing. You speak. I listen. Then we switch. Presence, Warmth, Discipline, Confidentiality. The pair meets regularly, often across years, and the client uses the time however serves them. What one person says while clienting doesn’t get used against them after the switch. It was heard in the client role; now the other person receives the same fresh attention.
+The basic premise is, peers take turns of equal length to privately listen to each other with respect and warm, positive regard. They don’t try to interpret what’s really going on, give advice, or fix the other person’s life in the session. The same pair keeps meeting, often for years, and the one in the client role can use their turn however they need, knowing that nothing they say will be used against them after they switch, when it’s their turn to give the other person the same fresh attention.
 
 <!-- B012 -->
 > PULLQUOTE: *It is the most powerful psychological tool I have ever encountered, and almost no one has heard of it.*
 
 <!-- B013 -->
-You can use this material at three different depths. Most readers won’t take up the full methodology, which is fine. Start where your life actually is.
+You don’t have to sign up for years of weekly sessions to get something out of this, though, since there are three ways in, depending on how much of it you want, and the first one doesn’t even need a partner.
 
 <!-- B014 -->
 ## Three ways into Hearthwork
