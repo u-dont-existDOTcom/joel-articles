@@ -11,6 +11,7 @@ This is the repository-wide visual index of registered articles, explicit interl
 <!-- article-id: neuro-de-armoring -->
 <!-- article-id: bad-trips -->
 <!-- article-id: healing-the-gut -->
+<!-- article-id: hearthwork -->
 
 ```mermaid
 flowchart LR
@@ -23,11 +24,13 @@ flowchart LR
     neuro["Neuro De-Armoring — working source master, humanization started"]
     badtrips["Bad Trips — working source master, dedup and humanization started"]
     gut["Healing the Gut — working source master, structure and humanization requested"]
+    hearthwork["Hearthwork — working source master, guide catch-up and humanization started"]
     innerchild -->|"built on: its changes carry over"| hypnosis
     somatic -->|"built on: its changes carry over"| hypnosis
+    innerchild -->|"built on: its changes carry over"| hearthwork
 ```
 
-An arrow means the post it points to is built on the other (`articles/BUILT-ON.json` holds the sections and when each was last brought in line): a change to the source goes into the post built on it, through that post's own humanization rules, or to Joel, in the same turn (`docs/FIXING-AN-ARTICLE.md`, section 1, item 6). His Hearthwork guide is built on the Inner Child guide too; it isn't registered here yet, so it has no box. His couples card game "Love, Honestly" is built on the Romance guide (Joel, 2026-11-24 16:23 UTC: "update it based on anything it's missing from the article"); it is an app in its own repository, not a post, so it has no box either, and its cards carry over by its own rule (his approval of each card, then a new version).
+An arrow means the post it points to is built on the other (`articles/BUILT-ON.json` holds the sections and when each was last brought in line): a change to the source goes into the post built on it, through that post's own humanization rules, or to Joel, in the same turn (`docs/FIXING-AN-ARTICLE.md`, section 1, item 6). His Hearthwork guide is built on the Inner Child guide too (registered 2026-12-10). His couples card game "Love, Honestly" is built on the Romance guide (Joel, 2026-11-24 16:23 UTC: "update it based on anything it's missing from the article"); it is an app in its own repository, not a post, so it has no box either, and its cards carry over by its own rule (his approval of each card, then a new version).
 
 Romance and Somatic Therapies are registered working articles. No direct cross-article edge between them is currently established. Add relationship edges only when a real and useful editorial relationship is confirmed; do not infer one from generic topic overlap.
 
@@ -45,3 +48,5 @@ Neuro De-Armoring is registered from his post as it stands on 2026-11-02 (`artic
 
 Bad Trips is registered from his post as it stands on 2026-11-03 (`articles/bad-trips/master.md`, the Markdown of the editor HTML he pasted, which the post matches block for block). It runs the same shared humanization rules, with the neuro de-armoring protocol's fidelity rule applied to its remedies and doses (`humanize/FIDELITY-KEYS.json`), and starts with a dedup pass on how its quick checklist and long guide split the work. Its published text links to his DMSO, humic acid, loveyhuasca, inner child, self-hypnosis, sleep and other guides; no Mermaid edge is drawn merely because of those links.
 Healing the Gut is registered from the Substack editor HTML Joel pasted on 2026-11-03 (`articles/healing-the-gut/master.html`). He asked for humanizing and for lining up its first part (his and his friends' research) with its book-based recipe. It runs the shared humanization rules plus protocol fidelity (`humanize/FIDELITY-KEYS.json`). It links to his detox, SIBO yogurt, ZHoly3O, H2O2 and sleep guides; no Mermaid edge is drawn merely because of those links.
+
+Hearthwork is registered from the Substack editor HTML Joel pasted on 2026-12-10 (`articles/hearthwork/master.html`). He asked for humanizing and for bringing it in line with the latest Inner Child guide; it is built on that guide (`articles/BUILT-ON.json`), so the edge is drawn. It runs the shared humanization rules.

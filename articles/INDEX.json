@@ -202437,6 +202437,88 @@
           "role": "humanization_working_record"
         }
       ]
+    },
+    {
+      "id": "hearthwork",
+      "title": "Hearthwork is the Path to Global Healing",
+      "status": "working",
+      "authority": {
+        "master": {
+          "path": "articles/hearthwork/master.html",
+          "sha256": "78d28c0ebfcc32c97ab531c0c82dc0c27166f58d9a5ef0d5b12da9a97b06d721"
+        },
+        "owner_locks": {
+          "path": "articles/hearthwork/OWNER-LOCKS.json",
+          "sha256": "204d3ebb8ccc42fc27d828ce310f443281210a572dd849413be0cd4ddb4d6d97"
+        },
+        "source_evidence": {
+          "path": "articles/hearthwork/SOURCE-EVIDENCE.json",
+          "sha256": "c7694930e018efc227723a0301385db9d3ebb02af77e12ce8287c7d984b814e1"
+        },
+        "unincorporated_ideas": {
+          "path": "articles/hearthwork/UNINCORPORATED-IDEAS.md",
+          "sha256": "f8fa1324ab7861165a2888d0cb4bfcc63a8f07a4fc06073bfd8e4b505abccfaa"
+        },
+        "current_state": {
+          "path": "articles/hearthwork/CURRENT-STATE.md",
+          "sha256": "050c4b5ddd4f957a33d704502a8173eb6eea25ff94cec5f1c1a6bf65c506b431"
+        }
+      },
+      "review": {
+        "citations": {
+          "path": "articles/hearthwork/CITATIONS.json",
+          "sha256": "ab42d1a12412520a82f499f153c51c9445717eab3f8fac019a438f9f2b944bd3",
+          "status": "pending"
+        },
+        "detector": {
+          "path": "articles/hearthwork/DETECTOR-EVIDENCE.json",
+          "sha256": "01ebfd179138c0eeff0e67be588141196bba553c4de106f6544389f0828e45ed",
+          "status": "recorded"
+        },
+        "editorial": {
+          "path": "articles/hearthwork/EDITORIAL-STATUS.json",
+          "sha256": "fc54ec2390816a1d5f75b79bc959c4bd354d5d6eb700941dc52a34f4ab2f04ce",
+          "status": "pending"
+        }
+      },
+      "publication_exports": [],
+      "additional_artifacts": [
+        {
+          "path": "articles/hearthwork/ARCHITECTURE.md",
+          "sha256": "1d604cd6ffbf0dc0cda0687d8842d78acbc0b32d89c0b3da745388e2f231557f",
+          "role": "architecture_map"
+        },
+        {
+          "path": "articles/hearthwork/answers/JOEL-20261210-0014.md",
+          "sha256": "1df60df293dd7782d5c3267b76c0c69eda67162a7b4daed2d6e46be918e16247",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/LEDGER.jsonl",
+          "sha256": "8dcc60e26ce4d51ce15c796204b303da18d8f323ef5b5ad96aefd91ab100a1d9",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/base/TEXTS-BATCH.json",
+          "sha256": "f56f663c578d8607dd43ec510413772653000d3982e0e14a8daf8d2faed0cb46",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/original.md",
+          "sha256": "0df860df293bbe05e5d74ba87c740eb10aff5ffd8c52208575c5db4d050e9396",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/work/make_batch.py",
+          "sha256": "16157f57bf03154a7faa9d2d95e1c227a406950fe0f9eba814f8e7c577c0e338",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/work/to_md.py",
+          "sha256": "9f2d3ebef034d7c6ee8d10976c0ab4b9a11cf35972d782ea6ab2d56f065c5094",
+          "role": "humanization_working_record"
+        }
+      ]
     }
   ]
 }
