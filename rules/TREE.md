@@ -1100,11 +1100,11 @@ Which things need Joel and which the editor settles itself.
 
 #### R-keep-working | A turn doesn't stop while there is work the editor can do
 - **Rule:** A turn doesn't end with work the editor could still do and nothing for Joel to act on. When tries are spent, he gets a card the same turn.
-- **Why:** Joel, 2026-11-14: "didn't understand why you gave me no cards and quit working tho"
-- **Checked by:** judgment; the push tool warns when a turn ends on open windows.
+- **Why:** Joel, 2026-11-14: "didn't understand why you gave me no cards and quit working tho" Joel, 2026-12-10 14:49 UTC, after the Hearthwork lane ended two turns on a pushed save and a paragraph that had just passed: "why do you keep stopping, don't stop until you need me"
+- **Checked by:** judgment; the push tool warns when a turn ends on open windows. A push, a "mid-turn save", or a paragraph that just read High is not a place to stop: the turn goes on to the next paragraph until he is needed (a card he must answer, a decision that is his, or a blocker only he can clear).
 - **Stages:** show
 - **Links:** goes with R-stuck-paragraph; goes with R-every-window-high
-- **Replaces:** lesson bad-trips-2026-11-14b; audit card C30 (kept part)
+- **Replaces:** lesson bad-trips-2026-11-14b; audit card C30 (kept part); lesson hearthwork-2026-12-10a
 - **Status:** active
 - **Record:** 2026-11-28, audit card C30, approved.
 
