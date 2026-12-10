@@ -13,7 +13,7 @@ Humanize "Hearthwork is the Path to Global Healing" and bring it in line with th
 
 ## Current checkpoint
 
-2026-12-10 14:45 UTC: his answers to the first page are in (`review/ANSWERS-20261210-1438.json`): his own B007 (Human High 74) replaces mine, and cards C1 (borrowing love), C2 (the RC heading) and C3 (forgiveness) are approved and in the working text. B004-B007 and B009 read Human High, each alone. His B007 fix is way 68 of `tools/humanization/his_fixes_brief.md`, replayed blind (`checks/replay-20261210/RESULTS.md`).
+2026-12-10 15:20 UTC: B004-B015 read Human High, each alone (B015 split into B015 and B015b; his B007; carried guide sentences in B011). B016 is teaching card T2 after six AI High wordings (`review/REVIEW-20261210b.*`). Cards C1-C3 are in.
 
 ## Completed
 
@@ -29,7 +29,7 @@ Humanize "Hearthwork is the Path to Global Healing" and bring it in line with th
 
 ## Remaining
 
-1. Humanize B010 onward (B010 the name Hearthwork, B011 the basic premise, B013 the three depths), each checked alone, his B007 way first.
+1. His answer on card T2 (B016); then B016 from his fix and on through B017-B020 and the rest, each checked alone.
 2. A KEEP-AS-IS list (his coinages pl/ork and clienting, the "MAPS-trained dark empaths" and "icing on the cake" jokes, "That's us.").
 3. The sidebar headings pass, and the contradictions check, before anything goes in the post.
 
@@ -39,4 +39,4 @@ Humanize "Hearthwork is the Path to Global Healing" and bring it in line with th
 
 ## Next safe action
 
-Humanize B010 ("This is peer counseling. I've been calling my synthesis Hearthwork ...") the way his B007 fix and B009 t5 show.
+Read his answer on T2; meanwhile B017 onward can go on in the same way.

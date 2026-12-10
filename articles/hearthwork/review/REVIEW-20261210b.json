@@ -1,0 +1,52 @@
+{
+ "format": "joel-suggestion-review-v1",
+ "review_id": "hearthwork-20261210b",
+ "title": "Hearthwork: teaching card T2",
+ "intro": [
+  "The whole working text: B004 to B015 read Human High, each checked alone (your B007 included), and card C1 to C3 are in. T2 is the next paragraph none of my wordings could pass."
+ ],
+ "git_file": "articles/hearthwork/review/REVIEW-20261210b.html",
+ "article": {
+  "file": "articles/hearthwork/HUMANIZED-SO-FAR.md",
+  "sha256": "8d0be6f220905af98846765095b9c1dfd832cdbbb68cd3ba4070a968a395edec"
+ },
+ "whole": {
+  "file": "articles/hearthwork/HUMANIZED-SO-FAR.md",
+  "sha256": "8d0be6f220905af98846765095b9c1dfd832cdbbb68cd3ba4070a968a395edec"
+ },
+ "built": "2026-12-10",
+ "links": {
+  "guide": "https://hearthwork.u-dont-exist.com",
+  "review": "https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/hearthwork/review/REVIEW-20261210b.md"
+ },
+ "types": {
+  "teach": {
+   "label": "Teach me",
+   "about": "a paragraph every try of mine read AI on"
+  }
+ },
+ "suggestions": [
+  {
+   "id": "T2",
+   "type": "teach",
+   "advice": "edit",
+   "keep_label": "leave it for now",
+   "whose": "he asked: \"don't stop until you need me\" (2026-12-10 14:49 UTC) and \"do as much as you can until you have important teaching examples for me to help you with\" (00:14 UTC); the words are a model's, in the post as it stands",
+   "title": "Reparenting as a personal practice",
+   "spans": [
+    {
+     "block": 18,
+     "start": 0,
+     "end": 538
+    }
+   ],
+   "reading": "AI High in the baseline ([hw-base-04](https://www.pangram.com/history/77a68ef3-986a-4c88-9549-38efef169dc3)).",
+   "tested": "My best try reads AI, High 90 ([t5](https://www.pangram.com/history/425313a4-995c-40ef-95fe-ceaf76532a6f)): “2. Reparenting as a personal practice. You might already be trying this one, sitting down to love your little one and hearing the inherited critic instead, or going blank, or feeling like a child playing house. That usually just means you need to borrow one piece of the adult role from somebody else for a while, until you can carry it yourself. What you’re building is a real relationship between your little one and a grown-up inside who stays, so nobody else has to be your missing parent forever.”",
+   "why": "Since your three-responses fix I've passed B009, B010, B011, B013 and B015 (split in two), each Human High alone. This one read AI High in all six forms, in the guide's own words (little one, the inherited critic, playing house): the original's order, an If opener, and the frame that carried B015 (“This one starts with something you're probably doing already...”): [t1](https://www.pangram.com/history/abd32838-e654-4e2a-b38c-8a5f8ae26f2f), [t2](https://www.pangram.com/history/f63d35bc-13d4-4253-b0e9-cd8fd62501ec), [t3](https://www.pangram.com/history/fdbb2ff9-e760-48a1-8525-d93b0c2cabe9), [t4](https://www.pangram.com/history/752d59cd-2127-47d3-8af0-860b44d7fea4), [t5](https://www.pangram.com/history/425313a4-995c-40ef-95fe-ceaf76532a6f), [t6](https://www.pangram.com/history/d3f65062-0fca-4360-924e-f924f027e350).",
+   "advice_note": "It's the paragraph that introduces reparenting to readers who haven't read the guide, so how you'd say it will carry to the many inner child paragraphs later (borrowed adulthood, the three jobs, the parent you inherited). Keep: the relationship between the little one and the adult as the deepest task; some can step in, others hear the critic, go blank or feel like they're pretending; borrowing one piece first; the aim of an inner adult who stays without someone else being the missing parent forever.",
+   "sense": "I read it in its section after the new B015: it follows, and nothing in it is unclear.",
+   "ask_because": "six wordings read AI High with no near miss, so this is the paragraph you could teach me the most from now",
+   "card_after": 18
+  }
+ ]
+}
