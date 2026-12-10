@@ -1,0 +1,26 @@
+{
+ "hw-B009-t6": [
+  "AI Generated",
+  1,
+  92,
+  "AI-Generated, High, 92",
+  "/ae8cf54f-3398-4f10-b6d9-22d13f779da2",
+  "AI"
+ ],
+ "hw-B009-t5": [
+  "Human Written",
+  0,
+  94,
+  "Human, High, 94",
+  "/aeefb6d5-934a-4d90-89b5-41e80445a23e",
+  "Human"
+ ],
+ "hw-B009-t4": [
+  "AI Detected",
+  0.82,
+  93,
+  "Human, Low, 18; AI-Generated, Low, 75",
+  "/86019a7e-52ad-4d2c-9488-2da4f62a7e88",
+  "Mixed"
+ ]
+}

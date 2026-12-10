@@ -1,5 +1,5 @@
 {
- "built": "2026-12-09 19:08 UTC",
+ "built": "2026-12-10 14:41 UTC",
  "source_sha256": "802335fcbb696d1b9b5beaf84781eebf33898f414ace53536759dbfae71ebc50",
  "stages": [
   {
@@ -2890,6 +2890,26 @@
        "anchor": "r-way-67--a-symptom-given-only-its-name-what-you-treat-listed-with-what-you-stop-for-a-benefit-said-as-a-hope"
       },
       {
+       "id": "R-way-68",
+       "title": "A list of options that all fail, rebuilt as scenes or jokes, where his fix kept the frame",
+       "fields": {
+        "Rule": "The Hearthwork post's \"Most of us respond in one of three ways. We people-please, stay available, get exhausted, and begin resenting the person. ...\" (2026-12-10): nine wordings of mine read AI, every one rebuilt away from the original (an If opener, a question, one joined run, three small scenes like \"you want to throw it in a lake\", no verdict line); the best was AI Medium 60 (https://www.pangram.com/history/12a51f97-7fae-4c66-918b-f4f0f06b7626).",
+        "Why": "From his fixes: the read against his fixes, way 68, with his words and examples there.",
+        "Checked by": "judgment: a fresh reader with the read against his fixes marks it before a check",
+        "Stages": "sense, humanize",
+        "Replaces": "tools/humanization/his_fixes_brief.md, way 68",
+        "Status": "active",
+        "Record": "way 68 of the read against his fixes (the full text, his words and examples: https://github.com/u-dont-existDOTcom/joel-articles/blob/main/tools/humanization/his_fixes_brief.md)"
+       },
+       "stages": [
+        "sense",
+        "humanize"
+       ],
+       "links": [],
+       "status": "active",
+       "anchor": "r-way-68--a-list-of-options-that-all-fail-rebuilt-as-scenes-or-jokes-where-his-fix-kept-the-frame"
+      },
+      {
        "id": "R-read-against-his-fixes",
        "title": "The editor reads its own text against his fixes",
        "fields": {
@@ -5472,7 +5492,7 @@
   }
  ],
  "counts": {
-  "B1": 117,
+  "B1": 118,
   "B2": 13,
   "B3": 28,
   "B4": 15,
