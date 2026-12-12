@@ -6,6 +6,7 @@
 Writes checks/<batch>/TEXTS-BATCH.json and RESULTS.json and records each in checks/LEDGER.jsonl.
 """
 import hashlib
+import re
 import json
 import os
 import subprocess
@@ -22,14 +23,23 @@ def run(args):
     return r.returncode, (out[-1] if out else "")
 
 
+def plain(t):
+    """The text as a reader sees it: markdown links to their words, emphasis marks dropped."""
+    t = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", t)
+    return re.sub(r"\*{1,2}([^*]+)\*{1,2}", r"\1", t)
+
+
 def predict(path):
     R = json.load(open(path, encoding="utf-8"))
+    for t in R["tries"]:
+        t["md"] = t["text"]
+        t["text"] = plain(t["text"])
     d = os.path.join(ROOT, "articles/hearthwork/checks", R["batch"])
     os.makedirs(d, exist_ok=True)
     items = []
     for t in R["tries"]:
         h = hashlib.sha256(t["text"].encode()).hexdigest()
-        items.append([t["key"], t["text"], h])
+        items.append([t["key"], t["text"], h] + ([t["md"]] if t["md"] != t["text"] else []))
         rc, last = run(["predict", LEDGER, "--lineage", t["lineage"], "--scope", "paragraph", "--sha", h,
                         "--words", str(len(t["text"].split())), "--call", t.get("call", "AI"),
                         "--chance", str(t.get("chance", 0.45 if t.get("call", "AI") == "AI" else 0.55)),

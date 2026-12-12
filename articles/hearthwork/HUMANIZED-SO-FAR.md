@@ -39,31 +39,37 @@ The basic premise is, peers take turns of equal length to privately listen to ea
 > PULLQUOTE: *It is the most powerful psychological tool I have ever encountered, and almost no one has heard of it.*
 
 <!-- B013 -->
-You don’t have to sign up for years of weekly sessions to get something out of this, though, since there are three ways in, depending on how much of it you want, and the first one doesn’t even need a partner.
+You don’t have to sign up for years of weekly sessions to get something out of this, though, since there are three steps toward it, depending on how much of it you want, and the first one doesn’t even need a partner.
 
 <!-- B014 -->
-## Three ways into Hearthwork
+## Three steps toward Hearthwork
 
 <!-- B015 -->
-*1. Literate friendship.* This one starts with something you’re probably doing already, which is staying to listen when a friend corners you with a crisis, however tired you are. That’s how you end up half-listening while you look for the exit, so it can be kinder to both of you to say, “I’d love to hold this with you. Can we make time tomorrow when I can be more present?” And when it’s more than a friendship can carry, like the same complaint going around for months, you can tell them about a therapist, a group or a healer who might help.
+*1. Honesty in friendship.* It's already rare these days in many modern cultures to have friends who actually care to listen to your problems. Even rarer is to have a friend who also cares enough about both of you to let you know that they can't handle giving the support you require at the moment. Instead of half-listening, tell your friend, “I’d love to hold this with you. Can we make time tomorrow when I can be more present?” And ask them also when they will have time to be present for you. If it feels like you're the one always giving without receiving their support, you can recommend them to a peer-counseling group instead, or to a professional therapist if they need that level of care.
 
 <!-- B015b -->
-For a lot of people that’s enough, since it makes you a more honest friend, and gives your friends room to be honest with you too. A good friend can even show you some of the care you missed as a kid, though friends don’t usually do it on purpose, week after week, handing it back to you a piece at a time until you can do it for yourself.
+This might sound harsh, but it actually teaches the clienting friend how to have proper honest boundaries themself, and not rely too much or non-reciprocally on one person. For a lot of people that’s enough, since it makes you a more honest friend, and gives your friends room to be honest with you too.
+
+<!-- B015c -->
+When friends can respect reciprocity, they may be able to engage in basic informal peer-counseling that provides each person with some of the care they may have missed as a kid. But the limit of this informal approach is that friends aren't generally available reliably week after week, and they don't generally have practice in handing the caring functions back to you a piece at a time until you can do it for yourself.
 
 <!-- B016 -->
-*2. Reparenting as a personal practice.* The deepest psychological task many adults face is building a real relationship between the wounded child inside and the adult who can finally care for that child. Some people can already occupy the adult position. Others hear only the inherited critic, go blank, or feel like the child pretending to be grown. They may need to borrow one adult function before they can carry it. The aim remains an internal adult who stays present without asking another person to become the missing parent forever.
+*2. Reparenting as a personal practice.* With Hearthwork (and just friendships in general) we are trying to act like caring and wise adults for each other. To make that work, we should have a good relationship with ourselves, as that is the relational energy that every other relationship we have starts from. The way I like to look at reparenting is imagining you are your own ideal parent(s), relating to your sweet, vulnerable inner child. This practice is especially helpful for people who feel overly impulsive, needy, or at the mercy of their "inner critic." Without this ideal inner parent developed, we will be seeking out others who can take care of us forever.
 
 <!-- B017 -->
-Reparenting needs deliberate practice, like journaling with each hand (your other, clumsier hand writes for your little one, and your usual hand answers as the grown-up), looking gently at childhood photos, a simple vow to your little one, and the body work in my [Somatic Therapies guide](http://somatic.u-dont-exist.com/). Self-compassion has to be something you actually do inside, rather than a pleasant concept. Some of it can be done alone. Some moves much better with a witness who can lend warmth or a boundary without taking over the parenting. I call the bridge *borrowed adulthood*: somebody does one part of the adult role with you or for you at first, while you feel what that’s like and watch how they do it. Then you try one small piece yourself while they still help with the rest, and over time more and more of it is yours. This is an author-developed synthesis of familiar practices, not a validated treatment sequence on its own. The [pairs manual](https://innerself.love/blog/hearthwork-peer-counseling-pairs-manual/) gives enough to begin.
+Developing that inner parent takes practice, like any other relationship. Some of the practices I like most are journaling with each hand (the clumsier hand writes for your little one, and your usual hand answers as the grown-up), looking gently at your childhood photos, and making a simple vow to your little one, plus the body work in my [Somatic Therapies guide](http://somatic.u-dont-exist.com/). Reparenting is basically what Schema Therapy does, too, and that’s a validated treatment that [did well in a big 2022 trial](https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2789694), though I think my version has some nuances that improve on it (more on that [in the guide](https://ibogaqueen.substack.com/p/inner-child-self-love-tips-and-guided#§schema-therapy)).
+
+<!-- B017b -->
+Some of this you can do alone, but some of it is a lot easier with another person who can lend you some warmth, or a boundary, without trying to be your parent. Sometimes somebody else may have to do one part of the adult role with you or for you first. You get to feel what that is like and watch how they do it. Maybe you copy one small thing you’ve seen them do, or imagine them there when they’re not, and try one piece yourself while they’re still helping with the rest. That’s what I mean by *borrowed adulthood*. You may still need help with almost all of it for a while, but over time there are more and more of those little parts you can do yourself. The [pairs manual](https://innerself.love/blog/hearthwork-peer-counseling-pairs-manual/) has enough to get started.
 
 <!-- B018 -->
-*3. Full Hearthwork.* Weekly pair counseling over time, then small circles, coordinators, and the rest of the methodology. This level is for people who want an enduring practice and a community around it, alongside their own repair.
+*3. Full Hearthwork.* If you want more than that, you can find a partner and meet every week, taking turns, for months or years. When there are a few pairs in one place, they can meet as a small circle, with a coordinator or two. That’s basically where the manuals come in. It takes more commitment than the first two, but you get a steady practice out of it, and a community, alongside your own healing.
 
 <!-- B019 -->
-Reparenting is the hinge in all three. Friendship can offer pieces of it. Therapy can sometimes guide it very well, but expensively, intermittently, and inside a relationship that ends when the appointment ends. Hearthwork makes reciprocal practice more available. *The relationship that most needs healing is the one between your adult self and your inner child. Other people can lend care, model a capacity, and help you practice it; the relationship becomes durable as that capacity returns to you.*
+So reparenting is in all three of these. Friends can give you pieces of it, and therapy can guide it very well, if you can afford it and only need it an hour a week, inside a relationship that stops when the session does. Hearthwork makes it more available, and both people give and get. *The relationship that most needs healing is the one between your adult self and your inner child.* Other people can lend a hand with it, but it’s you your little one needs to learn to trust.
 
 <!-- B020 -->
-You can stop here if this is already enough. The rest of the essay makes the longer argument: what therapy can’t replace, why community has to be rebuilt deliberately, what I kept from Re-evaluation Counseling, and what Hearthwork takes seriously that mainstream Western therapy generally does not. The manuals are free, one [for pairs](https://innerself.love/blog/hearthwork-peer-counseling-pairs-manual/) and one [for groups](https://innerself.love/blog/hearthwork-peer-counseling-manual-for-groups/).
+You can stop here if this is enough for you, and grab the free manuals, [one for pairs](https://innerself.love/blog/hearthwork-peer-counseling-pairs-manual/) and [one for groups](https://innerself.love/blog/hearthwork-peer-counseling-manual-for-groups/). If you want the longer argument, keep going. Next I’ll tell you about Re-evaluation Counseling, which taught me to listen, and what I think it was missing. After that it’s mostly about why therapy alone can’t give us back the village, and some things Hearthwork takes seriously that mainstream therapy usually doesn’t, like possession.
 
 ---
 
@@ -74,7 +80,7 @@ You can stop here if this is already enough. The rest of the essay makes the lon
 I spent years as a young adult inside [Re-evaluation Counseling](http://rc.org/), one of the older peer-counseling traditions. It has been operating since the 1950s. Switching between client and counselor, giving equal time, offering attention without interpretation, and allowing the body’s natural discharge processes were the most important psychological methods I had encountered. RC taught me to listen. It gave me somewhere to put the weight of my own life. It cost nothing and depended on no professional. I am genuinely grateful for it.
 
 <!-- B023 -->
-I’ve also come to think RC underdeveloped several things: somatic awareness and the body’s window of tolerance (how much feeling it can take in at once while you stay present), parts work and [inner child reparenting](http://innerchild.u-dont-exist.com/), and a clear account of what discharge is actually *for*. RC treats crying, trembling, and laughing as the main engine of healing. I’ve come to believe that discharge heals only when reparenting accompanies it. *Discharge without reparenting is the original wound repeating itself.*
+There are some things I think RC never developed enough, though. One is the body, including what’s called the window of tolerance, meaning how much feeling you can take in at once while staying present. Another is parts work and [inner child reparenting](http://innerchild.u-dont-exist.com/). And RC never really explained what discharge is *for*. In RC, crying, trembling and laughing are the main engine of healing. I’ve come to believe they only heal when there’s reparenting too, someone being the grown-up for the little one who’s crying. *Discharge without reparenting is the original wound repeating itself.*
 
 <!-- B024 -->
 When somebody remains identified with the inner child, the adult isn’t guiding a child through pain. The child is screaming alone again. When no adult function is accessible, the pair should lend steadiness before inviting a larger release: orient to the room, slow the pace, offer warmth and boundaries, and let the person choose one small step. The release can turn into existential despair, stories of being unworthy or unloved, and states the body can’t hold. A steady parent wouldn’t keep escalating a child into that place. The parent would allow the feeling, prevent the story from multiplying around it, and help the child return. Big releases without that frame can retraumatize. The same bodily process, held by an inner adult or a carefully borrowed adult function, can become integration. Hearthwork brings the parenting alongside the discharge so they reinforce one another.
@@ -360,12 +366,6 @@ There’s also a reason not to optimize for virality. Viral spread brings people
 
 <!-- B113 -->
 Share this with one person who might actually do it. Don’t post it widely. A carefully chosen invitation matters more than broadcasting it to everybody. Think of the person whose life might change if they had one protected hour each week to be heard.
-
-<!-- B114 -->
-## What the manuals cannot promise
-
-<!-- B115 -->
-Hearthwork is a synthesis. Its component methods have been refined for decades, and I assembled them while paying attention to where each tradition broke down. No manual can guarantee that a particular pair or group will succeed. Peer counseling depends on the people, the culture, the coordinator, and the moment in ways no protocol can fully control. Anyone starting with this material is testing it in their own context and owns what unfolds. The [pairs](https://innerself.love/blog/hearthwork-peer-counseling-pairs-manual/) and [groups](https://innerself.love/blog/hearthwork-peer-counseling-manual-for-groups/) manuals discuss this more fully.
 
 <!-- B116 -->
 ## Start with one person

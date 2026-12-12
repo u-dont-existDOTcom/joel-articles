@@ -801,6 +801,25 @@ that still reads the first way.
    original's frame for scenes, jokes or a new form, and an item whose example is an image where a small real act would
    do.
 
+69. **A paragraph that won't pass because it doesn't connect to what comes before or after.** The Hearthwork post's
+   "2. Reparenting as a personal practice. The deepest psychological task many adults face is building a real
+   relationship between the wounded child inside and the adult who can finally care for that child. ..." read AI High in
+   six wordings of mine (2026-12-10), all of them rewording that one paragraph. Joel: "i rewrote this one, because it was
+   not connecting well to what came before or after", and he rewrote the stretch around it too (Human High 270 and 114:
+   https://www.pangram.com/history/babe17ee-938e-4810-adc8-99efa596fe78,
+   https://www.pangram.com/history/90770668-7026-4de7-95a3-b1eddd82b034). His version opens on why the step matters to
+   what the article is doing ("With Hearthwork (and just friendships in general) we are trying to act like caring and
+   wise adults for each other. To make that work, we should have a good relationship with ourself"), says how he likes
+   to look at it ("The way I like to look at reparenting is imagining you are your own ideal parent(s)"), names who it
+   helps most ("especially helpful for people who feel overly impulsive, needy, or at the mercy of their 'inner
+   critic'"), and ends on what happens without it. In the step before, he answered the reader's objection ("This might
+   sound harsh, but it actually teaches the clienting friend how to have proper honest boundaries themself") and added
+   the reciprocal act a reader would miss ("And ask them also when they will have time to be present for you"). Mark a
+   paragraph that has read AI in several wordings when it doesn't say why it follows the one before or how it leads to
+   the next; the fix may be in the link, and in the paragraphs around it. The link is one claim about why the step
+   matters, not a recap of the step before: a blind writer given this way recapped ("like I said ..."), ran to twice his
+   length and read AI (articles/hearthwork/checks/replay-20261211/RESULTS.md).
+
 When the text is a rewrite of another, also mark every detail, reason or line it adds that the text it rewrites and its
 section don't already hold (lesson romance-2026-11-22f: a blind rewrite added "my month with a bad knee", a month he never
 gave; his rule: "don't confabulate things about my life").
