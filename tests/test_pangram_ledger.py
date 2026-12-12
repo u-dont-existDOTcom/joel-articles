@@ -588,6 +588,15 @@ class SenseGate(unittest.TestCase):
         self.assertEqual(L.short_sentences('Whatever comes out is welcome: one simple signal. Then you rest a while.'),
                          ['one simple signal.'])
 
+    def test_a_mechanical_metaphor_gets_a_note(self):
+        """Way 72 (Joel, 2026-12-12 20:04 UTC: "AI is always talking about holding, loading, bearing, weight ... A lot of
+        mechanical metaphors"): the words are candidates noted on a try of mine, not a refusal (lesson
+        hearthwork-2026-12-12b)."""
+        t, r = self.files('Modern society can no longer hold our inner lives. The village used to carry that weight for us.')
+        self.assertEqual(self.predict(t, r), 0, self.err)
+        self.assertIn('mechanical metaphor', self.out)
+        self.assertIn('"hold"', self.out)
+
     def test_his_text_and_a_text_as_it_stands_need_no_humanizing_pass(self):
         t, _ = self.files('Time the seizure from when it starts. Keep them on their side.')
         self.assertEqual(self.predict(t, extra=('--his', 'his own: the line he wrote into the guide, 2026-11-04'),

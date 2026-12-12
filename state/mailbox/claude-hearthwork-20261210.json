@@ -174,6 +174,45 @@
     }
    ],
    "recorded_utc": "2026-12-12T17:51Z"
+  },
+  {
+   "turn": "2026-12-12T20:04Z",
+   "lines_of_work": [
+    "hearthwork"
+   ],
+   "places": [
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "his answers to page 4 saved as articles/hearthwork/review/ANSWERS-20261212-2004.json (T5 and T6 revised, both Human High)"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "no edits by others to articles/hearthwork on origin/main since PR 771 (mine)"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "3 GitHub notifications on PR 771 (subscribed, checks done, merged); no others"
+    },
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "root AGENTS.md re-read this turn; suggested-fixes/joel-articles unchanged (5 items, all in the ledger)"
+    }
+   ],
+   "items": [
+    {
+     "item": "T5 revise",
+     "outcome": "his version applied to B027; way 72 (mechanical metaphors, soft if, listicle) added; ledger notes the metaphor words; blind replay AI"
+    },
+    {
+     "item": "T6 revise",
+     "outcome": "his version applied to B026; way 73 (overcompletion) added; blind replay Human, not all High"
+    }
+   ],
+   "recorded_utc": "2026-12-12T20:22Z"
   }
  ]
 }

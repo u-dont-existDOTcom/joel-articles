@@ -13,7 +13,19 @@ Humanize "Hearthwork is the Path to Global Healing" and bring it in line with th
 
 ## Current checkpoint
 
-2026-12-12 17:52 UTC: his T3 and T4 are in (B022 Human High 127; B024's first half Human High 95). B024's second half was split into B024b (Human High 87, built on his guide's 5-MeO-DMT lines) and B024c (five wordings AI, still the original). B025 reads Human High 83, built on his community article's line on authority. B023 reads Human, not yet High. B026 and B027 read AI in six wordings each and are on marking page 4 as teaching cards T5 (B027) and T6 (B026): `review/REVIEW-20261212b.*`, artifact https://claude.ai/artifact/NAzWTjgcnte9GZV9KhSgVE. B028's best read Human, Medium 36 and Low 28 (h47). Way 61 (no sentences of one to three words) is now refused at predict, and `work/round.py` passes each try's text to the ledger (lesson hearthwork-2026-12-12a).
+2026-12-12 20:22 UTC: his T5 and T6 are in (B027, Human High 101; B026, Human High 88). Since then:
+- B024b was re-read without its "can't hold" (Human High 87).
+- B028 reads Human High 70.
+- B032 (social media) reads Human High 59.
+- B033 is split; its first half, with his icing-on-the-cake joke, reads Human High 65.
+- B023 is improved but not yet High: Human, High 36 and 25, with Medium windows.
+
+These read AI:
+- B024c: eight wordings.
+- B030: five wordings.
+- B031, B033b, B035 and B036: two to four wordings each, some built on his community article's lines.
+
+B024c and B030 are on marking page 5 as teaching cards T8 and T7: `review/REVIEW-20261212c.*`, artifact https://claude.ai/artifact/BoUWHw2sqRaGtM9fWCJEs4. The ledger now notes mechanical metaphors on each try (way 72, lesson hearthwork-2026-12-12b).
 
 ## Completed
 
@@ -29,9 +41,10 @@ Humanize "Hearthwork is the Path to Global Healing" and bring it in line with th
 
 ## Remaining
 
-1. His answers on T5 and T6; then B024c, B028 and B023 to High, and the rest of the article from B029 on, each checked alone. Where his own published sentences exist on a point, build on them (that is what passed B024b and B025).
+1. His answers on T7 and T8. Then B031, B033b, B035 and B036, B023 to High, and the rest from B037 on, each checked alone.
 2. A KEEP-AS-IS list (his coinages pl/ork and clienting, the "MAPS-trained dark empaths" and "icing on the cake" jokes, "That's us.").
-3. The sidebar headings pass (the heading "When somebody quietly turns you into their therapist" has "quietly", which is on his avoid list) and the contradictions check, before anything goes in the post. The dedup: B027 and B031 both open with "Industrial modernity dissolved the places...".
+3. The sidebar headings pass (the heading "When somebody quietly turns you into their therapist" uses "quietly", which is on his avoid list) and the contradictions check, before anything goes in the post.
+4. Dedup: his B027 now says what B031's opening says, and my B031 tries leave that opening out.
 
 ## Blockers / unresolved
 

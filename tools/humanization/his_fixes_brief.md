@@ -850,6 +850,32 @@ that still reads the first way.
    it is about ("no adult is left" to do what?), a sentence that restates the one before, and a noun like "release" where
    the article's own verb and its doer fit.
 
+72. **Holding and carrying, a soft "if", and a list said as a list.** The Hearthwork post's thesis paragraph on RC ("My
+   question is more specific: can modern society, even at its best, hold psychological life at all? ...") read AI High in
+   six wordings of mine (2026-12-12). He made four checks (2026-12-12). He cut what said the same thing twice and wrote it
+   as he'd say it ("My question is, ...", "I know RC basically says yes", "But I'd argue that doesn't quite cut it,
+   because ..."): AI High 69 (https://www.pangram.com/history/47ec9109-7855-47bc-bdbc-20ad6de58997). He took out "hold
+   psychological life" for what he means ("align with our souls' desires"): AI Low 28, then AI High
+   (https://www.pangram.com/history/d58276e3-7b0d-4183-b500-41b95dbc6f2d); his words: "AI is always talking about holding,
+   loading, bearing, weight, which words have weight, which things are heavy, etc etc. A lot of mechanical metaphors."
+   He made the soft condition RC's plain claim ("if we heal the institutions we have" to "all we need to do is heal the
+   institutions we have"): Human for its first 32 words (https://www.pangram.com/history/eb1c9cfe-c372-45f5-8512-59ea9013239d).
+   Then he took the list apart ("like extended family, religious community, mutual-aid societies, and being known by the
+   same people for years"): two items in a clause ("separating us from our extended family and our religious/spiritual
+   community"), one as then and now ("We used to have mutual-aid societies where now we have insurance companies"), and the
+   last as what it means for us ("And the end result is we rarely get to have long-term relationship networks that make us
+   feel safe and seen"): Human High 101 (https://www.pangram.com/history/0685054e-ef13-4a72-b280-fe677c462c25). Mark
+   holding, carrying, bearing, loading, weight and heaviness used for meaning, importance or containing (the ledger notes
+   them); an "if" that softens what someone claims; and a list of four or more nouns after "like".
+
+73. **The last line that rounds it off.** The paragraph on RC's politics read AI in six wordings of mine (2026-12-12). He
+   cut the bracket of examples that the next sentence names again ("(racism, classism and the rest)"): still AI, Human
+   Medium only for its first 28 words (https://www.pangram.com/history/e5128f79-c1ec-458a-9d44-1f59d928ea86). Then he cut
+   the closing verdict ("Anyone who has encountered RC without feeling that political weight probably hasn't gone very far
+   inside it"): Human High 88 (https://www.pangram.com/history/9555918f-9f16-48e9-a74f-e800a8d5f4a0); his note: "removed
+   overcompletion". Mark a last sentence that sums up or rounds off what the paragraph has already shown, and examples
+   given twice; try the paragraph without them before rewording anything else.
+
 When the text is a rewrite of another, also mark every detail, reason or line it adds that the text it rewrites and its
 section don't already hold (lesson romance-2026-11-22f: a blind rewrite added "my month with a bad knee", a month he never
 gave; his rule: "don't confabulate things about my life").
