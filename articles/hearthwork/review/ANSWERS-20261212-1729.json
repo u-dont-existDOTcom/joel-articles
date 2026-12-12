@@ -1,0 +1,61 @@
+{
+ "format": "joel-suggestion-review-answers-v1",
+ "review_id": "hearthwork-20261212",
+ "title": "Hearthwork: teaching cards T3 and T4",
+ "git_file": "articles/hearthwork/review/REVIEW-20261212.html",
+ "article": {
+  "file": "articles/hearthwork/HUMANIZED-SO-FAR.md",
+  "sha256": "d919fd5992951a93a01b0aae164cf5e105e154ec7b67173e3b63e66f84bb6200"
+ },
+ "built": "2026-12-12",
+ "generator": "suggestion_review.py 1.18 (2026-12-08)",
+ "exported_at": "2026-12-12T17:29:31.164Z",
+ "counts": {
+  "approved": 0,
+  "rejected": 0,
+  "revise": 2,
+  "pending": 0
+ },
+ "items": [
+  {
+   "id": "T3",
+   "type": "teach",
+   "title": "What Re-evaluation Counseling gave me (first paragraph)",
+   "where": "What Re-evaluation Counseling gave me, P1",
+   "advice": "edit",
+   "status": "revise",
+   "your_version": "I spent years as a young adult in Re-evaluation Counseling, or RC, a global peer-counseling movement going since the 1950s. Although it has a large body of theory, the way it works in practice is simple. Two people take turns, with equal time, and the counselor listens without interpreting. The goal for the client is to \"discharge\" their emotions through crying, trembling, laughing, even yawning. Then they end with something about the present, as silly as “Today is Monday, my favorite day of the week!” It sounds like something we should have been taught to do in Kindergarten, but RC taught me to listen and to let someone hold space for me, without the need to pay a professional. I’m really grateful for it.",
+   "comment": "now human high conf: https://www.pangram.com/history/987106dc-57d0-47b3-a7ca-4dd592130de5?ucc=fTJznbxsT1N&utm_source=pangram_share&utm_medium=copy_link",
+   "my_version": "I spent years as a young adult inside Re-evaluation Counseling, one of the older peer-counseling traditions. It has been operating since the 1950s. Switching between client and counselor, giving equal time, offering attention without interpretation, and allowing the body’s natural discharge processes were the most important psychological methods I had encountered. RC taught me to listen. It gave me somewhere to put the weight of my own life. It cost nothing and depended on no professional. I am genuinely grateful for it.",
+   "before": "I spent years as a young adult inside Re-evaluation Counseling, one of the older peer-counseling traditions. It has been operating since the 1950s. Switching between client and counselor, giving equal time, offering attention without interpretation, and allowing the body’s natural discharge processes were the most important psychological methods I had encountered. RC taught me to listen. It gave me somewhere to put the weight of my own life. It cost nothing and depended on no professional. I am genuinely grateful for it.",
+   "history": [
+    {
+     "from": "pending",
+     "to": "revise",
+     "at": "2026-12-12T14:14:56.712Z"
+    }
+   ],
+   "updated": "2026-12-12T14:19:25.950Z"
+  },
+  {
+   "id": "T4",
+   "type": "teach",
+   "title": "When the person becomes the child (discharge without an adult)",
+   "where": "What Re-evaluation Counseling gave me, P3",
+   "advice": "edit",
+   "status": "revise",
+   "your_version": "Here’s what I mean by that. If someone gets so identified with their little one that no adult is left to lead their life, then the child is screaming alone again. So when the client can’t find any adult part in there at all, the counselor should lend them some steadiness (co-regulation) before inviting the client to discharge more. Slow things down, maybe by helping them notice the room they’re in (what color are the curtains?). Offer some warmth, and boundaries, while they decide on a small next step to take.",
+   "comment": "clarified and made some active voice, flipped human: https://www.pangram.com/history/fa735817-c39f-4997-87de-eea0bd03e71a?ucc=fTJznbxsT1N&utm_source=pangram_share&utm_medium=copy_link\nbetter: https://www.pangram.com/history/e9f29971-bffd-43f0-8642-ab61a96204e0?ucc=fTJznbxsT1N&utm_source=pangram_share&utm_medium=copy_link\n\nalready told you not to use 3 word sentences, fixed now all high conf human: https://www.pangram.com/history/9fef8670-aeb3-40b8-acf7-7d6e8814a6c2?ucc=fTJznbxsT1N&utm_source=pangram_share&utm_medium=copy_link\n",
+   "my_version": "When somebody remains identified with the inner child, the adult isn’t guiding a child through pain. The child is screaming alone again. When no adult function is accessible, the pair should lend steadiness before inviting a larger release: orient to the room, slow the pace, offer warmth and boundaries, and let the person choose one small step. The release can turn into existential despair, stories of being unworthy or unloved, and states the body can’t hold. A steady parent wouldn’t keep escalating a child into that place. The parent would allow the feeling, prevent the story from multiplying around it, and help the child return. Big releases without that frame can retraumatize. The same bodily process, held by an inner adult or a carefully borrowed adult function, can become integration. Hearthwork brings the parenting alongside the discharge so they reinforce one another.",
+   "before": "When somebody remains identified with the inner child, the adult isn’t guiding a child through pain. The child is screaming alone again. When no adult function is accessible, the pair should lend steadiness before inviting a larger release: orient to the room, slow the pace, offer warmth and boundaries, and let the person choose one small step. The release can turn into existential despair, stories of being unworthy or unloved, and states the body can’t hold. A steady parent wouldn’t keep escalating a child into that place. The parent would allow the feeling, prevent the story from multiplying around it, and help the child return. Big releases without that frame can retraumatize. The same bodily process, held by an inner adult or a carefully borrowed adult function, can become integration. Hearthwork brings the parenting alongside the discharge so they reinforce one another.",
+   "history": [
+    {
+     "from": "pending",
+     "to": "revise",
+     "at": "2026-12-12T17:23:15.020Z"
+    }
+   ],
+   "updated": "2026-12-12T17:29:28.110Z"
+  }
+ ]
+}

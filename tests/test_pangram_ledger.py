@@ -567,7 +567,7 @@ class SenseGate(unittest.TestCase):
     def test_a_draft_not_written_to_read_human_is_not_checked(self):
         """Gate neuro-2026-11-07c: a science correction drafted for its content alone reads AI; it goes to Pangram
         only after a pass meant to make it read human, which --humanized names."""
-        t, r = self.files('Time the seizure. Keep them on their side.')
+        t, r = self.files('Time the seizure from when it starts. Keep them on their side.')
         self.assertEqual(self.predict(t, r, humanized=False), 2)
         self.assertEqual(self.predict(t, r, ('--humanized', 'none: a science correction'), humanized=False), 2)
         self.assertEqual(self.predict(t, r, ('--humanized', 'short'), humanized=False), 2)
@@ -575,8 +575,21 @@ class SenseGate(unittest.TestCase):
         self.assertEqual(self.predict(t, r), 0)
         self.assertEqual(L.read(self.ledger)[-1]['humanized'], self.HUMANIZED[1])
 
+    def test_a_sentence_of_one_to_three_words_is_refused(self):
+        """Way 61, enforced after Joel's card answer of 2026-12-12 17:29 UTC ("already told you not to use 3 word
+        sentences"): a try of mine with a sentence of one to three words beside others is refused; --short-ok says why
+        one stays, an item label is not one, and his own text is not checked (lesson hearthwork-2026-12-12a)."""
+        t, r = self.files('Help them notice the room they are in. Slow everything down. Offer some warmth too.')
+        self.assertEqual(self.predict(t, r), 2)
+        self.assertIn('Slow everything down.', self.err)
+        self.assertEqual(L.read(self.ledger), [])
+        self.assertEqual(self.predict(t, r, ('--short-ok', 'a test: kept on purpose')), 0, self.err)
+        self.assertEqual(L.short_sentences('3. Full Hearthwork. If you want more than that, you can find a partner.'), [])
+        self.assertEqual(L.short_sentences('Whatever comes out is welcome: one simple signal. Then you rest a while.'),
+                         ['one simple signal.'])
+
     def test_his_text_and_a_text_as_it_stands_need_no_humanizing_pass(self):
-        t, _ = self.files('Time the seizure. Keep them on their side.')
+        t, _ = self.files('Time the seizure from when it starts. Keep them on their side.')
         self.assertEqual(self.predict(t, extra=('--his', 'his own: the line he wrote into the guide, 2026-11-04'),
                                       humanized=False), 0)
 
@@ -585,33 +598,33 @@ class SenseGate(unittest.TestCase):
              '--link', 'https://www.pangram.com/history/x%d' % self.n])
 
     def test_the_text_is_hashed_as_pangram_reads_it_without_the_final_newline(self):
-        t, r = self.files('Time the seizure. Keep them on their side.')
+        t, r = self.files('Time the seizure from when it starts. Keep them on their side.')
         self.assertEqual(self.predict(t, r), 0)
-        self.assertEqual(L.read(self.ledger)[-1]['sha256'], L.sha256('Time the seizure. Keep them on their side.'))
+        self.assertEqual(L.read(self.ledger)[-1]['sha256'], L.sha256('Time the seizure from when it starts. Keep them on their side.'))
 
     def test_a_text_of_mine_without_a_receipt_gets_a_note(self):
         """Rules audit 2026-11-28, card C02 (approved): the making-sense read comes before every try, and no text is
         refused for lacking its receipt (his note: "something like this already exists maybe merge")."""
-        t, r = self.files('Time the seizure. Keep them on their side.')
+        t, r = self.files('Time the seizure from when it starts. Keep them on their side.')
         self.assertEqual(self.predict(t), 0, self.err)
         self.assertIn(NOTE + 'the making-sense read comes before every try', self.out)
         self.assertTrue(self.out.splitlines()[-1].startswith('G#1: try 1 of 10'))   # the prediction's line stays last
         self.assertNotIn('receipt', L.read(self.ledger)[-1])
-        run(['void', self.ledger, '--sha', L.sha256('Time the seizure. Keep them on their side.'), '--reason', 'a test'])
+        run(['void', self.ledger, '--sha', L.sha256('Time the seizure from when it starts. Keep them on their side.'), '--reason', 'a test'])
         self.assertEqual(self.predict(t, r), 0, self.err)
         self.assertNotIn('the making-sense read comes before every try', self.out)
         self.assertEqual(L.read(self.ledger)[-1]['receipt'], r)
 
     def test_an_unfilled_receipt_is_a_note_not_a_refusal(self):
         """Card C02: a receipt given and failing its check: its problems are printed as notes, not refusals."""
-        t, r = self.files('Time the seizure. Keep them on their side.', fill=False)
+        t, r = self.files('Time the seizure from when it starts. Keep them on their side.', fill=False)
         notes = self.receipt_notes(t, r)
         self.assertEqual(self.predict(t, r), 0, self.err)
         for n in notes:
             self.assertIn(n, self.out)
         # a question answered FAIL is still a problem of the receipt's (sense_receipt.py), and a note here
         self.read_ai(t)
-        t2, r2 = self.files('Keep them on their side. Time the seizure.')
+        t2, r2 = self.files('Keep them on their side. Time the seizure from when it starts.')
         rec = json.loads(pathlib.Path(r2).read_text(encoding='utf-8'))
         rec['questions']['Q5'] = 'FAIL: nothing ties the second step to the first'
         pathlib.Path(r2).write_text(json.dumps(rec), encoding='utf-8')
@@ -622,7 +635,7 @@ class SenseGate(unittest.TestCase):
             self.assertIn(n, self.out)
 
     def test_a_point_that_lost_its_reason_is_a_note(self):
-        t, r = self.files('Time the seizure. Keep them on their side.')
+        t, r = self.files('Time the seizure from when it starts. Keep them on their side.')
         rec = json.loads(pathlib.Path(r).read_text())
         rec['checked'] = [{'point': '7-OH-CBD is more active', 'found': 'about as active as CBD in mice',
                            'still_needed': 'no: nothing is missed through the skin', 'fate': 'changed'}]
@@ -633,8 +646,8 @@ class SenseGate(unittest.TestCase):
             self.assertIn(n, self.out)
 
     def test_a_receipt_for_another_text_is_a_note(self):
-        t, r = self.files('Time the seizure. Keep them on their side.')
-        t2, _ = self.files('Time it. Keep them on their side.')
+        t, r = self.files('Time the seizure from when it starts. Keep them on their side.')
+        t2, _ = self.files('Time it from the start. Keep them on their side.')
         notes = self.receipt_notes(t2, r)
         self.assertTrue(notes)
         self.assertEqual(self.predict(t2, r), 0, self.err)
@@ -647,7 +660,7 @@ class SenseGate(unittest.TestCase):
         self.assertIn(NOTE + 'making-sense receipt: the receipt is for another text', out)
 
     def test_a_receipt_that_cannot_be_read_is_a_note(self):
-        t, _ = self.files('Time the seizure. Keep them on their side.')
+        t, _ = self.files('Time the seizure from when it starts. Keep them on their side.')
         self.assertEqual(self.predict(t, str(self.dir / 'NO-RECEIPT.json')), 0, self.err)
         self.assertIn(NOTE + '--receipt %s can\'t be read' % (self.dir / 'NO-RECEIPT.json'), self.out)
 
