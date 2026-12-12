@@ -96,6 +96,45 @@
    ],
    "items": [],
    "recorded_utc": "2026-12-10T14:58Z"
+  },
+  {
+   "turn": "2026-12-11T23:43Z",
+   "lines_of_work": [
+    "hearthwork"
+   ],
+   "places": [
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "his answers to page 2 saved as articles/hearthwork/review/ANSWERS-20261211-2343.json (T2 revised); his message on lawyer-like disclaimers and Schema Therapy"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "no edits by others to articles/hearthwork on origin/main since my last push (02d48e65 is mine)"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "no queued notifications"
+    },
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "root AGENTS.md re-read this turn"
+    }
+   ],
+   "items": [
+    {
+     "item": "T2 revise",
+     "outcome": "his rewrite applied (B014-B016); way 69 added, replayed blind (AI), sharpened"
+    },
+    {
+     "item": "disclaimers",
+     "outcome": "B017 sentence and section B114-B115 cut (CUTS.md); Schema Therapy point added with the JAMA 2022 trial and the guide link"
+    }
+   ],
+   "recorded_utc": "2026-12-12T00:10Z"
   }
  ]
 }

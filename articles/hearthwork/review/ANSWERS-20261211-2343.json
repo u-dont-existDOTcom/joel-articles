@@ -1,0 +1,41 @@
+{
+ "format": "joel-suggestion-review-answers-v1",
+ "review_id": "hearthwork-20261210b",
+ "title": "Hearthwork: teaching card T2",
+ "git_file": "articles/hearthwork/review/REVIEW-20261210b.html",
+ "article": {
+  "file": "articles/hearthwork/HUMANIZED-SO-FAR.md",
+  "sha256": "8d0be6f220905af98846765095b9c1dfd832cdbbb68cd3ba4070a968a395edec"
+ },
+ "built": "2026-12-10",
+ "generator": "suggestion_review.py 1.18 (2026-12-08)",
+ "exported_at": "2026-12-11T23:43:19.196Z",
+ "counts": {
+  "approved": 0,
+  "rejected": 0,
+  "revise": 1,
+  "pending": 0
+ },
+ "items": [
+  {
+   "id": "T2",
+   "type": "teach",
+   "title": "Reparenting as a personal practice",
+   "where": "Three ways into Hearthwork, P3",
+   "advice": "edit",
+   "status": "revise",
+   "your_version": "Three steps toward Hearthwork\n\n1. Honesty in friendship. It's already rare these days in many modern cultures to have friends who actually care to listen to your problems. Even rarer is to have a friend who also cares enough about both of you to let you know that they can't handle giving the support you require at the moment.  Instead of half-listening, tell your friend, “I’d love to hold this with you. Can we make time tomorrow when I can be more present?” And ask them also when they will have time to be present for you. If it feels like you're the one always giving without receiving their support, you can recommend them to a peer-counseling group instead, or to a professional therapist if they need that level of care.\n\nThis might sound harsh, but it actually teaches the clienting friend how to have proper honest boundaries themself, and not rely too much or non-reciprocally on one person. For a lot of people that’s enough, since it makes you a more honest friend, and gives your friends room to be honest with you too. \n\nWhen friends can respect reciprocity, they may be able to engage in basic informal peer-counseling that provides each person with some of the care they may have missed as a kid. But the limit of this informal approach is that friends aren't generally available reliably week after week, and they don't generally have practice in handing the caring functions back to you a piece at a time until you can do it for yourself.\n\n2. Reparenting as a personal practice. With Hearthwork (and just friendships in general) we are trying to act like caring and wise adults for each other. To make that work, we should have a good relationship with ourself, as that is the relational energy that every other relationship we have starts from. The way I like to look at reparenting is imagining you are your own ideal parent(s), relating to your sweet, vulnerable inner child. This practice is especially helpful for people who feel overly impulsive, needy, or at the mercy of their \"inner critic.\" Without this ideal inner parent developed, we will be seeking out others who can take care of us forever. ",
+   "comment": "i rewrote this one, because it was not connecting well to what came before or after. ignore the \"2\" that's med conf: https://www.pangram.com/history/90770668-7026-4de7-95a3-b1eddd82b034?ucc=fTJznbxsT1N&utm_source=pangram_share&utm_medium=copy_link\n\nalso rewrote the part before this which started mixed: https://www.pangram.com/history/b9cabae3-4054-461e-afdd-8299bd02c897?ucc=fTJznbxsT1N&utm_source=pangram_share&utm_medium=copy_link\n\nnow high conf human: https://www.pangram.com/history/babe17ee-938e-4810-adc8-99efa596fe78?utm_source=pangram_share&utm_medium=copy_link",
+   "my_version": "2. Reparenting as a personal practice. The deepest psychological task many adults face is building a real relationship between the wounded child inside and the adult who can finally care for that child. Some people can already occupy the adult position. Others hear only the inherited critic, go blank, or feel like the child pretending to be grown. They may need to borrow one adult function before they can carry it. The aim remains an internal adult who stays present without asking another person to become the missing parent forever.",
+   "before": "2. Reparenting as a personal practice. The deepest psychological task many adults face is building a real relationship between the wounded child inside and the adult who can finally care for that child. Some people can already occupy the adult position. Others hear only the inherited critic, go blank, or feel like the child pretending to be grown. They may need to borrow one adult function before they can carry it. The aim remains an internal adult who stays present without asking another person to become the missing parent forever.",
+   "history": [
+    {
+     "from": "pending",
+     "to": "revise",
+     "at": "2026-12-10T16:23:40.749Z"
+    }
+   ],
+   "updated": "2026-12-11T23:43:05.505Z"
+  }
+ ]
+}

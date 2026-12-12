@@ -13,7 +13,7 @@ Humanize "Hearthwork is the Path to Global Healing" and bring it in line with th
 
 ## Current checkpoint
 
-2026-12-10 15:20 UTC: B004-B015 read Human High, each alone (B015 split into B015 and B015b; his B007; carried guide sentences in B011). B016 is teaching card T2 after six AI High wordings (`review/REVIEW-20261210b.*`). Cards C1-C3 are in.
+2026-12-12 00:15 UTC: B004–B020 in `HUMANIZED-SO-FAR.md` read Human, each checked alone (B018 at High 76 after its item label; B020 at High 81 with t5, which drops “where I first learned this”, a claim he never made). B023 reads Human Written but not High (t5). His T2 rewrite (B014–B016) is in; the lawyer-like disclaimers are cut (B017 sentence, section B114–B115; `CUTS.md`). B017 says reparenting is basically Schema Therapy, a validated treatment ([JAMA Psychiatry 2022](https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2789694)), with nuances he thinks improve on it, linking the guide's Schema Therapy section. The RC section reads AI everywhere I tried: B022 in ten forms, B024 in seven (two halves), B025–B028 on first tries. Marking page 3 holds teaching cards T3 (B022) and T4 (B024): `review/REVIEW-20261212.*`, artifact https://claude.ai/artifact/F7LyThfPgkH4MHpiHu6kLD.
 
 ## Completed
 
@@ -29,9 +29,9 @@ Humanize "Hearthwork is the Path to Global Healing" and bring it in line with th
 
 ## Remaining
 
-1. His answer on card T2 (B016); then B016 from his fix and on through B017-B020 and the rest, each checked alone.
+1. His answers on T3 and T4; then B022–B028 from his fixes (the same voice runs through the section), B023 to High, and on through the rest, each checked alone.
 2. A KEEP-AS-IS list (his coinages pl/ork and clienting, the "MAPS-trained dark empaths" and "icing on the cake" jokes, "That's us.").
-3. The sidebar headings pass, and the contradictions check, before anything goes in the post.
+3. The sidebar headings pass (the heading "When somebody quietly turns you into their therapist" carries "quietly", on his avoid list), and the contradictions check (B027 and B031 both open “Industrial modernity dissolved the places...”), before anything goes in the post.
 
 ## Blockers / unresolved
 
