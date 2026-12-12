@@ -18,11 +18,13 @@ DET = "web app, built-in browser (Joel account)"
 
 
 rc_full = True
+full_out = [""]
 
 
 def run(args, full=False):
     r = subprocess.run(["python3", "tools/humanization/pangram_ledger.py"] + args, cwd=ROOT, capture_output=True, text=True)
     out = (r.stdout + r.stderr).strip().splitlines()
+    full_out[0] = "\n".join(out)
     if r.returncode and full:
         return r.returncode, "\n".join(out)
     return r.returncode, (out[-1] if out else "")
@@ -62,6 +64,10 @@ def predict(path):
                         "--first-fix", t["fix"], "--diagnosis", t["diag"],
                         "--decides", t.get("decides", "whether this wording reads Human High alone")] + extra, full=rc_full)
         print(t["key"], rc, last if rc else last[-90:])
+        if rc == 0:
+            for ln in full_out[0].splitlines():
+                if "mechanical metaphor" in ln or "AI overuses" in ln:
+                    print("   ", ln[:260])
         if rc == 0:
             items = [x for x in items if x[0] != t["key"]]
             items.append([t["key"], t["text"], h] + ([t["md"]] if t["md"] != t["text"] else []))

@@ -1,0 +1,74 @@
+{
+ "format": "joel-suggestion-review-v1",
+ "review_id": "hearthwork-20261212c",
+ "title": "Hearthwork: teaching cards T7 and T8",
+ "intro": [
+  "Your T5 and T6 are in (B027 and B026). Since then B028, B032 and B033’s first half passed High; T7 and T8 are the two my wordings couldn’t pass, eight and five tries."
+ ],
+ "git_file": "articles/hearthwork/review/REVIEW-20261212c.html",
+ "article": {
+  "file": "articles/hearthwork/HUMANIZED-SO-FAR.md",
+  "sha256": "8184aba3084f4192e41ef2a16c8562b50f6073793c0cb335ca70ce0ebf0d47e5"
+ },
+ "whole": {
+  "file": "articles/hearthwork/HUMANIZED-SO-FAR.md",
+  "sha256": "8184aba3084f4192e41ef2a16c8562b50f6073793c0cb335ca70ce0ebf0d47e5"
+ },
+ "built": "2026-12-12",
+ "links": {
+  "guide": "https://hearthwork.u-dont-exist.com",
+  "review": "https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/hearthwork/review/REVIEW-20261212c.md"
+ },
+ "types": {
+  "teach": {
+   "label": "Teach me",
+   "about": "a paragraph every try of mine read AI on"
+  }
+ },
+ "suggestions": [
+  {
+   "id": "T7",
+   "type": "teach",
+   "advice": "edit",
+   "keep_label": "leave it for now",
+   "whose": "he asked: \"don't stop until you need me\" (2026-12-10 14:49 UTC) and \"do as much as you can until you have important teaching examples for me to help you with\" (00:14 UTC); the words are the post's as it stands, with the guide catch-up",
+   "title": "Mental-health numbers keep getting worse (opening of Therapy can’t rebuild the village)",
+   "spans": [
+    {
+     "block": 38,
+     "start": 0,
+     "end": 423
+    }
+   ],
+   "reading": "AI High in the baseline, with the rest of its section ([hw-base-07](https://www.pangram.com/history/9129935b-77ef-46f8-bee8-b0e0047ac2c4)).",
+   "tested": "All five read AI High. One, built on your community article ([t6](https://www.pangram.com/history/161796c3-5e80-4b4a-92eb-4510e749a531), AI High 90): “You’d think with more therapists than ever, people would be doing better, but the mental-health numbers just keep getting worse. Loneliness alone is now compared with smoking for how much it shortens lives, and it’s obvious that a lot of people can’t tolerate modern life in isolation anymore (the UN’s rules for prisoners literally ban more than 15 days of it). Anxiety and depression keep going up across age groups, and in the countries with the most therapy available, suicide rates haven’t come down.”",
+   "why": "Since your T5 and T6, B028 passed High (it now picks up your “safe and seen”), and so did B032 (social media) and B033’s first half (your icing-on-the-cake joke). For this one I tried five forms, all AI High: the list of three facts taken apart, the rounding-off last line cut and kept, your “I know ..., but” move as “You’d think ..., but”, the Surgeon General advisory you cite in your community article (it compares disconnection to smoking up to 15 cigarettes a day), and your own sentence about prisoners and isolation: [t1](https://www.pangram.com/history/216ce7be-a936-4562-8529-6ec5fb6b22ab), [t2](https://www.pangram.com/history/8871b157-cc36-4222-861b-3c977fcf1fa1), [t3](https://www.pangram.com/history/ee189b7b-2334-4550-a2a5-a2c2042c0352), [t4](https://www.pangram.com/history/be7aeaa3-0966-4822-ab9f-63d415413ecd), [t5](https://www.pangram.com/history/161796c3-5e80-4b4a-92eb-4510e749a531). The rest of this section reads AI too (B031, B033’s second half, B035, B036, two to four forms each), including forms built on your aunt joke and your villages line.",
+   "advice_note": "It opens the section, and it's the evidence kind of paragraph (figures one after another), which comes back in the access section right after. Keep: the numbers worsening despite more services; loneliness compared with smoking; anxiety and depression rising across age groups; suicide not falling where therapy is most developed; something producing distress faster than professionals can treat it, bigger than any one patient. The source for the smoking comparison, if you want it linked: https://www.hhs.gov/sites/default/files/surgeon-general-social-connection-advisory.pdf",
+   "sense": "Read under its heading, after your RC paragraphs: it follows, nothing unclear.",
+   "ask_because": "five wordings, two built on your own published sentences, read AI High, and the paragraphs after it in its section are stuck the same way",
+   "card_after": 38
+  },
+  {
+   "id": "T8",
+   "type": "teach",
+   "advice": "edit",
+   "keep_label": "leave it for now",
+   "whose": "he asked: \"don't stop until you need me\" (2026-12-10 14:49 UTC) and \"do as much as you can until you have important teaching examples for me to help you with\" (00:14 UTC); the words are the post's as it stands, with the guide catch-up",
+   "title": "A steady parent wouldn’t keep escalating (end of the discharge passage)",
+   "spans": [
+    {
+     "block": 31,
+     "start": 0,
+     "end": 423
+    }
+   ],
+   "reading": "AI High in the baseline, with the rest of the RC section ([hw-base-05](https://www.pangram.com/history/c44c1f61-a170-43a5-b0d9-9a997de95538)).",
+   "tested": "Shortest of eight, all AI ([t8](https://www.pangram.com/history/ebb298aa-9a48-4059-9152-1babf968a2d5), AI High 67): “What a steady parent does with a child in that state is let them feel it all the way, without letting the story about it keep growing (‘I’m unlovable, nobody will ever…’), and then help them come back. With an inner adult there doing that for your little one, or one you’re borrowing for now, the same crying and shaking can turn into real healing.”",
+   "why": "This is what's left of B024 after your T4 and my B024b (Human High 87, on your 5-MeO-DMT lines). Eight forms, all AI: your guide's “Okay, that’s enough for today” carried, second person to the counselor, a small act for coming back, the closing summary cut, and only its one new point kept: [t1](https://www.pangram.com/history/98a1728d-92de-4ecc-8752-54e17eabe606), [t2](https://www.pangram.com/history/5189e79d-1af8-4525-91a1-e0149a298448), [t3](https://www.pangram.com/history/0096a190-c24b-4f03-8483-8d4e35cdd833), [t4](https://www.pangram.com/history/64d0abd2-728a-4e76-bfaa-32b14d8ce97a), [t5](https://www.pangram.com/history/c691a857-b0ef-48a1-95e3-d2f4060d4f06), [t6](https://www.pangram.com/history/a4c9db1e-fc14-46f9-a019-dda736c4beb9), [t7](https://www.pangram.com/history/d2d96e82-6e58-4fc8-bc72-b206a07798d0), [t8](https://www.pangram.com/history/ebb298aa-9a48-4059-9152-1babf968a2d5).",
+   "advice_note": "Most of it is already said in B023 (they only heal with reparenting) and in your T4 and B024b (lend steadiness; big releases can retraumatize). What only this paragraph says is that a steady parent lets the feeling run but keeps the story from multiplying around it. So one answer could be to cut it, or to fold that one point into a sentence elsewhere; or your own fix if you'd rather keep it.",
+   "sense": "Read after B024b: it follows, but repeats B023 and B024b in places.",
+   "ask_because": "eight wordings read AI, and cutting it (my other option) loses one point, so it's your call",
+   "card_after": 31
+  }
+ ]
+}

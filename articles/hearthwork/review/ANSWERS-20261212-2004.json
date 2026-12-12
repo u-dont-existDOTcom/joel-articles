@@ -1,0 +1,61 @@
+{
+ "format": "joel-suggestion-review-answers-v1",
+ "review_id": "hearthwork-20261212b",
+ "title": "Hearthwork: teaching cards T5 and T6",
+ "git_file": "articles/hearthwork/review/REVIEW-20261212b.html",
+ "article": {
+  "file": "articles/hearthwork/HUMANIZED-SO-FAR.md",
+  "sha256": "5aadd459e9495f85fbd36d0ad703c285559707c8b5af79da0fda4a22d4d4e9a5"
+ },
+ "built": "2026-12-12",
+ "generator": "suggestion_review.py 1.18 (2026-12-08)",
+ "exported_at": "2026-12-12T20:04:08.741Z",
+ "counts": {
+  "approved": 0,
+  "rejected": 0,
+  "revise": 2,
+  "pending": 0
+ },
+ "items": [
+  {
+   "id": "T5",
+   "type": "teach",
+   "title": "Can modern society hold psychological life at all? (your argument with RC)",
+   "where": "What Re-evaluation Counseling gave me, P8",
+   "advice": "edit",
+   "status": "revise",
+   "your_version": "My question is, can modern society, even at its best, align with our souls' desires? I know RC basically says yes, all we need to do is heal the institutions we have. But I’d argue that doesn't quite cut it, because industrial modernity broke up most of what used to nourish our inner lives, separating us from our extended family and our religious/spiritual community. We used to have mutual-aid societies where now we have insurance companies. And the end result is we rarely get to have long-term relationship networks that make us feel safe and seen.",
+   "comment": "cut the redundancy and added some connectors, still ai: https://www.pangram.com/history/47ec9109-7855-47bc-bdbc-20ad6de58997?ucc=fTJznbxsT1N&utm_source=pangram_share&utm_medium=copy_link\n\nremoved the load-bearing, \"hold\" language which should be an AI tell, that helped a bit: https://www.pangram.com/history/d58276e3-7b0d-4183-b500-41b95dbc6f2d?ucc=fTJznbxsT1N&utm_source=pangram_share&utm_medium=copy_link\n\nAI is always talking about holding, loading, bearing, weight, which words have weight, which things are heavy, etc etc. A lot of mechanical metaphors. \n\nnow improved the conditional connector, that helped more: https://www.pangram.com/history/eb1c9cfe-c372-45f5-8512-59ea9013239d?ucc=fTJznbxsT1N&utm_source=pangram_share&utm_medium=copy_link\n\ni split up the listicle and explained ebtter, now high conf human: https://www.pangram.com/history/0685054e-ef13-4a72-b280-fe677c462c25?ucc=fTJznbxsT1N&utm_source=pangram_share&utm_medium=copy_link",
+   "my_version": "My question is more specific: can modern society, even at its best, hold psychological life at all? RC’s theory assumes yes: heal, organize, change the institutions we have, and build a better version of the same general kind of society. I’m making a different argument. Industrial modernity dissolved the places that used to carry psychological life: extended kin, religious community, mutual-aid societies, intergenerational households, and the slow web of being known for years. Activism inside the institutions that replaced the village can improve those institutions without necessarily rebuilding what disappeared.",
+   "before": "My question is more specific: can modern society, even at its best, hold psychological life at all? RC’s theory assumes yes: heal, organize, change the institutions we have, and build a better version of the same general kind of society. I’m making a different argument. Industrial modernity dissolved the places that used to carry psychological life: extended kin, religious community, mutual-aid societies, intergenerational households, and the slow web of being known for years. Activism inside the institutions that replaced the village can improve those institutions without necessarily rebuilding what disappeared.",
+   "history": [
+    {
+     "from": "pending",
+     "to": "revise",
+     "at": "2026-12-12T19:51:27.770Z"
+    }
+   ],
+   "updated": "2026-12-12T20:04:06.291Z"
+  },
+  {
+   "id": "T6",
+   "type": "teach",
+   "title": "RC is profoundly political (the long list paragraph)",
+   "where": "What Re-evaluation Counseling gave me, P7",
+   "advice": "edit",
+   "status": "revise",
+   "your_version": "RC is also deeply political, and its whole theory is that distress gets installed in us by oppression, so the healing is supposed to lead to collective change. That’s why it runs worldwide projects on racism, classism and the environment, trains its counselors to be activists, and has had groups for decades just for women, men, Black liberation, working-class people, Jewish liberation, young people and many others, where people can say things they’d only say among others who’ve been held down the same way.",
+   "comment": "removed some redundancy, didn't flip yet: https://www.pangram.com/history/e5128f79-c1ec-458a-9d44-1f59d928ea86?ucc=fTJznbxsT1N&utm_source=pangram_share&utm_medium=copy_link\n\nremoved overcompletion, now high conf human: https://www.pangram.com/history/9555918f-9f16-48e9-a74f-e800a8d5f4a0?ucc=fTJznbxsT1N&utm_source=pangram_share&utm_medium=copy_link",
+   "my_version": "RC is profoundly political. Systemic critique is already one of its main hallmarks. It understands distress as something installed by oppression, runs wide-world projects on racism, classism, and environmentalism, trains counselors as activists working for collective change, and has decades of constituency-based practice among women, men, Black liberation, working-class people, Jewish liberation, young people, and many others. Some material becomes speakable only among people who share the relevant suppression. Anyone who has encountered RC without feeling that political weight probably hasn’t gone very far inside it.",
+   "before": "RC is profoundly political. Systemic critique is already one of its main hallmarks. It understands distress as something installed by oppression, runs wide-world projects on racism, classism, and environmentalism, trains counselors as activists working for collective change, and has decades of constituency-based practice among women, men, Black liberation, working-class people, Jewish liberation, young people, and many others. Some material becomes speakable only among people who share the relevant suppression. Anyone who has encountered RC without feeling that political weight probably hasn’t gone very far inside it.",
+   "history": [
+    {
+     "from": "pending",
+     "to": "revise",
+     "at": "2026-12-12T19:49:58.233Z"
+    }
+   ],
+   "updated": "2026-12-12T19:51:15.373Z"
+  }
+ ]
+}

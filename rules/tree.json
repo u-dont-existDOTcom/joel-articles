@@ -1,5 +1,5 @@
 {
- "built": "2026-12-12 17:33 UTC",
+ "built": "2026-12-12 20:06 UTC",
  "source_sha256": "ada902be798a5572b5546aa9a1cc4aefa37abb3bb8e165d2048fb35d43c88a57",
  "stages": [
   {
@@ -2970,6 +2970,46 @@
        "anchor": "r-way-71--a-vague-phrase-a-sentence-that-says-it-again-and-a-noun-where-the-article-has-a-verb"
       },
       {
+       "id": "R-way-72",
+       "title": "Holding and carrying, a soft \"if\", and a list said as a list",
+       "fields": {
+        "Rule": "The Hearthwork post's thesis paragraph on RC (\"My question is more specific: can modern society, even at its best, hold psychological life at all? ...\") read AI High in six wordings of mine (2026-12-12). He made four checks (2026-12-12).",
+        "Why": "From his fixes: the read against his fixes, way 72, with his words and examples there.",
+        "Checked by": "judgment: a fresh reader with the read against his fixes marks it before a check",
+        "Stages": "sense, humanize",
+        "Replaces": "tools/humanization/his_fixes_brief.md, way 72",
+        "Status": "active",
+        "Record": "way 72 of the read against his fixes (the full text, his words and examples: https://github.com/u-dont-existDOTcom/joel-articles/blob/main/tools/humanization/his_fixes_brief.md)"
+       },
+       "stages": [
+        "sense",
+        "humanize"
+       ],
+       "links": [],
+       "status": "active",
+       "anchor": "r-way-72--holding-and-carrying-a-soft-if-and-a-list-said-as-a-list"
+      },
+      {
+       "id": "R-way-73",
+       "title": "The last line that rounds it off",
+       "fields": {
+        "Rule": "The paragraph on RC's politics read AI in six wordings of mine (2026-12-12). He cut the bracket of examples that the next sentence names again (\"(racism, classism and the rest)\"): still AI, Human Medium only for its first 28 words (https://www.pangram.com/history/e5128f79-c1ec-458a-9d44-1f59d928ea86).",
+        "Why": "From his fixes: the read against his fixes, way 73, with his words and examples there.",
+        "Checked by": "judgment: a fresh reader with the read against his fixes marks it before a check",
+        "Stages": "sense, humanize",
+        "Replaces": "tools/humanization/his_fixes_brief.md, way 73",
+        "Status": "active",
+        "Record": "way 73 of the read against his fixes (the full text, his words and examples: https://github.com/u-dont-existDOTcom/joel-articles/blob/main/tools/humanization/his_fixes_brief.md)"
+       },
+       "stages": [
+        "sense",
+        "humanize"
+       ],
+       "links": [],
+       "status": "active",
+       "anchor": "r-way-73--the-last-line-that-rounds-it-off"
+      },
+      {
        "id": "R-read-against-his-fixes",
        "title": "The editor reads its own text against his fixes",
        "fields": {
@@ -5552,7 +5592,7 @@
   }
  ],
  "counts": {
-  "B1": 121,
+  "B1": 123,
   "B2": 13,
   "B3": 28,
   "B4": 15,

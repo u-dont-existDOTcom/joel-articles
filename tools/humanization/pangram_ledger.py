@@ -797,6 +797,17 @@ def sense_gate(a, text, sha, line, notes=None):
             notes.append('this try adds %s, which AI overuses (O12; lesson bad-trips-2026-11-20e): unless it is the word '
                          'meant ("quietly" only for how something sounds), say the plain thing it stands for, or keep the '
                          'lineage\'s own word (rule R-overused-words)' % ', '.join('"%s"' % w for w in added))
+    # Lesson hearthwork-2026-12-12b (way 72): Joel, 2026-12-12 20:04 UTC, after taking "hold psychological life" out of
+    # card T5: "AI is always talking about holding, loading, bearing, weight, which words have weight, which things are
+    # heavy, etc etc. A lot of mechanical metaphors." Whether a use is a metaphor is meaning, so the words are candidates
+    # for my read (R-rules-fit-capability), noted on every try of mine that has them.
+    if text is not None:
+        found = sorted(set(m.lower() for m in MECH.findall(text)))
+        if found:
+            notes.append('this try has %s: if it is a mechanical metaphor (holding, carrying, bearing, loading, weight, '
+                         'heaviness standing for meaning, importance or containing), say what is meant instead (way 72; '
+                         'Joel, 2026-12-12: "AI is always talking about holding, loading, bearing, weight ... A lot of '
+                         'mechanical metaphors")' % ', '.join('"%s"' % w for w in found))
     # Way 61 (his_fixes_brief.md; Joel, 2026-12-08: "pangram doesn't like super short sentences like 2-3 words or so") said
     # to mark them; nothing ran it, and the Hearthwork lane's tries went on using them ("Slow everything down.", "It's
     # simple.") until his card answer of 2026-12-12 17:29 UTC: "already told you not to use 3 word sentences". So a try of
@@ -825,6 +836,8 @@ def short_sentences(text):
 
 
 O12 = re.compile(r"\b(ordinary|regular|boring|everyday|mundane|quietly)\b", re.I)
+# Way 72: candidates for a mechanical metaphor (Joel, 2026-12-12 20:04 UTC); a reader judges each.
+MECH = re.compile(r"\b(hold(?:s|ing)?|held|carr(?:y|ies|ying|ied)|bear(?:s|ing)?|load(?:s|ed|ing)?|load-bearing|weight(?:s|y|ier)?|heav(?:y|ier|iest|ily))\b", re.I)
 
 
 def fixed_windows(recs, text, min_words=6):
