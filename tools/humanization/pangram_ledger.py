@@ -797,7 +797,31 @@ def sense_gate(a, text, sha, line, notes=None):
             notes.append('this try adds %s, which AI overuses (O12; lesson bad-trips-2026-11-20e): unless it is the word '
                          'meant ("quietly" only for how something sounds), say the plain thing it stands for, or keep the '
                          'lineage\'s own word (rule R-overused-words)' % ', '.join('"%s"' % w for w in added))
+    # Way 61 (his_fixes_brief.md; Joel, 2026-12-08: "pangram doesn't like super short sentences like 2-3 words or so") said
+    # to mark them; nothing ran it, and the Hearthwork lane's tries went on using them ("Slow everything down.", "It's
+    # simple.") until his card answer of 2026-12-12 17:29 UTC: "already told you not to use 3 word sentences". So a try of
+    # mine with one is refused; --short-ok says why one stays (lesson hearthwork-2026-12-12a).
+    if text is not None and not (getattr(a, 'short_ok', None) or '').strip():
+        short = short_sentences(text)
+        if short:
+            why.append('a sentence of one to three words beside other sentences, or a colon before three words or fewer: %s. '
+                       'Join each to the sentence beside it (way 61; Joel, 2026-12-12 17:29 UTC: "already told you not to use '
+                       '3 word sentences"); --short-ok says why one stays' % '; '.join('"%s"' % x for x in short))
     return why
+
+
+def short_sentences(text):
+    """The sentences of one to three words in TEXT that stand beside other sentences, and any colon followed by three words
+    or fewer at a sentence's end (way 61). A leading item label ("3. Full Hearthwork.") is not one."""
+    t = re.sub(r'\[([^\]]+)\]\([^)]*\)', r'\1', text)
+    t = re.sub(r'[*_`>#]', '', t).replace('\u2019', "'")
+    t = re.sub(r'^\s*\d+\.\s+[^.!?\n]{1,60}[.!?]\s*', '', t.strip())
+    parts = [x for x in re.split(r'(?<=[.!?])["\u201d\')]*\s+', t) if x.strip()]
+    if len(parts) < 2:
+        return []
+    out = [x.strip() for x in parts if 1 <= len(re.findall(r"[A-Za-z0-9']+", x)) <= 3]
+    out += [m.strip() for m in re.findall(r':\s+([^:.!?]+[.!?])', t) if 1 <= len(re.findall(r"[A-Za-z0-9']+", m)) <= 3]
+    return out
 
 
 O12 = re.compile(r"\b(ordinary|regular|boring|everyday|mundane|quietly)\b", re.I)
@@ -1168,6 +1192,8 @@ def main(argv=None):
     p.add_argument('--unchanged', help='a text checked exactly as it stands, with no change of mine: the article as it has '
                    'it now, or his version as he sent it on a card ("what and where"; a later change of mine to it is a '
                    'text of mine, read for sense before its check)')
+    p.add_argument('--short-ok', help='why a sentence of one to three words (or a colon before three words or fewer) '
+                   'stays in a try of mine; without it such a try is refused (way 61; lesson hearthwork-2026-12-12a)')
     p.add_argument('--big-change', help='optional now (rules audit 2026-11-28, card C01), recorded when given: why a retry '
                    'changes more than 40%% of the words of the try before it; without it such a retry gets a note (gate '
                    'E361)')

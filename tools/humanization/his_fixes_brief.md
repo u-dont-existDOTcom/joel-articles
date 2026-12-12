@@ -820,6 +820,36 @@ that still reads the first way.
    matters, not a recap of the step before: a blind writer given this way recapped ("like I said ..."), ran to twice his
    length and read AI (articles/hearthwork/checks/replay-20261211/RESULTS.md).
 
+70. **A verdict sentence where he puts a plain comparison of his own.** The Hearthwork post's RC paragraph ("I spent years
+   as a young adult inside Re-evaluation Counseling ... were the most important psychological methods I had encountered.
+   RC taught me to listen. ...") read AI in ten wordings of mine (2026-12-11). Starting from my best (Human only for its
+   first 38 words), his version (2026-12-12; Human High 127,
+   https://www.pangram.com/history/987106dc-57d0-47b3-a7ca-4dd592130de5) joined my two-word "It's simple." into a sentence
+   with a reason ("Although it has a large body of theory, the way it works in practice is simple"), said what the client
+   is there to do in the movement's own word ("The goal for the client is to \"discharge\" their emotions through crying,
+   trembling, laughing, even yawning"), and put, where my summary verdict stood ("That setup gave me the most important
+   psychological methods I'd come across"), a comparison anyone could picture, turned with "but" into what it gave him:
+   "It sounds like something we should have been taught to do in Kindergarten, but RC taught me to listen and to let
+   someone hold space for me, without the need to pay a professional." He cut my stacked benefits from four to two. Mark
+   a sentence that sums up how much something mattered ("the most important ... I'd come across") and a run of three or
+   more benefits; his way says it with a picture a reader already has and keeps the benefits he would name aloud.
+
+71. **A vague phrase, a sentence that says it again, and a noun where the article has a verb.** The Hearthwork post's
+   paragraph on the client who becomes the child read AI in seven wordings of mine (2026-12-11). On my best he made three
+   checks in a row (2026-12-12). First, "no adult is left, nobody's guiding the child through the pain anymore. The child
+   is screaming alone again" became "no adult is left to lead their life, then the child is screaming alone again" (the
+   vague phrase given its object, the sentence that said it twice cut), and "before inviting more release" became "before
+   inviting the client to discharge more" (who, and the article's own verb): Human, with Medium and Low windows
+   (https://www.pangram.com/history/fa735817-c39f-4997-87de-eea0bd03e71a). Second, the clinical term in a bracket
+   ("steadiness (co-regulation)"): Human, High 68 with short Medium windows
+   (https://www.pangram.com/history/e9f29971-bffd-43f0-8642-ab61a96204e0). Third, my three-word sentences joined ("Slow
+   things down, maybe by helping them notice the room they're in (what color are the curtains?). Offer some warmth, and
+   boundaries, while they decide on a small next step to take."): Human High 95 in one window
+   (https://www.pangram.com/history/9fef8670-aeb3-40b8-acf7-7d6e8814a6c2); his note: "already told you not to use 3 word
+   sentences" (way 61, which the ledger now refuses: lesson hearthwork-2026-12-12a). Mark a phrase that leaves out what
+   it is about ("no adult is left" to do what?), a sentence that restates the one before, and a noun like "release" where
+   the article's own verb and its doer fit.
+
 When the text is a rewrite of another, also mark every detail, reason or line it adds that the text it rewrites and its
 section don't already hold (lesson romance-2026-11-22f: a blind rewrite added "my month with a bad knee", a month he never
 gave; his rule: "don't confabulate things about my life").

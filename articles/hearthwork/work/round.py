@@ -17,9 +17,14 @@ LEDGER = "articles/hearthwork/checks/LEDGER.jsonl"
 DET = "web app, built-in browser (Joel account)"
 
 
-def run(args):
+rc_full = True
+
+
+def run(args, full=False):
     r = subprocess.run(["python3", "tools/humanization/pangram_ledger.py"] + args, cwd=ROOT, capture_output=True, text=True)
     out = (r.stdout + r.stderr).strip().splitlines()
+    if r.returncode and full:
+        return r.returncode, "\n".join(out)
     return r.returncode, (out[-1] if out else "")
 
 
@@ -30,23 +35,37 @@ def plain(t):
 
 
 def predict(path):
+    """Predict each try of a round. The ledger gets each try's text (--text), so its checks on the text run: before
+    2026-12-12 this passed only the hash, and the checks that read the text (way 61's short sentences among them) never
+    ran on this lane's tries (lesson hearthwork-2026-12-12a). Only tries the ledger took go into TEXTS-BATCH.json, added
+    to what a batch already holds."""
     R = json.load(open(path, encoding="utf-8"))
     for t in R["tries"]:
         t["md"] = t["text"]
         t["text"] = plain(t["text"])
     d = os.path.join(ROOT, "articles/hearthwork/checks", R["batch"])
-    os.makedirs(d, exist_ok=True)
-    items = []
+    os.makedirs(os.path.join(d, "texts"), exist_ok=True)
+    f = os.path.join(d, "TEXTS-BATCH.json")
+    items = json.load(open(f, encoding="utf-8")) if os.path.exists(f) else []
     for t in R["tries"]:
         h = hashlib.sha256(t["text"].encode()).hexdigest()
-        items.append([t["key"], t["text"], h] + ([t["md"]] if t["md"] != t["text"] else []))
-        rc, last = run(["predict", LEDGER, "--lineage", t["lineage"], "--scope", "paragraph", "--sha", h,
-                        "--words", str(len(t["text"].split())), "--call", t.get("call", "AI"),
+        tf = os.path.join(d, "texts", t["key"] + ".txt")
+        open(tf, "w", encoding="utf-8").write(t["text"])
+        extra = []
+        for k in ("short_ok", "unchanged", "his", "humanized"):
+            if t.get(k):
+                extra += ["--" + k.replace("_", "-"), t[k]]
+        rc, last = run(["predict", LEDGER, "--lineage", t["lineage"], "--scope", "paragraph", "--text", tf,
+                        "--call", t.get("call", "AI"),
                         "--chance", str(t.get("chance", 0.45 if t.get("call", "AI") == "AI" else 0.55)),
                         "--key", t["key"], "--batch", R["batch"], "--detector", DET, "--tells", t.get("tells", "model draft"),
-                        "--first-fix", t["fix"], "--diagnosis", t["diag"], "--decides", t.get("decides", "whether this wording reads Human High alone")])
-        print(t["key"], rc, last[-90:])
-    json.dump(items, open(os.path.join(d, "TEXTS-BATCH.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+                        "--first-fix", t["fix"], "--diagnosis", t["diag"],
+                        "--decides", t.get("decides", "whether this wording reads Human High alone")] + extra, full=rc_full)
+        print(t["key"], rc, last if rc else last[-90:])
+        if rc == 0:
+            items = [x for x in items if x[0] != t["key"]]
+            items.append([t["key"], t["text"], h] + ([t["md"]] if t["md"] != t["text"] else []))
+    json.dump(items, open(f, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
 def result(path, res):

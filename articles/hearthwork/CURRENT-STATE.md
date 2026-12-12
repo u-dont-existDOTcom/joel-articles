@@ -13,7 +13,7 @@ Humanize "Hearthwork is the Path to Global Healing" and bring it in line with th
 
 ## Current checkpoint
 
-2026-12-12 00:15 UTC: B004–B020 in `HUMANIZED-SO-FAR.md` read Human, each checked alone (B018 at High 76 after its item label; B020 at High 81 with t5, which drops “where I first learned this”, a claim he never made). B023 reads Human Written but not High (t5). His T2 rewrite (B014–B016) is in; the lawyer-like disclaimers are cut (B017 sentence, section B114–B115; `CUTS.md`). B017 says reparenting is basically Schema Therapy, a validated treatment ([JAMA Psychiatry 2022](https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2789694)), with nuances he thinks improve on it, linking the guide's Schema Therapy section. The RC section reads AI everywhere I tried: B022 in ten forms, B024 in seven (two halves), B025–B028 on first tries. Marking page 3 holds teaching cards T3 (B022) and T4 (B024): `review/REVIEW-20261212.*`, artifact https://claude.ai/artifact/F7LyThfPgkH4MHpiHu6kLD.
+2026-12-12 17:52 UTC: his T3 and T4 are in (B022 Human High 127; B024's first half Human High 95). B024's second half was split into B024b (Human High 87, built on his guide's 5-MeO-DMT lines) and B024c (five wordings AI, still the original). B025 reads Human High 83, built on his community article's line on authority. B023 reads Human, not yet High. B026 and B027 read AI in six wordings each and are on marking page 4 as teaching cards T5 (B027) and T6 (B026): `review/REVIEW-20261212b.*`, artifact https://claude.ai/artifact/NAzWTjgcnte9GZV9KhSgVE. B028's best read Human, Medium 36 and Low 28 (h47). Way 61 (no sentences of one to three words) is now refused at predict, and `work/round.py` passes each try's text to the ledger (lesson hearthwork-2026-12-12a).
 
 ## Completed
 
@@ -29,9 +29,9 @@ Humanize "Hearthwork is the Path to Global Healing" and bring it in line with th
 
 ## Remaining
 
-1. His answers on T3 and T4; then B022–B028 from his fixes (the same voice runs through the section), B023 to High, and on through the rest, each checked alone.
+1. His answers on T5 and T6; then B024c, B028 and B023 to High, and the rest of the article from B029 on, each checked alone. Where his own published sentences exist on a point, build on them (that is what passed B024b and B025).
 2. A KEEP-AS-IS list (his coinages pl/ork and clienting, the "MAPS-trained dark empaths" and "icing on the cake" jokes, "That's us.").
-3. The sidebar headings pass (the heading "When somebody quietly turns you into their therapist" carries "quietly", on his avoid list), and the contradictions check (B027 and B031 both open “Industrial modernity dissolved the places...”), before anything goes in the post.
+3. The sidebar headings pass (the heading "When somebody quietly turns you into their therapist" has "quietly", which is on his avoid list) and the contradictions check, before anything goes in the post. The dedup: B027 and B031 both open with "Industrial modernity dissolved the places...".
 
 ## Blockers / unresolved
 

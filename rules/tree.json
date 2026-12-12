@@ -1,5 +1,5 @@
 {
- "built": "2026-12-11 23:49 UTC",
+ "built": "2026-12-12 17:33 UTC",
  "source_sha256": "ada902be798a5572b5546aa9a1cc4aefa37abb3bb8e165d2048fb35d43c88a57",
  "stages": [
   {
@@ -2930,6 +2930,46 @@
        "anchor": "r-way-69--a-paragraph-that-wont-pass-because-it-doesnt-connect-to-what-comes-before-or-after"
       },
       {
+       "id": "R-way-70",
+       "title": "A verdict sentence where he puts a plain comparison of his own",
+       "fields": {
+        "Rule": "The Hearthwork post's RC paragraph (\"I spent years as a young adult inside Re-evaluation Counseling ... were the most important psychological methods I had encountered. RC taught me to listen. ...\") read AI in ten wordings of mine (2026-12-11).",
+        "Why": "From his fixes: the read against his fixes, way 70, with his words and examples there.",
+        "Checked by": "judgment: a fresh reader with the read against his fixes marks it before a check",
+        "Stages": "sense, humanize",
+        "Replaces": "tools/humanization/his_fixes_brief.md, way 70",
+        "Status": "active",
+        "Record": "way 70 of the read against his fixes (the full text, his words and examples: https://github.com/u-dont-existDOTcom/joel-articles/blob/main/tools/humanization/his_fixes_brief.md)"
+       },
+       "stages": [
+        "sense",
+        "humanize"
+       ],
+       "links": [],
+       "status": "active",
+       "anchor": "r-way-70--a-verdict-sentence-where-he-puts-a-plain-comparison-of-his-own"
+      },
+      {
+       "id": "R-way-71",
+       "title": "A vague phrase, a sentence that says it again, and a noun where the article has a verb",
+       "fields": {
+        "Rule": "The Hearthwork post's paragraph on the client who becomes the child read AI in seven wordings of mine (2026-12-11). On my best he made three checks in a row (2026-12-12).",
+        "Why": "From his fixes: the read against his fixes, way 71, with his words and examples there.",
+        "Checked by": "judgment: a fresh reader with the read against his fixes marks it before a check",
+        "Stages": "sense, humanize",
+        "Replaces": "tools/humanization/his_fixes_brief.md, way 71",
+        "Status": "active",
+        "Record": "way 71 of the read against his fixes (the full text, his words and examples: https://github.com/u-dont-existDOTcom/joel-articles/blob/main/tools/humanization/his_fixes_brief.md)"
+       },
+       "stages": [
+        "sense",
+        "humanize"
+       ],
+       "links": [],
+       "status": "active",
+       "anchor": "r-way-71--a-vague-phrase-a-sentence-that-says-it-again-and-a-noun-where-the-article-has-a-verb"
+      },
+      {
        "id": "R-read-against-his-fixes",
        "title": "The editor reads its own text against his fixes",
        "fields": {
@@ -5512,7 +5552,7 @@
   }
  ],
  "counts": {
-  "B1": 119,
+  "B1": 121,
   "B2": 13,
   "B3": 28,
   "B4": 15,
