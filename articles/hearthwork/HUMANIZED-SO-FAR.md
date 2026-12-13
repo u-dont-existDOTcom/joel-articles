@@ -80,7 +80,7 @@ You can stop here if this is enough for you, and grab the free manuals, [one for
 I spent years as a young adult in [Re-evaluation Counseling](http://rc.org/), or RC, a global peer-counseling movement going since the 1950s. Although it has a large body of theory, the way it works in practice is simple. Two people take turns, with equal time, and the counselor listens without interpreting. The goal for the client is to "discharge" their emotions through crying, trembling, laughing, even yawning. Then they end with something about the present, as silly as “Today is Monday, my favorite day of the week!” It sounds like something we should have been taught to do in Kindergarten, but RC taught me to listen and to let someone hold space for me, without the need to pay a professional. I’m really grateful for it.
 
 <!-- B023 -->
-There are some things I think RC never developed enough, though. One is the body, including what’s called the window of tolerance, meaning how much feeling you can take in at once while staying present. Another is parts work and [inner child reparenting](http://innerchild.u-dont-exist.com/). And RC never really explained what discharge is *for*. In RC, crying, trembling and laughing are the main way people heal. I’ve come to believe they only heal when there’s reparenting too, someone being the grown-up for the little one who’s crying. *Discharge without reparenting is the original wound repeating itself.*
+There are some things I think RC never developed enough, though. One is the body, including what’s called the window of tolerance, meaning how much feeling you can take in at once while staying present. Another is parts work and [inner child reparenting](http://innerchild.u-dont-exist.com/), and RC never really explained what discharge is *for*, either. In RC, crying, trembling and laughing are the main way people heal. I’ve come to believe they only heal when there’s reparenting too, someone being the grown-up for the little one who’s crying, because *discharge without reparenting is the original wound repeating itself.*
 
 <!-- B024 -->
 Here’s what I mean by that. If someone gets so identified with their little one that no adult is left to lead their life, then the child is screaming alone again. So when the client can’t find any adult part in there at all, the counselor should lend them some steadiness (co-regulation) before inviting the client to discharge more. Slow things down, maybe by helping them notice the room they’re in (what color are the curtains?). Offer some warmth, and boundaries, while they decide on a small next step to take.
@@ -89,7 +89,7 @@ Here’s what I mean by that. If someone gets so identified with their little on
 It’s the same mistake I see with [5-MeO-DMT](http://bufo.u-dont-exist.com/), where people very often believe you need a huge dose for a “full release.” They go through all kinds of screaming and shaking, nearly killing themselves, with absolutely zero inner-child work being done. Breaking armor down alone is not real healing, and in a counseling session it can actually retraumatize people, sending them into despair about existing at all, or into stories about being unworthy or unloved, or into more than their body can take.
 
 <!-- B024c -->
-A steady parent wouldn’t keep escalating a child into that place. The parent would allow the feeling, prevent the story from multiplying around it, and help the child return. Big releases without that frame can retraumatize. The same bodily process, held by an inner adult or a carefully borrowed adult function, can become integration. Hearthwork brings the parenting alongside the discharge so they reinforce one another.
+What a steady parent does with a child in that state is let them feel their feelings completely, without letting the story about them keep snowballing/catastrophizing, and then help them come back. When you build your ideal inner adult, or borrow one at first, that same out-of-control crying and shaking can turn into real healing for your inner child.
 
 <!-- B025 -->
 RC also has a shadow, which is that so much authority ended up concentrated around its founder and the people after him, and the harm that caused is well documented. It’s the problem I wrote about in my [intentional communities article](https://community.u-dont-exist.com/): somebody who’s earned authority in one role can use it in all their other roles. That’s actually why some groups that grew out of RC split off, especially Co-Counseling International, which kept the method and dropped the centralization.
@@ -109,10 +109,10 @@ I’m not saying RC’s path is wrong, by the way. The two could even complement
 # Therapy can’t rebuild the village
 
 <!-- B030 -->
-Mental-health numbers keep getting worse despite the enormous expansion of professional services. Loneliness kills at rates compared with smoking. Anxiety and depression are rising across age groups. Suicide has not declined in countries with the most developed therapy infrastructures. Something is producing distress faster than the professional system can absorb it, and the source is larger than any individual patient.
+You’d think with more therapists than ever, people would be doing better, but the anxiety and depression rates keep on climbing, and suicide rates aren't going down. Loneliness is now said to be as dangerous as smoking for lifespan. It’s obvious that a lot of people can’t tolerate modern life in isolation anymore. Even the UN’s rules for prisoners literally ban more than 15 days of isolation.
 
 <!-- B031 -->
-Industrial modernity dissolved the places that once held ordinary psychological life. Extended families scattered. Weekly religious communities weakened. Mutual-aid societies and rooted neighborhoods thinned out. Intergenerational households became harder to maintain. Capitalism needs labor to move, and moving breaks ties. Suburban housing separates people. When two parents work full-time, neither has the hours that older forms of community required from at least one full-time adult. Religion shrank, and for most people nothing comparable took its place.
+Capitalism needs people to move wherever the jobs are, and every time you move you lose the people who knew you. Grandparents used to live in the same house or down the street, and now they’re often a plane ride away, and in the suburbs you might not even know the family next door. And when both parents work full-time, who has the time to keep up with the neighbors? People used to have church for that too, but most stopped going and never found anything to take its place.
 
 <!-- B032 -->
 Then social media came along and made it worse, giving us a kind of fake connection while it chops our attention into pieces and feeds us more people than anyone can actually keep up with. That’s how they make their money, since you’re worth more to them alone and scrolling than out for the evening with friends.
@@ -121,7 +121,7 @@ Then social media came along and made it worse, giving us a kind of fake connect
 Professional therapy grew up inside the same modern world, and it started selling pieces of what we’d lost back to us, an hour at a time, by appointment, with copays, and a healthy dose of sexual abuse as icing on the cake… A truly good therapist can be very useful for specific kinds of work, assuming you can figure out how to vet one.
 
 <!-- B033b -->
-Therapy still can’t provide what most people are starving for: being known across years by people they trust, inside reciprocal relationships that continue after the clock runs out. The therapist won’t see you in your ordinary life, and you won’t see them in theirs. The relationship is paid and asymmetric by design. That is what makes it clinical. It can do certain things well. It cannot replace the village.
+But even the best therapy can’t give you people who’ve known you for years and who you can trust, who’ll still be there for you after the hour is up, the way you are for them. Your therapist won’t see you in the rest of your life, and you won’t see them in theirs, because the relationship is paid and one-sided on purpose.
 
 <!-- EMBED Substack note https://substack.com/@udontexist/note/c-235637762 : FeedProseMirror"> At first i was thinking that shamans are more likely to abuse people sexually than licensed psychologists, but it seems the risks may be about equal.. and highly alarming… with nearly zero recourse available. gemini.google.com ‎Gemini - direct access to Google AI Created with Gemini 1 1 -->
 
@@ -129,10 +129,10 @@ Therapy still can’t provide what most people are starving for: being known acr
 > PULLQUOTE: *It takes a village to raise a child. We have replaced the village with a single overworked parent, a Department of Child and Family Services, and a CCTV camera.*
 
 <!-- B035 -->
-The state usually answers family suffering with a report, a social worker, a file, a placement, or surveillance. When a child is hurting, when a family is failing, or when somebody becomes mentally ill in ways the household can’t contain, the state rarely gathers a village around them. It puts them into a system. The result is often surveillance plus harm.
+That’s barely an exaggeration, since when a child is hurting, a family is falling apart, or somebody gets mentally ill in a way their family can’t cope with, the state usually sends a social worker with a clipboard, and nobody gathers a village around them. Maybe the child ends up in foster care, or the family gets watched for years afterward, which often means surveillance plus harm.
 
 <!-- B036 -->
-Most therapists—aside from [MAPS-trained dark empaths](https://substack.com/@udontexist/note/c-258839445?utm_source=notes-share-action&r=5vdc6m)—are trying their best inside an inadequate arrangement. Many social workers are heroic. The practical point is simple: if you keep treating a social collapse as an individual problem, individual solutions will keep failing you.
+Don’t get me wrong, most therapists (aside from the [MAPS-trained dark empaths](https://substack.com/@udontexist/note/c-258839445?utm_source=notes-share-action&r=5vdc6m)) are trying their best in a setup that was never going to be enough, and a lot of social workers are heroes. But a whole society is coming apart, and you can’t fix that one therapy client at a time.
 
 <!-- B037 -->
 ## The access story doesn’t add up
@@ -144,10 +144,10 @@ Our culture describes the mental-health crisis as a problem of *access*. Give ev
 First, there will never be enough therapists. The training pipeline is long, the labor is expensive, geography is uneven, and many of the people with the greatest need are too poor or too rural to receive regular care. The mismatch survives better policy because this labor-intensive form of care cannot match the size of the need.
 
 <!-- B040 -->
-Second, therapy was never designed to supply an entire psychological ecology. It is usually one paid person meeting one client for fifty minutes in private, once a week. Even an excellent version reaches only a small part of what a healthy life requires. The daily reciprocity of being known, the weekly rhythm of community, the seasonal movement through celebration and grief, and the multigenerational holding of birth and death have to come from somewhere else.
+Second, therapy was never meant to be all the support a person gets. It’s one paid person seeing you alone for fifty minutes, once a week if you’re lucky. Your therapist won’t drop by when you’re sick, won’t see you at the market every week, and won’t be at your family’s weddings and funerals, so all of that has to come from somewhere else.
 
 <!-- B041 -->
-For much of human history, those things came from the village. Some people still receive them from religious communities, working-class urban neighborhoods that haven’t fully dissolved, intentional communities, or extended families that survived the pressure. Most people in industrial modernity receive them from nowhere and notice only after they’ve been hungry for years.
+For most of human history, all of that came from the village. Some people still get it from a religious community, a working-class neighborhood that hasn’t fully broken up, an intentional community, or an extended family that stayed close somehow. Most people in industrialized countries get it from nowhere, and only notice after years of being hungry for it.
 
 <!-- B042 -->
 AI mental-health tools are arriving, and some will be genuinely useful. They will also almost certainly be used to replace human care that was already missing. Insurance companies will pay for a chatbot instead of a therapist when they can. Employers will prescribe wellness apps instead of improving working conditions when they can. The technology can be useful; the political economy decides what it replaces.
@@ -156,7 +156,7 @@ AI mental-health tools are arriving, and some will be genuinely useful. They wil
 ## The old answer is still available
 
 <!-- B044 -->
-Humans already know the basic method. Sit down. Pay attention. Listen without interrupting. Take your turn being heard. Meet again next week. Keep meeting with the same people long enough that they know who you were before the current crisis.
+The thing is, we already know how to do this. You sit down with someone, pay attention, and listen without interrupting, and then it’s your turn to be heard. You meet again the next week, and you keep meeting with the same people long enough that they know who you were before whatever crisis you’re in now.
 
 <!-- B045 -->
 Quaker clearness committees, twelve-step rooms, Buddhist sanghas with practice discussions, nineteenth-century working-class friendly societies in England, restorative circles in Brazilian favelas, and the Forum practices of intentional communities in Germany and Portugal all refine parts of this. The details differ. Equal turns, disciplined attention, ongoing relationship, and some ritual marking the time as held appear again and again.

@@ -1,0 +1,61 @@
+{
+ "format": "joel-suggestion-review-answers-v1",
+ "review_id": "hearthwork-20261212c",
+ "title": "Hearthwork: teaching cards T7 and T8",
+ "git_file": "articles/hearthwork/review/REVIEW-20261212c.html",
+ "article": {
+  "file": "articles/hearthwork/HUMANIZED-SO-FAR.md",
+  "sha256": "8184aba3084f4192e41ef2a16c8562b50f6073793c0cb335ca70ce0ebf0d47e5"
+ },
+ "built": "2026-12-12",
+ "generator": "suggestion_review.py 1.18 (2026-12-08)",
+ "exported_at": "2026-12-13T19:27:02.890Z",
+ "counts": {
+  "approved": 0,
+  "rejected": 0,
+  "revise": 2,
+  "pending": 0
+ },
+ "items": [
+  {
+   "id": "T7",
+   "type": "teach",
+   "title": "Mental-health numbers keep getting worse (opening of Therapy can’t rebuild the village)",
+   "where": "Therapy can’t rebuild the village, P1",
+   "advice": "edit",
+   "status": "revise",
+   "your_version": "You’d think with more therapists than ever, people would be doing better, but the anxiety and depression rates keep on climbing, and suicide rates aren't going down. Loneliness is now said to be as dangerous as smoking for lifespan. It’s obvious that a lot of people can’t tolerate modern life in isolation anymore. Even the UN’s rules for prisoners literally ban more than 15 days of isolation .",
+   "comment": "first try high conf human. really seems you aren't trying. https://www.pangram.com/history/f8e72666-a98c-4eec-8818-b86e6abc7eb2?ucc=fTJznbxsT1N&utm_source=pangram_share&utm_medium=copy_link",
+   "my_version": "Mental-health numbers keep getting worse despite the enormous expansion of professional services. Loneliness kills at rates compared with smoking. Anxiety and depression are rising across age groups. Suicide has not declined in countries with the most developed therapy infrastructures. Something is producing distress faster than the professional system can absorb it, and the source is larger than any individual patient.",
+   "before": "Mental-health numbers keep getting worse despite the enormous expansion of professional services. Loneliness kills at rates compared with smoking. Anxiety and depression are rising across age groups. Suicide has not declined in countries with the most developed therapy infrastructures. Something is producing distress faster than the professional system can absorb it, and the source is larger than any individual patient.",
+   "history": [
+    {
+     "from": "pending",
+     "to": "revise",
+     "at": "2026-12-13T19:26:41.835Z"
+    }
+   ],
+   "updated": "2026-12-13T19:26:58.261Z"
+  },
+  {
+   "id": "T8",
+   "type": "teach",
+   "title": "A steady parent wouldn’t keep escalating (end of the discharge passage)",
+   "where": "What Re-evaluation Counseling gave me, P5",
+   "advice": "edit",
+   "status": "revise",
+   "your_version": "What a steady parent does with a child in that state is let them feel their feelings completely, without letting the story about them keep snowballing/catastrophizing, and then help them come back. When you build your ideal inner adult, or borrow one at first, that same out-of-control crying and shaking can turn into real healing for your inner child.",
+   "comment": "this isthe first version that got human: https://www.pangram.com/history/ec1bcf4f-c7a3-41bc-a60a-7d2921c920cf?ucc=fTJznbxsT1N&utm_source=pangram_share&utm_medium=copy_link\n\nthis is high conf: https://www.pangram.com/history/e92a7d00-cb20-4bfe-8279-c6d7f32d0ccc?ucc=fTJznbxsT1N&utm_source=pangram_share&utm_medium=copy_link",
+   "my_version": "A steady parent wouldn’t keep escalating a child into that place. The parent would allow the feeling, prevent the story from multiplying around it, and help the child return. Big releases without that frame can retraumatize. The same bodily process, held by an inner adult or a carefully borrowed adult function, can become integration. Hearthwork brings the parenting alongside the discharge so they reinforce one another.",
+   "before": "A steady parent wouldn’t keep escalating a child into that place. The parent would allow the feeling, prevent the story from multiplying around it, and help the child return. Big releases without that frame can retraumatize. The same bodily process, held by an inner adult or a carefully borrowed adult function, can become integration. Hearthwork brings the parenting alongside the discharge so they reinforce one another.",
+   "history": [
+    {
+     "from": "pending",
+     "to": "revise",
+     "at": "2026-12-13T04:37:20.070Z"
+    }
+   ],
+   "updated": "2026-12-13T19:23:06.262Z"
+  }
+ ]
+}

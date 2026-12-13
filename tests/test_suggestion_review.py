@@ -108,6 +108,31 @@ class SuggestionReviewTests(unittest.TestCase):
         r['suggestions'] = [dict(card, advice='approve', approve_label='use mine anyway')]
         self.assertFalse(any('teaching card' in p for p in R.check(r, self.bl)))
 
+    def test_a_teaching_card_shows_its_tries_or_says_why_they_are_spent(self):
+        # Lesson hearthwork-2026-12-13a (Joel, 2026-12-13: "first try high conf human. really seems you aren't trying"):
+        # from pages built 2026-12-13, a teaching card on my text shows about ten Pangram readings, or "spent_because".
+        para = self.bl[3]
+        r = review([])
+        r['built'] = '2026-12-13'
+        r['types']['teach'] = {'label': 'For you to teach me', 'about': 'c'}
+        links = ['https://www.pangram.com/history/%08x-0000-0000-0000-000000000000' % i for i in range(12)]
+        card = {'id': 'W-2', 'type': 'teach', 'title': 'A paragraph', 'advice': 'edit',
+                'spans': [{'block': 3, 'start': 0, 'end': len(para['text'])}],
+                'why': 'Five forms: ' + ', '.join(links[:5]), 'advice_note': 'Keep the point.'}
+        r['suggestions'] = [card]
+        self.assertTrue(any('tries shown' in p for p in R.check(r, self.bl)))
+        r['suggestions'] = [dict(card, why='Ten forms: ' + ', '.join(links[:10]))]
+        self.assertFalse(any('tries shown' in p for p in R.check(r, self.bl)))
+        r['suggestions'] = [dict(card, spent_because='every form left would change what he argues here')]
+        self.assertFalse(any('tries shown' in p for p in R.check(r, self.bl)))
+        r['built'] = '2026-12-12'
+        r['suggestions'] = [card]
+        self.assertFalse(any('tries shown' in p for p in R.check(r, self.bl)))
+        # the count of tries must not stand in for the count of blocks (it did once, and later blocks read as missing)
+        r['built'] = '2026-12-13'
+        r['suggestions'] = [dict(card, why='One form: ' + links[0], spent_because='every form left would change his point')]
+        self.assertFalse(any('not in the article' in p for p in R.check(r, self.bl)))
+
     def test_a_teaching_cards_box_holds_every_paragraph_it_marks(self):
         # Lesson neuro-2026-11-27l: card W-COG-SEC marked two paragraphs, but its box held only my edit of the first,
         # which read High, not the paragraph whose window read Medium (Joel, 2026-11-27: "idk why you asked me to fix teh
