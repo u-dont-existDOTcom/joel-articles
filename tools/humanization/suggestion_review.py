@@ -186,6 +186,8 @@ YT_ID = re.compile(r'(?:youtube(?:-nocookie)?\.com/(?:embed/|watch\?v=|shorts/)|
 # three prefixes ("meaning:", "downside:", "his own:"); his "like if meaning might have changed or there's a downside to
 # consider" (2026-11-07 12:08 UTC) gave examples, and a prefix test stood in for the judgment he asked for
 ASK_MIN = 15
+TEACH_TRIES = 10            # lesson hearthwork-2026-12-13a: tries shown on a teaching card (rule R-budget)
+TEACH_TRIES_FROM = '2026-12-13'
 FINE_OK = re.compile(r'^\s*\S.{14,}', re.S)
 YOURS_WORDS = re.compile(r"\byour (?:own )?(?:words|sentences?|lines?|phrasings?|wording)\b|\byours to (?:change|fix|edit|"
                          r"rewrite)\b|\bare yours\b", re.I)
@@ -764,6 +766,17 @@ def check(review, bl):
         # five words or more), the words before it that already tell this reader what the study shows and why it is here.
         if s.get('type') == 'teach' and not s.get('owner_text'):
             probs += teach_connect_problems(s)
+        # Lesson hearthwork-2026-12-13a (rule R-budget): a teaching card goes once my tries are spent, about ten, or with a
+        # plain reason in "spent_because". Joel, 2026-12-13 19:27 UTC, fixing card T7 (five tries of mine) in one check:
+        # "first try high conf human. really seems you aren't trying." So, from pages built TEACH_TRIES_FROM, a teaching
+        # card on my text shows TEACH_TRIES distinct Pangram readings in "why" and "tested", or says why fewer are spent.
+        if s.get('type') == 'teach' and not s.get('owner_text') and (review.get('built') or '') >= TEACH_TRIES_FROM:
+            n_tries = len(set(PANGRAM_LINK.findall((s.get('why') or '') + ' ' + (s.get('tested') or ''))))
+            if n_tries < TEACH_TRIES and not plain_reason(s.get('spent_because')):
+                probs.append('%s: %d tries shown; a card asking him to teach goes once about %d are spent, each starting from my '
+                             'closest try (rules R-budget, R-start-from-near-miss), or "spent_because" says in plain words '
+                             'why no next try is left (Joel, 2026-12-13: "first try high conf human. really seems you '
+                             'aren\'t trying")' % (sid, n_tries, TEACH_TRIES))
         need = ('title', 'question', 'why') if ask else ('title', 'why', 'advice_note') if edit else \
             ('title', 'what', 'why', 'stays', 'deciding')
         for k in need:

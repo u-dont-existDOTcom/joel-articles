@@ -876,6 +876,32 @@ that still reads the first way.
    overcompletion". Mark a last sentence that sums up or rounds off what the paragraph has already shown, and examples
    given twice; try the paragraph without them before rewording anything else.
 
+74. **The summary word where the facts it sums up belong.** The Hearthwork post's opening of "Therapy can't rebuild the
+   village" read AI High in five wordings of mine (2026-12-12). He started from my closest one ("You'd think with more
+   therapists than ever, people would be doing better, but the mental-health numbers just keep getting worse.
+   Loneliness alone is now compared with smoking for how much it shortens lives, and it's obvious that ... (the UN's rules
+   for prisoners literally ban more than 15 days of it). Anxiety and depression keep going up across age groups, and in
+   the countries with the most therapy available, suicide rates haven't come down.") and made four changes in one check
+   (2026-12-13; Human High 72, https://www.pangram.com/history/f8e72666-a98c-4eec-8818-b86e6abc7eb2): the facts went
+   where the summary stood ("but the anxiety and depression rates keep on climbing, and suicide rates aren't going down"),
+   so no list sentence follows; "compared with smoking for how much it shortens lives" became "said to be as dangerous as
+   smoking for lifespan"; the bracket became its own sentence ("Even the UN's rules for prisoners literally ban more than
+   15 days of isolation."); and the qualifier "in the countries with the most therapy available" went. His note: "first
+   try high conf human. really seems you aren't trying." Mark a summary phrase ("the numbers keep getting worse") with its
+   facts in a later sentence; put the facts in its place.
+
+75. **"With X there", and the bracket that shows an example.** The paragraph on what a steady parent does read AI in
+   eight wordings of mine (2026-12-12). From my shortest ("What a steady parent does with a child in that state is let
+   them feel it all the way, without letting the story about it keep growing ("I'm unlovable, nobody will ever..."), and
+   then help them come back. With an inner adult there doing that for your little one, or one you're borrowing for now,
+   the same crying and shaking can turn into real healing."), he made it "let them feel their feelings completely, without
+   letting the story about them keep snowballing/catastrophizing" (the bracketed example cut, the plain word and the
+   clinical one side by side) and "When you build your ideal inner adult, or borrow one at first, that same crying and
+   shaking can turn into real healing for your inner child" (the reader doing it, in the guide's own terms): Human, High 33
+   and Medium 26 (https://www.pangram.com/history/ec1bcf4f-c7a3-41bc-a60a-7d2921c920cf). Then "that same out-of-control
+   crying and shaking": Human High 62 (https://www.pangram.com/history/e92a7d00-cb20-4bfe-8279-c6d7f32d0ccc). Mark "with X
+   there" where a person does the thing, and a bracket that gives an example of what the sentence already says.
+
 When the text is a rewrite of another, also mark every detail, reason or line it adds that the text it rewrites and its
 section don't already hold (lesson romance-2026-11-22f: a blind rewrite added "my month with a bad knee", a month he never
 gave; his rule: "don't confabulate things about my life").

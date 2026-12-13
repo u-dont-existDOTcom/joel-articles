@@ -13,19 +13,21 @@ Humanize "Hearthwork is the Path to Global Healing" and bring it in line with th
 
 ## Current checkpoint
 
-2026-12-12 20:22 UTC: his T5 and T6 are in (B027, Human High 101; B026, Human High 88). Since then:
-- B024b was re-read without its "can't hold" (Human High 87).
-- B028 reads Human High 70.
-- B032 (social media) reads Human High 59.
-- B033 is split; its first half, with his icing-on-the-cake joke, reads Human High 65.
-- B023 is improved but not yet High: Human, High 36 and 25, with Medium windows.
+2026-12-13 20:03 UTC: his T7 and T8 are in (B030, Human High 72; B024c, Human High 62). His note on T7, "really seems you aren't trying", became lesson hearthwork-2026-12-13a: teaching cards now need ten tries shown or a plain `spent_because` (`suggestion_review.py`), and each try starts from the closest one.
 
-These read AI:
-- B024c: eight wordings.
-- B030: five wordings.
-- B031, B033b, B035 and B036: two to four wordings each, some built on his community article's lines.
+Passed High this turn, each checked alone: B023 (101), B031 (92), B033b (69), B036 (55), B040 (71), B041 (61).
 
-B024c and B030 are on marking page 5 as teaching cards T8 and T7: `review/REVIEW-20261212c.*`, artifact https://claude.ai/artifact/BoUWHw2sqRaGtM9fWCJEs4. The ledger now notes mechanical metaphors on each try (way 72, lesson hearthwork-2026-12-12b).
+Human, not yet High:
+- B035: High 47, then Medium 22, after 17 tries.
+- B044: Medium 10, then High 49.
+
+Still AI:
+- B038–B039: ten tries.
+- B042: eleven tries; his guide lines in it read Human.
+- B045: three tries.
+- B047 with B048: three tries.
+
+Marking page 6 holds teaching cards T9 (B038–B039) and T10 (B042): `review/REVIEW-20261213.*`, artifact https://claude.ai/artifact/5eX5DmUiiGXJjzVzVvdymc.
 
 ## Completed
 
@@ -41,10 +43,11 @@ B024c and B030 are on marking page 5 as teaching cards T8 and T7: `review/REVIEW
 
 ## Remaining
 
-1. His answers on T7 and T8. Then B031, B033b, B035 and B036, B023 to High, and the rest from B037 on, each checked alone.
-2. A KEEP-AS-IS list (his coinages pl/ork and clienting, the "MAPS-trained dark empaths" and "icing on the cake" jokes, "That's us.").
-3. The sidebar headings pass (the heading "When somebody quietly turns you into their therapist" uses "quietly", which is on his avoid list) and the contradictions check, before anything goes in the post.
-4. Dedup: his B027 now says what B031's opening says, and my B031 tries leave that opening out.
+1. His answers on T9 and T10.
+2. B035 and B044 to High.
+3. B045, B046, B047–B048, then B049 on, each from the closest try.
+4. A KEEP-AS-IS list (his coinages pl/ork and clienting, the "MAPS-trained dark empaths" and "icing on the cake" jokes, "That's us.").
+5. The sidebar headings pass (the heading "When somebody quietly turns you into their therapist" has "quietly", on his avoid list) and the contradictions check, before anything goes in the post.
 
 ## Blockers / unresolved
 

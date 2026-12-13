@@ -23,3 +23,9 @@ Each cut with its before and after, so it can be put back (R-cuts-shown).
 | B028 | “small groups capable of holding a life”; “The two may be complementary.” | “small groups where they can feel safe and seen like that”; “The two could even complement each other” | mechanical metaphor (way 72); his T5's words |
 | B032 | “The platforms”; “simulate connection”; “This is a business model.” | “social media”; “a kind of fake connection”; “That’s how they make their money” | plain words |
 | B033 | “selling pieces of the lost human container back to us” | “selling pieces of what we’d lost back to us” | mechanical metaphor (container); B033 split, its second half still the original |
+| B030 (his T7) | “in countries with the most developed therapy infrastructures”; “Something is producing distress faster ...” | his own version | his choice on card T7 |
+| B024c (his T8) | “Big releases without that frame can retraumatize.”; “Hearthwork brings the parenting alongside the discharge so they reinforce one another.” | his own version | his choice on card T8 |
+| B031 | its opening five sentences (said now by his B027) | “Capitalism needs people to move wherever the jobs are ...” | repeat of his B027 |
+| B033b | “That is what makes it clinical. It can do certain things well. It cannot replace the village.” | (cut) | rounding-off lines (way 73); the heading says it |
+| B036 | “The practical point is simple:”; “individual solutions will keep failing you” | “But a whole society is coming apart, and you can’t fix that one therapy client at a time.” | plain words |
+| B040 | “The daily reciprocity of being known ... multigenerational holding of birth and death” | “Your therapist won’t drop by when you’re sick, won’t see you at the market every week, and won’t be at your family’s weddings and funerals” | the abstract list as pictures (way 72); “holding” out |

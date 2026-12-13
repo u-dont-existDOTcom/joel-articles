@@ -1,5 +1,5 @@
 {
- "built": "2026-12-12 20:06 UTC",
+ "built": "2026-12-13 19:30 UTC",
  "source_sha256": "ada902be798a5572b5546aa9a1cc4aefa37abb3bb8e165d2048fb35d43c88a57",
  "stages": [
   {
@@ -3010,6 +3010,46 @@
        "anchor": "r-way-73--the-last-line-that-rounds-it-off"
       },
       {
+       "id": "R-way-74",
+       "title": "The summary word where the facts it sums up belong",
+       "fields": {
+        "Rule": "The Hearthwork post's opening of \"Therapy can't rebuild the village\" read AI High in five wordings of mine (2026-12-12). He started from my closest one (\"You'd think with more therapists than ever, people would be doing better, but the mental-health numbers just keep getting worse.",
+        "Why": "From his fixes: the read against his fixes, way 74, with his words and examples there.",
+        "Checked by": "judgment: a fresh reader with the read against his fixes marks it before a check",
+        "Stages": "sense, humanize",
+        "Replaces": "tools/humanization/his_fixes_brief.md, way 74",
+        "Status": "active",
+        "Record": "way 74 of the read against his fixes (the full text, his words and examples: https://github.com/u-dont-existDOTcom/joel-articles/blob/main/tools/humanization/his_fixes_brief.md)"
+       },
+       "stages": [
+        "sense",
+        "humanize"
+       ],
+       "links": [],
+       "status": "active",
+       "anchor": "r-way-74--the-summary-word-where-the-facts-it-sums-up-belong"
+      },
+      {
+       "id": "R-way-75",
+       "title": "\"With X there\", and the bracket that shows an example",
+       "fields": {
+        "Rule": "The paragraph on what a steady parent does read AI in eight wordings of mine (2026-12-12). From my shortest (\"What a steady parent does with a child in that state is let them feel it all the way, without letting the story about it keep growing (\"I'm unlovable, nobody will ever...\"), and then help them come back.",
+        "Why": "From his fixes: the read against his fixes, way 75, with his words and examples there.",
+        "Checked by": "judgment: a fresh reader with the read against his fixes marks it before a check",
+        "Stages": "sense, humanize",
+        "Replaces": "tools/humanization/his_fixes_brief.md, way 75",
+        "Status": "active",
+        "Record": "way 75 of the read against his fixes (the full text, his words and examples: https://github.com/u-dont-existDOTcom/joel-articles/blob/main/tools/humanization/his_fixes_brief.md)"
+       },
+       "stages": [
+        "sense",
+        "humanize"
+       ],
+       "links": [],
+       "status": "active",
+       "anchor": "r-way-75--with-x-there-and-the-bracket-that-shows-an-example"
+      },
+      {
        "id": "R-read-against-his-fixes",
        "title": "The editor reads its own text against his fixes",
        "fields": {
@@ -5592,7 +5632,7 @@
   }
  ],
  "counts": {
-  "B1": 123,
+  "B1": 125,
   "B2": 13,
   "B3": 28,
   "B4": 15,
