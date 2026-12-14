@@ -597,6 +597,14 @@ class SenseGate(unittest.TestCase):
         self.assertIn('mechanical metaphor', self.out)
         self.assertIn('"hold"', self.out)
 
+    def test_a_line_that_announces_what_is_coming_gets_a_note(self):
+        """Way 76 (Joel, 2026-12-14 17:41 UTC: "cut the foreshadowing and overcompletion redundancy"): a line like "That
+        explanation fails twice" is noted on a try of mine (lesson hearthwork-2026-12-14a)."""
+        t, r = self.files('People call the crisis a problem of access, and that explanation fails twice. There will never be '
+                          'enough therapists to go around.')
+        self.assertEqual(self.predict(t, r), 0, self.err)
+        self.assertIn('announces what is coming', self.out)
+
     def test_his_text_and_a_text_as_it_stands_need_no_humanizing_pass(self):
         t, _ = self.files('Time the seizure from when it starts. Keep them on their side.')
         self.assertEqual(self.predict(t, extra=('--his', 'his own: the line he wrote into the guide, 2026-11-04'),

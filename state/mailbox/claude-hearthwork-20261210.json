@@ -252,6 +252,41 @@
     }
    ],
    "recorded_utc": "2026-12-13T20:01Z"
+  },
+  {
+   "turn": "2026-12-14T17:41Z",
+   "lines_of_work": [
+    "hearthwork"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "suggested-fixes/joel-articles holds 6 items, all already in docs/suggested-fixes-ledger.md; UDA root AGENTS.md last changed 2026-12-09 (02e6914)"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "no new issues or pull requests since 2026-12-02 (#616 the newest); origin/main merged, nothing newer"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "no edits by others to the Hearthwork state or review pages since my last turn"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "one queued message: the blind Opus replay agent's report (ways 76/77), recorded in checks/replay-20261214/RESULTS.md"
+    }
+   ],
+   "items": [
+    {
+     "item": "Joel 2026-12-14 17:41 page-6 answers",
+     "outcome": "T9 and T10 applied; ways 76/77, FORESHADOW note, Opus fallback rule and lesson hearthwork-2026-12-14a added; his Sonnet question answered in the turn's reply"
+    }
+   ],
+   "recorded_utc": "2026-12-14T18:08Z"
   }
  ]
 }

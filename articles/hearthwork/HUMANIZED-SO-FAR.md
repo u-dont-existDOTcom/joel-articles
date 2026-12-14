@@ -129,7 +129,7 @@ But even the best therapy can’t give you people who’ve known you for years a
 > PULLQUOTE: *It takes a village to raise a child. We have replaced the village with a single overworked parent, a Department of Child and Family Services, and a CCTV camera.*
 
 <!-- B035 -->
-That’s barely an exaggeration, since when a child is hurting, a family is falling apart, or somebody gets mentally ill in a way their family can’t cope with, the state usually sends a social worker with a clipboard, and nobody gathers a village around them. Maybe the child ends up in foster care, or the family gets watched for years afterward, which often means surveillance plus harm.
+That’s barely an exaggeration, since when a child is hurting, a family is falling apart, or somebody gets mentally ill in a way their family can’t cope with, the state usually sends a social worker with a clipboard, and nobody gathers a village around them. Maybe the child ends up in foster care, or the family gets watched for years afterward.
 
 <!-- B036 -->
 Don’t get me wrong, most therapists (aside from the [MAPS-trained dark empaths](https://substack.com/@udontexist/note/c-258839445?utm_source=notes-share-action&r=5vdc6m)) are trying their best in a setup that was never going to be enough, and a lot of social workers are heroes. But a whole society is coming apart, and you can’t fix that one therapy client at a time.
@@ -138,25 +138,22 @@ Don’t get me wrong, most therapists (aside from the [MAPS-trained dark empaths
 ## The access story doesn’t add up
 
 <!-- B038 -->
-Our culture describes the mental-health crisis as a problem of *access*. Give everybody a therapist and the crisis will recede. That explanation fails twice.
-
-<!-- B039 -->
-First, there will never be enough therapists. The training pipeline is long, the labor is expensive, geography is uneven, and many of the people with the greatest need are too poor or too rural to receive regular care. The mismatch survives better policy because this labor-intensive form of care cannot match the size of the need.
+People say the mental-health crisis is about lack of access to therapists. But there will never be enough therapists to go around, since they take years to train, they cost a lot, and many of the people who need them most are too poor or too far from one to go every week.
 
 <!-- B040 -->
-Second, therapy was never meant to be all the support a person gets. It’s one paid person seeing you alone for fifty minutes, once a week if you’re lucky. Your therapist won’t drop by when you’re sick, won’t see you at the market every week, and won’t be at your family’s weddings and funerals, so all of that has to come from somewhere else.
+And even if there were enough of them, therapy was never meant to be all the support a person gets. It’s one paid person seeing you alone for fifty minutes, once a week if you’re lucky. Your therapist won’t drop by when you’re sick, won’t see you at the market every week, and won’t be at your family’s weddings and funerals, so all of that has to come from somewhere else.
 
 <!-- B041 -->
 For most of human history, all of that came from the village. Some people still get it from a religious community, a working-class neighborhood that hasn’t fully broken up, an intentional community, or an extended family that stayed close somehow. Most people in industrialized countries get it from nowhere, and only notice after years of being hungry for it.
 
 <!-- B042 -->
-AI mental-health tools are arriving, and some will be genuinely useful. They will also almost certainly be used to replace human care that was already missing. Insurance companies will pay for a chatbot instead of a therapist when they can. Employers will prescribe wellness apps instead of improving working conditions when they can. The technology can be useful; the political economy decides what it replaces.
+AI mental-health tools are already here, but I’ve tried the top ones, and they’re all pretty bad. I'm trying to make my own, based on my [inner child guide](http://innerchild.u-dont-exist.com/), but it's made me even more convinced that unsupervised AI therapy is just a toss up. You can still get great insights from talking to AI sometimes, but don’t let it replace real humans who love you and want to think with you. On the other hand, a lot of human therapists are also quite bad, which makes therapy bots look maybe as good on average. Those favorable yet absurd average similarities allow insurance companies to save mega bucks by paying for a chatbot instead of a real therapist, and employers "win" as well if cheap therapy bots allow them to avoid having to actually fix working conditions.
 
 <!-- B043 -->
 ## The old answer is still available
 
 <!-- B044 -->
-The thing is, we already know how to do this. You sit down with someone, pay attention, and listen without interrupting, and then it’s your turn to be heard. You meet again the next week, and you keep meeting with the same people long enough that they know who you were before whatever crisis you’re in now.
+Humans already know how to do this: you sit down with someone, pay attention, and listen without interrupting, and then it’s your turn to be heard. The next week you meet again with the same people, and you keep at it long enough that they know who you were before whatever crisis you’re in now.
 
 <!-- B045 -->
 Quaker clearness committees, twelve-step rooms, Buddhist sanghas with practice discussions, nineteenth-century working-class friendly societies in England, restorative circles in Brazilian favelas, and the Forum practices of intentional communities in Germany and Portugal all refine parts of this. The details differ. Equal turns, disciplined attention, ongoing relationship, and some ritual marking the time as held appear again and again.
@@ -165,10 +162,7 @@ Quaker clearness committees, twelve-step rooms, Buddhist sanghas with practice d
 Our moment also allows a specific synthesis. We can take the basic peer-counseling form from RC, add inner-child and reparenting practices from contemporary depth psychology, add somatic awareness from Somatic Experiencing and polyvagal theory, use Eugene Gendlin’s Focusing, which listens to the vague felt sense in the body, for what hasn’t found words yet, borrow Quaker clearness for discernment, use restorative circles for conflict and harm, and build safeguards against the failures of older traditions: concentrated authority, sexual misconduct, financial exploitation, and penalties for leaving. The resulting methodology can hold more than any one of those sources held alone.
 
 <!-- B047 -->
-That synthesis is what I’ve been developing. There are two manuals, one longer version for groups and one shorter version for pairs who don’t yet have a circle. Both are free. Both are adaptable. They are starting points rather than sacred documents.
-
-<!-- B048 -->
-The methodology is still the smaller project. Two people in a room practicing disciplined mutual care are doing something powerful, and they remain two people in a room. The longer task is rebuilding community itself.
+That’s what my two manuals are for, a longer one [for groups](https://innerself.love/blog/hearthwork-peer-counseling-manual-for-groups/) and a shorter one [for pairs](https://innerself.love/blog/hearthwork-peer-counseling-pairs-manual/) who don’t have a circle yet. They’re free, and you can change whatever doesn’t work for your group. Still, the method is the smaller part of all this, since a pair can do a lot for each other in an hour a week, but it takes a village to know you for years, and that’s what we really need to rebuild.
 
 ---
 

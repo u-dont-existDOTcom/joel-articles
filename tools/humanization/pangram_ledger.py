@@ -808,6 +808,15 @@ def sense_gate(a, text, sha, line, notes=None):
                          'heaviness standing for meaning, importance or containing), say what is meant instead (way 72; '
                          'Joel, 2026-12-12: "AI is always talking about holding, loading, bearing, weight ... A lot of '
                          'mechanical metaphors")' % ', '.join('"%s"' % w for w in found))
+    # Way 76 (lesson hearthwork-2026-12-14a): Joel, 2026-12-14 17:41 UTC, cutting "That explanation fails twice" that ten
+    # tries of mine kept: "cut the foreshadowing and overcompletion redundancy ... you don't have a rule about redundancy or
+    # what? i know you do". A line that announces what is coming is noted on every try of mine that has one.
+    if text is not None:
+        fore = sorted(set(m.group(0).lower() for m in FORESHADOW.finditer(text)))
+        if fore:
+            notes.append('this try announces what is coming (%s): cut it first, and change a later paragraph that leans on '
+                         'it rather than keep it (way 76; Joel, 2026-12-14: "cut the foreshadowing and overcompletion '
+                         'redundancy")' % ', '.join('"%s"' % w for w in fore))
     # Way 61 (his_fixes_brief.md; Joel, 2026-12-08: "pangram doesn't like super short sentences like 2-3 words or so") said
     # to mark them; nothing ran it, and the Hearthwork lane's tries went on using them ("Slow everything down.", "It's
     # simple.") until his card answer of 2026-12-12 17:29 UTC: "already told you not to use 3 word sentences". So a try of
@@ -836,6 +845,8 @@ def short_sentences(text):
 
 
 O12 = re.compile(r"\b(ordinary|regular|boring|everyday|mundane|quietly)\b", re.I)
+# Way 76: candidates for a line that announces what is coming (Joel, 2026-12-14 17:41 UTC); a reader judges each.
+FORESHADOW = re.compile(r"\b(?:fails? (?:twice|in two ways)|for (?:two|three|several) reasons|(?:two|three) (?:problems|reasons|things|ways) (?:with|to|here)|here(?:\x27|\u2019)s why|let me explain|as we(?:\x27|\u2019)ll see)\b", re.I)
 # Way 72: candidates for a mechanical metaphor (Joel, 2026-12-12 20:04 UTC); a reader judges each.
 MECH = re.compile(r"\b(hold(?:s|ing)?|held|carr(?:y|ies|ying|ied)|bear(?:s|ing)?|load(?:s|ed|ing)?|load-bearing|weight(?:s|y|ier)?|heav(?:y|ier|iest|ily))\b", re.I)
 

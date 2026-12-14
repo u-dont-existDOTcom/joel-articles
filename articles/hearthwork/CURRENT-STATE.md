@@ -13,21 +13,15 @@ Humanize "Hearthwork is the Path to Global Healing" and bring it in line with th
 
 ## Current checkpoint
 
-2026-12-13 20:03 UTC: his T7 and T8 are in (B030, Human High 72; B024c, Human High 62). His note on T7, "really seems you aren't trying", became lesson hearthwork-2026-12-13a: teaching cards now need ten tries shown or a plain `spent_because` (`suggestion_review.py`), and each try starts from the closest one.
+2026-12-14 18:05 UTC: his T9 and T10 are in (B038 with B039 merged, Human High 54; B042, Human High 143). His T9 note, "you don't have a rule about redundancy or what?", became way 76 (cut a line that announces what is coming, and change a later paragraph that leans on it) and a FORESHADOW note in `pangram_ledger.py`; his T10 became way 77 (link a flat claim with attitude, then add the explanation). His question "why do you use sonnet instead of opus to write with?" became lesson hearthwork-2026-12-14a: blind replays fall back to Opus, never Sonnet, when Fable is at its limit (AGENTS.md). The Opus replay of ways 76/77 read AI and Mixed (`checks/replay-20261214/RESULTS.md`).
 
-Passed High this turn, each checked alone: B023 (101), B031 (92), B033b (69), B036 (55), B040 (71), B041 (61).
+Passed High this turn, each checked alone: B035 (63), B040 (78, its "Second," now "And even if there were enough of them,"), B044 (57), B047 with B048 (84, merged into one paragraph).
 
-Human, not yet High:
-- B035: High 47, then Medium 22, after 17 tries.
-- B044: Medium 10, then High 49.
+Still AI after ten tries each, on marking page 7 as teaching cards:
+- T11, B045 (the traditions): only the opener ever read Human.
+- T12, B046 (what Hearthwork puts together): my closest is Human High for 84 words, then AI Low on the safeguards sentence.
 
-Still AI:
-- B038–B039: ten tries.
-- B042: eleven tries; his guide lines in it read Human.
-- B045: three tries.
-- B047 with B048: three tries.
-
-Marking page 6 holds teaching cards T9 (B038–B039) and T10 (B042): `review/REVIEW-20261213.*`, artifact https://claude.ai/artifact/5eX5DmUiiGXJjzVzVvdymc.
+Marking page 7: `review/REVIEW-20261214.*`, artifact https://claude.ai/artifact/7j73QSq6d2Z1T64qJZt3dc.
 
 ## Completed
 
@@ -43,11 +37,10 @@ Marking page 6 holds teaching cards T9 (B038–B039) and T10 (B042): `review/REV
 
 ## Remaining
 
-1. His answers on T9 and T10.
-2. B035 and B044 to High.
-3. B045, B046, B047–B048, then B049 on, each from the closest try.
-4. A KEEP-AS-IS list (his coinages pl/ork and clienting, the "MAPS-trained dark empaths" and "icing on the cake" jokes, "That's us.").
-5. The sidebar headings pass (the heading "When somebody quietly turns you into their therapist" has "quietly", on his avoid list) and the contradictions check, before anything goes in the post.
+1. His answers on T11 and T12.
+2. B049 on, each from the closest try.
+3. A KEEP-AS-IS list (his coinages pl/ork and clienting, the "MAPS-trained dark empaths" and "icing on the cake" jokes, "That's us.").
+4. The sidebar headings pass (the heading "When somebody quietly turns you into their therapist" has "quietly", on his avoid list) and the contradictions check, before anything goes in the post.
 
 ## Blockers / unresolved
 
@@ -55,4 +48,4 @@ Marking page 6 holds teaching cards T9 (B038–B039) and T10 (B042): `review/REV
 
 ## Next safe action
 
-Read his answer on T2; meanwhile B017 onward can go on in the same way.
+Read his answers on T11 and T12; meanwhile B049 onward goes on the same way, each try from the closest one.
