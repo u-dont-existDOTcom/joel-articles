@@ -1,0 +1,61 @@
+{
+ "format": "joel-suggestion-review-answers-v1",
+ "review_id": "hearthwork-20261213",
+ "title": "Hearthwork: teaching cards T9 and T10",
+ "git_file": "articles/hearthwork/review/REVIEW-20261213.html",
+ "article": {
+  "file": "articles/hearthwork/HUMANIZED-SO-FAR.md",
+  "sha256": "da3d54fc6b6ef7acce4ed08b6f5977ac3862351a684a767df5066d132641073d"
+ },
+ "built": "2026-12-13",
+ "generator": "suggestion_review.py 1.18 (2026-12-08)",
+ "exported_at": "2026-12-14T17:41:38.644Z",
+ "counts": {
+  "approved": 0,
+  "rejected": 0,
+  "revise": 2,
+  "pending": 0
+ },
+ "items": [
+  {
+   "id": "T9",
+   "type": "teach",
+   "title": "The access story doesn’t add up (first two paragraphs)",
+   "where": "The access story doesn’t add up, P1",
+   "advice": "edit",
+   "status": "revise",
+   "your_version": "People say the mental-health crisis is about lack of access to therapists. But there will never be enough therapists to go around, since they take years to train, they cost a lot, and many of the people who need them most are too poor or too far from one to go every week. ",
+   "comment": "simplest fix in the world, cut the foreshadowing and overcompletion redundancy, now high conf human: https://www.pangram.com/history/2075a947-4a9e-44a1-ad13-c65b960700ec?utm_source=pangram_share&utm_medium=copy_link\n\nyou don't have a rule about redundancy or what? i know you do",
+   "my_version": "Our culture describes the mental-health crisis as a problem of access. Give everybody a therapist and the crisis will recede. That explanation fails twice.\n\nFirst, there will never be enough therapists. The training pipeline is long, the labor is expensive, geography is uneven, and many of the people with the greatest need are too poor or too rural to receive regular care. The mismatch survives better policy because this labor-intensive form of care cannot match the size of the need.",
+   "before": "Our culture describes the mental-health crisis as a problem of access. Give everybody a therapist and the crisis will recede. That explanation fails twice.\n\nFirst, there will never be enough therapists. The training pipeline is long, the labor is expensive, geography is uneven, and many of the people with the greatest need are too poor or too rural to receive regular care. The mismatch survives better policy because this labor-intensive form of care cannot match the size of the need.",
+   "history": [
+    {
+     "from": "pending",
+     "to": "revise",
+     "at": "2026-12-14T17:32:21.153Z"
+    }
+   ],
+   "updated": "2026-12-14T17:33:23.172Z"
+  },
+  {
+   "id": "T10",
+   "type": "teach",
+   "title": "AI mental-health tools are arriving",
+   "where": "The access story doesn’t add up, P5",
+   "advice": "edit",
+   "status": "revise",
+   "your_version": "AI mental-health tools are already here, but I’ve tried the top ones, and they’re all pretty bad. I'm trying to make my own, based on my inner child guide, but it's made me even more convinced that unsupervised AI therapy is just a toss up. You can still get great insights from talking to AI sometimes, but don’t let it replace real humans who love you and want to think with you. On the other hand, a lot of human therapists are also quite bad, which makes therapy bots look maybe as good on average. Those favorable yet absurd average similarities allow insurance companies to save mega bucks by paying for a chatbot instead of a real therapist, and employers \"win\" as well if cheap therapy bots allow them to avoid having to actually fix working conditions.",
+   "comment": "first try, some better connections: https://www.pangram.com/history/e2bccbb2-5481-43c5-ba1f-db040b257872?utm_source=pangram_share&utm_medium=copy_link\n\nfixed all connections now high conf: https://www.pangram.com/history/45bfb8e2-eb12-4c0a-a037-52f829d45441?utm_source=pangram_share&utm_medium=copy_link\n\nbut i wanted to add better explanation so use this one: https://www.pangram.com/history/6c290191-38ef-414d-8ec9-de21fa8e8ed3?utm_source=pangram_share&utm_medium=copy_link",
+   "my_version": "AI mental-health tools are arriving, and some will be genuinely useful. They will also almost certainly be used to replace human care that was already missing. Insurance companies will pay for a chatbot instead of a therapist when they can. Employers will prescribe wellness apps instead of improving working conditions when they can. The technology can be useful; the political economy decides what it replaces.",
+   "before": "AI mental-health tools are arriving, and some will be genuinely useful. They will also almost certainly be used to replace human care that was already missing. Insurance companies will pay for a chatbot instead of a therapist when they can. Employers will prescribe wellness apps instead of improving working conditions when they can. The technology can be useful; the political economy decides what it replaces.",
+   "history": [
+    {
+     "from": "pending",
+     "to": "revise",
+     "at": "2026-12-14T17:33:26.946Z"
+    }
+   ],
+   "updated": "2026-12-14T17:41:36.473Z"
+  }
+ ]
+}

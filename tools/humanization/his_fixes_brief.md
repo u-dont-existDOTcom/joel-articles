@@ -902,6 +902,33 @@ that still reads the first way.
    crying and shaking": Human High 62 (https://www.pangram.com/history/e92a7d00-cb20-4bfe-8279-c6d7f32d0ccc). Mark "with X
    there" where a person does the thing, and a bracket that gives an example of what the sentence already says.
 
+76. **The line that says what's coming, and the line that says it again.** The Hearthwork post's opening of "The access
+   story doesn't add up" read AI in ten wordings of mine (2026-12-13). I kept "That explanation fails twice" (or "two
+   problems", "two reasons") in every one because the paragraph after it opens with "Second", and kept a closing line
+   ("No policy fixes that, because one therapist can only see so many people"). He cut both, and "First," with them, and
+   joined the claim to its reasons: "People say the mental-health crisis is about lack of access to therapists. But there
+   will never be enough therapists to go around, since they take years to train, they cost a lot, and many of the people
+   who need them most are too poor or too far from one to go every week." (2026-12-14; Human High 54,
+   https://www.pangram.com/history/2075a947-4a9e-44a1-ad13-c65b960700ec). His note: "simplest fix in the world, cut the
+   foreshadowing and overcompletion redundancy ... you don't have a rule about redundancy or what? i know you do". Mark a
+   sentence that announces what's coming ("fails twice", "for two reasons", "here's why") and one that restates the point
+   at the end; cut them first. That a later paragraph leans on the announcement ("Second, ...") is no reason to keep it:
+   change the later paragraph.
+
+77. **The connection, said with an attitude.** The paragraph on AI mental-health tools read AI in eleven wordings of mine
+   (2026-12-13); its first part, his guide's own lines on AI therapy apps, read Human, and the point after it ("Insurance
+   companies will happily pay for a chatbot instead of a therapist, though, and employers will hand out wellness apps
+   instead of fixing working conditions") read AI every time. He joined the opening sentences ("AI mental-health tools are
+   already here, but I've tried the top ones, and they're all pretty bad"), and gave the point its link and his heavier
+   register: "Remember the profit motive: insurance companies save mega bucks by paying for a chatbot instead of a real
+   therapist, and employers "win" as well if cheap therapy bots allow them to avoid having to actually fix working
+   conditions" (2026-12-14; Human High 116, https://www.pangram.com/history/45bfb8e2-eb12-4c0a-a037-52f829d45441). Then he
+   added why the swap is possible ("a lot of human therapists are also quite bad, which makes therapy bots look maybe as
+   good on average. Those favorable yet absurd average similarities allow insurance companies to ..."): Human High 143
+   (https://www.pangram.com/history/6c290191-38ef-414d-8ec9-de21fa8e8ed3). Mark a claim stated flat after a personal
+   passage with no link to it ("Insurance companies will ..."); give it the reason it follows and say it the way he would
+   argue it.
+
 When the text is a rewrite of another, also mark every detail, reason or line it adds that the text it rewrites and its
 section don't already hold (lesson romance-2026-11-22f: a blind rewrite added "my month with a bad knee", a month he never
 gave; his rule: "don't confabulate things about my life").

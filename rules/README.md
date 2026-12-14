@@ -2,12 +2,12 @@
 
 Every rule the editor follows on Joel's articles, once, in a branch named for what it protects: the reader first, his words next, passing Pangram after those (hacks last), then working with Joel and how the lanes work. Where an older file says otherwise, this tree wins (AGENTS.md). Why this shape: [BRAINSTORM.md](BRAINSTORM.md).
 
-The source is [TREE.md](TREE.md); `python3 rules/build_tree.py` checks it and writes this page, [tree.json](tree.json) and the view. Built 2026-12-13 19:30 UTC; checks: [CHECKS.md](CHECKS.md).
+The source is [TREE.md](TREE.md); `python3 rules/build_tree.py` checks it and writes this page, [tree.json](tree.json) and the view. Built 2026-12-14 17:44 UTC; checks: [CHECKS.md](CHECKS.md).
 
 ```mermaid
 flowchart LR
   T(("The rules"))
-  T --> B1["1 For the reader (125)"]
+  T --> B1["1 For the reader (127)"]
   B1 --> G1_1["1.1 Make sense (17)"]
   B1 --> G1_2["1.2 Say it once (6)"]
   B1 --> G1_3["1.3 Lists (3)"]
@@ -15,7 +15,7 @@ flowchart LR
   B1 --> G1_5["1.5 Evidence and sources (5)"]
   B1 --> G1_6["1.6 Voice (6)"]
   B1 --> G1_7["1.7 Headings and contents (7)"]
-  B1 --> G1_8["1.8 How his fixes differ from my drafts (77)"]
+  B1 --> G1_8["1.8 How his fixes differ from my drafts (79)"]
   T --> B2["2 His words and meaning (13)"]
   B2 --> G2_1["2.1 Whose words (3)"]
   B2 --> G2_2["2.2 Keep the meaning (6)"]
@@ -188,6 +188,8 @@ Rules that make an article easy and worthwhile to read; they come before anythin
 - The last line that rounds it off (the read against his fixes, way 73)
 - The summary word where the facts it sums up belong (the read against his fixes, way 74)
 - "With X there", and the bracket that shows an example (the read against his fixes, way 75)
+- The line that says what's coming, and the line that says it again (the read against his fixes, way 76)
+- The connection, said with an attitude (the read against his fixes, way 77)
 - [The editor reads its own text against his fixes](TREE.md#r-read-against-his-fixes--the-editor-reads-its-own-text-against-his-fixes)
 - [His fixes are easy to search for the ones that could help](TREE.md#r-fixes-searchable--his-fixes-are-easy-to-search-for-the-ones-that-could-help) *(to build)*
 
