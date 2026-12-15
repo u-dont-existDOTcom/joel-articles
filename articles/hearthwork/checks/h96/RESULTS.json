@@ -1,0 +1,22 @@
+{
+ "hw-B069-t4": [
+  "Human Written",
+  "Human, High, 42; Human, Medium, 2; Human, High, 23",
+  "/704dfa7f-4169-4da2-a1cd-f89d250c036c"
+ ],
+ "hw-B068-t4": [
+  "Human Written",
+  "Human, Medium, 59; Human, Low, 20",
+  "/6ba32f2f-568d-4443-bce3-413297763c70"
+ ],
+ "hw-B066-t4": [
+  "AI Detected",
+  "Human, Low, 10; AI-Generated, Low, 36; AI-Generated, High, 42",
+  "/f6ea1e7c-aaa0-487a-8b4a-4198f3e89cea"
+ ],
+ "hw-B065-t4": [
+  "AI Generated",
+  "AI-Generated, Low, 13; AI-Generated, Medium, 34; AI-Generated, High, 28",
+  "/b5262172-b75d-42b0-9408-a2715981bd99"
+ ]
+}

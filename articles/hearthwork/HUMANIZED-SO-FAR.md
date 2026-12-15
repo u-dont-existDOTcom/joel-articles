@@ -197,16 +197,13 @@ This is where I think Hearthwork really has something to add. Plenty of cultures
 ## Gender changes what can be felt
 
 <!-- B060 -->
-Most cultures suppress emotion along gendered lines. Men are usually trained to hide fear, sadness, tenderness, and the fact that they need anybody. Women are often trained to hide anger, ambition, sexual desire, and the right to take up space without paying for it through caretaking. What can’t be felt can’t be discharged. Material suppressed for decades may remain inaccessible in a mixed-gender room because the original social pressure wakes up again.
+In most cultures, which feelings you’re allowed to show depends on your gender. Boys learn early to hide fear, sadness and tenderness, and especially the fact that they need anybody. Girls learn to hide anger, ambition and sexual desire, and to earn any space they take up by taking care of everyone else. And you can’t discharge a feeling you won’t let yourself feel. If you’ve spent decades hiding one, you may not be able to get to it whenever someone of the other gender is in the room, since that’s exactly who you learned to hide it from.
 
 <!-- B061 -->
-A man who has spent fifty years refusing to cry in front of women may not begin with a woman as his pair partner. A woman trained never to show anger around men may need a women’s circle before that anger becomes available. Single-gender pairs and circles can help people undo the exact suppression they received. The binary doesn’t include everybody, so people who don’t fit it should form whatever container lets the needed material emerge.
+So a man who’s spent fifty years refusing to cry in front of women probably shouldn’t start with a woman as his peer, and a woman who was trained never to show anger around men may need a women’s circle before she can get to her anger. Not everybody fits the binary, of course, so if that’s you, set up whatever kind of group lets your feelings come out.
 
 <!-- B062 -->
-Men’s groups, where they’ve worked well, have addressed the catastrophic emotional cost of male socialization: suicide, friendlessness, violence, and grief turned outward. Women’s groups can hold material that disappears in mixed company even among people who sincerely believe they are egalitarian. The principle is practical: arrange the pair or circle so the feeling that most needs to come can actually come.
-
-<!-- B063 -->
-These objections sharpen how Hearthwork should be used. They also keep it from arriving in a community as another Western package that assumes everybody faces the same risks.
+The good men’s groups exist for guys like him, since hiding everything for fifty years is how a lot of men end up with no real friends, taking their grief out on someone, or killing themselves. And women’s groups make room for the anger, and everything else, that disappears as soon as men walk in, even when the whole room sincerely believes in equality.
 
 ---
 
@@ -216,7 +213,7 @@ These objections sharpen how Hearthwork should be used. They also keep it from a
 <!-- IMAGE https://substack-post-media.s3.amazonaws.com/public/images/7a7c23e2-273a-4464-a5d8-4eacd08c00c0_1122x1402.png -->
 
 <!-- B065 -->
-Westerners usually ask me about access, training, and credentials. Africans and people from other traditional cultures ask different questions. Does reparenting address what their cultures call possession, witchcraft attack, ancestor business, or entities that find purchase in vulnerable people? Can it help under the weight of patriarchy, caste, religious orthodoxy, and clan obligation—forces that Western therapy often files under “social context” even when they dominate the whole life?
+Westerners always want to know about access, training and credentials. In Africa and other traditional cultures, people ask me whether reparenting can do anything for someone who’s been bewitched or possessed, or who’s in trouble with their ancestors. They also want to know if it helps against patriarchy or caste, which Western therapists tend to call “social context” even when it runs someone’s whole life.
 
 <!-- B066 -->
 My answer is yes, through different mechanisms. Hearthwork takes seriously something mainstream Western therapy generally avoids: *evil exists as an active force in the world*. It can appear through malice and deliberate cruelty, or through systems built to dominate. You don’t need my metaphysics to recognize that. Most cultures have always understood that some forces in human life are trying to harm us. Healing has to face that reality rather than collapsing everything into the sentence, “Only your inner experience is real.”
@@ -225,10 +222,10 @@ My answer is yes, through different mechanisms. Hearthwork takes seriously somet
 ## On possession and unbound entities
 
 <!-- B068 -->
-A few years ago, a friend I’ll call H. went through something Western therapy would probably call a severe dissociative or anxiety episode. I sat with her through it. From where I sat, it was a spiritual attack: an entity arriving through somebody in her circle who held strong malice toward both of us. H. had never experienced anything like it. Even with my prior experience, the first few seconds were terrifying.
+A few years ago, a friend I’ll call H. went through something a Western therapist would probably call a severe dissociative or anxiety episode. I sat with her through all of it, and to me it looked like a spiritual attack, an entity coming through someone in her circle who had a lot of malice toward both of us. She had never been through anything like it. It wasn’t my first time, but I was still terrified for those first few seconds.
 
 <!-- B069 -->
-Exorcism-style resistance often makes these moments worse. Hostility meets hostility and feeds the same field from both sides. What I knew, and what I slowly guided H. toward over several hours, was that *love is the actual remedy*. Love is the highest power. Entities flee from it or transform inside it, no matter how overwhelming they seemed a moment earlier.
+Fighting back the way an exorcist would often makes these moments worse, because then it’s hostility against hostility, and the fight just feeds itself. I already knew that *love is the actual remedy*, and over several hours I slowly helped H. get there. Love is the highest power, and entities either flee from it or are transformed by it, however overwhelming they seemed a moment before.
 
 <!-- B070 -->
 The difficulty is that most people cannot reach genuine love in that state. They can say loving words, perform a technique, or imagine sending light. The entity is operating deeper than the performance. *To love powerfully outward, you first need some real love for your own inner child*, even if at first you borrow it from God, or whatever loving presence fits your tradition, and send it down to your frightened little one. Reparenting builds the capacity to love in a form real enough to dissolve hostile energy.
