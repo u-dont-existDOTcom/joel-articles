@@ -13,15 +13,20 @@ Humanize "Hearthwork is the Path to Global Healing" and bring it in line with th
 
 ## Current checkpoint
 
-2026-12-14 18:05 UTC: his T9 and T10 are in (B038 with B039 merged, Human High 54; B042, Human High 143). His T9 note, "you don't have a rule about redundancy or what?", became way 76 (cut a line that announces what is coming, and change a later paragraph that leans on it) and a FORESHADOW note in `pangram_ledger.py`; his T10 became way 77 (link a flat claim with attitude, then add the explanation). His question "why do you use sonnet instead of opus to write with?" became lesson hearthwork-2026-12-14a: blind replays fall back to Opus, never Sonnet, when Fable is at its limit (AGENTS.md). The Opus replay of ways 76/77 read AI and Mixed (`checks/replay-20261214/RESULTS.md`).
+2026-12-15 (turn of 01:47 UTC): his T11 and T12 are in.
+- **B045:** his version (Human High).
+- **B046:** his version (Human High), with his two guides linked on the same words.
+- **B047:** the version he gave in his T12 comment (Human High), with the manual links on "for groups" and "for pairs".
 
-Passed High this turn, each checked alone: B035 (63), B040 (78, its "Second," now "And even if there were enough of them,"), B044 (57), B047 with B048 (84, merged into one paragraph).
+His fixes became ways 78 and 79 in `tools/humanization/his_fixes_brief.md` (lesson hearthwork-2026-12-15a):
+- **Way 78:** cut a list item that the next paragraph names again; give each item left what it does, from the post or from him; open the list with a claim.
+- **Way 79:** say a vague list of what something guards against as the thing that guards, in the list's place.
 
-Still AI after ten tries each, on marking page 7 as teaching cards:
-- T11, B045 (the traditions): only the opener ever read Human.
-- T12, B046 (what Hearthwork puts together): my closest is Human High for 84 words, then AI Low on the safeguards sentence.
+The Opus blind replay of ways 78 and 79 read AI on both paragraphs (`checks/replay-20261215/RESULTS.md`). The writers added explanation from outside the post, so ways 78 and 79 now say not to.
 
-Marking page 7: `review/REVIEW-20261214.*`, artifact https://claude.ai/artifact/7j73QSq6d2Z1T64qJZt3dc.
+Section "Secrets, traditions, and gender" (B050–B063) is started:
+- **Passed:** B052 passed High 72 (t3).
+- **Still AI:** B050 (its opener spoils B052 when checked with it), B053, B054, B057 and B058, after 2–3 tries each. B056 reads Human Low when checked with B057.
 
 ## Completed
 
@@ -37,8 +42,8 @@ Marking page 7: `review/REVIEW-20261214.*`, artifact https://claude.ai/artifact/
 
 ## Remaining
 
-1. His answers on T11 and T12.
-2. B049 on, each from the closest try.
+1. B050–B063, each from the closest try, toward ten tries; cards for any still AI after ten.
+2. B064 on.
 3. A KEEP-AS-IS list (his coinages pl/ork and clienting, the "MAPS-trained dark empaths" and "icing on the cake" jokes, "That's us.").
 4. The sidebar headings pass (the heading "When somebody quietly turns you into their therapist" has "quietly", on his avoid list) and the contradictions check, before anything goes in the post.
 

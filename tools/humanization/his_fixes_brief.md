@@ -929,6 +929,31 @@ that still reads the first way.
    passage with no link to it ("Insurance companies will ..."); give it the reason it follows and say it the way he would
    argue it.
 
+78. **The list the next paragraph repeats, and each item given only its name.** The Hearthwork paragraph on the traditions
+   read AI in ten wordings of mine (2026-12-14), each a list of six named traditions opened by a frame ("You can find parts
+   of this in ..."). He cut the two that the next paragraph names (Quaker clearness, restorative circles: "had to remove
+   some things stated in the next part"), opened with what they share as his own claim ("This ancient knowledge of how to
+   help each other still lives on, ritualized in groups that have almost nothing else in common besides enduring as
+   groups"), and gave each one left what it does there ("their supportive meetings", "provided mutual aid to members",
+   "use for shadow work"), with "friendly societies" in quotes as the name it went by: Human High on his first try
+   (2026-12-14, https://www.pangram.com/history/7a255af1-18be-4c71-b90f-341fff8c46f3). Mark a list item that the next
+   paragraph names again, an item given only its name, and a list opened by a frame where a claim belongs. What an item
+   does comes from the post or from him; where neither says, cut the item or ask him, never describe it from elsewhere (a
+   blind writer described Forum and twelve-step meetings from outside the post, 2026-12-15).
+
+79. **The vague list of what something guards against, said as the thing that guards.** The paragraph on what Hearthwork
+   puts together read Human for 84 words in my closest try, then AI in every form of its last sentence, a list of the
+   failures its safeguards are against ("sexual misconduct, financial exploitation and punishing people for leaving").
+   His note: "fixed, it was quite vague". He named the one failure the article had shown (RC's founder) and the safeguard
+   itself, a mechanism: "And since RC struggled with the overarching clout of its founder, I put in safeguards against
+   that and other power games by encouraging people to fork and improve this synthesis like open-source software"
+   (2026-12-14; Human High, https://www.pangram.com/history/f4d9afdb-f901-48d3-be90-0947a753c17d). The paragraph now
+   carried more, so he gave the next one less to say again and a reason to act: "So check out the manuals and see what you
+   think. ... And remember that even with a perfect method, although a pair can do a lot for each other in an hour a week,
+   it takes a village to know you for years" (Human High, https://www.pangram.com/history/b2c0056e-6b73-412d-b917-3135e6cfb475).
+   Mark a list of abstract nouns for what something prevents or provides; the fix names what does it, in the list's place (a blind writer kept the list and added the mechanism after it, 2026-12-15). Never invent the
+   mechanism: when the article doesn't say what it is, the card asks him.
+
 When the text is a rewrite of another, also mark every detail, reason or line it adds that the text it rewrites and its
 section don't already hold (lesson romance-2026-11-22f: a blind rewrite added "my month with a bad knee", a month he never
 gave; his rule: "don't confabulate things about my life").
