@@ -1,0 +1,61 @@
+{
+ "format": "joel-suggestion-review-answers-v1",
+ "review_id": "hearthwork-20261214",
+ "title": "Hearthwork: teaching cards T11 and T12",
+ "git_file": "articles/hearthwork/review/REVIEW-20261214.html",
+ "article": {
+  "file": "articles/hearthwork/HUMANIZED-SO-FAR.md",
+  "sha256": "d33f41684b51bf1a95fb8e6c4f297eb5091b2293527351f8f42b30d21b87b416"
+ },
+ "built": "2026-12-14",
+ "generator": "suggestion_review.py 1.18 (2026-12-08)",
+ "exported_at": "2026-12-15T01:46:58.890Z",
+ "counts": {
+  "approved": 0,
+  "rejected": 0,
+  "revise": 2,
+  "pending": 0
+ },
+ "items": [
+  {
+   "id": "T11",
+   "type": "teach",
+   "title": "The traditions that already do this",
+   "where": "The old answer is still available, P2",
+   "advice": "edit",
+   "status": "revise",
+   "your_version": "This ancient knowledge of how to help each other still lives on, ritualized in groups that have almost nothing else in common besides enduring as groups. Twelve-step programs have their supportive meetings. Buddhist sanghas talk over their practice together, and back in nineteenth-century England, working-class \"friendly societies\" provided mutual aid to members, before insurance companies took over. You’ll also see this practiced in Forum, which some free-love intentional communities in Germany and Portugal use for shadow work.",
+   "comment": "high conf human on first try. https://www.pangram.com/history/7a255af1-18be-4c71-b90f-341fff8c46f3?utm_source=pangram_share&utm_medium=copy_link\n\nhad to remove some things stated in the next part",
+   "my_version": "Quaker clearness committees, twelve-step rooms, Buddhist sanghas with practice discussions, nineteenth-century working-class friendly societies in England, restorative circles in Brazilian favelas, and the Forum practices of intentional communities in Germany and Portugal all refine parts of this. The details differ. Equal turns, disciplined attention, ongoing relationship, and some ritual marking the time as held appear again and again.",
+   "before": "Quaker clearness committees, twelve-step rooms, Buddhist sanghas with practice discussions, nineteenth-century working-class friendly societies in England, restorative circles in Brazilian favelas, and the Forum practices of intentional communities in Germany and Portugal all refine parts of this. The details differ. Equal turns, disciplined attention, ongoing relationship, and some ritual marking the time as held appear again and again.",
+   "history": [
+    {
+     "from": "pending",
+     "to": "revise",
+     "at": "2026-12-14T20:19:13.551Z"
+    }
+   ],
+   "updated": "2026-12-14T22:14:01.003Z"
+  },
+  {
+   "id": "T12",
+   "type": "teach",
+   "title": "What Hearthwork puts together",
+   "where": "The old answer is still available, P3",
+   "advice": "edit",
+   "status": "revise",
+   "your_version": "What’s new is that we can now put all of this together. Hearthwork keeps RC’s basic form and adds what I think it was missing, which is inner child reparenting and body work, like the Somatic Experiencing in my Somatic Therapies guide, and polyvagal theory. I also borrowed Eugene Gendlin’s Focusing for things that don’t have words yet (it listens to the vague felt sense in your body), Quaker clearness for big decisions, and restorative circles for conflict and harm. And since RC struggled with the overarching clout of its founder, I put in safeguards against that and other power games by encouraging people to fork and improve this synthesis like open-source software.",
+   "comment": "fixed, it was quite vague: https://www.pangram.com/history/f4d9afdb-f901-48d3-be90-0947a753c17d?utm_source=pangram_share&utm_medium=copy_link\n\nbut now next para is adding less, so change it to: So check out the manuals and see what you think. I've got a longer one for groups and a shorter one for pairs who don’t have a circle yet.  And remember that even with a perfect method, although a pair can do a lot for each other in an hour a week, it takes a village to know you for years, and that’s what we really need to rebuild.\n\nthat's human high conf: https://www.pangram.com/history/b2c0056e-6b73-412d-b917-3135e6cfb475?utm_source=pangram_share&utm_medium=copy_link",
+   "my_version": "Our moment also allows a specific synthesis. We can take the basic peer-counseling form from RC, add inner-child and reparenting practices from contemporary depth psychology, add somatic awareness from Somatic Experiencing and polyvagal theory, use Eugene Gendlin’s Focusing, which listens to the vague felt sense in the body, for what hasn’t found words yet, borrow Quaker clearness for discernment, use restorative circles for conflict and harm, and build safeguards against the failures of older traditions: concentrated authority, sexual misconduct, financial exploitation, and penalties for leaving. The resulting methodology can hold more than any one of those sources held alone.",
+   "before": "Our moment also allows a specific synthesis. We can take the basic peer-counseling form from RC, add inner-child and reparenting practices from contemporary depth psychology, add somatic awareness from Somatic Experiencing and polyvagal theory, use Eugene Gendlin’s Focusing, which listens to the vague felt sense in the body, for what hasn’t found words yet, borrow Quaker clearness for discernment, use restorative circles for conflict and harm, and build safeguards against the failures of older traditions: concentrated authority, sexual misconduct, financial exploitation, and penalties for leaving. The resulting methodology can hold more than any one of those sources held alone.",
+   "history": [
+    {
+     "from": "pending",
+     "to": "revise",
+     "at": "2026-12-14T20:25:17.917Z"
+    }
+   ],
+   "updated": "2026-12-15T01:46:56.439Z"
+  }
+ ]
+}

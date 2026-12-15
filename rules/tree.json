@@ -1,5 +1,5 @@
 {
- "built": "2026-12-14 17:44 UTC",
+ "built": "2026-12-15 01:59 UTC",
  "source_sha256": "ada902be798a5572b5546aa9a1cc4aefa37abb3bb8e165d2048fb35d43c88a57",
  "stages": [
   {
@@ -3090,6 +3090,46 @@
        "anchor": "r-way-77--the-connection-said-with-an-attitude"
       },
       {
+       "id": "R-way-78",
+       "title": "The list the next paragraph repeats, and each item given only its name",
+       "fields": {
+        "Rule": "The Hearthwork paragraph on the traditions read AI in ten wordings of mine (2026-12-14), each a list of six named traditions opened by a frame (\"You can find parts of this in ...\"). He cut the two that the next paragraph names (Quaker clearness, restorative circles: \"had to remove some things stated in the next part\"), opened with what they share as his own claim (\"This ancient knowledge of how to help each other still lives on, ritualized in groups that have almost nothing else in common besides enduring as groups\"), and gave each one left what it does there (\"their supportive meetings\", \"pro",
+        "Why": "From his fixes: the read against his fixes, way 78, with his words and examples there.",
+        "Checked by": "judgment: a fresh reader with the read against his fixes marks it before a check",
+        "Stages": "sense, humanize",
+        "Replaces": "tools/humanization/his_fixes_brief.md, way 78",
+        "Status": "active",
+        "Record": "way 78 of the read against his fixes (the full text, his words and examples: https://github.com/u-dont-existDOTcom/joel-articles/blob/main/tools/humanization/his_fixes_brief.md)"
+       },
+       "stages": [
+        "sense",
+        "humanize"
+       ],
+       "links": [],
+       "status": "active",
+       "anchor": "r-way-78--the-list-the-next-paragraph-repeats-and-each-item-given-only-its-name"
+      },
+      {
+       "id": "R-way-79",
+       "title": "The vague list of what something guards against, said as the thing that guards",
+       "fields": {
+        "Rule": "The paragraph on what Hearthwork puts together read Human for 84 words in my closest try, then AI in every form of its last sentence, a list of the failures its safeguards are against (\"sexual misconduct, financial exploitation and punishing people for leaving\"). His note: \"fixed, it was quite vague\".",
+        "Why": "From his fixes: the read against his fixes, way 79, with his words and examples there.",
+        "Checked by": "judgment: a fresh reader with the read against his fixes marks it before a check",
+        "Stages": "sense, humanize",
+        "Replaces": "tools/humanization/his_fixes_brief.md, way 79",
+        "Status": "active",
+        "Record": "way 79 of the read against his fixes (the full text, his words and examples: https://github.com/u-dont-existDOTcom/joel-articles/blob/main/tools/humanization/his_fixes_brief.md)"
+       },
+       "stages": [
+        "sense",
+        "humanize"
+       ],
+       "links": [],
+       "status": "active",
+       "anchor": "r-way-79--the-vague-list-of-what-something-guards-against-said-as-the-thing-that-guards"
+      },
+      {
        "id": "R-read-against-his-fixes",
        "title": "The editor reads its own text against his fixes",
        "fields": {
@@ -5672,7 +5712,7 @@
   }
  ],
  "counts": {
-  "B1": 127,
+  "B1": 129,
   "B2": 13,
   "B3": 28,
   "B4": 15,
