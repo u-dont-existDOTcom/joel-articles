@@ -1,0 +1,27 @@
+{
+ "hw-B065-t10": [
+  "Human Written",
+  "Human, High, 40; Human, Medium, 29",
+  "/b49e1413-cfa0-47f7-bac1-02d7ba25bcc0"
+ ],
+ "hw-B066-replay3-ed": [
+  "AI Generated",
+  "AI-Generated, Medium, 36; AI-Generated, High, 46",
+  "/c65bd0a9-ad48-4272-a654-1167f6d6a5f2"
+ ],
+ "hw-B066-replay3": [
+  "AI Detected",
+  "Human, Medium, 13; Human, Low, 48; AI-Generated, Low, 11; AI-Generated, Low, 15",
+  "/8bdc86b4-cc8a-43d8-b175-15fc7484f5a0"
+ ],
+ "hw-B069-t7": [
+  "Human Written",
+  "Human, Medium, 50; Human, Low, 17",
+  "/95eb8df8-4e95-49ad-9c5a-c9bebc37ab02"
+ ],
+ "hw-B068-t10": [
+  "Human Written",
+  "Human, Low, 25; Human, Medium, 43; Human, Low, 18",
+  "/17cc8186-3dd6-4024-b459-3256add313d8"
+ ]
+}
