@@ -621,6 +621,14 @@ class SenseGate(unittest.TestCase):
         self.assertEqual(self.predict(t2, extra=diag), 0, self.err)
         self.assertTrue(L.read(self.ledger)[-1].get('reader'))
 
+    def test_what_every_try_kept_is_named(self):
+        """GPT 6.3 Astra, 2026-12-15: "compare your attempts and identify what you've never changed" (lesson
+        hearthwork-2026-12-15d)."""
+        texts = ['A few years ago a friend I call H. went through something hard. I sat with her %d.' % i for i in range(5)]
+        self.assertIn('the opening "a few years ago a friend i call h went through something hard', L.never_changed(texts))
+        self.assertEqual(L.never_changed(texts[:4]), '')
+        self.assertEqual(L.never_changed(['One two three four.', 'Five six seven eight.'] * 3), '')
+
     def test_his_text_and_a_text_as_it_stands_need_no_humanizing_pass(self):
         t, _ = self.files('Time the seizure from when it starts. Keep them on their side.')
         self.assertEqual(self.predict(t, extra=('--his', 'his own: the line he wrote into the guide, 2026-11-04'),

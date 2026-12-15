@@ -13,6 +13,22 @@ Humanize "Hearthwork is the Path to Global Healing" and bring it in line with th
 
 ## Current checkpoint
 
+2026-12-15 (turn of 23:42 UTC): B068 is GPT 6.3 Astra's version, at Joel's T15 answer. The Codex lane put it in the text, Human High 86 (https://www.pangram.com/history/862a0f1b-86d9-4ef7-9540-9746423bd56a; `checks/h-b068-11/RESULTS.md`).
+
+I asked Astra in Joel's "Humanize Pangram Text" ChatGPT chat how it knew what to do. It said to enter a stalled story through what the narrator was doing, and, for repeated Medium results, "compare your attempts and identify what you've never changed". That became lesson hearthwork-2026-12-15d:
+- way 82 in the brief;
+- a `never_changed` note in `pangram_ledger.py predict`;
+- an "astra" field that `suggestion_review.py` requires on teaching cards from pages built 2026-12-16;
+- R-stuck-paragraph now says to ask Astra before a card.
+
+The bridge came back and both waiting tries were checked; neither passed:
+- B065 t11 read AI (https://www.pangram.com/history/cd50a037-e4ea-45ba-bad0-1cbe330a26f2).
+- B069 t8 read Human Medium (https://www.pangram.com/history/9884993e-0bfe-491a-a7fc-776b9e714970).
+
+I then asked Astra for B065 and B069 in the same chat:
+- **B065 passed with Astra's suggestion, Human High 67** (https://www.pangram.com/history/35dd66b5-db3b-4eb0-9528-fa2fca3940dd). Its last sentence is now a question in the reader's place: "If what a Western therapist files under “social context” is running your whole life, can reparenting help with that?" B066 answers it.
+- **B069: Astra suggested "her" for "H."**, which my t5 had already tried (Human Medium 67, one window). So t4 stays in the text: High 42 and High 23, with Medium only on the two words Pangram cuts off after the initial.
+
 2026-12-15, B068, opening of "On possession and unbound entities". Joel requested Human High on the [linked paragraph](https://www.pangram.com/history/3ef82379-7d1d-4111-bb47-c50b516c46a2). [Try 11](https://www.pangram.com/history/862a0f1b-86d9-4ef7-9540-9746423bd56a) reached Human High in one segment of 86 words. The short-text overview says "Possibly human". [Wording and evidence](checks/h-b068-11/RESULTS.md). This revision is in both working copies, pending Joel's review. H. retains the period. No decision to rename her is needed for this paragraph. Only B068 was checked.
 
 2026-12-15 (turn of 22:58 UTC): his T14 (B066) is in, Human High (https://www.pangram.com/history/a953128f-cf1b-413e-b969-4cc1f126eb7e).

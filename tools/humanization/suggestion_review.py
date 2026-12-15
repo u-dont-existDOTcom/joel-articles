@@ -188,6 +188,8 @@ YT_ID = re.compile(r'(?:youtube(?:-nocookie)?\.com/(?:embed/|watch\?v=|shorts/)|
 ASK_MIN = 15
 TEACH_TRIES = 10            # lesson hearthwork-2026-12-13a: tries shown on a teaching card (rule R-budget)
 TEACH_TRIES_FROM = '2026-12-13'
+ASTRA_FROM = '2026-12-16'   # lesson hearthwork-2026-12-15d: a teaching card says what GPT 6.3 Astra answered
+CHATGPT_LINK = re.compile(r'https://chatgpt\.com/(?:g/[^/\s]+/)?c/[0-9a-f-]{20,}')
 FINE_OK = re.compile(r'^\s*\S.{14,}', re.S)
 YOURS_WORDS = re.compile(r"\byour (?:own )?(?:words|sentences?|lines?|phrasings?|wording)\b|\byours to (?:change|fix|edit|"
                          r"rewrite)\b|\bare yours\b", re.I)
@@ -777,6 +779,16 @@ def check(review, bl):
                              'closest try (rules R-budget, R-start-from-near-miss), or "spent_because" says in plain words '
                              'why no next try is left (Joel, 2026-12-13: "first try high conf human. really seems you '
                              'aren\'t trying")' % (sid, n_tries, TEACH_TRIES))
+        # Lesson hearthwork-2026-12-15d. Joel, 2026-12-15 23:42 UTC, after GPT 6.3 Astra passed card T15's paragraph on its
+        # first try where ten of mine stalled: "next time you can't understand, open up chatgpt.com and ask gpt 6.3 astra
+        # to help". So, from pages built ASTRA_FROM, a teaching card on my text says in "astra" what Astra was asked and
+        # answered, with the ChatGPT chat's link, or in "astra_unavailable" why it couldn't be asked.
+        if s.get('type') == 'teach' and not s.get('owner_text') and (review.get('built') or '') >= ASTRA_FROM:
+            if not (CHATGPT_LINK.search(s.get('astra') or '') or plain_reason(s.get('astra_unavailable'))):
+                probs.append('%s: before a card asking him to teach goes, ask GPT 6.3 Astra in ChatGPT (chatgpt.com, his account, in a '
+                             'browser) and put what it answered, with the chat\'s link, in "astra", or say in '
+                             '"astra_unavailable" why it couldn\'t be asked (Joel, 2026-12-15: "next time you can\'t '
+                             'understand, open up chatgpt.com and ask gpt 6.3 astra to help")' % sid)
         need = ('title', 'question', 'why') if ask else ('title', 'why', 'advice_note') if edit else \
             ('title', 'what', 'why', 'stays', 'deciding')
         for k in need:

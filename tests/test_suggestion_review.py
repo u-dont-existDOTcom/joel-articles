@@ -133,6 +133,29 @@ class SuggestionReviewTests(unittest.TestCase):
         r['suggestions'] = [dict(card, why='One form: ' + links[0], spent_because='every form left would change his point')]
         self.assertFalse(any('not in the article' in p for p in R.check(r, self.bl)))
 
+    def test_a_teaching_card_says_what_astra_answered(self):
+        # Lesson hearthwork-2026-12-15d (Joel, 2026-12-15: "next time you can't understand, open up chatgpt.com and ask gpt
+        # 6.3 astra to help"): from pages built 2026-12-16, a teaching card on my text carries "astra", with the ChatGPT
+        # chat's link, or "astra_unavailable" with a reason.
+        para = self.bl[3]
+        r = review([])
+        r['built'] = '2026-12-16'
+        r['types']['teach'] = {'label': 'For you to teach me', 'about': 'c'}
+        links = ['https://www.pangram.com/history/%08x-0000-0000-0000-000000000000' % i for i in range(10)]
+        card = {'id': 'W-2', 'type': 'teach', 'title': 'A paragraph', 'advice': 'edit',
+                'spans': [{'block': 3, 'start': 0, 'end': len(para['text'])}],
+                'why': 'Ten forms: ' + ', '.join(links), 'advice_note': 'Keep the point.'}
+        r['suggestions'] = [card]
+        self.assertTrue(any('ask GPT 6.3 Astra' in p for p in R.check(r, self.bl)))
+        astra = 'Asked how to open the story; it said to enter through what I was doing: https://chatgpt.com/c/6b21cbc6-1744-83ea-acf1-29995c768fe0'
+        r['suggestions'] = [dict(card, astra=astra)]
+        self.assertFalse(any('ask GPT 6.3 Astra' in p for p in R.check(r, self.bl)))
+        r['suggestions'] = [dict(card, astra_unavailable='the browser could not reach ChatGPT this turn, signed out')]
+        self.assertFalse(any('ask GPT 6.3 Astra' in p for p in R.check(r, self.bl)))
+        r['built'] = '2026-12-15'
+        r['suggestions'] = [card]
+        self.assertFalse(any('ask GPT 6.3 Astra' in p for p in R.check(r, self.bl)))
+
     def test_a_teaching_cards_box_holds_every_paragraph_it_marks(self):
         # Lesson neuro-2026-11-27l: card W-COG-SEC marked two paragraphs, but its box held only my edit of the first,
         # which read High, not the paragraph whose window read Medium (Joel, 2026-11-27: "idk why you asked me to fix teh

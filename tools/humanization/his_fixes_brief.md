@@ -978,6 +978,17 @@ that still reads the first way.
    Mark a paragraph whose comparisons or sides are spread over separate sentences, a closing line that mocks the other
    side instead of saying what is true, and "it" or "that" for the paragraph's main term after another noun came between.
 
+82. **A story entered through an explanation instead of through what the narrator was doing.** Ten tries of mine at the
+   Hearthwork story of H. (2026-12-15) all opened on her episode as "something a Western therapist would probably call a
+   severe dissociative or anxiety episode", so the reader met a hypothetical therapist before learning Joel was there; they
+   stalled at Human Medium. GPT 6.3 Astra opened on what he was doing: "A few years ago I sat with a friend of mine (I'll
+   call her H.) through what a Western therapist would probably describe as ...", and its first try read Human High
+   (https://www.pangram.com/history/862a0f1b-86d9-4ef7-9540-9746423bd56a). Asked how, it said: "When a personal story
+   stalls, identify what the narrator was actually doing when the story happened. Try entering through that experience.
+   Let interpretations and explanations arise from it." It also said "It wasn't my first time" left the reader to guess
+   (now "I wasn't new to spiritual attacks"). Mark a story paragraph that opens on an interpretation, a label or someone
+   else's view before the narrator is in the scene.
+
 When the text is a rewrite of another, also mark every detail, reason or line it adds that the text it rewrites and its
 section don't already hold (lesson romance-2026-11-22f: a blind rewrite added "my month with a bad knee", a month he never
 gave; his rule: "don't confabulate things about my life").
