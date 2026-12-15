@@ -322,6 +322,41 @@
     }
    ],
    "recorded_utc": "2026-12-15T02:01Z"
+  },
+  {
+   "turn": "2026-12-15T15:48Z",
+   "lines_of_work": [
+    "hearthwork"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "suggested-fixes/joel-articles holds 6 items, all already in docs/suggested-fixes-ledger.md; UDA root AGENTS.md last changed 2026-12-09 (02e6914), re-read this turn"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "no new issues or pull requests since #776 (merged 2026-12-15 02:25); origin/main merged"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "no edits by others to the Hearthwork state or review pages since my last turn"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "five GitHub notices on #775 and #776 (subscribed, checks passed, merged); one queued message: the Fable replay of way 80, recorded in checks/replay-20261215b/RESULTS.md"
+    }
+   ],
+   "items": [
+    {
+     "item": "Joel 2026-12-15 15:48 page-8 answer and question",
+     "outcome": "T13 applied; his question on writers and the editor's step answered in the reply; the ledger's --reader gate, way 80 and lesson hearthwork-2026-12-15b added"
+    }
+   ],
+   "recorded_utc": "2026-12-15T15:57Z"
   }
  ]
 }

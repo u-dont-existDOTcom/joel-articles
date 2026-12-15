@@ -954,6 +954,17 @@ that still reads the first way.
    Mark a list of abstract nouns for what something prevents or provides; the fix names what does it, in the list's place (a blind writer kept the list and added the mechanism after it, 2026-12-15). Never invent the
    mechanism: when the article doesn't say what it is, the card asks him.
 
+80. **"The same goes for" with nothing said about what goes.** My closest try at the Hearthwork paragraph on what
+   traditions never developed read Human for 49 words, then AI on its last sentence in every form I tried: "The same goes
+   for titration (...) and felt-sense work, even though people have always needed them", "are just as new", "Same with".
+   A reader can't tell what "the same" is: that those cultures had no titration either, or that it too is from the
+   twentieth century? He named the subject and what it lacked: "Those cultures also lacked the knowledge of how to use
+   titration (...) and felt-sense work, though people have always needed those tools as well" ("fixed on 1st try, just
+   needed some disambiguation", 2026-12-15, https://www.pangram.com/history/9d1d37ac-8f4f-419e-9a94-7411f863973d). Mark
+   "the same goes for", "same with", "so does", "likewise" and any sentence whose subject or claim the reader has to
+   carry over from the sentence before; the fix says it, in his words and no more of them, and leaves the rest as it
+   is (a blind writer and my own tries fixed the ambiguity in longer phrases and read worse, 2026-12-15).
+
 When the text is a rewrite of another, also mark every detail, reason or line it adds that the text it rewrites and its
 section don't already hold (lesson romance-2026-11-22f: a blind rewrite added "my month with a bad knee", a month he never
 gave; his rule: "don't confabulate things about my life").

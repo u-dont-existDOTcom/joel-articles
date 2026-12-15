@@ -13,26 +13,21 @@ Humanize "Hearthwork is the Path to Global Healing" and bring it in line with th
 
 ## Current checkpoint
 
-2026-12-15 (turn of 01:47 UTC): his T11 and T12 are in.
-- **B045:** his version (Human High).
-- **B046:** his version (Human High), with his two guides linked on the same words.
-- **B047:** the version he gave in his T12 comment (Human High), with the manual links on "for groups" and "for pairs".
+2026-12-15 (turn of 15:48 UTC): his T13 (B058) is in, Human High (https://www.pangram.com/history/9d1d37ac-8f4f-419e-9a94-7411f863973d).
 
-His fixes became ways 78 and 79 in `tools/humanization/his_fixes_brief.md` (lesson hearthwork-2026-12-15a):
-- **Way 78:** cut a list item that the next paragraph names again; give each item left what it does, from the post or from him; open the list with a claim.
-- **Way 79:** say a vague list of what something guards against as the thing that guards, in the list's place.
+His question was whether I read what a writer gives me and fix what I find, as a human editor would. That became lesson hearthwork-2026-12-15b:
+- `pangram_ledger.py predict` now refuses a try after a checked try of its lineage unless `--reader` says what a reader of that try found and how this try fixes it. R-start-from-near-miss names this as its check.
+- Way 80 is in the brief ("the same goes for" with nothing said about what goes; the fix is his words and no more of them).
+- The Fable replay plus my editor's pass on B058 read AI (`checks/replay-20261215b/RESULTS.md`).
 
-The Opus blind replay of ways 78 and 79 read AI on both paragraphs (`checks/replay-20261215/RESULTS.md`). The writers added explanation from outside the post, so ways 78 and 79 now say not to.
+Passed High this turn, after a reader's read with short fixes:
+- B053 (66, https://www.pangram.com/history/04a236e2-d344-4d8f-9f46-c1ba6528df6e)
+- B054 (53, https://www.pangram.com/history/77b77e25-9405-4af6-8b91-1d8109ba372a)
 
-Section "Secrets, traditions, and gender" (B050–B063), so far:
-- **B050 cut:** it announced the subsections, and B063 says the same at the end (way 76). It is listed in CUTS, and he can ask for it back.
-- **Passed High:** B052 (72), B056 (50, three words added so it is checked alone), B057 (54).
-- **Human but not yet High,** best so far in the text:
-  - B053 (t11: Medium 9, High 43, Medium 14; https://www.pangram.com/history/5f26b450-9144-441a-b95e-1e8b49fff30a)
-  - B054 (t13: High 28, Medium 26; https://www.pangram.com/history/adb0b878-f7fd-40d1-b057-69e01467d0f7)
-- **Card T13, B058:** ten tries; my closest reads Human for 49 words, then AI Low on titration and felt-sense work.
-
-Marking page 8: `review/REVIEW-20261215.*`, artifact https://claude.ai/artifact/7yVRQJgd2MSYVsprtvSXGJ.
+Section "Secrets, traditions, and gender" so far:
+- B050 cut: it announced the subsections (way 76). It's in CUTS, and he can ask for it back.
+- Passed: B052, B053, B054, B056, B057 and B058 (his).
+- Not started: B060–B063.
 
 ## Completed
 
@@ -48,7 +43,7 @@ Marking page 8: `review/REVIEW-20261215.*`, artifact https://claude.ai/artifact/
 
 ## Remaining
 
-1. His answer on T13; B053 and B054 to High from their closest tries; B060–B063, each from the closest try.
+1. B060–B063, each try after the first starting from a reader's read of the closest (the ledger asks for it).
 2. B064 on.
 3. A KEEP-AS-IS list (his coinages pl/ork and clienting, the "MAPS-trained dark empaths" and "icing on the cake" jokes, "That's us.").
 4. The sidebar headings pass (the heading "When somebody quietly turns you into their therapist" has "quietly", on his avoid list) and the contradictions check, before anything goes in the post.

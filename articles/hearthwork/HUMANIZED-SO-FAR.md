@@ -176,10 +176,10 @@ So check out the manuals and see what you think. I’ve got a longer one [for gr
 In places where everybody knows everybody, a secret told in one room can travel through clans, churches, workplaces and marriages, which atomized Westerners like me tend to forget. *“People won’t tell their secrets,”* a Ugandan friend told me, and she’s right, since your peer can promise to keep it to themselves, but if it gets out anyway, you could lose your marriage, your job or your place in the church.
 
 <!-- B053 -->
-So say you’re the one with the secret. You can still cry, shake or just breathe through grief with your partner for a whole session without telling them what it’s about. And if you want to reparent that little one, a baby photo of yourself works fine, no explanation needed. Talking isn’t the easiest way in for everybody anyway, or for every culture.
+So say you’re the one with the secret. You can still cry, shake or just breathe through grief with your peer for a whole session without telling them what it’s about. And if you want to reparent your little one, a baby photo of yourself works fine, no explanation needed. Talking isn’t the easiest way in for everybody anyway, or for every culture.
 
 <!-- B054 -->
-As for the talky stuff, like settling a fight between two families, I’d leave that to the elders, who probably do it better than we could anyway. Where Hearthwork really helps is with the stuff that needs the least talking, like reparenting, since that’s usually something traditional communities never had at all.
+As for the talky stuff, like settling a fight between two families, I’d leave that to the elders, who probably do it better than an outsider like me could anyway. Where Hearthwork really helps is with the stuff that needs the least talking, like reparenting, since most traditional communities never had it.
 
 <!-- B055 -->
 ## What belongs to local tradition?
@@ -191,7 +191,7 @@ Hearthwork is mostly a Western mix of practices, and that matters, because a lot
 Some parts of Hearthwork work best *before* the traditional process, or *next to* it. A clearness committee, for example, can help you work out what you actually want before you take a question like who to marry to the elders. Then the family still gets its say, except this time you get one too.
 
 <!-- B058 -->
-Other practices fill genuine gaps. Inner-child reparenting is the clearest example, along with titration (taking a hard feeling in small doses, so it doesn’t flood you) and felt-sense work. Many cultures produced harsh discipline, emotional neglect, and premature responsibility without developing a language for repairing the wounds they produced. Reparenting is a twentieth-century discovery about an ancient human need. Some parts of Hearthwork should defer to local tradition. Some belong beside it. Some are useful precisely because the tradition never developed them.
+This is where I think Hearthwork really has something to add. Plenty of cultures were harsh with their kids, ignored their feelings or made them grow up way too fast, and they had no reparenting to fix it afterward, since that only got figured out in the twentieth century. Those cultures also lacked the knowledge of how to use titration (taking a hard feeling in small doses, so it doesn’t flood you) and felt-sense work, though people have always needed those tools as well.
 
 <!-- B059 -->
 ## Gender changes what can be felt
