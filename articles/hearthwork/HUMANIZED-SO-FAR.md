@@ -213,7 +213,7 @@ The good men’s groups exist for guys like him, since hiding everything for fif
 <!-- IMAGE https://substack-post-media.s3.amazonaws.com/public/images/7a7c23e2-273a-4464-a5d8-4eacd08c00c0_1122x1402.png -->
 
 <!-- B065 -->
-Westerners always want to know about access, training and credentials. In Africa and other traditional cultures, people ask me whether reparenting can do anything for someone who’s been bewitched or possessed, or who’s in trouble with their ancestors. They also want to know whether reparenting helps against patriarchy or caste, which can run a person’s whole life even when Western therapists file them under “social context.”
+Westerners always want to know about access, training and credentials. In Africa and other traditional cultures, people ask me whether reparenting can do anything for someone who’s been bewitched or possessed, or who’s in trouble with their ancestors. They ask me about patriarchy and caste too. If what a Western therapist files under “social context” is running your whole life, can reparenting help with that?
 
 <!-- B066 -->
 My answer is yes, though it works differently for each. Hearthwork, unlike mainstream therapy, but like every traditional culture, acknowledges that *evil* (which stems from the ignorance of love) *exists as an active force in the world*. Evil can show up as malice and deliberate cruelty, or as systems built to dominate people, even if you don’t believe in other levels of reality. And while our own mind is still the area we have the most power over, it can’t be taken out of the context of its environment.

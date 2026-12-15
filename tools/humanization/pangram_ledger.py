@@ -817,6 +817,17 @@ def sense_gate(a, text, sha, line, notes=None):
             notes.append('this try announces what is coming (%s): cut it first, and change a later paragraph that leans on '
                          'it rather than keep it (way 76; Joel, 2026-12-14: "cut the foreshadowing and overcompletion '
                          'redundancy")' % ', '.join('"%s"' % w for w in fore))
+    # GPT 6.3 Astra, asked in Joel's ChatGPT chat on 2026-12-15 how its first try passed a paragraph ten tries of mine had
+    # left at Human Medium: "For repeated Medium results, compare your attempts and identify what you've never changed.
+    # Your ten versions varied the wording considerably while preserving essentially the same narrative entrance." So once a
+    # lineage has four checked tries, a try that keeps what every one of them kept (the same first words, the same runs of
+    # five words) is noted with what never changed (lesson hearthwork-2026-12-15d).
+    if text is not None and notes is not None:
+        kept = never_changed([p.get('text') for p in (line or []) if p.get('result') and p.get('text')] + [text])
+        if kept:
+            notes.append('every checked try of this lineage, and this one, keeps %s: when tries keep landing short of High, '
+                         'change what has never changed, often the way in (lesson hearthwork-2026-12-15d; GPT 6.3 Astra, '
+                         '2026-12-15: "compare your attempts and identify what you\'ve never changed")' % kept)
     # Way 61 (his_fixes_brief.md; Joel, 2026-12-08: "pangram doesn't like super short sentences like 2-3 words or so") said
     # to mark them; nothing ran it, and the Hearthwork lane's tries went on using them ("Slow everything down.", "It's
     # simple.") until his card answer of 2026-12-12 17:29 UTC: "already told you not to use 3 word sentences". So a try of
@@ -845,6 +856,29 @@ def sense_gate(a, text, sha, line, notes=None):
 
 
 READER_FROM, READER_MIN = '2026-12-15', 40
+
+
+def never_changed(texts, n=5, min_tries=5):
+    """What every text kept, once there are MIN_TRIES of them (four checked tries and the new one): the same first words
+    (the longest shared opening of at least three words) and up to three runs of N words found in all. '' when nothing."""
+    texts = [t for t in texts if t]
+    if len(texts) < min_tries:
+        return ''
+    toks = [re.findall(r"[\w’']+", _norm(t).lower()) for t in texts]
+    out, k = [], 0
+    while all(len(x) > k for x in toks) and len(set(x[k] for x in toks)) == 1:
+        k += 1
+    if k >= 3:
+        out.append('the opening "%s"' % ' '.join(toks[0][:k]))
+    grams = None
+    for x in toks:
+        g = set(tuple(x[i:i + n]) for i in range(len(x) - n + 1))
+        grams = g if grams is None else grams & g
+    runs = [' '.join(g) for g in sorted(grams or [], key=lambda g: toks[0].index(g[0]) if g[0] in toks[0] else 0)]
+    runs = [r for r in runs if not (k >= 3 and r in ' '.join(toks[0][:k]))][:3]
+    if runs:
+        out.append('the words ' + ', '.join('"%s"' % r for r in runs))
+    return ' and '.join(out)
 
 
 def short_sentences(text):
