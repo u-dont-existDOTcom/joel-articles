@@ -13,21 +13,21 @@ Humanize "Hearthwork is the Path to Global Healing" and bring it in line with th
 
 ## Current checkpoint
 
-2026-12-15 (turn of 15:48 UTC): his T13 (B058) is in, Human High (https://www.pangram.com/history/9d1d37ac-8f4f-419e-9a94-7411f863973d).
+2026-12-15 (turn of 22:15 UTC). Each retry starts from a reader's read of the try before it; the ledger asks for this.
 
-His question was whether I read what a writer gives me and fix what I find, as a human editor would. That became lesson hearthwork-2026-12-15b:
-- `pangram_ledger.py predict` now refuses a try after a checked try of its lineage unless `--reader` says what a reader of that try found and how this try fixes it. R-start-from-near-miss names this as its check.
-- Way 80 is in the brief ("the same goes for" with nothing said about what goes; the fix is his words and no more of them).
-- The Fable replay plus my editor's pass on B058 read AI (`checks/replay-20261215b/RESULTS.md`).
+**Passed High:**
+- B060 (104, try 4; https://www.pangram.com/history/c1cc4db6-c7c1-473d-9309-a2acfb2a8125)
+- B061 (73, try 3; https://www.pangram.com/history/062e6657-7b3f-4deb-a30c-a9d778b710e0)
+- B062 (66, try 5; https://www.pangram.com/history/baf6d325-1f6f-44c3-8245-a0c8f7d1f47b)
 
-Passed High this turn, after a reader's read with short fixes:
-- B053 (66, https://www.pangram.com/history/04a236e2-d344-4d8f-9f46-c1ba6528df6e)
-- B054 (53, https://www.pangram.com/history/77b77e25-9405-4af6-8b91-1d8109ba372a)
+**Cut:** B063, which summed up the section. With B050 gone, its "objections" pointed to nothing (way 73). Both cuts are in CUTS, and he can ask for them back.
 
-Section "Secrets, traditions, and gender" so far:
-- B050 cut: it announced the subsections (way 76). It's in CUTS, and he can ask for it back.
-- Passed: B052, B053, B054, B056, B057 and B058 (his).
-- Not started: B060–B063.
+**Human but not yet High** (best so far is in the text):
+- B065 (t8: Medium 10, High 30, Low 28; https://www.pangram.com/history/1aba7ed7-8422-4ae2-9215-bf87d56ec52c)
+- B068 (t8: Medium 25, High 35, Medium 24; https://www.pangram.com/history/3ef82379-7d1d-4111-bb47-c50b516c46a2)
+- B069 (t4: High 42, Medium 2, High 23; https://www.pangram.com/history/704dfa7f-4169-4da2-a1cd-f89d250c036c). The Medium window is the two words Pangram cut off after the initial "H.".
+
+**Card T14, B066 (evil as an active force):** ten tries, all AI. On marking page 9: `review/REVIEW-20261215b.*`, artifact https://claude.ai/artifact/XAJXvc9KNpnJfuaf24gNvC.
 
 ## Completed
 
@@ -43,7 +43,7 @@ Section "Secrets, traditions, and gender" so far:
 
 ## Remaining
 
-1. B060–B063, each try after the first starting from a reader's read of the closest (the ledger asks for it).
+1. His answer on T14; B065, B068 and B069 to High; B070 on, each retry after a reader's read.
 2. B064 on.
 3. A KEEP-AS-IS list (his coinages pl/ork and clienting, the "MAPS-trained dark empaths" and "icing on the cake" jokes, "That's us.").
 4. The sidebar headings pass (the heading "When somebody quietly turns you into their therapist" has "quietly", on his avoid list) and the contradictions check, before anything goes in the post.

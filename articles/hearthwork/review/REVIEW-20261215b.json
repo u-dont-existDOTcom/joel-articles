@@ -1,0 +1,52 @@
+{
+ "format": "joel-suggestion-review-v1",
+ "review_id": "hearthwork-20261215b",
+ "title": "Hearthwork: teaching card T14",
+ "intro": [
+  "Your T13 is in. Since then each retry starts from a reader’s read of the one before. Passed High: B053 (66), B054 (53), B060 (104, try 4), B061 (73, try 3), B062 (66, try 5). Human but not yet High (best so far in the text): B065, B068, and B069 (High except a two-word window Pangram cut off after the initial “H.”). I cut B063 (“These objections sharpen how Hearthwork should be used ...”): it summed up the section, and with B050 gone its “objections” pointed to nothing (way 73); say if you want it back. T14 is the one ten tries didn’t pass."
+ ],
+ "git_file": "articles/hearthwork/review/REVIEW-20261215b.html",
+ "article": {
+  "file": "articles/hearthwork/HUMANIZED-SO-FAR.md",
+  "sha256": "0f6777ce3ff37c307b4cd2fda01ef11031e54aba404d6b54e45e3bbdd6155f43"
+ },
+ "whole": {
+  "file": "articles/hearthwork/HUMANIZED-SO-FAR.md",
+  "sha256": "0f6777ce3ff37c307b4cd2fda01ef11031e54aba404d6b54e45e3bbdd6155f43"
+ },
+ "built": "2026-12-15",
+ "links": {
+  "guide": "https://hearthwork.u-dont-exist.com",
+  "review": "https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/hearthwork/review/REVIEW-20261215b.md"
+ },
+ "types": {
+  "teach": {
+   "label": "Teach me",
+   "about": "a paragraph every try of mine read AI on"
+  }
+ },
+ "suggestions": [
+  {
+   "id": "T14",
+   "type": "teach",
+   "advice": "edit",
+   "keep_label": "leave it for now",
+   "whose": "he asked: \"don't stop until you need me\" (2026-12-10 14:49 UTC) and \"do as much as you can until you have important teaching examples for me to help you with\" (00:14 UTC); the words are the post's as it stands, with the guide catch-up",
+   "title": "Evil as an active force",
+   "spans": [
+    {
+     "block": 74,
+     "start": 0,
+     "end": 529
+    }
+   ],
+   "reading": "My first try, close to the original, read AI High 94 ([t1](https://www.pangram.com/history/c11d9658-bf89-496a-b533-4431f5097382)).",
+   "tested": "Ten tries, all AI. My closest read Human Low 10 on its first sentence, then AI Low 36 and AI High 40 ([t5](https://www.pangram.com/history/6562da5a-45dc-4572-9b0f-8f5aaccc212e)): “My answer to both is yes, but for different reasons. Unlike most Western therapy, Hearthwork takes it seriously that *evil exists as an active force in the world*, whether it comes as plain malice and cruelty or as a whole system built to keep people down. You don’t have to share my metaphysics to notice evil, since most cultures have always known some forces are out to hurt us. A therapy that tells people “only your inner experience is real” is just refusing to look.”",
+   "why": "Each try after the first started from a reader’s read of the one before (the ledger now asks for it): “each” said as “both”, the unattributed quote given a speaker, Hearthwork and therapy doing what people do made people doing it (“I take it seriously”, “a therapist who tells people”), the universal claim cut to what it adds (“most cultures never needed convincing”). The first sentence turned Human once; everything after your italic thesis read AI in every form: [t1](https://www.pangram.com/history/c11d9658-bf89-496a-b533-4431f5097382), [t2](https://www.pangram.com/history/116019f6-0c05-43cc-8fb3-3979ca15ec95), [t3](https://www.pangram.com/history/3b571940-c28a-4873-838e-4d78451dda41), [t4](https://www.pangram.com/history/f6ea1e7c-aaa0-487a-8b4a-4198f3e89cea), [t5](https://www.pangram.com/history/6562da5a-45dc-4572-9b0f-8f5aaccc212e), [t6](https://www.pangram.com/history/c1147fe9-a275-41b7-b490-b0bc98198e28), [t7](https://www.pangram.com/history/eb54e781-b9a1-40f9-b7d0-c070809aff80), [t8](https://www.pangram.com/history/6300e519-3986-4033-9d8e-fcb0bb64ad57), [t9](https://www.pangram.com/history/a68269e7-643c-4220-9bbc-f8b9924fb0f7), [b-t1](https://www.pangram.com/history/ab5f395b-efc6-4a72-a855-92df2811ab90).",
+   "advice_note": "Keep: my answer is yes, through different mechanisms; Hearthwork takes seriously what mainstream Western therapy generally avoids, *evil exists as an active force in the world* (your italics); it appears through malice and deliberate cruelty, or through systems built to dominate; you don’t need my metaphysics to recognize that; most cultures have always understood that some forces are trying to harm us; healing has to face that rather than collapsing everything into “Only your inner experience is real.” The claim about most cultures is in the original with no source; I kept it as yours.",
+   "sense": "Read after B065 (the two kinds of questions people ask me): “both” answers them, and the H. story under the next heading shows the first.",
+   "ask_because": "ten wordings, each after a reader’s read: the first sentence read Human once and everything after your thesis read AI every time",
+   "card_after": 74
+  }
+ ]
+}
