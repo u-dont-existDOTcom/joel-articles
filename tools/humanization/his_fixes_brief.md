@@ -965,6 +965,19 @@ that still reads the first way.
    carry over from the sentence before; the fix says it, in his words and no more of them, and leaves the rest as it
    is (a blind writer and my own tries fixed the ambiguity in longer phrases and read worse, 2026-12-15).
 
+81. **The comparisons gathered into the claim, and the jab said as the principle.** The Hearthwork paragraph on evil as an
+   active force read AI after its first sentence in ten tries of mine (2026-12-15), each spreading its comparisons over
+   the paragraph (unlike Western therapy in one sentence, what most cultures know in another, a jab at "only your inner
+   experience is real" at the end) and calling evil "it". His note: "unclear in referent (it for evil), but mostly too much
+   foreshadowing and overcompletion and disorganization. also i had to explain some of it better but that wasn't what
+   flipped it human". He put both comparisons in the sentence that makes the claim ("Hearthwork, unlike mainstream
+   therapy, but like every traditional culture, acknowledges that evil (which stems from the ignorance of love) exists as
+   an active force in the world"), named evil again where "it" would leave the reader guessing, and said the jab as the
+   principle behind it: "And while our own mind is still the area we have the most power over, it can't be taken out of
+   the context of its environment" (Human High, https://www.pangram.com/history/a953128f-cf1b-413e-b969-4cc1f126eb7e).
+   Mark a paragraph whose comparisons or sides are spread over separate sentences, a closing line that mocks the other
+   side instead of saying what is true, and "it" or "that" for the paragraph's main term after another noun came between.
+
 When the text is a rewrite of another, also mark every detail, reason or line it adds that the text it rewrites and its
 section don't already hold (lesson romance-2026-11-22f: a blind rewrite added "my month with a bad knee", a month he never
 gave; his rule: "don't confabulate things about my life").
