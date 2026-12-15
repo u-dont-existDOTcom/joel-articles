@@ -808,8 +808,8 @@ How to choose the next try when a text still reads AI.
 
 #### R-start-from-near-miss | After a near miss, start from it and clear up everything unclear
 - **Rule:** After a near miss, the next try starts from it and fixes everything in it that a reader could take two ways, however many words that takes. Checking one change at a time is a useful habit for seeing which change moved the reading; no limit on changed words applies.
-- **Why:** Joel, 2026-11-19: "i made 2 changes, and i checked each one. each was necessary to get to fully high conf human. first i clarified what "it" was referring to, then i clarified what "too weak" meant" and "i keep giving you the same lessons each time: clarify and make sure everything is explained as soon as possible so that reading more makes sense to do"
-- **Checked by:** judgment.
+- **Why:** Joel, 2026-11-19: "i made 2 changes, and i checked each one. each was necessary to get to fully high conf human. first i clarified what "it" was referring to, then i clarified what "too weak" meant" and "i keep giving you the same lessons each time: clarify and make sure everything is explained as soon as possible so that reading more makes sense to do" Joel, 2026-12-15 15:48 UTC, after fixing card T13 "on 1st try, just needed some disambiguation": "the way a human does it, we give the task to the writer, then we look at it, then we fix the problems we find. sounds obvious. are you doing that?"
+- **Checked by:** `pangram_ledger.py predict`: a try after a checked try of its lineage is refused without `--reader`, saying what a reader of that try found and how this try fixes each (from 2026-12-15; lesson hearthwork-2026-12-15b).
 - **Stages:** humanize, check
 - **Links:** goes with R-keep-strategy; builds on R-clear-it
 - **Replaces:** audit card C01; lesson bad-trips-2026-11-19b; the 20% and 40% refusals in the ledger; "a word or two per check" in AGENTS.md

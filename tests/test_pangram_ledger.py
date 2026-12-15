@@ -550,11 +550,13 @@ class SenseGate(unittest.TestCase):
 
     HUMANIZED = ('--humanized', 'payoffs moved to lead each sentence, two short sentences joined')
 
-    def predict(self, text, receipt=None, extra=(), humanized=True):
+    READER = ('--reader', 'read as a reader first: nothing it could take two ways, nothing vague or repeated (a test)')
+
+    def predict(self, text, receipt=None, extra=(), humanized=True, reader=True):
         own = not any(x in ('--his', '--unchanged') for x in extra)
         argv = ['predict', self.ledger, '--lineage', 'G', '--scope', 'paragraph', '--text', text, '--call', 'AI',
                 '--chance', '0.4', '--tells', 'a list'] + (['--receipt', receipt] if receipt else []) + list(extra) + \
-            (list(self.HUMANIZED) if humanized and own else [])
+            (list(self.HUMANIZED) if humanized and own else []) + (list(self.READER) if reader and own else [])
         code, self.out, self.err = run(argv)
         return code
 
@@ -604,6 +606,20 @@ class SenseGate(unittest.TestCase):
                           'enough therapists to go around.')
         self.assertEqual(self.predict(t, r), 0, self.err)
         self.assertIn('announces what is coming', self.out)
+
+    def test_a_try_after_a_checked_try_says_what_a_reader_found(self):
+        """Joel, 2026-12-15 15:48 UTC: "we give the task to the writer, then we look at it, then we fix the problems we
+        find. sounds obvious. are you doing that?" A try after a checked try of its lineage is refused until --reader says
+        what a reader of that try found and how this try fixes it (lesson hearthwork-2026-12-15b)."""
+        t, _ = self.files('Time the seizure from when it starts. Keep them on their side.')
+        self.assertEqual(self.predict(t), 0, self.err)
+        self.read_ai(t)
+        t2, _ = self.files('Time the seizure from the moment it starts. Keep them on their side.')
+        self.assertEqual(self.predict(t2, reader=False), 2)
+        self.assertIn('read that try as a reader first', self.err)
+        diag = ('--diagnosis', '“from when” could read as a time of day; “from the moment” says when the timing starts')
+        self.assertEqual(self.predict(t2, extra=diag), 0, self.err)
+        self.assertTrue(L.read(self.ledger)[-1].get('reader'))
 
     def test_his_text_and_a_text_as_it_stands_need_no_humanizing_pass(self):
         t, _ = self.files('Time the seizure from when it starts. Keep them on their side.')

@@ -827,7 +827,24 @@ def sense_gate(a, text, sha, line, notes=None):
             why.append('a sentence of one to three words beside other sentences, or a colon before three words or fewer: %s. '
                        'Join each to the sentence beside it (way 61; Joel, 2026-12-12 17:29 UTC: "already told you not to use '
                        '3 word sentences"); --short-ok says why one stays' % '; '.join('"%s"' % x for x in short))
+    # Joel, 2026-12-15 15:48 UTC, after fixing card T13 "on 1st try, just needed some disambiguation" where ten tries of
+    # mine had changed wording around Pangram's AI windows: "the way a human does it, we give the task to the writer, then
+    # we look at it, then we fix the problems we find. sounds obvious. are you doing that?" R-start-from-near-miss said to
+    # fix everything a reader could take two ways, checked by judgment alone. So a try after a checked try of its lineage
+    # says first what a reader of that try finds (what it could take two ways, what is vague, repeated or unconnected)
+    # and how this try fixes each, or why none is left (lesson hearthwork-2026-12-15b).
+    if text is not None and any(p.get('result') for p in (line or [])) and now()[:10] >= READER_FROM:
+        reader = (getattr(a, 'reader', None) or '').strip()
+        if len(reader) < READER_MIN:
+            why.append('this try follows a checked try of its lineage: read that try as a reader first and say with '
+                       '--reader (at least %d characters) what it could take two ways, what is vague, repeated or '
+                       'unconnected, and how this try fixes each, or why nothing is left (R-start-from-near-miss; Joel, '
+                       '2026-12-15: "we give the task to the writer, then we look at it, then we fix the problems we '
+                       'find")' % READER_MIN)
     return why
+
+
+READER_FROM, READER_MIN = '2026-12-15', 40
 
 
 def short_sentences(text):
@@ -982,7 +999,7 @@ def cmd_predict(a):
            'detector': a.detector, 'shading_expected': a.shading_expected, 'emulate_share': a.emulate_share,
            'after_fix': a.after_fix, 'paid_ok': a.paid_ok, 'narrowed': a.narrowed, 'panel': a.panel,
            'windows_ok': a.windows_ok, 'try': len(line) + 1, 'his': a.his, 'unchanged': a.unchanged, 'receipt': a.receipt,
-           'big_change': a.big_change, 'first_fix': a.first_fix, 'humanized': a.humanized, 'trail': a.trail,
+           'big_change': a.big_change, 'first_fix': a.first_fix, 'humanized': a.humanized, 'trail': a.trail, 'reader': getattr(a, 'reader', None),
            'text': text.rstrip('\n') if text is not None and len(text) < 20000 else None}
     if a.scope == 'article' and text is None:
         raise SystemExit('an article check needs --text: its windows are compared with what the earlier checks showed (E354)')
@@ -1227,6 +1244,9 @@ def main(argv=None):
     p.add_argument('--trail', help='past the ten tries of a sentence, heading, paragraph or pair lineage: why more checks '
                    'help, the trail you\'re on or the minimal pair you\'re learning from (at least %d characters; rules '
                    'audit 2026-11-28, cards C05 and C07)' % TRAIL_MIN)
+    p.add_argument('--reader', help='a try after a checked try of its lineage: what a reader of that try could take two '
+                   'ways, finds vague, repeated or unconnected, and how this try fixes each (or why nothing is left); '
+                   'without it such a try is refused (R-start-from-near-miss; lesson hearthwork-2026-12-15b)')
     p.add_argument('--humanized', help='a text of mine: what the pass meant to make it read human did to it; a draft '
                    'written for its content alone is not checked (gate neuro-2026-11-07c)')
     p.set_defaults(fn=cmd_predict)

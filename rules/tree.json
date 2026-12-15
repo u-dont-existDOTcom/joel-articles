@@ -1,6 +1,6 @@
 {
- "built": "2026-12-15 01:59 UTC",
- "source_sha256": "ada902be798a5572b5546aa9a1cc4aefa37abb3bb8e165d2048fb35d43c88a57",
+ "built": "2026-12-15 15:56 UTC",
+ "source_sha256": "9769bc044e0bfe2fa052f632a8ef0b86938f2d4a8c318ffc9c53cb5ec3ae8dac",
  "stages": [
   {
    "id": "start",
@@ -3130,6 +3130,26 @@
        "anchor": "r-way-79--the-vague-list-of-what-something-guards-against-said-as-the-thing-that-guards"
       },
       {
+       "id": "R-way-80",
+       "title": "\"The same goes for\" with nothing said about what goes",
+       "fields": {
+        "Rule": "My closest try at the Hearthwork paragraph on what traditions never developed read Human for 49 words, then AI on its last sentence in every form I tried: \"The same goes for titration (...) and felt-sense work, even though people have always needed them\", \"are just as new\", \"Same with\". A reader can't tell what \"the same\" is: that those cultures had no titration either, or that it too is from the twentieth century?",
+        "Why": "From his fixes: the read against his fixes, way 80, with his words and examples there.",
+        "Checked by": "judgment: a fresh reader with the read against his fixes marks it before a check",
+        "Stages": "sense, humanize",
+        "Replaces": "tools/humanization/his_fixes_brief.md, way 80",
+        "Status": "active",
+        "Record": "way 80 of the read against his fixes (the full text, his words and examples: https://github.com/u-dont-existDOTcom/joel-articles/blob/main/tools/humanization/his_fixes_brief.md)"
+       },
+       "stages": [
+        "sense",
+        "humanize"
+       ],
+       "links": [],
+       "status": "active",
+       "anchor": "r-way-80--the-same-goes-for-with-nothing-said-about-what-goes"
+      },
+      {
        "id": "R-read-against-his-fixes",
        "title": "The editor reads its own text against his fixes",
        "fields": {
@@ -3881,8 +3901,8 @@
        "title": "After a near miss, start from it and clear up everything unclear",
        "fields": {
         "Rule": "After a near miss, the next try starts from it and fixes everything in it that a reader could take two ways, however many words that takes. Checking one change at a time is a useful habit for seeing which change moved the reading; no limit on changed words applies.",
-        "Why": "Joel, 2026-11-19: \"i made 2 changes, and i checked each one. each was necessary to get to fully high conf human. first i clarified what \"it\" was referring to, then i clarified what \"too weak\" meant\" and \"i keep giving you the same lessons each time: clarify and make sure everything is explained as soon as possible so that reading more makes sense to do\"",
-        "Checked by": "judgment.",
+        "Why": "Joel, 2026-11-19: \"i made 2 changes, and i checked each one. each was necessary to get to fully high conf human. first i clarified what \"it\" was referring to, then i clarified what \"too weak\" meant\" and \"i keep giving you the same lessons each time: clarify and make sure everything is explained as soon as possible so that reading more makes sense to do\" Joel, 2026-12-15 15:48 UTC, after fixing card T13 \"on 1st try, just needed some disambiguation\": \"the way a human does it, we give the task to the writer, then we look at it, then we fix the problems we find. sounds obvious. are you doing that?\"",
+        "Checked by": "`pangram_ledger.py predict`: a try after a checked try of its lineage is refused without `--reader`, saying what a reader of that try found and how this try fixes each (from 2026-12-15; lesson hearthwork-2026-12-15b).",
         "Stages": "humanize, check",
         "Links": "goes with R-keep-strategy; builds on R-clear-it",
         "Replaces": "audit card C01; lesson bad-trips-2026-11-19b; the 20% and 40% refusals in the ledger; \"a word or two per check\" in AGENTS.md",
@@ -5712,7 +5732,7 @@
   }
  ],
  "counts": {
-  "B1": 129,
+  "B1": 130,
   "B2": 13,
   "B3": 28,
   "B4": 15,
