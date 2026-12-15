@@ -222,7 +222,7 @@ My answer is yes, though it works differently for each. Hearthwork, unlike mains
 ## On possession and unbound entities
 
 <!-- B068 -->
-A few years ago, a friend I’ll call H. went through something a Western therapist would probably call a severe dissociative or anxiety episode. I sat with her through all of it, and to me it looked like a spiritual attack, an entity coming through someone in her circle who had a lot of malice toward both of us. She had never been through anything like it. It wasn’t my first time, but I was still terrified for those first few seconds.
+A few years ago I sat with a friend of mine (I'll call her H.) through what a Western therapist would probably describe as a severe dissociative or anxiety episode. To me it looked like a spiritual attack, an entity coming through someone in her circle who had a lot of malice toward both of us. She'd never been through anything like it. I wasn't new to spiritual attacks and it still scared the hell out of me for the first few seconds.
 
 <!-- B069 -->
 Fighting back the way an exorcist would often makes these moments worse, because then it’s hostility against hostility, and the fight just feeds itself. I already knew that *love is the actual remedy*, and over several hours I slowly helped H. get there. Love is the highest power, and entities either flee from it or are transformed by it, however overwhelming they seemed a moment before.

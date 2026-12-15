@@ -13,6 +13,8 @@ Humanize "Hearthwork is the Path to Global Healing" and bring it in line with th
 
 ## Current checkpoint
 
+2026-12-15, B068, opening of "On possession and unbound entities". Joel requested Human High on the [linked paragraph](https://www.pangram.com/history/3ef82379-7d1d-4111-bb47-c50b516c46a2). [Try 11](https://www.pangram.com/history/862a0f1b-86d9-4ef7-9540-9746423bd56a) reached Human High in one segment of 86 words. The short-text overview says "Possibly human". [Wording and evidence](checks/h-b068-11/RESULTS.md). This revision is in both working copies, pending Joel's review. H. retains the period. No decision to rename her is needed for this paragraph. Only B068 was checked.
+
 2026-12-15 (turn of 22:58 UTC): his T14 (B066) is in, Human High (https://www.pangram.com/history/a953128f-cf1b-413e-b969-4cc1f126eb7e).
 - His fix became way 81 (gather the comparisons into the claim; say the jab as the principle) and lesson hearthwork-2026-12-15c.
 - The Fable replay read Mixed, its first 61 words Human. My editor's pass on it read AI because it undid the gathering (`checks/replay-20261215c/RESULTS.md`).
@@ -21,14 +23,14 @@ Human but not yet High (best so far is in the text):
 - B065 (t10: High 40, Medium 29; https://www.pangram.com/history/b49e1413-cfa0-47f7-bac1-02d7ba25bcc0)
 - B069 (t4: High 42, Medium 2, High 23; the Medium window is the two words Pangram cuts off after "H.")
 
-Card T15 is B068, H.'s episode: ten tries, at best Human Medium/High/Medium. It asks him whether to write "H" without the period, which makes Pangram start a new window. It is on marking page 10: `review/REVIEW-20261215c.*`, artifact https://claude.ai/artifact/ASwLSYqivHDwCtPm8MV3hg.
+The earlier request for help on B068 in [card T15](review/REVIEW-20261215c.md) records tries 1–10 ([original marking page](https://claude.ai/artifact/ASwLSYqivHDwCtPm8MV3hg)). Try 11 resolved the confidence question without changing the initial. This gives no result for B069.
 
 ## Completed
 
 - Source saved and converted; lane registered in `articles/INDEX.json` and `ARTICLE-META-MAP.md`.
 - Baseline: `checks/base/RESULTS.json`.
 - Guide catch-up: `ALIGNED.md`, `ALIGNMENT-20261210.md` (27 changes, 1 move).
-- Working text: `HUMANIZED-SO-FAR.md` (catch-up without forgiveness, plus B004-B006 humanized); results in `checks/RESULTS-20261210.md`.
+- Working copies are [Markdown](HUMANIZED-SO-FAR.md) and [HTML](HUMANIZED-SO-FAR.html). See the [paragraph results](checks/RESULTS-20261210.md) for the checks completed so far.
 
 ## Evidence / artifacts
 
@@ -37,8 +39,8 @@ Card T15 is B068, H.'s episode: ten tries, at best Human Medium/High/Medium. It 
 
 ## Remaining
 
-1. His answer on T15 (and on the “H.” period, which touches B069 too); B065 to High; B070 on, each retry after a reader's read.
-2. B064 on.
+1. Leave B068 at try 11 unless Joel edits it. B065 and B069 still have Medium segments. Review those two before proceeding.
+2. Resume at B070 for new paragraphs. Check the full section separately when it is ready.
 3. A KEEP-AS-IS list (his coinages pl/ork and clienting, the "MAPS-trained dark empaths" and "icing on the cake" jokes, "That's us.").
 4. The sidebar headings pass (the heading "When somebody quietly turns you into their therapist" has "quietly", on his avoid list) and the contradictions check, before anything goes in the post.
 
@@ -48,4 +50,4 @@ Card T15 is B068, H.'s episode: ten tries, at best Human Medium/High/Medium. It 
 
 ## Next safe action
 
-Read his answers on T11 and T12; meanwhile B049 onward goes on the same way, each try from the closest one.
+Check for any new owner edits before resuming the remaining paragraphs. Keep B068 as tested when checking the section in context.

@@ -1,0 +1,26 @@
+{
+  "hw-B068-t11": {
+    "headline": "Possibly human",
+    "label": "Human",
+    "detector": "Pangram 4.1 (web app)",
+    "words": 86,
+    "short_text": true,
+    "fraction_ai": 0,
+    "fraction_ai_assisted": 0,
+    "fraction_human": 1,
+    "windows": [
+      {
+        "label": "Human",
+        "confidence": "High",
+        "words": 86,
+        "text": "A few years ago I sat with a friend of mine (I'll call her H.) through what a Western therapist would probably describe as a severe dissociative or anxiety episode. To me it looked like a spiritual attack, an entity coming through someone in her circle who had a lot of malice toward both of us. She'd never been through anything like it. I wasn't new to spiritual attacks and it still scared the hell out of me for the first few seconds."
+      }
+    ],
+    "link": "https://www.pangram.com/history/862a0f1b-86d9-4ef7-9540-9746423bd56a",
+    "displayed_time": "Dec 15, 2026 11:33 PM",
+    "access": "Private",
+    "credits_used": 1,
+    "checked_in_history": true,
+    "sha256": "b670555acabc808b146da52f4b8022c4100de29c610870c7ea8d02bcda27d1bb"
+  }
+}
