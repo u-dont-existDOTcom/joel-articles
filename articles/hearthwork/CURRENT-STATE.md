@@ -24,9 +24,15 @@ His fixes became ways 78 and 79 in `tools/humanization/his_fixes_brief.md` (less
 
 The Opus blind replay of ways 78 and 79 read AI on both paragraphs (`checks/replay-20261215/RESULTS.md`). The writers added explanation from outside the post, so ways 78 and 79 now say not to.
 
-Section "Secrets, traditions, and gender" (B050–B063) is started:
-- **Passed:** B052 passed High 72 (t3).
-- **Still AI:** B050 (its opener spoils B052 when checked with it), B053, B054, B057 and B058, after 2–3 tries each. B056 reads Human Low when checked with B057.
+Section "Secrets, traditions, and gender" (B050–B063), so far:
+- **B050 cut:** it announced the subsections, and B063 says the same at the end (way 76). It is listed in CUTS, and he can ask for it back.
+- **Passed High:** B052 (72), B056 (50, three words added so it is checked alone), B057 (54).
+- **Human but not yet High,** best so far in the text:
+  - B053 (t11: Medium 9, High 43, Medium 14; https://www.pangram.com/history/5f26b450-9144-441a-b95e-1e8b49fff30a)
+  - B054 (t13: High 28, Medium 26; https://www.pangram.com/history/adb0b878-f7fd-40d1-b057-69e01467d0f7)
+- **Card T13, B058:** ten tries; my closest reads Human for 49 words, then AI Low on titration and felt-sense work.
+
+Marking page 8: `review/REVIEW-20261215.*`, artifact https://claude.ai/artifact/7yVRQJgd2MSYVsprtvSXGJ.
 
 ## Completed
 
@@ -42,7 +48,7 @@ Section "Secrets, traditions, and gender" (B050–B063) is started:
 
 ## Remaining
 
-1. B050–B063, each from the closest try, toward ten tries; cards for any still AI after ten.
+1. His answer on T13; B053 and B054 to High from their closest tries; B060–B063, each from the closest try.
 2. B064 on.
 3. A KEEP-AS-IS list (his coinages pl/ork and clienting, the "MAPS-trained dark empaths" and "icing on the cake" jokes, "That's us.").
 4. The sidebar headings pass (the heading "When somebody quietly turns you into their therapist" has "quietly", on his avoid list) and the contradictions check, before anything goes in the post.

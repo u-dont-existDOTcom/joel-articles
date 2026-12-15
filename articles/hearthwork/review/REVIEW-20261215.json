@@ -1,0 +1,52 @@
+{
+ "format": "joel-suggestion-review-v1",
+ "review_id": "hearthwork-20261215",
+ "title": "Hearthwork: teaching card T13",
+ "intro": [
+  "Your T11, T12 and the new B047 are in. Since then: B052 passed High 72, B056 High 50, B057 High 54. B053 and B054 read Human but not yet High (best so far in the text). I cut B050 (“Three serious objections come up ...”): it announced the subsections, and B063 says the same at the end (way 76); say if you want it back. T13 is the one ten tries didn’t pass."
+ ],
+ "git_file": "articles/hearthwork/review/REVIEW-20261215.html",
+ "article": {
+  "file": "articles/hearthwork/HUMANIZED-SO-FAR.md",
+  "sha256": "2e1ba18a14a08d3c5d9d6b26218f4734f0bdc50dae48a29256bd157774c9bf07"
+ },
+ "whole": {
+  "file": "articles/hearthwork/HUMANIZED-SO-FAR.md",
+  "sha256": "2e1ba18a14a08d3c5d9d6b26218f4734f0bdc50dae48a29256bd157774c9bf07"
+ },
+ "built": "2026-12-15",
+ "links": {
+  "guide": "https://hearthwork.u-dont-exist.com",
+  "review": "https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/hearthwork/review/REVIEW-20261215.md"
+ },
+ "types": {
+  "teach": {
+   "label": "Teach me",
+   "about": "a paragraph every try of mine read AI on"
+  }
+ },
+ "suggestions": [
+  {
+   "id": "T13",
+   "type": "teach",
+   "advice": "edit",
+   "keep_label": "leave it for now",
+   "whose": "he asked: \"don't stop until you need me\" (2026-12-10 14:49 UTC) and \"do as much as you can until you have important teaching examples for me to help you with\" (00:14 UTC); the words are the post's as it stands, with the guide catch-up",
+   "title": "What traditions never developed",
+   "spans": [
+    {
+     "block": 65,
+     "start": 0,
+     "end": 573
+    }
+   ],
+   "reading": "My first try, close to the original, read AI (Medium 5, High 98) ([t1](https://www.pangram.com/history/3b6b9f16-6289-46a3-8217-a3dc3bcf13ee)).",
+   "tested": "Ten tries. My closest read Human High 11 and Medium 38, then AI Low 29 on its last sentence ([t7](https://www.pangram.com/history/8f47f72a-3ecb-4813-afbd-00af5d1dc9e9)): “This is where I think Hearthwork really has something to add. Plenty of cultures were harsh with their kids, ignored their feelings or made them grow up way too fast, and they had no reparenting to fix it afterward, since that only got figured out in the twentieth century. The same goes for titration (taking a hard feeling in small doses, so it doesn’t flood you) and felt-sense work, even though people have always needed them.”",
+   "why": "Six tries opened on “Other parts fill real gaps” and read AI; opening on my claim (as you open B046) and joining the harms to the date as one reason turned the first 49 words Human. Titration and felt-sense work then read AI in every place I put them: tacked on after (“The same goes for”, “are just as new”, “Same with”) or folded into the reason as a list of three. I cut the original’s last three sentences (defer, beside, gap) as a rounding-off of B056–B058: [t1](https://www.pangram.com/history/3b6b9f16-6289-46a3-8217-a3dc3bcf13ee), [t2](https://www.pangram.com/history/7978e249-27b4-4e67-9167-3d5be2619a1d), [t3](https://www.pangram.com/history/454ae11b-94d8-4367-9512-932be74ce8c2), [t4](https://www.pangram.com/history/955b2fcb-7c9b-43ad-8fd2-efe21d99b7c1), [t5](https://www.pangram.com/history/1f6ad8dc-8af7-4723-92f1-28fffa2e0b15), [t6](https://www.pangram.com/history/ff6fe156-9d23-46c3-82e3-aed5069ebe44), [t7](https://www.pangram.com/history/8f47f72a-3ecb-4813-afbd-00af5d1dc9e9), [t8](https://www.pangram.com/history/426935dc-26c2-4598-881f-46643d0de328), [t9](https://www.pangram.com/history/3a95c061-1582-40db-8327-8df3fb485fc4), [t10](https://www.pangram.com/history/88a81fa6-3391-48a0-99cd-8b21e4e13ded).",
+   "advice_note": "Keep: other practices fill genuine gaps; inner-child reparenting is the clearest example, with titration (glossed) and felt-sense work; many cultures produced harsh discipline, emotional neglect and premature responsibility without a language for repairing the wounds; reparenting is a twentieth-century discovery about an ancient need. The original then ends “Some parts of Hearthwork should defer to local tradition. Some belong beside it. Some are useful precisely because the tradition never developed them.” Put that back if you want the section to end on it; B063 ends the larger section too.",
+   "sense": "Read after B057 (the clearness committee before the elders): “This is where” moves from what goes beside tradition to what it never had.",
+   "ask_because": "ten wordings: my closest passes all but its last sentence, and titration with felt-sense work read AI wherever I put them",
+   "card_after": 65
+  }
+ ]
+}

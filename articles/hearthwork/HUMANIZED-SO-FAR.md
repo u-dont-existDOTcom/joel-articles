@@ -169,9 +169,6 @@ So check out the manuals and see what you think. I’ve got a longer one [for gr
 <!-- B049 -->
 # Secrets, traditions, and gender
 
-<!-- B050 -->
-Three serious objections come up when I describe Hearthwork outside the Western context where this version developed. Each changes how the practice should be used.
-
 <!-- B051 -->
 ## What if telling the truth is socially dangerous?
 
@@ -179,19 +176,19 @@ Three serious objections come up when I describe Hearthwork outside the Western 
 In places where everybody knows everybody, a secret told in one room can travel through clans, churches, workplaces and marriages, which atomized Westerners like me tend to forget. *“People won’t tell their secrets,”* a Ugandan friend told me, and she’s right, since your peer can promise to keep it to themselves, but if it gets out anyway, you could lose your marriage, your job or your place in the church.
 
 <!-- B053 -->
-Verbal disclosure is optional. Crying, trembling, breathing, laughter, and shaking can release stored material whether or not the story is named. A client can spend an entire session in silence, breathe through grief, stay with the felt sense, or look at a baby photo and reparent without explaining what happened. Speaking is one doorway. For some people, some cultures, and some material, it isn’t the best one.
+So say you’re the one with the secret. You can still cry, shake or just breathe through grief with your partner for a whole session without telling them what it’s about. And if you want to reparent that little one, a baby photo of yourself works fine, no explanation needed. Talking isn’t the easiest way in for everybody anyway, or for every culture.
 
 <!-- B054 -->
-The practices that ask for the least disclosure—somatic discharge, Gendlin Focusing, and inner-child reparenting—often address gaps that traditional communities don’t fill. Mediation, decisions, and relationship processing require more speech and may already have stronger local forms through elders, family deliberation, or communal grief. The practical offer is simple: use the local traditions that already hold those functions. Use Hearthwork where disclosure isn’t required and where the tradition has left a gap.
+As for the talky stuff, like settling a fight between two families, I’d leave that to the elders, who probably do it better than we could anyway. Where Hearthwork really helps is with the stuff that needs the least talking, like reparenting, since that’s usually something traditional communities never had at all.
 
 <!-- B055 -->
 ## What belongs to local tradition?
 
 <!-- B056 -->
-Hearthwork is mostly a Western synthesis. That matters. Communal grief, dispute resolution, decisions about marriage or vocation, relationships with ancestors, and integration after a vision experience may already have living local practices. Use them where they are strong.
+Hearthwork is mostly a Western mix of practices, and that matters, because a lot of places already have living practices for communal grief, settling disputes, deciding about marriage or vocation, relating to the ancestors, or making sense of a vision afterward. Where those are strong, use them instead of Hearthwork.
 
 <!-- B057 -->
-Some Hearthwork methods fit *before* or *alongside* the traditional container. A Clearness Committee, for example, can help somebody hear their own discernment before taking a question to elders. That sequence protects some personal sovereignty without asking the person to abandon the collective process.
+Some parts of Hearthwork work best *before* the traditional process, or *next to* it. A clearness committee, for example, can help you work out what you actually want before you take a question like who to marry to the elders. Then the family still gets its say, except this time you get one too.
 
 <!-- B058 -->
 Other practices fill genuine gaps. Inner-child reparenting is the clearest example, along with titration (taking a hard feeling in small doses, so it doesn’t flood you) and felt-sense work. Many cultures produced harsh discipline, emotional neglect, and premature responsibility without developing a language for repairing the wounds they produced. Reparenting is a twentieth-century discovery about an ancient human need. Some parts of Hearthwork should defer to local tradition. Some belong beside it. Some are useful precisely because the tradition never developed them.
