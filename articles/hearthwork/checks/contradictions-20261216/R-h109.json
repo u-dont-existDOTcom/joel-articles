@@ -1,0 +1,60 @@
+{
+ "batch": "h109",
+ "tries": [
+  {
+   "key": "hw-B019-c1",
+   "lineage": "hw-B019",
+   "text": "So reparenting runs through all of this. Friends can give you pieces of it, and therapy can guide it very well, if you can afford it, inside a relationship that stops when the session does. Hearthwork makes it more available, and both people give and get. *The relationship that most needs healing is the one between your adult self and your inner child.* Other people can lend a hand with it, but it’s you your little one needs to learn to trust.",
+   "call": "Human",
+   "chance": 0.6,
+   "fix": "the contradictions check's fix: 'So reparenting is in all three of these.' → 'So reparenting runs through all of this.'; 'if you can afford it and only need it an hour a we' → 'if you can afford it, inside'",
+   "diag": "the paragraph read Human High alone before this change",
+   "reader": "the contradictions read (checks/contradictions-20261216/EXTRACT.md): contradictions items 9 and 14: 'all three of these' named friends, therapy and Hearthwork, not the three steps; 'only need it an hour a week' faulted therapy for what a Hearthwork pair also does",
+   "humanized": "the paragraph was humanized before (Human High 92, h-B019-c t1); this changes two phrases inside it and keeps its humanized wording"
+  },
+  {
+   "key": "hw-B053-c1",
+   "lineage": "hw-B053",
+   "text": "So say you’re the one with the secret. You can still cry, shake or just breathe through grief with your peer for your whole turn without telling them what it’s about, and a baby photo of yourself works fine for the reparenting, no explanation needed. Talking isn’t the easiest way in for everybody anyway, or for every culture.",
+   "call": "Human",
+   "chance": 0.6,
+   "fix": "the contradictions check's fix: 'for a whole session without telling them what it’s' → 'for your whole turn without telling them what it’s'",
+   "diag": "the paragraph read Human High alone before this change",
+   "reader": "the contradictions read (checks/contradictions-20261216/EXTRACT.md): contradictions items 4 and 16: 'a whole session' left the peer no turn; 'if you want to reparent' made reparenting optional where B023 says discharge without it repeats the wound",
+   "humanized": "the paragraph was humanized before (t15, Human High 66); this joins its third sentence to the second and keeps the rest"
+  },
+  {
+   "key": "hw-B054-c1",
+   "lineage": "hw-B054",
+   "text": "As for the talky stuff, like settling a fight between two families, I’d leave that to the elders, who probably do it better than an outsider like me could anyway. Where Hearthwork really helps is with the stuff that needs the least talking, like reparenting, since traditional communities never had it.",
+   "call": "Human",
+   "chance": 0.6,
+   "fix": "the contradictions check's fix: 'since most traditional communities never had it.' → 'since traditional communities never had it.'",
+   "diag": "the paragraph read Human High alone before this change",
+   "reader": "the contradictions read (checks/contradictions-20261216/EXTRACT.md): contradiction item 20: 'most traditional communities never had it' against B058's 'only got figured out in the twentieth century'",
+   "humanized": "the paragraph was humanized before (t16, Human High 53); one word out"
+  },
+  {
+   "key": "hw-B088-c1",
+   "lineage": "hw-B088",
+   "text": "One problem with trying to reparent yourself all by yourself is, who taught you how to parent yourself? The very same people who let your little one down! So unless you’ve got other people to learn from you’re limited to the parenting you already know how to give, and that’s often where people get stuck.",
+   "call": "Human",
+   "chance": 0.6,
+   "fix": "the contradictions check's fix: 'who raised your inner adult?' → 'who taught you how to parent yourself?'",
+   "diag": "the paragraph read Human High alone before this change",
+   "reader": "the contradictions read (checks/contradictions-20261216/EXTRACT.md): contradiction item 28: 'your inner adult' named the parenting you inherited, where B096 keeps Inner Adult for what you deliberately develop",
+   "humanized": "Astra's humanized paragraph (Human High 56 alone, h106); one question reworded"
+  },
+  {
+   "key": "hw-B095b-c1",
+   "lineage": "hw-B095b",
+   "text": "I might say to the part of me that’s in such a hurry to fix something, “I see you. I’m not going to force my way past you. What can we work on together?” Then I’d wait to hear what they want or ask what they’re trying to prevent. The guards belong in the pl/ork too, so I’d start with whoever shows up. Imagine me barging past a guard who’s just told me no, to show my little one what a good listener I am! Sometimes you spend a whole turn breathing, shaking, sitting in silence or staying with a felt sense in the body before it helps to talk directly to your little one.",
+   "call": "Human",
+   "chance": 0.6,
+   "fix": "the contradictions check's fix: 'Sometimes we spend a whole session breathing' → 'Sometimes you spend a whole turn breathing'",
+   "diag": "the paragraph read Human High alone before this change",
+   "reader": "the contradictions read (checks/contradictions-20261216/EXTRACT.md): contradiction item 4 ('a whole session' left the peer no turn) and the move from 'I' to 'we' to 'your'",
+   "humanized": "Astra's trimmed paragraph (Human High 122 alone); one clause reworded"
+  }
+ ]
+}
