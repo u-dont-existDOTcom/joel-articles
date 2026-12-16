@@ -202495,7 +202495,7 @@
         },
         {
           "path": "articles/hearthwork/checks/LEDGER.jsonl",
-          "sha256": "bb521b1a38820c75371d94e1dae1c3af9d2a837d0d93600c38daed507066541c",
+          "sha256": "3d476dcbbc5440138baf3927b12e4ad1324866c86f11107f36db8d30b4857fad",
           "role": "humanization_working_record"
         },
         {
@@ -202535,7 +202535,7 @@
         },
         {
           "path": "articles/hearthwork/HUMANIZED-SO-FAR.md",
-          "sha256": "f563bd5549fe37e6403f7ded80548ba355df7eade873848e0a68f1918982e694",
+          "sha256": "74ed96196bb1da5fe53d1986e3d1db964f9430fcef33a974fa16137570fb3997",
           "role": "humanization_working_record"
         },
         {
@@ -202735,7 +202735,7 @@
         },
         {
           "path": "articles/hearthwork/HUMANIZED-SO-FAR.html",
-          "sha256": "04dec56995087ea0e5b79984978dd6d9254df76d0ac4106325ceeeff5c8e6a5f",
+          "sha256": "04e7119f3abe8117b6a74e3c2e4a24677c6636298affb58d8e2a5f5c5699265a",
           "role": "humanization_working_record"
         },
         {
@@ -205731,6 +205731,106 @@
         {
           "path": "articles/hearthwork/work/astra_round_20261216.py",
           "sha256": "dba53745c5ed58448e20a3b6b8bc83f646ad7d8f1dbb51c4fe892d1c0b6c5abe",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/astra-20261216/R-h107.json",
+          "sha256": "c1bbc6659e3503397ff9ddea1a91561ce1e1d2a5e062b55d785036db94fc5abf",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/astra-20261216/RES-h106.json",
+          "sha256": "5fb35ea823f372ca7444e9c33709008e4f0bd927a9619f3c1358158bc45a90cb",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/astra-20261216/compare/BRIEF-1.txt",
+          "sha256": "c0d5b1af16e31e03da768efce11ddd6381aa719d2b112937f9947aeeba892151",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/astra-20261216/compare/BRIEF-2.txt",
+          "sha256": "1d5467f4a7b841a1d7b3a66c7f3095fad27585a2a84b4134bf54808309417009",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/astra-20261216/compare/DISPOSITIONS.json",
+          "sha256": "37d485779f89914c4ddd167f4c3b50623e3869ef5f7c22a8331998481c56b065",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/astra-20261216/compare/FINDINGS.json",
+          "sha256": "3737d0bbdd94a3c81743aa9230f9d2277feb419cd7798ff5cd78476df7dcb250",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/astra-20261216/compare/PART-1.txt",
+          "sha256": "118add78d05308088f0e356302cf2bd4bbee8b6d896fd8d930c09105530e7234",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/astra-20261216/compare/PART-2.txt",
+          "sha256": "400c0135d18211cd620355a7f122415a9ae27796a162aaf1927bed32094700c8",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/astra-20261216/compare/PARTS.json",
+          "sha256": "84789a28cf7500c019494557dc5562caca7b9e3e7cd305b3175ecd365943433c",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/astra-20261216/compare/READ-RECORD.json",
+          "sha256": "fd8f8e5f29d736445cb4ec14a295d254b5c8dd1304fc94fe6c0cc815bd22b895",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/astra-20261216/compare/READER-1.md",
+          "sha256": "0a48a132ee0ba5c0889d5de151cd4a59e7a832ec48d2624f009121ff99216063",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/astra-20261216/compare/READER-2.md",
+          "sha256": "cc98c677bb117776f88013d555a83f42b016be6f5e9118524cc57bf3a75d831e",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/h106/RESULTS.json",
+          "sha256": "5fb35ea823f372ca7444e9c33709008e4f0bd927a9619f3c1358158bc45a90cb",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/h107/TEXTS-BATCH.json",
+          "sha256": "8f418ae00358e03fa3e0b37f03e784d89b9b53c5fd1f7e0c97ac8f3bbe43db3f",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/h107/texts/hw-B083a-a2.txt",
+          "sha256": "88b90af91670541359e803f1befec66efa54f6c66121de6f397da5ea543628a5",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/h107/texts/hw-B092a-a2.txt",
+          "sha256": "3c8dd9812f37d4335d0a60a5c7b7a047570c91395adaecea2a210dbce1940779",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/h107/texts/hw-B096-a2.txt",
+          "sha256": "3a795e05c6de60689964bf326be667c5ea9b7f0e4a39757792693804f535d4a5",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/h107/texts/hw-B104-a2.txt",
+          "sha256": "11144c52c05334fbf773d3bab3e17e76fa8aa22c669d4836bea88ef11a71d897",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/h107/texts/hw-B122-B128-a1.txt",
+          "sha256": "fb836931c5097f8928764bd2756ae2c8f5a0d9259f77dbe91424545b12bc4057",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/work/integrate_astra_20261216.py",
+          "sha256": "c41af3c705ab6927ac73ff8326e886fe81fbef97723154130e6ffdea73c46390",
           "role": "humanization_working_record"
         }
       ]
