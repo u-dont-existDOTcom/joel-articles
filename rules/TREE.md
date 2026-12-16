@@ -292,14 +292,14 @@ When a list helps the reader and when it reads like a machine's.
 - **Record:** 2026-11-28, audit card OLD-GATE, approved.
 
 #### R-unpack-lists | Unpack a list where its audience needs each item explained
-- **Rule:** Whether a list stays a list depends on its audience (R-gauge-audience). Where the reader needs to know how to act on each item, or may not know what an item means, each item is unpacked into a particular thing said to this reader. Where they only need the names (fifteen medicines to avoid), it stays a list; don't unpack every list as a routine. His two list paragraphs are examples, not a form.
+- **Rule:** Ask what these readers need from the list (R-gauge-audience). Keep a list of names where names will do, as with fifteen medicines to avoid. Explain the items a reader may not know or needs help acting on. Sometimes the missing piece is how two items go together. Show that once and leave the familiar items short. His two list paragraphs are examples, not a form.
 - **Why:** Joel, 2026-11-07: "high conf human on first try. seems like you didn't even try to make it less like a massive robotic compressed list." Joel, 2026-11-28: "i wouldn't necessarily unpack every list robotically, that could be bloating things obviously like say we have a list of contraindications, we can list 15 meds and pangram is fine with that, no need to unpack each one, but if the list contains things that aren't so obvious and could use explaining, then that's part of the clarifying rule" and "re: compressed, that rule looks too general. it depends on the audience. does the audience need to know how to act on each item? then you can't just use a compressed list. do they know what the items mean? etc."
 - **Checked by:** judgment.
 - **Stages:** sense, humanize
 - **Links:** builds on R-gauge-audience; builds on R-explain-hidden-links; goes with R-lists-not-overfull
 - **Replaces:** audit card C13; lessons bad-trips-2026-11-07j, bad-trips-2026-11-12a and f; the list frames in SKILL.md and AGENTS.md; "these six come before any other rewrite"
 - **Status:** active
-- **Record:** 2026-11-28, audit card C13, approved, with his note (quoted above); made to depend on the audience by his message of 15:23 UTC.
+- **Record:** 2026-11-28, audit card C13, approved, with his note (quoted above); made to depend on the audience by his message of 15:23 UTC. Revised 2026-12-16 (humanize-2026-12-16a).
 
 #### R-lists-not-overfull | Don't fill a list to cover every hole
 - **Rule:** An AI list tends to hold too much. Look for a balance: one word can sometimes say two items, and an item that is beside the point or explained elsewhere can go. What the reader has to check for themselves stays, "etc." only ends a run of examples of one thing, and a firm don't stays firm where someone could get hurt.
@@ -734,14 +734,14 @@ Rules for getting the editor's text to read Human, after it reads well.
 What comes first when a text has to pass.
 
 #### R-reads-well-first | Sense first, then make it read well, then see whether Pangram agrees
-- **Rule:** An article is made to make sense before it is humanized, so a later sense fix doesn't force the humanizing to be done again. To humanize a passage, don't think about Pangram at first: fix it until it reads well and leads the reader on, then check. Before each Pangram try the editor reads its text for sense; a short note of that read for the passage is the record, and no tool refuses a small change, or content Joel gave, for lacking one. Sense and Pangram often agree; where they part, the reader decides (R-never-cut-important).
+- **Rule:** Fix the sense before humanizing. Write until the passage reads well, then check Pangram. On that first read, look for repeats in both source and draft, especially where a list grew into prose. Try skipping the extra lead-in, example or conclusion. What would the reader lose? Keep the voice, the precise claim, its qualifications and every needed step. Merge model repeats where it reads better (R-cut-repeats). Leave approved wording alone. Length points to places to look, never a target. Read for sense before each try and keep a short note for the passage. No tool refuses a small change or content Joel gave for lacking one. Where the reading and Pangram disagree, the reader decides (R-never-cut-important).
 - **Why:** Joel, saved preference: "in general humanization should happen after the article makes sense, because otherwise we have to fix the sense and then depending how large that fix is, potentially re-humanize again" Joel, 2026-11-21: "my approach requires not even thinking about pangram at first ... once i fully make it look right, then i can chheck if pangram agrees" and "pangram can be fickle so when you're not fully fixed yet you might go back and forth on pangram results" Joel, 2026-11-04: "do we need to devise some kind of making sense protocol rather than attacking this problem case by case perhaps?"
 - **Checked by:** judgment, then the Pangram check; the note of the sense read is kept with the record of Pangram checks.
 - **Stages:** start, sense, humanize, check
-- **Links:** builds on R-payoff-first; goes with R-connect; comes before R-hacks-last; goes with R-keep-strategy
+- **Links:** builds on R-payoff-first; goes with R-connect; comes before R-hacks-last; goes with R-keep-strategy; goes with R-cut-repeats; goes with R-unpack-lists
 - **Replaces:** audit cards C02, C31; gates E360, E365, E368, E369; the per-sentence receipt in MAKING-SENSE.md; "Each gap gets answered in the draft"; the receipt requirement in the ledger's predict step and on the marking page; "What reads as human to Pangram is what reads easily to his readers" in SKILL.md; his saved preferences
 - **Status:** active
-- **Record:** 2026-11-28, audit cards C02 and C31, approved, with his notes: C02 "something like this already exists maybe merge"; C31 "can merge with some other rules". The read for sense, sense before humanizing, and reading well before Pangram made one rule.
+- **Record:** 2026-11-28, audit cards C02 and C31, approved, with his notes: C02 "something like this already exists maybe merge"; C31 "can merge with some other rules". The read for sense, sense before humanizing, and reading well before Pangram made one rule. See [the Hearthwork comparison](../docs/lessons/2026-12-16-0119-humanize.md) (humanize-2026-12-16a).
 
 #### R-most-ai-first | Start with the parts that read most AI
 - **Rule:** Work first on the sentences and parts that read most AI, then the Low windows, then the Medium ones. Keep in mind that fixing one sentence can make another part read better to Pangram.
@@ -828,14 +828,14 @@ How to choose the next try when a text still reads AI.
 - **Record:** 2026-12-02, lessons pangram-credits-2026-12-02a and b; a fresh reader's flag (made the default before the live trial) answered by scoping it to the trial he approved; his question on the order answered by putting the sense check first. 2026-12-03, lesson neuro-2026-12-03b: rounds of single edits on two paragraphs never reached High, and his own fixes were for bloat, flow and a sentence in the wrong place; reworded after the rules check (rules-check-1203) so that Pangram is not what starts the read.
 
 #### R-keep-strategy | Make the next obvious fix, and keep a strategy that is good for the reader
-- **Rule:** After an AI read, make the next obvious fix while one exists, whatever the count of reads; nothing forces a panel of readers after a set number of reads. When a fix was clearly good for the reader and Pangram reads worse, keep the same strategy and look for what else is tripping Pangram up. Change strategy when unsure the fix really was good for the reader, or when nothing else tripping Pangram can be found. When no strategy worth a try is left, the paragraph goes to him (R-stuck-paragraph).
+- **Rule:** Work from the faithful near miss when there is one. Look for the next real fix. Who is doing what, what follows from it, and where might the article already have made the connection? If a targeted repair leaves the same structural problem, tell Joel and compare the attempts. What did every version keep, even in different words? Before trying the same approach again, compare a different structure, such as starting from what the reader would have to do. Keep a clear gain for the reader even if Pangram gets worse. Stay with a good strategy while another problem is clear. Switch when the benefit is doubtful or you can find nothing else to fix that way. No count forces a panel. Changes only to move a window boundary come last (R-hacks-last). With no worthwhile try left, follow R-stuck-paragraph.
 - **Why:** Joel, 2026-11-05: "I do what i know works, and if it doesn't fix it, I just try to find the next obvious thing that shoudl work, and nearly every single time, that leads to passing pangram." Joel, 2026-11-28: "occasionally as you see in how i do it, pangram gets worse, but i only change strategy if i feel unsure that my fix was realyl good for the reader. if i'm sure it wa sgood, i keep going on that same strategy and try to find other things that are tripping pangram up before  i re-assess if i should change strat"
 - **Checked by:** judgment.
 - **Stages:** humanize, check
-- **Links:** builds on R-reads-well-first; goes with R-budget; comes before R-stuck-paragraph
+- **Links:** builds on R-reads-well-first; goes with R-budget; comes before R-stuck-paragraph; goes with R-start-from-near-miss; comes before R-hacks-last
 - **Replaces:** audit cards C01, C07 (the "latest score is the best" test), C20; gates E346, E361; the panel refusal in the ledger's predict step; for Pangram tries, the switch after tries "fail the same way" in AGENTS.md "Method fit and switching"
 - **Status:** active
-- **Record:** 2026-11-28, audit cards C01 and C20, approved, with his notes: C01 (quoted above); C20 "this sounds like some other rule you can merge".
+- **Record:** 2026-11-28, audit cards C01 and C20, approved, with his notes: C01 (quoted above); C20 "this sounds like some other rule you can merge". 2026-12-16 (humanize-2026-12-16a). Compare structures when the same problem survives. A lower score alone still decides nothing.
 
 #### R-flags-are-leads | A reader's flag is a lead to weigh
 - **Rule:** What a fresh reader or reviewer flags is weighed on its merits; making sense and Pangram decide. No flag is applied to text that reads Human only because readers agreed on it.
@@ -1264,14 +1264,14 @@ How lanes share one place and keep it working.
 - **Record:** his saved preference.
 
 #### R-quicker-not-slower | The work is meant to get quicker as well as better
-- **Rule:** The work should get quicker as the editor learns. A step that slows it has to earn its place.
+- **Rule:** The work should get quicker as the editor learns. A step that slows it has to earn its place. When comparing passes, use existing records. For like scopes, compare the share that read Human High throughout on the first check, credits per 1,000 words kept (count each passage once), and credits spent after each passage first read all High. Show starting length too. Keep section and paragraph checks separate. Look at why a passage was reopened before calling the cost waste. Leave gaps in the record visible. No extra checks for these figures.
 - **Why:** Joel, saved preference: "the point of this was that you would learn to do this better and quicker but it seems like it's getting slower"
 - **Checked by:** judgment; the periodic review of lessons.
 - **Stages:** record
 - **Links:** goes with R-review-lessons; goes with R-check-rewrite-once
 - **Replaces:** his saved preferences
 - **Status:** active
-- **Record:** his saved preference.
+- **Record:** his saved preference. Revised 2026-12-16 (humanize-2026-12-16a).
 
 #### R-push-access | Lanes may push to any of his repositories
 - **Rule:** A lane may push to any of Joel's repositories.
