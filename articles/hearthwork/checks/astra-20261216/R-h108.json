@@ -1,0 +1,27 @@
+{
+ "batch": "h108",
+ "tries": [
+  {
+   "key": "hw-B106-a2",
+   "lineage": "hw-B106",
+   "text": "I’d like the peer you talk to about your problems with your parents to still be around when your parents die, and when your own kids have problems with you. That’s why I’d like us to build intentional communities where people of all ages live near each other (as much as that’s possible in the digital age) and see each other through births, deaths, fights, grief, celebrations and all the years of everyday life in between.",
+   "call": "Human",
+   "chance": 0.7,
+   "fix": "Astra's trim (Human High 78, https://www.pangram.com/history/50fc7b16-c579-4e43-b1aa-b94d09e92636) with 'the ordinary years' back to 'the years of everyday life'",
+   "diag": "Astra's trimmed B106 read Human High alone; this checks my one-phrase change",
+   "reader": "Claude's read of Astra's trim: 'ordinary' is on his list of AI-frequency words (AGENTS.md code review rules); Astra's first draft said 'the years of everyday life', which passed (h106 a1)",
+   "humanized": "GPT 6.3 Astra's trim pass (https://chatgpt.com/g/g-p-6a5d356ea2bc8191b535f9d0a0b13574-article-skill-latest/c/6b21d8be-dc8c-83ea-87b6-e7fd9feb8cde), Claude's reader fix"
+  },
+  {
+   "key": "hw-B112-a2",
+   "lineage": "hw-B112",
+   "text": "Actually I’d worry a little if this went viral. Plenty of people would love some quick relief, but how many want to listen to somebody else’s problems every week for years? The slowness and repetition put off a lot of people who’d burn out, and appeal to the very people who could keep a group going.",
+   "call": "Human",
+   "chance": 0.7,
+   "fix": "Astra's trim (Human High 59, https://www.pangram.com/history/5fb77ccf-f6fc-49ab-a27a-3d49d6875fa6) with a comma before 'and appeal'",
+   "diag": "Astra's trimmed B112 read Human High alone; this checks the comma",
+   "reader": "Claude's read of Astra's trim: 'put off a lot of people who'd burn out and appeal to the very people' reads at first as if the people who'd burn out appeal; the comma gives 'appeal' back to 'the slowness and repetition'",
+   "humanized": "GPT 6.3 Astra's trim pass (https://chatgpt.com/g/g-p-6a5d356ea2bc8191b535f9d0a0b13574-article-skill-latest/c/6b21d8be-dc8c-83ea-87b6-e7fd9feb8cde), Claude's reader fix"
+  }
+ ]
+}
