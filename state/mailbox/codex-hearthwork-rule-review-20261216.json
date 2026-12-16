@@ -1,0 +1,46 @@
+{
+ "about": "Each turn's mailbox check (tools/humanization/lane_mailbox.py; AGENTS.md, \"Suggested fixes from other projects\"). Newest last.",
+ "places": {
+  "uda-lane": "this repository's lane in universal-dev-architecture (suggested-fixes/joel-articles/), against docs/suggested-fixes-ledger.md",
+  "repo": "new issues and pull requests here, and new comments and reviews on any of them, replies on our own included",
+  "notes": "edits others made to the lane's handoff notes and owner questions pages since its last turn",
+  "runtime": "the messages the session's runtime queued for it"
+ },
+ "checks": [
+  {
+   "turn": "2026-12-16T01:19Z",
+   "lines_of_work": [
+    "shared-humanization-rules"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "All six files have dispositions in docs/suggested-fixes-ledger.md."
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "Checked open issues and PR files and the latest thread activity. Hearthwork #781, #782 and #783 merged. Use #783 for comparison only. No outstanding overlap on the tree."
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "New isolated rules branch. No prior handoff or questions here. No replies in rules/replies/README.md."
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "Joel asked for faster humanization rules and a check for bloat. Keep the article in Claude's lane."
+    }
+   ],
+   "items": [
+    {
+     "item": "Hearthwork review in #783",
+     "outcome": "Compare source, Astra draft and reader pass in the rules lesson. Leave the article alone."
+    }
+   ],
+   "recorded_utc": "2026-12-16T01:27Z"
+  }
+ ]
+}
