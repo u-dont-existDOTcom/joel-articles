@@ -462,6 +462,41 @@
     }
    ],
    "recorded_utc": "2026-12-15T23:50Z"
+  },
+  {
+   "turn": "2026-12-16T00:15Z",
+   "lines_of_work": [
+    "hearthwork"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "suggested-fixes/joel-articles holds 6 items, all already in docs/suggested-fixes-ledger.md; UDA root AGENTS.md last changed 2026-12-09 (02e6914), re-read this turn"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "no new issues or pull requests since #781 (merged 2026-12-15 23:58); origin/main merged"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "no edits by others to the Hearthwork state or review pages since my last turn"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "three GitHub notices on #781 (subscribed, checks passed, merged); nothing else queued"
+    }
+   ],
+   "items": [
+    {
+     "item": "Joel 2026-12-16 00:15 GPT humanizes, Claude reviews",
+     "outcome": "B070 to end sent to GPT 6.3 Astra (Très élevé) in his ChatGPT project; AGENTS.md and lesson hearthwork-2026-12-16a; a check-in scheduled for 01:00 UTC"
+    }
+   ],
+   "recorded_utc": "2026-12-16T00:20Z"
   }
  ]
 }
