@@ -1,0 +1,247 @@
+{
+ "summary": {
+  "readers_missing": [],
+  "totals": {
+   "1": {
+    "parsed": 5,
+    "total_line": 5
+   },
+   "2": {
+    "parsed": 2,
+    "total_line": 2
+   }
+  },
+  "findings": 7,
+  "by_severity": {
+   "1": 7
+  },
+  "by_kind": {
+   "unclear": 5,
+   "lost": 2
+  },
+  "same_as_original": [],
+  "owner_words": [],
+  "not_found": [],
+  "paragraphs": 56,
+  "paragraphs_hit": {
+   "1": 7,
+   "2": 0,
+   "3": 0
+  }
+ },
+ "findings": [
+  {
+   "id": "F1.1",
+   "part": 1,
+   "now": "That’s why you can have an exorcism, or do a sacred recitation or a ritual cleansing, and it actually works and then you have the same problem all over again.",
+   "published": "Traditional remedies such as exorcism, sacred recitation, and ritual cleansing can work in the moment and still fail to hold.",
+   "kind": "unclear",
+   "severity": 1,
+   "why": "\"That’s why\" points back to a friend who couldn’t yet feel the love, and the reason only arrives in the next sentence.",
+   "now_found": 1.0,
+   "now_blocks": [
+    2
+   ],
+   "where": [
+    "the opening, P3"
+   ],
+   "block_hashes": [
+    "b91e43fd2c723088"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    2
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null,
+   "changes": []
+  },
+  {
+   "id": "F1.2",
+   "part": 1,
+   "now": "Now if you’re a woman and we pass a law giving you all the same rights I have, are you automatically going to flourish?",
+   "published": "This changes how we think about transformation. A frontal attack on the social arrangement can remove the outer restraint while leaving the original tension untouched.",
+   "kind": "lost",
+   "severity": 1,
+   "why": "The frontal-attack framing the heading names goes; the law example keeps the point, and B081 says what a head-on fight does.",
+   "now_found": 1.0,
+   "now_blocks": [
+    9
+   ],
+   "where": [
+    "On crushing social norms—and why frontal assault often doesn’t work, P3"
+   ],
+   "block_hashes": [
+    "8cf6abb0d0c672cd"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    9
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null,
+   "changes": []
+  },
+  {
+   "id": "F1.3",
+   "part": 1,
+   "now": "I save the name Inner Adult for the Nurturer, Protector and Guide you deliberately develop.",
+   "published": "I keep Inner Adult for the Nurturer, Protector, and Guide you deliberately build, so the two don’t get mixed up.",
+   "kind": "lost",
+   "severity": 1,
+   "why": "The reason for keeping the name apart is dropped, though the paragraph’s contrast with the inherited parent still shows it.",
+   "now_found": 1.0,
+   "now_blocks": [
+    32
+   ],
+   "where": [
+    "On the inner adult itself, P13"
+   ],
+   "block_hashes": [
+    "f4b067d75263ebbb"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    28
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null,
+   "changes": [
+    {
+     "sha": "2a8ad92c",
+     "date": "2026-12-10",
+     "subject": "Hearthwork: baseline, guide catch-up, B004-B006 at Human High, marking page",
+     "first_seen": true,
+     "text": "Another voice that may answer first deserves its own name: the parent you inherited, the script for treating yourself that you learned from how people treated you growing up. I keep Inner Adult for the Nurturer, Protector, and Guide you deliberately build, so the two don’t get mixed up. For many people, its first form is a critic or warden: don’t cry, don’t need too much, don’t get angry, don’t embarrass us, and don’t become too independent."
+    }
+   ]
+  },
+  {
+   "id": "F1.4",
+   "part": 1,
+   "now": "A peer can help you develop all three of those abilities.",
+   "published": "The three jobs can be borrowed from a peer, too.",
+   "kind": "unclear",
+   "severity": 1,
+   "why": "\"those abilities\" reaches back three paragraphs to what B092 calls jobs.",
+   "now_found": 1.0,
+   "now_blocks": [
+    28
+   ],
+   "where": [
+    "On the inner adult itself, P9"
+   ],
+   "block_hashes": [
+    "b5c9e55e2d4a6fcb"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    25
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null,
+   "changes": [
+    {
+     "sha": "2a8ad92c",
+     "date": "2026-12-10",
+     "subject": "Hearthwork: baseline, guide catch-up, B004-B006 at Human High, marking page",
+     "first_seen": true,
+     "text": "The three jobs can be borrowed from a peer, too. When you take turns listening with a good peer, on an equal footing, their warmth and the way they hold space for you are ideal for borrowing the Nurturer role and what that feels like. The Protector role can also be borrowed from the way they keep what you say private, and the way you both stop when the turn’s time is up."
+    }
+   ]
+  },
+  {
+   "id": "F1.5",
+   "part": 1,
+   "now": "There’s a lot more to reparenting than you’d guess from the word, and it often goes faster with a peer. For example, how do you get to where you can feel all this love for your little one if you don’t feel any warmth toward them yet?",
+   "published": "Reparenting has more texture than the word suggests, and peers often help it move faster.",
+   "kind": "unclear",
+   "severity": 1,
+   "why": "\"For example\" follows the peer clause but illustrates the first one.",
+   "now_found": 1.0,
+   "now_blocks": [
+    38
+   ],
+   "where": [
+    "On the inner adult itself, P19"
+   ],
+   "block_hashes": [
+    "306e7f34edc460e0"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    34
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null,
+   "changes": [
+    {
+     "sha": "2a8ad92c",
+     "date": "2026-12-10",
+     "subject": "Hearthwork: baseline, guide catch-up, B004-B006 at Human High, marking page",
+     "first_seen": true,
+     "text": "This section is only a sketch. The four ages of the inner child, attachment styles, the Window of Tolerance and polyvagal states, memory reconsolidation, guards (protective parts), the parent you inherited, self-differentiation, the human-doer pattern, learning to feel love when warmth is not yet available, forgiveness and self-forgiveness, journaling with each hand, experimental play, and the relationship between reparenting and Internal Family Systems are covered across my full inner child guide and the Hearthwork manuals. Reparenting has more texture than the word suggests, and peers often help it move faster."
+    }
+   ]
+  },
+  {
+   "id": "F2.1",
+   "part": 2,
+   "now": "For example, what good is it having the right to leave if the group has become your entire life?",
+   "published": "The safeguards are part of the practice: consent, transparent money, real exit rights, accountability for facilitators, anonymous feedback, and a refusal to make the group anybody’s entire life.",
+   "kind": "unclear",
+   "severity": 1,
+   "why": "\"For example\" follows a list of what went wrong, while the example is of a safeguard.",
+   "now_found": 1.0,
+   "now_blocks": [
+    43
+   ],
+   "where": [
+    "The global healing goal 🌍🫶🏿, P2"
+   ],
+   "block_hashes": [
+    "e8fcb259dd518f5c"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    39
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null,
+   "changes": []
+  },
+  {
+   "id": "F2.2",
+   "part": 2,
+   "now": "I don’t see why we need to wait either, any more than the religious communities that survived under governments that couldn’t stand them, or the intentional communities that built little alternatives wherever they could squeeze them in.",
+   "published": "Religious communities have survived regimes that disliked them. Intentional communities have built small alternatives in whatever cracks were available.",
+   "kind": "unclear",
+   "severity": 1,
+   "why": "\"any more than the religious communities\" leaves the reader to supply \"did\".",
+   "now_found": 1.0,
+   "now_blocks": [
+    45
+   ],
+   "where": [
+    "The global healing goal 🌍🫶🏿, P4"
+   ],
+   "block_hashes": [
+    "6c6b1569bcf72ece"
+   ],
+   "pub_found": 1.0,
+   "pub_blocks": [
+    41
+   ],
+   "same_as_original": false,
+   "owner_words": false,
+   "origin": null,
+   "changes": []
+  }
+ ]
+}
