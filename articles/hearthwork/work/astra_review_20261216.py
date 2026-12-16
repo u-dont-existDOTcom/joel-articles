@@ -37,6 +37,24 @@ FIXES = [
 ]
 
 
+# Fixes after the paragraph checks (batch h107), on the curly text: each read Human High alone where the line before it
+# read AI or below High.
+PANGRAM_FIXES = [
+    ("B083a", "and yourself too. You can\u2019t put that on a schedule though.",
+     "and yourself too, but you can\u2019t put that on a schedule.", "h106 a1 read AI; a2 Human High 80"),
+    ("B083a", "what you get is spiritual bypassing, an enlightened-looking act with the wound gone underground.",
+     "you just act enlightened about it while the wound goes underground, which is what\u2019s called spiritual bypassing.",
+     "h106 a1 read AI; a2 Human High 80"),
+    ("B083a", "And you don\u2019t have to forgive first to get safe, set boundaries or hold somebody accountable.",
+     "Meanwhile you can get safe, set boundaries and hold them accountable without having forgiven them at all.",
+     "h106 a1 read AI; a2 Human High 80"),
+    ("B104", "real and ongoing*. Your inner adult gets strong enough to face the forces out there doing the harm, and sometimes "
+             "when the love is steady enough you can even dissolve them.",
+     "real and ongoing*, so that your inner adult gets strong enough to face the forces out there doing the harm, and once "
+     "in a while, when the love is steady enough, to dissolve them.", "h106 a1 Medium 21, Low 28; a2 Human High 71"),
+]
+
+
 def curly(t):
     """Straight quotes to curly, outside markdown link targets and HTML."""
     out = []
@@ -64,6 +82,9 @@ def main():
         assert t.count(old) == 1, (b, old)
         t = t.replace(old, new)
     t = curly(t)
+    for b, old, new, why in PANGRAM_FIXES:
+        assert t.count(old) == 1, (b, old)
+        t = t.replace(old, new)
     open(os.path.join(D, "reviewed-B070-end.md"), "w", encoding="utf-8").write(t)
     for b, body in blocks(t):
         print(b, len(re.findall(r"\S+", body.replace("---", ""))))

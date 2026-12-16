@@ -269,7 +269,7 @@ Of course when there’s some acute injustice you may have to fight it head on. 
 ## A note on forgiveness
 
 <!-- B083 -->
-I do think that to heal, you eventually need to forgive the people who hurt your little one, and yourself too. You can’t put that on a schedule though. If you force yourself to forgive early, or let somebody else pressure you into it, what you get is spiritual bypassing, an enlightened-looking act with the wound gone underground. And you don’t have to forgive first to get safe, set boundaries or hold somebody accountable.
+I do think that to heal, you eventually need to forgive the people who hurt your little one, and yourself too, but you can’t put that on a schedule. If you force yourself to forgive early, or let somebody else pressure you into it, you just act enlightened about it while the wound goes underground, which is what’s called spiritual bypassing. Meanwhile you can get safe, set boundaries and hold them accountable without having forgiven them at all.
 
 Then again, if you stay resentful forever the wound stays active and your little one’s life still revolves around what they did to you. What helps more is to ask yourself, *how did this harm-doer become someone who could do this? What was their inner child carrying? What wound was being passed through them when they hurt me?*
 
@@ -341,7 +341,7 @@ So go try something you’re interested in that won’t do a damn thing for your
 There’s a lot more to reparenting than you’d guess from the word, and it often goes faster with a peer. For example, how do you get to where you can feel all this love for your little one if you don’t feel any warmth toward them yet? I go into that in [my full inner child guide](https://ibogaqueen.substack.com/p/inner-child-self-love-tips-and-guided), along with guards (protective parts), the parent you inherited, self-differentiation, the human doer, forgiveness and self-forgiveness, journaling with each hand and experimental play. Between the guide and the Hearthwork manuals you’ll also find the four ages of the inner child, attachment styles, the Window of Tolerance and polyvagal states, memory reconsolidation and how reparenting relates to Internal Family Systems.
 
 <!-- B104 -->
-So I’d put Hearthwork closer to liberation psychology, traditional healing and some religions than to mainstream Western therapy. We’re doing all this healing inside ourselves *as preparation for living in a world where harm is real and ongoing*. Your inner adult gets strong enough to face the forces out there doing the harm, and sometimes when the love is steady enough you can even dissolve them.
+So I’d put Hearthwork closer to liberation psychology, traditional healing and some religions than to mainstream Western therapy. We’re doing all this healing inside ourselves *as preparation for living in a world where harm is real and ongoing*, so that your inner adult gets strong enough to face the forces out there doing the harm, and once in a while, when the love is steady enough, to dissolve them.
 
 ---
 
