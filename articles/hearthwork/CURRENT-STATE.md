@@ -13,6 +13,14 @@ Humanize "Hearthwork is the Path to Global Healing" and bring it in line with th
 
 ## Current checkpoint
 
+2026-12-16 00:15 UTC: Joel moved the humanizing to GPT 6.3 Astra, with Claude reviewing (lesson hearthwork-2026-12-16a).
+- **Sent:** the rest of the article, B070 to the end (about 3,100 words), went to Astra at "Très élevé" in his ChatGPT project "Article Skill Latest": https://chatgpt.com/g/g-p-6a5d356ea2bc8191b535f9d0a0b13574-article-skill-latest/c/6b21d8be-dc8c-83ea-87b6-e7fd9feb8cde. It was asked to reply with the Markdown and its Pangram links, and not to push.
+- **Next:**
+  - read Astra's text as a reader against his rules and the inner child guide;
+  - check each paragraph alone where its checks were of sections;
+  - fix or send back what a reader would stumble on;
+  - put it in `HUMANIZED-SO-FAR.md`.
+
 2026-12-15 (turn of 23:42 UTC): B068 is GPT 6.3 Astra's version, at Joel's T15 answer. The Codex lane put it in the text, Human High 86 (https://www.pangram.com/history/862a0f1b-86d9-4ef7-9540-9746423bd56a; `checks/h-b068-11/RESULTS.md`).
 
 I asked Astra in Joel's "Humanize Pangram Text" ChatGPT chat how it knew what to do. It said to enter a stalled story through what the narrator was doing, and, for repeated Medium results, "compare your attempts and identify what you've never changed". That became lesson hearthwork-2026-12-15d:
