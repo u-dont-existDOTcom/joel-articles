@@ -205877,6 +205877,16 @@
           "path": "articles/hearthwork/checks/h108/texts/hw-B112-a2.txt",
           "sha256": "43b5347938fbf239a655b5d55525a231b8be98a6acae6e1db990989143ffa371",
           "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/KEEP-AS-IS.json",
+          "sha256": "d93264bac459417d6b1c0ad52ccb4ae85bc8b07a5bf881dda60e7974d3f6f35a",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/contradictions-20261216/BRIEF.txt",
+          "sha256": "31697aa19c34f26a66d7b7faee6bd4549351cf33e3fa9af80beae6d8d2d7c8ec",
+          "role": "humanization_working_record"
         }
       ]
     }
