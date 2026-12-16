@@ -67,6 +67,14 @@ TRIM_FIXES = [
      "\"people who'd burn out and appeal to\" reads as if those people appeal"),
 ]
 
+# Fixes from the contradictions check (checks/contradictions-20261216/EXTRACT.md), each Human High alone (h109).
+TRIM_FIXES += [
+    ("B088", "who raised your inner adult?", "who taught you how to parent?",
+     "item 28: 'inner adult' named the parenting you inherited, where B096 keeps the name for what you develop"),
+    ("B095", "Sometimes we spend a whole session breathing", "Sometimes you spend a whole turn breathing",
+     "item 4: a whole session leaves the peer no turn; and 'we' between 'I' and 'your'"),
+]
+
 
 def trim(t):
     tb = open(os.path.join(D, "astra-trim-blocks.md"), encoding="utf-8").read().rstrip("\n")

@@ -1,0 +1,621 @@
+{
+ "format": "joel-suggestion-review-v1",
+ "review_id": "hearthwork-20261216",
+ "title": "Hearthwork: contradictions and headings",
+ "intro": [
+  "Every paragraph from B070 to the end now reads Human High throughout when checked by itself, after GPT 6.3 Astra’s humanizing and trim and my review (the paragraph results: https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/hearthwork/checks/RESULTS-20261210.md).",
+  "Nine questions come from the contradictions check, a fresh reader’s list of statements that can’t both hold. Where the words were a model’s, I fixed them to agree with what you wrote, and each fix reads Human High alone; your answer confirms or overrules it. The reader’s other items I judged not to be contradictions: therapy’s “hour” and its “fifty minutes” (a therapy hour is fifty minutes); the first step “doesn’t even need a partner” (a weekly Hearthwork partner, which step 1 doesn’t need); the self-relationship that other relationships start from, and how it was learned from others (adult life and childhood); a third person joining a pair after a month, and circles of pairs (two ways to grow); fighting like an exorcist often makes it worse, and an exorcism can work for a while; the person who hurt you couldn’t have done otherwise and is still responsible (your published text says understanding doesn’t erase responsibility). Thirteen more the article explains itself.",
+  "Sixteen headings are cut off by Substack’s contents sidebar (measured with the sidebar’s own font). Each card has a shorter heading that fits; the box under it tells you whether a heading you write fits."
+ ],
+ "git_file": "articles/hearthwork/review/REVIEW-20261216.html",
+ "article": {
+  "file": "articles/hearthwork/HUMANIZED-SO-FAR.md",
+  "sha256": "bbaf4a65d57668110d29c2d44d5a0dba15438892d7072818daab89374482c066"
+ },
+ "whole": {
+  "file": "articles/hearthwork/HUMANIZED-SO-FAR.md",
+  "sha256": "bbaf4a65d57668110d29c2d44d5a0dba15438892d7072818daab89374482c066"
+ },
+ "built": "2026-12-16",
+ "links": {
+  "guide": "https://hearthwork.u-dont-exist.com",
+  "review": "https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/hearthwork/review/REVIEW-20261216.md"
+ },
+ "types": {
+  "heading": {
+   "label": "Heading",
+   "about": "a heading the contents sidebar cuts off"
+  },
+  "ask": {
+   "label": "Question",
+   "about": "two statements that can’t both hold"
+  }
+ },
+ "suggestions": [
+  {
+   "id": "H01",
+   "type": "heading",
+   "title": "The friend-as-therapist trap",
+   "advice": "approve",
+   "approve_label": "use this heading",
+   "spans": [
+    {
+     "block": 4,
+     "start": 0,
+     "end": 52
+    }
+   ],
+   "edits": [
+    {
+     "block": 4,
+     "before": "When somebody quietly turns you into their therapist",
+     "after": "The friend-as-therapist trap"
+    }
+   ],
+   "what": "“When somebody quietly turns you into their therapist” → “The friend-as-therapist trap”",
+   "why": "Substack’s contents sidebar cuts the heading off (376 of 217 pixels); the suggestion fits (198). The section is about friends who make you their therapist without asking, and how to answer them; “quietly” is on your list of words AI overuses.",
+   "stays": "what the section is about; the heading level",
+   "deciding": "what the contents sidebar shows for this section: this heading, yours, or the one now (cut off)",
+   "advice_note": "Use it, or write your own in the box: it shows whether your heading fits the sidebar.",
+   "ask_because": "it’s a heading from your published post, and you choose what the contents sidebar says"
+  },
+  {
+   "id": "H02",
+   "type": "heading",
+   "title": "Give the care a container",
+   "advice": "approve",
+   "approve_label": "use this heading",
+   "spans": [
+    {
+     "block": 9,
+     "start": 0,
+     "end": 33
+    }
+   ],
+   "edits": [
+    {
+     "block": 9,
+     "before": "Give the care an actual container",
+     "after": "Give the care a container"
+    }
+   ],
+   "what": "“Give the care an actual container” → “Give the care a container”",
+   "why": "Substack’s contents sidebar cuts the heading off (233 of 205 pixels); the suggestion fits (178). One word less.",
+   "stays": "what the section is about; the heading level",
+   "deciding": "what the contents sidebar shows for this section: this heading, yours, or the one now (cut off)",
+   "advice_note": "Use it, or write your own in the box: it shows whether your heading fits the sidebar.",
+   "ask_because": "it’s a heading from your published post, and you choose what the contents sidebar says"
+  },
+  {
+   "id": "H03",
+   "type": "heading",
+   "title": "Three steps to Hearthwork",
+   "advice": "approve",
+   "approve_label": "use this heading",
+   "spans": [
+    {
+     "block": 15,
+     "start": 0,
+     "end": 29
+    }
+   ],
+   "edits": [
+    {
+     "block": 15,
+     "before": "Three steps toward Hearthwork",
+     "after": "Three steps to Hearthwork"
+    }
+   ],
+   "what": "“Three steps toward Hearthwork” → “Three steps to Hearthwork”",
+   "why": "Substack’s contents sidebar cuts the heading off (225 of 205 pixels); the suggestion fits (190). One word shorter.",
+   "stays": "what the section is about; the heading level",
+   "deciding": "what the contents sidebar shows for this section: this heading, yours, or the one now (cut off)",
+   "advice_note": "Use it, or write your own in the box: it shows whether your heading fits the sidebar.",
+   "ask_because": "it’s a heading from your published post, and you choose what the contents sidebar says"
+  },
+  {
+   "id": "H04",
+   "type": "heading",
+   "title": "What RC gave me",
+   "advice": "approve",
+   "approve_label": "use this heading",
+   "spans": [
+    {
+     "block": 26,
+     "start": 0,
+     "end": 37
+    }
+   ],
+   "edits": [
+    {
+     "block": 26,
+     "before": "What Re-evaluation Counseling gave me",
+     "after": "What RC gave me"
+    }
+   ],
+   "what": "“What Re-evaluation Counseling gave me” → “What RC gave me”",
+   "why": "Substack’s contents sidebar cuts the heading off (287 of 217 pixels); the suggestion fits (126). Your published heading began “What RC gave me”; the paragraph before names Re-evaluation Counseling, and the section says “or RC” in its first line.",
+   "stays": "what the section is about; the heading level",
+   "deciding": "what the contents sidebar shows for this section: this heading, yours, or the one now (cut off)",
+   "advice_note": "Use it, or write your own in the box: it shows whether your heading fits the sidebar.",
+   "ask_because": "it’s a heading from your published post, and you choose what the contents sidebar says"
+  },
+  {
+   "id": "H05",
+   "type": "heading",
+   "title": "Therapy can’t be the village",
+   "advice": "approve",
+   "approve_label": "use this heading",
+   "spans": [
+    {
+     "block": 37,
+     "start": 0,
+     "end": 33
+    }
+   ],
+   "edits": [
+    {
+     "block": 37,
+     "before": "Therapy can’t rebuild the village",
+     "after": "Therapy can’t be the village"
+    }
+   ],
+   "what": "“Therapy can’t rebuild the village” → “Therapy can’t be the village”",
+   "why": "Substack’s contents sidebar cuts the heading off (227 of 217 pixels); the suggestion fits (196). The section says therapy can’t give us what the village gave; “rebuild” is cut by a few letters.",
+   "stays": "what the section is about; the heading level",
+   "deciding": "what the contents sidebar shows for this section: this heading, yours, or the one now (cut off)",
+   "advice_note": "Use it, or write your own in the box: it shows whether your heading fits the sidebar.",
+   "ask_because": "it’s a heading from your published post, and you choose what the contents sidebar says"
+  },
+  {
+   "id": "H06",
+   "type": "heading",
+   "title": "The access story fails",
+   "advice": "approve",
+   "approve_label": "use this heading",
+   "spans": [
+    {
+     "block": 46,
+     "start": 0,
+     "end": 31
+    }
+   ],
+   "edits": [
+    {
+     "block": 46,
+     "before": "The access story doesn’t add up",
+     "after": "The access story fails"
+    }
+   ],
+   "what": "“The access story doesn’t add up” → “The access story fails”",
+   "why": "Substack’s contents sidebar cuts the heading off (232 of 205 pixels); the suggestion fits (155). The same claim, shorter.",
+   "stays": "what the section is about; the heading level",
+   "deciding": "what the contents sidebar shows for this section: this heading, yours, or the one now (cut off)",
+   "advice_note": "Use it, or write your own in the box: it shows whether your heading fits the sidebar.",
+   "ask_because": "it’s a heading from your published post, and you choose what the contents sidebar says"
+  },
+  {
+   "id": "H07",
+   "type": "heading",
+   "title": "The old answer is still here",
+   "advice": "approve",
+   "approve_label": "use this heading",
+   "spans": [
+    {
+     "block": 51,
+     "start": 0,
+     "end": 33
+    }
+   ],
+   "edits": [
+    {
+     "block": 51,
+     "before": "The old answer is still available",
+     "after": "The old answer is still here"
+    }
+   ],
+   "what": "“The old answer is still available” → “The old answer is still here”",
+   "why": "Substack’s contents sidebar cuts the heading off (219 of 205 pixels); the suggestion fits (189). The same claim, shorter.",
+   "stays": "what the section is about; the heading level",
+   "deciding": "what the contents sidebar shows for this section: this heading, yours, or the one now (cut off)",
+   "advice_note": "Use it, or write your own in the box: it shows whether your heading fits the sidebar.",
+   "ask_because": "it’s a heading from your published post, and you choose what the contents sidebar says"
+  },
+  {
+   "id": "H08",
+   "type": "heading",
+   "title": "Secrets, traditions, gender",
+   "advice": "approve",
+   "approve_label": "use this heading",
+   "spans": [
+    {
+     "block": 57,
+     "start": 0,
+     "end": 31
+    }
+   ],
+   "edits": [
+    {
+     "block": 57,
+     "before": "Secrets, traditions, and gender",
+     "after": "Secrets, traditions, gender"
+    }
+   ],
+   "what": "“Secrets, traditions, and gender” → “Secrets, traditions, gender”",
+   "why": "Substack’s contents sidebar cuts the heading off (218 of 217 pixels); the suggestion fits (187). Over by one pixel; the “and” goes.",
+   "stays": "what the section is about; the heading level",
+   "deciding": "what the contents sidebar shows for this section: this heading, yours, or the one now (cut off)",
+   "advice_note": "Use it, or write your own in the box: it shows whether your heading fits the sidebar.",
+   "ask_because": "it’s a heading from your published post, and you choose what the contents sidebar says"
+  },
+  {
+   "id": "H09",
+   "type": "heading",
+   "title": "When truth-telling is risky",
+   "advice": "approve",
+   "approve_label": "use this heading",
+   "spans": [
+    {
+     "block": 58,
+     "start": 0,
+     "end": 48
+    }
+   ],
+   "edits": [
+    {
+     "block": 58,
+     "before": "What if telling the truth is socially dangerous?",
+     "after": "When truth-telling is risky"
+    }
+   ],
+   "what": "“What if telling the truth is socially dangerous?” → “When truth-telling is risky”",
+   "why": "Substack’s contents sidebar cuts the heading off (322 of 205 pixels); the suggestion fits (182). The subsection is about secrets that can cost you your marriage, job or church when they travel.",
+   "stays": "what the section is about; the heading level",
+   "deciding": "what the contents sidebar shows for this section: this heading, yours, or the one now (cut off)",
+   "advice_note": "Use it, or write your own in the box: it shows whether your heading fits the sidebar.",
+   "ask_because": "it’s a heading from your published post, and you choose what the contents sidebar says"
+  },
+  {
+   "id": "H10",
+   "type": "heading",
+   "title": "What tradition does better",
+   "advice": "approve",
+   "approve_label": "use this heading",
+   "spans": [
+    {
+     "block": 62,
+     "start": 0,
+     "end": 32
+    }
+   ],
+   "edits": [
+    {
+     "block": 62,
+     "before": "What belongs to local tradition?",
+     "after": "What tradition does better"
+    }
+   ],
+   "what": "“What belongs to local tradition?” → “What tradition does better”",
+   "why": "Substack’s contents sidebar cuts the heading off (223 of 205 pixels); the suggestion fits (185). The subsection leaves the talky work (disputes, marriage decisions) to elders and local practice.",
+   "stays": "what the section is about; the heading level",
+   "deciding": "what the contents sidebar shows for this section: this heading, yours, or the one now (cut off)",
+   "advice_note": "Use it, or write your own in the box: it shows whether your heading fits the sidebar.",
+   "ask_because": "it’s a heading from your published post, and you choose what the contents sidebar says"
+  },
+  {
+   "id": "H11",
+   "type": "heading",
+   "title": "Gender limits what we feel",
+   "advice": "approve",
+   "approve_label": "use this heading",
+   "spans": [
+    {
+     "block": 66,
+     "start": 0,
+     "end": 31
+    }
+   ],
+   "edits": [
+    {
+     "block": 66,
+     "before": "Gender changes what can be felt",
+     "after": "Gender limits what we feel"
+    }
+   ],
+   "what": "“Gender changes what can be felt” → “Gender limits what we feel”",
+   "why": "Substack’s contents sidebar cuts the heading off (235 of 205 pixels); the suggestion fits (187). The subsection says which feelings you’re allowed to show depends on your gender.",
+   "stays": "what the section is about; the heading level",
+   "deciding": "what the contents sidebar shows for this section: this heading, yours, or the one now (cut off)",
+   "advice_note": "Use it, or write your own in the box: it shows whether your heading fits the sidebar.",
+   "ask_because": "it’s a heading from your published post, and you choose what the contents sidebar says"
+  },
+  {
+   "id": "H12",
+   "type": "heading",
+   "title": "Possession and oppression",
+   "advice": "approve",
+   "approve_label": "use this heading",
+   "spans": [
+    {
+     "block": 71,
+     "start": 0,
+     "end": 46
+    }
+   ],
+   "edits": [
+    {
+     "block": 71,
+     "before": "On possession, oppression, and the inner adult",
+     "after": "Possession and oppression"
+    }
+   ],
+   "what": "“On possession, oppression, and the inner adult” → “Possession and oppression”",
+   "why": "Substack’s contents sidebar cuts the heading off (333 of 217 pixels); the suggestion fits (194). The inner adult has its own subsection heading below (“On the inner adult itself”).",
+   "stays": "what the section is about; the heading level",
+   "deciding": "what the contents sidebar shows for this section: this heading, yours, or the one now (cut off)",
+   "advice_note": "Use it, or write your own in the box: it shows whether your heading fits the sidebar.",
+   "ask_because": "it’s a heading from your published post, and you choose what the contents sidebar says"
+  },
+  {
+   "id": "H13",
+   "type": "heading",
+   "title": "Possession and entities",
+   "advice": "approve",
+   "approve_label": "use this heading",
+   "spans": [
+    {
+     "block": 75,
+     "start": 0,
+     "end": 34
+    }
+   ],
+   "edits": [
+    {
+     "block": 75,
+     "before": "On possession and unbound entities",
+     "after": "Possession and entities"
+    }
+   ],
+   "what": "“On possession and unbound entities” → “Possession and entities”",
+   "why": "Substack’s contents sidebar cuts the heading off (258 of 205 pixels); the suggestion fits (167). The same subject, shorter.",
+   "stays": "what the section is about; the heading level",
+   "deciding": "what the contents sidebar shows for this section: this heading, yours, or the one now (cut off)",
+   "advice_note": "Use it, or write your own in the box: it shows whether your heading fits the sidebar.",
+   "ask_because": "it’s a heading from your published post, and you choose what the contents sidebar says"
+  },
+  {
+   "id": "H14",
+   "type": "heading",
+   "title": "Shadow or entity?",
+   "advice": "approve",
+   "approve_label": "use this heading",
+   "spans": [
+    {
+     "block": 81,
+     "start": 0,
+     "end": 41
+    }
+   ],
+   "edits": [
+    {
+     "block": 81,
+     "before": "The discernment between shadow and entity",
+     "after": "Shadow or entity?"
+    }
+   ],
+   "what": "“The discernment between shadow and entity” → “Shadow or entity?”",
+   "why": "Substack’s contents sidebar cuts the heading off (320 of 205 pixels); the suggestion fits (128). The subsection’s question, as a question.",
+   "stays": "what the section is about; the heading level",
+   "deciding": "what the contents sidebar shows for this section: this heading, yours, or the one now (cut off)",
+   "advice_note": "Use it, or write your own in the box: it shows whether your heading fits the sidebar.",
+   "ask_because": "it’s a heading from your published post, and you choose what the contents sidebar says"
+  },
+  {
+   "id": "H15",
+   "type": "heading",
+   "title": "Crushing social norms",
+   "advice": "approve",
+   "approve_label": "use this heading",
+   "spans": [
+    {
+     "block": 84,
+     "start": 0,
+     "end": 67
+    }
+   ],
+   "edits": [
+    {
+     "block": 84,
+     "before": "On crushing social norms—and why frontal assault often doesn’t work",
+     "after": "Crushing social norms"
+    }
+   ],
+   "what": "“On crushing social norms—and why frontal assault often doesn’t work” → “Crushing social norms”",
+   "why": "Substack’s contents sidebar cuts the heading off (497 of 205 pixels); the suggestion fits (158). The frontal-assault point stays in the subsection’s last paragraph (“the fight itself can strengthen the system”).",
+   "stays": "what the section is about; the heading level",
+   "deciding": "what the contents sidebar shows for this section: this heading, yours, or the one now (cut off)",
+   "advice_note": "Use it, or write your own in the box: it shows whether your heading fits the sidebar.",
+   "ask_because": "it’s a heading from your published post, and you choose what the contents sidebar says"
+  },
+  {
+   "id": "H16",
+   "type": "heading",
+   "title": "The Hearthwork manuals",
+   "advice": "approve",
+   "approve_label": "use this heading",
+   "spans": [
+    {
+     "block": 137,
+     "start": 0,
+     "end": 36
+    }
+   ],
+   "edits": [
+    {
+     "block": 137,
+     "before": "The Hearthwork Manuals (version 2.6)",
+     "after": "The Hearthwork manuals"
+    }
+   ],
+   "what": "“The Hearthwork Manuals (version 2.6)” → “The Hearthwork manuals”",
+   "why": "Substack’s contents sidebar cuts the heading off (272 of 217 pixels); the suggestion fits (178). The version number could go in the first line under it if you want it kept.",
+   "stays": "what the section is about; the heading level",
+   "deciding": "what the contents sidebar shows for this section: this heading, yours, or the one now (cut off)",
+   "advice_note": "Use it, or write your own in the box: it shows whether your heading fits the sidebar.",
+   "ask_because": "it’s a heading from your published post, and you choose what the contents sidebar says"
+  },
+  {
+   "id": "C04",
+   "type": "ask",
+   "title": "A whole session or your turn",
+   "advice": "ask",
+   "question": "Is it right that someone can cry or shake through their own half-hour turn (and not a whole session), as the text now says in B053 and B095?",
+   "why": "the contradictions read ([its list](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/hearthwork/checks/contradictions-20261216/EXTRACT.md)) item 4: “a whole session” in B053 and B095 left the peer no turn, while B011 and B117 say turns are equal, half an hour each.",
+   "stays": "your whole turn, in both places; each Human High alone (https://www.pangram.com/history/bf2f8a04-0060-44a4-8363-e9910aa0b8aa, https://www.pangram.com/history/9ba997ff-5a13-49b7-8a4d-4b5f5598341e)",
+   "advice_note": "Answer in the box; a yes is enough where the text already holds my fix.",
+   "spans": [
+    {
+     "block": 60,
+     "start": 109,
+     "end": 165
+    }
+   ]
+  },
+  {
+   "id": "C09",
+   "type": "ask",
+   "title": "What “all three” were",
+   "advice": "ask",
+   "question": "B019 now says reparenting “runs through all of this”, and no longer faults therapy for being “an hour a week”. Is that right?",
+   "why": "the contradictions read ([its list](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/hearthwork/checks/contradictions-20261216/EXTRACT.md)) items 9 and 14: “all three of these” named friends, therapy and Hearthwork, not the three steps above; and “only need it an hour a week” faulted therapy for what a Hearthwork pair also keeps. Your published text had “intermittently” there.",
+   "stays": "the new wording, Human High 83 alone (https://www.pangram.com/history/eee4f97f-5a85-47c2-a46f-9702f0e8d8aa)",
+   "advice_note": "Answer in the box; a yes is enough where the text already holds my fix.",
+   "spans": [
+    {
+     "block": 23,
+     "start": 0,
+     "end": 40
+    }
+   ]
+  },
+  {
+   "id": "C15",
+   "type": "ask",
+   "title": "What discharge is for, in RC",
+   "advice": "ask",
+   "question": "B023 says RC never explained what discharge is for, then that in RC discharge is how people heal, and B026 gives RC’s theory that the healing leads to collective change. Do you mean RC never explained how discharge heals (which is where reparenting comes in)?",
+   "why": "the contradictions read ([its list](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/hearthwork/checks/contradictions-20261216/EXTRACT.md)) item 15. If so, “never really explained how discharge actually heals” would say it; it would need a check.",
+   "stays": "the text as it is",
+   "advice_note": "Answer in the box; a yes is enough where the text already holds my fix.",
+   "spans": [
+    {
+     "block": 28,
+     "start": 258,
+     "end": 305
+    }
+   ]
+  },
+  {
+   "id": "C16",
+   "type": "ask",
+   "title": "Reparenting with discharge",
+   "advice": "ask",
+   "question": "B053 no longer says “if you want to reparent”, since B023 says discharge without reparenting is the wound repeating itself. Is that right?",
+   "why": "the contradictions read ([its list](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/hearthwork/checks/contradictions-20261216/EXTRACT.md)) item 16.",
+   "stays": "“And to reparent your little one”, Human High 63 alone (https://www.pangram.com/history/bf2f8a04-0060-44a4-8363-e9910aa0b8aa)",
+   "advice_note": "Answer in the box; a yes is enough where the text already holds my fix.",
+   "spans": [
+    {
+     "block": 60,
+     "start": 167,
+     "end": 235
+    }
+   ]
+  },
+  {
+   "id": "C17",
+   "type": "ask",
+   "title": "Feel it completely, or in small doses",
+   "advice": "ask",
+   "question": "B024c (your T8) has the steady parent let the child feel their feelings completely; B024 and B058 (your T13) slow things down and take a hard feeling in small doses (titration). How do the two fit?",
+   "why": "the contradictions read ([its list](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/hearthwork/checks/contradictions-20261216/EXTRACT.md)) item 17. One way: completely, but in doses the body can take; that would be a few words in B024c.",
+   "stays": "the text as it is",
+   "advice_note": "Answer in the box; a yes is enough where the text already holds my fix.",
+   "spans": [
+    {
+     "block": 31,
+     "start": 56,
+     "end": 95
+    }
+   ]
+  },
+  {
+   "id": "C18",
+   "type": "ask",
+   "title": "Friendly societies",
+   "advice": "ask",
+   "question": "B045 (your T11) says this knowledge still lives on in groups that endure, and lists the nineteenth-century friendly societies, which it says insurance companies took over. Keep them as history inside that list, or move them out?",
+   "why": "the contradictions read ([its list](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/hearthwork/checks/contradictions-20261216/EXTRACT.md)) item 18; B032 also says insurance companies replaced mutual-aid societies.",
+   "stays": "the text as it is",
+   "advice_note": "Answer in the box; a yes is enough where the text already holds my fix.",
+   "spans": [
+    {
+     "block": 53,
+     "start": 0,
+     "end": 63
+    }
+   ]
+  },
+  {
+   "id": "C20",
+   "type": "ask",
+   "title": "Did any traditional community have reparenting?",
+   "advice": "ask",
+   "question": "B054 now says traditional communities never had reparenting (it said “most”), since B058 (your T13) says it was only worked out in the twentieth century. Is that right?",
+   "why": "the contradictions read ([its list](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/hearthwork/checks/contradictions-20261216/EXTRACT.md)) item 20.",
+   "stays": "“since traditional communities never had it”, Human High 52 alone (https://www.pangram.com/history/03deeab0-8ba0-424d-8906-32a6336b3d8e)",
+   "advice_note": "Answer in the box; a yes is enough where the text already holds my fix.",
+   "spans": [
+    {
+     "block": 61,
+     "start": 259,
+     "end": 301
+    }
+   ]
+  },
+  {
+   "id": "C23",
+   "type": "ask",
+   "title": "Deliberate or not",
+   "advice": "ask",
+   "question": "B077 says oppressive systems deliberately undermine your capacity to act; B078 says patriarchy wasn’t men deciding to oppress women but a terrible solution to a real problem. Does “deliberately” stay?",
+   "why": "the contradictions read ([its list](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/hearthwork/checks/contradictions-20261216/EXTRACT.md)) item 23. B066 (your T14) also has evil showing up as systems built to dominate people.",
+   "stays": "the text as it is",
+   "advice_note": "Answer in the box; a yes is enough where the text already holds my fix.",
+   "spans": [
+    {
+     "block": 85,
+     "start": 124,
+     "end": 188
+    }
+   ]
+  },
+  {
+   "id": "C28",
+   "type": "ask",
+   "title": "Who raised your inner adult",
+   "advice": "ask",
+   "question": "B088 now asks “who taught you how to parent?” in place of “who raised your inner adult?”, since B096 keeps the name Inner Adult for what you deliberately develop and calls the rest the parent you inherited. Is that right?",
+   "why": "the contradictions read ([its list](https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/hearthwork/checks/contradictions-20261216/EXTRACT.md)) item 28.",
+   "stays": "the new wording, Human High 57 alone (https://www.pangram.com/history/4deb3d2e-363e-491b-be98-f5af64a1b99c)",
+   "advice_note": "Answer in the box; a yes is enough where the text already holds my fix.",
+   "spans": [
+    {
+     "block": 98,
+     "start": 65,
+     "end": 94
+    }
+   ]
+  }
+ ]
+}

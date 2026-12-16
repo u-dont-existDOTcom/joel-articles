@@ -16,7 +16,11 @@ Humanize "Hearthwork is the Path to Global Healing" and bring it in line with th
 2026-12-16 (turn of 02:30 UTC): **Every paragraph from B070 to the end reads Human High throughout when checked alone**, after GPT 6.3 Astra’s trim pass (3,880 words to 3,634; the earlier text had 2,956).
 - Astra’s reply (02:01 UTC): 23 replacement blocks, `checks/astra-20261216/astra-trim-blocks.md`, each matched by SHA-256 to the chat’s copy. Its Pangram texts match the blocks, and every link reads High in every window (`checks/RESULTS-20261210.md`).
 - My read of the trim fixed B106 (“ordinary”) and B112 (a comma); both Human High alone (h108).
-- **Next:** the contradictions check and the sense read before anything goes in his post; the KEEP-AS-IS list; the sidebar headings pass (“When somebody quietly turns you into their therapist”); B069’s two-word Medium window is his call.
+- **Contradictions check done (02:39–02:50 UTC):** 29 items; 13 explained, 6 not contradictions, 10 questions. Five model-text fixes are in, each Human High alone (B019, B053, B054, B088, B095b).
+- **Headings:** 17 of 22 are cut off by Substack’s contents sidebar (`tools/humanization/toc_sidebar.py`); 16 cards suggest headings that fit (the post title isn’t one).
+- **Marking page 11 (waiting on him):** https://claude.ai/artifact/9hUDYu8SUU1FkBQgQ67d3A, cards in [REVIEW-20261216.md](review/REVIEW-20261216.md): 9 questions (C04–C28) and 16 headings (H01–H16).
+- **KEEP-AS-IS.json started:** six entries from my reading (clienting, pl/ork, two jokes, his two closing lines), notes only until he rules.
+- **Next:** take his answers to page 11; then the sense read before anything goes in his post. B069’s two-word Medium window is his call.
 
 2026-12-16 (turn of 01:00 UTC): **B070 to the end is GPT 6.3 Astra’s text, reviewed and in both working copies.**
 - Astra replied at 01:05 UTC with the Markdown and nine section links, all Human High (its exact reply: `checks/astra-20261216/astra-B070-end.md`).

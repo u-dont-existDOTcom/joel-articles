@@ -57,7 +57,7 @@ So keep looking into how it happened. By the time you really see it, forgiving t
 ## On the inner adult itself
 
 <!-- B088 -->
-One problem with trying to reparent yourself all by yourself is, who raised your inner adult? The very same people who let your little one down! So unless you’ve got other people to learn from you’re limited to the parenting you already know how to give, and that’s often where people get stuck.
+One problem with trying to reparent yourself all by yourself is, who taught you how to parent? The very same people who let your little one down! So unless you’ve got other people to learn from you’re limited to the parenting you already know how to give, and that’s often where people get stuck.
 
 <!-- B089 -->
 You can learn from elders, teachers, whole lineages, good peer counseling and even a friend whose parents raised them differently. Think how you learned to calm yourself down as a child. Somebody tuned in to you helped you calm down over and over again, and your nervous system learned from theirs. If you didn’t get enough of that, you may get stuck trying to make up for it all by yourself. That’s why pair practice and community belong in the pl/ork itself (play + work, which is what I call the deeper inner child therapy).
@@ -88,7 +88,7 @@ But they don’t act as your Guide, or decide what your experience means. Maybe 
 <!-- B095 -->
 You might ask your little one a question and get silence. Or you feel numb, angry or cynical, or all of a sudden you’d much rather be scrolling on your phone or there’s something you have to go fix. You may have met one of your guards, the parts of you trying to protect you from pain they think is too dangerous to feel.
 
-I might say to the part of me that’s in such a hurry to fix something, “I see you. I’m not going to force my way past you. What can we work on together?” Then I’d wait to hear what they want or ask what they’re trying to prevent. The guards belong in the pl/ork too, so I’d start with whoever shows up. Imagine me barging past a guard who’s just told me no, to show my little one what a good listener I am! Sometimes we spend a whole session breathing, shaking, sitting in silence or staying with a felt sense in the body before it helps to talk directly to your little one.
+I might say to the part of me that’s in such a hurry to fix something, “I see you. I’m not going to force my way past you. What can we work on together?” Then I’d wait to hear what they want or ask what they’re trying to prevent. The guards belong in the pl/ork too, so I’d start with whoever shows up. Imagine me barging past a guard who’s just told me no, to show my little one what a good listener I am! Sometimes you spend a whole turn breathing, shaking, sitting in silence or staying with a felt sense in the body before it helps to talk directly to your little one.
 
 <!-- B096 -->
 “Don’t cry, don’t need so much, don’t get angry, don’t embarrass us, and don’t get too independent either.” That critic or prison warden you may hear from first is often *the parent you inherited*, since you learned how to treat yourself from the way people treated you growing up. I save the name *Inner Adult* for the Nurturer, Protector and Guide you deliberately develop.

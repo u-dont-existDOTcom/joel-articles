@@ -81,3 +81,8 @@ Each cut with its before and after, so it can be put back (R-cuts-shown).
 | B090 | “So borrow some adulthood like I was describing earlier, one ability at a time.” | “So if you can’t calm yourself down, borrow that much adulthood from somebody who can. You’re borrowing one ability at a time ...” | Astra’s trim: calming down, from B089, as the example of one ability |
 | B106 | “and all the ordinary years in between” (Astra’s trim) | “and all the years of everyday life in between” | Claude: “ordinary” is on his list; Human High 80 alone (h108) |
 | B112 | “who’d burn out and appeal to” (Astra’s trim) | “who’d burn out, and appeal to” | Claude: read as if those people appeal; Human High 59 alone (h108) |
+| B019 | “So reparenting is in all three of these.”; “if you can afford it and only need it an hour a week, inside” | “So reparenting runs through all of this.”; “if you can afford it, inside” | contradictions items 9 and 14 (question C09 on page 11) |
+| B053 | “for a whole session without”; “And if you want to reparent your little one,” | “for your whole turn without”; “And to reparent your little one,” | contradictions items 4 and 16 (questions C04, C16) |
+| B054 | “since most traditional communities never had it” | “since traditional communities never had it” | contradictions item 20 (question C20) |
+| B088 | “who raised your inner adult?” | “who taught you how to parent?” | contradictions item 28 (question C28) |
+| B095b | “Sometimes we spend a whole session breathing” | “Sometimes you spend a whole turn breathing” | contradictions item 4 (question C04) |

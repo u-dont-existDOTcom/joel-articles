@@ -1,0 +1,40 @@
+{
+ "batch": "h109",
+ "tries": [
+  {
+   "key": "hw-B053-c1",
+   "lineage": "hw-B053",
+   "text": "So say you’re the one with the secret. You can still cry, shake or just breathe through grief with your peer for your whole turn without telling them what it’s about, and a baby photo of yourself works fine for the reparenting, no explanation needed. Talking isn’t the easiest way in for everybody anyway, or for every culture.",
+   "call": "Human",
+   "chance": 0.6,
+   "fix": "the contradictions check's fix: 'for a whole session without telling them what it’s' → 'for your whole turn without telling them what it’s'",
+   "diag": "the paragraph read Human High alone before this change",
+   "reader": "the contradictions read (checks/contradictions-20261216/EXTRACT.md): contradictions items 4 and 16: 'a whole session' left the peer no turn; 'if you want to reparent' made reparenting optional where B023 says discharge without it repeats the wound",
+   "humanized": "the paragraph was humanized before (t15, Human High 66); this joins its third sentence to the second and keeps the rest",
+   "trail": "a minimal pair: one clause or one word changed in a paragraph that read Human High alone, to fix a contradiction the contradictions read found; the check shows whether the change keeps it High"
+  },
+  {
+   "key": "hw-B054-c1",
+   "lineage": "hw-B054",
+   "text": "As for the talky stuff, like settling a fight between two families, I’d leave that to the elders, who probably do it better than an outsider like me could anyway. Where Hearthwork really helps is with the stuff that needs the least talking, like reparenting, since traditional communities never had it.",
+   "call": "Human",
+   "chance": 0.6,
+   "fix": "the contradictions check's fix: 'since most traditional communities never had it.' → 'since traditional communities never had it.'",
+   "diag": "the paragraph read Human High alone before this change",
+   "reader": "the contradictions read (checks/contradictions-20261216/EXTRACT.md): contradiction item 20: 'most traditional communities never had it' against B058's 'only got figured out in the twentieth century'",
+   "humanized": "the paragraph was humanized before (t16, Human High 53); one word out",
+   "trail": "a minimal pair: one clause or one word changed in a paragraph that read Human High alone, to fix a contradiction the contradictions read found; the check shows whether the change keeps it High"
+  },
+  {
+   "key": "hw-B088-c2",
+   "lineage": "hw-B088",
+   "text": "One problem with trying to reparent yourself all by yourself is, who taught you how to parent? The very same people who let your little one down! So unless you’ve got other people to learn from you’re limited to the parenting you already know how to give, and that’s often where people get stuck.",
+   "call": "Human",
+   "chance": 0.6,
+   "fix": "the contradictions check's fix: 'who raised your inner adult?' → 'who taught you how to parent?'",
+   "diag": "the paragraph read Human High alone before this change",
+   "reader": "the contradictions read (checks/contradictions-20261216/EXTRACT.md): contradiction item 28: 'your inner adult' named the parenting you inherited, where B096 keeps Inner Adult for what you deliberately develop",
+   "humanized": "Astra's humanized paragraph (Human High 56 alone, h106); one question reworded"
+  }
+ ]
+}

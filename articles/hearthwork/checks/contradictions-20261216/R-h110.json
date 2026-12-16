@@ -1,0 +1,17 @@
+{
+ "batch": "h110",
+ "tries": [
+  {
+   "key": "hw-B053-c2",
+   "lineage": "hw-B053",
+   "text": "So say you’re the one with the secret. You can still cry, shake or just breathe through grief with your peer for your whole turn without telling them what it’s about. And to reparent your little one, a baby photo of yourself works fine, no explanation needed. Talking isn’t the easiest way in for everybody anyway, or for every culture.",
+   "call": "Human",
+   "chance": 0.6,
+   "fix": "t15 as it passed with only 'a whole session' → 'your whole turn' and 'And if you want to reparent' → 'And to reparent'",
+   "diag": "c1 joined sentences two and three and split off the first sentence as a Medium 9 window",
+   "reader": "c1 (Human Medium 9 on 'So say you're the one with the secret.', High 52): the join changed the windows; this keeps t15's sentences and changes only the two phrases the contradictions read found (items 4 and 16)",
+   "humanized": "t15, Human High 66 alone",
+   "trail": "a minimal pair against t15 (High 66): two phrases changed, sentence shape kept"
+  }
+ ]
+}

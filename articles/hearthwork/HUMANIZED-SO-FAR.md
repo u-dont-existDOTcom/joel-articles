@@ -66,7 +66,7 @@ Some of this you can do alone, but some of it is a lot easier with another perso
 *3. Full Hearthwork.* If you want more than that, you can find a partner and meet every week, taking turns, for months or years. When there are a few pairs in one place, they can meet as a small circle, with a coordinator or two. That’s basically where the manuals come in. It takes more commitment than the first two, but you get a steady practice out of it, and a community, alongside your own healing.
 
 <!-- B019 -->
-So reparenting is in all three of these. Friends can give you pieces of it, and therapy can guide it very well, if you can afford it and only need it an hour a week, inside a relationship that stops when the session does. Hearthwork makes it more available, and both people give and get. *The relationship that most needs healing is the one between your adult self and your inner child.* Other people can lend a hand with it, but it’s you your little one needs to learn to trust.
+So reparenting runs through all of this. Friends can give you pieces of it, and therapy can guide it very well, if you can afford it, inside a relationship that stops when the session does. Hearthwork makes it more available, and both people give and get. *The relationship that most needs healing is the one between your adult self and your inner child.* Other people can lend a hand with it, but it’s you your little one needs to learn to trust.
 
 <!-- B020 -->
 You can stop here if this is enough for you, and grab the free manuals, [one for pairs](https://innerself.love/blog/hearthwork-peer-counseling-pairs-manual/) and [one for groups](https://innerself.love/blog/hearthwork-peer-counseling-manual-for-groups/). If you want the longer argument, keep going. Next I’ll tell you about Re-evaluation Counseling, which taught me to listen, and what I think it was missing. After that it’s mostly about why therapy alone can’t give us back the village, and some things Hearthwork takes seriously that mainstream therapy usually doesn’t, like possession.
@@ -176,10 +176,10 @@ So check out the manuals and see what you think. I’ve got a longer one [for gr
 In places where everybody knows everybody, a secret told in one room can travel through clans, churches, workplaces and marriages, which atomized Westerners like me tend to forget. *“People won’t tell their secrets,”* a Ugandan friend told me, and she’s right, since your peer can promise to keep it to themselves, but if it gets out anyway, you could lose your marriage, your job or your place in the church.
 
 <!-- B053 -->
-So say you’re the one with the secret. You can still cry, shake or just breathe through grief with your peer for a whole session without telling them what it’s about. And if you want to reparent your little one, a baby photo of yourself works fine, no explanation needed. Talking isn’t the easiest way in for everybody anyway, or for every culture.
+So say you’re the one with the secret. You can still cry, shake or just breathe through grief with your peer for your whole turn without telling them what it’s about. And to reparent your little one, a baby photo of yourself works fine, no explanation needed. Talking isn’t the easiest way in for everybody anyway, or for every culture.
 
 <!-- B054 -->
-As for the talky stuff, like settling a fight between two families, I’d leave that to the elders, who probably do it better than an outsider like me could anyway. Where Hearthwork really helps is with the stuff that needs the least talking, like reparenting, since most traditional communities never had it.
+As for the talky stuff, like settling a fight between two families, I’d leave that to the elders, who probably do it better than an outsider like me could anyway. Where Hearthwork really helps is with the stuff that needs the least talking, like reparenting, since traditional communities never had it.
 
 <!-- B055 -->
 ## What belongs to local tradition?
@@ -286,7 +286,7 @@ So keep looking into how it happened. By the time you really see it, forgiving t
 ## On the inner adult itself
 
 <!-- B088 -->
-One problem with trying to reparent yourself all by yourself is, who raised your inner adult? The very same people who let your little one down! So unless you’ve got other people to learn from you’re limited to the parenting you already know how to give, and that’s often where people get stuck.
+One problem with trying to reparent yourself all by yourself is, who taught you how to parent? The very same people who let your little one down! So unless you’ve got other people to learn from you’re limited to the parenting you already know how to give, and that’s often where people get stuck.
 
 <!-- B089 -->
 You can learn from elders, teachers, whole lineages, good peer counseling and even a friend whose parents raised them differently. Think how you learned to calm yourself down as a child. Somebody tuned in to you helped you calm down over and over again, and your nervous system learned from theirs. If you didn’t get enough of that, you may get stuck trying to make up for it all by yourself. That’s why pair practice and community belong in the pl/ork itself (play + work, which is what I call the deeper inner child therapy).
@@ -317,7 +317,7 @@ But they don’t act as your Guide, or decide what your experience means. Maybe 
 <!-- B095 -->
 You might ask your little one a question and get silence. Or you feel numb, angry or cynical, or all of a sudden you’d much rather be scrolling on your phone or there’s something you have to go fix. You may have met one of your guards, the parts of you trying to protect you from pain they think is too dangerous to feel.
 
-I might say to the part of me that’s in such a hurry to fix something, “I see you. I’m not going to force my way past you. What can we work on together?” Then I’d wait to hear what they want or ask what they’re trying to prevent. The guards belong in the pl/ork too, so I’d start with whoever shows up. Imagine me barging past a guard who’s just told me no, to show my little one what a good listener I am! Sometimes we spend a whole session breathing, shaking, sitting in silence or staying with a felt sense in the body before it helps to talk directly to your little one.
+I might say to the part of me that’s in such a hurry to fix something, “I see you. I’m not going to force my way past you. What can we work on together?” Then I’d wait to hear what they want or ask what they’re trying to prevent. The guards belong in the pl/ork too, so I’d start with whoever shows up. Imagine me barging past a guard who’s just told me no, to show my little one what a good listener I am! Sometimes you spend a whole turn breathing, shaking, sitting in silence or staying with a felt sense in the body before it helps to talk directly to your little one.
 
 <!-- B096 -->
 “Don’t cry, don’t need so much, don’t get angry, don’t embarrass us, and don’t get too independent either.” That critic or prison warden you may hear from first is often *the parent you inherited*, since you learned how to treat yourself from the way people treated you growing up. I save the name *Inner Adult* for the Nurturer, Protector and Guide you deliberately develop.
