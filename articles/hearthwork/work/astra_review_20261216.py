@@ -55,6 +55,33 @@ PANGRAM_FIXES = [
 ]
 
 
+# Astra's trim pass (asked 01:47 UTC, replied 02:01 UTC, same chat): checks/astra-20261216/astra-trim-blocks.md holds its
+# 23 replacement blocks exactly (each SHA-256 matched against the chat's copy). B080 and B092 replace only the first
+# paragraph; B095 replaces both. Each was checked alone by Astra, and its Pangram texts match these blocks.
+FIRST_ONLY = {"B080", "B092"}
+# Claude's read of the trim: what a reader would stumble on, or his rules forbid.
+TRIM_FIXES = [
+    ("B106", "and all the ordinary years in between.", "and all the years of everyday life in between.",
+     "\"ordinary\" is on his list of AI-frequency words; Astra's first draft had \"everyday life\""),
+    ("B112", "who\u2019d burn out and appeal to", "who\u2019d burn out, and appeal to",
+     "\"people who'd burn out and appeal to\" reads as if those people appeal"),
+]
+
+
+def trim(t):
+    tb = open(os.path.join(D, "astra-trim-blocks.md"), encoding="utf-8").read().rstrip("\n")
+    for blk in re.split(r"\n\n(?=<!-- B)", tb):
+        b = re.match(r"<!-- (B\w+) -->", blk).group(1)
+        new = blk.split("\n", 1)[1]
+        m = re.search(r"(<!-- %s -->\n)(.*?)(?=\n<!-- B|\Z)" % b, t, re.S)
+        old = m.group(2).rstrip("\n")
+        if b in FIRST_ONLY:
+            first, rest = old.split("\n\n", 1)
+            new = new + "\n\n" + rest
+        t = t[:m.start(2)] + new + ("\n" if m.group(2).endswith("\n") else "") + t[m.end(2):]
+    return t
+
+
 def curly(t):
     """Straight quotes to curly, outside markdown link targets and HTML."""
     out = []
@@ -83,6 +110,10 @@ def main():
         t = t.replace(old, new)
     t = curly(t)
     for b, old, new, why in PANGRAM_FIXES:
+        assert t.count(old) == 1, (b, old)
+        t = t.replace(old, new)
+    t = trim(t)
+    for b, old, new, why in TRIM_FIXES:
         assert t.count(old) == 1, (b, old)
         t = t.replace(old, new)
     open(os.path.join(D, "reviewed-B070-end.md"), "w", encoding="utf-8").write(t)

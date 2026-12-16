@@ -13,6 +13,11 @@ Humanize "Hearthwork is the Path to Global Healing" and bring it in line with th
 
 ## Current checkpoint
 
+2026-12-16 (turn of 02:30 UTC): **Every paragraph from B070 to the end reads Human High throughout when checked alone**, after GPT 6.3 Astra’s trim pass (3,880 words to 3,634; the earlier text had 2,956).
+- Astra’s reply (02:01 UTC): 23 replacement blocks, `checks/astra-20261216/astra-trim-blocks.md`, each matched by SHA-256 to the chat’s copy. Its Pangram texts match the blocks, and every link reads High in every window (`checks/RESULTS-20261210.md`).
+- My read of the trim fixed B106 (“ordinary”) and B112 (a comma); both Human High alone (h108).
+- **Next:** the contradictions check and the sense read before anything goes in his post; the KEEP-AS-IS list; the sidebar headings pass (“When somebody quietly turns you into their therapist”); B069’s two-word Medium window is his call.
+
 2026-12-16 (turn of 01:00 UTC): **B070 to the end is GPT 6.3 Astra’s text, reviewed and in both working copies.**
 - Astra replied at 01:05 UTC with the Markdown and nine section links, all Human High (its exact reply: `checks/astra-20261216/astra-B070-end.md`).
 - I read it as a reader against his rules and the guide and fixed nine spots (`work/astra_review_20261216.py`; compare read in `checks/astra-20261216/compare/`, 7 small findings, each with a fate). Quotes made curly to match the article.
