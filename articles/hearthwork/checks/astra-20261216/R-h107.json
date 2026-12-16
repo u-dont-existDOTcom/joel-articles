@@ -1,0 +1,61 @@
+{
+ "batch": "h107",
+ "tries": [
+  {
+   "key": "hw-B083a-a2",
+   "lineage": "hw-B083a",
+   "text": "I do think that to heal, you eventually need to forgive the people who hurt your little one, and yourself too, but you can’t put that on a schedule. If you force yourself to forgive early, or let somebody else pressure you into it, you just act enlightened about it while the wound goes underground, which is what’s called spiritual bypassing. Meanwhile you can get safe, set boundaries and hold them accountable without having forgiven them at all.",
+   "call": "Human",
+   "chance": 0.55,
+   "fix": "the schedule caveat joined to the claim; spiritual bypassing said as what you do, then named; the last caveat tied in time ('Meanwhile')",
+   "diag": "a1 read AI (Medium 21, High 56): three caveats in separate sentences, the last unconnected",
+   "reader": "a reader of a1: 'an enlightened-looking act' is vague (whose act?); 'And you don't have to forgive first ...' isn't tied to what comes before; 'You can't put that on a schedule though' stands apart from the claim it limits. This try names what you do, then the term, and ties the last caveat in time",
+   "humanized": "GPT 6.3 Astra's B070-to-end (https://chatgpt.com/g/g-p-6a5d356ea2bc8191b535f9d0a0b13574-article-skill-latest/c/6b21d8be-dc8c-83ea-87b6-e7fd9feb8cde), Claude's reader fix"
+  },
+  {
+   "key": "hw-B092a-a2",
+   "lineage": "hw-B092a",
+   "text": "I even needed my friend [Key](https://keygoddess11.substack.com/) to point out that I’d left out one of the inner adult’s jobs entirely. (Her Substack is a rare chance to see a wounded healer doing her own ongoing inner child therapy in public.) My first version only had the **Nurturer**, who welcomes your little one with warmth when they’re hurting, and the **Protector**, who’d better know how to set boundaries and actually take care of things in your life if your little one is going to believe all those loving words.",
+   "call": "Human",
+   "chance": 0.6,
+   "fix": "'I had' becomes 'My first version only had', moved from the sentence before",
+   "diag": "a1: AI Low 47 on 'I had the Nurturer ... loving words'",
+   "reader": "a reader of a1: 'I had the Nurturer' — had where? The first version was named a sentence earlier, so the two definitions read as a bare list. This try says what the first version had, in the sentence that lists it",
+   "humanized": "GPT 6.3 Astra's B070-to-end (https://chatgpt.com/g/g-p-6a5d356ea2bc8191b535f9d0a0b13574-article-skill-latest/c/6b21d8be-dc8c-83ea-87b6-e7fd9feb8cde), Claude's reader fix"
+  },
+  {
+   "key": "hw-B104-a2",
+   "lineage": "hw-B104",
+   "text": "So I’d put Hearthwork closer to liberation psychology, traditional healing and some religions than to mainstream Western therapy. We’re doing all this healing inside ourselves *as preparation for living in a world where harm is real and ongoing*, so that your inner adult gets strong enough to face the forces out there doing the harm, and once in a while, when the love is steady enough, to dissolve them.",
+   "call": "Human",
+   "chance": 0.5,
+   "fix": "the last two sentences joined as preparation and what it is for",
+   "diag": "a1: Human Medium 21 and Low 28 on the last two sentences",
+   "reader": "a reader of a1: the last sentence restates the one before as a new claim, and its 'Your inner adult' isn't tied to 'preparation'. This try says what the preparation is for in the same sentence",
+   "humanized": "GPT 6.3 Astra's B070-to-end (https://chatgpt.com/g/g-p-6a5d356ea2bc8191b535f9d0a0b13574-article-skill-latest/c/6b21d8be-dc8c-83ea-87b6-e7fd9feb8cde), Claude's reader fix"
+  },
+  {
+   "key": "hw-B096-a2",
+   "lineage": "hw-B096",
+   "text": "Another voice you might hear first is *the parent you inherited*: you learned how to treat yourself from the way people treated you growing up, and for a lot of us that inherited script sounds like a critic or a prison warden. Don’t cry, don’t need so much, don’t get angry, don’t embarrass us, and don’t get too independent either. I save the name *Inner Adult* for the Nurturer, Protector and Guide you deliberately develop.",
+   "call": "Human",
+   "chance": 0.6,
+   "fix": "the opening sentence joined by a colon to the one that says what the inherited parent is",
+   "diag": "a1: Human Medium 11 on the opening sentence alone",
+   "reader": "a reader of a1: the name comes in one sentence and what it means only in the next; joined, the name and its meaning come together",
+   "humanized": "GPT 6.3 Astra's B070-to-end (https://chatgpt.com/g/g-p-6a5d356ea2bc8191b535f9d0a0b13574-article-skill-latest/c/6b21d8be-dc8c-83ea-87b6-e7fd9feb8cde), Claude's reader fix"
+  },
+  {
+   "key": "hw-B122-B128-a1",
+   "lineage": "hw-B122-B128",
+   "text": "We’ll never get the village back from any government or market, so it’s up to the only people who can build it, the people who actually need it—\n\n***That’s us.***\n\n\n# The Hearthwork Manuals (version 2.6)\n\n*The *[*longer manual for groups*](https://innerself.love/blog/hearthwork-peer-counseling-manual-for-groups/)*.*\n\n*The*[* shorter manual for pairs without a group.*](https://innerself.love/blog/hearthwork-peer-counseling-pairs-manual/)* *\n\nThey’re both free and I wrote them expecting you’d change things around to suit your own situation. If you start something, I’d love to hear how it goes 😊\n\nSuggestions are welcome.",
+   "call": "Human",
+   "chance": 0.6,
+   "fix": "Astra's closing as it passed in its section",
+   "diag": "the manuals' list was under 50 words alone; checked with B122-B123",
+   "short_ok": "\"That's us.\" and \"Suggestions are welcome.\" are his own lines (keep-as-is)",
+   "reader": "Claude read Astra's text as a reader against his rules (work/astra_review_20261216.py)",
+   "humanized": "GPT 6.3 Astra's B070-to-end (https://chatgpt.com/g/g-p-6a5d356ea2bc8191b535f9d0a0b13574-article-skill-latest/c/6b21d8be-dc8c-83ea-87b6-e7fd9feb8cde), Claude's reader fix"
+  }
+ ]
+}

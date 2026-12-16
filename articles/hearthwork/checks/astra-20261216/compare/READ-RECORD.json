@@ -1,0 +1,163 @@
+{
+ "format": "compare-read-record-v1",
+ "article": "articles/hearthwork/checks/astra-20261216/reviewed-B070-end.md",
+ "coverage": [
+  "029e0d29a11ff1e3",
+  "05499dc35e685cd9",
+  "0b9499a44d5a9e72",
+  "0fdf952ae904fd8c",
+  "123632288fb1f203",
+  "21a430c6a48c9541",
+  "222302e0f1b6149b",
+  "263e99324c1b1d60",
+  "306e7f34edc460e0",
+  "3212446fbeff846e",
+  "3e9faaf1e7c3726f",
+  "4227a6856474c1fa",
+  "45e78d690d799c47",
+  "491da6fe7c8576aa",
+  "4a36a33d141d1867",
+  "4dacba0ba80b7a2d",
+  "54dd802bdc040363",
+  "5959afeac2baed06",
+  "5f93bd209b7ad08f",
+  "612caed420477170",
+  "685c36826e953752",
+  "6c6b1569bcf72ece",
+  "6da1e36e6f869ff7",
+  "7587d6c51ac39a27",
+  "7713ba983d39b763",
+  "7b34fe401ba1aed1",
+  "811627ad5c2bde06",
+  "870698c7087941c0",
+  "8cf6abb0d0c672cd",
+  "8e2ab593a1a2c62d",
+  "97513a29f0fe5c96",
+  "98e18e27a9d40a5f",
+  "a34bff635d8f1009",
+  "a5e720607b010e1f",
+  "a9b219613b204e93",
+  "ad00cdab496709f2",
+  "ae33f576ca5a5f36",
+  "b5c9e55e2d4a6fcb",
+  "b81c6afc086671f3",
+  "b91e43fd2c723088",
+  "bbfccfdf42e50162",
+  "bc04746309ecd383",
+  "bf218f55e2409cd9",
+  "c407057d4b31370e",
+  "d0db8c08fc488383",
+  "d4d7d57d7157e761",
+  "d5c586bfc20ab9dc",
+  "dd9babc0e1996992",
+  "e3b0c44298fc1c14",
+  "e8cccd66a508983c",
+  "e8fcb259dd518f5c",
+  "edad2100fced3909",
+  "f1ef05c2d8e6c5ac",
+  "f4b067d75263ebbb",
+  "f823936493055bb4"
+ ],
+ "findings": [
+  {
+   "id": "F1.1",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "b91e43fd2c723088"
+   ],
+   "now": "That’s why you can have an exorcism, or do a sacred recitation or a ritual cleansing, and it actually works and then you have the same problem all over again.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.2",
+   "severity": 1,
+   "kind": "lost",
+   "block_hashes": [
+    "8cf6abb0d0c672cd"
+   ],
+   "now": "Now if you’re a woman and we pass a law giving you all the same rights I have, are you automatically going to flourish?",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.3",
+   "severity": 1,
+   "kind": "lost",
+   "block_hashes": [
+    "f4b067d75263ebbb"
+   ],
+   "now": "I save the name Inner Adult for the Nurturer, Protector and Guide you deliberately develop.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.4",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "b5c9e55e2d4a6fcb"
+   ],
+   "now": "A peer can help you develop all three of those abilities.",
+   "same_as_original": false
+  },
+  {
+   "id": "F1.5",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "306e7f34edc460e0"
+   ],
+   "now": "There’s a lot more to reparenting than you’d guess from the word, and it often goes faster with a peer. For example, how do you get to where you can feel all this love for your little one if you don’t feel any warmth toward them yet?",
+   "same_as_original": false
+  },
+  {
+   "id": "F2.1",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "e8fcb259dd518f5c"
+   ],
+   "now": "For example, what good is it having the right to leave if the group has become your entire life?",
+   "same_as_original": false
+  },
+  {
+   "id": "F2.2",
+   "severity": 1,
+   "kind": "unclear",
+   "block_hashes": [
+    "6c6b1569bcf72ece"
+   ],
+   "now": "I don’t see why we need to wait either, any more than the religious communities that survived under governments that couldn’t stand them, or the intentional communities that built little alternatives wherever they could squeeze them in.",
+   "same_as_original": false
+  }
+ ],
+ "dispositions": {
+  "F1.1": [
+   "kept",
+   "the next sentence gives the reason at once (the door stays open while the little one looks for an attachment); Pangram read the paragraph Human High alone"
+  ],
+  "F1.2": [
+   "kept",
+   "the law example makes the same point in his register, and B081 says what a head-on fight does, so the heading's promise is kept"
+  ],
+  "F1.3": [
+   "kept",
+   "the contrast with the inherited parent is the paragraph's subject, so the reason is plain without the clause"
+  ],
+  "F1.4": [
+   "kept",
+   "the three jobs were named with their roles in B092 and B094 goes on with the Protector, so the reader has them in mind; 'roles' follows in the same paragraph"
+  ],
+  "F1.5": [
+   "kept",
+   "the question is the guide's first topic and the list that follows shows the rest; a small snag"
+  ],
+  "F2.1": [
+   "kept",
+   "the next sentence names the safeguards the example stands for"
+  ],
+  "F2.2": [
+   "kept",
+   "spoken English; it reads aloud without a stumble"
+  ]
+ }
+}
