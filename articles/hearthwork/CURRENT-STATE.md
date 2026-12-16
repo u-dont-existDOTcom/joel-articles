@@ -18,7 +18,8 @@ Humanize "Hearthwork is the Path to Global Healing" and bring it in line with th
 - I read it as a reader against his rules and the guide and fixed nine spots (`work/astra_review_20261216.py`; compare read in `checks/astra-20261216/compare/`, 7 small findings, each with a fate). Quotes made curly to match the article.
 - Each paragraph checked by itself (h106, h107): 45 of 46 units read Human, 41 of them High throughout (`checks/RESULTS-20261210.md`).
 - **Open:** B092a (High 46, AI Low 47 on the Nurturer/Protector sentence; two tries) goes back to Astra. B096 keeps a Medium 11 opening window. B095b, B099 and B102 have Medium windows on short quotes from the guide.
-- **Astra, at his 01:14 and 01:19 UTC messages in the same chat, is updating the shared humanization rules and testing cuts where its text grew (3,884 words against 2,956).** Next: review its cuts the same way, and send B092a with them.
+- **At his 01:14 and 01:19 UTC messages in the same chat, Astra revised four shared rules (PR #786, lesson humanize-2026-12-16a) and tried cuts where its text grew (3,884 words against 2,956), leaving the article to me.**
+- **01:47 UTC: I asked Astra in the same chat for the trim pass on B070 to the end, from the working text on main, with B092a, B096's opening and the quote windows, each paragraph checked alone, no push.** Next: review what it returns the same way (reader's read, each changed paragraph alone in Pangram) and put it in.
 
 2026-12-16 00:15 UTC: Joel moved the humanizing to GPT 6.3 Astra, with Claude reviewing (lesson hearthwork-2026-12-16a).
 - **Sent:** the rest of the article, B070 to the end (about 3,100 words), went to Astra at "Très élevé" in his ChatGPT project "Article Skill Latest": https://chatgpt.com/g/g-p-6a5d356ea2bc8191b535f9d0a0b13574-article-skill-latest/c/6b21d8be-dc8c-83ea-87b6-e7fd9feb8cde. It was asked to reply with the Markdown and its Pangram links, and not to push.
