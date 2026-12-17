@@ -202461,7 +202461,7 @@
         },
         "current_state": {
           "path": "articles/hearthwork/CURRENT-STATE.md",
-          "sha256": "dd23536e0366ad7e608af0ccd249ba8e008930bbc743c9c8c5841683c01f7b13"
+          "sha256": "44b8a1e8d453b91fe75721beb82e2e83324f333c09b89779c79f2ae21a1614a7"
         }
       },
       "review": {
@@ -202535,12 +202535,12 @@
         },
         {
           "path": "articles/hearthwork/HUMANIZED-SO-FAR.md",
-          "sha256": "297bf28a5e1b90a303803986d0dfbb3dea5b9529346709712cc85844b379638c",
+          "sha256": "f877df803693cb9f280ca91a453a875c1f05ac4c1a831aea1d5f2e04be66eb87",
           "role": "humanization_working_record"
         },
         {
           "path": "articles/hearthwork/checks/RESULTS-20261210.md",
-          "sha256": "f324eb9b5e41a6426d795fe8479e4fc77a4cab8c122abb8e624925fba0c36b65",
+          "sha256": "6958b643db192182faa1b9551dcb350c5f8463cf1bee37a9c499d63acc913b30",
           "role": "humanization_working_record"
         },
         {
@@ -202735,7 +202735,7 @@
         },
         {
           "path": "articles/hearthwork/HUMANIZED-SO-FAR.html",
-          "sha256": "86aa1ed575b5e316c28274800a206b017ac1ba3af45cc01fc8cc19957b581f3a",
+          "sha256": "d781399f425f335081325563405424941d7d45e6c2297e2f5d3693c11bbf02f8",
           "role": "humanization_working_record"
         },
         {
@@ -206265,7 +206265,7 @@
         },
         {
           "path": "articles/hearthwork/work/sense_fixes_20261217.py",
-          "sha256": "23e23de8b12e84105808351940a2a35481335836713e4086d0e8d1ee9808183c",
+          "sha256": "d91089fc2cf927b4ff4a5d6042698ea2afebbc682c33ca578c3826b90fa4cf5f",
           "role": "humanization_working_record"
         },
         {
@@ -206355,7 +206355,7 @@
         },
         {
           "path": "articles/hearthwork/checks/sense-20261217/FINDINGS.md",
-          "sha256": "4057e2d4dfcafd3ac2fdb1cfd9a1f80d85a6030616fc9d412275c54cb4ff656b",
+          "sha256": "e850e7709ccb6a23d7219a8eab4e83a990b3d81f45ac66b8e24ed5a629f24a10",
           "role": "humanization_working_record"
         },
         {
@@ -206391,6 +206391,11 @@
         {
           "path": "articles/hearthwork/work/build_review_20261217.py",
           "sha256": "0cba87654bd54550ecffef206100e2388acda7ec15edd66969d8a4794221f63e",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/sense-20261217/astra-B017.md",
+          "sha256": "926629e180280374fd98015d69d2f1e4b37f9a2e351a69a174f6879d6642955c",
           "role": "humanization_working_record"
         }
       ]
