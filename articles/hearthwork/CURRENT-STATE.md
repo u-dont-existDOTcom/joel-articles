@@ -16,7 +16,7 @@ Humanize "Hearthwork is the Path to Global Healing" and bring it in line with th
 2026-12-17 (turn of 03:28 UTC): **his answers to page 11 are in** (`review/ANSWERS-20261217-0328.json`).
 - All 16 headings he approved are in; the post’s headings now fit Substack’s contents sidebar.
 - B019, B023, B045, B054 and B088 carry his answers and each reads Human High alone (h111).
-- B023b, a new paragraph carrying his answer C16, reads Human with two Medium windows. B024c with his C17 (“in doses the body can take”) read AI, so B024c stays his T8 for now. **Both went to GPT 6.3 Astra in the same chat at 03:3x UTC.** Next: verify what Astra returns and put it in.
+- B023b (new, his C16) and B024c (his C17) are GPT 6.3 Astra’s wording (asked 03:33, back 03:38 UTC), each Human High alone with curly quotes (h112). **Every paragraph his answers touched reads Human High alone.**
 - Then: the sense read before anything goes in his post. B069’s two-word Medium window is his call.
 
 2026-12-16 (turn of 02:30 UTC): **Every paragraph from B070 to the end reads Human High throughout when checked alone**, after GPT 6.3 Astra’s trim pass (3,880 words to 3,634; the earlier text had 2,956).
