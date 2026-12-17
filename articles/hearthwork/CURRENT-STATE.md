@@ -14,7 +14,9 @@ Humanize "Hearthwork is the Path to Global Healing" and bring it in line with th
 ## Current checkpoint
 
 2026-12-17 (turn of 04:04 UTC): **his B069 is in (Human High 65 alone), so every paragraph reads Human High alone.** Lesson hearthwork-2026-12-17a (a split window is no pass; look for what it hides) is in the rule tree, and a fresh writer is testing it on B069 (`checks/replay-20261217/`).
-- **The word-for-sense read is running** (`checks/sense-20261217/`): two fresh Opus readers, one part each, three planted errors per part; `STYLE.md` lists what is not wrong here. The non-word net found nothing to fix.
+- **Word-for-sense read done** (`checks/sense-20261217/FINDINGS.md`): two fresh Opus readers, recall 6 of 6, every block read; the non-word net found nothing. Ten slips in model text are fixed, each Human High alone (h114). The formatting of the manuals list is fixed. B068 now has curly quotes.
+- **Marking page 12 (waiting on him):** https://claude.ai/artifact/GbbBouAbFQBjm9WqQQzx7S, seven slips in his own words (S1–S7), each with the smallest fix tested Human High alone (h115, h116).
+- **B017 is with Astra** (asked 04:2x UTC): its first sentence has read Medium 10 since 2026-12-11, which I missed when I said every paragraph read High, and “in the guide” reads as the Somatic guide.
 
 2026-12-17 (turn of 03:28 UTC): **his answers to page 11 are in** (`review/ANSWERS-20261217-0328.json`).
 - All 16 headings he approved are in; the post’s headings now fit Substack’s contents sidebar.
