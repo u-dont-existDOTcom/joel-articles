@@ -651,32 +651,37 @@
   {
    "turn": "2026-12-17T05:38Z",
    "lines_of_work": [
-    "Hearthwork: a Substack draft of the whole article for his free check"
+    "hearthwork"
    ],
    "places": [
     {
      "place": "uda-lane",
      "status": "read",
-     "found": "6 items, all in docs/suggested-fixes-ledger.md; nothing new"
+     "found": "root AGENTS.md unchanged since 02e6914 (2026-12-09)"
     },
     {
      "place": "repo",
      "status": "read",
-     "found": "no new comments, issues or pull requests since 05:20 UTC"
+     "found": "no shared docs, rules or tools changed on main since this lane's 05:22 turn"
     },
     {
      "place": "notes",
      "status": "read",
-     "found": "none"
+     "found": "CURRENT-STATE checkpoint: whole-article check and the post update are his call"
     },
     {
      "place": "runtime",
      "status": "read",
-     "found": "his message asking for the draft link"
+     "found": "built-in browser tab-3 on the draft's secret link; tab seed signed in to Pangram"
     }
    ],
-   "items": [],
-   "recorded_utc": "2026-12-17T05:39Z"
+   "items": [
+    {
+     "item": "whole-article check",
+     "outcome": "draft 229698273 ready; secret link to him; waiting on his extension result"
+    }
+   ],
+   "recorded_utc": "2026-12-17T05:47Z"
   }
  ]
 }
