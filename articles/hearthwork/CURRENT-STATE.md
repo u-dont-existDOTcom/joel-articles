@@ -13,6 +13,9 @@ Humanize "Hearthwork is the Path to Global Healing" and bring it in line with th
 
 ## Current checkpoint
 
+2026-12-17 (turn of 05:22 UTC): **his page 12 answers are in (all seven approved), and every paragraph reads Human High alone.** The humanizing, the contradictions check and the word-for-sense read are done.
+- **Next (his call):** the whole-article Pangram check (about 9,000 words, about 90 web-app credits from his account; R-whole-article needs his say-so) and putting the text into his Substack post (an owner decision, AGENTS.md stop conditions). The keep-as-is list is still my reading (notes only).
+
 2026-12-17 (turn of 04:04 UTC): **his B069 is in (Human High 65 alone).** Lesson hearthwork-2026-12-17a (a split window is no pass; look for what it hides) is in the rule tree, and a fresh writer is testing it on B069 (`checks/replay-20261217/`).
 - **Word-for-sense read done** (`checks/sense-20261217/FINDINGS.md`): two fresh Opus readers, recall 6 of 6, every block read; the non-word net found nothing. Ten slips in model text are fixed, each Human High alone (h114). The formatting of the manuals list is fixed. B068 now has curly quotes.
 - **Marking page 12 (waiting on him):** https://claude.ai/artifact/GbbBouAbFQBjm9WqQQzx7S, seven slips in his own words (S1–S7), each with the smallest fix tested Human High alone (h115, h116).
