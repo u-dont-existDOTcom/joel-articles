@@ -1,0 +1,29 @@
+{
+ "batch": "h116",
+ "tries": [
+  {
+   "key": "hw-B058-s2",
+   "lineage": "hw-B058-his",
+   "text": "This is where I think Hearthwork really has something to add. Plenty of cultures were harsh with their kids, ignored their feelings or made them grow up way too fast, and they had no reparenting to fix it afterward, since that only got figured out in the twentieth century. Those cultures lacked the knowledge of how to use titration (taking a hard feeling in small doses, so it doesn’t flood you) and felt-sense work, though people have always needed those tools as well.",
+   "call": "Human",
+   "chance": 0.6,
+   "fix": "'also' out, 'as well' kept",
+   "diag": "s1 (dropping 'as well') read Medium 35 on the second sentence",
+   "reader": "s1 read Medium on the sentence it changed; the doubled job can go from the other end: 'also lacked' to 'lacked', so 'as well' means as well as reparenting",
+   "humanized": "his own words: the check tests the smallest fix before the card",
+   "his": "his own: his version on card T13 (review/ANSWERS-20261215-1548.json)"
+  },
+  {
+   "key": "hw-B017-s1",
+   "lineage": "hw-B017",
+   "text": "Developing that inner parent takes practice, like any other relationship. Some of the practices I like most are journaling with each hand (the clumsier hand writes for your little one, and your usual hand answers as the grown-up), looking gently at your childhood photos, and making a simple vow to your little one, plus the body work in my [Somatic Therapies guide](http://somatic.u-dont-exist.com/). Reparenting is basically what Schema Therapy does, too, and that’s a validated treatment that [did well in a big 2022 trial](https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2789694), though I think my version has some nuances that improve on it (more on that [in my inner child guide](https://ibogaqueen.substack.com/p/inner-child-self-love-tips-and-guided#§schema-therapy)).",
+   "call": "Human",
+   "chance": 0.7,
+   "fix": "'(more on that in the guide)' to 'in my inner child guide'",
+   "diag": "the paragraph read Human High alone before",
+   "reader": "the word-for-sense read [19]: the paragraph names the Somatic Therapies guide just before, so 'the guide' reads as that one, while the link goes to the inner child guide",
+   "humanized": "the paragraph as it passed, with the sense read's fix",
+   "trail": "a minimal change from the word-for-sense read to a paragraph that read Human High alone"
+  }
+ ]
+}

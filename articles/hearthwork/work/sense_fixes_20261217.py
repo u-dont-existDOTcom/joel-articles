@@ -38,7 +38,15 @@ CHECKS = [("B002", ["B002"]), ("B011-B013", ["B011", "B013"]), ("B017b", ["B017b
           ("B068", ["B068"]), ("B074", ["B074"]), ("B085-B086", ["B085", "B086"]), ("B090-B091", ["B090", "B091"])]
 
 
+# GPT 6.3 Astra's B017 (checks/sense-20261217/astra-B017.md; asked 04:24, back 04:29 UTC), Human High 124 alone:
+# https://www.pangram.com/history/61a6b61f-9f2b-48ca-9a97-ae6056b2dfff (its text matches this block's).
+B017 = open(os.path.join(A, "checks", "sense-20261217", "astra-B017.md"), encoding="utf-8").read().split("\n", 1)[1].strip()
+
+
 def apply(md):
+    m = re.search(r"(<!-- B017 -->\n)(.*?)(?=\n<!-- B)", md, re.S)
+    body = m.group(2)
+    md = md[:m.start(2)] + B017 + ("\n" if body.endswith("\n") else "") + md[m.end(2):]
     for b, f, old, new in FIXES:
         if new in md or old not in md and b == "B013":
             continue

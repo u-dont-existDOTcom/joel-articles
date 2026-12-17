@@ -1,0 +1,237 @@
+{
+ "format": "joel-suggestion-review-v1",
+ "review_id": "hearthwork-20261217",
+ "title": "Hearthwork: slips the sense read found in your words",
+ "intro": [
+  "The word-for-sense read is done: two fresh readers read every word, and they caught all six errors I had planted to test them (the record: https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/hearthwork/checks/sense-20261217/FINDINGS.md).",
+  "The slips in model-written text are fixed, each paragraph Human High alone. The seven below are in paragraphs you wrote yourself, so each card has the smallest fix, tested alone in Pangram, for you to make or change."
+ ],
+ "git_file": "articles/hearthwork/review/REVIEW-20261217.html",
+ "article": {
+  "file": "articles/hearthwork/HUMANIZED-SO-FAR.md",
+  "sha256": "297bf28a5e1b90a303803986d0dfbb3dea5b9529346709712cc85844b379638c"
+ },
+ "whole": {
+  "file": "articles/hearthwork/HUMANIZED-SO-FAR.md",
+  "sha256": "297bf28a5e1b90a303803986d0dfbb3dea5b9529346709712cc85844b379638c"
+ },
+ "built": "2026-12-17",
+ "links": {
+  "guide": "https://hearthwork.u-dont-exist.com",
+  "review": "https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/hearthwork/review/REVIEW-20261217.md"
+ },
+ "types": {
+  "slip": {
+   "label": "Slip",
+   "about": "a word or phrase in your text that reads wrong"
+  }
+ },
+ "suggestions": [
+  {
+   "id": "S1",
+   "type": "slip",
+   "title": "“recommend them to a group”",
+   "advice": "approve",
+   "approve_label": "make this fix",
+   "spans": [
+    {
+     "block": 16,
+     "start": 575,
+     "end": 632
+    }
+   ],
+   "edits": [
+    {
+     "block": 16,
+     "before": "1. Honesty in friendship. It's already rare these days in many modern cultures to have friends who actually care to listen to your problems. Even rarer is to have a friend who also cares enough about both of you to let you know that they can't handle giving the support you require at the moment. Instead of half-listening, tell your friend, “I’d love to hold this with you. Can we make time tomorrow when I can be more present?” And ask them also when they will have time to be present for you. If it feels like you're the one always giving without receiving their support, you can recommend them to a peer-counseling group instead, or to a professional therapist if they need that level of care.",
+     "after": "1. Honesty in friendship. It's already rare these days in many modern cultures to have friends who actually care to listen to your problems. Even rarer is to have a friend who also cares enough about both of you to let you know that they can't handle giving the support you require at the moment. Instead of half-listening, tell your friend, “I’d love to hold this with you. Can we make time tomorrow when I can be more present?” And ask them also when they will have time to be present for you. If it feels like you're the one always giving without receiving their support, you can point them to a peer-counseling group instead, or to a professional therapist if they need that level of care."
+    }
+   ],
+   "what": "“you can recommend them to a peer-counseling group instead” → “you can point them to a peer-counseling group instead”",
+   "why": "The read: “recommend them to a group” reads as recommending your friend to the group, where you mean sending them there. With the fix the paragraph reads Human High 132 (the list label “1.” reads Medium, as one-word labels do) alone: https://www.pangram.com/history/d126ac64-096b-4ef7-9a01-5a0b0cd9e33c.",
+   "stays": "everything else in the paragraph",
+   "deciding": "whether the paragraph keeps the slip or takes the smallest fix",
+   "whose": "his own: his answer on page 2",
+   "advice_note": "Make the fix, or write it your way in the box.",
+   "ask_because": "the words are yours (your answer on page 2), so the fix is your call"
+  },
+  {
+   "id": "S2",
+   "type": "slip",
+   "title": "“generally” twice",
+   "advice": "approve",
+   "approve_label": "make this fix",
+   "spans": [
+    {
+     "block": 18,
+     "start": 226,
+     "end": 285
+    }
+   ],
+   "edits": [
+    {
+     "block": 18,
+     "before": "When friends can respect reciprocity, they may be able to engage in basic informal peer-counseling that provides each person with some of the care they may have missed as a kid. But the limit of this informal approach is that friends aren't generally available reliably week after week, and they don't generally have practice in handing the caring functions back to you a piece at a time until you can do it for yourself.",
+     "after": "When friends can respect reciprocity, they may be able to engage in basic informal peer-counseling that provides each person with some of the care they may have missed as a kid. But the limit of this informal approach is that friends aren't reliably available week after week, and they don't generally have practice in handing the caring functions back to you a piece at a time until you can do it for yourself."
+    }
+   ],
+   "what": "“friends aren't generally available reliably week after week” → “friends aren't reliably available week after week”",
+   "why": "The read: “generally” comes twice in one sentence, the first right beside “reliably”. With the fix the paragraph reads Human High 76 alone: https://www.pangram.com/history/d7d2716c-2218-45d8-a4b7-adcbcb51f966.",
+   "stays": "everything else in the paragraph",
+   "deciding": "whether the paragraph keeps the slip or takes the smallest fix",
+   "whose": "his own: his answer on page 2",
+   "advice_note": "Make the fix, or write it your way in the box.",
+   "ask_because": "the words are yours (your answer on page 2), so the fix is your call"
+  },
+  {
+   "id": "S3",
+   "type": "slip",
+   "title": "Where “forever” goes",
+   "advice": "approve",
+   "approve_label": "make this fix",
+   "spans": [
+    {
+     "block": 19,
+     "start": 606,
+     "end": 668
+    }
+   ],
+   "edits": [
+    {
+     "block": 19,
+     "before": "2. Reparenting as a personal practice. With Hearthwork (and just friendships in general) we are trying to act like caring and wise adults for each other. To make that work, we should have a good relationship with ourselves, as that is the relational energy that every other relationship we have starts from. The way I like to look at reparenting is imagining you are your own ideal parent(s), relating to your sweet, vulnerable inner child. This practice is especially helpful for people who feel overly impulsive, needy, or at the mercy of their \"inner critic.\" Without this ideal inner parent developed, we will be seeking out others who can take care of us forever.",
+     "after": "2. Reparenting as a personal practice. With Hearthwork (and just friendships in general) we are trying to act like caring and wise adults for each other. To make that work, we should have a good relationship with ourselves, as that is the relational energy that every other relationship we have starts from. The way I like to look at reparenting is imagining you are your own ideal parent(s), relating to your sweet, vulnerable inner child. This practice is especially helpful for people who feel overly impulsive, needy, or at the mercy of their \"inner critic.\" Without this ideal inner parent developed, we will forever be seeking out others who can take care of us."
+    }
+   ],
+   "what": "“we will be seeking out others who can take care of us forever.” → “we will forever be seeking out others who can take care of us.”",
+   "why": "The read: “others who can take care of us forever” reads as others who care for us forever, where you mean the seeking goes on forever. With the fix the paragraph reads Human High 114 (the list label “2.” reads Medium) alone: https://www.pangram.com/history/1fa39723-41aa-4b89-b4f9-e6eb0aa22d06.",
+   "stays": "everything else in the paragraph",
+   "deciding": "whether the paragraph keeps the slip or takes the smallest fix",
+   "whose": "his own: his answer on page 2",
+   "advice_note": "Make the fix, or write it your way in the box.",
+   "ask_because": "the words are yours (your answer on page 2), so the fix is your call"
+  },
+  {
+   "id": "S4",
+   "type": "slip",
+   "title": "“as silly as”, “Kindergarten”",
+   "advice": "approve",
+   "approve_label": "make this fix",
+   "spans": [
+    {
+     "block": 27,
+     "start": 419,
+     "end": 459
+    },
+    {
+     "block": 27,
+     "start": 553,
+     "end": 581
+    }
+   ],
+   "edits": [
+    {
+     "block": 27,
+     "before": "I spent years as a young adult in Re-evaluation Counseling, or RC, a global peer-counseling movement going since the 1950s. Although it has a large body of theory, the way it works in practice is simple. Two people take turns, with equal time, and the counselor listens without interpreting. The goal for the client is to \"discharge\" their emotions through crying, trembling, laughing, even yawning. Then they end with something about the present, as silly as “Today is Monday, my favorite day of the week!” It sounds like something we should have been taught to do in Kindergarten, but RC taught me to listen and to let someone hold space for me, without the need to pay a professional. I’m really grateful for it.",
+     "after": "I spent years as a young adult in Re-evaluation Counseling, or RC, a global peer-counseling movement going since the 1950s. Although it has a large body of theory, the way it works in practice is simple. Two people take turns, with equal time, and the counselor listens without interpreting. The goal for the client is to \"discharge\" their emotions through crying, trembling, laughing, even yawning. Then they end with something about the present, even something as silly as “Today is Monday, my favorite day of the week!” It sounds like something we should have been taught to do in kindergarten, but RC taught me to listen and to let someone hold space for me, without the need to pay a professional. I’m really grateful for it."
+    }
+   ],
+   "what": "“something about the present, as silly as” → “something about the present, even something as silly as”; “taught to do in Kindergarten” → “taught to do in kindergarten”",
+   "why": "The read: “as silly as” has nothing to attach to without “even something”; “kindergarten” takes a small k. With the fix the paragraph reads Human High 129 alone: https://www.pangram.com/history/60522513-c6aa-464e-9779-b7204ec0ce94.",
+   "stays": "everything else in the paragraph",
+   "deciding": "whether the paragraph keeps the slip or takes the smallest fix",
+   "whose": "his own: his version on card T3",
+   "advice_note": "Make the fix, or write it your way in the box.",
+   "ask_because": "the words are yours (your version on card T3), so the fix is your call"
+  },
+  {
+   "id": "S5",
+   "type": "slip",
+   "title": "“toss up”, “average similarities”",
+   "advice": "approve",
+   "approve_label": "make this fix",
+   "spans": [
+    {
+     "block": 51,
+     "start": 222,
+     "end": 240
+    },
+    {
+     "block": 51,
+     "start": 503,
+     "end": 576
+    }
+   ],
+   "edits": [
+    {
+     "block": 51,
+     "before": "AI mental-health tools are already here, but I’ve tried the top ones, and they’re all pretty bad. I'm trying to make my own, based on my inner child guide, but it's made me even more convinced that unsupervised AI therapy is just a toss up. You can still get great insights from talking to AI sometimes, but don’t let it replace real humans who love you and want to think with you. On the other hand, a lot of human therapists are also quite bad, which makes therapy bots look maybe as good on average. Those favorable yet absurd average similarities allow insurance companies to save mega bucks by paying for a chatbot instead of a real therapist, and employers \"win\" as well if cheap therapy bots allow them to avoid having to actually fix working conditions.",
+     "after": "AI mental-health tools are already here, but I’ve tried the top ones, and they’re all pretty bad. I'm trying to make my own, based on my inner child guide, but it's made me even more convinced that unsupervised AI therapy is just a toss-up. You can still get great insights from talking to AI sometimes, but don’t let it replace real humans who love you and want to think with you. On the other hand, a lot of human therapists are also quite bad, which makes therapy bots look maybe as good on average. That favorable yet absurd similarity in averages allows insurance companies to save mega bucks by paying for a chatbot instead of a real therapist, and employers \"win\" as well if cheap therapy bots allow them to avoid having to actually fix working conditions."
+    }
+   ],
+   "what": "“is just a toss up.” → “is just a toss-up.”; “Those favorable yet absurd average similarities allow insurance companies” → “That favorable yet absurd similarity in averages allows insurance companies”",
+   "why": "The read: “toss-up” takes a hyphen; “those favorable yet absurd average similarities” is hard to say plainly, and one similarity (bots and human therapists coming out about the same on average) is meant. With the fix the paragraph reads Human High 144 alone: https://www.pangram.com/history/45bf78c3-5ed3-440e-8cfd-43919f7feb65.",
+   "stays": "everything else in the paragraph",
+   "deciding": "whether the paragraph keeps the slip or takes the smallest fix",
+   "whose": "his own: his version on card T10",
+   "advice_note": "Make the fix, or write it your way in the box.",
+   "ask_because": "the words are yours (your version on card T10), so the fix is your call"
+  },
+  {
+   "id": "S6",
+   "type": "slip",
+   "title": "“overarching clout”",
+   "advice": "approve",
+   "approve_label": "make this fix",
+   "spans": [
+    {
+     "block": 55,
+     "start": 499,
+     "end": 535
+    }
+   ],
+   "edits": [
+    {
+     "block": 55,
+     "before": "What’s new is that we can now put all of this together. Hearthwork keeps RC’s basic form and adds what I think it was missing, which is inner child reparenting and body work, like the Somatic Experiencing in my Somatic Therapies guide, and polyvagal theory. I also borrowed Eugene Gendlin’s Focusing for things that don’t have words yet (it listens to the vague felt sense in your body), Quaker clearness for big decisions, and restorative circles for conflict and harm. And since RC struggled with the overarching clout of its founder, I put in safeguards against that and other power games by encouraging people to fork and improve this synthesis like open-source software.",
+     "after": "What’s new is that we can now put all of this together. Hearthwork keeps RC’s basic form and adds what I think it was missing, which is inner child reparenting and body work, like the Somatic Experiencing in my Somatic Therapies guide, and polyvagal theory. I also borrowed Eugene Gendlin’s Focusing for things that don’t have words yet (it listens to the vague felt sense in your body), Quaker clearness for big decisions, and restorative circles for conflict and harm. And since RC struggled with the outsized clout of its founder, I put in safeguards against that and other power games by encouraging people to fork and improve this synthesis like open-source software."
+    }
+   ],
+   "what": "“the overarching clout of its founder” → “the outsized clout of its founder”",
+   "why": "The read: “overarching” means all-embracing; the sense is that the founder had too much clout. With the fix the paragraph reads Human High 118 alone: https://www.pangram.com/history/068c58ae-42c7-4ff2-bbb4-91eadb91ba0f.",
+   "stays": "everything else in the paragraph",
+   "deciding": "whether the paragraph keeps the slip or takes the smallest fix",
+   "whose": "his own: his version on card T12",
+   "advice_note": "Make the fix, or write it your way in the box.",
+   "ask_because": "the words are yours (your version on card T12), so the fix is your call"
+  },
+  {
+   "id": "S7",
+   "type": "slip",
+   "title": "“also … as well”",
+   "advice": "approve",
+   "approve_label": "make this fix",
+   "spans": [
+    {
+     "block": 66,
+     "start": 274,
+     "end": 314
+    }
+   ],
+   "edits": [
+    {
+     "block": 66,
+     "before": "This is where I think Hearthwork really has something to add. Plenty of cultures were harsh with their kids, ignored their feelings or made them grow up way too fast, and they had no reparenting to fix it afterward, since that only got figured out in the twentieth century. Those cultures also lacked the knowledge of how to use titration (taking a hard feeling in small doses, so it doesn’t flood you) and felt-sense work, though people have always needed those tools as well.",
+     "after": "This is where I think Hearthwork really has something to add. Plenty of cultures were harsh with their kids, ignored their feelings or made them grow up way too fast, and they had no reparenting to fix it afterward, since that only got figured out in the twentieth century. Those cultures lacked the knowledge of how to use titration (taking a hard feeling in small doses, so it doesn’t flood you) and felt-sense work, though people have always needed those tools as well."
+    }
+   ],
+   "what": "“Those cultures also lacked the knowledge” → “Those cultures lacked the knowledge”",
+   "why": "The read: “also lacked … as well” does the same job twice; taking out “also” keeps your “as well”, which then means as well as reparenting. With the fix the paragraph reads Human High 85; dropping “as well” instead read Medium 35 (https://www.pangram.com/history/6dc0358d-ae76-4502-b80a-e8573ddc80de) alone: https://www.pangram.com/history/204d9e19-8317-402c-a523-23720ba0d722.",
+   "stays": "everything else in the paragraph",
+   "deciding": "whether the paragraph keeps the slip or takes the smallest fix",
+   "whose": "his own: his version on card T13",
+   "advice_note": "Make the fix, or write it your way in the box.",
+   "ask_because": "the words are yours (your version on card T13), so the fix is your call"
+  }
+ ]
+}
