@@ -79,44 +79,44 @@
    "note": "causes and accountability: his published text says understanding doesn't erase responsibility. Listed on page 11"
   },
   "4": {
-   "fate": "question",
-   "ref": "review/REVIEW-20261216 (https://claude.ai/artifact/9hUDYu8SUU1FkBQgQ67d3A), card C04"
+   "fate": "answered",
+   "ref": "review/ANSWERS-20261217-0328.json, C04 “yes”: B053 and B095 say your whole turn"
   },
   "9": {
-   "fate": "question",
-   "ref": "review/REVIEW-20261216 (https://claude.ai/artifact/9hUDYu8SUU1FkBQgQ67d3A), card C09"
+   "fate": "answered",
+   "ref": "review/ANSWERS-20261217-0328.json, C09 “all three are referring to the 1 2 3 list above”: B019 now says “all three steps” (Human High 83, h111)"
   },
   "14": {
-   "fate": "question",
-   "ref": "review/REVIEW-20261216 (https://claude.ai/artifact/9hUDYu8SUU1FkBQgQ67d3A), card C09"
+   "fate": "answered",
+   "ref": "review/ANSWERS-20261217-0328.json, C09: he named the referent and left the rest; B019 keeps “if you can afford it, inside a relationship that stops when the session does”"
   },
   "15": {
-   "fate": "question",
-   "ref": "review/REVIEW-20261216 (https://claude.ai/artifact/9hUDYu8SUU1FkBQgQ67d3A), card C15"
+   "fate": "answered",
+   "ref": "review/ANSWERS-20261217-0328.json, C15 “yes”: B023 says RC never explained how discharge heals (Human High 65, h111)"
   },
   "16": {
-   "fate": "question",
-   "ref": "review/REVIEW-20261216 (https://claude.ai/artifact/9hUDYu8SUU1FkBQgQ67d3A), card C16"
+   "fate": "applying",
+   "ref": "review/ANSWERS-20261217-0328.json, C16: discharge without reparenting can be, not is, the wound repeating; his examples go in B023b, Human with two Medium windows (h111), with Astra for the windows"
   },
   "17": {
-   "fate": "question",
-   "ref": "review/REVIEW-20261216 (https://claude.ai/artifact/9hUDYu8SUU1FkBQgQ67d3A), card C17"
+   "fate": "applying",
+   "ref": "review/ANSWERS-20261217-0328.json, C17 “completely but in doses the body can take”: with it added, B024c read AI (h111); with Astra"
   },
   "18": {
-   "fate": "question",
-   "ref": "review/REVIEW-20261216 (https://claude.ai/artifact/9hUDYu8SUU1FkBQgQ67d3A), card C18"
+   "fate": "answered",
+   "ref": "review/ANSWERS-20261217-0328.json, C18 “take out”: the friendly societies are out of B045 (Human High 62, h111)"
   },
   "20": {
-   "fate": "question",
-   "ref": "review/REVIEW-20261216 (https://claude.ai/artifact/9hUDYu8SUU1FkBQgQ67d3A), card C20"
+   "fate": "answered",
+   "ref": "review/ANSWERS-20261217-0328.json, C20: B054 says no traditional community he knows of had it as an actual therapy, though it may have been implicit in some rituals (Human High 72, h111)"
   },
   "23": {
-   "fate": "question",
-   "ref": "review/REVIEW-20261216 (https://claude.ai/artifact/9hUDYu8SUU1FkBQgQ67d3A), card C23"
+   "fate": "not-a-conflict",
+   "note": "his answer (C23, 2026-12-17): “i don't see the conflict”; “deliberately” stays"
   },
   "28": {
-   "fate": "question",
-   "ref": "review/REVIEW-20261216 (https://claude.ai/artifact/9hUDYu8SUU1FkBQgQ67d3A), card C28"
+   "fate": "answered",
+   "ref": "review/ANSWERS-20261217-0328.json, C28: B088 asks “who gave you the parenting script you have now?” (his wording; Human High 60, h111)"
   }
  }
 }
