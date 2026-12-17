@@ -13,6 +13,12 @@ Humanize "Hearthwork is the Path to Global Healing" and bring it in line with th
 
 ## Current checkpoint
 
+2026-12-17 (turn of 03:28 UTC): **his answers to page 11 are in** (`review/ANSWERS-20261217-0328.json`).
+- All 16 headings he approved are in; the post’s headings now fit Substack’s contents sidebar.
+- B019, B023, B045, B054 and B088 carry his answers and each reads Human High alone (h111).
+- B023b, a new paragraph carrying his answer C16, reads Human with two Medium windows. B024c with his C17 (“in doses the body can take”) read AI, so B024c stays his T8 for now. **Both went to GPT 6.3 Astra in the same chat at 03:3x UTC.** Next: verify what Astra returns and put it in.
+- Then: the sense read before anything goes in his post. B069’s two-word Medium window is his call.
+
 2026-12-16 (turn of 02:30 UTC): **Every paragraph from B070 to the end reads Human High throughout when checked alone**, after GPT 6.3 Astra’s trim pass (3,880 words to 3,634; the earlier text had 2,956).
 - Astra’s reply (02:01 UTC): 23 replacement blocks, `checks/astra-20261216/astra-trim-blocks.md`, each matched by SHA-256 to the chat’s copy. Its Pangram texts match the blocks, and every link reads High in every window (`checks/RESULTS-20261210.md`).
 - My read of the trim fixed B106 (“ordinary”) and B112 (a comma); both Human High alone (h108).

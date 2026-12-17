@@ -1,0 +1,486 @@
+{
+ "format": "joel-suggestion-review-answers-v1",
+ "review_id": "hearthwork-20261216",
+ "title": "Hearthwork: contradictions and headings",
+ "git_file": "articles/hearthwork/review/REVIEW-20261216.html",
+ "article": {
+  "file": "articles/hearthwork/HUMANIZED-SO-FAR.md",
+  "sha256": "bbaf4a65d57668110d29c2d44d5a0dba15438892d7072818daab89374482c066"
+ },
+ "built": "2026-12-16",
+ "generator": "suggestion_review.py 1.18 (2026-12-08)",
+ "exported_at": "2026-12-17T03:28:40.776Z",
+ "counts": {
+  "approved": 16,
+  "rejected": 0,
+  "revise": 0,
+  "pending": 9
+ },
+ "items": [
+  {
+   "id": "H01",
+   "type": "heading",
+   "title": "The friend-as-therapist trap",
+   "where": "the heading \"When somebody quietly turns you into their therapist\"",
+   "advice": "approve",
+   "status": "approved",
+   "your_version": "",
+   "comment": "",
+   "my_version": "The friend-as-therapist trap",
+   "before": "When somebody quietly turns you into their therapist",
+   "history": [
+    {
+     "from": "pending",
+     "to": "approved",
+     "at": "2026-12-17T03:08:08.456Z"
+    }
+   ],
+   "updated": "2026-12-17T03:08:08.457Z"
+  },
+  {
+   "id": "H02",
+   "type": "heading",
+   "title": "Give the care a container",
+   "where": "the heading \"Give the care an actual container\"",
+   "advice": "approve",
+   "status": "approved",
+   "your_version": "",
+   "comment": "",
+   "my_version": "Give the care a container",
+   "before": "Give the care an actual container",
+   "history": [
+    {
+     "from": "pending",
+     "to": "approved",
+     "at": "2026-12-17T03:08:13.687Z"
+    }
+   ],
+   "updated": "2026-12-17T03:08:13.687Z"
+  },
+  {
+   "id": "H03",
+   "type": "heading",
+   "title": "Three steps to Hearthwork",
+   "where": "the heading \"Three steps toward Hearthwork\"",
+   "advice": "approve",
+   "status": "approved",
+   "your_version": "",
+   "comment": "",
+   "my_version": "Three steps to Hearthwork",
+   "before": "Three steps toward Hearthwork",
+   "history": [
+    {
+     "from": "pending",
+     "to": "approved",
+     "at": "2026-12-17T03:08:18.239Z"
+    }
+   ],
+   "updated": "2026-12-17T03:08:18.239Z"
+  },
+  {
+   "id": "H04",
+   "type": "heading",
+   "title": "What RC gave me",
+   "where": "the heading \"What Re-evaluation Counseling gave me\"",
+   "advice": "approve",
+   "status": "approved",
+   "your_version": "",
+   "comment": "",
+   "my_version": "What RC gave me",
+   "before": "What Re-evaluation Counseling gave me",
+   "history": [
+    {
+     "from": "pending",
+     "to": "approved",
+     "at": "2026-12-17T03:18:16.209Z"
+    },
+    {
+     "from": "approved",
+     "to": "revise",
+     "at": "2026-12-17T03:18:23.985Z"
+    },
+    {
+     "from": "revise",
+     "to": "approved",
+     "at": "2026-12-17T03:18:47.393Z"
+    }
+   ],
+   "updated": "2026-12-17T03:18:48.692Z"
+  },
+  {
+   "id": "H05",
+   "type": "heading",
+   "title": "Therapy can’t be the village",
+   "where": "the heading \"Therapy can’t rebuild the village\"",
+   "advice": "approve",
+   "status": "approved",
+   "your_version": "",
+   "comment": "",
+   "my_version": "Therapy can’t be the village",
+   "before": "Therapy can’t rebuild the village",
+   "history": [
+    {
+     "from": "pending",
+     "to": "approved",
+     "at": "2026-12-17T03:20:17.290Z"
+    }
+   ],
+   "updated": "2026-12-17T03:20:17.290Z"
+  },
+  {
+   "id": "H06",
+   "type": "heading",
+   "title": "The access story fails",
+   "where": "the heading \"The access story doesn’t add up\"",
+   "advice": "approve",
+   "status": "approved",
+   "your_version": "",
+   "comment": "",
+   "my_version": "The access story fails",
+   "before": "The access story doesn’t add up",
+   "history": [
+    {
+     "from": "pending",
+     "to": "approved",
+     "at": "2026-12-17T03:20:32.210Z"
+    }
+   ],
+   "updated": "2026-12-17T03:20:32.210Z"
+  },
+  {
+   "id": "H07",
+   "type": "heading",
+   "title": "The old answer is still here",
+   "where": "the heading \"The old answer is still available\"",
+   "advice": "approve",
+   "status": "approved",
+   "your_version": "",
+   "comment": "",
+   "my_version": "The old answer is still here",
+   "before": "The old answer is still available",
+   "history": [
+    {
+     "from": "pending",
+     "to": "approved",
+     "at": "2026-12-17T03:20:35.170Z"
+    }
+   ],
+   "updated": "2026-12-17T03:20:35.170Z"
+  },
+  {
+   "id": "H08",
+   "type": "heading",
+   "title": "Secrets, traditions, gender",
+   "where": "the heading \"Secrets, traditions, and gender\"",
+   "advice": "approve",
+   "status": "approved",
+   "your_version": "",
+   "comment": "",
+   "my_version": "Secrets, traditions, gender",
+   "before": "Secrets, traditions, and gender",
+   "history": [
+    {
+     "from": "pending",
+     "to": "approved",
+     "at": "2026-12-17T03:21:30.171Z"
+    }
+   ],
+   "updated": "2026-12-17T03:21:30.171Z"
+  },
+  {
+   "id": "H09",
+   "type": "heading",
+   "title": "When truth-telling is risky",
+   "where": "the heading \"What if telling the truth is socially dangerous?\"",
+   "advice": "approve",
+   "status": "approved",
+   "your_version": "",
+   "comment": "",
+   "my_version": "When truth-telling is risky",
+   "before": "What if telling the truth is socially dangerous?",
+   "history": [
+    {
+     "from": "pending",
+     "to": "approved",
+     "at": "2026-12-17T03:21:33.195Z"
+    }
+   ],
+   "updated": "2026-12-17T03:21:33.195Z"
+  },
+  {
+   "id": "H10",
+   "type": "heading",
+   "title": "What tradition does better",
+   "where": "the heading \"What belongs to local tradition?\"",
+   "advice": "approve",
+   "status": "approved",
+   "your_version": "",
+   "comment": "",
+   "my_version": "What tradition does better",
+   "before": "What belongs to local tradition?",
+   "history": [
+    {
+     "from": "pending",
+     "to": "approved",
+     "at": "2026-12-17T03:25:11.173Z"
+    }
+   ],
+   "updated": "2026-12-17T03:25:11.173Z"
+  },
+  {
+   "id": "H11",
+   "type": "heading",
+   "title": "Gender limits what we feel",
+   "where": "the heading \"Gender changes what can be felt\"",
+   "advice": "approve",
+   "status": "approved",
+   "your_version": "",
+   "comment": "",
+   "my_version": "Gender limits what we feel",
+   "before": "Gender changes what can be felt",
+   "history": [
+    {
+     "from": "pending",
+     "to": "approved",
+     "at": "2026-12-17T03:25:19.750Z"
+    }
+   ],
+   "updated": "2026-12-17T03:25:19.750Z"
+  },
+  {
+   "id": "H12",
+   "type": "heading",
+   "title": "Possession and oppression",
+   "where": "the heading \"On possession, oppression, and the inner adult\"",
+   "advice": "approve",
+   "status": "approved",
+   "your_version": "",
+   "comment": "",
+   "my_version": "Possession and oppression",
+   "before": "On possession, oppression, and the inner adult",
+   "history": [
+    {
+     "from": "pending",
+     "to": "approved",
+     "at": "2026-12-17T03:25:26.230Z"
+    }
+   ],
+   "updated": "2026-12-17T03:25:26.230Z"
+  },
+  {
+   "id": "H13",
+   "type": "heading",
+   "title": "Possession and entities",
+   "where": "the heading \"On possession and unbound entities\"",
+   "advice": "approve",
+   "status": "approved",
+   "your_version": "",
+   "comment": "",
+   "my_version": "Possession and entities",
+   "before": "On possession and unbound entities",
+   "history": [
+    {
+     "from": "pending",
+     "to": "approved",
+     "at": "2026-12-17T03:25:33.334Z"
+    }
+   ],
+   "updated": "2026-12-17T03:25:33.334Z"
+  },
+  {
+   "id": "H14",
+   "type": "heading",
+   "title": "Shadow or entity?",
+   "where": "the heading \"The discernment between shadow and entity\"",
+   "advice": "approve",
+   "status": "approved",
+   "your_version": "",
+   "comment": "",
+   "my_version": "Shadow or entity?",
+   "before": "The discernment between shadow and entity",
+   "history": [
+    {
+     "from": "pending",
+     "to": "approved",
+     "at": "2026-12-17T03:25:39.398Z"
+    }
+   ],
+   "updated": "2026-12-17T03:25:39.398Z"
+  },
+  {
+   "id": "H15",
+   "type": "heading",
+   "title": "Crushing social norms",
+   "where": "the heading \"On crushing social norms—and why frontal assault often doesn’t work\"",
+   "advice": "approve",
+   "status": "approved",
+   "your_version": "",
+   "comment": "",
+   "my_version": "Crushing social norms",
+   "before": "On crushing social norms—and why frontal assault often doesn’t work",
+   "history": [
+    {
+     "from": "pending",
+     "to": "approved",
+     "at": "2026-12-17T03:25:45.270Z"
+    }
+   ],
+   "updated": "2026-12-17T03:25:45.270Z"
+  },
+  {
+   "id": "H16",
+   "type": "heading",
+   "title": "The Hearthwork manuals",
+   "where": "the heading \"The Hearthwork Manuals (version 2.6)\"",
+   "advice": "approve",
+   "status": "approved",
+   "your_version": "",
+   "comment": "",
+   "my_version": "The Hearthwork manuals",
+   "before": "The Hearthwork Manuals (version 2.6)",
+   "history": [
+    {
+     "from": "pending",
+     "to": "approved",
+     "at": "2026-12-17T03:28:37.328Z"
+    }
+   ],
+   "updated": "2026-12-17T03:28:37.328Z"
+  },
+  {
+   "id": "C04",
+   "type": "ask",
+   "title": "A whole session or your turn",
+   "where": "What if telling the truth is socially dangerous?, P2",
+   "advice": "ask",
+   "status": "answered",
+   "question": "Is it right that someone can cry or shake through their own half-hour turn (and not a whole session), as the text now says in B053 and B095?",
+   "your_version": "",
+   "comment": "yes",
+   "my_version": "",
+   "before": "",
+   "history": [],
+   "updated": "2026-12-17T03:21:51.045Z"
+  },
+  {
+   "id": "C09",
+   "type": "ask",
+   "title": "What “all three” were",
+   "where": "Three steps toward Hearthwork, P8",
+   "advice": "ask",
+   "status": "answered",
+   "question": "B019 now says reparenting “runs through all of this”, and no longer faults therapy for being “an hour a week”. Is that right?",
+   "your_version": "",
+   "comment": "all three are referring to the 1 2 3 list above obviously. ",
+   "my_version": "",
+   "before": "",
+   "history": [],
+   "updated": "2026-12-17T03:17:46.011Z"
+  },
+  {
+   "id": "C15",
+   "type": "ask",
+   "title": "What discharge is for, in RC",
+   "where": "What Re-evaluation Counseling gave me, P2",
+   "advice": "ask",
+   "status": "answered",
+   "question": "B023 says RC never explained what discharge is for, then that in RC discharge is how people heal, and B026 gives RC’s theory that the healing leads to collective change. Do you mean RC never explained how discharge heals (which is where reparenting comes in)?",
+   "your_version": "",
+   "comment": "yes",
+   "my_version": "",
+   "before": "",
+   "history": [],
+   "updated": "2026-12-17T03:19:24.140Z"
+  },
+  {
+   "id": "C16",
+   "type": "ask",
+   "title": "Reparenting with discharge",
+   "where": "What if telling the truth is socially dangerous?, P2",
+   "advice": "ask",
+   "status": "answered",
+   "question": "B053 no longer says “if you want to reparent”, since B023 says discharge without reparenting is the wound repeating itself. Is that right?",
+   "your_version": "",
+   "comment": "ah, this is complicated. i wouldn't say that discharge without reparenting is necessarily the wound repeating itself -- but it can be. but reparenting also is something that we may or may not be doing without calling it that or thinking of it like that. so for example if someone is thinking \"ok i just need to cry about this and then i'll feel better\" then it could be a de facto reparenting that works, but if they think \"i will cry forever, it's hopeless\" then crying could even make it worse",
+   "my_version": "",
+   "before": "",
+   "history": [],
+   "updated": "2026-12-17T03:23:08.110Z"
+  },
+  {
+   "id": "C17",
+   "type": "ask",
+   "title": "Feel it completely, or in small doses",
+   "where": "What Re-evaluation Counseling gave me, P5",
+   "advice": "ask",
+   "status": "answered",
+   "question": "B024c (your T8) has the steady parent let the child feel their feelings completely; B024 and B058 (your T13) slow things down and take a hard feeling in small doses (titration). How do the two fit?",
+   "your_version": "",
+   "comment": "yes completely but in doses the body can take",
+   "my_version": "",
+   "before": "",
+   "history": [],
+   "updated": "2026-12-17T03:20:07.764Z"
+  },
+  {
+   "id": "C18",
+   "type": "ask",
+   "title": "Friendly societies",
+   "where": "The old answer is still available, P2",
+   "advice": "ask",
+   "status": "answered",
+   "question": "B045 (your T11) says this knowledge still lives on in groups that endure, and lists the nineteenth-century friendly societies, which it says insurance companies took over. Keep them as history inside that list, or move them out?",
+   "your_version": "",
+   "comment": "take out",
+   "my_version": "",
+   "before": "",
+   "history": [],
+   "updated": "2026-12-17T03:21:23.989Z"
+  },
+  {
+   "id": "C20",
+   "type": "ask",
+   "title": "Did any traditional community have reparenting?",
+   "where": "What if telling the truth is socially dangerous?, P3",
+   "advice": "ask",
+   "status": "answered",
+   "question": "B054 now says traditional communities never had reparenting (it said “most”), since B058 (your T13) says it was only worked out in the twentieth century. Is that right?",
+   "your_version": "",
+   "comment": "hm, i guess not that i'm aware of as an actual therapy, although maybe that was sort of implicit in different rituals. ",
+   "my_version": "",
+   "before": "",
+   "history": [],
+   "updated": "2026-12-17T03:24:25.688Z"
+  },
+  {
+   "id": "C23",
+   "type": "ask",
+   "title": "Deliberate or not",
+   "where": "On crushing social norms—and why frontal assault often doesn’t work, P1",
+   "advice": "ask",
+   "status": "answered",
+   "question": "B077 says oppressive systems deliberately undermine your capacity to act; B078 says patriarchy wasn’t men deciding to oppress women but a terrible solution to a real problem. Does “deliberately” stay?",
+   "your_version": "",
+   "comment": "i don't see the conflict",
+   "my_version": "",
+   "before": "",
+   "history": [],
+   "updated": "2026-12-17T03:26:34.009Z"
+  },
+  {
+   "id": "C28",
+   "type": "ask",
+   "title": "Who raised your inner adult",
+   "where": "On the inner adult itself, P1",
+   "advice": "ask",
+   "status": "answered",
+   "question": "B088 now asks “who taught you how to parent?” in place of “who raised your inner adult?”, since B096 keeps the name Inner Adult for what you deliberately develop and calls the rest the parent you inherited. Is that right?",
+   "your_version": "",
+   "comment": "yeah who raised your inner adult prob better or evne better \"who gave you the parenting-script you have now?\"",
+   "my_version": "",
+   "before": "",
+   "history": [],
+   "updated": "2026-12-17T03:28:29.666Z"
+  }
+ ]
+}

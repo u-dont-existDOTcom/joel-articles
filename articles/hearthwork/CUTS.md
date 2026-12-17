@@ -86,3 +86,9 @@ Each cut with its before and after, so it can be put back (R-cuts-shown).
 | B054 | “since most traditional communities never had it” | “since traditional communities never had it” | contradictions item 20 (question C20) |
 | B088 | “who raised your inner adult?” | “who taught you how to parent?” | contradictions item 28 (question C28) |
 | B095b | “Sometimes we spend a whole session breathing” | “Sometimes you spend a whole turn breathing” | contradictions item 4 (question C04) |
+| 16 headings | the headings Substack’s contents sidebar cut off | the 16 he approved on page 11 (H01–H16) | his approvals, 2026-12-17 |
+| B019 | “So reparenting runs through all of this.” | “So reparenting is in all three steps.” | his answer C09 |
+| B023 | “RC never really explained what discharge is *for*”; “I’ve come to believe they only heal when there’s reparenting too, ..., because *discharge without reparenting is the original wound repeating itself.*” | “RC never really explained *how* discharge heals”; the belief moves to a new B023b with his two examples and “*can be* the original wound repeating itself” | his answers C15 and C16 |
+| B045 | “and back in nineteenth-century England, working-class “friendly societies” provided mutual aid to members, before insurance companies took over” | (cut) | his answer C18, “take out” |
+| B054 | “since traditional communities never had it” | “since as far as I know no traditional community had it as an actual therapy, though it may have been implicit in some of their rituals” | his answer C20 |
+| B088 | “who taught you how to parent?” | “who gave you the parenting script you have now?” | his answer C28, his wording |

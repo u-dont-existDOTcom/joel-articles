@@ -9,7 +9,7 @@ Hearthwork can help individuals feel better inside a system that’s killing the
 ---
 
 <!-- B003 -->
-# When somebody quietly turns you into their therapist
+# The friend-as-therapist trap
 
 <!-- B004 -->
 > If people tend to open up to you, you’ve probably been turned into somebody’s therapist without ever agreeing to it. Maybe it was at a dinner, when a friend of a friend followed you out to the hallway and started telling you about their breakup, and twenty minutes later you still hadn’t found a polite moment to get back to your food. You were tired, but it’s hard to just walk away when somebody’s that upset, because then what kind of person are you?
@@ -24,7 +24,7 @@ I call this *clienting*, and the person doing it usually has no idea they’ve t
 Most of us respond to this role of therapist-by-default either by people-pleasing (which causes exhaustion and eventually resentment), or by becoming colder/more distant, maybe responding a day later instead of immediately. Or we straight up refuse to play the role for our friend and then we feel guilty about that and then we client about that to another friend. None of these is a real winning strategy for either party.
 
 <!-- B008 -->
-## Give the care an actual container
+## Give the care a container
 
 <!-- B009 -->
 Now imagine you both agree to do this on purpose, you and the person who keeps clienting on you. You’d set a time to meet (weekly works well), and split it evenly, with one person talking and the other listening and then switching. Then outside that hour you can just be friends again, and say no to a late-night call without wondering if you’ve abandoned somebody in crisis. Both of you get cared for that way, and the listening usually gets better, since you both know what the hour is for.
@@ -42,7 +42,7 @@ The basic premise is, peers take turns of equal length to privately listen to ea
 You don’t have to sign up for years of weekly sessions to get something out of this, though, since there are three steps toward it, depending on how much of it you want, and the first one doesn’t even need a partner.
 
 <!-- B014 -->
-## Three steps toward Hearthwork
+## Three steps to Hearthwork
 
 <!-- B015 -->
 *1. Honesty in friendship.* It's already rare these days in many modern cultures to have friends who actually care to listen to your problems. Even rarer is to have a friend who also cares enough about both of you to let you know that they can't handle giving the support you require at the moment. Instead of half-listening, tell your friend, “I’d love to hold this with you. Can we make time tomorrow when I can be more present?” And ask them also when they will have time to be present for you. If it feels like you're the one always giving without receiving their support, you can recommend them to a peer-counseling group instead, or to a professional therapist if they need that level of care.
@@ -66,7 +66,7 @@ Some of this you can do alone, but some of it is a lot easier with another perso
 *3. Full Hearthwork.* If you want more than that, you can find a partner and meet every week, taking turns, for months or years. When there are a few pairs in one place, they can meet as a small circle, with a coordinator or two. That’s basically where the manuals come in. It takes more commitment than the first two, but you get a steady practice out of it, and a community, alongside your own healing.
 
 <!-- B019 -->
-So reparenting runs through all of this. Friends can give you pieces of it, and therapy can guide it very well, if you can afford it, inside a relationship that stops when the session does. Hearthwork makes it more available, and both people give and get. *The relationship that most needs healing is the one between your adult self and your inner child.* Other people can lend a hand with it, but it’s you your little one needs to learn to trust.
+So reparenting is in all three steps. Friends can give you pieces of it, and therapy can guide it very well, if you can afford it, inside a relationship that stops when the session does. Hearthwork makes it more available, and both people give and get. *The relationship that most needs healing is the one between your adult self and your inner child.* Other people can lend a hand with it, but it’s you your little one needs to learn to trust.
 
 <!-- B020 -->
 You can stop here if this is enough for you, and grab the free manuals, [one for pairs](https://innerself.love/blog/hearthwork-peer-counseling-pairs-manual/) and [one for groups](https://innerself.love/blog/hearthwork-peer-counseling-manual-for-groups/). If you want the longer argument, keep going. Next I’ll tell you about Re-evaluation Counseling, which taught me to listen, and what I think it was missing. After that it’s mostly about why therapy alone can’t give us back the village, and some things Hearthwork takes seriously that mainstream therapy usually doesn’t, like possession.
@@ -74,13 +74,16 @@ You can stop here if this is enough for you, and grab the free manuals, [one for
 ---
 
 <!-- B021 -->
-# What Re-evaluation Counseling gave me
+# What RC gave me
 
 <!-- B022 -->
 I spent years as a young adult in [Re-evaluation Counseling](http://rc.org/), or RC, a global peer-counseling movement going since the 1950s. Although it has a large body of theory, the way it works in practice is simple. Two people take turns, with equal time, and the counselor listens without interpreting. The goal for the client is to "discharge" their emotions through crying, trembling, laughing, even yawning. Then they end with something about the present, as silly as “Today is Monday, my favorite day of the week!” It sounds like something we should have been taught to do in Kindergarten, but RC taught me to listen and to let someone hold space for me, without the need to pay a professional. I’m really grateful for it.
 
 <!-- B023 -->
-There are some things I think RC never developed enough, though. One is the body, including what’s called the window of tolerance, meaning how much feeling you can take in at once while staying present. Another is parts work and [inner child reparenting](http://innerchild.u-dont-exist.com/), and RC never really explained what discharge is *for*, either. In RC, crying, trembling and laughing are the main way people heal. I’ve come to believe they only heal when there’s reparenting too, someone being the grown-up for the little one who’s crying, because *discharge without reparenting is the original wound repeating itself.*
+There are some things I think RC never developed enough, though. One is the body, including what’s called the window of tolerance, meaning how much feeling you can take in at once while staying present. Another is parts work and [inner child reparenting](http://innerchild.u-dont-exist.com/), and RC never really explained *how* discharge heals, either. In RC, crying, trembling and laughing are the main way people heal.
+
+<!-- B023b -->
+I’ve come to believe discharge heals when someone’s being the grown-up for the little one who’s crying, even when nobody calls it reparenting. If you cry thinking “I just need to get this out and then I’ll feel better,” you’re already doing some of it. If you cry thinking “it’s hopeless, I’ll cry forever,” the crying can make things worse, and *discharge without reparenting can be the original wound repeating itself.*
 
 <!-- B024 -->
 Here’s what I mean by that. If someone gets so identified with their little one that no adult is left to lead their life, then the child is screaming alone again. So when the client can’t find any adult part in there at all, the counselor should lend them some steadiness (co-regulation) before inviting the client to discharge more. Slow things down, maybe by helping them notice the room they’re in (what color are the curtains?). Offer some warmth, and boundaries, while they decide on a small next step to take.
@@ -106,7 +109,7 @@ I’m not saying RC’s path is wrong, by the way. The two could even complement
 ---
 
 <!-- B029 -->
-# Therapy can’t rebuild the village
+# Therapy can’t be the village
 
 <!-- B030 -->
 You’d think with more therapists than ever, people would be doing better, but the anxiety and depression rates keep on climbing, and suicide rates aren't going down. Loneliness is now said to be as dangerous as smoking for lifespan. It’s obvious that a lot of people can’t tolerate modern life in isolation anymore. Even the UN’s rules for prisoners literally ban more than 15 days of isolation.
@@ -135,7 +138,7 @@ That’s barely an exaggeration, since when a child is hurting, a family is fall
 Don’t get me wrong, most therapists (aside from the [MAPS-trained dark empaths](https://substack.com/@udontexist/note/c-258839445?utm_source=notes-share-action&r=5vdc6m)) are trying their best in a setup that was never going to be enough, and a lot of social workers are heroes. But a whole society is coming apart, and you can’t fix that one therapy client at a time.
 
 <!-- B037 -->
-## The access story doesn’t add up
+## The access story fails
 
 <!-- B038 -->
 People say the mental-health crisis is about lack of access to therapists. But there will never be enough therapists to go around, since they take years to train, they cost a lot, and many of the people who need them most are too poor or too far from one to go every week.
@@ -150,13 +153,13 @@ For most of human history, all of that came from the village. Some people still 
 AI mental-health tools are already here, but I’ve tried the top ones, and they’re all pretty bad. I'm trying to make my own, based on my [inner child guide](http://innerchild.u-dont-exist.com/), but it's made me even more convinced that unsupervised AI therapy is just a toss up. You can still get great insights from talking to AI sometimes, but don’t let it replace real humans who love you and want to think with you. On the other hand, a lot of human therapists are also quite bad, which makes therapy bots look maybe as good on average. Those favorable yet absurd average similarities allow insurance companies to save mega bucks by paying for a chatbot instead of a real therapist, and employers "win" as well if cheap therapy bots allow them to avoid having to actually fix working conditions.
 
 <!-- B043 -->
-## The old answer is still available
+## The old answer is still here
 
 <!-- B044 -->
 Humans already know how to do this: you sit down with someone, pay attention, and listen without interrupting, and then it’s your turn to be heard. The next week you meet again with the same people, and you keep at it long enough that they know who you were before whatever crisis you’re in now.
 
 <!-- B045 -->
-This ancient knowledge of how to help each other still lives on, ritualized in groups that have almost nothing else in common besides enduring as groups. Twelve-step programs have their supportive meetings. Buddhist sanghas talk over their practice together, and back in nineteenth-century England, working-class “friendly societies” provided mutual aid to members, before insurance companies took over. You’ll also see this practiced in Forum, which some free-love intentional communities in Germany and Portugal use for shadow work.
+This ancient knowledge of how to help each other still lives on, ritualized in groups that have almost nothing else in common besides enduring as groups. Twelve-step programs have their supportive meetings. Buddhist sanghas talk over their practice together. You’ll also see this practiced in Forum, which some free-love intentional communities in Germany and Portugal use for shadow work.
 
 <!-- B046 -->
 What’s new is that we can now put all of this together. Hearthwork keeps RC’s basic form and adds what I think it was missing, which is [inner child reparenting](http://innerchild.u-dont-exist.com/) and body work, like the Somatic Experiencing in my [Somatic Therapies guide](http://somatic.u-dont-exist.com/), and polyvagal theory. I also borrowed Eugene Gendlin’s Focusing for things that don’t have words yet (it listens to the vague felt sense in your body), Quaker clearness for big decisions, and restorative circles for conflict and harm. And since RC struggled with the overarching clout of its founder, I put in safeguards against that and other power games by encouraging people to fork and improve this synthesis like open-source software.
@@ -167,10 +170,10 @@ So check out the manuals and see what you think. I’ve got a longer one [for gr
 ---
 
 <!-- B049 -->
-# Secrets, traditions, and gender
+# Secrets, traditions, gender
 
 <!-- B051 -->
-## What if telling the truth is socially dangerous?
+## When truth-telling is risky
 
 <!-- B052 -->
 In places where everybody knows everybody, a secret told in one room can travel through clans, churches, workplaces and marriages, which atomized Westerners like me tend to forget. *“People won’t tell their secrets,”* a Ugandan friend told me, and she’s right, since your peer can promise to keep it to themselves, but if it gets out anyway, you could lose your marriage, your job or your place in the church.
@@ -179,10 +182,10 @@ In places where everybody knows everybody, a secret told in one room can travel 
 So say you’re the one with the secret. You can still cry, shake or just breathe through grief with your peer for your whole turn without telling them what it’s about. And to reparent your little one, a baby photo of yourself works fine, no explanation needed. Talking isn’t the easiest way in for everybody anyway, or for every culture.
 
 <!-- B054 -->
-As for the talky stuff, like settling a fight between two families, I’d leave that to the elders, who probably do it better than an outsider like me could anyway. Where Hearthwork really helps is with the stuff that needs the least talking, like reparenting, since traditional communities never had it.
+As for the talky stuff, like settling a fight between two families, I’d leave that to the elders, who probably do it better than an outsider like me could anyway. Where Hearthwork really helps is with the stuff that needs the least talking, like reparenting, since as far as I know no traditional community had it as an actual therapy, though it may have been implicit in some of their rituals.
 
 <!-- B055 -->
-## What belongs to local tradition?
+## What tradition does better
 
 <!-- B056 -->
 Hearthwork is mostly a Western mix of practices, and that matters, because a lot of places already have living practices for communal grief, settling disputes, deciding about marriage or vocation, relating to the ancestors, or making sense of a vision afterward. Where those are strong, use them instead of Hearthwork.
@@ -194,7 +197,7 @@ Some parts of Hearthwork work best *before* the traditional process, or *next to
 This is where I think Hearthwork really has something to add. Plenty of cultures were harsh with their kids, ignored their feelings or made them grow up way too fast, and they had no reparenting to fix it afterward, since that only got figured out in the twentieth century. Those cultures also lacked the knowledge of how to use titration (taking a hard feeling in small doses, so it doesn’t flood you) and felt-sense work, though people have always needed those tools as well.
 
 <!-- B059 -->
-## Gender changes what can be felt
+## Gender limits what we feel
 
 <!-- B060 -->
 In most cultures, which feelings you’re allowed to show depends on your gender. Boys learn early to hide fear, sadness and tenderness, and especially the fact that they need anybody. Girls learn to hide anger, ambition and sexual desire, and to earn any space they take up by taking care of everyone else. And you can’t discharge a feeling you won’t let yourself feel. If you’ve spent decades hiding one, you may not be able to get to it whenever someone of the other gender is in the room, since that’s exactly who you learned to hide it from.
@@ -208,7 +211,7 @@ The good men’s groups exist for guys like him, since hiding everything for fif
 ---
 
 <!-- B064 -->
-# On possession, oppression, and the inner adult
+# Possession and oppression
 
 <!-- IMAGE https://substack-post-media.s3.amazonaws.com/public/images/7a7c23e2-273a-4464-a5d8-4eacd08c00c0_1122x1402.png -->
 
@@ -219,7 +222,7 @@ Westerners always want to know about access, training and credentials. In Africa
 My answer is yes, though it works differently for each. Hearthwork, unlike mainstream therapy, but like every traditional culture, acknowledges that *evil* (which stems from the ignorance of love) *exists as an active force in the world*. Evil can show up as malice and deliberate cruelty, or as systems built to dominate people, even if you don’t believe in other levels of reality. And while our own mind is still the area we have the most power over, it can’t be taken out of the context of its environment.
 
 <!-- B067 -->
-## On possession and unbound entities
+## Possession and entities
 
 <!-- B068 -->
 A few years ago I sat with a friend of mine (I'll call her H.) through what a Western therapist would probably describe as a severe dissociative or anxiety episode. To me it looked like a spiritual attack, an entity coming through someone in her circle who had a lot of malice toward both of us. She'd never been through anything like it. I wasn't new to spiritual attacks and it still scared the hell out of me for the first few seconds.
@@ -237,7 +240,7 @@ My friend had already been practicing self-love, so she had some idea what I mea
 An exorcism, a sacred recitation or a ritual cleansing can actually work and then you’re right back where you started. *The door stays open* as long as your little one’s still looking for somebody to attach to, since an unparented child will even attach to an entity that doesn’t give a damn about them. You can close that door with reparenting, giving your little one a safer attachment to your own inner adult and developing the love those entities can’t stand. You don’t have to deny the entity was real.
 
 <!-- B073 -->
-## The discernment between shadow and entity
+## Shadow or entity?
 
 <!-- B074 -->
 Sometimes what’s coming at you from outside, or seems to be, is your own shadow, like your rage at somebody that you can’t admit to feeling, or some fear or destructive urge you’ve disowned. Then again some of what looks like your shadow is very obviously foreign to you, and often the two are all tangled up together.
@@ -246,7 +249,7 @@ Sometimes what’s coming at you from outside, or seems to be, is your own shado
 What I’d ask myself is, *what happens when I bring the inner adult and its love into relationship with this?* If it softens up and you can take it back in as part of yourself, I’d lean toward shadow. If it has an agenda that’s still foreign to you and it can’t stand the love, I’d lean toward entity. You get better at this with practice, and until then you’re liable to get it wrong both ways, so spend some time relating to whatever it is before you decide.
 
 <!-- B076 -->
-## On crushing social norms—and why frontal assault often doesn’t work
+## Crushing social norms
 
 <!-- B077 -->
 And what good is reparenting going to do you if your whole clan gets to decide who you marry? Well, your *capacity to act* is one of the very things oppressive systems deliberately undermine, and reparenting gives you that back. You still need political action, and having a way to heal from patriarchy, caste, violent religious orthodoxy or rigid obligations to your clan hardly makes any of them acceptable.
@@ -286,7 +289,7 @@ So keep looking into how it happened. By the time you really see it, forgiving t
 ## On the inner adult itself
 
 <!-- B088 -->
-One problem with trying to reparent yourself all by yourself is, who taught you how to parent? The very same people who let your little one down! So unless you’ve got other people to learn from you’re limited to the parenting you already know how to give, and that’s often where people get stuck.
+One problem with trying to reparent yourself all by yourself is, who gave you the parenting script you have now? The very same people who let your little one down! So unless you’ve got other people to learn from you’re limited to the parenting you already know how to give, and that’s often where people get stuck.
 
 <!-- B089 -->
 You can learn from elders, teachers, whole lineages, good peer counseling and even a friend whose parents raised them differently. Think how you learned to calm yourself down as a child. Somebody tuned in to you helped you calm down over and over again, and your nervous system learned from theirs. If you didn’t get enough of that, you may get stuck trying to make up for it all by yourself. That’s why pair practice and community belong in the pl/ork itself (play + work, which is what I call the deeper inner child therapy).
@@ -399,7 +402,7 @@ We’ll never get the village back from any government or market, so it’s up t
 ---
 
 <!-- B124 -->
-# The Hearthwork Manuals (version 2.6)
+# The Hearthwork manuals
 
 <!-- B125 -->
 - *The *[*longer manual for groups*](https://innerself.love/blog/hearthwork-peer-counseling-manual-for-groups/)*.*
