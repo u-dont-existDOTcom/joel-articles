@@ -1,0 +1,72 @@
+{
+ "fixes": {
+  "B015": [
+   [
+    "you can recommend them to a peer-counseling group instead",
+    "you can point them to a peer-counseling group instead"
+   ]
+  ],
+  "B015c": [
+   [
+    "friends aren't generally available reliably week after week",
+    "friends aren't reliably available week after week"
+   ]
+  ],
+  "B016": [
+   [
+    "we will be seeking out others who can take care of us forever.",
+    "we will forever be seeking out others who can take care of us."
+   ]
+  ],
+  "B022": [
+   [
+    "something about the present, as silly as",
+    "something about the present, even something as silly as"
+   ],
+   [
+    "taught to do in Kindergarten",
+    "taught to do in kindergarten"
+   ]
+  ],
+  "B042": [
+   [
+    "is just a toss up.",
+    "is just a toss-up."
+   ],
+   [
+    "Those favorable yet absurd average similarities allow insurance companies",
+    "That favorable yet absurd similarity in averages allows insurance companies"
+   ]
+  ],
+  "B046": [
+   [
+    "the overarching clout of its founder",
+    "the outsized clout of its founder"
+   ]
+  ],
+  "B058": [
+   [
+    "though people have always needed those tools as well.",
+    "though people have always needed those tools."
+   ]
+  ]
+ },
+ "why": {
+  "B015": "[15] 'recommend them to a group' reads as recommending the friend to the group",
+  "B015c": "[17] 'generally' twice in one sentence, the first beside 'reliably'",
+  "B016": "[18] 'forever' reads as others who can care for us forever, where the seeking goes on forever",
+  "B022": "[26] 'as silly as' has nothing to attach to; 'kindergarten' takes a small k",
+  "B042": "[50] 'toss-up' takes a hyphen; 'favorable yet absurd average similarities' is hard to say plainly",
+  "B046": "[54] 'overarching' means all-embracing; the sense is too much clout",
+  "B058": "[65] 'also lacked ... as well' does the same job twice"
+ },
+ "texts": {
+  "B015": "*1. Honesty in friendship.* It's already rare these days in many modern cultures to have friends who actually care to listen to your problems. Even rarer is to have a friend who also cares enough about both of you to let you know that they can't handle giving the support you require at the moment. Instead of half-listening, tell your friend, “I’d love to hold this with you. Can we make time tomorrow when I can be more present?” And ask them also when they will have time to be present for you. If it feels like you're the one always giving without receiving their support, you can point them to a peer-counseling group instead, or to a professional therapist if they need that level of care.",
+  "B015c": "When friends can respect reciprocity, they may be able to engage in basic informal peer-counseling that provides each person with some of the care they may have missed as a kid. But the limit of this informal approach is that friends aren't reliably available week after week, and they don't generally have practice in handing the caring functions back to you a piece at a time until you can do it for yourself.",
+  "B016": "*2. Reparenting as a personal practice.* With Hearthwork (and just friendships in general) we are trying to act like caring and wise adults for each other. To make that work, we should have a good relationship with ourselves, as that is the relational energy that every other relationship we have starts from. The way I like to look at reparenting is imagining you are your own ideal parent(s), relating to your sweet, vulnerable inner child. This practice is especially helpful for people who feel overly impulsive, needy, or at the mercy of their \"inner critic.\" Without this ideal inner parent developed, we will forever be seeking out others who can take care of us.",
+  "B022": "I spent years as a young adult in [Re-evaluation Counseling](http://rc.org/), or RC, a global peer-counseling movement going since the 1950s. Although it has a large body of theory, the way it works in practice is simple. Two people take turns, with equal time, and the counselor listens without interpreting. The goal for the client is to \"discharge\" their emotions through crying, trembling, laughing, even yawning. Then they end with something about the present, even something as silly as “Today is Monday, my favorite day of the week!” It sounds like something we should have been taught to do in kindergarten, but RC taught me to listen and to let someone hold space for me, without the need to pay a professional. I’m really grateful for it.",
+  "B042": "AI mental-health tools are already here, but I’ve tried the top ones, and they’re all pretty bad. I'm trying to make my own, based on my [inner child guide](http://innerchild.u-dont-exist.com/), but it's made me even more convinced that unsupervised AI therapy is just a toss-up. You can still get great insights from talking to AI sometimes, but don’t let it replace real humans who love you and want to think with you. On the other hand, a lot of human therapists are also quite bad, which makes therapy bots look maybe as good on average. That favorable yet absurd similarity in averages allows insurance companies to save mega bucks by paying for a chatbot instead of a real therapist, and employers \"win\" as well if cheap therapy bots allow them to avoid having to actually fix working conditions.",
+  "B046": "What’s new is that we can now put all of this together. Hearthwork keeps RC’s basic form and adds what I think it was missing, which is [inner child reparenting](http://innerchild.u-dont-exist.com/) and body work, like the Somatic Experiencing in my [Somatic Therapies guide](http://somatic.u-dont-exist.com/), and polyvagal theory. I also borrowed Eugene Gendlin’s Focusing for things that don’t have words yet (it listens to the vague felt sense in your body), Quaker clearness for big decisions, and restorative circles for conflict and harm. And since RC struggled with the outsized clout of its founder, I put in safeguards against that and other power games by encouraging people to fork and improve this synthesis like open-source software.",
+  "B058": "This is where I think Hearthwork really has something to add. Plenty of cultures were harsh with their kids, ignored their feelings or made them grow up way too fast, and they had no reparenting to fix it afterward, since that only got figured out in the twentieth century. Those cultures also lacked the knowledge of how to use titration (taking a hard feeling in small doses, so it doesn’t flood you) and felt-sense work, though people have always needed those tools."
+ }
+}

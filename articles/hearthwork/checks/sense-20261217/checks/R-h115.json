@@ -1,0 +1,89 @@
+{
+ "batch": "h115",
+ "tries": [
+  {
+   "key": "hw-B015-s1",
+   "lineage": "hw-B015-his",
+   "text": "*1. Honesty in friendship.* It's already rare these days in many modern cultures to have friends who actually care to listen to your problems. Even rarer is to have a friend who also cares enough about both of you to let you know that they can't handle giving the support you require at the moment. Instead of half-listening, tell your friend, “I’d love to hold this with you. Can we make time tomorrow when I can be more present?” And ask them also when they will have time to be present for you. If it feels like you're the one always giving without receiving their support, you can point them to a peer-counseling group instead, or to a professional therapist if they need that level of care.",
+   "call": "Human",
+   "chance": 0.7,
+   "fix": "the smallest fix of a slip the word-for-sense read found in his words, tested before it goes to him on a card",
+   "diag": "his paragraph read Human High alone before",
+   "reader": "the word-for-sense read (checks/sense-20261217/): [15] 'recommend them to a group' reads as recommending the friend to the group",
+   "humanized": "his own words: the check tests the smallest fix before the card",
+   "his": "his own: his answer on page 2 (review/ANSWERS-20261211-2343.json), step 1"
+  },
+  {
+   "key": "hw-B015c-s1",
+   "lineage": "hw-B015c-his",
+   "text": "When friends can respect reciprocity, they may be able to engage in basic informal peer-counseling that provides each person with some of the care they may have missed as a kid. But the limit of this informal approach is that friends aren't reliably available week after week, and they don't generally have practice in handing the caring functions back to you a piece at a time until you can do it for yourself.",
+   "call": "Human",
+   "chance": 0.7,
+   "fix": "the smallest fix of a slip the word-for-sense read found in his words, tested before it goes to him on a card",
+   "diag": "his paragraph read Human High alone before",
+   "reader": "the word-for-sense read (checks/sense-20261217/): [17] 'generally' twice in one sentence, the first beside 'reliably'",
+   "humanized": "his own words: the check tests the smallest fix before the card",
+   "his": "his own: his answer on page 2 (review/ANSWERS-20261211-2343.json)"
+  },
+  {
+   "key": "hw-B016-s1",
+   "lineage": "hw-B016-his",
+   "text": "*2. Reparenting as a personal practice.* With Hearthwork (and just friendships in general) we are trying to act like caring and wise adults for each other. To make that work, we should have a good relationship with ourselves, as that is the relational energy that every other relationship we have starts from. The way I like to look at reparenting is imagining you are your own ideal parent(s), relating to your sweet, vulnerable inner child. This practice is especially helpful for people who feel overly impulsive, needy, or at the mercy of their \"inner critic.\" Without this ideal inner parent developed, we will forever be seeking out others who can take care of us.",
+   "call": "Human",
+   "chance": 0.7,
+   "fix": "the smallest fix of a slip the word-for-sense read found in his words, tested before it goes to him on a card",
+   "diag": "his paragraph read Human High alone before",
+   "reader": "the word-for-sense read (checks/sense-20261217/): [18] 'forever' reads as others who can care for us forever, where the seeking goes on forever",
+   "humanized": "his own words: the check tests the smallest fix before the card",
+   "his": "his own: his answer on page 2 (review/ANSWERS-20261211-2343.json), step 2"
+  },
+  {
+   "key": "hw-B022-s1",
+   "lineage": "hw-B022-his",
+   "text": "I spent years as a young adult in [Re-evaluation Counseling](http://rc.org/), or RC, a global peer-counseling movement going since the 1950s. Although it has a large body of theory, the way it works in practice is simple. Two people take turns, with equal time, and the counselor listens without interpreting. The goal for the client is to \"discharge\" their emotions through crying, trembling, laughing, even yawning. Then they end with something about the present, even something as silly as “Today is Monday, my favorite day of the week!” It sounds like something we should have been taught to do in kindergarten, but RC taught me to listen and to let someone hold space for me, without the need to pay a professional. I’m really grateful for it.",
+   "call": "Human",
+   "chance": 0.7,
+   "fix": "the smallest fix of a slip the word-for-sense read found in his words, tested before it goes to him on a card",
+   "diag": "his paragraph read Human High alone before",
+   "reader": "the word-for-sense read (checks/sense-20261217/): [26] 'as silly as' has nothing to attach to; 'kindergarten' takes a small k",
+   "humanized": "his own words: the check tests the smallest fix before the card",
+   "his": "his own: his version on card T3 (review/ANSWERS-20261212-1729.json)"
+  },
+  {
+   "key": "hw-B042-s1",
+   "lineage": "hw-B042-his",
+   "text": "AI mental-health tools are already here, but I’ve tried the top ones, and they’re all pretty bad. I'm trying to make my own, based on my [inner child guide](http://innerchild.u-dont-exist.com/), but it's made me even more convinced that unsupervised AI therapy is just a toss-up. You can still get great insights from talking to AI sometimes, but don’t let it replace real humans who love you and want to think with you. On the other hand, a lot of human therapists are also quite bad, which makes therapy bots look maybe as good on average. That favorable yet absurd similarity in averages allows insurance companies to save mega bucks by paying for a chatbot instead of a real therapist, and employers \"win\" as well if cheap therapy bots allow them to avoid having to actually fix working conditions.",
+   "call": "Human",
+   "chance": 0.7,
+   "fix": "the smallest fix of a slip the word-for-sense read found in his words, tested before it goes to him on a card",
+   "diag": "his paragraph read Human High alone before",
+   "reader": "the word-for-sense read (checks/sense-20261217/): [50] 'toss-up' takes a hyphen; 'favorable yet absurd average similarities' is hard to say plainly",
+   "humanized": "his own words: the check tests the smallest fix before the card",
+   "his": "his own: his version on card T10 (review/ANSWERS-20261214-1741.json)"
+  },
+  {
+   "key": "hw-B046-s1",
+   "lineage": "hw-B046-his",
+   "text": "What’s new is that we can now put all of this together. Hearthwork keeps RC’s basic form and adds what I think it was missing, which is [inner child reparenting](http://innerchild.u-dont-exist.com/) and body work, like the Somatic Experiencing in my [Somatic Therapies guide](http://somatic.u-dont-exist.com/), and polyvagal theory. I also borrowed Eugene Gendlin’s Focusing for things that don’t have words yet (it listens to the vague felt sense in your body), Quaker clearness for big decisions, and restorative circles for conflict and harm. And since RC struggled with the outsized clout of its founder, I put in safeguards against that and other power games by encouraging people to fork and improve this synthesis like open-source software.",
+   "call": "Human",
+   "chance": 0.7,
+   "fix": "the smallest fix of a slip the word-for-sense read found in his words, tested before it goes to him on a card",
+   "diag": "his paragraph read Human High alone before",
+   "reader": "the word-for-sense read (checks/sense-20261217/): [54] 'overarching' means all-embracing; the sense is too much clout",
+   "humanized": "his own words: the check tests the smallest fix before the card",
+   "his": "his own: his version on card T12 (review/ANSWERS-20261215-0147.json)"
+  },
+  {
+   "key": "hw-B058-s1",
+   "lineage": "hw-B058-his",
+   "text": "This is where I think Hearthwork really has something to add. Plenty of cultures were harsh with their kids, ignored their feelings or made them grow up way too fast, and they had no reparenting to fix it afterward, since that only got figured out in the twentieth century. Those cultures also lacked the knowledge of how to use titration (taking a hard feeling in small doses, so it doesn’t flood you) and felt-sense work, though people have always needed those tools.",
+   "call": "Human",
+   "chance": 0.7,
+   "fix": "the smallest fix of a slip the word-for-sense read found in his words, tested before it goes to him on a card",
+   "diag": "his paragraph read Human High alone before",
+   "reader": "the word-for-sense read (checks/sense-20261217/): [65] 'also lacked ... as well' does the same job twice",
+   "humanized": "his own words: the check tests the smallest fix before the card",
+   "his": "his own: his version on card T13 (review/ANSWERS-20261215-1548.json)"
+  }
+ ]
+}
