@@ -202461,7 +202461,7 @@
         },
         "current_state": {
           "path": "articles/hearthwork/CURRENT-STATE.md",
-          "sha256": "dcf7614baad43a7463114b0ff5d36e4a196a59cfc6704a18b28ac7eca5bb93d3"
+          "sha256": "9e6e3e44d1f70efd233fa3049bad6013729e33e02db037761fc2fbe1cda40477"
         }
       },
       "review": {
@@ -202495,7 +202495,7 @@
         },
         {
           "path": "articles/hearthwork/checks/LEDGER.jsonl",
-          "sha256": "31cf722974dd8356548607e32dcca90b4614d519f12413b166e6af9aaf422af7",
+          "sha256": "2d05af581c8f354268d8406f5b1ab36735f535f2df91d3532d691f186a80e4dc",
           "role": "humanization_working_record"
         },
         {
@@ -206431,6 +206431,16 @@
         {
           "path": "articles/hearthwork/checks/whole-20261217/paste_payload_lane.js",
           "sha256": "56ec6ffd7d0944ab716755964e64919cc5099834ea5ef6d135fc6e289304b2ad",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-20261217/DRAFT-TEXT.txt",
+          "sha256": "c5e3cba768a66a5b0bd6eb3cfd9626c8c3df7c11bdcd47223ac2e942a64aece1",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-20261217/RECORD.md",
+          "sha256": "5cf270fe7ec282e2661defd6b41d9b833240fcc6bb8bd463657a6e15c99e781c",
           "role": "humanization_working_record"
         }
       ]
