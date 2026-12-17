@@ -1,0 +1,113 @@
+{
+ "batch": "h114",
+ "tries": [
+  {
+   "key": "hw-B002-s1",
+   "lineage": "hw-B002",
+   "text": "Hearthwork can help individuals feel better inside a system that’s killing them. I care about the larger purpose: replacing that wretched system with a new world. Hearthwork is the heart and center of that effort. My article on [Escuelita communities to save the world](https://community.u-dont-exist.com/) gives the larger community vision. This one gives the practice at its center.",
+   "call": "Human",
+   "chance": 0.7,
+   "fix": "the word-for-sense read's fix (work/sense_fixes_20261217.py)",
+   "diag": "the paragraph read Human High alone before this change",
+   "reader": "the word-for-sense read (checks/sense-20261217/, recall 6 of 6): [1] 'that approach' pointed back to a purpose; 'that effort'",
+   "humanized": "the paragraph as it passed, with the sense read's fix",
+   "trail": "a minimal change from the word-for-sense read to a paragraph that read Human High alone"
+  },
+  {
+   "key": "hw-B011-B013-s1",
+   "lineage": "hw-B011-B013",
+   "text": "The basic premise is, peers take turns of equal length to privately listen to each other with respect and warm, positive regard. They don’t try to interpret what’s really going on, give advice, or fix the other person’s life in the session. The same pair keeps meeting, often for years, and the one in the client role can use their turn however they need, knowing that nothing they say will be used against them after they switch, when it’s their turn to give the other person the same fresh attention.\n\nYou don’t have to sign up for years of weekly sessions to get something out of this, though, since there are three steps toward it, depending on how much of it you want, and the first two don’t even need a partner.",
+   "call": "Human",
+   "chance": 0.7,
+   "fix": "the word-for-sense read's fix (work/sense_fixes_20261217.py)",
+   "diag": "the paragraph read Human High alone before this change",
+   "reader": "the word-for-sense read (checks/sense-20261217/, recall 6 of 6): [13] the first two steps need no partner, not only the first (B013; the contradictions read had item 8 too)",
+   "humanized": "the paragraph as it passed, with the sense read's fix",
+   "trail": "a minimal change from the word-for-sense read to a paragraph that read Human High alone"
+  },
+  {
+   "key": "hw-B017b-s1",
+   "lineage": "hw-B017b",
+   "text": "Some of this you can do alone, but some of it is a lot easier with another person who can lend you some warmth, or a boundary, without trying to be your parent. Sometimes somebody else may have to do one part of the adult role with you or for you first. You get to feel what that is like and watch how they do it. Maybe you copy one small thing you’ve seen them do, or imagine them there when they’re not, and try one piece yourself while they’re still helping with the rest. That’s what I call *borrowed adulthood*. You may still need help with almost all of it for a while, but over time there are more and more of those little parts you can do yourself. My [pairs manual](https://innerself.love/blog/hearthwork-peer-counseling-pairs-manual/) has enough to get you started.",
+   "call": "Human",
+   "chance": 0.7,
+   "fix": "the word-for-sense read's fix (work/sense_fixes_20261217.py)",
+   "diag": "the paragraph read Human High alone before this change",
+   "reader": "the word-for-sense read (checks/sense-20261217/, recall 6 of 6): [20] 'what I mean by borrowed adulthood' named a term the reader hadn't met: 'what I call'; 'The pairs manual has enough to get started' named a manual before any was introduced and lacked 'you'",
+   "humanized": "the paragraph as it passed, with the sense read's fix",
+   "trail": "a minimal change from the word-for-sense read to a paragraph that read Human High alone"
+  },
+  {
+   "key": "hw-B044-s1",
+   "lineage": "hw-B044",
+   "text": "Humans already know how to do this: you sit down with someone, pay attention, and listen without interrupting, and then it’s your turn to be heard. The next week you meet again with the same person, and you keep at it long enough that they know who you were before whatever crisis you’re in now.",
+   "call": "Human",
+   "chance": 0.7,
+   "fix": "the word-for-sense read's fix (work/sense_fixes_20261217.py)",
+   "diag": "the paragraph read Human High alone before this change",
+   "reader": "the word-for-sense read (checks/sense-20261217/, recall 6 of 6): [52] 'someone' then 'the same people': the same person",
+   "humanized": "the paragraph as it passed, with the sense read's fix",
+   "trail": "a minimal change from the word-for-sense read to a paragraph that read Human High alone"
+  },
+  {
+   "key": "hw-B065-s1",
+   "lineage": "hw-B065",
+   "text": "Westerners always want to know about access, training and credentials. In Africa and other places with traditional cultures, people ask me whether reparenting can do anything for someone who’s been bewitched or possessed, or who’s in trouble with their ancestors. They ask me about patriarchy and caste too. If what a Western therapist files under “social context” is running your whole life, can reparenting help with that?",
+   "call": "Human",
+   "chance": 0.7,
+   "fix": "the word-for-sense read's fix (work/sense_fixes_20261217.py)",
+   "diag": "the paragraph read Human High alone before this change",
+   "reader": "the word-for-sense read (checks/sense-20261217/, recall 6 of 6): [72] 'Africa and other traditional cultures' made a continent one culture",
+   "humanized": "the paragraph as it passed, with the sense read's fix",
+   "trail": "a minimal change from the word-for-sense read to a paragraph that read Human High alone"
+  },
+  {
+   "key": "hw-B068-s1",
+   "lineage": "hw-B068",
+   "text": "A few years ago I sat with a friend of mine (I’ll call her H.) through what a Western therapist would probably describe as a severe dissociative or anxiety episode. To me it looked like a spiritual attack, an entity coming through someone in her circle who had a lot of malice toward both of us. She’d never been through anything like it. I wasn’t new to spiritual attacks and it still scared the hell out of me for the first few seconds.",
+   "call": "Human",
+   "chance": 0.7,
+   "fix": "the word-for-sense read's fix (work/sense_fixes_20261217.py)",
+   "diag": "the paragraph read Human High alone before this change",
+   "reader": "the word-for-sense read (checks/sense-20261217/, recall 6 of 6): the Codex lane's straight apostrophes made curly, as in the rest of the article (his approved version, words unchanged)",
+   "humanized": "the paragraph as it passed, with the sense read's fix",
+   "trail": "a minimal change from the word-for-sense read to a paragraph that read Human High alone"
+  },
+  {
+   "key": "hw-B074-s1",
+   "lineage": "hw-B074",
+   "text": "Sometimes what’s coming at you from outside, or seems to be, is your own shadow, like your rage at somebody that you can’t admit to feeling, or some fear or destructive urge you’ve disowned. Then again some of what looks like your shadow turns out to be foreign to you, and often the two are all tangled up together.",
+   "call": "Human",
+   "chance": 0.7,
+   "fix": "the word-for-sense read's fix (work/sense_fixes_20261217.py)",
+   "diag": "the paragraph read Human High alone before this change",
+   "reader": "the word-for-sense read (checks/sense-20261217/, recall 6 of 6): [81] 'looks like your shadow' and 'very obviously foreign' can't both hold: 'turns out to be foreign'",
+   "humanized": "the paragraph as it passed, with the sense read's fix",
+   "trail": "a minimal change from the word-for-sense read to a paragraph that read Human High alone"
+  },
+  {
+   "key": "hw-B085-B086-s1",
+   "lineage": "hw-B085-B086",
+   "text": "Usually if you have a hard time extending that understanding to others you’ll have a hard time with yourself too. The four R’s for forgiving yourself are **responsibility, remorse, rectify, release.** Own what you did (only what was really yours) and how it affected others, and let yourself feel how much it went against your own values. Make whatever amends you still can and change what you can to keep from doing it again. Then you’re allowed to stop holding yourself hostage, and the responsibility stays.\n\nSo keep looking into how they came to hurt you. By the time you really see it, forgiving them doesn’t feel like a betrayal of your little one anymore and you’ve already done it.",
+   "call": "Human",
+   "chance": 0.7,
+   "fix": "the word-for-sense read's fix (work/sense_fixes_20261217.py)",
+   "diag": "the paragraph read Human High alone before this change",
+   "reader": "the word-for-sense read (checks/sense-20261217/, recall 6 of 6): [95] after the self-forgiveness steps, 'how it happened' and 'forgiving them' read as about your own act: 'how they came to hurt you'",
+   "humanized": "the paragraph as it passed, with the sense read's fix",
+   "trail": "a minimal change from the word-for-sense read to a paragraph that read Human High alone"
+  },
+  {
+   "key": "hw-B090-B091-s1",
+   "lineage": "hw-B090-B091",
+   "text": "So if you can’t calm yourself down, borrow that much adulthood from somebody who can. You’re borrowing one ability at a time, and being able to help you calm down hardly qualifies anybody to tell you what your experience means. When they hand the job back to you the question is, “What did you receive, and what can you carry yourself now?”\n\nThe Buddha used the term *kalyāṇa-mittatā*, or admirable friendship, for “the whole of the holy life.” He didn’t mean that quite literally, but close.",
+   "call": "Human",
+   "chance": 0.7,
+   "fix": "the word-for-sense read's fix (work/sense_fixes_20261217.py)",
+   "diag": "the paragraph read Human High alone before this change",
+   "reader": "the word-for-sense read (checks/sense-20261217/, recall 6 of 6): [100] the hedge was said twice ('something close to' and 'not quite literally, but close'): the first goes",
+   "humanized": "the paragraph as it passed, with the sense read's fix",
+   "trail": "a minimal change from the word-for-sense read to a paragraph that read Human High alone"
+  }
+ ]
+}

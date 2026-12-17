@@ -1,0 +1,442 @@
+[
+ {
+  "block": 1,
+  "text": "Hearthwork is the heart and center of that approach.",
+  "kind": "wrong-word",
+  "what": "'That approach' points back to a purpose (replacing the system), not an approach, so the word doesn't fit what it refers to.",
+  "fix": "Hearthwork is the heart and center of that effort.",
+  "confidence": "likely",
+  "readers": [
+   1
+  ],
+  "reports": [
+   {
+    "reader": 1,
+    "kind": "wrong-word",
+    "what": "'That approach' points back to a purpose (replacing the system), not an approach, so the word doesn't fit what it refers to.",
+    "fix": "Hearthwork is the heart and center of that effort.",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 11,
+  "text": "to give the other person the same fresh attention",
+  "kind": "wrong-word",
+  "what": "'Fresh' attention hasn't been mentioned before, so 'the same fresh attention' has nothing to match; 'full' attention (or RC's own term, 'free attention') is probably what was meant.",
+  "fix": "to give the other person the same full attention",
+  "confidence": "likely",
+  "readers": [
+   1
+  ],
+  "reports": [
+   {
+    "reader": 1,
+    "kind": "wrong-word",
+    "what": "'Fresh' attention hasn't been mentioned before, so 'the same fresh attention' has nothing to match; 'full' attention (or RC's own term, 'free attention') is probably what was meant.",
+    "fix": "to give the other person the same full attention",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 13,
+  "text": "and the first one doesn’t even need a partner",
+  "kind": "contradiction",
+  "what": "Step 1 (honesty in friendship) needs a friend, and the step you do by yourself is step 2 ('Reparenting as a personal practice'); block 21 says a partner only comes in with step 3, so it's the first two steps that need no partner.",
+  "fix": "and the first two don’t even need a partner",
+  "confidence": "likely",
+  "readers": [
+   1
+  ],
+  "reports": [
+   {
+    "reader": 1,
+    "kind": "contradiction",
+    "what": "Step 1 (honesty in friendship) needs a friend, and the step you do by yourself is step 2 ('Reparenting as a personal practice'); block 21 says a partner only comes in with step 3, so it's the first two steps that need no partner.",
+    "fix": "and the first two don’t even need a partner",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 15,
+  "text": "you can recommend them to a peer-counseling group instead",
+  "kind": "wrong-word",
+  "what": "'Recommend them to a group' means recommending the friend to the group; what's meant is sending the friend to a group.",
+  "fix": "you can point them to a peer-counseling group instead",
+  "confidence": "likely",
+  "readers": [
+   1
+  ],
+  "reports": [
+   {
+    "reader": 1,
+    "kind": "wrong-word",
+    "what": "'Recommend them to a group' means recommending the friend to the group; what's meant is sending the friend to a group.",
+    "fix": "you can point them to a peer-counseling group instead",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 17,
+  "text": "generally available reliably week after week",
+  "kind": "broken",
+  "what": "'Generally' appears twice in this sentence ('aren't generally available reliably' and 'don't generally have practice'), and the first one sits awkwardly next to 'reliably'; the writer probably meant it only once.",
+  "fix": "reliably available week after week",
+  "confidence": "likely",
+  "readers": [
+   1
+  ],
+  "reports": [
+   {
+    "reader": 1,
+    "kind": "broken",
+    "what": "'Generally' appears twice in this sentence ('aren't generally available reliably' and 'don't generally have practice'), and the first one sits awkwardly next to 'reliably'; the writer probably meant it only once.",
+    "fix": "reliably available week after week",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 18,
+  "text": "we will be seeking out others who can take care of us forever",
+  "kind": "broken",
+  "what": "'Forever' is in the wrong place: it reads as others who can care for us forever, when what's meant is that we will be seeking forever.",
+  "fix": "we will forever be seeking out others who can take care of us",
+  "confidence": "likely",
+  "readers": [
+   1
+  ],
+  "reports": [
+   {
+    "reader": 1,
+    "kind": "broken",
+    "what": "'Forever' is in the wrong place: it reads as others who can care for us forever, when what's meant is that we will be seeking forever.",
+    "fix": "we will forever be seeking out others who can take care of us",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 19,
+  "text": "(more on that in the guide)",
+  "kind": "broken",
+  "what": "The only guide named so far is the Somatic Therapies guide, but the nuances of reparenting compared with Schema Therapy belong to his inner child guide, which isn't named until block 50.",
+  "fix": "(more on that in my inner child guide)",
+  "confidence": "likely",
+  "readers": [
+   1
+  ],
+  "reports": [
+   {
+    "reader": 1,
+    "kind": "broken",
+    "what": "The only guide named so far is the Somatic Therapies guide, but the nuances of reparenting compared with Schema Therapy belong to his inner child guide, which isn't named until block 50.",
+    "fix": "(more on that in my inner child guide)",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 20,
+  "text": "The pairs manual has enough to get started.",
+  "kind": "broken",
+  "what": "'The pairs manual' is named before any manual has been introduced (the manuals first come up in blocks 21 and 23), and the sentence is missing 'you'.",
+  "fix": "My pairs manual has enough to get you started.",
+  "confidence": "likely",
+  "readers": [
+   1
+  ],
+  "reports": [
+   {
+    "reader": 1,
+    "kind": "broken",
+    "what": "'The pairs manual' is named before any manual has been introduced (the manuals first come up in blocks 21 and 23), and the sentence is missing 'you'.",
+    "fix": "My pairs manual has enough to get you started.",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 20,
+  "text": "what I mean by borrowed adulthood",
+  "kind": "broken",
+  "what": "'Borrowed adulthood' hasn't appeared before, so 'what I mean by' points back to a term the reader never saw; this sentence is where the term is introduced.",
+  "fix": "what I call borrowed adulthood",
+  "confidence": "likely",
+  "readers": [
+   1
+  ],
+  "reports": [
+   {
+    "reader": 1,
+    "kind": "broken",
+    "what": "'Borrowed adulthood' hasn't appeared before, so 'what I mean by' points back to a term the reader never saw; this sentence is where the term is introduced.",
+    "fix": "what I call borrowed adulthood",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 26,
+  "text": "something about the present, as silly as",
+  "kind": "broken",
+  "what": "'As silly as' has nothing to attach to; it needs 'even something' in front of it.",
+  "fix": "something about the present, even something as silly as",
+  "confidence": "likely",
+  "readers": [
+   1
+  ],
+  "reports": [
+   {
+    "reader": 1,
+    "kind": "broken",
+    "what": "'As silly as' has nothing to attach to; it needs 'even something' in front of it.",
+    "fix": "something about the present, even something as silly as",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 26,
+  "text": "taught to do in Kindergarten",
+  "kind": "slip",
+  "what": "'Kindergarten' is a common noun in English and takes a lowercase k.",
+  "fix": "taught to do in kindergarten",
+  "confidence": "likely",
+  "readers": [
+   1
+  ],
+  "reports": [
+   {
+    "reader": 1,
+    "kind": "slip",
+    "what": "'Kindergarten' is a common noun in English and takes a lowercase k.",
+    "fix": "taught to do in kindergarten",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 50,
+  "text": "AI therapy is just a toss up",
+  "kind": "slip",
+  "what": "The noun is hyphenated: 'toss-up'.",
+  "fix": "AI therapy is just a toss-up",
+  "confidence": "likely",
+  "readers": [
+   1
+  ],
+  "reports": [
+   {
+    "reader": 1,
+    "kind": "slip",
+    "what": "The noun is hyphenated: 'toss-up'.",
+    "fix": "AI therapy is just a toss-up",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 50,
+  "text": "Those favorable yet absurd average similarities allow insurance companies",
+  "kind": "meaningless",
+  "what": "You can't say plainly what 'favorable yet absurd average similarities' means; the point is just that bots and human therapists come out about the same on average.",
+  "fix": "That absurd similarity in averages allows insurance companies",
+  "confidence": "likely",
+  "readers": [
+   1
+  ],
+  "reports": [
+   {
+    "reader": 1,
+    "kind": "meaningless",
+    "what": "You can't say plainly what 'favorable yet absurd average similarities' means; the point is just that bots and human therapists come out about the same on average.",
+    "fix": "That absurd similarity in averages allows insurance companies",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 52,
+  "text": "you meet again with the same people",
+  "kind": "broken",
+  "what": "The previous sentence has you sitting down with 'someone' (one person), and this one switches to 'the same people'; the number changes partway through (making 'someone' plural, as 'people', would work too).",
+  "fix": "you meet again with the same person",
+  "confidence": "likely",
+  "readers": [
+   1
+  ],
+  "reports": [
+   {
+    "reader": 1,
+    "kind": "broken",
+    "what": "The previous sentence has you sitting down with 'someone' (one person), and this one switches to 'the same people'; the number changes partway through (making 'someone' plural, as 'people', would work too).",
+    "fix": "you meet again with the same person",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 54,
+  "text": "the overarching clout of its founder",
+  "kind": "wrong-word",
+  "what": "'Overarching' means all-embracing or comprehensive; the sense is too much clout, so 'outsized' or 'overbearing' fits.",
+  "fix": "the outsized clout of its founder",
+  "confidence": "likely",
+  "readers": [
+   1
+  ],
+  "reports": [
+   {
+    "reader": 1,
+    "kind": "wrong-word",
+    "what": "'Overarching' means all-embracing or comprehensive; the sense is too much clout, so 'outsized' or 'overbearing' fits.",
+    "fix": "the outsized clout of its founder",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 65,
+  "text": "needed those tools as well",
+  "kind": "broken",
+  "what": "The sentence already says 'Those cultures also lacked...', so 'as well' at the end does the same job a second time (the 'also ... too' pattern).",
+  "fix": "needed those tools",
+  "confidence": "likely",
+  "readers": [
+   1
+  ],
+  "reports": [
+   {
+    "reader": 1,
+    "kind": "broken",
+    "what": "The sentence already says 'Those cultures also lacked...', so 'as well' at the end does the same job a second time (the 'also ... too' pattern).",
+    "fix": "needed those tools",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 72,
+  "text": "In Africa and other traditional cultures",
+  "kind": "slip",
+  "what": "Africa is a continent, not a culture, so 'and other traditional cultures' lumps the whole continent into one traditional culture.",
+  "fix": "In Africa and other places with traditional cultures",
+  "confidence": "likely",
+  "readers": [
+   2
+  ],
+  "reports": [
+   {
+    "reader": 2,
+    "kind": "slip",
+    "what": "Africa is a continent, not a culture, so 'and other traditional cultures' lumps the whole continent into one traditional culture.",
+    "fix": "In Africa and other places with traditional cultures",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 81,
+  "text": "is very obviously foreign to you",
+  "kind": "contradiction",
+  "what": "Something that 'looks like your shadow' can't also be 'very obviously' foreign, and the next paragraph says you're liable to get it wrong both ways and the two are tangled up, so 'very obviously' undercuts the point.",
+  "fix": "is really foreign to you",
+  "confidence": "likely",
+  "readers": [
+   2
+  ],
+  "reports": [
+   {
+    "reader": 2,
+    "kind": "contradiction",
+    "what": "Something that 'looks like your shadow' can't also be 'very obviously' foreign, and the next paragraph says you're liable to get it wrong both ways and the two are tangled up, so 'very obviously' undercuts the point.",
+    "fix": "is really foreign to you",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 95,
+  "text": "By the time you really see it, forgiving them",
+  "kind": "broken",
+  "what": "Coming right after the self-forgiveness steps in block 94, 'how it happened' and 'forgiving them' read as being about your own act, though they mean the person who hurt you from block 93; 'them' has nothing near to point to (the paragraph may belong after block 93).",
+  "fix": "By the time you really see it, forgiving the person who hurt you",
+  "confidence": "likely",
+  "readers": [
+   2
+  ],
+  "reports": [
+   {
+    "reader": 2,
+    "kind": "broken",
+    "what": "Coming right after the self-forgiveness steps in block 94, 'how it happened' and 'forgiving them' read as being about your own act, though they mean the person who hurt you from block 93; 'them' has nothing near to point to (the paragraph may belong after block 93).",
+    "fix": "By the time you really see it, forgiving the person who hurt you",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 100,
+  "text": "or admirable friendship, for something close to",
+  "kind": "broken",
+  "what": "The hedge is said twice: 'for something close to' the whole of the holy life, then 'He didn't mean that quite literally, but close', so the second sentence repeats the first's qualification (and the first blurs that he called admirable friendship the whole of the holy life).",
+  "fix": "or admirable friendship, for",
+  "confidence": "likely",
+  "readers": [
+   2
+  ],
+  "reports": [
+   {
+    "reader": 2,
+    "kind": "broken",
+    "what": "The hedge is said twice: 'for something close to' the whole of the holy life, then 'He didn't mean that quite literally, but close', so the second sentence repeats the first's qualification (and the first blurs that he called admirable friendship the whole of the holy life).",
+    "fix": "or admirable friendship, for",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 138,
+  "text": "The* shorter manual for pairs without a group.*",
+  "kind": "slip",
+  "what": "The opening asterisk sits before the space, so the italics won't open in Markdown (a stray mark), and the full stop falls inside them, unlike the line above.",
+  "fix": "The *shorter manual for pairs without a group*.",
+  "confidence": "likely",
+  "readers": [
+   2
+  ],
+  "reports": [
+   {
+    "reader": 2,
+    "kind": "slip",
+    "what": "The opening asterisk sits before the space, so the italics won't open in Markdown (a stray mark), and the full stop falls inside them, unlike the line above.",
+    "fix": "The *shorter manual for pairs without a group*.",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 139,
+  "text": "change things around<br>to suit your own situation",
+  "kind": "slip",
+  "what": "A line break falls in the middle of the sentence, between 'around' and 'to suit'.",
+  "fix": "change things around to suit your own situation",
+  "confidence": "likely",
+  "readers": [
+   2
+  ],
+  "reports": [
+   {
+    "reader": 2,
+    "kind": "slip",
+    "what": "A line break falls in the middle of the sentence, between 'around' and 'to suit'.",
+    "fix": "change things around to suit your own situation",
+    "confidence": "likely"
+   }
+  ]
+ }
+]

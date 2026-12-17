@@ -13,6 +13,9 @@ Humanize "Hearthwork is the Path to Global Healing" and bring it in line with th
 
 ## Current checkpoint
 
+2026-12-17 (turn of 04:04 UTC): **his B069 is in (Human High 65 alone), so every paragraph reads Human High alone.** Lesson hearthwork-2026-12-17a (a split window is no pass; look for what it hides) is in the rule tree, and a fresh writer is testing it on B069 (`checks/replay-20261217/`).
+- **The word-for-sense read is running** (`checks/sense-20261217/`): two fresh Opus readers, one part each, three planted errors per part; `STYLE.md` lists what is not wrong here. The non-word net found nothing to fix.
+
 2026-12-17 (turn of 03:28 UTC): **his answers to page 11 are in** (`review/ANSWERS-20261217-0328.json`).
 - All 16 headings he approved are in; the post’s headings now fit Substack’s contents sidebar.
 - B019, B023, B045, B054 and B088 carry his answers and each reads Human High alone (h111).
