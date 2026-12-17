@@ -13,6 +13,8 @@ Humanize "Hearthwork is the Path to Global Healing" and bring it in line with th
 
 ## Current checkpoint
 
+2026-12-17 (turn of 23:46 UTC): **his whole-article check read Mostly Human Written, 95% human and 5% AI** (https://www.pangram.com/feed/a5eaa3b9-7dfc-46a9-99c8-db858dd12935; prediction hw-whole#575 missed). Every paragraph had read Human High alone; in the whole article, AI windows fell in B004, B032, B033b, B035, B036, B038, B040 and B062, with Human Low in B031, B061 and B062 (`checks/whole-20261217/WINDOWS-MAPPED.json`). He asked for GPT to fix them: GPT 6.3 Astra has `checks/whole-20261217/ASTRA-BRIEF.md` in the Article Skill Latest chat. **Next:** review Astra's reply (paragraphs alone and sections of five or six in context), integrate, then a new whole-article draft link for his extension.
+
 2026-12-17 (turn of 05:38 UTC): **the whole article is in temporary draft 229698273 for his free check with the Pangram extension**; its secret preview link (paid view) went to him in chat. The rendered text matches the payload exactly (`checks/whole-20261217/RECORD.md`; prediction hw-whole#575, Human 0.75). **Next:** record his result against #575; fix any window below High; then the post update (pictures checked against the text, Instagram embeds), which is his call. The draft is his to delete.
 
 2026-12-17 (turn of 05:22 UTC): **his page 12 answers are in (all seven approved), and every paragraph reads Human High alone.** The humanizing, the contradictions check and the word-for-sense read are done.

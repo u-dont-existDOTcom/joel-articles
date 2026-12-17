@@ -682,6 +682,41 @@
     }
    ],
    "recorded_utc": "2026-12-17T05:47Z"
+  },
+  {
+   "turn": "2026-12-17T23:46Z",
+   "lines_of_work": [
+    "hearthwork"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "suggested-fixes/joel-articles: five items, all in the ledger; root AGENTS.md unchanged (02e6914)"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "no new issues; open PRs are other lanes' old ones; main has only this lane's merges since 05:51"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "CURRENT-STATE checkpoint: waiting on his whole-article check"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "his message: the extension's feed link and 'send gpt to fix'"
+    }
+   ],
+   "items": [
+    {
+     "item": "whole-article check",
+     "outcome": "Mostly Human Written, 5% AI (#575 a miss); flagged stretches go to GPT 6.3 Astra with ASTRA-BRIEF.md"
+    }
+   ],
+   "recorded_utc": "2026-12-17T23:49Z"
   }
  ]
 }

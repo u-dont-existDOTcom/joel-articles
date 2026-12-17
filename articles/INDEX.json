@@ -202461,7 +202461,7 @@
         },
         "current_state": {
           "path": "articles/hearthwork/CURRENT-STATE.md",
-          "sha256": "9e6e3e44d1f70efd233fa3049bad6013729e33e02db037761fc2fbe1cda40477"
+          "sha256": "e23ce643749986dd4c3d8a6c79640c3b61b39e4e91065aa2589db54b0567cb1c"
         }
       },
       "review": {
@@ -202495,7 +202495,7 @@
         },
         {
           "path": "articles/hearthwork/checks/LEDGER.jsonl",
-          "sha256": "2d05af581c8f354268d8406f5b1ab36735f535f2df91d3532d691f186a80e4dc",
+          "sha256": "01e45a7bf708958368307407a3b1339b3a7b20d2a23850e6e94b0afff776b3f6",
           "role": "humanization_working_record"
         },
         {
@@ -206441,6 +206441,26 @@
         {
           "path": "articles/hearthwork/checks/whole-20261217/RECORD.md",
           "sha256": "5cf270fe7ec282e2661defd6b41d9b833240fcc6bb8bd463657a6e15c99e781c",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-20261217/ASTRA-BRIEF.md",
+          "sha256": "f9f1a80d5d0c57988800b2f9c5dc856e697a133a1f02c5ec5b70f229b66b6943",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-20261217/RESULT-feed.json",
+          "sha256": "aae88bc9936902d29f8c3010854ce0fed4d617c2973c2c4d64fa24d0c7f3725e",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-20261217/WINDOWS-MAPPED.json",
+          "sha256": "f836400c81786d86755a2f3d9e5022708e9c1a06d164b95c33a346945905078c",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-20261217/map_windows.py",
+          "sha256": "7e2a4bcf386226ce8f9cd77a0ccbc02f835fe8bbf9a9297e3a6ff593d0df0871",
           "role": "humanization_working_record"
         }
       ]
