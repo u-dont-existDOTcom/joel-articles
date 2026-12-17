@@ -1,0 +1,28 @@
+{
+ "batch": "h112",
+ "tries": [
+  {
+   "key": "hw-B024c-j2",
+   "lineage": "hw-B024c",
+   "text": "What a steady parent does with a child in that state is let them feel their feelings completely, without letting the story about them keep snowballing/catastrophizing, and then help them come back. And if the child’s body can only take it in little doses, that’s how you do it. When you build your ideal inner adult, or borrow one at first, that same out-of-control crying and shaking can turn into real healing for your inner child.",
+   "call": "Human",
+   "chance": 0.75,
+   "fix": "Astra's B024c (Human High 81, https://www.pangram.com/history/4be72138-fca4-4120-8a3d-cd6167e7111b) with curly quotes",
+   "diag": "j1 read AI with the dose clause inside the long sentence",
+   "reader": "Astra gave his 'in doses the body can take' its own sentence; I read it as keeping his answer; this checks the curly apostrophes the article uses",
+   "humanized": "GPT 6.3 Astra, same chat (https://chatgpt.com/g/g-p-6a5d356ea2bc8191b535f9d0a0b13574-article-skill-latest/c/6b21d8be-dc8c-83ea-87b6-e7fd9feb8cde)",
+   "trail": "the article's curly quotes on a text Astra checked with straight ones"
+  },
+  {
+   "key": "hw-B023b-j2",
+   "lineage": "hw-B023b",
+   "text": "If I’m sitting there crying and thinking, “OK, I just need to cry about this and then I’ll feel better,” I may already be doing a perfectly good job of reparenting my little one without ever calling it that. Thinking “I’ll cry forever, it’s hopeless” can make the crying worse, and *discharge without reparenting can be the original wound repeating itself.*",
+   "call": "Human",
+   "chance": 0.75,
+   "fix": "Astra's B023b (Human High 65, https://www.pangram.com/history/07f754ce-95ec-45b6-bf20-982c026c08dd) with curly quotes",
+   "diag": "j1 read Human with two Medium windows",
+   "reader": "Astra opened on his own example, first person, and kept his two quotes close to his words; this checks the curly quotes",
+   "humanized": "GPT 6.3 Astra, same chat (https://chatgpt.com/g/g-p-6a5d356ea2bc8191b535f9d0a0b13574-article-skill-latest/c/6b21d8be-dc8c-83ea-87b6-e7fd9feb8cde)"
+  }
+ ]
+}

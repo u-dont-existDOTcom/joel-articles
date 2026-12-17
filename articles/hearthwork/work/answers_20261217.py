@@ -33,7 +33,7 @@ B023_NEW = ("RC never really explained *how* discharge heals, either. In RC, cry
             "wound repeating itself.*")
 FIXES = [
     ("B019", "C09", "So reparenting runs through all of this.", "So reparenting is in all three steps."),
-    ("B023", "C15, C16", B023_OLD, B023_NEW),
+    ("B023", "C15, C16", B023_OLD, B023_NEW, "RC never really explained *how* discharge heals"),
     # C17 waits for Astra: with "in doses their body can take" added, his T8 read AI (h111, hw-B024c-j1).
     # ("B024c", "C17", "let them feel their feelings completely, without", "let them feel their feelings completely, in doses their body can take, without"),
 
@@ -43,6 +43,14 @@ FIXES = [
     ("B054", "C20", "since traditional communities never had it.",
      "since as far as I know no traditional community had it as an actual therapy, though it may have been implicit in some of their rituals."),
     ("B088", "C28", "who taught you how to parent?", "who gave you the parenting script you have now?"),
+    # GPT 6.3 Astra's B023b and B024c (checks/answers-20261217/astra-B024c-B023b.md), curly, each Human High alone (h112).
+    ("B023b", "C16", B023_NEW.split("<!-- B023b -->\n")[1],
+     "If I\u2019m sitting there crying and thinking, \u201cOK, I just need to cry about this and then I\u2019ll feel better,\u201d I may "
+     "already be doing a perfectly good job of reparenting my little one without ever calling it that. Thinking \u201cI\u2019ll cry "
+     "forever, it\u2019s hopeless\u201d can make the crying worse, and *discharge without reparenting can be the original wound "
+     "repeating itself.*"),
+    ("B024c", "C17", "and then help them come back. When you build",
+     "and then help them come back. And if the child\u2019s body can only take it in little doses, that\u2019s how you do it. When you build"),
 ]
 
 
@@ -55,8 +63,8 @@ def apply(md):
                 break
         else:
             assert ("# " + new + "\n") in md, old
-    for b, c, old, new in FIXES:
-        if new in md:
+    for b, c, old, new, *done in FIXES:
+        if new in md or (done and done[0] in md):
             continue
         assert md.count(old) == 1, (b, old[:60])
         md = md.replace(old, new)
