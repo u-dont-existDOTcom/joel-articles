@@ -13,6 +13,8 @@ Humanize "Hearthwork is the Path to Global Healing" and bring it in line with th
 
 ## Current checkpoint
 
+2026-12-17 (turn of 05:38 UTC): **the whole article is in temporary draft 229698273 for his free check with the Pangram extension**; its secret preview link (paid view) went to him in chat. The rendered text matches the payload exactly (`checks/whole-20261217/RECORD.md`; prediction hw-whole#575, Human 0.75). **Next:** record his result against #575; fix any window below High; then the post update (pictures checked against the text, Instagram embeds), which is his call. The draft is his to delete.
+
 2026-12-17 (turn of 05:22 UTC): **his page 12 answers are in (all seven approved), and every paragraph reads Human High alone.** The humanizing, the contradictions check and the word-for-sense read are done.
 - **Next (his call):** the whole-article Pangram check (about 9,000 words, about 90 web-app credits from his account; R-whole-article needs his say-so) and putting the text into his Substack post (an owner decision, AGENTS.md stop conditions). The keep-as-is list is still my reading (notes only).
 
