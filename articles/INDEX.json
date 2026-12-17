@@ -202495,7 +202495,7 @@
         },
         {
           "path": "articles/hearthwork/checks/LEDGER.jsonl",
-          "sha256": "cb4fb82853b0bee86a71868eeb9d1a7083a8abf618efaa0cb890cca8a25e08f5",
+          "sha256": "ab199568cf8cd3760936ffaa6948d2972f7638d80789c75bd29a69e04d2135cb",
           "role": "humanization_working_record"
         },
         {
@@ -202535,7 +202535,7 @@
         },
         {
           "path": "articles/hearthwork/HUMANIZED-SO-FAR.md",
-          "sha256": "be74ddce59a9a2626a8c456a77c003476c94362b0a022dd2f38ba05665d5d0b5",
+          "sha256": "297bf28a5e1b90a303803986d0dfbb3dea5b9529346709712cc85844b379638c",
           "role": "humanization_working_record"
         },
         {
@@ -202735,7 +202735,7 @@
         },
         {
           "path": "articles/hearthwork/HUMANIZED-SO-FAR.html",
-          "sha256": "d77d0513b9e6f0c8bfd441c98a5176d738c0152f61bc0a65f77051ac6cb5c87e",
+          "sha256": "86aa1ed575b5e316c28274800a206b017ac1ba3af45cc01fc8cc19957b581f3a",
           "role": "humanization_working_record"
         },
         {
@@ -206266,6 +206266,66 @@
         {
           "path": "articles/hearthwork/work/sense_fixes_20261217.py",
           "sha256": "23e23de8b12e84105808351940a2a35481335836713e4086d0e8d1ee9808183c",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/h114/RESULTS.json",
+          "sha256": "49ec2cc5398c00dd43e0a707b0549571df4ee7f63e26e1969bd430dc1d4efbad",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/h115/TEXTS-BATCH.json",
+          "sha256": "a87d1ad42afdab6f7ff9f738be1e4cbee76e25dd2f466127694745a9d59fe1e6",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/h115/texts/hw-B015-s1.txt",
+          "sha256": "e8bf519e2313696f310bb0998fca7909de04f3f1dd30df4bd06015311dcf1fdd",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/h115/texts/hw-B015c-s1.txt",
+          "sha256": "0248c27aec4e1184dad03497eb648517b3a324345b1ea13a2f26b3fc6de48683",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/h115/texts/hw-B016-s1.txt",
+          "sha256": "232f7d8d74790211b2e97c9224c33f39c4fcc09dc5153145803e01b8535d8285",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/h115/texts/hw-B022-s1.txt",
+          "sha256": "f7d6ad065ca6ccde9b0c696eb65e8f53d081c4b34e5c7f0fc94693ef6956b2a4",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/h115/texts/hw-B042-s1.txt",
+          "sha256": "93992979e104a857883c8c2e78cf3dc3d84192c9ec793fb54b650624f172ca2a",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/h115/texts/hw-B046-s1.txt",
+          "sha256": "6c1bd41eac883965b56bf3b5ee56db03f7ce3fe610e765a1e074e1b1af00c35e",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/h115/texts/hw-B058-s1.txt",
+          "sha256": "0b5bc3116c150f891ef6599863f05cf5a037c6bfeb8f4ae81b18788a2da66a9f",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/sense-20261217/HIS-SLIPS.json",
+          "sha256": "855017c879cfbcbd6e86b1e147ef9a150fee8fee30838f69de9bc9c9e308f803",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/sense-20261217/checks/R-h115.json",
+          "sha256": "9aa077be3fa37849f4b916be3e20668d793e9407f5c67b9e9530b61bf498a777",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/sense-20261217/checks/RES-h114.json",
+          "sha256": "49ec2cc5398c00dd43e0a707b0549571df4ee7f63e26e1969bd430dc1d4efbad",
           "role": "humanization_working_record"
         }
       ]

@@ -4,7 +4,7 @@
 # Hearthwork is the Path to Global Healing
 
 <!-- B002 -->
-Hearthwork can help individuals feel better inside a system that’s killing them. I care about the larger purpose: replacing that wretched system with a new world. Hearthwork is the heart and center of that approach. My article on [Escuelita communities to save the world](https://community.u-dont-exist.com/) gives the larger community vision. This one gives the practice at its center.
+Hearthwork can help individuals feel better inside a system that’s killing them. I care about the larger purpose: replacing that wretched system with a new world. Hearthwork is the heart and center of that effort. My article on [Escuelita communities to save the world](https://community.u-dont-exist.com/) gives the larger community vision. This one gives the practice at its center.
 
 ---
 
@@ -39,7 +39,7 @@ The basic premise is, peers take turns of equal length to privately listen to ea
 > PULLQUOTE: *It is the most powerful psychological tool I have ever encountered, and almost no one has heard of it.*
 
 <!-- B013 -->
-You don’t have to sign up for years of weekly sessions to get something out of this, though, since there are three steps toward it, depending on how much of it you want, and the first one doesn’t even need a partner.
+You don’t have to sign up for years of weekly sessions to get something out of this, though, since there are three steps toward it, depending on how much of it you want, and the first two don’t even need a partner.
 
 <!-- B014 -->
 ## Three steps to Hearthwork
@@ -60,7 +60,7 @@ When friends can respect reciprocity, they may be able to engage in basic inform
 Developing that inner parent takes practice, like any other relationship. Some of the practices I like most are journaling with each hand (the clumsier hand writes for your little one, and your usual hand answers as the grown-up), looking gently at your childhood photos, and making a simple vow to your little one, plus the body work in my [Somatic Therapies guide](http://somatic.u-dont-exist.com/). Reparenting is basically what Schema Therapy does, too, and that’s a validated treatment that [did well in a big 2022 trial](https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2789694), though I think my version has some nuances that improve on it (more on that [in the guide](https://ibogaqueen.substack.com/p/inner-child-self-love-tips-and-guided#§schema-therapy)).
 
 <!-- B017b -->
-Some of this you can do alone, but some of it is a lot easier with another person who can lend you some warmth, or a boundary, without trying to be your parent. Sometimes somebody else may have to do one part of the adult role with you or for you first. You get to feel what that is like and watch how they do it. Maybe you copy one small thing you’ve seen them do, or imagine them there when they’re not, and try one piece yourself while they’re still helping with the rest. That’s what I mean by *borrowed adulthood*. You may still need help with almost all of it for a while, but over time there are more and more of those little parts you can do yourself. The [pairs manual](https://innerself.love/blog/hearthwork-peer-counseling-pairs-manual/) has enough to get started.
+Some of this you can do alone, but some of it is a lot easier with another person who can lend you some warmth, or a boundary, without trying to be your parent. Sometimes somebody else may have to do one part of the adult role with you or for you first. You get to feel what that is like and watch how they do it. Maybe you copy one small thing you’ve seen them do, or imagine them there when they’re not, and try one piece yourself while they’re still helping with the rest. That’s what I call *borrowed adulthood*. You may still need help with almost all of it for a while, but over time there are more and more of those little parts you can do yourself. My [pairs manual](https://innerself.love/blog/hearthwork-peer-counseling-pairs-manual/) has enough to get you started.
 
 <!-- B018 -->
 *3. Full Hearthwork.* If you want more than that, you can find a partner and meet every week, taking turns, for months or years. When there are a few pairs in one place, they can meet as a small circle, with a coordinator or two. That’s basically where the manuals come in. It takes more commitment than the first two, but you get a steady practice out of it, and a community, alongside your own healing.
@@ -156,7 +156,7 @@ AI mental-health tools are already here, but I’ve tried the top ones, and they
 ## The old answer is still here
 
 <!-- B044 -->
-Humans already know how to do this: you sit down with someone, pay attention, and listen without interrupting, and then it’s your turn to be heard. The next week you meet again with the same people, and you keep at it long enough that they know who you were before whatever crisis you’re in now.
+Humans already know how to do this: you sit down with someone, pay attention, and listen without interrupting, and then it’s your turn to be heard. The next week you meet again with the same person, and you keep at it long enough that they know who you were before whatever crisis you’re in now.
 
 <!-- B045 -->
 This ancient knowledge of how to help each other still lives on, ritualized in groups that have almost nothing else in common besides enduring as groups. Twelve-step programs have their supportive meetings. Buddhist sanghas talk over their practice together. You’ll also see this practiced in Forum, which some free-love intentional communities in Germany and Portugal use for shadow work.
@@ -216,7 +216,7 @@ The good men’s groups exist for guys like him, since hiding everything for fif
 <!-- IMAGE https://substack-post-media.s3.amazonaws.com/public/images/7a7c23e2-273a-4464-a5d8-4eacd08c00c0_1122x1402.png -->
 
 <!-- B065 -->
-Westerners always want to know about access, training and credentials. In Africa and other traditional cultures, people ask me whether reparenting can do anything for someone who’s been bewitched or possessed, or who’s in trouble with their ancestors. They ask me about patriarchy and caste too. If what a Western therapist files under “social context” is running your whole life, can reparenting help with that?
+Westerners always want to know about access, training and credentials. In Africa and other places with traditional cultures, people ask me whether reparenting can do anything for someone who’s been bewitched or possessed, or who’s in trouble with their ancestors. They ask me about patriarchy and caste too. If what a Western therapist files under “social context” is running your whole life, can reparenting help with that?
 
 <!-- B066 -->
 My answer is yes, though it works differently for each. Hearthwork, unlike mainstream therapy, but like every traditional culture, acknowledges that *evil* (which stems from the ignorance of love) *exists as an active force in the world*. Evil can show up as malice and deliberate cruelty, or as systems built to dominate people, even if you don’t believe in other levels of reality. And while our own mind is still the area we have the most power over, it can’t be taken out of the context of its environment.
@@ -225,7 +225,7 @@ My answer is yes, though it works differently for each. Hearthwork, unlike mains
 ## Possession and entities
 
 <!-- B068 -->
-A few years ago I sat with a friend of mine (I'll call her H.) through what a Western therapist would probably describe as a severe dissociative or anxiety episode. To me it looked like a spiritual attack, an entity coming through someone in her circle who had a lot of malice toward both of us. She'd never been through anything like it. I wasn't new to spiritual attacks and it still scared the hell out of me for the first few seconds.
+A few years ago I sat with a friend of mine (I’ll call her H.) through what a Western therapist would probably describe as a severe dissociative or anxiety episode. To me it looked like a spiritual attack, an entity coming through someone in her circle who had a lot of malice toward both of us. She’d never been through anything like it. I wasn’t new to spiritual attacks and it still scared the hell out of me for the first few seconds.
 
 <!-- B069 -->
 Fighting back the way an exorcist would often makes these moments worse, because hostility feeds on the hostility that tries to vanquish it. I already knew that *love is the actual remedy*, and over several hours I slowly helped her get there. Love is the highest power, and entities either flee from it or are transformed by it, however overwhelming they seemed a moment before.
@@ -243,7 +243,7 @@ An exorcism, a sacred recitation or a ritual cleansing can actually work and the
 ## Shadow or entity?
 
 <!-- B074 -->
-Sometimes what’s coming at you from outside, or seems to be, is your own shadow, like your rage at somebody that you can’t admit to feeling, or some fear or destructive urge you’ve disowned. Then again some of what looks like your shadow is very obviously foreign to you, and often the two are all tangled up together.
+Sometimes what’s coming at you from outside, or seems to be, is your own shadow, like your rage at somebody that you can’t admit to feeling, or some fear or destructive urge you’ve disowned. Then again some of what looks like your shadow turns out to be foreign to you, and often the two are all tangled up together.
 
 <!-- B075 -->
 What I’d ask myself is, *what happens when I bring the inner adult and its love into relationship with this?* If it softens up and you can take it back in as part of yourself, I’d lean toward shadow. If it has an agenda that’s still foreign to you and it can’t stand the love, I’d lean toward entity. You get better at this with practice, and until then you’re liable to get it wrong both ways, so spend some time relating to whatever it is before you decide.
@@ -283,7 +283,7 @@ You may have heard “hurt people hurt people” from somebody who wanted you to
 Usually if you have a hard time extending that understanding to others you’ll have a hard time with yourself too. The four R’s for forgiving yourself are **responsibility, remorse, rectify, release.** Own what you did (only what was really yours) and how it affected others, and let yourself feel how much it went against your own values. Make whatever amends you still can and change what you can to keep from doing it again. Then you’re allowed to stop holding yourself hostage, and the responsibility stays.
 
 <!-- B086 -->
-So keep looking into how it happened. By the time you really see it, forgiving them doesn’t feel like a betrayal of your little one anymore and you’ve already done it.
+So keep looking into how they came to hurt you. By the time you really see it, forgiving them doesn’t feel like a betrayal of your little one anymore and you’ve already done it.
 
 <!-- B087 -->
 ## On the inner adult itself
@@ -298,7 +298,7 @@ You can learn from elders, teachers, whole lineages, good peer counseling and ev
 So if you can’t calm yourself down, borrow that much adulthood from somebody who can. You’re borrowing one ability at a time, and being able to help you calm down hardly qualifies anybody to tell you what your experience means. When they hand the job back to you the question is, “What did you receive, and what can you carry yourself now?”
 
 <!-- B091 -->
-The Buddha used the term *kalyāṇa-mittatā*, or admirable friendship, for something close to “the whole of the holy life.” He didn’t mean that quite literally, but close.
+The Buddha used the term *kalyāṇa-mittatā*, or admirable friendship, for “the whole of the holy life.” He didn’t mean that quite literally, but close.
 
 <!-- B092 -->
 When your little one’s hurting, it’s the **Nurturer** in you they turn to for warmth. And you can tell them you love them all day long but they won’t believe much of it till you do something about what’s hurting them. Setting a boundary, for example, is the **Protector**’s job. That’s as far as I got in my first version before my friend [Key](https://keygoddess11.substack.com/) pointed out what I’d missed. (Her Substack is a rare chance to see a wounded healer doing her own ongoing inner child therapy in public.)
@@ -405,13 +405,13 @@ We’ll never get the village back from any government or market, so it’s up t
 # The Hearthwork manuals
 
 <!-- B125 -->
-- *The *[*longer manual for groups*](https://innerself.love/blog/hearthwork-peer-counseling-manual-for-groups/)*.*
+- *The* [*longer manual for groups*](https://innerself.love/blog/hearthwork-peer-counseling-manual-for-groups/).
 
 <!-- B126 -->
-- *The*[* shorter manual for pairs without a group.*](https://innerself.love/blog/hearthwork-peer-counseling-pairs-manual/)*<br>*
+- *The* [*shorter manual for pairs without a group*](https://innerself.love/blog/hearthwork-peer-counseling-pairs-manual/).
 
 <!-- B127 -->
-They’re both free and I wrote them expecting you’d change things around<br>to suit your own situation.<br><br>If you start something, I’d love to hear how it goes 😊
+They’re both free and I wrote them expecting you’d change things around to suit your own situation.<br><br>If you start something, I’d love to hear how it goes 😊
 
 <!-- B128 -->
 Suggestions are welcome.
