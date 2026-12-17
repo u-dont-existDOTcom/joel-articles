@@ -1,0 +1,18 @@
+{
+ "source": "articles/hearthwork/HUMANIZED-SO-FAR.md",
+ "source_sha256": "1945feaca5a552380623c5278c4451b058dad586b12041b84fd5c5b21c280211",
+ "parts": [
+  {
+   "part": "A",
+   "title": "Hearthwork whole article (temp, delete after)",
+   "payload": "PAYLOAD-A.html",
+   "text": "TEXT-A.txt",
+   "chars": 45433,
+   "words": 8100,
+   "blocks": 133,
+   "headings": 21,
+   "payload_sha256": "da2457729cc2ce0e0cd0ad64c17641c76400064461ff4af7040ec222e0c85723",
+   "words_sha256": "352faf26f5d3bfbb02ed6981806ee8d85f3e33e31fcec14a6527a2ba98c1feaa"
+  }
+ ]
+}
