@@ -1,0 +1,18 @@
+{
+ "batch": "m3",
+ "tries": [
+  {
+   "key": "hwm-G3S03-r2",
+   "lineage": "hwm-G3S03",
+   "scope": "section",
+   "text": "Sometimes your little one won’t have a thing to say to you till the guard’s had a chance to be heard. You may be able to picture your little one down to the last detail, say all the right things and cry your heart out and still be putting on a pretty good performance if nobody in there feels any safer with you.\n“Don’t cry, don’t need so much, don’t get angry, don’t embarrass us, and don’t get too independent either.” Sound like anybody you know? One of your guards may be the parent you inherited, since you learned how to treat yourself from how you got treated growing up. I save the name inner adult for the Nurturer, Protector and Guide you deliberately develop.\nYou don’t measure up to that prison warden’s impossible ideal and if you manage to look that good to the rest of us, well then you’re a fake! What did that voice learn to keep from happening to you? Let your Nurturer listen to what scares them and your Protector show them what you can do about it now by setting a boundary, learning how to do something or just keeping your word.\nYou could tell a baby how well they were doing all day long and they’d still need to be picked up. At nine, having somebody notice how good you’re getting at something may be just what you’ve been waiting for. Here are four ages you might try picturing yourself at.\nIf you’re still stuck after you’ve used the locator from Session 5 to figure out who’s doing the talking, try asking “How old does this part feel?” It might surprise you to find out you’re about seven when you fall apart over money, only three when you go silent in a fight and twelve when you’re keeping everybody in the room comfortable. I doubt you’d nurture, protect or guide the seven-year-old, the three-year-old and the twelve-year-old in you quite the same way.\nOne person’s been waiting all their life to hear “I’m here and I love you and you’re not alone” and the next one wishes you’d go away. You can hurt somebody all over again giving them what would have done you a world of good. The research on anxiety and avoidance in couples is about romantic partners. Here’s how I’d apply some of it to reparenting.",
+   "call": "Human",
+   "chance": 0.6,
+   "fix": "Astra's G3 S03 with my G231 change and G233 r2",
+   "diag": "r1 read Medium 14 on G233's twelve sentence",
+   "reader": "Read in its section, r1's G233 left 'Remember the locator from Session 5?' and the twelve sentence standing alone; r2 joins both to their neighbours and names the three jobs and the three ages",
+   "humanized": "GPT 6.3 Astra, Hearthwork group manual batch G3 (https://chatgpt.com/g/g-p-6a5d356ea2bc8191b535f9d0a0b13574-article-skill-latest/c/6b2499bb-7664-83e9-8bd2-f02d157c925b), Claude's reader fix",
+   "decides": "whether S03 reads Human High in every window with G233 r2"
+  }
+ ]
+}
