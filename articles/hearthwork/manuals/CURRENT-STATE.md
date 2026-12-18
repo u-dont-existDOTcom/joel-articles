@@ -5,7 +5,7 @@ Joel, 2026-12-18 02:11 UTC: "now we need to take our fixes on this and use them 
 - Sources: the group manual (about 30,000 words) and the pairs manual (about 14,000), as innerself.love has them, last updated 2026-07-22, copied from `u-dont-existDOTcom/innerself` (`content/ghost/source/`): GROUPS-ORIGINAL-20260722.md, PAIRS-ORIGINAL-20260722.md.
 - Who humanizes: GPT 6.3 Astra (Très élevé) in his Article Skill Latest project; Claude reviews, checks and integrates (lesson hearthwork-2026-12-16a). Astra commits each batch to a branch `astra/hearthwork-manuals-gN` through its GitHub connector; Claude merges it into the lane.
 - Order: the group manual part by part, then the pairs manual from the group manual's finished paragraphs.
-- Working text: **GROUPS-HUMANIZED.md**, the July manual with each finished batch in place (built by `work/integrate_groups.py`, which holds every reader fix of mine; block ids G001… kept as comments). G1 to G4 are in (lines 117–1202 of July).
+- Working text: **GROUPS-HUMANIZED.md**, the July manual with each finished batch in place (built by `work/integrate_groups.py`, which holds every reader fix of mine; block ids G001… kept as comments). G1 to G5 are in (lines 117–1540 of July).
 - Publishing on innerself.love is his call; the site's repository is `u-dont-existDOTcom/innerself`.
 - ChatGPT's prompt to let Astra's cloud browser upload to pangram.com: Joel, 04:05 UTC, "yes always always allow", so it gets "Toujours autoriser".
 
@@ -50,11 +50,19 @@ Joel, 2026-12-18 02:11 UTC: "now we need to take our fixes on this and use them 
 - One fix of mine: G402 "a shared AI your part of the session" → "an AI anybody else's part of the session" (r1, a bigger rewrite, read AI Detected; r2 High: https://www.pangram.com/history/36476f4c-93bc-44d1-bf87-c02bd322d9c0). I tried dropping "one of ten examples" in G331 before finding the report says it presents ten cases; G331 stays as Astra wrote it (checks/m4/NOTE.md).
 - **Marking page (waiting on him):** https://claude.ai/artifact/PpH8DuRaE2ojFRduA3P62A, cards in [review/REVIEW-G4.md](review/REVIEW-G4.md): M8 the Restorative Circles figures corrected to what Nesta counted (93% of 400 circles ended in agreement; Campinas 71 → 1) and Mikhail Lyubansky's name; M9 July's theory that blocked movement causes trauma and its history of oppressive institutions left out. Advice on both: keep.
 
-## Batch G5: the rest of Part 3 and Part 4 (lines 1203–1540, from G406) — with Astra
+## Batch G5: the rest of Part 3 and Part 4 (lines 1203–1540, G406–G533) — done, cards waiting on him
 
-- Brief: ASTRA-BRIEF-G5.md. Astra commits to `astra/hearthwork-manuals-g5`.
-- **Next:** verify, review, cards, integrate, as for G4. Read his answers on the four marking pages first (none at 07:30 UTC).
+- Astra, same chat, reply of 08:26 UTC (astra/astra-reply-20261218-0826.md, sha 54661ecf…): astra/Hearthwork-G5.md (sha f9f57834…) and astra/Hearthwork-G5-Review.md (sha 39c1c03d…), from branch `astra/hearthwork-manuals-g5` (commit f107258b), merged into the lane.
+- Verified (checks-g5/VERIFIED.md): 118 of 118 final results match, every window Human High. Immediate Safety Protocol read step by step against July 1300–1334: complete and in order. Forum (GEO exchange) and Circle Way sources checked.
+- One fix of mine: G483 says Forum happens around an open space before "the middle" (Human High alone and in section, checks/m5).
+- Publishing note from Astra: in a Pandoc render the em dashes in the Session 6 and Forum headings give double-hyphen IDs; check the links from G425 and G311 and the § at G481 in the publication preview.
+- **Marking page (waiting on him):** https://claude.ai/artifact/B1ZWjbwZLfz1nLSFvR4ue5, cards in [review/REVIEW-G5.md](review/REVIEW-G5.md): M10 Forum in the US, the Circle Way and Kufunda as their own people tell it (advice: keep); M11 a question only he can answer: who looks into a serious complaint about another participant (July routes it to Appendix I, which only covers coordinators).
 
-## After G5
+## Batch G6: Part 5, the appendices (lines 1541–2125, from G534) — with Astra
 
-Part 5, the appendices (lines 1541–2125, about 5,400 words), as G6, then the pairs manual from the group manual's finished paragraphs; a whole-manual check at the end (free extension via a temp draft, or as he decides).
+- Brief: ASTRA-BRIEF-G6.md (Appendix I keeps a marked placeholder for M11's answer). Astra commits to `astra/hearthwork-manuals-g6`.
+- **Next:** verify, review, cards, integrate, as for G5. Read his answers on the five marking pages first (none at 08:24 UTC).
+
+## After G6
+
+Apply his answers on M1–M11, then the pairs manual from the group manual's finished paragraphs; a whole-manual check at the end (free extension via a temp draft, or as he decides).

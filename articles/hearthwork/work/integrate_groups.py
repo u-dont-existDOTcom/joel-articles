@@ -4,6 +4,7 @@ Astra humanized it, plus my reader fixes, each checked alone and in its section 
   G2 (lines 358-660): astra/Hearthwork-G2.md, sha 416cb3ee...; fix checked in checks/m2 (G130)
   G3 (lines 661-940): astra/Hearthwork-G3.md, sha 92d58e55...; fixes checked in checks/m3 (G231, G233 r2, G279, G303)
   G4 (lines 941-1202): astra/Hearthwork-G4.md, sha 0dd2c98e...; fix checked in checks/m4 (G402 r2)
+  G5 (lines 1203-1540): astra/Hearthwork-G5.md, sha f9f57834...; fix checked in checks/m5 (G483)
 Run from anywhere."""
 import hashlib, os
 D = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "manuals")
@@ -39,9 +40,12 @@ g3 = fix(load("Hearthwork-G3.md", "92d58e55"), [
 g4 = fix(load("Hearthwork-G4.md", "0dd2c98e"), [
     ("I can’t give a shared AI your part of the session and even with my own I leave out",
      "I can’t give an AI anybody else’s part of the session and even with my own I leave out")])
+g5 = fix(load("Hearthwork-G5.md", "f9f57834"), [
+    ("In [Forum](https://www.tamera.org/forum/) the people in the circle leave you all that room in the middle for a reason. When it’s your turn as *protagonist*, the facilitator may notice",
+     "In [Forum](https://www.tamera.org/forum/) everybody sits around an open space and when it’s your turn as *protagonist* you go out into the middle. The facilitator may notice")])
 assert orig[116] == "# Hearthwork for Groups and Communities" and orig[355] == "---"
 assert orig[357].startswith("## Part 1") and orig[660].startswith("### Session 6") and orig[940].startswith("### Session 9")
-assert orig[1202].startswith("### Working with Difficult Patterns")
-out = "\n".join(orig[:116]) + "\n" + g1 + "\n\n" + g2 + "\n\n" + g3 + "\n\n" + g4 + "\n\n" + "\n".join(orig[1202:])
+assert orig[1202].startswith("### Working with Difficult Patterns") and orig[1540].startswith("## Part 5")
+out = "\n".join(orig[:116]) + "\n" + g1 + "\n\n" + g2 + "\n\n" + g3 + "\n\n" + g4 + "\n\n" + g5 + "\n\n" + "\n".join(orig[1540:])
 open(os.path.join(D, "GROUPS-HUMANIZED.md"), "w", encoding="utf-8").write(out)
 print(hashlib.sha256(out.encode()).hexdigest(), len(out.split()))

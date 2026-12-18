@@ -202461,7 +202461,7 @@
         },
         "current_state": {
           "path": "articles/hearthwork/CURRENT-STATE.md",
-          "sha256": "6d142ab7aec0d8e85562c62f039ea3a36dfb2f6759b07c0fd4d6490fcfcf82a8"
+          "sha256": "ea173881243c73fcec8e7d5b846c91904c8907a09b081e9de702bfa19604318d"
         }
       },
       "review": {
@@ -202495,7 +202495,7 @@
         },
         {
           "path": "articles/hearthwork/checks/LEDGER.jsonl",
-          "sha256": "0189d547e7944ff696bf999980be4aafe7b5636c95fba3b86f771fada2ccf012",
+          "sha256": "b961f26f4cf030b77a234031a102534aa497972ddf55f77735b28037186ab5ae",
           "role": "humanization_working_record"
         },
         {
@@ -206590,7 +206590,7 @@
         },
         {
           "path": "articles/hearthwork/manuals/CURRENT-STATE.md",
-          "sha256": "f835c00df6cd2e4dcb56ea9ad98c882a483e3b859873acff3fe1bb4b7158618b",
+          "sha256": "2c71dea274b1d728546ca5a57ebbb0546e9af5b72ab61e225f0941bde4bbad55",
           "role": "humanization_working_record"
         },
         {
@@ -206715,7 +206715,7 @@
         },
         {
           "path": "articles/hearthwork/manuals/GROUPS-HUMANIZED.md",
-          "sha256": "73a37609d1b2879e08512dfdaf75538915e82bfb9223a0ae5dcb258786a2647e",
+          "sha256": "a749fc2c60049d4ac5921085322a1502ec375c432b8f133d9ab827e48ff2a69d",
           "role": "humanization_working_record"
         },
         {
@@ -206855,7 +206855,7 @@
         },
         {
           "path": "articles/hearthwork/work/integrate_groups.py",
-          "sha256": "4a714fa849bb1ea98bdd2343ad1764874c9187ef850575739b12a544bd93c3c5",
+          "sha256": "3c36775fad59fa8f40daa4b2c1f90d548217a267db023ab3650474b8cdd0f254",
           "role": "humanization_working_record"
         },
         {
@@ -207121,6 +207121,96 @@
         {
           "path": "articles/hearthwork/work/build_review_manuals_g4.py",
           "sha256": "6871b4a17cec1e824147783c344324fd3c20973e0acf14cc23768443f161ec99",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/m5/R-m5.json",
+          "sha256": "6c246c22207e017cbdb2d28e76de2648b8782ba02635c16c42f578a016d9a55b",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/m5/RES-m5.json",
+          "sha256": "a1dbcc975e617a514d80c93eff1828b41344a1adb592a19d9130acebfe9ac681",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/m5/RESULTS.json",
+          "sha256": "bcad84a21eb2ac168c07f98a3852ab40a6040d3f884433464618ee50cbc2e9db",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/m5/TEXTS-BATCH.json",
+          "sha256": "b14a94eaf446c5d2ec7886c79e24d47211ac70204de2561731fc87812705a4a2",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/m5/texts/hwm-G483-r1.txt",
+          "sha256": "43e45a773ff8cc41c424756a4ddf3e80e205ea0ca58424aef048a70939e0da6d",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/m5/texts/hwm-G5S09-r1.txt",
+          "sha256": "ddac1fa5fd0aa194410c6cfc8771299bcf75df0fbbe63e6966f46e582bcbe87d",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/manuals/ASTRA-BRIEF-G6.md",
+          "sha256": "778d32e85d4fbbdd067d997e17ad6b59036c1fe3d457d750574d6e9a04a29958",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/manuals/astra/Hearthwork-G5-Review.md",
+          "sha256": "39c1c03d79560dc85387e640d38db06a2676c79d52422cc484cf8861c0c126e5",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/manuals/astra/Hearthwork-G5.md",
+          "sha256": "f9f57834ab7afeb0856b891312a3e95fae796cd262e46ed7621b818dfb255212",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/manuals/astra/astra-reply-20261218-0826.md",
+          "sha256": "54661ecfc2ce5189f703ca33c167237e9b908da1d045299386ac5093627581c7",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/manuals/checks-g5/EXPECT-G5.json",
+          "sha256": "f240a6d99c5e96b3d9c37375104c3f4421f0f1f7dd8a9def7623974a1a31b48f",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/manuals/checks-g5/VERIFIED.md",
+          "sha256": "3ae46043f74dace06c7f0e41f924fadb7c140d669a92b735dbe6cdbbec18bbba",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/manuals/checks-g5/expect_g5.py",
+          "sha256": "2c0ce6333fd247d27041a5f7ec9f77adb7312509f4f8e76e7273a0a8e4b32f81",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/manuals/review/PAGE-G5.md",
+          "sha256": "ea767e7a36fcc0f0e54e652ec78daa720dfb76abde2067e7a4872eedd2d4b67b",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/manuals/review/REVIEW-G5.html",
+          "sha256": "15fe19ce3a45a8903bcf3697ca51f82ec59df4ce7106282c2808dbc1481acfe7",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/manuals/review/REVIEW-G5.json",
+          "sha256": "39cb5667ccd1ac1504c1435e80477eb2a6119217d4d61426464377a556e71a9a",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/manuals/review/REVIEW-G5.md",
+          "sha256": "9375223ce33735f2a81d4fb97534b6b667533f70d7463f99afcb574ca1a471f2",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/work/build_review_manuals_g5.py",
+          "sha256": "2c9e20417f1f91e1cc57d4c69a019c2242b4d15eef8d4a6f6be51277d933fe3b",
           "role": "humanization_working_record"
         }
       ]
