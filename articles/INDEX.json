@@ -202495,7 +202495,7 @@
         },
         {
           "path": "articles/hearthwork/checks/LEDGER.jsonl",
-          "sha256": "43360514781d2a7869f15db27e3c437e87493a7c935ce4db0b8675fb816cb894",
+          "sha256": "368a7eed2d82eba9c462a6d5a6354cf07a5ac4934ca12929060c6c1677cf1950",
           "role": "humanization_working_record"
         },
         {
@@ -206556,6 +206556,16 @@
         {
           "path": "articles/hearthwork/checks/whole-20261217/DRAFT-TEXT-20261218.txt",
           "sha256": "ffdac2921382d7a27d13d9d5ce1d0d2aca74ef3492ddd9ed096d5761fd11cfb2",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-20261217/ASTRA-BRIEF-2.md",
+          "sha256": "6f29dc0ac495acf211adbe998533d0be2515319ee6990963a33cd66bfed6a8f0",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-20261217/RESULT-feed-2.json",
+          "sha256": "e10d683222d816eb68cc53cb76a9a887f22fdfb298840da99ce807345221b8d8",
           "role": "humanization_working_record"
         }
       ]
