@@ -13,6 +13,8 @@ Humanize "Hearthwork is the Path to Global Healing" and bring it in line with th
 
 ## Current checkpoint
 
+2026-12-18 (turn of 04:39 UTC): **manuals batch G1 done; its marking page is waiting on him.** Astra's opening and Preface of the group manual are verified (101 of 101 Pangram results match their text, every window High), read against the July manual and this article, and integrated with two fixes of mine, each Human High alone and in its section (checks/m1) into `manuals/GROUPS-HUMANIZED.md`. Marking page: https://claude.ai/artifact/RSvgqNVWgg1f359TKnWYcA, cards M1–M3 in `manuals/review/REVIEW-G1.md`. Batch G2 is with Astra. Details: `manuals/CURRENT-STATE.md`.
+
 2026-12-18 (turn of 02:11 UTC): **done and live.** His third whole-article check read Human Written, 100% human, every window High (https://www.pangram.com/feed/4c8fe79f-38aa-436e-854d-ec5e9d26cc46), and on his "you can post" the post was updated at 03:06 UTC, no email, its two summary pictures first fixed to match the text (`checks/post-20261218/PICTURES.md`, `LIVE-CHECK-20261218.json`). The temporary drafts are his to delete. **Next:** the Hearthwork manuals, in `manuals/` (`manuals/CURRENT-STATE.md`).
 
 2026-12-17 (turn of 05:38 UTC): **the whole article is in temporary draft 229698273 for his free check with the Pangram extension**; its secret preview link (paid view) went to him in chat. The rendered text matches the payload exactly (`checks/whole-20261217/RECORD.md`; prediction hw-whole#575, Human 0.75). **Next:** record his result against #575; fix any window below High; then the post update (pictures checked against the text, Instagram embeds), which is his call. The draft is his to delete.

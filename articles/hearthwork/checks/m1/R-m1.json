@@ -1,0 +1,53 @@
+{
+ "batch": "m1",
+ "tries": [
+  {
+   "key": "hwm-G056-r1",
+   "lineage": "hwm-G056",
+   "text": "RC’s been doing this for decades, and it goes well beyond gender. They have groups for Black liberation and Jewish liberation, for working-class people, young people and all kinds of other constituencies. Some things you might only feel free to talk about with people who’ve had to shut up about them too. That can have a lot to do with race, class or sexual orientation. Where it doesn’t, being divided up that way can feel pretty forced. There’s no particular combination you have to have for Hearthwork.",
+   "call": "Human",
+   "chance": 0.7,
+   "fix": "Astra's G056 (Human High alone) with its last sentence closer to the July manual's 'can sometimes feel forced or imposed'",
+   "diag": "Astra's G056 read High alone and in S07; this checks my one change",
+   "reader": "Claude's read of Astra's G056: 'somebody insisting on dividing you up that way can be pretty obnoxious' puts a sharper judgment in his mouth than the July manual's 'can sometimes feel forced or imposed'; 'can feel pretty forced' keeps his tone and the manual's meaning",
+   "humanized": "GPT 6.3 Astra, Hearthwork group manual batch G1 (https://chatgpt.com/g/g-p-6a5d356ea2bc8191b535f9d0a0b13574-article-skill-latest/c/6b2499bb-7664-83e9-8bd2-f02d157c925b), Claude's reader fix"
+  },
+  {
+   "key": "hwm-S07-r1",
+   "lineage": "hwm-S07",
+   "scope": "section",
+   "text": "A lot of boys learn pretty young what it’ll cost them to let on that they’re afraid, that they’re tenderhearted or God forbid that they need somebody. By the time they’re grown men some of them don’t have a friend in the world. The loneliness, the violence and the number of men who kill themselves are some indication of what that costs us all. Men’s groups have been trying to do something about it for a long time, with very mixed results.\nGirls get a different education in most places. How much room do you get to take up if you aren’t doing anything for anybody else, and who wants to know how ambitious you are or how much you want sex? A woman who expects to be punished or laughed at for getting angry with a man may be furious in a women’s circle and lose touch with every bit of it as soon as the men come in, even if they all believe in equality.\nWhat gets frowned on varies from one culture to another. If you’re putting pairs or smaller circles together, ask each person who they’d feel free to cry or get angry with. Nobody has to sign on to a theory about there being only two genders to want a women’s group. If you don’t fit either category you may feel safest in the mixed group, in a queer, trans or gender-fluid group, or doing your own work with one person you trust whatever their gender.\nRC’s been doing this for decades, and it goes well beyond gender. They have groups for Black liberation and Jewish liberation, for working-class people, young people and all kinds of other constituencies. Some things you might only feel free to talk about with people who’ve had to shut up about them too. That can have a lot to do with race, class or sexual orientation. Where it doesn’t, being divided up that way can feel pretty forced. There’s no particular combination you have to have for Hearthwork.\nWhen somebody tells you an evil spirit’s after them, do you immediately start wondering what’s wrong with them? What if they tell you it’s their own family that’s after them, and everybody you’d think of going to for help is on the family’s side? A Western therapist might put the first down to delusion and the second under “social context” and get on with treating the individual. There’s a lot you’re going to miss that way.",
+   "call": "Human",
+   "chance": 0.65,
+   "fix": "Astra's S07 (G053 to G058) with my G056 change",
+   "diag": "S07 read High in one window; the change is in its fourth paragraph",
+   "reader": "as for hwm-G056-r1",
+   "humanized": "GPT 6.3 Astra, Hearthwork group manual batch G1 (https://chatgpt.com/g/g-p-6a5d356ea2bc8191b535f9d0a0b13574-article-skill-latest/c/6b2499bb-7664-83e9-8bd2-f02d157c925b), Claude's reader fix",
+   "decides": "whether S07 still reads Human High with my G056 change"
+  },
+  {
+   "key": "hwm-G097-r1",
+   "lineage": "hwm-G097",
+   "text": "In [one study of older people](https://repository.essex.ac.uk/36626/) you could predict something about how well their nervous and hormonal systems were working together from how much they got touched by their sweethearts. You couldn’t do that with touch from friends or relatives. Even [a shoulder rub from their partners](https://www.psychologie.uni-freiburg.de/abteilungen/psychobio/team/publikationen/Ditzen-PNEC-07.pdf) helped the women in one study with the way their bodies regulated stress through the HPA axis, which is what gets you producing cortisol. I wonder how much of the [extra risk of dying that goes along with being unmarried](https://link.springer.com/article/10.1186/s41256-020-00133-8), especially for men, has to do with missing that touch, though the marriage figures can’t tell us.",
+   "call": "Human",
+   "chance": 0.6,
+   "fix": "Astra's G097 (Human High alone) saying the shoulder-rub study was of women",
+   "diag": "Astra's G097 read High alone and in S13; Ditzen et al. 2007 studied 67 women, which the sentence didn't say",
+   "reader": "Claude's read of Astra's G097: 'Even a shoulder rub from your partner can help with the way your body regulates stress' generalizes a study of women to every reader; 'helped the women in one study' keeps the finding and says who it was found in",
+   "humanized": "GPT 6.3 Astra, Hearthwork group manual batch G1 (https://chatgpt.com/g/g-p-6a5d356ea2bc8191b535f9d0a0b13574-article-skill-latest/c/6b2499bb-7664-83e9-8bd2-f02d157c925b), Claude's reader fix"
+  },
+  {
+   "key": "hwm-S13-r1",
+   "lineage": "hwm-S13",
+   "scope": "section",
+   "text": "If it’s happening right now and the person’s in such bad shape they can’t draw on any of that themselves, stay with them. Keep as steady as you can, give them all the love you can muster between you and get them whatever help their tradition has available right away. Panicking or joining in the fight can make things a lot worse. You’re at the limit of what peers can do here and you may well need an experienced healer, contemplative teacher or somebody else who specializes in this kind of crisis.\nDo we all have to believe in demons to go get somebody’s pastor for them when they ask us to? For a Christian that might be just the person they’d like to pray with. If you’re a Buddhist you might see something karmic in what’s happening to you and want to meditate or make merit. For all I know you’ve got some unfinished business with your ancestors and your animist tradition has a ritual for just that, or you’re about as secular as they come and you want a trauma therapist to help you with severe dissociation.\nThe person coming to you for help gets to make sense of what happened in their own way, even if everybody else in the group agrees on some other explanation. Take what happened to them seriously, help them bring their own inner adult’s judgment to it and give them as much love as you can. Whatever outside help they choose, they can go right on reparenting their little one.\nYou could have the best peer counselor in the world, meet every week for years and still go home to an empty bed every night wishing somebody would put their arms around you. I think it’s worth being very clear about that, especially if you’re hoping that once you’ve learned how to love your little one you won’t miss being touched anymore.\nWhen I say we need to be touched I mean it quite literally. There’s quite a bit of research on how much touch can help with anxiety and depression, and you can even see a difference in the hormones involved in how we deal with stress. In one study people who got more affectionate touch had less cortisol in their saliva, and when they got more affection than they usually did their oxytocin levels went up.\nIn one study of older people you could predict something about how well their nervous and hormonal systems were working together from how much they got touched by their sweethearts. You couldn’t do that with touch from friends or relatives. Even a shoulder rub from their partners helped the women in one study with the way their bodies regulated stress through the HPA axis, which is what gets you producing cortisol. I wonder how much of the extra risk of dying that goes along with being unmarried, especially for men, has to do with missing that touch, though the marriage figures can’t tell us.",
+   "call": "Human",
+   "chance": 0.6,
+   "fix": "Astra's S13 (G090 to G097) with my G097 change",
+   "diag": "S13 read High after Astra's second try; the change is in its last paragraph",
+   "reader": "as for hwm-G097-r1",
+   "humanized": "GPT 6.3 Astra, Hearthwork group manual batch G1 (https://chatgpt.com/g/g-p-6a5d356ea2bc8191b535f9d0a0b13574-article-skill-latest/c/6b2499bb-7664-83e9-8bd2-f02d157c925b), Claude's reader fix",
+   "decides": "whether S13 still reads Human High with my G097 change"
+  }
+ ]
+}
