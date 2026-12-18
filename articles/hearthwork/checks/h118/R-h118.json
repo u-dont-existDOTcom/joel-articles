@@ -1,0 +1,29 @@
+{
+ "batch": "h118",
+ "tries": [
+  {
+   "key": "hw-B006-w2",
+   "lineage": "hw-B006",
+   "text": "I call this *clienting*, and the person doing it usually has no idea they’ve turned you into their counselor. So what’s the harm if I’m the one who needs to talk? Well, if I’m your friend I’ll get around to asking how you’re doing too, and if you’re my therapist you’ve had some training, I’m paying you, and we both know what we’re there for and when the hour’s up. When I’m clienting you, you get nothing back and God knows when I’ll stop. It can slowly sour a friendship and often doesn’t even help me much, since there’s no agreed time for it, or anybody whose job it really is.",
+   "call": "Human",
+   "chance": 0.7,
+   "fix": "Astra's question kept as one sentence, with 'if I need to talk' as 'if I’m the one who needs to talk'",
+   "diag": "w1 read High alone (https://www.pangram.com/history/310a5c4f-739b-43f2-bf98-1a1afe35c567) but its six-word 'What’s the harm in that?' read Medium in the section (https://www.pangram.com/history/970c4e7e-2d1e-4334-82a0-0d7aa3f91836): a very short sentence reads low, so the role goes inside Astra's one question",
+   "reader": "as for w1: the switch from Joel the author to Joel taking the clienter's part is said where it happens",
+   "humanized": "GPT 6.3 Astra, whole-article fix pass (https://chatgpt.com/g/g-p-6a5d356ea2bc8191b535f9d0a0b13574-article-skill-latest/c/6b21d8be-dc8c-83ea-87b6-e7fd9feb8cde), Claude's reader fix"
+  },
+  {
+   "key": "hw-S1-w2",
+   "lineage": "hw-S1-B004-B006",
+   "scope": "section",
+   "text": "“Excuse me, I’d like to go back and finish my dinner.” How do you say that to a friend of a friend who’s followed you out into the hallway and is in the middle of telling you about their breakup? You’re tired and you’ve been out there for twenty minutes already, but what kind of person walks away from somebody that upset? If you’re one of those people everybody opens up to, I wonder how many times you’ve been somebody’s therapist without ever agreeing to it.\nMy guess is that when people are falling apart they can tell you’re not going to fall apart along with them, and that’s why they keep picking you. Maybe you’re that calm from years of meditating, or maybe somebody had to stay calm in your chaotic family and you were it. I doubt I have to explain this to women, especially eldest daughters, or to priests, who apparently can’t even buy groceries anymore without hearing somebody’s problems, or to therapists who’ve learned to dread being asked at parties, “So what do you do?”\nI call this clienting, and the person doing it usually has no idea they’ve turned you into their counselor. So what’s the harm if I’m the one who needs to talk? Well, if I’m your friend I’ll get around to asking how you’re doing too, and if you’re my therapist you’ve had some training, I’m paying you, and we both know what we’re there for and when the hour’s up. When I’m clienting you, you get nothing back and God knows when I’ll stop. It can slowly sour a friendship and often doesn’t even help me much, since there’s no agreed time for it, or anybody whose job it really is.",
+   "call": "Human",
+   "chance": 0.65,
+   "fix": "Astra's B004 to B006 with B006 as hw-B006-w2",
+   "diag": "w1's section read High but for the short question; this keeps Astra's one-question shape that passed in the section",
+   "reader": "Claude's read of w1's section: 'What’s the harm in that?' is a six-word sentence standing on its own after 'So say I’m the one who needs to talk.', and a sentence that short reads low; nothing else in the three paragraphs changed, and the rest read High",
+   "humanized": "GPT 6.3 Astra, whole-article fix pass (https://chatgpt.com/g/g-p-6a5d356ea2bc8191b535f9d0a0b13574-article-skill-latest/c/6b21d8be-dc8c-83ea-87b6-e7fd9feb8cde), Claude's reader fix",
+   "decides": "whether B004 to B006 reads Human High in every window with my B006 change"
+  }
+ ]
+}

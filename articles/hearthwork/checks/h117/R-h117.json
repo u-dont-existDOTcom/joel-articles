@@ -1,0 +1,29 @@
+{
+ "batch": "h117",
+ "tries": [
+  {
+   "key": "hw-B006-w1",
+   "lineage": "hw-B006",
+   "text": "I call this *clienting*, and the person doing it usually has no idea they’ve turned you into their counselor. So say I’m the one who needs to talk. What’s the harm in that? Well, if I’m your friend I’ll get around to asking how you’re doing too, and if you’re my therapist you’ve had some training, I’m paying you, and we both know what we’re there for and when the hour’s up. When I’m clienting you, you get nothing back and God knows when I’ll stop. It can slowly sour a friendship and often doesn’t even help me much, since there’s no agreed time for it, or anybody whose job it really is.",
+   "call": "Human",
+   "chance": 0.65,
+   "fix": "Astra's B006 (Human High 122 alone, https://www.pangram.com/history/2df4cddb-afb9-4b76-8b20-d49d90d8baa3) with 'So what’s the harm if I need to talk?' as 'So say I’m the one who needs to talk. What’s the harm in that?'",
+   "diag": "Astra's B006 read High alone and in B004 to B006; this checks my one change",
+   "reader": "Claude's read of Astra's B006: right after 'I call this clienting', 'if I need to talk' reads as Joel himself needing to talk; the role he takes on is only clear a sentence later. 'Say I'm the one' makes the switch visible where it happens (R-one-person)",
+   "humanized": "GPT 6.3 Astra, whole-article fix pass (https://chatgpt.com/g/g-p-6a5d356ea2bc8191b535f9d0a0b13574-article-skill-latest/c/6b21d8be-dc8c-83ea-87b6-e7fd9feb8cde), Claude's reader fix"
+  },
+  {
+   "key": "hw-S1-w1",
+   "lineage": "hw-S1-B004-B006",
+   "scope": "section",
+   "text": "“Excuse me, I’d like to go back and finish my dinner.” How do you say that to a friend of a friend who’s followed you out into the hallway and is in the middle of telling you about their breakup? You’re tired and you’ve been out there for twenty minutes already, but what kind of person walks away from somebody that upset? If you’re one of those people everybody opens up to, I wonder how many times you’ve been somebody’s therapist without ever agreeing to it.\nMy guess is that when people are falling apart they can tell you’re not going to fall apart along with them, and that’s why they keep picking you. Maybe you’re that calm from years of meditating, or maybe somebody had to stay calm in your chaotic family and you were it. I doubt I have to explain this to women, especially eldest daughters, or to priests, who apparently can’t even buy groceries anymore without hearing somebody’s problems, or to therapists who’ve learned to dread being asked at parties, “So what do you do?”\nI call this clienting, and the person doing it usually has no idea they’ve turned you into their counselor. So say I’m the one who needs to talk. What’s the harm in that? Well, if I’m your friend I’ll get around to asking how you’re doing too, and if you’re my therapist you’ve had some training, I’m paying you, and we both know what we’re there for and when the hour’s up. When I’m clienting you, you get nothing back and God knows when I’ll stop. It can slowly sour a friendship and often doesn’t even help me much, since there’s no agreed time for it, or anybody whose job it really is.",
+   "call": "Human",
+   "chance": 0.6,
+   "fix": "Astra's B004 to B006 (Human High 314, https://www.pangram.com/history/c82f01f1-4a42-4017-989e-03f350a18171) with my B006 change",
+   "diag": "the opening read AI in the whole article and took Astra six section checks; my change is in its last paragraph",
+   "reader": "as for hw-B006-w1",
+   "humanized": "GPT 6.3 Astra, whole-article fix pass (https://chatgpt.com/g/g-p-6a5d356ea2bc8191b535f9d0a0b13574-article-skill-latest/c/6b21d8be-dc8c-83ea-87b6-e7fd9feb8cde), Claude's reader fix",
+   "decides": "whether B004 to B006 still reads Human High in context with my B006 change"
+  }
+ ]
+}

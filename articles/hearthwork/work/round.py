@@ -57,7 +57,7 @@ def predict(path):
         for k in ("short_ok", "unchanged", "his", "humanized", "trail", "reader"):
             if t.get(k):
                 extra += ["--" + k.replace("_", "-"), t[k]]
-        rc, last = run(["predict", LEDGER, "--lineage", t["lineage"], "--scope", "paragraph", "--text", tf,
+        rc, last = run(["predict", LEDGER, "--lineage", t["lineage"], "--scope", t.get("scope", "paragraph"), "--text", tf,
                         "--call", t.get("call", "AI"),
                         "--chance", str(t.get("chance", 0.45 if t.get("call", "AI") == "AI" else 0.55)),
                         "--key", t["key"], "--batch", R["batch"], "--detector", DET, "--tells", t.get("tells", "model draft"),

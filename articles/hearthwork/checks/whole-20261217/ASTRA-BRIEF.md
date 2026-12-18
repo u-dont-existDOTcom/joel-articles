@@ -35,5 +35,5 @@ The section "Therapy can’t be the village" and "The access story fails" (B030 
 3. His rules in this project apply, among them: never call the inner child "the kid"; no sentences of one to three words; not "ordinary", "quietly" or "boring"; no mechanical metaphors (holding, carrying, weight standing for meaning); first person and plain words; short paragraphs.
 4. Check with Pangram, in the web app:
    - each rewritten paragraph alone, every window Human High;
-   - and each stretch in context, as sections of five or six paragraphs, paragraphs only and no headings, as his extension reads them: B003's paragraph through B006 (B004 to B006), B030 to B035, B035 to B041, and B060 to B063. Every window Human High. The failure only showed in context, so the section checks are the ones that count here.
+   - and each stretch in context, as sections of five or six paragraphs, paragraphs only and no headings, as his extension reads them: B004 to B006, B030 to B035, B035 to B041, and B060 to B063. Every window Human High. The failure only showed in context, so the section checks are the ones that count here.
 5. Reply with each changed block in a ```markdown block with its `<!-- Bxxx -->` line, and each Pangram history link with what it covers. Don't push to the repo; Claude reviews and integrates.
