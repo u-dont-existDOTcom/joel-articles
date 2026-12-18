@@ -202540,7 +202540,7 @@
         },
         {
           "path": "articles/hearthwork/checks/RESULTS-20261210.md",
-          "sha256": "f0aadfbe0ae5f6514cc5ed0ac07a92503d2e613be778bd1d77d3797cdef29474",
+          "sha256": "22bc9c6fa946d00ebb11e7847fd6498e5f232db65b144b90c5239a04b0a9cc18",
           "role": "humanization_working_record"
         },
         {
@@ -206636,6 +206636,11 @@
         {
           "path": "articles/hearthwork/checks/post-20261218/update.js",
           "sha256": "1e381816c06eea62295a5d6913cdf3d2c6741b46af3dbe3c5117d1de133308d7",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/post-20261218/LIVE-CHECK-20261218.json",
+          "sha256": "0a77c36139e946f0de695b9b608c1d651c49446f17650f988ed12a8a50641a6d",
           "role": "humanization_working_record"
         }
       ]
