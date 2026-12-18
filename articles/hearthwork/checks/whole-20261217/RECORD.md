@@ -24,3 +24,4 @@ Joel, 05:38 UTC: "whole article check is free just give me the substack draft li
 - Secret preview link (cache key hw-whole-20261218-0200): https://ibogaqueen.substack.com/p/5266fafe-e785-40d7-b7a8-a5b90a2cd7dc?postPreview=paid&updated=hw-whole-20261218-0200&audience=only_paid&free_preview=false&freemail=
 - Rendered check: 112 lines, SHA-256 2d9c9d97..., equal to DRAFT-TEXT-20261218b.txt.
 - No prediction written: the ledger allows two whole-article tries a lineage, and both are used. A third check is his decision; the two changed paragraphs already read High alone and in their sections.
+- His third check (02:11 UTC): Human Written, 100% human, document confidence High, every window High but the list numerals (https://www.pangram.com/feed/4c8fe79f-38aa-436e-854d-ec5e9d26cc46); text SHA-256 2d9c9d97..., the final text. Not in the ledger: its two whole-article tries were used, and this one was his own call.
