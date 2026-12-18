@@ -206602,6 +206602,41 @@
           "path": "articles/hearthwork/manuals/PAIRS-ORIGINAL-20260722.md",
           "sha256": "3abd5106ac53c77e0d70db14803de03189b47b5bb913c16a5ac784081211fdb8",
           "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/post-20261218/PICTURES.md",
+          "sha256": "d64cdb7e331ced0a3e9bd9ba1039338cb2b8683b95def84b9cd5bfa480206f55",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/post-20261218/UPDATE-PLAN.json",
+          "sha256": "77c781b2283d0dc7578057fbc3a2116d7258639f5e7b5b998aa61ffea2c484d0",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/post-20261218/UPLOADED.json",
+          "sha256": "f609e5bbb5ad0950d6a685fde691afac42df7adc730ce1a6e253fe6e2b00b773",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/post-20261218/make_update.py",
+          "sha256": "2bd40eec8c492b202d777cd08f1e84a441c64e59799b7496e7c29695cd69aaf3",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/post-20261218/pictures/hearthwork-overview-20261218.png",
+          "sha256": "698aae2c3e5910a362c868d21d043d7a8dba032a973641dea756188f8e5b9d52",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/post-20261218/pictures/hearthwork-possession-20261218.png",
+          "sha256": "54ec66b827ba1e9d5d4f05e805e9b66ba5861e7782e0610a169dc9fd6667ef88",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/post-20261218/update.js",
+          "sha256": "1e381816c06eea62295a5d6913cdf3d2c6741b46af3dbe3c5117d1de133308d7",
+          "role": "humanization_working_record"
         }
       ]
     }
