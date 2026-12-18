@@ -5,6 +5,9 @@ Astra humanized it, plus my reader fixes, each checked alone and in its section 
   G3 (lines 661-940): astra/Hearthwork-G3.md, sha 92d58e55...; fixes checked in checks/m3 (G231, G233 r2, G279, G303)
   G4 (lines 941-1202): astra/Hearthwork-G4.md, sha 0dd2c98e...; fix checked in checks/m4 (G402 r2)
   G5 (lines 1203-1540): astra/Hearthwork-G5.md, sha f9f57834...; fix checked in checks/m5 (G483)
+  G6 (lines 1541-2125, to the end): astra/Hearthwork-G6.md, sha bc77ec80...; no fixes yet. Ten lists and templates
+     still read below Human High (G540, G586, G608, G611, G613, G618, G624, G641, G647, G651): Pangram's web credits
+     ran out (checks-g6/VERIFIED.md)
 Run from anywhere."""
 import hashlib, os
 D = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "manuals")
@@ -43,9 +46,10 @@ g4 = fix(load("Hearthwork-G4.md", "0dd2c98e"), [
 g5 = fix(load("Hearthwork-G5.md", "f9f57834"), [
     ("In [Forum](https://www.tamera.org/forum/) the people in the circle leave you all that room in the middle for a reason. When it’s your turn as *protagonist*, the facilitator may notice",
      "In [Forum](https://www.tamera.org/forum/) everybody sits around an open space and when it’s your turn as *protagonist* you go out into the middle. The facilitator may notice")])
+g6 = fix(load("Hearthwork-G6.md", "bc77ec80"), [])
 assert orig[116] == "# Hearthwork for Groups and Communities" and orig[355] == "---"
 assert orig[357].startswith("## Part 1") and orig[660].startswith("### Session 6") and orig[940].startswith("### Session 9")
 assert orig[1202].startswith("### Working with Difficult Patterns") and orig[1540].startswith("## Part 5")
-out = "\n".join(orig[:116]) + "\n" + g1 + "\n\n" + g2 + "\n\n" + g3 + "\n\n" + g4 + "\n\n" + g5 + "\n\n" + "\n".join(orig[1540:])
+out = "\n".join(orig[:116]) + "\n" + g1 + "\n\n" + g2 + "\n\n" + g3 + "\n\n" + g4 + "\n\n" + g5 + "\n\n" + g6 + "\n"
 open(os.path.join(D, "GROUPS-HUMANIZED.md"), "w", encoding="utf-8").write(out)
 print(hashlib.sha256(out.encode()).hexdigest(), len(out.split()))

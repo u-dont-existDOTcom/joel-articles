@@ -5,7 +5,7 @@ Joel, 2026-12-18 02:11 UTC: "now we need to take our fixes on this and use them 
 - Sources: the group manual (about 30,000 words) and the pairs manual (about 14,000), as innerself.love has them, last updated 2026-07-22, copied from `u-dont-existDOTcom/innerself` (`content/ghost/source/`): GROUPS-ORIGINAL-20260722.md, PAIRS-ORIGINAL-20260722.md.
 - Who humanizes: GPT 6.3 Astra (Très élevé) in his Article Skill Latest project; Claude reviews, checks and integrates (lesson hearthwork-2026-12-16a). Astra commits each batch to a branch `astra/hearthwork-manuals-gN` through its GitHub connector; Claude merges it into the lane.
 - Order: the group manual part by part, then the pairs manual from the group manual's finished paragraphs.
-- Working text: **GROUPS-HUMANIZED.md**, the July manual with each finished batch in place (built by `work/integrate_groups.py`, which holds every reader fix of mine; block ids G001… kept as comments). G1 to G5 are in (lines 117–1540 of July).
+- Working text: **GROUPS-HUMANIZED.md**, the July manual with each finished batch in place (built by `work/integrate_groups.py`, which holds every reader fix of mine; block ids G001… kept as comments). G1 to G6 are in: the whole group manual is drafted (lines 117–2125 of July).
 - Publishing on innerself.love is his call; the site's repository is `u-dont-existDOTcom/innerself`.
 - ChatGPT's prompt to let Astra's cloud browser upload to pangram.com: Joel, 04:05 UTC, "yes always always allow", so it gets "Toujours autoriser".
 
@@ -58,11 +58,15 @@ Joel, 2026-12-18 02:11 UTC: "now we need to take our fixes on this and use them 
 - Publishing note from Astra: in a Pandoc render the em dashes in the Session 6 and Forum headings give double-hyphen IDs; check the links from G425 and G311 and the § at G481 in the publication preview.
 - **Marking page (waiting on him):** https://claude.ai/artifact/B1ZWjbwZLfz1nLSFvR4ue5, cards in [review/REVIEW-G5.md](review/REVIEW-G5.md): M10 Forum in the US, the Circle Way and Kufunda as their own people tell it (advice: keep); M11 a question only he can answer: who looks into a serious complaint about another participant (July routes it to Appendix I, which only covers coordinators).
 
-## Batch G6: Part 5, the appendices (lines 1541–2125, from G534) — with Astra
+## Batch G6: Part 5, the appendices (lines 1541–2125, G534–G658) — drafted; ten lists open, cards waiting on him
 
-- Brief: ASTRA-BRIEF-G6.md (Appendix I keeps a marked placeholder for M11's answer). Astra commits to `astra/hearthwork-manuals-g6`.
-- **Next:** verify, review, cards, integrate, as for G5. Read his answers on the five marking pages first (none at 08:24 UTC).
+- Astra, same chat, reply of 09:27 UTC (astra/astra-reply-20261218-0927.md, sha 96f52930…): astra/Hearthwork-G6.md (sha bc77ec80…) and astra/Hearthwork-G6-Review.md (sha 82c6ff69…), from branch `astra/hearthwork-manuals-g6` (commit cae2d5d8), merged into the lane and integrated as it is.
+- Verified (checks-g6/VERIFIED.md): 69 of 69 final results match their text; 59 read Human High in every window. **Ten lists and templates are still below High** (G540, G586, G608, G611, G613, G618, G624, G641, G647, G651; six AI High) because **Pangram's web credits ran out**: the web app showed 0 credits left at 09:33 UTC. Nothing more can be checked in the web app until there are credits again (his call: top-up, wait for a reset, or his free extension on a temp draft).
+- G565's account of Refuge Recovery, Recovery Dharma and Noah Levine checked against Tricycle and Recovery Dharma's joint statement.
+- Appendix I has a marked placeholder (G633) for his answer on M11.
+- Publishing note: G578's heading has the same em-dash anchor issue as the two in G5.
+- **Marking page (waiting on him):** https://claude.ai/artifact/NVe1SECszQeCmzABYCBm2x, cards in [review/REVIEW-G6.md](review/REVIEW-G6.md): M12 the Vow's "I know what happened to you" → "I know what you've been through" (advice: keep Astra's); M13 the Refuge Recovery / Recovery Dharma / Levine entry (advice: keep); M14 recording: outright ban (July templates) or written yes from everyone (G402)?; M15 how a named person answers an anonymous note without giving anyone away.
 
 ## After G6
 
-Apply his answers on M1–M11, then the pairs manual from the group manual's finished paragraphs; a whole-manual check at the end (free extension via a temp draft, or as he decides).
+Fix the ten open G6 lists once there are Pangram credits; apply his answers on M1–M15; then the pairs manual from the group manual's finished paragraphs; a whole-manual check at the end (free extension via a temp draft, or as he decides).
