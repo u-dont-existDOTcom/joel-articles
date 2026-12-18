@@ -1421,342 +1421,449 @@ I’d get the circle together in person whenever you can, since for all you can 
 <!-- G405 -->
 **If you’re the coordinator** and you use AI to get ready for class, think over how it went or get some consultation, tell the group about it. Keep anything specific about any participant out of what you share with an AI. We’re still figuring out what we can count on from each other here and I’d be particularly careful about what you put in.
 
+<!-- G406 -->
 ### Working with Difficult Patterns: Blame, Rehearsal, Irrationality[§](#working-with-difficult-patterns-blame-rehearsal-irrationality)
 
-Some patterns recur across peer counseling communities and need explicit skill:
+<!-- G407 -->
+I’ve been telling you right along how much good you can do somebody just by listening to them with a lot of warmth and interest. Suppose what I’m telling you is how worthless I am and by now I’ve said it so many times with you sitting there listening to me I’m beginning to think you agree with me. How much longer are you going to let me go on convincing myself?
 
-**A note on the limits of non-interference.** The core skill of the counselor is warm attention held without interpretation, advice, or reassurance. This works for most distress. It does not work — and can actively harm — when the client is looping in a shame spiral, rehearsing a self-harming narrative, or spiraling into a state they cannot exit alone. *Silent warm attention on a worsening shame spiral functions as endorsement.* In these situations, interrupting is the caring act. Interruption is not the same as interpretation; the counselor isn't offering their theory about the client, they're offering a pause.
+<!-- G408 -->
+Most of the time I’d like you to let me have my feelings and keep your advice, your interpretations and even your reassurance to yourself. **There are times when it’s your responsibility as counselor to interrupt me.** You don’t have to know how I got this way to know it’s time we took a break.
 
-**Permission to interrupt for safety.** Counselors have explicit permission — a responsibility, even — to interrupt when:
+<!-- G409 -->
+- Am I getting more and more ashamed of myself, attacking myself or giving up hope and getting absolutely nowhere with it?
+- When I keep saying “I might as well give up” or “I’m not worth anything” or “Nobody’s ever going to love me,” am I getting to believe it more every time I say it?
+- Have I gone outside my window of tolerance, gotten flooded or started dissociating and can’t find my way back?
+- Have I lost track of being here with you and gotten to where whatever happened to me is happening to me all over again?
+- What about you as my counselor? Are you getting so upset yourself you can’t give me your attention anymore?
 
-- The client is spiraling deeper into shame, self-attack, or hopelessness with no movement
-- The client is rehearsing a self-harming narrative ("I should just give up," "I'm worthless," "no one will ever love me") and the narrative is strengthening rather than releasing
-- The client is leaving the Window of Tolerance (flooding or dissociating) and cannot find their way back
-- The client's material has become unmoored from present time (lost in traumatic re-immersion rather than processing)
-- The counselor themselves is becoming destabilized in a way that makes them unable to hold attention
+<!-- G410 -->
+**If I’m just starting to drift off or repeat myself**, you can speak pretty softly and bring my attention back to my body or the room. See which of these you’d feel comfortable saying to your partner. Try saying it out loud and see if you’d like to hear it yourself in that tone of voice.
 
-**How to interrupt well.** Quietly, kindly, and with a move back to the body or present time. The right register depends on how acute the moment is:
+<!-- G411 -->
+- “Let’s pause a minute and see if you can feel your feet on the ground.”
+- “I’d like to slow this down a little. What’s going on in your body right now?”
+- “If it feels OK to you, see if you can look over here at me or take a look around the room.”
+- “How about leaving that for a minute and telling me three things you can see from where you’re sitting?”
 
-For a slow drift or moderate looping, softer language: - "Let's pause. Can you feel your feet on the ground?" - "Hold on. I want to slow this down. What's in your body right now?" - "If it feels okay, orient to me or to the room." - "Let's stop this thread for a moment. Can you name three things you can see?"
+<!-- G412 -->
+If you’re losing me pretty fast to dissociation or the shame’s getting worse and worse, say just what you want me to do in as few words as you can, with as much kindness as ever. You can get into quite a discussion with me about whether I ought to go on telling you what a terrible person I am and there I am still doing it.
 
-For a sharper interrupt — when someone is sliding into a shame spiral that's worsening, or starting to dissociate fast — more direct language is sometimes the caring move: - "I need you to pause. Take a breath with me." - "Stop for a moment. Look around the room." - "Let's slow down right now. Feet on the floor."
+<!-- G413 -->
+- “I need you to pause right now and take a breath with me.” Give them a chance to take that breath along with you before you say anything else.
+- “Stop for a moment and have a look around the room with me.”
+- “Let’s slow down right now and get both your feet on the floor.”
 
-Direct does not mean harsh. The tone is steady warmth, not command. The directness is in the structure — short sentences, clear request, no negotiation in the moment. Negotiating with a spiraling state generally feeds the spiral.
+<!-- G414 -->
+After you’ve interrupted, see if I’m back with you enough for us to go on with what we were doing a little at a time or whether you’d do better to close the session early and get some help from the circle. You can talk about how you got stuck and still keep what I told you to yourself.
 
-After interrupting, the counselor assesses: can we go back to material, at a slower pace? Or do we close early and bring this to the circle?
+<!-- G415 -->
+**What if it’s the same grievance week after week?** I can cry about losing somebody for months and still have a lot of crying left to do. If every time I get started on my brother you can imitate my tone of voice and tell me word for word what conclusion I’m going to come to about him, I’m probably getting a lot of practice at blaming him. I’d call that *rehearsal* and I wouldn’t count it as discharge. As counselor try these in order.
 
-**Rehearsal loops** — the same grievance, same tone, same conclusion, session after session. Not discharge. The counselor's moves, in order:
+<!-- G416 -->
+1. “What’s happening in your body as you tell me this?”
+2. “If it were your best friend telling you about this, what do you think you’d notice?”
+3. “What would you say about it at a time when you were feeling really well grounded?”
+4. “Would it help to drop the story for a while and just feel what you’re feeling?”
+5. “I think we’re going around in circles here. Would you like to leave off telling me about it and see what’s happening in your body or would you rather we brought this to the group?”
+6. “I don’t think I’m going to be much use to you if we go on like this. Let’s stop here for today and ask the group for some help with it tomorrow.”
 
-1. Invite attention to body: *"What's happening in your body as you say this?"*
-2. Friend-frame: *"If your best friend were describing this situation, what would you notice?"*
-3. Grounded-self frame: *"What would the most grounded version of you say?"*
-4. Drop-the-story: *"Would it help to leave the narrative and just be with the feeling?"*
-5. Name directly: *"I notice we're looping. Two doors I can offer — drop the story and go to the body, or bring this to the group."*
-6. Close early: *"I don't think I can serve you well with more of this. Let's pause and bring it to the group tomorrow."*
+<!-- G417 -->
+**Even if you’re sure your partner’s being persistently irrational** and can’t see how far off they are, don’t ever get into an argument with them about it. Try the same questions in the same order. If you’re getting nowhere, tell them so and offer them the same choices, including stopping early. Your job is to keep giving them your warm attention and offering them ways to come back to the present. I’d be in trouble if I had to make sure my partner was right about everything too.
 
-**Irrationality** — persistent distortion the client can't see. The counselor does not debate content, ever. Uses the same ladder of invitations. If none land, names the limit and offers the menu. The counselor is not responsible for the client's accuracy about reality; the counselor is responsible for warm attention and for offering doors back to present time.
+<!-- G418 -->
+One week you’re the only person in the world who’s ever understood me and the next week you’re no good to me at all. Maybe I’m accusing you of abandoning me or I keep setting up tests to see whether you really care about me. **That’s Tier 3 and you need the help of the coordinator or the group.** You can do some real harm trying to deal with that much [transference](#transference-and-power-in-pairing) all by yourself.
 
-**Patterns targeting the counselor** — sudden idealization/devaluation, accusations of abandonment, testing behavior. This is Tier 3\. Bring to coordinator/group. Peers are not equipped to hold this alone, and attempting to "hold the transference" as a solo counselor causes harm.
+<!-- G419 -->
+**Please don’t diagnose your partner**, even in the privacy of your own head. What do you suppose it does to your interest in finding out what’s going on with me once you’ve decided it’s borderline personality disorder (BPD) or narcissistic personality disorder (NPD) or anything else you’ve got a name for? Most of us do some of these things when we’re under enough stress.
 
-**Never diagnose.** Peer counselors do not label partners with BPD, NPD, or any other diagnosis, even privately. These behaviors exist on a spectrum in almost everyone under stress. The label causes more harm than clarity in peer contexts.
-
+<!-- G420 -->
 ### Memory, Images, and Historical Truth[§](#memory-images-and-historical-truth)
 
-This class does not attempt to recover, verify, or interpret memories.
+<!-- G421 -->
+Say I’ve got a picture of my father standing in the doorway and all of a sudden I’m scared to death of him. What can you be sure of so far? You can be pretty sure I’m scared and I’d like you to take that just as seriously whether either of us ever finds out what he was doing in the doorway or even if he was there.
 
-In inner child work, Gendlin Focusing, somatic work, dreams, role play, and discharge, participants may encounter images, body sensations, child parts, symbolic scenes, or fragments of memory. These are treated as **present experience** worthy of care. They are not treated as proof of what historically happened.
+<!-- G422 -->
+**We don’t try to recover memories in this class, verify them or interpret them.** You might meet a child part of yourself, get a sensation in your body, see a whole scene that seems to stand for something or remember a little piece of what happened. Any of that can come up in inner child work, Gendlin’s Focusing, body work, dreams, role play or discharge.
 
-Counselors do not ask leading questions such as:
+<!-- G423 -->
+It’s quite possible I was abused and I’m remembering it for the first time in years. I can also get a picture that’s just right for how I feel and be quite mistaken about what happened. You can get me awfully sure of something I wasn’t at all sure of a minute ago by the way you ask me about it, especially when I’m that upset. **Leave questions like these out of your sessions.**
 
-- "Did someone abuse you?"
-- "Who did this to you?"
-- "Is this about your father / mother?"
-- "How old were you when it happened?"
-- "What did they do next?"
+<!-- G424 -->
+- “Did somebody abuse you?” I may have no idea what I’m scared of till you ask me that.
+- “Who did this to you?” How do we know anybody did?
+- “Is this about your father or your mother?” How did we get down to just those two people?
+- “How old were you when it happened?” We’ve already decided it happened.
+- “What did they do next?” Now we’re well on our way to figuring out the whole story between us.
 
-These questions, however well-intentioned, can install certainty that wasn't there before. The mind under emotional intensity confabulates readily; what arrives in vivid imagery during a session is often *true to the felt sense* without being literally true to historical fact, and these are not the same thing.
+<!-- G425 -->
+What about [Session 6](#session-6-meeting-the-child-inner-child-work-and-reparenting), where I suggested asking “How old does this part feel?” if you’re still stuck after using the locator? If I say three, all I’ve told you is how old I feel now. We still don’t know if my father ever came to the door, let alone how old I was if he did. **Here are some things you can ask me about what’s happening right now.**
 
-Better questions, which honor the experience without imposing a story:
+<!-- G426 -->
+- “What are you noticing now as you sit here with me?”
+- “What does this part of you need from you right now?”
+- “Could we stay with that feeling in your body for a while and leave open what it means?”
+- “What helps you keep track of where you are and what’s going on around you right now?”
 
-- "What are you noticing now?"
-- "What does this part of you need from you now?"
-- "Can we stay with the body sensation without deciding what it means?"
-- "What helps you stay oriented to present time?"
+<!-- G427 -->
+I’d take what came up in that session seriously enough to get some help with it from outside the group, including from a therapist who knows about trauma and memory. **Please take your time before you make a major decision about your life.** However intense the experience was, that one session by itself is no basis for making a decision like that, accusing anybody, confronting them or breaking off relations with your family. I can be quite sure of how I feel about my father and still have a lot of questions about what he did.
 
-**Major life decisions, accusations, confrontations, or family ruptures should not be made directly out of a single charged session.** What surfaces in inner child or somatic work is real material worth attending to. It is not, by itself, a basis for action against another person, especially family members. Participants are encouraged to take time, consult outside support (including therapists trained in trauma and memory), and distinguish *emotional truth* (this is what I feel) from *historical certainty* (this is what happened) before acting on what arises.
-
-This is not skepticism about trauma. Real trauma does surface in this work, and surfaced material deserves careful attention. The discipline is about *what one does* with what surfaces, not whether to take it seriously.
-
+<!-- G428 -->
 ### Substance, Medication, and Psychedelic Guardrails[§](#substance-medication-and-psychedelic-guardrails)
 
-**Sessions are not held while intoxicated or actively high.** No alcohol, no recreational substances, no cannabis before sessions or in the days leading up to material a participant knows is coming. The work requires an online prefrontal cortex; substances compromise both the work and the safety of pair partners.
+<!-- G429 -->
+I’d like to be able to count on your judgment when it’s your turn to counsel me and I owe you the same consideration. **Nobody does a session drunk or high**, so leave out alcohol, cannabis and other recreational drugs before a session, including all the hours they’d still be affecting your thinking, and in the days leading up to something you know you’re going to work on.
 
-This rule applies to coordinators absolutely. It applies to participants as a strong norm with the understanding that "before sessions" includes the hours during which substances meaningfully affect cognition. People in recovery are welcome; people who are currently using substances during the class period are not in a state where peer work is safe.
+<!-- G430 -->
+That rule’s absolute for coordinators and a strong expectation for everybody taking the class. If you’re in recovery and wondering whether there’s a place for you in the class, you’re very welcome here. If you’re still using those substances during the weeks we’re meeting it isn’t safe for you or your partner to be doing this work together.
 
-**The class does not advise on medication.** Participants on psychiatric medication continue to make medication decisions with their prescribers, not with peers or coordinators. Coordinators do not suggest reducing, increasing, or stopping medication, even in passing, even if the participant brings it up. The peer counselor's appropriate response to "should I stop my SSRI?" is "that's a conversation for you and your prescriber; what's coming up around it for you?"
+<!-- G431 -->
+If I ask you “Do you think I should go off my SSRI?” you can say “That’s for you and whoever prescribed it to talk over. What’s coming up for you about it?” **Keep medication decisions between the person taking the medication and their prescriber.** Even when somebody asks you, as coordinator or peer don’t so much as hint that they ought to take more, take less or stop taking it.
 
-**Psychedelic facilitation is outside the scope of this work.** No coordinator dosing, no peer dosing, no advice on what substances to take in what doses for what purposes. Psychedelic integration — processing experiences someone had elsewhere — may arise as material in sessions and is appropriate to witness, with awareness that material from psychedelic experiences can be unusually destabilizing and may need additional support beyond peer scope. Participants currently using psychedelics in unstructured ways during the class period need to make a choice about which container they are in.
+<!-- G432 -->
+What if you’ve been taking psychedelics on your own with no particular structure to it and you’d like to go on doing that during the class? You’ll have to choose between the two. **Neither the coordinator nor anybody you’re counseling with gives you psychedelics** or advises you what to take, how much to take or what to take it for.
 
-**Active spiritual emergency or recent psychedelic destabilization** is a Tier 4 situation. The peer container can witness; it cannot stabilize. Stabilization practices first (sleep, food, grounding, no further substances or intensive practice), specialized support sought via co-discernment.
+<!-- G433 -->
+You’re welcome to spend your turn making sense of a psychedelic experience you had somewhere else. That’s what people mean by *integration* and you may find there’s a lot more coming up than the two of you know what to do with. **If you’ve recently gotten destabilized by psychedelics or you’re in a spiritual emergency, go to Tier 4.**
 
+<!-- G434 -->
+What you need first is to get stable again. Get some sleep, eat, get grounded and leave off taking any more recreational drugs, alcohol or psychedelics and stop any intensive practice. What I said about prescribed medication still goes. We can listen to you and use [co-discernment](#co-discernment-for-outside-helpers) with you to find somebody who specializes in this. Please don’t count on your partner or your circle to get you stable.
+
+<!-- G435 -->
 ### Mediation, Restorative Work, and Coercive Control[§](#mediation-restorative-work-and-coercive-control)
 
-The mediation and restorative practices in this manual (Session 9, Part 4) have specific contraindications that need explicit naming.
+<!-- G436 -->
+Say you’ve asked the two of us to come and tell you what’s going on in our marriage. How much am I going to tell you about what my partner’s been doing to me with them sitting right there and the two of us going home together afterward? **Don’t bring people together for mediation or a Restorative Circle in any of the following circumstances**, either in [Session 9](#session-9-restorative-circles-and-mediation) or in [Part 4](#part-4-extended-practices).
 
-**No mediation or restorative circle for:**
+<!-- G437 -->
+- There’s domestic violence or abuse by an intimate partner.
+- There’s been sexual harm or assault.
+- There’s stalking going on.
+- One of them uses *coercive control*, keeping the other one away from people, checking up on them, controlling the money, manipulating or threatening them as a way of dominating them.
+- Either one is afraid of the other.
+- Either one is being made to take part.
 
-- Domestic violence or intimate partner abuse
-- Sexual harm or assault
-- Stalking
-- Coercive control (a pattern of behavior — isolation, monitoring, financial control, manipulation, threat — used to dominate another person)
-- Any context where one party is afraid of the other
-- Any context where one party is being compelled to participate
+<!-- G438 -->
+Giving us equal time, having us say back what we heard and getting us to agree on something assumes we’re free to do all that. The person who’s been hurting me may get an apology out of me and a promise to give them another chance to do the whole thing all over again. Just being put through that meeting can be traumatic in itself.
 
-In these contexts, joint mediation harms survivors. The structure of mediation — equal turn-taking, mutual reflection, joint agreements — assumes a basic equality between parties that abuse and coercive control specifically negate. The harmed party cannot speak freely with the harming party in the room. The harming party can use the mediation structure to extract apology, recommit the cycle, or retraumatize.
+<!-- G439 -->
+Help the survivor find the specialized help they want through co-discernment, whether it’s a domestic violence advocate, a sexual assault counselor, somebody who knows about coercive control or sometimes a legal advocate. Whoever did the harm needs specialist help too, to take responsibility for what they did, and that work has to be done separately, away from the survivor.
 
-These situations require survivor-led specialist support: domestic violence advocates, sexual assault counselors, coercive control specialists, sometimes legal advocacy. The peer container helps the survivor find such support through co-discernment; it does not attempt to mediate. The harming party's accountability work is also separate, with specialist support, not in the same room as the survivor.
+<!-- G440 -->
+**Talk to each person separately before you agree to mediate. That may be your only chance to find out about coercive control.** Maybe nobody’s ever hit anybody and even the person who’s being controlled hasn’t realized it yet. Are they scared, watching out all the time for how their partner might react, withdrawn till you get off the subject of their partner and then noticeably brighter, or unable to speak freely about the relationship? Don’t mediate if you see any of that, whatever either of them tells you they want.
 
-**Coercive control is often the hardest to recognize** because it doesn't necessarily involve physical violence and may not even be visible to the controlled party initially. Pre-mediation conversations (Session 9) are critical here. If, in pre-conversation, one party shows signs of fear, hypervigilance about how their partner will react, withdrawn affect that brightens when the partner isn't mentioned, or an inability to speak freely about the relationship, this is not a mediation situation regardless of what either party says they want.
-
+<!-- G441 -->
 ### Immediate Safety Protocol[§](#immediate-safety-protocol)
 
-This class is not crisis care. The tier model identifies what's beyond peer scope; this section says specifically what to do in the moment when something acute happens.
+<!-- G442 -->
+You can know perfectly well from the [four tiers](#the-tiered-response-model) that what’s happening with somebody is way beyond what the two of you can handle and still be wondering what on earth to do in the next five minutes. We don’t provide crisis care in this class. **Here’s what to do if it happens while you’re together.**
 
-**Confidentiality has limits.** If imminent safety concerns arise — a participant is in immediate danger of serious harm to self or others — confidentiality may be broken to protect life. Participants know this from the participant agreement, before they share. Peers do not promise to keep imminent risk secret, and "but you said it was confidential" does not override safety.
+<!-- G443 -->
+Suppose I say “But you promised you wouldn’t tell anybody,” and here you are having to get help for me. **Go over the limits of confidentiality in the participant agreement before anybody shares anything.** If a participant’s in immediate danger of serious harm to themselves or others you may break confidence to protect life, whatever they remind you you’ve agreed to. Don’t ever promise anybody you’ll keep an imminent risk a secret.
 
-**Information collected before the class begins:**
+<!-- G444 -->
+**As coordinator get the following information together before the class starts.** For those of you meeting by phone or video there’s one thing you’ll have to check again every time you meet. Just because I was at home last week when I called you doesn’t mean that’s where you’ll find me today.
 
-- Each participant's emergency contact (with their explicit consent for the coordinator to use it in genuine emergency)
-- For remote participants: their physical location at the start of each remote session, confirmed each time. Cities, addresses if they're willing — enough that emergency services could reach them if needed.
-- Local crisis numbers and resources for each participant's location
-- Optional: name of the participant's therapist, doctor, sponsor, or trusted support person
-- Participant preferences for least-coercive crisis support where available — some people have strong preferences against involuntary hospitalization, for example, and naming this in advance helps the coordinator honor it where possible
+<!-- G445 -->
+- Get an emergency contact for each person in the class and their explicit consent for you as coordinator to use it in a genuine emergency.
+- **At the start of every remote session confirm where each remote participant actually is.** Get the city and, if they’re willing, the address. You need enough to be able to get emergency services to them if necessary.
+- Find the local crisis numbers and resources for each place people will be joining you from.
+- If they’d like to give you the name of their therapist, doctor, sponsor or somebody else they count on, put that down too.
+- How would they like you to go about getting them help in a crisis with as little coercion as possible? If I felt strongly about staying out of the hospital I’d want you to know ahead of time how much it meant to me and do what you could to keep me from having to go against my will.
 
-**If someone appears at imminent risk of serious harm to self or others during a session:**
+<!-- G446 -->
+**If somebody appears to be at imminent risk of serious harm to themselves or others during a session**, here’s what to do in order, whether it’s just the two of you or the whole circle. In the third step you’re asking whether they have the means to hurt themselves or somebody else right there with them.
 
-1. **Pause the session or circle.** Whatever else was happening can wait.
-2. **Stay with the person.** If immediate danger is present, do not leave them alone. In a remote session, this means staying on the call.
-3. **Ask direct questions, calmly.** "Are you in immediate danger?" "Are you alone right now?" "Do you have means with you?" "Can we move those away while we talk?"
-4. **Invite contact with a trusted support.** Their therapist, sponsor, doctor, emergency contact, a crisis line, a mobile crisis team if available locally. Make the call together if the person wants company doing so.
-5. **Use the least coercive option that preserves safety.** Most acute moments don't require emergency services; they require contact with someone the person already trusts.
-6. **If danger is genuinely imminent and no safer alternative exists, contact emergency services.** This is rare. Most situations resolve at earlier steps.
-7. **After stabilization, do not process the event publicly without consent.** The group does not pick over what happened. A re-entry plan is made privately if the person continues with the class.
+<!-- G447 -->
+#### Staying with the person and checking for danger[§](#staying-with-the-person-and-checking-for-danger)
 
-**Aftercare for the coordinator and group.** Acute events activate everyone. The coordinator gets consultation with their peer consultant. The group, with the consent of the affected person, may have a brief structured conversation about what arose for them, separate from the affected person's process. Witnessing acute distress is itself activating; pretending it wasn't is unsustainable.
+<!-- G448 -->
+1. **Pause the session or circle** as soon as you see what’s happening to me. Whose turn it is and how many minutes either of you still has coming can wait, and so can whatever the rest of us were up to if we were meeting in circle.
+2. **Stay with me** because if I’m in immediate danger you can’t go off and leave me by myself. If we’re meeting by phone or video stay on the line with me even if I’m halfway around the world from you.
+3. Please **come right out and ask me** in a calm voice “Are you in immediate danger?” “Are you alone right now?” “Do you have means with you?” “Can we move those away while we talk?”
 
-**What peers do not provide.**
+<!-- G449 -->
+#### Calling for help and planning a return[§](#calling-for-help-and-planning-a-return)
 
-- 24/7 crisis coverage. Pair partners are not on-call.
-- Case management.
-- Medical advice.
-- Suicide risk assessment.
-- Guaranteed availability outside agreed session times.
+<!-- G450 -->
+4. **“Who would you feel good about calling now?”** Remind me of people I trust, maybe my sponsor, my doctor or therapist or whoever I gave you as an emergency contact. Offer me a crisis line too or a mobile crisis team if we have one here. If I’d like you in on the call we do it together.
+5. I’d like to have as much say in what happens to me now as I possibly can, so **choose the least coercive way of keeping us all safe**. Usually hearing from somebody I already trust is what’s needed and we can do without emergency services.
+6. **You do have to call emergency services if the danger really is imminent and there’s no safer way.** It’s unusual for that to come up since you can generally get me out of danger with what you’ve already done.
+7. **Once I’ve gotten stable again you need my permission to talk about it publicly.** The circle doesn’t get to pick over what happened to me and if I’m staying in the class you and I plan together in private how I’ll come back.
 
-Participants know this. The peer relationship operates within capacity, with external resources sought when needed. "Peer support continues alongside professional support" means peers stay in the relationship — not that peers replace 24/7 services.
+<!-- G451 -->
+**As coordinator talk this over with your peer consultant.** What was it like for everybody else to be there when it happened? With the consent of the person who went through it you can have a brief structured conversation in the group about what came up for the rest of you, quite separate from that person’s own work. You can get pretty shaken up yourself seeing somebody in that much distress and it won’t do anybody any good to go on pretending you didn’t.
 
-One critique that applies to almost every peer-counseling tradition: the question of who gets to lead is either over-specified (RC's certification structure, which concentrated power) or under-specified ("anyone who feels called can teach," which lets the uncalibrated do damage). This manual tries a middle path.
+<!-- G452 -->
+How much can you count on me as your counselor if you get into trouble in the middle of the night? I might care a great deal for you and be just about the last person you’d be able to get ahold of. **Let everybody know right from the start what’s outside the scope of peer counseling.**
 
-**Coordinating a class requires:**
+<!-- G453 -->
+- We don’t provide 24/7 crisis coverage and your pair partner isn’t on call.
+- You can’t count on us for case management.
+- You won’t be getting medical advice from us either.
+- Asking the questions above doesn’t qualify us to do a suicide risk assessment and we don’t do one.
+- Nobody can guarantee they’ll be available outside the times you’ve agreed to meet.
 
-- Substantial personal experience as a client in pair counseling — on the order of hundreds of hours, spread across years, not weeks
-- Direct personal experience with each core method being taught in the class. You should have been the client in titrated discharge, in Nurturer/Protector work, in Gendlin Focusing, in Clearness. Abstract knowledge isn't enough.
-- Experience as a counselor for at least several different pair partners over an extended period, with real rupture and repair that you've navigated
-- Your own significant trauma work substantially addressed in other containers — not complete (nobody's complete) but not raw. Coordinating while in the middle of acute personal work tends to leak into the container.
-- Ideally, co-coordinating at least one prior class as a learner before leading one alone. If this isn't possible, pairing with an experienced co-coordinator for the first class.
-- An ongoing consultation relationship — someone more experienced with whom to discuss hard calls, without romanticizing their authority. Peer consultation, not supervision.
+<!-- G454 -->
+When I say I’d like you to go on being there for somebody who’s getting professional help I mean I’d hate to see them lose their counseling partner just when they could really use one. Go on doing what you can for each other and get outside help as you need it, including round-the-clock services if that’s what it takes.
 
-**What this is not:** a certification, an accreditation, or a gatekeeping mechanism. There is no central authority granting permission to coordinate. The list above is self-assessed and community-assessed — the people who've worked with you, the pair partners who trust you, and the participants who choose to join your class are the feedback loop.
+<!-- G455 -->
+**Who gets to coordinate a class?** One of my objections to the way Re-evaluation Counseling certifies teachers is how much power ended up in so few hands. On the other hand I’d like to know quite a bit more about somebody who wants to teach me peer counseling than that they feel called to do it.
 
-**What disqualifies someone from coordinating:**
+<!-- G456 -->
+**If you want to coordinate, go over these requirements.** How do you think you’d do if you went over them with the people who know you best from counseling with you? How much of the work you’ll be asking people to do have you had a chance to do yourself?
 
-- Active personal crisis
-- Recent boundary violations in peer or therapeutic contexts, unaddressed
-- Tendency to convert clients/students into followers
-- Unwillingness to be criticized or corrected
-- Financial dependence on the class such that honest critique threatens livelihood
+<!-- G457 -->
+- How much time have you spent *clienting* with a partner? I’m thinking of hundreds of hours over a period of years, even if you could somehow fit all those hours into a few weeks.
+- Have you been the client yourself in each of the core practices you’ll be teaching? That includes taking discharge a little at a time, working with the Nurturer and the Protector, Gendlin’s Focusing and being the person with the question in a Clearness Committee.
+- Have you been the counselor for at least several different partners over a good long time and had a real falling out with somebody you’ve managed to make things right with?
+- Have you done enough work elsewhere on your own major traumas for them to be past the raw stage? I doubt you’ll ever be finished, but if you’re right in the thick of it yourself it’s apt to come out in how you run the class.
+- Ideally you’ve helped coordinate at least one class as a learner before you take one on yourself. If you can’t do that, get an experienced co-coordinator to teach your first class with you.
+- Have you got somebody more experienced than you to consult with regularly about the hard decisions? This is peer consultation and they’re your equal in it. They aren’t supervising you and you can disagree with them.
 
-The last point matters. Coordinators who depend financially on continued enrollment have a structural conflict with honesty about whether the container is serving participants. Where classes are paid, the coordinator's honest answer to "should I continue with this?" has to survive the implicit pressure of their own rent.
+<!-- G458 -->
+You and the people you’ve worked with, your partners who’ve come to trust you and the people who decide to take your class get to judge how well you measure up. You don’t get any certification or accreditation out of it and there’s no central authority to give you permission to teach or turn you down.
 
+<!-- G459 -->
+**Any one of the following disqualifies you from coordinating.** I’d like the people thinking of taking your class to have a good look at this list too. Suppose the person who fits one of these descriptions is the one you’ve been going to for advice about whether you’re ready to teach.
+
+<!-- G460 -->
+- You’re in the middle of a personal crisis.
+- You’ve recently crossed somebody’s boundaries in peer work or therapy and haven’t dealt with it.
+- You tend to turn the people you counsel or teach into followers of yours.
+- You won’t take criticism or let anybody correct you.
+- You depend on the income from the class to the point where an honest criticism could cost you your livelihood.
+
+<!-- G461 -->
+If I’m paying you to take the class and I come to you wondering whether it’s doing me any good, I’d like to know you can afford to tell me what you really think. How easy is it going to be for you to suggest I quit if you’re counting on my staying to be able to pay your rent?
+
+<!-- G462 -->
 ### When the Container Fails: Exit Rights and External Accountability[§](#when-the-container-fails-exit-rights-and-external-accountability)
 
-Sometimes the container itself stops being safe — the coordinator acts badly, the group dynamic has turned coercive, a participant's needs are not being met, or something has gone wrong that cannot be named within the container without retaliation.
+<!-- G463 -->
+What if the person you’d usually go to for help with something that’s gone wrong in your class is the one who’s doing it to you? You may be getting pushed into things by the whole group, or you just aren’t getting what you need there. Sometimes you can’t even say what the trouble is to anybody in the group for fear of what they’ll do to you if you do.
 
-Every participant needs to know, from the start of the class, that the following are true and non-negotiable:
+<!-- G464 -->
+**As coordinator make sure everybody knows the following from the start of the class.** None of it’s up to the group to decide when somebody wants to leave or has a complaint about you. I’d have very little faith in a right I had to ask you for every time I wanted to exercise it.
 
-**Exit rights.**
+<!-- G465 -->
+**Your right to leave** includes the right to make up your own mind about who you want to go on seeing afterward, even if the group’s where you met everybody you know in town. Here’s what you’re entitled to even if everybody else thinks you’d be making the biggest mistake of your life by leaving.
 
-- Anyone can leave the class, a pair, or an ongoing circle at any time, without explanation
-- Leaving does not require group approval or consensus
-- Leaving does not end individual relationships with other participants — those continue or don't based on the individuals, not the group
-- Prepaid fees (if any) are refundable on a transparent schedule set in advance; nobody should feel financially trapped in a container they need to leave
+<!-- G466 -->
+- You can leave the class, your pair or an ongoing circle at any time without giving a reason.
+- You don’t need the group’s approval and there’s no waiting for consensus.
+- Leaving doesn’t end your friendships or any other individual relationships with people in the group. Whether you go on seeing each other is up to you and the other person in each case.
+- If you’ve paid in advance you’re entitled to a refund according to a schedule made clear to everybody ahead of time. Nobody should have to stay in a group they need to get out of because they can’t afford to leave.
 
-**External accountability channels.**
+<!-- G467 -->
+**Who can you go to outside the class?** I’d want you to have names and a way of getting in touch with these people before you ever find yourself wondering who you can talk to about your coordinator. If you have to ask your coordinator for the names then, how likely are you to ask?
 
-- Named contacts outside the class — other coordinators, practitioners of the methods, or trusted non-participants — whom any participant can contact if they need to process something about the class, the coordinator, or the group without using the class's internal channels
-- Where the coordinator causes harm: grievances involving the coordinator go to a rotating small committee of participants (not the coordinator themselves), and/or to named external peers. The coordinator does not investigate grievances about their own conduct.
-- Right to external consultation at any time about anything — participants may always seek a second opinion about whether the container is serving them
+<!-- G468 -->
+- Say I’m your coordinator and I’m the very person you’d like to talk to somebody about. I have to give you names of people outside the class any of you can go to about me, the class or the group without going through any of us. They might be other coordinators, people who practice what we’re learning here or just people you trust who aren’t taking the class.
+- If I’ve done you harm you can take your complaint to a small committee of participants who take turns doing this, to the outside peers we’ve named or to both. I’m off that committee and under no circumstances do I get to investigate a complaint about myself.
+- What if all you’d like is a second opinion about whether to go on taking my class? You have a right to consult somebody outside about anything at all any time you like.
 
-**Anonymous feedback.**
+<!-- G469 -->
+**How do you let the circle know something’s wrong without anybody finding out who said so?** As coordinator go through the arrangements for anonymous feedback with everybody right at the beginning, including what happens to a complaint once somebody’s put it in writing and who gets to see it before it comes to the circle.
 
-- A channel exists for anonymous grievances, questions, and suggestions from the start of the class
-- Possible forms: a shared document nobody has to sign, a physical box where folded notes are dropped, a digital form with no identifying metadata, a designated participant (rotating) who collects anonymous messages and presents them to the group de-identified
-- Anonymous feedback is read aloud in circle, not filtered by the coordinator
-- **What gets read aloud and what doesn't.** General feedback, criticism of the coordinator, observations about group dynamics, suggestions, concerns about the container — all read aloud verbatim or near-verbatim. Names of other participants, identifying details about specific people, or trauma material that names third parties — these get redacted before reading, by the rotating keeper, with the substance of the concern preserved. The redaction rule: "what the keeper would say if they were preserving the truth of the feedback while protecting people who didn't choose to be discussed in circle anonymously."
-- **Serious allegations of harm by a named participant** do not go through the anonymous channel; they go to the grievance protocol (Appendix I). The anonymous channel is for general feedback and criticism of the coordinator; it is not the right channel for "X did Y to me," because such allegations require investigation, response, and accountability that anonymous reading cannot provide.
-- Anonymous feedback is not a replacement for direct speech — it's a supplement for material that cannot yet be spoken directly. The norm remains direct communication; anonymity is the safety net.
-- Retaliation against participants for feedback (anonymous or signed) — social, financial, or structural — is itself a disqualifying offense for coordinators and grounds for external accountability
+<!-- G470 -->
+#### Giving anonymous feedback[§](#giving-anonymous-feedback)
 
-**What this is meant to prevent.**
+<!-- G471 -->
+- Say I’m wondering how come our coordinator gets to talk as long as he likes and the rest of us keep getting cut off. **From the day we start** I get to ask a question like that, make a complaint or suggest something anonymously.
+- I might put a folded note in a box or write in a shared document where I can stay anonymous and don’t have to sign anything. You can also use an online form with no identifying metadata or take turns collecting anonymous messages and bringing them to the group with whatever might identify people left out.
+- What I wrote gets read out loud in circle and the coordinator doesn’t get to filter what’s read.
 
-Every major peer-healing community failure of the last fifty years has involved some combination of: a charismatic leader who could not be criticized, financial dependence that silenced critics, insularity that prevented outside perspective, and the collapse of exit rights into social cost so high that leaving meant losing community. Explicit structure against these failure modes is not paranoid — it's the minimum responsible design.
+<!-- G472 -->
+#### What the keeper reads aloud[§](#what-the-keeper-reads-aloud)
 
-**What this is not meant to do.**
+<!-- G473 -->
+- I can leave a woman’s name out of my note and say “the woman he cut off yesterday” and everybody knows who I mean if there was only one woman there. **When it’s your turn as keeper**, before you read my note leave out other participants’ names, whatever might identify somebody and any account of trauma that names a third party. How much of my note can you read just as I wrote it and still protect people who never agreed to be discussed anonymously? Keep my meaning and read all the general comments, criticisms of the coordinator, observations about how we get along, suggestions and concerns about the container exactly or as near as you can.
+- Suppose I name somebody in the class and say they’ve done me serious harm. Who’s going to look into it, get a response and see that the person answers for it? **Take that through the [grievance protocol in Appendix I](#grievance-protocol-for-coordinator-conduct-template)** and keep it out of the anonymous notes we use for general feedback and criticism of the coordinator.
 
-Create a culture of suspicion or constant surveillance of the coordinator. Most coordinators act in good faith most of the time. The structure is for the minority of cases where things go wrong, and for the reassurance that comes from knowing the structure is there. A healthy container barely needs its exit protocols. Unhealthy containers desperately need them — and by the time they're needed, it's often too late to install them.
+<!-- G474 -->
+#### Direct speech and protection from retaliation[§](#direct-speech-and-protection-from-retaliation)
 
+<!-- G475 -->
+- Do you think I’d be writing you notes if I felt free to tell you what I thought of the way you treated me yesterday? We’re still expected to say it to each other’s faces when we can and this is for what we can’t say that way yet.
+- Suppose I do sign my name and the next time there’s a class you find a way to keep me out of it for having spoken up. **You’ve just disqualified yourself as coordinator** and given me grounds to call you to account outside the group, the same as for any other retaliation for feedback, whether you do it socially, financially or in how you run things and whether I signed my name or stayed anonymous.
+
+<!-- G476 -->
+Think how hard it would be to leave a community if it meant losing all your friends. In one peer healing community after another over the last fifty years you’ll find some combination of that, a leader so charming nobody could say a word against them, people who couldn’t afford to speak up and hardly anybody left who’d listen to someone from outside. I think these protections are the least we can do.
+
+<!-- G477 -->
+I think most coordinators mean well most of the time and I’d hate to see you spending your time together watching the coordinator for the first sign of trouble. You may hardly ever have to use any of this and it can still be a great relief to know it’s there. How much luck do you think you’d have getting a group to agree to your right to leave once they’ve decided they can’t let you go?
+
+<!-- G478 -->
 ---
 
+<!-- G479 -->
 ## Part 4: Extended Practices[§](#part-4-extended-practices)
 
-Brief treatments of practices beyond the core curriculum. Coordinators can pull from these for extended classes or advanced modules.
+<!-- G480 -->
+If you’ve decided to go on meeting after the ten sessions you may already have a pretty good idea what you’d like to spend more time on. As coordinator you can use what follows to extend the class or put together a class for people who’ve already taken it. In a few cases what I can do for you here is tell you where to go to learn it.
 
+<!-- G481 -->
 ### Forum (ZEGG/Tamera) — A Note Rather Than a Teaching[§](#forum-zeggtamera-a-note-rather-than-a-teaching)
 
-Forum is a powerful practice from a related lineage that Hearthwork does not teach. This entry exists to acknowledge what Forum offers, why we don't include it in the core curriculum, and what to do if you genuinely need what Forum addresses.
+<!-- G482 -->
+I said in [Session 9](#session-9-restorative-circles-and-mediation) why we don’t teach Forum in Hearthwork. Here’s one reason you might want to look into it anyway. Suppose you’re jealous of somebody in your community and you’ve been spending quite a few of your turns talking about it in private. What if half the people in the room are jealous of the very same person and none of you knows it?
 
-*What Forum is.* Structured, embodied truth-telling in front of a witnessing community. A circle sits around an open space; a facilitator holds the edge. One participant — the *protagonist* — steps into the center when something is alive in them and expresses what's there. They speak, sometimes loudly. They move, sometimes dramatically. They may cry, shout, laugh, gesture, dance. The container's central invitation is *amplification* — to express at higher volume than ordinary conversation allows, so what is hidden becomes visible. The facilitator mirrors back what they hear and observe. The community witnesses without becoming audience.
+<!-- G483 -->
+In [Forum](https://www.tamera.org/forum/) everybody sits around an open space and when it’s your turn as *protagonist* you go out into the middle. The facilitator may notice you’re making a little gesture with your hand and invite you to exaggerate it. What if you did it with your whole body and put some sound to it? You might find yourself dancing, shouting, crying or laughing and get to see quite a bit of what you’ve been keeping in the shadow.
 
-*What Forum is for.* Shadow material, erotic and relational charge, jealousy, projection, patterns visible only in group field. Things that don't fit in private pair sessions because they need community visibility to release their grip.
+<!-- G484 -->
+The people around you have a lot more to do with this than an audience at a show. When you’re through, some of them may get up and give you what they call a [*mirror*](https://www.zegg-forum.org/images/PDF/Texte-Englisch/Forum_EVL2.pdf), telling you or showing you what they saw. Sometimes it takes a whole community to see what’s going on between people, especially with sexual attraction, jealousy and what we project onto each other. How much sense any of that makes to you is for you to decide.
 
-*Why Hearthwork doesn't teach Forum.* Forum was developed within ZEGG and Tamera — long-term residential intentional communities where members live shared mission, daily life, and decades-long ethical commitments together. Forum grew out of that container, not the other way around. The original communities had — and have — the surrounding infrastructure to hold what Forum surfaces: ongoing Love School work, sustained ethical guidelines around love and sexuality, trained facilitators with years of immersion, and a residential context where intense activation has somewhere to go and someone to land with afterward.
+<!-- G485 -->
+When you’ve just let people see more of you than you’d ever have dared to before you may feel awfully exposed and terribly close to the people who were there with you. What if one of them’s your pair partner and by next week the two of you are having a love affair? At ZEGG and Tamera they’ve got years of living together to work things out in, agreements about love and sexuality, the Love School and people who’ve spent years learning how to facilitate Forum.
 
-When Forum is exported to non-residential settings — peer Hearthwork groups, weekend workshops, occasional gatherings of people who don't share committed life together — it tends to produce intense activation without the infrastructure to hold it. Practitioners from inside the Forum lineage have written critically about this: the American adaptation has often produced an addictive "workshop high" that feels powerful in the moment but doesn't translate into actual change, and exposes participants to material their container cannot hold. This concern applies to peer Hearthwork groups as well.
+<!-- G486 -->
+Two people who’ve taught Forum in the US had a [disagreement worth reading](https://geo.coop/story/reflections-zegg-forum-us) about the “workshop high” you can get quite addicted to while very little changes back home. Teryani was concerned about what some American facilitators were doing with Forum. Sarah Taub agreed about the high and questioned how much it had to do with doing Forum.
 
-There's a specific concern relevant to Hearthwork: Forum activates attachment systems strongly. People come out of intense Forums feeling raw, open, attached to the people who witnessed them. In a residential community with explicit infrastructure for love and sexuality, that activation has somewhere to go. In a peer Hearthwork pair or small circle without those structures, the activation tends to channel toward whatever feels closest — sometimes manifesting as romantic intensity that participants then act on, with predictable confusion. Forum amplifies exactly the dynamics Hearthwork's pair container is trying to keep contained.
+<!-- G487 -->
+I’d worry about some things even if you all lived together. How long would it take you to get good at looking vulnerable in front of the group, especially if you knew what would please a particularly charming facilitator? You can end up revealing a lot more than you wanted to, mistake a good cry in public for a change in how you live or have somebody announce to the whole community that now we all know the truth about you.
 
-*If you genuinely need what Forum offers,* pursue training directly with ZEGG or Tamera lineage practitioners. Visit the communities. Take their courses. Build the infrastructure around the practice rather than trying to use the practice without the infrastructure. Some Hearthwork participants will eventually be drawn to this depth of work, and that's good — but it's a different commitment than Hearthwork itself, requiring different containers.
+<!-- G488 -->
+If you want to get into this I’d encourage you to visit the communities, take their courses and train with their people. You’ll need a facilitator who’s free to say what they see however unpopular it is, and you’ll have to work out how you’re going to live with each other afterward. That’s quite a bit more than you signed up for in a Hearthwork class.
 
-*Shadow of the method.* Even within the original communities, Forum has had its problems: performative vulnerability (people learning to "do Forum" rather than be honest), charismatic facilitator dynamics, exposure beyond the protagonist's actual willingness when activation goes past consent, confusion of dramatic catharsis with integration, use of Forum revelation to claim group consensus reality. Honest, non-captured facilitation matters here as much as the method itself, and the failure modes are real.
-
+<!-- G489 -->
 ### Restorative Circles (Dominic Barter)[§](#restorative-circles-dominic-barter)
 
-*What it is.* Peer method for addressing harm and conflict, developed in Brazilian favelas, now used worldwide.
+<!-- G490 -->
+What do you do when the harm’s mostly or entirely on one side? **In a Restorative Circle** you don’t have to pretend the two people are equally responsible to get them to hear each other. Go back to [Session 9](#session-9-restorative-circles-and-mediation) for the work with each person before you meet, what happens when you get together and how you follow up. You’ll find people learning to do this [all over the world](https://www.restorativecircles.org/) now. If nobody in your group has had the training yet, I’d get in touch with somebody who’s learned it from Barter and get some help.
 
-*Structure.* Pre-circles with each party; joined circle with facilitator and community members; post-circles for follow-through.
-
-*Why it matters here.* Handles asymmetry of harm. Doesn't force equal-time equivalence when reality isn't equal. Culturally rooted. Tested.
-
-*To learn more.* Barter's materials; trained facilitators. Not teachable briefly.
-
+<!-- G491 -->
 ### Mediation for Non-Harm Conflicts[§](#mediation-for-non-harm-conflicts)
 
-See Session 9\. Hard rules: no mediation during active harm, under compulsion, by close friends, or where harm is asymmetric.
+<!-- G492 -->
+If you’d like more practice mediating I’d be particularly interested in how you decide when to turn somebody down. Go back over the [four checks and seven steps in Session 9](#session-9-restorative-circles-and-mediation) and the [exceptions in Part 3](#mediation-restorative-work-and-coercive-control). You can’t mediate for a close friend of yours, when anybody’s being pressured to take part or when one person’s harming the other. Even if the harm’s all over with you still can’t settle it by giving the two of them equal time in mediation.
 
+<!-- G493 -->
 ### Grief Work[§](#grief-work)
 
-Grief is not a problem to solve. It has its own timing, its own waves, its own completions.
+<!-- G494 -->
+How long are you supposed to grieve for somebody who’s still alive? You can be well into grieving for somebody who’s dying, or you may have lost them in a way that makes it hard to say just when you lost them. If nobody ever knew the two of you were lovers you may be the one who misses them most and nobody even thinks to ask you how you’re doing.
 
-- Grief comes in waves and quiet; neither is wrong
-- Anticipatory grief (loss not yet arrived), ambiguous loss (loss without clear marker), disenfranchised grief (loss others don't recognize) all deserve space
-- The counselor's job is to witness, not to "help the client get through it"
-- Somatic grief — sobbing, wailing, rocking — often wants space that talking doesn't allow
-- Collective and ecological grief are real and increasingly present; the Work That Reconnects (Joanna Macy) is a resource
+<!-- G495 -->
+You’ll hear those called *anticipatory grief*, *ambiguous loss* and *disenfranchised grief*, when other people don’t recognize the loss. How much difference would it make to have even one person willing to sit with you through as much of it as comes up today? You may spend the whole time sobbing, wailing or rocking back and forth and the next time there’s hardly any grief there at all.
 
+<!-- G496 -->
+As counselor give your partner room for all of that. You can get so interested in helping them talk about it you interrupt the very thing they needed the time for. Leave it up to them how long it takes to grieve and when they’re through, however often it comes back in waves.
+
+<!-- G497 -->
+There are things you may need to grieve over with a lot of other people, including what we’re doing to the earth. How many of us have a place to do that with each other? I’d have a look at Joanna Macy’s [Work That Reconnects](https://workthatreconnects.org/joanna-macy-root-teacher/) if you’re wondering what to do together with that much grief.
+
+<!-- G498 -->
 ### Somatic Literacy[§](#somatic-literacy)
 
-Minimum body-awareness for every peer counselor:
+<!-- G499 -->
+**How do you know when to interrupt somebody?** Everybody who counsels needs at least this much of [Session 4](#session-4-titration-discharge-and-the-window-of-tolerance). You’re looking for how much your partner can let themselves feel and still be here with you and able to do something with what’s coming up. That’s their *window of tolerance*. Somebody can be sobbing their heart out and still be well inside it. If they’ve gotten flooded or dissociated and can’t get back on their own, [interrupt and help them back](#working-with-difficult-patterns-blame-rehearsal-irrationality).
 
-- **Window of tolerance** — the zone where feeling is bearable and workable
-- **Hyper-arousal** — fast breath, racing thoughts, agitation, anger flare
-- **Hypo-arousal** — freeze, numbness, collapse, dissociation, fatigue
-- **Orienting** — slow turning of head and eyes, noticing the room, feet on floor
-- **Titration** — small doses of difficult material with pauses
-- **Pendulation** — moving attention between difficult and resourced
+<!-- G500 -->
+- When I get above my window I may get mad at you all of a sudden, get agitated, breathe fast and have my thoughts going a mile a minute. That’s called *hyperarousal* and if you’ve ever had it happen to you you’ll probably recognize it in me.
+- I can go the other way too, below my window into *hypoarousal*, and freeze, go numb, collapse, dissociate or get terribly tired.
+- Remember *orienting*, when you turn your head and eyes slowly to look around the room and feel your feet on the floor?
+- How little of what’s hurting can I let myself feel at a time with a break in between? That’s what I mean by *titration*.
+- I can also go back and forth between some of that hurt and how good it feels to hear your voice, for instance, which is called *pendulation*.
 
-Deeper study: Peter Levine (Somatic Experiencing), Stephen Porges (polyvagal theory), Resmaa Menakem (*My Grandmother's Hands* — trauma and race).
+<!-- G501 -->
+If you’re interested in studying what goes on in your body when you get frightened or overwhelmed there’s Peter Levine’s Somatic Experiencing and Stephen Porges’s polyvagal theory. For what race has to do with what happens in your body when you’re with another person, have a look at Resmaa Menakem’s *My Grandmother’s Hands*.
 
+<!-- G502 -->
 ### Sexuality and Shame (Appendix Topic)[§](#sexuality-and-shame-appendix-topic)
 
-Inner child work often surfaces sexual shame, early sexualization, sexual trauma, and adult sexual confusion.
+<!-- G503 -->
+In getting to know your own inner child you may come up against what it was like to be sexualized awfully young or to have been sexually abused and you may still be pretty confused about sex as an adult. Some of what makes this so hard to talk about with your partner is how much shame you can have about even being interested in sex, let alone what happened to you.
 
-- Sexual material is not more dangerous to witness than other material, but is more charged with social shame
-- The counselor's job is unchanged: warm attention, no interpretation
-- The counselor monitors themselves for titillation, rescue impulse, judgment — any of which are signal to bring to supervision or reconfigure the pairing
-- Never physical contact in response to sexual material; in peer pair work, preferably no contact at all for this material
-- Sexual trauma often benefits from specialized support; co-discernment applies
+<!-- G504 -->
+It’s no more dangerous for you as a peer to listen to somebody talk about sex than about anything else and you can give them the same warm attention and leave out the interpretations. What if halfway through your partner’s turn you realize you’re getting turned on yourself, feeling judgmental, wanting to rescue them or getting a little hazy about what’s all right to do together?
 
+<!-- G505 -->
+If that’s happening to you, it’s time to take it to supervision or find somebody else to pair with. What I said about [touch](#touch-sex-and-romance-boundaries) goes particularly for this kind of work. **There’s never any touching in response to sexual material** and I’d leave touch out of these sessions altogether. For sexual trauma go over the co-discernment questions together about getting help from somebody who specializes in it.
+
+<!-- G506 -->
 ### Spiritual Emergency (Appendix Topic)[§](#spiritual-emergency-appendix-topic)
 
-Contemplative and psychedelic paths can produce emergency material: dark night phenomena, ego dissolution that doesn't reconstitute cleanly, kundalini difficulties, integration gone sideways, strong non-dual openings without stabilization.
+<!-- G507 -->
+What would you do if you came back from a retreat and the sense of being a separate person had disappeared and wouldn’t come back? People can get into a lot of trouble with meditation or psychedelics, whether they call it a dark night, a problem with kundalini, losing their ego, a nondual opening they haven’t gotten stable after or a psychedelic experience they can’t make sense of.
 
-- Don't pathologize — these are often real processes, not illness
-- Don't romanticize — "it's just awakening" can obscure dangerous destabilization that needs stabilization support
-- Stabilization practices first: grounding, regular sleep, adequate food, ordinary tasks, limiting further meditation or medicine until integration catches up
-- Resources: Spiritual Emergence Network, Cheetah House, practitioners familiar with these territories
-- Tier 4 applies when: active psychosis, inability to function, danger to self or others
+<!-- G508 -->
+How would you like to have somebody decide you were mentally ill just because you’d had an experience like that, or to be told how well you were doing spiritually when you couldn’t even manage to look after yourself? **Go to Tier 4 for an active spiritual emergency**, certainly for active psychosis, inability to function or danger to yourself or anyone else. If there’s immediate danger of serious harm go straight to the [Immediate Safety Protocol](#immediate-safety-protocol).
 
+<!-- G509 -->
+How much sleep would you be getting if you’d just had the experience of your whole self disappearing? Once everybody’s safe attend to the first things that need doing to get stable again, getting grounded, sleeping regularly, eating enough and going about your daily business. Cut back on meditation and leave intensive practice and psychedelics alone till you’ve caught up with what’s happened. You and your partner can look into the [Spiritual Emergence Network](https://www.spiritualemergence.org/) and [Cheetah House](https://www.cheetahhouse.org/cheetah-house-resources) for help from people familiar with this sort of trouble.
+
+<!-- G510 -->
 ### Dreams (Appendix Topic)[§](#dreams-appendix-topic)
 
-Brief but useful peer approach:
+<!-- G511 -->
+**Tell your dream as if it were happening now.** “I’m walking down the road” will get you back into it a little more than “I dreamed I was walking down the road.” Your partner listens all the way through and leaves the whole business of figuring out what the dream means to you.
 
-- Dreamer retells the dream in present tense ("I am walking...")
-- Partner witnesses without interpreting
-- Partner asks only: *"where do you feel this in your body now?"* and *"what does this remind you of in your life?"*
-- Dreamer discovers meaning; never imposed from outside
+<!-- G512 -->
+As counselor there are just two questions to ask, *“Where do you feel this in your body now?”* and *“What does this remind you of in your life?”* If you want to go further with your dreams you might look for a Jungian analyst, an Ullman dream group or somebody from one of the traditions that specialize in working with dreams.
 
-For deeper work, refer to Jungian analysts, Ullman dreamgroups, or specialized dreamwork traditions.
-
+<!-- G513 -->
 ### Addictive and Compulsive Patterns (Appendix Topic)[§](#addictive-and-compulsive-patterns-appendix-topic)
 
-Many participants arrive with addictive or compulsive patterns — food, screens, substances, sex, work, relationships, spiritual practice itself.
+<!-- G514 -->
+It might be a good deal easier for me to get you to go along with how much time I spend working or meditating than with how much I drink. You can get just as compulsive about what you eat, what you do on a screen, sex or your relationships. How are you going to help me see what I’m doing if you’re as busy as I am finding good reasons for me to go on doing it?
 
-Peer scope:
+<!-- G515 -->
+**Help your partner recognize the pattern without shaming them for it.** With an ongoing pattern outside of a crisis you may be able to do quite a bit together in Tier 2 or with help from the group in Tier 3. As soon as somebody’s in a crisis with an active addiction that’s Tier 4.
 
-- Recognize the pattern; don't collude with it in session
-- Help the person see it without shaming
-- Support co-discernment about additional structure (12-step, SMART Recovery, Refuge Recovery, therapy, medication, community)
-- Notice when addiction is active crisis (Tier 4) vs. chronic pattern (Tier 2–3)
+<!-- G516 -->
+Treating an addiction is more than I’d ask of a peer counselor. Use co-discernment together to look into a twelve-step group, [SMART Recovery](https://smartrecovery.org/), [Refuge Recovery](https://www.refugerecovery.org/), therapy, medication with a prescriber or a community where they could get the support they need. You can go on being there for them while they get help and still keep to [the rules about when it’s safe to do a session](#substance-medication-and-psychedelic-guardrails).
 
-Not peer scope: treating addiction as the primary work. Refer alongside peer support, not instead of it.
-
+<!-- G517 -->
 ### Class, Race, and Culture (Appendix Topic)[§](#class-race-and-culture-appendix-topic)
 
-The methods in this manual come from specific cultural contexts — RC from mid-century American left activism, Gendlin Focusing from academic psychology, Clearness from English Quakerism, Forum from German communes, Restorative Circles from Brazilian favelas, Circle Way from North American indigenous and European threads.
+<!-- G518 -->
+Who decides what counts as distress and what you’d be doing for somebody if you helped them heal? You may get a surprise when you ask the people you want to work with what they think about that. A lot of what we do in the West takes for granted how much we think of ourselves as individuals and may be of very little use to them.
 
-Part 1 explains how Hearthwork relates to local tradition ("Hearthwork and Indigenous Traditions") and the disclosure piece in "A Note on Disclosure." This appendix complements those sections with broader notes on power, culture, and adaptation.
+<!-- G519 -->
+It’s worth knowing a little about where you got what you’re teaching. There’s quite a bit of the American left of the middle of the last century in [Re-evaluation Counseling](https://www.rc.org/publication/theory/origin). Gendlin came to Focusing through his work in psychology at the University of Chicago and the Clearness Committee comes out of the [Quaker tradition](https://www.fgcquaker.org/fgcresources/spiritual-practices/clearness-committees/) that began in England.
 
-Teaching points:
+<!-- G520 -->
+Forum grew out of the communal movement in Germany and Restorative Circles out of work with people in Brazilian favelas. If you’re wondering where the two women who developed [the Circle Way](https://www.thecircleway.net/lineage) got it, they went looking into their own Celtic and Nordic ancestry. They say they deliberately avoided borrowing from particular Indigenous lineages.
 
-- What gets called "distress" and what gets called "healing" is culturally shaped
-- Not every community benefits from methods designed for individualistic Western psyches
-- Power — race, class, gender, colonial history — shapes who can be vulnerable with whom safely
-- Adapting methods respectfully (as Kufunda has done integrating Art of Hosting with indigenous African practice) differs from imposing them
-- Coordinators working across cultural contexts should read locally, partner locally, and expect to be corrected
-- Participants are invited to bring practices from their own traditions into the circle where appropriate
-- Some pieces of Hearthwork (inner child reparenting, somatic titration, Gendlin Focusing) address gaps that local tradition doesn't fill and shouldn't be expected to. Other pieces (decision-making, conflict between known parties, communal grief) often have stronger local equivalents and should defer to them where they exist.
+<!-- G521 -->
+Go back to the Preface on [Indigenous traditions](#hearthwork-and-indigenous-traditions) and [disclosure](#a-note-on-disclosure) and ask yourself who could safely tell whom what in the group you’ve got. What would it cost a woman to tell a man what she thinks of him here? What difference does it make who’s got money, what race you are or whose country colonized whose?
 
+<!-- G522 -->
+If you’re coming in from outside, read what people there have written, work with local partners and expect to get corrected. Invite people in your circle to bring in practices from their own traditions where they think it makes sense. I’d be interested in how people at [Kufunda in Zimbabwe](https://www.kufunda.org/aoh) have made use of the Art of Hosting alongside their own ways of meeting.
+
+<!-- G523 -->
+You may have quite a bit to offer somebody in the way of reparenting their little one, taking a hard feeling in small doses or doing Gendlin’s Focusing. Ask people what they’d like some help with and give them a chance to tell you what they do already. If they’ve already got better ways of arriving at a decision, settling a quarrel between people who know each other or grieving together, use what they’ve got.
+
+<!-- G524 -->
 ### When Spiritual Practice and Inner Child Work Pull Against Each Other (Appendix Topic)[§](#when-spiritual-practice-and-inner-child-work-pull-against-each-other-appendix-topic)
 
-A tension that any sustained practitioner combining contemplative practice with inner child work eventually runs into, particularly relevant for coordinators and senior participants whose presence develops to the point where it draws strong relational pulls.
+<!-- G525 -->
+Suppose you go away for a while to meditate and when you get back your friends find out how much they like talking to you now. For the first time in years you can sit with somebody who’s upset and really be there with them. What happens to your meditation when all your friends have found out about it?
 
-Sustained practice deepens presence. Deeper presence increases a quality that draws people more intensely — students, would-be partners, friends in distress, projections of all kinds. The increased intensity around the practitioner then disrupts the conditions that made the practice possible: the solitude, the stable container, the absence of urgent relational pulls. *Practice grows the capacity that erodes practice.*
+<!-- G526 -->
+You may have students wanting to spend more time with you, people wanting to get involved with you romantically and all kinds of projections about who you are and what you can do for people. The better your practice goes the more people you may attract and the harder it gets to find the solitude and the settled life you needed to get anywhere with it in the first place.
 
-This isn't theoretical. It's the reason many serious practitioners cycle between intensive practice and intensive relational complication. It's why some teachers eventually retreat into monasticism or deliberate obscurity. It's why some people experience the deepening of presence as both a gift and a problem they don't know how to manage.
+<!-- G527 -->
+I think that’s one reason some serious practitioners go back and forth between periods of intensive practice and periods when their relationships get awfully complicated. I can see the attraction of going off to a monastery or living someplace where hardly anybody knows who you are. It’s quite a gift to be able to give somebody that much of your attention and quite a problem figuring out what to do about everybody who’d like some.
 
-The same dynamic appears, in milder form, in inner child work itself. As reparenting goes well, the practitioner becomes more available — to themselves, to others. The increased availability attracts more demand. The demand can pull them out of the practices that made the availability possible.
+<!-- G528 -->
+Something like that can happen on a smaller scale when you’ve been reparenting yourself for a while. You finally have time for your little one and you’ve got more time for other people too. Who do you suppose is likely to lose their turn when you get a little too popular?
 
-There is no clean solution. A few partial ones:
+<!-- G529 -->
+**If it’s time for you to practice, what’s going to happen when the phone rings?** I’d go quite a bit further than writing the time down on a calendar. Where can you do your practice, who can get in to see you there and do you even want to have your phone with you? I wouldn’t trust myself to say no every time the phone rang.
 
-*Structural protection of practice.* Calendar protection isn't enough; the protection has to extend to people-management, location, sometimes phone access. Practice that depends on willpower in the face of ongoing demand will lose. Practice held by structure can survive.
+<!-- G530 -->
+You get to decide as the **Guide** who you’re going to spend your time with and how much of it your little one needs with you. Your little one may have been looking forward all week to spending the afternoon with you and you’ve just decided you’re going to spend it meditating. I’d want to consult my little one about a change of plans like that. As for the other people who’d like some of your time, nobody gets more of it just for being too persistent to take no for an answer.
 
-*Selective presence.* The deepening doesn't obligate availability to everyone who shows up because of it. Discernment about who gets one's time is itself a reparenting move — the inner Guru choosing on the inner child's behalf. People who can't honor that discernment don't get more access just because they're persistent.
+<!-- G531 -->
+There’s some relief in recognizing you’re in the part of the cycle where it seems you’re doing everything but practicing. It’s easy enough to take that as a personal failure and get so discouraged you have an even harder time getting back to it. I’d be much more interested in finding out what helps you get back.
 
-*Naming the cycle.* When in the disruption phase, naming it as such rather than treating it as failure. The cycle is structural. The work isn't to never enter the disruption phase; it's to recognize it and find one's way back.
+<!-- G532 -->
+One of the great advantages of having a lineage and a sangha is that when you’ve gotten away from the practice there are still all these other people doing it and you can go and join them. I’d like you to have that much going for you in your Hearthwork circle too. Especially if you’re the coordinator I’d plan on having to work out over and over again how to go on growing spiritually and still be a good parent to your little one.
 
-*Community that holds the practice.* This is where lineage and sangha matter beyond the spiritual content. A community of practitioners holds your practice when you can't hold it alone. Hearthwork itself can serve this function — a circle of peers committed to the work who can hold one another through the cycles.
-
-The useful framing: contemplative depth and inner-child wholeness are both good, and they're partly in tension for anyone whose presence draws strong relational pulls. The work is finding the rhythm by which both can grow without either being sacrificed. Coordinators in particular should expect to live in this tension and design their lives around it rather than treating it as a problem to be solved once.
-
+<!-- G533 -->
 ---
 
 ## Part 5: Appendices[§](#part-5-appendices)

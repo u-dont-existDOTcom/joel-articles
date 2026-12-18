@@ -1,0 +1,29 @@
+{
+ "batch": "m5",
+ "tries": [
+  {
+   "key": "hwm-G483-r1",
+   "lineage": "hwm-G483",
+   "text": "In Forum everybody sits around an open space and when it’s your turn as protagonist you go out into the middle. The facilitator may notice you’re making a little gesture with your hand and invite you to exaggerate it. What if you did it with your whole body and put some sound to it? You might find yourself dancing, shouting, crying or laughing and get to see quite a bit of what you’ve been keeping in the shadow.",
+   "call": "Human",
+   "chance": 0.65,
+   "fix": "Astra's G483 (Human High alone) with its first sentence saying what Forum's setting is",
+   "diag": "Astra's G483 read High alone and in its section; this checks my one change",
+   "reader": "Claude's read of Astra's G483: 'the people in the circle leave you all that room in the middle for a reason' presupposes a picture the reader hasn't been given (nothing before it says Forum happens in an open space inside the circle); saying so first lets 'protagonist' and 'the middle' make sense",
+   "humanized": "GPT 6.3 Astra, Hearthwork group manual batch G5 (https://chatgpt.com/g/g-p-6a5d356ea2bc8191b535f9d0a0b13574-article-skill-latest/c/6b2499bb-7664-83e9-8bd2-f02d157c925b), Claude's reader fix"
+  },
+  {
+   "key": "hwm-G5S09-r1",
+   "lineage": "hwm-G5S09",
+   "scope": "section",
+   "text": "I think most coordinators mean well most of the time and I’d hate to see you spending your time together watching the coordinator for the first sign of trouble. You may hardly ever have to use any of this and it can still be a great relief to know it’s there. How much luck do you think you’d have getting a group to agree to your right to leave once they’ve decided they can’t let you go?\nIf you’ve decided to go on meeting after the ten sessions you may already have a pretty good idea what you’d like to spend more time on. As coordinator you can use what follows to extend the class or put together a class for people who’ve already taken it. In a few cases what I can do for you here is tell you where to go to learn it.\nI said in Session 9 why we don’t teach Forum in Hearthwork. Here’s one reason you might want to look into it anyway. Suppose you’re jealous of somebody in your community and you’ve been spending quite a few of your turns talking about it in private. What if half the people in the room are jealous of the very same person and none of you knows it?\nIn Forum everybody sits around an open space and when it’s your turn as protagonist you go out into the middle. The facilitator may notice you’re making a little gesture with your hand and invite you to exaggerate it. What if you did it with your whole body and put some sound to it? You might find yourself dancing, shouting, crying or laughing and get to see quite a bit of what you’ve been keeping in the shadow.\nThe people around you have a lot more to do with this than an audience at a show. When you’re through, some of them may get up and give you what they call a mirror, telling you or showing you what they saw. Sometimes it takes a whole community to see what’s going on between people, especially with sexual attraction, jealousy and what we project onto each other. How much sense any of that makes to you is for you to decide.\nWhen you’ve just let people see more of you than you’d ever have dared to before you may feel awfully exposed and terribly close to the people who were there with you. What if one of them’s your pair partner and by next week the two of you are having a love affair? At ZEGG and Tamera they’ve got years of living together to work things out in, agreements about love and sexuality, the Love School and people who’ve spent years learning how to facilitate Forum.",
+   "call": "Human",
+   "chance": 0.6,
+   "fix": "Astra's G5 S09 with my G483 change",
+   "diag": "Astra's G5 S09 read High; the change is in G483",
+   "reader": "as for hwm-G483-r1: Claude's read of Astra's G483: 'the people in the circle leave you all that room in the mi",
+   "humanized": "GPT 6.3 Astra, Hearthwork group manual batch G5 (https://chatgpt.com/g/g-p-6a5d356ea2bc8191b535f9d0a0b13574-article-skill-latest/c/6b2499bb-7664-83e9-8bd2-f02d157c925b), Claude's reader fix",
+   "decides": "whether G5 S09 still reads Human High with my G483 change"
+  }
+ ]
+}
