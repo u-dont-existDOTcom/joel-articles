@@ -16,3 +16,11 @@ Joel, 05:38 UTC: "whole article check is free just give me the substack draft li
 - Secret preview link (paid view, cache key hw-whole-20261218-0030): https://ibogaqueen.substack.com/p/9cc899dd-4b9c-497c-83b0-df2747fd8a5f?postPreview=paid&updated=hw-whole-20261218-0030&audience=only_paid&free_preview=false&freemail=
 - Rendered check: 112 lines, SHA-256 ffdac292..., equal to DRAFT-TEXT-20261218.txt.
 - Prediction hw-whole#580: Human, 0.60.
+
+## Third draft, 2026-12-18 (his call)
+
+- His second check (01:34 UTC): Human Written, 100% human, document confidence High (https://www.pangram.com/feed/4926c427-0b21-40fc-ac14-fa438fe244e4); text matched DRAFT-TEXT-20261218.txt; #580 right. Below High: the list numerals and three short sentences at Medium (B024, B053), fixed by Astra and in (RESULTS-20261210.md).
+- Draft 229826793 was gone, so a new one: 229833783, same title, unpublished. Payload from the working text at d9d75d9e (payload SHA-256 bc947d1f..., 8,200 words, words hash matched).
+- Secret preview link (cache key hw-whole-20261218-0200): https://ibogaqueen.substack.com/p/5266fafe-e785-40d7-b7a8-a5b90a2cd7dc?postPreview=paid&updated=hw-whole-20261218-0200&audience=only_paid&free_preview=false&freemail=
+- Rendered check: 112 lines, SHA-256 2d9c9d97..., equal to DRAFT-TEXT-20261218b.txt.
+- No prediction written: the ledger allows two whole-article tries a lineage, and both are used. A third check is his decision; the two changed paragraphs already read High alone and in their sections.
