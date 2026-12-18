@@ -5,7 +5,7 @@ Joel, 2026-12-18 02:11 UTC: "now we need to take our fixes on this and use them 
 - Sources: the group manual (about 30,000 words) and the pairs manual (about 14,000), as innerself.love has them, last updated 2026-07-22, copied from `u-dont-existDOTcom/innerself` (`content/ghost/source/`): GROUPS-ORIGINAL-20260722.md, PAIRS-ORIGINAL-20260722.md.
 - Who humanizes: GPT 6.3 Astra (Très élevé) in his Article Skill Latest project; Claude reviews, checks and integrates (lesson hearthwork-2026-12-16a). Astra commits each batch to a branch `astra/hearthwork-manuals-gN` through its GitHub connector; Claude merges it into the lane.
 - Order: the group manual part by part, then the pairs manual from the group manual's finished paragraphs.
-- Working text: **GROUPS-HUMANIZED.md**, the July manual with each finished batch in place (built by `work/integrate_groups_g1.py`; block ids G001… kept as comments).
+- Working text: **GROUPS-HUMANIZED.md**, the July manual with each finished batch in place (built by `work/integrate_groups.py`, which holds every reader fix of mine; block ids G001… kept as comments). G1 and G2 are in (lines 117–660 of July).
 - Publishing on innerself.love is his call; the site's repository is `u-dont-existDOTcom/innerself`.
 - ChatGPT's prompt to let Astra's cloud browser upload to pangram.com: Joel, 04:05 UTC, "yes always always allow", so it gets "Toujours autoriser".
 
@@ -24,11 +24,23 @@ Joel, 2026-12-18 02:11 UTC: "now we need to take our fixes on this and use them 
 - Smaller changes that follow the article, no card: G077–G082 cuts on the origins of caste and similar; G103 "even if only one of you is interested".
 - Headings in G1 are the July ones; the article's headings were rewritten with his approval (marking page 11), so the manual's headings may want the same pass once the group manual is done.
 
-## Batch G2: Part 1 and Sessions 1–5 (lines 358–660, from G111) — with Astra
+## Batch G2: Part 1 and Sessions 1–5 (lines 358–660, G111–G209) — done, cards waiting on him
 
-- Brief: ASTRA-BRIEF-G2.md, sent about 04:31 UTC in the same chat. Astra commits to `astra/hearthwork-manuals-g2` (`articles/hearthwork/manuals/astra/Hearthwork-G2.md` and `-G2-Review.md`).
-- **Next:** when it's committed, verify every Pangram link the same way (expect file, history fetch), read it as a reader, apply M2's answer to the July discharge line (605), cards for meaning changes, integrate into GROUPS-HUMANIZED.md.
+- Astra, same chat, reply of 05:01 UTC (astra/astra-reply-20261218-0501.md, read from the backend JSON, sha b76b8e52…): astra/Hearthwork-G2.md (sha 416cb3ee…) and astra/Hearthwork-G2-Review.md (sha f71aaeda…), from branch `astra/hearthwork-manuals-g2` (commit f36c1d91), merged into the lane.
+- Verified (checks-g2/VERIFIED.md): all 97 final Pangram results fetched; every prompt matches its block or section and every window reads Human High.
+- Reader review: reads in his voice and follows the article. Two fixes of mine, each Human High alone and in its section (checks/m2):
+  - G130 Tier 4's list of crises now opens "That's for when somebody's …": https://www.pangram.com/history/12565b04-4226-4efd-8bb5-3a4c3c40b5d1, section https://www.pangram.com/history/d10304de-8835-4516-96b7-c72ca2a14164.
+  - G045 (in G1; Astra flagged it) the locator is now the question Session 5 asks, child, adult or in between: https://www.pangram.com/history/2f7e723c-00a7-4f78-b67a-fc64616db628, section https://www.pangram.com/history/bec7efc3-cea2-4060-afa7-0d28240d5e1c.
+- July's "The aim is to deny the depth of the work but …" (line 443) was missing a "not"; Astra wrote what it meant. G189 follows M2 (no stored-material claim); if he chooses July on M2, revisit G189 and July line 995 together.
+- **Marking page (waiting on him):** https://claude.ai/artifact/H6Q1Y7bBEnLTzf5mtAdgq7, cards in [review/REVIEW-G2.md](review/REVIEW-G2.md):
+  - M4 the disclaimer: July said it "protects the coordinator" legally; Astra dropped that, and the next paragraph sends paid or ongoing classes to a local lawyer. Advice: keep it out.
+  - M5 memory reconsolidation: July's "permanently overwritten" became a possibility "under some circumstances", which matches the research (Elsey, van Ast and Kindt 2018, "viable but hotly contested"). Advice: keep.
 
-## After G2
+## Batch G3: Sessions 6–8 (lines 661–940, from G210) — with Astra
 
-Session 6 (about 3,800 words) as G3, then the rest of the group manual, then the pairs manual from the group manual's finished paragraphs; a whole-manual check at the end (free extension via a temp draft, or as he decides).
+- Brief: ASTRA-BRIEF-G3.md (what my G1 and G2 reviews found, to keep doing). Astra commits to `astra/hearthwork-manuals-g3`.
+- **Next:** verify, review, cards, integrate, as for G2. Read his answers on both marking pages first (no answers on G1's at 05:45 UTC).
+
+## After G3
+
+Session 9 and 10 as G4 (about 2,700 words), then Parts 3 to 5 of the group manual, then the pairs manual from the group manual's finished paragraphs; a whole-manual check at the end (free extension via a temp draft, or as he decides).
