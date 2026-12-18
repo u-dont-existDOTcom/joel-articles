@@ -13,6 +13,8 @@ Humanize "Hearthwork is the Path to Global Healing" and bring it in line with th
 
 ## Current checkpoint
 
+2026-12-18 (turn of 06:33 UTC): **manuals batch G3 done; three marking pages are waiting on him.** Astra's Sessions 6–8 are verified (94 of 94 results match, every window High), reviewed and integrated with four fixes of mine (checks/m3). Marking pages: G1 https://claude.ai/artifact/RSvgqNVWgg1f359TKnWYcA (M1–M3), G2 https://claude.ai/artifact/H6Q1Y7bBEnLTzf5mtAdgq7 (M4–M5), G3 https://claude.ai/artifact/91LUm5RbnwwSc8SGLW76vS (M6–M7). Batch G4 (Sessions 9–10, Part 3 to Digital Hygiene) goes to Astra next. Details: `manuals/CURRENT-STATE.md`.
+
 2026-12-18 (turn of 05:39 UTC): **manuals batch G2 done too; both marking pages are waiting on him.** Astra's Part 1 and Sessions 1–5 are verified (97 of 97 results match, every window High), reviewed and integrated with two more fixes of mine (checks/m2, Human High alone and in section). Marking pages: G1 https://claude.ai/artifact/RSvgqNVWgg1f359TKnWYcA (M1–M3), G2 https://claude.ai/artifact/H6Q1Y7bBEnLTzf5mtAdgq7 (M4–M5). Batch G3 (Sessions 6–8) goes to Astra next. Details: `manuals/CURRENT-STATE.md`.
 
 2026-12-18 (turn of 04:39 UTC): **manuals batch G1 done; its marking page is waiting on him.** Astra's opening and Preface of the group manual are verified (101 of 101 Pangram results match their text, every window High), read against the July manual and this article, and integrated with two fixes of mine, each Human High alone and in its section (checks/m1) into `manuals/GROUPS-HUMANIZED.md`. Marking page: https://claude.ai/artifact/RSvgqNVWgg1f359TKnWYcA, cards M1–M3 in `manuals/review/REVIEW-G1.md`. Batch G2 is with Astra. Details: `manuals/CURRENT-STATE.md`.

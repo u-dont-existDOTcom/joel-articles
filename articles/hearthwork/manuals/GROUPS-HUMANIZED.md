@@ -767,285 +767,318 @@ What’s going on in you while you listen? Are you arguing with them in your hea
 <!-- G209 -->
 **Practice in threes**, one client, one counselor and one person watching for when they might have tried the locator or offered to drop the story. Take turns till you’ve each had a chance to do all three jobs. For the **closing**, tell each other what you noticed going on in yourself when you were the counselor, then end in silence.
 
+<!-- G210 -->
 ### Session 6: Meeting the Child — Inner Child Work and Reparenting[§](#session-6-meeting-the-child-inner-child-work-and-reparenting)
 
-**Opening.** Silence, check-in, and a private reading of the Vow.
+<!-- G211 -->
+**After the opening silence and check-in**, give everybody time to read the Vow from Session 3 to themselves. Who’s making those promises and who are you making them to? You’re the one who’s grown up now and can do something for that little person who had so little say in what was going to happen to them.
 
-Reparenting begins when the present-day person occupies the adult position and cares for the younger self from there. The adult reparents. The child receives love, protection, and guidance while remaining a source of play, intuition, originality, tenderness, and life.
+<!-- G212 -->
+As the adult you give your little one steadiness, safety, standards and some perspective on what’s happening. Where do you suppose you get so much of your playfulness, irreverence, creativity, tenderness, intuition and innocent trust? The whole practice is in my [Inner Child Self-Love Reparenting Guide](https://ibogaqueen.substack.com/p/inner-child-self-love-tips-and-guided) and you can see more of what I mean by communion with your little one in the video [Treasuring the Inner Child’s Gift](https://ibogaqueen.substack.com/p/treasuring-the-inner-childs-gift).
 
-The complete model is in the [Inner Child Self-Love Reparenting Guide](https://ibogaqueen.substack.com/p/inner-child-self-love-tips-and-guided). The video [Treasuring the Inner Child’s Gift](https://ibogaqueen.substack.com/p/treasuring-the-inner-childs-gift) makes the reciprocal side vivid: the adult gives, and the child also gives back.
+<!-- G213 -->
+**In pairs, each pick one of these ways to get to know your little one.** You may know just who you’re talking to already, meet a guard, find you’re being whoever you think your partner wants you to be or draw a complete blank if you never got to find out what you wanted yourself. If a guard shows up stop pushing, the way we did in Session 3. You’ve got years to try out the rest of this chapter.
 
-**Prerequisites.** Some people can reach a coherent child-self. Others first meet a protector, a performed identity, or a blank place where preferences never had room to form. The session follows what is actually present.
+<!-- G214 -->
+- For **journaling** you don’t need me to do anything. You’ve got two hands to write with and you give your little one or the guard the one you’re no good at writing with. You answer with the other one.
+- I can listen while you go back and forth between **two cushions**, being your little one on one and the adult on the other.
+- I can even be your **Nurturer** for a little while if you’ll write down what to say. I’ll read it to you exactly the way you wrote it.
+- Remember the **baby practice** we did in Session 2 with a picture of yourself or just your imagination? How old does that little one feel to you now?
 
-- **Bilateral journaling:** non-dominant hand for the child or guard; dominant hand for the adult.
-- **Two-cushion practice:** the client moves between adult and child positions while the counselor witnesses.
-- **Scripted Nurturer role play:** the client writes the words and the counselor reads them exactly.
-- **Baby-self practice:** use a photograph or imagination, then ask how old the part feels. Different ages need different forms of care.
+<!-- G215 -->
+**As counselor, never play an abuser, a critic, a dismissive parent or any other harmful figure**, even if your partner’s written out the whole thing for you. When you finish role playing, take the time to come all the way back to the present. Say your own names, what day and date it is and where you are, feel your feet on the floor and notice what else you feel in your body.
 
-The counselor never plays an abuser, critic, dismissive parent, or another harmful figure. Return to names, date, place, body, and present time after role play.
+<!-- G216 -->
+You can speak so softly only you can hear yourself and you don’t have to read a word of your journal to anybody. All you may want from your partner is their company. **Leave extra time for grounding at the end of this session**, the way you did in Session 4.
 
-The healed relationship is communion rather than command. The adult gives steadiness, safety, standards, and perspective. The child gives delight, irreverence, creativity, intuition, innocent trust, and the spark that makes a life worth protecting.
-
-**Practice.** Each participant chooses one mode. Privacy is fully valid: journaling can remain unread, speech can be quiet, and the partner can simply witness. Extra grounding closes the session.
-
+<!-- G217 -->
 #### Borrowed Adulthood: When the Three Adults Can’t Reach the Child[§](#when-the-three-adults-cant-reach-the-child)
 
-The instruction to occupy the adult position can fail before the session begins. Some participants hear only the inherited critic, go blank, or feel like a child performing adulthood. The counselor should not force a warmer voice or invent one for them.
+<!-- G218 -->
+Here’s a chicken and egg problem. What if you’re so far inside your little one you can’t for the life of you figure out how to be the adult? You sit there trying to say something loving and all you can hear is your mother or father picking on you again, or you go blank, or it’s your little one pretending to be a grown-up.
 
-For this starting point, use **borrowed adulthood**. This is an author-developed practical sequence that joins familiar practices—witnessing, modeling, supported action, and gradual handback—without claiming that the complete sequence is a validated treatment on its own.
+<!-- G219 -->
+As counselor please don’t make up a nice warm voice for somebody or insist they come up with one. For *borrowed adulthood* you can call on a safe adult, a mentor, an older brother or sister, somebody in your spiritual tradition or even yourself a few years from now. Sometimes you can get direction from a value you believe in or a plan you’ve written out. I’ve put some familiar practices together here and I’m not claiming anybody’s validated the whole sequence as a treatment.
 
-1. **Witness.** Begin with the fact that something can notice the younger state, the blankness, or the guard.
-2. **Borrow one function.** The client chooses a safe adult, mentor, older sibling, future self, spiritual figure, value, or written plan. Borrow only the warmth, boundary, or direction needed now.
-3. **Adult apprentice.** The client chooses the exact words or action and performs at least one part.
-4. **Handback.** End by naming what was received and what five percent the client can carry after the session.
+<!-- G220 -->
+- If you’re so young you can’t find the adult or all you’re aware of is a guard, who’s noticing that? Even if you draw a complete blank somebody noticed you drew a blank.
+- What one thing would you like to borrow and from whom? Maybe you could use a little warmth, a boundary or some idea which way to go.
+- If you were their apprentice, what exactly would you like to say or do? Pick at least one part of it and do it yourself.
+- What did you get from them and what five percent of it do you think you could do for yourself after the session?
 
-The counselor may lend Nurturer through presence and warmth and Protector through confidentiality, time limits, and respect for “no.” The counselor does not become the client’s parent or Guide. A question may help the client hear their own direction; the answer and the handback remain theirs.
+<!-- G221 -->
+You can borrow the Nurturer from the way I listen to you and the Protector from how I keep what you tell me private, stop when our time’s up and take no for an answer. That hardly qualifies me to be your parent or your Guide. I might ask you a question that helps you hear your own Guide and it’s up to you whether to answer and how much you’re ready to do yourself.
 
-Persistence helps, but persistence alone misses the meaning of cynicism, numbness, distraction, anger, and escape urges. These responses may belong to protectors who consider the child’s pain dangerous.
+<!-- G222 -->
+It helps to keep at it, though if every time you try you get cynical, angry, numb or distracted or you’d much rather get out of there, I’d want to know who’s worried about letting you feel that much pain. One of your guards may have a very good answer to that question.
 
-Proactive guards stay on duty: the skeptic, critic, performer, intellectualizer, or watcher for humiliation. Reactive guards arrive when pain comes close and push the person toward substances, screens, sex, sleep, rage, dissociation, fixing, or a new project.
+<!-- G223 -->
+Some guards are on the job all day analyzing everything, doubting it, criticizing you, putting on a good show or watching for who might humiliate you. Others wait till you’re just about to feel something painful and all of a sudden you want a drink or a drug, sex, sleep or your phone, or you fly into a rage, dissociate or come up with a whole new project or something you’ve got to fix.
 
-Both kinds usually carry positive intent. Treating them as blocks or enemies gives them another reason to remain in charge.
+<!-- G224 -->
+I’d give both kinds of guards credit for trying to help. How much safer do you suppose they’ll feel about letting you near your little one if you treat them like enemies you’ve got to get rid of first? Here’s how I’d start the *pl/ork* with whichever guard showed up today.
 
-1. Notice the guard and stop pushing.
-2. Offer the same Nurturer voice intended for the child.
-3. Ask what it expects will happen if it steps back.
-4. Acknowledge the fear before answering it.
-5. Let the Protector build trust through ordinary life.
+<!-- G225 -->
+- When you notice a guard, stop trying to get past them.
+- Talk to them with all the warmth you had in mind for your little one.
+- Try asking them, “If you let me get a little closer, what are you afraid’s going to happen?”
+- Let them know you’ve heard what they’re afraid of before you try to answer them.
+- Give your Protector a chance to earn their trust by what you do the rest of the week.
 
-Only after the protective layer feels heard does the child often come forward. A convincing visualization, correct words, or dramatic tears can still be a performance if nothing underneath feels safer.
+<!-- G226 -->
+Sometimes your little one won’t have a thing to say to you till the guard’s had a chance to be heard. You may be able to picture your little one down to the last detail, say all the right things and cry your heart out and still be putting on a pretty good performance if nobody in there feels any safer with you.
 
+<!-- G227 -->
 #### The Parent You Inherited[§](#the-parent-you-inherited)
 
-One guard deserves its own name: the *inherited parent*—the internalized caregiver voice formed from how the child was treated. This manual uses *Inner Adult* for the Nurturer, Protector, and Guru being deliberately built, so the distinction matters.
+<!-- G228 -->
+“Don’t cry, don’t need so much, don’t get angry, don’t embarrass us, and don’t get too independent either.” Sound like anybody you know? One of your guards may be *the parent you inherited*, since you learned how to treat yourself from how you got treated growing up. I save the name *inner adult* for the Nurturer, Protector and Guide you deliberately develop.
 
-For many people, the inherited parent begins as a critic or warden: don’t cry, don’t need too much, don’t get angry, don’t embarrass us, and don’t become too independent. It can compare the outward persona with an impossible ideal, then attack from both sides: you are not good enough, and whatever looks good is fake anyway.
+<!-- G229 -->
+You don’t measure up to that prison warden’s impossible ideal and if you manage to look that good to the rest of us, well then you’re a fake! What did that voice learn to keep from happening to you? Let your Nurturer listen to what scares them and your Protector show them what you can do about it now by setting a boundary, learning how to do something or just keeping your word.
 
-Meet this voice as a protective inheritance rather than the wise adult. Ask what it learned to prevent. The Nurturer receives the fear; the Protector supplies different evidence through boundaries, competence, and consistency.
-
+<!-- G230 -->
 #### Which inner child? — the four ages refinement[§](#which-inner-child-the-four-ages-refinement)
 
-When people say "inner child," they often mean one figure — a generic wounded young self. But the inner child isn't one age. The pre-verbal infant who needed holding is a different being from the four-year-old who needed delight, who is different again from the nine-year-old who needed competence witnessed, who is different from the thirteen-year-old who needed to differentiate.
+<!-- G231 -->
+You could tell a baby how well they were doing all day long and they’d still need to be picked up. At nine, having somebody notice how good you’re getting at something may be just what you’ve been waiting for. Here are four ages you might try picturing yourself at.
 
-Each developmental stage has its own needs and its own form of wounding when those needs aren't met. The infant who wasn't held learns the body isn't safe. The four-year-old whose curiosity was punished learns aliveness is dangerous. The nine-year-old whose competence was undermined learns not to try. The thirteen-year-old whose differentiation was crushed learns to perform.
+<!-- G232 -->
+- **Before you could talk**, you needed somebody to pick you up and be there with you. If nobody did you might still have a hard time feeling safe in your body.
+- **At four** you wanted somebody to get as much of a kick out of what you were discovering as you did. What if you kept getting punished for being curious? How safe would you feel being that much alive?
+- **At nine** you might have given up trying by now if every time you learned to do something somebody found a way to make you feel incompetent.
+- **At thirteen** you’re trying to find out who you are apart from your family. If they won’t let you, you can get awfully good at playing the part they’ve picked out for you. You need some say over your own life.
 
-Locating the age changes the intervention. A reparenting move that's right for the nine-year-old (encouragement, witnessing competence) is wrong for the infant (who needs holding, not encouragement). A move that's right for the infant (silent presence, warmth) doesn't reach the thirteen-year-old (who needs respect for autonomy).
+<!-- G233 -->
+If you’re still stuck after you’ve used the locator from Session 5 to figure out who’s doing the talking, try asking *“How old does this part feel?”* It might surprise you to find out you’re about seven when you fall apart over money, only three when you go silent in a fight and twelve when you’re keeping everybody in the room comfortable. I doubt you’d nurture, protect or guide the seven-year-old, the three-year-old and the twelve-year-old in you quite the same way.
 
-In practice, when something feels stuck, the locator question expands: *how old does this part feel?* The answer is often surprising. The part that collapses around money might be seven. The part that goes silent in conflict might be three. The part that performs to keep the room comfortable might be twelve. Different ages, different work.
-
-The Nurturer, Protector, and Guru framework still applies. But what each of them does is shaped by who they're attending to.
-
+<!-- G234 -->
 #### Attachment style shapes reparenting[§](#attachment-style-shapes-reparenting)
 
-Inner child work isn't one thing. The shape of the wound determines the shape of the reparenting. Attachment research maps this fairly well, and it's worth knowing the pattern because intervention that helps one type retraumatizes another.
+<!-- G235 -->
+One person’s been waiting all their life to hear “I’m here and I love you and you’re not alone” and the next one wishes you’d go away. You can hurt somebody all over again giving them what would have done you a world of good. The [research on anxiety and avoidance in couples](https://pmc.ncbi.nlm.nih.gov/articles/PMC4157676/) is about romantic partners. Here’s how I’d apply some of it to reparenting.
 
-**Anxious attachment.** The wound is inconsistency — caregiver presence that came and went unpredictably. The inner child learned to hyper-scan for signs of withdrawal, to amplify need to ensure response, to feel abandoned at small distances. Reparenting requires *predictable presence*. Show up at the times you said you would. Don't disappear and reappear. The Nurturer voice should be steady and reliable rather than dramatic. The work for the adult is tolerating the child's bid for more without either fleeing or merging — staying close enough to be felt, separate enough to be a real other.
+<!-- G236 -->
+**Anxious attachment** makes sense if you never knew when somebody would be there for you. You learned to watch for the slightest sign they were leaving and make a big fuss if that’s what it took to get them back. As the Nurturer be there when you said you would, since even a little distance may feel like abandonment. Can you let your little one want even more of you and stay close enough they can feel you there and still be two separate people?
 
-**Avoidant attachment.** The wound is intrusion or absence so consistent the child stopped expecting presence at all. The inner child learned that needing someone leads to disappointment, and that aloneness is safer than reaching. Reparenting with intense Nurturer presence overwhelms. The adult pressing in with "I'm here, I love you, you're not alone" reads to the avoidant inner child as the original intrusion. The work is *approach with respect for autonomy*: presence without demand, contact without grasping, "I'm here when you want me, and I'm not going anywhere." The avoidantly attached inner child often reaches first if you stop reaching for them.
+<!-- G237 -->
+**Avoidant attachment** may be familiar if every time you needed somebody they let you down, or the only way you got any say in your own life was to keep them out of it. Now here comes your Nurturer trying to get close to you all over again. How about letting your little one know you’ll be around whenever they want you and leaving it up to them to come looking for you? They may be a lot more inclined to once you quit going after them.
 
-**Disorganized attachment.** The wound is that the caregiver was both the source of comfort and the source of fear — the person you needed for safety was the person you needed safety from. The inner child has contradictory programming: approach when activated, flee when approached. Reparenting requires both predictable presence and respect for distance, sequenced carefully. This pattern usually benefits from skilled professional help; peer work hits limits faster. The work is slow trust-building with self and others, with a lot of attention to the moments when approach flips into terror, and giving the system space to integrate.
+<!-- G238 -->
+**Disorganized attachment** is a term you’ll run into in [research on infants](https://pubmed.ncbi.nlm.nih.gov/28357887/). What if the person you ran to for comfort when you were scared was the very person you were scared of? Here’s where you may run up against the limits of peer counseling pretty fast and I’d especially recommend skilled professional help. Take your time learning to trust yourself and others. Be there when you said you would, notice when wanting you near turns into terror and give your little one all the distance and time they need to take in what just happened.
 
-**Earned secure.** Some people develop secure attachment in adulthood through corrective relational experience, often with a partner or therapist who held a different pattern long enough that the system reorganized. This is the attachment style that makes reparenting easiest because the inner adult has internalized what consistent secure presence feels like. If you have it, the work is easier. If you don't, building it through real relationship is itself the reparenting — and is one of the things sustained pair partnership can offer over time.
+<!-- G239 -->
+**Earned security** is what you’ll hear it called when somebody who didn’t start out feeling secure with people gets there later on. In [one study](https://pubmed.ncbi.nlm.nih.gov/31573684/) 15 women and 5 men who described having been insecure and showed signs of earned security were interviewed about how they’d done it. I imagine you’d have a much easier time giving your little one the kind of attention you’d gotten used to getting from a partner or a therapist or maybe even from years of taking turns with a good peer counselor.
 
-The practical takeaway: notice your pattern. Then notice that the inner child needs the kind of presence its specific wound calls for, not generic "love." A treatment that fits one wound aggravates another.
-
+<!-- G240 -->
 #### Identity Can Grow Alongside Reparenting[§](#identity-can-grow-alongside-reparenting)
 
-*This framing comes from Key, drawing on Bowen and her own self-therapy work.*
+<!-- G241 -->
+[Key](https://keygoddess11.substack.com/) got me thinking about this from her own self-therapy and her reading of Murray Bowen. Suppose you grew up in a family that decided just about everything for you, or a religion where even looking into what you were told to believe could get you into trouble. What do you say when I ask you what you really believe or what you want, even if I promise nobody else will ever hear your answer?
 
-Reparenting often assumes there is a coherent child-self to love. For many people there is. For others—especially those raised in controlling families, rigid religious environments, or any context where belonging required performing somebody else—the child-self had too little room to develop. “What do I believe?” and “What do I want?” may have no clear private answer because investigation was punished or made impossible.
+<!-- G242 -->
+How do you love yourself when the only self you can find is the one you put on for other people? Maybe you have to make up an answer to “What’s your little one feeling?” or wait to see what somebody else wants or catch a little disapproval in their voice before you can tell what you want. If your feelings and beliefs change depending on who’s in the room, what would you choose if you didn’t have to worry about disappointing anybody?
 
-“Love yourself” can then feel performative. The performed self does not feel real, and the less-practiced self is difficult to sense. Reparenting does not have to wait for identity to be finished. Identity-building and reparenting can proceed together: the Nurturer welcomes uncertainty, the Protector creates room for experiments, and the child gradually becomes easier to feel.
+<!-- G243 -->
+You can start nurturing and protecting your little one while you’re still getting to know them. Your Nurturer can be just as happy to sit with you when you haven’t got the faintest idea who you are, and your Protector can see to it you get a chance to try things and find out.
 
-Possible signs:
+<!-- G244 -->
+**For some of your early turns**, give yourself plenty of time to think something over without any help from your partner. Try the Focusing you’ll learn in Session 7, go off by yourself in nature or write in a journal just for yourself, without even picturing a reader. What food would you like to eat, what would you like to do, what do you feel or believe when nobody’s giving you any hints?
 
-- Self-love practice feels performative or empty.
-- You know what you want mainly through somebody else’s desire, disapproval, or emotional cues.
-- Your preferences, beliefs, and feelings change dramatically with the people around you.
-- You do not know what you would choose without the fear of disappointing somebody.
-- “What does the child feel?” produces a guessed answer rather than a felt one.
+<!-- G245 -->
+Sometimes you need to get away from your family or group for a while just to hear yourself think. I wouldn’t make a lifetime practice of isolating yourself. Keep an eye out for two old ways of protecting yourself. You can get so good at figuring out who people want you to be you turn into that person (*fawning*), and the parent you inherited may pick your own ideas to pieces before you can try them out.
 
-Early sessions can include long reflection without external input, private journaling written without anticipating a reader, time alone in nature, Gendlin Focusing, and the recovery of buried preferences—foods, activities, beliefs, and feelings that appear when nobody else is supplying the cues. Temporary, intentional distance may help when a family or group is too loud to hear through. Indefinite isolation is not the goal.
-
-The fawn response and inherited critic may both interfere. Fawning scans for what another person wants and becomes that. The critic attacks whatever emerges before it can be tested. Both began as protection; both need to be noticed while the new adult makes room for a self to develop.
-
+<!-- G246 -->
 #### From Survival to Experimental Play[§](#from-survival-to-experimental-play)
 
-When childhood is organized around avoiding pain and preserving attachment, attention goes into reading danger, meeting expectations, and keeping the bond. There is less room for ordinary experiments that answer, “What do I like? What do I want to try? Who am I when nobody is grading me?”
+<!-- G247 -->
+If you got ridiculed or punished for making a mistake or even lost somebody’s love, you probably got more practice watching for trouble and keeping them happy than finding out what you liked. Think how many clothes you get to try on and change your mind about growing up, and how much the same goes for hobbies, friends, ideas and who you’d like to try being. You may finally be safe enough to do some of the *pl/ork* of growing a self you thought you were just going to uncover.
 
-Identity grows through trial and error: clothes, hobbies, friends, ideas, roles, and changing your mind. When curiosity or mistakes bring ridicule, punishment, or withdrawal of love, the performed self becomes practiced at survival while the exploratory self remains blurry.
-
-Recovery includes more than uncovering a complete “true self” hidden underneath. Some of it is developmental pl/ork done late: creating enough safety for preference, curiosity, and experimentation to grow now.
-
+<!-- G248 -->
 #### Self-differentiation: disentangling from belonging programs[§](#self-differentiation-disentangling-from-belonging-programs)
 
-*Also from Key, drawing on Bowen's family systems work and her own practice.*
+<!-- G249 -->
+You get home after an evening with friends and it dawns on you that you don’t agree with half of what you heard yourself saying. Who decided what it was OK to laugh about, which feelings you could show and what you’d better keep to yourself? You may know just what to get upset about in your political group, what you’re supposed to believe in church and what kind of son, daughter, brother or sister your family needs you to be. You can make much the same deal with just one person you’re in love with.
 
-Identity formation isn't only an internal investigation. It's also active disentangling — from family-emotional-systems, religious orthodoxies, group identities, political tribes, and individual relationships that pull you out of your own knowing in exchange for belonging.
+<!-- G250 -->
+To your little one losing any of those people can feel like a matter of life and death. You may not even notice where you’re betraying yourself to belong. Key draws on Bowen’s work with families and her own practice here too. Getting to where you can notice yourself doing it and decide for yourself how much you’re willing to go along with is part of what’s called *self-differentiation*.
 
-Most social structures offer belonging at the price of partial conformity. Families want their members to be a particular kind of son, daughter, sibling. Religions want their adherents to believe particular things and behave particular ways. Political tribes want their members to hold consistent positions and react predictably. Friendship groups develop unspoken rules about what topics are acceptable, what humor is allowed, what feelings can be voiced. Individual relationships can require a particular performance of self in order to be sustained.
+<!-- G251 -->
+Then there’s the *human doer*. How much would you be worth if you lost your looks, your money or your position, or if nobody wanted to have sex with you anymore? You could be getting your sense of what you’re worth from how smart you are, your grades, how good you are at sports or even how spiritually advanced you are.
 
-When value is not felt internally, the person can become a *human doer*: worth has to be earned through beauty, athleticism, sexual desirability, intelligence, grades, money, status, a sophisticated spiritual identity, or becoming indispensable to everybody else’s problems. In its controlling form, caretaking can even keep other people dependent because being needed has become the caretaker’s main source of value.
+<!-- G252 -->
+Some of us are so good at helping other people with their problems we can make ourselves indispensable to them. How happy are you for them when they get to where they don’t need you anymore? If being needed is how you know you’re worth anything you may find yourself seeing to it they never get that far. Any of these things can be real gifts. You find out how much you’ve staked on yours when you fail at it and feel like you’ve lost yourself.
 
-Beauty, intelligence, achievement, spirituality, and caretaking can all be real gifts. They become belonging bargains when failure in the arena feels like loss of self.
+<!-- G253 -->
+**Try these questions with somebody in mind** you have a particularly hard time being yourself with, even if it’s somebody right here in this circle. You can spend your whole turn on any one of them without telling your partner who it is or answering any of the questions out loud.
 
-The unparented inner child takes those bargains, often without noticing, because belonging-of-any-kind feels like life or death. The work of self-differentiation is *noticing where belonging is being purchased with self-betrayal, and developing the capacity to choose your own ground when that happens*.
+<!-- G254 -->
+- What happens to your mood the minute theirs changes? How much choice do you have about it?
+- Once you know what they think, can you still tell what you think?
+- How much of your own life are you willing to give up to keep them from feeling bad?
+- Do you find yourself agreeing with them and only realize later you didn’t agree at all?
+- When you know you’re going to disappoint them, what happens to what you knew was right for you?
+- If they get everybody else on their side can you still say what you think?
+- Who do you have to be every time you’re with them?
 
-This is not about leaving family, religion, community, or relationships. Selective and conscious belonging is different from refusing to belong. The reparented adult can be deeply embedded in family, religion, friendship, and community — but with their own ground intact, and with the freedom to leave when staying would require them to disappear. Families with members who've individuated are healthier than families of enmeshed members. Religions populated by adults with autonomous faith are healthier than religions of compliance. Relationships between two differentiated people are sturdier than relationships of mutual absorption.
+<!-- G255 -->
+You’ll know something’s changing when you can go home for a visit and still be the person you were before you walked in the door. You can hear some pretty strong opinions and still have one of your own, disappoint somebody and feel bad about it without feeling like your life’s over, or question something you’ve been taught to believe and live with how uncomfortable that feels.
 
-Practical signs of low differentiation:
+<!-- G256 -->
+You can love people in a group without taking on the group’s whole identity. Of course you may talk differently with your friends than you do with your mother, but I’d hope you could still recognize yourself in what you like and what you believe wherever you are. I think a family’s better off that way and so is a marriage or a religion you belong to because you actually believe in it.
 
-- Strong reactivity to others' emotional states without choice
-- Difficulty knowing your own opinion when others have stated theirs
-- Feeling responsible for other people's feelings to the point of self-sacrifice
-- Finding yourself agreeing with whoever you're talking to, then realizing later you don't actually agree
-- Anxiety about disappointing people that overrides your own knowing
-- Inability to maintain your position under social pressure
-- Persistent feeling that you have to perform a particular self in particular relationships
+<!-- G257 -->
+You can spend the rest of your life learning to do this. Sometimes you have to leave your family, church or group of friends for a while to find out who you are away from them. You may be able to go back on very different terms and be closer than ever, or you may decide to stay away for good if the only way they’ll have you back is if you disappear again.
 
-Practical signs of growing differentiation:
+<!-- G258 -->
+#### The Guide: the third inner adult archetype[§](#the-leader-guide-or-guru-the-third-inner-adult-archetype)
 
-- You can be in your family without becoming the family-self
-- You can hear strong opinions without your own dissolving
-- You can disappoint people without feeling existentially threatened
-- You can love specific individuals in groups without taking on the group's collective identity
-- You can question things you've been programmed to believe and hold the discomfort that follows
-- Your opinions, preferences, and beliefs are recognizably yours across contexts, even when modulated for situation
+<!-- G259 -->
+As Key pointed out to me, you can be a wonderful Nurturer and Protector and still spoil your little one rotten. How much time would they like to spend looking at a screen and how much candy would they like to eat while they’re at it? You can explain away just about anything you’d rather avoid doing and call it self-love. As the **Guide** you decide what to teach your little one, what to give them a chance to experience and what standards to insist on. What kind of life are you helping them grow up to live?
 
-The work of differentiation is slow and lifelong. It often requires temporary distance from systems that won't let you differentiate while you're inside them — which is why people sometimes need to leave their family/church/social group for a period in order to find themselves, and may return later on different terms. Sometimes the leaving is permanent because returning would mean re-disappearing. The differentiated adult can tell the difference.
+<!-- G260 -->
+I’d get some practice at the first two jobs before taking on this one. Your little one still needs warmth and protection while you’re asking them to do something difficult. Otherwise the parent you inherited may take over, hurrying them up, comparing them to somebody else and shaming them for how far behind they are. A critic can learn enough spiritual vocabulary to get you to skip right over what hurts and still have the same contempt for your little one.
 
-#### The Leader, Guide, or Guru: the third inner adult archetype[§](#the-leader-guide-or-guru-the-third-inner-adult-archetype)
+<!-- G261 -->
+Where do you belong just as you are, even if you disappoint every last person whose approval you’ve been working for? Your Guide might take you out into nature to find out. You might feel that belonging in existence itself, in God or the divine, the Three Jewels or the Tao. It’s a lot easier to stay close to people when your whole sense of belonging doesn’t depend on them. Your Guide can point you to the source of it without claiming to be it. I’d be particularly careful of an outside teacher who expects you to surrender to them.
 
-*This function comes largely from Key and is easy to misread.*
-
-The Leader, Guide, or Guru gives direction. The Nurturer receives feeling. The Protector creates safety. The Guide holds standards, chooses education and experience, and asks what kind of life the child is growing toward.
-
-Comfort without direction can become permissive. Screens, candy, avoidance, and endless self-explanation can all be presented as self-love. A mature Guide asks for difficult things without contempt.
-
-The inner critic often impersonates this role. The critic shames, compares, rushes, and attacks. The Guide orients, stays warm, and protects the child while requiring growth. A voice that despises the child has not become wise because it learned spiritual vocabulary.
-
-The Guide points beyond conditional social approval toward nature, existence, God, the divine, the Three Jewels, the Tao, or another deeper ground of belonging. That ground lets a person remain close to family, religion, friendship, and community without disappearing into them.
-
-The internal Guide points toward the source and does not claim to be the source. External teachers who demand surrender place themselves where the source should be.
-
-Build this function later. Most people need Nurturer and Protector first. Direction introduced before warmth and safety easily becomes spiritual bypass or another form of control.
-
+<!-- G262 -->
 #### Let the Child Be Bad at Things[§](#let-the-child-be-bad-at-things)
 
-Reflection can reveal what was suppressed, but identity also needs experiments. Try painting, dancing, gardening, a language, a sport, volunteering, music, or something else with no obvious value to a résumé or social position. Notice what holds attention when nobody is impressed.
+<!-- G263 -->
+Say your little one would like to dance and the first time you try it the parent you inherited decides you’re too clumsy or stupid or you’re just not the type. Here’s where your inner adult gets to say, “It’s OK if we’re bad at this, nobody’s on trial. We’re just seeing if we like it.”
 
-The inherited parent may demand immediate talent. One awkward attempt becomes evidence that the person is stupid, clumsy, or not “really” that kind of person. The adult protects the child from that verdict: “You are allowed to be bad at this. We are finding out whether we enjoy it, not proving our worth.”
+<!-- G264 -->
+Try painting, gardening, learning a language, playing a sport or a musical instrument or volunteering someplace. What interests you that won’t do a damn thing for your résumé or your social position? Give yourself enough tries to get past the embarrassment of being a beginner and see if you’re still interested when nobody’s impressed.
 
-Give a new interest enough repetitions to get past the humiliation of being a beginner. The person may quit because they genuinely dislike it. They may also discover a part of themselves that never had permission to exist. This is pl/ork in its most literal form: play becomes part of identity formation.
+<!-- G265 -->
+**In pairs, each pick one little experiment for the week** where it hardly matters how it comes out. Next time you get together ask each other what you noticed. I’d be just as interested to hear you’ve had enough of dancing as that you’ve discovered a part of yourself you didn’t know was there. Either way you’ve gotten to know your little one a little better by playing, which is one reason I call it *pl/ork*.
 
-**Pair practice.** Each participant chooses one low-stakes experiment for the week. The follow-up asks what they noticed, not whether they performed well.
-
+<!-- G266 -->
 #### Play, joy, and the reparenting that isn't heavy[§](#play-joy-and-the-reparenting-that-isnt-heavy)
 
-Reparenting also gives the child a life, not only a therapy program.
+<!-- G267 -->
+If I took you out to play in the water and afterward made you sit down and tell me what you’d learned about yourself from playing in the water, how often do you think you’d want to go with me? I hope your little one gets to sing when nobody’s listening, draw badly, cook whatever they feel like eating, play with animals or lie around watching clouds, or take up some perfectly strange interest of theirs just because they want to.
 
-Draw badly. Play in water. Cook food you genuinely want. Spend time with animals. Sing when nobody is listening. Follow a strange interest. Look at clouds. Let one thing happen because some part of you wants it, with no lesson extracted afterward.
+<!-- G268 -->
+Imagine how much fun it might be for the four-year-old to have you delighted with them, or the older one to have you see what they can do. The baby may just want to be in your arms and the teenager would like to be strange without having to explain why. If you take your meditation very seriously you may recognize an old critic insisting on all that seriousness. How well are we looking after our little ones if the group has to do deep work every time we meet?
 
-Different ages ask for different gifts. An infant may need quiet holding. A four-year-old may need delight. An older child may need their competence noticed. A teenager may need permission to be strange without being explained.
-
-Contemplative seriousness can become another costume for the critic. Real practice has lightness in it. A group that turns every session into depth work may be neglecting the child it claims to serve.
-
+<!-- G269 -->
 #### Grief for what didn't happen — clear-seeing of harm[§](#grief-for-what-didnt-happen-clear-seeing-of-harm)
 
-Premature forgiveness is one trap. There is another trap on the same path: skipping over honest acknowledgment of what happened.
+<!-- G270 -->
+You’ve got one hand over your heart the way we did in Session 2 and you can see perfectly well how given your parents’ conditioning they were doing the best they could. Can you feel just as clearly that somebody should have picked you up when you were crying and nobody did? Loving-kindness and equanimity can come in awfully handy for avoiding that part.
 
-Spiritual frameworks make this skip easy. Loving-kindness, equanimity, "everyone is doing their best given their conditioning" — these can become the way the system avoids ever fully feeling that what happened was harmful and shouldn't have happened.
+<!-- G271 -->
+What would it mean to your little one to have somebody believe them for a change, somebody who could feel it in their own body how wrong it was to do that to you? You should have been picked up, you should have been allowed to be curious and by the time you were a teenager you had every right to start having some ideas of your own.
 
-Sustained anger held as identity harms the one holding it; this manual does not recommend cultivating anger as a stage of healing. But there is a function people sometimes mistake for anger that's actually grief, and that function does need to be honored: *clear-seeing of harm*.
+<!-- G272 -->
+You may think I’m telling you you need to get mad at your parents before you can heal. I wouldn’t make a practice of working yourself up into a rage or make being angry about what happened to you your whole identity. Sometimes what looks like anger is the beginning of seeing clearly how much harm somebody did you and grieving over it.
 
-Clear-seeing means letting yourself fully know that what happened was not okay. Not as a story you tell, but as something the body registers. The infant who wasn't held should have been held. The child whose curiosity was crushed shouldn't have been crushed. The teenager whose differentiation was attacked shouldn't have been attacked. Knowing this — really knowing it, in the body, without softening it — is part of what allows the inner child to feel believed.
+<!-- G273 -->
+You can scream into a pillow and it might even help and still never get around to crying over the mother or father who wasn’t there for you, or the love you needed that never came the way you needed it. You may spend a good many sessions grieving over the fact that however much you learn to love that little one now you can’t go back and give them the childhood they should have had.
 
-When clear-seeing is allowed, what comes up is usually not sustained anger. It's grief. Grief for what didn't happen. Grief that the parent who was supposed to be there wasn't. Grief that the love that was needed didn't arrive in the form it needed to arrive in. Grief that the years of childhood happened the way they did and can't be redone.
+<!-- G274 -->
+**As counselor, remember the titration you practiced in Session 4.** You can give somebody all the time they need to grieve over as many turns as it takes to feel it all and still help them come back to the room when it gets to be too much at once.
 
-This grief is the actual emotional work that the Session 2 heart-opening practice gestures toward. Many people skip it by going straight to forgiveness, or by going straight to "they did their best given their conditioning." Both of those framings can be true and still be premature. The wisdom that lets forgiveness arrive on its own grows out of grief that has been fully felt, not bypassed.
+<!-- G275 -->
+What I like about the Buddhist practice here is you get to see pretty clearly what happened to you and feel how much it hurt without having to keep adding to the story or make it into who you are. In the course of grieving for your little one you may find yourself understanding quite a bit about how people pass on what was done to them.
 
-In practice, this is not performed anger. It's not screaming into pillows as catharsis-by-technique (which sometimes helps but often doesn't reach the layer that matters). It's quieter. It's letting yourself cry, possibly for a long time, possibly across many sessions, for the child you were and the love that wasn't there. The nervous system softens after this in a way it doesn't soften after anger. And the forgiveness that arrives downstream of fully-felt grief is real, where forgiveness reached for prematurely is performance.
-
-The Buddhist framing fits here cleanly: see clearly, feel what's true, don't add story, don't cling to identity around it. The grief moves through. What's left is wisdom about how harm propagates, which is what naturally produces the forgiveness described in the next section.
-
+<!-- G276 -->
 #### On forgiveness: necessary, but not directly willable[§](#on-forgiveness-necessary-but-not-directly-willable)
 
-Forgiveness cannot be ordered. Pressure to forgive early produces an enlightened performance while the injury stays active underneath.
+<!-- G277 -->
+I do think you’ll eventually have to forgive the people who hurt your little one, and yourself too, to heal. I don’t know how you’re going to make yourself do that on anybody’s schedule, including your own. You can give a pretty convincing performance of being enlightened about it and leave your little one hurting just as much as ever. That’s what I mean by *spiritual bypassing*.
 
-The understanding that helps is causal: how did this person’s conditioning, history, pain, ignorance, and capacity shape the harmful move they made? Seeing that chain can soften rage without pretending the harm was acceptable.
+<!-- G278 -->
+How did the person who hurt you get to where they could do that to you? Consider their whole history, what they learned, what hurt them, what they didn’t know and what they could and couldn’t handle at the time. Given all that, I think what they did was the only thing they were going to do.
 
-Accountability remains. Boundaries, legal consequences, moral judgment, distance, and permanent no-contact may all remain appropriate. A person can understand the cause, hold the harm-doer responsible, never speak to them again, and still release the internal grip of resentment.
+<!-- G279 -->
+Now if I were telling you that so you’d let somebody off the hook for what they did to you I’d understand your wanting nothing to do with forgiveness. What they did was wrong and they still have to answer for it, in court if it comes to that. You can get safe and set whatever boundaries you need long before you forgive them, and even if you decide you’re never going to speak to them again you can still forgive them from over there.
 
-Self-forgiveness follows the same sequence:
+<!-- G280 -->
+**What about forgiving yourself?** If it’s hard for you to understand how somebody else could have done what they did you may be having much the same trouble with yourself. Here’s how I’d use the four R’s when it’s your turn in a pair and you’re the one who hurt somebody.
 
-- **Responsibility:** name the action and its impact without taking responsibility for what was not yours.
-- **Remorse:** let the violation of your values register.
-- **Rectify:** apologize, make restitution, change the behavior, or prevent repetition where possible.
-- **Release:** stop using punishment after responsibility has been faced.
+<!-- G281 -->
+- **Responsibility** starts with saying just what you did and how it affected them. Which part was actually yours and which part are you taking on that belongs to somebody else?
+- **Remorse** means letting yourself feel how much what you did went against your own values.
+- **Rectify** whatever you still can, whether it’s an apology you owe somebody, paying them back, changing your behavior or doing what you can to keep it from happening again.
+- **Release** means you can quit punishing yourself once you’ve faced up to what you did. You’re still responsible for it.
 
-Some harms take years. Premature forgiveness is one trap; permanent residence inside resentment is another. Stay with the inquiry until the understanding changes the emotional relationship for real.
+<!-- G282 -->
+It can take years to understand some of the things we do to each other. I’d keep looking into it, since you can spend the rest of your life resenting somebody and still have what they did to you running your life. One day you may find you’ve understood them well enough that forgiving them doesn’t feel like betraying your little one anymore and you’ve already done it.
 
+<!-- G283 -->
 #### Pacing — this is years of work[§](#pacing-this-is-years-of-work)
 
-This territory takes years. The section is a map, not a weekly checklist.
+<!-- G284 -->
+I hope nobody gets the idea they’re supposed to get through all this in one class. Pick one or two things you’d like to try and get used to doing them before you take on any more. There may be long stretches when the best thing you can do for your little one is go out and live the life you’ve been going to all this trouble to make possible for them.
 
-People revisit the same wound at different ages and with different capacity. Return does not prove the earlier healing was fake. Sometimes the system can finally reach a layer that was previously inaccessible.
+<!-- G285 -->
+You may come back to the same hurt years later and wonder if you were fooling yourself the first time you thought you’d healed it. Maybe your little one’s a different age this time or you can finally feel something you couldn’t stand to feel back then. I’d be more interested in how much room you’ve got for them now and how well you can stay the adult when it comes up again than in whether you’re ever going to be finished.
 
-Choose one or two threads. Let them become ordinary before adding more. Some seasons are for deliberate practice; others are for living the life the practice made possible.
-
-The aim is not completion. The person becomes steadier, more spacious, and more able to remain adult when old material returns.
-
+<!-- G286 -->
 ### Session 7: Gendlin Focusing — The Felt Sense[§](#session-7-focusing-the-felt-sense)
 
-**Opening.** Silence, check-in.
+<!-- G287 -->
+**After the opening silence and check-in**, ask if anybody’s had a session where you were right there with your partner and kept thinking about the same thing over and over. You weren’t rehearsing your story and you didn’t particularly feel like sitting in silence either, or have any discharge coming. Do you know that vague feeling you can get in your body about the whole situation that you haven’t got words for yet?
 
-**Teaching.**
+<!-- G288 -->
+That’s what Eugene Gendlin called a *felt sense*. People sometimes get [Focusing](https://focusing.org/sixsteps) mixed up with Gestalt therapy. Gendlin developed it out of [his work with Carl Rogers](https://focusing.org/more/history-and-heritage). Once you get the hang of it you can do it by yourself between sessions too, and nobody watching you would have to know you were doing anything at all.
 
-Gendlin Focusing — internal, non-performative, attentional. (A note on lineage: Gendlin is sometimes confused with Gestalt; the lineage is his own, developed from his work with Carl Rogers.)
+<!-- G289 -->
+**Guide the class through 25 minutes of Focusing** with each person doing it on their own. Here’s how I’d divide up the time for a first try, give or take a few minutes according to how it’s going. You’re the one keeping track of the time and letting them know when to go on.
 
-Gendlin Focusing is a structured arc, not a single technique. A full session moves through several phases:
+<!-- G290 -->
+You know how sometimes you sit down to meditate and all of a sudden you remember everything you’ve got to do? For **about 5 minutes** we’re going to be clearing a space for ourselves and you’re welcome to remember anything you like. As each thing comes up see if you can acknowledge it and put it down somewhere outside you, just far enough away you feel comfortable with it there.
 
-1. **Clearing a space** (about 5 min). Letting things on your mind set themselves down outside you, like setting parcels on a shelf. Each thing acknowledged, then placed at a friendly distance. The aim is some inner room.
-2. **Asking what wants attention** (2–3 min). Sensing which issue or area of life has the most charge, the most "alive" quality. Not deciding cognitively — letting it surface.
-3. **Getting the felt sense** (3–5 min). Letting the bodily whole-feel of the chosen issue form, usually mid-torso (chest, belly, throat). Not the emotion proper, not the thoughts about it — the body's whole-sense of the situation. Vague at first, often pre-verbal. Stay with it.
-4. **Finding a handle and checking** (5–10 min). Letting a word, phrase, or image rise from the felt sense. Could be ordinary ("heavy", "stuck") or unexpected ("a stone in a river", "something locked"). Then *check it back against the body*: does it fit? If not, wait. If close but not quite, ask what's missing. The handle is right when the body says yes — often a small physical settling, a breath, a sense of "that's it."
-5. **Resonating and asking** (3–5 min). Staying with the handle that fit, asking the felt sense gently — *what's the worst of this? what does this need? what's behind this?* — and waiting for an answer to come from the body, not the head.
-6. **Receiving and protecting what came** (2–3 min). Whatever surfaced is acknowledged and treated kindly, not analyzed away. Closing gently.
+<!-- G291 -->
+Now you’ve got a little room in there and you might think I’d have you pick out the most important thing to work on. I’d like you to take **2–3 minutes** and see which of those things comes up with the most life to it when you leave the choice up to your body.
 
-A 25-minute session moves through these phases at whatever pace fits. Some sessions produce a clear shift — a release, a new understanding, a body-level "click." Others just produce more accurate contact with what's there, which is also valuable. Not every session ends with insight. Often the work continues across many sessions on the same issue.
+<!-- G292 -->
+Say you’re mad at somebody and you could tell me for the next half hour what you think of them and how mad you are at them. How does the whole business with that person feel in your body? Give yourself **3–5 minutes** to get the *felt sense* of whatever it is you picked and stay with it, usually somewhere in your chest, belly or throat. It may be so vague you couldn’t begin to put it into words.
 
-**Why Gendlin Focusing fits this toolkit.** A third option when silence isn't the move and discharge isn't wanting to come. Especially useful when the client is "stuck" — cognitively looping but not in rehearsal pattern, present but not moving. Also useful between sessions; once participants learn it, they can do solo Gendlin Focusing on their own time.
+<!-- G293 -->
+If I said the word “heavy” to you, how would you know whether I’d guessed right or not? You’d have to go back and feel it again, wouldn’t you? Well you’ve got **5–10 minutes** to do that with your own word or phrase or picture as it comes to you, what Gendlin calls a *handle*, whether it’s “stuck” or “something locked” or a stone in a river or whatever it is. You might have to wait quite a while for one that’s even close and then ask yourself what’s missing before you get one that feels so right you can feel yourself take a breath or settle down a little.
 
-**Practice.** Guided solo Gendlin Focusing through the full arc (25 min) — coordinator paces the phases. Then paired partner Gendlin Focusing — partner's only prompts are: *"what's here now?"*, *"what's the feel of the whole thing?"*, *"does that word fit, or is there something more?"*, *"what would the felt sense like to say?"* No advice, no interpretation, no theory.
+<!-- G294 -->
+You can spend **3–5 minutes** with the word or picture that fits and see how it feels to ask that feeling very gently “What’s the worst of this?” or “What does this need?” or “What’s behind this?” You can probably think up several answers to any one of those questions in no time at all. I’m interested in what comes if you wait and let your body answer you.
 
-**Closing.** Silence. Name one thing that surfaced — or name that nothing did; that's also fine.
+<!-- G295 -->
+How would you feel if you finally got to say something you’d been wanting to say for a long time and the first thing I did was start analyzing what you said? I’d save **2–3 minutes** at the end to be friendly to whatever came up for you and let it be the way it is while you take your time coming back.
 
+<!-- G296 -->
+**Now try it in pairs.** Agree on how much time you’ll each have, allow time to come back and switch jobs halfway through. As the listener you keep your advice, interpretations and theories to yourself. You can ask *“What’s here now?”* or *“What’s the feel of the whole thing?”* and the only other prompts are *“Does that word fit, or is there something more?”* and *“What would the felt sense like to say?”*
+
+<!-- G297 -->
+Sometimes something lets go in your body and you understand something you never understood before. Other times you’re just a little better acquainted with that feeling and you may spend quite a few sessions on the same thing. **Close with silence**, then let everybody name one thing that came up for them, including if nothing did.
+
+<!-- G298 -->
 ### Session 8: The Clearness Committee[§](#session-8-the-clearness-committee)
 
-**Opening.** Silence, check-in.
+<!-- G299 -->
+**Open with silence and a check-in**, then have somebody think of a decision they’d like some help with. The [Quakers](https://www.fgcquaker.org/fgcresources/spiritual-practices/clearness-committees/) have a practice I particularly like for questions like who to marry, what work you’re called to do or another big decision in your life. You can take your question to a whole committee and the one thing you can count on is nobody gets to tell you what to do.
 
-**Teaching.**
+<!-- G300 -->
+**The focus person brings one specific question to four to six people** and you set aside **two to three hours** for it. You can open and close with silence and bring whatever contemplative practice you have in your own tradition. You can leave the Quakers their theology and still learn a lot from the way they listen.
 
-- Quaker origin and discipline — originally used for marriage discernment, vocational questions, life decisions
-- Structure: focus person, committee of 4–6, 2–3 hours, one specific question
-- **The absolute ban on advice** — total, including disguised advice, leading questions, "have you considered," and personal stories offered as parallel
-- **The honest open question:** a question the committee doesn't know the answer to, offered without agenda
-- *Good:* "What does your body do when you imagine staying?"
-- *Bad (advice in disguise):* "Don't you think you've already decided?"
-- *Good:* "What would you need in order to feel clear?"
-- *Bad:* "Have you tried talking to her about this?"
-- Silence between questions is welcome and useful
-- Focus person can decline any question, ask for silence, or redirect
-- **The focus person may end the committee at any point.** If they have gotten what they needed — clarity arrived, the question dissolved, the next step became obvious — they may say so and close the process, even if scheduled time remains. The committee thanks them and closes. The focus person's sovereignty includes deciding when the work is done. Continuing past the moment of clarity often produces diminishing returns and dilutes what was gained.
-- **Optional closing affirmations** — committee members can offer what they witnessed, not what they recommend
-- **When clearness is the right tool vs. when it isn't:** clearness is for *discernment* of a specific question. It's not for processing grief, discharging distress, or inner child work. If a clearness reveals itself as needing different support, the committee gently names this and suggests the shift.
-- **Adaptation for non-Quaker contexts:** the silence frames the process; the theology doesn't need to travel. Participants can bring contemplative practice from their own traditions for the opening and closing.
+<!-- G301 -->
+**No advice at all**, including the story you’re just dying to tell them about the time you had the very same problem. When you hear yourself starting a question with “Have you considered…” see if you can catch the advice before it gets out of your mouth. An honest open question is one you really don’t know the answer to and you aren’t trying to get them to come around to yours.
 
-**Practice.** Triads practicing honest open questions on low-stakes dilemmas ("should I take this class", "should I go to my cousin's wedding"). The observer's only job is to catch questions with hidden advice. Rotate extensively. This skill takes many rounds to build; expect participants to be surprised at how much advice hides in their questions.
+<!-- G302 -->
+“Have you tried talking to her about this?” sounds innocent enough till you ask yourself what you were hoping I’d do if I hadn’t. I don’t suppose there’s much doubt what answer you’d like to get to “Don’t you think you’ve already decided?” With a question like “What does your body do when you imagine staying?” or “What would you need in order to feel clear?” you might be just as surprised at what I come up with as I am.
 
-If a real question is alive in the group and the person is willing, coordinator may convene a live clearness committee during a session. One lived example teaches more than three sessions of theory.
+<!-- G303 -->
+The silence between questions can be as helpful as the questions. As the focus person you can pass on any question, ask for silence, change the direction or **end the committee any time you like**. Maybe you’re already clear what to do next, or the question’s gone away. Why spend the rest of those two hours getting confused all over again? Then the committee thanks you and closes. As a committee member, if you’d like to offer an affirmation at the end, tell them what you noticed and keep your recommendations to yourself.
 
-**Closing.** Silence.
+<!-- G304 -->
+Sometimes you find out what you really need is a chance to grieve, have some discharge or spend time with your little one. If you’re on the committee and you notice that happening, ask gently if the person would like to close and get that kind of help separately. Save the committee for a particular question you want to get clear about.
+
+<!-- G305 -->
+**Practice in threes** on something you’re not too worried about, like “Should I take this class?” or “Should I go to my cousin’s wedding?” One person brings the question, another asks honest open questions and the third person’s only job is to catch the advice hiding in them. Keep trading places for quite a few rounds. You may be pretty surprised how much advice you’ve been giving.
+
+<!-- G306 -->
+If somebody in the group has a real decision to make and would like the help, you can convene a Clearness Committee for them during class. I’d expect you to learn more from doing that once than from three sessions of listening to me explain it. **End the class in silence.**
 
 ### Session 9: Restorative Circles and Mediation[§](#session-9-restorative-circles-and-mediation)
 

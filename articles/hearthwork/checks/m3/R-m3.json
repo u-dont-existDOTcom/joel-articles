@@ -1,0 +1,88 @@
+{
+ "batch": "m3",
+ "tries": [
+  {
+   "key": "hwm-G231-r1",
+   "lineage": "hwm-G231",
+   "text": "You could tell a baby how well they were doing all day long and they’d still need to be picked up. At nine, having somebody notice how good you’re getting at something may be just what you’ve been waiting for. Here are four ages you might try picturing yourself at.",
+   "call": "Human",
+   "chance": 0.7,
+   "fix": "Astra's G231 (Human High alone) with one reader fix",
+   "diag": "Astra's G231 read High alone and in its section; this checks my one change",
+   "reader": "Claude's read of Astra's G231: 'till you were blue in the face' repeats a distinctive phrase G199 already uses ('till I’m blue in the face'); 'all day long' says the same",
+   "humanized": "GPT 6.3 Astra, Hearthwork group manual batch G3 (https://chatgpt.com/g/g-p-6a5d356ea2bc8191b535f9d0a0b13574-article-skill-latest/c/6b2499bb-7664-83e9-8bd2-f02d157c925b), Claude's reader fix"
+  },
+  {
+   "key": "hwm-G3S03-r1",
+   "lineage": "hwm-G3S03",
+   "scope": "section",
+   "text": "Sometimes your little one won’t have a thing to say to you till the guard’s had a chance to be heard. You may be able to picture your little one down to the last detail, say all the right things and cry your heart out and still be putting on a pretty good performance if nobody in there feels any safer with you.\n“Don’t cry, don’t need so much, don’t get angry, don’t embarrass us, and don’t get too independent either.” Sound like anybody you know? One of your guards may be the parent you inherited, since you learned how to treat yourself from how you got treated growing up. I save the name inner adult for the Nurturer, Protector and Guide you deliberately develop.\nYou don’t measure up to that prison warden’s impossible ideal and if you manage to look that good to the rest of us, well then you’re a fake! What did that voice learn to keep from happening to you? Let your Nurturer listen to what scares them and your Protector show them what you can do about it now by setting a boundary, learning how to do something or just keeping your word.\nYou could tell a baby how well they were doing all day long and they’d still need to be picked up. At nine, having somebody notice how good you’re getting at something may be just what you’ve been waiting for. Here are four ages you might try picturing yourself at.\nRemember the locator from Session 5? If you’re still stuck after you’ve figured out who’s doing the talking, try asking “How old does this part feel?” It might surprise you to find out you’re about seven when you fall apart over money and only three when you go silent in a fight. Maybe the one who’s been keeping everybody in the room comfortable is twelve. I doubt you’d do any of your three jobs as a parent quite the same way with each of them.\nOne person’s been waiting all their life to hear “I’m here and I love you and you’re not alone” and the next one wishes you’d go away. You can hurt somebody all over again giving them what would have done you a world of good. The research on anxiety and avoidance in couples is about romantic partners. Here’s how I’d apply some of it to reparenting.",
+   "call": "Human",
+   "chance": 0.65,
+   "fix": "Astra's G3 S03 (G226 to G235) with my change to G231, G233",
+   "diag": "Astra's G3 S03 read High; the change is in G231, G233",
+   "reader": "as for hwm-G231-r1, hwm-G233-r1",
+   "humanized": "GPT 6.3 Astra, Hearthwork group manual batch G3 (https://chatgpt.com/g/g-p-6a5d356ea2bc8191b535f9d0a0b13574-article-skill-latest/c/6b2499bb-7664-83e9-8bd2-f02d157c925b), Claude's reader fix",
+   "decides": "whether G3 S03 still reads Human High with my change"
+  },
+  {
+   "key": "hwm-G233-r1",
+   "lineage": "hwm-G233",
+   "text": "Remember the locator from Session 5? If you’re still stuck after you’ve figured out who’s doing the talking, try asking “How old does this part feel?” It might surprise you to find out you’re about seven when you fall apart over money and only three when you go silent in a fight. Maybe the one who’s been keeping everybody in the room comfortable is twelve. I doubt you’d do any of your three jobs as a parent quite the same way with each of them.",
+   "call": "Human",
+   "chance": 0.7,
+   "fix": "Astra's G233 (Human High alone) with one reader fix",
+   "diag": "Astra's G233 read High alone and in its section; this checks my one change",
+   "reader": "Claude's read of Astra's G233: 'any of your three jobs as a parent quite the same way with all three of them' uses 'three' for the three jobs and for the three ages in one sentence; 'with each of them' points to the ages",
+   "humanized": "GPT 6.3 Astra, Hearthwork group manual batch G3 (https://chatgpt.com/g/g-p-6a5d356ea2bc8191b535f9d0a0b13574-article-skill-latest/c/6b2499bb-7664-83e9-8bd2-f02d157c925b), Claude's reader fix"
+  },
+  {
+   "key": "hwm-G279-r1",
+   "lineage": "hwm-G279",
+   "text": "Now if I were telling you that so you’d let somebody off the hook for what they did to you I’d understand your wanting nothing to do with forgiveness. What they did was wrong and they still have to answer for it, in court if it comes to that. You can get safe and set whatever boundaries you need long before you forgive them, and even if you decide you’re never going to speak to them again you can still forgive them from over there.",
+   "call": "Human",
+   "chance": 0.7,
+   "fix": "Astra's G279 (Human High alone) with one reader fix",
+   "diag": "Astra's G279 read High alone and in its section; this checks my one change",
+   "reader": "Claude's read of Astra's G279 against July line 868 ('legal consequences ... may all remain appropriate'): 'they still have to answer for it, legally too' says every harm has a legal answer; 'in court if it comes to that' keeps July's may",
+   "humanized": "GPT 6.3 Astra, Hearthwork group manual batch G3 (https://chatgpt.com/g/g-p-6a5d356ea2bc8191b535f9d0a0b13574-article-skill-latest/c/6b2499bb-7664-83e9-8bd2-f02d157c925b), Claude's reader fix"
+  },
+  {
+   "key": "hwm-G3S09-r1",
+   "lineage": "hwm-G3S09",
+   "scope": "section",
+   "text": "As counselor, remember the titration you practiced in Session 4. You can give somebody all the time they need to grieve over as many turns as it takes to feel it all and still help them come back to the room when it gets to be too much at once.\nWhat I like about the Buddhist practice here is you get to see pretty clearly what happened to you and feel how much it hurt without having to keep adding to the story or make it into who you are. In the course of grieving for your little one you may find yourself understanding quite a bit about how people pass on what was done to them.\nI do think you’ll eventually have to forgive the people who hurt your little one, and yourself too, to heal. I don’t know how you’re going to make yourself do that on anybody’s schedule, including your own. You can give a pretty convincing performance of being enlightened about it and leave your little one hurting just as much as ever. That’s what I mean by spiritual bypassing.\nHow did the person who hurt you get to where they could do that to you? Consider their whole history, what they learned, what hurt them, what they didn’t know and what they could and couldn’t handle at the time. Given all that, I think what they did was the only thing they were going to do.\nNow if I were telling you that so you’d let somebody off the hook for what they did to you I’d understand your wanting nothing to do with forgiveness. What they did was wrong and they still have to answer for it, in court if it comes to that. You can get safe and set whatever boundaries you need long before you forgive them, and even if you decide you’re never going to speak to them again you can still forgive them from over there.\nWhat about forgiving yourself? If it’s hard for you to understand how somebody else could have done what they did you may be having much the same trouble with yourself. Here’s how I’d use the four R’s when it’s your turn in a pair and you’re the one who hurt somebody.",
+   "call": "Human",
+   "chance": 0.65,
+   "fix": "Astra's G3 S09 (G274 to G280) with my change to G279",
+   "diag": "Astra's G3 S09 read High; the change is in G279",
+   "reader": "as for hwm-G279-r1",
+   "humanized": "GPT 6.3 Astra, Hearthwork group manual batch G3 (https://chatgpt.com/g/g-p-6a5d356ea2bc8191b535f9d0a0b13574-article-skill-latest/c/6b2499bb-7664-83e9-8bd2-f02d157c925b), Claude's reader fix",
+   "decides": "whether G3 S09 still reads Human High with my change"
+  },
+  {
+   "key": "hwm-G303-r1",
+   "lineage": "hwm-G303",
+   "text": "The silence between questions can be as helpful as the questions. As the focus person you can pass on any question, ask for silence, change the direction or end the committee any time you like. Maybe you’re already clear what to do next, or the question’s gone away. Why spend the rest of those two hours getting confused all over again? Then the committee thanks you and closes. As a committee member, if you’d like to offer an affirmation at the end, tell them what you noticed and keep your recommendations to yourself.",
+   "call": "Human",
+   "chance": 0.7,
+   "fix": "Astra's G303 (Human High alone) with one reader fix",
+   "diag": "Astra's G303 read High alone and in its section; this checks my one change",
+   "reader": "Claude's read of Astra's G303: it speaks to the focus person, then 'Thank the person and close.' switches to the committee without saying so, and the affirmation sentence is for the committee too; naming who does what fixes both",
+   "humanized": "GPT 6.3 Astra, Hearthwork group manual batch G3 (https://chatgpt.com/g/g-p-6a5d356ea2bc8191b535f9d0a0b13574-article-skill-latest/c/6b2499bb-7664-83e9-8bd2-f02d157c925b), Claude's reader fix"
+  },
+  {
+   "key": "hwm-G3S13-r1",
+   "lineage": "hwm-G3S13",
+   "scope": "section",
+   "text": "No advice at all, including the story you’re just dying to tell them about the time you had the very same problem. When you hear yourself starting a question with “Have you considered…” see if you can catch the advice before it gets out of your mouth. An honest open question is one you really don’t know the answer to and you aren’t trying to get them to come around to yours.\n“Have you tried talking to her about this?” sounds innocent enough till you ask yourself what you were hoping I’d do if I hadn’t. I don’t suppose there’s much doubt what answer you’d like to get to “Don’t you think you’ve already decided?” With a question like “What does your body do when you imagine staying?” or “What would you need in order to feel clear?” you might be just as surprised at what I come up with as I am.\nThe silence between questions can be as helpful as the questions. As the focus person you can pass on any question, ask for silence, change the direction or end the committee any time you like. Maybe you’re already clear what to do next, or the question’s gone away. Why spend the rest of those two hours getting confused all over again? Then the committee thanks you and closes. As a committee member, if you’d like to offer an affirmation at the end, tell them what you noticed and keep your recommendations to yourself.\nSometimes you find out what you really need is a chance to grieve, have some discharge or spend time with your little one. If you’re on the committee and you notice that happening, ask gently if the person would like to close and get that kind of help separately. Save the committee for a particular question you want to get clear about.\nPractice in threes on something you’re not too worried about, like “Should I take this class?” or “Should I go to my cousin’s wedding?” One person brings the question, another asks honest open questions and the third person’s only job is to catch the advice hiding in them. Keep trading places for quite a few rounds. You may be pretty surprised how much advice you’ve been giving.\nIf somebody in the group has a real decision to make and would like the help, you can convene a Clearness Committee for them during class. I’d expect you to learn more from doing that once than from three sessions of listening to me explain it. End the class in silence.",
+   "call": "Human",
+   "chance": 0.65,
+   "fix": "Astra's G3 S13 (G301 to G306) with my change to G303",
+   "diag": "Astra's G3 S13 read High; the change is in G303",
+   "reader": "as for hwm-G303-r1",
+   "humanized": "GPT 6.3 Astra, Hearthwork group manual batch G3 (https://chatgpt.com/g/g-p-6a5d356ea2bc8191b535f9d0a0b13574-article-skill-latest/c/6b2499bb-7664-83e9-8bd2-f02d157c925b), Claude's reader fix",
+   "decides": "whether G3 S13 still reads Human High with my change"
+  }
+ ]
+}

@@ -1,0 +1,841 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Hearthwork group manual, part 3: where the meaning moved</title>
+<style>
+:root{
+  --bg:#f6f4ef;--paper:#fffdfa;--ink:#1e2227;--muted:#5d646d;--line:#dcd5c8;--soft:#efebe3;--head:#fffdfaee;
+  --link:#0b5cad;--focus:#2458a6;
+  --t-reread:#1d4ed8;--t-reread-bg:#dbe7fe;
+  --t-structure:#6d28d9;--t-structure-bg:#ece6fd;
+  --t-caveat:#c2410c;--t-caveat-bg:#ffe8d5;
+  --t-repeat:#a16207;--t-repeat-bg:#fdf0c4;
+  --t-innerchild:#15803d;--t-innerchild-bg:#d9f5e2;
+  --t-typo:#be123c;--t-typo-bg:#ffe1e7;
+  --t-cut:#a21caf;--t-cut-bg:#fae8ff;
+  --t-ask:#0f766e;--t-ask-bg:#d5f5ef;
+  --ok:#15803d;--ok-bg:#dcf5e3;--no:#475569;--no-bg:#e3e8ef;--rev:#6d28d9;--rev-bg:#ece6fd;--pend:#b42318;--pend-bg:#fde4e1;
+  --del-bg:#fbd9d5;--del-ink:#7a1d12;--ins-bg:#d4f2dc;--ins-ink:#0f4d24;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#141619;--paper:#1c1f23;--ink:#e7e4de;--muted:#a2a8b1;--line:#363a42;--soft:#24282d;--head:#1c1f23ee;
+  --link:#7fb2ff;--focus:#8ab4ff;
+  --t-reread:#7aa7ff;--t-reread-bg:#1e3157;
+  --t-structure:#b79cff;--t-structure-bg:#33295a;
+  --t-caveat:#ffa66b;--t-caveat-bg:#4d2c17;
+  --t-repeat:#f0c45a;--t-repeat-bg:#45391a;
+  --t-innerchild:#6fdc95;--t-innerchild-bg:#173d27;
+  --t-typo:#ff8aa3;--t-typo-bg:#4f1d2a;
+  --t-cut:#f0abfc;--t-cut-bg:#4a1d4f;
+  --t-ask:#5eead4;--t-ask-bg:#123f3b;
+  --ok:#6fdc95;--ok-bg:#173d27;--no:#b6c0cf;--no-bg:#2c333d;--rev:#b79cff;--rev-bg:#33295a;--pend:#ff8f84;--pend-bg:#4a1f1c;
+  --del-bg:#4f2421;--del-ink:#ffc9c2;--ins-bg:#173d27;--ins-ink:#c4f5d3;
+  color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --bg:#141619;--paper:#1c1f23;--ink:#e7e4de;--muted:#a2a8b1;--line:#363a42;--soft:#24282d;--head:#1c1f23ee;
+  --link:#7fb2ff;--focus:#8ab4ff;
+  --t-reread:#7aa7ff;--t-reread-bg:#1e3157;
+  --t-structure:#b79cff;--t-structure-bg:#33295a;
+  --t-caveat:#ffa66b;--t-caveat-bg:#4d2c17;
+  --t-repeat:#f0c45a;--t-repeat-bg:#45391a;
+  --t-innerchild:#6fdc95;--t-innerchild-bg:#173d27;
+  --t-typo:#ff8aa3;--t-typo-bg:#4f1d2a;
+  --t-cut:#f0abfc;--t-cut-bg:#4a1d4f;
+  --t-ask:#5eead4;--t-ask-bg:#123f3b;
+  --ok:#6fdc95;--ok-bg:#173d27;--no:#b6c0cf;--no-bg:#2c333d;--rev:#b79cff;--rev-bg:#33295a;--pend:#ff8f84;--pend-bg:#4a1f1c;
+  --del-bg:#4f2421;--del-ink:#ffc9c2;--ins-bg:#173d27;--ins-ink:#c4f5d3;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+a{color:var(--link)}
+button{font:inherit;color:inherit;cursor:pointer}
+.t-reread{--c:var(--t-reread);--cb:var(--t-reread-bg)}
+.t-structure{--c:var(--t-structure);--cb:var(--t-structure-bg)}
+.t-caveat{--c:var(--t-caveat);--cb:var(--t-caveat-bg)}
+.t-repeat{--c:var(--t-repeat);--cb:var(--t-repeat-bg)}
+.t-innerchild{--c:var(--t-innerchild);--cb:var(--t-innerchild-bg)}
+.t-typo{--c:var(--t-typo);--cb:var(--t-typo-bg)}
+.t-cut{--c:var(--t-cut);--cb:var(--t-cut-bg)}
+.t-ask{--c:var(--t-ask);--cb:var(--t-ask-bg)}
+.gut{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--paper)}
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--head);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{max-width:78rem;margin:0 auto;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;padding-top:8px;padding-bottom:8px}
+.bar .name{font-weight:750;font-size:.98rem;margin-right:auto}
+.prog{font-size:.84rem;color:var(--muted)}
+.prog b{color:var(--ink)}
+.meter{height:4px;background:var(--soft);border-radius:4px;overflow:hidden;flex-basis:100%}
+.meter i{display:block;height:100%;width:0;background:var(--ok);transition:width .2s}
+.btn{border:1px solid var(--line);background:var(--paper);border-radius:8px;padding:6px 11px;min-height:36px;font-size:.88rem}
+.btn:hover{border-color:var(--muted)}
+.btn.main{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.tools{max-width:78rem;margin:0 auto;padding-top:4px;padding-bottom:10px;display:grid;gap:10px}
+.tools[hidden]{display:none}
+.tools .grp{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.tools .grp>.lab{font-size:.78rem;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin-right:4px}
+.chip{border:1px solid var(--c,var(--line));background:var(--cb,var(--paper));color:var(--ink);border-radius:999px;padding:3px 10px;font-size:.8rem;min-height:30px}
+.chip[aria-pressed="false"]{background:transparent;opacity:.55;text-decoration:line-through}
+.chip .n{font-weight:700}
+.tools select,.tools input[type=search]{border:1px solid var(--line);border-radius:8px;padding:6px 8px;min-height:36px;max-width:100%}
+.tools input[type=search]{width:16rem}
+.check{display:flex;gap:6px;align-items:center;font-size:.88rem}
+.panel{max-width:78rem;margin:0 auto;padding-top:10px;padding-bottom:14px;border-top:1px dashed var(--line)}
+.panel[hidden]{display:none}
+.panel .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0}
+.panel textarea{width:100%;min-height:7rem;border:1px solid var(--line);border-radius:8px;padding:8px;font:13px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace}
+.status{font-size:.86rem;color:var(--muted);min-height:1.2em}
+.intro{max-width:46rem;margin:18px auto 6px;font-size:.95rem}
+.intro .box{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+.intro p{margin:.5em 0}
+.intro .src{font-size:.82rem;color:var(--muted)}
+.legend{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 2px}
+.store-note{font-size:.82rem;color:var(--muted)}
+.card-index{margin:.7em 0 .3em;font-size:.9rem;line-height:1.8}
+.ci-st{color:var(--muted);font-size:.82rem}
+.ci-st.open{color:var(--rev)}
+.cards-left{font-size:.88rem;margin:.1em 0 .6em}
+main.article{max-width:46rem;margin:0 auto 40vh;font:1.06rem/1.7 Georgia,"Iowan Old Style","Palatino Linotype",serif}
+main.article h2,main.article h3,main.article h4,main.article h5,main.article h6{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.25;margin:2.1em 0 .5em}
+main.article h2{font-size:1.45rem}main.article h3{font-size:1.2rem}main.article h4{font-size:1.06rem}main.article h5{font-size:.98rem}main.article h6{font-size:.92rem}
+main.article p,main.article blockquote,.blk.li{margin:.85em 0}
+main.article blockquote{border-left:3px solid var(--line);padding-left:1rem;color:var(--muted)}
+.blk.li{display:flex;gap:.55em;padding-left:.4em}
+.blk.li .mk{flex:0 0 auto;font-weight:700}
+/* 2026-11-02: never copied with the text (Joel's checks of paragraphs copied from these pages read "P1Here is a list"; taking the labels out alone turned AI Detected into Human Written, gate E326) */
+.pn{font:600 .66em system-ui,sans-serif;color:var(--muted);margin-right:.45em;vertical-align:.12em;-webkit-user-select:none;user-select:none}
+.blk.li .pn{order:-1}
+.native-blk{font:600 .85rem system-ui,sans-serif;color:var(--muted);background:var(--soft);border:1px dashed var(--line);border-radius:8px;padding:8px 12px;margin:1em 0}
+mark.hl{background:var(--cb);color:inherit;border-bottom:2px solid var(--c);border-radius:2px;padding:0 .04em;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+mark.hl.multi{background-image:repeating-linear-gradient(135deg,transparent 0 6px,rgba(127,127,127,.18) 6px 8px)}
+mark.hl.leave{background:transparent;border-bottom:2px dotted var(--muted)}
+mark.hl.done{background:transparent;border-bottom-style:solid;opacity:.8}
+body:not(.show-leave) mark.hl.leave{border-bottom:none;cursor:text}
+.moving{border-left:4px solid var(--c);padding-left:10px;margin:.6em 0}
+.moving.leave{border-left-color:var(--line)}
+.moving-k{font:700 .72rem system-ui,sans-serif;color:var(--c);text-transform:uppercase;letter-spacing:.05em}
+.marker{font:600 .9rem system-ui,sans-serif;border:2px dashed var(--c);background:var(--cb);border-radius:8px;padding:6px 10px;margin:1.1em 0 .4em}
+.marker.leave{border-color:var(--line);background:transparent;color:var(--muted)}
+.marker .mk-k{font-size:.74rem;text-transform:uppercase;letter-spacing:.04em;color:var(--c)}
+.marker .mk-h{font-size:1rem}
+body:not(.show-leave) .marker.leave,body:not(.show-leave) .card.leave{display:none}
+body:not(.show-leave) .moving.leave{border-left:none;padding-left:0}
+body:not(.show-leave) .moving.leave .moving-k{display:none}
+.card{font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:10px;padding:10px 12px;margin:.5em 0 1.5em}
+.card.leave{border-left-color:var(--line);background:var(--soft)}
+.card[hidden]{display:none}
+.card.flash{animation:flash 1.4s ease}
+@keyframes flash{0%,100%{box-shadow:none}25%{box-shadow:0 0 0 4px var(--c)}}
+.card-top{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center}
+.cid{font:600 .78rem ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--muted)}
+.ctitle{font-weight:700;margin-right:auto}
+.pill{font-size:.78rem;font-weight:700;border-radius:999px;padding:2px 9px;background:var(--pend-bg);color:var(--pend);border:1px solid var(--pend)}
+.card[data-status="approved"] .pill{background:var(--ok-bg);color:var(--ok);border-color:var(--ok)}
+.card[data-status="rejected"] .pill{background:var(--no-bg);color:var(--no);border-color:var(--no)}
+.card[data-status="revise"] .pill{background:var(--rev-bg);color:var(--rev);border-color:var(--rev)}
+.card.leave[data-status="pending"] .pill{background:transparent;color:var(--muted);border-color:var(--line)}
+.card[data-status="approved"]{border-color:var(--ok);border-left-color:var(--c)}
+.card[data-status="revise"]{border-color:var(--rev);border-left-color:var(--c)}
+.link-btn{border:none;background:none;color:var(--link);padding:2px 4px;font-size:.84rem;text-decoration:underline;min-height:28px}
+.changes{margin:8px 0 6px}
+.chg{margin:6px 0}
+.chg-k{font-size:.74rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin:4px 0 2px}
+.dif,.mv-src{font:1rem/1.62 Georgia,"Iowan Old Style","Palatino Linotype",serif;background:var(--soft);border-radius:8px;padding:8px 11px;white-space:pre-wrap;overflow-wrap:anywhere}
+.ctx{font:.95rem/1.5 Georgia,serif;color:var(--muted);padding:2px 11px}
+.mv-arrow{font-weight:700;color:var(--c);padding:0 11px}
+.ins-h{font:700 1.05rem system-ui,sans-serif;margin:4px 0;padding:6px 11px;background:var(--soft);border-radius:8px}
+del{background:var(--del-bg);color:var(--del-ink);text-decoration:line-through;text-decoration-thickness:1.5px}
+ins{background:var(--ins-bg);color:var(--ins-ink);text-decoration:none;border-bottom:1px solid currentColor}
+ins.br{font:700 .78rem system-ui,sans-serif;padding:0 4px;border-radius:4px}
+ins.br::before{content:"¶ new paragraph"}
+.reads{font:1rem/1.62 Georgia,"Iowan Old Style","Palatino Linotype",serif;background:var(--soft);border-radius:8px;padding:2px 11px;overflow-wrap:anywhere}
+.reads .rd{margin:.6em 0}
+.reads .rd-h{font:700 1.02rem/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;margin:1em 0 .35em}
+.reads .rd-h2{font-size:1.15rem}.reads .rd-h3{font-size:1.08rem}
+.reads .rd-hm{font-weight:400;color:var(--muted);font-size:.8em}
+.reads .rd-note{font:.8rem/1.4 system-ui,sans-serif;color:var(--muted);margin:-.35em 0 .7em}
+.card[data-status="answered"] .pill{background:var(--ok-bg);color:var(--ok);border-color:var(--ok)}
+.also .link-btn{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.8rem}
+.info .row{margin:3px 0}
+.info .lab,.yours-wrap .lab,.note-wrap .lab{font-size:.74rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin-right:4px}
+.info .warn span:last-child{color:var(--pend)}
+.decide{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 6px}
+.dec{border:1.5px solid var(--line);background:var(--paper);border-radius:8px;padding:6px 11px;min-height:38px;font-size:.88rem;font-weight:600}
+.dec.approve{border-color:var(--ok);color:var(--ok)}
+.dec.reject{border-color:var(--no);color:var(--no)}
+.dec.revise{border-color:var(--rev);color:var(--rev)}
+.dec.undo{border-color:var(--pend);color:var(--pend)}
+.card[data-status="approved"] .dec.approve{background:var(--ok);color:var(--paper)}
+.card[data-status="rejected"] .dec.reject{background:var(--no);color:var(--paper)}
+.card[data-status="revise"] .dec.revise{background:var(--rev);color:var(--paper)}
+.dec[hidden]{display:none}
+.yours-wrap,.note-wrap{display:block;margin:6px 0}
+.yours-wrap[hidden]{display:none}
+.card textarea{display:block;width:100%;border:1px solid var(--line);border-radius:8px;padding:7px 9px;font:15px/1.45 system-ui,sans-serif;resize:vertical;margin-top:3px}
+.card textarea.yours{font:1rem/1.55 Georgia,serif;min-height:6.5rem}
+.saved-line{font-size:.78rem;color:var(--muted);min-height:1.1em}
+.toc-fit{font-size:.8rem;color:var(--muted);margin:3px 0 0}
+.toc-fit.cut{color:var(--no);font-weight:600}
+.toc-fit[hidden]{display:none}
+body.reading .card{display:none}
+.endnote{max-width:46rem;margin:0 auto;font-size:.9rem;color:var(--muted)}
+@media (max-width:640px){
+  .bar .name{display:none}
+  .bar{gap:5px 6px;padding-top:6px;padding-bottom:6px}
+  .prog{flex-basis:100%;font-size:.8rem}
+  .bar .btn{padding:4px 9px;min-height:34px;font-size:.82rem}
+  .tools input[type=search]{width:100%}
+  main.article{font-size:1.02rem}
+  .card{padding:9px 10px}
+  .dec{flex:1 1 auto}
+}
+@media print{header.top,.card .decide,.card textarea{display:none}}
+/* review-form-controls-v1: paired colors for light review forms. */
+input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="button"]):not([type="submit"]):not([type="reset"]):not([type="hidden"]),textarea,select,option,optgroup,[contenteditable="true"]{color-scheme:only light!important;color:#1f2937!important;-webkit-text-fill-color:#1f2937!important;background-color:#ffffff!important;caret-color:#1f2937!important}
+input::placeholder,textarea::placeholder{color:#526174!important;-webkit-text-fill-color:#526174!important;opacity:1}
+select option:checked{color:#ffffff!important;-webkit-text-fill-color:#ffffff!important;background-color:#244e72!important}
+input:focus-visible,textarea:focus-visible,select:focus-visible,button:focus-visible,[contenteditable="true"]:focus-visible{outline:3px solid #2458a6;outline-offset:2px}
+@media(forced-colors:active){input,textarea,select,option,optgroup,[contenteditable="true"]{forced-color-adjust:auto;color:CanvasText!important;-webkit-text-fill-color:CanvasText!important;background-color:Canvas!important;caret-color:CanvasText!important}input::placeholder,textarea::placeholder{color:GrayText!important;-webkit-text-fill-color:GrayText!important}select option:checked{color:HighlightText!important;-webkit-text-fill-color:HighlightText!important;background-color:Highlight!important}}
+
+</style>
+<style>
+.t-meaning{--c:#0e7490;--cb:#d3f1f8}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .t-meaning{--c:#67e8f9;--cb:#123a44}}
+:root[data-theme="dark"] .t-meaning{--c:#67e8f9;--cb:#123a44}
+.t-research{--c:#b45309;--cb:#fdebc8}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .t-research{--c:#fbbf24;--cb:#45330f}}
+:root[data-theme="dark"] .t-research{--c:#fbbf24;--cb:#45330f}
+</style>
+</head>
+<body class="">
+<header class="top">
+  <div class="bar gut">
+    <span class="name">Hearthwork group manual, part 3: where the meaning moved</span>
+    <span class="prog" id="prog" aria-live="polite"></span>
+    <button type="button" class="btn" id="prevBtn" title="The card before this one">↑ Previous</button>
+    <button type="button" class="btn main" id="nextBtn" title="The next suggestion you haven't decided">Next undecided ↓</button>
+    <button type="button" class="btn" id="toolsBtn" aria-expanded="false" aria-controls="tools">Filters</button>
+    <button type="button" class="btn" id="saveBtn" aria-expanded="false" aria-controls="savePanel">Save / send</button>
+    <div class="meter" aria-hidden="true"><i id="meter"></i></div>
+  </div>
+  <div class="tools gut" id="tools" hidden>
+    <div class="grp"><span class="lab">Show</span><button type="button" class="chip t-meaning" data-filter-type="meaning" aria-pressed="true" title="where the humanized text claims something different from the July manual">Meaning <span class="n" data-count-type="meaning"></span></button><button type="button" class="chip t-research" data-filter-type="research" aria-pressed="true" title="a research claim, how strongly it&#x27;s made and what backs it">Research <span class="n" data-count-type="research"></span></button></div>
+    <div class="grp"><span class="lab">Status</span>
+      <select id="statusFilter" aria-label="Show suggestions by status">
+        <option value="all">All</option><option value="pending">Not decided yet</option><option value="approved">Approved</option>
+        <option value="rejected">Rejected</option><option value="revise">Revise</option><option value="noted">With a comment</option>
+      </select>
+      <label class="check"><input type="checkbox" id="showLeave"> The ones a reader flagged and I'd leave (<span id="leaveCount"></span>)</label>
+    </div>
+    <div class="grp"><span class="lab">Find</span><input type="search" id="search" placeholder="Words in a suggestion or its paragraph" aria-label="Search">
+      <select id="sectionJump" aria-label="Go to a section"><option value="">Go to a section…</option></select>
+      <label class="check"><input type="checkbox" id="readingMode"> Read the guide without the cards</label>
+    </div>
+  </div>
+  <div class="panel gut" id="savePanel" hidden>
+    <div class="store-note" id="storeNote">Your answers save in this browser as you click.</div>
+    <div class="cards-left" id="cardsLeft"></div>
+    <div class="row"><button type="button" class="btn main" id="copyJson">Copy my answers (JSON)</button><button type="button" class="btn" id="saveJson">Save them as a file</button></div>
+    <div class="row"><label class="btn" for="importFile">Load answers from a file</label><input type="file" id="importFile" accept=".json,application/json" hidden>
+      <button type="button" class="btn" id="pasteToggle">Paste answers instead</button></div>
+    <div id="pasteBox" hidden><textarea id="pasteArea" placeholder="Paste a JSON answers file here"></textarea><div class="row"><button type="button" class="btn" id="pasteLoad">Load the pasted answers</button></div></div>
+    <textarea id="copyArea" hidden readonly aria-label="Your answers as JSON"></textarea>
+    <div class="status" id="saveStatus" aria-live="polite"></div>
+  </div>
+</header>
+<div class="intro gut"><div class="box">
+<p>GPT 6.3 Astra humanized Sessions 6 to 8 of the group manual (97 blocks, about 6,000 words): meeting your little one, borrowed adulthood, the four ages, attachment, identity and differentiation, the Guide, play, grief and forgiveness, Focusing and the Clearness Committee. I checked all 94 of its final Pangram results: every text matches and every window reads Human High. I read it against the July manual and the finished article.</p><p>I fixed four things myself, each Human High alone and in its section: “till you were blue in the face” (already in Session 4) is now “all day long”; the locator and four-ages paragraph no longer uses “three” for both the three jobs and the three ages (<a href="https://www.pangram.com/history/cd57b829-2352-4349-b4c0-bc436820ea8f" target="_blank" rel="noopener noreferrer">https://www.pangram.com/history/cd57b829-2352-4349-b4c0-bc436820ea8f</a>); “they still have to answer for it, legally too” is now “in court if it comes to that”, as July had legal consequences only as a possibility (<a href="https://www.pangram.com/history/cd5b370a-7795-4c9c-8af3-446095b6e718" target="_blank" rel="noopener noreferrer">https://www.pangram.com/history/cd5b370a-7795-4c9c-8af3-446095b6e718</a>); and the Clearness Committee paragraph now says who thanks whom (<a href="https://www.pangram.com/history/a608dcb5-57e4-4fae-9f8d-624e3793518d" target="_blank" rel="noopener noreferrer">https://www.pangram.com/history/a608dcb5-57e4-4fae-9f8d-624e3793518d</a>).</p><p>Where Astra followed the article (the Guide for “Leader, Guide or Guru”, the guards, forgiveness as the finished article has it), there’s no card. The two cards below are where it changed what you claimed. My advice on each is to keep Astra’s version.</p>
+<div class="card-index" id="cardIndex" aria-live="polite"></div>
+<div class="legend" aria-hidden="true"><button type="button" class="chip t-meaning" data-filter-type="meaning" aria-pressed="true" title="where the humanized text claims something different from the July manual">Meaning <span class="n" data-count-type="meaning"></span></button><button type="button" class="chip t-research" data-filter-type="research" aria-pressed="true" title="a research claim, how strongly it&#x27;s made and what backs it">Research <span class="n" data-count-type="research"></span></button></div>
+<p class="src">This page is a view of what's in Git: <a href="https://innerself.love/blog/hearthwork-peer-counseling-manual-for-groups/" target="_blank" rel="noopener noreferrer">the guide so far</a> (version 539d04a9) and <a href="https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/hearthwork/manuals/review/REVIEW-G3.md" target="_blank" rel="noopener noreferrer">the list of suggestions</a>, built 2026-12-18. Your answers go into Git as well, once you tell me you're done.</p>
+</div></div>
+<main class="article gut" id="article">
+<h4 class="blk" id="b0" data-b="0">Session 6: Meeting the Child — Inner Child Work and Reparenting<a href="#session-6-meeting-the-child-inner-child-work-and-reparenting" target="_blank" rel="noopener noreferrer">§</a></h4>
+<p class="blk" id="b1" data-b="1"><span class="pn">P1</span>**After the opening silence and check-in**, give everybody time to read the Vow from Session 3 to themselves. Who’s making those promises and who are you making them to? You’re the one who’s grown up now and can do something for that little person who had so little say in what was going to happen to them.</p>
+<p class="blk" id="b2" data-b="2"><span class="pn">P2</span>As the adult you give your little one steadiness, safety, standards and some perspective on what’s happening. Where do you suppose you get so much of your playfulness, irreverence, creativity, tenderness, intuition and innocent trust? The whole practice is in my <a href="https://ibogaqueen.substack.com/p/inner-child-self-love-tips-and-guided" target="_blank" rel="noopener noreferrer">Inner Child Self-Love Reparenting Guide</a> and you can see more of what I mean by communion with your little one in the video <a href="https://ibogaqueen.substack.com/p/treasuring-the-inner-childs-gift" target="_blank" rel="noopener noreferrer">Treasuring the Inner Child’s Gift</a>.</p>
+<p class="blk" id="b3" data-b="3"><span class="pn">P3</span>**In pairs, each pick one of these ways to get to know your little one.** You may know just who you’re talking to already, meet a guard, find you’re being whoever you think your partner wants you to be or draw a complete blank if you never got to find out what you wanted yourself. If a guard shows up stop pushing, the way we did in Session 3. You’ve got years to try out the rest of this chapter.</p>
+<div class="blk li" id="b4" data-b="4"><span class="pn">P4</span><span class="mk">•</span><span class="lt">For **journaling** you don’t need me to do anything. You’ve got two hands to write with and you give your little one or the guard the one you’re no good at writing with. You answer with the other one. - I can listen while you go back and forth between **two cushions**, being your little one on one and the adult on the other. - I can even be your **Nurturer** for a little while if you’ll write down what to say. I’ll read it to you exactly the way you wrote it. - Remember the **baby practice** we did in Session 2 with a picture of yourself or just your imagination? How old does that little one feel to you now?</span></div>
+<p class="blk" id="b5" data-b="5"><span class="pn">P5</span>**As counselor, never play an abuser, a critic, a dismissive parent or any other harmful figure**, even if your partner’s written out the whole thing for you. When you finish role playing, take the time to come all the way back to the present. Say your own names, what day and date it is and where you are, feel your feet on the floor and notice what else you feel in your body.</p>
+<p class="blk" id="b6" data-b="6"><span class="pn">P6</span>You can speak so softly only you can hear yourself and you don’t have to read a word of your journal to anybody. All you may want from your partner is their company. **Leave extra time for grounding at the end of this session**, the way you did in Session 4.</p>
+<h5 class="blk" id="b7" data-b="7">Borrowed Adulthood: When the Three Adults Can’t Reach the Child<a href="#when-the-three-adults-cant-reach-the-child" target="_blank" rel="noopener noreferrer">§</a></h5>
+<p class="blk" id="b8" data-b="8"><span class="pn">P1</span>Here’s a chicken and egg problem. What if you’re so far inside your little one you can’t for the life of you figure out how to be the adult? You sit there trying to say something loving and all you can hear is your mother or father picking on you again, or you go blank, or it’s your little one pretending to be a grown-up.</p>
+<p class="blk" id="b9" data-b="9"><span class="pn">P2</span>As counselor please don’t make up a nice warm voice for somebody or insist they come up with one. For <em>borrowed adulthood</em> you can call on a safe adult, a mentor, an older brother or sister, somebody in your spiritual tradition or even yourself a few years from now. Sometimes you can get direction from a value you believe in or a plan you’ve written out. I’ve put some familiar practices together here and I’m not claiming anybody’s validated the whole sequence as a treatment.</p>
+<div class="blk li" id="b10" data-b="10"><span class="pn">P3</span><span class="mk">•</span><span class="lt">If you’re so young you can’t find the adult or all you’re aware of is a guard, who’s noticing that? Even if you draw a complete blank somebody noticed you drew a blank. - What one thing would you like to borrow and from whom? Maybe you could use a little warmth, a boundary or some idea which way to go. - If you were their apprentice, what exactly would you like to say or do? Pick at least one part of it and do it yourself. - What did you get from them and what five percent of it do you think you could do for yourself after the session?</span></div>
+<p class="blk" id="b11" data-b="11"><span class="pn">P4</span>You can borrow the Nurturer from the way I listen to you and the Protector from how I keep what you tell me private, stop when our time’s up and take no for an answer. That hardly qualifies me to be your parent or your Guide. I might ask you a question that helps you hear your own Guide and it’s up to you whether to answer and how much you’re ready to do yourself.</p>
+<p class="blk" id="b12" data-b="12"><span class="pn">P5</span>It helps to keep at it, though if every time you try you get cynical, angry, numb or distracted or you’d much rather get out of there, I’d want to know who’s worried about letting you feel that much pain. One of your guards may have a very good answer to that question.</p>
+<p class="blk" id="b13" data-b="13"><span class="pn">P6</span>Some guards are on the job all day analyzing everything, doubting it, criticizing you, putting on a good show or watching for who might humiliate you. Others wait till you’re just about to feel something painful and all of a sudden you want a drink or a drug, sex, sleep or your phone, or you fly into a rage, dissociate or come up with a whole new project or something you’ve got to fix.</p>
+<p class="blk" id="b14" data-b="14"><span class="pn">P7</span>I’d give both kinds of guards credit for trying to help. How much safer do you suppose they’ll feel about letting you near your little one if you treat them like enemies you’ve got to get rid of first? Here’s how I’d start the <em>pl/ork</em> with whichever guard showed up today.</p>
+<div class="blk li" id="b15" data-b="15"><span class="pn">P8</span><span class="mk">•</span><span class="lt">When you notice a guard, stop trying to get past them. - Talk to them with all the warmth you had in mind for your little one. - Try asking them, “If you let me get a little closer, what are you afraid’s going to happen?” - Let them know you’ve heard what they’re afraid of before you try to answer them. - Give your Protector a chance to earn their trust by what you do the rest of the week.</span></div>
+<p class="blk" id="b16" data-b="16"><span class="pn">P9</span>Sometimes your little one won’t have a thing to say to you till the guard’s had a chance to be heard. You may be able to picture your little one down to the last detail, say all the right things and cry your heart out and still be putting on a pretty good performance if nobody in there feels any safer with you.</p>
+<h5 class="blk" id="b17" data-b="17">The Parent You Inherited<a href="#the-parent-you-inherited" target="_blank" rel="noopener noreferrer">§</a></h5>
+<p class="blk" id="b18" data-b="18"><span class="pn">P1</span>“Don’t cry, don’t need so much, don’t get angry, don’t embarrass us, and don’t get too independent either.” Sound like anybody you know? One of your guards may be <em>the parent you inherited</em>, since you learned how to treat yourself from how you got treated growing up. I save the name <em>inner adult</em> for the Nurturer, Protector and Guide you deliberately develop.</p>
+<p class="blk" id="b19" data-b="19"><span class="pn">P2</span>You don’t measure up to that prison warden’s impossible ideal and if you manage to look that good to the rest of us, well then you’re a fake! What did that voice learn to keep from happening to you? Let your Nurturer listen to what scares them and your Protector show them what you can do about it now by setting a boundary, learning how to do something or just keeping your word.</p>
+<h5 class="blk" id="b20" data-b="20">Which inner child? — the four ages refinement<a href="#which-inner-child-the-four-ages-refinement" target="_blank" rel="noopener noreferrer">§</a></h5>
+<p class="blk" id="b21" data-b="21"><span class="pn">P1</span>You could tell a baby how well they were doing all day long and they’d still need to be picked up. At nine, having somebody notice how good you’re getting at something may be just what you’ve been waiting for. Here are four ages you might try picturing yourself at.</p>
+<div class="blk li" id="b22" data-b="22"><span class="pn">P2</span><span class="mk">•</span><span class="lt">**Before you could talk**, you needed somebody to pick you up and be there with you. <mark class="hl t-research" data-s="M6">If nobody did you might still have a hard time feeling safe in your body.</mark> - **At four** you wanted somebody to get as much of a kick out of what you were discovering as you did. What if you kept getting punished for being curious? How safe would you feel being that much alive? - **At nine** you might have given up trying by now if every time you learned to do something somebody found a way to make you feel incompetent. - **At thirteen** you’re trying to find out who you are apart from your family. If they won’t let you, you can get awfully good at playing the part they’ve picked out for you. You need some say over your own life.</span></div>
+<p class="blk" id="b23" data-b="23"><span class="pn">P3</span>If you’re still stuck after you’ve used the locator from Session 5 to figure out who’s doing the talking, try asking <em>“How old does this part feel?”</em> It might surprise you to find out you’re about seven when you fall apart over money, only three when you go silent in a fight and twelve when you’re keeping everybody in the room comfortable. I doubt you’d nurture, protect or guide the seven-year-old, the three-year-old and the twelve-year-old in you quite the same way.</p>
+<h5 class="blk" id="b24" data-b="24">Attachment style shapes reparenting<a href="#attachment-style-shapes-reparenting" target="_blank" rel="noopener noreferrer">§</a></h5>
+<p class="blk" id="b25" data-b="25"><span class="pn">P1</span>One person’s been waiting all their life to hear “I’m here and I love you and you’re not alone” and the next one wishes you’d go away. You can hurt somebody all over again giving them what would have done you a world of good. <mark class="hl t-research" data-s="M6">The </mark><mark class="hl t-research" data-s="M6"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4157676/" target="_blank" rel="noopener noreferrer">research on anxiety and avoidance in couples</a></mark><mark class="hl t-research" data-s="M6"> is about romantic partners. Here’s how I’d apply some of it to reparenting.</mark></p>
+<p class="blk" id="b26" data-b="26"><span class="pn">P2</span>**Anxious attachment** makes sense if you never knew when somebody would be there for you. You learned to watch for the slightest sign they were leaving and make a big fuss if that’s what it took to get them back. As the Nurturer be there when you said you would, since even a little distance may feel like abandonment. Can you let your little one want even more of you and stay close enough they can feel you there and still be two separate people?</p>
+<p class="blk" id="b27" data-b="27"><span class="pn">P3</span>**Avoidant attachment** may be familiar if every time you needed somebody they let you down, or the only way you got any say in your own life was to keep them out of it. Now here comes your Nurturer trying to get close to you all over again. How about letting your little one know you’ll be around whenever they want you and leaving it up to them to come looking for you? They may be a lot more inclined to once you quit going after them.</p>
+<p class="blk" id="b28" data-b="28"><span class="pn">P4</span>**Disorganized attachment** is a term you’ll run into in <a href="https://pubmed.ncbi.nlm.nih.gov/28357887/" target="_blank" rel="noopener noreferrer">research on infants</a>. What if the person you ran to for comfort when you were scared was the very person you were scared of? Here’s where you may run up against the limits of peer counseling pretty fast and I’d especially recommend skilled professional help. Take your time learning to trust yourself and others. Be there when you said you would, notice when wanting you near turns into terror and give your little one all the distance and time they need to take in what just happened.</p>
+<p class="blk" id="b29" data-b="29"><span class="pn">P5</span>**Earned security** is what you’ll hear it called when somebody who didn’t start out feeling secure with people gets there later on. In <a href="https://pubmed.ncbi.nlm.nih.gov/31573684/" target="_blank" rel="noopener noreferrer">one study</a> 15 women and 5 men who described having been insecure and showed signs of earned security were interviewed about how they’d done it. <mark class="hl t-research" data-s="M6">I imagine you’d have a much easier time giving your little one the kind of attention you’d gotten used to getting from a partner or a therapist or maybe even from years of taking turns with a good peer counselor.</mark></p>
+<section class="card ask t-research" id="c-M6" data-id="M6" data-type="research" data-advice="ask" data-block="22">
+<div class="card-top"><button type="button" class="chip t-research" data-filter-type="research" title="a research claim, how strongly it&#x27;s made and what backs it">Research</button><span class="cid">M6</span><span class="ctitle">The four ages and attachment styles, claimed more carefully</span><span class="pill" aria-live="polite">Not answered yet</span><button type="button" class="link-btn fold" aria-expanded="true">Fold</button></div>
+<div class="card-body">
+<div class="info"><div class="row"><span class="lab">My question</span> <span>The four ages and the attachment styles now read as possibilities and as your way of applying couples research, instead of findings. Keep it this way?</span></div><div class="row"><span class="lab">Why I ask</span> <span>July said “The infant who wasn’t held learns the body isn’t safe” and gave each of the four ages a lesson it learns, said “Attachment research maps this fairly well” and that an intervention that helps one type “retraumatizes another”, and called earned security “the attachment style that makes reparenting easiest”. Astra made the ages things that might happen (“If nobody did you might still have a hard time feeling safe in your body”), said the research it links is about couples and that applying it to reparenting is yours, and made the earned-security line “I imagine”. I checked the three sources: the anxiety-and-avoidance paper is about romantic partners (“Partner Buffering of Attachment Insecurity”, 2014, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4157676/" target="_blank" rel="noopener noreferrer">https://pmc.ncbi.nlm.nih.gov/articles/PMC4157676/</a>); the disorganized-attachment paper warns against misreading the classification (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5641982/" target="_blank" rel="noopener noreferrer">https://pmc.ncbi.nlm.nih.gov/articles/PMC5641982/</a>); and the earned-security study interviewed 15 women and 5 men about how they got there and pointed to a trauma-trained clinician as a surrogate attachment figure, so taking turns with a peer counselor is your extension of it (<a href="https://scholarsarchive.byu.edu/facpub/4181" target="_blank" rel="noopener noreferrer">https://scholarsarchive.byu.edu/facpub/4181</a>).</span></div><div class="row"><span class="lab">Until you answer</span> <span>the passage as it now reads</span></div><div class="row advice"><span class="lab">My advice</span> <span>I’d keep it: the teaching and your examples stay, and nothing claims more than the studies found.</span></div></div>
+<label class="yours-wrap" hidden><span class="lab">Your version</span><textarea class="yours" rows="4"></textarea></label>
+<label class="note-wrap"><span class="lab">Your answer</span><textarea class="note" rows="3" placeholder="Your answer, in a few words"></textarea></label>
+<div class="saved-line"></div>
+</div></section>
+<h5 class="blk" id="b30" data-b="30">Identity Can Grow Alongside Reparenting<a href="#identity-can-grow-alongside-reparenting" target="_blank" rel="noopener noreferrer">§</a></h5>
+<p class="blk" id="b31" data-b="31"><span class="pn">P1</span><a href="https://keygoddess11.substack.com/" target="_blank" rel="noopener noreferrer">Key</a> got me thinking about this from her own self-therapy and her reading of Murray Bowen. Suppose you grew up in a family that decided just about everything for you, or a religion where even looking into what you were told to believe could get you into trouble. What do you say when I ask you what you really believe or what you want, even if I promise nobody else will ever hear your answer?</p>
+<p class="blk" id="b32" data-b="32"><span class="pn">P2</span>How do you love yourself when the only self you can find is the one you put on for other people? Maybe you have to make up an answer to “What’s your little one feeling?” or wait to see what somebody else wants or catch a little disapproval in their voice before you can tell what you want. If your feelings and beliefs change depending on who’s in the room, what would you choose if you didn’t have to worry about disappointing anybody?</p>
+<p class="blk" id="b33" data-b="33"><span class="pn">P3</span>You can start nurturing and protecting your little one while you’re still getting to know them. Your Nurturer can be just as happy to sit with you when you haven’t got the faintest idea who you are, and your Protector can see to it you get a chance to try things and find out.</p>
+<p class="blk" id="b34" data-b="34"><span class="pn">P4</span>**For some of your early turns**, give yourself plenty of time to think something over without any help from your partner. Try the Focusing you’ll learn in Session 7, go off by yourself in nature or write in a journal just for yourself, without even picturing a reader. What food would you like to eat, what would you like to do, what do you feel or believe when nobody’s giving you any hints?</p>
+<p class="blk" id="b35" data-b="35"><span class="pn">P5</span>Sometimes you need to get away from your family or group for a while just to hear yourself think. I wouldn’t make a lifetime practice of isolating yourself. Keep an eye out for two old ways of protecting yourself. You can get so good at figuring out who people want you to be you turn into that person (<em>fawning</em>), and the parent you inherited may pick your own ideas to pieces before you can try them out.</p>
+<h5 class="blk" id="b36" data-b="36">From Survival to Experimental Play<a href="#from-survival-to-experimental-play" target="_blank" rel="noopener noreferrer">§</a></h5>
+<p class="blk" id="b37" data-b="37"><span class="pn">P1</span>If you got ridiculed or punished for making a mistake or even lost somebody’s love, you probably got more practice watching for trouble and keeping them happy than finding out what you liked. Think how many clothes you get to try on and change your mind about growing up, and how much the same goes for hobbies, friends, ideas and who you’d like to try being. You may finally be safe enough to do some of the <em>pl/ork</em> of growing a self you thought you were just going to uncover.</p>
+<h5 class="blk" id="b38" data-b="38">Self-differentiation: disentangling from belonging programs<a href="#self-differentiation-disentangling-from-belonging-programs" target="_blank" rel="noopener noreferrer">§</a></h5>
+<p class="blk" id="b39" data-b="39"><span class="pn">P1</span>You get home after an evening with friends and it dawns on you that you don’t agree with half of what you heard yourself saying. Who decided what it was OK to laugh about, which feelings you could show and what you’d better keep to yourself? You may know just what to get upset about in your political group, what you’re supposed to believe in church and what kind of son, daughter, brother or sister your family needs you to be. You can make much the same deal with just one person you’re in love with.</p>
+<p class="blk" id="b40" data-b="40"><span class="pn">P2</span>To your little one losing any of those people can feel like a matter of life and death. You may not even notice where you’re betraying yourself to belong. Key draws on Bowen’s work with families and her own practice here too. Getting to where you can notice yourself doing it and decide for yourself how much you’re willing to go along with is part of what’s called <em>self-differentiation</em>.</p>
+<p class="blk" id="b41" data-b="41"><span class="pn">P3</span>Then there’s the <em>human doer</em>. How much would you be worth if you lost your looks, your money or your position, or if nobody wanted to have sex with you anymore? You could be getting your sense of what you’re worth from how smart you are, your grades, how good you are at sports or even how spiritually advanced you are.</p>
+<p class="blk" id="b42" data-b="42"><span class="pn">P4</span>Some of us are so good at helping other people with their problems we can make ourselves indispensable to them. How happy are you for them when they get to where they don’t need you anymore? If being needed is how you know you’re worth anything you may find yourself seeing to it they never get that far. Any of these things can be real gifts. You find out how much you’ve staked on yours when you fail at it and feel like you’ve lost yourself.</p>
+<p class="blk" id="b43" data-b="43"><span class="pn">P5</span>**Try these questions with somebody in mind** you have a particularly hard time being yourself with, even if it’s somebody right here in this circle. You can spend your whole turn on any one of them without telling your partner who it is or answering any of the questions out loud.</p>
+<div class="blk li" id="b44" data-b="44"><span class="pn">P6</span><span class="mk">•</span><span class="lt">What happens to your mood the minute theirs changes? How much choice do you have about it? - Once you know what they think, can you still tell what you think? - How much of your own life are you willing to give up to keep them from feeling bad? - Do you find yourself agreeing with them and only realize later you didn’t agree at all? - When you know you’re going to disappoint them, what happens to what you knew was right for you? - If they get everybody else on their side can you still say what you think? - Who do you have to be every time you’re with them?</span></div>
+<p class="blk" id="b45" data-b="45"><span class="pn">P7</span>You’ll know something’s changing when you can go home for a visit and still be the person you were before you walked in the door. You can hear some pretty strong opinions and still have one of your own, disappoint somebody and feel bad about it without feeling like your life’s over, or question something you’ve been taught to believe and live with how uncomfortable that feels.</p>
+<p class="blk" id="b46" data-b="46"><span class="pn">P8</span>You can love people in a group without taking on the group’s whole identity. Of course you may talk differently with your friends than you do with your mother, but I’d hope you could still recognize yourself in what you like and what you believe wherever you are. I think a family’s better off that way and so is a marriage or a religion you belong to because you actually believe in it.</p>
+<p class="blk" id="b47" data-b="47"><span class="pn">P9</span>You can spend the rest of your life learning to do this. Sometimes you have to leave your family, church or group of friends for a while to find out who you are away from them. You may be able to go back on very different terms and be closer than ever, or you may decide to stay away for good if the only way they’ll have you back is if you disappear again.</p>
+<h5 class="blk" id="b48" data-b="48">The Guide: the third inner adult archetype<a href="#the-leader-guide-or-guru-the-third-inner-adult-archetype" target="_blank" rel="noopener noreferrer">§</a></h5>
+<p class="blk" id="b49" data-b="49"><span class="pn">P1</span>As Key pointed out to me, you can be a wonderful Nurturer and Protector and still spoil your little one rotten. How much time would they like to spend looking at a screen and how much candy would they like to eat while they’re at it? You can explain away just about anything you’d rather avoid doing and call it self-love. As the **Guide** you decide what to teach your little one, what to give them a chance to experience and what standards to insist on. What kind of life are you helping them grow up to live?</p>
+<p class="blk" id="b50" data-b="50"><span class="pn">P2</span>I’d get some practice at the first two jobs before taking on this one. Your little one still needs warmth and protection while you’re asking them to do something difficult. Otherwise the parent you inherited may take over, hurrying them up, comparing them to somebody else and shaming them for how far behind they are. A critic can learn enough spiritual vocabulary to get you to skip right over what hurts and still have the same contempt for your little one.</p>
+<p class="blk" id="b51" data-b="51"><span class="pn">P3</span>Where do you belong just as you are, even if you disappoint every last person whose approval you’ve been working for? Your Guide might take you out into nature to find out. You might feel that belonging in existence itself, in God or the divine, the Three Jewels or the Tao. It’s a lot easier to stay close to people when your whole sense of belonging doesn’t depend on them. Your Guide can point you to the source of it without claiming to be it. I’d be particularly careful of an outside teacher who expects you to surrender to them.</p>
+<h5 class="blk" id="b52" data-b="52">Let the Child Be Bad at Things<a href="#let-the-child-be-bad-at-things" target="_blank" rel="noopener noreferrer">§</a></h5>
+<p class="blk" id="b53" data-b="53"><span class="pn">P1</span>Say your little one would like to dance and the first time you try it the parent you inherited decides you’re too clumsy or stupid or you’re just not the type. Here’s where your inner adult gets to say, “It’s OK if we’re bad at this, nobody’s on trial. We’re just seeing if we like it.”</p>
+<p class="blk" id="b54" data-b="54"><span class="pn">P2</span>Try painting, gardening, learning a language, playing a sport or a musical instrument or volunteering someplace. What interests you that won’t do a damn thing for your résumé or your social position? Give yourself enough tries to get past the embarrassment of being a beginner and see if you’re still interested when nobody’s impressed.</p>
+<p class="blk" id="b55" data-b="55"><span class="pn">P3</span>**In pairs, each pick one little experiment for the week** where it hardly matters how it comes out. Next time you get together ask each other what you noticed. I’d be just as interested to hear you’ve had enough of dancing as that you’ve discovered a part of yourself you didn’t know was there. Either way you’ve gotten to know your little one a little better by playing, which is one reason I call it <em>pl/ork</em>.</p>
+<h5 class="blk" id="b56" data-b="56">Play, joy, and the reparenting that isn&#x27;t heavy<a href="#play-joy-and-the-reparenting-that-isnt-heavy" target="_blank" rel="noopener noreferrer">§</a></h5>
+<p class="blk" id="b57" data-b="57"><span class="pn">P1</span>If I took you out to play in the water and afterward made you sit down and tell me what you’d learned about yourself from playing in the water, how often do you think you’d want to go with me? I hope your little one gets to sing when nobody’s listening, draw badly, cook whatever they feel like eating, play with animals or lie around watching clouds, or take up some perfectly strange interest of theirs just because they want to.</p>
+<p class="blk" id="b58" data-b="58"><span class="pn">P2</span>Imagine how much fun it might be for the four-year-old to have you delighted with them, or the older one to have you see what they can do. The baby may just want to be in your arms and the teenager would like to be strange without having to explain why. If you take your meditation very seriously you may recognize an old critic insisting on all that seriousness. How well are we looking after our little ones if the group has to do deep work every time we meet?</p>
+<h5 class="blk" id="b59" data-b="59">Grief for what didn&#x27;t happen — clear-seeing of harm<a href="#grief-for-what-didnt-happen-clear-seeing-of-harm" target="_blank" rel="noopener noreferrer">§</a></h5>
+<p class="blk" id="b60" data-b="60"><span class="pn">P1</span>You’ve got one hand over your heart the way we did in Session 2 and you can see perfectly well how given your parents’ conditioning they were doing the best they could. Can you feel just as clearly that somebody should have picked you up when you were crying and nobody did? Loving-kindness and equanimity can come in awfully handy for avoiding that part.</p>
+<p class="blk" id="b61" data-b="61"><span class="pn">P2</span>What would it mean to your little one to have somebody believe them for a change, somebody who could feel it in their own body how wrong it was to do that to you? You should have been picked up, you should have been allowed to be curious and by the time you were a teenager you had every right to start having some ideas of your own.</p>
+<p class="blk" id="b62" data-b="62"><span class="pn">P3</span>You may think I’m telling you you need to get mad at your parents before you can heal. I wouldn’t make a practice of working yourself up into a rage or make being angry about what happened to you your whole identity. <mark class="hl t-meaning" data-s="M7">Sometimes what looks like anger is the beginning of seeing clearly how much harm somebody did you and grieving over it.</mark></p>
+<p class="blk" id="b63" data-b="63"><span class="pn">P4</span>You can scream into a pillow and it might even help and still never get around to crying over the mother or father who wasn’t there for you, or the love you needed that never came the way you needed it. You may spend a good many sessions grieving over the fact that however much you learn to love that little one now you can’t go back and give them the childhood they should have had.</p>
+<p class="blk" id="b64" data-b="64"><span class="pn">P5</span>**As counselor, remember the titration you practiced in Session 4.** You can give somebody all the time they need to grieve over as many turns as it takes to feel it all and still help them come back to the room when it gets to be too much at once.</p>
+<p class="blk" id="b65" data-b="65"><span class="pn">P6</span>What I like about the Buddhist practice here is you get to see pretty clearly what happened to you and feel how much it hurt without having to keep adding to the story or make it into who you are. <mark class="hl t-meaning" data-s="M7">In the course of grieving for your little one you may find yourself understanding quite a bit about how people pass on what was done to them.</mark></p>
+<section class="card ask t-meaning" id="c-M7" data-id="M7" data-type="meaning" data-advice="ask" data-block="62">
+<div class="card-top"><button type="button" class="chip t-meaning" data-filter-type="meaning" title="where the humanized text claims something different from the July manual">Meaning</button><span class="cid">M7</span><span class="ctitle">Grief under the anger, and where forgiveness comes from</span><span class="pill" aria-live="polite">Not answered yet</span><button type="button" class="link-btn fold" aria-expanded="true">Fold</button></div>
+<div class="card-body">
+<div class="info"><div class="row"><span class="lab">My question</span> <span>The grief section now says anger is sometimes the start of grief, without July’s claims about the nervous system or forgiveness coming naturally. Keep it this way?</span></div><div class="row"><span class="lab">Why I ask</span> <span>July said “When clear-seeing is allowed, what comes up is usually not sustained anger. It’s grief”, that “the nervous system softens after this in a way it doesn’t soften after anger”, and that the wisdom left afterward “naturally produces the forgiveness described in the next section”. Astra kept the point that working yourself into a rage or making anger your identity isn’t the aim, and the grief that can take many sessions, but made it “Sometimes what looks like anger is the beginning of seeing clearly…”, dropped the nervous-system comparison (the same kind of physiological claim as card M2), and said you may come to understand how people pass on what was done to them. Your forgiveness section, from the article, still says you’ll eventually have to forgive to heal and that nobody can do it on a schedule.</span></div><div class="row"><span class="lab">Until you answer</span> <span>the passage as it now reads</span></div><div class="row advice"><span class="lab">My advice</span> <span>I’d keep it, to match the article and card M2; if you’d rather keep July’s “usually not sustained anger. It’s grief”, say so and I’ll put that back without the nervous-system line.</span></div></div>
+<label class="yours-wrap" hidden><span class="lab">Your version</span><textarea class="yours" rows="4"></textarea></label>
+<label class="note-wrap"><span class="lab">Your answer</span><textarea class="note" rows="3" placeholder="Your answer, in a few words"></textarea></label>
+<div class="saved-line"></div>
+</div></section>
+<h5 class="blk" id="b66" data-b="66">On forgiveness: necessary, but not directly willable<a href="#on-forgiveness-necessary-but-not-directly-willable" target="_blank" rel="noopener noreferrer">§</a></h5>
+<p class="blk" id="b67" data-b="67"><span class="pn">P1</span>I do think you’ll eventually have to forgive the people who hurt your little one, and yourself too, to heal. I don’t know how you’re going to make yourself do that on anybody’s schedule, including your own. You can give a pretty convincing performance of being enlightened about it and leave your little one hurting just as much as ever. That’s what I mean by <em>spiritual bypassing</em>.</p>
+<p class="blk" id="b68" data-b="68"><span class="pn">P2</span>How did the person who hurt you get to where they could do that to you? Consider their whole history, what they learned, what hurt them, what they didn’t know and what they could and couldn’t handle at the time. Given all that, I think what they did was the only thing they were going to do.</p>
+<p class="blk" id="b69" data-b="69"><span class="pn">P3</span>Now if I were telling you that so you’d let somebody off the hook for what they did to you I’d understand your wanting nothing to do with forgiveness. What they did was wrong and they still have to answer for it, in court if it comes to that. You can get safe and set whatever boundaries you need long before you forgive them, and even if you decide you’re never going to speak to them again you can still forgive them from over there.</p>
+<p class="blk" id="b70" data-b="70"><span class="pn">P4</span>**What about forgiving yourself?** If it’s hard for you to understand how somebody else could have done what they did you may be having much the same trouble with yourself. Here’s how I’d use the four R’s when it’s your turn in a pair and you’re the one who hurt somebody.</p>
+<div class="blk li" id="b71" data-b="71"><span class="pn">P5</span><span class="mk">•</span><span class="lt">**Responsibility** starts with saying just what you did and how it affected them. Which part was actually yours and which part are you taking on that belongs to somebody else? - **Remorse** means letting yourself feel how much what you did went against your own values. - **Rectify** whatever you still can, whether it’s an apology you owe somebody, paying them back, changing your behavior or doing what you can to keep it from happening again. - **Release** means you can quit punishing yourself once you’ve faced up to what you did. You’re still responsible for it.</span></div>
+<p class="blk" id="b72" data-b="72"><span class="pn">P6</span>It can take years to understand some of the things we do to each other. I’d keep looking into it, since you can spend the rest of your life resenting somebody and still have what they did to you running your life. One day you may find you’ve understood them well enough that forgiving them doesn’t feel like betraying your little one anymore and you’ve already done it.</p>
+<h5 class="blk" id="b73" data-b="73">Pacing — this is years of work<a href="#pacing-this-is-years-of-work" target="_blank" rel="noopener noreferrer">§</a></h5>
+<p class="blk" id="b74" data-b="74"><span class="pn">P1</span>I hope nobody gets the idea they’re supposed to get through all this in one class. Pick one or two things you’d like to try and get used to doing them before you take on any more. There may be long stretches when the best thing you can do for your little one is go out and live the life you’ve been going to all this trouble to make possible for them.</p>
+<p class="blk" id="b75" data-b="75"><span class="pn">P2</span>You may come back to the same hurt years later and wonder if you were fooling yourself the first time you thought you’d healed it. Maybe your little one’s a different age this time or you can finally feel something you couldn’t stand to feel back then. I’d be more interested in how much room you’ve got for them now and how well you can stay the adult when it comes up again than in whether you’re ever going to be finished.</p>
+<h4 class="blk" id="b76" data-b="76">Session 7: Gendlin Focusing — The Felt Sense<a href="#session-7-focusing-the-felt-sense" target="_blank" rel="noopener noreferrer">§</a></h4>
+<p class="blk" id="b77" data-b="77"><span class="pn">P1</span>**After the opening silence and check-in**, ask if anybody’s had a session where you were right there with your partner and kept thinking about the same thing over and over. You weren’t rehearsing your story and you didn’t particularly feel like sitting in silence either, or have any discharge coming. Do you know that vague feeling you can get in your body about the whole situation that you haven’t got words for yet?</p>
+<p class="blk" id="b78" data-b="78"><span class="pn">P2</span>That’s what Eugene Gendlin called a <em>felt sense</em>. People sometimes get <a href="https://focusing.org/sixsteps" target="_blank" rel="noopener noreferrer">Focusing</a> mixed up with Gestalt therapy. Gendlin developed it out of <a href="https://focusing.org/more/history-and-heritage" target="_blank" rel="noopener noreferrer">his work with Carl Rogers</a>. Once you get the hang of it you can do it by yourself between sessions too, and nobody watching you would have to know you were doing anything at all.</p>
+<p class="blk" id="b79" data-b="79"><span class="pn">P3</span>**Guide the class through 25 minutes of Focusing** with each person doing it on their own. Here’s how I’d divide up the time for a first try, give or take a few minutes according to how it’s going. You’re the one keeping track of the time and letting them know when to go on.</p>
+<p class="blk" id="b80" data-b="80"><span class="pn">P4</span>You know how sometimes you sit down to meditate and all of a sudden you remember everything you’ve got to do? For **about 5 minutes** we’re going to be clearing a space for ourselves and you’re welcome to remember anything you like. As each thing comes up see if you can acknowledge it and put it down somewhere outside you, just far enough away you feel comfortable with it there.</p>
+<p class="blk" id="b81" data-b="81"><span class="pn">P5</span>Now you’ve got a little room in there and you might think I’d have you pick out the most important thing to work on. I’d like you to take **2–3 minutes** and see which of those things comes up with the most life to it when you leave the choice up to your body.</p>
+<p class="blk" id="b82" data-b="82"><span class="pn">P6</span>Say you’re mad at somebody and you could tell me for the next half hour what you think of them and how mad you are at them. How does the whole business with that person feel in your body? Give yourself **3–5 minutes** to get the <em>felt sense</em> of whatever it is you picked and stay with it, usually somewhere in your chest, belly or throat. It may be so vague you couldn’t begin to put it into words.</p>
+<p class="blk" id="b83" data-b="83"><span class="pn">P7</span>If I said the word “heavy” to you, how would you know whether I’d guessed right or not? You’d have to go back and feel it again, wouldn’t you? Well you’ve got **5–10 minutes** to do that with your own word or phrase or picture as it comes to you, what Gendlin calls a <em>handle</em>, whether it’s “stuck” or “something locked” or a stone in a river or whatever it is. You might have to wait quite a while for one that’s even close and then ask yourself what’s missing before you get one that feels so right you can feel yourself take a breath or settle down a little.</p>
+<p class="blk" id="b84" data-b="84"><span class="pn">P8</span>You can spend **3–5 minutes** with the word or picture that fits and see how it feels to ask that feeling very gently “What’s the worst of this?” or “What does this need?” or “What’s behind this?” You can probably think up several answers to any one of those questions in no time at all. I’m interested in what comes if you wait and let your body answer you.</p>
+<p class="blk" id="b85" data-b="85"><span class="pn">P9</span>How would you feel if you finally got to say something you’d been wanting to say for a long time and the first thing I did was start analyzing what you said? I’d save **2–3 minutes** at the end to be friendly to whatever came up for you and let it be the way it is while you take your time coming back.</p>
+<p class="blk" id="b86" data-b="86"><span class="pn">P10</span>**Now try it in pairs.** Agree on how much time you’ll each have, allow time to come back and switch jobs halfway through. As the listener you keep your advice, interpretations and theories to yourself. You can ask <em>“What’s here now?”</em> or <em>“What’s the feel of the whole thing?”</em> and the only other prompts are <em>“Does that word fit, or is there something more?”</em> and <em>“What would the felt sense like to say?”</em></p>
+<p class="blk" id="b87" data-b="87"><span class="pn">P11</span>Sometimes something lets go in your body and you understand something you never understood before. Other times you’re just a little better acquainted with that feeling and you may spend quite a few sessions on the same thing. **Close with silence**, then let everybody name one thing that came up for them, including if nothing did.</p>
+<h4 class="blk" id="b88" data-b="88">Session 8: The Clearness Committee<a href="#session-8-the-clearness-committee" target="_blank" rel="noopener noreferrer">§</a></h4>
+<p class="blk" id="b89" data-b="89"><span class="pn">P1</span>**Open with silence and a check-in**, then have somebody think of a decision they’d like some help with. The <a href="https://www.fgcquaker.org/fgcresources/spiritual-practices/clearness-committees/" target="_blank" rel="noopener noreferrer">Quakers</a> have a practice I particularly like for questions like who to marry, what work you’re called to do or another big decision in your life. You can take your question to a whole committee and the one thing you can count on is nobody gets to tell you what to do.</p>
+<p class="blk" id="b90" data-b="90"><span class="pn">P2</span>**The focus person brings one specific question to four to six people** and you set aside **two to three hours** for it. You can open and close with silence and bring whatever contemplative practice you have in your own tradition. You can leave the Quakers their theology and still learn a lot from the way they listen.</p>
+<p class="blk" id="b91" data-b="91"><span class="pn">P3</span>**No advice at all**, including the story you’re just dying to tell them about the time you had the very same problem. When you hear yourself starting a question with “Have you considered…” see if you can catch the advice before it gets out of your mouth. An honest open question is one you really don’t know the answer to and you aren’t trying to get them to come around to yours.</p>
+<p class="blk" id="b92" data-b="92"><span class="pn">P4</span>“Have you tried talking to her about this?” sounds innocent enough till you ask yourself what you were hoping I’d do if I hadn’t. I don’t suppose there’s much doubt what answer you’d like to get to “Don’t you think you’ve already decided?” With a question like “What does your body do when you imagine staying?” or “What would you need in order to feel clear?” you might be just as surprised at what I come up with as I am.</p>
+<p class="blk" id="b93" data-b="93"><span class="pn">P5</span>The silence between questions can be as helpful as the questions. As the focus person you can pass on any question, ask for silence, change the direction or **end the committee any time you like**. Maybe you’re already clear what to do next, or the question’s gone away. Why spend the rest of those two hours getting confused all over again? Then the committee thanks you and closes. As a committee member, if you’d like to offer an affirmation at the end, tell them what you noticed and keep your recommendations to yourself.</p>
+<p class="blk" id="b94" data-b="94"><span class="pn">P6</span>Sometimes you find out what you really need is a chance to grieve, have some discharge or spend time with your little one. If you’re on the committee and you notice that happening, ask gently if the person would like to close and get that kind of help separately. Save the committee for a particular question you want to get clear about.</p>
+<p class="blk" id="b95" data-b="95"><span class="pn">P7</span>**Practice in threes** on something you’re not too worried about, like “Should I take this class?” or “Should I go to my cousin’s wedding?” One person brings the question, another asks honest open questions and the third person’s only job is to catch the advice hiding in them. Keep trading places for quite a few rounds. You may be pretty surprised how much advice you’ve been giving.</p>
+<p class="blk" id="b96" data-b="96"><span class="pn">P8</span>If somebody in the group has a real decision to make and would like the help, you can convene a Clearness Committee for them during class. I’d expect you to learn more from doing that once than from three sessions of listening to me explain it. **End the class in silence.**</p>
+</main>
+<p class="endnote gut">The end of the guide. When you're done, tell me in the chat; your answers are already saved here, and "Save / send" gives you a copy to paste or keep.</p>
+<script id="review-data" type="application/json">{"format": "joel-suggestion-review-v1", "review_id": "hearthwork-manuals-g3", "title": "Hearthwork group manual, part 3: where the meaning moved", "git_file": "articles/hearthwork/manuals/review/REVIEW-G3.html", "article": {"file": "articles/hearthwork/manuals/review/PAGE-G3.md", "sha256": "539d04a947129cddbf5c99bad4486552dd28abb06342aa0552b691e4ede90477"}, "built": "2026-12-18", "generator": "suggestion_review.py 1.18 (2026-12-08)", "types": {"meaning": {"label": "Meaning", "about": "where the humanized text claims something different from the July manual"}, "research": {"label": "Research", "about": "a research claim, how strongly it's made and what backs it"}}, "suggestions": [{"id": "M6", "type": "research", "title": "The four ages and attachment styles, claimed more carefully", "advice": "ask", "what": null, "deciding": null, "decided": null, "question": "The four ages and the attachment styles now read as possibilities and as your way of applying couples research, instead of findings. Keep it this way?", "where": "Which inner child? — the four ages refinement§, P2", "proposed": "", "before": ""}, {"id": "M7", "type": "meaning", "title": "Grief under the anger, and where forgiveness comes from", "advice": "ask", "what": null, "deciding": null, "decided": null, "question": "The grief section now says anger is sometimes the start of grief, without July’s claims about the nervous system or forgiveness coming naturally. Keep it this way?", "where": "Grief for what didn't happen — clear-seeing of harm§, P3", "proposed": "", "before": ""}], "sections": [{"b": 0, "level": 3, "text": "Session 6: Meeting the Child — Inner Child Work and Reparenting§"}, {"b": 76, "level": 3, "text": "Session 7: Gendlin Focusing — The Felt Sense§"}, {"b": 88, "level": 3, "text": "Session 8: The Clearness Committee§"}]}</script>
+<script>
+(() => {
+  'use strict';
+  const DATA = JSON.parse(document.getElementById('review-data').textContent);
+  const SUG = {};
+  DATA.suggestions.forEach(s => { SUG[s.id] = s; });
+  const ORDER = DATA.suggestions.map(s => s.id);
+  const STATUSES = ['pending', 'approved', 'rejected', 'revise'];
+  const STORE_KEY = 'joel-suggestion-review-v1:' + DATA.review_id + ':' + DATA.article.sha256.slice(0, 12);
+  const $ = (q, r) => (r || document).querySelector(q);
+  const $$ = (q, r) => Array.from((r || document).querySelectorAll(q));
+  const now = () => new Date().toISOString();
+  // 1.16 (rule R-title-length-marker; lesson bad-trips-2026-12-08g): a heading he writes in a "Your version" box, a line
+  // that starts with "#", is measured the way the post's contents sidebar shows it (15px system-ui, one line; 217px of
+  // room for an h1, 205 for an h2, 193 for an h3, 181 for an h4: tools/humanization/toc_sidebar.py), and a line under the
+  // box says whether it fits and where it would be cut. His heading "Help by Anchoring, Not Guruing" went in 21px too
+  // long because the box said nothing.
+  const TOC_ROOM = { 1: 217, 2: 205, 3: 193, 4: 181 };
+  let tocCtx = null;
+  function tocWidth(t) {
+    if (!tocCtx) { tocCtx = document.createElement('canvas').getContext('2d'); tocCtx.font = '15px system-ui, sans-serif'; }
+    return tocCtx.measureText(t).width;
+  }
+  function tocFit(text, width) {
+    const wd = width || tocWidth, out = [];
+    String(text || '').split('\n').forEach(line => {
+      const m = /^(#{1,4})\s+(\S.*?)\s*$/.exec(line);
+      if (!m) return;
+      const h = m[2].replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/[*_`]/g, '');
+      const room = TOC_ROOM[m[1].length], w = wd(h);
+      if (w <= room) { out.push({ cut: false, text: '"' + h + '" fits the contents sidebar' + (w > room - 12 ? ', with little to spare.' : '.') }); return; }
+      let k = h.length;
+      while (k > 0 && wd(h.slice(0, k).trimEnd() + '…') > room) k--;
+      out.push({ cut: true, text: 'The contents sidebar would cut this heading off: "' + h.slice(0, k).trimEnd() + '…" (about '
+        + Math.max(1, Math.ceil((w - room) / (w / h.length))) + ' characters too long).' });
+    });
+    return out;
+  }
+  const cards = {};
+  $$('.card[data-id]').forEach(c => { cards[c.dataset.id] = c; });
+  const marksById = {};
+  $$('mark.hl[data-s]').forEach(m => m.dataset.s.split(' ').forEach(id => { (marksById[id] = marksById[id] || []).push(m); }));
+
+  // ---------------------------------------------------------------- state
+  let state = {};
+  function blank() { return { status: 'pending', comment: '', text: '', history: [], updated: '' }; }
+  function clean(x) {
+    const st = blank();
+    if (!x || typeof x !== 'object') return st;
+    st.status = STATUSES.includes(x.status) ? x.status : 'pending';
+    st.comment = typeof x.comment === 'string' ? x.comment : '';
+    st.text = typeof x.text === 'string' ? x.text : '';
+    st.history = Array.isArray(x.history) ? x.history.filter(h => h && typeof h === 'object').slice(-50) : [];
+    st.updated = typeof x.updated === 'string' ? x.updated : '';
+    return st;
+  }
+  function initial(id) {
+    const st = blank();
+    const d = SUG[id] && SUG[id].decided;
+    if (d) {
+      st.status = STATUSES.includes(d.status) ? d.status : 'pending';
+      st.text = d.text || '';
+      st.comment = d.comment || '';
+      st.history = [{ from: 'pending', to: st.status, at: d.at || '', by: d.by || '' }];
+    }
+    return st;
+  }
+  function get(id) { if (!state[id]) state[id] = initial(id); return state[id]; }
+  try {
+    const raw = localStorage.getItem(STORE_KEY);
+    if (raw) {
+      const o = JSON.parse(raw);
+      if (o && o.items) Object.keys(o.items).forEach(id => { if (SUG[id]) state[id] = clean(o.items[id]); });
+    }
+  } catch (e) { /* storage blocked: the page still works, answers live in memory */ }
+  let localOk = true;
+  function persistLocal() {
+    try { localStorage.setItem(STORE_KEY, JSON.stringify({ saved: now(), items: state })); localOk = true; }
+    catch (e) { localOk = false; }
+  }
+
+  // ---------------------------------------------------------------- the store (db), when this view has one
+  let db = null, storeState = 'none';
+  const dirty = {}, busy = {}, timers = {}, retried = {};
+  function setStoreNote() {
+    const el = $('#storeNote');
+    if (storeState === 'db') el.textContent = 'Your answers save as you click, to this page (on every device you open it from with this account) and in this browser. Tell me in the chat when you\'re done and I\'ll read them from here; "Copy my answers" gives you a copy to paste anywhere.';
+    else el.textContent = localOk ? 'Your answers save in this browser as you click. To move them to another browser or account, or to send them to me, use "Copy my answers" or "Save them as a file".' : 'This browser won\'t keep answers for this page, so copy or save them before you close it.';
+  }
+  function queueWrite(id, delay) {
+    if (!db) return;
+    dirty[id] = true;
+    clearTimeout(timers[id]);
+    timers[id] = setTimeout(() => flush(id), delay || 0);
+  }
+  async function flush(id) {
+    if (!db || busy[id] || !dirty[id]) return;
+    busy[id] = true;
+    try {
+      while (dirty[id] && db) {
+        dirty[id] = false;
+        const body = JSON.parse(JSON.stringify(get(id)));
+        await db.doc('decisions/' + id).set(body);
+      }
+      savedLine(id, 'Saved');
+    } catch (e) {
+      const code = e && e.code;
+      if (code === 'unavailable' && !retried[id]) {
+        retried[id] = true; dirty[id] = true;
+        setTimeout(() => { busy[id] = false; flush(id); }, 1200 + Math.random() * 1500);
+        return;
+      }
+      if (code === 'resource_exhausted') { dirty[id] = true; setTimeout(() => { busy[id] = false; flush(id); }, 4000); return; }
+      db = null; storeState = 'none'; setStoreNote();
+      savedLine(id, 'Saved in this browser only');
+    } finally { if (busy[id] === true) busy[id] = false; }
+  }
+  function mergeRemote(id, raw) {
+    const remote = clean(raw);
+    const local = get(id);
+    if ((remote.updated || '') > (local.updated || '')) {
+      state[id] = remote; persistLocal(); renderCard(id, true);
+    } else if ((local.updated || '') > (remote.updated || '')) {
+      queueWrite(id, 0);
+    }
+  }
+  async function initDb() {
+    let api = null;
+    try { if (window.claude && typeof window.claude.use === 'function') api = await window.claude.use('db'); } catch (e) { api = null; }
+    if (!api) { setStoreNote(); return; }
+    db = api; storeState = 'db'; setStoreNote();
+    let first = true;
+    try {
+      db.collection('decisions').onSnapshot(snap => {
+        const seen = new Set();
+        snap.docs.forEach(d => { seen.add(d.id); if (SUG[d.id]) mergeRemote(d.id, d.data()); });
+        if (first) {
+          first = false;
+          Object.keys(state).forEach(id => { if (!seen.has(id) && state[id].updated) queueWrite(id, 0); });
+        }
+        progress();
+      }, () => { db = null; storeState = 'none'; setStoreNote(); });
+    } catch (e) { db = null; storeState = 'none'; setStoreNote(); }
+  }
+
+  // ---------------------------------------------------------------- downloads, when this view has them
+  let dl = null;
+  (async () => { try { if (window.claude && typeof window.claude.use === 'function') dl = await window.claude.use('downloads'); } catch (e) { dl = null; } })();
+
+  // ---------------------------------------------------------------- rendering
+  const PILL = { pending: 'Not approved yet', approved: 'Approved', rejected: 'Rejected: keep as is', revise: 'Revise' };
+  // a stretch for him to see and rewrite if he wants (advice "edit", 2026-10-27): its own words for the same states
+  const EDIT_PILL = { pending: 'Not decided yet', approved: 'Approved', rejected: 'Keep as it is', revise: 'Your version' };
+  function savedLine(id, msg) { const c = cards[id]; if (c) { const el = $('.saved-line', c); if (el) el.textContent = msg; } }
+  function isAsk(id) { return SUG[id] && SUG[id].advice === 'ask'; }
+  function askPill(id) {
+    const c = cards[id]; if (!c) return;
+    const done = !!(get(id).comment || '').trim();
+    c.dataset.status = done ? 'answered' : 'pending';
+    $('.pill', c).textContent = done ? 'Answered' : 'Not answered yet';
+    c.classList.toggle('decided', done);
+    (marksById[id] || []).forEach(m => m.classList.toggle('done', done));
+  }
+  function renderCard(id, fromRemote) {
+    const c = cards[id]; if (!c) return;
+    const st = get(id);
+    if (isAsk(id)) {
+      const nt = $('.note', c);
+      if (!(fromRemote && document.activeElement === nt)) nt.value = st.comment || '';
+      askPill(id);
+      return;
+    }
+    c.dataset.status = st.status;
+    $('.pill', c).textContent = (c.dataset.advice === 'leave' && st.status === 'pending') ? 'I\'d leave it'
+      : (c.dataset.advice === 'edit' ? EDIT_PILL : PILL)[st.status];
+    $$('.dec', c).forEach(b => b.setAttribute('aria-pressed', String(b.dataset.dec === st.status)));
+    // "Undo my answer" shows only when there is an answer to undo (1.11; Joel, 2026-11-11: "'not approved yet' doesn't
+    // work as a button": it showed, pressed, on every undecided card, where a click did nothing)
+    $$('.dec.undo', c).forEach(b => { b.hidden = st.status === 'pending'; });
+    const yw = $('.yours-wrap', c), yt = $('.yours', c), nt = $('.note', c);
+    yw.hidden = !(st.status === 'revise' || st.text);
+    if (!(fromRemote && document.activeElement === yt)) yt.value = st.text || '';
+    if (c._tocFit) c._tocFit();
+    if (!(fromRemote && document.activeElement === nt)) nt.value = st.comment || '';
+    const done = st.status !== 'pending';
+    (marksById[id] || []).forEach(m => {
+      const all = m.dataset.s.split(' ').every(x => get(x).status !== 'pending');
+      m.classList.toggle('done', all);
+    });
+    c.classList.toggle('decided', done);
+  }
+  function renderAll() { ORDER.forEach(id => renderCard(id)); progress(); }
+  // Every card of the page by name, in the page's order, each a jump to the card, with whether it has an answer: under the
+  // introduction, and (the ones with no answer) in the save panel, where saving is never held back by them.
+  function htmlEsc(t) { return String(t).replace(/[&<>"]/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch])); }
+  function cardIds() { return $$('.card[data-id]').filter(c => cards[c.dataset.id] === c && c.dataset.advice !== 'leave').map(c => c.dataset.id); }
+  function cardJump(id) { return '<button type="button" class="link-btn go" data-go="c-' + htmlEsc(id) + '">' + htmlEsc(SUG[id].title || id) + '</button>'; }
+  function cardIndex() {
+    const ids = cardIds(), el = $('#cardIndex'), left = $('#cardsLeft');
+    const open = ids.filter(id => undecided(cards[id]));
+    if (el) {
+      el.innerHTML = !ids.length ? '' : '<b>' + ids.length + (ids.length === 1 ? ' card' : ' cards') + ' on this page.</b> ' + ids.map(id =>
+        cardJump(id) + ' <span class="ci-st' + (open.includes(id) ? ' open' : '') + '">(' + (open.includes(id) ? 'no answer yet' : ($('.pill', cards[id]).textContent || 'answered').toLowerCase()) + ')</span>').join(' · ');
+    }
+    if (left) {
+      left.innerHTML = !ids.length ? '' : (open.length ? (open.length === 1 ? '1 card has' : open.length + ' cards have') + ' no answer yet: ' + open.map(cardJump).join(' · ') + '. You can still copy or save what you have.'
+        : 'Every card has an answer.');
+    }
+  }
+  function progress() {
+    let n = 0, dec = 0, ap = 0, rj = 0, rv = 0, quiet = 0, quietSeen = 0, asks = 0, answered = 0, eds = 0, edDone = 0, kept = 0, edited = 0;
+    ORDER.forEach(id => {
+      const st = get(id);
+      if (isAsk(id)) { asks++; if ((st.comment || '').trim()) answered++; return; }
+      if (SUG[id].advice === 'leave') { quiet++; if (st.status !== 'pending' || st.comment) quietSeen++; return; }
+      if (SUG[id].advice === 'edit') {   // a stretch to edit: kept or his version, counted apart from the suggestions
+        eds++; if (st.status !== 'pending') edDone++;
+        if (st.status === 'rejected') kept++; else if (st.status === 'revise') edited++;
+        return;
+      }
+      n++;
+      if (st.status !== 'pending') dec++;
+      if (st.status === 'approved') ap++; else if (st.status === 'rejected') rj++; else if (st.status === 'revise') rv++;
+    });
+    // 1.18 (Joel, 2026-12-08 13:54, round 72: "the cards page said 1 card but it must have had 2"): the bar counted
+    // suggestions and questions apart ("0 of 1 decided · ... · 1 of 1 questions answered") and never said how many cards
+    // the page had. It says the one number now, and the cards are listed where the page opens and in the save panel.
+    const total = n + eds + asks, doneAll = dec + edDone + answered;
+    $('#prog').innerHTML = (total ? '<b>' + doneAll + '</b> of ' + total + (total === 1 ? ' card' : ' cards') + ' answered' : '')
+      + (n ? ' · ' + ap + ' approved · ' + rj + ' rejected · ' + rv + ' to revise' : '')
+      + (eds ? ' · ' + kept + ' kept · ' + edited + ' edited' : '');
+    cardIndex();
+    $('#meter').style.width = ((n + eds + asks) ? Math.round(100 * (dec + edDone + answered) / (n + eds + asks)) : 0) + '%';
+    $('#leaveCount').textContent = quiet + (quietSeen ? ', ' + quietSeen + ' looked at' : '');
+    const counts = {};
+    ORDER.forEach(id => { const s = SUG[id]; if (s.advice === 'leave') return; counts[s.type] = (counts[s.type] || 0) + 1; });
+    $$('[data-count-type]').forEach(el => { el.textContent = counts[el.dataset.countType] || 0; });
+  }
+
+  // ---------------------------------------------------------------- decisions and notes
+  function decide(id, to) {
+    const st = get(id);
+    const from = st.status;
+    if (from === to) return;
+    st.history.push({ from: from, to: to, at: now() });
+    st.status = to; st.updated = now();
+    if (to === 'revise' && !st.text) st.text = SUG[id].proposed || '';
+    persistLocal(); renderCard(id); progress(); queueWrite(id, 0);
+    savedLine(id, db ? 'Saving…' : (localOk ? 'Saved in this browser' : 'Not saved: copy your answers before closing'));
+    if (to === 'revise') { const yt = $('.yours', cards[id]); if (yt) { yt.focus(); } }
+  }
+  ORDER.forEach(id => {
+    const c = cards[id]; if (!c) return;
+    $$('.dec', c).forEach(b => b.addEventListener('click', () => decide(id, b.dataset.dec)));
+    const typed = (field, el) => {
+      const st = get(id);
+      st[field] = el.value; st.updated = now();
+      persistLocal(); queueWrite(id, 900);
+      savedLine(id, db ? 'Saving…' : (localOk ? 'Saved in this browser' : 'Not saved: copy your answers before closing'));
+      if (isAsk(id)) askPill(id);
+      progress();
+    };
+    const yt = $('.yours', c), nt = $('.note', c);
+    yt.addEventListener('input', () => typed('text', yt));
+    const fit = document.createElement('div');
+    fit.className = 'toc-fit'; fit.hidden = true;
+    yt.insertAdjacentElement('afterend', fit);
+    c._tocFit = () => {
+      try {
+        const msgs = tocFit(yt.value);
+        fit.hidden = !msgs.length;
+        fit.textContent = msgs.map(x => x.text).join(' ');
+        fit.classList.toggle('cut', msgs.some(x => x.cut));
+      } catch (e) { fit.hidden = true; }
+    };
+    yt.addEventListener('input', c._tocFit);
+    c._tocFit();
+    nt.addEventListener('input', () => typed('comment', nt));
+    [yt, nt].forEach(el => el.addEventListener('blur', () => { if (dirty[id]) { clearTimeout(timers[id]); flush(id); } }));
+    const fold = $('.fold', c), body = $('.card-body', c);
+    fold.addEventListener('click', () => {
+      body.hidden = !body.hidden;
+      fold.textContent = body.hidden ? 'Open' : 'Fold';
+      fold.setAttribute('aria-expanded', String(!body.hidden));
+    });
+  });
+
+  // ---------------------------------------------------------------- moving around
+  // The cards in the order they stand on the page, not the order of REVIEW.json: Next and Previous move down and up the
+  // page. (Joel, 2026-11-03 19:12 UTC, on the gut article's r01 page: "your next button is skipping questions fix that".
+  // The list came from ORDER, the suggestions' file order, which put the three question cards last although one sat near
+  // the top of the article and the others between decision cards, so Next passed over them.)
+  function visibleCards() { return $$('.card[data-id]').filter(c => cards[c.dataset.id] === c && !c.hidden && c.offsetParent !== null); }
+  function openCard(c) { const body = $('.card-body', c); if (body.hidden) { body.hidden = false; const f = $('.fold', c); f.textContent = 'Fold'; f.setAttribute('aria-expanded', 'true'); } }
+  function flash(c) { c.classList.remove('flash'); void c.offsetWidth; c.classList.add('flash'); }
+  function goTo(c) { openCard(c); c.scrollIntoView({ behavior: 'smooth', block: 'start' }); flash(c); }
+  function undecided(c) { const id = c.dataset.id; return isAsk(id) ? !(get(id).comment || '').trim() : get(id).status === 'pending'; }
+  function step(dir) {
+    if (document.body.classList.contains('reading')) { document.body.classList.remove('reading'); $('#readingMode').checked = false; }
+    const topLine = 130;   // just under the sticky bar: a card scrolled to with goTo() stands at scroll-padding-top (120px)
+    if (dir > 0) {
+      const list = visibleCards().filter(undecided);
+      if (!list.length) { $('#prog').insertAdjacentText('beforeend', ' · nothing undecided in view'); return; }
+      const next = list.find(c => c.getBoundingClientRect().top > topLine + 4) || list[0];
+      goTo(next);
+      return;
+    }
+    // Previous: the card before the one you're on, decided or not, and never a jump to the bottom. (Joel, 2026-10-30, after
+    // going through the cards in order: "your "pevious" button brouught me to the bottom of the page": it went to the last
+    // undecided card above, and with every card above decided it wrapped round to the last one on the page.)
+    const all = visibleCards();
+    const above = all.filter(c => c.getBoundingClientRect().top < topLine + 4);
+    if (!above.length) { $('#prog').insertAdjacentText('beforeend', ' · this is the first card'); return; }
+    const cur = above[above.length - 1];
+    // inside a long card (its top well above the bar): back to its start first; at its start: the card before it
+    const target = cur.getBoundingClientRect().top < topLine - 60 ? cur : above[above.length - 2];
+    if (!target) { $('#prog').insertAdjacentText('beforeend', ' · this is the first card'); return; }
+    goTo(target);
+  }
+  $('#nextBtn').addEventListener('click', () => step(1));
+  $('#prevBtn').addEventListener('click', () => step(-1));
+  document.addEventListener('click', e => {
+    const m = e.target.closest('mark.hl[data-s]');
+    if (m && !e.target.closest('a')) {
+      const id = m.dataset.s.split(' ')[0];
+      const c = cards[id];
+      if (c && SUG[id].advice === 'leave' && !document.body.classList.contains('show-leave')) return;
+      if (c) {
+        if (document.body.classList.contains('reading')) { document.body.classList.remove('reading'); $('#readingMode').checked = false; }
+        if (c.hidden) { c.hidden = false; }
+        goTo(c);
+      }
+      return;
+    }
+    const g = e.target.closest('[data-go]');
+    if (g) {
+      const t = document.getElementById(g.dataset.go);
+      if (t) { if (t.classList.contains('card')) goTo(t); else { t.scrollIntoView({ behavior: 'smooth', block: 'center' }); flash(t); } }
+    }
+  });
+
+  // ---------------------------------------------------------------- filters
+  const hiddenTypes = new Set();
+  function applyFilters() {
+    const status = $('#statusFilter').value;
+    const q = $('#search').value.trim().toLowerCase();
+    ORDER.forEach(id => {
+      const c = cards[id]; if (!c) return;
+      const st = get(id);
+      let show = !hiddenTypes.has(SUG[id].type);
+      if (show && status !== 'all') show = status === 'noted' ? !!(st.comment || st.text) : st.status === status;
+      if (show && q) {
+        const b = document.getElementById('b' + c.dataset.block);
+        const hay = (c.textContent + ' ' + (b ? b.textContent : '') + ' ' + st.comment + ' ' + st.text).toLowerCase();
+        show = hay.includes(q);
+      }
+      c.hidden = !show;
+    });
+    Object.keys(DATA.types).forEach(t => document.body.classList.toggle('hide-t-' + t, hiddenTypes.has(t)));
+  }
+  $$('[data-filter-type]').forEach(b => b.addEventListener('click', e => {
+    const t = b.dataset.filterType;
+    if (b.closest('.card')) { e.stopPropagation(); }
+    if (hiddenTypes.has(t)) hiddenTypes.delete(t); else hiddenTypes.add(t);
+    $$('.tools [data-filter-type="' + t + '"]').forEach(x => x.setAttribute('aria-pressed', String(!hiddenTypes.has(t))));
+    applyFilters();
+  }));
+  $('#statusFilter').addEventListener('change', applyFilters);
+  let searchTimer = null;
+  $('#search').addEventListener('input', () => { clearTimeout(searchTimer); searchTimer = setTimeout(applyFilters, 200); });
+  $('#showLeave').addEventListener('change', e => { document.body.classList.toggle('show-leave', e.target.checked); });
+  $('#readingMode').addEventListener('change', e => { document.body.classList.toggle('reading', e.target.checked); });
+  const sel = $('#sectionJump');
+  DATA.sections.forEach(s => {
+    const o = document.createElement('option');
+    o.value = 'b' + s.b; o.textContent = (s.level >= 3 ? '   ' : '') + s.text;
+    sel.appendChild(o);
+  });
+  sel.addEventListener('change', () => { const t = document.getElementById(sel.value); if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' }); sel.value = ''; });
+  function togglePanel(btn, panel) {
+    const open = panel.hidden;
+    panel.hidden = !open; btn.setAttribute('aria-expanded', String(open));
+  }
+  $('#toolsBtn').addEventListener('click', () => togglePanel($('#toolsBtn'), $('#tools')));
+  $('#saveBtn').addEventListener('click', () => togglePanel($('#saveBtn'), $('#savePanel')));
+
+  // ---------------------------------------------------------------- export and import
+  function answers() {
+    const counts = { approved: 0, rejected: 0, revise: 0, pending: 0 };
+    const items = ORDER.map(id => {
+      const s = SUG[id], st = get(id);
+      counts[st.status]++;
+      return { id: id, type: s.type, title: s.title, where: s.where, advice: s.advice, status: isAsk(id) ? ((st.comment || '').trim() ? 'answered' : 'pending') : st.status,
+        question: s.question || undefined,
+        your_version: st.text, comment: st.comment, my_version: s.proposed, before: s.before,
+        history: st.history, updated: st.updated };
+    });
+    return { format: 'joel-suggestion-review-answers-v1', review_id: DATA.review_id, title: DATA.title, git_file: DATA.git_file,
+      article: DATA.article, built: DATA.built, generator: DATA.generator, exported_at: now(), counts: counts, items: items };
+  }
+  function status(msg) { $('#saveStatus').textContent = msg; }
+  function showCopyArea(text) {
+    const ta = $('#copyArea'); ta.hidden = false; ta.value = text; ta.focus(); ta.select();
+  }
+  $('#copyJson').addEventListener('click', () => {
+    const text = JSON.stringify(answers(), null, 1);
+    let done = false;
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => { done = true; status('Copied. Paste it into the chat, or into this page on another account with "Paste answers instead".'); $('#copyArea').hidden = true; },
+          () => { showCopyArea(text); status('This view blocked copying: the answers are selected below, so copy them with your keyboard or the menu.'); });
+        return;
+      }
+    } catch (e) { /* fall through */ }
+    if (!done) { showCopyArea(text); status('The answers are selected below: copy them with your keyboard or the menu.'); }
+  });
+  $('#saveJson').addEventListener('click', async () => {
+    const text = JSON.stringify(answers(), null, 1);
+    const name = (DATA.review_id || 'review') + '-answers-' + now().slice(0, 16).replace(/[:T]/g, '-') + '.json';
+    if (dl) {
+      try { const r = await dl.save({ filename: name, data: text }); status(r && r.status === 'delivered' ? 'Sent.' : 'Saved as ' + name + '.'); return; }
+      catch (e) {
+        if (e && e.code === 'declined') { status('Not saved.'); return; }
+        if (e && e.code === 'rate_limited') { status('A save is already waiting for you to confirm.'); return; }
+      }
+    }
+    try {
+      const url = URL.createObjectURL(new Blob([text], { type: 'application/json' }));
+      const a = document.createElement('a'); a.href = url; a.download = name; a.style.display = 'none';
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 60000);
+      status('Saving ' + name + '. If nothing downloads, use "Copy my answers" instead.');
+    } catch (e) { showCopyArea(text); status('Saving files is blocked here: the answers are selected below to copy.'); }
+  });
+  function load(text) {
+    let o;
+    try { o = JSON.parse(text); } catch (e) { status('That isn\'t a JSON answers file.'); return; }
+    if (!o || o.format !== 'joel-suggestion-review-answers-v1' || !Array.isArray(o.items)) { status('That isn\'t an answers file from this page.'); return; }
+    if (o.review_id !== DATA.review_id) { status('Those answers are for a different review (' + o.review_id + '), so nothing was loaded.'); return; }
+    if (!o.article || o.article.sha256 !== DATA.article.sha256) { status('Those answers are for a different version of the guide, so nothing was loaded: send them to me and I\'ll carry them over.'); return; }
+    let n = 0; const unknown = [];
+    o.items.forEach(it => {
+      if (!it || !SUG[it.id]) { if (it && it.id) unknown.push(it.id); return; }
+      const st = get(it.id);
+      const to = STATUSES.includes(it.status) ? it.status : 'pending';
+      if (to === 'pending' && !it.comment && !it.your_version && st.status === 'pending' && !st.comment && !st.text) return;
+      if (to !== st.status) st.history.push({ from: st.status, to: to, at: now(), by: 'loaded from a file' });
+      st.status = to; st.comment = typeof it.comment === 'string' ? it.comment : '';
+      st.text = typeof it.your_version === 'string' ? it.your_version : '';
+      st.updated = now(); n++;
+      queueWrite(it.id, 0);
+    });
+    persistLocal(); renderAll(); applyFilters();
+    status('Loaded ' + n + ' answer' + (n === 1 ? '' : 's') + (unknown.length ? '; ' + unknown.length + ' not on this page (' + unknown.slice(0, 5).join(', ') + ')' : '') + '.');
+  }
+  $('#importFile').addEventListener('change', e => {
+    const f = e.target.files && e.target.files[0]; if (!f) return;
+    const r = new FileReader(); r.onload = () => { load(String(r.result)); e.target.value = ''; }; r.readAsText(f);
+  });
+  $('#pasteToggle').addEventListener('click', () => { const b = $('#pasteBox'); b.hidden = !b.hidden; if (!b.hidden) $('#pasteArea').focus(); });
+  $('#pasteLoad').addEventListener('click', () => load($('#pasteArea').value));
+
+  window.__review = { answers: answers, load: load, state: () => state };
+  renderAll(); applyFilters(); setStoreNote(); initDb();
+})();
+</script>
+</body>
+</html>

@@ -5,7 +5,7 @@ Joel, 2026-12-18 02:11 UTC: "now we need to take our fixes on this and use them 
 - Sources: the group manual (about 30,000 words) and the pairs manual (about 14,000), as innerself.love has them, last updated 2026-07-22, copied from `u-dont-existDOTcom/innerself` (`content/ghost/source/`): GROUPS-ORIGINAL-20260722.md, PAIRS-ORIGINAL-20260722.md.
 - Who humanizes: GPT 6.3 Astra (Très élevé) in his Article Skill Latest project; Claude reviews, checks and integrates (lesson hearthwork-2026-12-16a). Astra commits each batch to a branch `astra/hearthwork-manuals-gN` through its GitHub connector; Claude merges it into the lane.
 - Order: the group manual part by part, then the pairs manual from the group manual's finished paragraphs.
-- Working text: **GROUPS-HUMANIZED.md**, the July manual with each finished batch in place (built by `work/integrate_groups.py`, which holds every reader fix of mine; block ids G001… kept as comments). G1 and G2 are in (lines 117–660 of July).
+- Working text: **GROUPS-HUMANIZED.md**, the July manual with each finished batch in place (built by `work/integrate_groups.py`, which holds every reader fix of mine; block ids G001… kept as comments). G1 to G3 are in (lines 117–940 of July).
 - Publishing on innerself.love is his call; the site's repository is `u-dont-existDOTcom/innerself`.
 - ChatGPT's prompt to let Astra's cloud browser upload to pangram.com: Joel, 04:05 UTC, "yes always always allow", so it gets "Toujours autoriser".
 
@@ -36,11 +36,18 @@ Joel, 2026-12-18 02:11 UTC: "now we need to take our fixes on this and use them 
   - M4 the disclaimer: July said it "protects the coordinator" legally; Astra dropped that, and the next paragraph sends paid or ongoing classes to a local lawyer. Advice: keep it out.
   - M5 memory reconsolidation: July's "permanently overwritten" became a possibility "under some circumstances", which matches the research (Elsey, van Ast and Kindt 2018, "viable but hotly contested"). Advice: keep.
 
-## Batch G3: Sessions 6–8 (lines 661–940, from G210) — with Astra
+## Batch G3: Sessions 6–8 (lines 661–940, G210–G306) — done, cards waiting on him
 
-- Brief: ASTRA-BRIEF-G3.md (what my G1 and G2 reviews found, to keep doing). Astra commits to `astra/hearthwork-manuals-g3`.
-- **Next:** verify, review, cards, integrate, as for G2. Read his answers on both marking pages first (no answers on G1's at 05:45 UTC).
+- Astra, same chat, reply of 06:22 UTC (astra/astra-reply-20261218-0622.md, sha f551fd0f…): astra/Hearthwork-G3.md (sha 92d58e55…) and astra/Hearthwork-G3-Review.md (sha d2e2724b…), from branch `astra/hearthwork-manuals-g3` (commit 00c279ac), merged into the lane.
+- Verified (checks-g3/VERIFIED.md): 94 of 94 final results match their text, every window Human High; the three attachment sources it links checked.
+- Reader review: reads in his voice and follows the article. Four fixes of mine, each Human High alone and in its section (checks/m3): G231 "blue in the face" (already in G199) → "all day long"; G233 the three jobs and three ages no longer share "three" (r1 left two Medium windows, r2 High: https://www.pangram.com/history/cd57b829-2352-4349-b4c0-bc436820ea8f, section https://www.pangram.com/history/6e3cdf72-0c80-46cb-8319-7ab49d752d8c); G279 "legally too" → "in court if it comes to that" (July: legal consequences "may" remain); G303 says who thanks whom.
+- **Marking page (waiting on him):** https://claude.ai/artifact/91LUm5RbnwwSc8SGLW76vS, cards in [review/REVIEW-G3.md](review/REVIEW-G3.md): M6 the four ages and attachment styles as possibilities and his application of couples research; M7 grief under the anger, without July's nervous-system comparison or forgiveness coming "naturally". Advice on both: keep.
 
-## After G3
+## Batch G4: Sessions 9–10 and Part 3 through Digital Hygiene (lines 941–1202, from G307) — with Astra
 
-Session 9 and 10 as G4 (about 2,700 words), then Parts 3 to 5 of the group manual, then the pairs manual from the group manual's finished paragraphs; a whole-manual check at the end (free extension via a temp draft, or as he decides).
+- Brief: ASTRA-BRIEF-G4.md. Astra commits to `astra/hearthwork-manuals-g4`.
+- **Next:** verify, review, cards, integrate, as for G3. Read his answers on the three marking pages first (none at 06:34 UTC).
+
+## After G4
+
+The rest of Part 3, then Parts 4 and 5 of the group manual, then the pairs manual from the group manual's finished paragraphs; a whole-manual check at the end (free extension via a temp draft, or as he decides).
