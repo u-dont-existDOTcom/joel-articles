@@ -121,3 +121,25 @@ Before:
 After (Human High alone, https://www.pangram.com/history/8838cbed-a02b-4f7e-9009-d44eb52c920a):
 
 > I’d love to see that guy in a good men’s group, since a lot of men who’ve spent fifty years hiding what they feel end up with no real friends, taking their grief out on somebody else, or killing themselves. A woman can be as angry as hell in a women’s group and have that anger and all kinds of other feelings disappear the minute the men walk in, even if everybody in the room sincerely believes in equality.
+
+# The three Medium sentences, 2026-12-18 (Astra)
+
+## B024
+
+Before:
+
+> Here’s what I mean by that. If someone gets so identified with their little one that no adult is left to lead their life, then the child is screaming alone again. So when the client can’t find any adult part in there at all, the counselor should lend them some steadiness (co-regulation) before inviting the client to discharge more. Slow things down, maybe by helping them notice the room they’re in (what color are the curtains?). Offer some warmth, and boundaries, while they decide on a small next step to take.
+
+After (Human High alone, https://www.pangram.com/history/99b431ae-d1de-4cd1-a420-71e1a2ca3e6e; in B023b to B024c, https://www.pangram.com/history/db4ab0e0-e606-4741-82e0-b3e0b9dcd99f):
+
+> What I mean is, if someone gets so identified with their little one that no adult is left to lead their life, then the child is screaming alone again. So when the client can’t find any adult part in there at all, the counselor should lend them some steadiness (co-regulation) before inviting the client to discharge more. Slow things down, maybe by helping them notice the room they’re in (what color are the curtains?). Offer some warmth, and boundaries, while they decide on a small next step to take.
+
+## B053
+
+Before:
+
+> So say you’re the one with the secret. You can still cry, shake or just breathe through grief with your peer for your whole turn without telling them what it’s about. And to reparent your little one, a baby photo of yourself works fine, no explanation needed. Talking isn’t the easiest way in for everybody anyway, or for every culture.
+
+After (Human High alone, https://www.pangram.com/history/64eb1f55-c808-418d-81e0-2d880df6397a; in B052 to B054, https://www.pangram.com/history/eec87dce-4f48-491a-b9b5-6d3c3e6ad833):
+
+> So if you’re the one with the secret, you can still cry, shake or just breathe through grief with your peer for your whole turn without telling them what it’s about. A baby photo of yourself works fine for reparenting your little one (no explanation needed), and talking isn’t the easiest way in for everybody anyway, or for every culture.
