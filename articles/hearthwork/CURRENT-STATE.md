@@ -13,6 +13,8 @@ Humanize "Hearthwork is the Path to Global Healing" and bring it in line with th
 
 ## Current checkpoint
 
+2026-12-18 (turn of 05:39 UTC): **manuals batch G2 done too; both marking pages are waiting on him.** Astra's Part 1 and Sessions 1–5 are verified (97 of 97 results match, every window High), reviewed and integrated with two more fixes of mine (checks/m2, Human High alone and in section). Marking pages: G1 https://claude.ai/artifact/RSvgqNVWgg1f359TKnWYcA (M1–M3), G2 https://claude.ai/artifact/H6Q1Y7bBEnLTzf5mtAdgq7 (M4–M5). Batch G3 (Sessions 6–8) goes to Astra next. Details: `manuals/CURRENT-STATE.md`.
+
 2026-12-18 (turn of 04:39 UTC): **manuals batch G1 done; its marking page is waiting on him.** Astra's opening and Preface of the group manual are verified (101 of 101 Pangram results match their text, every window High), read against the July manual and this article, and integrated with two fixes of mine, each Human High alone and in its section (checks/m1) into `manuals/GROUPS-HUMANIZED.md`. Marking page: https://claude.ai/artifact/RSvgqNVWgg1f359TKnWYcA, cards M1–M3 in `manuals/review/REVIEW-G1.md`. Batch G2 is with Astra. Details: `manuals/CURRENT-STATE.md`.
 
 2026-12-18 (turn of 02:11 UTC): **done and live.** His third whole-article check read Human Written, 100% human, every window High (https://www.pangram.com/feed/4c8fe79f-38aa-436e-854d-ec5e9d26cc46), and on his "you can post" the post was updated at 03:06 UTC, no email, its two summary pictures first fixed to match the text (`checks/post-20261218/PICTURES.md`, `LIVE-CHECK-20261218.json`). The temporary drafts are his to delete. **Next:** the Hearthwork manuals, in `manuals/` (`manuals/CURRENT-STATE.md`).

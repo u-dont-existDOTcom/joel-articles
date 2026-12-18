@@ -1,0 +1,53 @@
+{
+ "batch": "m2",
+ "tries": [
+  {
+   "key": "hwm-G130-r1",
+   "lineage": "hwm-G130",
+   "text": "In Tier 4 we look into outside help together. That’s for when somebody’s actively considering suicide and has the means, there’s a risk of violence, somebody’s in an acute psychosis or in crisis with an addiction, or they need medical help getting stable on medication. Go right on being there for them, since I doubt you’d appreciate being handed a hotline number and finding out you’d just lost your group into the bargain.",
+   "call": "Human",
+   "chance": 0.7,
+   "fix": "Astra's G130 (Human High alone) with a lead-in that makes the list of crises the cases Tier 4 is for",
+   "diag": "Astra's G130 read High alone and in S03; this checks my one change",
+   "reader": "Claude's read of Astra's G130: after 'In Tier 4 we look into outside help together.' the next sentence, 'Somebody’s actively considering suicide and has the means, there’s a risk of violence...', reads as a statement that someone is suicidal rather than as the cases Tier 4 covers; 'That’s for when somebody’s...' says what the list is",
+   "humanized": "GPT 6.3 Astra, Hearthwork group manual batch G2 (https://chatgpt.com/g/g-p-6a5d356ea2bc8191b535f9d0a0b13574-article-skill-latest/c/6b2499bb-7664-83e9-8bd2-f02d157c925b), Claude's reader fix"
+  },
+  {
+   "key": "hwm-S03b-r1",
+   "lineage": "hwm-S03b",
+   "scope": "section",
+   "text": "Tier 2 is for when the two of you get stuck. Your client can’t get off one subject, keeps repeating the same story or seems to be dissociating. If they’re losing track of where they are, help them get their attention back in the room first. Once they can choose what’s next you can offer Gendlin’s Focusing, the locator or dropping the story (see Session 5), or close early.\nIn Tier 3 you bring it to the coordinator or the group. I’d do that if you keep getting stuck in the same place over several sessions, if it’s beyond your skill or if feelings about somebody else have gotten directed at you (transference). With your partner’s consent you might change pairs, arrange some extra time one on one with a more experienced peer, form a small support circle or have a turn with the whole circle listening.\nIn Tier 4 we look into outside help together. That’s for when somebody’s actively considering suicide and has the means, there’s a risk of violence, somebody’s in an acute psychosis or in crisis with an addiction, or they need medical help getting stable on medication. Go right on being there for them, since I doubt you’d appreciate being handed a hotline number and finding out you’d just lost your group into the bargain.\nIf somebody’s in immediate danger of serious harm to themselves or others, stop the session and go straight to the Immediate Safety Protocol. I’d read it ahead of time, since you don’t want to be wondering how to get help to somebody you’re counseling over the phone and realize you never found out where they were calling you from.\nYou’ll notice I’ve been calling you the client and a little while later you’re the counselor. Those are the jobs you trade as adults agreeing to help each other psychologically and spiritually through the attention you give each other. There’s no fee for the counseling, nobody gets to diagnose anybody and you aren’t entering into a clinical relationship.\nYou may find this very therapeutic. In fact I think a lot of what’s therapeutic about it comes from being equals. Make sure everybody knows what credentials you do and don’t have and that peer counseling isn’t therapy, psychiatric treatment, licensed health care or a substitute for professional mental health care.",
+   "call": "Human",
+   "chance": 0.65,
+   "fix": "Astra's S03 (G128 to G134) with my G130 change",
+   "diag": "S03 read High after Astra's second try; the change is in its third paragraph",
+   "reader": "as for hwm-G130-r1",
+   "humanized": "GPT 6.3 Astra, Hearthwork group manual batch G2 (https://chatgpt.com/g/g-p-6a5d356ea2bc8191b535f9d0a0b13574-article-skill-latest/c/6b2499bb-7664-83e9-8bd2-f02d157c925b), Claude's reader fix",
+   "decides": "whether S03 still reads Human High with my G130 change"
+  },
+  {
+   "key": "hwm-G045-r1",
+   "lineage": "hwm-G045",
+   "text": "There’s also the knack of asking whether your partner’s speaking as the child, as the adult or as something in between (the locator question), of leaving off telling the story long enough to feel it and of making things right with your partner when something goes wrong between you. You’ll get to practice all three. I’d leave it to people there who know both Hearthwork and the local traditions to decide what to borrow from each and how to fit the two together.",
+   "call": "Human",
+   "chance": 0.65,
+   "fix": "Astra's G045 (Human High alone) with the locator question as the manual's Session 5 asks it",
+   "diag": "Astra's G045 read High alone and in S05; Astra flagged that it glossed the locator as asking where in the body you feel something, where Session 5 (G203, July line 638 on) asks whether you're speaking as the child, the adult or something in between",
+   "reader": "Astra's own note on G2 and my read of G045 against G203: 'asking where in your body you feel something (the locator question)' names the wrong question",
+   "humanized": "GPT 6.3 Astra, Hearthwork group manual batch G1 (https://chatgpt.com/g/g-p-6a5d356ea2bc8191b535f9d0a0b13574-article-skill-latest/c/6b2499bb-7664-83e9-8bd2-f02d157c925b), Claude's reader fix"
+  },
+  {
+   "key": "hwm-S05b-r1",
+   "lineage": "hwm-S05b",
+   "scope": "section",
+   "text": "Most of what I’ve put together here comes from the West. If you’ve been to a funeral in any number of African or Latin American communities, you’ll have some idea how little I have to teach people there about grieving together. Where you have a good way of settling a fight between two families, I’d use it, though you might still find something in Restorative Circles you’d like to borrow. And what I have to say here about spiritual emergencies, how to make sense of a vision afterward or how to get along with your ancestors may be next to nothing compared to what your own tradition has to offer.\nSuppose your family’s getting together to discuss who you’re going to marry and the one person who hasn’t made up their mind yet is you. I’d want the Quaker Clearness Committee before the family meeting. It’s a lot easier to listen to the people who’ve known you all your life and take advantage of whatever wisdom they’ve accumulated if you’ve had a chance to find out what you’d like to do yourself. The same goes for a council of elders or clan members, and you can keep using Clearness alongside it.\nWhat I doubt you’ll find much of anywhere is a traditional practice of going back as an adult to give your own little one the parenting you missed out on. As far as I know that only got worked out as a therapy in the twentieth century, though there may have been something of it in the rituals people already had. You can straighten things out with your ancestors and still have that little one waiting for you. Confession can help with what you feel you’ve done wrong, and an initiation can get you out of childhood, which is just the opposite direction from the one I’m suggesting you go in here.\nA lot of the same cultures with such wonderful ways of grieving together were pretty hard on children. How do you go back and make up for the beatings, all the times nobody paid attention to how you felt, or having to grow up and take on adult responsibilities way too young? Even if you had pretty good parents there’ll probably be all kinds of little things you needed from them day after day that you didn’t get.\nYou may already know from a ritual how to take a little of that grief at a time. Here you’ll learn to do it on purpose with a partner, which is called titration, and to notice how much you can feel and still be here with them, your window of tolerance. I’d be surprised if you’d learned Gendlin’s way of getting at what you feel before you can put it into words, either. Those are things I think we can teach one another that a lot of us have always needed.\nThere’s also the knack of asking whether your partner’s speaking as the child, as the adult or as something in between (the locator question), of leaving off telling the story long enough to feel it and of making things right with your partner when something goes wrong between you. You’ll get to practice all three. I’d leave it to people there who know both Hearthwork and the local traditions to decide what to borrow from each and how to fit the two together.",
+   "call": "Human",
+   "chance": 0.6,
+   "fix": "Astra's S05 (G040 to G045) with my G045 change",
+   "diag": "S05 read High; the change is in its last paragraph",
+   "reader": "as for hwm-G045-r1",
+   "humanized": "GPT 6.3 Astra, Hearthwork group manual batch G1 (https://chatgpt.com/g/g-p-6a5d356ea2bc8191b535f9d0a0b13574-article-skill-latest/c/6b2499bb-7664-83e9-8bd2-f02d157c925b), Claude's reader fix",
+   "decides": "whether S05 still reads Human High with my G045 change"
+  }
+ ]
+}
