@@ -202461,7 +202461,7 @@
         },
         "current_state": {
           "path": "articles/hearthwork/CURRENT-STATE.md",
-          "sha256": "a3b7e6d7cd51b816237dd176325e66d406a67a6bb144f9e275fe3134da105e94"
+          "sha256": "e6f2921a36afe3e1f9e8263d398d376efca56e6329d881e9eb2b4c1743d6f475"
         }
       },
       "review": {
@@ -206590,7 +206590,7 @@
         },
         {
           "path": "articles/hearthwork/manuals/CURRENT-STATE.md",
-          "sha256": "8da1227ffbf1c0ec94fb4269fb056a4136ad8012ff371eee3e69b55d8986460b",
+          "sha256": "47e2f05ee64b948802d3d748c4c81b248da96df8e8652aacf022e96e6ee57476",
           "role": "humanization_working_record"
         },
         {
@@ -207266,6 +207266,16 @@
         {
           "path": "articles/hearthwork/work/build_review_manuals_g6.py",
           "sha256": "9333836a659a9720aa935d66f63840e47e421024cecc57f1ea560e656fa14a4d",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/manuals/ASTRA-BRIEF-RESTORE.md",
+          "sha256": "72101a61269ac49f1fc76a08211f37e9611e6cab45cb0920a93188dc5b213f86",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/manuals/review/ANSWERS-20261218-2235.md",
+          "sha256": "9e351b217b977d87190c504ab4bccdeb0d3f53f63874d3d900b65a4f47aac978",
           "role": "humanization_working_record"
         }
       ]

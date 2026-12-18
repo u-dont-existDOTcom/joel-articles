@@ -70,3 +70,5 @@ Joel, 2026-12-18 02:11 UTC: "now we need to take our fixes on this and use them 
 ## After G6
 
 Fix the ten open G6 lists once there are Pangram credits; apply his answers on M1–M15; then the pairs manual from the group manual's finished paragraphs; a whole-manual check at the end (free extension via a temp draft, or as he decides).
+
+**2026-12-18 22:55 UTC, his answers.** Humanize without changing claims (`review/ANSWERS-20261218-2235.md`). Restoration pass with Astra: `ASTRA-BRIEF-RESTORE.md`. M3, M7, M10, M13 stay; M1, M4, M12 still his; M2 follows his M9 answer.
