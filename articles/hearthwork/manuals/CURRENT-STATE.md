@@ -5,7 +5,7 @@ Joel, 2026-12-18 02:11 UTC: "now we need to take our fixes on this and use them 
 - Sources: the group manual (about 30,000 words) and the pairs manual (about 14,000), as innerself.love has them, last updated 2026-07-22, copied from `u-dont-existDOTcom/innerself` (`content/ghost/source/`): GROUPS-ORIGINAL-20260722.md, PAIRS-ORIGINAL-20260722.md.
 - Who humanizes: GPT 6.3 Astra (Très élevé) in his Article Skill Latest project; Claude reviews, checks and integrates (lesson hearthwork-2026-12-16a). Astra commits each batch to a branch `astra/hearthwork-manuals-gN` through its GitHub connector; Claude merges it into the lane.
 - Order: the group manual part by part, then the pairs manual from the group manual's finished paragraphs.
-- Working text: **GROUPS-HUMANIZED.md**, the July manual with each finished batch in place (built by `work/integrate_groups.py`, which holds every reader fix of mine; block ids G001… kept as comments). G1 to G3 are in (lines 117–940 of July).
+- Working text: **GROUPS-HUMANIZED.md**, the July manual with each finished batch in place (built by `work/integrate_groups.py`, which holds every reader fix of mine; block ids G001… kept as comments). G1 to G4 are in (lines 117–1202 of July).
 - Publishing on innerself.love is his call; the site's repository is `u-dont-existDOTcom/innerself`.
 - ChatGPT's prompt to let Astra's cloud browser upload to pangram.com: Joel, 04:05 UTC, "yes always always allow", so it gets "Toujours autoriser".
 
@@ -43,11 +43,18 @@ Joel, 2026-12-18 02:11 UTC: "now we need to take our fixes on this and use them 
 - Reader review: reads in his voice and follows the article. Four fixes of mine, each Human High alone and in its section (checks/m3): G231 "blue in the face" (already in G199) → "all day long"; G233 the three jobs and three ages no longer share "three" (r1 left two Medium windows, r2 High: https://www.pangram.com/history/cd57b829-2352-4349-b4c0-bc436820ea8f, section https://www.pangram.com/history/6e3cdf72-0c80-46cb-8319-7ab49d752d8c); G279 "legally too" → "in court if it comes to that" (July: legal consequences "may" remain); G303 says who thanks whom.
 - **Marking page (waiting on him):** https://claude.ai/artifact/91LUm5RbnwwSc8SGLW76vS, cards in [review/REVIEW-G3.md](review/REVIEW-G3.md): M6 the four ages and attachment styles as possibilities and his application of couples research; M7 grief under the anger, without July's nervous-system comparison or forgiveness coming "naturally". Advice on both: keep.
 
-## Batch G4: Sessions 9–10 and Part 3 through Digital Hygiene (lines 941–1202, from G307) — with Astra
+## Batch G4: Sessions 9–10 and Part 3 through Digital Hygiene (lines 941–1202, G307–G405) — done, cards waiting on him
 
-- Brief: ASTRA-BRIEF-G4.md. Astra commits to `astra/hearthwork-manuals-g4`.
-- **Next:** verify, review, cards, integrate, as for G3. Read his answers on the three marking pages first (none at 06:34 UTC).
+- Astra, same chat, reply of 07:16 UTC (astra/astra-reply-20261218-0716.md, sha ab3c50bd…): astra/Hearthwork-G4.md (sha 0dd2c98e…) and astra/Hearthwork-G4-Review.md (sha 7cd05c69…), from branch `astra/hearthwork-manuals-g4` (commit 53f3c8b5), merged into the lane.
+- Verified (checks-g4/VERIFIED.md): 101 of 101 final results match, every window Human High; Lyubansky and Barter 2011 and Nesta's Radical Efficiency checked.
+- One fix of mine: G402 "a shared AI your part of the session" → "an AI anybody else's part of the session" (r1, a bigger rewrite, read AI Detected; r2 High: https://www.pangram.com/history/36476f4c-93bc-44d1-bf87-c02bd322d9c0). I tried dropping "one of ten examples" in G331 before finding the report says it presents ten cases; G331 stays as Astra wrote it (checks/m4/NOTE.md).
+- **Marking page (waiting on him):** https://claude.ai/artifact/PpH8DuRaE2ojFRduA3P62A, cards in [review/REVIEW-G4.md](review/REVIEW-G4.md): M8 the Restorative Circles figures corrected to what Nesta counted (93% of 400 circles ended in agreement; Campinas 71 → 1) and Mikhail Lyubansky's name; M9 July's theory that blocked movement causes trauma and its history of oppressive institutions left out. Advice on both: keep.
 
-## After G4
+## Batch G5: the rest of Part 3 and Part 4 (lines 1203–1540, from G406) — with Astra
 
-The rest of Part 3, then Parts 4 and 5 of the group manual, then the pairs manual from the group manual's finished paragraphs; a whole-manual check at the end (free extension via a temp draft, or as he decides).
+- Brief: ASTRA-BRIEF-G5.md. Astra commits to `astra/hearthwork-manuals-g5`.
+- **Next:** verify, review, cards, integrate, as for G4. Read his answers on the four marking pages first (none at 07:30 UTC).
+
+## After G5
+
+Part 5, the appendices (lines 1541–2125, about 5,400 words), as G6, then the pairs manual from the group manual's finished paragraphs; a whole-manual check at the end (free extension via a temp draft, or as he decides).
