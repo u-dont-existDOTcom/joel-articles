@@ -3,6 +3,7 @@ Astra humanized it, plus my reader fixes, each checked alone and in its section 
   G1 (lines 117-356): astra/Hearthwork-G1.md, sha 30151ce4...; fixes checked in checks/m1 (G056, G097) and checks/m2 (G045)
   G2 (lines 358-660): astra/Hearthwork-G2.md, sha 416cb3ee...; fix checked in checks/m2 (G130)
   G3 (lines 661-940): astra/Hearthwork-G3.md, sha 92d58e55...; fixes checked in checks/m3 (G231, G233 r2, G279, G303)
+  G4 (lines 941-1202): astra/Hearthwork-G4.md, sha 0dd2c98e...; fix checked in checks/m4 (G402 r2)
 Run from anywhere."""
 import hashlib, os
 D = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "manuals")
@@ -35,8 +36,12 @@ g3 = fix(load("Hearthwork-G3.md", "92d58e55"), [
      "What they did was wrong and they still have to answer for it, in court if it comes to that."),
     ("Thank the person and close. If you’d like to offer an affirmation at the end, tell them what you noticed and keep your recommendations to yourself.",
      "Then the committee thanks you and closes. As a committee member, if you’d like to offer an affirmation at the end, tell them what you noticed and keep your recommendations to yourself.")])
+g4 = fix(load("Hearthwork-G4.md", "0dd2c98e"), [
+    ("I can’t give a shared AI your part of the session and even with my own I leave out",
+     "I can’t give an AI anybody else’s part of the session and even with my own I leave out")])
 assert orig[116] == "# Hearthwork for Groups and Communities" and orig[355] == "---"
 assert orig[357].startswith("## Part 1") and orig[660].startswith("### Session 6") and orig[940].startswith("### Session 9")
-out = "\n".join(orig[:116]) + "\n" + g1 + "\n\n" + g2 + "\n\n" + g3 + "\n\n" + "\n".join(orig[940:])
+assert orig[1202].startswith("### Working with Difficult Patterns")
+out = "\n".join(orig[:116]) + "\n" + g1 + "\n\n" + g2 + "\n\n" + g3 + "\n\n" + g4 + "\n\n" + "\n".join(orig[1202:])
 open(os.path.join(D, "GROUPS-HUMANIZED.md"), "w", encoding="utf-8").write(out)
 print(hashlib.sha256(out.encode()).hexdigest(), len(out.split()))

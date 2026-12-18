@@ -978,6 +978,45 @@
     }
    ],
    "recorded_utc": "2026-12-18T06:42Z"
+  },
+  {
+   "turn": "2026-12-18T07:29Z",
+   "lines_of_work": [
+    "hearthwork"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "root AGENTS.md unchanged (02e6914); suggested-fixes/joel-articles: 5 items, all in the ledger"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "Astra's branch astra/hearthwork-manuals-g4 (53f3c8b5), merged into the lane; PR 814 merged"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "manuals CURRENT-STATE; G1-G3 marking page stores: no answers yet"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "my scheduled check-in of 07:29"
+    }
+   ],
+   "items": [
+    {
+     "item": "manuals G4",
+     "outcome": "verified 101/101, reviewed, 1 fix High (checks/m4), integrated; marking page M8-M9 to him"
+    },
+    {
+     "item": "manuals G5",
+     "outcome": "brief written; sent to Astra after this push"
+    }
+   ],
+   "recorded_utc": "2026-12-18T07:37Z"
   }
  ]
 }

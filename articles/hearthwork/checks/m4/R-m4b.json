@@ -1,0 +1,16 @@
+{
+ "batch": "m4",
+ "tries": [
+  {
+   "key": "hwm-G402-r2",
+   "lineage": "hwm-G402",
+   "text": "Even if you’re the only one who’s ever going to see it or hear it you have to get an explicit yes in writing from every one of us to record audio or video or take a screenshot of a session.\nAs for screenshots in general, if you wouldn’t read it out loud to us with the person there, don’t take one.\nI don’t know about you but I’d have quite a time getting personal with a bot taking down every word I said. Before we start we all make sure we’ve turned off whatever we use for AI notes or transcripts, whether it’s Otter or Fireflies or Copilot or even just the AI summary on Zoom, and if we find a bot on the call we stop till we’ve got it out of there.\nIf I want to go home and talk to ChatGPT or Claude or Gemini about my problems that’s up to me. I can’t give an AI anybody else’s part of the session and even with my own I leave out anything that identifies anybody when I ask for advice or an analysis.",
+   "call": "Human",
+   "chance": 0.7,
+   "fix": "Back to Astra's wording (High as a unit) with only 'a shared AI your part of the session' changed to 'an AI anybody else’s part of the session'",
+   "diag": "r1 rewrote the last item and read AI Detected: AI Low on items 1 and 3, which I hadn't touched, and Human Low on the changed item; the segmentation moved with the new wording",
+   "reader": "r1's wording was clear but moved the whole list's windows; the smallest change that fixes the unclear 'a shared AI ... my own' is to say whose part goes out ('anybody else’s part'), which also makes 'my own' mean my own part",
+   "humanized": "GPT 6.3 Astra, Hearthwork group manual batch G4 (https://chatgpt.com/g/g-p-6a5d356ea2bc8191b535f9d0a0b13574-article-skill-latest/c/6b2499bb-7664-83e9-8bd2-f02d157c925b), Claude's reader fix"
+  }
+ ]
+}
