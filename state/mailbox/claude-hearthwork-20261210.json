@@ -826,6 +826,41 @@
     }
    ],
    "recorded_utc": "2026-12-18T04:05Z"
+  },
+  {
+   "turn": "2026-12-18T04:26Z",
+   "lines_of_work": [
+    "hearthwork"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "root AGENTS.md unchanged (02e6914)"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "Astra's branch astra/hearthwork-manuals-g1 (77ca05dc), merged into the lane"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "manuals CURRENT-STATE"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "my scheduled check-in of 04:26"
+    }
+   ],
+   "items": [
+    {
+     "item": "manuals G1",
+     "outcome": "Astra done: G001-G110, 101 final checks High; in review; G2 sent"
+    }
+   ],
+   "recorded_utc": "2026-12-18T04:31Z"
   }
  ]
 }
