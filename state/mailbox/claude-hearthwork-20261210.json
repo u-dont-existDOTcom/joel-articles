@@ -1095,6 +1095,49 @@
     }
    ],
    "recorded_utc": "2026-12-18T09:37Z"
+  },
+  {
+   "turn": "2026-12-18T22:35Z",
+   "lines_of_work": [
+    "hearthwork"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "root AGENTS.md unchanged (02e6914); suggested-fixes/joel-articles: 6 items, all in the ledger"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "open PRs and issues unchanged since the last turn, none for this lane; main merged"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "his answers to G1-G6 (M1-M15), pasted in chat 22:35 UTC"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "no queued notifications; the last check-in has fired"
+    }
+   ],
+   "items": [
+    {
+     "item": "answers M1-M15",
+     "outcome": "recorded (review/ANSWERS-20261218-2235.md); new rules R-claims-stay, R-no-added-rebuttal, R-nothing-from-nowhere, R-card-shows-before; lesson hearthwork-2026-12-18a"
+    },
+    {
+     "item": "restoration pass",
+     "outcome": "brief ASTRA-BRIEF-RESTORE.md for Astra: put July's claims back across G1-G6, apply M5 M6 M8 M9 M11 M14 M15, fix the ten G6 units"
+    },
+    {
+     "item": "Pangram",
+     "outcome": "new account in the built-in browser: 2999 credits"
+    }
+   ],
+   "recorded_utc": "2026-12-18T22:46Z"
   }
  ]
 }
