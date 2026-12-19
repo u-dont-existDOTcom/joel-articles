@@ -2419,11 +2419,9 @@ If there are just a few of you meeting in somebody’s living room and the first
 <!-- G613c -->
 > **Your Experience and What You’ll Need**
 >
-> **(6)** How much have you done already, if anything, in the way of peer counseling, inner child work or somatic work? Maybe you’ve done something similar that went by another name. A few words about any of it will do.
+> **(6)** How much have you done already, if anything, in the way of peer counseling, inner child work or somatic work? A few words about what you’ve tried will do and it’s fine to include anything else along those lines.
 >
-> **(7)** What would make it easier for you to take part? If you’d like somebody to interpret for you, what language do you use? The coordinator’s asking now while there’s time to find somebody.
->
-> What would help you see, hear or get around? Your answer may even help the coordinator choose a room. Would you like captions on video calls? If you’re neurodivergent, what pace would suit you in class and what else would you like the coordinator to arrange for you?
+> **(7)** What could the coordinator arrange for you? It can take a while to find an interpreter, for instance, so it helps to know ahead of time. Would it help to have somebody interpret for you or to have captions on a video call? Please include whatever help you’d like with language, hearing, seeing or getting around, and any accommodations you’d like for neurodivergence.
 >
 > **(8)** Is there anything else you’d like the coordinator to know before the two of you talk or before you make up your mind about joining?
 

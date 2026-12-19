@@ -202495,7 +202495,7 @@
         },
         {
           "path": "articles/hearthwork/checks/LEDGER.jsonl",
-          "sha256": "f950e923bc10378c024eeeff0f75d2b84dfa1c162f0b0d59d2a6f5216a030c01",
+          "sha256": "642015191b70077f402486fb39232b7723411f0e934ac0a852b196ef8b5bf370",
           "role": "humanization_working_record"
         },
         {
@@ -207280,7 +207280,7 @@
         },
         {
           "path": "articles/hearthwork/checks/restore/CANDIDATE.md",
-          "sha256": "1855378e7e2429805d60199751dbc94932b47fdce924bc6375c4f6466878d085",
+          "sha256": "f9d65e7a07a2dcd6bd73f69ed8b22f3df1f5d595c97d7a3d78138058f866d7b9",
           "role": "humanization_working_record"
         },
         {
@@ -207295,7 +207295,7 @@
         },
         {
           "path": "articles/hearthwork/checks/restore/TEXTS-BATCH.json",
-          "sha256": "50a974a1a256c6a9e503a6fb2f33699c048d54efdb0b6584c79cbfa8f671d6d7",
+          "sha256": "6696cfdb62b27e047649aeafe983c8a14d6c6ee67b23d58c77c82c202d876f59",
           "role": "humanization_working_record"
         },
         {
@@ -209245,7 +209245,7 @@
         },
         {
           "path": "articles/hearthwork/checks/restore/RESULTS.json",
-          "sha256": "8b832a6cdb10fdc232be83d6d60490c389de3f4d8847b861a2826aa79a886eb0",
+          "sha256": "f919527442175b8ead59a9bf3075d1b7ee928db4adf16c0756b38134cd06c9a5",
           "role": "humanization_working_record"
         },
         {
@@ -212521,6 +212521,31 @@
         {
           "path": "articles/hearthwork/manuals/astra/Hearthwork-Forms-B9.md",
           "sha256": "6313387d694397a5a1572f38bf9cbb16dedc1aa2b21d04267bc228f86b0d8723",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/restore/CANDIDATE-B9.md",
+          "sha256": "1855378e7e2429805d60199751dbc94932b47fdce924bc6375c4f6466878d085",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/restore/R-forms-B10b.json",
+          "sha256": "251e898fff5e1905f196fee56ad6a3d06fd314f029fa9d7e2f691b2054a5064a",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/restore/RES-forms-W4.json",
+          "sha256": "115247387f34f7b8ffbe8f64eb5e6c27b1c4b25e8ae11ee4c08082edf4cd5f95",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/restore/RES-formsB9.json",
+          "sha256": "821e03d9e6da7d53d3f6a99987770537411c90ab483530a7b4fc147ca6a65d3b",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/restore/texts/hwfB10b-S-G613.txt",
+          "sha256": "823a82569005d209bfb7721be483a58bbba1c16648aacc33738778c070da6b59",
           "role": "humanization_working_record"
         }
       ]
