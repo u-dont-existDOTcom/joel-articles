@@ -78,15 +78,22 @@ def tries_for(blocks, changed, pfx):
 
 
 def main():
+    global GROUP_CHANGED, PAIRS_CHANGED
+    tag, gp, pp = "", "hwa", "hwaP"
+    if "--round" in sys.argv:  # a later round: --round 2 --group G401,G402 --pairs P434
+        tag = sys.argv[sys.argv.index("--round") + 1]
+        gp, pp = "hwa%s" % tag, "hwa%sP" % tag
+        GROUP_CHANGED = sys.argv[sys.argv.index("--group") + 1].split(",")
+        PAIRS_CHANGED = sys.argv[sys.argv.index("--pairs") + 1].split(",") if "--pairs" in sys.argv else []
     _, g = a.parse_blocks(open(os.path.join(H, "checks/restore/CANDIDATE.md"), encoding="utf-8").read())
     p = [(pid, body) for pid, _, body in pc.parse(open(os.path.join(H, "checks/pairs/CANDIDATE.md"), encoding="utf-8").read())]
-    tries = tries_for(g, set(GROUP_CHANGED), "hwa") + tries_for(p, set(PAIRS_CHANGED), "hwaP")
+    tries = tries_for(g, set(GROUP_CHANGED), gp) + tries_for(p, set(PAIRS_CHANGED), pp)
     seen, uniq = set(), []
     for t in tries:
         if t["text"] not in seen:
             seen.add(t["text"])
             uniq.append(t)
-    json.dump({"batch": "answers-1219", "tries": uniq}, open(os.path.join(H, "checks/restore/R-answers.json"), "w",
+    json.dump({"batch": "answers-1219" + ("-r" + tag if tag else ""), "tries": uniq}, open(os.path.join(H, "checks/restore/R-answers%s.json" % ("-r" + tag if tag else "")), "w",
               encoding="utf-8"), ensure_ascii=False, indent=1)
     s = [t for t in uniq if t.get("scope") != "section"]
     print("%d alone (%d words), %d stretches (%d words)" % (len(s), sum(len(t["text"].split()) for t in s),
