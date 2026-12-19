@@ -1709,12 +1709,12 @@ If the writer says another participant’s done them serious harm, somebody’s 
 
 Say the writer’s criticizing the coordinator and in the course of it telling you about somebody else’s trauma. Leave out any account of trauma that names a third person. Take out all the names and anything else that would give people away. But what about the criticism of the coordinator? However uncomfortable it is to read aloud in circle, read it word for word or as near as you can get to it.
 
-Do the same with all the general feedback, suggestions, observations about how people get along and concerns about the container. Make sure the whole point of each note comes through.
+That goes for all the general feedback, whether the writer’s making a suggestion, telling you how people are getting along or raising a concern about the container. Whatever you have to leave out, make sure the whole point of the note comes through.
 
 <!-- G473b -->
 **A Chance to Answer**
 
-Once you’ve read a note, go to anybody it was about and tell them privately it concerned them. With their name left out they might never have guessed. It’s up to them whether they want to answer in that very circle, in their own words, or let it go by without saying anything.
+You’ve left the names out, so the very person the writer meant may have no idea the note was about them. Once you’ve read it, go to each person it concerned and tell them so privately. They can answer in their own words right there in that same circle if they like. They don’t owe anybody an answer.
 
 <!-- G474 -->
 #### Direct speech and protection from retaliation[§](#direct-speech-and-protection-from-retaliation)
@@ -2230,49 +2230,53 @@ Adapt these forms to the people in your class and what’s required where you li
 >
 > By the time I say that, I’ve already told somebody what I might have wanted to keep to myself. So before I share anything I’ll make sure I understand when the coordinator or another participant may have to break confidence.
 >
-> If there’s imminent danger of serious harm to me or anybody else, for instance, they may have to tell somebody to get help. And what if it comes out in class that a child or a vulnerable person is still being abused? Whoever hears about it may have a duty under local law or an ethical obligation to report it.
+> If there’s imminent danger of serious harm to me or anybody else, for instance, they may have to tell somebody to get help. Or it may come out in class that a child or a vulnerable person is still being abused. Whoever hears about it may have to report it, either under local law or out of an ethical obligation.
 >
-> A court can order somebody to disclose what I’ve told them in confidence. It rarely happens, but when it does they have to obey the order.
+> It’s rare for a court to order somebody to disclose what I’ve told them in confidence, but whoever gets that order has to obey it.
 
 <!-- G608b -->
 > **A Recording for My Own Use**
 >
-> I might want to play a session back to myself just to hear how I’m doing as a counselor. But if I’ve spent most of my turn listening, whose voice am I going to hear most of? So even if I’m keeping it to myself, before I record sound or video or take a screenshot I’ll get an explicit yes in writing from everybody in the session.
+> I could play back my whole turn as counselor just to hear how I’m doing and hardly hear my own voice. Most of what I’d be playing back is my partner’s story. So even for my own use I’ll get an explicit yes in writing from everybody in the session before I record sound or video or take a screenshot.
 >
-> What if later on I want to share the recording outside the group? Before I do I’ll have to anonymize it, get the members’ permission to share it or do both.
+> Before I share a recording outside the group I’ll have to anonymize it, get the members’ permission to share it or do both.
 
 <!-- G608ba -->
-> **What About an AI Transcript?**
+> **AI Notetakers and Transcripts**
 >
-> I may have an AI that takes notes for me every time I get on a call. I’ll see to it that AI notetakers and transcribers are off all through our sessions, even the ones we’ve all agreed to record. I’ll never give an AI anybody else’s part of a session.
+> Even with everybody’s written yes to a recording, I’ll keep AI notetakers and transcribers off all through our sessions. That includes any AI that takes notes for me automatically when I get on a call. I’ll never give an AI anybody else’s part of a session.
 >
-> When I’m in our group chat or anywhere else online I’ll keep all the agreements I’ve made here in class.
+> What I’ve agreed to about telling other people’s stories goes for our group chat too. All the agreements I’ve made here in class hold there and anywhere else online.
 
 <!-- G608c -->
-> **What I Can Turn Down**
+> **My Rights**
 >
-> My signature here doesn’t mean I’ve agreed to do every exercise or practice. I can turn down any of them and leave a pair, a circle or the whole class whenever I like without saying why. Any time I want to talk things over outside class I can consult a therapist, another coordinator or anybody else I trust.
+> Any time I want to talk things over outside class I can consult a therapist, another coordinator or anybody else I trust.
+>
+> I can sign this agreement and still turn down any exercise or practice, or leave a pair, a circle or the whole class whenever I like without saying why.
 
 <!-- G608d -->
 > **Fees and Refunds**
 >
 > If there’s a fee for the class I’m paying [amount] for [what it covers] and the fee won’t go up as we go along. Nobody’s going to try to sell me anything more when I’m emotionally wide open.
 >
-> Even if I pay for the whole class in advance I’m entitled to a refund of whatever part I haven’t used, according to [refund policy and schedule].
+> I don’t have to stay to the end just because I’ve paid for the whole class in advance. I’m entitled to a refund of whatever part I haven’t used, according to [refund policy and schedule].
 
 <!-- G608e -->
-> **If I Have a Complaint**
+> **Making a Complaint**
 >
-> I can take it up with the person concerned, go to the committee or bring it up [anonymously](#anonymous-feedback-protocol-template). Nobody gets to retaliate against me whichever way I go about it.
+> Nobody gets to retaliate against me for making a complaint, whether I take it up with the person concerned, go to the committee or bring it up [anonymously](#anonymous-feedback-protocol-template).
 >
-> What if it’s the coordinator I’m complaining about? Then [the rotating committee of participants](#grievance-protocol-for-coordinator-conduct-template) handles my complaint and the coordinator has no part in investigating it. I can also reach somebody outside the class, [name of at least one outside peer], at [contact details].
+> When it’s the coordinator I’m complaining about, [the rotating committee of participants](#grievance-protocol-for-coordinator-conduct-template) handles my complaint and the coordinator has no part in investigating it. I can also reach somebody outside the class, [name of at least one outside peer], at [contact details].
 >
-> If another participant’s done me serious harm my complaint goes to [the committee and the named outside peers](#serious-harm-by-another-participant-template). I’ll leave that one out of the anonymous notes.
+> There’s one complaint I’ll leave out of the anonymous notes. If another participant’s done me serious harm I’ll take it to [the committee and the named outside peers](#serious-harm-by-another-participant-template).
 
 <!-- G608f -->
-> **What Happens to My Note**
+> **My Note in Circle**
 >
-> I can send anonymous feedback through [channel] any time I like. The keeper takes out the names and anything else that would give somebody away and reads every note aloud in circle. Nobody gets to pick which notes the circle hears, however hard I’ve been on the coordinator. A coordinator who retaliates against anybody for giving feedback is disqualified.
+> I can send anonymous feedback through [channel] any time I like. The keeper takes out the names and anything else that would give somebody away. However hard I’ve been on the coordinator, the keeper reads my note aloud in circle along with all the others. Nobody gets to pick which notes the circle hears.
+>
+> A coordinator who retaliates against anybody for giving feedback is disqualified.
 >
 > We both agree to these terms.\
 > [participant’s signature] on [date]\
@@ -2312,7 +2316,7 @@ If there are just a few of you meeting in somebody’s living room and the first
 >
 > [We won’t be touching each other in the introductory sessions](#touch-sex-and-romance-boundaries), even to comfort each other. Later, in the few exercises that expressly allow it, we’ll have to agree on it ahead of time. How do we know if a hand on the shoulder still feels like such a good idea when one of us is crying? Whoever wants to offer it asks again just before touching, “Would a hand on your shoulder help, or no?”
 >
-> We both have to be sober and the yes has to come freely from each of us. If one of us doesn’t answer or either of us has the least doubt about it, that’s a no. And even when we do touch it’s only lightly and for a moment, with either of us free to change our mind at any time.
+> Silence from either of us means no, and so does the least bit of doubt on either side. We both have to be sober and the yes has to come freely from each of us. Even then it’s just a light touch for a moment, and either of us can change our mind at any time.
 
 <!-- G611d -->
 > **Attraction Between Partners**
@@ -2324,7 +2328,9 @@ If there are just a few of you meeting in somebody’s living room and the first
 <!-- G611e -->
 > **When We Fall Out**
 >
-> We’ll say what happened, each own our part in it and hear each other out. Then we’ll see whether we want to reconnect. For trouble with the coordinator that doesn’t feel safe to take up with them directly, we can go to [outside peer, committee or channel and how to reach them].
+> We’ll say what happened, each own our part in it and hear each other out. Then we’ll see whether we want to reconnect.
+>
+> When the trouble’s with the coordinator, talking it over with them may be the very thing we don’t feel safe doing. In that case we can go to [outside peer, committee or channel and how to reach them].
 >
 > Agreed by [signature] on [date].
 
@@ -2471,7 +2477,7 @@ Once everybody can add a note anonymously, take turns going through the document
 <!-- G624b -->
 **A Month as Keeper**
 
-For a month at a time one of the participants collects unsigned messages. Anybody can hand the keeper a note, slip it under their door, send them an encrypted message or get it to them any other way they like. The keeper reads the messages aloud in circle without saying who sent them. Next month somebody else in the group takes over.
+The participants take turns collecting unsigned messages, a month apiece. Anybody can hand the keeper a note, slip it under their door, send them an encrypted message or get it to them any other way they like. The keeper reads the messages aloud in circle without saying who sent them.
 
 <!-- G625 -->
 ##### Whichever way you choose[§](#whichever-way-you-choose)
