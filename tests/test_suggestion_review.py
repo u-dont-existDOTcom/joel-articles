@@ -108,6 +108,20 @@ class SuggestionReviewTests(unittest.TestCase):
         r['suggestions'] = [dict(card, advice='approve', approve_label='use mine anyway')]
         self.assertFalse(any('teaching card' in p for p in R.check(r, self.bl)))
 
+    def test_a_card_asked_again_is_never_a_hidden_leave_card(self):
+        # Lesson hearthwork-2026-12-19c: the restore page re-asked M1, M4 and M12 as "leave" cards, hidden behind the
+        # checkbox (Joel, 2026-12-19: "i saw only 10 cards not 13").
+        para = self.bl[3]
+        card = {'id': 'M1', 'type': 'meaning', 'title': 'A claim (again)', 'advice': 'leave',
+                'spans': [{'block': 3, 'start': 0, 'end': len(para['text'])}], 'inserts': [], 'moves': [],
+                'edits': [{'block': 3, 'before': para['text'], 'after': para['text'].replace('first', 'opening')}],
+                'what': 'Says it.', 'why': 'You left this card open.', 'stays': 'The rest.', 'deciding': 'Which.',
+                'found_by': 'card M1 on page G1, left open', 'ask_because': 'it is a claim of his about two named places'}
+        self.assertTrue(any('asks again' in p for p in R.check(review([card]), self.bl)))
+        self.assertFalse(any('asks again' in p for p in R.check(review([dict(card, advice='approve')]), self.bl)))
+        plain = dict(card, title='A claim', why='A reader flagged it.', found_by='a fresh reader')
+        self.assertFalse(any('asks again' in p for p in R.check(review([plain]), self.bl)))
+
     def test_a_teaching_card_shows_its_tries_or_says_why_they_are_spent(self):
         # Lesson hearthwork-2026-12-13a (Joel, 2026-12-13: "first try high conf human. really seems you aren't trying"):
         # from pages built 2026-12-13, a teaching card on my text shows about ten Pangram readings, or "spent_because".

@@ -194,6 +194,9 @@ FINE_OK = re.compile(r'^\s*\S.{14,}', re.S)
 YOURS_WORDS = re.compile(r"\byour (?:own )?(?:words|sentences?|lines?|phrasings?|wording)\b|\byours to (?:change|fix|edit|"
                          r"rewrite)\b|\bare yours\b", re.I)
 PANGRAM_LINK = re.compile(r'https?://(?:www\.)?pangram\.com/(?:history|feed)/[0-9a-f][0-9a-f-]{7,}')
+# A card that asks again what he left open on an earlier page (its title says "(again)", or its why or found_by says he
+# left it open or names the earlier page's card): lesson hearthwork-2026-12-19c.
+REASKED = re.compile(r'\(again\)|\byou left (?:it|this card|this|the card) open\b|\bleft open\b|\bcard [A-Z]+-?\d+[a-z]? on page\b')
 # a link's address may hold one pair of brackets, as Wikipedia's do (2026-11-04, the word-for-sense read: "[Anthony de Mello]
 # (https://en.wikipedia.org/wiki/Anthony_de_Mello_(Jesuit_priest))" came out as "Anthony de Mello) is", and both readers of
 # that part reported the stray bracket)
@@ -758,6 +761,13 @@ def check(review, bl):
                          'a reader flagged and I\'d leave": use advice "approve" with an approve_label such as "use mine '
                          'anyway" (lesson neuro-2026-11-27f; Joel, 2026-11-27: "your cards have no card in them btw")'
                          % sid)
+        # Lesson hearthwork-2026-12-19c (rule R-asked-cards-show): a card that asks again what he left open on an earlier
+        # page is his to answer, and a "leave" card is hidden. The restore page re-asked M1, M4 and M12 as "leave" cards
+        # and he saw ten of its thirteen (Joel, 2026-12-19 20:18 UTC: "i saw only 10 cards not 13").
+        if s.get('advice') == 'leave' and REASKED.search(' '.join(str(s.get(k) or '') for k in ('title', 'why', 'found_by'))):
+            probs.append('%s: this card asks again what he left open, and a "leave" card is hidden until he ticks "The ones '
+                         'a reader flagged and I\'d leave": use advice "ask" or "approve" (lesson hearthwork-2026-12-19c; '
+                         'Joel, 2026-12-19: "i saw only 10 cards not 13")' % sid)
         # Lesson neuro-2026-12-06f (rules R-connect, R-payoff-first; tells_lint O83): a card that asks his help with my
         # text goes only once the text reads right for a reader. Joel, 2026-12-06 20:55 UTC, refusing card W-P73, whose
         # evidence paragraph opened its second sentence "In a review of 16 children with leukemia whose ...": "i'm not
