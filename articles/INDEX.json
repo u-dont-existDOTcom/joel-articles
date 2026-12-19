@@ -202495,7 +202495,7 @@
         },
         {
           "path": "articles/hearthwork/checks/LEDGER.jsonl",
-          "sha256": "46210b06a1beaf00dd02ca06f3ba73d34d7755f90c71ec1ca97bb8a27290e02a",
+          "sha256": "a8a51de40b0ebe126e2fb09b601b4b339a8e44d2ae9057acbd78f29fb04f31a4",
           "role": "humanization_working_record"
         },
         {
@@ -215376,6 +215376,16 @@
         {
           "path": "articles/hearthwork/manuals/astra/Pairs-Claude-Carry1.md",
           "sha256": "0b2e435363a79858bd953c34614b9395465afbd5579b0b7023dfbfc950747ae2",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/pairs/RES-C1.json",
+          "sha256": "34be6ce9a2e6ad026c6ad995c93e8fd4209d0c53872bf0fe4b773d96231513d0",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/pairs-C1/RESULTS.json",
+          "sha256": "ead506b2ed1e98c407589dfda0d0edf50eb500ce4f21a02ec0819440eb5f0b0b",
           "role": "humanization_working_record"
         }
       ]
