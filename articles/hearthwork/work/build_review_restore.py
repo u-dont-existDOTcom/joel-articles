@@ -279,12 +279,12 @@ question("R8", "Intake form: ask about suicidal thoughts and means separately?",
          "thoughts without means, which a coordinator would want to know about.",
          "I'd ask them separately, so the coordinator knows when to have the optional call.",
          "it changes a screening question on your intake form")
-question("R9", "Captions and the rule against AI tools", "captions on video where needed",
+question("R9", "Captions and the rule against AI tools", "for captions on video wherever they’re needed",
          "Live captions on most video platforms are made by AI. How should a group with a deaf or hard-of-hearing member meet both the access rule and the rule that all AI tools are off?",
          "The remote-meeting rules ask coordinators to arrange captions where needed and also to have everyone turn all AI tools off.",
          "My suggestion: allow live captions for whoever needs them, with no transcript saved and everybody told before the session.",
          "the two rules contradict each other and only you can say which gives way")
-question("R10", "When the keeper tells someone a note was about them", "tells that person privately",
+question("R10", "When the keeper tells someone a note was about them", "the keeper tells that person privately that the note concerned them",
          "Should the keeper tell the person privately before the circle that a note concerns them, so they have time to decide whether to answer when it's read?",
          "Your M15 answer has the keeper read the note with names removed and then tell the person privately, so they "
          "can answer in that circle in their own words. Read at the start of a meeting, there may be no moment between "
