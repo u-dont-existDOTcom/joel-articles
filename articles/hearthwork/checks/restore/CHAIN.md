@@ -19,6 +19,8 @@
 | CANDIDATE-B9.md | forms round B9 (6313387d) | 1855378e |
 | CANDIDATE-B10b.md | G613c back to its B4 wording (B9's read AI alone) | f9d65e7a |
 | CANDIDATE-W5.md | whole-form round 5 (a31aba16) | 00dae60f |
-| CANDIDATE.md | G608f back to its round-3 wording (round 5's turned the end of the participant agreement AI as a whole) | 3b49557a |
+| CANDIDATE-FINAL1.md (= GROUPS-HUMANIZED.md until 2026-12-19 21:00) | G608f back to its round-3 wording (round 5's turned the end of the participant agreement AI as a whole) | 3b49557a |
+| CANDIDATE-A1.md | his answers of 2026-12-19 on page 7 (Hearthwork-Answers-1219.md, 07d78a95) | 3cca1e6c |
+| CANDIDATE.md | G618 back to its wording and G624's box opened just before the session (Hearthwork-Claude-1219.md, dc50fe47) | 2322a704 |
 
 Every round's checks and results are in `checks/LEDGER.jsonl` and `checks/restore/R-*.json` / `RES-*.json`; the reason for each round is its brief, `manuals/ASTRA-BRIEF-*.md`.
