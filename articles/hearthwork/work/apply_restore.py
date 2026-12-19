@@ -12,6 +12,7 @@ My further fixes go in FIXES as (block id, old, new) and must each match once in
   python3 articles/hearthwork/work/apply_restore.py RESTORE_SHA_PREFIX      writes GROUPS-HUMANIZED.md
   python3 articles/hearthwork/work/apply_restore.py RESTORE_SHA_PREFIX --dry  prints what would change
   ... --out PATH  writes the result to PATH instead
+  ... --base PATH --restore NAME  applies manuals/astra/NAME (a later fix round) to PATH
 """
 import hashlib, os, re, sys
 
@@ -43,11 +44,12 @@ def parse_restore(text):
 
 def main():
     sha_prefix, dry = sys.argv[1], "--dry" in sys.argv
-    base_path = os.path.join(D, "GROUPS-HUMANIZED.md")
+    base_path = sys.argv[sys.argv.index("--base") + 1] if "--base" in sys.argv else os.path.join(D, "GROUPS-HUMANIZED.md")
+    rname = sys.argv[sys.argv.index("--restore") + 1] if "--restore" in sys.argv else "Hearthwork-Restore.md"
     out_path = sys.argv[sys.argv.index("--out") + 1] if "--out" in sys.argv else base_path
     base = open(base_path, encoding="utf-8").read()
-    rest = open(os.path.join(D, "astra", "Hearthwork-Restore.md"), encoding="utf-8").read()
-    assert hashlib.sha256(rest.encode()).hexdigest().startswith(sha_prefix), "Hearthwork-Restore.md changed"
+    rest = open(os.path.join(D, "astra", rname), encoding="utf-8").read()
+    assert hashlib.sha256(rest.encode()).hexdigest().startswith(sha_prefix), rname + " changed"
     head, blocks = parse_blocks(base)
     ids = [b for b, _ in blocks]
     body = dict(blocks)
@@ -76,6 +78,8 @@ def main():
                 j += 1
             order.insert(j, nid)
     for bid, old, new in FIXES:
+        if old not in body[bid] and new in body[bid]:
+            continue  # already in the base (a later round applied to a candidate that has it)
         assert body[bid].count(old) == 1, (bid, old[:50])
         body[bid] = body[bid].replace(old, new)
     out = head + "\n".join("<!-- %s -->\n%s\n" % (b, body[b]) for b in order)

@@ -14,7 +14,10 @@ import apply_restore as a
 
 H = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 cand = open(os.path.join(H, "checks/restore/CANDIDATE.md"), encoding="utf-8").read()
-rest = open(os.path.join(H, "manuals/astra/Hearthwork-Restore.md"), encoding="utf-8").read()
+RNAME = sys.argv[sys.argv.index("--restore") + 1] if "--restore" in sys.argv else "Hearthwork-Restore.md"
+PFX = sys.argv[sys.argv.index("--prefix") + 1] if "--prefix" in sys.argv else "hwr"
+TAG = sys.argv[sys.argv.index("--tag") + 1] if "--tag" in sys.argv else ""
+rest = open(os.path.join(H, "manuals/astra", RNAME), encoding="utf-8").read()
 review = open(os.path.join(H, "manuals/astra/Hearthwork-Restore-Review.md"), encoding="utf-8").read()
 _, blocks = a.parse_blocks(cand)
 order = [b for b, _ in blocks]
@@ -46,7 +49,9 @@ for kind, bid, _ in a.parse_restore(rest):
     elif kind == "after":
         pass
 new_ids = [b for b in order if re.match(r"G\d{3}[a-z]$", b)]
-changed = [b for b in order if b in changed or b in new_ids]
+added = [bid for kind, bid, _ in a.parse_restore(rest) if kind == "after"]
+new_here = [b for b in new_ids if any(b.startswith(x) for x in added)]
+changed = [b for b in order if b in changed or b in new_here]
 
 singles = []
 for bid in changed:
@@ -54,7 +59,7 @@ for bid in changed:
     if is_heading(t):
         continue
     text = plain(t)
-    key = "hwr-%s" % bid
+    key = "%s-%s" % (PFX, bid)
     if len(text.split()) < 50:
         k = order.index(bid)
         nb = next((order[j] for j in range(k + 1, len(order)) if not is_heading(body[order[j]])), None)
@@ -68,7 +73,7 @@ for bid in changed:
                     "diag": "Astra's restoration of July's claims, not checked in Pangram by Astra (no credits)",
                     "fix": "if it reads below High: send it back to Astra with the window",
                     "reader": "restores the July claim in plain words; read against July and the article first",
-                    "humanized": "Astra restore b9253673"})
+                    "humanized": "Astra " + (TAG or "restore b9253673")})
 
 m = re.search(r"## Pangram check map(.*?)(?:\n## |\Z)", review, flags=re.S)
 context = []
@@ -92,7 +97,12 @@ for row in re.finditer(r"^\| (\d+) \| (.+?) \|$", m.group(1), flags=re.M):
                     "reader": "the restored blocks read in their stretch, as a reader meets them in the manual",
                     "humanized": "Astra restore b9253673"})
 
-for name, tries in (("R-singles.json", singles), ("R-context.json", context)):
+if PFX != "hwr":
+    context = []
+    for t_ in singles:
+        t_["diag"] = "Astra's fix round " + (TAG or "") + ", not checked in Pangram by Astra"
+names = (("R-singles.json", singles), ("R-context.json", context)) if PFX == "hwr" else (("R-singles-%s.json" % PFX, singles),)
+for name, tries in names:
     json.dump({"batch": "restore", "tries": tries}, open(os.path.join(H, "checks/restore", name), "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)
 print(len(singles), "singles,", sum(len(t["text"].split()) for t in singles), "words;", len(context), "stretches,",
