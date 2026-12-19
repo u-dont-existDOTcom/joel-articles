@@ -46,29 +46,29 @@
    "part": "P1",
    "title": "Hearthwork pairs manual, part 1 (temp, delete after)",
    "source": "articles/hearthwork/checks/pairs/CANDIDATE.md",
-   "source_sha256": "889e48cf2bf6eb0d7bf04e27113a53a39130905c94f0a26e3db3a572bcfccbfa",
-   "chars": 93904,
-   "words": 17259,
+   "source_sha256": "f2798e7b05db146dbed6caee37a14542fd5c218c905ed19c4de4bd1d7c12f720",
+   "chars": 94580,
+   "words": 17398,
    "first": "Hearthwork for Pairs",
-   "last": "Who’ll see to the anonymous messages? Everybody in the group",
-   "payload_sha256": "c1d5b1b03437fe700e6177e9e34072b98d7f919270d031e55e3fbccaf1eb7018",
-   "words_sha256": "d04ded2fe46f3ab41f6869bc76fc49060382e4f66c3c5382084ad47bcd6ce6ab",
-   "draft_text_sha256": "165c25c84a7129a3ad0d76b41b17ab4f9704fed6f1d5ed330cab24cafc415655",
-   "lines": 412
+   "last": "You can leave the group any time. Whether you go on counseli",
+   "payload_sha256": "df6263d6795ff13eaf27ea1467394bdd34dff984d4b2403d75769de342dfc281",
+   "words_sha256": "480802a70a0d208f1ca054d8d5ab1cfe382aae04e184ffe1a2806c34c4057d32",
+   "draft_text_sha256": "68fd031f8e61abc381f40a1362307598b9f7e9904ec8acfff5080687405a7079",
+   "lines": 405
   },
   {
    "part": "P2",
    "title": "Hearthwork pairs manual, part 2 (temp, delete after)",
    "source": "articles/hearthwork/checks/pairs/CANDIDATE.md",
-   "source_sha256": "889e48cf2bf6eb0d7bf04e27113a53a39130905c94f0a26e3db3a572bcfccbfa",
-   "chars": 34851,
-   "words": 6385,
-   "first": "Anonymous feedback specifically",
+   "source_sha256": "f2798e7b05db146dbed6caee37a14542fd5c218c905ed19c4de4bd1d7c12f720",
+   "chars": 36289,
+   "words": 6653,
+   "first": "Roles that help",
    "last": "Make sure you each get as good a turn as you give.",
-   "payload_sha256": "0198f6bb8b09ff9e7bb3e4abb6119248f9ed504910a3e784a7a0fda37df08845",
-   "words_sha256": "d2409ad2139e36d7e5f84c3035853d8eadbf5a78727578161449c461fe415592",
-   "draft_text_sha256": "272d5250f76a1ff2b92fd1646cb4dabdaa501a818403edbb0d2cbba7db208509",
-   "lines": 182
+   "payload_sha256": "434641a310749e84faddf33b3bfcf28abb7a1559c147013200227f79e4f9e7c8",
+   "words_sha256": "85490a3d62409d7b67a980bcf7a3ffe5e26a7ffacaf76db588053018ea170d0e",
+   "draft_text_sha256": "ded950d05eac70c55dec9e4644373eb26832887d2df0400bfed58e66488a22ff",
+   "lines": 185
   }
  ]
 }

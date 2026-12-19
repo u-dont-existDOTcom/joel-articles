@@ -887,11 +887,8 @@ You can grow up never knowing what it’s like to be able to count on somebody a
 <!-- P295 | G262 -->
 ### Let the Child Be Bad at Things[§](#let-the-child-be-bad-at-things)
 
-<!-- P296 | G247 -->
-Thinking back over your childhood, you can find out what got buried and still have some growing up to do. Some of the *pl/ork* now is making it safe enough to be curious and try things.
-
-<!-- P296a | G263 -->
-Say your little one would like to dance and the first time you try it the parent you inherited decides you’re too clumsy or stupid or you’re just not the type. Here’s where your inner adult gets to say, “You are allowed to be bad at this. We are finding out whether we enjoy it, not proving our worth.”
+<!-- P296 | G247 G263 -->
+Thinking back can show you what got buried, but you still need to try things to find out who you are. Say your little one would like to dance and the first time you try it the parent you inherited decides you’re too clumsy or stupid or you’re just not the type. Here’s where your inner adult gets to say, “It’s OK if we’re bad at this. We’re just finding out if we like it and we don’t have to prove anything.”
 
 <!-- P297 | G264 -->
 Try painting, gardening, learning a language, playing a sport or a musical instrument or volunteering someplace. What interests you that won’t do a damn thing for your résumé or your social position? Give yourself enough tries to get past the embarrassment of being a beginner and see if you’re still interested when nobody’s impressed.
