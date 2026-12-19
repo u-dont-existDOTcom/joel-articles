@@ -2294,11 +2294,9 @@ Adapt these forms to the people in your class and what’s required where you li
 >
 > I want to recognize my own words when I hear the keeper read my note in circle. I don’t particularly want the rest of the circle to recognize it as mine.
 >
-> I can use [channel] to give feedback anonymously whenever I like. Even with my name left off the note it might be perfectly obvious who wrote it. So the keeper takes out all the names and anything else that would identify me or anybody I’ve written about.
+> I can use [channel] to give feedback anonymously whenever I like. The keeper leaves out all the names and anything else that would give me away. Anybody I’ve written about gets the same protection.
 >
-> I might be ready to write down what I think of the way the coordinator’s running the class long before I’m ready to say it in front of everybody. But suppose the keeper puts it a little more nicely than I did. The minute I say “That’s not what I wrote” I’ve told the whole circle whose note it is.
->
-> Neither the coordinator nor anybody else gets to pick which notes the circle hears. The keeper reads every note of feedback aloud in circle, word for word or as near as possible.
+> I might be ready to write down what I think of the way the coordinator’s running the class long before I’m ready to say it in front of everybody. If the coordinator had a say in which notes got read, how could I count on mine ever being read? Nobody gets to pick and choose. The keeper reads every note of feedback aloud in circle, word for word or as near as possible.
 >
 > A coordinator who retaliates against anybody for giving feedback is disqualified.
 >

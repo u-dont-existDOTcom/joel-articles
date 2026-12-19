@@ -1,0 +1,24 @@
+# How the humanized group manual was built after the restoration (2026-12-18 to 2026-12-19)
+
+`manuals/GROUPS-HUMANIZED.md` is `checks/restore/CANDIDATE.md` as of 2026-12-19 09:35 UTC (sha256 3b49557a…). It was built from `manuals/GROUPS-BEFORE-RESTORE.md` (sha256 00ae593c…, what `work/integrate_groups.py` builds: July with GPT 6.3 Astra's G1–G6 and my reader fixes) by applying Astra's files in `manuals/astra/` with `work/apply_restore.py SHA_PREFIX --base IN --restore FILE --out OUT`, and putting units back with `work/revert_units.py` where a round made a whole read worse. Each state was saved before the next step; each file below is the state at that point.
+
+| State saved | What came before it | sha256 |
+|---|---|---|
+| CANDIDATE-R1.md | Hearthwork-Restore.md (2fcd66ac): July's claims put back after his answers of 2026-12-18 | a62df213 |
+| CANDIDATE-F1.md … F6.md | fix rounds 1–6 (Hearthwork-Restore-Fix1 … Fix6) | 28b491b3 … 35c0e463 |
+| CANDIDATE-FB.md, F7.md, FB2.md | forms idea B; fix round 7 | 0704ab01, 5676e991, 81bfcad9 |
+| CANDIDATE-B2.md, B3.md, B3R8.md | forms rounds B2, B3; fix round 8 | d78c5cb7, 55846717, 60c73538 |
+| CANDIDATE-B4.md | forms round B4 | fdb0fda3 |
+| CANDIDATE-B5.md | forms round B5 (9035e154) | 17a4fcc1 |
+| CANDIDATE-FW.md | whole-form round 1 (47d6e2ab) | 77aa8537 |
+| CANDIDATE-FW-B6.md | forms round B6 (a5d0ded9) | 10217986 |
+| CANDIDATE-R6.md | eleven units back to B5 (whole round 1 made the participant and informal agreements read AI as wholes; G624b kept) and G613 back to B5 (B6 brought in a detail from nowhere) | 25da1a2e |
+| CANDIDATE-W2B7.md | forms round B7 (d76e7bcf) and whole-form round 2 (e691e805) | 2629d3a2 |
+| CANDIDATE-W3B8.md (= B8C.md) | whole-form round 3 (4e214781) and version C of round B8 (33a1b49f); version B (c2902340, CANDIDATE-B8B.md) read AI | a32ae96e |
+| CANDIDATE-W4.md | whole-form round 4 (ef7a7947) | d3904a88 |
+| CANDIDATE-B9.md | forms round B9 (6313387d) | 1855378e |
+| CANDIDATE-B10b.md | G613c back to its B4 wording (B9's read AI alone) | f9d65e7a |
+| CANDIDATE-W5.md | whole-form round 5 (a31aba16) | 00dae60f |
+| CANDIDATE.md | G608f back to its round-3 wording (round 5's turned the end of the participant agreement AI as a whole) | 3b49557a |
+
+Every round's checks and results are in `checks/LEDGER.jsonl` and `checks/restore/R-*.json` / `RES-*.json`; the reason for each round is its brief, `manuals/ASTRA-BRIEF-*.md`.

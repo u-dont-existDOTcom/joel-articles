@@ -1121,15 +1121,15 @@ Say the writer’s criticizing the coordinator and in the course of it telling y
 
 But what about the criticism of the coordinator? However uncomfortable it is to read aloud in circle, read it word for word or as near as you can get to it.
 
-That can be just as hard with an observation about how people in the group get along. The part you’d just as soon skip over may be the whole reason somebody wrote the note.
+You may think of a much nicer way of putting what somebody’s written about how people in the group get along. In the process you may leave out the very thing they wanted the circle to hear. And how are they going to say “That’s not what I wrote” in front of everybody without giving themselves away?
 
-Whether it’s a suggestion, a concern about the container or any other general feedback, keep as close to the writer’s words as you can. Once you’ve left out what would give people away, make sure the circle still hears the whole point of the note.
+If you skip a whole sentence to leave somebody’s name out, you may have skipped the writer’s reason for making a suggestion along with it. Read all the general feedback, including concerns about the container, as nearly word for word as you can and make sure the whole point of each note comes through.
 
 **A Word in Private**
 
 If you turn to somebody in front of the whole circle and ask them whether they want to answer the note, you might as well have left their name in. And if you say nothing to them they may never realize it was about them.
 
-So once you’ve read the note, go to each person it was about, the coordinator included, and tell them privately that the note concerned them. They can answer in their own words while you’re all still there in that same circle. They’re just as free to say nothing.
+So once you’ve read the note, go to each person it was about, the coordinator included, and tell them privately that the note concerned them. They can answer in their own words while you’re all still there in that same circle. Leave it up to them whether they say anything at all.
 
 #### Direct speech and protection from retaliation[§](#direct-speech-and-protection-from-retaliation)
 
@@ -1598,7 +1598,7 @@ If there are just a few of you meeting in somebody’s living room and the first
 >
 > [We won’t be touching each other in the introductory sessions](#touch-sex-and-romance-boundaries), even to comfort each other. Later, in the few exercises that expressly allow it, we’ll have to agree on it ahead of time. How do we know if a hand on the shoulder still feels like such a good idea when one of us is crying? Whoever wants to offer it asks again just before touching, “Would a hand on your shoulder help, or no?”
 >
-> We both have to be sober and the yes has to come freely from each of us. If one of us doesn’t answer or either of us has the least doubt about it, that’s a no. And even when we do touch it’s only lightly and for a moment, with either of us free to change our mind at any time.
+> We both have to be sober and the yes has to come freely from each of us. The one who’s crying shouldn’t have to stop crying to say no. So if one of us doesn’t answer, we take that as a no, and the same goes for the least doubt on either side. Any touch we do agree to is light and lasts just a moment, and either of us can change our mind at any time.
 
 > **Attraction Between Partners**
 >
@@ -1608,7 +1608,9 @@ If there are just a few of you meeting in somebody’s living room and the first
 
 > **When We Fall Out**
 >
-> We’ll say what happened, each own our part in it and hear each other out. Then we’ll see whether we want to reconnect. For trouble with the coordinator that doesn’t feel safe to take up with them directly, we can go to [outside peer, committee or channel and how to reach them].
+> We’ll say what happened, each own our part in it and hear each other out. Then we’ll see whether we want to reconnect.
+>
+> Here’s something we’d rather settle now than in the middle of a falling out with the coordinator. If we don’t feel safe taking a problem up with them directly, we can go to [outside peer, committee or channel and how to reach them].
 >
 > Agreed by [signature] on [date].
 
@@ -1677,9 +1679,13 @@ If there are just a few of you meeting in somebody’s living room and the first
 >
 > **(8)** Is there anything else you’d like the coordinator to know before the two of you talk or before you make up your mind about joining?
 
-> **Your Turn to Ask**
+> **What Would You Like to Ask About the Class?**
 >
-> By now the coordinator knows quite a bit about you. What would you like to find out about the class? If you’d like to talk it over or the coordinator has questions about your answers they’ll offer you a call of 15 to 30 minutes. You might both think it’s just the class for you and still decide you’d be better off waiting for a later one. You can also decide together to go ahead now or to look around for a different kind of help.
+> If you’d like to talk it over before you decide, you can say so here and the coordinator will offer you 15 to 30 minutes on the phone. They’ll make you the same offer if one of your answers leaves them with a question.
+>
+> You and the coordinator may decide you’ll join right away. But what if you need somebody to turn to between meetings? The two of you can work out a plan for that help, say from a therapist or somebody else you trust, and agree you’ll join once it’s in place.
+>
+> With what’s going on in your life right now, you may decide you’d rather wait for a later class. And if it’s another kind of help you need, you and the coordinator can look for it together.
 
 #### Operational Specifications (Suggested Defaults)[§](#operational-specifications-suggested-defaults)
 

@@ -1,4 +1,5 @@
-"""Build manuals/GROUPS-HUMANIZED.md: the July group manual with each finished batch in place of its lines, as GPT 6.3
+"""Build manuals/GROUPS-BEFORE-RESTORE.md (until 2026-12-19 this wrote GROUPS-HUMANIZED.md; that file is now the
+finished candidate, see checks/restore/CHAIN.md): the July group manual with each finished batch in place of its lines, as GPT 6.3
 Astra humanized it, plus my reader fixes, each checked alone and in its section in Pangram.
   G1 (lines 117-356): astra/Hearthwork-G1.md, sha 30151ce4...; fixes checked in checks/m1 (G056, G097) and checks/m2 (G045)
   G2 (lines 358-660): astra/Hearthwork-G2.md, sha 416cb3ee...; fix checked in checks/m2 (G130)
@@ -51,5 +52,5 @@ assert orig[116] == "# Hearthwork for Groups and Communities" and orig[355] == "
 assert orig[357].startswith("## Part 1") and orig[660].startswith("### Session 6") and orig[940].startswith("### Session 9")
 assert orig[1202].startswith("### Working with Difficult Patterns") and orig[1540].startswith("## Part 5")
 out = "\n".join(orig[:116]) + "\n" + g1 + "\n\n" + g2 + "\n\n" + g3 + "\n\n" + g4 + "\n\n" + g5 + "\n\n" + g6 + "\n"
-open(os.path.join(D, "GROUPS-HUMANIZED.md"), "w", encoding="utf-8").write(out)
+open(os.path.join(D, "GROUPS-BEFORE-RESTORE.md"), "w", encoding="utf-8").write(out)
 print(hashlib.sha256(out.encode()).hexdigest(), len(out.split()))
