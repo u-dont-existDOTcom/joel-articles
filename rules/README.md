@@ -2,7 +2,7 @@
 
 Every rule the editor follows on Joel's articles, once, in a branch named for what it protects: the reader first, his words next, passing Pangram after those (hacks last), then working with Joel and how the lanes work. Where an older file says otherwise, this tree wins (AGENTS.md). Why this shape: [BRAINSTORM.md](BRAINSTORM.md).
 
-The source is [TREE.md](TREE.md); `python3 rules/build_tree.py` checks it and writes this page, [tree.json](tree.json) and the view. Built 2026-12-18 00:26 UTC; checks: [CHECKS.md](CHECKS.md).
+The source is [TREE.md](TREE.md); `python3 rules/build_tree.py` checks it and writes this page, [tree.json](tree.json) and the view. Built 2026-12-19 01:26 UTC; checks: [CHECKS.md](CHECKS.md).
 
 ```mermaid
 flowchart LR
@@ -16,9 +16,9 @@ flowchart LR
   B1 --> G1_6["1.6 Voice (6)"]
   B1 --> G1_7["1.7 Headings and contents (7)"]
   B1 --> G1_8["1.8 How his fixes differ from my drafts (84)"]
-  T --> B2["2 His words and meaning (13)"]
+  T --> B2["2 His words and meaning (16)"]
   B2 --> G2_1["2.1 Whose words (3)"]
-  B2 --> G2_2["2.2 Keep the meaning (6)"]
+  B2 --> G2_2["2.2 Keep the meaning (9)"]
   B2 --> G2_3["2.3 His changes and corrections (4)"]
   T --> B3["3 Passing Pangram (28)"]
   B3 --> G3_1["3.1 Order of work (2)"]
@@ -27,9 +27,9 @@ flowchart LR
   B3 --> G3_4["3.4 AI tells (9)"]
   B3 --> G3_5["3.5 Budget and routes (4)"]
   B3 --> G3_6["3.6 Hacks, last (1)"]
-  T --> B4["4 Working with Joel (15)"]
+  T --> B4["4 Working with Joel (16)"]
   B4 --> G4_1["4.1 When to ask (5)"]
-  B4 --> G4_2["4.2 Cards and pages (5)"]
+  B4 --> G4_2["4.2 Cards and pages (6)"]
   B4 --> G4_3["4.3 Links and reports (5)"]
   T --> B5["5 How the lanes work (18)"]
   B5 --> G5_1["5.1 Lanes and the repository (7)"]
@@ -212,6 +212,9 @@ Rules that keep what Joel wrote, decided and meant.
 
 - [Never cut something important, or keep something unclear, to pass Pangram](TREE.md#r-never-cut-important--never-cut-something-important-or-keep-something-unclear-to-pass-pangram)
 - [Keep the meaning, scope and condition he gave, not every word](TREE.md#r-keep-what-he-meant--keep-the-meaning-scope-and-condition-he-gave-not-every-word)
+- [Humanizing keeps every claim at his strength; a claim in doubt goes on a card, never into vaguer words](TREE.md#r-claims-stay--humanizing-keeps-every-claim-at-his-strength-a-claim-in-doubt-goes-on-a-card-never-into-vaguer-words)
+- [No added hedge or rebuttal that undercuts his point](TREE.md#r-no-added-rebuttal--no-added-hedge-or-rebuttal-that-undercuts-his-point)
+- [A sentence with no lead-in and no source in his text is cut or shown to him](TREE.md#r-nothing-from-nowhere--a-sentence-with-no-lead-in-and-no-source-in-his-text-is-cut-or-shown-to-him)
 - [A word that names a concept isn't swapped for a different concept](TREE.md#r-concept-word-stays--a-word-that-names-a-concept-isnt-swapped-for-a-different-concept)
 - [A content answer changes what he named](TREE.md#r-change-what-he-named--a-content-answer-changes-what-he-named)
 - [A smaller point may change if that helps the reader; the larger argument is his](TREE.md#r-smaller-points-may-change--a-smaller-point-may-change-if-that-helps-the-reader-the-larger-argument-is-his)
@@ -288,6 +291,7 @@ Rules for what goes to Joel, how, and when.
 
 ### 4.2 Cards and pages
 
+- [Every card shows the exact previous wording in full](TREE.md#r-card-shows-before--every-card-shows-the-exact-previous-wording-in-full)
 - [Suggestions go to him on a marking page](TREE.md#r-marking-page--suggestions-go-to-him-on-a-marking-page)
 - [The "after" shows the result, with follow-on fixes already made](TREE.md#r-after-shows-result--the-after-shows-the-result-with-follow-on-fixes-already-made)
 - [Read every paragraph and card before a page goes](TREE.md#r-read-page-before-sending--read-every-paragraph-and-card-before-a-page-goes)

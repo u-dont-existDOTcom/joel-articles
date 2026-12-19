@@ -109,7 +109,7 @@ The reader always knows what is being said, why they are reading it, and how it 
 #### R-one-person | One person per passage: no switching between I and you
 - **Rule:** A passage stays in one person. Advice written to the reader as "you" does not also carry an "I" in the same sentence or entry, and a passage in his own voice stays in it. Where both are wanted, they go in separate sentences with the change visible.
 - **Why:** Joel, 2026-12-02, cutting the first person from a resource entry: "i removed first person since it's siwtchin from 1st to 2nd which does read a bit awkward, that brought human part high conf" (the Fireside entry had carried an I in a sentence addressed to you; dropping it left the entry entirely in the second person; 611e7b9a, and every wording step by step in articles/bad-trips/humanize/h91-20261201/HIS-MESSAGE-20261202-2007.md). I had put the I there on purpose, as a human tell, and it was the thing holding the reading down.
-- **Checked by:** judgment; reading the passage for who is speaking and who is addressed.
+- **Checked by:** judgment; reading the passage for who is speaking and who is addressed; every brief to another writer quotes this rule (Joel, 2026-12-18, on a humanized Hearthwork paragraph that went from "Here's how you'd work with that possibility" to "First I've got to be in touch": "make sure we are not switching the subject pronouns like in p21 "you'd work" "i've got to.."" that gets confusing i thought that was already a rule?").
 - **Stages:** sense, humanize
 - **Links:** goes with R-payoff-first; narrows the use of a first-person aside as a human tell (tools/humanization/human_tells.md)
 - **Replaces:** nothing
@@ -641,6 +641,39 @@ The editor may change words; it may not change what he means.
 - **Status:** active
 - **Record:** 2026-11-28, audit cards S2 and C10, approved.
 
+#### R-claims-stay | Humanizing keeps every claim at his strength; a claim in doubt goes on a card, never into vaguer words
+- **Rule:** A humanizing or editing pass keeps each of his claims at the strength and scope he wrote it. It doesn't turn a claim into a possibility ("under some circumstances", "might", "I imagine"), drop it, or swap it for a sentence that says less. Where a claim may not hold up, the text keeps it and a card asks him, quoting his exact wording, with the question and a recommendation (a correction with its source, a cut, or keeping it). A figure, name or date a source shows is wrong may be corrected exactly, with the source, and the correction goes on a card. A claim he makes as his teaching or about the practices in his own text (that several practices in the manual use memory reconsolidation) isn't treated as a research finding that has to be proved.
+- **Why:** Joel, 2026-12-18 22:35 UTC, on card M5: "p22 right now feels like it's basically saying nothing. we should have a rule to make sure that doesn't happen again, it's the exact conversion of real meaning into "ai slop" that i'm trying to prevent. if the claims don't hold up, don't just replace claims with slop, mark it for review with questions and or recommendations about how to fix it or cut it if need be." and "we didn't make any claims that needed to be researched at all. didn't say that we have proof that reconsolidation can be measured while it's happening. so just humanize without changing claims." On card M9: "we can't remove the basic claims here, no that'sridiculous, why would the rules allow that? that's how ai slop is generated."
+- **Example:** Hearthwork group manual, Session 4. July: "Several practices in this manual use this mechanism whether or not they name it." The humanized version made reconsolidation something that happens "under some circumstances", left that sentence out, and ended on a question nobody had asked: "How would you know just from seeing somebody shake whether any of that was going on?"
+- **Checked by:** the once-per-pass compare with his text (R-check-rewrite-once), which now reads each claim for its strength as well as its presence; every brief to another writer quotes this rule.
+- **Stages:** sense, humanize, show
+- **Links:** narrows R-smaller-points-may-change; goes with R-keep-what-he-meant; goes with R-never-cut-important; goes with R-claims-match-sources; goes with R-card-shows-before
+- **Replaces:** nothing
+- **Status:** active
+- **Record:** 2026-12-18, his answers to the group manual pages G1–G6 (articles/hearthwork/manuals/review/ANSWERS-20261218-2235.md), lesson hearthwork-2026-12-18b.
+
+#### R-no-added-rebuttal | No added hedge or rebuttal that undercuts his point
+- **Rule:** A rewrite doesn't add a sentence or clause that argues against his point or implies nothing can be known ("Those figures alone won't tell you ...", "How would you know ...?"). The reader can tell a reported figure from a claim beyond it. A limit he wrote himself stays; a limit a reviewer thinks is missing goes on a card.
+- **Why:** Joel, 2026-12-18 22:35 UTC, on card M8: "i don't like how AI keeps rebutting my points as if nothing can be known at all, this needs a rule to block it." and "the reader can already understand we are not claiming anything aside from the facts that are known."
+- **Example:** Hearthwork group manual, Session 9: "In 2009 when the schools adopted Restorative Circles there was one such arrest, a drop the report puts at 98%. Those figures alone won't tell you how much of that change was due to the circles or what you can expect in your group." He cut everything after "one such arrest".
+- **Checked by:** judgment; the once-per-pass compare with his text, reading for sentences his text doesn't have that weaken a point; every brief to another writer quotes this rule.
+- **Stages:** sense, humanize
+- **Links:** goes with R-claims-stay; goes with R-nothing-from-nowhere
+- **Replaces:** nothing
+- **Status:** active
+- **Record:** 2026-12-18, his answer on card M8, lesson hearthwork-2026-12-18b.
+
+#### R-nothing-from-nowhere | A sentence with no lead-in and no source in his text is cut or shown to him
+- **Rule:** Read every passage of a rewrite for sentences that come out of nowhere: a point nothing leads into and his text doesn't make. Trace each to his source. If it isn't there, cut it; if it might carry something he'd want, show it to him with his original beside it.
+- **Why:** Joel, 2026-12-18 22:35 UTC, on card M9: "i don't understand where this came from " There's quite a difference between your deciding you don't want to tell me and my deciding I don't want to hear it." is that in the original guide? it sounds like some tangent ai slop again." and "make sure we read everything to check for when stuff just seems to come out of nowhere that's a sure ai slop sign."
+- **Example:** that sentence, in the Hearthwork group manual's Session 9, isn't in the July manual; neither is the paragraph after it, which asked who keeps the peace in your circle.
+- **Checked by:** judgment; the once-per-pass compare with his text; every brief to another writer quotes this rule.
+- **Stages:** sense, humanize, check
+- **Links:** goes with R-no-added-rebuttal; goes with R-check-rewrite-once
+- **Replaces:** nothing
+- **Status:** active
+- **Record:** 2026-12-18, his answer on card M9, lesson hearthwork-2026-12-18b.
+
 #### R-concept-word-stays | A word that names a concept isn't swapped for a different concept
 - **Rule:** A concept word stays where another word would name a different concept. In his inner child writing, "protector" and "guard" are different terms. When he says to "smell" a remedy he means smell it, and the text must not let a reader think of snorting.
 - **Why:** Joel, 2026-10-12: "we can't replace "dyads" with "romance" that's not the same concept" Joel, saved preference: "make sure we are not using "protector" to mean "guard"" and "NOT SNORTING IT, ppl keep thinking i mean snorting when i say smell"
@@ -667,7 +700,8 @@ The editor may change words; it may not change what he means.
 - **Why:** Joel, 2026-11-04: "you are always totally free to change up what is being said if you can make it more helpful and clear ... obviously you wouldn't want to change the larger argument without asking, and if you do change the smaller points you'd explain to the author why"
 - **Checked by:** judgment.
 - **Stages:** sense, show
-- **Links:** goes with R-claims-match-sources; goes with R-ask-when-needed
+- **Also:** a point that doesn't hold up is changed only by an exact correction with its source, or it goes on a card; it is never made vaguer or hedged (R-claims-stay, 2026-12-18).
+- **Links:** goes with R-claims-match-sources; goes with R-ask-when-needed; narrowed by R-claims-stay
 - **Replaces:** gates E344, E348; AGENTS.md "A supporting point that doesn't hold up"
 - **Status:** active
 - **Record:** unchanged.
@@ -1114,6 +1148,16 @@ Which things need Joel and which the editor settles itself.
 ### 4.2 Cards and pages
 
 How suggestions are put in front of Joel.
+
+#### R-card-shows-before | Every card shows the exact previous wording in full
+- **Rule:** A card about a change to his text shows the exact previous wording in full (his original paragraph, or the current text it would replace) beside the wording it proposes or keeps, never only a paraphrase of it or fragments in quotes. Where a model rewrote his original before the card, the card shows all three: his original, the current text and the proposal.
+- **Why:** Joel, 2026-12-18 22:35 UTC, on card M5: "as for p22, make sure you always give me the exact previous wording to compare with." On M6: "i need to see the original text of the manual, not even sure where to find it now." On M9: "i'd liek to see what it was originally saying in july".
+- **Checked by:** judgment when writing the card; the page builder puts the original in each card.
+- **Stages:** show
+- **Links:** goes with R-marking-page; goes with R-claims-stay
+- **Replaces:** nothing
+- **Status:** active
+- **Record:** 2026-12-18, his answers to the group manual pages, lesson hearthwork-2026-12-18b.
 
 #### R-marking-page | Suggestions go to him on a marking page
 - **Rule:** Editing suggestions go to Joel as the article itself, each suggestion highlighted where it applies and coloured by kind, with the suggestion, Approve, Reject and Revise, and a comment box. The page shows the whole article, not only the paragraphs asked about: a stretch is left out only when it would take a lot of space, never a single paragraph, and any cut is clearly marked. Lists of suggestions out of context are not the way, and he is never sent a data file to read. A question about the article's text is a suggestion too: it goes on the page as a card where its words are, the turn it is asked, never as a numbered item on the questions page alone. And every turn that changes the article or asks him about it gives him the page of the whole article as it stands, so he can read what he is deciding on. A card that rests on text somewhere else in the article shows that text on the card, in full, or shows the stretch as it would read; it never sends him to find it. Every card with a suggestion shows one version, my best try, and its "Pangram on the suggestion" line is that version's reading alone, said first in plain words ("Human High, one window"), with one reading for each part of a split; what else was tried is a sentence, never a list of every version.
