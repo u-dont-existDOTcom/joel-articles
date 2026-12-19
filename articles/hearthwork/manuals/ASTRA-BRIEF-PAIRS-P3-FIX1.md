@@ -1,0 +1,254 @@
+# Hearthwork pairs manual, fix round 1 for P3 (for GPT 6.3 Astra)
+
+I checked every block of P3 in Pangram, each alone (a block under 50 words with its neighbour) and each section in stretches of five or six paragraphs. **65 of 112 blocks read Human High alone and 11 of 30 stretches.** Results: `articles/hearthwork/checks/pairs/RES-P3.json`. Eight checks were lost and are being run again; P423, P509 and P538 are too short for Pangram alone and will be checked in their stretch.
+
+## What the failures have in common (the same as in P1 and P2, more of it)
+
+1. **Group wording that had passed, compressed or changed, reads AI.** P434 squeezes the safety protocol, which reads Human High as a whole in the group manual (G448, G448a, G448aa; https://www.pangram.com/history/eb12ba60-579c-4fac-9205-0b1fc8678f4e), into a numbered list, and reads AI. P560 changes G647aa (High 73 alone) and reads AI. P428, P448, P461, P465 and P477 each carry passing group blocks and read AI. Where a block carries group blocks, keep their wording and change only what a pair needs.
+2. **Lists of tips, resources and card lines read AI** (P428, P448, P465, P550, P571 and the practice cards and Quick Reference). Keep a list where the reader really goes item by item, as at a crisis or on a card, and keep every item; but give the items their reasons from inside the way the group manual's forms now do, vary how they open, and turn a list of advice into sentences where each item needs explaining (R-unpack-lists).
+3. **Sustaining the practice** (P484, P494 and the stretch around them) is pairs-only and reads AI as a run of instructions. Say why each habit matters to the two of you, from what July says.
+
+## Every check below High
+
+- **P428** (alone) · AI Detected · carries G129, G130, G131, G415, G439 · [Pangram](https://www.pangram.com/history/79a956b0-dbf5-4b73-854e-9391103481d7)
+  - Human Low (18): When you’ve become the subject of your partner’s turn, who’s going to do the listening?
+  - Human Medium (13): You can talk over a disagreement the way you learned in Part 10.
+  - Human Low (9): Bring in a third person or a wider circle.
+  - Human Medium (52): In an acute crisis your partner may be considering suicide and have the means, be in the middle of a psychosis or be in  ... lse, go straight to the crisis protocol.
+  - AI-Generated Medium (17): When it’s the same story every time and nothing changes, you need something besides another rehearsal.
+  - AI-Generated High (19): With severe dissociation, your partner may regularly get so far away that even grounding doesn’t bring them back.
+  - AI-Generated Medium (15): That takes specialized help. / With an active addiction, pair work goes well alongside recovery work.
+  - AI-Generated Low (11): Trying to do it in place of recovery doesn’t work.
+  - AI-Generated Medium (43): If somebody’s hurting your partner in another relationship and the harm is acute, you can listen but you can’t rescue th ... l advocate or help making a safety plan.
+- **P430** (alone) · AI Generated · carries G454, G140 · [Pangram](https://www.pangram.com/history/5e6e9942-5eef-4747-8d36-fc579b8de9fa)
+  - AI-Generated Medium (5): Say what you’re seeing.
+  - AI-Generated High (51): “I notice this pattern keeps coming up and I’m not sure pair work alone is enough for it. What do you think?” / Your worry ... at’s worrying you or deal with it alone.
+  - AI-Generated Low (46): Look into other help together. In Part 12 there’s a way of helping your partner decide what would suit them and leaving  ... ere and go right on counseling with you.
+  - AI-Generated Medium (17): “I think you might benefit from a therapist and I want to keep doing this with you.”
+- **P433 with P434** (alone) · AI Generated · carries G446 · [Pangram](https://www.pangram.com/history/5aa701bc-4185-47e4-ab47-841cc55b9a9a)
+  - AI-Generated High (164): If your partner’s in immediate danger of serious harm to themselves or anybody else, here’s what to do in order, during  ... y services. It’s rare to need that call.
+- **P434** (alone) · AI Generated · carries G448, G448a, G448aa, G450 · [Pangram](https://www.pangram.com/history/04cb4bb3-a927-4113-a9f0-1be185d5e6e7)
+  - AI-Generated High (136): Stay with your partner in the room or on the call. / Ask them straight out, in a calm voice, “Are you in immediate danger? ... y services. It’s rare to need that call.
+- **P435 with P434** (alone) · AI Generated · carries G450 · [Pangram](https://www.pangram.com/history/2fdc1f75-4c2d-4a13-8035-72c2a16dcb30)
+  - AI-Generated High (174): Stay with your partner in the room or on the call. / Ask them straight out, in a calm voice, “Are you in immediate danger? ... for the two of you to work out together.
+- **P447 with P448** (alone) · AI Generated · carries G558 · [Pangram](https://www.pangram.com/history/725ee1bc-c46b-4a88-91d0-d5d8c0416c3a)
+  - AI-Generated Low (29): Listing somebody here doesn’t mean they come recommended. Go through the same questions together and watch for the same signs of trouble with anybody you find this way.
+  - AI-Generated Medium (54): If money’s a problem, look for a sliding-scale directory like Open Path Collective or ask at a graduate program’s traini ... ) by yourself and for somatic exercises.
+  - AI-Generated Low (10): For trauma look into Somatic Experiencing, EMDR, IFS and Brainspotting.
+  - AI-Generated High (53): When you’ve been hurt in a relationship there’s IFS or a therapist who works with attachment. For couples there’s Emotio ... rouble meditating there’s Cheetah House.
+- **P448** (alone) · AI Generated · carries G560, G562, G567 · [Pangram](https://www.pangram.com/history/e0b3d709-c281-4f4d-abec-bc1363fee4c1)
+  - AI-Generated High (24): If money’s a problem, look for a sliding-scale directory like Open Path Collective or ask at a graduate program’s training clinic.
+  - AI-Generated Medium (5): Group therapy’s often cheaper.
+  - AI-Generated High (88): You can also try a peer warmline or look online for free material on doing Internal Family Systems (IFS) by yourself and ... rouble meditating there’s Cheetah House.
+- **P464 with P465** (alone) · AI Generated · carries G403 · [Pangram](https://www.pangram.com/history/52195320-11a8-46b6-bf9f-e747d4180c09)
+  - AI-Generated Medium (25): What you say in the group stays there. The same agreements about confidentiality apply as in your pair. Don’t take screenshots or forward messages.
+  - AI-Generated High (11): What you tell each other in a pair stays between you.
+  - AI-Generated Medium (21): Neither of you gets to bring it into the group chat. / Keep AI out of the chat and off the calls.
+  - AI-Generated High (84): Turn off Otter, Zoom’s AI summary and any other automatic notes or summaries before each call. Don’t give an AI anything ... bers’ permission to share it or do both.
+  - AI-Generated Medium (11): Consent to a recording doesn’t let an AI take notes.
+- **P465** (alone) · AI Generated · carries G402, G618c · [Pangram](https://www.pangram.com/history/7da0eb9d-76a9-4209-ba94-2e38b4cedf75)
+  - AI-Generated Low (10): Keep AI out of the chat and off the calls.
+  - AI-Generated Medium (44): Turn off Otter, Zoom’s AI summary and any other automatic notes or summaries before each call. Don’t give an AI anything ... ction on your own troubles is up to you.
+  - AI-Generated High (40): Before recording sound or video, even for your own use, get an explicit yes in writing from everybody on the call. Befor ... bers’ permission to share it or do both.
+  - AI-Generated Medium (11): Consent to a recording doesn’t let an AI take notes.
+- **P483 with P484** (alone) · AI Generated · [Pangram](https://www.pangram.com/history/2d070eab-9b70-43e1-85cc-a3da40f50142)
+  - AI-Generated High (95): Once a month give yourself a whole session on your own. You might sit, walk or write in a journal. What’s working for yo ... s drift apart if you leave it to chance.
+- **P501** (alone) · AI Generated · carries G101 · [Pangram](https://www.pangram.com/history/7371a586-3b61-4121-89a6-666bef61836c)
+  - AI-Generated Low (67): A handshake, a quick hug hello, a kiss on the cheek where that’s how you greet each other or a hand on the shoulder when ... feeding is a romantic or sexual craving.
+  - AI-Generated High (42): Be honest with yourself about which it is, since your body usually knows the difference. / If you’re getting the touch you ... ening and deal with it outside the pair.
+  - AI-Generated Medium (8): Don’t act on it with your peer.
+- **P530** (alone) · AI Generated · carries G062, G063 · [Pangram](https://www.pangram.com/history/232a1f9f-bd59-4022-a006-8d8f9686b0d8)
+  - AI-Generated High (69): The trouble with fighting back the way an exorcist would is that the very hostility that’s supposed to drive the entity  ... wever well you understand the technique.
+- **P555** (alone) · AI Generated · carries G346, G361 · [Pangram](https://www.pangram.com/history/9754c123-7657-4cd3-a8aa-be0dc0d4311c)
+  - AI-Generated High (99): Name what’s troubling you as soon as you notice it, before days go by. “Something didn’t sit right with me last session. ... ge in how you work together might do it.
+  - AI-Generated Medium (6): You can also end the pairing.
+- **P558** (alone) · AI Generated · carries G647 · [Pangram](https://www.pangram.com/history/50e1db78-d6d0-4316-b2c8-b6cee58240f2)
+  - AI-Generated High (61): Getting your bearings mid-session / Slow down and settle your own breathing first. Your steadiness matters most here. For  ... our feet? Look around the room with me.”
+- **P559 with P560** (alone) · AI Generated · carries G647a · [Pangram](https://www.pangram.com/history/96e9cbbe-bac1-44da-9575-4539d7d27521)
+  - AI-Generated Medium (4): Is anybody with them?
+  - AI-Generated High (90): Ask them straight out, in a calm voice, “Are you in immediate danger? Are you alone right now?” / What’s within reach? / Whe ...  go or somebody else is there with them.
+- **P560** (alone) · AI Generated · carries G647aa · [Pangram](https://www.pangram.com/history/f48597b2-1917-4ea5-9ca4-82db30a62b1c)
+  - AI-Generated Low (4): What’s within reach?
+  - AI-Generated High (33): Whether they’re alone or there’s somebody with them, go on to ask just as calmly, “Do you have anything with you that you could use to hurt yourself or somebody else?
+  - AI-Generated Medium (35): Can we move that away while we talk?” / Stay in the room or on the call till you’re sure they’re stable enough for you to go or somebody else is there with them.
+- **P562 with P561** (alone) · AI Generated · carries G647c, G648 · [Pangram](https://www.pangram.com/history/1c5b28be-f340-4899-b00c-8dd0d38dd55e)
+  - AI-Generated High (89): Making the call together / “Who would you like to call right now?” Work it out together and offer to make the call with th ... aftercare’s for everybody who was there.
+- **P570 with P571** (alone) · AI Generated · carries G580 · [Pangram](https://www.pangram.com/history/845b78c0-8ae1-425d-9d17-e9540048f665)
+  - AI-Generated High (52): Basic agreement / One talks, the other listens, then switch for equal time. / Practice Presence, Warmth, Discipline and Conf ... there’s good work to be done in silence.
+  - AI-Generated Medium (7): Offer a choice of where to start.
+  - AI-Generated High (50): “What’s happening in your body right now?” / Try the locator question. “Are you speaking as the child, as the adult or as  ... rop the story and follow the felt sense.
+- **P571** (alone) · AI Generated · carries G580, G582, G538, G540, G640 · [Pangram](https://www.pangram.com/history/6b98b32a-9622-484d-bb01-dd748b5f6d63)
+  - AI-Generated High (79): When your partner draws a blank or gets stuck / Give them time, since there’s good work to be done in silence. / Offer a cho ... rop the story and follow the felt sense.
+- **P573 with P574** (alone) · AI Generated · carries G181, G186, G542 · [Pangram](https://www.pangram.com/history/f9791cde-b969-462d-9cac-0f189e76a17c)
+  - AI-Generated Medium (33): When the feeling’s getting too strong for your partner / Slow down and bring them back to the present, their feet, the roo ...  worsening shame spiral or dissociation.
+  - AI-Generated High (30): Stop early if going on would do harm. / When something’s gone wrong between you / Name what happened, own your part, listen to each other and reconnect or part cleanly.
+- **P432** (stretch) · AI Generated · [Pangram](https://www.pangram.com/history/732235be-b04f-41d5-bab3-ff200f5dd3f4)
+  - AI-Generated High (261): Go over the limits of confidentiality the first time you talk about your agreements, before either of you shares anythin ... for the two of you to work out together.
+- **P447** (stretch) · AI Generated · [Pangram](https://www.pangram.com/history/0571d6da-bd60-470e-b646-79e1cdaf0062)
+  - AI-Generated Low (9): Listing somebody here doesn’t mean they come recommended.
+  - AI-Generated Medium (20): Go through the same questions together and watch for the same signs of trouble with anybody you find this way.
+  - AI-Generated High (24): If money’s a problem, look for a sliding-scale directory like Open Path Collective or ask at a graduate program’s training clinic.
+  - AI-Generated Medium (5): Group therapy’s often cheaper.
+  - AI-Generated High (25): You can also try a peer warmline or look online for free material on doing Internal Family Systems (IFS) by yourself and for somatic exercises.
+  - AI-Generated Medium (10): For trauma look into Somatic Experiencing, EMDR, IFS and Brainspotting.
+  - AI-Generated High (70): When you’ve been hurt in a relationship there’s IFS or a therapist who works with attachment. For couples there’s Emotio ... nymous (AA) or Narcotics Anonymous (NA).
+  - AI-Generated Medium (11): SMART Recovery’s secular approach draws on cognitive behavioral therapy (CBT).
+  - AI-Generated High (55): LifeRing is for people who want to abstain and would like a secular group run by their peers. / Recovery Dharma has peer m ... anagement and, for harm reduction, HAMS.
+- **P463** (stretch) · AI Generated · [Pangram](https://www.pangram.com/history/bb653615-8cd5-4e96-9420-9bd2d56da554)
+  - AI-Generated Medium (11): Agree on these things as soon as you start the group.
+  - AI-Generated High (22): You haven’t agreed to keep much of anything private if you’re free to tell the whole story on WhatsApp afterward.
+  - AI-Generated Medium (36): What you say in the group stays there. The same agreements about confidentiality apply as in your pair. Don’t take scree ...  each other in a pair stays between you.
+  - AI-Generated High (105): Neither of you gets to bring it into the group chat. / Keep AI out of the chat and off the calls. Turn off Otter, Zoom’s A ... bers’ permission to share it or do both.
+  - AI-Generated Medium (27): Consent to a recording doesn’t let an AI take notes. / Who’s missing from this conversation? A private chat about the others is a warning sign.
+  - AI-Generated High (21): If three of you are off discussing what’s happening between people in the group, take it back to the group.
+  - AI-Generated Medium (11): When things get tense in writing, switch to voice or video.
+  - AI-Generated Low (37): If it’s between two of you, schedule a call and leave off texting about it. / You can leave the group any time. Whether yo ... ling each other is up to the two of you.
+- **P497** (stretch) · AI Detected · [Pangram](https://www.pangram.com/history/f9c95b43-1114-4158-b5d0-61a5cf2d283a)
+  - Human Low (55): You could have the best peer counselor in the world, meet every week for years and still go home to an empty bed every n ... tart that pair counseling won’t meet it.
+  - Human Low (79): Going without affectionate touch has consistently been linked with anxiety, depression, higher cortisol and chronic stre ...  plain old affection from other men too.
+  - AI-Generated Medium (28): Both needs are serious, and all the friendly affection in the world won’t quite make up for missing the touch of somebody you’re in love with.
+  - AI-Generated Low (34): Imagine how funny a rule against ever touching your counseling partner would sound where everybody kisses everybody on t ... s it and what are you getting out of it?
+  - AI-Generated High (109): A handshake, a quick hug hello, a kiss on the cheek where that’s how you greet each other or a hand on the shoulder when ... ening and deal with it outside the pair.
+  - AI-Generated Low (8): Don’t act on it with your peer.
+  - Human Medium (18): You can’t have a romantic or sexual relationship with the person you’re doing pair work with.
+  - Human Medium (22): While you’re still that attached to each other from the counseling you can’t make a clear decision about getting involved.
+- **P555** (stretch) · AI Generated · [Pangram](https://www.pangram.com/history/4c208ec2-41e3-447b-979e-fce09369579f)
+  - AI-Generated High (99): Name what’s troubling you as soon as you notice it, before days go by. “Something didn’t sit right with me last session. ... ge in how you work together might do it.
+  - AI-Generated Medium (6): You can also end the pairing.
+  - AI-Generated High (41): Sometimes the way to make things right is to part cleanly. Being honest about what needs to change doesn’t oblige you to ... hrough, go back to Name and start again.
+- **P558** (stretch) · AI Generated · [Pangram](https://www.pangram.com/history/f2c649fa-ad15-49fc-8321-eb7312235574)
+  - AI-Generated High (244): Getting your bearings mid-session / Slow down and settle your own breathing first. Your steadiness matters most here. For  ... aftercare’s for everybody who was there.
+- **P565** (stretch) · AI Generated · [Pangram](https://www.pangram.com/history/0c2b864e-2eec-415d-96cc-dd1343cb42e8)
+  - AI-Generated Low (53): Two people won’t replace a village. You can start a habit the village needs, though. Show up when you said you would and ... ention without trying to fix each other.
+  - AI-Generated Medium (40): Say when something’s too much for you and make things right when you get it wrong. / Keep the pair that simple. Bring in a ... arget of what your partner’s working on.
+  - AI-Generated High (26): Stop pairing if either of you is being coerced, you’re romanticizing the relationship, it’s wearing you out week after week or it’s unsafe.
+  - AI-Generated Medium (41): You may be partners for years or just for a season. What have the two of you learned to do for yourselves and for each o ... iring was worth than how long it lasted.
+- **P570** (stretch) · AI Generated · [Pangram](https://www.pangram.com/history/71a98f69-4566-4c12-b987-b23bab83f073)
+  - AI-Generated High (308): Basic agreement / One talks, the other listens, then switch for equal time. / Practice Presence, Warmth, Discipline and Conf ... you each get as good a turn as you give.
+- **P461** (alone) · AI Generated · carries G403 · [Pangram](https://www.pangram.com/history/5cd1f04b-03ee-4f4b-abf8-f777a3af963e)
+  - AI-Generated Low (48): It’s easy to misread each other, get more upset with every message and go off into little private groups to talk about i ... r’s voices. Text usually makes it worse.
+  - AI-Generated Medium (22): Let your agreements slide and before long what you’ve got is gossip, people competing for attention and one drama after another.
+- **P463 with P464** (alone) · AI Detected · carries G401 · [Pangram](https://www.pangram.com/history/67347573-e1d0-46dc-a2da-b890a431d805)
+  - AI-Generated Low (11): Agree on these things as soon as you start the group.
+  - AI-Generated Low (30): You haven’t agreed to keep much of anything private if you’re free to tell the whole story on WhatsApp afterward. / What you say in the group stays there.
+  - AI-Generated Low (28): The same agreements about confidentiality apply as in your pair. Don’t take screenshots or forward messages. / What you tell each other in a pair stays between you.
+  - AI-Generated Medium (11): Neither of you gets to bring it into the group chat.
+- **P477** (alone) · AI Generated · carries G404 · [Pangram](https://www.pangram.com/history/4f6f5a2f-9bc7-4221-8469-36d681e7ea5c)
+  - AI-Generated Low (52): The pair work you do over video is real and so is the circle you get together on a call. For some things you really do n ... hat telling you about the help you need?
+  - AI-Generated Medium (23): Would you be better off doing that part in a class, on a retreat or with a therapist you can see in person?
+- **P484** (alone) · AI Generated · [Pangram](https://www.pangram.com/history/3d179b08-27ad-4928-93bb-c5a09d0026f6)
+  - AI-Generated Low (58): Every three months take part of a session together for the pairing itself. How well is it serving each of you? Is the ti ... s drift apart if you leave it to chance.
+- **P488** (alone) · AI Generated · carries G367, G346 · [Pangram](https://www.pangram.com/history/d1cb17f3-2ed2-454b-99b8-88a08e6f9283)
+  - AI-Generated Low (13): Between sessions, how much have you come to count on your partner for?
+  - AI-Generated Medium (13): Neither of you can go on being the other’s main emotional support.
+  - AI-Generated Low (68): Pair work’s one part of a healthy life. / If either of you starts feeling a romantic or sexual attraction to the other, st ... r week after week, the difference grows.
+  - AI-Generated Medium (24): Give each other equal time again and equal room to go deep, or end the pairing. / What aren’t you saying to each other?
+  - AI-Generated Low (22): That’s what Name, Own, Listen, Reconnect is for. Use it while you’ve still got a pair to come back to.
+- **P494** (alone) · AI Detected · [Pangram](https://www.pangram.com/history/7659bd20-e3c9-4d4b-b926-0cab94b837fd)
+  - Human Low (28): When you’re ready for another partner, tell people in your class or group what you’re looking for, or ask friends you trust who know the work.
+  - Human Low (19): You can also look online where people get together around peer support, Gendlin Focusing, IFS or a related practice.
+  - Human Low (8): Take your time getting to know each other.
+  - AI-Generated Low (25): Rush into a new pairing to fill the gap the last one left and you’re liable to do the same things all over again.
+- **P542 with P543** (alone) · AI Generated · carries G640 · [Pangram](https://www.pangram.com/history/e2f99d65-a233-49e9-9f30-6b0ce43e9d19)
+  - AI-Generated Low (59): Who’s speaking? / If your partner’s doing inner child work and it’s hard to tell where to go next, give them all three cho ... a part of you that’s noticing this one?”
+- **P550** (alone) · AI Generated · carries G181, G186 · [Pangram](https://www.pangram.com/history/ce1461b5-2764-4771-94ac-e038bc267fdc)
+  - AI-Generated Low (14): A way back into the window of tolerance / “Let’s pause for a moment.
+  - AI-Generated Low (10): Can you feel your feet?” / “Take a breath with me.
+  - AI-Generated Medium (38): What’s solid in the room?” / “Let’s slow this down a little. What’s in your hands right now?” / “Look around the room and na ... ee.” / “Can you feel the chair under you?”
+- **P511** (stretch) · AI Detected · [Pangram](https://www.pangram.com/history/db87474d-fed4-476a-9b47-147b0b9ccfdb)
+  - Human Medium (35): When you’re stopped from doing what comes naturally to your body, that’s how trauma gets stored there. Somatic Experienc ... ing Exercises (TRE) both work with this.
+  - AI-Generated Low (54): If telling your story feels risky, build your practice around what you can do without telling it. You can spend your who ... nd talk to your little one in your head.
+  - Human Low (35): Write back and forth with both hands if you like. Your partner doesn’t have to read a word of your journal or your Vow.  ... e better off doing without words anyway.
+- **P542** (stretch) · AI Detected · [Pangram](https://www.pangram.com/history/37df54ba-c809-4639-b803-c3962167c0c6)
+  - Human Medium (3): Who’s speaking?
+  - Human Medium (21): “Something in between” gives them time to recognize the guard who stepped in when it wasn’t safe to be little.
+  - Human Medium (5): What would help right now?
+  - Human Low (80): “What does your little one need from the adult in you right now?” / “Can that adult be here even for a moment?” / Borrowed a ... re the exact words you’d like to borrow?
+  - AI-Generated Medium (57): Or if it’s something you’d do, what exactly would it be?” / “What five percent of that could you do yourself after the ses ... hat to borrow from and choose the words.
+- **P549** (stretch) · AI Detected · [Pangram](https://www.pangram.com/history/a1d1acf6-8647-4056-8673-ab9bc88ded2f)
+  - Human Medium (7): Is your partner still here with you?
+  - Human Medium (21): When they’re shutting down they may go flat, their eyes glaze over or they get sleepy all of a sudden.
+  - Human Low (21): They may sound a long way off. / A way back into the window of tolerance / “Let’s pause for a moment.
+  - AI-Generated Low (10): Can you feel your feet?” / “Take a breath with me.
+  - AI-Generated Low (42): What’s solid in the room?” / “Let’s slow this down a little. What’s in your hands right now?” / “Look around the room and na ...  you?” / With discharge something changes.
+  - Human Low (8): In rehearsal your partner goes around and around.
+  - Human Low (41): If it’s the third time they’ve told the same story the same way, the window’s closed and it’s time to pendulate. Come ba ...  back to the feeling when they’re ready.
+- **P456 with P457** (alone) · Human Written · [Pangram](https://www.pangram.com/history/7a2e65c9-c3d2-400e-8578-a74bc5e65037)
+  - Human Medium (29): Set up a separate way for people to give feedback anonymously, outside the main chat. / Once a month you can get the whole group together for a video circle.
+  - Human Low (14): Start in silence and go around so everybody gets a turn to check in.
+  - Human Medium (4): Close the circle together.
+- **P485 with P484** (alone) · Human Written · [Pangram](https://www.pangram.com/history/46718103-8fa3-4866-b27f-f0369fda393b)
+  - Human Medium (33): Every three months take part of a session together for the pairing itself. How well is it serving each of you? Is the ti ... g out and what would you like to change?
+  - Human Low (14): Don’t skip this one. Pairs drift apart if you leave it to chance.
+  - Human Medium (12): A pair can be good for years or for just one season.
+- **P500 with P501** (alone) · Human Written · carries G100 · [Pangram](https://www.pangram.com/history/a505985d-499a-485a-8ad6-0158c60683bb)
+  - Human Medium (42): Be honest with yourself about which it is, since your body usually knows the difference. / If you’re getting the touch you ... ening and deal with it outside the pair.
+  - Human Low (8): Don’t act on it with your peer.
+- **P543 with P544** (alone) · Human Written · carries G641 · [Pangram](https://www.pangram.com/history/1a0fb4ea-da61-4a46-ac7a-ba92f9e520b6)
+  - Human Low (21): “Something in between” gives them time to recognize the guard who stepped in when it wasn’t safe to be little.
+  - Human Medium (35): That guard isn’t the Protector, even though they’re trying to keep your partner’s little one from getting hurt again. Be ... ne of the three jobs of the inner adult.
+- **P551 with P550** (alone) · Human Written · carries G184, G203, G181 · [Pangram](https://www.pangram.com/history/3bbf3eb8-6167-4d7f-bc7d-a4abd9805f4e)
+  - Human Low (37): A way back into the window of tolerance / “Let’s pause for a moment. Can you feel your feet?” / “Take a breath with me. What ... e room?” / “Let’s slow this down a little.
+  - Human Medium (29): What’s in your hands right now?” / “Look around the room and name three things you can see.” / “Can you feel the chair under you?” / With discharge something changes.
+  - Human Medium (16): Come back to the room together and go back to the feeling when they’re ready.
+- **P572** (alone) · Human Written · carries G586, G241, G243 · [Pangram](https://www.pangram.com/history/572ef9f3-0a90-4413-b473-35ff3ebaaa67)
+  - Human Medium (25): Start with the neutral witness. / Choose one thing to borrow from somebody safe, a value you live by or a plan you’ve written out.
+  - Human Low (10): What five percent could you do yourself after the session?
+  - Human Low (40): Meet the guard before asking for your little one. / Give your little one reason to trust the Nurturer and Protector by wha ... m yet to develop a sense of who you are?
+- **P472** (stretch) · Human Written · [Pangram](https://www.pangram.com/history/54b6b97c-dd1f-448a-9368-a243f52f02f5)
+  - Human Medium (50): Link a Google Form to the group chat where people can answer anonymously. The keeper reads the responses aloud on group  ...  with the form, try it yourselves first.
+  - Human Medium (40): Or take turns collecting unsigned messages however people want to get them to you. When it’s your turn you’re the keeper ... ing privately with the people concerned.
+  - Human Low (41): What the keeper reads aloud / Keep serious allegations of harm by a named person out of the anonymous notes. They need a d ... a third person’s trauma that names them.
+  - Human Medium (20): Take out names and anything else that would give people away, taking care to keep the substance of the note.
+- **P460 with P461** (alone) · Human Written · [Pangram](https://www.pangram.com/history/b9896320-8d97-4ff6-9e7d-fb3eef0d8bf5)
+  - Human Medium (5): Text usually makes it worse.
+- **P466** (alone) · Human Written · carries G403 · [Pangram](https://www.pangram.com/history/2cc8cc98-d785-432a-bcd2-28ff029db503)
+  - Human Medium (6): Who’s missing from this conversation?
+- **P473** (alone) · Human Written · carries G624a, G624b, G471 · [Pangram](https://www.pangram.com/history/b55bb3ac-ce75-4c98-9f89-8fe6d7918a48)
+  - Human Medium (8): As with the form, try it yourselves first.
+- **P474** (alone) · Human Written · carries G473, G473a, G626 · [Pangram](https://www.pangram.com/history/909bb227-5610-4f4c-b947-7e4776249831)
+  - Human Medium (22): They need a direct conversation, with witnesses if needed. / Leave out any account of a third person’s trauma that names them.
+- **P475** (alone) · Human Written · carries G473b, G626, G475 · [Pangram](https://www.pangram.com/history/603a022d-810d-460f-8620-b5cc996f0600)
+  - Human Medium (32): They can answer in their own words on that same call if they like. / Whether the writer signed their name or not, anybody  ... one for giving feedback is disqualified.
+- **P482 with P483** (alone) · Human Written · carries G553 · [Pangram](https://www.pangram.com/history/ae22eaf5-dd63-47f6-9d50-2c313e453286)
+  - Human Medium (8): Every week have your turn with your partner.
+- **P512 with P513** (alone) · Human Written · carries G048, G333 · [Pangram](https://www.pangram.com/history/76daea00-b354-46ad-b59f-376840e759fa)
+  - Human Medium (19): When you’re stopped from doing what comes naturally to your body, that’s how trauma gets stored there.
+- **P527** (alone) · Human Written · carries G058, G065, G059 · [Pangram](https://www.pangram.com/history/7866ec69-c69b-4e63-a90c-f997a75c77ef)
+  - Human Medium (27): If the caste you were born into is running your whole life, how much good does it do you to have it filed away under “social context”?
+  - Human Medium (23): Mainstream Western therapy generally doesn’t recognize them that way. Hearthwork does, and what reparenting does for you is different in each case.
+- **P533 with P534** (alone) · Human Written · carries G077 · [Pangram](https://www.pangram.com/history/e6dd817b-0855-4c4d-8c01-9ba8f1d5d417)
+  - Human Medium (14): You get back the ability to make a real choice instead of just reacting.
+- **P545 with P546** (alone) · Human Written · carries G641 · [Pangram](https://www.pangram.com/history/965b0dec-ef5b-4bd7-aeb0-f4d834b842d1)
+  - Human Medium (5): What would help right now?
+- **P549** (alone) · Human Written · carries G180, G183, G186 · [Pangram](https://www.pangram.com/history/b3d3e53f-697f-45ea-b67c-352a2f38fe32)
+  - Human Medium (7): Is your partner still here with you?
+  - Human Medium (7): They may sound a long way off.
+- **P553** (alone) · Human Written · carries G643 · [Pangram](https://www.pangram.com/history/d2fc0f44-9b97-48a4-b744-2a0baf1eff3b)
+  - Human Medium (30): What’s one thing you can actually do as the Protector to give the guard reason to trust you? / Wait till the guard feels heard to invite your little one.
+- **P567 with P566** (alone) · Human Written · [Pangram](https://www.pangram.com/history/e0d1cf8f-e4f1-4b43-b7fa-2b7c691867ec)
+  - Human Medium (5): Keep the pair that simple.
+- **P402** (stretch) · Human Written · [Pangram](https://www.pangram.com/history/020fd3c6-f669-4c17-a72f-26a1a74ea927)
+  - Human Medium (4): What wants your attention?
+- **P408** (stretch) · Human Written · [Pangram](https://www.pangram.com/history/b4787291-07b2-4b22-86d2-5c192efcead4)
+  - Human Medium (7): These few questions are all you need.
+- **P459** (stretch) · Human Written · [Pangram](https://www.pangram.com/history/5f4fcb90-3af0-4df0-b61f-30b8e542a4d8)
+  - Human Medium (6): Video helps and text barely does.
+  - Human Medium (27): Text usually makes it worse. Let your agreements slide and before long what you’ve got is gossip, people competing for attention and one drama after another.
+- **P481** (stretch) · Human Written · [Pangram](https://www.pangram.com/history/f66b91db-2380-4045-99d5-9b23d7508872)
+  - Human Medium (8): What are you noticing about your own patterns?
+  - Human Medium (45): How well is it serving each of you? Is the timing working out and what would you like to change? Has anything gone wrong ... s drift apart if you leave it to chance.
+  - Human Medium (12): A pair can be good for years or for just one season.
+- **P487** (stretch) · Human Written · [Pangram](https://www.pangram.com/history/46e82ed8-8890-47ba-b4ea-be00e04bcc83)
+  - Human Medium (5): Where did the hour go?
+  - Human Medium (13): Use it while you’ve still got a pair to come back to.
+- **P527** (stretch) · Human Written · [Pangram](https://www.pangram.com/history/fc373a5d-5b51-4ee3-ac21-96524e20ccf7)
+  - Human Medium (5): Love is the actual remedy.
+- **P533** (stretch) · Human Written · [Pangram](https://www.pangram.com/history/71860279-1159-4dc7-86f3-be5c887a1d93)
+  - Human Medium (11): Knowing when to get that help is part of the practice.
+
+## This round
+
+Fix every AI and Low check above, then the Medium ones where the fix keeps the meaning. Same rules as the pairs brief (claims at his strength, nothing from nowhere, one person per passage; every step, number and condition of the crisis protocol stays). Change nothing that reads High. Base: `articles/hearthwork/manuals/astra/Pairs-P3.md` on main.
+
+**Reply:** `articles/hearthwork/manuals/astra/Pairs-P3-Fix1.md` holding only the changed blocks, each with its id line, and a short review, on a new branch `astra/hearthwork-pairs-p3-fix1` from main, not merged, with the commit link and both SHA-256s. No Pangram on your side.
