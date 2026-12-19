@@ -1,0 +1,64 @@
+{
+ "parts": [
+  {
+   "part": "G1",
+   "title": "Hearthwork group manual, part 1 (temp, delete after)",
+   "source": "articles/hearthwork/manuals/GROUPS-HUMANIZED.md",
+   "source_sha256": "3b49557af84d10613de80f1f55501079bc24dd56000b8e283a79c4030be52678",
+   "chars": 84104,
+   "words": 15288,
+   "first": "Hearthwork for Groups and Communities",
+   "last": "Practice in threes, one client, one counselor and one person",
+   "payload_sha256": "22b46ed947724317084a3d7b7de9b2843c8612324cd83342ddfd24b2633ce2c2",
+   "words_sha256": "313b3ec8a2b02732a77c2e0587974528cde8db9f3421a44ad316d591c66c0d1f"
+  },
+  {
+   "part": "G2",
+   "title": "Hearthwork group manual, part 2 (temp, delete after)",
+   "source": "articles/hearthwork/manuals/GROUPS-HUMANIZED.md",
+   "source_sha256": "3b49557af84d10613de80f1f55501079bc24dd56000b8e283a79c4030be52678",
+   "chars": 88883,
+   "words": 16244,
+   "first": "Session 6: Meeting the Child — Inner Child Work and Reparent",
+   "last": "Talk to each person separately before you agree to mediate. ",
+   "payload_sha256": "9514c5a48157136939fe7424bb8b8cea273b546d209e0c2cc615d228a2a39ca5",
+   "words_sha256": "ef5e3c0a62fb61a18d4e574d01615a1a0364f52b2db03ed53f395f89cfeea103"
+  },
+  {
+   "part": "G3",
+   "title": "Hearthwork group manual, part 3 (temp, delete after)",
+   "source": "articles/hearthwork/manuals/GROUPS-HUMANIZED.md",
+   "source_sha256": "3b49557af84d10613de80f1f55501079bc24dd56000b8e283a79c4030be52678",
+   "chars": 88982,
+   "words": 16076,
+   "first": "Immediate Safety Protocol",
+   "last": "You show up when you said you would and listen till it’s tim",
+   "payload_sha256": "2070e15fc8d123c0e7dddc17cf6fcd4e9b6a100efd0a59242c3a826a0c3f5f39",
+   "words_sha256": "a6b45bcfd10d9456104eb14e67ef5042ff41611eec72895c69b527a867563759"
+  },
+  {
+   "part": "P1",
+   "title": "Hearthwork pairs manual, part 1 (temp, delete after)",
+   "source": "articles/hearthwork/checks/pairs/CANDIDATE.md",
+   "source_sha256": "889e48cf2bf6eb0d7bf04e27113a53a39130905c94f0a26e3db3a572bcfccbfa",
+   "chars": 93904,
+   "words": 17259,
+   "first": "Hearthwork for Pairs",
+   "last": "Who’ll see to the anonymous messages? Everybody in the group",
+   "payload_sha256": "c1d5b1b03437fe700e6177e9e34072b98d7f919270d031e55e3fbccaf1eb7018",
+   "words_sha256": "d04ded2fe46f3ab41f6869bc76fc49060382e4f66c3c5382084ad47bcd6ce6ab"
+  },
+  {
+   "part": "P2",
+   "title": "Hearthwork pairs manual, part 2 (temp, delete after)",
+   "source": "articles/hearthwork/checks/pairs/CANDIDATE.md",
+   "source_sha256": "889e48cf2bf6eb0d7bf04e27113a53a39130905c94f0a26e3db3a572bcfccbfa",
+   "chars": 34851,
+   "words": 6385,
+   "first": "Anonymous feedback specifically",
+   "last": "Make sure you each get as good a turn as you give.",
+   "payload_sha256": "0198f6bb8b09ff9e7bb3e4abb6119248f9ed504910a3e784a7a0fda37df08845",
+   "words_sha256": "d2409ad2139e36d7e5f84c3035853d8eadbf5a78727578161449c461fe415592"
+  }
+ ]
+}
