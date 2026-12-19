@@ -2320,6 +2320,14 @@ If there are just a few of you meeting in somebody’s living room and the first
 > What’s the best way to reach you? [preferred contact]\
 > Where will you be joining from? [city or region]
 
+<!-- G613e -->
+> **Someone You’d Want Called**
+>
+> Who would you want called if there were a genuine emergency?\
+> [name], [relationship to you], [phone number]
+>
+> If that happens, do you give the coordinator permission to call the person you’ve named here? [yes or no]
+
 <!-- G613a -->
 > **What Brings You Here**
 >
@@ -2367,14 +2375,6 @@ If there are just a few of you meeting in somebody’s living room and the first
 >
 > By now the coordinator knows quite a bit about you. What would you like to find out about the class? If you’d like to talk it over or the coordinator has questions about your answers they’ll offer you a call of 15 to 30 minutes. You’ll decide together whether to join now, wait for a later class or look into other help.
 
-<!-- G613e -->
-> **Someone You’d Want Called**
->
-> Who would you want called if there were a genuine emergency?\
-> [name], [relationship to you], [phone number]
->
-> If that happens, do you give the coordinator permission to call the person you’ve named here? [yes or no]
-
 <!-- G614 -->
 #### Operational Specifications (Suggested Defaults)[§](#operational-specifications-suggested-defaults)
 
@@ -2392,11 +2392,24 @@ If there are just a few of you meeting in somebody’s living room and the first
 ##### What to arrange for each meeting[§](#what-to-arrange-for-each-meeting)
 
 <!-- G618 -->
-- **At intake** · Ask each person what they need. Arrange for interpreters, including sign language interpreters, and captions on video as needed. Choose a room that’s easy on the senses and a pace that suits neurodivergent participants.
-- **Every remote session** · Everyone in a private place, video on, all AI tools off. Confirm each person’s actual location at the start of each call.
-- **Change of partner** · Anyone can decline any pairing without explanation. The coordinator finds them another partner and puts no pressure on them to reconsider.
-- **Audio, video and screenshots** · Get an explicit yes in writing from everyone in the session before recording or taking a screenshot, even for personal use.
-- **Sharing a recording outside the group** · Anonymize it, get the members’ permission or do both.
+**Access to the Class**
+
+“What could the coordinator arrange so it’s easier for you to take part?” Ask everybody that when they apply. That gives you time to find a sign language interpreter or somebody to interpret from one language to another and arrange for captions on video where they’re needed. Go by what people tell you when you choose a room that’s easy on their senses and set a pace that suits the neurodivergent people in the class.
+
+<!-- G618a -->
+**A Change of Partner**
+
+“I’d rather not work with that person” is all you need to hear. You may have all sorts of reasons for thinking the two of them would make wonderful partners. Your job as coordinator is to find them somebody else. Anyone can turn down any pairing without having to say why or put up with any pressure to give it a try.
+
+<!-- G618b -->
+**Where’s Everybody Calling From?**
+
+Say you had to get help to somebody on the call. Would you know where to send it? You could easily have last week’s address. At the beginning of every remote session check where each person actually is that day. Everybody has to call from somewhere private with video on and all AI tools off.
+
+<!-- G618c -->
+**Recording and Sharing**
+
+You’d like to play back a session to hear how you did as counselor. Does anybody else have to agree if you’re the only one who’s going to hear it? Even for your own use, get an explicit yes in writing from everybody in the session before recording sound or video or taking a screenshot. Before sharing a recording outside the group, anonymize it, get the members’ permission to share it or do both.
 
 <!-- G619 -->
 ##### Before people go and between meetings[§](#before-people-go-and-between-meetings)

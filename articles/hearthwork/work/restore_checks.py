@@ -49,7 +49,7 @@ for kind, bid, _ in a.parse_restore(rest):
         changed.append(bid)
     elif kind == "after":
         pass
-new_ids = [b for b in order if re.match(r"G\d{3}[a-z]$", b)]
+new_ids = [b for b in order if re.match(r"G\d{3}[a-z]{1,2}$", b)]
 added = [bid for kind, bid, _ in a.parse_restore(rest) if kind == "after"]
 new_here = [b for b in new_ids if any(b.startswith(x) for x in added)]
 changed = [b for b in order if b in changed or b in new_here]
@@ -79,7 +79,7 @@ for bid in changed:
 m = re.search(r"## Pangram check map(.*?)(?:\n## |\Z)", review, flags=re.S)
 context = []
 for row in re.finditer(r"^\| (\d+) \| (.+?) \|$", m.group(1), flags=re.M):
-    ids = re.findall(r"(?:after )?G\d{3}[a-z]?", row.group(2))
+    ids = re.findall(r"(?:after )?G\d{3}[a-z]{0,2}", row.group(2))
     ids2 = []
     for x in ids:
         if x.startswith("after "):

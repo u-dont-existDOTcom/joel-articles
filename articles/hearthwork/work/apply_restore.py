@@ -25,7 +25,7 @@ FIXES = [  # (block id, old, new)
 
 def parse_blocks(text):
     """[(id, body)] in order, for a text whose blocks are each under '<!-- GNNN -->'."""
-    parts = re.split(r"^<!-- (G\d{3}[a-z]?) -->\n", text, flags=re.M)
+    parts = re.split(r"^<!-- (G\d{3}[a-z]{0,2}) -->\n", text, flags=re.M)
     head, out = parts[0], []
     for k in range(1, len(parts), 2):
         out.append((parts[k], parts[k + 1].rstrip("\n")))
@@ -35,7 +35,7 @@ def parse_blocks(text):
 def parse_restore(text):
     """[(kind, id, body)]: kind 'set', 'cut' or 'after'."""
     out = []
-    for m in re.finditer(r"^<!-- (?:(after) )?(G\d{3}[a-z]?)(: cut)? -->\n?(.*?)(?=^<!-- (?:after )?G\d{3}|\Z)", text, flags=re.M | re.S):
+    for m in re.finditer(r"^<!-- (?:(after) )?(G\d{3}[a-z]{0,2})(: cut)? -->\n?(.*?)(?=^<!-- (?:after )?G\d{3}|\Z)", text, flags=re.M | re.S):
         after, bid, cut, body = m.groups()
         kind = "after" if after else ("cut" if cut else "set")
         out.append((kind, bid, body.strip("\n")))
@@ -57,6 +57,7 @@ def main():
     order = list(ids)
     changes = parse_restore(rest)
     seen = set()
+    last_after = {}
     for kind, bid, text in changes:
         assert bid in body, "no block %s in the base" % bid
         assert kind == "after" or (kind, bid) not in seen, "%s %s twice" % (kind, bid)  # several new blocks may follow one
@@ -67,16 +68,16 @@ def main():
         elif kind == "cut":
             order.remove(bid)
         else:
-            k = order.index(bid)
+            # A new block goes right after bid, or right after the block this file last put after bid (so several
+            # "after GNNN" lines keep their order); it is named bid plus the next free letter.
+            anchor = last_after.get(bid, bid)
             n = 0
             while bid + chr(97 + n) in body:
                 n += 1
             nid = bid + chr(97 + n)
             body[nid] = text
-            j = k + 1
-            while j < len(order) and order[j].startswith(bid) and order[j] != bid:
-                j += 1
-            order.insert(j, nid)
+            order.insert(order.index(anchor) + 1, nid)
+            last_after[bid] = nid
     for bid, old, new in FIXES:
         if old not in body[bid] and new in body[bid]:
             continue  # already in the base (a later round applied to a candidate that has it)

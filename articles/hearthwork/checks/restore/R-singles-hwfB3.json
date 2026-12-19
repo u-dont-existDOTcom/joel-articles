@@ -1,0 +1,53 @@
+{
+ "batch": "restore",
+ "tries": [
+  {
+   "key": "hwfB3-G448a+G448aa",
+   "lineage": "hwr-G448a-B",
+   "text": "Is Anybody With Them?\nYou can be with somebody on the phone and they can still be all alone in the room. Ask them straight out, in a calm voice, “Are you in immediate danger?” “Are you alone right now?”\nWhat’s Within Reach?\nGo on to ask, just as calmly, “Do you have means with you?” “Can we move those away while we talk?” You’re asking about anything they’ve got there that they could use to hurt themselves or somebody else.",
+   "call": "Human",
+   "chance": 0.6,
+   "diag": "Astra's forms round B2 (1d3c226e), the unit as placed once the new units go where Astra put them; the first check of these took a new unit in with the block before it",
+   "fix": "if it reads below High: send it back to Astra with the window",
+   "reader": "restores the July claim in plain words; read against July and the article first",
+   "humanized": "GPT 6.3 Astra's fix round (forms B2 1d3c226e, new units placed right) reworded each window Pangram read below Human High: it joined choppy sentences, put back plain words and the order a reader expects, and kept each July claim at its strength",
+   "short_ok": "the unit headings in bold above each unit of the protocol (\"What’s Within Reach?\"), which a facilitator looks for; they aren't sentences"
+  },
+  {
+   "key": "hwfB3-G613e+G613a",
+   "lineage": "hwr-G613e-B",
+   "text": "Someone You’d Want Called\nWho would you want called if there were a genuine emergency?\n[name], [relationship to you], [phone number]\nIf that happens, do you give the coordinator permission to call the person you’ve named here? [yes or no]\nWhat Brings You Here\n1. What was it that first interested you in the class? What would you particularly like to get out of it?\n2. How have you been doing lately as far as your mental health goes? Say as much or as little as you’re comfortable with.\n3. It helps to know who else you’re seeing, though you don’t have to be seeing anybody to join. Are you working with a therapist, doctor or other practitioner at the moment?",
+   "call": "Human",
+   "chance": 0.6,
+   "diag": "Astra's forms round B2 (1d3c226e), the unit as placed once the new units go where Astra put them; the first check of these took a new unit in with the block before it",
+   "fix": "if it reads below High: send it back to Astra with the window",
+   "reader": "restores the July claim in plain words; read against July and the article first",
+   "humanized": "GPT 6.3 Astra's fix round (forms B2 1d3c226e, new units placed right) reworded each window Pangram read below Human High: it joined choppy sentences, put back plain words and the order a reader expects, and kept each July claim at its strength",
+   "short_ok": "item numbers and answer blanks of the intake form ([yes or no]), answered by number"
+  },
+  {
+   "key": "hwfB3-G613b",
+   "lineage": "hwr-G613b-B",
+   "text": "What’s Happening Now\n4. Which of these are true of you right now? Put yes or no beside each one and say a little more wherever you’d like to. For the first one a yes means both things are true.\n4a. You’re actively thinking about suicide or hurting yourself and you have the means to do it. [yes or no]\n4b. You’re having acute symptoms of psychosis. [yes or no]\n4c. Something severely traumatic has happened to you in the last few weeks. [yes or no]\n4d. You’re in crisis with an active addiction. [yes or no]\n4e. Your mood’s severely unstable. That includes mania, rapid cycling and depression so severe you’re having trouble functioning. [yes or no]\n4f. You’re in the acute phase of an eating disorder. [yes or no]\n4g. Flashbacks are so overwhelming you’re having trouble getting through the day. [yes or no]",
+   "call": "Human",
+   "chance": 0.6,
+   "diag": "Astra's forms round B2 (1d3c226e), the unit as placed once the new units go where Astra put them; the first check of these took a new unit in with the block before it",
+   "fix": "if it reads below High: send it back to Astra with the window",
+   "reader": "restores the July claim in plain words; read against July and the article first",
+   "humanized": "GPT 6.3 Astra's fix round (forms B2 1d3c226e, new units placed right) reworded each window Pangram read below Human High: it joined choppy sentences, put back plain words and the order a reader expects, and kept each July claim at its strength",
+   "short_ok": "item numbers and answer blanks of the intake form ([yes or no]), answered by number"
+  },
+  {
+   "key": "hwfB3-G613ba+G613c",
+   "lineage": "hwr-G613ba-B",
+   "text": "What About Medication?\n5. Are you taking any psychiatric medication at the moment? Has anything about it changed lately? This one’s just for the coordinator’s information. Taking medication doesn’t disqualify you from the class.\nBefore You Decide\n6. If you’ve done any peer counseling, inner child work, somatic work or anything along those lines, say a little about it here. About how much have you done?\n7. What could the coordinator arrange to make it easier for you to take part? It’s awfully late to start looking for an interpreter once you’re all sitting there in class. Please say here what help you’d like with language, hearing, seeing or getting around, and what accommodations you’d like for neurodivergence.\n8. Anything else you’d like the coordinator to know before the two of you talk or before you make up your mind about joining?",
+   "call": "Human",
+   "chance": 0.6,
+   "diag": "Astra's forms round B2 (1d3c226e), the unit as placed once the new units go where Astra put them; the first check of these took a new unit in with the block before it",
+   "fix": "if it reads below High: send it back to Astra with the window",
+   "reader": "restores the July claim in plain words; read against July and the article first",
+   "humanized": "GPT 6.3 Astra's fix round (forms B2 1d3c226e, new units placed right) reworded each window Pangram read below Human High: it joined choppy sentences, put back plain words and the order a reader expects, and kept each July claim at its strength",
+   "short_ok": "item numbers and answer blanks of the intake form ([yes or no]), answered by number"
+  }
+ ]
+}
