@@ -37,7 +37,8 @@
    "key": "hwp-C1-P501",
    "lineage": "hwp-P501",
    "text": "A handshake, a quick hug hello, a kiss on the cheek where that’s how you greet each other or a hand on the shoulder when somebody’s having a hard time are all fine if you both want that.\nLeave out the long hugs, the prolonged hand-holding and sitting pressed up against each other when what you’re feeding is a romantic or sexual craving.\nBe honest with yourself about which it is, since your body usually knows the difference.\nIf you’re getting the touch you’ve been longing for from a lover this way, admit it to yourself. Deal with it outside the pair and don’t act on it with your peer.",
-   "diag": "pairs block P501 alone (from G101)"
+   "diag": "pairs block P501 alone (from G101)",
+   "after_fix": "carried G101 word for word but for the supervision clause"
   },
   {
    "call": "Human",
@@ -50,7 +51,8 @@
    "lineage": "hwpS-P497",
    "scope": "section",
    "text": "You could have the best peer counselor in the world, meet every week for years and still go home to an empty bed every night wishing somebody would put their arms around you. Affectionate touch is a real human need and it’s worth knowing from the start that pair counseling won’t meet it.\nGoing without affectionate touch has consistently been linked with anxiety, depression, higher cortisol and chronic stress. You can predict something about how well people’s nervous and hormonal systems are working together from how much they get touched by their sweethearts. Touch from friends or relatives doesn’t give you that same prediction. You can see the difference in this study of older adults.\nA lot of Western men are starved for plain old affection from other men too. Both needs are serious, and all the friendly affection in the world won’t quite make up for missing the touch of somebody you’re in love with.\nI can imagine how funny it would sound to say you’re never to touch your partner in a place where men walk down the street hand in hand or everybody kisses everybody on the cheek. What I’d ask you both to pay attention to is what kind of touch it is and what you’re getting out of it.\nA handshake, a quick hug hello, a kiss on the cheek where that’s how you greet each other or a hand on the shoulder when somebody’s having a hard time are all fine if you both want that.\nLeave out the long hugs, the prolonged hand-holding and sitting pressed up against each other when what you’re feeding is a romantic or sexual craving.\nBe honest with yourself about which it is, since your body usually knows the difference.\nIf you’re getting the touch you’ve been longing for from a lover this way, admit it to yourself. Deal with it outside the pair and don’t act on it with your peer.\nYou can’t have a romantic or sexual relationship with the person you’re doing pair work with. How much of what you feel for them now would you still feel if you’d quit counseling each other six months ago? While you’re still that attached to each other from the counseling you can’t make a clear decision about getting involved.",
-   "diag": "pairs P497 to P502 in context, paragraphs only"
+   "diag": "pairs P497 to P502 in context, paragraphs only",
+   "narrowed": "each paragraph checked alone in P3 and fix 1; P500 and P501 now carry G100 and G101"
   },
   {
    "call": "Human",
