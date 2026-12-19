@@ -202495,7 +202495,7 @@
         },
         {
           "path": "articles/hearthwork/checks/LEDGER.jsonl",
-          "sha256": "ac2b69fccb5bde2e3a38337bfcdadf0fcb6fc6365f797e9b8fa0bf86f2e2b7af",
+          "sha256": "8e8c33a058f1de119f1831b58c83917336e8e055ef857d90fc688e73275d02fe",
           "role": "humanization_working_record"
         },
         {
@@ -214705,7 +214705,7 @@
         },
         {
           "path": "articles/hearthwork/checks/pairs/CANDIDATE.md",
-          "sha256": "cc93fe25d837608404fe9441d563dcfcf49702852cfc5cc24dadb5183dbc832a",
+          "sha256": "dfc49467258bd5c840ea1389229070a01573b5c5d39d08858be49b28b7979169",
           "role": "humanization_working_record"
         },
         {
@@ -215301,6 +215301,81 @@
         {
           "path": "articles/hearthwork/manuals/astra/Pairs-P3-Fix1.md",
           "sha256": "e0778c96dc72642fdfbcdfbc24bef7ebfe61485a47d55b4508fa9f00360f2936",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/pairs/CANDIDATE-Pairs-Claude-Carry1-before.md",
+          "sha256": "cc93fe25d837608404fe9441d563dcfcf49702852cfc5cc24dadb5183dbc832a",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/pairs/R-C1.json",
+          "sha256": "ac1d78a2b28ac535faa0537fa2f00df3e8b9a6e8735f5c91c760f7ca409202e6",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/pairs/RES-F1.json",
+          "sha256": "c2166652f4d3cd22f5adf5feb1d7807fb7fcce8eabc5d56ee5bc1870b8d1dd05",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/pairs/RES-F3.json",
+          "sha256": "f44e5f95349c679b844a736c36090d67435517b5a87b6d4dc573f7cec5ca6e0a",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/pairs-C1/TEXTS-BATCH.json",
+          "sha256": "1ec9108d5c7e4e944e4b787b7fcad7029c0f6873136418f919aedebb7f1c0739",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/pairs-C1/texts/hwp-C1-P501.txt",
+          "sha256": "689d531c00cdd9218c10721bcbc022399422e786749754c4f607a3abe088224c",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/pairs-C1/texts/hwp-C1-P553.txt",
+          "sha256": "ed34c0f103c5a7a4e0e88ef6e8a3e91fe0c4ef8ba2e3b02f936a127e1b6d8533",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/pairs-C1/texts/hwpS-C1-P206.txt",
+          "sha256": "9cf5b15bb3f9fb06203cbd28702f4b98372b22bc4d303d577bc0d07140fc05fa",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/pairs-C1/texts/hwpS-C1-P212.txt",
+          "sha256": "9010967cf6103792cf738d08d907f87dd5aee0d0e4fbb8188b8ba25b28942f22",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/pairs-C1/texts/hwpS-C1-P497.txt",
+          "sha256": "93a3ddcec94ea9c26a344b4fc703cc711fe13e6eb962432b73b513e38810f6f0",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/pairs-C1/texts/hwpS-C1-P503.txt",
+          "sha256": "b71bf7a8c2c75686cb2bc9fda31c81021cfb3f6feddc3477840a30d346afb53e",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/pairs-F1/RESULTS.json",
+          "sha256": "c2166652f4d3cd22f5adf5feb1d7807fb7fcce8eabc5d56ee5bc1870b8d1dd05",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/pairs-F3/RESULTS.json",
+          "sha256": "f44e5f95349c679b844a736c36090d67435517b5a87b6d4dc573f7cec5ca6e0a",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/manuals/ASTRA-BRIEF-PAIRS-FIX2.md",
+          "sha256": "c0505ac8b82bb692b4911e6492dccf3da281d1687bc6e6f6c1a7afe3dda36fcf",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/manuals/astra/Pairs-Claude-Carry1.md",
+          "sha256": "0b2e435363a79858bd953c34614b9395465afbd5579b0b7023dfbfc950747ae2",
           "role": "humanization_working_record"
         }
       ]

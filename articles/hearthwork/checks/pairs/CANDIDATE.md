@@ -587,10 +587,10 @@ How are you supposed to reparent yourself if all you can hear when you try to be
 Suppose I can’t find the adult anywhere in there. There’s still the part of me that noticed. That’s where I start with what I call **borrowed adulthood**. I can watch somebody else do what I can’t do yet and try a little of it myself while they help me with the rest. Gradually I take over more and more of it. These are familiar practices I’ve put together in my own way and I’m making no claim that the whole sequence has been validated as a treatment.
 
 <!-- P211 | G220 -->
-1. If you’re so young you can’t find the adult or all you’re aware of is a guard, who’s noticing that? Even if you draw a complete blank somebody noticed you drew a blank. For now let that much witnessing be enough without having to sound like a parent.
-2. What one thing would you like to borrow and from whom? You could borrow some warmth or a boundary from a safe adult, a mentor, an older brother or sister, somebody in your spiritual tradition or even yourself a few years from now. You can also get direction from a value you believe in or a plan you’ve written out. Borrow only as much as you need right now.
-3. If you were their apprentice, what exactly would you like to say or do? Choose the very words yourself or write them down. Pick at least one part of it and do it yourself.
-4. What did you get from them and what five percent of it can you now do for yourself without their help?
+- If you’re so young you can’t find the adult or all you’re aware of is a guard, who’s noticing that? Even if you draw a complete blank somebody noticed you drew a blank.
+- What one thing would you like to borrow and from whom? You could borrow some warmth or a boundary from a safe adult, a mentor, an older brother or sister, somebody in your spiritual tradition or even yourself a few years from now. You can also get direction from a value you believe in or a plan you’ve written out.
+- If you were their apprentice, what exactly would you like to say or do? Pick at least one part of it and do it yourself.
+- What did you get from them and what five percent of it do you think you could do for yourself after the session?
 
 <!-- P212 | G221 -->
 How would you borrow the Nurturer from your partner? Notice what it feels like to have somebody right there with you giving you all that warmth. You can borrow the Protector too from the way your partner keeps what you tell them private, stops when your time’s up and takes no for an answer.
@@ -1313,13 +1313,13 @@ Going without affectionate touch has consistently been linked with anxiety, depr
 A lot of Western men are starved for plain old affection from other men too. Both needs are serious, and all the friendly affection in the world won’t quite make up for missing the touch of somebody you’re in love with.
 
 <!-- P500 | G100 -->
-Imagine how funny a rule against ever touching your counseling partner would sound where everybody kisses everybody on the cheek. **What kind of touch is it and what are you getting out of it?**
+I can imagine how funny it would sound to say you’re never to touch your partner in a place where men walk down the street hand in hand or everybody kisses everybody on the cheek. What I’d ask you both to pay attention to is what kind of touch it is and what you’re getting out of it.
 
 <!-- P501 | G101 -->
 - A handshake, a quick hug hello, a kiss on the cheek where that’s how you greet each other or a hand on the shoulder when somebody’s having a hard time are all fine if you both want that.
 - Leave out the long hugs, the prolonged hand-holding and sitting pressed up against each other when what you’re feeding is a romantic or sexual craving.
 - Be honest with yourself about which it is, since your body usually knows the difference.
-- If you’re getting the touch you’ve been longing for from a lover this way, name what’s happening. Deal with it outside the pair and don’t act on it with your peer.
+- If you’re getting the touch you’ve been longing for from a lover this way, admit it to yourself. Deal with it outside the pair and don’t act on it with your peer.
 
 <!-- P502 | G102 -->
 **You can’t have a romantic or sexual relationship with the person you’re doing pair work with.** How much of what you feel for them now would you still feel if you’d quit counseling each other six months ago? While you’re still that attached to each other from the counseling you can’t make a clear decision about getting involved.
@@ -1524,13 +1524,10 @@ In *rehearsal* your partner goes around and around. If it’s the third time the
 <!-- P553 | G643 -->
 **When you’re trying to reach your little one**
 
-- You feel like a phony, go numb, get cynical or all of a sudden you’re interested in something else. Notice who’s shown up and don’t push past them.
+- You start to feel like a phony, go numb, get cynical or all of a sudden you’re interested in something else. Notice who’s shown up and don’t push past them.
 - “I see you and I know you’re protecting something.”
 - “What are you afraid will happen if you let up a little?”
-
-**Before you answer**
-
-- Let the guard know you’ve heard what they’re afraid of.
+- Before you answer, let the guard know you’ve heard what they’re afraid of.
 - What’s one thing you can actually do as the Protector that would give the guard reason to trust you?
 - Wait till the guard feels heard to invite your little one. Getting to know a guard is part of the *pl/ork* even if your little one stays out of sight the whole session.
 
