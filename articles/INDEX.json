@@ -202495,7 +202495,7 @@
         },
         {
           "path": "articles/hearthwork/checks/LEDGER.jsonl",
-          "sha256": "22b9ee5289f8cd72a1d548dd68e27bed7737ee8d840d85875d81c5a39b8ecec4",
+          "sha256": "274e3dba3ff48054f7c9b315c336f74dc6afc4f9d3768c9414600b5312a0315d",
           "role": "humanization_working_record"
         },
         {
@@ -207280,7 +207280,7 @@
         },
         {
           "path": "articles/hearthwork/checks/restore/CANDIDATE.md",
-          "sha256": "77aa8537880d7831793d74f6e2c572e3c6288c525ac420ee4313ed28521626c6",
+          "sha256": "10217986cc126d32a34b3a9a57a1247054dc7958c31725eac9078948b2c27751",
           "role": "humanization_working_record"
         },
         {
@@ -207295,7 +207295,7 @@
         },
         {
           "path": "articles/hearthwork/checks/restore/TEXTS-BATCH.json",
-          "sha256": "cfe06e5d44b6ddaaf8a51125ba54ae164b0015b931e7ad27e8f5f354573ff01c",
+          "sha256": "76902499ff9f7918171b6fe81a4a55562895fe0d86940d2a2fb6984a1850a7a5",
           "role": "humanization_working_record"
         },
         {
@@ -212156,6 +212156,36 @@
         {
           "path": "articles/hearthwork/manuals/astra/Hearthwork-Forms-Whole.md",
           "sha256": "47d6e2ab56cb8ba7b10285f8c43ba6d30407f66abec20c430721f26152f9e99f",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/restore/CANDIDATE-FW.md",
+          "sha256": "77aa8537880d7831793d74f6e2c572e3c6288c525ac420ee4313ed28521626c6",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/restore/R-singles-hwfB7.json",
+          "sha256": "55c2f6e6ec3d20ee300327ba28b4187fbf01bc96dc28d411fd852624019d6ec9",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/restore/texts/hwfB7-G613.txt",
+          "sha256": "88444291ec1bacdf25ace3d6a02a2f7d6c6eedc7e68c20dc90f33b827ff59dca",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/restore/texts/hwfB7-G613e.txt",
+          "sha256": "b84ffb6023ecffd9d8436dfc6a07e26bb8a6cdac67f711c77ba1ac1592921d55",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/manuals/astra/Hearthwork-Forms-B6-Review.md",
+          "sha256": "262ab13968ba26cdde286e982238f9dce1f01b5b93ce66b61612b38992c9b937",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/manuals/astra/Hearthwork-Forms-B6.md",
+          "sha256": "a5d0ded9e203215505573ae8a4f87ad9cae84c8626787f6925d7191d4ab0e6ac",
           "role": "humanization_working_record"
         }
       ]
