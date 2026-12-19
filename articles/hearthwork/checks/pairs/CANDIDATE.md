@@ -1578,8 +1578,6 @@ In *rehearsal* your partner goes around and around. If it’s the third time the
 ### Meet the Guard
 
 <!-- P553 | G643 -->
-**When you’re trying to reach your little one**
-
 - You start to feel like a phony, go numb, get cynical or all of a sudden you’re interested in something else. Notice who’s shown up and don’t push past them.
 - “I see you and I know you’re protecting something.”
 - “What are you afraid will happen if you let up a little?”
