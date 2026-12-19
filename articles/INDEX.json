@@ -202495,7 +202495,7 @@
         },
         {
           "path": "articles/hearthwork/checks/LEDGER.jsonl",
-          "sha256": "b3fe4794ee9b000f2ef905331e13ba32083872dd8b6806c3a90335d694f5bf10",
+          "sha256": "a0b5e5c77c741d63dbba929d09f9af80c9cc3eba6e785f6c35f760e4c023e65a",
           "role": "humanization_working_record"
         },
         {
@@ -207280,7 +207280,7 @@
         },
         {
           "path": "articles/hearthwork/checks/restore/CANDIDATE.md",
-          "sha256": "a32ae96e7b4214cecc9473bde0e23995c4deb274577deac14a15997bb1ba2070",
+          "sha256": "d3904a886f0f786461caa6033d7bde266ae39123db29f5a7f0221938c1b56a01",
           "role": "humanization_working_record"
         },
         {
@@ -207295,7 +207295,7 @@
         },
         {
           "path": "articles/hearthwork/checks/restore/TEXTS-BATCH.json",
-          "sha256": "0aecb2591744069baca11d3f5238d4ecbc9d638db0f60e7baf6a7a9719720863",
+          "sha256": "ffdebde98800d7f3d2e2f5b580eb461f9389940d4e80664b80eb8262dd20841d",
           "role": "humanization_working_record"
         },
         {
@@ -210355,12 +210355,12 @@
         },
         {
           "path": "articles/hearthwork/manuals/review/PAGE-RESTORE.md",
-          "sha256": "ca16eb3a1a06139f29881e9c478235a2a06628ebde25db3bebbbd9e6019592b6",
+          "sha256": "149272674d540e642615ad5931acf2ded9966b76bc109c1e65d0273a70c70e16",
           "role": "humanization_working_record"
         },
         {
           "path": "articles/hearthwork/manuals/review/REVIEW-RESTORE.json",
-          "sha256": "cb3bfd268bcae034d6e28cd4f52234a941053f9c765de7486b5e6bacbccd5fa7",
+          "sha256": "6835eac882597fc823a56563f909ccfceec8bededc2520e67713bb4975094892",
           "role": "humanization_working_record"
         },
         {
@@ -210370,7 +210370,7 @@
         },
         {
           "path": "articles/hearthwork/work/build_review_restore.py",
-          "sha256": "e8a13007ed7b6a606566f43901997b2f8d73f5cdb2a4bb970839336c0b9f8bff",
+          "sha256": "9c35033cc9a83ee7ee6140b0f9d05778ab6511ef81a7174959ac9a630a9ca183",
           "role": "humanization_working_record"
         },
         {
@@ -212451,6 +212451,41 @@
         {
           "path": "articles/hearthwork/manuals/ASTRA-BRIEF-FORMS-B9.md",
           "sha256": "ab522ae9497a472cfa56ce94638536e2676c9a43c0ea1b9f3b9136a80967748a",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/restore/CANDIDATE-W3B8.md",
+          "sha256": "a32ae96e7b4214cecc9473bde0e23995c4deb274577deac14a15997bb1ba2070",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/restore/R-singles-hwfW4.json",
+          "sha256": "7ff57f0be7013a85c131b8a135d6b48304ed1a94b5b5e241ba3c9f1d801f9a85",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/restore/texts/hwfW4-G473a.txt",
+          "sha256": "c439859bfd82187a33364a0a9209254a5bea9e8a120590a87bd6fdbc9815b7ed",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/restore/texts/hwfW4-G473b.txt",
+          "sha256": "bdd82f1d988b449bc4ed957124e4d0b8fd3c4d8a66db9f2a2e369a382156a077",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/restore/texts/hwfW4-S-G473.txt",
+          "sha256": "43269f743ab106cc91705762e0d748bfedf504fe6738e97955f9e882c8a84e55",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/manuals/astra/Hearthwork-Forms-Whole-4-Review.md",
+          "sha256": "c9efeb6d879936438f7f3e451baf447de1b4a8301366558e6f86da98055ccee9",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/manuals/astra/Hearthwork-Forms-Whole-4.md",
+          "sha256": "ef7a79477a8413c416da399deb4cd12a53fa20d574417d98f265ae6287f7383e",
           "role": "humanization_working_record"
         }
       ]

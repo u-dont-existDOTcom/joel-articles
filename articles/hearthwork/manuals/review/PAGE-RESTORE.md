@@ -1036,9 +1036,9 @@ You can know perfectly well from the [four tiers](#the-tiered-response-model) th
 <!-- G448aa -->
 **What’s Within Reach?**
 
-“Do you have means with you?”
+Whether they’re alone or there’s somebody with them, go on to ask just as calmly, “Do you have means with you?”
 
-You’re asking about anything within reach that they could use to hurt themselves or somebody else. Ask them just as calmly, “Can we move those away while we talk?”
+You’re asking about things they could use to hurt themselves or somebody else. If those things are within reach, even over the phone you may be able to do something about that together. “Can we move those away while we talk?”
 
 #### Calling for help and planning a return[§](#calling-for-help-and-planning-a-return)
 
@@ -1111,17 +1111,25 @@ What if the person you’d usually go to for help with something that’s gone w
 
 **A Complaint That Needs Investigating**
 
-If the writer says another participant’s done them serious harm, somebody’s going to have to look into what happened. Keep that complaint out of the anonymous notes and take it to [the rotating committee and the named outside peers](#serious-harm-by-another-participant-template). It’s up to them to see that it’s investigated, the person complained about has a chance to respond and the complaint gets answered.
+You’re going through the notes and here’s one saying another participant’s done the writer serious harm. Even if you could read the whole thing to the circle without giving anybody away, how much nearer would you be to finding out what happened?
+
+Keep that complaint out of the anonymous notes and take it to [the rotating committee and the named outside peers](#serious-harm-by-another-participant-template). It’s up to them to see that it’s investigated, the person complained about has a chance to respond and the complaint gets answered.
 
 **Reading a Note Aloud**
 
-Say the writer’s criticizing the coordinator and in the course of it telling you about somebody else’s trauma. Leave out any account of trauma that names a third person. Take out all the names and anything else that would give people away. But what about the criticism of the coordinator? However uncomfortable it is to read aloud in circle, read it word for word or as near as you can get to it.
+Say the writer’s criticizing the coordinator and in the course of it telling you about somebody else’s trauma. The person it happened to may never have wanted it discussed in circle. Leave out any account of trauma that names a third person. Take out all the names and anything else that would give people away.
 
-Do the same with all the general feedback, suggestions, observations about how people get along and concerns about the container. Make sure the whole point of each note comes through.
+But what about the criticism of the coordinator? However uncomfortable it is to read aloud in circle, read it word for word or as near as you can get to it.
 
-**A Chance to Answer**
+That can be just as hard with an observation about how people in the group get along. The part you’d just as soon skip over may be the whole reason somebody wrote the note.
 
-Once you’ve read a note, go to anybody it was about and tell them privately it concerned them. With their name left out they might never have guessed. It’s up to them whether they want to answer in that very circle, in their own words, or let it go by without saying anything.
+Whether it’s a suggestion, a concern about the container or any other general feedback, keep as close to the writer’s words as you can. Once you’ve left out what would give people away, make sure the circle still hears the whole point of the note.
+
+**A Word in Private**
+
+If you turn to somebody in front of the whole circle and ask them whether they want to answer the note, you might as well have left their name in. And if you say nothing to them they may never realize it was about them.
+
+So once you’ve read the note, go to each person it was about, the coordinator included, and tell them privately that the note concerned them. They can answer in their own words while you’re all still there in that same circle. They’re just as free to say nothing.
 
 #### Direct speech and protection from retaliation[§](#direct-speech-and-protection-from-retaliation)
 
@@ -1497,46 +1505,66 @@ Adapt these forms to the people in your class and what’s required where you li
 > I can talk about the practices we’re learning in class and what I’ve been through myself. But even if I leave my partner’s name out when I tell somebody what happened to them, I’ve still told their story. I’ll keep to myself what anybody else shares in class, including their name and anything that could give them away.
 
 <!-- G608aa -->
-> **How Far That Promise Goes**
+> **“But You Said It Was Confidential”**
 >
-> Before I share anything myself I’ll make sure I understand when the coordinator or another participant may have to break confidence. If there’s imminent danger of serious harm to me or anybody else, for instance, I can’t hold somebody to a promise to keep it a secret.
+> By the time I say that, I’ve already told somebody what I might have wanted to keep to myself. So before I share anything I’ll make sure I understand when the coordinator or another participant may have to break confidence.
 >
-> If it comes out in class that a child or a vulnerable person is still being abused, whoever hears it may have a duty under local law or an ethical obligation to report it. Once in a great while a court orders somebody to disclose what they’ve heard, in which case they have to comply.
+> If there’s imminent danger of serious harm to me or anybody else, for instance, they may have to tell somebody to get help. And what if it comes out in class that a child or a vulnerable person is still being abused? Whoever hears about it may have a duty under local law or an ethical obligation to report it.
+>
+> I want to know ahead of time what that means for the coordinator, and for me too, since I may be the only one my partner tells.
+>
+> A court can order somebody to disclose what I’ve told them in confidence. It rarely happens, but when it does they have to obey the order.
 
 > **A Recording for My Own Use**
 >
-> I might want to play a session back to myself just to hear how I’m doing as a counselor. But if I’ve spent most of my turn listening, whose voice am I going to hear most of? So even if I’m keeping it to myself, before I record sound or video or take a screenshot I’ll get an explicit yes in writing from everybody in the session.
+> Without a recording it can be awfully hard to find out afterwards what went on if somebody’s been abused in a session. I might actually feel safer having my own turn as client recorded.
+>
+> As for my turn as counselor, I might want to play a session back to myself just to hear how I’m doing. But if I’ve spent most of my turn listening, whose voice am I going to hear most of?
+>
+> So even if I’m keeping it to myself, before I record sound or video or take a screenshot I’ll get an explicit yes in writing from everybody in the session.
 >
 > What if later on I want to share the recording outside the group? Before I do I’ll have to anonymize it, get the members’ permission to share it or do both.
 
 <!-- G608ba -->
 > **What About an AI Transcript?**
 >
+> Even if the first thing I do with the transcript is take out every word my partner said, I’ve already given the AI every one of those words.
+>
 > I may have an AI that takes notes for me every time I get on a call. I’ll see to it that AI notetakers and transcribers are off all through our sessions, even the ones we’ve all agreed to record. I’ll never give an AI anybody else’s part of a session.
 >
-> When I’m in our group chat or anywhere else online I’ll keep all the agreements I’ve made here in class.
+> What my partner told me in a pair is still between the two of us when I get on WhatsApp with the whole group. All the agreements I’ve made here in class go for our group chat and anywhere else online.
 
 > **What I Can Turn Down**
 >
-> My signature here doesn’t mean I’ve agreed to do every exercise or practice. I can turn down any of them and leave a pair, a circle or the whole class whenever I like without saying why. Any time I want to talk things over outside class I can consult a therapist, another coordinator or anybody else I trust.
+> “I’d rather not” will do just as well after I’ve signed this as before. I can turn down any exercise or practice. I’m free to leave a pair, a circle or the whole class whenever I like without saying why.
+>
+> When I’m trying to decide whether to stay I might like a second opinion from somebody who isn’t in the group. Any time I want to talk things over outside class I can consult a therapist, another coordinator or anybody else I trust.
 
 > **Fees and Refunds**
 >
 > If there’s a fee for the class I’m paying [amount] for [what it covers] and the fee won’t go up as we go along. Nobody’s going to try to sell me anything more when I’m emotionally wide open.
 >
-> Even if I pay for the whole class in advance I’m entitled to a refund of whatever part I haven’t used, according to [refund policy and schedule].
+> What good is my right to leave if I can’t afford to? Even if I pay for the whole class in advance I’m entitled to a refund of whatever part I haven’t used, according to [refund policy and schedule].
 
 > **If I Have a Complaint**
 >
 > I can take it up with the person concerned, go to the committee or bring it up [anonymously](#anonymous-feedback-protocol-template). Nobody gets to retaliate against me whichever way I go about it.
 >
-> What if it’s the coordinator I’m complaining about? Then [the rotating committee of participants](#grievance-protocol-for-coordinator-conduct-template) handles my complaint and the coordinator has no part in investigating it. I can also reach somebody outside the class, [name of at least one outside peer], at [contact details].
+> What if it’s the coordinator I’m complaining about? Then [the rotating committee of participants](#grievance-protocol-for-coordinator-conduct-template) handles my complaint and the coordinator has no part in investigating it.
 >
-> If another participant’s done me serious harm my complaint goes to [the committee and the named outside peers](#serious-harm-by-another-participant-template). I’ll leave that one out of the anonymous notes.
+> I can also reach somebody outside the class, [name of at least one outside peer], at [contact details]. With that name in front of me I don’t have to ask the very person I’m complaining about who I can complain to.
+>
+> Say another participant’s done me serious harm. Even if everybody in the circle heard my complaint read aloud, I’d still want to know who was going to look into what happened. I’ll leave that complaint out of the anonymous notes and take it to [the committee and the named outside peers](#serious-harm-by-another-participant-template), who have to see that I get an answer.
 
-> **What Happens to My Note**
+> **Hearing My Own Note Read Aloud**
 >
-> I can send anonymous feedback through [channel] any time I like. The keeper takes out the names and anything else that would give somebody away and reads every note aloud in circle. Nobody gets to pick which notes the circle hears, however hard I’ve been on the coordinator. A coordinator who retaliates against anybody for giving feedback is disqualified.
+> I want to recognize my own words when I hear the keeper read my note in circle. I don’t particularly want the rest of the circle to recognize it as mine.
+>
+> I can use [channel] to give feedback anonymously whenever I like. The keeper leaves out all the names and anything else that would give me away. Anybody I’ve written about gets the same protection.
+>
+> I might be ready to write down what I think of the way the coordinator’s running the class long before I’m ready to say it in front of everybody. If the coordinator had a say in which notes got read, how could I count on mine ever being read? Nobody gets to pick and choose. The keeper reads every note of feedback aloud in circle, word for word or as near as possible.
+>
+> A coordinator who retaliates against anybody for giving feedback is disqualified.
 >
 > We both agree to these terms.\
 > [participant’s signature] on [date]\
@@ -1562,7 +1590,9 @@ If there are just a few of you meeting in somebody’s living room and the first
 >
 > If somebody’s been abused in a session it can be awfully hard to find out afterwards what went on. Some of us might actually feel safer having a recording. Before any of us records sound or video or takes so much as a screenshot, even for our own use, everybody in the session or on the call has to give an explicit yes in writing.
 >
-> If we’re going to share a recording outside our group we’ll anonymize it first, get the members’ permission or do both. We’ll keep AI notetakers and transcribers off during sessions and calls whatever we decide about recording. When we’re talking in our group chat we’re bound by all the same agreements as when we’re sitting here together.
+> We might be quite happy for our partner to play back a session to hear how they did as counselor. Would we be as happy to have somebody outside the group hear it? Before we share a recording outside our group we’ll anonymize it, get the members’ permission or do both.
+>
+> Even when we’ve all agreed to record, we’ll keep AI notetakers and transcribers off during our sessions and calls. That includes the AI that offers to sum up the meeting for us. We’ll keep all these agreements in our group chat too, right down to how we talk to each other.
 
 > **A Hand on the Shoulder**
 >
@@ -1584,17 +1614,24 @@ If there are just a few of you meeting in somebody’s living room and the first
 
 #### Pre-Class Intake Form (Template)[§](#pre-class-intake-form-template)
 
-> **Getting in Touch**
+> **While You’re Still Deciding**
 >
-> Is this a good time for you to take [class name]? What would you need to be able to take part? Working that out with you is all the coordinator will use your answers for. They’ll keep what you write confidential, but have a look at [how far that promise goes](#legal-frame-and-participant-agreement) before you decide how much to put in writing.
+> You might well wonder why the coordinator of [class name] is asking you such personal questions when you haven’t even decided to join. Say you’re in the middle of a crisis and need more help than the people in the class can give each other. You’d both want to find that out before the first meeting.
 >
-> Your name [name]\
-> How you’d like the coordinator to reach you [preferred contact]\
-> Where you’ll be joining from [city or region]
+> The coordinator will use your answers only to work out with you whether the class is right for you now and what you’d need to take part. They’ll keep what you write confidential, but have a look at [how far that promise goes](#legal-frame-and-participant-agreement) before you decide how much to say.
 
-> **Someone You’d Want Called**
+> **You and Your Emergency Contact**
 >
-> Who would you want called if there were a genuine emergency?\
+> What’s your name and where will you be joining from?\
+> [name], [city or region]
+>
+> If you ever need emergency services, the coordinator has to know where to send them. That’s why they’ll ask where you are at the beginning of every remote session.
+>
+> How would you like the coordinator to get in touch with you? [preferred contact]
+>
+> You might like a chance to talk the class over on the phone before you make up your mind. Or the coordinator might have a question about something you’ve written here.
+>
+> And in a genuine emergency, who would you want called?\
 > [name], [relationship to you], [phone number]
 >
 > If that happens, do you give the coordinator permission to call the person you’ve named here? [yes or no]
@@ -1626,17 +1663,19 @@ If there are just a few of you meeting in somebody’s living room and the first
 > **(4g)** Flashbacks are so overwhelming you’re having trouble getting through the day [yes or no]
 
 <!-- G613ba -->
-> **What About Medication?**
+> **Being on Medication**
 >
-> **(5)** Are you taking any psychiatric medication these days? Has there been any change in it lately? This is just for the coordinator’s information, and in case you’re wondering, being on medication doesn’t disqualify you from taking the class.
+> **(5)** Are you taking any psychiatric medication? What you take is between you and your prescriber. The coordinator’s interested in how you’re doing these days and being on medication doesn’t disqualify you from the class.
+>
+> Has anything about your medication changed lately? Both questions are just for the coordinator’s information.
 
-> **Before You Decide**
+> **Your Experience and What You’ll Need**
 >
-> **(6)** If you’ve done any peer counseling, inner child work, somatic work or anything along those lines, could you say a little about what you’ve tried and how much you’ve done?
+> **(6)** How much have you done already, if anything, in the way of peer counseling, inner child work or somatic work? A few words about what you’ve tried will do and it’s fine to include anything else along those lines.
 >
-> **(7)** What would make it easier for you to take part? Would it help to have somebody interpret for you, for instance, or to have captions on a video call? Let the coordinator know what you’d like arranged, whether it’s help with language, hearing, seeing or getting around, or an accommodation for neurodivergence.
+> **(7)** What could the coordinator arrange for you? It can take a while to find an interpreter, for instance, so it helps to know ahead of time. Would it help to have somebody interpret for you or to have captions on a video call? Please include whatever help you’d like with language, hearing, seeing or getting around, and any accommodations you’d like for neurodivergence.
 >
-> **(8)** Is there anything else you’d like the coordinator to know before the two of you talk or before you decide whether to join?
+> **(8)** Is there anything else you’d like the coordinator to know before the two of you talk or before you make up your mind about joining?
 
 > **Your Turn to Ask**
 >
@@ -1654,11 +1693,13 @@ If there are just a few of you meeting in somebody’s living room and the first
 
 ##### What to arrange for each meeting[§](#what-to-arrange-for-each-meeting)
 
-**When to Ask About Access**
+**While You’re Looking for a Room**
 
-If somebody needs an interpreter to follow what’s going on at the first meeting, that’s a little late to start looking for one. Ask everybody when they apply what would make it easier for them to take part. That gives you time to arrange for interpreters, including sign language interpreters, and to have the video calls captioned where that would help.
+Suppose you wait till everybody’s sitting in the room you’ve picked out for the class to ask what would make it easier for them to take part. What if it’s the room that’s hard on their senses?
 
-Go by what people tell you when you’re looking for a room that’ll be easy on their senses. Ask the neurodivergent people in the class how fast or slow they’d like to take things and set the pace with them in mind.
+Ask everybody when they apply, while you can still go by their answers in choosing a room. That gives you time to find interpreters for the people who need them, including sign language interpreters, and to arrange for captions on video calls where they’re needed.
+
+And while you’re asking people what they need, how about the pace of the meetings? Find out from the neurodivergent people in the class how fast or slow they’d like to go and plan the meetings with that in mind.
 
 **A Change of Partner**
 
@@ -1696,7 +1737,7 @@ Once everybody can add a note anonymously, take turns going through the document
 
 **A Month as Keeper**
 
-For a month at a time one of the participants collects unsigned messages. Anybody can hand the keeper a note, slip it under their door, send them an encrypted message or get it to them any other way they like. The keeper reads the messages aloud in circle without saying who sent them. Next month somebody else in the group takes over.
+The participants take turns collecting unsigned messages, a month apiece. Anybody can hand the keeper a note, slip it under their door, send them an encrypted message or get it to them any other way they like. The keeper reads the messages aloud in circle without saying who sent them.
 
 ##### Whichever way you choose[§](#whichever-way-you-choose)
 
@@ -1789,17 +1830,20 @@ If you can’t tell who’s speaking in inner child work, ask the first question
 1. Pause the session or circle and stay with the person. Any time there seems to be immediate danger of serious harm to them or anybody else, go straight to the [Immediate Safety Protocol](#immediate-safety-protocol). The most important thing here is how steady you are yourself, so slow down and settle your breathing first.
 2. You can help them get their bearings in the room they’re in even when the two of you are on the phone or on video. Ask them, “Are you here with me? Can you feel your feet? Look around the room with me.”
 
-**Checking for Danger**
+**Is Anybody With Them?**
 
-3. Ask them calmly and directly, “Are you in immediate danger?”
+3. Ask them straight out, in a calm voice, “Are you in immediate danger?”
 
-   On the phone or on video you may have no idea who else is in the room. “Are you alone right now?”
+   On the phone you can be keeping somebody company from a long way off. What you need to find out now is whether there’s anybody right there with them. “Are you alone right now?”
 
-   Ask just as plainly, “Do you have means with you?” That includes anything they’ve got there they could use to hurt themselves or somebody else.
+<!-- G647aa -->
+**What’s Within Reach?**
 
-   “Can we move those away while we talk?”
+Whether they’re alone or there’s somebody with them, go on to ask just as calmly, “Do you have means with you?”
 
-4. When somebody’s in immediate danger you can’t leave them alone. Stay right there in the room or on the call till you’re sure they’re stable enough for you to go or there’s somebody else with them.
+You’re asking about things they could use to hurt themselves or somebody else. If those things are within reach, even over the phone you may be able to do something about that together. “Can we move those away while we talk?”
+
+4. Don’t leave anybody alone in immediate danger. Stay in the room or on the call till you’re sure they’re stable enough for you to go or somebody else is there with them.
 
 **Making the Call Together**
 

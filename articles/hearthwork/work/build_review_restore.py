@@ -270,7 +270,7 @@ question("R8", "Intake form: ask about suicidal thoughts and means separately?",
          "active thoughts without means, which a coordinator would want to know about.",
          "I'd ask them separately, so the coordinator knows when to have the optional call.",
          "it changes a screening question on your intake form")
-question("R9", "Captions and the rule against AI tools", "to have the video calls captioned where that would help",
+question("R9", "Captions and the rule against AI tools", "to arrange for captions on video calls where they’re needed",
          "Live captions on most video platforms are made by AI. How should a group with a deaf or hard-of-hearing member meet both the access rule and the rule that all AI tools are off?",
          "The remote-meeting rules ask coordinators to arrange captions where needed and also to have everyone turn all AI tools off.",
          "My suggestion: allow live captions for whoever needs them, with no transcript saved and everybody told before the session.",
