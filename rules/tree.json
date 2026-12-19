@@ -1,6 +1,6 @@
 {
- "built": "2026-12-19 13:24 UTC",
- "source_sha256": "56f23add07f5e2ae68a0172241bbab7a579f9911af48a318423b2ca933ab9cc5",
+ "built": "2026-12-19 20:27 UTC",
+ "source_sha256": "f7b1ec2dc5835e559f87fb04f3d01698b8eb1e1573a6f8c944f279b21bc38204",
  "stages": [
   {
    "id": "start",
@@ -4950,6 +4950,35 @@
        "anchor": "r-card-shows-before--every-card-shows-the-exact-previous-wording-in-full"
       },
       {
+       "id": "R-asked-cards-show",
+       "title": "A card that needs his answer is never hidden",
+       "fields": {
+        "Rule": "A card he has to answer shows on the page without his ticking anything. \"Leave\" is only for a reader's suggestion the editor would leave and he may skip; a question he left open on an earlier page, a teaching card, or anything else that waits on him goes as \"ask\" or \"approve\".",
+        "Why": "Joel, 2026-12-19 20:18 UTC, answering the restore page: \"i saw only 10 cards not 13\". The page had re-asked the three cards he had left open (M1, M4, M12) as leave cards, which it hides behind a checkbox. Joel, 2026-11-27 17:21 UTC, when three teaching cards built the same way never showed: \"your cards have no card in them btw\".",
+        "Checked by": "`suggestion_review.py` refuses a \"leave\" card that is a teaching card (lesson neuro-2026-11-27f) or that says it asks again what he left open: \"(again)\" in its title, or \"left open\" or \"card M1 on page G1\" in its why or found_by (lesson hearthwork-2026-12-19c; `tests/test_suggestion_review.py`). Anything else that waits on him is judgment.",
+        "Stages": "show",
+        "Links": "goes with R-marking-page; goes with R-card-shows-before",
+        "Replaces": "lesson neuro-2026-11-27f; lesson hearthwork-2026-12-19c",
+        "Status": "active",
+        "Record": "2026-12-19, his answers to the restore page."
+       },
+       "stages": [
+        "show"
+       ],
+       "links": [
+        {
+         "rel": "goes with",
+         "to": "R-marking-page"
+        },
+        {
+         "rel": "goes with",
+         "to": "R-card-shows-before"
+        }
+       ],
+       "status": "active",
+       "anchor": "r-asked-cards-show--a-card-that-needs-his-answer-is-never-hidden"
+      },
+      {
        "id": "R-marking-page",
        "title": "Suggestions go to him on a marking page",
        "fields": {
@@ -5932,7 +5961,7 @@
   "B1": 132,
   "B2": 16,
   "B3": 28,
-  "B4": 16,
+  "B4": 17,
   "B5": 18
  },
  "notes": [],

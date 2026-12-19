@@ -2,7 +2,7 @@
 
 Every rule the editor follows on Joel's articles, once, in a branch named for what it protects: the reader first, his words next, passing Pangram after those (hacks last), then working with Joel and how the lanes work. Where an older file says otherwise, this tree wins (AGENTS.md). Why this shape: [BRAINSTORM.md](BRAINSTORM.md).
 
-The source is [TREE.md](TREE.md); `python3 rules/build_tree.py` checks it and writes this page, [tree.json](tree.json) and the view. Built 2026-12-19 13:24 UTC; checks: [CHECKS.md](CHECKS.md).
+The source is [TREE.md](TREE.md); `python3 rules/build_tree.py` checks it and writes this page, [tree.json](tree.json) and the view. Built 2026-12-19 20:27 UTC; checks: [CHECKS.md](CHECKS.md).
 
 ```mermaid
 flowchart LR
@@ -27,9 +27,9 @@ flowchart LR
   B3 --> G3_4["3.4 AI tells (9)"]
   B3 --> G3_5["3.5 Budget and routes (4)"]
   B3 --> G3_6["3.6 Hacks, last (1)"]
-  T --> B4["4 Working with Joel (16)"]
+  T --> B4["4 Working with Joel (17)"]
   B4 --> G4_1["4.1 When to ask (5)"]
-  B4 --> G4_2["4.2 Cards and pages (6)"]
+  B4 --> G4_2["4.2 Cards and pages (7)"]
   B4 --> G4_3["4.3 Links and reports (5)"]
   T --> B5["5 How the lanes work (18)"]
   B5 --> G5_1["5.1 Lanes and the repository (7)"]
@@ -292,6 +292,7 @@ Rules for what goes to Joel, how, and when.
 ### 4.2 Cards and pages
 
 - [Every card shows the exact previous wording in full](TREE.md#r-card-shows-before--every-card-shows-the-exact-previous-wording-in-full)
+- [A card that needs his answer is never hidden](TREE.md#r-asked-cards-show--a-card-that-needs-his-answer-is-never-hidden)
 - [Suggestions go to him on a marking page](TREE.md#r-marking-page--suggestions-go-to-him-on-a-marking-page)
 - [The "after" shows the result, with follow-on fixes already made](TREE.md#r-after-shows-result--the-after-shows-the-result-with-follow-on-fixes-already-made)
 - [Read every paragraph and card before a page goes](TREE.md#r-read-page-before-sending--read-every-paragraph-and-card-before-a-page-goes)

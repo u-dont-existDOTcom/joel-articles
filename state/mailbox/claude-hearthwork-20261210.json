@@ -1138,6 +1138,45 @@
     }
    ],
    "recorded_utc": "2026-12-18T22:46Z"
+  },
+  {
+   "turn": "2026-12-19T20:18Z",
+   "lines_of_work": [
+    "hearthwork"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "root AGENTS.md unchanged (02e6914); suggested-fixes/joel-articles: 6 items, all in the ledger"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "open PRs #109-#545 and issues #584 #616 unchanged, none for this lane; PRs 829-891 merged; main merged"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "his answers to the restore page (R1-R10), pasted in chat 20:18 UTC; he saw 10 of 13 cards"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "the 210 queued GitHub notifications read: all merged-PR events, no action"
+    }
+   ],
+   "items": [
+    {
+     "item": "answers R1-R10",
+     "outcome": "recorded (review/ANSWERS-20261219-2018.md); brief ASTRA-BRIEF-ANSWERS-1219.md for both manuals"
+    },
+    {
+     "item": "hidden cards M1 M4 M12",
+     "outcome": "sent to him in chat; rule R-asked-cards-show, lesson hearthwork-2026-12-19c, suggestion_review.py check"
+    }
+   ],
+   "recorded_utc": "2026-12-19T20:27Z"
   }
  ]
 }
