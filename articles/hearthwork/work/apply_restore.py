@@ -1,4 +1,5 @@
-"""Apply GPT 6.3 Astra's restoration pass (manuals/astra/Hearthwork-Restore.md) to manuals/GROUPS-HUMANIZED.md.
+"""Apply GPT 6.3 Astra's restoration pass (manuals/astra/Hearthwork-Restore.md) to manuals/GROUPS-BEFORE-RESTORE.md (GROUPS-HUMANIZED.md before 2026-12-19; the chain of
+rounds that made the finished manual is checks/restore/CHAIN.md).
 
 Joel, 2026-12-18 22:35 UTC, answering cards M1-M15: "so just humanize without changing claims" (brief:
 manuals/ASTRA-BRIEF-RESTORE.md; his answers: manuals/review/ANSWERS-20261218-2235.md).
@@ -44,7 +45,7 @@ def parse_restore(text):
 
 def main():
     sha_prefix, dry = sys.argv[1], "--dry" in sys.argv
-    base_path = sys.argv[sys.argv.index("--base") + 1] if "--base" in sys.argv else os.path.join(D, "GROUPS-HUMANIZED.md")
+    base_path = sys.argv[sys.argv.index("--base") + 1] if "--base" in sys.argv else os.path.join(D, "GROUPS-BEFORE-RESTORE.md")
     rname = sys.argv[sys.argv.index("--restore") + 1] if "--restore" in sys.argv else "Hearthwork-Restore.md"
     out_path = sys.argv[sys.argv.index("--out") + 1] if "--out" in sys.argv else base_path
     base = open(base_path, encoding="utf-8").read()

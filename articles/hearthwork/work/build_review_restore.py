@@ -15,7 +15,7 @@ import apply_restore as ar
 
 A = "articles/hearthwork/"; M = A + "manuals/"
 JULY = open(M + "GROUPS-ORIGINAL-20260722.md", encoding="utf-8").read().split("\n")
-_, before_blocks = ar.parse_blocks(open(M + "GROUPS-HUMANIZED.md", encoding="utf-8").read())
+_, before_blocks = ar.parse_blocks(open(M + "GROUPS-BEFORE-RESTORE.md", encoding="utf-8").read())
 BEFORE = dict(before_blocks)
 cand = open(A + "checks/restore/CANDIDATE.md", encoding="utf-8").read()
 _, now_blocks = ar.parse_blocks(cand)
