@@ -33,7 +33,8 @@ def parse(text):
 
 
 def is_heading(t):
-    return t.lstrip().startswith("#")
+    """A heading, or a horizontal rule between parts: a break, never checked as text."""
+    return t.lstrip().startswith("#") or t.strip() in ("---", "***", "___")
 
 
 def plain(t):
@@ -91,7 +92,7 @@ def main():
                               diag="pairs block %s alone%s" % (pid, " (from %s)" % ", ".join(gids) if gids else "")))
         # stretches of five or six paragraphs, at most about 600 words
         run, words, n = [], 0, 0
-        for pid, gids, body in sec + [None]:
+        for pid, gids, body in sec + [(None, None, None)]:  # the sentinel closes the last stretch (Astra found the bug)
             t = plain(body) if body else ""
             if body is None or (run and (len(run) >= 6 or words + len(t.split()) > 600)):
                 if len(run) >= 2:
