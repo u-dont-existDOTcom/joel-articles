@@ -202495,7 +202495,7 @@
         },
         {
           "path": "articles/hearthwork/checks/LEDGER.jsonl",
-          "sha256": "f50b543135e939020985c9466f7c75debf1dd1aa0e4631cbe52bf5aa017f2f6e",
+          "sha256": "0dec10cb5413834c23ced24f2316402b6d0eedbeca4ebe4803cf939a9b2be09c",
           "role": "humanization_working_record"
         },
         {
@@ -209245,7 +209245,7 @@
         },
         {
           "path": "articles/hearthwork/checks/restore/RESULTS.json",
-          "sha256": "6d485dcbba78a934666dc48cd4bf4cc82e1f105fe7aee580748813e7bc4e7d77",
+          "sha256": "076610f2ef402f288aaf7685a195464755b7bc43d2afa7524a94f67737b7a930",
           "role": "humanization_working_record"
         },
         {
@@ -210336,6 +210336,41 @@
         {
           "path": "articles/hearthwork/manuals/astra/Hearthwork-Restore-Fix2.md",
           "sha256": "1b568d443386b9b9c8b47d185acff40bdcce8ce1450c9a335d9da61a8775c358",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/restore/RES-fix2.json",
+          "sha256": "076610f2ef402f288aaf7685a195464755b7bc43d2afa7524a94f67737b7a930",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/restore/RESULTS-FIX2.json",
+          "sha256": "32a3a4cb4d8dc9d7f72e7c64c720981c9026a993b27d14a7861013933a22c1b9",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/manuals/ASTRA-BRIEF-RESTORE-FIX3.md",
+          "sha256": "6e6af5ee7dc8ed333533fbb79e808bc564f5d63b73a635baa733a98c169b8808",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/manuals/review/PAGE-RESTORE.md",
+          "sha256": "316220fe9c21ff7b2d44deb66a2e50bc13780118d4bc059d78d22cb5f1a83ce5",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/manuals/review/REVIEW-RESTORE.json",
+          "sha256": "1a76fe7ed8b368970202adc34c56fc4cbd315f6f551bdae30e319c084a065b91",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/manuals/review/REVIEW-RESTORE.md",
+          "sha256": "f018c00caedaa2de9cbbd49fdaf42c7644a84cb652684cf4fdc55d06fd799b94",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/work/build_review_restore.py",
+          "sha256": "076b910745bf75eb26a59cd931d76ad7f0ded0da003e0d13fccbdaac09af4547",
           "role": "humanization_working_record"
         }
       ]
