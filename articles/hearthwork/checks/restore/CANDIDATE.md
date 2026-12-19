@@ -1602,9 +1602,9 @@ You can know perfectly well from the [four tiers](#the-tiered-response-model) th
 <!-- G448aa -->
 **What’s Within Reach?**
 
-“Do you have means with you?”
+Whether they’re alone or there’s somebody with them, go on to ask just as calmly, “Do you have means with you?”
 
-You’re asking about anything within reach that they could use to hurt themselves or somebody else. Ask them just as calmly, “Can we move those away while we talk?”
+You’re asking about things they could use to hurt themselves or somebody else. If those things are within reach, even over the phone you may be able to do something about that together. “Can we move those away while we talk?”
 
 <!-- G449 -->
 #### Calling for help and planning a return[§](#calling-for-help-and-planning-a-return)
@@ -2226,11 +2226,13 @@ Adapt these forms to the people in your class and what’s required where you li
 > I can talk about the practices we’re learning in class and what I’ve been through myself. But even if I leave my partner’s name out when I tell somebody what happened to them, I’ve still told their story. I’ll keep to myself what anybody else shares in class, including their name and anything that could give them away.
 
 <!-- G608aa -->
-> **How Far That Promise Goes**
+> **“But You Said It Was Confidential”**
 >
-> Before I share anything myself I’ll make sure I understand when the coordinator or another participant may have to break confidence. If there’s imminent danger of serious harm to me or anybody else, for instance, I can’t hold somebody to a promise to keep it a secret.
+> By the time I say that, I’ve already told somebody what I might have wanted to keep to myself. So before I share anything I’ll make sure I understand when the coordinator or another participant may have to break confidence.
 >
-> If it comes out in class that a child or a vulnerable person is still being abused, whoever hears it may have a duty under local law or an ethical obligation to report it. Once in a great while a court orders somebody to disclose what they’ve heard, in which case they have to comply.
+> If there’s imminent danger of serious harm to me or anybody else, for instance, they may have to tell somebody to get help. And what if it comes out in class that a child or a vulnerable person is still being abused? Whoever hears about it may have a duty under local law or an ethical obligation to report it.
+>
+> A court can order somebody to disclose what I’ve told them in confidence. It rarely happens, but when it does they have to obey the order.
 
 <!-- G608b -->
 > **A Recording for My Own Use**
@@ -2301,7 +2303,9 @@ If there are just a few of you meeting in somebody’s living room and the first
 >
 > If somebody’s been abused in a session it can be awfully hard to find out afterwards what went on. Some of us might actually feel safer having a recording. Before any of us records sound or video or takes so much as a screenshot, even for our own use, everybody in the session or on the call has to give an explicit yes in writing.
 >
-> If we’re going to share a recording outside our group we’ll anonymize it first, get the members’ permission or do both. We’ll keep AI notetakers and transcribers off during sessions and calls whatever we decide about recording. When we’re talking in our group chat we’re bound by all the same agreements as when we’re sitting here together.
+> We might be quite happy for our partner to play back a session to hear how they did as counselor. Would we be as happy to have somebody outside the group hear it? Before we share a recording outside our group we’ll anonymize it, get the members’ permission or do both.
+>
+> Even when we’ve all agreed to record, we’ll keep AI notetakers and transcribers off during our sessions and calls. That includes the AI that offers to sum up the meeting for us. We’ll keep all these agreements in our group chat too, right down to how we talk to each other.
 
 <!-- G611c -->
 > **A Hand on the Shoulder**
@@ -2328,12 +2332,14 @@ If there are just a few of you meeting in somebody’s living room and the first
 #### Pre-Class Intake Form (Template)[§](#pre-class-intake-form-template)
 
 <!-- G613 -->
-> **Getting in Touch**
+> **Why Ask All This Now?**
 >
-> Is this a good time for you to take [class name]? What would you need to be able to take part? Working that out with you is all the coordinator will use your answers for. They’ll keep what you write confidential, but have a look at [how far that promise goes](#legal-frame-and-participant-agreement) before you decide how much to put in writing.
+> If it turns out you need more help than the people taking [class name] can give each other, the first meeting’s awfully late for you and the coordinator to find that out. The coordinator will use your answers only to work out with you whether the class is right for you now and what you’d need to take part.
+>
+> They’ll keep what you write confidential. Have a look at [how far that promise goes](#legal-frame-and-participant-agreement) while you’re still deciding how much you want to tell them.
 >
 > Your name [name]\
-> How you’d like the coordinator to reach you [preferred contact]\
+> How you’d like to be reached [preferred contact]\
 > Where you’ll be joining from [city or region]
 
 <!-- G613e -->
@@ -2373,18 +2379,20 @@ If there are just a few of you meeting in somebody’s living room and the first
 > **(4g)** Flashbacks are so overwhelming you’re having trouble getting through the day [yes or no]
 
 <!-- G613ba -->
-> **What About Medication?**
+> **Being on Medication**
 >
-> **(5)** Are you taking any psychiatric medication these days? Has there been any change in it lately? This is just for the coordinator’s information, and in case you’re wondering, being on medication doesn’t disqualify you from taking the class.
+> **(5)** Are you taking any psychiatric medication? What you take is between you and your prescriber. The coordinator’s interested in how you’re doing these days and being on medication doesn’t disqualify you from the class.
+>
+> Has anything about your medication changed lately? Both questions are just for the coordinator’s information.
 
 <!-- G613c -->
-> **Before You Decide**
+> **Your Experience and What You’ll Need**
 >
-> **(6)** If you’ve done any peer counseling, inner child work, somatic work or anything along those lines, could you say a little about what you’ve tried and how much you’ve done?
+> **(6)** How much have you done already, if anything, in the way of peer counseling, inner child work or somatic work? A few words about what you’ve tried will do and it’s fine to include anything else along those lines.
 >
-> **(7)** What would make it easier for you to take part? Would it help to have somebody interpret for you, for instance, or to have captions on a video call? Let the coordinator know what you’d like arranged, whether it’s help with language, hearing, seeing or getting around, or an accommodation for neurodivergence.
+> **(7)** What could the coordinator arrange for you? It can take a while to find an interpreter, for instance, so it helps to know ahead of time. Would it help to have somebody interpret for you or to have captions on a video call? Please include whatever help you’d like with language, hearing, seeing or getting around, and any accommodations you’d like for neurodivergence.
 >
-> **(8)** Is there anything else you’d like the coordinator to know before the two of you talk or before you decide whether to join?
+> **(8)** Is there anything else you’d like the coordinator to know before the two of you talk or before you make up your mind about joining?
 
 <!-- G613d -->
 > **Your Turn to Ask**
@@ -2408,11 +2416,13 @@ If there are just a few of you meeting in somebody’s living room and the first
 ##### What to arrange for each meeting[§](#what-to-arrange-for-each-meeting)
 
 <!-- G618 -->
-**When to Ask About Access**
+**While You’re Looking for a Room**
 
-If somebody needs an interpreter to follow what’s going on at the first meeting, that’s a little late to start looking for one. Ask everybody when they apply what would make it easier for them to take part. That gives you time to arrange for interpreters, including sign language interpreters, and to have the video calls captioned where that would help.
+Suppose you wait till everybody’s sitting in the room you’ve picked out for the class to ask what would make it easier for them to take part. What if it’s the room that’s hard on their senses?
 
-Go by what people tell you when you’re looking for a room that’ll be easy on their senses. Ask the neurodivergent people in the class how fast or slow they’d like to take things and set the pace with them in mind.
+Ask everybody when they apply, while you can still go by their answers in choosing a room. That gives you time to find interpreters for the people who need them, including sign language interpreters, and to arrange for captions on video calls where they’re needed.
+
+And while you’re asking people what they need, how about the pace of the meetings? Find out from the neurodivergent people in the class how fast or slow they’d like to go and plan the meetings with that in mind.
 
 <!-- G618a -->
 **A Change of Partner**
@@ -2581,15 +2591,15 @@ If you can’t tell who’s speaking in inner child work, ask the first question
 <!-- G647a -->
 **Checking for Danger**
 
-3. Ask them calmly and directly, “Are you in immediate danger?”
+3. Now that you’ve had a chance to settle your own breathing, ask them calmly and directly, “Are you in immediate danger?”
 
-   On the phone or on video you may have no idea who else is in the room. “Are you alone right now?”
+   On the phone you can be right there with somebody and have no way of seeing whether there’s anybody else in the room. “Are you alone right now?”
 
-   Ask just as plainly, “Do you have means with you?” That includes anything they’ve got there they could use to hurt themselves or somebody else.
+   Then ask, “Do you have means with you?” That includes anything they’ve got there they could use to hurt themselves or somebody else.
 
-   “Can we move those away while we talk?”
+   “Can we move those away while we talk?” You’re finding out what the two of you can do right then to keep everybody safe.
 
-4. When somebody’s in immediate danger you can’t leave them alone. Stay right there in the room or on the call till you’re sure they’re stable enough for you to go or there’s somebody else with them.
+4. Don’t leave anybody alone in immediate danger. Stay in the room or on the call till you’re sure they’re stable enough for you to go or somebody else is there with them.
 
 <!-- G647b -->
 **Making the Call Together**
