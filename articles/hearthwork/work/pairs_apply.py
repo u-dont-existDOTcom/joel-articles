@@ -44,9 +44,16 @@ def main():
         blocks = pc.parse(open(C, encoding="utf-8").read())
         idx = {p: i for i, (p, _, _) in enumerate(blocks)}
         for p, g, b in fixes:
-            assert p in idx, "no block %s in the candidate" % p
             assert b.strip(), "empty block " + p
-            blocks[idx[p]] = (p, g, b)
+            if p in idx:
+                blocks[idx[p]] = (p, g, b)
+                continue
+            # a new block, P448a: it goes after P448 or after the last block already split from it
+            base = re.match(r"P\d{3}", p).group(0)
+            assert base in idx and p != base, "no block %s in the candidate" % p
+            at = max(i for i, (q, _, _) in enumerate(blocks) if q == base or (q.startswith(base) and q < p))
+            blocks.insert(at + 1, (p, g, b))
+            idx = {q: i for i, (q, _, _) in enumerate(blocks)}
         shutil.copy(C, C.replace(".md", "-%s-before.md" % os.path.splitext(name)[0]))
         write(blocks)
 

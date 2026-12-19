@@ -202495,7 +202495,7 @@
         },
         {
           "path": "articles/hearthwork/checks/LEDGER.jsonl",
-          "sha256": "7b80b4ca9ee6356398f5afd5e10f1cd7f69bc5836153caf58e18fbc9b9b4de1c",
+          "sha256": "0d8c89ad76b85a1d0441c4f2d6ac284d0c0a69f60091bc67ff09fe7f533cf710",
           "role": "humanization_working_record"
         },
         {
@@ -214705,7 +214705,7 @@
         },
         {
           "path": "articles/hearthwork/checks/pairs/CANDIDATE.md",
-          "sha256": "dd00ee4773bee64a1ade18032fa0e21eac1cafd9e1d8b2dda1892a53a792ae3f",
+          "sha256": "8fe5389dd3d6effce366ac6049166ace1a195939a270927b9b1ec04c219bdbe5",
           "role": "humanization_working_record"
         },
         {
@@ -215055,7 +215055,7 @@
         },
         {
           "path": "articles/hearthwork/work/pairs_apply.py",
-          "sha256": "3addc51d148ee74d7714d6af519d6cd89681b62d6c96efdca2b3c976d4c387ed",
+          "sha256": "fa77fb68d1ccd31d28ccabdf60d492d49d739310a663a8a32c23ac641bc42d1d",
           "role": "humanization_working_record"
         },
         {
@@ -215536,6 +215536,31 @@
         {
           "path": "articles/hearthwork/manuals/astra/Pairs-Fix2.md",
           "sha256": "bf1b4419f0e7f2f30718b08187e53efb9ac2b178e4f5ae2de6a20dcd9a91cb4b",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/pairs/CANDIDATE-Pairs-Claude-Carry2-before.md",
+          "sha256": "dd00ee4773bee64a1ade18032fa0e21eac1cafd9e1d8b2dda1892a53a792ae3f",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/pairs/RES-F2.json",
+          "sha256": "3c71861ad4f3a4212c51b4e28cfeae52fdba22947f4b044c48d4184b7711af7e",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/pairs-F2/RESULTS.json",
+          "sha256": "bdc7c55daba4f3a1652b9cd3d03cc78c4a4f78367b17ff4c5aeefeaea0c4f8b8",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/manuals/ASTRA-BRIEF-PAIRS-FIX3.md",
+          "sha256": "38c690cdbe05ee20e22c37250988cf12d54d6092261209446011bcad5f0872bd",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/manuals/astra/Pairs-Claude-Carry2.md",
+          "sha256": "9969acd961d1f98708966c81db8fd58e458db1b1aab537794f71d9bc1c76b980",
           "role": "humanization_working_record"
         }
       ]
