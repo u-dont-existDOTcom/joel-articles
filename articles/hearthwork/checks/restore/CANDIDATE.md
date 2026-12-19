@@ -1414,11 +1414,13 @@ When you’ve had a hard time listening to something, take it to your own pair p
 You haven’t agreed to keep much of anything in the circle if you’re free to tell the whole story on WhatsApp afterward. Most peer groups these days do at least some of their business on WhatsApp or Signal, on Zoom or in a document they work on together. Some people use AI to take notes or think things over. How much of what you’ve told them have they passed along to the AI? **Make the following agreements at the start of every class or circle.**
 
 <!-- G402 -->
-- Even if you’re the only one who’s ever going to see it or hear it you have to get **an explicit yes in writing from everybody in the session** before you record sound or video. You all have to agree beforehand on who’ll keep the recording and when they’ll delete it. You can learn quite a bit about how you counsel from hearing yourself do it, and some people actually feel safer with a recording since it can be awfully hard to find out afterward what went on if somebody’s been abused. Before you share a recording outside the group you have to anonymize it, get the members’ permission or do both.
-- Get that same written yes before taking a screenshot, even for your own use. If you wouldn’t read it out loud in circle with the person there, don’t take one.
+- Even if you’re the only one who’s ever going to see it or hear it you have to get **an explicit yes in writing from everybody in the session** before you record sound or video or take a screenshot. You all have to agree beforehand on who’ll keep the recording and when they’ll delete it. You can learn quite a bit about how you counsel from hearing yourself do it, and some people actually feel safer with a recording since it can be awfully hard to find out afterward what went on if somebody’s been abused. Before you share a recording outside the group you have to anonymize it, get the members’ permission or do both.
+- As for screenshots in general, if you wouldn’t read it out loud in circle with the person there, don’t take one.
 - Agreeing to a recording doesn’t give an AI permission to sit in on your session taking notes or making a transcript. Before you start make sure you’ve turned off whatever you use for that, whether it’s Otter or Fireflies or Copilot or even just the AI summary on Zoom, and if you find a bot on the call **stop till you’ve got it out of there**.
-- What if you need to read the words as people speak? With the group’s agreement anybody who needs live captions can have them. Everybody has to know before the session and nobody saves a transcript.
-- If you want to go home and talk to ChatGPT or Claude or Gemini about your problems that’s up to you. You can’t give an AI anybody else’s part of the session. Even when it’s your own story, leave out anything that identifies anybody when you ask for advice or an analysis.
+- If you want to go home and talk to ChatGPT or Claude or Gemini about your problems that’s up to you. You can’t give an AI anybody else’s part of the session and even with your own you leave out anything that identifies anybody when you ask for advice or an analysis.
+
+<!-- G402a -->
+- If somebody needs live captions to follow what’s being said, you can use them with the group’s agreement. Tell everybody before the session and don’t save a transcript.
 
 <!-- G403 -->
 - Keep the same agreements about confidentiality, consent and how you talk to each other in the group chat as you do in the circle. One common way a group loses that trust is for a few people to start another chat among themselves to go over the trouble they’re having with the others. Take it to the circle instead.
@@ -1572,15 +1574,14 @@ Say you’re sitting with somebody who’s in crisis. You know from the [four ti
 By the time somebody’s told you something in confidence it’s a little late to let them know you may have to tell somebody else. **Go over the limits of confidentiality in the participant agreement before anybody shares anything.** If a participant’s in immediate danger of serious harm to themselves or others you may break confidence to protect life. Somebody can say “But you said it was confidential” and you still have to see to their safety. Don’t ever promise anybody you’ll keep an imminent risk a secret.
 
 <!-- G444 -->
-Once you’ve lost touch with somebody, the very person who could tell you who they’d like you to call is the one you can’t get hold of. **As coordinator, get the following information together before the class starts.**
+**As coordinator get the following information together before the class starts.** If you’re meeting by phone or video you’ll have to check one thing over again at the beginning of every single session, even with somebody you know well. Just because somebody called from home last week doesn’t mean that’s where you’ll find them today.
 
 <!-- G445 -->
-- Suppose the call drops while somebody’s in danger and you can’t get them back. Would they want you to call emergency services where they are, the person they’ve named or neither? Would they want you to do the same if you had to leave for your own safety? Not everybody trusts the police to make things safer, and often they can make things more dangerous.
-- Some people feel very strongly about being taken to the hospital against their will. How would each person like you to go about getting them help in a crisis with as little coercion as possible? Find out ahead of time so you can honor their wishes wherever possible.
-- Having a name and phone number doesn’t tell you whether you have permission to use them. Get both things the [intake form](#pre-class-intake-form-template) asks for, an emergency contact for each person in the class and their explicit consent for you as coordinator to call that contact in a genuine emergency.
-- The person they’d like to call when you’re sitting there with them may be their therapist, doctor, sponsor or somebody else they count on. Put the name down if they’d like you to have it.
-- If you’re going to help somebody get in touch with a mobile crisis team, you’ll have to know whether there’s one where they are. Look up the local crisis numbers and resources for each place people will be joining you from.
-- **At the start of every remote session check where each person on the call actually is.** Even if you know somebody well and they called from home last week, how do you know that’s where they are today? Get the city and, if they’re willing, the address. You need enough to get emergency services to them if necessary.
+- Get an emergency contact for each person in the class and their explicit consent for you as coordinator to use it in a genuine emergency.
+- **At the start of every remote session confirm where each remote participant actually is.** Get the city and, if they’re willing, the address. You need enough to be able to get emergency services to them if necessary.
+- Find the local crisis numbers and resources for each place people will be joining you from.
+- If they’d like to give you the name of their therapist, doctor, sponsor or somebody else they count on, put that down too.
+- How would they like you to go about getting them help in a crisis with as little coercion as possible? Some people feel very strongly about being taken to the hospital against their will. What if you had to leave for your own safety, or the call dropped while they were in danger and you couldn’t reach them again? Would they want you to call emergency services where they are, the person they’ve named or neither? Find out ahead of time so you can honor their wishes wherever possible. Not everybody trusts the police to make things safer, and often they can make things more dangerous.
 
 <!-- G446 -->
 Whether it’s just the two of you or the whole circle, **if somebody seems to be at imminent risk of serious harm to themselves or others during a session**, take the following steps in order. When you get to the question about “means” in step 3, what you’re asking is whether they have anything right there with them they could use to hurt themselves or somebody else.
@@ -2657,15 +2658,16 @@ If you can’t tell who’s speaking in inner child work, ask the first question
 <!-- G647aa -->
 **What’s Within Reach?**
 
-Ask just as calmly, “Do you have means with you?” You’re asking about things they could use to hurt themselves or somebody else. Even if somebody’s there with them you still need to find out whether those things are within reach.
+Whether they’re alone or there’s somebody with them, go on to ask just as calmly, “Do you have means with you?”
 
-“Can we move those away while we talk?” You may be able to help with that from the other end of a phone.
+You’re asking about things they could use to hurt themselves or somebody else. If those things are within reach, even over the phone you may be able to do something about that together. “Can we move those away while we talk?”
 
-4. **Don’t leave anybody alone in immediate danger.** Stay in the room or on the call till you’re sure they’re stable enough for you to go or somebody else is there with them. If staying would put you in danger, get yourself somewhere safe first.
+4. Don’t leave anybody alone in immediate danger. Stay in the room or on the call till you’re sure they’re stable enough for you to go or somebody else is there with them.
 
-   **If you get cut off**, call right back or try to reach them another way. A call can drop when nobody’s in any danger.
+<!-- G647ab -->
+**If You Have to Leave or You Get Cut Off**
 
-   If you’ve had to leave or can’t get back in touch, who did they want you to call, if anybody? Call only the people or services they agreed to ahead of time.
+If staying would put you in danger, get yourself somewhere safe first. If you get cut off, call right back or try to reach them another way. A call can drop when nobody’s in any danger. If you’ve had to leave or you can’t get back in touch, call only the people or services they agreed to ahead of time.
 
 <!-- G647b -->
 **Making the Call Together**

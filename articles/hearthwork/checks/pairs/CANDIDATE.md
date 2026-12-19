@@ -1647,15 +1647,16 @@ What protects the relationship is being able to say what needs to change, even i
 <!-- P560 | G647aa -->
 **What’s Within Reach?**
 
-Ask just as calmly, “Do you have means with you?” You’re asking about things they could use to hurt themselves or somebody else. Even if somebody’s there with them you still need to find out whether those things are within reach.
+Whether they’re alone or there’s somebody with them, go on to ask just as calmly, “Do you have means with you?”
 
-“Can we move those away while we talk?” You may be able to help with that from the other end of a phone.
+You’re asking about things they could use to hurt themselves or somebody else. If those things are within reach, even over the phone you may be able to do something about that together. “Can we move those away while we talk?”
 
-4. **Don’t leave anybody alone in immediate danger.** Stay in the room or on the call till you’re sure they’re stable enough for you to go or somebody else is there with them. If staying would put you in danger, get yourself somewhere safe first.
+4. Don’t leave anybody alone in immediate danger. Stay in the room or on the call till you’re sure they’re stable enough for you to go or somebody else is there with them.
 
-   **If you get cut off**, call right back or try to reach them another way. A call can drop when nobody’s in any danger.
+<!-- P560a | G647ab -->
+**If You Have to Leave or You Get Cut Off**
 
-   If you’ve had to leave or can’t get back in touch, who did they want you to call, if anybody? Call only the people or services they agreed to ahead of time.
+If staying would put you in danger, get yourself somewhere safe first. If you get cut off, call right back or try to reach them another way. A call can drop when nobody’s in any danger. If you’ve had to leave or you can’t get back in touch, call only the people or services they agreed to ahead of time.
 
 <!-- P561 | G647b -->
 **Making the call together**

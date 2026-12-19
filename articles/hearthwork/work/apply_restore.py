@@ -72,10 +72,13 @@ def main():
             # A new block goes right after bid, or right after the block this file last put after bid (so several
             # "after GNNN" lines keep their order); it is named bid plus the next free letter.
             anchor = last_after.get(bid, bid)
-            n = 0
-            while bid + chr(97 + n) in body:
+            # ids carry at most two letters (parse_blocks reads G\d{3}[a-z]{0,2}): after G647aa comes G647ab, never
+            # G647aaa, which the next parse would fold into G647aa (2026-12-19).
+            stem = bid[:-1] if re.search(r"\d[a-z]{2}$", bid) else bid
+            n = ord(bid[-1]) - 96 if stem != bid else 0
+            while stem + chr(97 + n) in body:
                 n += 1
-            nid = bid + chr(97 + n)
+            nid = stem + chr(97 + n)
             body[nid] = text
             order.insert(order.index(anchor) + 1, nid)
             last_after[bid] = nid
