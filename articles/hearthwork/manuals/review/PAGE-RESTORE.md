@@ -132,17 +132,17 @@ An entity may have attached itself to somebody in a trauma, or come down through
 
 **How long does a cleansing last?** People often get real relief on the spot from an exorcism, a sacred recitation, a cleansing, singing, drumming or the work of a healer or shaman. What we’ve noticed in Hearthwork is how often the effect wears off. The same entity comes back, another one gets in, or the same energy attaches itself to somebody else in the family. A ritual can settle things down or it can make them worse, and knowing what to do when takes more skill than most peer counselors have.
 
-Why does it keep happening? The healer’s dealt with the entity and your unparented little one’s still so hungry for somebody to attach to they’ll even attach to an entity that doesn’t give a damn about them. That’s how the door stays open. By all means get the help your tradition has to offer, but by itself it won’t break that cycle. In reparenting you give your little one somebody safer to attach to, your own inner adult, and you develop the love itself. That’s what closes the door. Something hostile can still come near you, but it can’t go on being hostile in the presence of that love.
+How come the door’s still open once the healer’s dealt with the entity? Your unparented little one’s so hungry for somebody to attach to they’ll even attach to an entity that doesn’t give a damn about them, which is why the help you get in your own tradition won’t by itself break that cycle. By all means get that help and go right on reparenting your little one. You’re giving them somebody safer to attach to, your own inner adult, and in the process you’re developing the love itself, which is what closes the door. Something hostile can still come near you, but it can’t go on being hostile in the presence of that love.
 
-**Is it your shadow?** Suppose you’re so ashamed of how much you want somebody sexually that as far as you’re concerned it’s a spirit tempting you. You can be just as convinced a demon’s taken you over when it’s your own rage, or some fear or urge to do somebody harm that you can’t admit to having. What you need then is to get to know that part of yourself well enough to welcome it back and take responsibility for what you do with it.
+Suppose you’re so ashamed of how much you want somebody sexually that as far as you’re concerned it’s a spirit tempting you. **What if it’s your own shadow?** You can be just as convinced a demon’s taken you over when it’s your own rage, or some fear or urge to do somebody harm that you can’t admit to having. There’s a part of yourself you’ve disowned and you need to get to know it well enough to be able to welcome it back and take responsibility for what you do with it.
 
 What I ask myself is, *what happens when I bring my inner adult and its love into relationship with this?* What’s that rage trying to protect, for instance, and what does it want? As I sit with it, interested in what it has to tell me, I may feel it soften up to where I can actually recognize a young or frightened part of myself and welcome it back. Then I’d lean toward shadow, and reparenting heals just that kind of hurt.
 
 Sometimes what looks like somebody’s own shadow really is an entity. If I’m giving it all that love and it doesn’t soften, still seems quite foreign to me and has an agenda of its own, I’d watch how it responds to the love. If it can’t stand it and starts recoiling or changing into something else, I’d lean toward an entity. I’d stay with the love, have somebody I trust there to witness what’s happening and get help with a ritual release if that’s appropriate in my tradition.
 
-Often the two are all tangled up together. Say the same trauma that made you disown part of yourself gave an entity a way in right there. Making friends with that part of you may be enough for the entity to leave, or getting some help with the entity may free you up to take that part of yourself back. You get better at telling the difference the deeper you go into the practice. At first you’re liable to get it wrong both ways, so spend some time getting to know whatever it is and ask your spiritual friends what they see happening as you go along.
+The two often get all tangled up together, say when the same trauma that made you disown part of yourself gave an entity a way in right there. Making friends with that part of you may be enough for the entity to leave, or getting some help with the entity may free you up to take that part of yourself back. It takes practice to tell the difference and the deeper you go the better you get at it. At first you’re liable to get it wrong both ways, so spend some time getting to know whatever it is and ask your spiritual friends what they see happening as you go along.
 
-As you get deeper into Theravada Buddhist practice, even the distinction between what’s yours and what comes from outside begins to dissolve. Take your own anger, for instance. You can watch it come up when the conditions are right for it and pass away again. It’s *not-self* in the sense that nothing has a permanent owner. That doesn’t mean the anger came from outside you. You still have to feel it and take responsibility for it, including refraining from acting on it.
+As you get deeper into Theravada Buddhist practice, even the distinction between what’s yours and what comes from outside begins to dissolve. Take your own anger and watch how it comes up when the conditions are right for it and passes away again. It’s *not-self* in the sense that nothing has a permanent owner. That doesn’t mean the anger came from outside you. You still have to feel it and take responsibility for it, including refraining from acting on it.
 
 So there’s no contradiction between taking that anger back as part of your shadow and letting it go without ever making it who you are. You can see perfectly well how it comes and goes and still have to get acquainted with the part of you that’s so mad. That’s the level where you do most of the *pl/ork* in Hearthwork, getting to know the different parts of yourself, developing your inner adult and learning to be a good parent to your little one.
 
@@ -162,7 +162,11 @@ I don’t think the elites are entirely paranoid about real democracy either. Mo
 
 I’m not saying that once enough of us heal, every last one of those arrangements will disappear. I’m saying the changes in those arrangements will follow the changes we’ve made in ourselves. Sometimes an injustice is so acute we have to fight it head on. The trouble is how often the fight makes matters worse in the long run by aggravating the very problem that gave rise to the system. Leave that problem alone and all we’ve done is give it a new shape.
 
-When it’s your partner whose whole clan gets to decide who they marry, you’d hardly dismiss that as “just social context.” That doesn’t mean you have to go along with every impulse your partner has to leave or fight either. Whichever of these systems they’re up against, help them develop the inner adult who’s steady enough to make a real choice instead of just reacting. Trust them to decide whether to leave, stay on different terms inside themselves, organize with other people or just get through it with some dignity. They may end up doing all of the above at different times, or doing the slower work that eventually makes the whole arrangement unnecessary. They could get enough out of reparenting themselves in your group to go organize a revolution, but the place to plan it is with the people they’re organizing with, outside the Hearthwork group.
+Suppose I’m counseling somebody whose whole clan gets to decide who they marry. I can hardly dismiss that as “just social context” when it’s running their whole life. And if every time they feel like leaving or fighting I tell them that’s just what they ought to do, how many people have they got now making up their mind for them?
+
+Whether it’s patriarchy, caste, somebody forcing a religion on them or any other kind of oppression, my part is to help them reparent themselves and trust them to decide. As their inner adult gets steadier they get back the ability to make a real choice instead of just reacting. They may be right to leave, or to stay on quite different terms inside themselves. They may get together with other people to fight it, or do what they can to get through it with some dignity, or do all of those things at different times.
+
+Our Hearthwork group could be where my partner becomes capable of organizing a revolution, for that matter. They’ll have to plan it elsewhere with the other people involved. They could also learn in our group to do the slower work that eventually makes the whole arrangement unnecessary.
 
 What if the person who hurt you was somebody in your own family enforcing the rules about who you could marry or a religious authority insisting you believe what you were told? The work of forgiving them is the same either way. To heal you’ll eventually need to **forgive** them, and yourself too. How safe are you from them right now and what do you need to do to make sure you are? You can insist they answer for what they did whether you ever forgive them or not.
 
@@ -312,13 +316,13 @@ Give everybody some practice at these three jobs we’ve adapted from the Circle
 
 **As guardian** pay attention to the energy in the circle. How come everybody’s in such a hurry all of a sudden, who just got passed over and did somebody break one of your agreements? Sometimes all you notice is that everybody could use a pause. Interrupt when you need to and ask for a little silence, a breath or a check-in. Take turns at this job too.
 
-With everybody taking turns like that, who’s going to remember whose turn it is to host next time? That’s one of the things **the keeper** keeps track of, along with when the circle meets, who’s in it and what everybody’s agreed to. Often a few people do it together and stay with it longer than the hosts and guardians do. Teach all three jobs right in the introductory class so people can keep meeting on their own. Leave those jobs out and whoever’s got the most charisma takes over or the circle gradually comes apart.
+If you’ve forgotten what everybody agreed to or whose turn it is to host next time, ask **the keeper**. That’s who keeps track of when the circle meets and who’s in it too. Often a few people share that job and stay with it through quite a few changes of host and guardian. Teach all three jobs in the introductory class so the circle can go on meeting without you. Otherwise whoever’s got the most charisma ends up running the whole thing or the circle gradually comes apart.
 
 ---
 
 ## Part 2: The Core Curriculum[§](#part-2-the-core-curriculum)
 
-Plan on **ten sessions of roughly 2½ to 3 hours each**, once a week or however often you like. Give yourselves **3 to 5 minutes of silence** before the first person speaks, a practice borrowed from the Quakers. Even when everybody’s in their seat on time it’s those few minutes together that let everybody get here. Whatever else you vary, begin and end each meeting in silence. The pair work in the middle can be longer or shorter and a circle with its check-in round may take longer. Where you see **10 + 10** you each get ten minutes as client.
+Even if everybody’s in their seat on time it can take a few minutes for everybody to get here. That’s why each meeting starts with **3 to 5 minutes of silence** before anybody speaks, a practice borrowed from the Quakers. Count on **ten sessions of roughly 2½ to 3 hours each**, once a week or however often suits the group. You can give the pairs more time or less and when the whole circle’s meeting you may go longer with the check-in round. Keep the silence at both ends of every meeting however long the middle takes. Wherever the time for a pair is given as **10 + 10**, that’s ten minutes apiece as client.
 
 - **15 minutes to open**, including the silence, a round to see how everybody’s doing and a little time to get settled in your body.
 - **45 to 60 minutes to teach** whatever you’re going to have people try out on each other today.
@@ -327,13 +331,13 @@ Plan on **ten sessions of roughly 2½ to 3 hours each**, once a week or however 
 
 ### Session 1: Container, Attention, and the Switch[§](#session-1-container-attention-and-the-switch)
 
-**Before class**, do the [screening and intake in Part 3](#pre-class-screening-and-intake). During the breaks today check in briefly and privately with anybody whose intake form gave you reason for concern. If it turns out somebody needs a different kind of help, help them find one-on-one support or other resources that suit them better. Please do this respectfully and without kicking anybody out.
+Do the [screening and intake in Part 3](#pre-class-screening-and-intake) **before class starts** and use the breaks today to check in briefly and privately with anybody whose answers gave you reason for concern. Somebody may need one-on-one support or another kind of help altogether, in which case treat them with respect and help them find it without kicking them out of the class.
 
-**When you go around introducing yourselves after the silence**, please let people know they can pass before you get to the first person who’d have liked to. Anybody can call a pause any time too. Go over the agreement, including what has to stay in the circle, what stays between partners and the limits of confidentiality, before asking people to share anything personal. Agree to give up fixing each other for the duration of the sessions.
+Just as you come out of the silence and before you go around introducing yourselves, let everybody know they’re free to pass, even on the introductions, and anybody can call a pause at any time. **Go over the agreement before anybody shares anything personal.** What’s said in circle stays in the circle, what’s said in a pair stays between those two people and everybody needs to know just where the exceptions to confidentiality come in. Get everybody’s agreement to give up fixing each other for the duration of the sessions.
 
-Go over just what people are agreeing to do for each other as peers and where it ends. Show them how to settle down and give somebody their warm attention without interfering. Even when they’ve heard the very same thing any number of times, they’re listening to a human being who’s a lot more than the pattern of distress they learned when they got hurt. **Teach the switch** with the example of a friend who’s been *clienting* on somebody. Halfway through the session the one who’s been doing all the listening gets a turn as client for just as long as they listened.
+To explain what people are agreeing to do for each other as peers and where it ends, go back to the example of somebody who’s been *clienting* on a friend. What’s going to be different halfway through their first session? **They switch jobs** and the one who’s done all the listening gets just as long to be listened to. Show the class how to settle down and give somebody that much warm attention without interfering. No matter how many times the friend’s heard the same story there’s a human being there who’s a lot more than the pattern of distress they learned when they got hurt.
 
-When your client says “I don’t know what to say,” you’ve already learned something about how it is for them to have your attention. Nobody’s failed at anything. Sitting there together in silence is as much a part of the work as anything you’ll do today. Keep your interpretations, advice, diagnoses and even your reassurances to yourself.
+“I don’t know what to say” tells you quite a bit about what it’s like for somebody to have your full attention. If you’re tempted to reassure them they’re doing fine, keep that to yourself along with any advice, interpretations or diagnoses. Let the class see how willing you are to sit there with your client in silence. Nobody’s failed at anything when that happens and the silence is as much a part of the work as anything you’ll do today.
 
 **Demonstrate for 20 minutes** with a volunteer while the rest of the class watches how you give them your attention. Then have everybody pair up for **10 + 10 minutes** on “something alive in me right now, something new or good in my life.” Get back together afterward and ask what it was like to *be the counselor*.
 
@@ -414,7 +418,7 @@ Maybe just being with a friend who feels at ease with you does more for you than
 
 **If it persists, find out what else is going on.** Are you getting enough sleep and eating well? Are you sick or in pain or could it be a medication you’re taking? Look into thyroid or other hormonal problems, depression and trauma and whether you’re still in danger. Get a clinician’s help assessing it when called for. There’s no reason to assume you’ve got to fix some hidden neurochemical problem before any of the things you can do with your body will help.
 
-Sometimes you get enough of your adult back for a few minutes to be able to talk with your little one. Somebody else may need quite a while to get steady enough for that. There’s no particular order you have to try these things in or number of them you have to do first, since what comes next depends on how much you can manage right now. If you’ve spent years doing the work and it’s done you precious little good, how much effort you’ve put into it isn’t the question. What state is your nervous system in and can the things you’re trying even reach you there?
+Say a few minutes in the company of somebody who’s at ease with you are enough to get the adult in you back for a little while. Why put off talking with your little one if you can do it right then? It may also take you quite a while to get steady enough for that, so there’s no set order for doing these things and what comes next depends on how much you can manage right now. If you’ve spent years doing the work and it’s done you precious little good, how much effort you’ve put into it isn’t the question. What state is your nervous system in and can the things you’re trying even reach you there?
 
 **How does memory reconsolidation work?** Suppose you learned a long time ago that you’re unlovable. Most therapy helps you cope with old emotional learnings like that and teaches you things you can do to counteract them. Over the last twenty years quite a bit’s been found out about how you can permanently overwrite an old emotional learning. Bruce Ecker spells it out particularly well in his work on Coherence Therapy.
 
@@ -424,11 +428,11 @@ Several of the practices in this manual use memory reconsolidation whether they 
 
 **For practice, take 20 + 20 minutes** with whatever’s up for each of you today. When you’re the counselor watch for your partner getting near either end of their window and help them go back and forth as they need to. If you’re coordinating, go around the room so everybody can see you’re available to help.
 
-**Allow extra time for the closing today.** How you end this session matters more than it has in any of the others so far. With your feet on the floor, take your time noticing where you are with all five senses. Turn your head slowly and name three things you can see in the room. Once you’ve all had a chance to come back, end in silence together.
+**Leave yourselves some extra time for the closing today.** It matters more than in any of the sessions you’ve done so far. With your feet on the floor, take your time noticing where you are with all five senses. Turn your head slowly and name three things you can see in the room. Once you’ve all had a chance to come back, end in silence together.
 
 ### Session 5: The Locator and Drop-the-Story[§](#session-5-the-locator-and-drop-the-story)
 
-**After the silence and check-in**, ask who recognizes this from their turn as counselor. They’re halfway through hearing the same story for the third time this session, in exactly the same tone of voice, and wondering if their partner’s ever going to get anywhere with it. Teach the counselors to ask what’s called **the locator question** right then, *“Are you speaking as the child, as the adult, or as something in between?”* Somebody whose guard is doing the talking would have a hard time choosing between the first two.
+**After the silence and check-in**, invite everybody to put themselves in the counselor’s place. It’s the third time you’ve heard the same story this session, in exactly the same tone of voice, and your partner’s getting nowhere with it. Here’s when to ask **the locator question**, *“Are you speaking as the child, as the adult, or as something in between?”* If it’s one of their guards doing the talking, they’d have a hard time choosing between the first two.
 
 **Leave the locator out** when your partner’s taking some time in silence, when they’re in the middle of discharging or when the two of you have agreed ahead of time to do some role playing. They’ve already told you who they’re speaking as in the role play and now here you are interrupting to ask them.
 
@@ -614,7 +618,7 @@ With some of the things people do to each other it can take years to forgive. Yo
 
 This *pl/ork* takes years and there’s no sense trying to do everything in this chapter every week. Pick one or two things you’d like to try and get used to doing them before you take on any more. There’ll be times to practice deliberately and whole stretches when what there is to do is go out and live the life you’ve gone to all this trouble to make possible for your little one.
 
-You may come back to the same hurt years later and wonder if you were fooling yourself the first time you thought you’d healed it. Coming back to it doesn’t mean you were. Maybe your little one’s a different age this time or you can finally feel something you couldn’t stand to feel back then. Instead of trying to figure out whether you’re ever going to be finished, notice how much more room you’ve got for your little one now and how much steadier you are at being the adult when that old hurt comes up again.
+You may come back to the same hurt years later and wonder if you were fooling yourself the first time you thought you’d healed it. Coming back to it doesn’t mean you were. Maybe your little one’s a different age this time or you can finally feel something you couldn’t stand to feel back then. However many times you’ve been back to that same hurt, getting it over with once and for all was never the point. What changes as you go along is how much more room you have for your little one and how much steadier you are at being the adult when that old hurt comes up again.
 
 ### Session 7: Gendlin Focusing — The Felt Sense[§](#session-7-focusing-the-felt-sense)
 
@@ -710,7 +714,7 @@ How often do the people who take part in a Restorative Circle actually come to a
 
 In 2008, according to the same report, the municipal schools in Campinas, Brazil, had 71 visits by the police that ended in a student getting arrested and having to go to court. In 2009 when the schools adopted Restorative Circles there was one such arrest.
 
-Those figures are well over a decade old by now and they still give you a good idea of what happens once people have had years of practice doing circles. Compare that with what schools usually get out of disciplining a student or taking one to court and the difference is striking.
+Those figures are well over a decade old by now and they still give you a good idea of what happens once people have had years of practice doing circles. If you’re used to the results schools get when they discipline a student or take one to court, what happened in those two places is quite a contrast.
 
 **What does this have to do with the rest of Hearthwork?** You don’t have to tell anybody what happened to you in order to heal. You can spend your whole turn crying with somebody there to witness it and get the benefit of all that crying without ever telling your partner what you’re crying about. Your body goes right on healing whether you tell the story or keep it to yourself. What does the damage is being stopped from doing what comes naturally to your body, not the original event itself. Stop your body from doing what it knows how to do and you get the symptom called trauma. [Somatic Experiencing](https://pmc.ncbi.nlm.nih.gov/articles/PMC4316402/) and David Berceli’s [Tension and Trauma Releasing Exercises](https://treglobal.org/what-is-tre/) (TRE) both work from this understanding.
 
@@ -810,11 +814,11 @@ What difference does it make in your pair if one of you’s quite a bit older th
 
 How much of your turn do you want to spend looking somebody in the eye? You don’t owe anybody sustained eye contact any more than you owe them a hug or a chance to hold your hand. Sit as far away as you like and turn down any contact at any time. You don’t have to explain why and it won’t cost you any part of your turn or your place in the work.
 
-“Would a hand on your shoulder help, or no?” That’s a question you still have to ask when your partner starts crying, even in one of those few later exercises where the two of you have already agreed on just that much touch. What they wanted when you went over the exercise and what they want right now can be two different things. Wait for a clear yes and even then touch their shoulder lightly for just a moment. If they’re silent or there’s any doubt at all, take it as a no.
+“Would a hand on your shoulder help, or no?” Say the two of you agreed ahead of time to just that much touch in one of the few later exercises that expressly allow it. What your partner wanted then may be the last thing they want now that they’re crying, so **if you want to offer it, ask again right then**. Wait for a clear yes and even then touch their shoulder lightly for just a moment. If they’re silent or there’s any doubt at all, take it as a no.
 
-**If you’re the coordinator you don’t initiate, accept or pursue any sexual or romantic contact with a participant**, throughout the class and in any ongoing circle that comes out of it. Even if they’re the one asking, your position compromises their consent. There’s no way to separate their yes from the authority you have and how vulnerable they’ve been with you in the work.
+**If you’re the coordinator you don’t initiate, accept or pursue any sexual or romantic contact with a participant**, throughout the class and in any ongoing circle that comes out of it. Even if they’re the one asking, the position you’re in compromises their consent because there’s no way to separate their yes from the authority you have and how vulnerable they’ve been with you in the work.
 
-There are no exceptions to that rule. Whether you’re attracted to them or they’re attracted to you, talk it over with a peer consultant and keep the boundary. Wait till your relationship as coordinator and participant is completely over, and preferably a good long time after that, before you even consider a personal relationship.
+There are no exceptions to that rule and it’s up to you as coordinator to talk it over with a peer consultant and keep the boundary, whichever one of you is attracted to the other. Wait till your relationship as coordinator and participant is completely over, and preferably a good long time after that, before you even consider a personal relationship.
 
 **If there’s any attraction, sexual excitement about each other or romantic interest between counseling partners, stop pairing**, even if it’s all on one side. Name what’s happening and go to the coordinator or keeper to find other partners. Give yourselves [at least six months](#touch-pair-bond-need-and-the-limits-of-hearthwork) apart from counseling each other before you decide outside the class whether you want to get involved. You can’t go back to being a pair during those six months.
 
@@ -923,7 +927,7 @@ When your partner’s getting deeper into shame, more and more convinced of some
 
 **If the shame’s getting worse and worse or you’re losing your partner fast to dissociation**, be just as kind and steady and come right out with what you want them to do in as few words as you can. This is no time to negotiate. Getting into a discussion about whether somebody ought to go on telling you what a terrible person they are generally just helps them keep doing it.
 
-- “I need you to pause right now and take a breath with me.” The idea is to be quite clear what you’re asking for and just as warm as ever.
+- “I need you to pause right now and take a breath with me.” Notice how little you have to say if you come right out with what you’d like them to do, and how warmly you can say it.
 - “Stop for a moment and have a look around the room with me.”
 - “Let’s slow down right now and get both your feet on the floor.”
 
@@ -971,7 +975,7 @@ You can be quite sure of how you feel about your father and still have a lot of 
 
 **Nobody does a session drunk or high**, so leave out alcohol, cannabis and other recreational drugs before a session, including all the hours they’d still be affecting your thinking, and in the days leading up to something you know you’re going to work on. You need your prefrontal cortex working to do this and taking any of those substances interferes with the work and puts your partner at risk.
 
-That rule’s absolute for coordinators and a strong expectation for everybody taking the class. If you’re wondering whether being in recovery rules you out of the class, you’re very welcome here. It’s when you’re still using those substances during the weeks the class meets that doing this work together is unsafe for both you and your partner.
+That rule’s absolute for coordinators and a strong expectation for everybody taking the class. If you’re in recovery and wondering whether there’s a place for you in the class, you’re very welcome here. If you’re still using those substances during the weeks we’re meeting it isn’t safe for you or your partner to be doing this work together.
 
 **What do you do when somebody asks you straight out, “Should I stop taking my SSRI?”** The person on the medication makes that decision with the prescriber. As peer counselor or coordinator, don’t so much as hint in passing that they ought to take more or less of it or stop taking it, even when they’re the one who brought it up. You can say, “That’s something to talk over with your prescriber. What’s coming up for you about it?”
 
@@ -1002,7 +1006,7 @@ Help the survivor find the specialized help they want through co-discernment, wh
 
 You can know perfectly well from the [four tiers](#the-tiered-response-model) that what’s happening with somebody is way beyond what the two of you can handle and still be wondering what on earth to do in the next five minutes. We don’t provide crisis care in this class. **Here’s what to do if it happens while you’re together.**
 
-**Go over the limits of confidentiality in the participant agreement before anybody shares anything** and don’t ever promise anybody you’ll keep an imminent risk a secret. If a participant’s in immediate danger of serious harm to themselves or others you may break confidence to protect life. Somebody can say “But you said it was confidential” and you still have to see to their safety.
+**Go over the limits of confidentiality in the participant agreement before anybody shares anything.** If a participant’s in immediate danger of serious harm to themselves or others you may break confidence to protect life. Somebody can say “But you said it was confidential” and you still have to see to their safety. Don’t ever promise anybody you’ll keep an imminent risk a secret.
 
 **As coordinator get the following information together before the class starts.** If you’re meeting by phone or video you’ll have to check one thing over again at the beginning of every single session, even with somebody you know well. Just because somebody called from home last week doesn’t mean that’s where you’ll find them today.
 
@@ -1016,16 +1020,16 @@ You can know perfectly well from the [four tiers](#the-tiered-response-model) th
 
 #### Staying with the person and checking for danger[§](#staying-with-the-person-and-checking-for-danger)
 
-1. **Pause the session or circle** as soon as you see what’s happening. Whatever you and your partner were doing can wait, and so can whatever the rest of the group was up to if you were meeting in circle.
-2. **Stay with the person** because if they’re in immediate danger you can’t go off and leave them by themselves. If the two of you are talking on the phone or seeing each other by video that means staying on the call with them.
-3. **Come right out and ask them** in a calm voice “Are you in immediate danger?” “Are you alone right now?” “Do you have means with you?” “Can we move those away while we talk?”
+1. Pause the session or circle right away. Whatever else was going on can wait.
+2. Stay with the person. You can’t leave somebody alone in immediate danger. Over the phone or on video, hanging up would amount to walking out of the room, so stay on the call.
+3. Ask them all four questions straight out, keeping your voice calm. “Are you in immediate danger?” “Are you alone right now?” “Do you have means with you?” “Can we move those away while we talk?”
 
 #### Calling for help and planning a return[§](#calling-for-help-and-planning-a-return)
 
-4. **“Who would you feel good about calling now?”** Remind them of people they trust, maybe their sponsor, their doctor or therapist or whoever they gave you as an emergency contact. Offer them a crisis line too or a mobile crisis team if there’s one in the area, and if they’d like you in on the call make it together.
-5. **Choose the least coercive way of keeping everybody safe.** Most of the time getting in touch with somebody the person already trusts is what’s needed and you can do without emergency services.
-6. **You do have to call emergency services if the danger really is imminent and there’s no safer alternative.** It’s unusual to get this far since most of the time you’ll have gotten them out of danger with what you’ve already done.
-7. **Once they’re stable again you need their permission to talk about it publicly.** The circle doesn’t get to pick over what happened to them and if they’re staying in the class you work out together in private how they’ll come back.
+4. **Ask who they’d like to call right now**, whether it’s their therapist, sponsor, doctor, whoever they gave as an emergency contact or somebody else they trust. Offer to help them get in touch with a crisis line or a mobile crisis team if there’s one in the area. If they’d like you in on the call, make it together.
+5. Of all the ways you can keep everybody safe right now, **choose the least coercive one**. Most of the time you can do without emergency services once you’ve helped the person get in touch with somebody they trust.
+6. **If the danger really is imminent and there’s no safer alternative, call emergency services.** It’s rare to get this far since most situations resolve in the course of the earlier steps.
+7. Once the person’s stable again **you need their consent to discuss what happened publicly** and the circle doesn’t get to pick it all apart. How they’ll come back if they’re going on with the class is for the two of you to work out in private.
 
 A crisis like that stirs up everybody who’s there, even just witnessing it, and you can’t keep going as if it hadn’t. **As coordinator talk it over with your peer consultant.** With the consent of the person who went through it you can have a brief structured conversation in the group about what came up for everybody else, quite separate from that person’s own work.
 
@@ -1089,9 +1093,13 @@ What if the person you’d usually go to for help with something that’s gone w
 
 #### What the keeper reads aloud[§](#what-the-keeper-reads-aloud)
 
-- **When you’re the keeper**, how much of what somebody wrote can you read just as they wrote it and still protect people who never agreed to be discussed anonymously? Take out names and anything else that would identify somebody, including accounts of trauma that name third parties. Keep the substance of the concern and read all the general feedback, criticism of the coordinator, observations about the group, suggestions and concerns about the container word for word or as near as you can.
-- After you’ve read the note **tell the person privately that the note concerned them**. They can answer in that same circle in their own words or say nothing at all.
-- **If somebody says another participant did them serious harm**, keep it out of the anonymous feedback. Take it to [the rotating committee and the named outside peers](#serious-harm-by-another-participant-template) so it gets looked into, the person complained about gets to respond and there’s somebody to see that the complaint gets answered.
+Say you’ve just taken over as keeper and somebody’s handed you a note criticizing the coordinator. The writer’s gone into somebody else’s trauma and mentioned them by name. How do you get the whole complaint heard and still protect somebody who never agreed to be discussed in circle?
+
+Take out the names, anything else that would give people away and any account of trauma that names a third person. Read the criticism of the coordinator aloud in circle just as it was written or as near as you can get to it. Do the same with all the general feedback, suggestions, observations about how people get along and concerns about the container. Whatever you leave out, make sure the whole point of the note comes through.
+
+With the names out, the very person the note was about may have no idea it was about them. So after you’ve read it, tell them privately that the note concerned them. That gives them a chance to answer in that same circle in their own words if they want to, or say nothing at all.
+
+An allegation of serious harm by another participant stays out of the anonymous feedback altogether. Take it to [the rotating committee and the named outside peers](#serious-harm-by-another-participant-template) so they can see that the complaint gets investigated and answered and that the person complained about has a chance to respond.
 
 #### Direct speech and protection from retaliation[§](#direct-speech-and-protection-from-retaliation)
 
@@ -1166,7 +1174,7 @@ If that’s happening to you, it’s time to take it to supervision or find some
 
 What would you do if you came back from a retreat and the sense of being a separate person had disappeared and wouldn’t come back? People can get into a lot of trouble with meditation or psychedelics, whether they call it a dark night, a problem with kundalini, losing their ego, a nondual opening they haven’t gotten stable after or a psychedelic experience they can’t make sense of.
 
-Often what you’re going through really is a spiritual process and you aren’t sick at all. Suppose it’s gotten to the point where you can’t even take care of yourself. If all you hear is “It’s just awakening,” you can miss how much danger you’re in and go without the help you need to get steady again. **An active spiritual emergency calls for Tier 4 help.** That includes active psychosis, being unable to function or being a danger to yourself or anybody else. Where there’s immediate danger of serious harm, go straight to the [Immediate Safety Protocol](#immediate-safety-protocol).
+You can get to where you can’t even take care of yourself and have somebody tell you “It’s just awakening.” Well, a lot of the time what you’re going through really is a spiritual process and you aren’t sick at all. It’s the “just” that can keep you from seeing how much danger you’re in and getting the help you need to get steady again. **An active spiritual emergency calls for Tier 4 help**, whether you’re in an active psychosis, can’t function or are a danger to yourself or anybody else. Where there’s immediate danger of serious harm, go straight to the [Immediate Safety Protocol](#immediate-safety-protocol).
 
 Once everybody’s safe, getting stable again comes first. Get grounded, sleep regularly, eat enough and go about your daily tasks. Cut back on meditation and leave intensive practice and psychedelics alone till you’ve caught up with what’s happened. You and your partner can look into the [Spiritual Emergence Network](https://www.spiritualemergence.org/) and [Cheetah House](https://www.cheetahhouse.org/cheetah-house-resources) and find practitioners familiar with what you’re going through.
 
@@ -1196,7 +1204,7 @@ Go back to the Preface on [Indigenous traditions](#hearthwork-and-indigenous-tra
 
 If you’re coming in from outside, read what people there have written, work with local partners and expect to get corrected. Invite people in your circle to bring in practices from their own traditions where they think it makes sense. I’d be interested in how people at [Kufunda in Zimbabwe](https://www.kufunda.org/aoh) have made use of the Art of Hosting alongside their own ways of meeting.
 
-That advice about reading what people there have written, working with local partners and expecting to get corrected goes for anybody coordinating across cultures. You may have quite a bit to offer somebody in the way of reparenting their little one, taking a hard feeling in small doses or doing Gendlin’s Focusing. Those are gaps a lot of local traditions don’t fill and shouldn’t be expected to. It’s one thing to adapt what you’ve got to offer and quite another to impose it on people. Ask what they’d like some help with and give them a chance to tell you what they do already. Often they’ve got better ways of arriving at a decision, settling a quarrel between people who know each other or grieving together, in which case use what they’ve got.
+That advice about reading what people there have written, working with local partners and expecting to get corrected goes for anybody coordinating across cultures. You may have quite a bit to offer somebody in the way of reparenting their little one, taking a hard feeling in small doses or doing Gendlin’s Focusing. A lot of local traditions don’t have ways of doing those things and there’s no reason they should. How do people there go about settling a quarrel between two people who know each other, though? Quite often they’ve got a better way of doing that, and of making decisions and grieving together too, in which case use theirs. There’s quite a difference between adapting what you have to offer to the people you’re working with and imposing it on them.
 
 ### When Spiritual Practice and Inner Child Work Pull Against Each Other (Appendix Topic)[§](#when-spiritual-practice-and-inner-child-work-pull-against-each-other-appendix-topic)
 
@@ -1456,64 +1464,89 @@ Adapt these forms to the people in your class and what’s required where you li
 
 #### Participant Agreement (Template)[§](#participant-agreement-template)
 
-> **My agreement with the other people in [class name]**  
-> Part of the time I’m here I’ll be getting psychological and spiritual support and part of the time I’ll be giving it. The practices I’m learning come from several established traditions and we’ll be doing them together as peers. This is peer counseling, not therapy, and the coordinator isn’t acting as a clinician or giving me a diagnosis, treatment or medical care. Nobody’s promised me any particular result.  
-> **What’s mine to tell outside the class?** I can say how a practice works and what it was like for me to do it. What anybody else shared in the class stays in the class, including names, stories and anything that would give away who said or did what.  
-> **Before I share anything** I understand there are three times a peer or the coordinator may have to break confidence.  
-> One is when I’m in imminent danger of serious harm or somebody else is.  
-> If somebody discloses ongoing abuse of a child or a vulnerable person, local law may require a report or there may be an ethical obligation to make one.  
-> Once in a great while there’s a court order that has to be obeyed by law.  
-> **The same agreements go for the group chat and anywhere else online.** Even if all I want is to hear how I did as counselor, before I record sound or video or take a screenshot of a session I need an explicit yes in writing from everybody in it. For a recording to go outside the group I have to anonymize it, get the members’ permission or do both.  
-> AI notes and transcription stay off from the beginning of the session to the end and I won’t give an AI anybody else’s part of it.  
-> **How much do I have to do once I’ve signed?** I’m free to turn down any exercise or practice. Any time I want out of a pair, a circle or the class itself I can leave without having to say why. It’s up to me when to consult a therapist, another coordinator or somebody else I trust outside the class.  
-> **If there’s a charge for the class** I’m paying [amount] for [what it covers]. Whatever part of that I haven’t used I’m entitled to get back according to [refund policy and schedule]. The fee won’t go up and nobody will try to sell me anything more when I’m emotionally wide open.  
-> **Where can I go with a complaint?** I can take it up directly, go through the rotating committee or bring it up anonymously under [the feedback rules](#anonymous-feedback-protocol-template). I have the right to do any of that without retaliation.  
-> A complaint of serious harm by another participant goes to [the committee and the named outside peers](#serious-harm-by-another-participant-template). I’ll keep it out of the anonymous notes.  
-> Suppose the person I’m complaining about is the coordinator. Then [the rotating committee of participants](#grievance-protocol-for-coordinator-conduct-template) handles my complaint and the coordinator stays out of the investigation. For an outside opinion I can get in touch with [name of at least one outside peer] at [contact details].  
-> **I can give anonymous feedback** through [channel] any time I like. Once names and anything else that identifies people have been taken out, what I wrote gets read aloud in circle without anybody picking and choosing what gets heard. Getting back at somebody for giving feedback disqualifies a coordinator.  
-> I agree to this [participant’s signature] on [date].  
-> As coordinator I agree too [coordinator’s signature] on [date].
+> In [class name] the person I’m listening to will take a turn listening to me. That’s how I’ll give and get psychological and spiritual support here, counseling back and forth as peers and learning practices from several established traditions. I’m not getting therapy here. The coordinator isn’t acting as a clinician, diagnosing me, treating me or giving me medical care, and nobody’s promising me any particular result.
+>
+> How much of a session can I tell somebody about afterward? As much as I like about the practices and what it was like for me. I’ll keep everybody else’s part of it confidential, including names, stories and anything that would give away who said or did what.
+>
+> I’ll make sure I understand the three exceptions to that promise before I share anything myself. A fellow participant or the coordinator may have to break confidence if there’s imminent danger of serious harm to me or anybody else. If somebody discloses ongoing abuse of a child or a vulnerable person, local law may require a report or there may be an ethical obligation to make one. Then there’s the rare case of a legally binding court order.
+>
+> I might like to play back a session just to hear how I sound as a counselor. Even for my own use I’ll get an explicit yes in writing from everybody in the session before I record sound or video or take a screenshot. Before I share a recording outside the group I’ll anonymize it, get the members’ permission or do both.
+>
+> Whatever we’ve agreed to record, I’ll keep AI notetakers and transcribers turned off during sessions and I won’t give an AI anybody else’s part of a session. All our agreements go for the group chat and anywhere else online too.
+>
+> My signature here doesn’t mean I’ve agreed to do every exercise or practice. I can turn down any of them and I can leave a pair, a circle or the whole class any time I like without saying why. I’m free at any time to consult a therapist, another coordinator or anybody else I trust outside the class.
+>
+> If there’s a fee, mine is [amount] and it pays for [what it covers]. I’m entitled to get back the unused part of the fee according to [refund policy and schedule]. The fee won’t go up and nobody will try to sell me anything more when I’m emotionally wide open.
+>
+> Who do I go to if it’s the coordinator I’m having trouble with? [The rotating committee of participants](#grievance-protocol-for-coordinator-conduct-template) handles complaints about the coordinator, who stays out of the investigation. Outside the class I can get in touch with [name of at least one outside peer] at [contact details].
+>
+> I can bring up a grievance directly, through the committee or [anonymously](#anonymous-feedback-protocol-template), without retaliation. A complaint of serious harm by another participant goes to [the committee and the named outside peers](#serious-harm-by-another-participant-template) and stays out of the anonymous notes.
+>
+> Any time I want to give anonymous feedback I can use [channel]. What I wrote will be read aloud in circle with names and identifying details left out. Nobody gets to pick and choose what the group hears and a coordinator who retaliates against anybody for giving feedback is disqualified.
+>
+> By signing below we both agree to these terms.
+>
+> [participant’s signature] on [date]  
+> [coordinator’s signature] on [date]
 
 #### Informal Participant Agreement (Short Version)[§](#informal-participant-agreement-short-version)
 
 If there are just a few of you meeting in somebody’s living room and the first agreement seems like an awful lot to go through with your friends, you can read this one out loud together. You can each say you agree with the rest of the group there to witness it or sign it if you like.
 
-> We’re here to take turns counseling each other as peers. We aren’t doing therapy here and none of us is acting as a clinician or gets to diagnose anybody or prescribe anything.  
-> Before anybody gets personal let’s make sure we all know just how much we can promise each other. What we hear here stays here, names and stories included. There’s a limit to that promise if any of us or anybody else is in real danger of serious harm or there’s ongoing abuse of a child or a vulnerable person. We may have to break confidence to get help.  
-> The same agreements go for what we say and do in our group chat. AI notetakers and transcribers stay out of our sessions and calls.  
-> Even if all we want is a screenshot for our own use, we need **an explicit yes in writing from everybody in the session or call** before we take one. That goes for recording sound or video too. Before any recording goes outside the group we have to anonymize it, get the members’ permission or do both.  
-> “I’d rather not” is all any of us needs to say about a question, an exercise or a practice we want to turn down. We’re free to leave a session, a pair or the whole group any time we like without having to say why.  
-> [There’s no touch in introductory sessions](#touch-sex-and-romance-boundaries). After that we only touch in the few exercises that expressly allow it, and we have to agree to it ahead of time. We have to ask again just before we touch and both of us have to be sober and freely say yes. Silence or any doubt on either side means no. Whatever touch we agree to stays light and brief and either of us can change our mind at any time.  
-> Sex or romance between a coordinator and a participant is out for the whole class and for any circle that grows out of it.  
-> What if one of us in a pair starts feeling a romantic or sexual attraction to the other? Whether it’s one of us or both of us we’ll say so, stop pairing and ask the coordinator or keeper to find us other partners. We’ll go [at least six months](#touch-pair-bond-need-and-the-limits-of-hearthwork) without counseling each other before we even decide whether to get involved, and that decision belongs outside the class.  
-> None of us comes to a session drunk or high.  
-> When we fall out we’ll say what happened, each own our part in it, hear each other out and see if we want to reconnect. If the trouble’s with the coordinator and it feels unsafe to go to them about it, there’s [outside peer, committee or channel and how to reach them].  
+> Any of us can say “I’d rather not” to a question, a prompt, an exercise or a practice. That’s plenty, and we can leave a session, a pair or the whole group whenever we like without having to say why.
+>
+> What we’re agreeing to do is take turns counseling each other as peers. We aren’t doing therapy and none of us is acting as a clinician, diagnosing anybody or prescribing anything. We’ll all come to our sessions sober, neither drunk nor high.
+>
+> Let’s agree before we get started that what’s said here stays here, names, stories and all. We may have to break confidence to get help if there’s a real danger of serious harm to any of us or anybody else, or there’s ongoing abuse of a child or a vulnerable person.
+>
+> All of that goes for the group chat too, along with everything else we agree to here. No AI takes notes or makes a transcript in our sessions or on our calls. Even if we only want a screenshot for ourselves we’ll get an explicit yes in writing from everybody in the session or on the call first. That goes for recording sound or video too. For a recording to go outside the group we’ll have to anonymize it, get the members’ permission or do both.
+>
+> [We’ll leave touch out of the introductory sessions](#touch-sex-and-romance-boundaries). Later on it’s only in the few exercises that expressly allow it. We’ll agree ahead of time on any touch and ask again just before we touch, since a hand on the shoulder can seem like a fine idea beforehand and be the last thing we want when we’re crying. Silence or any doubt on either side means no. We both have to be sober and freely say yes, and even then we’ll keep it light and brief. Either of us can change our mind at any time.
+>
+> If there’s a sexual or romantic attraction between two of us who are counseling each other, whoever feels it agrees to say so. Even if it’s all on one side the two of us will stop pairing and go to the coordinator or keeper for other partners. We’ll go [at least six months](#touch-pair-bond-need-and-the-limits-of-hearthwork) without counseling each other before we even decide, outside the class, whether to get involved.
+>
+> Between coordinator and participant there’s no sex or romance at any time during the class or in any circle that grows out of it.
+>
+> When we disagree we’ll say what happened, each own our part in it, hear each other out and see whether we want to reconnect. Any of us who’s having trouble with the coordinator and doesn’t feel safe taking it up with them can go to [outside peer, committee or channel and how to reach them].
+>
 > Agreed by [signature] on [date].
 
 #### Pre-Class Intake Form (Template)[§](#pre-class-intake-form-template)
 
-> **Would [class name] suit you just now?**  
-> What you put down here is confidential within [the limits in the agreement](#legal-frame-and-participant-agreement). You and the coordinator will use your answers only to work out together whether to go ahead and what you’d need to take part.  
+> Would [class name] suit you just now, and what would you need to be able to take part? The coordinator will use your answers only to work that out with you and will keep them confidential within [the limits in the agreement](#legal-frame-and-participant-agreement).
+>
 > Your name [name] and the best way to reach you [preferred contact]  
-> Where will you be joining from? [city or region]  
-> **In a genuine emergency** who could the coordinator get in touch with for you? [name], [relationship to you], [phone number]  
-> Do you give the coordinator permission to make that call in a genuine emergency? [yes or no]  
-> **1** What caught your interest about the class in the first place and what would you like to get out of it?  
-> **2** As far as your mental health goes, what would you like the coordinator to know about how you’ve been doing lately? Say just as much as you feel comfortable saying.  
-> **3** You don’t have to be seeing anybody to come to the class. Are you getting help from a therapist, a doctor or anybody else at the moment?  
-> **4** Go down the list and put yes or no by each thing according to how it is for you right now. Add a few words wherever you like.  
-> **4a** Are you actively thinking about suicide or hurting yourself and do you have the means to do it? [yes or no]  
-> **4b** Any acute symptoms of psychosis at the moment? [yes or no]  
-> **4c** In the last few weeks have you been through a severe trauma? [yes or no]  
-> **4d** Are you in a crisis with an active addiction? [yes or no]  
-> **4e** Is your mood severely unstable, as in mania, depression so severe it interferes with your ability to function, or rapid cycling? [yes or no]  
-> **4f** Are you in an acute phase of an eating disorder? [yes or no]  
-> **4g** Do you get flashbacks that make getting through the day overwhelming? [yes or no]  
-> **5** Taking psychiatric medication doesn’t disqualify you. Just so the coordinator knows, are you taking any and has anything about it changed recently?  
-> **6** What have you tried already, if anything, along the lines of peer counseling, inner child work or somatic work? A few words will do.  
-> **7** What would make it easier for you to take part? Think of anything you’d like some help with in the way of language, hearing, seeing or getting around, and any accommodations you’d like for neurodivergence.  
-> **8** Before you talk with the coordinator or make up your mind, is there anything else you’d like them to know?  
-> If you’d like to talk it over or anything you’ve put down raises questions for the coordinator, you’ll be offered a 15–30 minute call. Between the two of you, you’ll decide whether to start now, wait for a later class or look into other help.
+> Where will you be joining from? [city or region]
+>
+> In a genuine emergency who would you want the coordinator to call?  
+> [name], [relationship to you], [phone number]  
+> Do you give the coordinator permission to make that call in a genuine emergency? [yes or no]
+>
+> 1. What first got you interested in the class? What would you particularly like to get out of it?
+>
+> 2. As far as your mental health goes, how have you been doing lately? Say as much or as little as you feel comfortable with.
+>
+> 3. Are you seeing a therapist, a doctor or another practitioner at the moment? It helps to know, though you don’t have to be seeing anybody to join.
+>
+> 4. A yes or no beside each of these will do. They’re all about what’s going on for you now, and you’re welcome to say a little more about any of them.
+>
+>    4a. Are both of these true for you? You’re actively thinking about suicide or hurting yourself, and you have the means to do it. [yes or no]  
+>    4b. Are you having acute symptoms of psychosis? [yes or no]  
+>    4c. In the last few weeks have you been through a severe trauma? [yes or no]  
+>    4d. Are you in crisis with an active addiction? [yes or no]  
+>    4e. Is your mood severely unstable, as in mania, depression so severe you’re having trouble functioning, or rapid cycling? [yes or no]  
+>    4f. Are you in the acute phase of an eating disorder? [yes or no]  
+>    4g. Do you get flashbacks so overwhelming it’s hard to get through the day? [yes or no]
+>
+> 5. Taking psychiatric medication doesn’t disqualify you. Just so the coordinator knows, are you taking any and has anything changed about it lately?
+>
+> 6. How much peer counseling, inner child work, somatic work or anything along those lines have you done, if any? A few words about what you’ve tried will do.
+>
+> 7. What could the coordinator arrange so it’s easier for you to take part? Include anything you need for language, hearing, seeing or getting around, and any accommodations you’d like for neurodivergence.
+>
+> 8. Anything else you’d like the coordinator to know before you talk or before you make up your mind?
+>
+> By now you may have quite a few questions of your own. The coordinator will offer you a 15–30 minute call if you’d like to talk it over or if they’ve got questions about your answers. The two of you decide together whether you’ll join now, wait for a later class or look into other help.
 
 #### Operational Specifications (Suggested Defaults)[§](#operational-specifications-suggested-defaults)
 
@@ -1527,10 +1560,13 @@ If there are just a few of you meeting in somebody’s living room and the first
 
 ##### What to arrange for each meeting[§](#what-to-arrange-for-each-meeting)
 
-- **When people apply**, find out what it’ll take for them to participate. Who needs an interpreter, including for sign language, or captions on the video? Plan for a room that’s easy on the senses and a pace that suits neurodivergent participants too.
-- Anybody can turn down any partner you’ve picked out for them. **Find another way of pairing people up** and leave it at that, with no pressure to explain or change their mind.
-- **Where’s everybody calling from today?** Check at the start of every remote session even if you’re pretty sure you know. Have everybody find someplace private, keep their video on and turn off all AI tools.
-- Before anybody records sound or video or takes a screenshot of a session there has to be **an explicit yes in writing from everybody in it**, even when the only person who’ll ever see or hear it is the one doing the recording. To share a recording outside the group you have to anonymize it, get the members’ permission or do both.
+The first meeting’s awfully late to be looking for an interpreter. Ask people what they need when they apply and arrange for somebody to interpret, including in sign language, or for captions on video where needed. Find out then too what kind of room would be easy on people’s senses and how to pace the meetings to suit the neurodivergent people in the class, and plan accordingly.
+
+When somebody says “I’d rather not work with that person,” find them another partner, however well you think the two of them would get along. Anybody can turn down any pairing without having to say why or listen to you try to talk them into it.
+
+Where would you send help if somebody needed it in the middle of a video call? You may know where they live and have no idea where they are today. Check where each person actually is at the start of every remote session and have everybody join from somewhere private with their video on and all AI tools off.
+
+Even a screenshot just for somebody’s own use takes the same permission as recording a whole session. Get an explicit yes in writing from everybody in the session before anybody takes a screenshot or records sound or video. Before anybody shares a recording outside the group they have to anonymize it, get the members’ permission or do both.
 
 ##### Before people go and between meetings[§](#before-people-go-and-between-meetings)
 
@@ -1544,17 +1580,19 @@ Any of the three ways below will work if people know about it and can count on i
 
 ##### Three ways to get a message to the circle[§](#three-ways-to-get-a-message-to-the-circle)
 
-- Who’d leave a note about the coordinator in **a box** the coordinator opened? Put the box out at every session so people can drop in a folded slip of paper any time they like. At the start of each meeting have the participants, with the coordinator out of the rotation, take turns opening it and reading everything aloud in circle.
-- Would **a shared document** in [Google Docs](https://support.google.com/docs/answer/2494888?hl=en) or [Etherpad](https://etherpad.org/) do as well? Try adding something to it and see if you can do that anonymously before you settle on it. Here too the participants take turns going over the document and reading it out loud at each meeting.
-- One of the participants can **be the keeper for a month**. Anybody can slip an unsigned note under the keeper’s door, hand it to them, send an encrypted message or get it to them any way they like. The keeper tells the circle what was said without giving away who said it and next month somebody else takes over.
+We could leave a box out in the room the whole time at every meeting so any of us can slip in a folded note whenever we like. At the start of each session one of us opens it and reads what’s in it aloud in circle. We’ll take turns at that and leave the coordinator out of the rotation, since the very person we want to say something about may be the coordinator.
+
+If we’d rather write in a shared document, let’s try adding something anonymously first to make sure we can. We can use [Google Docs](https://support.google.com/docs/answer/2494888?hl=en), [Etherpad](https://etherpad.org/) or anything else that lets us do that. We’d still take turns going through it and reading it aloud in circle at every session.
+
+Or we can ask one of the participants to be the keeper for a month. We can hand that person an unsigned note, slip it under their door, send an encrypted message or get it to them any way we like. The keeper reads the messages to the circle without saying who they’re from and next month somebody else takes over.
 
 ##### Whichever way you choose[§](#whichever-way-you-choose)
 
-- **If you’re the keeper**, take out names and [anything else that would give people away](#what-the-keeper-reads-aloud) before you read a note. Keep what the person meant, however uncomfortable it is to hear.
-- Read it aloud in circle exactly as they wrote it or as near as you can. Neither you nor the coordinator gets to decide in private which comments the group gets to hear.
-- **After you’ve read it, tell the person privately that the note concerned them**, whether it was the coordinator or another participant. They can answer in that same circle in their own words or choose not to answer at all.
-- The group gives its answer in circle too. You and the coordinator don’t work it out between yourselves afterward.
-- Change keepers often enough that nobody ends up permanently deciding what the group hears.
+When you take over as keeper, [leave out the names and anything else that would give people away](#what-the-keeper-reads-aloud). How nicely to put a criticism of the coordinator, for instance, is up to whoever wrote it. However uncomfortable it is to hear, read each note aloud in circle word for word or as close as you can get to that without losing what the writer meant.
+
+After you’ve read a note about somebody in the class, whether it’s the coordinator or a participant, tell them privately that the note concerned them. It’s up to them whether to answer in their own words in that same circle or say nothing at all.
+
+Neither you nor the coordinator gets to pick and choose which notes to read. The group answers in circle too, so the two of you can’t settle between you in private what the answer’s going to be. Change keepers often enough that nobody’s permanently in a position to decide what the group gets to hear.
 
 Could you reasonably settle this with the person concerned or work on it in your pair? If you can, do that first. If you’re not ready to speak directly you can still get a grievance, suggestion, observation, question or concern heard and bring it up yourself later if you like. Leave out gossip and attacks on people that you aren’t willing to answer for. If another participant’s done you serious harm, use [the grievance procedure for that](#serious-harm-by-another-participant-template) and keep it out of the anonymous notes.
 
@@ -1585,7 +1623,7 @@ If the coordinator or anybody else in the class retaliates against you for makin
 
 ### Appendix J: Practice Cards[§](#appendix-j-practice-cards)
 
-Learn each of these practices in the session that teaches it. Once you know it, take the card along to your pair session or your circle. It’s there so that in the middle of a difficult turn you can find the question or the next step you need at a glance.
+In the middle of a difficult turn with your partner you may want to have another look at just how a question goes or what to do next. Once you’ve learned a practice in the session that teaches it, take the card along to your pair session or your circle and you’ll have what you need right there at a glance.
 
 #### Attention prompts to go over silently as counselor[§](#attention-prompts-to-go-over-silently-as-counselor)
 
@@ -1600,7 +1638,7 @@ Learn each of these practices in the session that teaches it. Once you know it, 
 
 #### Locator questions[§](#locator-questions)
 
-If you can’t tell who’s speaking in inner child work, ask the first question on this card and give your partner all three choices. How would they answer if you only gave them a choice between child and adult and it was a guard doing the talking? “Something in between” gives them time to recognize the guard who learned to step in when it wasn’t safe to be little. **That guard isn’t the Protector**, even though they’re trying to keep your little one from getting hurt again. Being the Protector is one of the three jobs of the inner adult. As counselor, leave it to your partner to find their own bearings, decide who to borrow from and choose the words. You don’t get to be their Guide.
+If you can’t tell who’s speaking in inner child work, ask the first question on this card and give your partner all three choices. How would they answer if you only gave them a choice between child and adult and it was a guard doing the talking? “Something in between” gives them time to recognize the guard who learned to step in when it wasn’t safe to be little. **That guard isn’t the Protector**, even though they’re trying to keep your partner’s little one from getting hurt again. Being the Protector is one of the three jobs of the inner adult. As counselor you don’t get to be your partner’s Guide, so leave it to them to find their own bearings, decide who to borrow from and choose the words.
 
 - “Are you speaking as the child, as the adult, or as something in between?”
 - “Who in you is saying that just now?”
@@ -1632,13 +1670,13 @@ If you can’t tell who’s speaking in inner child work, ask the first question
 
 #### Crisis response steps[§](#crisis-response-steps)
 
-1. **Pause the session or circle and stay with the person.** If there seems to be immediate danger of serious harm to them or anybody else, go straight to the [Immediate Safety Protocol](#immediate-safety-protocol). What matters more than anything else here is how steady you are yourself, so slow down and get your own breathing settled first.
-2. **Help them get back in touch with where they are**, whether it’s the room you’re in together or the one they’re calling from. “Are you here with me? Can you feel your feet? Look around the room with me.”
-3. Come right out and ask them in a calm voice **“Are you in immediate danger?” “Are you alone right now?” “Do you have means with you?” “Can we move those away while we talk?”**
-4. **Stay with them** till you’re sure they’re stable enough or somebody else is there with them. That goes for staying on the call just as much as it does for staying in the room. Don’t ever leave somebody alone in immediate danger.
-5. **Decide together who else to call.** Who do they already trust and how can the two of you get in touch with them right now? There’s also a crisis line or a mobile crisis team if there’s one locally. Make the call with them if they’d like the company, since just giving them a number and leaving it at that won’t do. Choose the least coercive way of keeping everybody safe. **If the danger’s imminent and there’s no safer alternative, call emergency services.**
-6. **Within hours of the crisis** get back in touch to see how the person’s doing and let the coordinator know what happened.
-7. Once they’re stable again you need their permission to talk about it publicly. The group doesn’t get to pick over what happened to them and if they’re coming back the two of you plan their return in private.
+1. Pause the session or circle and stay with the person. If at any point there seems to be immediate danger of serious harm to them or anybody else, go straight to the [Immediate Safety Protocol](#immediate-safety-protocol). Your own steadiness matters most here, so slow down and settle your breathing first.
+2. “Are you here with me? Can you feel your feet? Look around the room with me.” You’re helping them get their bearings in the room they’re in, even if the two of you are in different rooms on a call.
+3. When you ask about “means” you’re asking if they have anything right there with them they could use to hurt themselves or somebody else. Ask calmly and directly, “Are you in immediate danger?” “Are you alone right now?” “Do you have means with you?” “Can we move those away while we talk?”
+4. Don’t leave them alone in immediate danger. Stay in the room or on the call until you’re sure they’re stable enough or somebody else is there with them.
+5. “Who would you like to call right now?” Decide together who to call. It could be somebody they trust, a crisis line or a mobile crisis team if there’s one locally. Don’t just give them a number and leave it at that. If they’d like you in on the call, make it with them. Choose the least coercive way to keep everybody safe. **If the danger really is imminent and there’s no safer alternative, call emergency services.**
+6. Within hours get back in touch with them to see how they’re doing and let the coordinator know what happened.
+7. Once they’re stable again you’ll need their permission to discuss what happened publicly. The group doesn’t get to pick it all apart. If they’re going on with the class, work out with them in private how they’ll come back.
 
 Being there when somebody’s in that much distress stirs you up too. Get some consultation for yourself and if you’re coordinating, go over what happened with your peer consultant. The aftercare’s for everybody who was there. Only with the person’s permission can you have a brief structured conversation in the group about everybody else’s reactions, separate from that person’s work.
 

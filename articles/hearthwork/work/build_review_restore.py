@@ -191,6 +191,46 @@ cards.append({"id": "R6", "type": "question", "title": "Recordings: who keeps th
               "ask_because": "it's a rule only you can set, and it follows from your M14 answer",
               "spans": [spr], "card_after": ir})
 
+
+def tries_line(b):
+    """Every Pangram reading of block b in this pass, with its link."""
+    out = []
+    for f, pfx, name in [("RESULTS-SINGLES.json", "hwr-", "the restoration"), ("RESULTS-FIX1.json", "hwr1-", "round 1"),
+                         ("RESULTS-FIX2.json", "hwr2-", "round 2"), ("RESULTS-FIX3.json", "hwr3-", "round 3"),
+                         ("RES-fix4.json", "hwr4-", "round 4"), ("RES-fix5.json", "hwr5-", "round 5")]:
+        path = A + "checks/restore/" + f
+        if not os.path.exists(path):
+            continue
+        r = json.load(open(path, encoding="utf-8")).get(pfx + b)
+        if r:
+            out.append("%s [%s: %s](https://www.pangram.com/history%s)" % (name, r[0], r[1], r[2]))
+    return "; ".join(out)
+
+
+def teach(cid, title, quote, b, tells, deciding):
+    i, sp = span(quote)
+    cards.append({"id": cid, "type": "teach", "title": title, "advice": "edit", "spans": [sp], "card_after": i,
+                  "what": "My best version of this block after five tries by GPT 6.3 Astra, every one AI High by itself",
+                  "why": "I can't find any more AI tells here; these are the ones we fixed: " + tells +
+                         " Can you help show me the tells I'm missing? Every try by itself: " + tries_line(b) + ".",
+                  "tested": "This version by itself: " + tries_line(b).split("; ")[-1] + ".",
+                  "stays": "every step and condition, in its order",
+                  "deciding": deciding,
+                  "advice_note": "Edit it, if you can see what makes it read AI; whatever you show me here I'll apply to "
+                                 "the other forms and protocols that read the same way (the participant agreement, the "
+                                 "intake form, the feedback channels, the keeper's rules and the protocol card).",
+                  "ask_because": "five tries by a model have all read AI High, and your fixes are what teach the rest"})
+
+
+teach("T1", "The first three steps of the safety protocol: five tries, all AI", "Pause the session or circle right away", "G448",
+      "the numbered steps now say why where it helps (hanging up would amount to walking out of the room), the four "
+      "questions are said aloud as you'd ask them, and no two steps open the same way.",
+      "Your version of these steps goes in as yours; the order of the steps stays as it is.")
+teach("T2", "The informal agreement: five tries, all AI", "Any of us can say “I’d rather not”", "G611",
+      "it's in the group's own voice, items are grouped into short paragraphs, the reasons come in passing, and the "
+      "entries no longer start the same way.",
+      "Your version of the agreement goes in as yours; every condition and blank stays.")
+
 R = {"format": "joel-suggestion-review-v1", "review_id": "hearthwork-manuals-restore",
      "title": "Hearthwork group manual: your claims put back",
      "intro": [
