@@ -207,29 +207,90 @@ def tries_line(b):
     return "; ".join(out)
 
 
-def teach(cid, title, quote, b, tells, deciding):
+TRY6 = dict((bid, body) for kind, bid, body in ar.parse_restore(open(M + "astra/Hearthwork-Restore-Try6.md", encoding="utf-8").read()))
+ASTRA_REPLY = open(M + "astra/astra-reply-20261219-0344-tells.md", encoding="utf-8").read()
+CHAT = "https://chatgpt.com/g/g-p-6a5d356ea2bc8191b535f9d0a0b13574-article-skill-latest/c/6b2499bb-7664-83e9-8bd2-f02d157c925b"
+
+
+def astra_said(b):
+    m = re.search(r"\*\*%s\.\*\* (.*?)\n" % b, ASTRA_REPLY)
+    return m.group(1).strip()
+
+
+def reading_of(f, key):
+    r = json.load(open(A + "checks/restore/" + f, encoding="utf-8")).get(key)
+    return "%s, %s ([link](https://www.pangram.com/history%s))" % (r[0], r[1], r[2])
+
+
+def teach(cid, title, quote, b, cur_res, tells, deciding):
     i, sp = span(quote)
-    cards.append({"id": cid, "type": "teach", "title": title, "advice": "edit", "spans": [sp], "card_after": i,
-                  "what": "My best version of this block after five tries by GPT 6.3 Astra, every one AI High by itself",
-                  "why": "I can't find any more AI tells here; these are the ones we fixed: " + tells +
-                         " Can you help show me the tells I'm missing? Every try by itself: " + tries_line(b) + ".",
-                  "tested": "This version by itself: " + tries_line(b).split("; ")[-1] + ".",
+    before = sr.block_text(bl, i)
+    cards.append({"id": cid, "type": "teach", "title": title, "advice": "approve", "spans": [sp], "card_after": i,
+                  "approve_label": "use Astra's try 6",
+                  "edits": [{"block": i, "before": before, "after": TRY6[b]}],
+                  "what": "My best try, Astra's sixth, built on its own diagnosis of what still reads AI. The version on "
+                          "the page above is the fifth.",
+                  "why": "I can't find any more AI tells here; these are the ones we fixed: " + tells + " Can you help "
+                         "show me the tells I'm missing? Every try by itself: " + tries_line(b) + "; try 6 " +
+                         reading_of("RES-try6.json", "hwr6-" + b) + ".",
+                  "astra": "Asked in ChatGPT (" + CHAT + ", 19 December, 03:40 UTC). Its answer: " + astra_said(b),
+                  "reading": "The version on the page by itself: " + cur_res + ".",
+                  "tested": "Try 6 by itself: " + reading_of("RES-try6.json", "hwr6-" + b) + ".",
                   "stays": "every step and condition, in its order",
                   "deciding": deciding,
-                  "advice_note": "Edit it, if you can see what makes it read AI; whatever you show me here I'll apply to "
-                                 "the other forms and protocols that read the same way (the participant agreement, the "
-                                 "intake form, the feedback channels, the keeper's rules and the protocol card).",
-                  "ask_because": "five tries by a model have all read AI High, and your fixes are what teach the rest"})
+                  "advice_note": "Revise, with your version, if you can see what makes it read AI. Whatever you show me "
+                                 "here I'll apply to the other forms and protocols that read the same way (the "
+                                 "participant agreement, the intake form, the feedback channels, the keeper's rules and "
+                                 "the protocol card).",
+                  "ask_because": "six tries by a model have all read AI High, and your fixes are what teach the rest"})
 
 
-teach("T1", "The first three steps of the safety protocol: five tries, all AI", "Pause the session or circle right away", "G448",
-      "the numbered steps now say why where it helps (hanging up would amount to walking out of the room), the four "
+teach("T1", "The first three steps of the safety protocol: six tries, all AI", "You can’t leave somebody alone in immediate danger", "G448",
+      reading_of("RES-fix4.json", "hwr4-G448"),
+      "the numbered steps say why where it helps (hanging up would amount to walking out of the room), the four "
       "questions are said aloud as you'd ask them, and no two steps open the same way.",
       "Your version of these steps goes in as yours; the order of the steps stays as it is.")
-teach("T2", "The informal agreement: five tries, all AI", "Any of us can say “I’d rather not”", "G611",
+teach("T2", "The informal agreement: six tries, all AI", "Any of us can say “I’d rather not”", "G611",
+      reading_of("RES-fix4.json", "hwr4-G611"),
       "it's in the group's own voice, items are grouped into short paragraphs, the reasons come in passing, and the "
       "entries no longer start the same way.",
       "Your version of the agreement goes in as yours; every condition and blank stays.")
+
+
+def question(cid, title, quote, q, why, advice_note, ask_because, typ="question"):
+    i, sp = span(quote)
+    cards.append({"id": cid, "type": typ, "title": title, "advice": "ask", "question": q, "why": why,
+                  "stays": "the text as it now reads", "advice_note": advice_note, "ask_because": ask_because,
+                  "spans": [sp], "card_after": i})
+
+
+question("R7", "Safety protocol: when staying puts the helper in danger, or the call drops", "You can’t leave somebody alone in immediate danger",
+         "What should a peer do if staying with the person would put the peer in danger, or a remote call drops in the middle of the protocol?",
+         "Astra raised this: the protocol says never to leave somebody alone in immediate danger and to stay on the "
+         "call, and it already has everybody confirm where they are at the start of each remote session, but it says "
+         "nothing about either case.",
+         "My suggestion: if staying would put you in danger, get yourself somewhere safe and call emergency services "
+         "for them; if the call drops, call back at once, and if you can't reach them and believe they're in danger, "
+         "call emergency services for the place they told you at the start.",
+         "it's a safety rule only you can set")
+question("R8", "Intake form: ask about suicidal thoughts and means separately?", "Are both of these true for you?",
+         "Should the intake form ask separately whether someone is actively thinking about suicide and whether they have the means?",
+         "July asks about both together, and the form still does. Astra pointed out that a single no can hide active "
+         "thoughts without means, which a coordinator would want to know about.",
+         "I'd ask them separately, so the coordinator knows when to have the optional call.",
+         "it changes a screening question on your intake form")
+question("R9", "Captions and the rule against AI tools", "captions on video where needed",
+         "Live captions on most video platforms are made by AI. How should a group with a deaf or hard-of-hearing member meet both the access rule and the rule that all AI tools are off?",
+         "The remote-meeting rules ask coordinators to arrange captions where needed and also to have everyone turn all AI tools off.",
+         "My suggestion: allow live captions for whoever needs them, with no transcript saved and everybody told before the session.",
+         "the two rules contradict each other and only you can say which gives way")
+question("R10", "When the keeper tells someone a note was about them", "tells that person privately",
+         "Should the keeper tell the person privately before the circle that a note concerns them, so they have time to decide whether to answer when it's read?",
+         "Your M15 answer has the keeper read the note with names removed and then tell the person privately, so they "
+         "can answer in that circle in their own words. Read at the start of a meeting, there may be no moment between "
+         "the reading and the reply for a private word.",
+         "I'd have the keeper tell them just before the circle begins.",
+         "it changes the order of the procedure you agreed to on M15")
 
 R = {"format": "joel-suggestion-review-v1", "review_id": "hearthwork-manuals-restore",
      "title": "Hearthwork group manual: your claims put back",
@@ -254,7 +315,8 @@ R = {"format": "joel-suggestion-review-v1", "review_id": "hearthwork-manuals-res
                "review": "https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/hearthwork/manuals/review/REVIEW-RESTORE.md"},
      "types": {"meaning": {"label": "Meaning", "about": "where the text says something different from what it said before"},
                "research": {"label": "Research", "about": "a factual claim and what backs it"},
-               "question": {"label": "Question", "about": "something only you can decide"}},
+               "question": {"label": "Question", "about": "something only you can decide"},
+               "teach": {"label": "For you to teach me", "about": "a text whose Pangram tries are spent below Human High: my best tested version, the tells I see, and room for yours"}},
      "suggestions": cards}
 json.dump(R, open(M + "review/REVIEW-RESTORE.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 out = ["# Hearthwork group manual: your claims put back (2026-12-19)", "",
