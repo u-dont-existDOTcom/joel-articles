@@ -101,6 +101,8 @@ if PFX != "hwr":
     context = []
     for t_ in singles:
         t_["diag"] = "Astra's fix round " + (TAG or "") + ", not checked in Pangram by Astra"
+        t_["humanized"] = ("GPT 6.3 Astra's fix round (" + TAG + ") reworded each window Pangram read below Human High: it joined "
+                           "choppy sentences, put back plain words and the order a reader expects, and kept each July claim at its strength")
 names = (("R-singles.json", singles), ("R-context.json", context)) if PFX == "hwr" else (("R-singles-%s.json" % PFX, singles),)
 for name, tries in names:
     json.dump({"batch": "restore", "tries": tries}, open(os.path.join(H, "checks/restore", name), "w", encoding="utf-8"),
