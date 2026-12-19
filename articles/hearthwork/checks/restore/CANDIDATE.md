@@ -2419,16 +2419,22 @@ If there are just a few of you meeting in somebody’s living room and the first
 <!-- G613c -->
 > **Your Experience and What You’ll Need**
 >
-> **(6)** How much have you done already, if anything, in the way of peer counseling, inner child work or somatic work? A few words about what you’ve tried will do and it’s fine to include anything else along those lines.
+> **(6)** How much have you done already, if anything, in the way of peer counseling, inner child work or somatic work? Maybe you’ve done something similar that went by another name. A few words about any of it will do.
 >
-> **(7)** What could the coordinator arrange for you? It can take a while to find an interpreter, for instance, so it helps to know ahead of time. Would it help to have somebody interpret for you or to have captions on a video call? Please include whatever help you’d like with language, hearing, seeing or getting around, and any accommodations you’d like for neurodivergence.
+> **(7)** What would make it easier for you to take part? If you’d like somebody to interpret for you, what language do you use? The coordinator’s asking now while there’s time to find somebody.
+>
+> What would help you see, hear or get around? Your answer may even help the coordinator choose a room. Would you like captions on video calls? If you’re neurodivergent, what pace would suit you in class and what else would you like the coordinator to arrange for you?
 >
 > **(8)** Is there anything else you’d like the coordinator to know before the two of you talk or before you make up your mind about joining?
 
 <!-- G613d -->
-> **Your Turn to Ask**
+> **What Would You Like to Ask About the Class?**
 >
-> By now the coordinator knows quite a bit about you. What would you like to find out about the class? If you’d like to talk it over or the coordinator has questions about your answers they’ll offer you a call of 15 to 30 minutes. You might both think it’s just the class for you and still decide you’d be better off waiting for a later one. You can also decide together to go ahead now or to look around for a different kind of help.
+> If you’d like to talk it over before you decide, you can say so here and the coordinator will offer you 15 to 30 minutes on the phone. They’ll make you the same offer if one of your answers leaves them with a question.
+>
+> You and the coordinator may decide you’ll join right away. But what if you need somebody to turn to between meetings? The two of you can work out a plan for that help, say from a therapist or somebody else you trust, and agree you’ll join once it’s in place.
+>
+> With what’s going on in your life right now, you may decide you’d rather wait for a later class. And if it’s another kind of help you need, you and the coordinator can look for it together.
 
 <!-- G614 -->
 #### Operational Specifications (Suggested Defaults)[§](#operational-specifications-suggested-defaults)
