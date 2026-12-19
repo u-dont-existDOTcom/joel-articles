@@ -1,0 +1,104 @@
+{
+ "batch": "restore",
+ "tries": [
+  {
+   "key": "hwfW2-G608aa",
+   "lineage": "hwr-G608aa",
+   "text": "“But You Said It Was Confidential”\nBy the time I say that, I’ve already told somebody what I might have wanted to keep to myself. So before I share anything I’ll make sure I understand when the coordinator or another participant may have to break confidence.\nIf there’s imminent danger of serious harm to me or anybody else, for instance, they may have to tell somebody to get help. And what if it comes out in class that a child or a vulnerable person is still being abused? Whoever hears about it may have a duty under local law or an ethical obligation to report it.\nI want to know ahead of time what that means for the coordinator, and for me too, since I may be the only one my partner tells.\nA court can order somebody to disclose what I’ve told them in confidence. It rarely happens, but when it does they have to obey the order.",
+   "call": "Human",
+   "chance": 0.6,
+   "diag": "Astra's fix round forms whole 2, not checked in Pangram by Astra",
+   "fix": "if it reads below High: send it back to Astra with the window",
+   "reader": "restores the July claim in plain words; read against July and the article first",
+   "humanized": "GPT 6.3 Astra's fix round (forms whole 2) reworded each window Pangram read below Human High: it joined choppy sentences, put back plain words and the order a reader expects, and kept each July claim at its strength",
+   "short_ok": "unit headings and form blanks such as [yes or no], which aren't sentences"
+  },
+  {
+   "key": "hwfW2-G608b",
+   "lineage": "hwr-G608b",
+   "text": "A Recording for My Own Use\nWithout a recording it can be awfully hard to find out afterwards what went on if somebody’s been abused in a session. I might actually feel safer having my own turn as client recorded.\nAs for my turn as counselor, I might want to play a session back to myself just to hear how I’m doing. But if I’ve spent most of my turn listening, whose voice am I going to hear most of?\nSo even if I’m keeping it to myself, before I record sound or video or take a screenshot I’ll get an explicit yes in writing from everybody in the session.\nWhat if later on I want to share the recording outside the group? Before I do I’ll have to anonymize it, get the members’ permission to share it or do both.",
+   "call": "Human",
+   "chance": 0.6,
+   "diag": "Astra's fix round forms whole 2, not checked in Pangram by Astra",
+   "fix": "if it reads below High: send it back to Astra with the window",
+   "reader": "restores the July claim in plain words; read against July and the article first",
+   "humanized": "GPT 6.3 Astra's fix round (forms whole 2) reworded each window Pangram read below Human High: it joined choppy sentences, put back plain words and the order a reader expects, and kept each July claim at its strength",
+   "short_ok": "unit headings and form blanks such as [yes or no], which aren't sentences"
+  },
+  {
+   "key": "hwfW2-G608ba",
+   "lineage": "hwr-G608ba",
+   "text": "What About an AI Transcript?\nEven if the first thing I do with the transcript is take out every word my partner said, I’ve already given the AI every one of those words.\nI may have an AI that takes notes for me every time I get on a call. I’ll see to it that AI notetakers and transcribers are off all through our sessions, even the ones we’ve all agreed to record. I’ll never give an AI anybody else’s part of a session.\nWhat my partner told me in a pair is still between the two of us when I get on WhatsApp with the whole group. All the agreements I’ve made here in class go for our group chat and anywhere else online.",
+   "call": "Human",
+   "chance": 0.6,
+   "diag": "Astra's fix round forms whole 2, not checked in Pangram by Astra",
+   "fix": "if it reads below High: send it back to Astra with the window",
+   "reader": "restores the July claim in plain words; read against July and the article first",
+   "humanized": "GPT 6.3 Astra's fix round (forms whole 2) reworded each window Pangram read below Human High: it joined choppy sentences, put back plain words and the order a reader expects, and kept each July claim at its strength",
+   "short_ok": "unit headings and form blanks such as [yes or no], which aren't sentences"
+  },
+  {
+   "key": "hwfW2-G608c",
+   "lineage": "hwr-G608c",
+   "text": "What I Can Turn Down\n“I’d rather not” will do just as well after I’ve signed this as before. I can turn down any exercise or practice. I’m free to leave a pair, a circle or the whole class whenever I like without saying why.\nWhen I’m trying to decide whether to stay I might like a second opinion from somebody who isn’t in the group. Any time I want to talk things over outside class I can consult a therapist, another coordinator or anybody else I trust.",
+   "call": "Human",
+   "chance": 0.6,
+   "diag": "Astra's fix round forms whole 2, not checked in Pangram by Astra",
+   "fix": "if it reads below High: send it back to Astra with the window",
+   "reader": "restores the July claim in plain words; read against July and the article first",
+   "humanized": "GPT 6.3 Astra's fix round (forms whole 2) reworded each window Pangram read below Human High: it joined choppy sentences, put back plain words and the order a reader expects, and kept each July claim at its strength",
+   "short_ok": "unit headings and form blanks such as [yes or no], which aren't sentences"
+  },
+  {
+   "key": "hwfW2-G608d",
+   "lineage": "hwr-G608d",
+   "text": "Fees and Refunds\nIf there’s a fee for the class I’m paying [amount] for [what it covers] and the fee won’t go up as we go along. Nobody’s going to try to sell me anything more when I’m emotionally wide open.\nWhat good is my right to leave if I can’t afford to? Even if I pay for the whole class in advance I’m entitled to a refund of whatever part I haven’t used, according to [refund policy and schedule].",
+   "call": "Human",
+   "chance": 0.6,
+   "diag": "Astra's fix round forms whole 2, not checked in Pangram by Astra",
+   "fix": "if it reads below High: send it back to Astra with the window",
+   "reader": "restores the July claim in plain words; read against July and the article first",
+   "humanized": "GPT 6.3 Astra's fix round (forms whole 2) reworded each window Pangram read below Human High: it joined choppy sentences, put back plain words and the order a reader expects, and kept each July claim at its strength",
+   "short_ok": "unit headings and form blanks such as [yes or no], which aren't sentences"
+  },
+  {
+   "key": "hwfW2-G608e",
+   "lineage": "hwr-G608e",
+   "text": "If I Have a Complaint\nI can take it up with the person concerned, go to the committee or bring it up anonymously. Nobody gets to retaliate against me whichever way I go about it.\nWhat if it’s the coordinator I’m complaining about? Then the rotating committee of participants handles my complaint and the coordinator has no part in investigating it.\nI can also reach somebody outside the class, [name of at least one outside peer], at [contact details]. With that name in front of me I don’t have to ask the very person I’m complaining about who I can complain to.\nIf another participant’s done me serious harm I need somebody to look into what happened. Having a note read out loud in circle won’t do that. I’ll leave that complaint out of the anonymous notes and take it to the committee and the named outside peers.",
+   "call": "Human",
+   "chance": 0.6,
+   "diag": "Astra's fix round forms whole 2, not checked in Pangram by Astra",
+   "fix": "if it reads below High: send it back to Astra with the window",
+   "reader": "restores the July claim in plain words; read against July and the article first",
+   "humanized": "GPT 6.3 Astra's fix round (forms whole 2) reworded each window Pangram read below Human High: it joined choppy sentences, put back plain words and the order a reader expects, and kept each July claim at its strength",
+   "short_ok": "unit headings and form blanks such as [yes or no], which aren't sentences"
+  },
+  {
+   "key": "hwfW2-G608f",
+   "lineage": "hwr-G608f",
+   "text": "What Happens to My Note\nA criticism of the coordinator may be the very thing I want everybody to hear and can’t bring myself to say in front of them all.\nI can send anonymous feedback through [channel] any time I like. The keeper takes out the names and anything else that would give somebody away and reads every note aloud in circle. Nobody gets to pick which notes the circle hears, however hard I’ve been on the coordinator. A coordinator who retaliates against anybody for giving feedback is disqualified.\nWe both agree to these terms.\n[participant’s signature] on [date]\n[coordinator’s signature] on [date]",
+   "call": "Human",
+   "chance": 0.6,
+   "diag": "Astra's fix round forms whole 2, not checked in Pangram by Astra",
+   "fix": "if it reads below High: send it back to Astra with the window",
+   "reader": "restores the July claim in plain words; read against July and the article first",
+   "humanized": "GPT 6.3 Astra's fix round (forms whole 2) reworded each window Pangram read below Human High: it joined choppy sentences, put back plain words and the order a reader expects, and kept each July claim at its strength",
+   "short_ok": "unit headings and form blanks such as [yes or no], which aren't sentences"
+  },
+  {
+   "key": "hwfW2-S-G608",
+   "lineage": "hwfS-G608",
+   "scope": "section",
+   "text": "What I’m Agreeing To\nIn [class name] whoever’s counseling me gets a turn as client too, with me as their counselor. We’ll be giving each other psychological and spiritual support as peers, learning to use practices from several established traditions.\nHowever far we go into my problems, I’m not in therapy here. The coordinator isn’t acting as a clinician, diagnosing me, treating me or giving me medical care, and nobody’s promising me any particular result.\nWhose Story Can I Tell?\nI can talk about the practices we’re learning in class and what I’ve been through myself. But even if I leave my partner’s name out when I tell somebody what happened to them, I’ve still told their story. I’ll keep to myself what anybody else shares in class, including their name and anything that could give them away.\n“But You Said It Was Confidential”\nBy the time I say that, I’ve already told somebody what I might have wanted to keep to myself. So before I share anything I’ll make sure I understand when the coordinator or another participant may have to break confidence.\nIf there’s imminent danger of serious harm to me or anybody else, for instance, they may have to tell somebody to get help. And what if it comes out in class that a child or a vulnerable person is still being abused? Whoever hears about it may have a duty under local law or an ethical obligation to report it.\nI want to know ahead of time what that means for the coordinator, and for me too, since I may be the only one my partner tells.\nA court can order somebody to disclose what I’ve told them in confidence. It rarely happens, but when it does they have to obey the order.\nA Recording for My Own Use\nWithout a recording it can be awfully hard to find out afterwards what went on if somebody’s been abused in a session. I might actually feel safer having my own turn as client recorded.\nAs for my turn as counselor, I might want to play a session back to myself just to hear how I’m doing. But if I’ve spent most of my turn listening, whose voice am I going to hear most of?\nSo even if I’m keeping it to myself, before I record sound or video or take a screenshot I’ll get an explicit yes in writing from everybody in the session.\nWhat if later on I want to share the recording outside the group? Before I do I’ll have to anonymize it, get the members’ permission to share it or do both.\nWhat About an AI Transcript?\nEven if the first thing I do with the transcript is take out every word my partner said, I’ve already given the AI every one of those words.\nI may have an AI that takes notes for me every time I get on a call. I’ll see to it that AI notetakers and transcribers are off all through our sessions, even the ones we’ve all agreed to record. I’ll never give an AI anybody else’s part of a session.\nWhat my partner told me in a pair is still between the two of us when I get on WhatsApp with the whole group. All the agreements I’ve made here in class go for our group chat and anywhere else online.\nWhat I Can Turn Down\n“I’d rather not” will do just as well after I’ve signed this as before. I can turn down any exercise or practice. I’m free to leave a pair, a circle or the whole class whenever I like without saying why.\nWhen I’m trying to decide whether to stay I might like a second opinion from somebody who isn’t in the group. Any time I want to talk things over outside class I can consult a therapist, another coordinator or anybody else I trust.\nFees and Refunds\nIf there’s a fee for the class I’m paying [amount] for [what it covers] and the fee won’t go up as we go along. Nobody’s going to try to sell me anything more when I’m emotionally wide open.\nWhat good is my right to leave if I can’t afford to? Even if I pay for the whole class in advance I’m entitled to a refund of whatever part I haven’t used, according to [refund policy and schedule].\nIf I Have a Complaint\nI can take it up with the person concerned, go to the committee or bring it up anonymously. Nobody gets to retaliate against me whichever way I go about it.\nWhat if it’s the coordinator I’m complaining about? Then the rotating committee of participants handles my complaint and the coordinator has no part in investigating it.\nI can also reach somebody outside the class, [name of at least one outside peer], at [contact details]. With that name in front of me I don’t have to ask the very person I’m complaining about who I can complain to.\nIf another participant’s done me serious harm I need somebody to look into what happened. Having a note read out loud in circle won’t do that. I’ll leave that complaint out of the anonymous notes and take it to the committee and the named outside peers.\nWhat Happens to My Note\nA criticism of the coordinator may be the very thing I want everybody to hear and can’t bring myself to say in front of them all.\nI can send anonymous feedback through [channel] any time I like. The keeper takes out the names and anything else that would give somebody away and reads every note aloud in circle. Nobody gets to pick which notes the circle hears, however hard I’ve been on the coordinator. A coordinator who retaliates against anybody for giving feedback is disqualified.\nWe both agree to these terms.\n[participant’s signature] on [date]\n[coordinator’s signature] on [date]",
+   "call": "Human",
+   "chance": 0.55,
+   "diag": "the participant agreement as a whole after whole-form round 2: G608, G608a, G608aa, G608b, G608ba, G608c, G608d, G608e, G608f",
+   "fix": "if a window reads below High: name the unit to Astra",
+   "reader": "the agreement read top to bottom as a participant signing it would",
+   "narrowed": "each unit checked alone in rounds B to B5 and whole-2",
+   "short_ok": "unit headings and blanks of a form, which aren't sentences",
+   "after_fix": "whole-form round 2 gave the later units the reason a participant has for each rule, as the opening already did, instead of evening the units out",
+   "humanized": "GPT 6.3 Astra's whole-form round 2"
+  }
+ ]
+}
