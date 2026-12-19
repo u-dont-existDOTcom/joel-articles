@@ -1040,19 +1040,21 @@ How much room would you have in there for yourself if you could put everything y
 If you went by how important those things on the shelf are, you might know right off which one you ought to be working on. For the next **2–3 minutes** leave the choice up to your body and see which one has the most life to it and wants your attention.
 
 <!-- G292 -->
-You may already know just what you think about the one that came up, and even have a name for the emotion that goes with it. What does the whole business feel like in your body? Usually you’ll feel it somewhere in your chest, belly or throat. Stay with it for **3–5 minutes** and let the *felt sense* of the whole thing form, however vague it is at first and even if you can’t put it into words.
+You may already know just what you think about the one that came up, and even have a name for the emotion that goes with it. But how does the whole business feel in your body? Usually you’ll feel it somewhere in your chest, belly or throat and at first it may be so vague you couldn’t begin to put it into words. Stay with it and give that *felt sense* of the whole thing **3–5 minutes** to form.
 
 <!-- G293 -->
-How can you tell “heavy” isn’t quite the word for a feeling you can’t even describe? You’ve got the feeling itself to check it against. Take **5–10 minutes** to go back and forth between that feeling and whatever word or phrase or picture comes to you out of it, what Gendlin calls a *handle*. Maybe what comes is “stuck” or “something locked” or even a picture of a stone in a river. Go back to where you feel it in your body and see how well that fits. If it doesn’t fit, wait for something else to come, and if it almost fits, ask yourself what’s missing. Often you’ll feel yourself take a breath or settle down a little when your body says “Yes, that’s just what it is.”
+Say the word that comes to you out of that vague feeling is “stuck.” Go back and feel it again, wherever it was in your body, and see how well “stuck” fits. If the word’s way off, just wait there with the feeling for something else to come. But suppose it’s awfully close. What is there about the feeling that “stuck” leaves out? Maybe what comes to you now is “something locked.” How does that fit?
+
+You’ve got **5–10 minutes** to go back and forth between the feeling and what Gendlin calls a *handle*. It could be a word like “heavy,” a phrase or even a picture of a stone in a river. It’s your body that says yes when the handle fits, often with a breath or a little settling down and a sense of “Yes, that’s just what it is.”
 
 <!-- G294 -->
-By the time you’ve finished asking “What’s the worst of this?” you may already have thought up several answers. Give yourself **3–5 minutes** here because you’re going to ask the feeling itself. Stay with the handle that fits and put that question to the feeling very gently, or ask “What does this need?” or “What’s behind this?” Then wait for your body to answer you.
+“What’s the worst of this?” By the time you’ve got to the end of the question you may already have thought up several answers. For **3–5 minutes** stay with the handle that fits and put that question very gently to the feeling itself, or ask “What does this need?” or “What’s behind this?” You waited for your body to tell you when you had the right handle. Wait for it to answer you this time too.
 
 <!-- G295 -->
-If you’re already wondering why on earth you’d come up with a stone in a river, you can leave that question alone for a while. Whatever came up for you, spend the last **2–3 minutes** welcoming it and being friendly to it instead of analyzing it away, and take your time coming back.
+If what came was a picture of a stone in a river, how about just being friendly to that stone for a little while? You could analyze the whole thing away trying to figure out what on earth it meant. Spend the last **2–3 minutes** welcoming whatever came up for you and take your time coming back.
 
 <!-- G296 -->
-**In pairs**, agree on how much time you’ll each have, including time to come back. Switch jobs halfway through the time you’ve set aside for the two of you. As listener you can ask *“What’s here now?”* or *“What’s the feel of the whole thing?”* Suppose your partner’s just said “stuck” and you’ve got a whole theory about why they’re stuck and some good advice to go with it. Keep both to yourself, along with any interpretation of what they’ve told you. That’s a good time to ask *“Does that word fit, or is there something more?”* The only other prompt is *“What would the felt sense like to say?”*
+When you try this **in pairs** you’ll both need time to come back. Allow for it when you agree on how long each turn will be and switch jobs halfway through your time together. As listener you can ask *“What’s here now?”* or *“What’s the feel of the whole thing?”* Suppose your partner’s just said “stuck” and you’ve got a whole theory about why they’re stuck and some good advice to go with it. Keep both to yourself, along with any interpretation of what they’ve told you. That’s a good time to ask *“Does that word fit, or is there something more?”* The only other prompt is *“What would the felt sense like to say?”*
 
 <!-- G297 -->
 You’ll sometimes feel a very definite shift, whether it’s a release, a new understanding or something that just clicks in your body. Even if you haven’t had a single insight it’s worth getting a little better acquainted with the feeling. Often you’ll be coming back to the same thing over a good many sessions. **Close with silence**, then let everybody name one thing that came up for them or say that nothing did.
@@ -1491,7 +1493,7 @@ You’ll see some degree of this behavior in almost anybody under enough stress.
 **In this class you aren’t trying to recover anybody’s memories, verify them or interpret them.** If your partner’s suddenly scared to death at something they’ve just remembered, how much do you have to know about what actually happened to give your full attention and care to somebody who’s that scared right now?
 
 <!-- G422 -->
-What comes up for your partner in the middle of Gendlin’s Focusing, or for that matter in a dream, may be just a little piece of a memory. They might meet a child part of themselves, feel something in their body or see an image, even a whole scene that seems to stand for something. Any of that can happen in inner child work, body work, role play or discharge too. Real trauma does come up in this work and whatever your partner’s experiencing deserves your full attention as it’s happening, though none of it by itself proves what happened back then.
+What comes up for your partner in the middle of Gendlin’s Focusing, or for that matter in a dream, may be just a little piece of a memory. They might meet a child part of themselves, feel something in their body or see an image, even a whole scene that seems to stand for something. Any of those things can come up in inner child work, body work, role play or discharge. Real trauma does come up in this work and whatever your partner’s going through right there with you deserves your full attention and care. None of it by itself proves what happened back then.
 
 <!-- G423 -->
 How can a picture be just right for how your partner feels and quite wrong about what happened? Often that’s the case even when it’s so vivid they might as well be right there watching it happen. When somebody’s that upset the mind fills in the missing pieces very readily, which is called *confabulation*. **Don’t ask any of the following questions**, since with the best intentions in the world you can get somebody awfully sure of something they weren’t at all sure of a minute ago just by the way you ask about it.
@@ -2361,13 +2363,11 @@ If there are just a few of you meeting in somebody’s living room and the first
 ##### What to arrange for each meeting[§](#what-to-arrange-for-each-meeting)
 
 <!-- G618 -->
-The first meeting’s awfully late to be looking for an interpreter. Ask people what they need when they apply so you’ve got time to arrange for interpreters, including sign language interpreters, and for captions on video wherever they’re needed. Find out then too what kind of room would be easy on people’s senses and how to pace the meetings to suit the neurodivergent people in the class, and plan accordingly.
-
-When somebody says “I’d rather not work with that person,” find them another partner, however well you think the two of them would get along. Anybody can turn down any pairing without having to say why or listen to you try to talk them into it.
-
-Where would you send help if somebody needed it in the middle of a video call? You may know where they live and have no idea where they are today. That’s why you check where each person actually is at the start of every remote session. Everybody has to call from somewhere private with their video on and all AI tools off.
-
-Suppose you’d like to hear how you sound as a counselor and you’re only going to play the recording to yourself. You still need an explicit yes in writing from everybody in the session before anybody records sound or video or takes so much as a screenshot. What if later on you’d like somebody else to hear how you did? Before anybody shares a recording outside the group they have to anonymize it, get the members’ permission to share it or do both.
+- **At intake** · Ask each person what they need. Arrange for interpreters, including sign language interpreters, and captions on video as needed. Choose a room that’s easy on the senses and a pace that suits neurodivergent participants.
+- **Every remote session** · Everyone in a private place, video on, all AI tools off. Confirm each person’s actual location at the start of each call.
+- **Change of partner** · Anyone can decline any pairing without explanation. The coordinator finds them another partner and puts no pressure on them to reconsider.
+- **Audio, video and screenshots** · Get an explicit yes in writing from everyone in the session before recording or taking a screenshot, even for personal use.
+- **Sharing a recording outside the group** · Anonymize it, get the members’ permission or do both.
 
 <!-- G619 -->
 ##### Before people go and between meetings[§](#before-people-go-and-between-meetings)
@@ -2407,9 +2407,9 @@ For a month at a time one of the participants collects unsigned messages. Anybod
 <!-- G626 -->
 When you hear your own anonymous note read out loud in circle you ought to recognize just about every word of it. The keeper [takes out the names and anything else that would give people away](#what-the-keeper-reads-aloud). How nicely to put a criticism of the coordinator, for instance, is still up to you. However uncomfortable it is to hear, the keeper reads every note aloud in circle word for word or as near as possible, making sure the whole point of it comes through.
 
-With the names out, the very person the note’s about may sit through the whole reading and never realize it. Once the keeper’s read a note about somebody, whether it’s the coordinator or a participant, the keeper tells that person privately that the note concerned them. They can answer in their own words in that same circle if they like or say nothing at all.
+You know who you meant, but with their name left out how are they to know? Once the keeper’s read a note about somebody, whether it’s the coordinator or a participant, the keeper tells that person privately that the note concerned them. It’s up to them whether to answer in their own words right there in that same circle or let it go by without saying a word.
 
-You wrote to the whole circle and that’s where the group answers you. The keeper and the coordinator don’t get to work out that answer between them in private any more than they get to pick and choose which notes the circle hears. The job of keeper changes hands often so nobody’s permanently in a position to do that.
+If the keeper and the coordinator go off by themselves and decide what to tell you, whose answer are you getting? The group has to work out its own answer in circle and that’s where you get to hear it. Neither the coordinator nor the keeper gets to pick which notes the circle hears, and the job of keeper changes hands often so nobody’s permanently in a position to do that.
 
 <!-- G627 -->
 Could you reasonably settle this with the person concerned or work on it in your pair? If you can, do that first. If you’re not ready to speak directly you can still get a grievance, suggestion, observation, question or concern heard and bring it up yourself later if you like. Leave out gossip and attacks on people that you aren’t willing to answer for. If another participant’s done you serious harm, use [the grievance procedure for that](#serious-harm-by-another-participant-template) and keep it out of the anonymous notes.
