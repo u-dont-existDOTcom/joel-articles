@@ -202461,7 +202461,7 @@
         },
         "current_state": {
           "path": "articles/hearthwork/CURRENT-STATE.md",
-          "sha256": "7c4cf66fe99dfdac49891a663de4d7239a8aad423122fa4d5bd876383d177f85"
+          "sha256": "17a6657cf14e74db97025bfd13728c9e5bdcea0823bb743d7171ec1c848368b0"
         }
       },
       "review": {
@@ -212626,6 +212626,11 @@
         {
           "path": "articles/hearthwork/manuals/ASTRA-BRIEF-PAIRS.md",
           "sha256": "ebb46360ae333c9890f9b338bd7af2beb15c1ca7b6ece8b82aea9307b2f951bd",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/work/pairs_checks.py",
+          "sha256": "cd2dea9847ab1b00830195e44b233687b801bd14f4dd1ec3f696cfba7ff828af",
           "role": "humanization_working_record"
         }
       ]
