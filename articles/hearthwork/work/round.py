@@ -54,7 +54,7 @@ def predict(path):
         tf = os.path.join(d, "texts", t["key"] + ".txt")
         open(tf, "w", encoding="utf-8").write(t["text"])
         extra = []
-        for k in ("short_ok", "unchanged", "his", "humanized", "trail", "reader"):
+        for k in ("short_ok", "unchanged", "his", "humanized", "trail", "reader", "narrowed"):
             if t.get(k):
                 extra += ["--" + k.replace("_", "-"), t[k]]
         rc, last = run(["predict", LEDGER, "--lineage", t["lineage"], "--scope", t.get("scope", "paragraph"), "--text", tf,
