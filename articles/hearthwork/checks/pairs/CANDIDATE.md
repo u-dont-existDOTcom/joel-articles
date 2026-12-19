@@ -56,7 +56,7 @@ If I get so good at counseling somebody that we decide they ought to have my hal
 Two people can do all kinds of work on themselves separately and still need to do something about the harm one’s done the other. That’s where Dominic Barter’s Restorative Circles come in. It works the other way around too, since settling things between them won’t repair either one’s relationship with their own little one. ZEGG and Tamera’s Forum has a lot to teach about what people can do with a whole community there to witness it. Both communities have also shown how much damage a charismatic leader and a disregard for people’s boundaries can do.
 
 <!-- P020 | G017 -->
-RC didn’t have nearly enough safeguards against so much authority ending up in so few hands, and healing groups have a terrible history of protecting their leaders at everybody else’s expense. That’s why we take turns running things, make sure anybody can leave and have people outside the group we’re answerable to.
+RC didn’t have nearly enough safeguards against so much authority ending up in so few hands, and healing groups have a terrible history of protecting their leaders at everybody else’s expense. Even when there are just two of you, you both need to be free to leave and you need people outside the pair you’re answerable to.
 
 <!-- P021 | G018 -->
 No manual can guarantee a pair will do well. A lot depends on the two of you, your timing, how honest you are with each other, the culture you live in and whether you recognize when somebody needs more help than peers can give. Some pairs will last for years and some will find out pretty quickly they shouldn’t be paired. You have to be free to change the practice as you go.
@@ -288,11 +288,10 @@ By the time you’ve each said two or three sentences you’ve done about all th
 **As client** you may know just what you want to do with your turn. “I want to work on my anger at my brother.” It’s just as good to say “I don’t know what’s there.” Talk, sit, breathe, cry, laugh, gesture, whatever helps you, while your partner listens.
 
 <!-- P074 | G125 -->
-**When you’re the counselor**
-
 Your partner can take their whole turn in silence. If they’d like some help getting started, try “What do you notice?” or “What’s happening in your body?” or offer them a couple of things to choose from. You’re helping them hear their own Guide. It’s still up to them which way they want to go and whether they feel like answering you at all.
 
-*“Would it help to start with what’s in your body, or what’s been on your mind, or just to sit for a moment?”*
+<!-- P074a -->
+When your partner says “I don’t know what’s there,” how do you offer to help them get started and still leave them free to sit there and say nothing? As counselor you might ask, *“Would it help to start with what’s in your body, or what’s been on your mind, or just to sit for a moment?”*
 
 <!-- P075 | G125 -->
 A minute of silence in a session feels a lot longer. Five minutes is rare and quite all right, and once in a while ten minutes of silence is just what your partner’s there for. Go right on giving them your attention without hurrying them along.
@@ -455,17 +454,17 @@ Say your partner’s just touched on some grief and that’s about as much of it
 - **Inside the window** they can go back and forth between feeling a little of what hurts and settling down again.
 - **Below the window** they shut down. They may go numb, dissociate, lose their words or get sleepy all of a sudden. Their eyes may glaze over and they may even collapse.
 
-<!-- P122 | G181 G182 G186 -->
+<!-- P122 | G181 -->
 Give them time to feel their feet on the floor, hear your voice, notice their breathing or picture something that makes them feel safe.
 
+<!-- P122a | G182 -->
 **As soon as you see your partner’s window beginning to close**, help them go back to whichever of those things helps them feel safe and present again. You may have no trouble recognizing panic when you see it. How good are you at noticing the person going out the other end of their window who hardly moves or makes a sound?
 
+<!-- P122b | G186 -->
 **When your client’s getting flooded, interrupt.** “Let’s stop for a minute and put our feet on the floor. Have a look around the room with me.” Somebody who looks like they’re going awfully deep may actually be getting numb and far away from you, or dissociating. Try asking gently, “Can you feel your feet? Can you hear my voice? What color’s the wall behind me?”
 
-As counselor, helping your partner come back like that is the main thing to do right then.
-
-- “Take a breath and see what’s solid in the room.”
-- “I want to slow this down. What’s in your hands right now?”
+<!-- P122c -->
+As counselor, helping your partner come back like that is the main thing to do right then. You can ask them to take a breath and see what’s solid in the room. When you say “I want to slow this down. What’s in your hands right now?” give them time to feel what’s there.
 
 <!-- P123 -->
 Once your partner’s grounded again, find out if they want to go on. If they do, go more slowly this time and take even smaller doses.
@@ -636,16 +635,14 @@ That prison warden can get you coming and going. You don’t measure up to some 
 <!-- P217 | G168 -->
 ### Building the Nurturer[§](#building-the-nurturer)
 
-<!-- P218 | G169 G176 -->
-**Let your partner hear** a little of what you’d say to your little one when they’re hurting. As the **Nurturer** you’re there to give them all your warmth. How much of a welcome do you suppose they’d feel if you were already trying to get them to feel something else, improve or figure something out?
+<!-- P218 | G169 -->
+**Open with silence and a check-in**, then see what you’d like to say to your little one when they’re hurting. As the **Nurturer** you might say “It’s OK to feel this and you don’t have to do anything about it. I’m right here with you.” How much of a welcome do you suppose they’d feel if you were already trying to get them to feel something else?
 
-<!-- P219 | G169 -->
-As the **Nurturer** you might say “It’s OK to feel this and you don’t have to do anything about it. I’m right here with you.”
+<!-- P219 -->
+Give your little one all your warmth without asking them to figure anything out, improve or cheer up. **Let your partner hear** how you’d say “I’m here, and I’ll keep coming back” to a little one who’s had good reason to wonder whether you would. What if they’ve had about as much as they can stand for today? When you tell them “We can stop whenever you need,” be ready to stop right then.
 
 <!-- P220 -->
-“I’m here, and I’ll keep coming back.” How much of that can you begin to mean? And if your little one’s had enough for today, can you mean this too? “We can stop whenever you need.”
-
-Leave out whatever you can’t begin to mean. One plain sentence with some truth in it will do your little one more good than a beautiful speech your body doesn’t believe. If you can hear yourself putting on a performance, say that out loud too. “Part of me is saying the right words and doesn’t feel them yet.”
+Say only what you can begin to mean. One plain sentence with some truth in it does more good than a beautiful speech your body doesn’t believe. When you hear yourself putting on a performance, say so out loud with something as plain as “Part of me is saying all the right words and doesn’t feel them yet.”
 
 <!-- P221 | G168 -->
 ### Building the Protector[§](#building-the-protector)
@@ -683,9 +680,10 @@ A guard’s been trying to spare you more pain than they think you can stand. So
 <!-- P232 | G174 -->
 If you’ve drifted that far away, take a look around the room and give yourself time to come back before deciding what you want to do. Suppose the one who showed up instead of your little one was the part of you that wants to get busy fixing something. You can start the *pl/ork* right there with that guard. “I can see you’re protecting something and I’m not going to force my way past you. What are you afraid will happen if you let me get a little closer?” Give them time to answer. They may remember every last one of your grand plans for healing yourself and how little came of them.
 
-<!-- P233 | G225 -->
-“You start these practices and disappear” may be a perfectly accurate account of your history. Or what you hear may be “Feeling this will destroy us” or “This will become another performance.” As the Nurturer you can listen to what scares the guard right now. As the Protector you’ll have to answer them by what you actually do over time.
+<!-- P233 -->
+If the answer you get is “You start these practices and disappear,” how many times have you done just that? Just when you’re trying your hardest to sound like a loving parent, the guard may tell you “This will become another performance.” And you might be surprised to hear “Feeling this will destroy us” from the part of you that wanted to get up and fix something. You can listen to that fear as the Nurturer right now. Your answer as the Protector will take longer since it’s in what you actually do.
 
+<!-- P233a | G225 -->
 - When you notice a guard, stop trying to get past them.
 - Talk to them with all the warmth you had in mind for your little one.
 - Try asking them, “If you let me get a little closer, what are you afraid’s going to happen?”
@@ -1135,30 +1133,27 @@ Watch what people actually do, whether you’re seeing a licensed therapist with
 <!-- P447 | G558 -->
 **Listing somebody here doesn’t mean they come recommended.** For each person you’re thinking of going to, go over the [questions](#questions-to-ask-in-co-discernment) and [warning signs](#red-flags-regardless-of-credential) above together. Having a license doesn’t make somebody safe to go to any more than the lack of one makes them dangerous. What tells you is how they behave.
 
-<!-- P448 | G559 G560 G561 G562 G566 G567 -->
-**When money’s a problem**
-
-Look for a directory of therapists who charge on a sliding scale.
-
+<!-- P448 | G560 -->
 - At Open Path Psychotherapy Collective ([openpathcollective.org](https://openpathcollective.org/)) in the US and Canada, figure in the one-time membership fee and the reduced session fees.
 - Ask at your community mental health center about fees on a sliding scale.
 - What does the training clinic at the nearest graduate program charge?
 - It’s often cheaper to see a therapist in a group than individually.
 - If you’d just like to talk to a peer, look for a warmline in your area and check the hours they’re there. Here’s a [US directory](https://helplinefaqs.nami.org/article/577-nami-national-warmline-directory). For a crisis you need other help.
 
-**Names to look up when you want specialized help**
-
+<!-- P448a | G562 -->
 - **Trauma** · Look into [Somatic Experiencing](https://traumahealing.org/scope/), [EMDR](https://www.emdria.org/), [Internal Family Systems](https://ifs-institute.com/getting-started) (IFS) and [Brainspotting](https://brainspotting.com/).
 - **Spiritual emergency** · There’s the [Spiritual Emergence Network](https://www.spiritualemergence.org/) and if you’ve gotten into trouble meditating there’s [Cheetah House](https://www.cheetahhouse.org/cheetah-house-resources).
 - **When you’ve been hurt in a relationship** you might also look into IFS, [AEDP](https://aedpinstitute.org/) or a therapist who works with attachment.
 - **For couples** there’s [Emotionally Focused Therapy](https://iceeft.com/) (EFT), [Imago](https://imagorelationships.org/couples-individuals/) and the [Gottman Method](https://www.gottman.com/).
 
-**What you can try on your own**
-
+<!-- P448b | G567 -->
 - For free IFS material try [the IFS Institute](https://ifs-institute.com/getting-started) or search for “IFS self-led” or “Internal Family Systems self-therapy.”
 - You can get the [SCOPE exercises](https://traumahealing.org/scope/) free from Somatic Experiencing International.
 - Search YouTube for “inner child work,” “IFS” or “somatic practice” and be choosy about what you find there since the quality varies a great deal.
 - You can also find free [loving-kindness](https://www.tarabrach.com/guided-meditation-metta-lovingkindness/) and [mindfulness meditations](https://www.tarabrach.com/guided-meditations/) online.
+
+<!-- P448c -->
+If you’d like somebody to work with you, Open Path’s only one of the directories where you can look for a therapist who charges on a sliding scale.
 
 <!-- P449 | G564 G565 -->
 **For trouble with addiction**
@@ -1247,14 +1242,26 @@ Who’ll see to the **anonymous messages**? Everybody in the group needs a way t
 <!-- P472 | G475 G627 G471 -->
 How much say does the person you’d be criticizing have over what happens to you afterward? Even if you aren’t afraid they’ll get back at you it can cost you a lot with the others. Speak to them directly when you can. For the things you can’t say to them yet, agree on a way to do it anonymously **from the day you start**.
 
-<!-- P473 | G624a G624b -->
+<!-- P473 | G471 -->
+- You might write in a shared document where you can stay anonymous and don’t have to sign anything. You can also use an online form with no identifying metadata or take turns collecting anonymous messages and bringing them to the group with whatever might identify people left out.
+- What you wrote gets read out loud on the group call and the keeper doesn’t get to filter what’s read.
+
+<!-- P473a | G624a -->
+**A Shared Document**
+
+Before you settle on [Google Docs](https://support.google.com/docs/answer/2494888?hl=en), [Etherpad](https://etherpad.org/) or any other shared document, try writing a few words in it yourselves. If the document tells the others which of you wrote what, you haven’t got an anonymous way of leaving notes yet.
+
+Once everybody can add a note anonymously, the keeper goes through the document and reads it aloud on the group call.
+
+<!-- P473b -->
 **An Anonymous Form or Message Service**
 
-Before you settle on a form or a message service, try writing a few words in it yourselves. If the form or the service tells the others which of you wrote what, you haven’t got an anonymous way of leaving notes yet.
+What does the keeper see when you send in a note? Before you settle on a form or a message service, try it yourselves and see whether the keeper or anybody else can tell which of you wrote what.
 
 - Put a link to an anonymous **Google Form** in the group chat. The keeper gets the responses and reads them aloud on group calls.
 - For **texts or email** the keeper checks a separate service such as Google Voice or an anonymous email account.
 
+<!-- P473c | G624b -->
 **Taking Turns as Keeper**
 
 The participants take turns collecting unsigned messages. Anybody can send the keeper an encrypted message or get it to them any other way they like. The keeper reads the messages aloud on the group call without saying who sent them.
@@ -1530,6 +1537,9 @@ If you can’t tell who’s speaking in inner child work, ask the first question
 - “Who in you is saying that just now?”
 - “Is there a part of you that’s noticing this one?”
 
+<!-- P543a | G586 -->
+Your partner’s learned something already if they can’t find their little one. If there wasn’t anybody home when they went looking for their inner adult either, who noticed that? They can start with just that much of themselves, the neutral witness.
+
 <!-- P544 | G640 -->
 How would they answer if you only offered child or adult and it was a guard doing the talking? “Something in between” gives them time to recognize the guard who stepped in when it wasn’t safe to be little. **That guard isn’t the Protector**, even though they’re trying to keep your partner’s little one from getting hurt again. Being the Protector is one of the three jobs of the inner adult.
 
@@ -1557,17 +1567,24 @@ How much grief can your partner feel at a time and still be right here with you?
 
 Watch for flooding when their thoughts are racing, they’re breathing fast or the feeling keeps getting stronger without changing. When they’re shutting down they may go flat, their eyes glaze over or they get sleepy all of a sudden. Somebody who looks like they’re going awfully deep may actually be getting numb and far away from you, or dissociating. You can sometimes hear how far away they are in their voice.
 
-<!-- P550 | G181 G186 G411 -->
+<!-- P550 | G181 -->
 Say your partner’s just touched on some grief and that’s about as much of it as they can feel right now. Give them time to feel their feet on the floor, hear your voice, notice their breathing or picture something that makes them feel safe.
 
+<!-- P550a | G186 -->
 **When your client’s getting flooded, interrupt.** “Let’s stop for a minute and put our feet on the floor. Have a look around the room with me.” If your partner’s shutting down, try asking gently, “Can you feel your feet? Can you hear my voice? What color’s the wall behind me?”
 
+<!-- P550b | G411 -->
+- “Let’s pause a minute and see if you can feel your feet on the ground.”
+- “I’d like to slow this down a little. What’s going on in your body right now?”
+- “If it feels OK to you, see if you can look over here at me or take a look around the room.”
+- “How about leaving that for a minute and telling me three things you can see from where you’re sitting?”
+
+<!-- P550c -->
 **Even over the phone**
 
-- “How about leaving that for a minute and telling me three things you can see from where you’re sitting?”
-- “Take a breath and see what’s solid in the room.”
-- “I want to slow this down. What’s in your hands right now?”
-- “Can you feel the chair under you?”
+- Ask your partner to take a breath and see what’s solid in the room where they are.
+- When you say “I want to slow this down. What’s in your hands right now?” give them time to feel what’s there.
+- If they’re sitting down you can ask “Can you feel the chair under you?”
 
 <!-- P551 | G184 G128 G181 -->
 **What’s changed in the telling?** Talking can be discharge too. In ten minutes of telling you about something painful your partner may have remembered something new, shifted in their chair, laughed, cried and gotten mad.
