@@ -2367,14 +2367,16 @@ If there are just a few of you meeting in somebody’s living room and the first
 <!-- G613e -->
 > **You and Your Emergency Contact**
 >
-> The coordinator may give you a quick call to talk over whether the class is right for you before either of you decides. Could you leave your name and the best way to get in touch with you?\
-> [name], [preferred contact]
+> What’s your name and where will you be joining from?\
+> [name], [city or region]
 >
-> And where will you be joining from? [city or region]
+> If you ever need emergency services, the coordinator has to know where to send them. That’s why they’ll ask where you are at the beginning of every remote session.
 >
-> If you’re taking part remotely, please confirm where you are at the start of each session so emergency services can get to you if you ever need them.
+> How would you like the coordinator to get in touch with you? [preferred contact]
 >
-> Who would you want called if there were a genuine emergency?\
+> You might like a chance to talk the class over on the phone before you make up your mind. Or the coordinator might have a question about something you’ve written here.
+>
+> And in a genuine emergency, who would you want called?\
 > [name], [relationship to you], [phone number]
 >
 > If that happens, do you give the coordinator permission to call the person you’ve named here? [yes or no]
