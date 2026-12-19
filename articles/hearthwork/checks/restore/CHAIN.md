@@ -1,6 +1,6 @@
 # How the humanized group manual was built after the restoration (2026-12-18 to 2026-12-19)
 
-`manuals/GROUPS-HUMANIZED.md` is `checks/restore/CANDIDATE.md` as of 2026-12-19 09:35 UTC (sha256 3b49557a…). It was built from `manuals/GROUPS-BEFORE-RESTORE.md` (sha256 00ae593c…, what `work/integrate_groups.py` builds: July with GPT 6.3 Astra's G1–G6 and my reader fixes) by applying Astra's files in `manuals/astra/` with `work/apply_restore.py SHA_PREFIX --base IN --restore FILE --out OUT`, and putting units back with `work/revert_units.py` where a round made a whole read worse. Each state was saved before the next step; each file below is the state at that point.
+`manuals/GROUPS-HUMANIZED.md` is `checks/restore/CANDIDATE.md` as of 2026-12-19 22:15 UTC (sha256 c06a850d…); from 09:35 to 22:15 it was 3b49557a… (CANDIDATE-FINAL1.md). It was built from `manuals/GROUPS-BEFORE-RESTORE.md` (sha256 00ae593c…, what `work/integrate_groups.py` builds: July with GPT 6.3 Astra's G1–G6 and my reader fixes) by applying Astra's files in `manuals/astra/` with `work/apply_restore.py SHA_PREFIX --base IN --restore FILE --out OUT`, and putting units back with `work/revert_units.py` where a round made a whole read worse. Each state was saved before the next step; each file below is the state at that point.
 
 | State saved | What came before it | sha256 |
 |---|---|---|
@@ -21,6 +21,9 @@
 | CANDIDATE-W5.md | whole-form round 5 (a31aba16) | 00dae60f |
 | CANDIDATE-FINAL1.md (= GROUPS-HUMANIZED.md until 2026-12-19 21:00) | G608f back to its round-3 wording (round 5's turned the end of the participant agreement AI as a whole) | 3b49557a |
 | CANDIDATE-A1.md | his answers of 2026-12-19 on page 7 (Hearthwork-Answers-1219.md, 07d78a95) | 3cca1e6c |
-| CANDIDATE.md | G618 back to its wording and G624's box opened just before the session (Hearthwork-Claude-1219.md, dc50fe47) | 2322a704 |
+| CANDIDATE-A1C.md | G618 back to its wording and G624's box opened just before the session (Hearthwork-Claude-1219.md, dc50fe47) | 2322a704 |
+| CANDIDATE-A2.md | Astra's fix round 1 for the answers (Hearthwork-Answers-1219-Fix1.md, 6dee8d34) | d67266c6 |
+| CANDIDATE-A2b.md | G626 no longer repeats G473b's "might as well have left their name in" (Hearthwork-Claude-1219b.md, 3278826f) | 0bda234d |
+| CANDIDATE.md (= GROUPS-HUMANIZED.md from 2026-12-19 22:15) | G402 back to its wording plus the recording sentence, the captions exception as its own bullet G402a; G444 and G445 back to their A1 wording (fix round 1's read AI alone); the protocol card's G647aa back to its wording, the dropped-call lines in a unit of their own, G647ab (Hearthwork-Claude-1219c.md, f944bf29) | c06a850d |
 
 Every round's checks and results are in `checks/LEDGER.jsonl` and `checks/restore/R-*.json` / `RES-*.json`; the reason for each round is its brief, `manuals/ASTRA-BRIEF-*.md`.
