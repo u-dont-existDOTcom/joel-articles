@@ -3,8 +3,8 @@
 Interactive page: the artifact linked in the chat. Text: [PAGE-RESTORE.md](PAGE-RESTORE.md). July original: [GROUPS-ORIGINAL-20260722.md](../GROUPS-ORIGINAL-20260722.md).
 
 You asked on 18 December to humanize without changing your claims. GPT 6.3 Astra went through the whole group manual against July and put back every claim it had weakened, dropped or argued against, except where the posted article says something different (your newer word) or a source showed a figure or name was wrong. It also cut its own invented asides, fixed the places that switched between you and I, and wrote in your answers on M8, M11, M14 and M15.
-That changed 381 of the 658 blocks. I checked each one in Pangram with your new account and Astra fixed the ones below High in further rounds; the numbers and links are in the chat and in the record (checks/restore/).
-Below are cards for what you asked to see (M5, M6, M9) with July's wording, the wording before and the wording now, the three cards you left open (M1, M4, M12), one factual correction and one question that follows from your recording answer. Astra also listed about thirty claims it thought might need a source; since your teaching doesn't need proving, those are in its review, not here.
+That changed 381 of the 658 blocks. I checked each one in Pangram with your new account and Astra fixed the ones below High in eight more rounds. Every block now reads Human High by itself except a few short Medium windows and the forms. The forms read AI in every version until Astra split them into smaller units under headings of their own: most units now read High, and Astra is still working on the seven that don't. The record of every check is in checks/restore/.
+Below are cards for what you asked to see (M5, M6, M9, and M2, which your M9 answer decided), each with July's wording and the wording before; the three cards you left open (M1, M4, M12); one factual correction; a question that follows from your recording answer; and four safety questions Astra raised while rewriting the forms. Astra also listed about thirty claims it thought might need a source; since your teaching doesn't need proving, those stay in its review, not here.
 
 ## R1: Memory reconsolidation, back to what you said (M5)
 
@@ -216,46 +216,6 @@ Your M14 answer is in all four places (G402, the two agreements and the remote-m
 
 - **My advice:** Write how you'd like it handled, or leave it to each group to decide when they agree to record.
 
-## T1: The first three steps of the safety protocol: six tries, all AI
-
-- **If you approve, it reads:** 1. Whoever’s in the middle of a turn, pause the session or circle right then. The rest of that turn and everything else you had planned can wait.
-2. If you’re in the room with the person, stay right there with them. On the phone or on video, stay on the call. You can’t leave somebody alone when they’re in immediate danger.
-3. Ask them calmly and directly, “Are you in immediate danger?” “Are you alone right now?” “Do you have means with you?” You can say, “I mean anything you’ve got right there that you could use to hurt yourself or somebody else.” Then ask, “Can we move those away while we talk?”
-
-My best try, Astra's sixth, built on its own diagnosis of what still reads AI. The version on the page above is the fifth.
-
-- **Why:** I can't find any more AI tells here; these are the ones we fixed: the numbered steps say why where it helps (hanging up would amount to walking out of the room), the four questions are said aloud as you'd ask them, and no two steps open the same way. Can you help show me the tells I'm missing? Every try by itself: the restoration [AI Generated: AI-Generated, High, 77](https://www.pangram.com/history/7540f7f2-5aae-4d86-9761-447a134c06dd); round 1 [AI Generated: AI-Generated, High, 89](https://www.pangram.com/history/50ffbb10-0e61-44e3-aa9a-46ffeaf1d2df); round 2 [AI Generated: AI-Generated, Medium, 13; AI-Generated, High, 27; AI-Generated, Medium, 21; AI-Generated, High, 58](https://www.pangram.com/history/f73bc764-8754-4c1c-bcf2-4b6bcc84bf97); round 3 [AI Generated: AI-Generated, High, 83](https://www.pangram.com/history/fd85a287-8079-49f5-b0a1-3dc878822bcc); round 4 [AI Generated: AI-Generated, High, 83](https://www.pangram.com/history/e81f45f6-7dcf-4693-9998-d686a7fe951f); try 6 AI Generated, AI-Generated, High, 116 ([link](https://www.pangram.com/history/0582a913-241b-4b73-86ab-e160fb8ccf68)).
-- **My advice:** Revise, with your version, if you can see what makes it read AI. Whatever you show me here I'll apply to the other forms and protocols that read the same way (the participant agreement, the intake form, the feedback channels, the keeper's rules and the protocol card).
-
-## T2: The informal agreement: six tries, all AI
-
-- **If you approve, it reads:** > I can go home and tell somebody I cried all the way through my turn if I feel like it. Whether my partner cried through theirs is their business to tell. I’ll keep what anybody else shares here to myself, names, stories and all.
->
-> Before anybody starts telling us anything personal there’s a limit to that promise we all need to know about. If there’s a real danger of serious harm to one of us or to anybody else, or there’s ongoing abuse of a child or a vulnerable person, any of us may have to break confidence to get help.
->
-> My signing this agreement doesn’t give anybody permission to record me. Say I’d like to play back a session to hear how I did as counselor. I’ll need an explicit yes in writing from everybody in the session or on the call before I record sound or video or take so much as a screenshot, even for my own use. To share a recording outside the group I’ll have to anonymize it, get the members’ permission or do both.
->
-> Whatever we decide about recording, no AI takes notes or makes a transcript in our sessions or on our calls. All our agreements go for the group chat too.
->
-> The person I’ve just been telling my troubles to gets a turn to tell me theirs. We’re taking turns counseling each other as peers and whichever turn it is I’ll come to the session sober, neither drunk nor high. Nobody here is giving anybody therapy or acting as a clinician, diagnosing anybody or prescribing anything.
->
-> I can say “I’d rather not” to any question or prompt and that’s all it takes to turn down an exercise or a practice too. I don’t owe anybody the rest of my turn if I want to stop. I can leave a session, a pair or the whole group any time I like without having to say why.
->
-> [We’ll leave touch out of the introductory sessions](#touch-sex-and-romance-boundaries). Later on it’s only in the few exercises that expressly allow it. A hand on my shoulder might sound like a fine idea when we agree on it ahead of time and be the last thing I want when I’m crying. That’s why we agree on any touch beforehand and ask again just before we touch. We both have to be sober and freely say yes. Silence or any doubt on either side means no, and even with two yeses we keep it light and brief and either of us can change our mind at any time.
->
-> If I’m sexually or romantically attracted to my counseling partner I’ll say so. That goes for my partner too, and even if it’s all on one side we’ll stop pairing and ask the coordinator or keeper to find us other partners. Whether to get involved is something we’ll decide outside the class, and only after we’ve gone [at least six months](#touch-pair-bond-need-and-the-limits-of-hearthwork) without counseling each other.
->
-> Between coordinator and participant there’s no sex or romance at any time during the class or in any circle that grows out of it.
->
-> When I disagree with somebody I’ll say what happened, own my part in it and hear them out. Then we can see whether we want to reconnect. If it’s the coordinator I’m having trouble with and it doesn’t feel safe to take it up with them I can go to [outside peer, committee or channel and how to reach them].
->
-> Agreed by [signature] on [date].
-
-My best try, Astra's sixth, built on its own diagnosis of what still reads AI. The version on the page above is the fifth.
-
-- **Why:** I can't find any more AI tells here; these are the ones we fixed: it's in the group's own voice, items are grouped into short paragraphs, the reasons come in passing, and the entries no longer start the same way. Can you help show me the tells I'm missing? Every try by itself: the restoration [AI Generated: AI-Generated, High, 381](https://www.pangram.com/history/ba00b97d-23f5-4e45-bbbb-6501e0458073); round 1 [AI Generated: AI-Generated, High, 460](https://www.pangram.com/history/e5c44356-3b14-47d4-a946-aaee5e8dbce3); round 2 [AI Generated: AI-Generated, High, 479](https://www.pangram.com/history/2e861bb3-db27-4105-9930-9a8e226a9122); round 3 [AI Generated: AI-Generated, High, 483](https://www.pangram.com/history/2d48f7de-2125-4653-8204-1c5876de629a); round 4 [AI Generated: AI-Generated, High, 490](https://www.pangram.com/history/66a7a06d-bd90-463f-835a-3424ceb5787a); try 6 AI Generated, AI-Generated, High, 611 ([link](https://www.pangram.com/history/be949591-7fc2-4a18-9a81-b6dcf7c1791e)).
-- **My advice:** Revise, with your version, if you can see what makes it read AI. Whatever you show me here I'll apply to the other forms and protocols that read the same way (the participant agreement, the intake form, the feedback channels, the keeper's rules and the protocol card).
-
 ## R7: Safety protocol: when staying puts the helper in danger, or the call drops
 
 - **Question:** What should a peer do if staying with the person would put the peer in danger, or a remote call drops in the middle of the protocol?
@@ -268,7 +228,7 @@ Astra raised this: the protocol says never to leave somebody alone in immediate 
 
 - **Question:** Should the intake form ask separately whether someone is actively thinking about suicide and whether they have the means?
 
-July asks about both together, and the form still does. Astra pointed out that a single no can hide active thoughts without means, which a coordinator would want to know about.
+July asks about both together, and the form still does (item 4a). Astra pointed out that a single no can hide active thoughts without means, which a coordinator would want to know about.
 
 - **My advice:** I'd ask them separately, so the coordinator knows when to have the optional call.
 

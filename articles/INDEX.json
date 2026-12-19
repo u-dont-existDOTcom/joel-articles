@@ -210355,22 +210355,22 @@
         },
         {
           "path": "articles/hearthwork/manuals/review/PAGE-RESTORE.md",
-          "sha256": "5c9ea5665b8c34268cf7f2da5cb5a27f81e6353148d979021ac9261b029daad8",
+          "sha256": "ca16eb3a1a06139f29881e9c478235a2a06628ebde25db3bebbbd9e6019592b6",
           "role": "humanization_working_record"
         },
         {
           "path": "articles/hearthwork/manuals/review/REVIEW-RESTORE.json",
-          "sha256": "25303de6d34a5143426a398c530bbc02c14a0402f513aabdbcd4292f72d34a5e",
+          "sha256": "cb3bfd268bcae034d6e28cd4f52234a941053f9c765de7486b5e6bacbccd5fa7",
           "role": "humanization_working_record"
         },
         {
           "path": "articles/hearthwork/manuals/review/REVIEW-RESTORE.md",
-          "sha256": "10f39858e9ee29435264f909037a4a14f2f1952b095c6a60f7707f35e03110fe",
+          "sha256": "82f16392edbe18ada7713fc404779ba596c348f69d4ef72161cefc617332ac99",
           "role": "humanization_working_record"
         },
         {
           "path": "articles/hearthwork/work/build_review_restore.py",
-          "sha256": "f6bd61fbee01e7f536f575dc8e4cdeffd136969e23da62962e32a10fc344e238",
+          "sha256": "e8a13007ed7b6a606566f43901997b2f8d73f5cdb2a4bb970839336c0b9f8bff",
           "role": "humanization_working_record"
         },
         {
@@ -211886,6 +211886,11 @@
         {
           "path": "articles/hearthwork/manuals/ASTRA-BRIEF-FORMS-B4.md",
           "sha256": "c4de09c0fe3bd41cbbe012447ec6110bda9ba66a3158b39056bdecdae58d73c7",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/manuals/review/REVIEW-RESTORE.html",
+          "sha256": "11b1604e31e627a89903f37fbfc2e85a93330ff2df1d1a85b7fe65e43fe1a659",
           "role": "humanization_working_record"
         }
       ]

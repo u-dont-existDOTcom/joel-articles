@@ -245,17 +245,8 @@ def teach(cid, title, quote, b, cur_res, tells, deciding):
                   "ask_because": "six tries by a model have all read AI High, and your fixes are what teach the rest"})
 
 
-teach("T1", "The first three steps of the safety protocol: six tries, all AI", "You can’t leave somebody alone in immediate danger", "G448",
-      reading_of("RES-fix4.json", "hwr4-G448"),
-      "the numbered steps say why where it helps (hanging up would amount to walking out of the room), the four "
-      "questions are said aloud as you'd ask them, and no two steps open the same way.",
-      "Your version of these steps goes in as yours; the order of the steps stays as it is.")
-teach("T2", "The informal agreement: six tries, all AI", "Any of us can say “I’d rather not”", "G611",
-      reading_of("RES-fix4.json", "hwr4-G611"),
-      "it's in the group's own voice, items are grouped into short paragraphs, the reasons come in passing, and the "
-      "entries no longer start the same way.",
-      "Your version of the agreement goes in as yours; every condition and blank stays.")
-
+# The teaching cards (T1, T2) wait: splitting the forms into smaller units started working on 2026-12-19, so their tries
+# aren't spent; teach() stays for when they are.
 
 def question(cid, title, quote, q, why, advice_note, ask_because, typ="question"):
     i, sp = span(quote)
@@ -264,7 +255,7 @@ def question(cid, title, quote, q, why, advice_note, ask_because, typ="question"
                   "spans": [sp], "card_after": i})
 
 
-question("R7", "Safety protocol: when staying puts the helper in danger, or the call drops", "You can’t leave somebody alone in immediate danger",
+question("R7", "Safety protocol: when staying puts the helper in danger, or the call drops", "You can’t leave anybody alone while they’re in immediate danger",
          "What should a peer do if staying with the person would put the peer in danger, or a remote call drops in the middle of the protocol?",
          "Astra raised this: the protocol says never to leave somebody alone in immediate danger and to stay on the "
          "call, and it already has everybody confirm where they are at the start of each remote session, but it says "
@@ -273,13 +264,13 @@ question("R7", "Safety protocol: when staying puts the helper in danger, or the 
          "for them; if the call drops, call back at once, and if you can't reach them and believe they're in danger, "
          "call emergency services for the place they told you at the start.",
          "it's a safety rule only you can set")
-question("R8", "Intake form: ask about suicidal thoughts and means separately?", "Are both of these true for you?",
+question("R8", "Intake form: ask about suicidal thoughts and means separately?", "You’re actively thinking about suicide or hurting yourself and you have the means to do it",
          "Should the intake form ask separately whether someone is actively thinking about suicide and whether they have the means?",
-         "July asks about both together, and the form still does. Astra pointed out that a single no can hide active "
-         "thoughts without means, which a coordinator would want to know about.",
+         "July asks about both together, and the form still does (item 4a). Astra pointed out that a single no can hide "
+         "active thoughts without means, which a coordinator would want to know about.",
          "I'd ask them separately, so the coordinator knows when to have the optional call.",
          "it changes a screening question on your intake form")
-question("R9", "Captions and the rule against AI tools", "for captions on video wherever they’re needed",
+question("R9", "Captions and the rule against AI tools", "to have the video calls captioned where that would help",
          "Live captions on most video platforms are made by AI. How should a group with a deaf or hard-of-hearing member meet both the access rule and the rule that all AI tools are off?",
          "The remote-meeting rules ask coordinators to arrange captions where needed and also to have everyone turn all AI tools off.",
          "My suggestion: allow live captions for whoever needs them, with no transcript saved and everybody told before the session.",
@@ -301,12 +292,15 @@ R = {"format": "joel-suggestion-review-v1", "review_id": "hearthwork-manuals-res
          "was wrong. It also cut its own invented asides, fixed the places that switched between you and I, and "
          "wrote in your answers on M8, M11, M14 and M15.",
          "That changed 381 of the 658 blocks. I checked each one in Pangram with your new account and Astra fixed "
-         "the ones below High in further rounds; the numbers and links are in the chat and in the record "
-         "(checks/restore/).",
-         "Below are cards for what you asked to see (M5, M6, M9) with July's wording, the wording before and the "
-         "wording now, the three cards you left open (M1, M4, M12), one factual correction and one question that "
-         "follows from your recording answer. Astra also listed about thirty claims it thought might need a source; "
-         "since your teaching doesn't need proving, those are in its review, not here."],
+         "the ones below High in eight more rounds. Every block now reads Human High by itself except a few short "
+         "Medium windows and the forms. The forms read AI in every version until Astra split them into smaller units "
+         "under headings of their own: most units now read High, and Astra is still working on the seven that "
+         "don't. The record of every check is in checks/restore/.",
+         "Below are cards for what you asked to see (M5, M6, M9, and M2, which your M9 answer decided), each with "
+         "July's wording and the wording before; the three cards you left open (M1, M4, M12); one factual correction; "
+         "a question that follows from your recording answer; and four safety questions Astra raised while rewriting "
+         "the forms. Astra also listed about thirty claims it thought might need a source; since your teaching doesn't "
+         "need proving, those stay in its review, not here."],
      "git_file": M + "review/REVIEW-RESTORE.html",
      "article": {"file": PAGE, "sha256": hashlib.sha256(page.encode()).hexdigest()},
      "whole": {"file": PAGE, "sha256": hashlib.sha256(page.encode()).hexdigest()},
