@@ -1585,9 +1585,9 @@ You can know perfectly well from the [four tiers](#the-tiered-response-model) th
 #### Staying with the person and checking for danger[§](#staying-with-the-person-and-checking-for-danger)
 
 <!-- G448 -->
-1. Pause the session or circle right away. Whatever else was going on can wait.
-2. Stay with the person. You can’t leave somebody alone in immediate danger. Over the phone or on video, hanging up would amount to walking out of the room, so stay on the call.
-3. Ask them all four questions straight out, keeping your voice calm. “Are you in immediate danger?” “Are you alone right now?” “Do you have means with you?” “Can we move those away while we talk?”
+1. Whoever’s in the middle of a turn, pause the session or circle right then. The rest of that turn and everything else you had planned can wait.
+2. If you’re in the room with the person, stay right there with them. On the phone or on video, stay on the call. You can’t leave somebody alone when they’re in immediate danger.
+3. Ask them calmly and directly, “Are you in immediate danger?” “Are you alone right now?” “Do you have means with you?” You can say, “I mean anything you’ve got right there that you could use to hurt yourself or somebody else.” Then ask, “Can we move those away while we talk?”
 
 <!-- G449 -->
 #### Calling for help and planning a return[§](#calling-for-help-and-planning-a-return)
@@ -2221,21 +2221,25 @@ Adapt these forms to the people in your class and what’s required where you li
 If there are just a few of you meeting in somebody’s living room and the first agreement seems like an awful lot to go through with your friends, you can read this one out loud together. You can each say you agree with the rest of the group there to witness it or sign it if you like.
 
 <!-- G611 -->
-> Any of us can say “I’d rather not” to a question, a prompt, an exercise or a practice. That’s plenty, and we can leave a session, a pair or the whole group whenever we like without having to say why.
+> I can go home and tell somebody I cried all the way through my turn if I feel like it. Whether my partner cried through theirs is their business to tell. I’ll keep what anybody else shares here to myself, names, stories and all.
 >
-> What we’re agreeing to do is take turns counseling each other as peers. We aren’t doing therapy and none of us is acting as a clinician, diagnosing anybody or prescribing anything. We’ll all come to our sessions sober, neither drunk nor high.
+> Before anybody starts telling us anything personal there’s a limit to that promise we all need to know about. If there’s a real danger of serious harm to one of us or to anybody else, or there’s ongoing abuse of a child or a vulnerable person, any of us may have to break confidence to get help.
 >
-> Let’s agree before we get started that what’s said here stays here, names, stories and all. We may have to break confidence to get help if there’s a real danger of serious harm to any of us or anybody else, or there’s ongoing abuse of a child or a vulnerable person.
+> My signing this agreement doesn’t give anybody permission to record me. Say I’d like to play back a session to hear how I did as counselor. I’ll need an explicit yes in writing from everybody in the session or on the call before I record sound or video or take so much as a screenshot, even for my own use. To share a recording outside the group I’ll have to anonymize it, get the members’ permission or do both.
 >
-> All of that goes for the group chat too, along with everything else we agree to here. No AI takes notes or makes a transcript in our sessions or on our calls. Even if we only want a screenshot for ourselves we’ll get an explicit yes in writing from everybody in the session or on the call first. That goes for recording sound or video too. For a recording to go outside the group we’ll have to anonymize it, get the members’ permission or do both.
+> Whatever we decide about recording, no AI takes notes or makes a transcript in our sessions or on our calls. All our agreements go for the group chat too.
 >
-> [We’ll leave touch out of the introductory sessions](#touch-sex-and-romance-boundaries). Later on it’s only in the few exercises that expressly allow it. We’ll agree ahead of time on any touch and ask again just before we touch, since a hand on the shoulder can seem like a fine idea beforehand and be the last thing we want when we’re crying. Silence or any doubt on either side means no. We both have to be sober and freely say yes, and even then we’ll keep it light and brief. Either of us can change our mind at any time.
+> The person I’ve just been telling my troubles to gets a turn to tell me theirs. We’re taking turns counseling each other as peers and whichever turn it is I’ll come to the session sober, neither drunk nor high. Nobody here is giving anybody therapy or acting as a clinician, diagnosing anybody or prescribing anything.
 >
-> If there’s a sexual or romantic attraction between two of us who are counseling each other, whoever feels it agrees to say so. Even if it’s all on one side the two of us will stop pairing and go to the coordinator or keeper for other partners. We’ll go [at least six months](#touch-pair-bond-need-and-the-limits-of-hearthwork) without counseling each other before we even decide, outside the class, whether to get involved.
+> I can say “I’d rather not” to any question or prompt and that’s all it takes to turn down an exercise or a practice too. I don’t owe anybody the rest of my turn if I want to stop. I can leave a session, a pair or the whole group any time I like without having to say why.
+>
+> [We’ll leave touch out of the introductory sessions](#touch-sex-and-romance-boundaries). Later on it’s only in the few exercises that expressly allow it. A hand on my shoulder might sound like a fine idea when we agree on it ahead of time and be the last thing I want when I’m crying. That’s why we agree on any touch beforehand and ask again just before we touch. We both have to be sober and freely say yes. Silence or any doubt on either side means no, and even with two yeses we keep it light and brief and either of us can change our mind at any time.
+>
+> If I’m sexually or romantically attracted to my counseling partner I’ll say so. That goes for my partner too, and even if it’s all on one side we’ll stop pairing and ask the coordinator or keeper to find us other partners. Whether to get involved is something we’ll decide outside the class, and only after we’ve gone [at least six months](#touch-pair-bond-need-and-the-limits-of-hearthwork) without counseling each other.
 >
 > Between coordinator and participant there’s no sex or romance at any time during the class or in any circle that grows out of it.
 >
-> When we disagree we’ll say what happened, each own our part in it, hear each other out and see whether we want to reconnect. Any of us who’s having trouble with the coordinator and doesn’t feel safe taking it up with them can go to [outside peer, committee or channel and how to reach them].
+> When I disagree with somebody I’ll say what happened, own my part in it and hear them out. Then we can see whether we want to reconnect. If it’s the coordinator I’m having trouble with and it doesn’t feel safe to take it up with them I can go to [outside peer, committee or channel and how to reach them].
 >
 > Agreed by [signature] on [date].
 
