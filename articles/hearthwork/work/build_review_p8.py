@@ -112,7 +112,11 @@ cards.append({"id": "Q1", "type": "question", "title": "Step 6: emergency servic
 R = {"format": "joel-suggestion-review-v1", "review_id": "hearthwork-manuals-p8",
      "title": "Hearthwork group manual: your answers in, and the three cards you didn't see",
      "intro": ["Your answers to page 7 are in the manual. Every block they changed was checked in Pangram alone and in "
-               "its section; the record is in checks/answers-1219/ and checks/restore/RES-answers*.json.",
+               "its section, over three rounds, until the web credits ran out; two last versions weren't checked in time "
+               "(the recording sentence in the digital agreements, and the protocol card's new lines with the card as a "
+               "whole), and the list that opens the Immediate Safety Protocol still reads AI in context. Your extension's "
+               "check of the five drafts covers them. The record is in checks/answers-1219*/ and "
+               "checks/restore/RES-answers*.json.",
                "What changed, in the order of the manual: the four ages open with only your question (R2); Session 9's "
                "note says once that the story needn't be told and has July's sentence on patriarchy, caste and "
                "authoritarian governance back, linked to Part 1 (R3); wherever a recording needs everybody's written "
