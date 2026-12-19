@@ -464,7 +464,7 @@ Give them time to feel their feet on the floor, hear your voice, notice their br
 **When your client’s getting flooded, interrupt.** “Let’s stop for a minute and put our feet on the floor. Have a look around the room with me.” Somebody who looks like they’re going awfully deep may actually be getting numb and far away from you, or dissociating. Try asking gently, “Can you feel your feet? Can you hear my voice? What color’s the wall behind me?”
 
 <!-- P122c -->
-As counselor, helping your partner come back like that is the main thing to do right then. You can ask them to take a breath and see what’s solid in the room. When you say “I want to slow this down. What’s in your hands right now?” give them time to feel what’s there.
+On the phone you can hear your partner’s words coming faster and faster and their breathing getting shallower, but you can’t very well ask them what color the wall behind you is. As counselor your main job right then is to help them come back to the present. When you say “Take a breath. What’s solid in the room?” they’ve got something to look for right there at their end of the line. If you say “I want to slow this down. What’s in your hands right now?” give them time to feel what’s there.
 
 <!-- P123 -->
 Once your partner’s grounded again, find out if they want to go on. If they do, go more slowly this time and take even smaller doses.
@@ -638,11 +638,11 @@ That prison warden can get you coming and going. You don’t measure up to some 
 <!-- P218 | G169 -->
 **Open with silence and a check-in**, then see what you’d like to say to your little one when they’re hurting. As the **Nurturer** you might say “It’s OK to feel this and you don’t have to do anything about it. I’m right here with you.” How much of a welcome do you suppose they’d feel if you were already trying to get them to feel something else?
 
-<!-- P219 -->
-Give your little one all your warmth without asking them to figure anything out, improve or cheer up. **Let your partner hear** how you’d say “I’m here, and I’ll keep coming back” to a little one who’s had good reason to wonder whether you would. What if they’ve had about as much as they can stand for today? When you tell them “We can stop whenever you need,” be ready to stop right then.
+<!-- P219 | G176 -->
+**Let your partner hear** a little of what you’d say to your little one as the Nurturer. Your little one’s welcome to all the warmth you’ve got. They can go right on crying and they don’t have to figure out why or do anything to improve themselves or cheer up. If you tell them “We can stop whenever you need,” be ready to stop even if you’ve still got most of your turn left.
 
 <!-- P220 -->
-Say only what you can begin to mean. One plain sentence with some truth in it does more good than a beautiful speech your body doesn’t believe. When you hear yourself putting on a performance, say so out loud with something as plain as “Part of me is saying all the right words and doesn’t feel them yet.”
+How far can you get with “I’m here, and I’ll keep coming back” and still mean it? It might be just the first two words. Leave the rest till you can begin to mean it. And if you hear yourself putting on a performance, tell your little one so out loud. You may find that “Part of me is saying all the right words and doesn’t feel them yet” is the truest thing you’ve got to say to them. One plain sentence with some truth in it does more good than a beautiful speech your body doesn’t believe.
 
 <!-- P221 | G168 -->
 ### Building the Protector[§](#building-the-protector)
@@ -680,8 +680,8 @@ A guard’s been trying to spare you more pain than they think you can stand. So
 <!-- P232 | G174 -->
 If you’ve drifted that far away, take a look around the room and give yourself time to come back before deciding what you want to do. Suppose the one who showed up instead of your little one was the part of you that wants to get busy fixing something. You can start the *pl/ork* right there with that guard. “I can see you’re protecting something and I’m not going to force my way past you. What are you afraid will happen if you let me get a little closer?” Give them time to answer. They may remember every last one of your grand plans for healing yourself and how little came of them.
 
-<!-- P233 -->
-If the answer you get is “You start these practices and disappear,” how many times have you done just that? Just when you’re trying your hardest to sound like a loving parent, the guard may tell you “This will become another performance.” And you might be surprised to hear “Feeling this will destroy us” from the part of you that wanted to get up and fix something. You can listen to that fear as the Nurturer right now. Your answer as the Protector will take longer since it’s in what you actually do.
+<!-- P233 | G229 -->
+If the answer you get is “You start these practices and disappear,” how many times have you done just that? Just when you’re trying your hardest to sound like a loving parent, the guard may tell you “This will become another performance.” And you might be surprised to hear “Feeling this will destroy us” from the part of you that wanted to get up and fix something. Let your Nurturer listen to what scares them and your Protector show them something different by setting a boundary, getting good at what you need to do and keeping your word time after time.
 
 <!-- P233a | G225 -->
 - When you notice a guard, stop trying to get past them.
@@ -714,16 +714,19 @@ For most people, looking at that baby brings out a parent’s warmth more reliab
 Who would you actually trust to take care of that baby? If you aren’t feeling any warmth, see if you can **borrow some love**. If it’s part of your tradition, ask God, Allah, the Buddha, Kuan Yin, your ancestors, the Divine, the sacred ground of being or whatever you understand by a higher power for the love or strength you can’t come up with by yourself.
 
 <!-- P241 -->
-When you ask God for help, for instance, who are you talking to? You really are asking for something you can’t give yourself. People in most religious and spiritual traditions have spent thousands of years learning how to receive help from beyond the small self. Psychologically, being on the receiving end of that love is a lot closer to what happens in reparenting than repeating affirmations to yourself.
+It would be a funny thing to ask God for help because you can’t come up with the love you need all by yourself and then explain that what you’re really doing is talking to yourself. Most religious and spiritual traditions have spent thousands of years developing ways of receiving help from beyond the small self. Psychologically, being on the receiving end of that love is a lot closer to what happens in reparenting than repeating affirmations to yourself.
 
 <!-- P242 -->
-If you’re a Christian, a Muslim, a Jew, a Hindu or a Buddhist, how do you go about asking for that help in your tradition? There are ways of doing it in indigenous and traditional African religions too and in secular spiritual practice. Go by what fits your own path, and if none of that fits you, for now it may be easier to start with the baby.
+If you’re a Christian, a Muslim, a Jew, a Hindu or a Buddhist, how would you go about asking for that help in your own tradition? You’ll find ways of doing it in indigenous and traditional African religions and in secular spiritual practice as well. Go by what fits your own path. If none of this fits you, for now you may find it a lot easier to start with the baby.
 
 <!-- P243 -->
-As for what the inner adult ultimately is, Hearthwork leaves that up to you. Even a Theravada Buddhist and a Mahayana Buddhist may go about developing that adult differently. You might take refuge in a spiritual community or cultivate the *brahmavihārā*, loving-kindness, compassion, sympathetic joy and equanimity. As an animist you might call on your ancestors. Turning to the divine is another way of going about it and so is keeping up a psychological practice.
+Does it make much difference to that baby what you think the inner adult ultimately is? Hearthwork leaves that up to you. Even a Theravada Buddhist and a Mahayana Buddhist may go about developing that adult differently. You might take refuge in a spiritual community or cultivate the *brahmavihārā*, loving-kindness, compassion, sympathetic joy and equanimity. As an animist you might call on your ancestors. You can turn to the divine or keep up a psychological practice.
 
-<!-- P244 | G115 G221 -->
-Any of those ways of going about it can give your little one a parent they can count on for steady love and wisdom. And besides the time you spend on your own with your little one, there’s all that time you and your partner spend listening to each other. When you trust each other enough to take turns like that, you’re each helping the other grow up into that parent even when neither of you is working on it directly.
+<!-- P244 -->
+What does matter to your little one is whether they can count on you for steady love and wisdom. Any of those ways of going about it can give them that kind of parent.
+
+<!-- P244a | G115 -->
+You need time alone with your little one and you need people in your life who can show you ways of taking care of them your family never knew. With a steady peer counseling partner you get to practice *borrowed adulthood* week after week, learning little by little to do for yourself what your partner’s been doing to help you settle down. And when it’s your turn to listen, they’re learning from you. When you trust each other enough to take turns like that, you’re each helping the other grow into that parent even when neither of you is working on it directly.
 
 <!-- P245 | G210 -->
 ### Meeting the child[§](#meeting-the-child)
@@ -834,7 +837,7 @@ You can scream into a pillow and it sometimes helps, but often you still haven�
 **As counselor, remember the titration you practiced in Part 6.** Give your partner all the time they need to grieve, over as many turns as it takes, without trying to fix anything or hurry them along. Help them come back to the room when it gets to be too much at once. If they need all their time just to cry, being there and listening does them good even if you never find out what they’re grieving over.
 
 <!-- P280 | G275 -->
-When it’s your own grief, you may know perfectly well you’ll need to forgive your parents and that they did the best they could. A lot of people go straight to one or the other and skip the grieving altogether. Here’s where the Buddhist practice fits so well. See clearly what happened, feel how much it hurt and leave off adding to the story or making it into who you are. When you’ve let yourself feel the grief all the way through, what’s left is the wisdom of understanding how people pass on the harm that was done to them. Forgiveness comes naturally out of that understanding and this time it’s real.
+**As client** you may know perfectly well you’ll need to forgive your parents and that they did the best they could. A lot of people go straight to one or the other and skip the grieving altogether. Here’s where the Buddhist practice fits so well. See clearly what happened, feel how much it hurt and leave off adding to the story or making it into who you are. When you’ve let yourself feel the grief all the way through, what’s left is the wisdom of understanding how people pass on the harm that was done to them. Forgiveness comes naturally out of that understanding and this time it’s real.
 
 <!-- P281 | G276 -->
 ### On forgiveness[§](#on-forgiveness)
@@ -884,8 +887,11 @@ You can grow up never knowing what it’s like to be able to count on somebody a
 <!-- P295 | G262 -->
 ### Let the Child Be Bad at Things[§](#let-the-child-be-bad-at-things)
 
-<!-- P296 | G247 G263 -->
-Thinking back can show you what got buried, but you still need to try things to find out who you are. Say your little one would like to dance and the first time you try it the parent you inherited decides you’re too clumsy or stupid or you’re just not the type. Here’s where your inner adult gets to say, “It’s OK if we’re bad at this. We’re just finding out if we like it and we don’t have to prove anything.”
+<!-- P296 | G247 -->
+Thinking back over your childhood, you can find out what got buried and still have some growing up to do. Some of the *pl/ork* now is making it safe enough to be curious and try things.
+
+<!-- P296a | G263 -->
+Say your little one would like to dance and the first time you try it the parent you inherited decides you’re too clumsy or stupid or you’re just not the type. Here’s where your inner adult gets to say, “You are allowed to be bad at this. We are finding out whether we enjoy it, not proving our worth.”
 
 <!-- P297 | G264 -->
 Try painting, gardening, learning a language, playing a sport or a musical instrument or volunteering someplace. What interests you that won’t do a damn thing for your résumé or your social position? Give yourself enough tries to get past the embarrassment of being a beginner and see if you’re still interested when nobody’s impressed.
@@ -1131,29 +1137,29 @@ Watch what people actually do, whether you’re seeing a licensed therapist with
 ### Some starting points (apply discernment to each)[§](#some-starting-points-apply-discernment-to-each)
 
 <!-- P447 | G558 -->
-**Listing somebody here doesn’t mean they come recommended.** For each person you’re thinking of going to, go over the [questions](#questions-to-ask-in-co-discernment) and [warning signs](#red-flags-regardless-of-credential) above together. Having a license doesn’t make somebody safe to go to any more than the lack of one makes them dangerous. What tells you is how they behave.
+What would you tell your partner if they’d found a therapist in one of these directories and asked you whether to go? **Listing somebody here doesn’t mean they come recommended.** Ask your partner the [questions](#questions-to-ask-in-co-discernment) above and go over the [warning signs](#red-flags-regardless-of-credential) together. Having a license doesn’t make somebody safe to go to any more than the lack of one makes them dangerous. What tells you is how they behave.
 
 <!-- P448 | G560 -->
-- At Open Path Psychotherapy Collective ([openpathcollective.org](https://openpathcollective.org/)) in the US and Canada, figure in the one-time membership fee and the reduced session fees.
-- Ask at your community mental health center about fees on a sliding scale.
-- What does the training clinic at the nearest graduate program charge?
-- It’s often cheaper to see a therapist in a group than individually.
-- If you’d just like to talk to a peer, look for a warmline in your area and check the hours they’re there. Here’s a [US directory](https://helplinefaqs.nami.org/article/577-nami-national-warmline-directory). For a crisis you need other help.
+**What could you afford to pay each time you go?** At Open Path Psychotherapy Collective ([openpathcollective.org](https://openpathcollective.org/)) in the US and Canada, figure in the one-time membership fee and the reduced session fees. That’s only one of the directories where you can look for a therapist who charges on a sliding scale.
 
-<!-- P448a | G562 -->
-- **Trauma** · Look into [Somatic Experiencing](https://traumahealing.org/scope/), [EMDR](https://www.emdria.org/), [Internal Family Systems](https://ifs-institute.com/getting-started) (IFS) and [Brainspotting](https://brainspotting.com/).
-- **Spiritual emergency** · There’s the [Spiritual Emergence Network](https://www.spiritualemergence.org/) and if you’ve gotten into trouble meditating there’s [Cheetah House](https://www.cheetahhouse.org/cheetah-house-resources).
-- **When you’ve been hurt in a relationship** you might also look into IFS, [AEDP](https://aedpinstitute.org/) or a therapist who works with attachment.
-- **For couples** there’s [Emotionally Focused Therapy](https://iceeft.com/) (EFT), [Imago](https://imagorelationships.org/couples-individuals/) and the [Gottman Method](https://www.gottman.com/).
+Ask at your community mental health center about fees on a sliding scale. What does the training clinic at the nearest graduate program charge? It’s often cheaper to see a therapist in a group than individually.
 
-<!-- P448b | G567 -->
-- For free IFS material try [the IFS Institute](https://ifs-institute.com/getting-started) or search for “IFS self-led” or “Internal Family Systems self-therapy.”
-- You can get the [SCOPE exercises](https://traumahealing.org/scope/) free from Somatic Experiencing International.
-- Search YouTube for “inner child work,” “IFS” or “somatic practice” and be choosy about what you find there since the quality varies a great deal.
-- You can also find free [loving-kindness](https://www.tarabrach.com/guided-meditation-metta-lovingkindness/) and [mindfulness meditations](https://www.tarabrach.com/guided-meditations/) online.
+<!-- P448a | G560 -->
+If you’d just like to talk to a peer, look for a warmline in your area and check the hours they’re there. Here’s a [US directory](https://helplinefaqs.nami.org/article/577-nami-national-warmline-directory). For a crisis you need other help.
 
-<!-- P448c -->
-If you’d like somebody to work with you, Open Path’s only one of the directories where you can look for a therapist who charges on a sliding scale.
+<!-- P448b | G562 -->
+**What do you need help with that’s beyond the two of you?**
+
+For somebody to work with you on **trauma**, look into [Somatic Experiencing](https://traumahealing.org/scope/), [EMDR](https://www.emdria.org/), [Internal Family Systems](https://ifs-institute.com/getting-started) (IFS) and [Brainspotting](https://brainspotting.com/). **When you’ve been hurt in a relationship** you might also look into IFS, [AEDP](https://aedpinstitute.org/) or a therapist who works with attachment.
+
+If you and your romantic partner are looking for **couples counseling**, there’s [Emotionally Focused Therapy](https://iceeft.com/) (EFT), [Imago](https://imagorelationships.org/couples-individuals/) and the [Gottman Method](https://www.gottman.com/).
+
+In a **spiritual emergency**, where would you find somebody who knew what you were talking about? There’s the [Spiritual Emergence Network](https://www.spiritualemergence.org/) and if you’ve gotten into trouble meditating there’s [Cheetah House](https://www.cheetahhouse.org/cheetah-house-resources).
+
+<!-- P448c | G567 -->
+**What can you try on your own?** Even if you can’t afford to see an IFS therapist or a Somatic Experiencing practitioner, you can try some of the exercises yourself. For free IFS material try [the IFS Institute](https://ifs-institute.com/getting-started) or search for “IFS self-led” or “Internal Family Systems self-therapy.” You can get the [SCOPE exercises](https://traumahealing.org/scope/) free from Somatic Experiencing International.
+
+Search YouTube for “inner child work,” “IFS” or “somatic practice” and be choosy about what you find there since the quality varies a great deal. You can also find free [loving-kindness](https://www.tarabrach.com/guided-meditation-metta-lovingkindness/) and [mindfulness meditations](https://www.tarabrach.com/guided-meditations/) online.
 
 <!-- P449 | G564 G565 -->
 **For trouble with addiction**
@@ -1208,7 +1214,7 @@ Let the agreements go in a group chat and pretty soon much of what goes on there
 ### Container agreements for the digital space[§](#container-agreements-for-the-digital-space)
 
 <!-- P463 | G401 -->
-Most peer groups these days use WhatsApp or Signal, meet on Zoom, work on documents together or use some combination of those, and some people use AI to take notes or think things over. You haven’t agreed to keep much of anything in the group if you’re free to tell the whole story on WhatsApp afterward, so **make the following agreements as soon as you start the group**.
+You haven’t agreed to keep much of anything in the group if you’re free to tell the whole story on WhatsApp afterward. Most peer groups these days do at least some of their business on WhatsApp or Signal, on Zoom or in a document they work on together. Some people use AI to take notes or think things over. How much of what you’ve told them have they passed along to the AI? **Make the following agreements as soon as you start the group.**
 
 <!-- P464 | G403 -->
 - Keep the same agreements about confidentiality, consent and how you talk to each other in the group chat as you do in your pair. What’s said in the group stays there. Don’t take screenshots or forward messages.
@@ -1256,10 +1262,9 @@ Once everybody can add a note anonymously, the keeper goes through the document 
 <!-- P473b -->
 **An Anonymous Form or Message Service**
 
-What does the keeper see when you send in a note? Before you settle on a form or a message service, try it yourselves and see whether the keeper or anybody else can tell which of you wrote what.
+How anonymous is a complaint about the keeper if the first thing the keeper sees is who sent it? Before you settle on a form or a message service, try sending a few words yourselves and see whether the keeper or anybody else can tell which of you wrote what.
 
-- Put a link to an anonymous **Google Form** in the group chat. The keeper gets the responses and reads them aloud on group calls.
-- For **texts or email** the keeper checks a separate service such as Google Voice or an anonymous email account.
+You can put a link to a **Google Form** in the group chat and have it set up for anonymous responses. The keeper gets the responses and reads them aloud on group calls. For **texts or email** the keeper checks a separate service such as Google Voice or an anonymous email account.
 
 <!-- P473c | G624b -->
 **Taking Turns as Keeper**
@@ -1311,10 +1316,10 @@ When you haven’t got a wider circle, who’s going to notice if the two of you
 Once a month give yourself a whole session **on your own**. You might sit, walk or write in a journal. What’s working for you and what isn’t? You may have heard yourself say the same thing to your partner week after week. What else do you find yourself doing over and over again?
 
 <!-- P484 -->
-**Every three months** take part of a session to talk about the pairing itself. When did you last ask your partner how often they’d like to meet or whether the time you settled on still suits them? Find out what you’re each getting out of the pairing and what you’d like to change. Has anything gone wrong between you that neither of you has mentioned yet? Don’t skip this talk, since pairs drift apart if you leave the pairing to take care of itself.
+You know how often the two of you meet. Do you know how often your partner would like to meet, or even whether the time you settled on still suits them? Set aside part of a session **every three months** for the two of you to talk about what you’re each getting out of the pairing and what you’d like to change. Has anything gone wrong between you that neither of you has mentioned yet? Don’t skip this talk, since pairs drift apart if you leave the pairing to take care of itself.
 
 <!-- P485 -->
-Even if you’re getting along beautifully, **once a year** ask each other whether you want to go on the way you have been, change the arrangement, take a break or stop. You may both want to go on for years or you may find one season together was just what you needed.
+Some pairs go on for years and for others a season together is just right. Even if it’s going beautifully, set aside time **once a year** to ask each other whether you’d like to go on as you are, change the arrangement, take a break or stop altogether.
 
 <!-- P486 -->
 ### Common drift patterns to watch for[§](#common-drift-patterns-to-watch-for)
@@ -1420,8 +1425,14 @@ If you’re worried about having to tell your secrets, how much good will it do 
 <!-- P513 | G048 G333 -->
 Crying, trembling, breathing, laughing and shaking release the feelings stored in your body whether you tell the story or keep it to yourself. When you’re stopped from doing what comes naturally to your body, that’s how trauma gets stored there. Somatic Experiencing and David Berceli’s Tension and Trauma Releasing Exercises (TRE) both work with this.
 
-<!-- P514 | G048 G050 G544 -->
-If telling your story feels risky, build your practice around what you can do without telling it. You can spend your whole turn in silence, let your body discharge, stay with a felt sense in Gendlin Focusing or look at a baby picture of yourself and talk to your little one in your head. Write back and forth with both hands if you like. Your partner doesn’t have to read a word of your journal or your Vow. Some things you’re better off doing without words anyway.
+<!-- P514 | G050 -->
+How much of Hearthwork could you do with somebody who knows your whole family if you never told them the story? Where you’d be taking a risk by telling it, build your practice around the things you can do in private with your partner sitting right there. You can spend your whole turn in silence, let your body discharge or stay with a felt sense in Gendlin’s Focusing. Some things you’re better off doing without words anyway.
+
+<!-- P514a | G048 -->
+You can look at a baby picture of yourself and talk to your little one in your head, or write back and forth with both hands, your clumsier one writing for your little one and the other answering. Your partner doesn’t have to read a word of it.
+
+<!-- P514b | G544 -->
+As for your Vow, it’s between you and your little one unless you decide to share it.
 
 <!-- P515 | G039 -->
 ### On indigenous traditions[§](#on-indigenous-traditions)
@@ -1527,34 +1538,30 @@ If it’s hard to give somebody my warm attention and leave them free to do thei
 <!-- P541 | G639 -->
 ### Locator Questions
 
-<!-- P542 | G640 G204 -->
-**The locator question**
+<!-- P542 | G640 -->
+If you can’t tell who’s speaking in inner child work, ask the first question on this card and give your partner all three choices.
 
-If you can’t tell who’s speaking in inner child work, ask the first question on this card and give your partner all three choices. Leave the locator out when your partner’s taking some time in silence, when they’re in the middle of discharging or when the two of you have agreed ahead of time to do some role playing.
+<!-- P543 | G204 -->
+**Leave the locator out** when your partner’s taking some time in silence, when they’re in the middle of discharging or when the two of you have agreed ahead of time to do some role playing. They’ve already told you who they’re speaking as in the role play and now here you are interrupting to ask them.
 
-<!-- P543 | G641 -->
+<!-- P543a | G641 -->
 - “Are you speaking as the child, as the adult, or as something in between?”
 - “Who in you is saying that just now?”
 - “Is there a part of you that’s noticing this one?”
-
-<!-- P543a | G586 -->
-Your partner’s learned something already if they can’t find their little one. If there wasn’t anybody home when they went looking for their inner adult either, who noticed that? They can start with just that much of themselves, the neutral witness.
-
-<!-- P544 | G640 -->
-How would they answer if you only offered child or adult and it was a guard doing the talking? “Something in between” gives them time to recognize the guard who stepped in when it wasn’t safe to be little. **That guard isn’t the Protector**, even though they’re trying to keep your partner’s little one from getting hurt again. Being the Protector is one of the three jobs of the inner adult.
-
-<!-- P545 | G641 -->
-**Your little one and your inner adult**
-
 - “What does your little one need from the adult in you right now?”
 - “Could the adult be here with your little one, even if it was just for a moment?”
-
-<!-- P546 | G641 -->
-**Borrowed adulthood**
-
-- “Would you like to borrow some warmth or protection for a moment? Is there somebody safe you’d like to borrow from, maybe even yourself a few years from now? It could also be a value you live by or a plan you’ve written out.”
+- “Would you like to borrow a little warmth or protection just for that moment? Is there somebody safe you’d like to borrow from, maybe even yourself a few years from now? It could also be a value you live by or a plan you’ve written out.”
 - “What are the exact words you’d like to borrow? Or if it’s something you’d do, what exactly would it be?”
-- “What five percent of that could you do yourself after the session?”
+- “When the session’s over, what five percent of that could you do for yourself?”
+
+<!-- P544 | G640 -->
+How would they answer if you only gave them a choice between child and adult and it was a guard doing the talking? “Something in between” gives them time to recognize the guard who learned to step in when it wasn’t safe to be little.
+
+<!-- P545 | G640 -->
+**That guard isn’t the Protector**, even though they’re trying to keep your partner’s little one from getting hurt again. Being the Protector is one of the three jobs of the inner adult.
+
+<!-- P546 | G586 -->
+Your partner’s learned something already if they can’t find their little one. If there wasn’t anybody home when they went looking for their inner adult either, who noticed that? They can start with just that much of themselves, the neutral witness.
 
 <!-- P547 | G640 -->
 As counselor you don’t get to be your partner’s Guide. Leave it to them to find their own bearings, decide who or what to borrow from and choose the words.
@@ -1582,9 +1589,9 @@ Say your partner’s just touched on some grief and that’s about as much of it
 <!-- P550c -->
 **Even over the phone**
 
-- Ask your partner to take a breath and see what’s solid in the room where they are.
-- When you say “I want to slow this down. What’s in your hands right now?” give them time to feel what’s there.
-- If they’re sitting down you can ask “Can you feel the chair under you?”
+- When you can hear how far away your partner’s getting, you can ask them about something right there in the room with them. Try “Take a breath. What’s solid in the room?”
+- If your partner’s talking so fast you can hardly get a word in, you can interrupt with “I want to slow this down. What’s in your hands right now?” Give them time to feel what’s there.
+- If they’re sitting down, you can ask “Can you feel the chair under you?” or leave off asking questions for a while and just say “Notice the chair holding you.”
 
 <!-- P551 | G184 G128 G181 -->
 **What’s changed in the telling?** Talking can be discharge too. In ten minutes of telling you about something painful your partner may have remembered something new, shifted in their chair, laughed, cried and gotten mad.
