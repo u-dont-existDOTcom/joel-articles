@@ -104,6 +104,13 @@ def main():
             if body is not None:
                 run.append((pid, t))
                 words += len(t.split())
+    seen, uniq = set(), []
+    for t in tries:  # a block with its neighbour can be word for word a two-paragraph stretch, or the neighbour's pair
+        if t["text"] in seen:
+            continue
+        seen.add(t["text"])
+        uniq.append(t)
+    tries = uniq
     os.makedirs(os.path.join(H, "checks/pairs"), exist_ok=True)
     out = os.path.join(H, "checks/pairs/R-%s.json" % batch)
     json.dump({"batch": "pairs-" + batch, "tries": tries, "carried": carried}, open(out, "w", encoding="utf-8"),
