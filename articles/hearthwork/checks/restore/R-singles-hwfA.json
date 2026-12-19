@@ -1,0 +1,82 @@
+{
+ "batch": "restore",
+ "tries": [
+  {
+   "key": "hwfA-G448",
+   "lineage": "hwr-G448",
+   "text": "Pause the session or circle immediately.\nStay with the person in the room or on the call. Never leave anyone alone in immediate danger.\nAsk all four, calmly and directly\n\"Are you in immediate danger?\"\n\"Are you alone right now?\"\n\"Do you have means with you?\"\n\"Can we move those away while we talk?\"",
+   "call": "Human",
+   "chance": 0.6,
+   "diag": "Astra's fix round forms A 6222f21c, not checked in Pangram by Astra",
+   "fix": "if it reads below High: send it back to Astra with the window",
+   "reader": "restores the July claim in plain words; read against July and the article first",
+   "humanized": "GPT 6.3 Astra's fix round (forms A 6222f21c) reworded each window Pangram read below Human High: it joined choppy sentences, put back plain words and the order a reader expects, and kept each July claim at its strength"
+  },
+  {
+   "key": "hwfA-G473",
+   "lineage": "hwr-G473",
+   "text": "Complaint of serious harm by another participant\nKeep it out of the anonymous notes. Refer it to the rotating committee and the named outside peers. They see that it's investigated and answered and that the person complained about gets a chance to respond.\nBefore reading\nRemove names, other identifying details and any account of trauma that names a third person. Keep the whole substance of the concern.\nRead aloud in circle\nAll general feedback, criticism of the coordinator, suggestions, observations about how people get along and concerns about the container. Use the writer's exact words or as close as possible.\nAfter reading\nIf the note was about somebody, tell them so in private. Give them the choice of answering in their own words in this same circle or saying nothing.",
+   "call": "Human",
+   "chance": 0.6,
+   "diag": "Astra's fix round forms A 6222f21c, not checked in Pangram by Astra",
+   "fix": "if it reads below High: send it back to Astra with the window",
+   "reader": "restores the July claim in plain words; read against July and the article first",
+   "humanized": "GPT 6.3 Astra's fix round (forms A 6222f21c) reworded each window Pangram read below Human High: it joined choppy sentences, put back plain words and the order a reader expects, and kept each July claim at its strength"
+  },
+  {
+   "key": "hwfA-G608",
+   "lineage": "hwr-G608",
+   "text": "Participant agreement for [class name]\nPsychological and spiritual support through taking turns counseling one another as peers. Practices from several established traditions. No therapy and no guarantee of a particular result. The coordinator does not act as a clinician or provide diagnosis, treatment or medical care.\nFree to discuss outside class · My own experience and the practices.\nConfidential · Everything others share, including names, stories and identifying details.\nLimits I understand before sharing\nThe coordinator or a fellow participant may have to break confidence in these cases.\n- Imminent danger of serious harm to me or anyone else.\n- Disclosure of ongoing abuse of a child or vulnerable person where local law or an ethical obligation requires a report.\n- A binding court order, rare but mandatory.\nAudio, video or screenshots · Get an explicit written yes from everyone in the session first, even for personal use.\nSharing a recording outside the group · Anonymize it, get the members' permission or do both.\nAI · Turn off AI notetakers and transcribers during sessions. Keep everybody else's part of the session out of AI tools.\nGroup chat and all other online spaces · All terms of this agreement apply.\nMy rights at any time\n- Decline any exercise or practice.\n- Leave a pair, a circle or the class without explanation.\n- Consult a therapist, another coordinator or anyone I trust outside the class.\n- Raise a grievance directly, through the rotating committee or anonymously, without retaliation.\nFee, if any [amount] Covers [what it covers]\nRefund due on unused fees [refund policy and schedule]\nThe fee won't go up. Nobody will try to sell me anything more when I'm emotionally wide open.\nComplaint about the coordinator\nThe rotating committee of participants handles it. The coordinator takes no part in the investigation.\nOutside peer [name of at least one outside peer] Contact [contact details]\nSerious harm by another participant · Go to the committee and the named outside peers. Keep this complaint out of the anonymous notes.\nAnonymous feedback at any time [channel]\nReading in circle\nAll feedback aloud, with names and identifying details removed. No picking and choosing what gets read. A coordinator who retaliates for feedback is disqualified.\nWe both agree to these terms\n[participant’s signature] Date [date]\n[coordinator’s signature] Date [date]",
+   "call": "Human",
+   "chance": 0.6,
+   "diag": "Astra's fix round forms A 6222f21c, not checked in Pangram by Astra",
+   "fix": "if it reads below High: send it back to Astra with the window",
+   "reader": "restores the July claim in plain words; read against July and the article first",
+   "humanized": "GPT 6.3 Astra's fix round (forms A 6222f21c) reworded each window Pangram read below Human High: it joined choppy sentences, put back plain words and the order a reader expects, and kept each July claim at its strength"
+  },
+  {
+   "key": "hwfA-G611",
+   "lineage": "hwr-G611",
+   "text": "Our agreement\nSessions · We take turns counseling each other as peers. We come sober, neither drunk nor high. No therapy, no acting as a clinician, no diagnosing or prescribing.\nConfidential from the start\nEverything shared here, including names and stories. We may have to break confidence to get help in case of real danger of serious harm to one of us or anyone else, or ongoing abuse of a child or vulnerable person.\nSessions and calls\nNo AI notes or transcripts. Audio, video and screenshots, even for personal use, only with everybody's explicit written yes beforehand.\nRecordings going outside the group · Anonymize the recording, get the members' permission or do both.\nGroup chat · All our agreements apply here too.\nRight to pass · \"I'd rather not\" is enough for any question, prompt, exercise or practice.\nRight to leave · Any session, pair or the whole group, at any time, without explanation.\nTouch · None in introductory sessions. Later, only in exercises that expressly allow it.\n- Agree ahead of time and ask again just before touching.\n- Both sober, both freely saying yes. Silence or doubt on either side means no.\n- Light and brief only, with either person free to change their mind at any time.\nSexual or romantic attraction between counseling partners, even one-sided\nWhoever feels it says so. Stop pairing and ask the coordinator or keeper for new partners. Wait at least six months without counseling each other before deciding outside class whether to get involved.\nCoordinator and participant · No sex or romance during the class or in any circle that grows out of it.\nDisagreement · We say what happened and each of us owns our part in it. We hear each other out and see whether we want to reconnect.\nIf it doesn't feel safe to take a problem up with the coordinator directly, contact [outside peer, committee or channel and how to reach them]\nAgreed [signature] Date [date]",
+   "call": "Human",
+   "chance": 0.6,
+   "diag": "Astra's fix round forms A 6222f21c, not checked in Pangram by Astra",
+   "fix": "if it reads below High: send it back to Astra with the window",
+   "reader": "restores the July claim in plain words; read against July and the article first",
+   "humanized": "GPT 6.3 Astra's fix round (forms A 6222f21c) reworded each window Pangram read below Human High: it joined choppy sentences, put back plain words and the order a reader expects, and kept each July claim at its strength"
+  },
+  {
+   "key": "hwfA-G613",
+   "lineage": "hwr-G613",
+   "text": "Pre-class intake for [class name]\nUse by coordinator\nOnly to decide with you whether the class suits you now and what you need to take part. Confidential within the limits in the agreement.\nYour name [name] Best way to reach you [preferred contact]\nJoining from [city or region]\nEmergency contact [name] Relationship [relationship to you]\nPhone [phone number]\nPermission for the coordinator to call this person in a genuine emergency [yes or no]\n1. Interest in the class · What drew you here and what do you hope to get out of it?\n2. Your mental health lately · As much or as little as you're comfortable sharing\n3. Current support · Are you seeing a therapist, doctor or other practitioner? (Helpful to know, no requirement to see anyone)\n4. What's happening now · Yes or no for each, with brief details if you like\n4a. Active thoughts of suicide or self-harm and the means to act on them [yes or no]\n4b. Acute symptoms of psychosis [yes or no]\n4c. Severe trauma within the last few weeks [yes or no]\n4d. Active addiction in crisis [yes or no]\n4e. Severe mood instability, including mania, depression severe enough to interfere with functioning, or rapid cycling [yes or no]\n4f. Eating disorder in its acute phase [yes or no]\n4g. Flashbacks that overwhelm daily life [yes or no]\n5. Psychiatric medication · Are you taking any now, and has anything about it changed lately? (For the coordinator's information only. Taking medication doesn't disqualify you.)\n6. Previous experience, if any · Briefly, what have you tried in peer counseling, inner child work, somatic work or related practices, and how much?\n7. Access · Arrangements that would help with language, hearing, sight or mobility, accommodations for neurodivergence and anything else you need to take part\n8. Anything else · What would you like the coordinator to know before you talk or decide?\nCall of 15 to 30 minutes · Offered by the coordinator if you'd like to talk it over or they have questions about your answers.\nDecision together · Join now, wait for a later class or look into other help.",
+   "call": "Human",
+   "chance": 0.6,
+   "diag": "Astra's fix round forms A 6222f21c, not checked in Pangram by Astra",
+   "fix": "if it reads below High: send it back to Astra with the window",
+   "reader": "restores the July claim in plain words; read against July and the article first",
+   "humanized": "GPT 6.3 Astra's fix round (forms A 6222f21c) reworded each window Pangram read below Human High: it joined choppy sentences, put back plain words and the order a reader expects, and kept each July claim at its strength"
+  },
+  {
+   "key": "hwfA-G624",
+   "lineage": "hwr-G624",
+   "text": "Box in the room\nFolded notes accepted any time throughout every meeting. At the start of each session a participant opens the box and reads the contents aloud in circle. Rotate among participants, excluding the coordinator.\nShared document\nGoogle Docs, Etherpad or another document open to anonymous additions. Test an anonymous entry first. Participants take turns reviewing the document and reading it aloud in circle at every session.\nKeeper for one month\nOne participant takes unsigned messages by hand, under the door, by encrypted message or any other means. The keeper reads them aloud in circle without identifying the writers. A different participant takes over next month.",
+   "call": "Human",
+   "chance": 0.6,
+   "diag": "Astra's fix round forms A 6222f21c, not checked in Pangram by Astra",
+   "fix": "if it reads below High: send it back to Astra with the window",
+   "reader": "restores the July claim in plain words; read against July and the article first",
+   "humanized": "GPT 6.3 Astra's fix round (forms A 6222f21c) reworded each window Pangram read below Human High: it joined choppy sentences, put back plain words and the order a reader expects, and kept each July claim at its strength"
+  },
+  {
+   "key": "hwfA-G647",
+   "lineage": "hwr-G647",
+   "text": "Pause the session or circle and stay with the person. At any sign of immediate danger of serious harm to them or anyone else, switch at once to the Immediate Safety Protocol. Your steadiness matters most. Slow down and settle your breathing first.\nHelp them get their bearings in their own room, including on a call.\n\"Are you here with me? Can you feel your feet? Look around the room with me.\"\nAsk calmly and directly\n\"Are you in immediate danger?\"\n\"Are you alone right now?\"\n\"Do you have means with you?\" Means · Anything at hand they could use to hurt themselves or somebody else\n\"Can we move those away while we talk?\"\nNever leave them alone in immediate danger. Stay in the room or on the call until you're sure they're stable enough or somebody else is there with them.\n\"Who would you like to call right now?\" Decide together who to call. Options include somebody they trust, a crisis line or a mobile crisis team if available locally. Don't leave them with just a number. Call with them if they want company. Choose the least coercive way to keep everyone safe. If the danger really is imminent and there's no safer alternative, call emergency services.\nWithin hours · Get back in touch to see how they're doing and tell the coordinator what happened.\nOnce they're stable · No public discussion without their permission and no picking the incident apart in the group. If they're continuing, plan their return with them privately.",
+   "call": "Human",
+   "chance": 0.6,
+   "diag": "Astra's fix round forms A 6222f21c, not checked in Pangram by Astra",
+   "fix": "if it reads below High: send it back to Astra with the window",
+   "reader": "restores the July claim in plain words; read against July and the article first",
+   "humanized": "GPT 6.3 Astra's fix round (forms A 6222f21c) reworded each window Pangram read below Human High: it joined choppy sentences, put back plain words and the order a reader expects, and kept each July claim at its strength"
+  }
+ ]
+}

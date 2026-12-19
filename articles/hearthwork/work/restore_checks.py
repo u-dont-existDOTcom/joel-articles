@@ -13,7 +13,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import apply_restore as a
 
 H = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
-cand = open(os.path.join(H, "checks/restore/CANDIDATE.md"), encoding="utf-8").read()
+CPATH = sys.argv[sys.argv.index("--candidate") + 1] if "--candidate" in sys.argv else "checks/restore/CANDIDATE.md"
+cand = open(os.path.join(H, CPATH), encoding="utf-8").read()
 RNAME = sys.argv[sys.argv.index("--restore") + 1] if "--restore" in sys.argv else "Hearthwork-Restore.md"
 PFX = sys.argv[sys.argv.index("--prefix") + 1] if "--prefix" in sys.argv else "hwr"
 TAG = sys.argv[sys.argv.index("--tag") + 1] if "--tag" in sys.argv else ""

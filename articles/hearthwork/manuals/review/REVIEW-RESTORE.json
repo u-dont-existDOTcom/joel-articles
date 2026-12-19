@@ -10,11 +10,11 @@
  "git_file": "articles/hearthwork/manuals/review/REVIEW-RESTORE.html",
  "article": {
   "file": "articles/hearthwork/manuals/review/PAGE-RESTORE.md",
-  "sha256": "bdeba5485b163557f582e4790172aae2731a7e49259fe50251cd918ab4fbd759"
+  "sha256": "5c9ea5665b8c34268cf7f2da5cb5a27f81e6353148d979021ac9261b029daad8"
  },
  "whole": {
   "file": "articles/hearthwork/manuals/review/PAGE-RESTORE.md",
-  "sha256": "bdeba5485b163557f582e4790172aae2731a7e49259fe50251cd918ab4fbd759"
+  "sha256": "5c9ea5665b8c34268cf7f2da5cb5a27f81e6353148d979021ac9261b029daad8"
  },
  "built": "2026-12-19",
  "links": {
@@ -33,6 +33,10 @@
   "question": {
    "label": "Question",
    "about": "something only you can decide"
+  },
+  "teach": {
+   "label": "For you to teach me",
+   "about": "a text whose Pangram tries are spent below Human High: my best tested version, the tells I see, and room for yours"
   }
  },
  "suggestions": [
@@ -347,8 +351,8 @@
    "spans": [
     {
      "block": 623,
-     "start": 205,
-     "end": 235
+     "start": 199,
+     "end": 244
     }
    ],
    "card_after": 623
@@ -365,12 +369,12 @@
    "ask_because": "it changes the order of the procedure you agreed to on M15",
    "spans": [
     {
-     "block": 638,
-     "start": 184,
-     "end": 211
+     "block": 637,
+     "start": 202,
+     "end": 269
     }
    ],
-   "card_after": 638
+   "card_after": 637
   }
  ]
 }

@@ -59,7 +59,7 @@ def main():
     seen = set()
     for kind, bid, text in changes:
         assert bid in body, "no block %s in the base" % bid
-        assert (kind, bid) not in seen, "%s %s twice" % (kind, bid)
+        assert kind == "after" or (kind, bid) not in seen, "%s %s twice" % (kind, bid)  # several new blocks may follow one
         seen.add((kind, bid))
         if kind == "set":
             assert text.strip(), "empty block for " + bid
