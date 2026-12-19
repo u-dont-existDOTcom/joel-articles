@@ -212627,6 +212627,11 @@
           "path": "articles/hearthwork/manuals/ASTRA-BRIEF-PAIRS.md",
           "sha256": "ebb46360ae333c9890f9b338bd7af2beb15c1ca7b6ece8b82aea9307b2f951bd",
           "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/work/pairs_checks.py",
+          "sha256": "cd2dea9847ab1b00830195e44b233687b801bd14f4dd1ec3f696cfba7ff828af",
+          "role": "humanization_working_record"
         }
       ]
     }
