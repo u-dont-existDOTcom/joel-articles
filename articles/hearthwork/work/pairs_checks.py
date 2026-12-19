@@ -51,13 +51,24 @@ def plain(t):
 
 
 def main():
-    batch, sha = sys.argv[1], sys.argv[2]
-    src = open(os.path.join(H, "manuals/astra/Pairs-%s.md" % batch), encoding="utf-8").read()
-    assert hashlib.sha256(src.encode()).hexdigest().startswith(sha), "Pairs-%s.md changed" % batch
-    blocks = parse(src)
+    """Batch mode: pairs_checks.py P1 SHA. Fix mode: pairs_checks.py --fix Pairs-Fix1.md SHA PREFIX, which reads the
+    candidate (checks/pairs/CANDIDATE.md, after pairs_apply.py fix) and checks only the fixed blocks, and the stretches
+    of the sections they are in."""
+    changed = None
+    if sys.argv[1] == "--fix":
+        name, sha, batch = sys.argv[2], sys.argv[3], sys.argv[4]
+        src = open(os.path.join(H, "manuals/astra", name), encoding="utf-8").read()
+        assert hashlib.sha256(src.encode()).hexdigest().startswith(sha), name + " changed"
+        changed = {p for p, _, _ in parse(src)}
+        blocks = parse(open(os.path.join(H, "checks/pairs/CANDIDATE.md"), encoding="utf-8").read())
+    else:
+        batch, sha = sys.argv[1], sys.argv[2]
+        src = open(os.path.join(H, "manuals/astra/Pairs-%s.md" % batch), encoding="utf-8").read()
+        assert hashlib.sha256(src.encode()).hexdigest().startswith(sha), "Pairs-%s.md changed" % batch
+        blocks = parse(src)
     _, g = a.parse_blocks(open(os.path.join(H, "manuals/GROUPS-HUMANIZED.md"), encoding="utf-8").read())
     g = dict(g)
-    common = {"call": "Human", "chance": 0.6, "humanized": "GPT 6.3 Astra, pairs batch %s (%s)" % (batch, sha),
+    common = {"call": "Human", "chance": 0.6, "humanized": "GPT 6.3 Astra, pairs %s (%s)" % (batch, sha),
               "short_ok": "headings, item numbers and blanks, which aren't sentences",
               "reader": "read against the July pairs manual and the finished group manual first",
               "fix": "if it reads below High: send it back to Astra with the window"}
@@ -74,7 +85,11 @@ def main():
     if cur:
         sections.append(cur)
     for sec in sections:
+        if changed is not None and not any(p in changed for p, _, _ in sec):
+            continue
         for k, (pid, gids, body) in enumerate(sec):
+            if changed is not None and pid not in changed:
+                continue
             text = plain(body)
             if gids and len(gids) == 1 and gids[0] in g and plain(g[gids[0]]) == text:
                 carried.append(pid)
