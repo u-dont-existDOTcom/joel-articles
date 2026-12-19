@@ -1,0 +1,16 @@
+{
+ "batch": "restore",
+ "tries": [
+  {
+   "key": "hwfB9C-G613e",
+   "lineage": "hwr-G613e",
+   "text": "You and Your Emergency Contact\nWhat’s your name and where will you be joining from?\n[name], [city or region]\nIf you ever need emergency services, the coordinator has to know where to send them. That’s why they’ll ask where you are at the beginning of every remote session.\nHow would you like the coordinator to get in touch with you? [preferred contact]\nYou might like a chance to talk the class over on the phone before you make up your mind. Or the coordinator might have a question about something you’ve written here.\nAnd in a genuine emergency, who would you want called?\n[name], [relationship to you], [phone number]\nIf that happens, do you give the coordinator permission to call the person you’ve named here? [yes or no]",
+   "call": "Human",
+   "chance": 0.6,
+   "diag": "Astra's fix round forms B8 C, not checked in Pangram by Astra",
+   "fix": "if it reads below High: send it back to Astra with the window",
+   "reader": "restores the July claim in plain words; read against July and the article first",
+   "humanized": "GPT 6.3 Astra's fix round (forms B8 C) reworded each window Pangram read below Human High: it joined choppy sentences, put back plain words and the order a reader expects, and kept each July claim at its strength"
+  }
+ ]
+}

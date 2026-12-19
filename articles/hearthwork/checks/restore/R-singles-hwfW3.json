@@ -1,0 +1,60 @@
+{
+ "batch": "restore",
+ "tries": [
+  {
+   "key": "hwfW3-G473",
+   "lineage": "hwr-G473",
+   "text": "A Complaint That Needs Investigating\nYou’re going through the notes and here’s one saying another participant’s done the writer serious harm. Even if you could read the whole thing to the circle without giving anybody away, how much nearer would you be to finding out what happened?\nKeep that complaint out of the anonymous notes and take it to the rotating committee and the named outside peers. It’s up to them to see that it’s investigated, the person complained about has a chance to respond and the complaint gets answered.",
+   "call": "Human",
+   "chance": 0.6,
+   "diag": "Astra's fix round forms whole 3, not checked in Pangram by Astra",
+   "fix": "if it reads below High: send it back to Astra with the window",
+   "reader": "restores the July claim in plain words; read against July and the article first",
+   "humanized": "GPT 6.3 Astra's fix round (forms whole 3) reworded each window Pangram read below Human High: it joined choppy sentences, put back plain words and the order a reader expects, and kept each July claim at its strength"
+  },
+  {
+   "key": "hwfW3-G473a",
+   "lineage": "hwr-G473a",
+   "text": "Reading a Note Aloud\nSay the writer’s criticizing the coordinator and in the course of it telling you about somebody else’s trauma. The person it happened to may never have wanted it discussed in circle. Leave out any account of trauma that names a third person. Take out all the names and anything else that would give people away.\nBut what about the criticism of the coordinator? However uncomfortable it is to read aloud in circle, read it word for word or as near as you can get to it.\nThat can be just as hard with an observation about how people in the group get along. The part you’d just as soon skip over may be the whole reason somebody wrote the note.\nWhether it’s a suggestion, a concern about the container or any other general feedback, keep as close to the writer’s words as you can. Once you’ve left out what would give people away, make sure the circle still hears the whole point of the note.",
+   "call": "Human",
+   "chance": 0.6,
+   "diag": "Astra's fix round forms whole 3, not checked in Pangram by Astra",
+   "fix": "if it reads below High: send it back to Astra with the window",
+   "reader": "restores the July claim in plain words; read against July and the article first",
+   "humanized": "GPT 6.3 Astra's fix round (forms whole 3) reworded each window Pangram read below Human High: it joined choppy sentences, put back plain words and the order a reader expects, and kept each July claim at its strength"
+  },
+  {
+   "key": "hwfW3-G473b",
+   "lineage": "hwr-G473b",
+   "text": "A Word in Private\nIf you turn to somebody in front of the whole circle and ask them whether they want to answer the note, you might as well have left their name in. And if you say nothing to them they may never realize it was about them.\nSo once you’ve read the note, go to each person it was about, the coordinator included, and tell them privately that the note concerned them. They can answer in their own words while you’re all still there in that same circle. They’re just as free to say nothing.",
+   "call": "Human",
+   "chance": 0.6,
+   "diag": "Astra's fix round forms whole 3, not checked in Pangram by Astra",
+   "fix": "if it reads below High: send it back to Astra with the window",
+   "reader": "restores the July claim in plain words; read against July and the article first",
+   "humanized": "GPT 6.3 Astra's fix round (forms whole 3) reworded each window Pangram read below Human High: it joined choppy sentences, put back plain words and the order a reader expects, and kept each July claim at its strength"
+  },
+  {
+   "key": "hwfW3-G608e",
+   "lineage": "hwr-G608e",
+   "text": "If I Have a Complaint\nI can take it up with the person concerned, go to the committee or bring it up anonymously. Nobody gets to retaliate against me whichever way I go about it.\nWhat if it’s the coordinator I’m complaining about? Then the rotating committee of participants handles my complaint and the coordinator has no part in investigating it.\nI can also reach somebody outside the class, [name of at least one outside peer], at [contact details]. With that name in front of me I don’t have to ask the very person I’m complaining about who I can complain to.\nSay another participant’s done me serious harm. Even if everybody in the circle heard my complaint read aloud, I’d still want to know who was going to look into what happened. I’ll leave that complaint out of the anonymous notes and take it to the committee and the named outside peers, who have to see that I get an answer.",
+   "call": "Human",
+   "chance": 0.6,
+   "diag": "Astra's fix round forms whole 3, not checked in Pangram by Astra",
+   "fix": "if it reads below High: send it back to Astra with the window",
+   "reader": "restores the July claim in plain words; read against July and the article first",
+   "humanized": "GPT 6.3 Astra's fix round (forms whole 3) reworded each window Pangram read below Human High: it joined choppy sentences, put back plain words and the order a reader expects, and kept each July claim at its strength"
+  },
+  {
+   "key": "hwfW3-G608f",
+   "lineage": "hwr-G608f",
+   "text": "Hearing My Own Note Read Aloud\nI want to recognize my own words when I hear the keeper read my note in circle. I don’t particularly want the rest of the circle to recognize it as mine.\nI can use [channel] to give feedback anonymously whenever I like. The keeper leaves out all the names and anything else that would give me away. Anybody I’ve written about gets the same protection.\nI might be ready to write down what I think of the way the coordinator’s running the class long before I’m ready to say it in front of everybody. If the coordinator had a say in which notes got read, how could I count on mine ever being read? Nobody gets to pick and choose. The keeper reads every note of feedback aloud in circle, word for word or as near as possible.\nA coordinator who retaliates against anybody for giving feedback is disqualified.\nWe both agree to these terms.\n[participant’s signature] on [date]\n[coordinator’s signature] on [date]",
+   "call": "Human",
+   "chance": 0.6,
+   "diag": "Astra's fix round forms whole 3, not checked in Pangram by Astra",
+   "fix": "if it reads below High: send it back to Astra with the window",
+   "reader": "restores the July claim in plain words; read against July and the article first",
+   "humanized": "GPT 6.3 Astra's fix round (forms whole 3) reworded each window Pangram read below Human High: it joined choppy sentences, put back plain words and the order a reader expects, and kept each July claim at its strength"
+  }
+ ]
+}
