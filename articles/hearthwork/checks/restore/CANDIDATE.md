@@ -2332,18 +2332,18 @@ If there are just a few of you meeting in somebody’s living room and the first
 #### Pre-Class Intake Form (Template)[§](#pre-class-intake-form-template)
 
 <!-- G613 -->
-> **Why Ask All This Now?**
+> **While You’re Still Deciding**
 >
-> If it turns out you need more help than the people taking [class name] can give each other, the first meeting’s awfully late for you and the coordinator to find that out. The coordinator will use your answers only to work out with you whether the class is right for you now and what you’d need to take part.
+> You might well wonder why the coordinator of [class name] is asking you such personal questions when you haven’t even decided to join. Say you’re in the middle of a crisis and need more help than the people in the class can give each other. You’d both want to find that out before the first meeting.
 >
-> They’ll keep what you write confidential. Have a look at [how far that promise goes](#legal-frame-and-participant-agreement) while you’re still deciding how much you want to tell them.
+> The coordinator will use your answers only to work out with you whether the class is right for you now and what you’d need to take part. They’ll keep what you write confidential, but have a look at [how far that promise goes](#legal-frame-and-participant-agreement) before you decide how much to say.
+
+<!-- G613e -->
+> **You and Your Emergency Contact**
 >
 > Your name [name]\
 > How you’d like to be reached [preferred contact]\
 > Where you’ll be joining from [city or region]
-
-<!-- G613e -->
-> **Someone You’d Want Called**
 >
 > Who would you want called if there were a genuine emergency?\
 > [name], [relationship to you], [phone number]
@@ -2589,15 +2589,18 @@ If you can’t tell who’s speaking in inner child work, ask the first question
 2. You can help them get their bearings in the room they’re in even when the two of you are on the phone or on video. Ask them, “Are you here with me? Can you feel your feet? Look around the room with me.”
 
 <!-- G647a -->
-**Checking for Danger**
+**Is Anybody With Them?**
 
-3. Now that you’ve had a chance to settle your own breathing, ask them calmly and directly, “Are you in immediate danger?”
+3. Ask them straight out, in a calm voice, “Are you in immediate danger?”
 
-   On the phone you can be right there with somebody and have no way of seeing whether there’s anybody else in the room. “Are you alone right now?”
+   On the phone you can be keeping somebody company from a long way off. What you need to find out now is whether there’s anybody right there with them. “Are you alone right now?”
 
-   Then ask, “Do you have means with you?” That includes anything they’ve got there they could use to hurt themselves or somebody else.
+<!-- G647aa -->
+**What’s Within Reach?**
 
-   “Can we move those away while we talk?” You’re finding out what the two of you can do right then to keep everybody safe.
+Whether they’re alone or there’s somebody with them, go on to ask just as calmly, “Do you have means with you?”
+
+You’re asking about things they could use to hurt themselves or somebody else. If those things are within reach, even over the phone you may be able to do something about that together. “Can we move those away while we talk?”
 
 4. Don’t leave anybody alone in immediate danger. Stay in the room or on the call till you’re sure they’re stable enough for you to go or somebody else is there with them.
 
