@@ -1,0 +1,41 @@
+{
+ "about": "Each turn's mailbox check (tools/humanization/lane_mailbox.py; AGENTS.md, \"Suggested fixes from other projects\"). Newest last.",
+ "places": {
+  "uda-lane": "this repository's lane in universal-dev-architecture (suggested-fixes/joel-articles/), against docs/suggested-fixes-ledger.md",
+  "repo": "new issues and pull requests here, and new comments and reviews on any of them, replies on our own included",
+  "notes": "edits others made to the lane's handoff notes and owner questions pages since its last turn",
+  "runtime": "the messages the session's runtime queued for it"
+ },
+ "checks": [
+  {
+   "turn": "2026-12-20T17:01Z",
+   "lines_of_work": [
+    "reviewing why a step helps before reading past it"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "All six suggestions are in the ledger."
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "No updates in issues, comments or review comments since the prior trial. No open change touches the target files."
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "New branch. No earlier branch notes or owner page. No recorded replies on the affected rules."
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "The fresh reader recommended checking the specific choice. That wording is included."
+    }
+   ],
+   "items": [],
+   "recorded_utc": "2026-12-20T17:10Z"
+  }
+ ]
+}
