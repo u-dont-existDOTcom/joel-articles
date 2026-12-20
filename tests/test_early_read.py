@@ -41,6 +41,62 @@ class EarlyRead(unittest.TestCase):
         with self.assertRaises(ValueError):
             E.through(TEXT, checked(), 0)
 
+    def test_pending_view_uses_only_the_target_sentence_and_first_exact_cue(self):
+        text = 'The tray was weighed.\n\nThe tray and its tray liner were weighed. The tray was empty.'
+        form = E.template(text)
+        form['links'][1][0] = 'tray'
+        self.assertEqual(E.through(text, form, 2), 'The tray was weighed.\n\nThe tray')
+        form['links'][1][0] = 'empty'
+        with self.assertRaises(ValueError):
+            E.through(text, form, 2)  # Only the following sentence has that cue.
+
+    def test_view_rejects_stale_or_invalid_inputs(self):
+        form = E.template(TEXT)
+        form['links'][0][0] = 'tray'
+        for n in (None, True, 0, -1, 3, '1', 1.0):
+            with self.subTest(n=n), self.assertRaises(ValueError):
+                E.through(TEXT, form, n)
+        for bad in (None, {}, dict(form, schema='unknown'), dict(form, status='FAIL'), dict(form, links=[]),
+                    dict(form, links=[None, None]), dict(form, links=[['tray'], []])):
+            with self.subTest(bad=bad), self.assertRaises(ValueError):
+                E.through(TEXT, bad, 1)
+        for cue in ('', ' ', '.', None, 1, 'difference', 'twice. The'):
+            form['links'][0][0] = cue
+            with self.subTest(cue=cue), self.assertRaises(ValueError):
+                E.through(TEXT, form, 1)
+        with self.assertRaises(ValueError):
+            E.through(TEXT.replace('removed', 'lost'), checked(), 1)
+
+    def test_show_precedes_pass_but_cannot_finalize_a_pending_read(self):
+        with tempfile.TemporaryDirectory() as folder:
+            page, record = pathlib.Path(folder)/'page.txt', pathlib.Path(folder)/'read.json'
+            page.write_text(TEXT)
+            form = E.template(TEXT)
+            form['links'][0][0] = 'tray'
+            record.write_text(json.dumps(form))
+
+            def run(mode, *args):
+                return subprocess.run([sys.executable, E.__file__, mode, str(page), str(record), *args],
+                                      capture_output=True, text=True)
+
+            result = run('show', '--through', '1')
+            self.assertEqual(result.returncode, 0, result.stderr)
+            self.assertEqual(result.stdout, 'The tray\n')
+            self.assertEqual(json.loads(record.read_text()), form)
+            for args in ((), ('--through', '0'), ('--through', '2'), ('--through', '3')):
+                refused = run('show', *args)
+                self.assertEqual(refused.returncode, 2)
+                self.assertEqual(refused.stdout, '')
+            record.write_text(json.dumps(dict(checked(), status='PENDING')))
+            self.assertEqual(run('show', '--through', '2').stdout, 'The tray was weighed twice. The difference\n')
+            self.assertEqual(run('check').returncode, 2)
+            record.write_text(json.dumps(checked()))
+            self.assertEqual(run('check').returncode, 0)
+            page.write_text(TEXT.replace('removed', 'lost'))
+            stale = run('show', '--through', '1')
+            self.assertEqual(stale.returncode, 2)
+            self.assertEqual(stale.stdout, '')
+
     def test_missing_or_stale_form_writes_no_prediction(self):
         with tempfile.TemporaryDirectory() as folder:
             d = pathlib.Path(folder)
