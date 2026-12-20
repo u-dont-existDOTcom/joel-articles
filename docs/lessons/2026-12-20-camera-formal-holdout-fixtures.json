@@ -1,0 +1,71 @@
+{
+  "provenance": "six synthetic matched pairs created in fresh AI context, labels frozen before reviewers were invoked",
+  "fixtures": [
+    {
+      "topic": "Municipal administration",
+      "bad": "A",
+      "prefixA": "Applications in the permit office pass through several successive reviews. The office now records which party is expected to act during each period when an application is pending.",
+      "suffixA": " Its reported processing times had included periods when it was waiting for additional material from the applicant. The new record allows the office to report those periods separately.",
+      "prefixB": "Applications in the permit office pass through several successive reviews. Its reported processing times had included periods when it was waiting for additional material from the applicant. The office now records which party is expected to act during each period when an application is pending.",
+      "suffixB": " The new record allows the office to report those periods separately.",
+      "cueA": "The office now records which party is expected to act during each period when an application is pending.",
+      "cueB": "The office now records which party is expected to act during each period when an application is pending.",
+      "diagnosis": "Recordkeeping change precedes the deficiency in processing-time reporting."
+    },
+    {
+      "topic": "Engineering instrumentation",
+      "bad": "B",
+      "prefixA": "The refrigeration system uses separate temperature probes to monitor the upper and lower shelves of a storage room. A difference between readings in the room could arise from the location of each probe or from the instruments themselves. The technicians periodically put one probe from each shelf into the same water bath.",
+      "suffixA": " With both probes exposed to the same temperature, any persistent difference can be attributed to the instruments rather than to their locations.",
+      "prefixB": "The refrigeration system uses separate temperature probes to monitor the upper and lower shelves of a storage room. The technicians periodically put one probe from each shelf into the same water bath.",
+      "suffixB": " A difference between readings in the room could arise from the location of each probe or from the instruments themselves. With both probes exposed to the same temperature, any persistent difference can be attributed to the instruments rather than to their locations.",
+      "cueA": "The technicians periodically put one probe from each shelf into the same water bath.",
+      "cueB": "The technicians periodically put one probe from each shelf into the same water bath.",
+      "diagnosis": "Water bath arrangement introduced before ambiguity between location and instruments."
+    },
+    {
+      "topic": "Public expenditure evaluation",
+      "bad": "B",
+      "prefixA": "The county's evaluation of its emergency cooling centers covered both public participation and the additional cost of running the buildings. It compared attendance records from the different centers. It also examined electricity bills for months in which there were no emergency declarations.",
+      "suffixA": " Those bills provided a baseline against which to estimate the extra cost of electricity during declarations.",
+      "prefixB": "The county compared the attendance records of the buildings it used as emergency cooling centers. It also examined electricity bills for months in which there were no emergency declarations.",
+      "suffixB": " The evaluation covered both public participation and the additional cost of running the buildings. Those bills provided a baseline against which to estimate the extra cost of electricity during declarations.",
+      "cueA": "It also examined electricity bills for months in which there were no emergency declarations.",
+      "cueB": "It also examined electricity bills for months in which there were no emergency declarations.",
+      "diagnosis": "Switch from attendance to expenditure evidence before scope of evaluation is established."
+    },
+    {
+      "topic": "Materials manufacturing",
+      "bad": "A",
+      "prefixA": "The factory has standardized the dimensions of its insulation panels, and inspectors check a pair of samples from each batch. For samples with identical dimensions, the inspection involves comparing their masses.",
+      "suffixA": " The inspectors are looking for variation in the proportion of air trapped inside the material. An increase in that proportion reduces the amount of solid material in a sample of a given volume and therefore reduces its mass.",
+      "prefixB": "The factory has standardized the dimensions of its insulation panels, and inspectors check a pair of samples from each batch. The inspectors are looking for variation in the proportion of air trapped inside the material. For samples with identical dimensions, the inspection involves comparing their masses.",
+      "suffixB": " An increase in the proportion of trapped air reduces the amount of solid material in a sample of a given volume and therefore reduces its mass.",
+      "cueA": "For samples with identical dimensions, the inspection involves comparing their masses.",
+      "cueB": "For samples with identical dimensions, the inspection involves comparing their masses.",
+      "diagnosis": "Measurement introduced without saying the property being sought."
+    },
+    {
+      "topic": "Education statistics",
+      "bad": "B",
+      "prefixA": "The district publishes separate graduation rates for its high schools. Each rate describes the four-year outcomes of the school's entering class of ninth-graders, rather than the set of students enrolled there in their senior year. A student who transfers between two district schools is counted with the school at which the student began ninth grade.",
+      "suffixA": " The rule keeps the original class intact when students move between schools.",
+      "prefixB": "The district publishes separate graduation rates for its high schools. A student who transfers between two district schools is counted with the school at which the student began ninth grade.",
+      "suffixB": " Each rate describes the four-year outcomes of the school's entering class of ninth-graders, rather than the set of students enrolled there in their senior year. The rule keeps the original class intact when students move between schools.",
+      "cueA": "A student who transfers between two district schools is counted with the school at which the student began ninth grade.",
+      "cueB": "A student who transfers between two district schools is counted with the school at which the student began ninth grade.",
+      "diagnosis": "Counting rule precedes definition of the population measured."
+    },
+    {
+      "topic": "Agricultural production",
+      "bad": "A",
+      "prefixA": "The farm compared production figures from before and after a revised planting schedule. For this comparison it used groups containing the same number of plants rather than groups occupying the same area of land.",
+      "suffixA": " The number of plants per acre had increased when the schedule was changed. Harvests from equal areas would therefore reflect differences in planting density as well as any differences in average production per plant.",
+      "prefixB": "The farm compared production figures from before and after a revised planting schedule. The number of plants per acre had increased when the schedule was changed. For this comparison it used groups containing the same number of plants rather than groups occupying the same area of land.",
+      "suffixB": " Harvests from equal areas would reflect differences in planting density as well as any differences in average production per plant.",
+      "cueA": "For this comparison it used groups containing the same number of plants rather than groups occupying the same area of land.",
+      "cueB": "For this comparison it used groups containing the same number of plants rather than groups occupying the same area of land.",
+      "diagnosis": "Unusual comparison basis precedes change in planting density."
+    }
+  ]
+}
