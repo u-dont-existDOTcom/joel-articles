@@ -178,6 +178,13 @@ class AskTests(unittest.TestCase):
              'deciding': 'Approve changes it.', 'ask_because': 'meaning: the claim changes from a thing to another thing'}
         rv = {'format': R.FORMAT, 'review_id': 't', 'title': 'T', 'intro': ['Hi.'], 'article': {'file': 'x.md', 'sha256': 'f' * 64},
               'built': 'now', 'types': {'caveat': {'label': 'Caveats', 'about': 'a'}}, 'suggestions': [s]}
+        import early_read
+        self.assertTrue(any('R-payoff-first' in problem for problem in R.check(rv, bl)))
+        s['early_read'] = dict(early_read.template(R.early_read_text(s, bl)), status='PASS',
+                               cuts='The paragraph keeps the referent of It.',
+                               links=[['heading', 'Introduces the section'],
+                                      ['first paragraph', 'Locates the opening under the heading'],
+                                      ['It says', 'Refers to the paragraph just identified']])
         self.assertEqual(R.check(rv, bl), [])
         page = R.page(rv, md, bl)
         self.assertIn('Why I&#x27;m asking', page)

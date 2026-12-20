@@ -1,5 +1,5 @@
 import json, hashlib, sys
-# usage: python3 tools/humanization/pangram_batch_gen.py drafts.json out.json key1 key2 key3 [--url RAW_URL] [--wait N]
+# usage: python3 tools/humanization/pangram_batch_gen.py drafts.json out.json key1 key2 key3 [--ledger FILE] [--url RAW_URL] [--wait N]
 #   (drafts.json maps keys to texts; each key's text is checked as-is)
 #   --url: the page fetches the texts from RAW_URL (the same drafts.json, pushed; use a commit's
 #   raw.githubusercontent.com address) instead of carrying them in the batch. The batch stays small,
@@ -9,7 +9,13 @@ import json, hashlib, sys
 #   --poll N: instead of a fixed wait, the read polls the page for up to N seconds and returns as soon
 #   as the result is up (2026-10-01: a 3-check batch then fits the browser tool's 50-second deadline
 #   with room to spare, and needs 4 actions per check instead of 5).
+import pangram_ledger
 args = sys.argv[1:]
+ledger = None
+if '--ledger' in args:
+    i = args.index('--ledger')
+    ledger = args[i + 1]
+    del args[i:i + 2]
 url = None
 wait = 7
 poll = None
@@ -20,6 +26,7 @@ if '--wait' in args:
 if '--poll' in args:
     i = args.index('--poll'); poll = int(args[i + 1]); del args[i:i + 2]
 d = json.load(open(args[0], encoding='utf-8'))
+pangram_ledger.require_reviews({k: d[k] for k in args[2:]}, ledger, args[0])
 acts = []
 for k in args[2:]:
     T = d[k]

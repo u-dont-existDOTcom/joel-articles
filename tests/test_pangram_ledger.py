@@ -557,6 +557,16 @@ class SenseGate(unittest.TestCase):
         argv = ['predict', self.ledger, '--lineage', 'G', '--scope', 'paragraph', '--text', text, '--call', 'AI',
                 '--chance', '0.4', '--tells', 'a list'] + (['--receipt', receipt] if receipt else []) + list(extra) + \
             (list(self.HUMANIZED) if humanized and own else []) + (list(self.READER) if reader and own else [])
+        if own:
+            import early_read
+            body = pathlib.Path(text).read_text().rstrip('\n')
+            form = early_read.template(body)
+            form.update(status='PASS', cuts='test fixture covering the final join',
+                        links=[[s.split()[0], 'fixture relation %d' % i]
+                               for i, s in enumerate(early_read.sentences(body))])
+            rp = self.dir / 'early.json'
+            rp.write_text(json.dumps(form))
+            argv += ['--early-read', str(rp)]
         code, self.out, self.err = run(argv)
         return code
 
@@ -694,10 +704,11 @@ class SenseGate(unittest.TestCase):
         self.assertEqual(self.predict(t2, r), 0, self.err)
         for n in notes:
             self.assertIn(n, self.out)
-        # a check by --sha takes its text from a receipt for that text, and only notes one for another text
+        # The old receipt still produces a note. The required final read cannot pass on a bare hash.
         code, out, err = run(['predict', self.ledger, '--lineage', 'S', '--scope', 'paragraph', '--sha', L.sha256('other'),
                               '--call', 'AI', '--chance', '0.4', '--tells', 'a list', '--receipt', r] + list(self.HUMANIZED))
-        self.assertEqual(code, 0, err)
+        self.assertEqual(code, 2, err)
+        self.assertIn('--early-read', err)
         self.assertIn(NOTE + 'making-sense receipt: the receipt is for another text', out)
 
     def test_a_receipt_that_cannot_be_read_is_a_note(self):

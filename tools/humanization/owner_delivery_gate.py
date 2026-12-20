@@ -33,6 +33,8 @@ import tempfile
 from datetime import datetime, timezone
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import early_read  # noqa: E402
 INVENTORY = ROOT / "docs" / "HUMANIZATION-TELL-INVENTORY.md"
 LINTER = pathlib.Path(__file__).with_name("tells_lint.py")
 SCHEMA = "JOEL_OWNER_DELIVERY_GATE_V1"
@@ -155,6 +157,7 @@ def template(args: argparse.Namespace) -> dict:
     return {
         "schema": SCHEMA,
         "status": "PENDING",
+        "early_read": early_read.template(values["_draft_bytes"].decode("utf-8").rstrip("\n")),
         **{k: values[k] for k in HASH_FIELDS},
         "writer": {
             "name": "",
@@ -222,6 +225,8 @@ def validate(args: argparse.Namespace) -> dict:
     for key in ("candidate_sha256", "context_sha256", "source_sha256", "inventory_sha256"):
         if manifest.get(key) != values[key]:
             errors.append(f"stale or incorrect {key}")
+    errors.extend(early_read.problems(values["_draft_bytes"].decode("utf-8").rstrip("\n"),
+                                      manifest.get("early_read")))
     writer = manifest.get("writer")
     if not isinstance(writer, dict):
         writer = {}
@@ -350,6 +355,7 @@ def validate(args: argparse.Namespace) -> dict:
                          if len(errors) > 14 else ""))
     report = {
         "schema": "JOEL_OWNER_DELIVERY_ADMITTED_V1",
+        "early_read_sha256": manifest["early_read"]["sha256"],
         "candidate_sha256": values["candidate_sha256"],
         "context_sha256": values["context_sha256"],
         "source_sha256": values["source_sha256"],
