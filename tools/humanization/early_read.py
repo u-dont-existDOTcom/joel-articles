@@ -7,7 +7,15 @@ connection note, identify what gives the reader that reason in time to care
 about the next fact. A reader may understand a link without wanting the fact.
 Keep any repair as small as the missing connection allows.
 Read in sequence, including at paragraph breaks. For each sentence quote the
-cue at which its relevance is apparent, then name the specific relation to
+cue at which its relevance is apparent, then review the entire sentence in sentence_quotes, including every assumed referent,
+not just the chosen cue. Compare any paraphrase in the note to the literal
+sentence and check which words establish its referents at that point. If a
+reader was consulted, record all their potentially material objections in a
+separate findings JSON list before editing; preserve it across versions.
+Copy that list into findings and give a resolution for each ID, with an exact
+sentence and evidence from the revised text. Silence in a later review is not
+a resolution. Use --findings FILE to compare against the separate record.
+Then name the specific relation to
 the preceding text or the reader's purpose. Consider only what is known by
 that point. If it comes too late, repair the text and review the new version.
 Describe the effect of cuts or moves on the links that remain, or the join
@@ -27,12 +35,13 @@ import re
 
 from sense_receipt import sentences, sha256
 
-SCHEMA = 'early-read-v1'
+SCHEMA = 'early-read-v2'
 
 
 def template(text):
     return {'schema': SCHEMA, 'sha256': sha256(text), 'status': 'PENDING',
-            'links': [['', ''] for _ in sentences(text)], 'cuts': ''}
+            'links': [['', ''] for _ in sentences(text)], 'cuts': '',
+            'sentence_quotes': sentences(text), 'findings': [], 'resolutions': []}
 
 
 def specific(value):
@@ -57,10 +66,70 @@ def _has_cue(sentence, cue):
     return cue in sentence and bool(re.search(r'\w', cue))
 
 
-def problems(text, form):
+def finding_problems(text, form, expected=None):
+    """Keep recorded concerns and their dispositions distinct from the editor's verdict.
+
+    A finding records the literal source prefix through the disputed sentence.
+    A resolution quotes a whole current sentence and evidence visible by then.
+    For a concern about a later passage, mark the source finding kind 'other'
+    and cite the sentence at which the resolution becomes apparent. For a
+    context concern, leaving the original disputed prefix unchanged is not
+    a fix. This verifies traceability; the reader still judges whether the evidence
+    actually resolves the concern.
+    """
+    findings, resolutions = form.get('findings'), form.get('resolutions')
+    if not isinstance(findings, list) or not isinstance(resolutions, list):
+        return ['supply findings and resolutions (empty only when there were none)']
+    errors = []
+    if expected is not None and (not isinstance(expected, list) or findings != expected):
+        errors.append('reader findings changed or were omitted from the source record')
+    by_id = {}
+    for f in findings:
+        if (not isinstance(f, dict) or not all(specific(f.get(k)) for k in
+                ('id', 'prefix', 'quote', 'objection')) or
+                f.get('kind', 'context') not in ('context', 'other') or
+                not f['prefix'].endswith(f['quote']) or
+                f['quote'] not in sentences(f['prefix']) or f['id'] in by_id):
+            errors.append('invalid or duplicate source finding')
+            continue
+        by_id[f['id']] = f
+    reviewed = set()
+    parts = sentences(text)
+    for r in resolutions:
+        if not isinstance(r, dict) or not isinstance(r.get('id'), str) or r['id'] not in by_id or r['id'] in reviewed:
+            errors.append('resolution must identify one recorded finding')
+            continue
+        ident = r['id']
+        if (r.get('decision') not in ('fixed', 'dismissed') or
+                not all(specific(r.get(k)) for k in ('sentence', 'evidence', 'reason')) or
+                r['sentence'] not in parts):
+            errors.append(ident + ': unresolved or missing literal resolution')
+            continue
+        # A repeated sentence needs a uniquely located occurrence, not a later explanation.
+        if text.count(r['sentence']) != 1:
+            errors.append(ident + ': identify a unique literal sentence')
+            continue
+        prefix = text[:text.index(r['sentence']) + len(r['sentence'])]
+        if r['evidence'] not in prefix:
+            errors.append(ident + ': evidence must be visible by the quoted sentence')
+            continue
+        f = by_id[ident]
+        if r['decision'] == 'fixed' and f.get('kind', 'context') == 'context' and text.startswith(f['prefix']):
+            errors.append(ident + ': the disputed wording and context are still unchanged')
+            continue
+        reviewed.add(ident)
+    for ident in by_id.keys() - reviewed:
+        errors.append(ident + ': reader objection has no accepted disposition')
+    return errors
+
+
+def problems(text, form, findings=None):
     errors = _version_errors(text, form)
     if errors:
         return errors
+    if form.get('sentence_quotes') != sentences(text):
+        errors.append('quote every literal sentence in order; no substituted paraphrase')
+    errors.extend(finding_problems(text, form, findings))
     if form.get('status') != 'PASS':
         errors.append('final reading unresolved')
     if not specific(form.get('cuts')):
@@ -115,12 +184,15 @@ def main():
     parser.add_argument('text', type=pathlib.Path)
     parser.add_argument('form', nargs='?', type=pathlib.Path)
     parser.add_argument('--through', type=int, metavar='N')
+    parser.add_argument('--findings', type=pathlib.Path, help='original reader findings JSON list, retained across drafts')
     args = parser.parse_args()
     try:
         text = args.text.read_text(encoding='utf-8').rstrip('\n')
         if args.mode == 'init':
             form = template(text)
             form['sentences_for_reference'] = sentences(text)
+            if args.findings:
+                form['findings'] = json.loads(args.findings.read_text(encoding='utf-8'))
             print(json.dumps(form, ensure_ascii=False, indent=2))
             return 0
         if not args.form:
@@ -131,7 +203,8 @@ def main():
                 parser.error('show needs --through N')
             print(through(text, form, args.through))
             return 0
-        errors = problems(text, form)
+        findings = json.loads(args.findings.read_text(encoding='utf-8')) if args.findings else None
+        errors = problems(text, form, findings)
     except (OSError, ValueError) as exc:
         parser.error(str(exc))
     if errors:
