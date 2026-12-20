@@ -1,0 +1,7 @@
+# The literal sentence and the reader's unresolved concern
+
+The owner pointed out that a formal test explanation introduced a definite camera and test without establishing either. One reader had actually wondered what the test was intended to measure. The editor retained a different question from that reader, treated later silence as acceptance, and justified the opening by paraphrasing it with an indefinite article that repaired the missing introduction.
+
+[R-payoff-first](../../rules/TREE.md#r-payoff-first--the-reader-knows-early-why-they-are-reading-this) now preserves the whole sentence under review and the original reader concerns. The editor judges each concern rather than treating the reader as an authority, as required by R-flags-are-leads. The exact words supporting that judgment must be in the current text by the time the reader needs them. The tool checks the literal quotation, the source findings and their dispositions; it cannot establish that the explanation is genuinely satisfying.
+
+The regression uses the unintroduced camera and test. A paraphrased review, a lost reader objection and an unchanged attempted repair are rejected; the corrected introduction and a properly recorded resolution are accepted. No wording or punctuation pattern is banned. The findings must be recorded as they arrive, before the editor can overlook them. The findings record is kept through revisions, and the detector ledger prevents a later prediction in the same lineage from dropping its recorded findings.

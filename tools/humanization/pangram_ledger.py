@@ -1021,7 +1021,14 @@ def final_read(a, text):
         form = json.loads(pathlib.Path(a.early_read).read_text(encoding='utf-8'))
     except (OSError, ValueError) as exc:
         return None, ['cannot read --early-read: %s' % exc]
-    return form, early_read.problems(text, form)
+    try:
+        findings = json.loads(pathlib.Path(a.reader_findings).read_text(encoding='utf-8')) if getattr(a, 'reader_findings', None) else None
+    except (OSError, ValueError) as exc:
+        return None, ['cannot read --reader-findings: %s' % exc]
+    errors = early_read.problems(text, form, findings)
+    if isinstance(form, dict) and form.get('findings') and findings is None:
+        errors.append('R-payoff-first: supply --reader-findings with the independently captured concerns')
+    return form, errors
 
 
 def cmd_predict(a):
@@ -1042,6 +1049,12 @@ def cmd_predict(a):
         + first_fix_gate(a, recs, text, notes)
     form, problems = final_read(a, text)
     gate.extend(problems)
+    if form and isinstance(form, dict) and isinstance(form.get('findings'), list):
+        for prior in recs:
+            if prior.get('type') == 'prediction' and prior.get('lineage') == a.lineage:
+                for finding in (prior.get('early_read') or {}).get('findings', []):
+                    if finding not in form.get('findings', []):
+                        gate.append('R-payoff-first: prior reader finding missing: ' + finding['id'])
     if gate:
         show_notes(notes)
         print('REFUSED: ' + '\n  '.join(gate), file=sys.stderr)
@@ -1055,7 +1068,8 @@ def cmd_predict(a):
            'big_change': a.big_change, 'first_fix': a.first_fix, 'humanized': a.humanized, 'trail': a.trail, 'reader': getattr(a, 'reader', None),
            'text': text.rstrip('\n') if text is not None and len(text) < 20000 else None}
     if form:
-        rec['early_read'] = {k: form[k] for k in ('schema', 'sha256', 'status', 'links', 'cuts')}
+        rec['early_read'] = {k: form[k] for k in ('schema', 'sha256', 'status', 'links', 'cuts',
+                                                  'sentence_quotes', 'findings', 'resolutions')}
     if a.scope == 'article' and text is None:
         raise SystemExit('an article check needs --text: its windows are compared with what the earlier checks showed (E354)')
     why = refusals(recs, rec, text, notes)
@@ -1301,6 +1315,7 @@ def main(argv=None):
                    'of the whole section after each fix)')
     p.add_argument('--windows-ok', help='an article check while windows an earlier check showed reading AI or Low are still '
                    'in it: why each stays (E354; Joel, 2026-11-04: fix the windows we can see before checking the article)')
+    p.add_argument('--reader-findings', help='original JSON list of independent reader objections, recorded before revisions')
     p.add_argument('--early-read', help='required for model prose: early_read.py review of the exact --text file')
     p.add_argument('--receipt', help='optional now (rules audit 2026-11-28, card C02), recorded when given: the text\'s '
                    'making-sense receipt (tools/humanization/sense_receipt.py); what its check finds is printed as notes. '
