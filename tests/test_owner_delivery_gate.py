@@ -103,6 +103,11 @@ class OwnerDeliveryGateTests(unittest.TestCase):
 
     def ready(self, draft=POSITIVE):
         manifest = self.initialize(draft)
+        manifest["early_read"].update(
+            status="PASS", cuts="test fixture covering joins",
+            links=[[s.split()[0], "fixture link %d" % i]
+                   for i, s in enumerate(gate.early_read.sentences(draft))],
+        )
         manifest["status"] = "READY_FOR_CHECK"
         manifest["writer"] = {"name": "GPT test writer", "context_id": "writer-test"}
         for row in manifest["tell_ledger"]:
@@ -120,6 +125,16 @@ class OwnerDeliveryGateTests(unittest.TestCase):
         self.fill_reviews(manifest)
         self.save_manifest(manifest)
         return manifest
+
+    def test_missing_final_read_stops_even_a_ready_export(self):
+        m = self.ready()
+        del m["early_read"]
+        self.save_manifest(m)
+        r = self.call("deliver")
+        self.assertEqual(r.returncode, 2)
+        self.assertIn("R-payoff-first", r.stderr)
+        self.assertFalse(self.output.exists())
+        self.assertFalse(self.proof.exists())
 
     def test_pending_manifest_denies_delivery_even_with_clear_lint(self):
         manifest = self.initialize()

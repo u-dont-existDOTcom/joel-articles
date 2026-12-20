@@ -43,6 +43,8 @@ same text (same SHA-256) was already submitted in the lineage (read the cached r
 reason to skip a check a rule requires, and the counter is the floor of the budget rule, not all of it: the rule's diagnosis
 and stop conditions still need a person's judgment.
 
+For new or edited model writing, predict needs --text and --early-read FILE (R-payoff-first).
+The final reading is mandatory even when the broader --receipt is omitted.
 Since the rules audit of 2026-11-28 `predict` prints a note, not a refusal, for a text of mine without its making-sense
 receipt or with one whose check finds problems (card C02), a retry that changes more than 40% of the words of the try before
 it or more than 20% of the lineage's best try with a Human window (card C01), and a text that reworks sentences which read
@@ -1007,6 +1009,21 @@ def provenance_gate(a):
     return why
 
 
+def final_read(a, text):
+    """Return evidence and refusals. A hash alone cannot establish sentence coverage."""
+    if a.his or a.unchanged:
+        return None, []
+    sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+    import early_read
+    if text is None or not a.early_read:
+        return None, ['R-payoff-first: give --text FILE and --early-read FORM for the final wording (early_read.py)']
+    try:
+        form = json.loads(pathlib.Path(a.early_read).read_text(encoding='utf-8'))
+    except (OSError, ValueError) as exc:
+        return None, ['cannot read --early-read: %s' % exc]
+    return form, early_read.problems(text, form)
+
+
 def cmd_predict(a):
     recs = read(a.ledger)
     text = None
@@ -1023,6 +1040,8 @@ def cmd_predict(a):
     notes = []   # rules audit 2026-11-28: what used to refuse a try and still helps the worker, said as a note
     gate = provenance_gate(a) + humanized_gate(a, text) + sense_gate(a, text, sha, line, notes) \
         + first_fix_gate(a, recs, text, notes)
+    form, problems = final_read(a, text)
+    gate.extend(problems)
     if gate:
         show_notes(notes)
         print('REFUSED: ' + '\n  '.join(gate), file=sys.stderr)
@@ -1035,6 +1054,8 @@ def cmd_predict(a):
            'windows_ok': a.windows_ok, 'try': len(line) + 1, 'his': a.his, 'unchanged': a.unchanged, 'receipt': a.receipt,
            'big_change': a.big_change, 'first_fix': a.first_fix, 'humanized': a.humanized, 'trail': a.trail, 'reader': getattr(a, 'reader', None),
            'text': text.rstrip('\n') if text is not None and len(text) < 20000 else None}
+    if form:
+        rec['early_read'] = {k: form[k] for k in ('schema', 'sha256', 'status', 'links', 'cuts')}
     if a.scope == 'article' and text is None:
         raise SystemExit('an article check needs --text: its windows are compared with what the earlier checks showed (E354)')
     why = refusals(recs, rec, text, notes)
@@ -1178,19 +1199,41 @@ def cmd_status(a):
     return 0
 
 
+def review_gaps(recs, pairs):
+    """Revalidate against what the client is about to submit, including an older pending batch."""
+    sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+    import early_read
+    missing = []
+    for key, item in pairs:
+        text = item if isinstance(item, str) else item.get('text', '')
+        row = find(recs, sha=sha256(text), open_only=True)
+        if not row:
+            missing.append(str(key))
+        elif not row.get('his') and not row.get('unchanged') and early_read.problems(text, row.get('early_read')):
+            missing.append(str(key) + ' (R-payoff-first: missing or stale final review)')
+    return missing
+
+
+def require_reviews(texts, ledger, source):
+    """Check all texts before the first new charge. Only established source exceptions carry through."""
+    if not texts:
+        return
+    path = pathlib.Path(ledger) if ledger else pathlib.Path(source).with_name('pangram-ledger.jsonl')
+    missing = review_gaps(read(path), texts.items())
+    if missing:
+        raise SystemExit('REFUSED, nothing sent: use pangram_ledger.py predict on the final wording '
+                         'and give --ledger FILE for ' + ', '.join(missing))
+
+
 def cmd_check(a):
     recs = read(a.ledger)
     items = json.loads(pathlib.Path(a.items).read_text(encoding='utf-8'))
     pairs = items.items() if isinstance(items, dict) else [(i[0], i[1]) for i in items]
-    missing = []
-    for key, text in pairs:
-        text = text if isinstance(text, str) else text.get('text', '')
-        if not find(recs, sha=sha256(text), open_only=True):
-            missing.append(key)
+    missing = review_gaps(recs, pairs)
     if missing:
         print('no open prediction in the ledger for: ' + ', '.join(missing), file=sys.stderr)
         return 1
-    print('every text has its open prediction (%d)' % len(list(pairs)))
+    print('every text has its open prediction (%d)' % len(pairs))
     return 0
 
 
@@ -1258,6 +1301,7 @@ def main(argv=None):
                    'of the whole section after each fix)')
     p.add_argument('--windows-ok', help='an article check while windows an earlier check showed reading AI or Low are still '
                    'in it: why each stays (E354; Joel, 2026-11-04: fix the windows we can see before checking the article)')
+    p.add_argument('--early-read', help='required for model prose: early_read.py review of the exact --text file')
     p.add_argument('--receipt', help='optional now (rules audit 2026-11-28, card C02), recorded when given: the text\'s '
                    'making-sense receipt (tools/humanization/sense_receipt.py); what its check finds is printed as notes. '
                    'The making-sense read still comes before every try of a text of mine (gate E365)')

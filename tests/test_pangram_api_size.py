@@ -53,6 +53,10 @@ class SizeGuard(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             f = pathlib.Path(d) / 'TEXTS.json'
             f.write_text(json.dumps({'seven': '\n\n'.join([PARA] * 7)}), encoding='utf-8')
+            import pangram_ledger as log
+            log.append(f.with_name('pangram-ledger.jsonl'),
+                       dict(type='prediction', id='seven', sha256=log.sha256(json.loads(f.read_text())['seven']),
+                            unchanged='literal size fixture'))
             sent = []
             orig = pa.request
             pa.request = lambda *a, **k: (sent.append(a) or (500, {}))   # stops after the first POST

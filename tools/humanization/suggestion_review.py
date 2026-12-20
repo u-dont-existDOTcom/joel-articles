@@ -70,6 +70,8 @@ REVIEW.json (the lane's build script writes it; see find_quote, block_text and c
                  "why" at most (lesson neuro-2026-12-03a; Joel, 2026-12-03 00:08 UTC: "it should tell me 'the
                  suggestion is Human high'", "you're supposed to say, 'Here's my best try: ...' instead you give me
                  a whole bunch of versions and i don't know what to click"),
+      "early_read": the completed early_read.template(early_read_text(card, bl)) for changed prose and joins
+                 on new cards. Include unchanged neighbours at the boundaries of a deletion or move.
       "receipt" (optional): the repo-relative path of the new paragraph's making-sense receipt
                  (tools/humanization/sense_receipt.py), or a list of them, one per new paragraph. From reviews built
                  2026-11-05 a card that added or changed words needed one that passed (gate E365); since the rules audit
@@ -718,6 +720,61 @@ def teach_connect_problems(s):
     return out
 
 
+def early_read_text(card, bl):
+    """Return the proposed wording at each changed junction, in reading order.
+
+    Compare predecessor identities as well as wording. A deletion may leave
+    only unchanged sentences, now adjacent for the first time.
+    """
+    before = [b['text'] for b in bl]
+    changes = {e['block']: e['after'] for e in card.get('edits', [])}
+    moved, puts = set(), {}
+    for m in card.get('moves', []):
+        moved.update(m['blocks'])
+        puts.setdefault(m['before'], []).append((m.get('seq', 0), m['blocks']))
+    for ins in card.get('inserts', []):
+        puts.setdefault(ins['before'], []).append((ins.get('seq', 0), [ins['text']]))
+    result = []
+    for i in range(len(before) + 1):
+        for _, group in sorted(puts.get(i, []), key=lambda x: x[0]):
+            result.extend(group)
+        if i < len(before) and i not in moved:
+            result.append(i)
+    items = [(i, changes.get(i, before[i])) if isinstance(i, int) else (None, i) for i in result]
+    items = [(i, t) for i, t in items if t.strip()]
+    marked = set()
+    for k, (i, t) in enumerate(items):
+        if i is None or t != before[i] or i in moved:
+            marked.update((k - 1, k, k + 1))
+        elif (k == 0 and i != 0) or (k and items[k - 1][0] != i - 1):
+            marked.update((k - 1, k))
+    if items and items[-1][0] != len(before) - 1:
+        marked.add(len(items) - 1)
+    text = [t for k, (_, t) in enumerate(items) if k in marked]
+    # A "reads" rendering can contain different wording from its underlying edits.
+    shown = [r['text'] for r in card.get('reads', [])]
+    if shown and '\n\n'.join(shown) not in '\n\n'.join(text):
+        text.extend(shown)
+    return '\n\n'.join(text)
+
+
+def early_read_problems(review, card, bl):
+    import early_read
+    built = str(review.get('built') or '')[:10]
+    if re.fullmatch(r'\d{4}-\d{2}-\d{2}', built) and built < '2026-12-20':
+        return []  # Reproduce archived review pages.
+    if not any(card.get(k) for k in ('edits', 'moves', 'inserts', 'reads')):
+        return []
+    if card.get('owner_text') and not card.get('moves') and not any(
+            not e.get('after') for e in card.get('edits', [])):
+        return []  # Source wording supplied as-is, not an editorial cut or move.
+    try:
+        text = early_read_text(card, bl)
+    except (KeyError, IndexError, TypeError, AttributeError):
+        return ['cannot reconstruct the edited text to check its joins']
+    return early_read.problems(text, card.get('early_read')) if text else []
+
+
 def check(review, bl):
     """Problems with REVIEW against the article's blocks: [message]."""
     probs, ids = whole_problems(review, bl), set()
@@ -750,7 +807,8 @@ def check(review, bl):
                                  'check and at most a second check of it), its reading said first; other tries go in a '
                                  'sentence of "why" at most (lesson neuro-2026-12-03a; Joel, 2026-12-03: "you give me a '
                                  'whole bunch of versions and i don\'t know what to click")' % sid)
-        # rules audit 2026-11-28, card C02: a card needs no making-sense receipt; what a given one shows is in notes()
+        # The broader C02 note remains separate from this final reading.
+        probs.extend('%s: %s' % (sid, message) for message in early_read_problems(review, s, bl))
         if s.get('advice') not in ('approve', 'leave', 'ask', 'edit'):
             probs.append('%s: advice must be "approve", "leave", "ask" or "edit"' % sid)
         # Lesson neuro-2026-11-27f: a "leave" card is a reader's suggestion I'd leave, and the page hides it until he
@@ -1249,6 +1307,10 @@ def card_html(s, bl, types):
 
 
 def page(review, md, bl):
+    for card in review['suggestions']:
+        problems = early_read_problems(review, card, bl)
+        if problems:
+            raise ValueError('%s: %s' % (card.get('id', '?'), ' / '.join(problems)))
     types = review['types']
     marks = {}
     cards_after = {}

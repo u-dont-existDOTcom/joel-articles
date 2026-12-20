@@ -30,6 +30,16 @@ The last paragraph says something, then it says it again.
 '''
 
 
+def with_final_read(s, bl):
+    """Exercise the normal gate in existing tests unrelated to final reading."""
+    import early_read
+    text = R.early_read_text(s, bl)
+    s['early_read'] = dict(early_read.template(text), status='PASS', cuts='fixture join reviewed',
+                           links=[[line.split()[0], 'fixture connection %d' % n]
+                                  for n, line in enumerate(early_read.sentences(text))])
+    return s
+
+
 def review(suggestions):
     return {'format': R.FORMAT, 'review_id': 'test-review', 'title': 'Test Review', 'intro': ['Hello.'],
             'article': {'file': 'x.md', 'sha256': 'f' * 64}, 'built': 'now',
@@ -87,7 +97,7 @@ class SuggestionReviewTests(unittest.TestCase):
                 'edits': [{'block': 3, 'before': para['text'], 'after': para['text'].replace(' As I said, it repeats.', '')}],
                 'inserts': [], 'moves': [], 'what': 'Cuts it.', 'why': 'Said already.', 'stays': 'The rest.',
                 'deciding': 'Approve cuts it.'}
-        self.assertEqual(R.check(review([good]), self.bl), [])
+        self.assertEqual(R.check(review([with_final_read(good, self.bl)]), self.bl), [])
         bad = dict(good, id='CV-1.2', edits=[{'block': 3, 'before': 'not the text', 'after': 'x'}])
         self.assertTrue(any('before-text' in p for p in R.check(review([bad]), self.bl)))
         vague = dict(good, id='CV-1.3', what='')
@@ -193,7 +203,9 @@ class SuggestionReviewTests(unittest.TestCase):
         h = {'id': 'ST-1.1', 'type': 'structure', 'title': 'A heading', 'advice': 'leave', 'spans': [], 'edits': [],
              'inserts': [{'before': 7, 'kind': 'h2', 'text': 'A new heading', 'seq': 0}], 'moves': [],
              'what': 'Adds a heading.', 'why': 'Why.', 'stays': 'All.', 'deciding': 'Approve adds it.'}
-        page = R.page(review([s, h]), MD, self.bl)
+        with self.assertRaisesRegex(ValueError, 'R-payoff-first'):
+            R.page(review([s, h]), MD, self.bl)
+        page = R.page(review([with_final_read(c, self.bl) for c in (s, h)]), MD, self.bl)
         self.assertIn('<mark class="hl t-caveat" data-s="CV-1.1">As I said, it repeats.</mark>', page)
         self.assertIn('<del>', page)
         self.assertIn('id="c-CV-1.1"', page)
@@ -266,7 +278,7 @@ class PasteSafeTests(unittest.TestCase):
                  'what': 'Swaps them.', 'why': 'Order.', 'stays': 'Every word.', 'deciding': 'Approve swaps them.'}
         ask = {'id': 'Q1', 'type': 'caveat', 'title': 'A question', 'advice': 'ask', 'question': 'What is it based on?',
                'why': 'See https://example.com/why.', 'spans': [{'block': 7, 'start': 0, 'end': 8}]}
-        self.assertEqual(R.check(review([whole, ask]), self.bl), [])
+        self.assertEqual(R.check(review([with_final_read(whole, self.bl), ask]), self.bl), [])
         page = R.page(review([whole, ask]), MD, self.bl)
         self.assertIn('class="reads"', page)
         self.assertIn('has a <ins>link</ins>', page)
@@ -346,7 +358,7 @@ class PasteSafeTests(unittest.TestCase):
              'inserts': [], 'moves': [], 'what': 'Says it once.', 'why': 'It repeats.', 'stays': 'The rest.',
              'deciding': 'Approve uses it.', 'reading': 'AI (High), 27 words: [the section](%s)' % link,
              'tested': 'Human Written: [the suggestion](https://www.pangram.com/history/5ad82ada-83a8-4c4f-89f2-4f0966465f5f)'}
-        self.assertEqual(R.check(review([s]), self.bl), [])
+        self.assertEqual(R.check(review([with_final_read(s, self.bl)]), self.bl), [])
         page = R.page(review([s]), MD, self.bl)
         self.assertIn('Pangram read', page)
         self.assertIn('Pangram on the suggestion', page)
@@ -370,7 +382,7 @@ class PasteSafeTests(unittest.TestCase):
              'edits': [], 'inserts': [{'before': 3, 'kind': 'h4', 'text': 'If it calls this stupid', 'seq': 0}], 'moves': [],
              'reads': [{'text': 'If it calls this stupid', 'kind': 'h4', 'new': ['If it calls this stupid']}, {'text': para['text']}],
              'what': 'A heading.', 'why': 'Skimming.', 'stays': 'Every word.', 'deciding': 'Approve puts it in.'}
-        self.assertEqual(R.check(review([s]), self.bl), [])
+        self.assertEqual(R.check(review([with_final_read(s, self.bl)]), self.bl), [])
         page = R.page(review([s]), MD, self.bl)
         self.assertIn('<p class="rd rd-h rd-h4"><span class="rd-hm">#### </span><ins>If it calls this stupid</ins></p>', page)
         data = json.loads(re.search(r'<script id="review-data" type="application/json">(.*?)</script>', page, re.S).group(1))
@@ -487,10 +499,10 @@ class ReceiptTests(unittest.TestCase):
              'spans': [{'block': 3, 'start': para['text'].index('As I said'), 'end': len(para['text'])}],
              'edits': [{'block': 3, 'before': para['text'], 'after': after}], 'inserts': [], 'moves': [],
              'what': 'Cuts it.', 'why': 'Said already.', 'stays': 'The rest.', 'deciding': 'Approve cuts it.'}
-        self.assertEqual(R.check(review([s]), bl), [])
+        self.assertEqual(R.check(review([with_final_read(s, bl)]), bl), [])
         self.assertEqual(R.notes(review([s]), bl), [])
         s['receipt'] = self.write(bad)
-        self.assertEqual(R.check(review([s]), bl), [])
+        self.assertEqual(R.check(review([with_final_read(s, bl)]), bl), [])
         notes = R.notes(review([s]), bl)
         self.assertEqual(len(notes), 1, notes)
         self.assertTrue(notes[0].startswith('CV-9: receipt ') and 'Q2 fails' in notes[0], notes)

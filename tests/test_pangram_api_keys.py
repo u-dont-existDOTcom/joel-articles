@@ -38,7 +38,13 @@ class KeySwitch(unittest.TestCase):
         pa.KEY_FILES, pa.KEY_I = ['key-one.txt', 'key-two.txt'], 0
         self.tmp = tempfile.TemporaryDirectory()
         self.texts = pathlib.Path(self.tmp.name) / 'TEXTS.json'
-        self.texts.write_text(json.dumps({'a': TEXT, 'b': TEXT + ' Again.'}), encoding='utf-8')
+        import pangram_ledger as log
+        data = {'a': TEXT, 'b': TEXT + ' Again.'}
+        self.texts.write_text(json.dumps(data), encoding='utf-8')
+        self.ledger = self.texts.with_name('pangram-ledger.jsonl')
+        for name, text in data.items():
+            log.append(self.ledger, dict(type='prediction', id=name, sha256=log.sha256(text),
+                                         unchanged='literal key-switch fixture'))
 
     def tearDown(self):
         pa.request, pa.KEY_FILES, pa.KEY_I = self.saved
@@ -49,6 +55,24 @@ class KeySwitch(unittest.TestCase):
         with redirect_stdout(out), redirect_stderr(err):
             pa.check(str(self.texts), str(pathlib.Path(self.tmp.name) / 'out'))
         return [json.loads(l) for l in out.getvalue().splitlines()], err.getvalue()
+
+    def test_no_charge_if_even_the_last_text_lacks_its_review(self):
+        pa.request = fake = FakeApi(broke=())
+        rows = self.ledger.read_text().splitlines()
+        last = json.loads(rows[-1])
+        del last['unchanged']
+        self.ledger.write_text(rows[0] + '\n' + json.dumps(last))
+        with self.assertRaisesRegex(SystemExit, 'R-payoff-first'):
+            self.run_check()
+        self.assertEqual(fake.calls, [])
+
+    def test_cache_hit_does_not_require_a_second_review(self):
+        pa.request = fake = FakeApi(broke=())
+        self.run_check()
+        self.ledger.unlink()
+        fake.calls.clear()
+        self.run_check()
+        self.assertEqual(fake.calls, [])
 
     def test_402_moves_to_the_next_key_and_sends_the_same_text_again(self):
         pa.request = fake = FakeApi(broke=(0,))

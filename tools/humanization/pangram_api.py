@@ -8,10 +8,12 @@ same time, and the dashboard had started showing stale results (`docs/HUMANIZATI
 
 Usage (on the laptop, with Desktop Commander, from the lane folder /home/joel/ai-work/claude-dangerous-lane):
   python3 pangram_api.py probe
-  python3 pangram_api.py check TEXTS.json OUTDIR [--names a,b,c] [--expect 4.1] [--windows] [--public] [--article-words N]
+  python3 pangram_api.py check TEXTS.json OUTDIR [--ledger FILE] [--names a,b,c] [--expect 4.1] [--windows] [--public] [--article-words N]
 
 `probe` checks the key without creating a billable task. TEXTS.json maps names to texts, as plain text the way
-Pangram should see them. For each name, `check` does the following:
+Pangram should see them. A new submission requires its open prediction and final reading
+in --ledger FILE (default pangram-ledger.jsonl beside TEXTS.json). Keep the ledger and
+reader modules beside this script. For each name, `check` does the following:
 - If OUTDIR/cache/<sha256>.json already holds a result for exactly this text, it reuses that result instead of
   paying again.
 - Otherwise it POSTs once (model "pangram-4") and saves the task id (OUTDIR/cache/<sha256>.pending.json) before
@@ -184,7 +186,7 @@ def too_big(text, article_words=None):
     return None
 
 
-def check(texts_path, outdir, names=None, expect=None, show_windows=False, public=False, paid_ok=None, article_words=None):
+def check(texts_path, outdir, names=None, expect=None, show_windows=False, public=False, paid_ok=None, article_words=None, ledger=None):
     texts = json.loads(pathlib.Path(texts_path).read_text(encoding='utf-8'))
     for n in (names or list(texts)):
         w = size_warning(texts[n])
@@ -194,7 +196,16 @@ def check(texts_path, outdir, names=None, expect=None, show_windows=False, publi
     big = {n: why for n, why in big.items() if why}
     if big and not (paid_ok or '').strip():
         sys.exit('REFUSED, nothing sent:\n' + '\n'.join('  %s: %s' % (n, why) for n, why in big.items()))
-    out = pathlib.Path(outdir); cache = out / 'cache'; cache.mkdir(parents=True, exist_ok=True)
+    import pangram_ledger
+    out = pathlib.Path(outdir)
+    cache = out / 'cache'
+    fresh = {}
+    for name in (names or list(texts)):
+        digest = hashlib.sha256(texts[name].encode('utf-8')).hexdigest()
+        if not any((cache / (digest + ext)).exists() for ext in ('.json', '.pending.json', '.ambiguous.json')):
+            fresh[name] = texts[name]
+    pangram_ledger.require_reviews(fresh, ledger, texts_path)
+    cache.mkdir(parents=True, exist_ok=True)
     for name in (names or list(texts)):
         text = texts[name]
         sha = hashlib.sha256(text.encode('utf-8')).hexdigest()
@@ -211,6 +222,8 @@ def check(texts_path, outdir, names=None, expect=None, show_windows=False, publi
                 pend = json.loads(pending.read_text(encoding='utf-8'))
                 task_id, used = pend['task_id'], int(pend.get('key', 1)) - 1; source = 'resumed'
             else:
+                if name not in fresh:
+                    sys.exit('cache state changed. Recheck the batch before sending.')
                 while True:
                     try:
                         status, obj = request('POST', BASE + '/task', {'text': text, 'public_dashboard_link': bool(public), 'model': MODEL})
@@ -262,6 +275,7 @@ def main():
     sub = ap.add_subparsers(dest='cmd', required=True)
     pr = sub.add_parser('probe')
     c = sub.add_parser('check'); c.add_argument('texts'); c.add_argument('outdir'); c.add_argument('--names')
+    c.add_argument('--ledger', help='open predictions and final reviews for new submissions')
     c.add_argument('--expect', help='stop after a result of another version (it is saved first)')
     c.add_argument('--windows', action='store_true', help="add each result's windows to its printed line")
     c.add_argument('--public', action='store_true', help="ask for a public Pangram page of each new result (its link is printed)")
@@ -280,7 +294,7 @@ def main():
         KEY_FILES, KEY_I = (list(a.key_file) or key_files_from(a.key_files_from)), 0
     if a.cmd == 'probe':
         sys.exit(0 if probe() else 1)
-    check(a.texts, a.outdir, a.names.split(',') if a.names else None, a.expect, a.windows, a.public, a.paid_ok, a.article_words)
+    check(a.texts, a.outdir, a.names.split(',') if a.names else None, a.expect, a.windows, a.public, a.paid_ok, a.article_words, a.ledger)
 
 
 if __name__ == '__main__':
