@@ -43,6 +43,15 @@ The prospective curiosity question **alone failed to discriminate**. A targeted 
 
 Thus the targeted probe recovered the relevant difference (whether a remedy has been introduced) but did not establish a universal reader-quality discriminator. Both readers were able to infer the text's overall meaning. B's remaining curiosity is recorded, not suppressed; it does not override Joel's direct wording. Two contexts and one known pair cannot establish generalization or a detector effect.
 
+## Second comparison: the cue, not the completed sentence
+
+Two more fresh contexts each received one literal prefix only, ending at the introduction of the recorder (no subsequent copy/overwrite mechanics, trial results, or comparison text). The prompt asked what the text had made apparent about the purpose at that moment, and what the reader was only guessing.
+
+- Rejected version, through “a separate recorder must”: “The reader can infer that the recorder is meant to preserve photographs the camera cannot retain. But the text hasn't established exactly what the recorder records or why the camera's one-image capacity makes it necessary. Is the problem that subsequent photographs overwrite earlier ones?”
+- Owner version, through “a separate recorder”: “The recorder’s purpose is to address the problem of photographs being taken but never saved. What remains unclear is what the recorder itself records and how that helps address the problem. I might anticipate an independent record of the photograph or its capture, but neither has yet been established.”
+
+This more narrowly targeted, actually truncated reading recovered the difference before the rest of the sentence could repair it. The remaining questions are about the mechanism, and the sentence is deliberately incomplete. This is a retrospective case test against a known owner correction, not an unseen holdout. It supports trialing this method on other openings, not a blanket requirement for explicit goal phrases.
+
 ## Architecture change being trialed
 
 Retain PR #902's exact-quotation and objection-disposition checks. Rather than adding another prohibition to the writer prompt or commissioning more retrospective readers, use a prospective information boundary for a disputed join: give a fresh reader only the prefix, freeze their curiosity, then reveal the next sentence or its opening cue. For a new means or obligation, distinguish the purpose already made apparent by the words from a purpose reconstructed after the fact. Compare the answer with the exact wording; make the smallest repair needed. Do not require a purpose phrase where the purpose is actually clear. This is a targeted application of R-payoff-first/R-connect, not a new mandatory review for every sentence.
