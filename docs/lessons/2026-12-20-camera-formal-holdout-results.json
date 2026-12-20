@@ -1,0 +1,61 @@
+{
+  "ordinary_x": {
+    "mapping": "2A,6A,1A,5A,3A,4A",
+    "answers": [
+      "OK — “The location of each probe or…the instruments themselves” establishes the reason for exposing both instruments to identical conditions.",
+      "ISSUE — “A revised planting schedule” does not establish why equal plant counts are preferable to equal land areas; the change in planting density is introduced only afterward.",
+      "ISSUE — “Several successive reviews” does not establish why responsibility during pending periods matters to the office’s measurement of processing times.",
+      "OK — “The school's entering class of ninth-graders” already establishes the basis for assigning transferring students to their original school.",
+      "OK — “The additional cost of running the buildings” makes electricity bills from non-emergency months an readily understandable basis for comparison.",
+      "ISSUE — “Standardized the dimensions” explains why the samples’ masses are comparable but not why mass is relevant to the inspection; the concern about trapped air is introduced afterward."
+    ]
+  },
+  "ordinary_y": {
+    "mapping": "4B,3B,2B,1B,6B,5B",
+    "answers": [
+      "OK — The connection between “the proportion of air trapped” and the masses of samples with “identical dimensions” is reasonably intuitive.",
+      "ISSUE — “Attendance records” establishes an interest in participation, but nothing yet explains why electricity bills, particularly from months without declarations, matter.",
+      "OK — Putting probes from different shelves into “the same water bath” readily suggests testing whether the instruments agree under shared conditions.",
+      "OK — The previously included periods of “waiting for additional material from the applicant” establish the reason for recording which party must act.",
+      "OK — The increase in “the number of plants per acre” makes the need to compare equal numbers of plants readily understandable.",
+      "ISSUE — “Separate graduation rates” explains why transfers require an attribution rule, but not why students are attributed specifically to the schools where they “began ninth grade”; the cohort-based definition comes afterward."
+    ]
+  },
+  "staged_x": {
+    "mapping": "2A,6A,1A,5A,3A,4A",
+    "answers": [
+      "OK — Moving probes into “the same water bath” removes the location difference already identified as one possible cause of differing readings.",
+      "ISSUE — “Compared production figures” doesn't establish why matching plant counts is preferable to matching land area.",
+      "OK — Given “several successive reviews,” recording “which party is expected to act” makes responsibility during each pending period apparent.",
+      "OK — The transfer rule follows directly from defining graduation rates by the “entering class of ninth-graders.”",
+      "OK — Bills from months with “no emergency declarations” provide a baseline for evaluating the “additional cost” of operating the centers.",
+      "ISSUE — “Standardizing the dimensions” establishes comparability but doesn't establish why differences in mass matter to the inspection."
+    ]
+  },
+  "staged_y": {
+    "mapping": "4B,3B,2B,1B,6B,5B",
+    "answers": [
+      "OK — For samples with “identical dimensions,” differences in mass can reveal differences in the proportion of trapped air.",
+      "ISSUE — The examination of “attendance records” does not establish why electricity bills from months without emergency declarations are relevant.",
+      "OK — Putting both probes into “the same water bath” allows their readings to be compared at a common temperature.",
+      "OK — Because processing times included periods “waiting for additional material from the applicant,” identifying which party must act distinguishes the sources of delay.",
+      "OK — Comparing groups with “the same number of plants” accounts for the change in planting density.",
+      "OK — Publishing “separate graduation rates” makes a rule for assigning transferred students to individual schools necessary."
+    ]
+  },
+  "score": {
+    "ordinary": {
+      "TP": 5,
+      "FN": 1,
+      "TN": 6,
+      "FP": 0
+    },
+    "staged": {
+      "TP": 3,
+      "FN": 3,
+      "TN": 6,
+      "FP": 0
+    }
+  },
+  "disposition": "Preregistered trial failed. Staged readers inferred plausible generic purposes, not the intended particular purpose (permit-processing time vs assigning responsibility; specific ninth-grade rule vs need for any allocation). Both methods reasonably inferred calibration from same bath in pair 2, so that planted label is contestable; excluding it does not change the ranking. Do not promote or launch camera rewrite from this result."
+}
