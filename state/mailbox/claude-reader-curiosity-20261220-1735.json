@@ -1,0 +1,46 @@
+{
+ "about": "Each turn's mailbox check (tools/humanization/lane_mailbox.py; AGENTS.md, \"Suggested fixes from other projects\"). Newest last.",
+ "places": {
+  "uda-lane": "this repository's lane in universal-dev-architecture (suggested-fixes/joel-articles/), against docs/suggested-fixes-ledger.md",
+  "repo": "new issues and pull requests here, and new comments and reviews on any of them, replies on our own included",
+  "notes": "edits others made to the lane's handoff notes and owner questions pages since its last turn",
+  "runtime": "the messages the session's runtime queued for it"
+ },
+ "checks": [
+  {
+   "turn": "2026-12-20T17:35Z",
+   "lines_of_work": [
+    "why the reader wants the next fact"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "All six suggestions have entries in the ledger."
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "The earlier review change merged in #900. No new review comments or competing changes to the rule and viewer."
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "New branch. No branch notes, questions or new replies on the relevant rules."
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "The required independent rule review identified no conflicts."
+    }
+   ],
+   "items": [
+    {
+     "item": "#900",
+     "outcome": "Already incorporated. The new rule makes use of the same connection note."
+    }
+   ],
+   "recorded_utc": "2026-12-20T17:39Z"
+  }
+ ]
+}

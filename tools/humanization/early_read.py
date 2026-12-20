@@ -1,6 +1,11 @@
 """Record the final reader check required by R-payoff-first.
 
 Run 'early_read.py init TEXT' to see the sentences and get a pending form.
+Read the passage without the writer's commentary. At the opening and where
+interest might lapse, ask what a reader would want to know. In the existing
+connection note, identify what gives the reader that reason in time to care
+about the next fact. A reader may understand a link without wanting the fact.
+Keep any repair as small as the missing connection allows.
 Read in sequence, including at paragraph breaks. For each sentence quote the
 cue at which its relevance is apparent, then name the specific relation to
 the preceding text or the reader's purpose. Consider only what is known by
