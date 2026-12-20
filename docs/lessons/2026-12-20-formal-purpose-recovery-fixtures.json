@@ -1,0 +1,45 @@
+{
+  "provenance": "independent synthetic fixture-author context, new topics and labels frozen before reviewer invocation",
+  "fixtures": [
+    {
+      "topic": "Manuscript scholarship",
+      "bad": "A",
+      "purpose": "Identifying evidence of a common intermediate manuscript through shared copying errors.",
+      "cue": "The cataloguer marks unusual omissions that occur in both copies.",
+      "prefixA": "Two surviving copies of a medieval treatise differ in several details. The cataloguer marks unusual omissions that occur in both copies.",
+      "suffixA": " The cataloguer is investigating whether the copies descend from a common intermediate manuscript. A distinctive shared omission may preserve a copying error introduced in that manuscript.",
+      "prefixB": "Two surviving copies of a medieval treatise differ in several details. The cataloguer is investigating whether the copies descend from a common intermediate manuscript. The cataloguer marks unusual omissions that occur in both copies.",
+      "suffixB": " A distinctive shared omission may preserve a copying error introduced in that manuscript."
+    },
+    {
+      "topic": "Marine ecology",
+      "bad": "B",
+      "purpose": "Finding recently settled juvenile mussels to establish whether the population is being replenished independently of adult survival.",
+      "cue": "The biologists also inspect small patches of rock under magnification.",
+      "prefixA": "The survey records the number of adult mussels at several sites along an estuary. Adults may persist at a site even when no new mussels are settling there. The biologists also inspect small patches of rock under magnification.",
+      "suffixA": " Recently settled juvenile mussels are too small to be identified reliably in the adult survey.",
+      "prefixB": "The survey records the number of adult mussels at several sites along an estuary. The biologists also inspect small patches of rock under magnification.",
+      "suffixB": " Adults may persist at a site even when no new mussels are settling there. Recently settled juvenile mussels are too small to be identified reliably in the adult survey."
+    },
+    {
+      "topic": "Customs accounting",
+      "bad": "B",
+      "purpose": "Classifying shipments according to the tariff legally applicable to them rather than when they were invoiced.",
+      "cue": "The importer groups shipments by their release date rather than their invoice date.",
+      "prefixA": "The importer compares the acquisition costs of shipments received around the date of a tariff change. Under the revised rules, liability for the new duty depends on when goods are released from customs. The importer groups shipments by their release date rather than their invoice date.",
+      "suffixA": " This places each shipment in the group corresponding to the tariff that actually applied.",
+      "prefixB": "The importer compares the acquisition costs of shipments received around the date of a tariff change. The importer groups shipments by their release date rather than their invoice date.",
+      "suffixB": " Under the revised rules, liability for the new duty depends on when goods are released from customs. This places each shipment in the group corresponding to the tariff that actually applied."
+    },
+    {
+      "topic": "Observational astronomy",
+      "bad": "A",
+      "purpose": "Obtaining evidence that distinguishes dimming caused by a transiting planet from dimming caused by a stellar companion.",
+      "cue": "The astronomers also measure the positions of absorption lines in its spectrum over successive cycles.",
+      "prefixA": "An astronomical survey identifies a star whose brightness decreases periodically. The astronomers also measure the positions of absorption lines in its spectrum over successive cycles.",
+      "suffixA": " The dimming could result from either a planet or a companion star passing in front of the observed star. Large periodic shifts in the absorption lines may indicate that the observed star is orbiting a relatively massive companion.",
+      "prefixB": "An astronomical survey identifies a star whose brightness decreases periodically. The dimming could result from either a planet or a companion star passing in front of the observed star. The astronomers also measure the positions of absorption lines in its spectrum over successive cycles.",
+      "suffixB": " Large periodic shifts in the absorption lines may indicate that the observed star is orbiting a relatively massive companion."
+    }
+  ]
+}
