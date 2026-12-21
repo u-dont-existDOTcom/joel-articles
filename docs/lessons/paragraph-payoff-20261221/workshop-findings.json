@@ -1,0 +1,23 @@
+[
+  {
+    "id": "workshop-rate",
+    "kind": "other",
+    "prefix": "An increase in the rate of defective orders\n\nA workshop producing made-to-order items records 28 defective orders out of 1,000 in January and 82 out of 1,000 in February. Both months the workshop filled two kinds of orders: standard orders, which could be made using the same pattern, and custom orders, for which a new pattern had to be made. Was the workshop making more mistakes on the same kinds of orders in February?",
+    "quote": "Was the workshop making more mistakes on the same kinds of orders in February?",
+    "objection": "Making more mistakes can mean number of errors rather than rate of defective orders."
+  },
+  {
+    "id": "workshop-cohort-1",
+    "kind": "other",
+    "prefix": "An increase in the rate of defective orders\n\nA workshop producing made-to-order items records 28 defective orders out of 1,000 in January and 82 out of 1,000 in February. Both months the workshop filled two kinds of orders: standard orders, which could be made using the same pattern, and custom orders, for which a new pattern had to be made. Was the workshop making more mistakes on the same kinds of orders in February?\n\nOf 800 standard orders in January, eight were defective; the remaining 20 defective orders were among the 200 custom orders. Thus the rate of defects was 1% for standard orders and 10% for custom orders. In February, however, 800 of the orders were custom orders. There were 80 defective custom orders and only two defective standard orders. The rate for each kind of work was exactly what it had been in January.\n\nIf the workshop had received orders in January in the same proportions as it did in February, and 1% of its standard orders and 10% of its custom orders had been defective, there would have been 82 defective orders in January too.",
+    "quote": "If the workshop had received orders in January in the same proportions as it did in February, and 1% of its standard orders and 10% of its custom orders had been defective, there would have been 82 defective orders in January too.",
+    "objection": "Shift from filled to received implicitly assumes same cohorts."
+  },
+  {
+    "id": "workshop-cohort-2",
+    "kind": "other",
+    "prefix": "An increase in the rate of defective orders\n\nA workshop producing made-to-order items records 28 defective orders out of 1,000 in January and 82 out of 1,000 in February. Both months the workshop filled two kinds of orders: standard orders, which could be made using the same pattern, and custom orders, for which a new pattern had to be made. Was the workshop making more mistakes on the same kinds of orders in February?\n\nOf 800 standard orders in January, eight were defective; the remaining 20 defective orders were among the 200 custom orders. Thus the rate of defects was 1% for standard orders and 10% for custom orders. In February, however, 800 of the orders were custom orders. There were 80 defective custom orders and only two defective standard orders. The rate for each kind of work was exactly what it had been in January.\n\nIf the workshop had received orders in January in the same proportions as it did in February, and 1% of its standard orders and 10% of its custom orders had been defective, there would have been 82 defective orders in January too. The increase in the overall rate of defects can be accounted for by the increase in custom work, on which defects are more common.\n\nOn the February report it would be quite correct to say that defects had become more common among the orders received.",
+    "quote": "On the February report it would be quite correct to say that defects had become more common among the orders received.",
+    "objection": "Reporting received rather than filled assumes same cohorts."
+  }
+]

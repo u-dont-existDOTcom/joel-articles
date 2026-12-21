@@ -1,0 +1,126 @@
+{
+  "schema": "early-read-v2",
+  "sha256": "52ca566868cc3acac52ec377dc20c181f20302918ba5b6892b2dba855661c38f",
+  "status": "PASS",
+  "links": [
+    [
+      "An increase in the rate of defective orders",
+      "Names the observed increase to explain."
+    ],
+    [
+      "28 defective orders out of 1,000 in January and 82 out of 1,000 in February",
+      "Equal sample totals make the substantially higher observed rate evident; why did it rise?"
+    ],
+    [
+      "two kinds of orders",
+      "Distinguishes types needed for the comparison; different pattern requirements clarify kinds. The precise reason for giving these details is established by the following question at the paragraph boundary."
+    ],
+    [
+      "Had the defect rate for either kind of order increased?",
+      "Explicit puzzle gives the preceding totals and distinction a reason: did observed defects increase within a kind?"
+    ],
+    [
+      "Of 800 standard orders in January",
+      "Break down the first total by the two kinds defined in the question."
+    ],
+    [
+      "1% for standard orders and 10% for custom orders",
+      "Computes distinct baseline rates so comparison within each kind is possible."
+    ],
+    [
+      "In February, however, 800 of the orders were custom orders",
+      "Reversal in order composition follows the January counts."
+    ],
+    [
+      "80 defective custom orders and only two defective standard orders",
+      "February defect counts allow the same rates to be calculated: 80/800 and 2/200."
+    ],
+    [
+      "The rate for each kind of work was exactly what it had been in January",
+      "Answers opening question; unexplained aggregate increase becomes the next question."
+    ],
+    [
+      "in the same proportions as it did in February",
+      "Counterfactual tests whether the changed composition alone accounts for the observed aggregate change, at the stated within-kind rates."
+    ],
+    [
+      "can be accounted for by the increase in custom work",
+      "Explains entire aggregate difference with the composition, since custom work had higher observed rate."
+    ],
+    [
+      "quite correct to say that defects had become more common among the orders filled",
+      "After mathematical resolution, this identifies accurate reporting of the aggregate."
+    ],
+    [
+      "The figures do not show, however, that the workshop had become worse",
+      "Distinguishes observed aggregate from unwarranted inference about underlying performance on either kind."
+    ],
+    [
+      "If the purpose of the reports is to assess",
+      "Explicit use of previous distinction for practical reporting; stop once the recommendation is stated."
+    ]
+  ],
+  "cuts": "No information cut. Workshop: clarified rate and kept the same filled-order cohort across the three affected joins; four paragraph boundary payoffs independently checked. Replay: exact original three sentences retained, corrected new conditional and rechecked whether the preference details have a point.",
+  "sentence_quotes": [
+    "An increase in the rate of defective orders",
+    "A workshop producing made-to-order items records 28 defective orders out of 1,000 in January and 82 out of 1,000 in February.",
+    "Both months the workshop filled two kinds of orders: standard orders, which could be made using the same pattern, and custom orders, for which a new pattern had to be made.",
+    "Had the defect rate for either kind of order increased?",
+    "Of 800 standard orders in January, eight were defective; the remaining 20 defective orders were among the 200 custom orders.",
+    "Thus the rate of defects was 1% for standard orders and 10% for custom orders.",
+    "In February, however, 800 of the orders were custom orders.",
+    "There were 80 defective custom orders and only two defective standard orders.",
+    "The rate for each kind of work was exactly what it had been in January.",
+    "If the workshop had filled orders in January in the same proportions as it did in February, and 1% of its standard orders and 10% of its custom orders had been defective, there would have been 82 defective orders in January too.",
+    "The increase in the overall rate of defects can be accounted for by the increase in custom work, on which defects are more common.",
+    "On the February report it would be quite correct to say that defects had become more common among the orders filled.",
+    "The figures do not show, however, that the workshop had become worse at filling either kind of order.",
+    "If the purpose of the reports is to assess the workshop's performance from month to month, they should give separate defect rates for standard and custom orders as well as the overall rate."
+  ],
+  "findings": [
+    {
+      "id": "workshop-rate",
+      "kind": "other",
+      "prefix": "An increase in the rate of defective orders\n\nA workshop producing made-to-order items records 28 defective orders out of 1,000 in January and 82 out of 1,000 in February. Both months the workshop filled two kinds of orders: standard orders, which could be made using the same pattern, and custom orders, for which a new pattern had to be made. Was the workshop making more mistakes on the same kinds of orders in February?",
+      "quote": "Was the workshop making more mistakes on the same kinds of orders in February?",
+      "objection": "Making more mistakes can mean number of errors rather than rate of defective orders."
+    },
+    {
+      "id": "workshop-cohort-1",
+      "kind": "other",
+      "prefix": "An increase in the rate of defective orders\n\nA workshop producing made-to-order items records 28 defective orders out of 1,000 in January and 82 out of 1,000 in February. Both months the workshop filled two kinds of orders: standard orders, which could be made using the same pattern, and custom orders, for which a new pattern had to be made. Was the workshop making more mistakes on the same kinds of orders in February?\n\nOf 800 standard orders in January, eight were defective; the remaining 20 defective orders were among the 200 custom orders. Thus the rate of defects was 1% for standard orders and 10% for custom orders. In February, however, 800 of the orders were custom orders. There were 80 defective custom orders and only two defective standard orders. The rate for each kind of work was exactly what it had been in January.\n\nIf the workshop had received orders in January in the same proportions as it did in February, and 1% of its standard orders and 10% of its custom orders had been defective, there would have been 82 defective orders in January too.",
+      "quote": "If the workshop had received orders in January in the same proportions as it did in February, and 1% of its standard orders and 10% of its custom orders had been defective, there would have been 82 defective orders in January too.",
+      "objection": "Shift from filled to received implicitly assumes same cohorts."
+    },
+    {
+      "id": "workshop-cohort-2",
+      "kind": "other",
+      "prefix": "An increase in the rate of defective orders\n\nA workshop producing made-to-order items records 28 defective orders out of 1,000 in January and 82 out of 1,000 in February. Both months the workshop filled two kinds of orders: standard orders, which could be made using the same pattern, and custom orders, for which a new pattern had to be made. Was the workshop making more mistakes on the same kinds of orders in February?\n\nOf 800 standard orders in January, eight were defective; the remaining 20 defective orders were among the 200 custom orders. Thus the rate of defects was 1% for standard orders and 10% for custom orders. In February, however, 800 of the orders were custom orders. There were 80 defective custom orders and only two defective standard orders. The rate for each kind of work was exactly what it had been in January.\n\nIf the workshop had received orders in January in the same proportions as it did in February, and 1% of its standard orders and 10% of its custom orders had been defective, there would have been 82 defective orders in January too. The increase in the overall rate of defects can be accounted for by the increase in custom work, on which defects are more common.\n\nOn the February report it would be quite correct to say that defects had become more common among the orders received.",
+      "quote": "On the February report it would be quite correct to say that defects had become more common among the orders received.",
+      "objection": "Reporting received rather than filled assumes same cohorts."
+    }
+  ],
+  "resolutions": [
+    {
+      "id": "workshop-rate",
+      "decision": "fixed",
+      "sentence": "Had the defect rate for either kind of order increased?",
+      "evidence": "Had the defect rate for either kind of order increased?",
+      "reason": "Ask explicitly about the observed rate by kind."
+    },
+    {
+      "id": "workshop-cohort-1",
+      "decision": "fixed",
+      "sentence": "If the workshop had filled orders in January in the same proportions as it did in February, and 1% of its standard orders and 10% of its custom orders had been defective, there would have been 82 defective orders in January too.",
+      "evidence": "filled orders in January",
+      "reason": "Retains the filled-orders population in the counterfactual."
+    },
+    {
+      "id": "workshop-cohort-2",
+      "decision": "fixed",
+      "sentence": "On the February report it would be quite correct to say that defects had become more common among the orders filled.",
+      "evidence": "among the orders filled",
+      "reason": "Use the same population in recommendation."
+    }
+  ]
+}

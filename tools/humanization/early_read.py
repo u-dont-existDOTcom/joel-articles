@@ -6,7 +6,14 @@ interest might lapse, ask what a reader would want to know. In the existing
 connection note, identify what gives the reader that reason in time to care
 about the next fact. A reader may understand a link without wanting the fact.
 Keep any repair as small as the missing connection allows.
-Read in sequence, including at paragraph breaks. For each sentence quote the
+Read in sequence, including at paragraph breaks. Stop at a natural paragraph
+boundary: what thought or problem has the actual paragraph given the reader,
+and why were its details worth reading? Do not infer a purpose from a topic,
+fluency, or an anticipated next paragraph. Record the literal payoff in the
+connection note; if there is none, diagnose the gap before proceeding. A short
+setup may earn its details with a specific question at its end; preserve sound
+detail, rather than requiring an early question or a simplification.
+For each sentence quote the
 cue at which its relevance is apparent, then review the entire sentence in sentence_quotes, including every assumed referent,
 not just the chosen cue. Compare any paraphrase in the note to the literal
 sentence and check which words establish its referents at that point. If a
