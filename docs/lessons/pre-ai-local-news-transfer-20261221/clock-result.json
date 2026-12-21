@@ -1,0 +1,30 @@
+{
+  "name": "clock",
+  "task_id": "1c9033b6-28c3-4d53-8cb7-f3c523e2ac8f",
+  "sha256": "1ba892397c71e0f274a6d35563595f981587c0b4b033eff63ac57ecda364f616",
+  "summary": {
+    "name": "clock",
+    "sha256": "1ba892397c71e0f274a6d35563595f981587c0b4b033eff63ac57ecda364f616",
+    "words": 161,
+    "headline": "Human Written",
+    "prediction_short": "Human",
+    "fraction_ai": 3.96634964875555e-18,
+    "fraction_ai_assisted": 3.4883545092818596e-25,
+    "fraction_human": 1,
+    "version": "4.1",
+    "source": "new",
+    "dashboard_link": "https://www.pangram.com/history/7cbae616-e451-42f2-b16c-7e0a72294171",
+    "utc": "2026-12-21T22:18:13Z",
+    "key": 1
+  },
+  "windows": [
+    {
+      "label": "Human Written",
+      "confidence": "High",
+      "word_count": 165,
+      "start_index": 0,
+      "end_index": 903,
+      "text": "The Corn Exchange clock in Merrowden is to strike again on Saturday for the first time since 1998. The bell will be heard at 10am, an hour after the indoor market opens.\nThe clock has been telling the time since the overhaul of its 1874 movement in 2012, but the striking mechanism, disconnected because of a cracked cast-iron lever, was left out of action.\nWhile working on the clock, volunteer engineer Ivor Dale found the manufacturer's drawing in the borough museum, so a new lever could be cast to the original dimensions rather than copied from the old, worn piece. It was fitted and tested on Thursday.\nThe council paid for the clock's regular maintenance last year, but the £2,300 needed to get it striking again was raised at two open days.\nMr Dale said the clock would be kept running but would not strike between 9pm and 7am, at the request of people living in flats facing the Corn Exchange."
+    }
+  ]
+}
