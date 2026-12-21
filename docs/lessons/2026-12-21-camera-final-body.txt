@@ -1,0 +1,13 @@
+A camera may take a photograph that is never saved. The mechanism to address this is to have a separate recorder copy the image the camera doesn't have room to store, before the next exposure ends and the new image replaces it.
+
+In a test of this arrangement, the recorder saved five files between 14:00 and 14:01, numbered 410, 411, 411, 414 and 415. Had the camera failed to take pictures 412 and 413, or had the pictures been lost?
+
+The evidence that the camera took both photographs lies in the number 414. Each time the recorder successfully copies an image, it creates a file containing the image and the number the camera assigned to it. The camera increases its count by one at the end of each exposure, so it must have taken pictures 412 and 413 to reach 414. Since the camera never reused a number during the test, the two files numbered 411 must be copies of one photograph.
+
+The recorder could copy 411 a second time because the first copy left the photograph in the camera. By the time the recorder next successfully copied an image, 412 had replaced 411, 413 had replaced 412, and 414 had replaced 413. There is no copy of either missing photograph to recover.
+
+The five files do not give more precise times for the two losses or tell us why the recorder missed the photographs. A failed attempt leaves no trace in the archive, so there is no way to tell from the files whether the recorder tried to copy either photograph while it was still in the camera.
+
+To prevent the camera from replacing an unsaved picture, its controller can delay the next exposure until the recorder confirms that it has saved the current photograph. If an attempt fails, the recorder can try again while the image is still in memory. Once it has saved the photograph, it should wait for the next exposure to finish before making another copy, to avoid creating a duplicate.
+
+There is no guarantee that the recorder will succeed within a fixed interval. If the controller lets the camera take another picture after a set time, the photograph in memory might still be unsaved. To prevent loss by overwriting, the controller must be prepared to wait indefinitely for confirmation.
