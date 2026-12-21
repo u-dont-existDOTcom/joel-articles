@@ -1,0 +1,258 @@
+{
+  "schema": "early-read-v2",
+  "sha256": "ad69935ab793c457af21c88731b78f142fbec299168932354318a0114483848f",
+  "status": "PASS",
+  "links": [
+    [
+      "Counting visitors",
+      "The heading establishes the topic."
+    ],
+    [
+      "Suppose a municipal library wanted to know",
+      "Sets the exhibition's possible effect as the question before the data."
+    ],
+    [
+      "Between ten and eleven",
+      "Gives the exact relevant measurement period and counts of entries, not people."
+    ],
+    [
+      "Using the same tallying method",
+      "Gives the comparable prior tally needed to assess the apparent change."
+    ],
+    [
+      "The total rose",
+      "Calculates the change between the two just-stated totals."
+    ],
+    [
+      "This does not establish",
+      "Signals the difference between the entry count and the question about unique visitors."
+    ],
+    [
+      "Visitors could come and go",
+      "Free reentry explains why the same individual could enter more than once."
+    ],
+    [
+      "Some left and returned",
+      "Makes repeated entry an actual feature of the hypothetical observation, including cross-door returns."
+    ],
+    [
+      "The attendants counted each of those entries",
+      "Explains how the actual return entries contaminate the visitor interpretation."
+    ],
+    [
+      "There is no way of telling",
+      "Concludes the exact limitation of the two historical tallies."
+    ],
+    [
+      "To obtain that figure at the next exhibition",
+      "Explains the prospective purpose of the slip method before describing it."
+    ],
+    [
+      "No names would be taken",
+      "Clarifies how the just-proposed numbered identifiers remain anonymous."
+    ],
+    [
+      "The number of slips issued",
+      "Connects one slip per first arrival to the intended unique visitor estimate."
+    ],
+    [
+      "Visitors who refused a slip",
+      "Explains two remaining measurement errors in the estimate and their directions."
+    ],
+    [
+      "The attendants should record these cases",
+      "Refusal and replacement errors just described justify recording the exceptions."
+    ],
+    [
+      "The count at the next exhibition",
+      "Returns to the original comparative question and states how to establish a comparable baseline."
+    ],
+    [
+      "Even if repeated counts showed more visitors",
+      "Answers whether corrected counts can establish the causal claim raised in the opening."
+    ],
+    [
+      "The weather or other events",
+      "Names plausible remaining differences that would prevent causal isolation."
+    ]
+  ],
+  "cuts": "Rechecked the complete explanation in context; restored the measurement assumptions, output/entry units, and the conditions for the proposed comparison. The final paragraphs answer the opening question without claiming a conclusion beyond the observations.",
+  "sentence_quotes": [
+    "Counting visitors at the library",
+    "Suppose a municipal library wanted to know whether an exhibition had brought in more visitors than usual.",
+    "Between ten and eleven on the morning of the exhibition, a Saturday, the attendants recorded 84 entries at the west entrance and 56 at the east entrance.",
+    "Using the same tallying method at the same hour a week earlier, they had counted 60 and 40 respectively.",
+    "The total rose from 100 to 140.",
+    "This does not establish that the library had 40 per cent more visitors during that hour.",
+    "Visitors could come and go without paying for admission.",
+    "Some left and returned within the hour, sometimes through the other entrance.",
+    "The attendants counted each of those entries even if the visitor had been counted already.",
+    "There is no way of telling from either Saturday's tally how many different people came to the library.",
+    "To obtain that figure at the next exhibition, the attendants could give each visitor a numbered slip upon their first arrival during the hour and ask them to show it if they came back through either entrance.",
+    "No names would be taken.",
+    "The number of slips issued at the two entrances combined would then give an estimate of the number of visitors.",
+    "Visitors who refused a slip would be left out of the count, whereas visitors who lost theirs and were given another could be counted twice.",
+    "The attendants should record these cases whenever they notice them, so the library knows where errors may have entered its count.",
+    "The count at the next exhibition would give the library a figure it could compare with the number of visitors counted by the same method and during the same hour on comparable Saturdays without an exhibition.",
+    "Even if repeated counts showed more visitors on exhibition days, those comparisons would not establish how many of the additional visitors had come because of the exhibition.",
+    "The weather or other events in town could also have affected the numbers."
+  ],
+  "findings": [
+    {
+      "id": "library-01",
+      "prefix": "Counting visitors at the library\n\nA municipal library recorded a substantial increase in entries on the day of an exhibition.",
+      "quote": "A municipal library recorded a substantial increase in entries on the day of an exhibition.",
+      "objection": "Fictional scenario presented as real.",
+      "kind": "other"
+    },
+    {
+      "id": "library-02",
+      "prefix": "Counting visitors at the library\n\nA municipal library recorded a substantial increase in entries on the day of an exhibition. Between ten and eleven on Saturday morning, 84 people came in through the west entrance and 56 through the east entrance.",
+      "quote": "Between ten and eleven on Saturday morning, 84 people came in through the west entrance and 56 through the east entrance.",
+      "objection": "Tallies entries not unique people.",
+      "kind": "other"
+    },
+    {
+      "id": "library-03",
+      "prefix": "Counting visitors at the library\n\nA municipal library recorded a substantial increase in entries on the day of an exhibition. Between ten and eleven on Saturday morning, 84 people came in through the west entrance and 56 through the east entrance. At the same hour a week earlier, the figures were 60 and 40 respectively.",
+      "quote": "At the same hour a week earlier, the figures were 60 and 40 respectively.",
+      "objection": "Same tally system not established.",
+      "kind": "other"
+    },
+    {
+      "id": "library-04",
+      "prefix": "Counting visitors at the library\n\nA municipal library recorded a substantial increase in entries on the day of an exhibition. Between ten and eleven on Saturday morning, 84 people came in through the west entrance and 56 through the east entrance. At the same hour a week earlier, the figures were 60 and 40 respectively.\n\nThe total rose from 100 to 140. Can the library conclude that it had 40 per cent more visitors that morning?",
+      "quote": "Can the library conclude that it had 40 per cent more visitors that morning?",
+      "objection": "That morning extends beyond measured hour.",
+      "kind": "other"
+    },
+    {
+      "id": "library-05",
+      "prefix": "Counting visitors at the library\n\nA municipal library recorded a substantial increase in entries on the day of an exhibition. Between ten and eleven on Saturday morning, 84 people came in through the west entrance and 56 through the east entrance. At the same hour a week earlier, the figures were 60 and 40 respectively.\n\nThe total rose from 100 to 140. Can the library conclude that it had 40 per cent more visitors that morning? Someone who leaves the building to fetch a coat, for instance, contributes another entry on returning, even if they return through the same door.",
+      "quote": "Someone who leaves the building to fetch a coat, for instance, contributes another entry on returning, even if they return through the same door.",
+      "objection": "Free admission and observed reentry missing; return mechanism treated as hypothetical.",
+      "kind": "other"
+    },
+    {
+      "id": "library-06",
+      "prefix": "Counting visitors at the library\n\nA municipal library recorded a substantial increase in entries on the day of an exhibition. Between ten and eleven on Saturday morning, 84 people came in through the west entrance and 56 through the east entrance. At the same hour a week earlier, the figures were 60 and 40 respectively.\n\nThe total rose from 100 to 140. Can the library conclude that it had 40 per cent more visitors that morning? Someone who leaves the building to fetch a coat, for instance, contributes another entry on returning, even if they return through the same door. A person who comes back through the other entrance is counted twice as well.",
+      "quote": "A person who comes back through the other entrance is counted twice as well.",
+      "objection": "Use of both entrances on separate visits is observed, not hypothetical.",
+      "kind": "other"
+    },
+    {
+      "id": "library-07",
+      "prefix": "Counting visitors at the library\n\nA municipal library recorded a substantial increase in entries on the day of an exhibition. Between ten and eleven on Saturday morning, 84 people came in through the west entrance and 56 through the east entrance. At the same hour a week earlier, the figures were 60 and 40 respectively.\n\nThe total rose from 100 to 140. Can the library conclude that it had 40 per cent more visitors that morning? Someone who leaves the building to fetch a coat, for instance, contributes another entry on returning, even if they return through the same door. A person who comes back through the other entrance is counted twice as well. Neither entrance keeps a record of who has been counted.\n\nIf each visitor is to be counted only once during that hour, the attendants at both entrances will need some way of recognising a returning visitor. They could give each person a numbered slip when they first come in and ask them to show it if they come back. The slips would be issued anonymously, with different numbers at the two entrances, so that the library could count the number issued across both doors.",
+      "quote": "The slips would be issued anonymously, with different numbers at the two entrances, so that the library could count the number issued across both doors.",
+      "objection": "Different numbers at each entrance unexplained and not necessary to count slips.",
+      "kind": "other"
+    },
+    {
+      "id": "library-08",
+      "prefix": "Counting visitors at the library\n\nA municipal library recorded a substantial increase in entries on the day of an exhibition. Between ten and eleven on Saturday morning, 84 people came in through the west entrance and 56 through the east entrance. At the same hour a week earlier, the figures were 60 and 40 respectively.\n\nThe total rose from 100 to 140. Can the library conclude that it had 40 per cent more visitors that morning? Someone who leaves the building to fetch a coat, for instance, contributes another entry on returning, even if they return through the same door. A person who comes back through the other entrance is counted twice as well. Neither entrance keeps a record of who has been counted.\n\nIf each visitor is to be counted only once during that hour, the attendants at both entrances will need some way of recognising a returning visitor. They could give each person a numbered slip when they first come in and ask them to show it if they come back. The slips would be issued anonymously, with different numbers at the two entrances, so that the library could count the number issued across both doors.\n\nThe number of slips issued will still be an imperfect measure if some people refuse them or lose them and are issued a second slip. The attendants should record such cases as far as they can rather than treat the resulting count as exact.\n\nEven a reliable count would not tell the library how much of an increase was due to the exhibition.",
+      "quote": "Even a reliable count would not tell the library how much of an increase was due to the exhibition.",
+      "objection": "Moves into attribution before establishing unique-visitor increase; cannot recover past figure.",
+      "kind": "other"
+    },
+    {
+      "id": "library-09",
+      "prefix": "Counting visitors at the library\n\nA municipal library recorded a substantial increase in entries on the day of an exhibition. Between ten and eleven on Saturday morning, 84 people came in through the west entrance and 56 through the east entrance. At the same hour a week earlier, the figures were 60 and 40 respectively.\n\nThe total rose from 100 to 140. Can the library conclude that it had 40 per cent more visitors that morning? Someone who leaves the building to fetch a coat, for instance, contributes another entry on returning, even if they return through the same door. A person who comes back through the other entrance is counted twice as well. Neither entrance keeps a record of who has been counted.\n\nIf each visitor is to be counted only once during that hour, the attendants at both entrances will need some way of recognising a returning visitor. They could give each person a numbered slip when they first come in and ask them to show it if they come back. The slips would be issued anonymously, with different numbers at the two entrances, so that the library could count the number issued across both doors.\n\nThe number of slips issued will still be an imperfect measure if some people refuse them or lose them and are issued a second slip. The attendants should record such cases as far as they can rather than treat the resulting count as exact.\n\nEven a reliable count would not tell the library how much of an increase was due to the exhibition.",
+      "quote": "Even a reliable count would not tell the library how much of an increase was due to the exhibition.",
+      "objection": "Causal language presupposes unique visitor increase.",
+      "kind": "other"
+    },
+    {
+      "id": "library-10",
+      "prefix": "Counting visitors at the library\n\nA municipal library recorded a substantial increase in entries on the day of an exhibition. Between ten and eleven on Saturday morning, 84 people came in through the west entrance and 56 through the east entrance. At the same hour a week earlier, the figures were 60 and 40 respectively.\n\nThe total rose from 100 to 140. Can the library conclude that it had 40 per cent more visitors that morning? Someone who leaves the building to fetch a coat, for instance, contributes another entry on returning, even if they return through the same door. A person who comes back through the other entrance is counted twice as well. Neither entrance keeps a record of who has been counted.\n\nIf each visitor is to be counted only once during that hour, the attendants at both entrances will need some way of recognising a returning visitor. They could give each person a numbered slip when they first come in and ask them to show it if they come back. The slips would be issued anonymously, with different numbers at the two entrances, so that the library could count the number issued across both doors.\n\nThe number of slips issued will still be an imperfect measure if some people refuse them or lose them and are issued a second slip. The attendants should record such cases as far as they can rather than treat the resulting count as exact.\n\nEven a reliable count would not tell the library how much of an increase was due to the exhibition. The library would first need to repeat the count during the same hour on comparable Saturdays with and without an exhibition.",
+      "quote": "The library would first need to repeat the count during the same hour on comparable Saturdays with and without an exhibition.",
+      "objection": "Need comparable no-exhibition days and same method.",
+      "kind": "other"
+    },
+    {
+      "id": "library-11",
+      "prefix": "Counting visitors at the library\n\nA municipal library recorded a substantial increase in entries on the day of an exhibition. Between ten and eleven on Saturday morning, 84 people came in through the west entrance and 56 through the east entrance. At the same hour a week earlier, the figures were 60 and 40 respectively.\n\nThe total rose from 100 to 140. Can the library conclude that it had 40 per cent more visitors that morning? Someone who leaves the building to fetch a coat, for instance, contributes another entry on returning, even if they return through the same door. A person who comes back through the other entrance is counted twice as well. Neither entrance keeps a record of who has been counted.\n\nIf each visitor is to be counted only once during that hour, the attendants at both entrances will need some way of recognising a returning visitor. They could give each person a numbered slip when they first come in and ask them to show it if they come back. The slips would be issued anonymously, with different numbers at the two entrances, so that the library could count the number issued across both doors.\n\nThe number of slips issued will still be an imperfect measure if some people refuse them or lose them and are issued a second slip. The attendants should record such cases as far as they can rather than treat the resulting count as exact.\n\nEven a reliable count would not tell the library how much of an increase was due to the exhibition. The library would first need to repeat the count during the same hour on comparable Saturdays with and without an exhibition. If the higher counts occurred consistently on exhibition days, it would still be necessary to consider other differences between those days, such as the weather or the events taking place elsewhere in town.",
+      "quote": "If the higher counts occurred consistently on exhibition days, it would still be necessary to consider other differences between those days, such as the weather or the events taking place elsewhere in town.",
+      "objection": "Comparison cannot isolate causal effect; considering confounders is not sufficient.",
+      "kind": "other"
+    }
+  ],
+  "resolutions": [
+    {
+      "id": "library-01",
+      "decision": "fixed",
+      "sentence": "Suppose a municipal library wanted to know whether an exhibition had brought in more visitors than usual.",
+      "evidence": "Suppose a municipal library wanted to know",
+      "reason": "Hypothetical immediately."
+    },
+    {
+      "id": "library-02",
+      "decision": "fixed",
+      "sentence": "Between ten and eleven on the morning of the exhibition, a Saturday, the attendants recorded 84 entries at the west entrance and 56 at the east entrance.",
+      "evidence": "recorded 84 entries",
+      "reason": "Correct measurement unit."
+    },
+    {
+      "id": "library-03",
+      "decision": "fixed",
+      "sentence": "Using the same tallying method at the same hour a week earlier, they had counted 60 and 40 respectively.",
+      "evidence": "Using the same tallying method",
+      "reason": "Comparability explicit."
+    },
+    {
+      "id": "library-04",
+      "decision": "fixed",
+      "sentence": "This does not establish that the library had 40 per cent more visitors during that hour.",
+      "evidence": "during that hour",
+      "reason": "Limits claim to the stated 10–11 interval."
+    },
+    {
+      "id": "library-05",
+      "decision": "fixed",
+      "sentence": "Some left and returned within the hour, sometimes through the other entrance.",
+      "evidence": "Some left and returned within the hour",
+      "reason": "Prior sentence states free reentry; actual return behavior within scenario."
+    },
+    {
+      "id": "library-06",
+      "decision": "fixed",
+      "sentence": "Some left and returned within the hour, sometimes through the other entrance.",
+      "evidence": "sometimes through the other entrance",
+      "reason": "States observed behavior."
+    },
+    {
+      "id": "library-07",
+      "decision": "fixed",
+      "sentence": "The number of slips issued at the two entrances combined would then give an estimate of the number of visitors.",
+      "evidence": "at the two entrances combined",
+      "reason": "No unnecessary nonoverlap rationale; anonymous numbered slips still present."
+    },
+    {
+      "id": "library-08",
+      "decision": "fixed",
+      "sentence": "There is no way of telling from either Saturday's tally how many different people came to the library.",
+      "evidence": "There is no way of telling from either Saturday's tally",
+      "reason": "Explicitly addresses both historical tallies before proposing new method."
+    },
+    {
+      "id": "library-09",
+      "decision": "fixed",
+      "sentence": "Even if repeated counts showed more visitors on exhibition days, those comparisons would not establish how many of the additional visitors had come because of the exhibition.",
+      "evidence": "Even if repeated counts showed more visitors",
+      "reason": "Conditional on a future observed difference."
+    },
+    {
+      "id": "library-10",
+      "decision": "fixed",
+      "sentence": "The count at the next exhibition would give the library a figure it could compare with the number of visitors counted by the same method and during the same hour on comparable Saturdays without an exhibition.",
+      "evidence": "on comparable Saturdays without an exhibition",
+      "reason": "Same method, hour and comparability stated."
+    },
+    {
+      "id": "library-11",
+      "decision": "fixed",
+      "sentence": "Even if repeated counts showed more visitors on exhibition days, those comparisons would not establish how many of the additional visitors had come because of the exhibition.",
+      "evidence": "would not establish how many of the additional visitors had come because of the exhibition",
+      "reason": "States the limit categorically; next sentence names potential confounders."
+    }
+  ]
+}
