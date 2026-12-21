@@ -1,0 +1,17 @@
+# Literal owner example trial — review result
+
+[Protocol](2026-12-21-formal-owner-example-protocol.md) instantiated two independent fresh writers (normal formal draft vs same task with literal owner correction before writing). Brief clarification sent to both. Anonymous final texts, exact notes, and reader instructions are in [packet X](2026-12-21-owner-example-review-packet-x.md) and [packet Y](2026-12-21-owner-example-review-packet-y.md). X orders T/C, C/T, T/C; Y reversed. Both fresh reviewers fetched only their assigned pinned packet. No examples, previous evaluations or method assignment disclosed to readers.
+
+| Pair | X continuity | Y continuity | X overall | Y overall |
+|---|---|---|---|---|
+| Train | example | example | example | example |
+| Catalogue | tie | control | tie | tie |
+| Damp mark | example | example | example | example |
+
+X: Train treatment establishes operator's comparative purpose and respective stations before the numbers; control introduces “The two stations” and “the operator” without setup. Both preserve technical facts. Catalogue treatment “In a copy of a printed work” is more self-contained than control “In the copy under examination”; control gives purpose of gutter inspection directly, and treatment supplies more explicit logical scope; neither warrants winner, both faithful. Damp treatment states the exact rain penetration vs surface condensation question before dry night and humidity observations. Control opens “The surveyor observed the damp mark” and only later refers to earlier rainfall; omits explicit investigative objective, interior-wall setting and rain penetration alternative. Control's dew-point definition is helpful. Neither invents measurements/results.
+
+Y: Train example places operator's task before data; control introduces “the two stations” and “the operator” late, omits explicit respective-station and comparative-purpose setup. Both preserve technical reasoning. Catalogue slight continuity preference for control's “To investigate whether the leaf bearing the two pages was removed” before gutter inspection; example has more self-contained opening and precise “not omitted from every copy”; both factually faithful. Damp example states competing explanations and purpose before observations; control assumes actor/object and omits explicit objective; control includes useful dew-point definition. Both distinguish physical possibility from exclusive responsibility; neither invents measurements/results.
+
+**Pass at frozen criterion (two unanimous treatment continuity gains in three fresh pairs, no unanimous control win, no material treatment fidelity regression).** This is a narrow same-model-family synthetic pilot and does not prove that literal example retrieval generalizes or makes text detector-Human; it does justify the user-authorized conditional camera trial. Use existing retrieval-first protocol; no new blanket rules. The actual example supports recovering the purpose before presenting unfamiliar data, not requiring “the mechanism to address this” as a phrase.
+
+Difference from previous trial: same normal full prose process and one review, actual aligned owner correction instead of requiring a detailed sentence trace. Both readers found exact recurring unintroduced-context problems where example was absent, though the examples were not judged by Joel, and one control had clearer investigative transition. No Pangram calls on these tests.
