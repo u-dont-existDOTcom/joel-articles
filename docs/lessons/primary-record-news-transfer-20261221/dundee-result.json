@@ -1,0 +1,30 @@
+{
+  "name": "dundee",
+  "task_id": "b537f2c5-4859-41d4-859c-841289348596",
+  "sha256": "c22fa007ab7814961d543d958eaf49447f01383cce462f533a04c82487b4b4fc",
+  "summary": {
+    "name": "dundee",
+    "sha256": "c22fa007ab7814961d543d958eaf49447f01383cce462f533a04c82487b4b4fc",
+    "words": 158,
+    "headline": "Human Written",
+    "prediction_short": "Human",
+    "fraction_ai": 1.6574111040215536e-34,
+    "fraction_ai_assisted": 1.9152805298060743e-30,
+    "fraction_human": 1,
+    "version": "4.1",
+    "source": "new",
+    "dashboard_link": "https://www.pangram.com/history/7ecc7c44-60a8-4353-b6f1-9492aae51df9",
+    "utc": "2026-12-21T23:46:12Z",
+    "key": 1
+  },
+  "windows": [
+    {
+      "label": "Human Written",
+      "confidence": "High",
+      "word_count": 160,
+      "start_index": 0,
+      "end_index": 889,
+      "text": "Stagecoach is to take over the bus service linking Mill O’ Mains and Linlathen with Dundee city centre in January. The company has won a council contract to run an hourly service from 12 January 2015 until 13 August 2016.\nOn 8 August National Express Dundee gave the council notice that it intended to stop most of its No 36 journeys as they were no longer commercially viable. After two public meetings the council stepped in with a weekly subsidy in October to keep the buses running while it arranged for a replacement.\nThe payments to National Express are due to end on 10 January. Four local operators put in bids for the new service, with Stagecoach Strathtay offering the lowest cost per day.\nThe size of the council’s subsidy will depend on how much money the service brings in from fares. Council officers are to consult local people over the next year about the area’s bus needs."
+    }
+  ]
+}

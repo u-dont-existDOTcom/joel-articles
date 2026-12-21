@@ -1,0 +1,30 @@
+{
+  "name": "lyme",
+  "task_id": "2828d809-5d5a-485a-bacd-7f6a86ea0539",
+  "sha256": "c59dfa768699aa6c04819bbd62972c9cc7433fac088a5d0adce3b66c583b498c",
+  "summary": {
+    "name": "lyme",
+    "sha256": "c59dfa768699aa6c04819bbd62972c9cc7433fac088a5d0adce3b66c583b498c",
+    "words": 199,
+    "headline": "Human Written",
+    "prediction_short": "Human",
+    "fraction_ai": 0,
+    "fraction_ai_assisted": 0,
+    "fraction_human": 1,
+    "version": "4.1",
+    "source": "new",
+    "dashboard_link": "https://www.pangram.com/history/d23b3165-fc73-45c8-887f-a2c0c6d2c35b",
+    "utc": "2026-12-21T23:46:44Z",
+    "key": 1
+  },
+  "windows": [
+    {
+      "label": "Human Written",
+      "confidence": "High",
+      "word_count": 202,
+      "start_index": 0,
+      "end_index": 1179,
+      "text": "Passengers using the minibus which is to replace part of Lyme Regis town bus service 71 will have to book a seat by 2.30pm the day before they want to travel.\nFrom 24 July to 1 September Dorset Community Transport will run a 16-seater bus with access for disabled passengers. There will be two return journeys each Tuesday and Friday, starting at 10am. Passengers will have to register to use the bus and an information session is to be held at Hallett Court on 19 July.\nDorset Community Transport will charge the town council £220 for each day the bus runs. The only fare will be £2 return, but town clerk John Wright is recommending that concessionary bus pass holders be carried free. The council cannot claim reimbursement from Dorset County Council for concessionary fares on this type of service.\nMr Wright wants councillors to authorise negotiations with Dorset Community Transport for a timetabled service from the week beginning 18 September to the end of December. Bus passes could be used on this service and passengers would not have to register or book in advance. Dorset Community Transport’s availability after 1 September may depend on its school bus commitments."
+    }
+  ]
+}

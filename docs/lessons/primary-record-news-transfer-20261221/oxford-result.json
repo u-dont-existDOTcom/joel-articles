@@ -1,0 +1,30 @@
+{
+  "name": "oxford",
+  "task_id": "53dbc45d-ce09-4eba-ba80-c8b63a75ad8f",
+  "sha256": "e7b1f1b15c241208d7da228e690ecabb5316220838883e71b96115a58a078c25",
+  "summary": {
+    "name": "oxford",
+    "sha256": "e7b1f1b15c241208d7da228e690ecabb5316220838883e71b96115a58a078c25",
+    "words": 170,
+    "headline": "Human Written",
+    "prediction_short": "Human",
+    "fraction_ai": 0,
+    "fraction_ai_assisted": 4.33254068772402e-32,
+    "fraction_human": 1,
+    "version": "4.1",
+    "source": "new",
+    "dashboard_link": "https://www.pangram.com/history/a596a37c-1a96-49a0-9502-246d8720b307",
+    "utc": "2026-12-21T23:47:41Z",
+    "key": 2
+  },
+  "windows": [
+    {
+      "label": "Human Written",
+      "confidence": "High",
+      "word_count": 171,
+      "start_index": 0,
+      "end_index": 975,
+      "text": "Idbury, Fifield and the Westcotes have lost their V19 bus to Chipping Norton, according to Oxfordshire County Council’s latest information on the bus services affected by cuts in July.\nVillager Community Bus told the council it would keep the V19 running from 21 July but change both the route and the days on which it operates. Bledington and Bruern are to be served on the new route, with the buses running on Tuesdays and Wednesdays instead of Mondays and Tuesdays.\nThe operator has been unable to continue its Thursday V24 service from Upper Oddington to Witney. The council had been subsidising the part of the route between Leafield and Combe. The Villager says it will keep running the V26, which also goes from Upper Oddington to Witney via Chipping Norton and Leafield, though the fare will go up.\nThe county stopped subsidising 118 bus routes on 20 July, the last day of the school term. The cuts were approved by the full council in February as part of its budget."
+    }
+  ]
+}
