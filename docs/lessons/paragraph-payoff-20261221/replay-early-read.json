@@ -1,0 +1,48 @@
+{
+  "schema": "early-read-v2",
+  "sha256": "5193ea74492f616276ca8f9f25ed99b4679a2781a74d0fe9d1ec9184c13cae45",
+  "status": "PASS",
+  "links": [
+    [
+      "are to decide among three proposals",
+      "Establishes a decision with alternatives."
+    ],
+    [
+      "will vote for their favorite of the alternatives on the ballot",
+      "Specifies the rule needed for different pairs."
+    ],
+    [
+      "Eleven members prefer A to B",
+      "Preference distribution determines ballots; this is a deliberate short setup with its purpose made explicit by the closing conditional, not by a guessed future question."
+    ],
+    [
+      "the outcome will depend on which two proposals are considered first",
+      "Concrete premise and consequence now justify the earlier exact counts; the reader wants to see the calculation."
+    ]
+  ],
+  "cuts": "No information cut. Workshop: clarified rate and kept the same filled-order cohort across the three affected joins; four paragraph boundary payoffs independently checked. Replay: exact original three sentences retained, corrected new conditional and rechecked whether the preference details have a point.",
+  "sentence_quotes": [
+    "Suppose thirty members of a committee are to decide among three proposals, A, B and C.",
+    "Each member has put the three in order of preference and will vote for their favorite of the alternatives on the ballot.",
+    "Eleven members prefer A to B and B to C; ten prefer B to C and C to A; the other nine prefer C to A and A to B.",
+    "If the committee votes first between two proposals and then between the winner of that vote and the third proposal, the outcome will depend on which two proposals are considered first."
+  ],
+  "findings": [
+    {
+      "id": "replay-agenda",
+      "kind": "other",
+      "prefix": "Suppose thirty members of a committee are to decide among three proposals, A, B and C. Each member has put the three in order of preference and will vote for their favorite of the alternatives on the ballot. Eleven members prefer A to B and B to C; ten prefer B to C and C to A; the other nine prefer C to A and A to B. If the committee votes on the proposals two at a time, the outcome will depend on the order in which the votes are taken.",
+      "quote": "If the committee votes on the proposals two at a time, the outcome will depend on the order in which the votes are taken.",
+      "objection": "Voting two at a time alone does not establish a sequential elimination procedure."
+    }
+  ],
+  "resolutions": [
+    {
+      "id": "replay-agenda",
+      "decision": "fixed",
+      "sentence": "If the committee votes first between two proposals and then between the winner of that vote and the third proposal, the outcome will depend on which two proposals are considered first.",
+      "evidence": "between the winner of that vote and the third proposal",
+      "reason": "Specify exactly which rule makes the order affect the outcome."
+    }
+  ]
+}
