@@ -1,0 +1,47 @@
+{
+ "about": "Each turn's mailbox check (tools/humanization/lane_mailbox.py; AGENTS.md, \"Suggested fixes from other projects\"). Newest last.",
+ "places": {
+  "uda-lane": "this repository's lane in universal-dev-architecture (suggested-fixes/joel-articles/), against docs/suggested-fixes-ledger.md",
+  "repo": "new issues and pull requests here, and new comments and reviews on any of them, replies on our own included",
+  "notes": "edits others made to the lane's handoff notes and owner questions pages since its last turn",
+  "runtime": "the messages the session's runtime queued for it"
+ },
+ "checks": [
+  {
+   "turn": "2026-12-21T06:44Z",
+   "lines_of_work": [
+    "Second branch, same uninterrupted formal transfer turn: quicker workflow and abstract case"
+   ],
+   "places": [
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "Same turn live bootstrap, PR 908 verified merged, new branch from current main; prior experiment read"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "Prior branch mailbox completed; new reader findings and unresolved abstract case recorded exactly"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "Seven new authorized API measurements and one explicit structurally different abstract variant; both raw summaries and ledger"
+    },
+    {
+     "place": "uda-lane",
+     "status": "unreachable",
+     "failed": "Earlier named ledger 404, suggested-fixes listing had no recent item",
+     "retry": "Check replacement ledger next turn"
+    }
+   ],
+   "items": [
+    {
+     "item": "Quicker workflow results",
+     "outcome": "Both first full check failures; measurement now Human, abstract alternative partial only, stop further blind checks and preserve exact comparison."
+    }
+   ],
+   "recorded_utc": "2026-12-21T07:23Z"
+  }
+ ]
+}

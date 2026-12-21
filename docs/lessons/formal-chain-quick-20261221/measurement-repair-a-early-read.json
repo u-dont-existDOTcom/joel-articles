@@ -1,0 +1,67 @@
+{
+  "schema": "early-read-v2",
+  "sha256": "4e1a3e618822c3ee911310f86b1a716f5dd8f3d92efaf66b10097ccb5f7eaa48",
+  "status": "PASS",
+  "links": [
+    [
+      "The repeated readings of 100 mm",
+      "Explain why consistent old-ruler readings cannot decide because common marking error could affect all."
+    ],
+    [
+      "The other instrument could be wrong",
+      "Neither instrument's accuracy independently established by a discrepancy."
+    ],
+    [
+      "something whose length is already known",
+      "Make exact practical requirement for deciding accuracy before introducing reference gauge."
+    ],
+    [
+      "a reference gauge",
+      "Introduce an independently known 100 mm length that satisfies the preceding requirement."
+    ],
+    [
+      "The old ruler reads 99 mm",
+      "Give both observed readings against same known reference."
+    ]
+  ],
+  "cuts": "Exact narrowed changed natural boundary in complete-page context. Master record keeps all findings.",
+  "sentence_quotes": [
+    "The repeated readings of 100 mm are of little help in settling this disagreement, because an error in the markings on the ruler might have affected every one of the original measurements.",
+    "The other instrument could be wrong, too.",
+    "To check their readings, the workshop needs something whose length is already known.",
+    "Suppose the workshop has a reference gauge of independently established length 100 mm.",
+    "The old ruler reads 99 mm on it, while the other instrument gives a reading of 100 mm."
+  ],
+  "findings": [
+    {
+      "id": "measure-self-01",
+      "kind": "context",
+      "prefix": "A ruler that consistently reads the wrong length\n\nA workshop has received three batches of metal strips which are supposed to be 100 millimetres long. The strips in each batch have been measured with the same ruler, and all the readings recorded were 100 mm. When a worker measures one of these strips with a different instrument, however, the reading is 101 mm. Which instrument should be believed?\n\nThere are several hundred measurements agreeing with the first instrument's reading of 100 mm, but they were all made with that instrument.",
+      "quote": "There are several hundred measurements agreeing with the first instrument's reading of 100 mm, but they were all made with that instrument.",
+      "objection": "Several hundred measurements not in stipulated source, invented exact magnitude."
+    },
+    {
+      "id": "measure-repair-01",
+      "kind": "other",
+      "quote": "The similarity of the earlier readings does not resolve the disagreement, since they were all taken with the same ruler.",
+      "prefix": "Conflicting measurements\n\nA workshop has received three batches of metal strips which are supposed to be 100 millimetres long. The strips in each batch have been measured with the same ruler, and all the readings recorded were 100 mm. When a worker measures one of these strips with a different instrument, however, the reading is 101 mm. Which instrument should be believed?\n\nThe similarity of the earlier readings does not resolve the disagreement, since they were all taken with the same ruler.",
+      "objection": "Earlier explanation repeats the preceding agreement, then gives abstract balanced caveats; connect the common error directly to the need for a length already known."
+    }
+  ],
+  "resolutions": [
+    {
+      "id": "measure-self-01",
+      "decision": "fixed",
+      "sentence": "The repeated readings of 100 mm are of little help in settling this disagreement, because an error in the markings on the ruler might have affected every one of the original measurements.",
+      "evidence": "The repeated readings of 100 mm",
+      "reason": "No invented total; refers only to known repeated actual readings."
+    },
+    {
+      "id": "measure-repair-01",
+      "decision": "fixed",
+      "sentence": "To check their readings, the workshop needs something whose length is already known.",
+      "evidence": "something whose length is already known",
+      "reason": "The known-length test is motivated in actual prose by common error and lack of accuracy evidence for either."
+    }
+  ]
+}

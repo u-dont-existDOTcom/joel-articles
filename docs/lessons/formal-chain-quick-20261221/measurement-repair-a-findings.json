@@ -1,0 +1,16 @@
+[
+  {
+    "id": "measure-self-01",
+    "kind": "context",
+    "prefix": "A ruler that consistently reads the wrong length\n\nA workshop has received three batches of metal strips which are supposed to be 100 millimetres long. The strips in each batch have been measured with the same ruler, and all the readings recorded were 100 mm. When a worker measures one of these strips with a different instrument, however, the reading is 101 mm. Which instrument should be believed?\n\nThere are several hundred measurements agreeing with the first instrument's reading of 100 mm, but they were all made with that instrument.",
+    "quote": "There are several hundred measurements agreeing with the first instrument's reading of 100 mm, but they were all made with that instrument.",
+    "objection": "Several hundred measurements not in stipulated source, invented exact magnitude."
+  },
+  {
+    "id": "measure-repair-01",
+    "kind": "other",
+    "quote": "The similarity of the earlier readings does not resolve the disagreement, since they were all taken with the same ruler.",
+    "prefix": "Conflicting measurements\n\nA workshop has received three batches of metal strips which are supposed to be 100 millimetres long. The strips in each batch have been measured with the same ruler, and all the readings recorded were 100 mm. When a worker measures one of these strips with a different instrument, however, the reading is 101 mm. Which instrument should be believed?\n\nThe similarity of the earlier readings does not resolve the disagreement, since they were all taken with the same ruler.",
+    "objection": "Earlier explanation repeats the preceding agreement, then gives abstract balanced caveats; connect the common error directly to the need for a length already known."
+  }
+]

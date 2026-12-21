@@ -1,0 +1,202 @@
+[
+  {
+    "candidate": "scope-final.txt",
+    "source_family": "scope-20261221",
+    "source_file": "scope-source.txt",
+    "scope": "section",
+    "provenance": "model-authored hypothetical formal prose, no owner wording",
+    "sha256_normalized": "3b8b7c9210241f61ce4f614a6b39b0bc99b9f637897d297e662bc9cc02e76547",
+    "pangram_4_1": 6.670998124244553e-19,
+    "window_grades": [
+      [
+        "AI-Generated",
+        "High",
+        346
+      ]
+    ],
+    "report": "https://www.pangram.com/history/a17da821-6486-4470-b2ff-76287a478a32",
+    "training_status": "candidate evidence only, not authorship; keep same-source variants and halves in same split; owner readability labels not yet available"
+  },
+  {
+    "candidate": "measurement-final.txt",
+    "source_family": "measurement-20261221",
+    "source_file": "measurement-source.txt",
+    "scope": "section",
+    "provenance": "model-authored hypothetical formal prose, no owner wording",
+    "sha256_normalized": "00507f23c46c9b94d912a5696545cfd370cc32f25328d08a7dd70c355cf0febb",
+    "pangram_4_1": 0.5956809520721436,
+    "window_grades": [
+      [
+        "Human Written",
+        "High",
+        39
+      ],
+      [
+        "Human Written",
+        "Medium",
+        18
+      ],
+      [
+        "Human Written",
+        "Low",
+        5
+      ],
+      [
+        "AI-Generated",
+        "Medium",
+        20
+      ],
+      [
+        "AI-Generated",
+        "High",
+        21
+      ],
+      [
+        "AI-Generated",
+        "Medium",
+        20
+      ],
+      [
+        "AI-Generated",
+        "Low",
+        19
+      ],
+      [
+        "Human Written",
+        "Medium",
+        27
+      ],
+      [
+        "Human Written",
+        "High",
+        77
+      ],
+      [
+        "Human Written",
+        "Medium",
+        34
+      ],
+      [
+        "AI-Generated",
+        "Low",
+        44
+      ]
+    ],
+    "report": "https://www.pangram.com/history/7b0b1271-b65e-4859-a5c5-227f87d8b2df",
+    "training_status": "candidate evidence only, not authorship; keep same-source variants and halves in same split; owner readability labels not yet available"
+  },
+  {
+    "candidate": "measurement-repair.txt",
+    "source_family": "measurement-20261221",
+    "source_file": "measurement-source.txt",
+    "scope": "section",
+    "provenance": "model-authored hypothetical formal prose, no owner wording",
+    "sha256_normalized": "6bd1a77b31ea3b130f7de5ddb42344845e09c80a539e7661ea23402d9904a32b",
+    "pangram_4_1": 1.0,
+    "window_grades": [
+      [
+        "Human Written",
+        "High",
+        57
+      ],
+      [
+        "Human Written",
+        "Medium",
+        5
+      ],
+      [
+        "Human Written",
+        "High",
+        32
+      ],
+      [
+        "Human Written",
+        "Medium",
+        20
+      ],
+      [
+        "Human Written",
+        "High",
+        175
+      ]
+    ],
+    "report": "https://www.pangram.com/history/727adc52-b838-4045-a582-6b1d06a369ce",
+    "training_status": "candidate evidence only, not authorship; keep same-source variants and halves in same split; owner readability labels not yet available"
+  },
+  {
+    "candidate": "scope-alt-a.txt",
+    "source_family": "scope-20261221",
+    "source_file": "scope-source.txt",
+    "scope": "stretch",
+    "provenance": "model-authored hypothetical formal prose, no owner wording",
+    "sha256_normalized": "12f793a008e3a63c8def029b1b69e6808f3ffb64c18d8f56f56141403d563da2",
+    "pangram_4_1": 9.175379034331854e-08,
+    "window_grades": [
+      [
+        "AI-Generated",
+        "Low",
+        44
+      ],
+      [
+        "AI-Generated",
+        "High",
+        39
+      ],
+      [
+        "AI-Generated",
+        "Medium",
+        33
+      ],
+      [
+        "AI-Generated",
+        "High",
+        33
+      ],
+      [
+        "AI-Generated",
+        "Medium",
+        23
+      ],
+      [
+        "AI-Generated",
+        "High",
+        19
+      ],
+      [
+        "AI-Generated",
+        "Medium",
+        16
+      ],
+      [
+        "AI-Generated",
+        "High",
+        30
+      ],
+      [
+        "AI-Generated",
+        "Medium",
+        14
+      ]
+    ],
+    "report": "https://www.pangram.com/history/4a23b033-40bb-4f6a-b806-ee80253cfb7a",
+    "training_status": "candidate evidence only, not authorship; keep same-source variants and halves in same split; owner readability labels not yet available"
+  },
+  {
+    "candidate": "scope-alt-b.txt",
+    "source_family": "scope-20261221",
+    "source_file": "scope-source.txt",
+    "scope": "stretch",
+    "provenance": "model-authored hypothetical formal prose, no owner wording",
+    "sha256_normalized": "6ee516d88f7c872009a73283ee0e232a781b27e029ee7079b3cf985dcab7a8ba",
+    "pangram_4_1": 1.0,
+    "window_grades": [
+      [
+        "Human Written",
+        "High",
+        128
+      ]
+    ],
+    "report": "https://www.pangram.com/history/9ce154fe-8073-4c1e-8373-943f9334e92c",
+    "training_status": "candidate evidence only, not authorship; keep same-source variants and halves in same split; owner readability labels not yet available"
+  }
+]

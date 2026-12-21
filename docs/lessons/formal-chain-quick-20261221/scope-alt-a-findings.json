@@ -1,0 +1,30 @@
+[
+  {
+    "id": "scope-read-02",
+    "kind": "context",
+    "prefix": "The scope of a counterexample\n\nAn apparent counterexample to a generalization is sometimes dismissed on the grounds that the case in question falls outside the scope of the generalization. How can we establish whether we have misunderstood the claim or whether it has been modified in response to the counterexample?\n\nFor a case to be a counterexample to the assertion that all members of a class have some property, the case must belong to that class and lack the property. If the author and the critic agree that the case lacks the property, what matters is how membership of the class was determined. It may be possible to establish from the original statement or its context that the author had all along intended to discuss a more restricted class of cases. The reply to the critic would then be a clarification of a claim which the critic had taken to be more general than it was.\n\nThe critic may instead have found a genuine limitation of the original generalization. The author could take the counterexample as a reason to restrict the class of cases to which the claim applies. If this is how we come to formulate a more restricted claim, we need some way of determining whether a new case belongs to the restricted class without having to check first whether it has the property the claim attributes to all members of the class.",
+    "quote": "If this is how we come to formulate a more restricted claim, we need some way of determining whether a new case belongs to the restricted class without having to check first whether it has the property the claim attributes to all members of the class.",
+    "objection": "Says membership cannot involve checking the property at all; stronger than necessary. The membership criterion must not guarantee property."
+  },
+  {
+    "id": "scope-alt-01",
+    "kind": "context",
+    "quote": "The very case which prompted the restriction is no longer a member of the class under study, so we cannot take its exclusion as evidence for the generalization about the members of the smaller class.",
+    "prefix": "Testing a restricted generalization\n\nSuppose a critic has put forward what appears to be a counterexample to a generalization, and the author replies by proposing that the claim be restricted to a smaller class of cases. What would now count as a counterexample?\n\nTo disprove the claim, a critic must establish both that a case belongs to the newly restricted class and that it lacks the property which the claim attributes to all the members of that class. If the class has been defined in such a way that a case must have the property in order to be a member, the critic will never be able to find a counterexample. There may be good reasons for defining a class in these terms, but the statement that all its members have the property is then a consequence of the way the class is defined.\n\nWe may, however, be able to give grounds for including a case in the restricted class which do not in themselves establish that it has the property. We would still have to investigate the case to see whether it has the property and the result of that investigation could disprove the revised generalization. In such a situation a restriction proposed in response to a counterexample may be worth investigating. The very case which prompted the restriction is no longer a member of the class under study, so we cannot take its exclusion as evidence for the generalization about the members of the smaller class.",
+    "objection": "The opening mentions making class smaller but not that the disputed case is excluded; conclusion presumes it."
+  },
+  {
+    "id": "scope-alt-02",
+    "kind": "context",
+    "quote": "We would still have to investigate the case to see whether it has the property and the result of that investigation could disprove the revised generalization.",
+    "prefix": "Testing a restricted generalization\n\nSuppose a critic has put forward what appears to be a counterexample to a generalization, and the author replies by proposing that the claim be restricted to a smaller class of cases. What would now count as a counterexample?\n\nTo disprove the claim, a critic must establish both that a case belongs to the newly restricted class and that it lacks the property which the claim attributes to all the members of that class. If the class has been defined in such a way that a case must have the property in order to be a member, the critic will never be able to find a counterexample. There may be good reasons for defining a class in these terms, but the statement that all its members have the property is then a consequence of the way the class is defined.\n\nWe may, however, be able to give grounds for including a case in the restricted class which do not in themselves establish that it has the property. We would still have to investigate the case to see whether it has the property and the result of that investigation could disprove the revised generalization.",
+    "objection": "Membership grounds not establishing property do not ensure further investigation is always needed or that an observation must disprove."
+  },
+  {
+    "id": "scope-alt-03",
+    "kind": "context",
+    "quote": "To disprove the claim, a critic must establish both that a case belongs to the newly restricted class and that it lacks the property which the claim attributes to all the members of that class.",
+    "prefix": "Testing a restricted generalization\n\nSuppose a critic has put forward what appears to be a counterexample to a generalization, and the author replies by proposing that the claim be restricted to a smaller class of cases. What would now count as a counterexample?\n\nTo disprove the claim, a critic must establish both that a case belongs to the newly restricted class and that it lacks the property which the claim attributes to all the members of that class.",
+    "objection": "Disproof could happen via other methods; argument specifically counterexamples."
+  }
+]

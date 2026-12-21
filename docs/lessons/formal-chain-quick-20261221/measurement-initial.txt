@@ -1,0 +1,11 @@
+A ruler that consistently reads the wrong length
+
+A workshop has received three batches of metal strips which are supposed to be 100 millimetres long. The strips in each batch have been measured with the same ruler, and all the readings recorded were 100 mm. When a worker measures one of these strips with a different instrument, however, the reading is 101 mm. Which instrument should be believed?
+
+There are several hundred measurements agreeing with the first instrument's reading of 100 mm, but they were all made with that instrument. If its markings were inaccurate in the vicinity of 100 mm, they could have affected every one of the original measurements. Nor do we know that the second instrument is accurate merely because we have obtained a different reading with it.
+
+To check the instruments we could measure the length of a reference gauge which has been independently established as 100 mm. Suppose the ruler used to check the three batches of strips reads 99 mm on the gauge, while the other instrument gives a reading of 100 mm.
+
+Since all the original measurements of the strips were 100 mm rather than 99 mm, it would be useful to repeat the test with a gauge which is slightly longer than the first. On a second gauge of independently established length 101 mm, the original ruler gives a reading of 100 mm and the other instrument reads 101 mm. We now have evidence that the old ruler reads 1 mm too low at the lengths in question. We need not assume that it does so for all the lengths the ruler can be used to measure.
+
+The strips originally recorded as 100 mm long may therefore be closer to 101 mm. Whether they are acceptable depends on how much variation in length the workshop can tolerate. If the lengths have to be very close to 100 mm, the individual strips should be checked again with an instrument that has been verified against the reference gauges.
