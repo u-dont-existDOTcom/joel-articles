@@ -1,0 +1,129 @@
+{
+  "schema": "early-read-v2",
+  "sha256": "625dd9a99a3d2d20d388479a6852a2b9bfce793e3c063d1bc2a77f976d6c6e00",
+  "status": "PASS",
+  "links": [
+    [
+      "Does the addition of diagrams",
+      "Question specifies meaningful primary comparison, no generic objective."
+    ],
+    [
+      "simulated trial",
+      "Stipulates randomized two-group design and limit."
+    ],
+    [
+      "Sixty volunteers receive",
+      "Equal groups and same instructions, diagrams only difference."
+    ],
+    [
+      "primary outcome",
+      "Defines what question the result addresses."
+    ],
+    [
+      "54 of the volunteers given diagrams",
+      "Gives both completion counts."
+    ],
+    [
+      "among those who finish",
+      "Quantitative median comparison conditional on completion."
+    ],
+    [
+      "refers only to those who finish",
+      "Specific interpretation limit: median is for subset, no redundant general conclusion."
+    ],
+    [
+      "account for the other 15 volunteers",
+      "Necessary to answer opening question across all randomized participants."
+    ],
+    [
+      "No estimates of uncertainty",
+      "Limits inference to supplied descriptive results."
+    ]
+  ],
+  "cuts": "Compare structured abstract's templated Objective/Methods/Results/Conclusion recap against an unstructured academic abstract driven by the primary inferential question. Need actual meaning: output from completers differs from full randomized comparison. Exact source retained; every first and second reader concern disposed, with new joins checked on literal final text.",
+  "sentence_quotes": [
+    "Does the addition of diagrams to written instructions reduce the time it takes to assemble a model kit?",
+    "Consider a simulated trial in which 120 adult volunteers are assigned at random to assemble identical kits, each with 35 minutes available.",
+    "Sixty volunteers receive an instruction sheet with diagrams and sixty receive the same instructions in text only.",
+    "The primary outcome is time to successful assembly.",
+    "In the simulated results, 54 of the volunteers given diagrams and 51 of those given text only finish within 35 minutes.",
+    "The median time among those who finish is 18 minutes in the diagram group and 22 minutes in the text-only group.",
+    "The difference of four minutes in median assembly time refers only to those who finish.",
+    "To compare the two randomized groups on the primary outcome, we would have to account for the other 15 volunteers who do not finish within the time allowed.",
+    "No estimates of uncertainty or tests of significance are supplied with these data."
+  ],
+  "findings": [
+    {
+      "id": "abstract-01",
+      "kind": "other",
+      "prefix": "Objective: To compare outcomes for adult volunteers assembling model kits using instruction sheets with or without diagrams.\n\nMethods: In this simulated study, 120 adult volunteers were randomly assigned to receive an instruction sheet with diagrams (n = 60) or a text-only instruction sheet (n = 60).",
+      "quote": "Methods: In this simulated study, 120 adult volunteers were randomly assigned to receive an instruction sheet with diagrams (n = 60) or a text-only instruction sheet (n = 60).",
+      "objection": "Ambiguous simulated design vs real participants."
+    },
+    {
+      "id": "abstract-02",
+      "kind": "other",
+      "prefix": "Objective: To compare outcomes for adult volunteers assembling model kits using instruction sheets with or without diagrams.\n\nMethods: In this simulated study, 120 adult volunteers were randomly assigned to receive an instruction sheet with diagrams (n = 60) or a text-only instruction sheet (n = 60). Both sheets provided the same instructions, and all volunteers were given identical model kits to assemble within 35 minutes. The primary outcome was time to successful assembly.",
+      "quote": "The primary outcome was time to successful assembly.",
+      "objection": "Completer median is selected subset, not full randomized time-to-event analysis."
+    },
+    {
+      "id": "abstract-03",
+      "kind": "other",
+      "prefix": "Objective: To compare outcomes for adult volunteers assembling model kits using instruction sheets with or without diagrams.\n\nMethods: In this simulated study, 120 adult volunteers were randomly assigned to receive an instruction sheet with diagrams (n = 60) or a text-only instruction sheet (n = 60). Both sheets provided the same instructions, and all volunteers were given identical model kits to assemble within 35 minutes. The primary outcome was time to successful assembly.\n\nResults: Fifty-four of 60 volunteers in the diagram group and 51 of 60 in the text-only group completed assembly within the allotted time. Among those who completed assembly, median times were 18 minutes in the diagram group and 22 minutes in the text-only group.\n\nConclusion: In this sample, more volunteers completed assembly using the diagram sheet, and the median assembly time among completers was four minutes shorter. The time comparison does not include participants who did not finish the task. No uncertainty intervals or significance tests were available; the observed differences are descriptive and do not establish differences in a wider population.",
+      "quote": "No uncertainty intervals or significance tests were available; the observed differences are descriptive and do not establish differences in a wider population.",
+      "objection": "Unexplained availability is awkward."
+    },
+    {
+      "id": "abstract-04",
+      "kind": "other",
+      "prefix": "Objective: To compare outcomes for adult volunteers assembling model kits using instruction sheets with or without diagrams.\n\nMethods: In this simulated study, 120 adult volunteers were randomly assigned to receive an instruction sheet with diagrams (n = 60) or a text-only instruction sheet (n = 60). Both sheets provided the same instructions, and all volunteers were given identical model kits to assemble within 35 minutes. The primary outcome was time to successful assembly.",
+      "quote": "The primary outcome was time to successful assembly.",
+      "objection": "Exact successful assembly criterion unspecified."
+    },
+    {
+      "id": "abstract-alt-1",
+      "kind": "other",
+      "prefix": "Does the addition of diagrams to written instructions reduce the time it takes to assemble a model kit? Consider a simulated trial in which 120 adult volunteers are assigned at random to assemble identical kits, each with 35 minutes available. Sixty volunteers receive an instruction sheet with diagrams and sixty receive the same instructions in text only. The primary outcome is time to successful assembly.\n\nIn the simulated results, 54 of the volunteers given diagrams and 51 of those given text only finish within 35 minutes. The median time among those who finish is 18 minutes in the diagram group and 22 minutes in the text-only group.\n\nThe difference of four minutes in median assembly time refers only to those who finish.",
+      "quote": "The difference of four minutes in median assembly time refers only to those who finish.",
+      "objection": "Optional abstract could state whether opening question answered or specify a time-to-event analysis."
+    }
+  ],
+  "resolutions": [
+    {
+      "id": "abstract-01",
+      "decision": "fixed",
+      "sentence": "Consider a simulated trial in which 120 adult volunteers are assigned at random to assemble identical kits, each with 35 minutes available.",
+      "evidence": "simulated trial",
+      "reason": "Hypothetical design and simulated-data label distinguish provenance. Retained or clarified in the alternate genre-specific realization."
+    },
+    {
+      "id": "abstract-02",
+      "decision": "fixed",
+      "sentence": "To compare the two randomized groups on the primary outcome, we would have to account for the other 15 volunteers who do not finish within the time allowed.",
+      "evidence": "account for the other 15 volunteers",
+      "reason": "Explicitly says this is not a full-group comparison; no missing estimate invented. Retained or clarified in the alternate genre-specific realization."
+    },
+    {
+      "id": "abstract-03",
+      "decision": "fixed",
+      "sentence": "No estimates of uncertainty or tests of significance are supplied with these data.",
+      "evidence": "No estimates of uncertainty or tests of significance",
+      "reason": "Reports only what is supplied, without asserting why omitted. Retained or clarified in the alternate genre-specific realization."
+    },
+    {
+      "id": "abstract-04",
+      "decision": "dismissed",
+      "sentence": "The primary outcome is time to successful assembly.",
+      "evidence": "time to successful assembly",
+      "reason": "Short abstract of synthetic dataset only: completed identical model is defined; no detailed assessment provided, no inventing. Retained or clarified in the alternate genre-specific realization."
+    },
+    {
+      "id": "abstract-alt-1",
+      "decision": "dismissed",
+      "sentence": "To compare the two randomized groups on the primary outcome, we would have to account for the other 15 volunteers who do not finish within the time allowed.",
+      "evidence": "account for the other 15 volunteers",
+      "reason": "Explicitly states what is missing to compare randomized arms; no invented analyses or causal claim."
+    }
+  ]
+}

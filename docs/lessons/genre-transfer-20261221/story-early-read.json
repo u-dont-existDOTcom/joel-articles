@@ -1,0 +1,133 @@
+{
+  "schema": "early-read-v2",
+  "sha256": "b430b6614a5ac125b81cd3ca06652e9f213f6191dd5ad515716251acaace54df",
+  "status": "PASS",
+  "links": [
+    [
+      "railway station was quiet",
+      "Places us in late-afternoon quiet station, where collection happens."
+    ],
+    [
+      "clearing out the house they'd grown up in",
+      "Explains personal reason for package and house contents."
+    ],
+    [
+      "agreed to collect the package",
+      "Prior agreement explains present errand."
+    ],
+    [
+      "carrying two parcels",
+      "Unexpected two parcels turns ordinary collection into puzzle."
+    ],
+    [
+      "labels were identical",
+      "Same labels explain why two are surprising."
+    ],
+    [
+      "Mira rang her brother",
+      "Calls sender, sensible action."
+    ],
+    [
+      "I ended up sending two",
+      "Brother answers why two."
+    ],
+    [
+      "I copied the label",
+      "Explains identical labels explicitly."
+    ],
+    [
+      "handles are in the big one",
+      "Resolves location of expected handles."
+    ],
+    [
+      "Open the little one",
+      "Permits opening smaller parcel and links to desk contents."
+    ],
+    [
+      "envelope marked FOR MIRA ON HER 30TH BIRTHDAY",
+      "Specific self-addressed birthday envelope creates new focus."
+    ],
+    [
+      "She was thirty-eight",
+      "Age establishes overdue letter."
+    ],
+    [
+      "wasn't sure she wanted to read",
+      "Eleven-year-old plans explain stakes of opening it."
+    ],
+    [
+      "put the envelope in her bag",
+      "Reluctance in physical action."
+    ],
+    [
+      "took it out again and opened it",
+      "Reversal manifests curiosity, no explanation necessary."
+    ],
+    [
+      "three pounds and forty pence",
+      "Comic precise discovery, not anticipated lofty ambitions."
+    ],
+    [
+      "rang her brother again",
+      "Calls brother because bed may still exist."
+    ],
+    [
+      "Have you got rid of my bed yet",
+      "Asks about item containing hidden money."
+    ],
+    [
+      "Tomorrow",
+      "Compressed ordinary answer sets deadline."
+    ],
+    [
+      "Why",
+      "Brother's question gives her opening to share discovery."
+    ],
+    [
+      "which knob to unscrew",
+      "Specific practical action and sibling offer end scene without moral."
+    ]
+  ],
+  "cuts": "Read literal complete text by paragraph and sentence. Source stipulations and additions in source and sourceDelta files are distinguished. All reader concerns recorded and resolved or scoped. Genre-specific lint disposition: Short dialogue and paragraphs are natural shifts of speaker/action, not forced staccato. Past perfect backstory explains temporal order. Currency in prose natural for fiction, precise amount source-generated not a fake factual claim. Quote typography literary convention. No explicit moral.",
+  "sentence_quotes": [
+    "At half past four the railway station was quiet enough that Mira could hear the attendant shifting boxes in the parcels room.",
+    "Her brother was clearing out the house they'd grown up in and had promised her the brass drawer handles from her old desk.",
+    "She had agreed to collect the package after work.",
+    "The attendant came out carrying two parcels.",
+    "He handed her both and pointed out that the labels were identical, right down to the consignment number.",
+    "Mira rang her brother.",
+    "“I ended up sending two,” he said.",
+    "“I copied the label.",
+    "The handles are in the big one.",
+    "Open the little one, it's the stuff from your desk drawer.”",
+    "Inside were some exercise books, a fountain pen and an envelope marked FOR MIRA ON HER 30TH BIRTHDAY, in her own handwriting.",
+    "She was thirty-eight.",
+    "At eleven she'd been very particular about what she was going to do with her life, and she wasn't sure she wanted to read a list of those intentions on a station bench.",
+    "She put the envelope in her bag.",
+    "While the attendant fetched her receipt, she took it out again and opened it.",
+    "The letter was chiefly concerned with three pounds and forty pence that she'd hidden inside one of her bedposts, under a removable brass knob.",
+    "She rang her brother again.",
+    "“Have you got rid of my bed yet?”",
+    "“Tomorrow.",
+    "Why?”",
+    "She told him which knob to unscrew, and that he could keep half if he found anything."
+  ],
+  "findings": [
+    {
+      "id": "story-01",
+      "kind": "other",
+      "prefix": "At half past four the railway station was quiet enough that Mira could hear the attendant shifting boxes in the parcels room. Her brother was clearing out the house they'd grown up in and had promised her the brass drawer handles from her old desk. She had agreed to collect the package after work.\n\nThe attendant came out carrying two parcels. He handed her both and pointed out that the labels were identical, right down to the consignment number.",
+      "quote": "He handed her both and pointed out that the labels were identical, right down to the consignment number.",
+      "objection": "Duplicate-label cause optional; could be dangling if taken as logistical puzzle."
+    }
+  ],
+  "resolutions": [
+    {
+      "id": "story-01",
+      "decision": "fixed",
+      "sentence": "“I copied the label.",
+      "evidence": "I copied the label",
+      "reason": "Explains cause in brother's speech; expected handles located, preserved puzzle shift to letter."
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "schema": "early-read-v2",
+  "sha256": "dd5794236b70ad3d64eaa3e3e66037638b6d675382252df2502ca1c8fc2d922e",
+  "status": "PASS",
+  "links": [
+    [
+      "Room for Tuesday evenings",
+      "Recipient can recognize booking topic."
+    ],
+    [
+      "Dear Room Manager",
+      "Appropriate recipient address."
+    ],
+    [
+      "We need a different room",
+      "States actual requested change immediately."
+    ],
+    [
+      "17:30 to 19:00 each week for 18 adults",
+      "Identifies booking to act on."
+    ],
+    [
+      "I was told that we could put the chairs in a circle",
+      "States promised seating and storage requirement."
+    ],
+    [
+      "chairs were fixed to the floor",
+      "Specific reason booking is unsuitable, no cupboard failure assumed."
+    ],
+    [
+      "movable chairs and a cupboard that locks",
+      "Concrete physical requirements and same terms, one direct request."
+    ],
+    [
+      "tell everybody where we're meeting",
+      "Explains deadline to manager."
+    ],
+    [
+      "put our deposit towards a booking at a later date",
+      "Fallback inquiry if alternative is unavailable."
+    ],
+    [
+      "Many thanks",
+      "Conventional close of request."
+    ],
+    [
+      "Alex Morgan",
+      "Synthetic sender."
+    ],
+    [
+      "Group coordinator",
+      "Role explaining need to confirm with group."
+    ]
+  ],
+  "cuts": "Change rhetorical architecture from chronological background and repeatedly cushioned requests to leading with the manager's actual decision; retain one concise reason and deadline. Original conventional opener and three evenly balanced paragraphs hid the request. Exact source retained; every first and second reader concern disposed, with new joins checked on literal final text.",
+  "sentence_quotes": [
+    "Subject: Room for Tuesday evenings",
+    "Dear Room Manager,",
+    "We need a different room for our Tuesday evening meetings.",
+    "We've booked a room from 17:30 to 19:00 each week for 18 adults.",
+    "When I booked it I was told that we could put the chairs in a circle and leave some equipment in a lockable cupboard between meetings.",
+    "When I went to see the room, I found that the chairs were fixed to the floor.",
+    "Do you have a room with movable chairs and a cupboard that locks, which we could book on the same terms?",
+    "I need to tell everybody where we're meeting, so please let me know by Friday if possible.",
+    "If there's no other room, would it be possible to put our deposit towards a booking at a later date?",
+    "Many thanks,",
+    "Alex Morgan",
+    "Group coordinator"
+  ],
+  "findings": [
+    {
+      "id": "email-01",
+      "kind": "other",
+      "prefix": "Subject: Alternative room for Tuesday reservation\n\nDear Room Manager,\n\nI'm writing about our reservation for 18 adults on Tuesday from 17:30 to 19:00.",
+      "quote": "I'm writing about our reservation for 18 adults on Tuesday from 17:30 to 19:00.",
+      "objection": "Unclear whether one Tuesday or recurring slot, given storage between meetings."
+    },
+    {
+      "id": "email-02",
+      "kind": "other",
+      "prefix": "Subject: Alternative room for Tuesday reservation\n\nDear Room Manager,\n\nI'm writing about our reservation for 18 adults on Tuesday from 17:30 to 19:00. I was originally told that the room had movable chairs and a lockable cupboard. When I visited the room for a preview, however, I found that the chairs were fixed to the floor.\n\nWe need to arrange the chairs in a circle for our meetings and have a secure place to leave our kit between weekly meetings. Would you be able to offer us another room that meets these requirements on the same terms as our current reservation?\n\nI'd be grateful if you could let me know by Friday, as I need to confirm the venue with our participants.",
+      "quote": "I'd be grateful if you could let me know by Friday, as I need to confirm the venue with our participants.",
+      "objection": "Relative dates may be ambiguous if manager cannot identify booking."
+    },
+    {
+      "id": "email-alt-1",
+      "kind": "other",
+      "prefix": "Subject: Room for Tuesday evenings\n\nDear Room Manager,\n\nWe need a different room for our Tuesday evening meetings. We've booked a room from 17:30 to 19:00 each week for 18 adults.",
+      "quote": "We've booked a room from 17:30 to 19:00 each week for 18 adults.",
+      "objection": "Booking reference or room name could help if manager can't identify recurring reservation."
+    }
+  ],
+  "resolutions": [
+    {
+      "id": "email-01",
+      "decision": "fixed",
+      "sentence": "We've booked a room from 17:30 to 19:00 each week for 18 adults.",
+      "evidence": "each week",
+      "reason": "Fixture clarifies weekly booking, not one event. Retained or clarified in the alternate genre-specific realization."
+    },
+    {
+      "id": "email-02",
+      "decision": "dismissed",
+      "sentence": "We've booked a room from 17:30 to 19:00 each week for 18 adults.",
+      "evidence": "18 adults",
+      "reason": "Timely correspondence with one identified recurring reservation; Friday timely deadline; no fake reference or date. Retained or clarified in the alternate genre-specific realization."
+    },
+    {
+      "id": "email-alt-1",
+      "decision": "dismissed",
+      "sentence": "We've booked a room from 17:30 to 19:00 each week for 18 adults.",
+      "evidence": "17:30 to 19:00 each week for 18 adults",
+      "reason": "This timely fictional correspondence identifies the known weekly reservation; no extra booking ID supplied or invented."
+    }
+  ]
+}

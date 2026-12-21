@@ -1,0 +1,275 @@
+{
+  "goal": "Future efficient writing model; no training initiated; freeze evaluation holdouts by source family, keep failures and source deltas.",
+  "examples": [
+    {
+      "source_family": "genre-transfer-abstract",
+      "variant": "first",
+      "text": "abstract-final.txt",
+      "source": "abstract-source.txt",
+      "source_amendments": "abstract-sourceDelta.txt",
+      "sha256": "3458d97b00b4be812f84603d140d64a100e3fe93f40e5227a0f2f163209424f8",
+      "detector": {
+        "human_fraction": 7.742576569734923e-27,
+        "high": 0,
+        "human_words": 0,
+        "words": 165,
+        "verdict": "AI Generated",
+        "link": "https://www.pangram.com/history/43256bfd-bb74-4843-a62a-240ba4abab37"
+      },
+      "provenance": "synthetic model-authored, not owner final",
+      "training_status": "unvalidated candidate; keep all variants together in source-family holdout"
+    },
+    {
+      "source_family": "genre-transfer-email",
+      "variant": "first",
+      "text": "email-final.txt",
+      "source": "email-source.txt",
+      "source_amendments": "email-sourceDelta.txt",
+      "sha256": "ac335f621b0b05e85f62a41ad99804ede264d273f266153af2621dd8e5b8f655",
+      "detector": {
+        "human_fraction": 3.12550029017039e-18,
+        "high": 0,
+        "human_words": 0,
+        "words": 154,
+        "verdict": "AI Generated",
+        "link": "https://www.pangram.com/history/b36d83fc-2810-4604-b8c4-811feb5697cd"
+      },
+      "provenance": "synthetic model-authored, not owner final",
+      "training_status": "unvalidated candidate; keep all variants together in source-family holdout"
+    },
+    {
+      "source_family": "genre-transfer-faq",
+      "variant": "first",
+      "text": "faq-final.txt",
+      "source": "faq-source.txt",
+      "source_amendments": "faq-sourceDelta.txt",
+      "sha256": "a124f3f797b891e37870c851ab7ccd94f8d9495034858ae6e33152c80002ca31",
+      "detector": {
+        "human_fraction": 1.0,
+        "high": 200,
+        "human_words": 200,
+        "words": 200,
+        "verdict": "Human Written",
+        "link": "https://www.pangram.com/history/242cc76b-1347-421c-97eb-230156b2be65"
+      },
+      "provenance": "synthetic model-authored, not owner final",
+      "training_status": "unvalidated candidate; keep all variants together in source-family holdout"
+    },
+    {
+      "source_family": "genre-transfer-instruction",
+      "variant": "first",
+      "text": "instruction-final.txt",
+      "source": "instruction-source.txt",
+      "source_amendments": "instruction-sourceDelta.txt",
+      "sha256": "4054816c518bdf1500a792fb7f9354767797b3faba14753bf442ac182101758d",
+      "detector": {
+        "human_fraction": 2.4970037973068293e-13,
+        "high": 0,
+        "human_words": 0,
+        "words": 173,
+        "verdict": "AI Generated",
+        "link": "https://www.pangram.com/history/79e14f66-0085-425f-97eb-a58cd28b3efa"
+      },
+      "provenance": "synthetic model-authored, not owner final",
+      "training_status": "unvalidated candidate; keep all variants together in source-family holdout"
+    },
+    {
+      "source_family": "genre-transfer-news",
+      "variant": "first",
+      "text": "news-final.txt",
+      "source": "news-source.txt",
+      "source_amendments": "news-sourceDelta.txt",
+      "sha256": "af51f0c847019eca1a4d012bb13474bf9a2722022be5f341ce257afe44784428",
+      "detector": {
+        "human_fraction": 3.868208414737595e-26,
+        "high": 0,
+        "human_words": 0,
+        "words": 141,
+        "verdict": "AI Generated",
+        "link": "https://www.pangram.com/history/af2fea89-9356-4ffa-ad19-6c8fabbcffa6"
+      },
+      "provenance": "synthetic model-authored, not owner final",
+      "training_status": "unvalidated candidate; keep all variants together in source-family holdout"
+    },
+    {
+      "source_family": "genre-transfer-opinion",
+      "variant": "first",
+      "text": "opinion-final.txt",
+      "source": "opinion-source.txt",
+      "source_amendments": "opinion-sourceDelta.txt",
+      "sha256": "84e0b4f1fbffb551c342fac650ee8f0a008129857fb7dc03cb7f6b2694a089c9",
+      "detector": {
+        "human_fraction": 3.1595586591492975e-08,
+        "high": 0,
+        "human_words": 0,
+        "words": 220,
+        "verdict": "AI Detected",
+        "link": "https://www.pangram.com/history/3dff983a-2d69-4904-9e55-fce2c1352554"
+      },
+      "provenance": "synthetic model-authored, not owner final",
+      "training_status": "unvalidated candidate; keep all variants together in source-family holdout"
+    },
+    {
+      "source_family": "genre-transfer-reflection",
+      "variant": "first",
+      "text": "reflection-final.txt",
+      "source": "reflection-source.txt",
+      "source_amendments": "reflection-sourceDelta.txt",
+      "sha256": "54bf52309108910c37526a78baae2406bada84c1e4d55f04c82381c55988e019",
+      "detector": {
+        "human_fraction": 2.462449216651652e-19,
+        "high": 0,
+        "human_words": 0,
+        "words": 235,
+        "verdict": "AI Generated",
+        "link": "https://www.pangram.com/history/3c5b60b4-0a66-447b-8ac1-5462fcd5375a"
+      },
+      "provenance": "synthetic model-authored, not owner final",
+      "training_status": "unvalidated candidate; keep all variants together in source-family holdout"
+    },
+    {
+      "source_family": "genre-transfer-story",
+      "variant": "first",
+      "text": "story-final.txt",
+      "source": "story-source.txt",
+      "source_amendments": "story-sourceDelta.txt",
+      "sha256": "b430b6614a5ac125b81cd3ca06652e9f213f6191dd5ad515716251acaace54df",
+      "detector": {
+        "human_fraction": 0.4891647696495056,
+        "high": 61,
+        "human_words": 117,
+        "words": 253,
+        "verdict": "AI Detected",
+        "link": "https://www.pangram.com/history/63bb3a10-ef55-48b1-b9cd-dcbc9d1d3774"
+      },
+      "provenance": "synthetic model-authored, not owner final",
+      "training_status": "unvalidated candidate; keep all variants together in source-family holdout"
+    },
+    {
+      "source_family": "genre-transfer-email",
+      "variant": "alternate",
+      "text": "email-alt.txt",
+      "source": "email-source.txt",
+      "source_amendments": "email-sourceDelta.txt",
+      "sha256": "dd5794236b70ad3d64eaa3e3e66037638b6d675382252df2502ca1c8fc2d922e",
+      "detector": {
+        "human_fraction": 1.0,
+        "high": 143,
+        "human_words": 143,
+        "words": 143,
+        "verdict": "Human Written",
+        "link": "https://www.pangram.com/history/fd744993-2c48-4241-a444-df95d3b1e248"
+      },
+      "provenance": "synthetic model-authored, not owner final",
+      "training_status": "unvalidated candidate; keep all variants together in source-family holdout"
+    },
+    {
+      "source_family": "genre-transfer-instruction",
+      "variant": "alternate",
+      "text": "instruction-alt.txt",
+      "source": "instruction-source.txt",
+      "source_amendments": "instruction-sourceDelta.txt",
+      "sha256": "322542a58bcf8b63265eb427aa4bfdf768a793499b920c5f6a4c105ed94ca42e",
+      "detector": {
+        "human_fraction": 1.0,
+        "high": 184,
+        "human_words": 207,
+        "words": 207,
+        "verdict": "Human Written",
+        "link": "https://www.pangram.com/history/16d09c7c-f3d6-4268-9f76-c09c8b7c0508"
+      },
+      "provenance": "synthetic model-authored, not owner final",
+      "training_status": "unvalidated candidate; keep all variants together in source-family holdout"
+    },
+    {
+      "source_family": "genre-transfer-abstract",
+      "variant": "alternate",
+      "text": "abstract-alt.txt",
+      "source": "abstract-source.txt",
+      "source_amendments": "abstract-sourceDelta.txt",
+      "sha256": "625dd9a99a3d2d20d388479a6852a2b9bfce793e3c063d1bc2a77f976d6c6e00",
+      "detector": {
+        "human_fraction": 9.211559358625832e-25,
+        "high": 0,
+        "human_words": 0,
+        "words": 164,
+        "verdict": "AI Generated",
+        "link": "https://www.pangram.com/history/1ff7a898-ad46-4f37-9693-cb9cdafaea4c"
+      },
+      "provenance": "synthetic model-authored, not owner final",
+      "training_status": "unvalidated candidate; keep all variants together in source-family holdout"
+    },
+    {
+      "source_family": "genre-transfer-reflection",
+      "variant": "alternate",
+      "text": "reflection-alt.txt",
+      "source": "reflection-source.txt",
+      "source_amendments": "reflection-sourceDelta.txt",
+      "sha256": "6c751cd1f3384a5d85cf5ef5eb2e89ccfa24e4155f6fc149731a0e5324bede3a",
+      "detector": {
+        "human_fraction": 1.0,
+        "high": 207,
+        "human_words": 214,
+        "words": 214,
+        "verdict": "Human Written",
+        "link": "https://www.pangram.com/history/2f415f7d-c9c3-4fbe-965d-93693c229cde"
+      },
+      "provenance": "synthetic model-authored, not owner final",
+      "training_status": "unvalidated candidate; keep all variants together in source-family holdout"
+    },
+    {
+      "source_family": "genre-transfer-opinion",
+      "variant": "alternate",
+      "text": "opinion-alt.txt",
+      "source": "opinion-source.txt",
+      "source_amendments": "opinion-sourceDelta.txt",
+      "sha256": "d907b7ecf62b60bc579652680223a18a6138f4d1a51172f6ac7d9fc30964a587",
+      "detector": {
+        "human_fraction": 1.0,
+        "high": 204,
+        "human_words": 204,
+        "words": 204,
+        "verdict": "Human Written",
+        "link": "https://www.pangram.com/history/4ccce2bd-8114-4c37-a8f4-9188db928eae"
+      },
+      "provenance": "synthetic model-authored, not owner final",
+      "training_status": "unvalidated candidate; keep all variants together in source-family holdout"
+    },
+    {
+      "source_family": "genre-transfer-news",
+      "variant": "alternate",
+      "text": "news-alt.txt",
+      "source": "news-source.txt",
+      "source_amendments": "news-sourceDelta.txt",
+      "sha256": "7b34a104c7f093e5145da6e6d09c757fc045a4eb56377b368fc88dc19d486d11",
+      "detector": {
+        "human_fraction": 5.419681001817906e-25,
+        "high": 0,
+        "human_words": 0,
+        "words": 153,
+        "verdict": "AI Generated",
+        "link": "https://www.pangram.com/history/a4591284-56c3-43ba-8c8d-311118cb2df8"
+      },
+      "provenance": "synthetic model-authored, not owner final",
+      "training_status": "unvalidated candidate; keep all variants together in source-family holdout"
+    },
+    {
+      "source_family": "genre-transfer-story",
+      "variant": "alternate",
+      "text": "story-alt.txt",
+      "source": "story-source.txt",
+      "source_amendments": "story-sourceDelta.txt",
+      "sha256": "37fc918272d458a7e3d9a73332fd3ae85a4ef9fe4504edba4a11ce7ff27cc528",
+      "detector": {
+        "human_fraction": 1.0,
+        "high": 254,
+        "human_words": 262,
+        "words": 262,
+        "verdict": "Human Written",
+        "link": "https://www.pangram.com/history/7cdef1d2-b8a9-4ea0-9357-139a04aabda3"
+      },
+      "provenance": "synthetic model-authored, not owner final",
+      "training_status": "unvalidated candidate; keep all variants together in source-family holdout"
+    }
+  ]
+}

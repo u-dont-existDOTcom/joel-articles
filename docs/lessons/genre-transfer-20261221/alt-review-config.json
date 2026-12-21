@@ -1,0 +1,407 @@
+{
+  "email": {
+    "p": 0.74,
+    "notes": [
+      [
+        "Room for Tuesday evenings",
+        "Recipient can recognize booking topic."
+      ],
+      [
+        "Dear Room Manager",
+        "Appropriate recipient address."
+      ],
+      [
+        "We need a different room",
+        "States actual requested change immediately."
+      ],
+      [
+        "17:30 to 19:00 each week for 18 adults",
+        "Identifies booking to act on."
+      ],
+      [
+        "I was told that we could put the chairs in a circle",
+        "States promised seating and storage requirement."
+      ],
+      [
+        "chairs were fixed to the floor",
+        "Specific reason booking is unsuitable, no cupboard failure assumed."
+      ],
+      [
+        "movable chairs and a cupboard that locks",
+        "Concrete physical requirements and same terms, one direct request."
+      ],
+      [
+        "tell everybody where we're meeting",
+        "Explains deadline to manager."
+      ],
+      [
+        "put our deposit towards a booking at a later date",
+        "Fallback inquiry if alternative is unavailable."
+      ],
+      [
+        "Many thanks",
+        "Conventional close of request."
+      ],
+      [
+        "Alex Morgan",
+        "Synthetic sender."
+      ],
+      [
+        "Group coordinator",
+        "Role explaining need to confirm with group."
+      ]
+    ],
+    "old": [
+      [
+        "weekly",
+        "each week"
+      ],
+      [
+        "timely",
+        "18 adults"
+      ]
+    ],
+    "new": [
+      [
+        "We've booked a room",
+        "Booking reference or room name could help if manager can't identify recurring reservation.",
+        "17:30 to 19:00 each week for 18 adults",
+        "dismissed",
+        "This timely fictional correspondence identifies the known weekly reservation; no extra booking ID supplied or invented."
+      ]
+    ]
+  },
+  "instruction": {
+    "p": 0.69,
+    "notes": [
+      [
+        "Returning a borrowed tool",
+        "Identifies task."
+      ],
+      [
+        "number on it should match",
+        "Identify correct item before returning."
+      ],
+      [
+        "If it doesn't",
+        "Exception: keep till attended identity check."
+      ],
+      [
+        "returns bench before closing",
+        "Action and deadline for inventory."
+      ],
+      [
+        "The tool",
+        "First required item, not redundant fluff."
+      ],
+      [
+        "All the bits and accessories",
+        "Required parts."
+      ],
+      [
+        "Your loan card",
+        "Required verification record."
+      ],
+      [
+        "If the tool is damaged",
+        "Tagging rule applies before either return path."
+      ],
+      [
+        "When there is an attendant",
+        "First branch: communicate and hand over."
+      ],
+      [
+        "Leave the tool at the bench",
+        "Explicit destination, not rack."
+      ],
+      [
+        "checking the parts and signing your card",
+        "Explains when loan closes."
+      ],
+      [
+        "If nobody is at the bench and the tool number matches your card",
+        "Alternative branch only where identity checked."
+      ],
+      [
+        "Put the tool",
+        "Specifies complete lockbox contents, including tag."
+      ],
+      [
+        "sign the card at the next opening",
+        "Actual next action and timing."
+      ],
+      [
+        "You're responsible for the tool until the check has been done",
+        "Reason to confirm when reopened, distinct check and signature."
+      ]
+    ],
+    "old": [
+      [
+        "mismatch",
+        "keep the tool with you"
+      ],
+      [
+        "rack",
+        "Leave the tool at the bench"
+      ],
+      [
+        "damage",
+        "including the red tag"
+      ],
+      [
+        "confirmation",
+        "check with the keeper when the workshop reopens"
+      ]
+    ],
+    "new": [
+      [
+        "If nobody is at the bench",
+        "Mismatch retain rule could conflict with unconditional lockbox branch.",
+        "and the tool number matches your card",
+        "fixed",
+        "Explicit override in fallback."
+      ],
+      [
+        "You're responsible for the tool",
+        "Keeper not accessible at unattended handover; timing of confirmation unclear.",
+        "check with the keeper when the workshop reopens",
+        "fixed",
+        "When reopening, keeper is the named person checking and signing; no invented contact detail."
+      ]
+    ]
+  },
+  "abstract": {
+    "p": 0.61,
+    "notes": [
+      [
+        "Does the addition of diagrams",
+        "Question specifies meaningful primary comparison, no generic objective."
+      ],
+      [
+        "simulated trial",
+        "Stipulates randomized two-group design and limit."
+      ],
+      [
+        "Sixty volunteers receive",
+        "Equal groups and same instructions, diagrams only difference."
+      ],
+      [
+        "primary outcome",
+        "Defines what question the result addresses."
+      ],
+      [
+        "54 of the volunteers given diagrams",
+        "Gives both completion counts."
+      ],
+      [
+        "among those who finish",
+        "Quantitative median comparison conditional on completion."
+      ],
+      [
+        "refers only to those who finish",
+        "Specific interpretation limit: median is for subset, no redundant general conclusion."
+      ],
+      [
+        "account for the other 15 volunteers",
+        "Necessary to answer opening question across all randomized participants."
+      ],
+      [
+        "No estimates of uncertainty",
+        "Limits inference to supplied descriptive results."
+      ]
+    ],
+    "old": [
+      [
+        "simulation",
+        "simulated trial"
+      ],
+      [
+        "subset",
+        "account for the other 15 volunteers"
+      ],
+      [
+        "certainty",
+        "No estimates of uncertainty or tests of significance"
+      ],
+      [
+        "definition",
+        "time to successful assembly"
+      ]
+    ],
+    "new": [
+      [
+        "The difference of four minutes",
+        "Optional abstract could state whether opening question answered or specify a time-to-event analysis.",
+        "account for the other 15 volunteers",
+        "dismissed",
+        "Explicitly states what is missing to compare randomized arms; no invented analyses or causal claim."
+      ]
+    ]
+  },
+  "reflection": {
+    "p": 0.79,
+    "notes": [
+      [
+        "Could I hold the screwdriver myself",
+        "Opening actual interruption gives reader immediate stakes."
+      ],
+      [
+        "taken it from her for the second time",
+        "Explains what prompted request."
+      ],
+      [
+        "community tool library on Saturdays",
+        "Locates situation and concrete novice problem."
+      ],
+      [
+        "couldn't get the screwdriver to stay",
+        "Shows technical reason helper takes over."
+      ],
+      [
+        "two more people waiting",
+        "Explains actual narrator impatience."
+      ],
+      [
+        "handed her the screwdriver",
+        "Action in response to request."
+      ],
+      [
+        "A bit more pressure",
+        "Specific advice in place of doing it herself."
+      ],
+      [
+        "She leaned harder and the screw turned",
+        "Confirms tactile action succeeded."
+      ],
+      [
+        "hadn't realised how hard",
+        "Reveals what demonstration missed."
+      ],
+      [
+        "wouldn't have got the feel",
+        "Specific counterfactual connects time pressure to learner's chance."
+      ],
+      [
+        "following Saturday I set up an extra vice",
+        "Actual behavior change follows insight."
+      ],
+      [
+        "showed him what to do with a similar screw in the timber",
+        "Separate tools let demonstration happen without taking over."
+      ],
+      [
+        "second screw in the timber",
+        "Shows actual practice and return to task."
+      ],
+      [
+        "without taking his screwdriver away",
+        "Earned concrete payoff, no generalized moral."
+      ]
+    ],
+    "old": [
+      [
+        "urgency",
+        "wouldn't have got the feel"
+      ],
+      [
+        "practice",
+        "without taking his screwdriver away"
+      ],
+      [
+        "joke",
+        "taken it from her for the second time"
+      ]
+    ],
+    "new": [
+      [
+        "I had it in my hand for the second time",
+        "Unclear whether earlier taking occurred.",
+        "I'd taken it from her for the second time",
+        "fixed",
+        "Specifies action causing request."
+      ],
+      [
+        "next time it came loose",
+        "Overconfident prediction she'd be stuck again.",
+        "wouldn't have got the feel of how to do it herself",
+        "fixed",
+        "Specific missed opportunity, not forecast of future behavior."
+      ],
+      [
+        "He tried it on a second screw",
+        "Could be clearer where second screw is.",
+        "second screw in the timber",
+        "fixed",
+        "Explicitly on practice timber."
+      ]
+    ]
+  },
+  "opinion": {
+    "p": 0.75,
+    "notes": [
+      [
+        "If all 30 plot holders",
+        "Conditional concrete result: no vacancies, the ballot has no practical access."
+      ],
+      [
+        "more applicants than plots",
+        "Supply constraint and unlimited renewal establish actual problem."
+      ],
+      [
+        "right to renew it for two more",
+        "Finite three-season entitlement proposed."
+      ],
+      [
+        "put the plot back into the draw",
+        "Actual mechanism of re-entry."
+      ],
+      [
+        "so is somebody who's been waiting for a plot",
+        "Meaningful opportunity for both, not guarantee."
+      ],
+      [
+        "spent the first two seasons trying to improve poor soil",
+        "Specific investment objection and stakes."
+      ],
+      [
+        "They might be leaving",
+        "Conditional loss and plausible deterrence as cost."
+      ],
+      [
+        "I'd still set a limit",
+        "Author explicitly makes value tradeoff despite cost."
+      ],
+      [
+        "what chance does a person have who's never been allowed to garden",
+        "Specific fairness question explains why writer accepts drawback."
+      ]
+    ],
+    "old": [
+      [
+        "chance",
+        "put their name in again"
+      ],
+      [
+        "conditional",
+        "They might be leaving"
+      ],
+      [
+        "concession",
+        "I'd still set a limit"
+      ],
+      [
+        "fairness",
+        "what chance does a person have"
+      ]
+    ],
+    "new": [
+      [
+        "If we're going to make good stewardship",
+        "May be mistaken for extra official eligibility condition inconsistent with first premise.",
+        "If looking after a plot is the justification",
+        "fixed",
+        "Presents proposed argument for indefinite renewal hypothetically, not existing eligibility requirement."
+      ]
+    ]
+  }
+}

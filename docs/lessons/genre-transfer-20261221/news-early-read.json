@@ -1,0 +1,106 @@
+{
+  "schema": "early-read-v2",
+  "sha256": "af51f0c847019eca1a4d012bb13474bf9a2722022be5f341ce257afe44784428",
+  "status": "PASS",
+  "links": [
+    [
+      "reading room to close for lighting work",
+      "Headline identifies actionable closure and why."
+    ],
+    [
+      "will close for six weekdays",
+      "Lead: date, duration, affected room, purpose and announcement provenance."
+    ],
+    [
+      "scheduled to reopen May 20",
+      "Conditional reopening needed for planning."
+    ],
+    [
+      "lending counter and return slot will remain open",
+      "Addresses whether other services remain usable."
+    ],
+    [
+      "move its study tables to an unused meeting hall",
+      "Alternative study facilities and reduced seats."
+    ],
+    [
+      "groups of six or more to book seats",
+      "Explains group booking action in reduced space."
+    ],
+    [
+      "evening language classes will be held at the community centre",
+      "Class attendees need venue change."
+    ],
+    [
+      "dates of both classes will remain unchanged",
+      "Preserves class dates; no need recite unknown schedule."
+    ],
+    [
+      "paid for from the library's already approved maintenance allocation",
+      "Civic funding consequence."
+    ],
+    [
+      "No new levy",
+      "Specific answer on additional levy, not summary."
+    ]
+  ],
+  "cuts": "Read literal complete text by paragraph and sentence. Source stipulations and additions in source and sourceDelta files are distinguished. All reader concerns recorded and resolved or scoped. Genre-specific lint disposition: Repeated subject library is real actor, not forced textual novelty. Contrasts about seating and relocation meaningful, short lines class dates/levy distinct facts rather than slogan endings. Weekday/date source fixed; newspaper small-number spelling conventional. No padding.",
+  "sentence_quotes": [
+    "Mereford library reading room to close for lighting work",
+    "The reading room at Mereford Town Library will close for six weekdays starting May 12 while its lighting is replaced, the library announced Monday.",
+    "It is scheduled to reopen May 20, provided the work is complete.",
+    "The lending counter and return slot will remain open throughout the closure.",
+    "The library will move its study tables to an unused meeting hall, where 24 seats will be available instead of the usual 40.",
+    "The library is asking groups of six or more to book seats in the hall in advance.",
+    "Two evening language classes will be held at the community centre rather than at the library.",
+    "The dates of both classes will remain unchanged.",
+    "The lighting replacement will be paid for from the library's already approved maintenance allocation.",
+    "No new levy is required."
+  ],
+  "findings": [
+    {
+      "id": "news-01",
+      "kind": "other",
+      "prefix": "Mereford library reading room to close for lighting work\n\nThe reading room at Mereford Town Library will close for six weekdays starting May 12 while its lighting is replaced, the library announced Monday. It is scheduled to reopen May 20, provided the work is complete.\n\nThe lending counter and return slot will remain open throughout the closure. The library will move its study tables to an unused meeting hall, where 24 seats will be available instead of the usual 40. The library is asking groups of six or more to book the hall in advance.",
+      "quote": "The library is asking groups of six or more to book the hall in advance.",
+      "objection": "Ambiguous reserve whole hall vs seats."
+    },
+    {
+      "id": "news-02",
+      "kind": "other",
+      "prefix": "Mereford library reading room to close for lighting work\n\nThe reading room at Mereford Town Library will close for six weekdays starting May 12 while its lighting is replaced, the library announced Monday.",
+      "quote": "The reading room at Mereford Town Library will close for six weekdays starting May 12 while its lighting is replaced, the library announced Monday.",
+      "objection": "Year not stated, calendar possible but unverified."
+    },
+    {
+      "id": "news-03",
+      "kind": "other",
+      "prefix": "Mereford library reading room to close for lighting work\n\nThe reading room at Mereford Town Library will close for six weekdays starting May 12 while its lighting is replaced, the library announced Monday. It is scheduled to reopen May 20, provided the work is complete.\n\nThe lending counter and return slot will remain open throughout the closure. The library will move its study tables to an unused meeting hall, where 24 seats will be available instead of the usual 40. The library is asking groups of six or more to book the hall in advance.\n\nTwo evening language classes will be held at the community centre rather than at the library.",
+      "quote": "Two evening language classes will be held at the community centre rather than at the library.",
+      "objection": "Class names/dates optional but not supplied."
+    }
+  ],
+  "resolutions": [
+    {
+      "id": "news-01",
+      "decision": "fixed",
+      "sentence": "The library is asking groups of six or more to book seats in the hall in advance.",
+      "evidence": "book seats in the hall",
+      "reason": "Clarified fictional policy fixture."
+    },
+    {
+      "id": "news-02",
+      "decision": "dismissed",
+      "sentence": "It is scheduled to reopen May 20, provided the work is complete.",
+      "evidence": "scheduled to reopen May 20",
+      "reason": "Synthetic May 2026 calendar coherent; short current news item need not say year for its reader."
+    },
+    {
+      "id": "news-03",
+      "decision": "dismissed",
+      "sentence": "The dates of both classes will remain unchanged.",
+      "evidence": "The dates of both classes",
+      "reason": "News update states classes affected and dates unchanged; no invented timetable."
+    }
+  ]
+}

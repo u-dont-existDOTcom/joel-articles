@@ -1,0 +1,184 @@
+{
+  "schema": "early-read-v2",
+  "sha256": "a124f3f797b891e37870c851ab7ccd94f8d9495034858ae6e33152c80002ca31",
+  "status": "PASS",
+  "links": [
+    [
+      "Library room reservations",
+      "Identifies policy reference."
+    ],
+    [
+      "How many people",
+      "Actual booking capacity question."
+    ],
+    [
+      "Up to six",
+      "Immediate group-size answer."
+    ],
+    [
+      "How often can I book",
+      "Asks weekly eligibility."
+    ],
+    [
+      "one two-hour slot a week",
+      "Defines weekly frequency/fixed duration and week boundary."
+    ],
+    [
+      "seven days before the slot begins",
+      "Gives seven-day advance rule relevant to when booking can occur."
+    ],
+    [
+      "Do I have to pay",
+      "Asks cost."
+    ],
+    [
+      "rooms are free",
+      "Direct answer free."
+    ],
+    [
+      "What happens if I'm late",
+      "Introduces real late-arrival situation."
+    ],
+    [
+      "hold the room for 15 minutes",
+      "Specifies hold after scheduled start."
+    ],
+    [
+      "After that",
+      "Explains what happens once hold ends."
+    ],
+    [
+      "You can still use it if it's free",
+      "Available late use bounded by original end."
+    ],
+    [
+      "Can I cancel and book another time",
+      "Asks voluntary rebooking eligibility."
+    ],
+    [
+      "cancel before your slot begins",
+      "Cancelling before start prerequisite."
+    ],
+    [
+      "another slot in the same week",
+      "Provides practical replacement slot condition."
+    ],
+    [
+      "missed your reservation without cancelling",
+      "Distinguishes use/no-show from cancelled booking and limits next slot."
+    ],
+    [
+      "What happens if the library cancels",
+      "Asks separate cancellation by library."
+    ],
+    [
+      "urgent work on the building",
+      "Explains urgent-work condition."
+    ],
+    [
+      "We'll contact you",
+      "Tells reader notification route."
+    ],
+    [
+      "another available slot during the same week",
+      "Clarifies that library cancellation restores eligibility."
+    ]
+  ],
+  "cuts": "Read literal complete text by paragraph and sentence. Source stipulations and additions in source and sourceDelta files are distinguished. All reader concerns recorded and resolved or scoped. Genre-specific lint disposition: FAQ question/answer layout deliberately has repeated you and direct can; actual user decision is different each time. Monday–Sunday and slot count meaningful fixture facts. Re-read no coach-style gratuitous reassurance. Short answers and headings are useful, not staccato prose.",
+  "sentence_quotes": [
+    "Library room reservations",
+    "How many people can use a room?",
+    "Up to six.",
+    "How often can I book?",
+    "You can reserve one two-hour slot a week (Monday to Sunday).",
+    "You can book up to seven days before the slot begins.",
+    "Do I have to pay?",
+    "No, the rooms are free to book.",
+    "What happens if I'm late?",
+    "We'll hold the room for 15 minutes after the start of your slot.",
+    "After that it may be taken by someone without a reservation.",
+    "You can still use it if it's free, but your slot will end at the original time.",
+    "Can I cancel and book another time?",
+    "Yes, provided you cancel before your slot begins.",
+    "You can book another slot in the same week if one is free.",
+    "If you've already used the room or missed your reservation without cancelling, you'll have to wait until next week to use another reserved slot.",
+    "What happens if the library cancels?",
+    "We may occasionally have to cancel a booking for urgent work on the building.",
+    "We'll contact you using the details you gave us when you booked.",
+    "You can then reserve another available slot during the same week."
+  ],
+  "findings": [
+    {
+      "id": "faq-01",
+      "kind": "other",
+      "prefix": "Library room reservations\n\nHow long can I reserve a room for?\n\nYou may make one two-hour reservation per calendar week.",
+      "quote": "You may make one two-hour reservation per calendar week.",
+      "objection": "Duration, week boundary, and capacity mixed together."
+    },
+    {
+      "id": "faq-02",
+      "kind": "other",
+      "prefix": "Library room reservations\n\nHow long can I reserve a room for?\n\nYou may make one two-hour reservation per calendar week. Each room can accommodate up to six people.\n\nHow far ahead can I book?\n\nReservations can be made up to seven days in advance.\n\nDoes it cost anything?\n\nNo. Room reservations are free.\n\nWhat happens if I arrive late?\n\nYour reservation is held for 15 minutes after the scheduled start. After that, the room may be used by someone without a reservation.",
+      "quote": "After that, the room may be used by someone without a reservation.",
+      "objection": "Unclear whether late attendee can still use it if free."
+    },
+    {
+      "id": "faq-03",
+      "kind": "other",
+      "prefix": "Library room reservations\n\nHow long can I reserve a room for?\n\nYou may make one two-hour reservation per calendar week. Each room can accommodate up to six people.\n\nHow far ahead can I book?\n\nReservations can be made up to seven days in advance.\n\nDoes it cost anything?\n\nNo. Room reservations are free.\n\nWhat happens if I arrive late?\n\nYour reservation is held for 15 minutes after the scheduled start. After that, the room may be used by someone without a reservation. Arriving late does not change the scheduled end time of your booking.\n\nCan I change my plans and book another time?\n\nIf you cancel before your session begins, you may book another available slot within the same calendar week. If you have already attended your reserved session, you cannot make a second reservation that week.",
+      "quote": "If you have already attended your reserved session, you cannot make a second reservation that week.",
+      "objection": "No-show vs voluntary cancellation; rebooking unresolved."
+    },
+    {
+      "id": "faq-04",
+      "kind": "other",
+      "prefix": "Library room reservations\n\nHow long can I reserve a room for?\n\nYou may make one two-hour reservation per calendar week. Each room can accommodate up to six people.\n\nHow far ahead can I book?\n\nReservations can be made up to seven days in advance.\n\nDoes it cost anything?\n\nNo. Room reservations are free.\n\nWhat happens if I arrive late?\n\nYour reservation is held for 15 minutes after the scheduled start. After that, the room may be used by someone without a reservation. Arriving late does not change the scheduled end time of your booking.\n\nCan I change my plans and book another time?\n\nIf you cancel before your session begins, you may book another available slot within the same calendar week. If you have already attended your reserved session, you cannot make a second reservation that week.\n\nWhat if the library cancels my reservation?\n\nThe library may cancel reservations when urgent building work is necessary.",
+      "quote": "The library may cancel reservations when urgent building work is necessary.",
+      "objection": "Eligibility after library cancellation not specified."
+    },
+    {
+      "id": "faq-05",
+      "kind": "other",
+      "prefix": "Library room reservations\n\nHow long can I reserve a room for?\n\nYou may make one two-hour reservation per calendar week. Each room can accommodate up to six people.\n\nHow far ahead can I book?\n\nReservations can be made up to seven days in advance.",
+      "quote": "Reservations can be made up to seven days in advance.",
+      "objection": "No means of booking given."
+    }
+  ],
+  "resolutions": [
+    {
+      "id": "faq-01",
+      "decision": "fixed",
+      "sentence": "You can reserve one two-hour slot a week (Monday to Sunday).",
+      "evidence": "one two-hour slot a week (Monday to Sunday)",
+      "reason": "Group size moved to own question; fixed slots and week definition stipulated."
+    },
+    {
+      "id": "faq-02",
+      "decision": "fixed",
+      "sentence": "You can still use it if it's free, but your slot will end at the original time.",
+      "evidence": "You can still use it if it's free",
+      "reason": "Added fictional policy decision, bounded by original end."
+    },
+    {
+      "id": "faq-03",
+      "decision": "fixed",
+      "sentence": "If you've already used the room or missed your reservation without cancelling, you'll have to wait until next week to use another reserved slot.",
+      "evidence": "missed your reservation without cancelling",
+      "reason": "Added no-show decision to stipulated fixture."
+    },
+    {
+      "id": "faq-04",
+      "decision": "fixed",
+      "sentence": "You can then reserve another available slot during the same week.",
+      "evidence": "reserve another available slot during the same week",
+      "reason": "Added library-cancellation rebooking rule as synthetic source."
+    },
+    {
+      "id": "faq-05",
+      "decision": "dismissed",
+      "sentence": "Library room reservations",
+      "evidence": "Library room reservations",
+      "reason": "Embedded in booking interface, so contact/booking action supplied outside FAQ; no generic invented channels."
+    }
+  ]
+}

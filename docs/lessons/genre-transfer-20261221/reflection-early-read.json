@@ -1,0 +1,116 @@
+{
+  "schema": "early-read-v2",
+  "sha256": "54bf52309108910c37526a78baae2406bada84c1e4d55f04c82381c55988e019",
+  "status": "PASS",
+  "links": [
+    [
+      "volunteer at a community tool library",
+      "Establishes practical setting and narrator role."
+    ],
+    [
+      "take the screwdriver off someone",
+      "Introduces specific habitual taking over, not a generic theme."
+    ],
+    [
+      "brought in a dining chair with a loose seat",
+      "Concrete novice repair situation."
+    ],
+    [
+      "trouble getting the screwdriver to stay",
+      "Physical problem readers can understand."
+    ],
+    [
+      "asked if she could hold the screwdriver herself",
+      "Novice challenges habitual action; stakes."
+    ],
+    [
+      "two other people waiting",
+      "Queue and narrator's worry identify time pressure."
+    ],
+    [
+      "gave it back to her",
+      "Hands tool back and offers concrete advice."
+    ],
+    [
+      "I didn't realise I had to press that hard",
+      "Speech confirms tactile discovery and need to let her try."
+    ],
+    [
+      "time spent getting the screw to turn was the point",
+      "Reflective point follows observed time-vs-learn conflict, not guessed visitor urgency."
+    ],
+    [
+      "following Saturday I tried demonstrating",
+      "Next week's behavior shows response."
+    ],
+    [
+      "practised on the timber",
+      "Specific use of scrap makes real change visible."
+    ],
+    [
+      "we both had screwdrivers",
+      "Small earned result shows both able to keep working; stop, no moral."
+    ]
+  ],
+  "cuts": "Read literal complete text by paragraph and sentence. Source stipulations and additions in source and sourceDelta files are distinguished. All reader concerns recorded and resolved or scoped. Genre-specific lint disposition: Saturday recurrence meaningful fictional chronology, not simulated biographical claim; past perfect marks previous behavior; direct quoted speech is fictional; short ending not artificially explained. The time-pressure thought is not a contradiction when narrator actually relents.",
+  "sentence_quotes": [
+    "On Saturdays I volunteer at a community tool library, where we set aside a workbench for people who want some help making repairs.",
+    "I'm fairly good at getting a stubborn screw to turn and I tend to take the screwdriver off someone when I see them struggling.",
+    "One morning a woman who'd never repaired furniture before brought in a dining chair with a loose seat.",
+    "She was having trouble getting the screwdriver to stay in the head of a screw.",
+    "I'd taken it from her twice to demonstrate something when she asked if she could hold the screwdriver herself.",
+    "There were two other people waiting, and my first thought was how much longer the chair was going to take.",
+    "I gave it back to her and told her to lean on it a bit harder.",
+    "When the screw finally turned she said, “I didn't realise I had to press that hard.”",
+    "I'd been trying to save everybody time and had forgotten that for someone who came to learn, the time spent getting the screw to turn was the point.",
+    "The following Saturday I tried demonstrating things with an assortment of screws and a piece of scrap timber on the other side of the bench.",
+    "A man fixing a drawer practised on the timber before going back to his drawer.",
+    "When he got stuck again, at least we both had screwdrivers."
+  ],
+  "findings": [
+    {
+      "id": "reflection-01",
+      "kind": "other",
+      "prefix": "On Saturdays I volunteer at a community tool library, where we set aside a workbench for people who want some help making repairs. I'm fairly good at getting a stubborn screw to turn, which has led to me doing rather more screwing than I ought to.\n\nOne morning a woman who'd never repaired furniture before brought in a dining chair with a loose seat. She was having trouble getting the screwdriver to stay in the head of a screw. I'd taken it from her twice to demonstrate something when she asked if she could hold the screwdriver herself.\n\nThere were two other people waiting, and my first thought was how much longer the chair was going to take. But when I gave it back to her, I discovered that she hadn't understood why I'd been pressing quite so hard on the screwdriver. In all my demonstrations I'd neglected to let her feel how much pressure it took.\n\nSome people come in because they simply need a chair fixed before dinner. I'm happy to do that. What bothered me was that I'd been deciding which people were in a hurry without asking them.",
+      "quote": "What bothered me was that I'd been deciding which people were in a hurry without asking them.",
+      "objection": "Narrator queue explains own hurry, not assumption about woman's hurry; insight misnames what happened."
+    },
+    {
+      "id": "reflection-02",
+      "kind": "other",
+      "prefix": "On Saturdays I volunteer at a community tool library, where we set aside a workbench for people who want some help making repairs. I'm fairly good at getting a stubborn screw to turn, which has led to me doing rather more screwing than I ought to.\n\nOne morning a woman who'd never repaired furniture before brought in a dining chair with a loose seat. She was having trouble getting the screwdriver to stay in the head of a screw. I'd taken it from her twice to demonstrate something when she asked if she could hold the screwdriver herself.\n\nThere were two other people waiting, and my first thought was how much longer the chair was going to take. But when I gave it back to her, I discovered that she hadn't understood why I'd been pressing quite so hard on the screwdriver. In all my demonstrations I'd neglected to let her feel how much pressure it took.\n\nSome people come in because they simply need a chair fixed before dinner. I'm happy to do that. What bothered me was that I'd been deciding which people were in a hurry without asking them.\n\nThe following Saturday I tried demonstrating things with an assortment of screws and a piece of scrap timber on the other side of the bench.",
+      "quote": "The following Saturday I tried demonstrating things with an assortment of screws and a piece of scrap timber on the other side of the bench.",
+      "objection": "New behavior doesn't correspond to asking about urgency."
+    },
+    {
+      "id": "reflection-03",
+      "kind": "other",
+      "prefix": "On Saturdays I volunteer at a community tool library, where we set aside a workbench for people who want some help making repairs. I'm fairly good at getting a stubborn screw to turn, which has led to me doing rather more screwing than I ought to.",
+      "quote": "I'm fairly good at getting a stubborn screw to turn, which has led to me doing rather more screwing than I ought to.",
+      "objection": "Wordplay could distract from actual behavior."
+    }
+  ],
+  "resolutions": [
+    {
+      "id": "reflection-01",
+      "decision": "fixed",
+      "sentence": "I'd been trying to save everybody time and had forgotten that for someone who came to learn, the time spent getting the screw to turn was the point.",
+      "evidence": "the time spent getting the screw to turn was the point",
+      "reason": "Names time pressure vs opportunity to learn, as scene shows."
+    },
+    {
+      "id": "reflection-02",
+      "decision": "fixed",
+      "sentence": "The following Saturday I tried demonstrating things with an assortment of screws and a piece of scrap timber on the other side of the bench.",
+      "evidence": "an assortment of screws and a piece of scrap timber",
+      "reason": "Revised realization about tactile learning corresponds to same changed practice."
+    },
+    {
+      "id": "reflection-03",
+      "decision": "fixed",
+      "sentence": "I'm fairly good at getting a stubborn screw to turn and I tend to take the screwdriver off someone when I see them struggling.",
+      "evidence": "take the screwdriver off someone",
+      "reason": "Plain specific habitual action, no mock joke."
+    }
+  ]
+}

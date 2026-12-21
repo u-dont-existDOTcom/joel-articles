@@ -1,0 +1,48 @@
+{
+ "about": "Each turn's mailbox check (tools/humanization/lane_mailbox.py; AGENTS.md, \"Suggested fixes from other projects\"). Newest last.",
+ "places": {
+  "uda-lane": "this repository's lane in universal-dev-architecture (suggested-fixes/joel-articles/), against docs/suggested-fixes-ledger.md",
+  "repo": "new issues and pull requests here, and new comments and reviews on any of them, replies on our own included",
+  "notes": "edits others made to the lane's handoff notes and owner questions pages since its last turn",
+  "runtime": "the messages the session's runtime queued for it"
+ },
+ "checks": [
+  {
+   "turn": "2026-12-21T13:55Z",
+   "lines_of_work": [
+    "formal-writing",
+    "humanization"
+   ],
+   "places": [
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "Fresh UDA, canonical Joel docs/rules, lab transfer protocol and corpus, current main and prior 910/911. No registered article edited. Article index read on authorized checkout after connector failure."
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "Owner asks for breadth and unresolved cases; prior experiments and exact owner lesson retrieved."
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "Fresh creative, practical, formal and argumentative writers/reader contexts; pre-detector literal review and source mapping; initial exact results recorded."
+    },
+    {
+     "place": "uda-lane",
+     "status": "unreachable",
+     "failed": "Canonical UDA instructions read via GitHub, no writable UDA lane in this checkout",
+     "retry": "Record project-specific handoff in articles repo"
+    }
+   ],
+   "items": [
+    {
+     "item": "genre-transfer",
+     "outcome": "First eight checks preserved; only FAQ passes all High; story mixed; compare source-to-genre alternate writing method for failed topics."
+    }
+   ],
+   "recorded_utc": "2026-12-21T14:10Z"
+  }
+ ]
+}

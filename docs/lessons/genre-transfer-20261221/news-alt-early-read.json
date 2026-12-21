@@ -1,0 +1,129 @@
+{
+  "schema": "early-read-v2",
+  "sha256": "7b34a104c7f093e5145da6e6d09c757fc045a4eb56377b368fc88dc19d486d11",
+  "status": "PASS",
+  "links": [
+    [
+      "fewer study seats from May 12",
+      "Headline immediate reader consequence."
+    ],
+    [
+      "24 places for people studying",
+      "Specific capacity loss while lighting replaced, essential to users planning."
+    ],
+    [
+      "inside the library",
+      "Provides location, group reservation action and responsible desk."
+    ],
+    [
+      "announced Monday",
+      "Establishes attributed closure and start/time course."
+    ],
+    [
+      "due to open again on May 20",
+      "Conditional reopening date answers how long."
+    ],
+    [
+      "lending counter and return slot",
+      "Answers which services stay open."
+    ],
+    [
+      "classes will move to the community centre",
+      "Class venue changed, dates preserved."
+    ],
+    [
+      "already approved maintenance allocation",
+      "Attribution and funding answer civic concern."
+    ],
+    [
+      "not require a new levy",
+      "Concrete reader consequence, no new charge."
+    ]
+  ],
+  "cuts": "Change the news angle from institutional closure announcement and four equally separated topics to what the affected local reader needs to plan (reduced study seating and group booking), then dates and alternatives; funding consequence remains sourced. No new info is manufactured. Exact source retained; every first and second reader concern disposed, with new joins checked on literal final text.",
+  "sentence_quotes": [
+    "Mereford library to have fewer study seats from May 12",
+    "There will be 24 places for people studying at Mereford Town Library instead of the usual 40 while the reading room is closed for new lighting.",
+    "The study tables are being moved to an unused meeting hall inside the library, where groups of six or more are asked to book seats in advance with the lending staff.",
+    "The library announced Monday that the reading room would close for six weekdays from May 12.",
+    "It is due to open again on May 20 if the work has been completed by then.",
+    "In the meantime, the lending counter and return slot will stay open.",
+    "Two evening language classes will move to the community centre and take place on their original dates.",
+    "According to the library, the work will be paid for out of its already approved maintenance allocation.",
+    "It will not require a new levy."
+  ],
+  "findings": [
+    {
+      "id": "news-01",
+      "kind": "other",
+      "prefix": "Mereford library reading room to close for lighting work\n\nThe reading room at Mereford Town Library will close for six weekdays starting May 12 while its lighting is replaced, the library announced Monday. It is scheduled to reopen May 20, provided the work is complete.\n\nThe lending counter and return slot will remain open throughout the closure. The library will move its study tables to an unused meeting hall, where 24 seats will be available instead of the usual 40. The library is asking groups of six or more to book the hall in advance.",
+      "quote": "The library is asking groups of six or more to book the hall in advance.",
+      "objection": "Ambiguous reserve whole hall vs seats."
+    },
+    {
+      "id": "news-02",
+      "kind": "other",
+      "prefix": "Mereford library reading room to close for lighting work\n\nThe reading room at Mereford Town Library will close for six weekdays starting May 12 while its lighting is replaced, the library announced Monday.",
+      "quote": "The reading room at Mereford Town Library will close for six weekdays starting May 12 while its lighting is replaced, the library announced Monday.",
+      "objection": "Year not stated, calendar possible but unverified."
+    },
+    {
+      "id": "news-03",
+      "kind": "other",
+      "prefix": "Mereford library reading room to close for lighting work\n\nThe reading room at Mereford Town Library will close for six weekdays starting May 12 while its lighting is replaced, the library announced Monday. It is scheduled to reopen May 20, provided the work is complete.\n\nThe lending counter and return slot will remain open throughout the closure. The library will move its study tables to an unused meeting hall, where 24 seats will be available instead of the usual 40. The library is asking groups of six or more to book the hall in advance.\n\nTwo evening language classes will be held at the community centre rather than at the library.",
+      "quote": "Two evening language classes will be held at the community centre rather than at the library.",
+      "objection": "Class names/dates optional but not supplied."
+    },
+    {
+      "id": "news-alt-1",
+      "kind": "other",
+      "prefix": "Mereford library to have fewer study seats from May 12\n\nThere will be 24 places for people studying at Mereford Town Library instead of the usual 40 while the reading room is closed for work on its lighting. The study tables are being moved to an unused meeting hall, and the library is asking groups of six or more to book seats there in advance.",
+      "quote": "The study tables are being moved to an unused meeting hall, and the library is asking groups of six or more to book seats there in advance.",
+      "objection": "Hall location and booking method not explicit."
+    },
+    {
+      "id": "news-alt-2",
+      "kind": "other",
+      "prefix": "Mereford library to have fewer study seats from May 12\n\nThere will be 24 places for people studying at Mereford Town Library instead of the usual 40 while the reading room is closed for work on its lighting. The study tables are being moved to an unused meeting hall, and the library is asking groups of six or more to book seats there in advance.\n\nThe library announced Monday that the reading room would close for six weekdays from May 12. It is due to open again on May 20 if the work has been completed by then. In the meantime, the lending counter and return slot will stay open. Two evening language classes will move to the community centre and take place on their original dates.\n\nThe work will be paid for out of the library's already approved maintenance allocation.",
+      "quote": "The work will be paid for out of the library's already approved maintenance allocation.",
+      "objection": "Funding not explicitly attributed."
+    }
+  ],
+  "resolutions": [
+    {
+      "id": "news-01",
+      "decision": "fixed",
+      "sentence": "The study tables are being moved to an unused meeting hall inside the library, where groups of six or more are asked to book seats in advance with the lending staff.",
+      "evidence": "book seats in advance",
+      "reason": "Clarified fictional policy fixture. Retained or clarified in the alternate genre-specific realization."
+    },
+    {
+      "id": "news-02",
+      "decision": "dismissed",
+      "sentence": "It is due to open again on May 20 if the work has been completed by then.",
+      "evidence": "due to open again on May 20",
+      "reason": "Synthetic May 2026 calendar coherent; short current news item need not say year for its reader. Retained or clarified in the alternate genre-specific realization."
+    },
+    {
+      "id": "news-03",
+      "decision": "dismissed",
+      "sentence": "Two evening language classes will move to the community centre and take place on their original dates.",
+      "evidence": "original dates",
+      "reason": "News update states classes affected and dates unchanged; no invented timetable. Retained or clarified in the alternate genre-specific realization."
+    },
+    {
+      "id": "news-alt-1",
+      "decision": "fixed",
+      "sentence": "The study tables are being moved to an unused meeting hall inside the library, where groups of six or more are asked to book seats in advance with the lending staff.",
+      "evidence": "inside the library",
+      "reason": "Fictional fixture specifies on-premises; booking with lending staff in same sentence."
+    },
+    {
+      "id": "news-alt-2",
+      "decision": "fixed",
+      "sentence": "According to the library, the work will be paid for out of its already approved maintenance allocation.",
+      "evidence": "According to the library",
+      "reason": "Stipulated funding statement attributed to fictional announcement."
+    }
+  ]
+}

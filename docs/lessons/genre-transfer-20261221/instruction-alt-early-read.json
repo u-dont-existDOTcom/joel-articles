@@ -1,0 +1,173 @@
+{
+  "schema": "early-read-v2",
+  "sha256": "322542a58bcf8b63265eb427aa4bfdf768a793499b920c5f6a4c105ed94ca42e",
+  "status": "PASS",
+  "links": [
+    [
+      "Returning a borrowed tool",
+      "Identifies task."
+    ],
+    [
+      "number on it should match",
+      "Identify correct item before returning."
+    ],
+    [
+      "If it doesn't",
+      "Exception: keep till attended identity check."
+    ],
+    [
+      "returns bench before closing",
+      "Action and deadline for inventory."
+    ],
+    [
+      "The tool",
+      "First required item, not redundant fluff."
+    ],
+    [
+      "All the bits and accessories",
+      "Required parts."
+    ],
+    [
+      "Your loan card",
+      "Required verification record."
+    ],
+    [
+      "If the tool is damaged",
+      "Tagging rule applies before either return path."
+    ],
+    [
+      "When there is an attendant",
+      "First branch: communicate and hand over."
+    ],
+    [
+      "Leave the tool at the bench",
+      "Explicit destination, not rack."
+    ],
+    [
+      "checking the parts and signing your card",
+      "Explains when loan closes."
+    ],
+    [
+      "If nobody is at the bench and the tool number matches your card",
+      "Alternative branch only where identity checked."
+    ],
+    [
+      "Put the tool",
+      "Specifies complete lockbox contents, including tag."
+    ],
+    [
+      "sign the card at the next opening",
+      "Actual next action and timing."
+    ],
+    [
+      "You're responsible for the tool until the check has been done",
+      "Reason to confirm when reopened, distinct check and signature."
+    ]
+  ],
+  "cuts": "Return sign rather than smoothly narrated manual. The reader needs hand-in items and the actual branch they face, not repeated teaching-style explanations. Restore scannable inventory and separate attendant/no attendant routes. Exact source retained; every first and second reader concern disposed, with new joins checked on literal final text.",
+  "sentence_quotes": [
+    "Returning a borrowed tool",
+    "Make sure you have the right tool: the number on it should match the number on your loan card.",
+    "If it doesn't, keep the tool with you until an attendant has checked the card.",
+    "Bring the following to the returns bench before closing:",
+    "- The tool",
+    "- All the bits and accessories you borrowed with it",
+    "- Your loan card",
+    "If the tool is damaged, attach a red tag to the handle and write on the tag what's wrong with it.",
+    "When there is an attendant at the bench, hand everything to them and tell them about any damage.",
+    "Leave the tool at the bench, not on the rack.",
+    "The attendant closes the loan by checking the parts and signing your card.",
+    "If nobody is at the bench and the tool number matches your card, use the locked return box.",
+    "Put the tool (including the red tag if you've used one), its bits and accessories and the loan card inside.",
+    "The keeper will check the parts and sign the card at the next opening.",
+    "You're responsible for the tool until the check has been done, so check with the keeper when the workshop reopens to confirm that the loan has been closed."
+  ],
+  "findings": [
+    {
+      "id": "instruction-01",
+      "kind": "other",
+      "prefix": "Returning a borrowed tool\n\n1. Check the number on the tool against the number on your loan card.",
+      "quote": "Check the number on the tool against the number on your loan card.",
+      "objection": "No instruction if number mismatch."
+    },
+    {
+      "id": "instruction-02",
+      "kind": "other",
+      "prefix": "Returning a borrowed tool\n\n1. Check the number on the tool against the number on your loan card.\n2. Collect all the bits and accessories that go with the tool. Bring them, the tool and your loan card to the returns bench before closing.\n3. If the tool is damaged, put a red tag on its handle and describe the damage on the tag. Tell the attendant about the damage rather than returning the tool to the rack.",
+      "quote": "Tell the attendant about the damage rather than returning the tool to the rack.",
+      "objection": "Rack introduced despite bench return; unclear whether ordinary borrowers use racks."
+    },
+    {
+      "id": "instruction-03",
+      "kind": "other",
+      "prefix": "Returning a borrowed tool\n\n1. Check the number on the tool against the number on your loan card.\n2. Collect all the bits and accessories that go with the tool. Bring them, the tool and your loan card to the returns bench before closing.\n3. If the tool is damaged, put a red tag on its handle and describe the damage on the tag. Tell the attendant about the damage rather than returning the tool to the rack.\n4. The attendant will check the parts and sign your loan card. Your loan is closed only when the card has been signed.\n\nIf no attendant is present",
+      "quote": "If no attendant is present",
+      "objection": "Unclear damaged return when no attendant."
+    },
+    {
+      "id": "instruction-04",
+      "kind": "other",
+      "prefix": "Returning a borrowed tool\n\n1. Check the number on the tool against the number on your loan card.\n2. Collect all the bits and accessories that go with the tool. Bring them, the tool and your loan card to the returns bench before closing.\n3. If the tool is damaged, put a red tag on its handle and describe the damage on the tag. Tell the attendant about the damage rather than returning the tool to the rack.\n4. The attendant will check the parts and sign your loan card. Your loan is closed only when the card has been signed.\n\nIf no attendant is present\n\nLeave the tool and all its bits and accessories in the locked return box with your loan card. The keeper will check the return and sign the card at the next opening. Until the keeper has checked the return, you remain responsible for the tool.",
+      "quote": "Until the keeper has checked the return, you remain responsible for the tool.",
+      "objection": "Check vs signature endpoint and no confirmation route."
+    },
+    {
+      "id": "instruction-alt-1",
+      "kind": "other",
+      "prefix": "Returning a borrowed tool\n\nMake sure you have the right tool: the number on it should match the number on your loan card. If it doesn't, keep the tool with you until an attendant has checked the card.\n\nBring the following to the returns bench before closing:\n- The tool\n- All the bits and accessories you borrowed with it\n- Your loan card\n\nIf the tool is damaged, attach a red tag to the handle and write on the tag what's wrong with it.\n\nWhen there is an attendant at the bench, hand everything to them and tell them about any damage. Leave the tool at the bench, not on the rack. The attendant closes the loan by checking the parts and signing your card.\n\nIf nobody is at the bench, use the locked return box.",
+      "quote": "If nobody is at the bench, use the locked return box.",
+      "objection": "Mismatch retain rule could conflict with unconditional lockbox branch."
+    },
+    {
+      "id": "instruction-alt-2",
+      "kind": "other",
+      "prefix": "Returning a borrowed tool\n\nMake sure you have the right tool: the number on it should match the number on your loan card. If it doesn't, keep the tool with you until an attendant has checked the card.\n\nBring the following to the returns bench before closing:\n- The tool\n- All the bits and accessories you borrowed with it\n- Your loan card\n\nIf the tool is damaged, attach a red tag to the handle and write on the tag what's wrong with it.\n\nWhen there is an attendant at the bench, hand everything to them and tell them about any damage. Leave the tool at the bench, not on the rack. The attendant closes the loan by checking the parts and signing your card.\n\nIf nobody is at the bench, use the locked return box. Put the tool (including the red tag if you've used one), its bits and accessories and the loan card inside. The keeper will check the parts and sign the card at the next opening. You're responsible for the tool until the check has been done, so ask the keeper to confirm that the loan has been closed.",
+      "quote": "You're responsible for the tool until the check has been done, so ask the keeper to confirm that the loan has been closed.",
+      "objection": "Keeper not accessible at unattended handover; timing of confirmation unclear."
+    }
+  ],
+  "resolutions": [
+    {
+      "id": "instruction-01",
+      "decision": "fixed",
+      "sentence": "If it doesn't, keep the tool with you until an attendant has checked the card.",
+      "evidence": "keep the tool with you",
+      "reason": "Added explicit synthetic mismatch policy. Retained or clarified in the alternate genre-specific realization."
+    },
+    {
+      "id": "instruction-02",
+      "decision": "fixed",
+      "sentence": "Leave the tool at the bench, not on the rack.",
+      "evidence": "Leave the tool at the bench",
+      "reason": "Explicit location for all normal returns, including damaged. Retained or clarified in the alternate genre-specific realization."
+    },
+    {
+      "id": "instruction-03",
+      "decision": "fixed",
+      "sentence": "Put the tool (including the red tag if you've used one), its bits and accessories and the loan card inside.",
+      "evidence": "including the red tag",
+      "reason": "Synthetic lockbox permits tagged damaged tools. Retained or clarified in the alternate genre-specific realization."
+    },
+    {
+      "id": "instruction-04",
+      "decision": "fixed",
+      "sentence": "You're responsible for the tool until the check has been done, so check with the keeper when the workshop reopens to confirm that the loan has been closed.",
+      "evidence": "check with the keeper when the workshop reopens",
+      "reason": "Signature closes loan, responsibility until check; request confirmation; distinct conditions retained. Retained or clarified in the alternate genre-specific realization."
+    },
+    {
+      "id": "instruction-alt-1",
+      "decision": "fixed",
+      "sentence": "If nobody is at the bench and the tool number matches your card, use the locked return box.",
+      "evidence": "and the tool number matches your card",
+      "reason": "Explicit override in fallback."
+    },
+    {
+      "id": "instruction-alt-2",
+      "decision": "fixed",
+      "sentence": "You're responsible for the tool until the check has been done, so check with the keeper when the workshop reopens to confirm that the loan has been closed.",
+      "evidence": "check with the keeper when the workshop reopens",
+      "reason": "When reopening, keeper is the named person checking and signing; no invented contact detail."
+    }
+  ]
+}
