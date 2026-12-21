@@ -25,7 +25,7 @@
       "before": "news-alt.txt",
       "after": "news-owner.txt",
       "replay": "news-blind-replay.txt",
-      "alignment": "OWNER_REAUTHORING",
+      "alignment": "ALIGNED_SAME_THOUGHT",
       "owner_statement": "this one was absolutely brutal to fix, as it seems to be a topic pangram treats very tough",
       "detector": {
         "before": "100% AI High",
@@ -35,14 +35,16 @@
         "fresh_call": false
       },
       "replay_outcome": "NO_SCAN: booking request shifted to need, disconnected short recaps remain; improvement in information order/connection, no detector evidence",
-      "demo_eligible": false,
+      "demo_eligible": true,
       "semantic_deltas": [
         "24 -> 26 temporary seats",
         "Announced Monday; Tuesday May 12 closure -> starting Monday May 12",
         "new description smaller hall; classes specifically in reading room; studies/students rather than all library users",
         "editorial taxpayer approval instead of explicit no new levy; separate factual source requirement",
         "headline omitted in supplied owner selection; no exact boundary claim beyond displayed text"
-      ]
+      ],
+      "exact_fact_identity": false,
+      "owner_eligibility_correction": "Joel, 2026-12-21: do not mark news unsuitable; arbitrary fictional date choices do not matter to the writing lesson. Retain it as an aligned rhetorical demonstration and candidate for humanization training. Record changed facts for exact-fidelity comparison; detector invariance was not separately tested."
     }
   ],
   "sha256": {
@@ -56,5 +58,5 @@
     "news-source.txt": "44cde7582d949a42d0028e6ce1a5a9cf32d1b3edbecb60a9f04f87e51d4f818d",
     "news-sourceDelta.txt": "9dfdcdfeb5d7b0b27a294ab47decd4c2dc285db2419991deb1db7e3b07d0958f"
   },
-  "training_status": "Candidate owner teaching episodes. Preserve source deltas; no automatic fine-tuning target for news; no claim of independent authorship or cross-genre success."
+  "training_status": "Both owner teaching episodes are eligible writing examples. News has incidental synthetic fact variation; distinguish rhetorical alignment from exact-fact identity, not a training exclusion. No independent authorship or cross-genre success claim."
 }
