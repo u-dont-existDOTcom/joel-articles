@@ -1,0 +1,79 @@
+[
+  {
+    "id": "folding-01",
+    "prefix": "The cost of setting up a folding machine\n\nFor a bookbinder who folds maps in small quantities, a folding machine may actually increase the time spent on each order. Folding a map by hand takes three minutes, whereas the machine takes only one minute but requires eighteen minutes of preparation.",
+    "quote": "Folding a map by hand takes three minutes, whereas the machine takes only one minute but requires eighteen minutes of preparation.",
+    "objection": "Planning assumptions stated as guaranteed rates.",
+    "kind": "other"
+  },
+  {
+    "id": "folding-02",
+    "prefix": "The cost of setting up a folding machine\n\nFor a bookbinder who folds maps in small quantities, a folding machine may actually increase the time spent on each order. Folding a map by hand takes three minutes, whereas the machine takes only one minute but requires eighteen minutes of preparation.\n\nFor an order of nine maps, there is no time saving at all: the machine takes just as long to prepare and fold nine maps (27 minutes) as the bookbinder takes to fold them by hand.",
+    "quote": "For an order of nine maps, there is no time saving at all: the machine takes just as long to prepare and fold nine maps (27 minutes) as the bookbinder takes to fold them by hand.",
+    "objection": "Break-even ignores spoiled maps but does not say so.",
+    "kind": "other"
+  },
+  {
+    "id": "folding-03",
+    "prefix": "The cost of setting up a folding machine\n\nFor a bookbinder who folds maps in small quantities, a folding machine may actually increase the time spent on each order. Folding a map by hand takes three minutes, whereas the machine takes only one minute but requires eighteen minutes of preparation.\n\nFor an order of nine maps, there is no time saving at all: the machine takes just as long to prepare and fold nine maps (27 minutes) as the bookbinder takes to fold them by hand. With eight maps, three minutes per map gives a total of 24 minutes by hand, compared with 26 using the machine. With twelve maps, however, the machine should take 30 minutes rather than 36.\n\nThe bookbinder tried the machine with twelve maps and finished in exactly half an hour, but two of the folds were so badly aligned that those maps could not be sold.",
+    "quote": "The bookbinder tried the machine with twelve maps and finished in exactly half an hour, but two of the folds were so badly aligned that those maps could not be sold.",
+    "objection": "Unusable versus could not be sold adds unnecessary assumption.",
+    "kind": "other"
+  },
+  {
+    "id": "folding-04",
+    "prefix": "The cost of setting up a folding machine\n\nFor a bookbinder who folds maps in small quantities, a folding machine may actually increase the time spent on each order. Folding a map by hand takes three minutes, whereas the machine takes only one minute but requires eighteen minutes of preparation.\n\nFor an order of nine maps, there is no time saving at all: the machine takes just as long to prepare and fold nine maps (27 minutes) as the bookbinder takes to fold them by hand. With eight maps, three minutes per map gives a total of 24 minutes by hand, compared with 26 using the machine. With twelve maps, however, the machine should take 30 minutes rather than 36.\n\nThe bookbinder tried the machine with twelve maps and finished in exactly half an hour, but two of the folds were so badly aligned that those maps could not be sold. In an earlier trial, eight maps folded by hand in 24 minutes were all usable.",
+    "quote": "In an earlier trial, eight maps folded by hand in 24 minutes were all usable.",
+    "objection": "Earlier asserts an unsupported chronology.",
+    "kind": "other"
+  },
+  {
+    "id": "folding-05",
+    "prefix": "The cost of setting up a folding machine\n\nFor a bookbinder who folds maps in small quantities, a folding machine may actually increase the time spent on each order. Folding a map by hand takes three minutes, whereas the machine takes only one minute but requires eighteen minutes of preparation.\n\nFor an order of nine maps, there is no time saving at all: the machine takes just as long to prepare and fold nine maps (27 minutes) as the bookbinder takes to fold them by hand. With eight maps, three minutes per map gives a total of 24 minutes by hand, compared with 26 using the machine. With twelve maps, however, the machine should take 30 minutes rather than 36.\n\nThe bookbinder tried the machine with twelve maps and finished in exactly half an hour, but two of the folds were so badly aligned that those maps could not be sold. In an earlier trial, eight maps folded by hand in 24 minutes were all usable. For a customer who orders twelve maps, the machine trial has therefore not yet established how long it takes to fulfil the order.\n\nThe bookbinder could leave the machine set up and feed in two more maps.",
+    "quote": "The bookbinder could leave the machine set up and feed in two more maps.",
+    "objection": "Immediate reuse is not stated.",
+    "kind": "other"
+  },
+  {
+    "id": "folding-06",
+    "prefix": "The cost of setting up a folding machine\n\nFor a bookbinder who folds maps in small quantities, a folding machine may actually increase the time spent on each order. Folding a map by hand takes three minutes, whereas the machine takes only one minute but requires eighteen minutes of preparation.\n\nFor an order of nine maps, there is no time saving at all: the machine takes just as long to prepare and fold nine maps (27 minutes) as the bookbinder takes to fold them by hand. With eight maps, three minutes per map gives a total of 24 minutes by hand, compared with 26 using the machine. With twelve maps, however, the machine should take 30 minutes rather than 36.\n\nThe bookbinder tried the machine with twelve maps and finished in exactly half an hour, but two of the folds were so badly aligned that those maps could not be sold. In an earlier trial, eight maps folded by hand in 24 minutes were all usable. For a customer who orders twelve maps, the machine trial has therefore not yet established how long it takes to fulfil the order.\n\nThe bookbinder could leave the machine set up and feed in two more maps. That would cost two minutes if both came out properly folded, but there is no assurance that they would.",
+    "quote": "That would cost two minutes if both came out properly folded, but there is no assurance that they would.",
+    "objection": "Two minutes conflates processing time and time to fulfil order; inspection may add time.",
+    "kind": "other"
+  },
+  {
+    "id": "folding-07",
+    "prefix": "The cost of setting up a folding machine\n\nFor a bookbinder who folds maps in small quantities, a folding machine may actually increase the time spent on each order. Folding a map by hand takes three minutes, whereas the machine takes only one minute but requires eighteen minutes of preparation.\n\nFor an order of nine maps, there is no time saving at all: the machine takes just as long to prepare and fold nine maps (27 minutes) as the bookbinder takes to fold them by hand. With eight maps, three minutes per map gives a total of 24 minutes by hand, compared with 26 using the machine. With twelve maps, however, the machine should take 30 minutes rather than 36.\n\nThe bookbinder tried the machine with twelve maps and finished in exactly half an hour, but two of the folds were so badly aligned that those maps could not be sold. In an earlier trial, eight maps folded by hand in 24 minutes were all usable. For a customer who orders twelve maps, the machine trial has therefore not yet established how long it takes to fulfil the order.\n\nThe bookbinder could leave the machine set up and feed in two more maps. That would cost two minutes if both came out properly folded, but there is no assurance that they would. Nor do the two trials tell us whether misaligned folds become more or less common during a longer run.",
+    "quote": "Nor do the two trials tell us whether misaligned folds become more or less common during a longer run.",
+    "objection": "Do not infer constant spoilage from one trial.",
+    "kind": "other"
+  },
+  {
+    "id": "folding-08",
+    "prefix": "The cost of setting up a folding machine\n\nFor a bookbinder who folds maps in small quantities, a folding machine may actually increase the time spent on each order. Folding a map by hand takes three minutes, whereas the machine takes only one minute but requires eighteen minutes of preparation.\n\nFor an order of nine maps, there is no time saving at all: the machine takes just as long to prepare and fold nine maps (27 minutes) as the bookbinder takes to fold them by hand. With eight maps, three minutes per map gives a total of 24 minutes by hand, compared with 26 using the machine. With twelve maps, however, the machine should take 30 minutes rather than 36.\n\nThe bookbinder tried the machine with twelve maps and finished in exactly half an hour, but two of the folds were so badly aligned that those maps could not be sold. In an earlier trial, eight maps folded by hand in 24 minutes were all usable. For a customer who orders twelve maps, the machine trial has therefore not yet established how long it takes to fulfil the order.\n\nThe bookbinder could leave the machine set up and feed in two more maps. That would cost two minutes if both came out properly folded, but there is no assurance that they would. Nor do the two trials tell us whether misaligned folds become more or less common during a longer run.\n\nTo see which method is faster for an order of twelve, the two trials would need to continue until twelve satisfactory maps had been produced by each method.",
+    "quote": "To see which method is faster for an order of twelve, the two trials would need to continue until twelve satisfactory maps had been produced by each method.",
+    "objection": "Continuing the completed earlier trial would be unclear or noncomparable.",
+    "kind": "other"
+  },
+  {
+    "id": "folding-09",
+    "prefix": "The cost of setting up a folding machine\n\nFor a bookbinder who folds maps in small quantities, a folding machine may actually increase the time spent on each order. Folding a map by hand takes three minutes, whereas the machine takes only one minute but requires eighteen minutes of preparation.\n\nFor an order of nine maps, there is no time saving at all: the machine takes just as long to prepare and fold nine maps (27 minutes) as the bookbinder takes to fold them by hand. With eight maps, three minutes per map gives a total of 24 minutes by hand, compared with 26 using the machine. With twelve maps, however, the machine should take 30 minutes rather than 36.\n\nThe bookbinder tried the machine with twelve maps and finished in exactly half an hour, but two of the folds were so badly aligned that those maps could not be sold. In an earlier trial, eight maps folded by hand in 24 minutes were all usable. For a customer who orders twelve maps, the machine trial has therefore not yet established how long it takes to fulfil the order.\n\nThe bookbinder could leave the machine set up and feed in two more maps. That would cost two minutes if both came out properly folded, but there is no assurance that they would. Nor do the two trials tell us whether misaligned folds become more or less common during a longer run.\n\nTo see which method is faster for an order of twelve, the two trials would need to continue until twelve satisfactory maps had been produced by each method.",
+    "quote": "To see which method is faster for an order of twelve, the two trials would need to continue until twelve satisfactory maps had been produced by each method.",
+    "objection": "Single comparison cannot establish generally faster method.",
+    "kind": "other"
+  },
+  {
+    "id": "folding-10",
+    "prefix": "The cost of setting up a folding machine\n\nFor a bookbinder who folds maps in small quantities, a folding machine may actually increase the time spent on each order. Folding a map by hand takes three minutes, whereas the machine takes only one minute but requires eighteen minutes of preparation.\n\nFor an order of nine maps, there is no time saving at all: the machine takes just as long to prepare and fold nine maps (27 minutes) as the bookbinder takes to fold them by hand. With eight maps, three minutes per map gives a total of 24 minutes by hand, compared with 26 using the machine. With twelve maps, however, the machine should take 30 minutes rather than 36.\n\nThe bookbinder tried the machine with twelve maps and finished in exactly half an hour, but two of the folds were so badly aligned that those maps could not be sold. In an earlier trial, eight maps folded by hand in 24 minutes were all usable. For a customer who orders twelve maps, the machine trial has therefore not yet established how long it takes to fulfil the order.\n\nThe bookbinder could leave the machine set up and feed in two more maps. That would cost two minutes if both came out properly folded, but there is no assurance that they would. Nor do the two trials tell us whether misaligned folds become more or less common during a longer run.\n\nTo see which method is faster for an order of twelve, the two trials would need to continue until twelve satisfactory maps had been produced by each method. The time taken to inspect the folds and to replace any spoiled maps would have to be counted along with the initial preparation.",
+    "quote": "The time taken to inspect the folds and to replace any spoiled maps would have to be counted along with the initial preparation.",
+    "objection": "Unclear whether prior timed trials counted inspection; proposed comparison must count it.",
+    "kind": "other"
+  },
+  {
+    "id": "folding-11",
+    "prefix": "The cost of setting up a folding machine\n\nFor a bookbinder who folds maps in small quantities, a folding machine may actually increase the time spent on each order. Folding a map by hand takes three minutes, whereas the machine takes only one minute but requires eighteen minutes of preparation.\n\nFor an order of nine maps, there is no time saving at all: the machine takes just as long to prepare and fold nine maps (27 minutes) as the bookbinder takes to fold them by hand. With eight maps, three minutes per map gives a total of 24 minutes by hand, compared with 26 using the machine. With twelve maps, however, the machine should take 30 minutes rather than 36.\n\nThe bookbinder tried the machine with twelve maps and finished in exactly half an hour, but two of the folds were so badly aligned that those maps could not be sold. In an earlier trial, eight maps folded by hand in 24 minutes were all usable. For a customer who orders twelve maps, the machine trial has therefore not yet established how long it takes to fulfil the order.\n\nThe bookbinder could leave the machine set up and feed in two more maps. That would cost two minutes if both came out properly folded, but there is no assurance that they would. Nor do the two trials tell us whether misaligned folds become more or less common during a longer run.\n\nTo see which method is faster for an order of twelve, the two trials would need to continue until twelve satisfactory maps had been produced by each method. The time taken to inspect the folds and to replace any spoiled maps would have to be counted along with the initial preparation. Trials with smaller and larger orders would then show whether the machine becomes worth setting up at about nine maps, as the folding times alone suggest.",
+    "quote": "Trials with smaller and larger orders would then show whether the machine becomes worth setting up at about nine maps, as the folding times alone suggest.",
+    "objection": "Different batch sizes alone do not establish typical break-even.",
+    "kind": "other"
+  }
+]
