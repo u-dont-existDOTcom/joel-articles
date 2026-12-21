@@ -1,0 +1,19 @@
+# Camera regression and detector closeout — 2026-12-21
+
+## Generation
+
+[Sequential trial results](2026-12-21-formal-generation-results.md): two of four unanimous treatment wins, below prespecified three; procedural trace misintroduced “On the day in question.” [Literal owner example trial](2026-12-21-formal-owner-example-results.md): two of three unanimous continuity gains, no unanimous control wins or material treatment fidelity regression. Pilot passes its prespecified threshold; not a robust model ranking or detector result. Fresh separate contexts, same model family. Both trials used fictional fresh formal passages and no Pangram calls.
+
+The existing retrieval-first protocol is the right implementation point: retrieve an actually aligned before/after owner correction before planning the prose; infer the move, don't import the wording or add a mandatory per-sentence trace. Preserve this as provisional evidence, not a blanket gate or owner-authority change. The Hearthwork source-rich revision and repeated feedback setting differs from synthetic de novo formal prose; a recorded batch had 3/9 first-check successes and 9/9 final Human High. This comparison is observational, not an isolated causal test.
+
+## Camera
+
+Exact frozen body: [camera-final-body.txt](2026-12-21-camera-final-body.txt), SHA-256 e7e9d737a93d098c7ab868b6799a982515a5706d1e4c31fe6ed533e3a5dbc5e2, commit 15208a83e652562915da90ee909947890283fb6a. [Precheck](2026-12-21-camera-precheck.md) frozen before detector work, commit 766911b4284f10ad3f130010799c58bf6c82b343. Heading excluded, 385 whitespace-delimited words. Owner's first two paragraphs preserved verbatim. Both fresh readers independently flagged “the image the camera doesn't have room to store” as temporarily ambiguous about retaining a single image versus permanently saving it; no other substantive continuity/fidelity issues. The owner wording remains untouched. Initial writing 46.247 s; independent reviews/orchestration 185.854 s; total 232.101 s (3m52s). Previous run 13.5s + 178s = 191.5s reported in chat, 100% AI; first run recorded 80.90% AI. Current detector prediction likely AI/AI-assisted, not measured.
+
+## Pangram
+
+The established dedicated authenticated local Brave/Playwright runner verified auth and input SHA with no detector submit. Its historical dirty branch was divergent; no old work overwritten or force-pushed. First two CLI attempts stopped before submission (output root boundary and divergent git durability). Created isolated worktree evidence/camera-formal-20261221 from current lab main, tracking origin and using canonical GUI runner. One guarded submission attempt reserved durably before clicking; runner logged “submitted” but failed to find exact stored history record in the 180-second wait. Wall duration 189.96 s. Read-only recovery 11.54 s also found no exact record, and explicitly made no new submission. A separate read-only browser History inspection after 15 s found Loading checks absent, exact opening absent, and visible account credit balance “0 left.” No success, exact report ID, score, or confirmed paid charge. Do not resubmit automatically or reinterpret the detector prediction as an actual score. Do not reset credits/spend on a different transport without owner direction and resolving possible prior submission.
+
+Lab evidence branch: https://github.com/u-dont-existDOTcom/pangram-humanization-lab/tree/evidence/camera-formal-20261221/state/gui-runs/pangram-4/e7e9d737a93d098c7ab868b6799a982515a5706d1e4c31fe6ed533e3a5dbc5e2. Run/recovery commits observed locally: 76b01e78, 005aa7c2, 109ae1aa. Next: owner resolves GUI credit balance and confirms whether a report was created; recover exact prior report if available, otherwise only submit once prior noncompletion and credits/authorization are established. 
+
+No publication, main merge, or owner-final authority changes.
