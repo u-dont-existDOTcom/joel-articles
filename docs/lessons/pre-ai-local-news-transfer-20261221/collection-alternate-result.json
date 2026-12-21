@@ -1,0 +1,30 @@
+{
+  "name": "collection-alternate",
+  "task_id": "b36fcaa0-4a23-46ed-81d3-6e26e5487cf2",
+  "sha256": "00778bc1d4faf8255cc5a2688e27966312f484e3587e1bb48acf48999dfa7d7a",
+  "summary": {
+    "name": "collection-alternate",
+    "sha256": "00778bc1d4faf8255cc5a2688e27966312f484e3587e1bb48acf48999dfa7d7a",
+    "words": 143,
+    "headline": "Human Written",
+    "prediction_short": "Human",
+    "fraction_ai": 1.9710738182509778e-20,
+    "fraction_ai_assisted": 2.1366866970499084e-35,
+    "fraction_human": 1,
+    "version": "4.1",
+    "source": "new",
+    "dashboard_link": "https://www.pangram.com/history/62fdda71-b9a2-49e6-89ae-348fb52a5563",
+    "utc": "2026-12-21T22:21:17Z",
+    "key": 1
+  },
+  "windows": [
+    {
+      "label": "Human Written",
+      "confidence": "High",
+      "word_count": 149,
+      "start_index": 0,
+      "end_index": 851,
+      "text": "The fortnightly garden waste collection in Quarry Lane and White Hart Close will move from Thursdays to Tuesdays, starting April 16, Larkcombe district council announced on Wednesday.\nThe change also affects the even-numbered houses on the east side of Ash Road. Odd-numbered houses across the road will keep their Thursday collections. The days for other rubbish and recycling are unchanged.\nSince the new houses on Mill Field were added, the Thursday lorry has had to go back to the depot to empty its load part-way through the round. The council's collection supervisor said this was why the round was being split.\nThe crew will put a sticker on green-lidded bins affected by the change when they empty them on Thursday, April 11, giving the date of the next collection. A map of the revised round can also be downloaded from the council's website."
+    }
+  ]
+}
