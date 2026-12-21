@@ -1,0 +1,192 @@
+{
+  "notes": {
+    "scope": [
+      [
+        "The scope of a counterexample",
+        "Title names the practical question of scope in a disputed counterexample."
+      ],
+      [
+        "An apparent counterexample",
+        "Establishes disputed exclusion that an interested reader wants resolved."
+      ],
+      [
+        "How can we establish",
+        "Names the alternative explanations of this dispute; tests clarification versus change."
+      ],
+      [
+        "For a case to be a counterexample",
+        "Defines the two required conditions so the scope disagreement has a precise basis."
+      ],
+      [
+        "If the author and the critic agree",
+        "Hold lack of the property fixed to isolate disputed class membership."
+      ],
+      [
+        "from the original statement or its context",
+        "Determine whether the narrower class was already intended before the apparent counterexample."
+      ],
+      [
+        "would then be a clarification",
+        "Draw the consequence if original narrower scope can be established."
+      ],
+      [
+        "The critic may instead have found",
+        "Consider the actual alternative posed at the start: the original claim included the case."
+      ],
+      [
+        "The author could take the counterexample",
+        "Explain what a genuine revised narrower claim would do, without condemning revision."
+      ],
+      [
+        "whether the revised claim is open to being disproved",
+        "Test whether the new restriction still permits class membership without the property."
+      ],
+      [
+        "If by definition",
+        "Explain why a restriction guaranteeing the property gives an analytic truth rather than an empirical test."
+      ],
+      [
+        "The mere fact that a revised claim excludes",
+        "Establish why the discovered exception does not independently validate the claim formed around it."
+      ],
+      [
+        "we can now examine other cases",
+        "Specify a meaningful next empirical test within the independently stated revised class."
+      ],
+      [
+        "Even if we cannot ascertain",
+        "Address the possible unresolved original-scope dispute without claiming vindication."
+      ],
+      [
+        "We do not need to settle",
+        "Clarify why the current claim can be tested separately from the historical dispute and stop."
+      ]
+    ],
+    "measurement": [
+      [
+        "Conflicting measurements",
+        "Sets up question what to believe when measurements disagree, without prejudging the answer."
+      ],
+      [
+        "A workshop has received",
+        "Establishes purpose and intended strip length."
+      ],
+      [
+        "The strips in each batch",
+        "Initial recorded agreement and common measuring instrument are crucial facts."
+      ],
+      [
+        "When a worker measures",
+        "Introduces the discrepancy that creates the reader's question."
+      ],
+      [
+        "Which instrument should be believed",
+        "Name decision before describing calibration."
+      ],
+      [
+        "The similarity of the earlier readings",
+        "Explain why many identical results can't by themselves settle the issue due to common instrument."
+      ],
+      [
+        "If its markings were inaccurate",
+        "Explain shared systematic error as possibility, not established fact."
+      ],
+      [
+        "Nor do we know",
+        "Apply the same skepticism to the single different instrument; need another basis."
+      ],
+      [
+        "a reference gauge whose length",
+        "Use known independent length to resolve disagreement about ruler accuracy."
+      ],
+      [
+        "reads 99 mm on the gauge",
+        "Provide readings against the same 100 mm reference."
+      ],
+      [
+        "Since all the original measurements",
+        "First ruler/gauge comparison showed 99 reading, so check the ruler's actual old recorded reading region 100."
+      ],
+      [
+        "On a second gauge",
+        "Establish both readings against a known 101 mm reference directly relevant to 100-reading strips."
+      ],
+      [
+        "1 mm too low at the lengths in question",
+        "Infer only local likely bias supported by both tests."
+      ],
+      [
+        "We need not assume",
+        "Preserve limit; two nearby checks don't establish a global ruler calibration."
+      ],
+      [
+        "may actually be about 101 mm long",
+        "Apply local calibration to original strips, qualified."
+      ],
+      [
+        "Whether they are acceptable",
+        "Explain why actual and required lengths matter to the workshop's action."
+      ],
+      [
+        "If the lengths have to be very close",
+        "If tolerance tight, retest individual strips using the verified instrument, not infer all exact lengths."
+      ]
+    ]
+  },
+  "findings": {
+    "scope": [
+      [
+        "scope-self-01",
+        "initial",
+        8,
+        "The clarification case shifts to a genuine limitation without explicitly distinguishing which alternative occurred.",
+        "fixed",
+        8,
+        "The critic may instead have found",
+        "State the alternative route to the narrower claim unambiguously."
+      ],
+      [
+        "scope-read-02",
+        "reviewed",
+        10,
+        "Says membership cannot involve checking the property at all; stronger than necessary. The membership criterion must not guarantee property.",
+        "fixed",
+        10,
+        "could belong to the restricted class and still lack the property",
+        "Exact logical condition is the relevant implication; a membership test can involve related observations."
+      ],
+      [
+        "scope-read-03",
+        "reviewed",
+        14,
+        "Admits of counterexamples could mean actual known or possible.",
+        "fixed",
+        14,
+        "whether an observation could disprove it",
+        "Clarifies the latter and preserves testability."
+      ]
+    ],
+    "measurement": [
+      [
+        "measure-self-01",
+        "initial",
+        6,
+        "Several hundred measurements not in stipulated source, invented exact magnitude.",
+        "fixed",
+        6,
+        "The similarity of the earlier readings",
+        "No unsupported total; all readings were recorded as 100 mm."
+      ],
+      [
+        "measure-read-02",
+        "reviewed",
+        15,
+        "Closer to 101 leaves comparator implicit.",
+        "fixed",
+        15,
+        "may actually be about 101 mm long",
+        "States approximate inferred actual lengths without overclaiming exact individual results."
+      ]
+    ]
+  }
+}
