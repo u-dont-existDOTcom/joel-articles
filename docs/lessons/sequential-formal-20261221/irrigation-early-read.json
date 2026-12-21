@@ -1,0 +1,263 @@
+{
+  "schema": "early-read-v2",
+  "sha256": "098e79adc8578a84b5f23b1c42e2221bc0b4122af3ad7829640974d19f1e0f3a",
+  "status": "PASS",
+  "links": [
+    [
+      "Allocating water by time",
+      "Heading establishes the topic."
+    ],
+    [
+      "The holders of two allotments have agreed",
+      "Gives the actual arrangement and limited twenty-minute supply."
+    ],
+    [
+      "A sluice directs all the water",
+      "Explains how the agreed division is implemented, including exclusive flow."
+    ],
+    [
+      "When they measured the water",
+      "Testing the agreed equal turns reveals the unequal amount actually delivered."
+    ],
+    [
+      "To account for the difference",
+      "Answering the natural why question requires evidence beyond the two inlet measurements."
+    ],
+    [
+      "Suppose the plot holders want to give both plots the same volume",
+      "Names the specific objective before applying the timing calculation and excludes crop-need inference."
+    ],
+    [
+      "Could each receive the 600 litres",
+      "Raises a tangible benchmark already established by the observed first delivery."
+    ],
+    [
+      "The average rates in the two ten-minute turns",
+      "Provides rates calculated from observed volumes and time to answer the preceding question."
+    ],
+    [
+      "If those rates are maintained",
+      "Explains the required second turn conditional on the projected rates."
+    ],
+    [
+      "Allowing the first plot its ten minutes",
+      "Shows why the desired 600 each cannot be attained inside twenty minutes under those assumptions."
+    ],
+    [
+      "With only twenty minutes available",
+      "Returns to the actual limit and opens the question how the turns can be rearranged."
+    ],
+    [
+      "To receive the same volume at half the rate",
+      "Derives the ratio from the observed rates and equality objective."
+    ],
+    [
+      "If the twenty minutes are divided in this proportion",
+      "Gives the actual times that follow from the ratio."
+    ],
+    [
+      "At those rates both plots would receive",
+      "Answers how much water each receives; conditional on same rates/no transition loss established earlier."
+    ],
+    [
+      "The plot holders still need to measure",
+      "Moves from projected equality to testing whether the revised schedule actually achieves it."
+    ],
+    [
+      "If, for instance, water reaches a plot more slowly",
+      "Gives a merely hypothetical mechanism for average rate varying with turn length; not a claimed observation."
+    ],
+    [
+      "Changing the lengths of both turns",
+      "Connects the possible time dependence with both new turn lengths and why both need measurement."
+    ],
+    [
+      "If either plot still receives less",
+      "Gives a concrete corrective action and new measurement rather than claiming guaranteed convergence."
+    ],
+    [
+      "But if they need 600 litres each",
+      "Returns to earlier requested benchmark and states necessary change beyond scheduling."
+    ]
+  ],
+  "cuts": "Re-read exact final sequence and repaired all credible concerns from prefix readers and complete reader; restored declared purpose before archival comparisons, conditional delivery rates before arithmetic, and reason for rechecking revised turns. Separate source auditor verified source facts before latest minor repairs, which were reread against the source.",
+  "sentence_quotes": [
+    "Allocating water by time",
+    "The holders of two allotments have agreed to split the twenty minutes for which water is available from a shared channel.",
+    "A sluice directs all the water along one branch of the channel for the first ten minutes and along the other branch for the next ten.",
+    "When they measured the water at the entrances to their plots, the first plot had received 600 litres and the second only 300.",
+    "To account for the difference, they would need further information about the two branches, such as their lengths and whether any water was leaking out along the way.",
+    "Suppose the plot holders want to give both plots the same volume of water, quite apart from how much their crops need.",
+    "Could each receive the 600 litres that the first plot received in the trial?",
+    "The average rates in the two ten-minute turns were 60 and 30 litres per minute.",
+    "If those rates are maintained, the second plot would need twenty minutes to receive 600 litres.",
+    "Allowing the first plot its ten minutes would bring the total to half an hour, even without any time lost in switching the flow.",
+    "With only twenty minutes available, some of the time allotted to the first plot will have to be given to the second.",
+    "To receive the same volume at half the rate, the second plot needs twice as much time as the first.",
+    "If the twenty minutes are divided in this proportion, the first plot gets six minutes and forty seconds and the second thirteen minutes and twenty seconds.",
+    "At those rates both plots would receive 400 litres.",
+    "The plot holders still need to measure the volume reaching each plot when they try out the new arrangement.",
+    "If, for instance, water reaches a plot more slowly at the beginning of a turn than it does later, the average rate of delivery may depend on the length of the turn.",
+    "Changing the lengths of both turns could therefore change both rates.",
+    "If either plot still receives less than the other, the plot holders can try giving that plot a little more of the allotted time and measure again.",
+    "But if they need 600 litres each, at the rates observed in the first trial they will have to increase the rate of delivery to one or both plots or obtain water for a longer period."
+  ],
+  "findings": [
+    {
+      "id": "irrigation-01",
+      "prefix": "Allocating water by time\n\nThe holders of two allotments have agreed to split the twenty minutes for which water is available from a shared channel. A sluice directs the flow first along the branch leading to the first plot and, after ten minutes, along the branch leading to the second.",
+      "quote": "A sluice directs the flow first along the branch leading to the first plot and, after ten minutes, along the branch leading to the second.",
+      "objection": "Branch phrasing laborious; all flow must be stated expressly.",
+      "kind": "other"
+    },
+    {
+      "id": "irrigation-02",
+      "prefix": "Allocating water by time\n\nThe holders of two allotments have agreed to split the twenty minutes for which water is available from a shared channel. A sluice directs the flow first along the branch leading to the first plot and, after ten minutes, along the branch leading to the second.\n\nWhen they measured the water at the entrances to their plots, the first plot had received 600 litres and the second only 300. These measurements do not tell us why less water reached the second plot. The length of the branches or leakage along the way may account for some of the difference.",
+      "quote": "The length of the branches or leakage along the way may account for some of the difference.",
+      "objection": "Branch length alone underspecified; interruption could distract from main allocation question.",
+      "kind": "other"
+    },
+    {
+      "id": "irrigation-03",
+      "prefix": "Allocating water by time\n\nThe holders of two allotments have agreed to split the twenty minutes for which water is available from a shared channel. A sluice directs the flow first along the branch leading to the first plot and, after ten minutes, along the branch leading to the second.\n\nWhen they measured the water at the entrances to their plots, the first plot had received 600 litres and the second only 300. These measurements do not tell us why less water reached the second plot. The length of the branches or leakage along the way may account for some of the difference.\n\nIf the intention of the arrangement was to give both plots the same amount of water, the second plot needs a longer turn.",
+      "quote": "If the intention of the arrangement was to give both plots the same amount of water, the second plot needs a longer turn.",
+      "objection": "Equal volume distinct from equal crop needs; longer-turn assertion conditional on rates.",
+      "kind": "other"
+    },
+    {
+      "id": "irrigation-04",
+      "prefix": "Allocating water by time\n\nThe holders of two allotments have agreed to split the twenty minutes for which water is available from a shared channel. A sluice directs the flow first along the branch leading to the first plot and, after ten minutes, along the branch leading to the second.\n\nWhen they measured the water at the entrances to their plots, the first plot had received 600 litres and the second only 300. These measurements do not tell us why less water reached the second plot. The length of the branches or leakage along the way may account for some of the difference.\n\nIf the intention of the arrangement was to give both plots the same amount of water, the second plot needs a longer turn. At the rates measured, 60 and 30 litres per minute respectively, it would need twenty minutes to receive what the first plot received in ten.",
+      "quote": "At the rates measured, 60 and 30 litres per minute respectively, it would need twenty minutes to receive what the first plot received in ten.",
+      "objection": "Rate was average calculated from observation not direct measurement.",
+      "kind": "other"
+    },
+    {
+      "id": "irrigation-05",
+      "prefix": "Allocating water by time\n\nThe holders of two allotments have agreed to split the twenty minutes for which water is available from a shared channel. A sluice directs the flow first along the branch leading to the first plot and, after ten minutes, along the branch leading to the second.\n\nWhen they measured the water at the entrances to their plots, the first plot had received 600 litres and the second only 300. These measurements do not tell us why less water reached the second plot. The length of the branches or leakage along the way may account for some of the difference.\n\nIf the intention of the arrangement was to give both plots the same amount of water, the second plot needs a longer turn. At the rates measured, 60 and 30 litres per minute respectively, it would need twenty minutes to receive what the first plot received in ten. Giving both 600 litres would therefore take half an hour.",
+      "quote": "Giving both 600 litres would therefore take half an hour.",
+      "objection": "Thirty minute total assumes rates persist and switching time zero.",
+      "kind": "other"
+    },
+    {
+      "id": "irrigation-06",
+      "prefix": "Allocating water by time\n\nThe holders of two allotments have agreed to split the twenty minutes for which water is available from a shared channel. A sluice directs the flow first along the branch leading to the first plot and, after ten minutes, along the branch leading to the second.\n\nWhen they measured the water at the entrances to their plots, the first plot had received 600 litres and the second only 300. These measurements do not tell us why less water reached the second plot. The length of the branches or leakage along the way may account for some of the difference.\n\nIf the intention of the arrangement was to give both plots the same amount of water, the second plot needs a longer turn. At the rates measured, 60 and 30 litres per minute respectively, it would need twenty minutes to receive what the first plot received in ten. Giving both 600 litres would therefore take half an hour.\n\nWith only twenty minutes available, some of the time allotted to the first plot will have to be given to the second. To receive the same volume at half the rate, the second plot needs twice as much time as the first. If the twenty minutes are divided in this proportion, the first plot gets six minutes and forty seconds and the second thirteen minutes and twenty seconds. If the rates of delivery have not changed and no time is lost switching the flow, both plots would receive 400 litres.\n\nThe plot holders still need to measure the volume reaching each plot when they try out the new arrangement. They may find, for instance, that the second plot does not receive the same average number of litres per minute over a longer period as it did during the ten-minute test.",
+      "quote": "They may find, for instance, that the second plot does not receive the same average number of litres per minute over a longer period as it did during the ten-minute test.",
+      "objection": "Need reason average may change with duration, on both branches.",
+      "kind": "other"
+    },
+    {
+      "id": "irrigation-07",
+      "prefix": "Allocating water by time\n\nThe holders of two allotments have agreed to split the twenty minutes for which water is available from a shared channel. A sluice directs the flow first along the branch leading to the first plot and, after ten minutes, along the branch leading to the second.\n\nWhen they measured the water at the entrances to their plots, the first plot had received 600 litres and the second only 300. These measurements do not tell us why less water reached the second plot. The length of the branches or leakage along the way may account for some of the difference.\n\nIf the intention of the arrangement was to give both plots the same amount of water, the second plot needs a longer turn. At the rates measured, 60 and 30 litres per minute respectively, it would need twenty minutes to receive what the first plot received in ten. Giving both 600 litres would therefore take half an hour.\n\nWith only twenty minutes available, some of the time allotted to the first plot will have to be given to the second. To receive the same volume at half the rate, the second plot needs twice as much time as the first. If the twenty minutes are divided in this proportion, the first plot gets six minutes and forty seconds and the second thirteen minutes and twenty seconds. If the rates of delivery have not changed and no time is lost switching the flow, both plots would receive 400 litres.\n\nThe plot holders still need to measure the volume reaching each plot when they try out the new arrangement. They may find, for instance, that the second plot does not receive the same average number of litres per minute over a longer period as it did during the ten-minute test. They can then change the duration of the turns according to the volumes actually received.",
+      "quote": "They can then change the duration of the turns according to the volumes actually received.",
+      "objection": "Adjust how, and may need measurement again.",
+      "kind": "other"
+    },
+    {
+      "id": "irrigation-08",
+      "prefix": "Allocating water by time\n\nThe holders of two allotments have agreed to split the twenty minutes for which water is available from a shared channel. A sluice directs the flow first along the branch leading to the first plot and, after ten minutes, along the branch leading to the second.\n\nWhen they measured the water at the entrances to their plots, the first plot had received 600 litres and the second only 300. These measurements do not tell us why less water reached the second plot. The length of the branches or leakage along the way may account for some of the difference.\n\nIf the intention of the arrangement was to give both plots the same amount of water, the second plot needs a longer turn. At the rates measured, 60 and 30 litres per minute respectively, it would need twenty minutes to receive what the first plot received in ten. Giving both 600 litres would therefore take half an hour.\n\nWith only twenty minutes available, some of the time allotted to the first plot will have to be given to the second. To receive the same volume at half the rate, the second plot needs twice as much time as the first. If the twenty minutes are divided in this proportion, the first plot gets six minutes and forty seconds and the second thirteen minutes and twenty seconds. If the rates of delivery have not changed and no time is lost switching the flow, both plots would receive 400 litres.\n\nThe plot holders still need to measure the volume reaching each plot when they try out the new arrangement. They may find, for instance, that the second plot does not receive the same average number of litres per minute over a longer period as it did during the ten-minute test. They can then change the duration of the turns according to the volumes actually received. If 600 litres per plot is the amount they need, they will have to find a way of increasing the delivery rates or of keeping the channel open for longer.",
+      "quote": "If 600 litres per plot is the amount they need, they will have to find a way of increasing the delivery rates or of keeping the channel open for longer.",
+      "objection": "One rate might suffice, not necessarily both.",
+      "kind": "other"
+    },
+    {
+      "id": "irrigation-09",
+      "prefix": "Allocating water by time\n\nThe holders of two allotments have agreed to split the twenty minutes for which water is available from a shared channel. A sluice directs all the water along one branch of the channel for the first ten minutes and along the other branch for the next ten.\n\nWhen they measured the water at the entrances to their plots, the first plot had received 600 litres and the second only 300. To account for the difference, they would need further information about the two branches, such as their lengths and whether any water was leaking out along the way.\n\nIf the two plot holders want to receive the same volume of water, whether or not their crops need the same amount, the second plot needs a longer turn.",
+      "quote": "If the two plot holders want to receive the same volume of water, whether or not their crops need the same amount, the second plot needs a longer turn.",
+      "objection": "Longer-turn conclusion precedes assumption about delivery rates.",
+      "kind": "other"
+    },
+    {
+      "id": "irrigation-10",
+      "prefix": "Allocating water by time\n\nThe holders of two allotments have agreed to split the twenty minutes for which water is available from a shared channel. A sluice directs all the water along one branch of the channel for the first ten minutes and along the other branch for the next ten.\n\nWhen they measured the water at the entrances to their plots, the first plot had received 600 litres and the second only 300. To account for the difference, they would need further information about the two branches, such as their lengths and whether any water was leaking out along the way.\n\nIf the two plot holders want to receive the same volume of water, whether or not their crops need the same amount, the second plot needs a longer turn. The average rates at the entrances to their plots were 60 and 30 litres per minute. If the rates remain the same and no time is lost in switching the flow, giving both 600 litres would take half an hour, ten minutes for the first plot and twenty minutes for the second.",
+      "quote": "If the rates remain the same and no time is lost in switching the flow, giving both 600 litres would take half an hour, ten minutes for the first plot and twenty minutes for the second.",
+      "objection": "600 litres benchmark not motivated from preceding equality goal.",
+      "kind": "other"
+    },
+    {
+      "id": "irrigation-11",
+      "prefix": "Allocating water by time\n\nThe holders of two allotments have agreed to split the twenty minutes for which water is available from a shared channel. A sluice directs all the water along one branch of the channel for the first ten minutes and along the other branch for the next ten.\n\nWhen they measured the water at the entrances to their plots, the first plot had received 600 litres and the second only 300. To account for the difference, they would need further information about the two branches, such as their lengths and whether any water was leaking out along the way.\n\nIf the two plot holders want to receive the same volume of water, whether or not their crops need the same amount, the second plot needs a longer turn. The average rates at the entrances to their plots were 60 and 30 litres per minute. If the rates remain the same and no time is lost in switching the flow, giving both 600 litres would take half an hour, ten minutes for the first plot and twenty minutes for the second.\n\nWith only twenty minutes available, some of the time allotted to the first plot will have to be given to the second. To receive the same volume at half the rate, the second plot needs twice as much time as the first. If the twenty minutes are divided in this proportion, the first plot gets six minutes and forty seconds and the second thirteen minutes and twenty seconds. At those rates both plots would receive 400 litres.\n\nThe plot holders still need to measure the volume reaching each plot when they try out the new arrangement. The longer turn on the second branch may result in a different average rate of delivery from that measured in the ten-minute test.",
+      "quote": "The longer turn on the second branch may result in a different average rate of delivery from that measured in the ten-minute test.",
+      "objection": "Why turn duration could change average, and shorter first turn also relevant.",
+      "kind": "other"
+    }
+  ],
+  "resolutions": [
+    {
+      "id": "irrigation-01",
+      "decision": "fixed",
+      "sentence": "A sluice directs all the water along one branch of the channel for the first ten minutes and along the other branch for the next ten.",
+      "evidence": "directs all the water along one branch",
+      "reason": "Exclusive branch flow and clearer parallel turns."
+    },
+    {
+      "id": "irrigation-02",
+      "decision": "fixed",
+      "sentence": "To account for the difference, they would need further information about the two branches, such as their lengths and whether any water was leaking out along the way.",
+      "evidence": "To account for the difference, they would need further information",
+      "reason": "Frames length and leakage as information needed, not observed or demonstrated cause, answers why before returning to schedule."
+    },
+    {
+      "id": "irrigation-03",
+      "decision": "fixed",
+      "sentence": "Suppose the plot holders want to give both plots the same volume of water, quite apart from how much their crops need.",
+      "evidence": "quite apart from how much their crops need",
+      "reason": "Makes goal explicit; exact timing now introduced conditionally in sentence 8."
+    },
+    {
+      "id": "irrigation-04",
+      "decision": "fixed",
+      "sentence": "The average rates in the two ten-minute turns were 60 and 30 litres per minute.",
+      "evidence": "average rates in the two ten-minute turns",
+      "reason": "Explicitly measured period basis."
+    },
+    {
+      "id": "irrigation-05",
+      "decision": "fixed",
+      "sentence": "Allowing the first plot its ten minutes would bring the total to half an hour, even without any time lost in switching the flow.",
+      "evidence": "even without any time lost in switching the flow",
+      "reason": "Prior sentence conditions on maintained rates; timing includes no-loss condition."
+    },
+    {
+      "id": "irrigation-06",
+      "decision": "fixed",
+      "sentence": "Changing the lengths of both turns could therefore change both rates.",
+      "evidence": "Changing the lengths of both turns could therefore change both rates",
+      "reason": "Prior sentence gives conditional hypothetical mechanism for rate varying with turn length."
+    },
+    {
+      "id": "irrigation-07",
+      "decision": "fixed",
+      "sentence": "If either plot still receives less than the other, the plot holders can try giving that plot a little more of the allotted time and measure again.",
+      "evidence": "giving that plot a little more of the allotted time and measure again",
+      "reason": "Specifies direction of change and retest; does not guarantee convergence."
+    },
+    {
+      "id": "irrigation-08",
+      "decision": "fixed",
+      "sentence": "But if they need 600 litres each, at the rates observed in the first trial they will have to increase the rate of delivery to one or both plots or obtain water for a longer period.",
+      "evidence": "increase the rate of delivery to one or both plots",
+      "reason": "Specifies one or both."
+    },
+    {
+      "id": "irrigation-09",
+      "decision": "fixed",
+      "sentence": "If those rates are maintained, the second plot would need twenty minutes to receive 600 litres.",
+      "evidence": "If those rates are maintained",
+      "reason": "Explicitly conditional before the calculation."
+    },
+    {
+      "id": "irrigation-10",
+      "decision": "fixed",
+      "sentence": "Could each receive the 600 litres that the first plot received in the trial?",
+      "evidence": "the 600 litres that the first plot received in the trial",
+      "reason": "Identifies actual source of benchmark in reader question."
+    },
+    {
+      "id": "irrigation-11",
+      "decision": "fixed",
+      "sentence": "Changing the lengths of both turns could therefore change both rates.",
+      "evidence": "Changing the lengths of both turns could therefore change both rates",
+      "reason": "Previous sentence states hypothetical slower initial flow; both lengths explicitly changed."
+    }
+  ]
+}
