@@ -1,0 +1,13 @@
+A camera may take a photograph that is never saved. The mechanism to address this is to have a separate recorder copy the image the camera doesn't have room to store, before the next exposure ends and the new image replaces it.
+
+In a test of this arrangement, the recorder saved five files between 14:00 and 14:01, numbered 410, 411, 411, 414 and 415. Had the camera failed to take pictures 412 and 413, or had the pictures been lost?
+
+The jump from 411 to 414 in this sequence of files tells us that the camera took both photographs. Each successful copy by the recorder creates a file bearing the number assigned to the photograph by the camera. Since the camera adds one to its count at the end of each exposure, it could not have reached 414 without taking pictures 412 and 413.
+
+Why were there two files numbered 411? The camera did not reuse numbers during the test, so these were two copies of the same photograph. The camera has space to retain only its most recent photograph, but copying it does not remove it from memory. The recorder was able to copy 411 a second time before the next exposure ended. By the time the recorder next obtained a picture, 413 had replaced the only copy of 412, and 414 had replaced the only copy of 413. Neither of the missing photographs can be recovered.
+
+In trying to determine why the recorder missed the two photographs, it would be useful to know exactly when they were lost and whether the recorder had been trying to copy them at the time. The five files give no more precise times for the losses than the minute between 14:00 and 14:01, and there is nothing in the archive to distinguish an unsuccessful attempt to copy a picture from no attempt at all.
+
+Whatever the reason for the missed copies, the camera's controller could prevent such losses by delaying each new exposure until the recorder confirms that it has saved the photograph already in memory. This gives the recorder a chance to try again if a copy fails. To avoid a recurrence of the duplication of picture 411, the recorder should wait for the next exposure to finish before attempting to copy another picture.
+
+The controller must be prepared to keep the camera idle indefinitely if the recorder keeps failing to make a copy. There is no guaranteed upper limit on the time it takes the recorder to copy a photograph successfully, so putting a time limit on the wait would bring back the possibility of an unsaved photograph being overwritten.
