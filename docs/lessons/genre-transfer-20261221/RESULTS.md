@@ -41,3 +41,7 @@ Table and manifest generated below from the recorded exact API results. All dete
 | abstract | [0.0% Human; AI Generated](https://www.pangram.com/history/43256bfd-bb74-4843-a62a-240ba4abab37) | [0.0% Human; AI Generated](https://www.pangram.com/history/1ff7a898-ad46-4f37-9693-cb9cdafaea4c) |
 
 15 new checks. 6/15 correct binary Human predictions; initial 1/8, alternate 5/7. Latest complete Human 6/8 distinct topics, 3 all High; 1192 High / 1230 detector words among the six complete Human samples. Not a general accuracy estimate: one chosen subject per genre, dependent second versions, confounded writer/structure change, and selection. The seven alternate results teach why a valid reader chain is not itself a guarantee. No further paid tests for unresolved cases without a distinct meaningful diagnosis.
+
+## 21 December owner follow-up
+
+Joel supplied both unresolved corrections, each reported Human High. The historical results above are unchanged. See [literal correction pairs, blind replay and fresh-topic transfer](../2026-12-21-2059-genre-owner-corrections.md). The abstract is same-thought; the news text changes fixture facts. Two new independent-topic tests still returned AI; the method is not validated.

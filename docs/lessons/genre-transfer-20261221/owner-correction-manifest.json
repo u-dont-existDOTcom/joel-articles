@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-21",
+  "source_family_split": "Keep every variant of each fixture together; neither owner correction is an independent topic. Exact files have LF and final newline; paragraph breaks from user-visible chat normalized to LF. Owner-reported detector labels, not new independent scans.",
+  "episodes": [
+    {
+      "source_family": "genre-transfer-abstract",
+      "before": "abstract-alt.txt",
+      "after": "abstract-owner.txt",
+      "replay": "abstract-blind-replay.txt",
+      "alignment": "ALIGNED_SAME_THOUGHT",
+      "owner_statement": "reduced redundancy, clarified and connected, got high conf human on first attempt",
+      "detector": {
+        "before": "100% AI High",
+        "before_link": "https://www.pangram.com/history/1ff7a898-ad46-4f37-9693-cb9cdafaea4c",
+        "after": "Human High (owner reported)",
+        "after_link": "https://www.pangram.com/history/e3185ec2-a00f-40db-9e95-2e45117a6ec5",
+        "fresh_call": false
+      },
+      "replay_outcome": "NO_SCAN: redundant outcome statement and recapitulation remain; qualification is connected but lesson not fully applied",
+      "demo_eligible": true
+    },
+    {
+      "source_family": "genre-transfer-news",
+      "before": "news-alt.txt",
+      "after": "news-owner.txt",
+      "replay": "news-blind-replay.txt",
+      "alignment": "OWNER_REAUTHORING",
+      "owner_statement": "this one was absolutely brutal to fix, as it seems to be a topic pangram treats very tough",
+      "detector": {
+        "before": "100% AI High",
+        "before_link": "https://www.pangram.com/history/a4591284-56c3-43ba-8c8d-311118cb2df8",
+        "after": "Human High (owner reported; multiple other attempts, count not independently recovered)",
+        "after_link": "https://www.pangram.com/history/03a4b954-87a6-42c9-b8a4-0c869e3fe678",
+        "fresh_call": false
+      },
+      "replay_outcome": "NO_SCAN: booking request shifted to need, disconnected short recaps remain; improvement in information order/connection, no detector evidence",
+      "demo_eligible": false,
+      "semantic_deltas": [
+        "24 -> 26 temporary seats",
+        "Announced Monday; Tuesday May 12 closure -> starting Monday May 12",
+        "new description smaller hall; classes specifically in reading room; studies/students rather than all library users",
+        "editorial taxpayer approval instead of explicit no new levy; separate factual source requirement",
+        "headline omitted in supplied owner selection; no exact boundary claim beyond displayed text"
+      ]
+    }
+  ],
+  "sha256": {
+    "abstract-owner.txt": "9b31a85db29a787c3f1592695944abcec2320fbcf6e9a12a5c995de438f4ba7b",
+    "news-owner.txt": "535cebe4a64ea2cd393ffbc76e475aa31c2e7b459d75d710ad727b6682ce00e5",
+    "abstract-blind-replay.txt": "94f2899469843513ad783e6e04c97dd94fbe14ec0fa5d098b9a089e2e103cc28",
+    "news-blind-replay.txt": "d9df84fb96224224080314ebdbbfd0c99592c38e004aa5ba38739f79901e5a88",
+    "abstract-alt.txt": "0ef22c1d23ee861c1f566b7d9654e6822d933488781c172043857c19fbbe59de",
+    "news-alt.txt": "30bd60da49d97f105e56c8f4a7f245db5b76b3eafc4b19e4608d0a38ccf451d9",
+    "abstract-source.txt": "463ee959f2a4635a8226ce974d504509ebd8c2efb7944b5d26c301ba07d03c2e",
+    "news-source.txt": "44cde7582d949a42d0028e6ce1a5a9cf32d1b3edbecb60a9f04f87e51d4f818d",
+    "news-sourceDelta.txt": "9dfdcdfeb5d7b0b27a294ab47decd4c2dc285db2419991deb1db7e3b07d0958f"
+  },
+  "training_status": "Candidate owner teaching episodes. Preserve source deltas; no automatic fine-tuning target for news; no claim of independent authorship or cross-genre success."
+}

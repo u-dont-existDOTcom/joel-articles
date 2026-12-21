@@ -1,0 +1,104 @@
+{
+  "abstract": {
+    "notes": [
+      [
+        "Does enlarging",
+        "Question defines the outcome of interest; reader reason for subsequent design."
+      ],
+      [
+        "a simulated cluster-randomized trial",
+        "Tests label print against existing labels at branch level; allocation and one week establish what was compared."
+      ],
+      [
+        "For the primary outcome",
+        "The question now gets concrete counts and proportions, specifying successful shelf identification without staff help and making endpoint label useful rather than restating it."
+      ],
+      [
+        "The units counted are requests rather than patrons",
+        "The denominators just given might be read as individual people; repeat requests explain why that is not so."
+      ],
+      [
+        "But the proportions for the two groups as a whole",
+        "The apparent result invites inference; pooled proportions lack between-branch variation."
+      ],
+      [
+        "Since it was the branches that were randomly assigned",
+        "The previous statement of pooled-data limitation has a specific statistical reason; branch-level successes and totals are needed for uncertainty."
+      ],
+      [
+        "Those figures are not provided",
+        "Closes the limit on inference, refers to immediately prior branch-specific counts and also states no intervals or significance tests. No claim of proof."
+      ]
+    ],
+    "findings": [],
+    "resolution": [],
+    "p": 0.62,
+    "why": "The first fresh model version repeated the primary-outcome definition and five-percentage-point summary. The coordinating writer merged the definition into the observed comparison and removed the needless numerical restatement; the independent reader of the revised text found no residual gap. Both primary outcome and uncertainty limits survive. Lint contrast requests rather than people is substantive because patrons can repeat; percentages are exactly 585/650 and 510/600; spelling/cardinal numbers fit academic formality; negative sentences provide source-required limitations, not boilerplate or a rebuttal of an owner claim. No more edits based on mere pattern labels."
+  },
+  "news": {
+    "notes": [
+      [
+        "Bellbridge Saturday market",
+        "Headline announces the service change with time and place."
+      ],
+      [
+        "will move to the Crescent School car park",
+        "Location, duration, why and announced source; reader learns where to go during drainage."
+      ],
+      [
+        "no public parking",
+        "Practical contrast to usual market location; raises how to get there."
+      ],
+      [
+        "free shuttle from Bellbridge station",
+        "Answers travel question with new stop, access street, days and unchanged hours."
+      ],
+      [
+        "toilets in the school sports pavilion",
+        "Additional visitor facility at temporary market; tangible service need."
+      ],
+      [
+        "public toilets in Market Square will also stay open",
+        "Separate useful information for visitors in town during closure, not a duplicate of school toilets."
+      ],
+      [
+        "room for 28 of the usual 32 stalls",
+        "After visitor access, potential reduced sellers/choice; sets up rotation."
+      ],
+      [
+        "Eight stallholders have agreed to share four pitches",
+        "Makes allocation solution readable (24 regular plus 4 shared pitches); no seller loses all dates."
+      ],
+      [
+        "Stall fees will remain unchanged",
+        "Moves from stall access/timing to cost condition for stallholders; no assertion about who pays on non-trading days."
+      ],
+      [
+        "market contingency fund",
+        "Explains funding for car park rental; no extra assumption about fee policy or taxpayer approval."
+      ],
+      [
+        "due back in Market Square",
+        "Reader gets when temporary arrangements end, explicitly conditional on repairs."
+      ]
+    ],
+    "findings": [
+      [
+        "Four stallholders have agreed to take turns with four others",
+        "The eight-person rotation is hard to picture; state eight sharing four pitches.",
+        "Eight stallholders have agreed to share four pitches",
+        "fixed",
+        "Four missing stalls and eight sellers rotating means four available shared pitches (24 other pitches). State the practical effect without adding a fee policy."
+      ],
+      [
+        "Stallholders will pay their usual fees throughout the relocation",
+        "Could be read as requiring a payment even on weeks without a pitch; source only says unchanged stall fees.",
+        "Stall fees will remain unchanged",
+        "fixed",
+        "Describe the source's unchanged fee level, not per-person payment obligations; scheduling of fees is not known and is not asserted."
+      ]
+    ],
+    "p": 0.6,
+    "why": "Fresh writer transferred notice-to-access, parking-to-shuttle and capacity-to-rotation relationships. Independent reviewer found only rotation wording and fee ambiguity. These are repaired with eight sharing four pitches and unchanged fee levels. Headline rendered as plain text; curly apostrophes straightened. Weekday and times are stipulated source facts, unlike artificial specificity; spelled small numbers are conventional here and do not obstruct reading. Public opening and reopening are separate useful facts. No invented details or opinions."
+  }
+}
