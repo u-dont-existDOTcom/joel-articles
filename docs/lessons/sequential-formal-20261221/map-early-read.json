@@ -1,0 +1,220 @@
+{
+  "schema": "early-read-v2",
+  "sha256": "9f29ae020f12f1db294924917a3e9679fa9ab87e182636acf3795c86a4e3f2fd",
+  "status": "PASS",
+  "links": [
+    [
+      "The date of a town map",
+      "Topic and central dating problem."
+    ],
+    [
+      "A local historian trying to establish",
+      "Identifies the practical purpose of using the map before introducing it."
+    ],
+    [
+      "Suppose the historian already knows",
+      "Introduces the discrepancy between a dated map and independently dated road."
+    ],
+    [
+      "If the plate from which the map was printed",
+      "Gives the reader a hypothesis that would explain the missing road before bringing in archival evidence."
+    ],
+    [
+      "The town archives contain an invoice",
+      "Provides the date of completing the plate just proposed as the explanation."
+    ],
+    [
+      "A publisher's invoice four years later",
+      "Distinguishes date of printing from date of making the same plate, including unchanged status."
+    ],
+    [
+      "The road was not yet open",
+      "Completes the explanation of the missing road without claiming a construction date."
+    ],
+    [
+      "The date of publication in 1908",
+      "Returns to the historian's original aim of dating the street network."
+    ],
+    [
+      "Even the date of the engraver's invoice",
+      "Addresses why engraving date is not a survey date either."
+    ],
+    [
+      "Suppose the historian then finds another copy",
+      "Raises the apparent contradiction of a copy containing the missing road, with the actual handwritten mark."
+    ],
+    [
+      "Before treating the road as a feature",
+      "Sets the purpose of inspecting other copies before specifying comparison."
+    ],
+    [
+      "If the copies examined show no printed road",
+      "Connects comparison with recording handwritten versus engraved evidence; no uniqueness claim."
+    ],
+    [
+      "There is no signature or date",
+      "Once the mark is distinguished, raises the unresolved issue of when it was made."
+    ],
+    [
+      "Someone who had access to the map",
+      "Interprets what the drawing supports, limiting it as evidence about opening date."
+    ],
+    [
+      "To narrow down the date of the addition itself",
+      "States the next question before giving the hypothetical dated letter."
+    ],
+    [
+      "If the marked copy could be identified",
+      "Explains why the letter plus printing date would support a date interval rather than an exact date."
+    ]
+  ],
+  "cuts": "Re-read exact final sequence and repaired all credible concerns from prefix readers and complete reader; restored declared purpose before archival comparisons, conditional delivery rates before arithmetic, and reason for rechecking revised turns. Separate source auditor verified source facts before latest minor repairs, which were reread against the source.",
+  "sentence_quotes": [
+    "The date of a town map",
+    "A local historian trying to establish which streets existed in a town in 1908 might start with a map bearing that date.",
+    "Suppose the historian already knows that a road crossing the canal was opened in 1906, but cannot find it anywhere on the map.",
+    "If the plate from which the map was printed was made before 1906, the absence of the road would be no surprise.",
+    "The town archives contain an invoice from the engraver recording the completion of the plate in 1904.",
+    "A publisher's invoice four years later is for the printing of 500 copies from this same plate, and the archive confirms that the plate had not been altered.",
+    "The road was not yet open when the plate was made.",
+    "The date of publication in 1908 has proved of little use in dating the network of streets shown on the map.",
+    "Even the date of the engraver's invoice would be of limited help to someone studying the town in 1904, since the engraver may have worked from a survey made some years earlier.",
+    "Suppose the historian then finds another copy of the 1908 map on which the road does appear, drawn by hand in red ink.",
+    "Before treating the road as a feature of the published map, the historian would want to look at other copies of the same printing.",
+    "If the copies examined show no printed road there, the catalogue entry should distinguish the engraved map from the road marked by hand on this copy.",
+    "There is no signature or date beside the drawing.",
+    "Someone who had access to the map knew of the road or at least of plans for it, but the drawing alone tells us nothing about the date on which the road opened.",
+    "To narrow down the date of the addition itself, the historian would need evidence such as a letter written in 1910 that described an enclosed map with the road marked in red.",
+    "If the marked copy could be identified as the one enclosed with the letter, the drawing would date from between the printing of the map in 1908 and the date of the letter."
+  ],
+  "findings": [
+    {
+      "id": "map-01",
+      "prefix": "The date of a town map\n\nA local historian trying to establish which streets existed in a town in 1908 might start with a map bearing that date. Suppose the historian already knows that a road across the canal was opened in 1906, but cannot find it anywhere on the map.",
+      "quote": "Suppose the historian already knows that a road across the canal was opened in 1906, but cannot find it anywhere on the map.",
+      "objection": "Road across the canal could mean far side instead of crossing.",
+      "kind": "other"
+    },
+    {
+      "id": "map-02",
+      "prefix": "The date of a town map\n\nA local historian trying to establish which streets existed in a town in 1908 might start with a map bearing that date. Suppose the historian already knows that a road across the canal was opened in 1906, but cannot find it anywhere on the map.\n\nWas the road left out of the map in 1908, or had the map been drawn before the road was built?",
+      "quote": "Was the road left out of the map in 1908, or had the map been drawn before the road was built?",
+      "objection": "Either/or is loose and construction date is not opening date.",
+      "kind": "other"
+    },
+    {
+      "id": "map-03",
+      "prefix": "The date of a town map\n\nA local historian trying to establish which streets existed in a town in 1908 might start with a map bearing that date. Suppose the historian already knows that a road across the canal was opened in 1906, but cannot find it anywhere on the map.\n\nWas the road left out of the map in 1908, or had the map been drawn before the road was built? The town archives contain an invoice from the engraver recording the completion of the plate in 1904. A publisher's invoice four years later is for the printing of 500 copies from this same plate, and the archive confirms that the plate had not been altered. The drawing on the plate therefore predates the opening of the road.",
+      "quote": "The drawing on the plate therefore predates the opening of the road.",
+      "objection": "Publication date not enough to establish 1908 street network; date identifies printing.",
+      "kind": "other"
+    },
+    {
+      "id": "map-04",
+      "prefix": "The date of a town map\n\nA local historian trying to establish which streets existed in a town in 1908 might start with a map bearing that date. Suppose the historian already knows that a road across the canal was opened in 1906, but cannot find it anywhere on the map.\n\nWas the road left out of the map in 1908, or had the map been drawn before the road was built? The town archives contain an invoice from the engraver recording the completion of the plate in 1904. A publisher's invoice four years later is for the printing of 500 copies from this same plate, and the archive confirms that the plate had not been altered. The drawing on the plate therefore predates the opening of the road.\n\nEven if the historian wanted to use the map to reconstruct the streets of 1904, the date of the engraver's invoice would be of limited help. The engraver may have worked from a survey made several years before the plate was finished.\n\nThe historian comes across another copy of the 1908 map on which the road across the canal does appear, drawn in red ink by hand. To catalogue this copy, it would be worth comparing it with others of the same printing to check that the road was not printed on them.",
+      "quote": "To catalogue this copy, it would be worth comparing it with others of the same printing to check that the road was not printed on them.",
+      "objection": "Catalogue task has no visible reason and comparison may duplicate existing evidence.",
+      "kind": "other"
+    },
+    {
+      "id": "map-05",
+      "prefix": "The date of a town map\n\nA local historian trying to establish which streets existed in a town in 1908 might start with a map bearing that date. Suppose the historian already knows that a road across the canal was opened in 1906, but cannot find it anywhere on the map.\n\nWas the road left out of the map in 1908, or had the map been drawn before the road was built? The town archives contain an invoice from the engraver recording the completion of the plate in 1904. A publisher's invoice four years later is for the printing of 500 copies from this same plate, and the archive confirms that the plate had not been altered. The drawing on the plate therefore predates the opening of the road.\n\nEven if the historian wanted to use the map to reconstruct the streets of 1904, the date of the engraver's invoice would be of limited help. The engraver may have worked from a survey made several years before the plate was finished.\n\nThe historian comes across another copy of the 1908 map on which the road across the canal does appear, drawn in red ink by hand. To catalogue this copy, it would be worth comparing it with others of the same printing to check that the road was not printed on them. The drawing can then be recorded separately as an addition to this particular copy.",
+      "quote": "The drawing can then be recorded separately as an addition to this particular copy.",
+      "objection": "A copy-specific catalogue note must not establish exclusivity from other copies lacking printed road.",
+      "kind": "other"
+    },
+    {
+      "id": "map-06",
+      "prefix": "The date of a town map\n\nA local historian trying to establish which streets existed in a town in 1908 might start with a map bearing that date. Suppose the historian already knows that a road across the canal was opened in 1906, but cannot find it anywhere on the map.\n\nWas the road left out of the map in 1908, or had the map been drawn before the road was built? The town archives contain an invoice from the engraver recording the completion of the plate in 1904. A publisher's invoice four years later is for the printing of 500 copies from this same plate, and the archive confirms that the plate had not been altered. The drawing on the plate therefore predates the opening of the road.\n\nEven if the historian wanted to use the map to reconstruct the streets of 1904, the date of the engraver's invoice would be of limited help. The engraver may have worked from a survey made several years before the plate was finished.\n\nThe historian comes across another copy of the 1908 map on which the road across the canal does appear, drawn in red ink by hand. To catalogue this copy, it would be worth comparing it with others of the same printing to check that the road was not printed on them. The drawing can then be recorded separately as an addition to this particular copy.\n\nThe drawing is unsigned and undated. It tells us that someone who had access to this copy of the map knew of the road or at least of plans for it.",
+      "quote": "It tells us that someone who had access to this copy of the map knew of the road or at least of plans for it.",
+      "objection": "Annotation does not prove opening date.",
+      "kind": "other"
+    },
+    {
+      "id": "map-07",
+      "prefix": "The date of a town map\n\nA local historian trying to establish which streets existed in a town in 1908 might start with a map bearing that date. Suppose the historian already knows that a road across the canal was opened in 1906, but cannot find it anywhere on the map.\n\nWas the road left out of the map in 1908, or had the map been drawn before the road was built? The town archives contain an invoice from the engraver recording the completion of the plate in 1904. A publisher's invoice four years later is for the printing of 500 copies from this same plate, and the archive confirms that the plate had not been altered. The drawing on the plate therefore predates the opening of the road.\n\nEven if the historian wanted to use the map to reconstruct the streets of 1904, the date of the engraver's invoice would be of limited help. The engraver may have worked from a survey made several years before the plate was finished.\n\nThe historian comes across another copy of the 1908 map on which the road across the canal does appear, drawn in red ink by hand. To catalogue this copy, it would be worth comparing it with others of the same printing to check that the road was not printed on them. The drawing can then be recorded separately as an addition to this particular copy.\n\nThe drawing is unsigned and undated. It tells us that someone who had access to this copy of the map knew of the road or at least of plans for it. If, for example, the copy could be identified as the marked map enclosed with a letter of 1910, we would know that the drawing was there by then.",
+      "quote": "If, for example, the copy could be identified as the marked map enclosed with a letter of 1910, we would know that the drawing was there by then.",
+      "objection": "A letter must describe exact identified red road mark; upper bound not exact date.",
+      "kind": "other"
+    },
+    {
+      "id": "map-08",
+      "prefix": "The date of a town map\n\nA local historian trying to establish which streets existed in a town in 1908 might start with a map bearing that date. Suppose the historian already knows that a road across the canal was opened in 1906, but cannot find it anywhere on the map.\n\nWas the road left out of the map in 1908, or had the map been drawn before the road was built? The town archives contain an invoice from the engraver recording the completion of the plate in 1904. A publisher's invoice four years later is for the printing of 500 copies from this same plate, and the archive confirms that the plate had not been altered. The drawing on the plate therefore predates the opening of the road.\n\nEven if the historian wanted to use the map to reconstruct the streets of 1904, the date of the engraver's invoice would be of limited help. The engraver may have worked from a survey made several years before the plate was finished.\n\nThe historian comes across another copy of the 1908 map on which the road across the canal does appear, drawn in red ink by hand. To catalogue this copy, it would be worth comparing it with others of the same printing to check that the road was not printed on them. The drawing can then be recorded separately as an addition to this particular copy.\n\nThe drawing is unsigned and undated. It tells us that someone who had access to this copy of the map knew of the road or at least of plans for it. If, for example, the copy could be identified as the marked map enclosed with a letter of 1910, we would know that the drawing was there by then. Without dated evidence of this kind, the date of the addition remains unknown.",
+      "quote": "Without dated evidence of this kind, the date of the addition remains unknown.",
+      "objection": "Letter still does not establish exact date; distinction under-explicit.",
+      "kind": "other"
+    },
+    {
+      "id": "map-09",
+      "prefix": "The date of a town map\n\nA local historian trying to establish which streets existed in a town in 1908 might start with a map bearing that date. Suppose the historian already knows that a road crossing the canal was opened in 1906, but cannot find it anywhere on the map.\n\nIf the plate from which the map was printed was made before 1906, the absence of the road would be no surprise. The town archives contain an invoice from the engraver recording the completion of the plate in 1904. A publisher's invoice four years later is for the printing of 500 copies from this same plate, and the archive confirms that the plate had not been altered. The road was not yet open when the plate was made.\n\nThe date of publication in 1908 has proved of little use in dating the network of streets shown on the map. Even the date of the engraver's invoice would be of limited help to someone studying the town in 1904, since the engraver may have worked from a survey made some years earlier.\n\nSuppose the historian then finds another copy of the 1908 map on which the road does appear, drawn by hand in red ink. Before treating the road as a feature of the published map, the historian would want to look at other copies of the same printing. If they show no printed road there, the drawing should be described in the catalogue as an addition to this particular copy.",
+      "quote": "If they show no printed road there, the drawing should be described in the catalogue as an addition to this particular copy.",
+      "objection": "Other copies without printed road do not prove handwritten addition unique to one copy.",
+      "kind": "other"
+    }
+  ],
+  "resolutions": [
+    {
+      "id": "map-01",
+      "decision": "fixed",
+      "sentence": "Suppose the historian already knows that a road crossing the canal was opened in 1906, but cannot find it anywhere on the map.",
+      "evidence": "road crossing the canal",
+      "reason": "Makes relationship unambiguous."
+    },
+    {
+      "id": "map-02",
+      "decision": "fixed",
+      "sentence": "If the plate from which the map was printed was made before 1906, the absence of the road would be no surprise.",
+      "evidence": "the absence of the road would be no surprise",
+      "reason": "Only claims pre-opening plate accounts for omission; not construction or motive."
+    },
+    {
+      "id": "map-03",
+      "decision": "fixed",
+      "sentence": "The date of publication in 1908 has proved of little use in dating the network of streets shown on the map.",
+      "evidence": "The date of publication in 1908 has proved of little use",
+      "reason": "States what publication date can establish and not establish; prior invoices date printing and plate."
+    },
+    {
+      "id": "map-04",
+      "decision": "fixed",
+      "sentence": "Before treating the road as a feature of the published map, the historian would want to look at other copies of the same printing.",
+      "evidence": "Before treating the road as a feature of the published map",
+      "reason": "States historian's purpose up front: confirming printed versus individual handwritten detail."
+    },
+    {
+      "id": "map-05",
+      "decision": "fixed",
+      "sentence": "If the copies examined show no printed road there, the catalogue entry should distinguish the engraved map from the road marked by hand on this copy.",
+      "evidence": "the catalogue entry should distinguish the engraved map from the road marked by hand on this copy",
+      "reason": "Describes distinction but no claim mark unique among all copies."
+    },
+    {
+      "id": "map-06",
+      "decision": "fixed",
+      "sentence": "Someone who had access to the map knew of the road or at least of plans for it, but the drawing alone tells us nothing about the date on which the road opened.",
+      "evidence": "the drawing alone tells us nothing about the date on which the road opened",
+      "reason": "Explicit limitation."
+    },
+    {
+      "id": "map-07",
+      "decision": "fixed",
+      "sentence": "If the marked copy could be identified as the one enclosed with the letter, the drawing would date from between the printing of the map in 1908 and the date of the letter.",
+      "evidence": "between the printing of the map in 1908 and the date of the letter",
+      "reason": "Prior sentence specifies the precise mark; identity and bounds explicit."
+    },
+    {
+      "id": "map-08",
+      "decision": "fixed",
+      "sentence": "If the marked copy could be identified as the one enclosed with the letter, the drawing would date from between the printing of the map in 1908 and the date of the letter.",
+      "evidence": "between the printing of the map in 1908 and the date of the letter",
+      "reason": "Interval explicitly stated; no exact date claim."
+    },
+    {
+      "id": "map-09",
+      "decision": "fixed",
+      "sentence": "If the copies examined show no printed road there, the catalogue entry should distinguish the engraved map from the road marked by hand on this copy.",
+      "evidence": "road marked by hand on this copy",
+      "reason": "Does not claim exclusivity; describes how to catalogue this copy."
+    }
+  ]
+}
