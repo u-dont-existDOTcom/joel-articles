@@ -1,0 +1,30 @@
+{
+  "name": "sussex",
+  "task_id": "ae917153-3c6d-4ce9-b644-f9ce08ad73a3",
+  "sha256": "a694f63fcc69fb1f55468a404a8f68663b2739b7bf1b2706da56edffec85609c",
+  "summary": {
+    "name": "sussex",
+    "sha256": "a694f63fcc69fb1f55468a404a8f68663b2739b7bf1b2706da56edffec85609c",
+    "words": 158,
+    "headline": "Human Written",
+    "prediction_short": "Human",
+    "fraction_ai": 4.736388809417882e-43,
+    "fraction_ai_assisted": 0,
+    "fraction_human": 1,
+    "version": "4.1",
+    "source": "new",
+    "dashboard_link": "https://www.pangram.com/history/7d8580e4-4d18-4573-bee2-a313fb0d43ee",
+    "utc": "2026-12-21T23:47:08Z",
+    "key": 1
+  },
+  "windows": [
+    {
+      "label": "Human Written",
+      "confidence": "High",
+      "word_count": 158,
+      "start_index": 0,
+      "end_index": 918,
+      "text": "Money from car parking in Hastings helped to save two Sunday bus services when East Sussex County Council cut its support for local buses last April. The Hastings Parking Board agreed to set aside some of the surplus to keep the buses to the Conquest Hospital and the No 101 to Rye running on Sundays for a year.\nA report to county councillors this month shows that 95 of the 101 services the county subsidised before the cuts survived. In December 2014 the cabinet had agreed plans which retained only 90.\nCuckmere Buses has kept the Sunday 126 between Seaford and Eastbourne going with help from the South Downs National Park, which made a contribution towards the cost of publicising the service. The operator can now run it without further funding.\nStagecoach agreed to include two early Saturday evening journeys on its Heathfield to Tunbridge Wells route, the 252, in the price it quoted for the weekday service."
+    }
+  ]
+}
