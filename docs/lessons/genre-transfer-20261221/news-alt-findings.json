@@ -1,0 +1,37 @@
+[
+  {
+    "id": "news-01",
+    "kind": "other",
+    "prefix": "Mereford library reading room to close for lighting work\n\nThe reading room at Mereford Town Library will close for six weekdays starting May 12 while its lighting is replaced, the library announced Monday. It is scheduled to reopen May 20, provided the work is complete.\n\nThe lending counter and return slot will remain open throughout the closure. The library will move its study tables to an unused meeting hall, where 24 seats will be available instead of the usual 40. The library is asking groups of six or more to book the hall in advance.",
+    "quote": "The library is asking groups of six or more to book the hall in advance.",
+    "objection": "Ambiguous reserve whole hall vs seats."
+  },
+  {
+    "id": "news-02",
+    "kind": "other",
+    "prefix": "Mereford library reading room to close for lighting work\n\nThe reading room at Mereford Town Library will close for six weekdays starting May 12 while its lighting is replaced, the library announced Monday.",
+    "quote": "The reading room at Mereford Town Library will close for six weekdays starting May 12 while its lighting is replaced, the library announced Monday.",
+    "objection": "Year not stated, calendar possible but unverified."
+  },
+  {
+    "id": "news-03",
+    "kind": "other",
+    "prefix": "Mereford library reading room to close for lighting work\n\nThe reading room at Mereford Town Library will close for six weekdays starting May 12 while its lighting is replaced, the library announced Monday. It is scheduled to reopen May 20, provided the work is complete.\n\nThe lending counter and return slot will remain open throughout the closure. The library will move its study tables to an unused meeting hall, where 24 seats will be available instead of the usual 40. The library is asking groups of six or more to book the hall in advance.\n\nTwo evening language classes will be held at the community centre rather than at the library.",
+    "quote": "Two evening language classes will be held at the community centre rather than at the library.",
+    "objection": "Class names/dates optional but not supplied."
+  },
+  {
+    "id": "news-alt-1",
+    "kind": "other",
+    "prefix": "Mereford library to have fewer study seats from May 12\n\nThere will be 24 places for people studying at Mereford Town Library instead of the usual 40 while the reading room is closed for work on its lighting. The study tables are being moved to an unused meeting hall, and the library is asking groups of six or more to book seats there in advance.",
+    "quote": "The study tables are being moved to an unused meeting hall, and the library is asking groups of six or more to book seats there in advance.",
+    "objection": "Hall location and booking method not explicit."
+  },
+  {
+    "id": "news-alt-2",
+    "kind": "other",
+    "prefix": "Mereford library to have fewer study seats from May 12\n\nThere will be 24 places for people studying at Mereford Town Library instead of the usual 40 while the reading room is closed for work on its lighting. The study tables are being moved to an unused meeting hall, and the library is asking groups of six or more to book seats there in advance.\n\nThe library announced Monday that the reading room would close for six weekdays from May 12. It is due to open again on May 20 if the work has been completed by then. In the meantime, the lending counter and return slot will stay open. Two evening language classes will move to the community centre and take place on their original dates.\n\nThe work will be paid for out of the library's already approved maintenance allocation.",
+    "quote": "The work will be paid for out of the library's already approved maintenance allocation.",
+    "objection": "Funding not explicitly attributed."
+  }
+]

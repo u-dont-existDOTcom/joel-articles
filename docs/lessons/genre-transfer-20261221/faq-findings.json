@@ -1,0 +1,37 @@
+[
+  {
+    "id": "faq-01",
+    "kind": "other",
+    "prefix": "Library room reservations\n\nHow long can I reserve a room for?\n\nYou may make one two-hour reservation per calendar week.",
+    "quote": "You may make one two-hour reservation per calendar week.",
+    "objection": "Duration, week boundary, and capacity mixed together."
+  },
+  {
+    "id": "faq-02",
+    "kind": "other",
+    "prefix": "Library room reservations\n\nHow long can I reserve a room for?\n\nYou may make one two-hour reservation per calendar week. Each room can accommodate up to six people.\n\nHow far ahead can I book?\n\nReservations can be made up to seven days in advance.\n\nDoes it cost anything?\n\nNo. Room reservations are free.\n\nWhat happens if I arrive late?\n\nYour reservation is held for 15 minutes after the scheduled start. After that, the room may be used by someone without a reservation.",
+    "quote": "After that, the room may be used by someone without a reservation.",
+    "objection": "Unclear whether late attendee can still use it if free."
+  },
+  {
+    "id": "faq-03",
+    "kind": "other",
+    "prefix": "Library room reservations\n\nHow long can I reserve a room for?\n\nYou may make one two-hour reservation per calendar week. Each room can accommodate up to six people.\n\nHow far ahead can I book?\n\nReservations can be made up to seven days in advance.\n\nDoes it cost anything?\n\nNo. Room reservations are free.\n\nWhat happens if I arrive late?\n\nYour reservation is held for 15 minutes after the scheduled start. After that, the room may be used by someone without a reservation. Arriving late does not change the scheduled end time of your booking.\n\nCan I change my plans and book another time?\n\nIf you cancel before your session begins, you may book another available slot within the same calendar week. If you have already attended your reserved session, you cannot make a second reservation that week.",
+    "quote": "If you have already attended your reserved session, you cannot make a second reservation that week.",
+    "objection": "No-show vs voluntary cancellation; rebooking unresolved."
+  },
+  {
+    "id": "faq-04",
+    "kind": "other",
+    "prefix": "Library room reservations\n\nHow long can I reserve a room for?\n\nYou may make one two-hour reservation per calendar week. Each room can accommodate up to six people.\n\nHow far ahead can I book?\n\nReservations can be made up to seven days in advance.\n\nDoes it cost anything?\n\nNo. Room reservations are free.\n\nWhat happens if I arrive late?\n\nYour reservation is held for 15 minutes after the scheduled start. After that, the room may be used by someone without a reservation. Arriving late does not change the scheduled end time of your booking.\n\nCan I change my plans and book another time?\n\nIf you cancel before your session begins, you may book another available slot within the same calendar week. If you have already attended your reserved session, you cannot make a second reservation that week.\n\nWhat if the library cancels my reservation?\n\nThe library may cancel reservations when urgent building work is necessary.",
+    "quote": "The library may cancel reservations when urgent building work is necessary.",
+    "objection": "Eligibility after library cancellation not specified."
+  },
+  {
+    "id": "faq-05",
+    "kind": "other",
+    "prefix": "Library room reservations\n\nHow long can I reserve a room for?\n\nYou may make one two-hour reservation per calendar week. Each room can accommodate up to six people.\n\nHow far ahead can I book?\n\nReservations can be made up to seven days in advance.",
+    "quote": "Reservations can be made up to seven days in advance.",
+    "objection": "No means of booking given."
+  }
+]

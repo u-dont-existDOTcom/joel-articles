@@ -1,0 +1,115 @@
+{
+  "schema": "early-read-v2",
+  "sha256": "3458d97b00b4be812f84603d140d64a100e3fe93f40e5227a0f2f163209424f8",
+  "status": "PASS",
+  "links": [
+    [
+      "To compare outcomes",
+      "States the narrow study question; no broader benefit asserted."
+    ],
+    [
+      "hypothetical randomized trial",
+      "Defines both groups and hypothetical provenance so comparison is interpretable."
+    ],
+    [
+      "Both sheets provide the same instructions",
+      "Same instructions and identical kits control task differences; time limit explains completion cutoff."
+    ],
+    [
+      "primary outcome",
+      "Names the primary outcome before the results."
+    ],
+    [
+      "54 of 60",
+      "Counts finishing by cutoff for both groups; actual sample observations."
+    ],
+    [
+      "Among those who finished",
+      "Reports times only among finishers, as required by the available measure."
+    ],
+    [
+      "median assembly time was four minutes shorter",
+      "States descriptive time difference as answer to objective, scoped to completers."
+    ],
+    [
+      "excludes the 15 volunteers",
+      "Explains why selected-subset comparison is not an estimate for all randomized participants."
+    ],
+    [
+      "No uncertainty intervals",
+      "Explicit limit of supplied evidence, not broad certainty."
+    ]
+  ],
+  "cuts": "Read literal complete text by paragraph and sentence. Source stipulations and additions in source and sourceDelta files are distinguished. All reader concerns recorded and resolved or scoped. Genre-specific lint disposition: Structured abstract labels, concise objective and primary outcome, necessary numeric precision and conclusion qualification suit research abstract; conventional small-number spelling is acceptable for broad genre evaluation, not Joel byline. Direct read checks no unsupported inference; no full primary outcome estimate.",
+  "sentence_quotes": [
+    "Objective: To compare outcomes for adult volunteers assembling model kits using instruction sheets with or without diagrams.",
+    "Methods: We describe a hypothetical randomized trial in which 120 adult volunteers receive either an instruction sheet with diagrams (n = 60) or a text-only sheet (n = 60).",
+    "Both sheets provide the same instructions, and volunteers have 35 minutes to assemble identical model kits.",
+    "The primary outcome is time to successful assembly.",
+    "Results: In the simulated data, 54 of 60 volunteers in the diagram group and 51 of 60 in the text-only group completed assembly within 35 minutes.",
+    "Among those who finished, median assembly times were 18 and 22 minutes, respectively.",
+    "Conclusion: The median assembly time was four minutes shorter among completers given the diagram sheet.",
+    "However, the time comparison excludes the 15 volunteers who did not finish and so does not describe time to completion for the two randomized groups as a whole.",
+    "No uncertainty intervals or significance tests accompany these figures; the results are descriptive."
+  ],
+  "findings": [
+    {
+      "id": "abstract-01",
+      "kind": "other",
+      "prefix": "Objective: To compare outcomes for adult volunteers assembling model kits using instruction sheets with or without diagrams.\n\nMethods: In this simulated study, 120 adult volunteers were randomly assigned to receive an instruction sheet with diagrams (n = 60) or a text-only instruction sheet (n = 60).",
+      "quote": "Methods: In this simulated study, 120 adult volunteers were randomly assigned to receive an instruction sheet with diagrams (n = 60) or a text-only instruction sheet (n = 60).",
+      "objection": "Ambiguous simulated design vs real participants."
+    },
+    {
+      "id": "abstract-02",
+      "kind": "other",
+      "prefix": "Objective: To compare outcomes for adult volunteers assembling model kits using instruction sheets with or without diagrams.\n\nMethods: In this simulated study, 120 adult volunteers were randomly assigned to receive an instruction sheet with diagrams (n = 60) or a text-only instruction sheet (n = 60). Both sheets provided the same instructions, and all volunteers were given identical model kits to assemble within 35 minutes. The primary outcome was time to successful assembly.",
+      "quote": "The primary outcome was time to successful assembly.",
+      "objection": "Completer median is selected subset, not full randomized time-to-event analysis."
+    },
+    {
+      "id": "abstract-03",
+      "kind": "other",
+      "prefix": "Objective: To compare outcomes for adult volunteers assembling model kits using instruction sheets with or without diagrams.\n\nMethods: In this simulated study, 120 adult volunteers were randomly assigned to receive an instruction sheet with diagrams (n = 60) or a text-only instruction sheet (n = 60). Both sheets provided the same instructions, and all volunteers were given identical model kits to assemble within 35 minutes. The primary outcome was time to successful assembly.\n\nResults: Fifty-four of 60 volunteers in the diagram group and 51 of 60 in the text-only group completed assembly within the allotted time. Among those who completed assembly, median times were 18 minutes in the diagram group and 22 minutes in the text-only group.\n\nConclusion: In this sample, more volunteers completed assembly using the diagram sheet, and the median assembly time among completers was four minutes shorter. The time comparison does not include participants who did not finish the task. No uncertainty intervals or significance tests were available; the observed differences are descriptive and do not establish differences in a wider population.",
+      "quote": "No uncertainty intervals or significance tests were available; the observed differences are descriptive and do not establish differences in a wider population.",
+      "objection": "Unexplained availability is awkward."
+    },
+    {
+      "id": "abstract-04",
+      "kind": "other",
+      "prefix": "Objective: To compare outcomes for adult volunteers assembling model kits using instruction sheets with or without diagrams.\n\nMethods: In this simulated study, 120 adult volunteers were randomly assigned to receive an instruction sheet with diagrams (n = 60) or a text-only instruction sheet (n = 60). Both sheets provided the same instructions, and all volunteers were given identical model kits to assemble within 35 minutes. The primary outcome was time to successful assembly.",
+      "quote": "The primary outcome was time to successful assembly.",
+      "objection": "Exact successful assembly criterion unspecified."
+    }
+  ],
+  "resolutions": [
+    {
+      "id": "abstract-01",
+      "decision": "fixed",
+      "sentence": "Methods: We describe a hypothetical randomized trial in which 120 adult volunteers receive either an instruction sheet with diagrams (n = 60) or a text-only sheet (n = 60).",
+      "evidence": "hypothetical randomized trial",
+      "reason": "Hypothetical design and simulated-data label distinguish provenance."
+    },
+    {
+      "id": "abstract-02",
+      "decision": "fixed",
+      "sentence": "However, the time comparison excludes the 15 volunteers who did not finish and so does not describe time to completion for the two randomized groups as a whole.",
+      "evidence": "time comparison excludes the 15",
+      "reason": "Explicitly says this is not a full-group comparison; no missing estimate invented."
+    },
+    {
+      "id": "abstract-03",
+      "decision": "fixed",
+      "sentence": "No uncertainty intervals or significance tests accompany these figures; the results are descriptive.",
+      "evidence": "No uncertainty intervals or significance tests accompany",
+      "reason": "Reports only what is supplied, without asserting why omitted."
+    },
+    {
+      "id": "abstract-04",
+      "decision": "dismissed",
+      "sentence": "The primary outcome is time to successful assembly.",
+      "evidence": "time to successful assembly",
+      "reason": "Short abstract of synthetic dataset only: completed identical model is defined; no detailed assessment provided, no inventing."
+    }
+  ]
+}

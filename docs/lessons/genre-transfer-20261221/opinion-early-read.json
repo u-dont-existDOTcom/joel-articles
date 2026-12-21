@@ -1,0 +1,130 @@
+{
+  "schema": "early-read-v2",
+  "sha256": "84e0b4f1fbffb551c342fac650ee8f0a008129857fb7dc03cb7f6b2694a089c9",
+  "status": "PASS",
+  "links": [
+    [
+      "deciding who gets to enter it",
+      "Frames specific fairness defect in access to ballot."
+    ],
+    [
+      "30 plots and more applicants",
+      "Capacity and unmet demand give stakes."
+    ],
+    [
+      "current gardeners could renew their plots indefinitely",
+      "Explains indefinite renewal mechanism restricting access."
+    ],
+    [
+      "offer gardeners three seasons",
+      "Concrete alternative with limited renewals."
+    ],
+    [
+      "enter the draw along with other applicants",
+      "Explains re-entry into draw, including incumbent."
+    ],
+    [
+      "put each plot back in the draw",
+      "Gives what limit changes: plot regularly contested."
+    ],
+    [
+      "wouldn't have to compete for the plot again after the first season",
+      "Preserves multi-season stability benefit."
+    ],
+    [
+      "spent two years restoring neglected soil",
+      "Raises real soil investment objection."
+    ],
+    [
+      "If they lose the draw",
+      "Losing draw possible, cost to improver clear."
+    ],
+    [
+      "could discourage people",
+      "Explains deterrence concern, not fabricated proof."
+    ],
+    [
+      "I'd accept that disadvantage",
+      "Explicitly accepts tradeoff rather than pretense to solve."
+    ],
+    [
+      "when some of the other applicants haven't even had the opportunity",
+      "Stated fairness value: access to opportunity outweighs indefinite renewal."
+    ]
+  ],
+  "cuts": "Read literal complete text by paragraph and sentence. Source stipulations and additions in source and sourceDelta files are distinguished. All reader concerns recorded and resolved or scoped. Genre-specific lint disposition: Contrast between fixed and vacancy-only draws is actual argument not empty antithesis. 'Even' emphasizes inability to earn priority without access, not ornamental. Number spelling conventional in opinion, not new owner prose. Final value judgment has real author position, no tidy summary.",
+  "sentence_quotes": [
+    "The difficulty with the garden committee's proposed ballot is deciding who gets to enter it.",
+    "There are 30 plots and more applicants than the garden can accommodate.",
+    "Under the proposal, current gardeners could renew their plots indefinitely, leaving everyone else to compete for a vacancy whenever one arises.",
+    "I would offer gardeners three seasons with the option to renew each year within that period.",
+    "They would then have to enter the draw along with other applicants.",
+    "That would put each plot back in the draw after at most three seasons, rather than depending on someone giving it up.",
+    "A new gardener wouldn't have to compete for the plot again after the first season.",
+    "Someone who has spent two years restoring neglected soil may only just be beginning to see the benefits of that work.",
+    "If they lose the draw after the third year, another gardener gets the benefit of their work.",
+    "The prospect of having to hand over the plot could discourage people from doing that kind of work in the first place.",
+    "I'd accept that disadvantage.",
+    "I don't see how we can justify giving someone a permanent claim to a plot on the grounds that they've looked after it, when some of the other applicants haven't even had the opportunity to do so."
+  ],
+  "findings": [
+    {
+      "id": "opinion-01",
+      "kind": "other",
+      "prefix": "The difficulty with the garden committee’s proposed ballot is deciding who gets to enter it. There are 30 plots and more applicants than the garden can accommodate. Under the proposal, current gardeners could renew their plots indefinitely, leaving everyone else to compete for a vacancy whenever one arises.\n\nI would offer gardeners three seasons with the option to renew each year within that period. They would then have to enter the draw along with other applicants. That would give someone waiting for a plot a reasonable prospect of getting one without requiring an existing gardener to give up a plot after a single harvest.",
+      "quote": "That would give someone waiting for a plot a reasonable prospect of getting one without requiring an existing gardener to give up a plot after a single harvest.",
+      "objection": "Chance unquantified given unknown applicant count."
+    },
+    {
+      "id": "opinion-02",
+      "kind": "other",
+      "prefix": "The difficulty with the garden committee’s proposed ballot is deciding who gets to enter it. There are 30 plots and more applicants than the garden can accommodate. Under the proposal, current gardeners could renew their plots indefinitely, leaving everyone else to compete for a vacancy whenever one arises.\n\nI would offer gardeners three seasons with the option to renew each year within that period. They would then have to enter the draw along with other applicants. That would give someone waiting for a plot a reasonable prospect of getting one without requiring an existing gardener to give up a plot after a single harvest.\n\nThere is a legitimate objection to this arrangement. Someone who has spent two years restoring neglected soil may only just be beginning to see the benefits of that work. Requiring that person to relinquish the plot after another year could discourage precisely the kind of cultivation the committee wants to encourage.",
+      "quote": "Requiring that person to relinquish the plot after another year could discourage precisely the kind of cultivation the committee wants to encourage.",
+      "objection": "Loss after reentry not certain."
+    },
+    {
+      "id": "opinion-03",
+      "kind": "other",
+      "prefix": "The difficulty with the garden committee’s proposed ballot is deciding who gets to enter it. There are 30 plots and more applicants than the garden can accommodate. Under the proposal, current gardeners could renew their plots indefinitely, leaving everyone else to compete for a vacancy whenever one arises.\n\nI would offer gardeners three seasons with the option to renew each year within that period. They would then have to enter the draw along with other applicants. That would give someone waiting for a plot a reasonable prospect of getting one without requiring an existing gardener to give up a plot after a single harvest.\n\nThere is a legitimate objection to this arrangement. Someone who has spent two years restoring neglected soil may only just be beginning to see the benefits of that work. Requiring that person to relinquish the plot after another year could discourage precisely the kind of cultivation the committee wants to encourage. The committee could let gardeners retain a plot until the end of their third growing season and arrange the draw early enough for those who are leaving to plan what to plant in their final year.",
+      "quote": "The committee could let gardeners retain a plot until the end of their third growing season and arrange the draw early enough for those who are leaving to plan what to plant in their final year.",
+      "objection": "Does not answer objection about investment, only crop planning; already allows term to end."
+    },
+    {
+      "id": "opinion-04",
+      "kind": "other",
+      "prefix": "The difficulty with the garden committee’s proposed ballot is deciding who gets to enter it. There are 30 plots and more applicants than the garden can accommodate. Under the proposal, current gardeners could renew their plots indefinitely, leaving everyone else to compete for a vacancy whenever one arises.\n\nI would offer gardeners three seasons with the option to renew each year within that period. They would then have to enter the draw along with other applicants. That would give someone waiting for a plot a reasonable prospect of getting one without requiring an existing gardener to give up a plot after a single harvest.\n\nThere is a legitimate objection to this arrangement. Someone who has spent two years restoring neglected soil may only just be beginning to see the benefits of that work. Requiring that person to relinquish the plot after another year could discourage precisely the kind of cultivation the committee wants to encourage. The committee could let gardeners retain a plot until the end of their third growing season and arrange the draw early enough for those who are leaving to plan what to plant in their final year.\n\nA community garden has good reason to reward people who look after their plots.",
+      "quote": "A community garden has good reason to reward people who look after their plots.",
+      "objection": "Final fairness did not resolve soil objection."
+    }
+  ],
+  "resolutions": [
+    {
+      "id": "opinion-01",
+      "decision": "fixed",
+      "sentence": "That would put each plot back in the draw after at most three seasons, rather than depending on someone giving it up.",
+      "evidence": "put each plot back in the draw",
+      "reason": "Only states opportunity, not probability of success."
+    },
+    {
+      "id": "opinion-02",
+      "decision": "fixed",
+      "sentence": "If they lose the draw after the third year, another gardener gets the benefit of their work.",
+      "evidence": "If they lose the draw",
+      "reason": "States consequence conditionally."
+    },
+    {
+      "id": "opinion-03",
+      "decision": "fixed",
+      "sentence": "I'd accept that disadvantage.",
+      "evidence": "I'd accept that disadvantage",
+      "reason": "Explicitly accepts real deterrence cost and weighs equity; does not claim to eliminate it."
+    },
+    {
+      "id": "opinion-04",
+      "decision": "fixed",
+      "sentence": "I don't see how we can justify giving someone a permanent claim to a plot on the grounds that they've looked after it, when some of the other applicants haven't even had the opportunity to do so.",
+      "evidence": "some of the other applicants haven't even had the opportunity",
+      "reason": "Clear tradeoff: the writer prioritizes access rather than unsupported mitigation."
+    }
+  ]
+}

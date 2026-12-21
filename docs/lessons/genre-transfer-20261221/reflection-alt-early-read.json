@@ -1,0 +1,168 @@
+{
+  "schema": "early-read-v2",
+  "sha256": "6c751cd1f3384a5d85cf5ef5eb2e89ccfa24e4155f6fc149731a0e5324bede3a",
+  "status": "PASS",
+  "links": [
+    [
+      "Could I hold the screwdriver myself",
+      "Opening actual interruption gives reader immediate stakes."
+    ],
+    [
+      "taken it from her for the second time",
+      "Explains what prompted request."
+    ],
+    [
+      "community tool library on Saturdays",
+      "Locates situation and concrete novice problem."
+    ],
+    [
+      "couldn't get the screwdriver to stay",
+      "Shows technical reason helper takes over."
+    ],
+    [
+      "two more people waiting",
+      "Explains actual narrator impatience."
+    ],
+    [
+      "handed her the screwdriver",
+      "Action in response to request."
+    ],
+    [
+      "A bit more pressure",
+      "Specific advice in place of doing it herself."
+    ],
+    [
+      "She leaned harder and the screw turned",
+      "Confirms tactile action succeeded."
+    ],
+    [
+      "hadn't realised how hard",
+      "Reveals what demonstration missed."
+    ],
+    [
+      "wouldn't have got the feel",
+      "Specific counterfactual connects time pressure to learner's chance."
+    ],
+    [
+      "following Saturday I set up an extra vice",
+      "Actual behavior change follows insight."
+    ],
+    [
+      "showed him what to do with a similar screw in the timber",
+      "Separate tools let demonstration happen without taking over."
+    ],
+    [
+      "second screw in the timber",
+      "Shows actual practice and return to task."
+    ],
+    [
+      "without taking his screwdriver away",
+      "Earned concrete payoff, no generalized moral."
+    ]
+  ],
+  "cuts": "First version started with routine work description and closed a tidy moral; begin with novice's actual request, connect narrator's queue pressure and tactile realization, and show changed practice without extracting an aphorism. Fictional same-thought scene, not actual Joel memory. Exact source retained; every first and second reader concern disposed, with new joins checked on literal final text.",
+  "sentence_quotes": [
+    "\"Could I hold the screwdriver myself?\"",
+    "I'd taken it from her for the second time.",
+    "I volunteer at a community tool library on Saturdays, and a woman who'd never repaired furniture before had asked about a loose seat on a dining chair.",
+    "She couldn't get the screwdriver to stay in the screw head.",
+    "I was getting impatient because there were two more people waiting to use the bench.",
+    "I handed her the screwdriver and watched the screw head while she tried again.",
+    "\"A bit more pressure,\" I said.",
+    "She leaned harder and the screw turned.",
+    "She hadn't realised how hard she'd have to press.",
+    "I could have tightened the seat for her in a minute or two, but she wouldn't have got the feel of how to do it herself.",
+    "The following Saturday I set up an extra vice with some scrap timber on the other side of the bench.",
+    "A man fixing a drawer was having trouble turning one of its screws, and I showed him what to do with a similar screw in the timber.",
+    "He tried it on a second screw in the timber before having another go at the drawer.",
+    "When he needed more help I could demonstrate again without taking his screwdriver away."
+  ],
+  "findings": [
+    {
+      "id": "reflection-01",
+      "kind": "other",
+      "prefix": "On Saturdays I volunteer at a community tool library, where we set aside a workbench for people who want some help making repairs. I'm fairly good at getting a stubborn screw to turn, which has led to me doing rather more screwing than I ought to.\n\nOne morning a woman who'd never repaired furniture before brought in a dining chair with a loose seat. She was having trouble getting the screwdriver to stay in the head of a screw. I'd taken it from her twice to demonstrate something when she asked if she could hold the screwdriver herself.\n\nThere were two other people waiting, and my first thought was how much longer the chair was going to take. But when I gave it back to her, I discovered that she hadn't understood why I'd been pressing quite so hard on the screwdriver. In all my demonstrations I'd neglected to let her feel how much pressure it took.\n\nSome people come in because they simply need a chair fixed before dinner. I'm happy to do that. What bothered me was that I'd been deciding which people were in a hurry without asking them.",
+      "quote": "What bothered me was that I'd been deciding which people were in a hurry without asking them.",
+      "objection": "Narrator queue explains own hurry, not assumption about woman's hurry; insight misnames what happened."
+    },
+    {
+      "id": "reflection-02",
+      "kind": "other",
+      "prefix": "On Saturdays I volunteer at a community tool library, where we set aside a workbench for people who want some help making repairs. I'm fairly good at getting a stubborn screw to turn, which has led to me doing rather more screwing than I ought to.\n\nOne morning a woman who'd never repaired furniture before brought in a dining chair with a loose seat. She was having trouble getting the screwdriver to stay in the head of a screw. I'd taken it from her twice to demonstrate something when she asked if she could hold the screwdriver herself.\n\nThere were two other people waiting, and my first thought was how much longer the chair was going to take. But when I gave it back to her, I discovered that she hadn't understood why I'd been pressing quite so hard on the screwdriver. In all my demonstrations I'd neglected to let her feel how much pressure it took.\n\nSome people come in because they simply need a chair fixed before dinner. I'm happy to do that. What bothered me was that I'd been deciding which people were in a hurry without asking them.\n\nThe following Saturday I tried demonstrating things with an assortment of screws and a piece of scrap timber on the other side of the bench.",
+      "quote": "The following Saturday I tried demonstrating things with an assortment of screws and a piece of scrap timber on the other side of the bench.",
+      "objection": "New behavior doesn't correspond to asking about urgency."
+    },
+    {
+      "id": "reflection-03",
+      "kind": "other",
+      "prefix": "On Saturdays I volunteer at a community tool library, where we set aside a workbench for people who want some help making repairs. I'm fairly good at getting a stubborn screw to turn, which has led to me doing rather more screwing than I ought to.",
+      "quote": "I'm fairly good at getting a stubborn screw to turn, which has led to me doing rather more screwing than I ought to.",
+      "objection": "Wordplay could distract from actual behavior."
+    },
+    {
+      "id": "reflection-alt-1",
+      "kind": "other",
+      "prefix": "\"Could I hold the screwdriver myself?\"\n\nI had it in my hand for the second time.",
+      "quote": "I had it in my hand for the second time.",
+      "objection": "Unclear whether earlier taking occurred."
+    },
+    {
+      "id": "reflection-alt-2",
+      "kind": "other",
+      "prefix": "\"Could I hold the screwdriver myself?\"\n\nI had it in my hand for the second time. I volunteer at a community tool library on Saturdays, and a woman who'd never repaired furniture before had asked about a loose seat on a dining chair. She couldn't get the screwdriver to stay in the screw head. I was getting impatient because there were two more people waiting to use the bench.\n\nI handed her the screwdriver and watched the screw head while she tried again. \"A bit more pressure,\" I said. The screw turned. She hadn't realised how hard she'd have to press. I could have tightened the seat for her in a minute or two, but the next time it came loose she'd be stuck with the same problem.",
+      "quote": "I could have tightened the seat for her in a minute or two, but the next time it came loose she'd be stuck with the same problem.",
+      "objection": "Overconfident prediction she'd be stuck again."
+    },
+    {
+      "id": "reflection-alt-3",
+      "kind": "other",
+      "prefix": "\"Could I hold the screwdriver myself?\"\n\nI had it in my hand for the second time. I volunteer at a community tool library on Saturdays, and a woman who'd never repaired furniture before had asked about a loose seat on a dining chair. She couldn't get the screwdriver to stay in the screw head. I was getting impatient because there were two more people waiting to use the bench.\n\nI handed her the screwdriver and watched the screw head while she tried again. \"A bit more pressure,\" I said. The screw turned. She hadn't realised how hard she'd have to press. I could have tightened the seat for her in a minute or two, but the next time it came loose she'd be stuck with the same problem.\n\nThe following Saturday I set up an extra vice with some scrap timber on the other side of the bench. A man fixing a drawer was having trouble turning one of its screws, and I showed him what to do with a similar screw in the timber. He tried it on a second screw before having another go at the drawer.",
+      "quote": "He tried it on a second screw before having another go at the drawer.",
+      "objection": "Could be clearer where second screw is."
+    }
+  ],
+  "resolutions": [
+    {
+      "id": "reflection-01",
+      "decision": "fixed",
+      "sentence": "I could have tightened the seat for her in a minute or two, but she wouldn't have got the feel of how to do it herself.",
+      "evidence": "wouldn't have got the feel",
+      "reason": "Names time pressure vs opportunity to learn, as scene shows. Retained or clarified in the alternate genre-specific realization."
+    },
+    {
+      "id": "reflection-02",
+      "decision": "fixed",
+      "sentence": "When he needed more help I could demonstrate again without taking his screwdriver away.",
+      "evidence": "without taking his screwdriver away",
+      "reason": "Revised realization about tactile learning corresponds to same changed practice. Retained or clarified in the alternate genre-specific realization."
+    },
+    {
+      "id": "reflection-03",
+      "decision": "fixed",
+      "sentence": "I'd taken it from her for the second time.",
+      "evidence": "taken it from her for the second time",
+      "reason": "Plain specific habitual action, no mock joke. Retained or clarified in the alternate genre-specific realization."
+    },
+    {
+      "id": "reflection-alt-1",
+      "decision": "fixed",
+      "sentence": "I'd taken it from her for the second time.",
+      "evidence": "I'd taken it from her for the second time",
+      "reason": "Specifies action causing request."
+    },
+    {
+      "id": "reflection-alt-2",
+      "decision": "fixed",
+      "sentence": "I could have tightened the seat for her in a minute or two, but she wouldn't have got the feel of how to do it herself.",
+      "evidence": "wouldn't have got the feel of how to do it herself",
+      "reason": "Specific missed opportunity, not forecast of future behavior."
+    },
+    {
+      "id": "reflection-alt-3",
+      "decision": "fixed",
+      "sentence": "He tried it on a second screw in the timber before having another go at the drawer.",
+      "evidence": "second screw in the timber",
+      "reason": "Explicitly on practice timber."
+    }
+  ]
+}

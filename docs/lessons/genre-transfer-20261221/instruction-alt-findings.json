@@ -1,0 +1,44 @@
+[
+  {
+    "id": "instruction-01",
+    "kind": "other",
+    "prefix": "Returning a borrowed tool\n\n1. Check the number on the tool against the number on your loan card.",
+    "quote": "Check the number on the tool against the number on your loan card.",
+    "objection": "No instruction if number mismatch."
+  },
+  {
+    "id": "instruction-02",
+    "kind": "other",
+    "prefix": "Returning a borrowed tool\n\n1. Check the number on the tool against the number on your loan card.\n2. Collect all the bits and accessories that go with the tool. Bring them, the tool and your loan card to the returns bench before closing.\n3. If the tool is damaged, put a red tag on its handle and describe the damage on the tag. Tell the attendant about the damage rather than returning the tool to the rack.",
+    "quote": "Tell the attendant about the damage rather than returning the tool to the rack.",
+    "objection": "Rack introduced despite bench return; unclear whether ordinary borrowers use racks."
+  },
+  {
+    "id": "instruction-03",
+    "kind": "other",
+    "prefix": "Returning a borrowed tool\n\n1. Check the number on the tool against the number on your loan card.\n2. Collect all the bits and accessories that go with the tool. Bring them, the tool and your loan card to the returns bench before closing.\n3. If the tool is damaged, put a red tag on its handle and describe the damage on the tag. Tell the attendant about the damage rather than returning the tool to the rack.\n4. The attendant will check the parts and sign your loan card. Your loan is closed only when the card has been signed.\n\nIf no attendant is present",
+    "quote": "If no attendant is present",
+    "objection": "Unclear damaged return when no attendant."
+  },
+  {
+    "id": "instruction-04",
+    "kind": "other",
+    "prefix": "Returning a borrowed tool\n\n1. Check the number on the tool against the number on your loan card.\n2. Collect all the bits and accessories that go with the tool. Bring them, the tool and your loan card to the returns bench before closing.\n3. If the tool is damaged, put a red tag on its handle and describe the damage on the tag. Tell the attendant about the damage rather than returning the tool to the rack.\n4. The attendant will check the parts and sign your loan card. Your loan is closed only when the card has been signed.\n\nIf no attendant is present\n\nLeave the tool and all its bits and accessories in the locked return box with your loan card. The keeper will check the return and sign the card at the next opening. Until the keeper has checked the return, you remain responsible for the tool.",
+    "quote": "Until the keeper has checked the return, you remain responsible for the tool.",
+    "objection": "Check vs signature endpoint and no confirmation route."
+  },
+  {
+    "id": "instruction-alt-1",
+    "kind": "other",
+    "prefix": "Returning a borrowed tool\n\nMake sure you have the right tool: the number on it should match the number on your loan card. If it doesn't, keep the tool with you until an attendant has checked the card.\n\nBring the following to the returns bench before closing:\n- The tool\n- All the bits and accessories you borrowed with it\n- Your loan card\n\nIf the tool is damaged, attach a red tag to the handle and write on the tag what's wrong with it.\n\nWhen there is an attendant at the bench, hand everything to them and tell them about any damage. Leave the tool at the bench, not on the rack. The attendant closes the loan by checking the parts and signing your card.\n\nIf nobody is at the bench, use the locked return box.",
+    "quote": "If nobody is at the bench, use the locked return box.",
+    "objection": "Mismatch retain rule could conflict with unconditional lockbox branch."
+  },
+  {
+    "id": "instruction-alt-2",
+    "kind": "other",
+    "prefix": "Returning a borrowed tool\n\nMake sure you have the right tool: the number on it should match the number on your loan card. If it doesn't, keep the tool with you until an attendant has checked the card.\n\nBring the following to the returns bench before closing:\n- The tool\n- All the bits and accessories you borrowed with it\n- Your loan card\n\nIf the tool is damaged, attach a red tag to the handle and write on the tag what's wrong with it.\n\nWhen there is an attendant at the bench, hand everything to them and tell them about any damage. Leave the tool at the bench, not on the rack. The attendant closes the loan by checking the parts and signing your card.\n\nIf nobody is at the bench, use the locked return box. Put the tool (including the red tag if you've used one), its bits and accessories and the loan card inside. The keeper will check the parts and sign the card at the next opening. You're responsible for the tool until the check has been done, so ask the keeper to confirm that the loan has been closed.",
+    "quote": "You're responsible for the tool until the check has been done, so ask the keeper to confirm that the loan has been closed.",
+    "objection": "Keeper not accessible at unattended handover; timing of confirmation unclear."
+  }
+]

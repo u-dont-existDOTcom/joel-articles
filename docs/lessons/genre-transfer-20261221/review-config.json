@@ -1,0 +1,356 @@
+{
+  "abstract": {
+    "p": 0.53,
+    "notes": [
+      "States the narrow study question; no broader benefit asserted.",
+      "Defines both groups and hypothetical provenance so comparison is interpretable.",
+      "Same instructions and identical kits control task differences; time limit explains completion cutoff.",
+      "Names the primary outcome before the results.",
+      "Counts finishing by cutoff for both groups; actual sample observations.",
+      "Reports times only among finishers, as required by the available measure.",
+      "States descriptive time difference as answer to objective, scoped to completers.",
+      "Explains why selected-subset comparison is not an estimate for all randomized participants.",
+      "Explicit limit of supplied evidence, not broad certainty."
+    ],
+    "find": [
+      [
+        "In this simulated study",
+        "Ambiguous simulated design vs real participants.",
+        "hypothetical randomized trial",
+        "fixed",
+        "Hypothetical design and simulated-data label distinguish provenance."
+      ],
+      [
+        "The primary outcome was time",
+        "Completer median is selected subset, not full randomized time-to-event analysis.",
+        "time comparison excludes the 15",
+        "fixed",
+        "Explicitly says this is not a full-group comparison; no missing estimate invented."
+      ],
+      [
+        "No uncertainty intervals or significance tests were available",
+        "Unexplained availability is awkward.",
+        "No uncertainty intervals or significance tests accompany",
+        "fixed",
+        "Reports only what is supplied, without asserting why omitted."
+      ],
+      [
+        "The primary outcome was time",
+        "Exact successful assembly criterion unspecified.",
+        "time to successful assembly",
+        "dismissed",
+        "Short abstract of synthetic dataset only: completed identical model is defined; no detailed assessment provided, no inventing."
+      ]
+    ],
+    "lint": "Structured abstract labels, concise objective and primary outcome, necessary numeric precision and conclusion qualification suit research abstract; conventional small-number spelling is acceptable for broad genre evaluation, not Joel byline. Direct read checks no unsupported inference; no full primary outcome estimate."
+  },
+  "email": {
+    "p": 0.7,
+    "notes": [
+      "Subject identifies replacement requested, now recurrent Tuesday slot.",
+      "Addresses room manager who can change booking.",
+      "Identifies weekly booking, group size and time.",
+      "States promised relevant room features.",
+      "Concrete discrepancy motivates request; cupboard not claimed absent.",
+      "Explains why features matter to actual meetings.",
+      "Makes replacement and terms concrete.",
+      "Deadline and need for participant notification.",
+      "Fallback actionable deposit transfer inquiry, no refund assumption.",
+      "Conventional sign-off appropriate to correspondence.",
+      "Fictional signature identifies sender.",
+      "Gives authority as group coordinator."
+    ],
+    "find": [
+      [
+        "I'm writing about our reservation",
+        "Unclear whether one Tuesday or recurring slot, given storage between meetings.",
+        "weekly reservation",
+        "fixed",
+        "Fixture clarifies weekly booking, not one event."
+      ],
+      [
+        "I'd be grateful if you could let me know by Friday",
+        "Relative dates may be ambiguous if manager cannot identify booking.",
+        "weekly reservation for 18 adults",
+        "dismissed",
+        "Timely correspondence with one identified recurring reservation; Friday timely deadline; no fake reference or date."
+      ]
+    ],
+    "lint": "Weekdays are specified source facts and meaningful (not decorative). Equal paragraph lengths accidental: context, request, deadline/fallback have genuinely distinct jobs. Conventional polite register is appropriate."
+  },
+  "faq": {
+    "p": 0.52,
+    "notes": [
+      "Identifies policy reference.",
+      "Actual booking capacity question.",
+      "Immediate group-size answer.",
+      "Asks weekly eligibility.",
+      "Defines weekly frequency/fixed duration and week boundary.",
+      "Gives seven-day advance rule relevant to when booking can occur.",
+      "Asks cost.",
+      "Direct answer free.",
+      "Introduces real late-arrival situation.",
+      "Specifies hold after scheduled start.",
+      "Explains what happens once hold ends.",
+      "Available late use bounded by original end.",
+      "Asks voluntary rebooking eligibility.",
+      "Cancelling before start prerequisite.",
+      "Provides practical replacement slot condition.",
+      "Distinguishes use/no-show from cancelled booking and limits next slot.",
+      "Asks separate cancellation by library.",
+      "Explains urgent-work condition.",
+      "Tells reader notification route.",
+      "Clarifies that library cancellation restores eligibility."
+    ],
+    "find": [
+      [
+        "You may make one two-hour reservation",
+        "Duration, week boundary, and capacity mixed together.",
+        "one two-hour slot a week (Monday to Sunday)",
+        "fixed",
+        "Group size moved to own question; fixed slots and week definition stipulated."
+      ],
+      [
+        "After that, the room may be used",
+        "Unclear whether late attendee can still use it if free.",
+        "You can still use it if it's free",
+        "fixed",
+        "Added fictional policy decision, bounded by original end."
+      ],
+      [
+        "If you have already attended",
+        "No-show vs voluntary cancellation; rebooking unresolved.",
+        "missed your reservation without cancelling",
+        "fixed",
+        "Added no-show decision to stipulated fixture."
+      ],
+      [
+        "The library may cancel reservations",
+        "Eligibility after library cancellation not specified.",
+        "reserve another available slot during the same week",
+        "fixed",
+        "Added library-cancellation rebooking rule as synthetic source."
+      ],
+      [
+        "Reservations can be made up",
+        "No means of booking given.",
+        "Library room reservations",
+        "dismissed",
+        "Embedded in booking interface, so contact/booking action supplied outside FAQ; no generic invented channels."
+      ]
+    ],
+    "lint": "FAQ question/answer layout deliberately has repeated you and direct can; actual user decision is different each time. Monday–Sunday and slot count meaningful fixture facts. Re-read no coach-style gratuitous reassurance. Short answers and headings are useful, not staccato prose."
+  },
+  "instruction": {
+    "p": 0.62,
+    "notes": [
+      "States exact action goal, no lead-in needed.",
+      "A borrower must identify correct loan first.",
+      "Mismatch now has actionable exception before deposit.",
+      "List of required items, place and deadline; needed for safe and complete return.",
+      "Damage tagging and reporting on available attendant branch.",
+      "Makes bench the hand-in place, not unverified rack.",
+      "Check and signature complete loan.",
+      "Conditional alternative if no attendant.",
+      "Box, card and completeness with damage tag retained.",
+      "Who checks and signs and when next open.",
+      "States source-defined responsibility endpoint.",
+      "How to confirm subsequent signature with keeper."
+    ],
+    "find": [
+      [
+        "Check the number on the tool",
+        "No instruction if number mismatch.",
+        "If the numbers differ, keep the tool",
+        "fixed",
+        "Added explicit synthetic mismatch policy."
+      ],
+      [
+        "rather than returning the tool to the rack",
+        "Rack introduced despite bench return; unclear whether ordinary borrowers use racks.",
+        "Leave the tool at the bench",
+        "fixed",
+        "Explicit location for all normal returns, including damaged."
+      ],
+      [
+        "If no attendant is present",
+        "Unclear damaged return when no attendant.",
+        "with a red tag if it is damaged",
+        "fixed",
+        "Synthetic lockbox permits tagged damaged tools."
+      ],
+      [
+        "Until the keeper has checked",
+        "Check vs signature endpoint and no confirmation route.",
+        "Ask the keeper for confirmation",
+        "fixed",
+        "Signature closes loan, responsibility until check; request confirmation; distinct conditions retained."
+      ]
+    ],
+    "lint": "Contrast specifies actual location, repeated accessories list avoids incomplete return; direct instructions appropriate. Passive checked has clearly named keeper in previous sentence. No generic manual lead-ins."
+  },
+  "news": {
+    "p": 0.62,
+    "notes": [
+      "Headline identifies actionable closure and why.",
+      "Lead: date, duration, affected room, purpose and announcement provenance.",
+      "Conditional reopening needed for planning.",
+      "Addresses whether other services remain usable.",
+      "Alternative study facilities and reduced seats.",
+      "Explains group booking action in reduced space.",
+      "Class attendees need venue change.",
+      "Preserves class dates; no need recite unknown schedule.",
+      "Civic funding consequence.",
+      "Specific answer on additional levy, not summary."
+    ],
+    "find": [
+      [
+        "book the hall in advance",
+        "Ambiguous reserve whole hall vs seats.",
+        "book seats in the hall",
+        "fixed",
+        "Clarified fictional policy fixture."
+      ],
+      [
+        "six weekdays starting May 12",
+        "Year not stated, calendar possible but unverified.",
+        "scheduled to reopen May 20",
+        "dismissed",
+        "Synthetic May 2026 calendar coherent; short current news item need not say year for its reader."
+      ],
+      [
+        "Two evening language classes",
+        "Class names/dates optional but not supplied.",
+        "The dates of both classes",
+        "dismissed",
+        "News update states classes affected and dates unchanged; no invented timetable."
+      ]
+    ],
+    "lint": "Repeated subject library is real actor, not forced textual novelty. Contrasts about seating and relocation meaningful, short lines class dates/levy distinct facts rather than slogan endings. Weekday/date source fixed; newspaper small-number spelling conventional. No padding."
+  },
+  "opinion": {
+    "p": 0.65,
+    "notes": [
+      "Frames specific fairness defect in access to ballot.",
+      "Capacity and unmet demand give stakes.",
+      "Explains indefinite renewal mechanism restricting access.",
+      "Concrete alternative with limited renewals.",
+      "Explains re-entry into draw, including incumbent.",
+      "Gives what limit changes: plot regularly contested.",
+      "Preserves multi-season stability benefit.",
+      "Raises real soil investment objection.",
+      "Losing draw possible, cost to improver clear.",
+      "Explains deterrence concern, not fabricated proof.",
+      "Explicitly accepts tradeoff rather than pretense to solve.",
+      "Stated fairness value: access to opportunity outweighs indefinite renewal."
+    ],
+    "find": [
+      [
+        "reasonable prospect of getting one",
+        "Chance unquantified given unknown applicant count.",
+        "put each plot back in the draw",
+        "fixed",
+        "Only states opportunity, not probability of success."
+      ],
+      [
+        "Requiring that person to relinquish",
+        "Loss after reentry not certain.",
+        "If they lose the draw",
+        "fixed",
+        "States consequence conditionally."
+      ],
+      [
+        "arrange the draw early enough",
+        "Does not answer objection about investment, only crop planning; already allows term to end.",
+        "I'd accept that disadvantage",
+        "fixed",
+        "Explicitly accepts real deterrence cost and weighs equity; does not claim to eliminate it."
+      ],
+      [
+        "A community garden has good reason",
+        "Final fairness did not resolve soil objection.",
+        "some of the other applicants haven't even had the opportunity",
+        "fixed",
+        "Clear tradeoff: the writer prioritizes access rather than unsupported mitigation."
+      ]
+    ],
+    "lint": "Contrast between fixed and vacancy-only draws is actual argument not empty antithesis. 'Even' emphasizes inability to earn priority without access, not ornamental. Number spelling conventional in opinion, not new owner prose. Final value judgment has real author position, no tidy summary."
+  },
+  "reflection": {
+    "p": 0.82,
+    "notes": [
+      "Establishes practical setting and narrator role.",
+      "Introduces specific habitual taking over, not a generic theme.",
+      "Concrete novice repair situation.",
+      "Physical problem readers can understand.",
+      "Novice challenges habitual action; stakes.",
+      "Queue and narrator's worry identify time pressure.",
+      "Hands tool back and offers concrete advice.",
+      "Speech confirms tactile discovery and need to let her try.",
+      "Reflective point follows observed time-vs-learn conflict, not guessed visitor urgency.",
+      "Next week's behavior shows response.",
+      "Specific use of scrap makes real change visible.",
+      "Small earned result shows both able to keep working; stop, no moral."
+    ],
+    "find": [
+      [
+        "I'd been deciding which people were in a hurry",
+        "Narrator queue explains own hurry, not assumption about woman's hurry; insight misnames what happened.",
+        "the time spent getting the screw to turn was the point",
+        "fixed",
+        "Names time pressure vs opportunity to learn, as scene shows."
+      ],
+      [
+        "The following Saturday I tried",
+        "New behavior doesn't correspond to asking about urgency.",
+        "an assortment of screws and a piece of scrap timber",
+        "fixed",
+        "Revised realization about tactile learning corresponds to same changed practice."
+      ],
+      [
+        "doing rather more screwing",
+        "Wordplay could distract from actual behavior.",
+        "take the screwdriver off someone",
+        "fixed",
+        "Plain specific habitual action, no mock joke."
+      ]
+    ],
+    "lint": "Saturday recurrence meaningful fictional chronology, not simulated biographical claim; past perfect marks previous behavior; direct quoted speech is fictional; short ending not artificially explained. The time-pressure thought is not a contradiction when narrator actually relents."
+  },
+  "story": {
+    "p": 0.84,
+    "notes": [
+      "Places us in late-afternoon quiet station, where collection happens.",
+      "Explains personal reason for package and house contents.",
+      "Prior agreement explains present errand.",
+      "Unexpected two parcels turns ordinary collection into puzzle.",
+      "Same labels explain why two are surprising.",
+      "Calls sender, sensible action.",
+      "Brother answers why two.",
+      "Explains identical labels explicitly.",
+      "Resolves location of expected handles.",
+      "Permits opening smaller parcel and links to desk contents.",
+      "Specific self-addressed birthday envelope creates new focus.",
+      "Age establishes overdue letter.",
+      "Eleven-year-old plans explain stakes of opening it.",
+      "Reluctance in physical action.",
+      "Reversal manifests curiosity, no explanation necessary.",
+      "Comic precise discovery, not anticipated lofty ambitions.",
+      "Calls brother because bed may still exist.",
+      "Asks about item containing hidden money.",
+      "Compressed ordinary answer sets deadline.",
+      "Brother's question gives her opening to share discovery.",
+      "Specific practical action and sibling offer end scene without moral."
+    ],
+    "find": [
+      [
+        "labels were identical",
+        "Duplicate-label cause optional; could be dangling if taken as logistical puzzle.",
+        "I copied the label",
+        "fixed",
+        "Explains cause in brother's speech; expected handles located, preserved puzzle shift to letter."
+      ]
+    ],
+    "lint": "Short dialogue and paragraphs are natural shifts of speaker/action, not forced staccato. Past perfect backstory explains temporal order. Currency in prose natural for fiction, precise amount source-generated not a fake factual claim. Quote typography literary convention. No explicit moral."
+  }
+}
