@@ -1,0 +1,11 @@
+Three proposals and thirty voters
+
+Suppose thirty members of a committee are to decide among three proposals, A, B and C. Each member has put the three in order of preference and will vote for their favorite of the alternatives on the ballot. Eleven members prefer A to B and B to C; ten prefer B to C and C to A; the other nine prefer C to A and A to B. Would any one of the proposals win if it were put to a vote against each of the other two in turn?
+
+Consider A. In a vote between A and B alone, the eleven members who put A first would be joined by the nine members who put C first, since they too prefer A to B. A would win by twenty votes to ten. But if C were on the ballot in place of B, those nine members would vote for C, along with the ten who rank B first and C second. A would lose by eleven votes to nineteen.
+
+Since A loses to C and B loses to A, C is the only proposal that could win against both of its rivals. The ten members who put B first and the eleven who put A first all prefer B to C. Hence B defeats C by twenty-one votes to nine. Each proposal has lost one contest, with a different majority opposing it in each case.
+
+The committee might try to settle the matter through a series of votes. Suppose that two of the proposals are put to a vote and that the members are then asked to choose between the winning proposal and the one left over. If the first vote were between A and B, A would win, but it would go on to lose to C. If B and C were the first two proposals on the ballot, B would win the first vote and A the second. If C and A were put to a vote first, C would win the first vote and B the second. The person who sets the order of the ballots could in this case arrange for any of the three proposals to win, without a single member changing their preferences.
+
+What if all thirty members voted at once for their first choice? The votes would be eleven for A, ten for B and nine for C. A would therefore win under a rule that requires only the largest number of votes, not a majority of the thirty. From the individual rankings we already know that nineteen members would choose C over A in a vote between the two.

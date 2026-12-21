@@ -1,0 +1,269 @@
+{
+  "schema": "early-read-v2",
+  "sha256": "03a8ca9eccfc20feca0a2a5e4729ee58345c4e3e595021e0916ce0a8604400f2",
+  "status": "PASS",
+  "links": [
+    [
+      "Evidence in favor",
+      "The heading names the conceptual distinction to be investigated."
+    ],
+    [
+      "When an observation leads us",
+      "Introduces the ordinary meaning of support as an upward revision in assigned probability."
+    ],
+    [
+      "Would such an increase be enough",
+      "Asks whether that prior sense suffices for a comparative claim."
+    ],
+    [
+      "three possible explanations",
+      "Construct a third alternative so competing hypotheses need not be exhaustive as a pair."
+    ],
+    [
+      "Call them A, B and C",
+      "Names the alternatives for the numerical demonstration."
+    ],
+    [
+      "Before the observation",
+      "Give starting assigned probabilities; they sum to one."
+    ],
+    [
+      "in light of the observation",
+      "Specify the revised probabilities; no empirical data are asserted."
+    ],
+    [
+      "The probability of A is now twice",
+      "Use the original and new probability to show A alone gained."
+    ],
+    [
+      "The same observation",
+      "Return to the reader's comparative question; B gained as well."
+    ],
+    [
+      "The increases in the probabilities of A and B",
+      "Account for simultaneous gains via the reduction of C's share of the total."
+    ],
+    [
+      "Had there been only two possible explanations",
+      "Explain why the additional C is necessary for this phenomenon."
+    ],
+    [
+      "consider the choice between A and B in isolation",
+      "Define the comparison by conditioning on one of A and B being correct."
+    ],
+    [
+      "Before the observation",
+      "Equal priors for A and B imply equal conditional probabilities."
+    ],
+    [
+      "Afterwards",
+      "Compute revised relative shares from the joint 50% and individual 20% and 30%."
+    ],
+    [
+      "Conditional on one of the two explanations",
+      "Make the comparison operational: A and B now divide their total as 40/60."
+    ],
+    [
+      "the odds of A to B",
+      "Express those same conditional proportions as before-and-after ratios."
+    ],
+    [
+      "in the sense that A has become more probable",
+      "Answer the opening distinction explicitly, using the demonstration rather than bare labels."
+    ],
+    [
+      "compare the odds before and after it",
+      "A ratio after observation alone cannot establish which relative direction the observation moved the odds."
+    ],
+    [
+      "A larger increase in one probability",
+      "Motivate the second numerical case: absolute percentage-point increases may be unequal despite unaltered relative support."
+    ],
+    [
+      "in a different case",
+      "Provide a counterexample with unequal priors; alternatives and posterior totals coherent, not the same likelihood scenario."
+    ],
+    [
+      "fifteen percentage points",
+      "Compute the two different absolute increases."
+    ],
+    [
+      "Yet the odds",
+      "Use the before-and-after comparison: both ratios are exactly two to three."
+    ],
+    [
+      "no new reason",
+      "Draw only the demonstrated relative-support consequence, then stop."
+    ]
+  ],
+  "cuts": "Recast the initial question with assigned probability, accounted for the third possibility, made normalization of the two selected hypotheses explicit and used a second numerical case with unequal prior odds. Restored the relative criterion and checked the move to another case. No unsupported empirical claim.",
+  "sentence_quotes": [
+    "Evidence in favor of a hypothesis",
+    "When an observation leads us to assign a higher probability to a hypothesis, we might speak of it as evidence in favor of that hypothesis.",
+    "Would such an increase be enough to say that the observation favors this hypothesis over a competing one?",
+    "Suppose there are three possible explanations of an event, of which exactly one is correct.",
+    "Call them A, B and C.",
+    "Before the observation, let the estimated probabilities of A and B be 10% each and that of C be 80%.",
+    "Suppose that in light of the observation the probabilities are revised to 20%, 30% and 50%, respectively.",
+    "The probability of A is now twice what it was originally.",
+    "The same observation, however, has tripled the probability of B.",
+    "The increases in the probabilities of A and B are offset by the fall in that of C.",
+    "Had there been only two possible explanations, of which exactly one was correct, an increase in the probability of one would have entailed a decrease in the probability of the other.",
+    "We can consider the choice between A and B in isolation by asking what probabilities we would assign to the two hypotheses on the assumption that one of them is correct.",
+    "Before the observation, we would have assigned 50% to each.",
+    "Afterwards, of the 50 percentage points now assigned to A and B together, 20 belong to A and 30 to B.",
+    "Conditional on one of the two explanations being correct, the probabilities have gone from 50% each to 40% for A and 60% for B.",
+    "In other words, the odds of A to B have gone from 1:1 to 2:3.",
+    "So we could say the observation supports A in the sense that A has become more probable, but in a comparison between A and B it favors B.",
+    "To say whether the observation favors A over B, we need to compare the odds before and after it.",
+    "A larger increase in one probability than in the other need not imply a change in those odds.",
+    "Suppose, in a different case, that our initial estimates had been 10% for A, 15% for B and 75% for C, and that our new estimates were still 20%, 30% and 50%.",
+    "The probability of B would have increased by fifteen percentage points, compared with only ten for A.",
+    "Yet the odds of A to B would have been 2:3 before the observation as well as afterwards.",
+    "The observation would have given us no new reason to prefer one of these two hypotheses over the other."
+  ],
+  "findings": [
+    {
+      "id": "odds-01",
+      "kind": "other",
+      "prefix": "Evidence in favor of a hypothesis\n\nWhen a new observation increases one's confidence in a hypothesis, it may seem natural to say that the observation is evidence in favor of that hypothesis. Suppose that someone who accepts this usage subsequently claims that the observation favors one hypothesis over another. Would it be enough to show that the observation has increased the probability of the first hypothesis?",
+      "quote": "Would it be enough to show that the observation has increased the probability of the first hypothesis?",
+      "objection": "Switch from confidence to probability implies subjective estimate without explicit wording."
+    },
+    {
+      "id": "odds-02",
+      "kind": "other",
+      "prefix": "Evidence in favor of a hypothesis\n\nWhen a new observation increases one's confidence in a hypothesis, it may seem natural to say that the observation is evidence in favor of that hypothesis. Suppose that someone who accepts this usage subsequently claims that the observation favors one hypothesis over another. Would it be enough to show that the observation has increased the probability of the first hypothesis?",
+      "quote": "Would it be enough to show that the observation has increased the probability of the first hypothesis?",
+      "objection": "Mutual exclusivity and exhaustiveness unclear from original opening."
+    },
+    {
+      "id": "odds-03",
+      "kind": "other",
+      "prefix": "Evidence in favor of a hypothesis\n\nWhen a new observation increases one's confidence in a hypothesis, it may seem natural to say that the observation is evidence in favor of that hypothesis. Suppose that someone who accepts this usage subsequently claims that the observation favors one hypothesis over another. Would it be enough to show that the observation has increased the probability of the first hypothesis?\n\nThe distinction is easier to see if there are three possible explanations of an event. Call them A, B and C, with the understanding that exactly one of them is correct. Before the observation, let the estimated probabilities of A and B be 10% each and that of C be 80%. Suppose that in light of the observation the probabilities are revised to 20%, 30% and 50%, respectively.\n\nIf we considered A alone, we would see that it is now twice as probable as we had initially thought. The same observation, however, has tripled the probability of B. Both increases have been possible because of the fall in the probability of C. Had there been just two mutually exclusive explanations, one could only have gained in probability at the expense of the other.\n\nTo determine how the observation bears on the choice between A and B, we can consider the ratio of their probabilities.",
+      "quote": "To determine how the observation bears on the choice between A and B, we can consider the ratio of their probabilities.",
+      "objection": "Why ratio rather than comparing absolute increases? Equal-prior example cannot distinguish methods alone."
+    },
+    {
+      "id": "odds-04",
+      "kind": "other",
+      "prefix": "Evidence in favor of a hypothesis\n\nWhen a new observation increases one's confidence in a hypothesis, it may seem natural to say that the observation is evidence in favor of that hypothesis. Suppose that someone who accepts this usage subsequently claims that the observation favors one hypothesis over another. Would it be enough to show that the observation has increased the probability of the first hypothesis?\n\nThe distinction is easier to see if there are three possible explanations of an event. Call them A, B and C, with the understanding that exactly one of them is correct. Before the observation, let the estimated probabilities of A and B be 10% each and that of C be 80%. Suppose that in light of the observation the probabilities are revised to 20%, 30% and 50%, respectively.\n\nIf we considered A alone, we would see that it is now twice as probable as we had initially thought. The same observation, however, has tripled the probability of B. Both increases have been possible because of the fall in the probability of C. Had there been just two mutually exclusive explanations, one could only have gained in probability at the expense of the other.\n\nTo determine how the observation bears on the choice between A and B, we can consider the ratio of their probabilities. Before obtaining the new information there was no reason, in terms of the assigned probabilities, to prefer A to B; the odds were 1 to 1. After the observation the odds of A to B are 2 to 3. In a comparison between these two hypotheses, it is B that has gained support relative to A, even though the observation has increased A's probability from 10% to 20%.\n\nOf course, it is the change in the odds that tells us in which direction the evidence has shifted our judgment. The fact that B has a probability of 30% and A a probability of 20% afterwards would by itself tell us very little about the significance of the observation. If the odds had been 2 to 3 to begin with, for instance, this later ratio would indicate no shift at all towards either hypothesis in relation to the other.",
+      "quote": "If the odds had been 2 to 3 to begin with, for instance, this later ratio would indicate no shift at all towards either hypothesis in relation to the other.",
+      "objection": "Final ratio alone not significance; supply unequal-prior example."
+    },
+    {
+      "id": "odds-05",
+      "kind": "other",
+      "prefix": "Evidence in favor of a hypothesis\n\nWhen a new observation increases one's confidence in a hypothesis, it may seem natural to say that the observation is evidence in favor of that hypothesis. Suppose that someone who accepts this usage subsequently claims that the observation favors one hypothesis over another. Would it be enough to show that the observation has increased the probability of the first hypothesis?\n\nThe distinction is easier to see if there are three possible explanations of an event. Call them A, B and C, with the understanding that exactly one of them is correct. Before the observation, let the estimated probabilities of A and B be 10% each and that of C be 80%. Suppose that in light of the observation the probabilities are revised to 20%, 30% and 50%, respectively.\n\nIf we considered A alone, we would see that it is now twice as probable as we had initially thought. The same observation, however, has tripled the probability of B. Both increases have been possible because of the fall in the probability of C. Had there been just two mutually exclusive explanations, one could only have gained in probability at the expense of the other.\n\nTo determine how the observation bears on the choice between A and B, we can consider the ratio of their probabilities. Before obtaining the new information there was no reason, in terms of the assigned probabilities, to prefer A to B; the odds were 1 to 1. After the observation the odds of A to B are 2 to 3. In a comparison between these two hypotheses, it is B that has gained support relative to A, even though the observation has increased A's probability from 10% to 20%.\n\nOf course, it is the change in the odds that tells us in which direction the evidence has shifted our judgment.",
+      "quote": "Of course, it is the change in the odds that tells us in which direction the evidence has shifted our judgment.",
+      "objection": "Of course assumes what hasn't yet been established."
+    },
+    {
+      "id": "odds-06",
+      "kind": "other",
+      "prefix": "Evidence in favor of a hypothesis\n\nWhen an observation leads us to assign a higher probability to a hypothesis, we might speak of it as evidence in favor of that hypothesis. Would such an increase be enough to say that the observation favors this hypothesis over a competing one?\n\nSuppose there are three possible explanations of an event, of which exactly one is correct. Call them A, B and C. Before the observation, let the estimated probabilities of A and B be 10% each and that of C be 80%. Suppose that in light of the observation the probabilities are revised to 20%, 30% and 50%, respectively.\n\nThe probability of A is now twice what it was originally. The same observation, however, has tripled the probability of B. Both increases have been possible because of the fall in the probability of C.",
+      "quote": "Both increases have been possible because of the fall in the probability of C.",
+      "objection": "Because of fall may wrongly suggest causal mechanism rather than normalization."
+    },
+    {
+      "id": "odds-07",
+      "kind": "other",
+      "prefix": "Evidence in favor of a hypothesis\n\nWhen an observation leads us to assign a higher probability to a hypothesis, we might speak of it as evidence in favor of that hypothesis. Would such an increase be enough to say that the observation favors this hypothesis over a competing one?\n\nSuppose there are three possible explanations of an event, of which exactly one is correct. Call them A, B and C. Before the observation, let the estimated probabilities of A and B be 10% each and that of C be 80%. Suppose that in light of the observation the probabilities are revised to 20%, 30% and 50%, respectively.\n\nThe probability of A is now twice what it was originally. The same observation, however, has tripled the probability of B. Both increases have been possible because of the fall in the probability of C. Had there been only two possible explanations, of which exactly one was correct, an increase in the probability of one would have entailed a decrease in the probability of the other.\n\nWe can consider the choice between A and B in isolation by asking what probabilities we would assign to the two hypotheses on the assumption that one of them is correct. Before the observation we'd have assigned 50% to each. Afterwards, of the 50 percentage points now assigned to A and B together, 20 belong to A and 30 to B. Conditional on one of the two explanations being correct, the probabilities have gone from 50% each to 40% for A and 60% for B. In other words, the odds of A to B have gone from 1 to 1 to 2 to 3.",
+      "quote": "In other words, the odds of A to B have gone from 1 to 1 to 2 to 3.",
+      "objection": "The repeated word to in ratios forces a reparse."
+    },
+    {
+      "id": "odds-08",
+      "kind": "other",
+      "prefix": "Evidence in favor of a hypothesis\n\nWhen an observation leads us to assign a higher probability to a hypothesis, we might speak of it as evidence in favor of that hypothesis. Would such an increase be enough to say that the observation favors this hypothesis over a competing one?\n\nSuppose there are three possible explanations of an event, of which exactly one is correct. Call them A, B and C. Before the observation, let the estimated probabilities of A and B be 10% each and that of C be 80%. Suppose that in light of the observation the probabilities are revised to 20%, 30% and 50%, respectively.\n\nThe probability of A is now twice what it was originally. The same observation, however, has tripled the probability of B. Both increases have been possible because of the fall in the probability of C. Had there been only two possible explanations, of which exactly one was correct, an increase in the probability of one would have entailed a decrease in the probability of the other.\n\nWe can consider the choice between A and B in isolation by asking what probabilities we would assign to the two hypotheses on the assumption that one of them is correct. Before the observation we'd have assigned 50% to each. Afterwards, of the 50 percentage points now assigned to A and B together, 20 belong to A and 30 to B. Conditional on one of the two explanations being correct, the probabilities have gone from 50% each to 40% for A and 60% for B. In other words, the odds of A to B have gone from 1 to 1 to 2 to 3. We have a new reason to prefer B to A despite the increased probability of A.\n\nSuppose our initial estimates had instead been 10% for A, 15% for B and 75% for C, and that our new estimates were still 20%, 30% and 50%.",
+      "quote": "Suppose our initial estimates had instead been 10% for A, 15% for B and 75% for C, and that our new estimates were still 20%, 30% and 50%.",
+      "objection": "Second numbers should clearly be another hypothetical case, not assumed same likelihoods."
+    },
+    {
+      "id": "odds-09",
+      "kind": "other",
+      "prefix": "Evidence in favor of a hypothesis\n\nWhen an observation leads us to assign a higher probability to a hypothesis, we might speak of it as evidence in favor of that hypothesis. Would such an increase be enough to say that the observation favors this hypothesis over a competing one?\n\nSuppose there are three possible explanations of an event, of which exactly one is correct. Call them A, B and C. Before the observation, let the estimated probabilities of A and B be 10% each and that of C be 80%. Suppose that in light of the observation the probabilities are revised to 20%, 30% and 50%, respectively.\n\nThe probability of A is now twice what it was originally. The same observation, however, has tripled the probability of B. Both increases have been possible because of the fall in the probability of C. Had there been only two possible explanations, of which exactly one was correct, an increase in the probability of one would have entailed a decrease in the probability of the other.\n\nWe can consider the choice between A and B in isolation by asking what probabilities we would assign to the two hypotheses on the assumption that one of them is correct. Before the observation we'd have assigned 50% to each. Afterwards, of the 50 percentage points now assigned to A and B together, 20 belong to A and 30 to B. Conditional on one of the two explanations being correct, the probabilities have gone from 50% each to 40% for A and 60% for B. In other words, the odds of A to B have gone from 1 to 1 to 2 to 3. We have a new reason to prefer B to A despite the increased probability of A.",
+      "quote": "We have a new reason to prefer B to A despite the increased probability of A.",
+      "objection": "The source comparator distinction needs direct treatment, not implicit example only."
+    },
+    {
+      "id": "odds-10",
+      "kind": "other",
+      "prefix": "Evidence in favor of a hypothesis\n\nWhen an observation leads us to assign a higher probability to a hypothesis, we might speak of it as evidence in favor of that hypothesis. Would such an increase be enough to say that the observation favors this hypothesis over a competing one?\n\nSuppose there are three possible explanations of an event, of which exactly one is correct. Call them A, B and C. Before the observation, let the estimated probabilities of A and B be 10% each and that of C be 80%. Suppose that in light of the observation the probabilities are revised to 20%, 30% and 50%, respectively.\n\nThe probability of A is now twice what it was originally. The same observation, however, has tripled the probability of B. Both increases have been possible because of the fall in the probability of C. Had there been only two possible explanations, of which exactly one was correct, an increase in the probability of one would have entailed a decrease in the probability of the other.\n\nWe can consider the choice between A and B in isolation by asking what probabilities we would assign to the two hypotheses on the assumption that one of them is correct. Before the observation we'd have assigned 50% to each. Afterwards, of the 50 percentage points now assigned to A and B together, 20 belong to A and 30 to B. Conditional on one of the two explanations being correct, the probabilities have gone from 50% each to 40% for A and 60% for B. In other words, the odds of A to B have gone from 1 to 1 to 2 to 3. We have a new reason to prefer B to A despite the increased probability of A.\n\nSuppose our initial estimates had instead been 10% for A, 15% for B and 75% for C, and that our new estimates were still 20%, 30% and 50%. The probability of B would have increased by fifteen percentage points, compared with only ten for A. Yet the odds of A to B would have been 2 to 3 before the observation as well as afterwards.",
+      "quote": "Yet the odds of A to B would have been 2 to 3 before the observation as well as afterwards.",
+      "objection": "Need general relative-evidence criterion before reusing numerical values."
+    }
+  ],
+  "resolutions": [
+    {
+      "id": "odds-01",
+      "decision": "fixed",
+      "sentence": "When an observation leads us to assign a higher probability to a hypothesis, we might speak of it as evidence in favor of that hypothesis.",
+      "evidence": "assign a higher probability",
+      "reason": "Defines usage in the opening."
+    },
+    {
+      "id": "odds-02",
+      "decision": "fixed",
+      "sentence": "Suppose there are three possible explanations of an event, of which exactly one is correct.",
+      "evidence": "of which exactly one is correct",
+      "reason": "Competing explanations are stipulated explicitly before numbers."
+    },
+    {
+      "id": "odds-03",
+      "decision": "fixed",
+      "sentence": "Conditional on one of the two explanations being correct, the probabilities have gone from 50% each to 40% for A and 60% for B.",
+      "evidence": "Conditional on one of the two explanations being correct",
+      "reason": "The normalization explains relative odds; second example distinguishes unequal absolute increases from unchanged odds."
+    },
+    {
+      "id": "odds-04",
+      "decision": "fixed",
+      "sentence": "Yet the odds of A to B would have been 2:3 before the observation as well as afterwards.",
+      "evidence": "before the observation as well as afterwards",
+      "reason": "Exact unequal prior .10/.15, posterior .20/.30 with same 2:3, so absolute gain does not settle direction."
+    },
+    {
+      "id": "odds-05",
+      "decision": "fixed",
+      "sentence": "To say whether the observation favors A over B, we need to compare the odds before and after it.",
+      "evidence": "compare the odds before and after it",
+      "reason": "States criterion directly instead of dismissive marker."
+    },
+    {
+      "id": "odds-06",
+      "decision": "fixed",
+      "sentence": "The increases in the probabilities of A and B are offset by the fall in that of C.",
+      "evidence": "are offset by the fall",
+      "reason": "Express the arithmetic constraint."
+    },
+    {
+      "id": "odds-07",
+      "decision": "fixed",
+      "sentence": "In other words, the odds of A to B have gone from 1:1 to 2:3.",
+      "evidence": "from 1:1 to 2:3",
+      "reason": "Colon ratios separate the values."
+    },
+    {
+      "id": "odds-08",
+      "decision": "fixed",
+      "sentence": "Suppose, in a different case, that our initial estimates had been 10% for A, 15% for B and 75% for C, and that our new estimates were still 20%, 30% and 50%.",
+      "evidence": "in a different case",
+      "reason": "Separate hypothetical case, no empirical same-observation assertion."
+    },
+    {
+      "id": "odds-09",
+      "decision": "fixed",
+      "sentence": "So we could say the observation supports A in the sense that A has become more probable, but in a comparison between A and B it favors B.",
+      "evidence": "in a comparison between A and B it favors B",
+      "reason": "Names both senses of support explicitly."
+    },
+    {
+      "id": "odds-10",
+      "decision": "fixed",
+      "sentence": "To say whether the observation favors A over B, we need to compare the odds before and after it.",
+      "evidence": "compare the odds before and after it",
+      "reason": "Establishes criterion before second example and applies at S22."
+    }
+  ]
+}
