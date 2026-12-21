@@ -1,0 +1,46 @@
+{
+  "name": "collection",
+  "task_id": "7d592dd0-ce8f-4a9f-b402-2e3e6a6acce4",
+  "sha256": "0d3c0a425734d2106fbea010f39de80cdf750b5d3cfdc14038a420b46966e518",
+  "summary": {
+    "name": "collection",
+    "sha256": "0d3c0a425734d2106fbea010f39de80cdf750b5d3cfdc14038a420b46966e518",
+    "words": 140,
+    "headline": "Human Written",
+    "prediction_short": "Human",
+    "fraction_ai": 1.4976568211415596e-16,
+    "fraction_ai_assisted": 2.0408210544784134e-28,
+    "fraction_human": 1,
+    "version": "4.1",
+    "source": "new",
+    "dashboard_link": "https://www.pangram.com/history/762072e5-0a2d-4e8b-be57-cbbedddf0391",
+    "utc": "2026-12-21T22:18:38Z",
+    "key": 1
+  },
+  "windows": [
+    {
+      "label": "Human Written",
+      "confidence": "High",
+      "word_count": 53,
+      "start_index": 0,
+      "end_index": 336,
+      "text": "The fortnightly garden waste collection in Quarry Lane and White Hart Close will move from Thursdays to Tuesdays, starting April 16, Larkcombe district council announced on Wednesday.\nThe change also affects the even-numbered houses on the east side of Ash Road. Odd-numbered houses across the road will keep their Thursday collections."
+    },
+    {
+      "label": "Human Written",
+      "confidence": "Medium",
+      "word_count": 22,
+      "start_index": 336,
+      "end_index": 469,
+      "text": " The days for other rubbish and recycling are unchanged.\nThe council's collection supervisor said the Thursday round had to be split."
+    },
+    {
+      "label": "Human Written",
+      "confidence": "High",
+      "word_count": 70,
+      "start_index": 469,
+      "end_index": 837,
+      "text": " Since the new houses on Mill Field were added, the lorry has had to return to the depot to empty its load before finishing the round.\nThe crew will put a sticker on green-lidded bins affected by the change when they empty them on Thursday, April 11, giving the date of the next collection. A map of the revised round can also be downloaded from the council's website."
+    }
+  ]
+}
