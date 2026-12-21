@@ -1,0 +1,97 @@
+{
+  "schema": "early-read-v2",
+  "sha256": "a72995a4f5e7ce751d95135d090bbb56c7335dc48ea9a231df0447f4c4a7e968",
+  "status": "PASS",
+  "links": [
+    [
+      "Bellbridge Saturday market",
+      "Headline announces the service change with time and place."
+    ],
+    [
+      "will move to the Crescent School car park",
+      "Location, duration, why and announced source; reader learns where to go during drainage."
+    ],
+    [
+      "no public parking",
+      "Practical contrast to usual market location; raises how to get there."
+    ],
+    [
+      "free shuttle from Bellbridge station",
+      "Answers travel question with new stop, access street, days and unchanged hours."
+    ],
+    [
+      "toilets in the school sports pavilion",
+      "Additional visitor facility at temporary market; tangible service need."
+    ],
+    [
+      "public toilets in Market Square will also stay open",
+      "Separate useful information for visitors in town during closure, not a duplicate of school toilets."
+    ],
+    [
+      "room for 28 of the usual 32 stalls",
+      "After visitor access, potential reduced sellers/choice; sets up rotation."
+    ],
+    [
+      "Eight stallholders have agreed to share four pitches",
+      "Makes allocation solution readable (24 regular plus 4 shared pitches); no seller loses all dates."
+    ],
+    [
+      "Stall fees will remain unchanged",
+      "Moves from stall access/timing to cost condition for stallholders; no assertion about who pays on non-trading days."
+    ],
+    [
+      "market contingency fund",
+      "Explains funding for car park rental; no extra assumption about fee policy or taxpayer approval."
+    ],
+    [
+      "due back in Market Square",
+      "Reader gets when temporary arrangements end, explicitly conditional on repairs."
+    ]
+  ],
+  "cuts": "Fresh writer transferred notice-to-access, parking-to-shuttle and capacity-to-rotation relationships. Independent reviewer found only rotation wording and fee ambiguity. These are repaired with eight sharing four pitches and unchanged fee levels. Headline rendered as plain text; curly apostrophes straightened. Weekday and times are stipulated source facts, unlike artificial specificity; spelled small numbers are conventional here and do not obstruct reading. Public opening and reopening are separate useful facts. No invented details or opinions.",
+  "sentence_quotes": [
+    "Bellbridge Saturday market moves to Crescent School from 4 July",
+    "Bellbridge's Saturday outdoor market will move to the Crescent School car park from 4 July to 22 August inclusive while drainage work takes place in Market Square, the town council has announced.",
+    "Unlike Market Square, the school site has no public parking.",
+    "On market days, the free shuttle from Bellbridge station will make an extra stop at the school entrance on Station Road throughout the market's usual hours of 8am to 2pm.",
+    "Shoppers can use the toilets in the school sports pavilion.",
+    "The public toilets in Market Square will also stay open throughout the work.",
+    "The car park has room for 28 of the usual 32 stalls.",
+    "Eight stallholders have agreed to share four pitches, trading on alternate weeks so that everyone gets some dates at the school.",
+    "Stall fees will remain unchanged during the relocation.",
+    "The market contingency fund will cover the cost of renting the car park.",
+    "The market is due back in Market Square on 29 August if the drains are ready."
+  ],
+  "findings": [
+    {
+      "id": "news-literal-1",
+      "kind": "other",
+      "prefix": "# Bellbridge Saturday market moves to Crescent School from 4 July\n\nBellbridge’s Saturday outdoor market will move to the Crescent School car park from 4 July to 22 August inclusive while drainage work takes place in Market Square, the town council has announced.\n\nUnlike Market Square, the school site has no public parking. On market days, the free shuttle from Bellbridge station will make an extra stop at the school entrance on Station Road throughout the market’s usual hours of 8am to 2pm.\n\nShoppers can use the toilets in the school sports pavilion. The public toilets in Market Square will also stay open throughout the work.\n\nThe car park has room for 28 of the usual 32 stalls. Four stallholders have agreed to take turns with four others, trading on alternate weeks so that everyone gets some dates at the school.",
+      "quote": "Four stallholders have agreed to take turns with four others, trading on alternate weeks so that everyone gets some dates at the school.",
+      "objection": "The eight-person rotation is hard to picture; state eight sharing four pitches."
+    },
+    {
+      "id": "news-literal-2",
+      "kind": "other",
+      "prefix": "# Bellbridge Saturday market moves to Crescent School from 4 July\n\nBellbridge’s Saturday outdoor market will move to the Crescent School car park from 4 July to 22 August inclusive while drainage work takes place in Market Square, the town council has announced.\n\nUnlike Market Square, the school site has no public parking. On market days, the free shuttle from Bellbridge station will make an extra stop at the school entrance on Station Road throughout the market’s usual hours of 8am to 2pm.\n\nShoppers can use the toilets in the school sports pavilion. The public toilets in Market Square will also stay open throughout the work.\n\nThe car park has room for 28 of the usual 32 stalls. Four stallholders have agreed to take turns with four others, trading on alternate weeks so that everyone gets some dates at the school.\n\nStallholders will pay their usual fees throughout the relocation.",
+      "quote": "Stallholders will pay their usual fees throughout the relocation.",
+      "objection": "Could be read as requiring a payment even on weeks without a pitch; source only says unchanged stall fees."
+    }
+  ],
+  "resolutions": [
+    {
+      "id": "news-literal-1",
+      "decision": "fixed",
+      "sentence": "Eight stallholders have agreed to share four pitches, trading on alternate weeks so that everyone gets some dates at the school.",
+      "evidence": "Eight stallholders have agreed to share four pitches",
+      "reason": "Four missing stalls and eight sellers rotating means four available shared pitches (24 other pitches). State the practical effect without adding a fee policy."
+    },
+    {
+      "id": "news-literal-2",
+      "decision": "fixed",
+      "sentence": "Stall fees will remain unchanged during the relocation.",
+      "evidence": "Stall fees will remain unchanged",
+      "reason": "Describe the source's unchanged fee level, not per-person payment obligations; scheduling of fees is not known and is not asserted."
+    }
+  ]
+}
