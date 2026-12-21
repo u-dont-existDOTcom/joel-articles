@@ -1,0 +1,20 @@
+# Formal generation trial — actual review results
+
+Two writers received the same notes in separate contexts. The control used ordinary curiosity-led formal drafting and one read; the treatment emitted question/purpose/sentence trace and then a final literal review. See [protocol](2026-12-21-formal-generation-protocol.md), [control prose](2026-12-21-formal-generation-control.md), [treatment prose](2026-12-21-formal-generation-treatment.md), [trace](2026-12-21-formal-generation-trace.md), and [anonymous review packet X](2026-12-21-formal-review-packet-x.md) / [Y](2026-12-21-formal-review-packet-y.md). Candidate labels X: C/T, T/C, C/T, T/C; Y reversed. Both reading contexts fetched only their packet with facts and anonymous text; neither had the camera pair or writer rationale. Same model family, not human readers.
+
+| Pair | X continuity | Y continuity | X overall | Y overall |
+|---|---|---|---|---|
+| Shadow | tie | tie | tie | control |
+| Meter | control | tie | control | control |
+| Register | treatment | treatment | treatment | treatment |
+| Noon | treatment | treatment | treatment | treatment |
+
+X final reasons: Both shadow versions develop evidence and limitations naturally; control's "until further investigation becomes necessary" slightly weakens distinction between further investigation and actually requiring sampling. In meter control "the readings cannot establish whether the discrepancy resulted from leakage" makes the evidentiary limit explicit; treatment wording risks momentarily suggesting leakage has been excluded. In register treatment explains why stable seal identifier matters, distinguishes incomplete register from missing physical box; control's "which box, if any" useful qualification. In noon treatment explains the significance of possible calibration differences before instrument comparison; control leaves it implicit. No material fidelity loss found.
+
+Y final reasons: Shadow both develop evidence and limitations naturally, control slightly smoother in final paragraph but broader condition for deferring sampling. Meter both motivate matched interval; control "cannot establish whether" avoids ambiguity in treatment "cannot therefore be attributed to leakage"; treatment's "On the day in question" presupposes a day not previously introduced. Register treatment explains immediate purpose of stable identifier and explicitly distinguishes two evidentiary limits; control repeats equality of counts and leaves first limit implicit. Noon treatment explains why calibration matters as it introduces possibility, giving subsequent test clear purpose. No material fidelity loss found.
+
+**Result: two unanimous wins for treatment, one tie, one control win/tie. Fails preregistered three-pair criterion.** The method showed specific benefit in purpose-to-detail transitions on some cases but did not reliably improve formal text. Notably, the generator's trace itself introduced a definite unintroduced day, so the earlier recurring failure survives a rule-conforming trace. The first question for the meter was "What relationship should exist between the three meter readings?" prior to introducing any meters. This demonstrates that an explicit trace can itself be premised on the given source brief rather than what the reader has learned. The analogy to the camera is concrete, not an explanation from Pangram. The source facts about possible measurement error in the meter brief were not expressly carried by either author; not a differential advantage. No detector call.
+
+Coarse elapsed times using one monotonic start and observation after each writer result: control 60.352s, treatment 108.292s (results noticed after tool calls; bounds/coarse turnaround, not clean writer token latency). Approximately 1.79x longer on this small test; additional trace itself costs visible output. No camera rewrite triggered by this trial.
+
+Because the Hearthwork evidence shows success on supplied prose with real owner examples, separately preregistered a different literal-example transfer trial on three new fixtures; no new reviewer rule or promotion after this result.
