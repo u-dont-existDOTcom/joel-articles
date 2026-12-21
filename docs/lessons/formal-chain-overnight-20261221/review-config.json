@@ -1,0 +1,540 @@
+{
+  "map": {
+    "links": {
+      "10": [
+        "another copy",
+        "After distinguishing the publication from the engraved plate's date, introduce this copy containing the missing road."
+      ],
+      "11": [
+        "The first copy",
+        "The unaltered plate and road absent from the first copy supply a direct comparison with the red hand drawing."
+      ],
+      "12": [
+        "years after 1908",
+        "Because the red mark may be dated much later than the print, record it as a drawing on this map, not part of the publication."
+      ],
+      "13": [
+        "Whoever drew the line",
+        "The hand addition indicates awareness of a road or plans, not the known independently established opening date."
+      ],
+      "14": [
+        "There is no date or signature",
+        "A separate date is needed for the red drawing; lack of a date at the mark motivates a collateral interval."
+      ],
+      "15": [
+        "a letter dating from 1910",
+        "A dated description of the marked enclosure is a potential upper bound for the drawing."
+      ],
+      "16": [
+        "If the historian can identify the marked copy",
+        "Identification links the letter to this mark; printing supplies the lower bound and the letter the upper bound."
+      ]
+    },
+    "priorRes": {
+      "map-04": [
+        12,
+        "years after 1908",
+        "The catalogue separates the dates; the preceding first-copy comparison already establishes the line is not engraved."
+      ],
+      "map-05": [
+        12,
+        "drawing on the printed map",
+        "Only describes the marked copy, no inference that it is the only such annotated copy."
+      ],
+      "map-06": [
+        13,
+        "the drawing does not establish when the road opened",
+        "Limits the implication of the drawing to awareness or plans."
+      ],
+      "map-07": [
+        16,
+        "between the printing of the map in 1908 and the date of the letter",
+        "Exact identified red-mark enclosure gives an interval only."
+      ],
+      "map-08": [
+        16,
+        "between the printing of the map in 1908 and the date of the letter",
+        "Two bounds rather than an exact drawing date."
+      ],
+      "map-09": [
+        12,
+        "drawing on the printed map",
+        "Identifies kind and location without asserting other copies lack annotations."
+      ]
+    },
+    "newFind": [
+      [
+        "map-new-01",
+        "initial",
+        12,
+        "Additional copies redundant: initial copy and same unaltered plate already offer comparison.",
+        "fixed",
+        11,
+        "The first copy, printed from the same plate",
+        "Use the actual existing comparison rather than adding an unnecessary investigation."
+      ],
+      [
+        "map-new-02",
+        "initial",
+        15,
+        "Knowing when the road was known is neither the historical question nor what a dated letter establishing a marking date demonstrates.",
+        "fixed",
+        14,
+        "a period in which it was drawn",
+        "Stops changing the question: date the red line, not when the drawer learned about it."
+      ],
+      [
+        "map-new-03",
+        "initial",
+        18,
+        "Letter needs to date the marked copy not the road opening; final non-implication is useful.",
+        "fixed",
+        13,
+        "the drawing does not establish when the road opened",
+        "Preserve the independent limit before dating the mark."
+      ]
+    ]
+  },
+  "irrigation": {
+    "links": {
+      "13": [
+        "If no time is lost in switching the flow",
+        "Previous equal-water division sets two-to-one ratio; no switch delay permits the full 20 minutes to be divided."
+      ],
+      "14": [
+        "At the rates of 60 and 30 litres per minute",
+        "Multiply those rates by the preceding 6:40 and 13:20 durations to obtain 400 litres each."
+      ]
+    },
+    "priorRes": {
+      "irrigation-06": [
+        17,
+        "If either plot still receives less than the other",
+        "The preceding measurement of each and generic turn-length mechanism apply to either branch; the adjustment verse covers either."
+      ],
+      "irrigation-11": [
+        17,
+        "If either plot still receives less than the other",
+        "The generic rate mechanism for a plot's turn and explicit measurements of each remain; no need for another statement of the implication."
+      ]
+    },
+    "newFind": [
+      [
+        "water-new-01",
+        "initial",
+        8,
+        "Optional question: denominator of average is ten minutes of allotted flow time, not unrelated time.",
+        "dismissed",
+        8,
+        "The average rates in the two ten-minute turns",
+        "Trial inlet measurement is given in S4, ten-minute turns in S3; average per turn is already explicit in this simplified allocation case."
+      ],
+      [
+        "water-new-02",
+        "reviewed",
+        13,
+        "The revised calculation should explicitly condition on negligible switching delay, not just state it for 600-litre impossibility.",
+        "fixed",
+        13,
+        "If no time is lost in switching the flow",
+        "Full twenty minute ratio calculation now explicitly conditional."
+      ]
+    ]
+  },
+  "coalition": {
+    "links": [
+      [
+        "Three proposals",
+        "The heading promises a limited problem with named number of voters."
+      ],
+      [
+        "Suppose thirty members",
+        "Establishes the committee’s decision problem and the alternatives."
+      ],
+      [
+        "Each member has put",
+        "Specifies personal rankings and actual ballot rule, what is needed to calculate each vote."
+      ],
+      [
+        "Eleven members",
+        "Provides the exact groups and strict orders required for testing the vote."
+      ],
+      [
+        "Would any one of the proposals win",
+        "The task now asks a precise question about each of two binary comparisons."
+      ],
+      [
+        "In a vote between A and B alone",
+        "Use the rankings to count actual voters for A against B."
+      ],
+      [
+        "A would win",
+        "Gives the consequence of the immediately preceding tally."
+      ],
+      [
+        "if C were on the ballot in place of B",
+        "The other contest A has to win; shows which members switch choice and why."
+      ],
+      [
+        "A would lose",
+        "A cannot win against both alternatives."
+      ],
+      [
+        "Since A loses to C and B loses to A",
+        "Use the already calculated defeats to isolate the only remaining possible proposal C."
+      ],
+      [
+        "The ten members who put B first",
+        "Calculate C versus B from the remaining pairwise comparison."
+      ],
+      [
+        "B defeats C",
+        "The tally rules out the remaining candidate."
+      ],
+      [
+        "Each proposal has lost one contest",
+        "Answer the opening question and show that the majority is different in each vote."
+      ],
+      [
+        "The committee might try",
+        "The original committee still needs to make a decision despite no all-pair winner."
+      ],
+      [
+        "two of the proposals are put to a vote",
+        "Specify the practical sequential ballot alternative before calculating it."
+      ],
+      [
+        "If the first vote were between A and B",
+        "Apply the already established two pairwise results to the sequential rule."
+      ],
+      [
+        "If B and C were the first two proposals",
+        "Try the second possible opening ballot; earlier tallies give winners."
+      ],
+      [
+        "If C and A were put to a vote first",
+        "Complete the only remaining initial pair, including the second-round winner."
+      ],
+      [
+        "The person who sets the order",
+        "Draw the practical consequence of all three outcomes without changed preferences."
+      ],
+      [
+        "What if all thirty members voted at once",
+        "The sequential rule lets agenda order determine the result; test the alternative of one simultaneous first-choice ballot."
+      ],
+      [
+        "The votes would be eleven",
+        "Read first-choice totals straight from the opening ranked groups."
+      ],
+      [
+        "under a rule that requires only the largest number",
+        "Establish the winner depends on plurality rule rather than majority."
+      ],
+      [
+        "nineteen members would choose C over A",
+        "Return to the actual pairwise tally to give the limit of A's plurality victory."
+      ]
+    ],
+    "newFind": [
+      [
+        "vote-01",
+        "initial",
+        5,
+        "Either the same majority prefers a proposal to both others or separate majorities win each comparison; clarify pairwise.",
+        "fixed",
+        5,
+        "against each of the other two in turn",
+        "The pairwise question is explicit."
+      ],
+      [
+        "vote-02",
+        "initial",
+        9,
+        "Ten for whom C is preferable to A momentarily obscures which group is meant.",
+        "fixed",
+        8,
+        "who rank B first and C second",
+        "Identifies that group by its original ranking."
+      ],
+      [
+        "vote-03",
+        "initial",
+        11,
+        "B already lost to A; why check B versus C?",
+        "fixed",
+        10,
+        "C is the only proposal that could win against both of its rivals",
+        "Connects to exact remaining possibility."
+      ],
+      [
+        "vote-04",
+        "initial",
+        14,
+        "Reason for circular preferences is left implicit: different members comprise each majority.",
+        "fixed",
+        13,
+        "a different majority opposing it in each case",
+        "State which feature of collective rankings produces the circle after actual calculation."
+      ],
+      [
+        "vote-05",
+        "initial",
+        23,
+        "Hypothetical changes tenses midway.",
+        "fixed",
+        21,
+        "The votes would be",
+        "Maintain conditional in first-choice ballot."
+      ],
+      [
+        "vote-06",
+        "reviewed",
+        3,
+        "Awkward syntax of the rule about choosing preferred ballot alternatives.",
+        "fixed",
+        3,
+        "their favorite of the alternatives on the ballot",
+        "Natural attachment and sincere choice are clear."
+      ],
+      [
+        "vote-07",
+        "reviewed",
+        14,
+        "Majority against each proposal could mean opposition in general, but refers to a particular pairing.",
+        "fixed",
+        13,
+        "one contest",
+        "Previous 3 pairwise tallies explicitly anchor each majority."
+      ],
+      [
+        "vote-08",
+        "reviewed",
+        23,
+        "B and C first-choice totals implicit; A's plurality versus majority should be explicit.",
+        "fixed",
+        22,
+        "not a majority of the thirty",
+        "S22 gives eleven, ten, nine; S23 names the distinction."
+      ],
+      [
+        "vote-09",
+        "initial",
+        5,
+        "Optional wider curiosity whether the cycle is general rather than specific to these numbers.",
+        "dismissed",
+        23,
+        "in a vote between the two",
+        "Opening asks about this exact committee; no promise of a general existence proof. Example has established the possible cycle and implications."
+      ],
+      [
+        "vote-10",
+        "pre-gate",
+        6,
+        "Redundant clipped introduction 'Consider A.'; next sentence already introduces first pair.",
+        "fixed",
+        6,
+        "In a vote between A and B alone",
+        "The next sentence carries the entire purpose without a separate fragment."
+      ]
+    ]
+  },
+  "support": {
+    "links": [
+      [
+        "Evidence in favor",
+        "The heading names the conceptual distinction to be investigated."
+      ],
+      [
+        "When an observation leads us",
+        "Introduces the ordinary meaning of support as an upward revision in assigned probability."
+      ],
+      [
+        "Would such an increase be enough",
+        "Asks whether that prior sense suffices for a comparative claim."
+      ],
+      [
+        "three possible explanations",
+        "Construct a third alternative so competing hypotheses need not be exhaustive as a pair."
+      ],
+      [
+        "Call them A, B and C",
+        "Names the alternatives for the numerical demonstration."
+      ],
+      [
+        "Before the observation",
+        "Give starting assigned probabilities; they sum to one."
+      ],
+      [
+        "in light of the observation",
+        "Specify the revised probabilities; no empirical data are asserted."
+      ],
+      [
+        "The probability of A is now twice",
+        "Use the original and new probability to show A alone gained."
+      ],
+      [
+        "The same observation",
+        "Return to the reader's comparative question; B gained as well."
+      ],
+      [
+        "The increases in the probabilities of A and B",
+        "Account for simultaneous gains via the reduction of C's share of the total."
+      ],
+      [
+        "Had there been only two possible explanations",
+        "Explain why the additional C is necessary for this phenomenon."
+      ],
+      [
+        "consider the choice between A and B in isolation",
+        "Define the comparison by conditioning on one of A and B being correct."
+      ],
+      [
+        "Before the observation",
+        "Equal priors for A and B imply equal conditional probabilities."
+      ],
+      [
+        "Afterwards",
+        "Compute revised relative shares from the joint 50% and individual 20% and 30%."
+      ],
+      [
+        "Conditional on one of the two explanations",
+        "Make the comparison operational: A and B now divide their total as 40/60."
+      ],
+      [
+        "the odds of A to B",
+        "Express those same conditional proportions as before-and-after ratios."
+      ],
+      [
+        "in the sense that A has become more probable",
+        "Answer the opening distinction explicitly, using the demonstration rather than bare labels."
+      ],
+      [
+        "compare the odds before and after it",
+        "A ratio after observation alone cannot establish which relative direction the observation moved the odds."
+      ],
+      [
+        "A larger increase in one probability",
+        "Motivate the second numerical case: absolute percentage-point increases may be unequal despite unaltered relative support."
+      ],
+      [
+        "in a different case",
+        "Provide a counterexample with unequal priors; alternatives and posterior totals coherent, not the same likelihood scenario."
+      ],
+      [
+        "fifteen percentage points",
+        "Compute the two different absolute increases."
+      ],
+      [
+        "Yet the odds",
+        "Use the before-and-after comparison: both ratios are exactly two to three."
+      ],
+      [
+        "no new reason",
+        "Draw only the demonstrated relative-support consequence, then stop."
+      ]
+    ],
+    "newFind": [
+      [
+        "odds-01",
+        "initial",
+        4,
+        "Switch from confidence to probability implies subjective estimate without explicit wording.",
+        "fixed",
+        2,
+        "assign a higher probability",
+        "Defines usage in the opening."
+      ],
+      [
+        "odds-02",
+        "initial",
+        4,
+        "Mutual exclusivity and exhaustiveness unclear from original opening.",
+        "fixed",
+        4,
+        "of which exactly one is correct",
+        "Competing explanations are stipulated explicitly before numbers."
+      ],
+      [
+        "odds-03",
+        "initial",
+        13,
+        "Why ratio rather than comparing absolute increases? Equal-prior example cannot distinguish methods alone.",
+        "fixed",
+        15,
+        "Conditional on one of the two explanations being correct",
+        "The normalization explains relative odds; second example distinguishes unequal absolute increases from unchanged odds."
+      ],
+      [
+        "odds-04",
+        "initial",
+        19,
+        "Final ratio alone not significance; supply unequal-prior example.",
+        "fixed",
+        22,
+        "before the observation as well as afterwards",
+        "Exact unequal prior .10/.15, posterior .20/.30 with same 2:3, so absolute gain does not settle direction."
+      ],
+      [
+        "odds-05",
+        "initial",
+        17,
+        "Of course assumes what hasn't yet been established.",
+        "fixed",
+        18,
+        "compare the odds before and after it",
+        "States criterion directly instead of dismissive marker."
+      ],
+      [
+        "odds-06",
+        "reviewed",
+        10,
+        "Because of fall may wrongly suggest causal mechanism rather than normalization.",
+        "fixed",
+        10,
+        "are offset by the fall",
+        "Express the arithmetic constraint."
+      ],
+      [
+        "odds-07",
+        "reviewed",
+        16,
+        "The repeated word to in ratios forces a reparse.",
+        "fixed",
+        16,
+        "from 1:1 to 2:3",
+        "Colon ratios separate the values."
+      ],
+      [
+        "odds-08",
+        "reviewed",
+        18,
+        "Second numbers should clearly be another hypothetical case, not assumed same likelihoods.",
+        "fixed",
+        20,
+        "in a different case",
+        "Separate hypothetical case, no empirical same-observation assertion."
+      ],
+      [
+        "odds-09",
+        "reviewed",
+        17,
+        "The source comparator distinction needs direct treatment, not implicit example only.",
+        "fixed",
+        17,
+        "in a comparison between A and B it favors B",
+        "Names both senses of support explicitly."
+      ],
+      [
+        "odds-10",
+        "reviewed",
+        20,
+        "Need general relative-evidence criterion before reusing numerical values.",
+        "fixed",
+        18,
+        "compare the odds before and after it",
+        "Establishes criterion before second example and applies at S22."
+      ]
+    ]
+  }
+}

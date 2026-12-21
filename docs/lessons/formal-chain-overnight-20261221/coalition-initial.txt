@@ -1,0 +1,11 @@
+Three proposals and thirty voters
+
+Suppose thirty members of a committee are to decide among three proposals, A, B and C. Each member has put the three in order of preference. Eleven members prefer A to B and B to C; ten prefer B to C and C to A; the other nine prefer C to A and A to B. Could the committee find a proposal that a majority of its members would choose in preference to either of the other two?
+
+Consider A. In a vote between A and B alone, the eleven members who put A first would be joined by the nine members who put C first, since they too prefer A to B. A would win by twenty votes to ten. But if C were on the ballot in place of B, those nine members would vote for C, along with the ten for whom C is preferable to A. A would lose by eleven votes to nineteen.
+
+It is worth seeing whether B or C fares any better. The ten members who put B first and the eleven who put A first all prefer B to C. Hence B defeats C by twenty-one votes to nine. We now know that whichever proposal is put forward, there is another proposal which most of the members would prefer to it.
+
+One might still arrive at a decision through a series of votes. Suppose that two of the proposals are put to a vote and that the members are then asked to choose between the winning proposal and the one left over. If the first vote were between A and B, A would win, but it would go on to lose to C. Holding a vote between B and C first would allow B through to the second ballot, where it would be defeated by A. And a vote between C and A, followed by one between C and B, would yield B. The person who sets the order of the ballots could in this case arrange for any of the three proposals to win, without a single member changing their preferences.
+
+What if the committee were to have just one vote, in which each member votes for their favorite of the three? A would win under a rule that awards the decision to the proposal with the most votes. It has eleven votes, more than either B or C, but only just over a third of the committee voted for it. From the individual rankings we already know that nineteen members would prefer C to A. Thus we would need to know how the vote was conducted before we could infer from a report that “A won” how much support there was for A in relation to the other proposals.

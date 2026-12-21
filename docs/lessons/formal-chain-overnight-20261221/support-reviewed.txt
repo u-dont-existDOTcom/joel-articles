@@ -1,0 +1,11 @@
+Evidence in favor of a hypothesis
+
+When an observation leads us to assign a higher probability to a hypothesis, we might speak of it as evidence in favor of that hypothesis. Would such an increase be enough to say that the observation favors this hypothesis over a competing one?
+
+Suppose there are three possible explanations of an event, of which exactly one is correct. Call them A, B and C. Before the observation, let the estimated probabilities of A and B be 10% each and that of C be 80%. Suppose that in light of the observation the probabilities are revised to 20%, 30% and 50%, respectively.
+
+The probability of A is now twice what it was originally. The same observation, however, has tripled the probability of B. Both increases have been possible because of the fall in the probability of C. Had there been only two possible explanations, of which exactly one was correct, an increase in the probability of one would have entailed a decrease in the probability of the other.
+
+We can consider the choice between A and B in isolation by asking what probabilities we would assign to the two hypotheses on the assumption that one of them is correct. Before the observation we'd have assigned 50% to each. Afterwards, of the 50 percentage points now assigned to A and B together, 20 belong to A and 30 to B. Conditional on one of the two explanations being correct, the probabilities have gone from 50% each to 40% for A and 60% for B. In other words, the odds of A to B have gone from 1 to 1 to 2 to 3. We have a new reason to prefer B to A despite the increased probability of A.
+
+Suppose our initial estimates had instead been 10% for A, 15% for B and 75% for C, and that our new estimates were still 20%, 30% and 50%. The probability of B would have increased by fifteen percentage points, compared with only ten for A. Yet the odds of A to B would have been 2 to 3 before the observation as well as afterwards. The observation would have given us no new reason to prefer one of these two hypotheses over the other.

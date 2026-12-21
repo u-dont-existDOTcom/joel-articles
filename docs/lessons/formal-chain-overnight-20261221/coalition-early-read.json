@@ -1,0 +1,269 @@
+{
+  "schema": "early-read-v2",
+  "sha256": "347f63ad352b38193c36f18e6db5e1f03bf7ff3ec28746b53167b53a5ef57119",
+  "status": "PASS",
+  "links": [
+    [
+      "Three proposals",
+      "The heading promises a limited problem with named number of voters."
+    ],
+    [
+      "Suppose thirty members",
+      "Establishes the committee’s decision problem and the alternatives."
+    ],
+    [
+      "Each member has put",
+      "Specifies personal rankings and actual ballot rule, what is needed to calculate each vote."
+    ],
+    [
+      "Eleven members",
+      "Provides the exact groups and strict orders required for testing the vote."
+    ],
+    [
+      "Would any one of the proposals win",
+      "The task now asks a precise question about each of two binary comparisons."
+    ],
+    [
+      "In a vote between A and B alone",
+      "Use the rankings to count actual voters for A against B."
+    ],
+    [
+      "A would win",
+      "Gives the consequence of the immediately preceding tally."
+    ],
+    [
+      "if C were on the ballot in place of B",
+      "The other contest A has to win; shows which members switch choice and why."
+    ],
+    [
+      "A would lose",
+      "A cannot win against both alternatives."
+    ],
+    [
+      "Since A loses to C and B loses to A",
+      "Use the already calculated defeats to isolate the only remaining possible proposal C."
+    ],
+    [
+      "The ten members who put B first",
+      "Calculate C versus B from the remaining pairwise comparison."
+    ],
+    [
+      "B defeats C",
+      "The tally rules out the remaining candidate."
+    ],
+    [
+      "Each proposal has lost one contest",
+      "Answer the opening question and show that the majority is different in each vote."
+    ],
+    [
+      "The committee might try",
+      "The original committee still needs to make a decision despite no all-pair winner."
+    ],
+    [
+      "two of the proposals are put to a vote",
+      "Specify the practical sequential ballot alternative before calculating it."
+    ],
+    [
+      "If the first vote were between A and B",
+      "Apply the already established two pairwise results to the sequential rule."
+    ],
+    [
+      "If B and C were the first two proposals",
+      "Try the second possible opening ballot; earlier tallies give winners."
+    ],
+    [
+      "If C and A were put to a vote first",
+      "Complete the only remaining initial pair, including the second-round winner."
+    ],
+    [
+      "The person who sets the order",
+      "Draw the practical consequence of all three outcomes without changed preferences."
+    ],
+    [
+      "What if all thirty members voted at once",
+      "The sequential rule lets agenda order determine the result; test the alternative of one simultaneous first-choice ballot."
+    ],
+    [
+      "The votes would be eleven",
+      "Read first-choice totals straight from the opening ranked groups."
+    ],
+    [
+      "under a rule that requires only the largest number",
+      "Establish the winner depends on plurality rule rather than majority."
+    ],
+    [
+      "nineteen members would choose C over A",
+      "Return to the actual pairwise tally to give the limit of A's plurality victory."
+    ]
+  ],
+  "cuts": "Clarified the pairwise question and who each voting group is, motivated the C-versus-B calculation, and cut a generalizing conclusion after the plurality counterexample. All joins checked from pairwise cycle to sequential agenda to a simultaneous vote.",
+  "sentence_quotes": [
+    "Three proposals and thirty voters",
+    "Suppose thirty members of a committee are to decide among three proposals, A, B and C.",
+    "Each member has put the three in order of preference and will vote for their favorite of the alternatives on the ballot.",
+    "Eleven members prefer A to B and B to C; ten prefer B to C and C to A; the other nine prefer C to A and A to B.",
+    "Would any one of the proposals win if it were put to a vote against each of the other two in turn?",
+    "In a vote between A and B alone, the eleven members who put A first would be joined by the nine members who put C first, since they too prefer A to B.",
+    "A would win by twenty votes to ten.",
+    "But if C were on the ballot in place of B, those nine members would vote for C, along with the ten who rank B first and C second.",
+    "A would lose by eleven votes to nineteen.",
+    "Since A loses to C and B loses to A, C is the only proposal that could win against both of its rivals.",
+    "The ten members who put B first and the eleven who put A first all prefer B to C.",
+    "Hence B defeats C by twenty-one votes to nine.",
+    "Each proposal has lost one contest, with a different majority opposing it in each case.",
+    "The committee might try to settle the matter through a series of votes.",
+    "Suppose that two of the proposals are put to a vote and that the members are then asked to choose between the winning proposal and the one left over.",
+    "If the first vote were between A and B, A would win, but it would go on to lose to C.",
+    "If B and C were the first two proposals on the ballot, B would win the first vote and A the second.",
+    "If C and A were put to a vote first, C would win the first vote and B the second.",
+    "The person who sets the order of the ballots could in this case arrange for any of the three proposals to win, without a single member changing their preferences.",
+    "What if all thirty members voted at once for their first choice?",
+    "The votes would be eleven for A, ten for B and nine for C.",
+    "A would therefore win under a rule that requires only the largest number of votes, not a majority of the thirty.",
+    "From the individual rankings we already know that nineteen members would choose C over A in a vote between the two."
+  ],
+  "findings": [
+    {
+      "id": "vote-01",
+      "kind": "other",
+      "prefix": "Three proposals and thirty voters\n\nSuppose thirty members of a committee are to decide among three proposals, A, B and C. Each member has put the three in order of preference. Eleven members prefer A to B and B to C; ten prefer B to C and C to A; the other nine prefer C to A and A to B. Could the committee find a proposal that a majority of its members would choose in preference to either of the other two?",
+      "quote": "Could the committee find a proposal that a majority of its members would choose in preference to either of the other two?",
+      "objection": "Either the same majority prefers a proposal to both others or separate majorities win each comparison; clarify pairwise."
+    },
+    {
+      "id": "vote-02",
+      "kind": "other",
+      "prefix": "Three proposals and thirty voters\n\nSuppose thirty members of a committee are to decide among three proposals, A, B and C. Each member has put the three in order of preference. Eleven members prefer A to B and B to C; ten prefer B to C and C to A; the other nine prefer C to A and A to B. Could the committee find a proposal that a majority of its members would choose in preference to either of the other two?\n\nConsider A. In a vote between A and B alone, the eleven members who put A first would be joined by the nine members who put C first, since they too prefer A to B. A would win by twenty votes to ten. But if C were on the ballot in place of B, those nine members would vote for C, along with the ten for whom C is preferable to A.",
+      "quote": "But if C were on the ballot in place of B, those nine members would vote for C, along with the ten for whom C is preferable to A.",
+      "objection": "Ten for whom C is preferable to A momentarily obscures which group is meant."
+    },
+    {
+      "id": "vote-03",
+      "kind": "other",
+      "prefix": "Three proposals and thirty voters\n\nSuppose thirty members of a committee are to decide among three proposals, A, B and C. Each member has put the three in order of preference. Eleven members prefer A to B and B to C; ten prefer B to C and C to A; the other nine prefer C to A and A to B. Could the committee find a proposal that a majority of its members would choose in preference to either of the other two?\n\nConsider A. In a vote between A and B alone, the eleven members who put A first would be joined by the nine members who put C first, since they too prefer A to B. A would win by twenty votes to ten. But if C were on the ballot in place of B, those nine members would vote for C, along with the ten for whom C is preferable to A. A would lose by eleven votes to nineteen.\n\nIt is worth seeing whether B or C fares any better.",
+      "quote": "It is worth seeing whether B or C fares any better.",
+      "objection": "B already lost to A; why check B versus C?"
+    },
+    {
+      "id": "vote-04",
+      "kind": "other",
+      "prefix": "Three proposals and thirty voters\n\nSuppose thirty members of a committee are to decide among three proposals, A, B and C. Each member has put the three in order of preference. Eleven members prefer A to B and B to C; ten prefer B to C and C to A; the other nine prefer C to A and A to B. Could the committee find a proposal that a majority of its members would choose in preference to either of the other two?\n\nConsider A. In a vote between A and B alone, the eleven members who put A first would be joined by the nine members who put C first, since they too prefer A to B. A would win by twenty votes to ten. But if C were on the ballot in place of B, those nine members would vote for C, along with the ten for whom C is preferable to A. A would lose by eleven votes to nineteen.\n\nIt is worth seeing whether B or C fares any better. The ten members who put B first and the eleven who put A first all prefer B to C. Hence B defeats C by twenty-one votes to nine. We now know that whichever proposal is put forward, there is another proposal which most of the members would prefer to it.",
+      "quote": "We now know that whichever proposal is put forward, there is another proposal which most of the members would prefer to it.",
+      "objection": "Reason for circular preferences is left implicit: different members comprise each majority."
+    },
+    {
+      "id": "vote-05",
+      "kind": "other",
+      "prefix": "Three proposals and thirty voters\n\nSuppose thirty members of a committee are to decide among three proposals, A, B and C. Each member has put the three in order of preference. Eleven members prefer A to B and B to C; ten prefer B to C and C to A; the other nine prefer C to A and A to B. Could the committee find a proposal that a majority of its members would choose in preference to either of the other two?\n\nConsider A. In a vote between A and B alone, the eleven members who put A first would be joined by the nine members who put C first, since they too prefer A to B. A would win by twenty votes to ten. But if C were on the ballot in place of B, those nine members would vote for C, along with the ten for whom C is preferable to A. A would lose by eleven votes to nineteen.\n\nIt is worth seeing whether B or C fares any better. The ten members who put B first and the eleven who put A first all prefer B to C. Hence B defeats C by twenty-one votes to nine. We now know that whichever proposal is put forward, there is another proposal which most of the members would prefer to it.\n\nOne might still arrive at a decision through a series of votes. Suppose that two of the proposals are put to a vote and that the members are then asked to choose between the winning proposal and the one left over. If the first vote were between A and B, A would win, but it would go on to lose to C. Holding a vote between B and C first would allow B through to the second ballot, where it would be defeated by A. And a vote between C and A, followed by one between C and B, would yield B. The person who sets the order of the ballots could in this case arrange for any of the three proposals to win, without a single member changing their preferences.\n\nWhat if the committee were to have just one vote, in which each member votes for their favorite of the three? A would win under a rule that awards the decision to the proposal with the most votes. It has eleven votes, more than either B or C, but only just over a third of the committee voted for it.",
+      "quote": "It has eleven votes, more than either B or C, but only just over a third of the committee voted for it.",
+      "objection": "Hypothetical changes tenses midway."
+    },
+    {
+      "id": "vote-06",
+      "kind": "other",
+      "prefix": "Three proposals and thirty voters\n\nSuppose thirty members of a committee are to decide among three proposals, A, B and C. Each member has put the three in order of preference and will vote for the one they prefer of whatever alternatives are on the ballot.",
+      "quote": "Each member has put the three in order of preference and will vote for the one they prefer of whatever alternatives are on the ballot.",
+      "objection": "Awkward syntax of the rule about choosing preferred ballot alternatives."
+    },
+    {
+      "id": "vote-07",
+      "kind": "other",
+      "prefix": "Three proposals and thirty voters\n\nSuppose thirty members of a committee are to decide among three proposals, A, B and C. Each member has put the three in order of preference and will vote for the one they prefer of whatever alternatives are on the ballot. Eleven members prefer A to B and B to C; ten prefer B to C and C to A; the other nine prefer C to A and A to B. Would any one of the proposals win if it were put to a vote against each of the other two in turn?\n\nConsider A. In a vote between A and B alone, the eleven members who put A first would be joined by the nine members who put C first, since they too prefer A to B. A would win by twenty votes to ten. But if C were on the ballot in place of B, those nine members would vote for C, along with the ten who rank B first and C second. A would lose by eleven votes to nineteen.\n\nSince A loses to C and B loses to A, C is the only proposal that could win against both of its rivals. The ten members who put B first and the eleven who put A first all prefer B to C. Hence B defeats C by twenty-one votes to nine. There is a majority against each proposal, but the members who make up that majority are different in each case.",
+      "quote": "There is a majority against each proposal, but the members who make up that majority are different in each case.",
+      "objection": "Majority against each proposal could mean opposition in general, but refers to a particular pairing."
+    },
+    {
+      "id": "vote-08",
+      "kind": "other",
+      "prefix": "Three proposals and thirty voters\n\nSuppose thirty members of a committee are to decide among three proposals, A, B and C. Each member has put the three in order of preference and will vote for the one they prefer of whatever alternatives are on the ballot. Eleven members prefer A to B and B to C; ten prefer B to C and C to A; the other nine prefer C to A and A to B. Would any one of the proposals win if it were put to a vote against each of the other two in turn?\n\nConsider A. In a vote between A and B alone, the eleven members who put A first would be joined by the nine members who put C first, since they too prefer A to B. A would win by twenty votes to ten. But if C were on the ballot in place of B, those nine members would vote for C, along with the ten who rank B first and C second. A would lose by eleven votes to nineteen.\n\nSince A loses to C and B loses to A, C is the only proposal that could win against both of its rivals. The ten members who put B first and the eleven who put A first all prefer B to C. Hence B defeats C by twenty-one votes to nine. There is a majority against each proposal, but the members who make up that majority are different in each case.\n\nThe committee might try to settle the matter through a series of votes. Suppose that two of the proposals are put to a vote and that the members are then asked to choose between the winning proposal and the one left over. If the first vote were between A and B, A would win, but it would go on to lose to C. If B and C were the first two proposals on the ballot, B would win the first vote and A the second. If C and A were put to a vote first, C would win the first vote and B the second. The person who sets the order of the ballots could in this case arrange for any of the three proposals to win, without a single member changing their preferences.\n\nWhat if the committee were to have just one vote, in which each member votes for their favorite of the three? A would win under a rule that awards the decision to the proposal with the most votes. It would receive eleven votes, more than either B or C but only just over a third of the total.",
+      "quote": "It would receive eleven votes, more than either B or C but only just over a third of the total.",
+      "objection": "B and C first-choice totals implicit; A's plurality versus majority should be explicit."
+    },
+    {
+      "id": "vote-09",
+      "kind": "other",
+      "prefix": "Three proposals and thirty voters\n\nSuppose thirty members of a committee are to decide among three proposals, A, B and C. Each member has put the three in order of preference. Eleven members prefer A to B and B to C; ten prefer B to C and C to A; the other nine prefer C to A and A to B. Could the committee find a proposal that a majority of its members would choose in preference to either of the other two?",
+      "quote": "Could the committee find a proposal that a majority of its members would choose in preference to either of the other two?",
+      "objection": "Optional wider curiosity whether the cycle is general rather than specific to these numbers."
+    },
+    {
+      "id": "vote-10",
+      "kind": "other",
+      "prefix": "Three proposals and thirty voters\n\nSuppose thirty members of a committee are to decide among three proposals, A, B and C. Each member has put the three in order of preference and will vote for their favorite of the alternatives on the ballot. Eleven members prefer A to B and B to C; ten prefer B to C and C to A; the other nine prefer C to A and A to B. Would any one of the proposals win if it were put to a vote against each of the other two in turn?\n\nConsider A.",
+      "quote": "Consider A.",
+      "objection": "Redundant clipped introduction 'Consider A.'; next sentence already introduces first pair."
+    }
+  ],
+  "resolutions": [
+    {
+      "id": "vote-01",
+      "decision": "fixed",
+      "sentence": "Would any one of the proposals win if it were put to a vote against each of the other two in turn?",
+      "evidence": "against each of the other two in turn",
+      "reason": "The pairwise question is explicit."
+    },
+    {
+      "id": "vote-02",
+      "decision": "fixed",
+      "sentence": "But if C were on the ballot in place of B, those nine members would vote for C, along with the ten who rank B first and C second.",
+      "evidence": "who rank B first and C second",
+      "reason": "Identifies that group by its original ranking."
+    },
+    {
+      "id": "vote-03",
+      "decision": "fixed",
+      "sentence": "Since A loses to C and B loses to A, C is the only proposal that could win against both of its rivals.",
+      "evidence": "C is the only proposal that could win against both of its rivals",
+      "reason": "Connects to exact remaining possibility."
+    },
+    {
+      "id": "vote-04",
+      "decision": "fixed",
+      "sentence": "Each proposal has lost one contest, with a different majority opposing it in each case.",
+      "evidence": "a different majority opposing it in each case",
+      "reason": "State which feature of collective rankings produces the circle after actual calculation."
+    },
+    {
+      "id": "vote-05",
+      "decision": "fixed",
+      "sentence": "The votes would be eleven for A, ten for B and nine for C.",
+      "evidence": "The votes would be",
+      "reason": "Maintain conditional in first-choice ballot."
+    },
+    {
+      "id": "vote-06",
+      "decision": "fixed",
+      "sentence": "Each member has put the three in order of preference and will vote for their favorite of the alternatives on the ballot.",
+      "evidence": "their favorite of the alternatives on the ballot",
+      "reason": "Natural attachment and sincere choice are clear."
+    },
+    {
+      "id": "vote-07",
+      "decision": "fixed",
+      "sentence": "Each proposal has lost one contest, with a different majority opposing it in each case.",
+      "evidence": "one contest",
+      "reason": "Previous 3 pairwise tallies explicitly anchor each majority."
+    },
+    {
+      "id": "vote-08",
+      "decision": "fixed",
+      "sentence": "A would therefore win under a rule that requires only the largest number of votes, not a majority of the thirty.",
+      "evidence": "not a majority of the thirty",
+      "reason": "S22 gives eleven, ten, nine; S23 names the distinction."
+    },
+    {
+      "id": "vote-09",
+      "decision": "dismissed",
+      "sentence": "From the individual rankings we already know that nineteen members would choose C over A in a vote between the two.",
+      "evidence": "in a vote between the two",
+      "reason": "Opening asks about this exact committee; no promise of a general existence proof. Example has established the possible cycle and implications."
+    },
+    {
+      "id": "vote-10",
+      "decision": "fixed",
+      "sentence": "In a vote between A and B alone, the eleven members who put A first would be joined by the nine members who put C first, since they too prefer A to B.",
+      "evidence": "In a vote between A and B alone",
+      "reason": "The next sentence carries the entire purpose without a separate fragment."
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+[
+  {
+    "candidate": "irrigation-final.txt",
+    "source_family": "water-20261221",
+    "source_file": "irrigation-source.txt",
+    "provenance": "model-authored hypothetical formal text; not owner-authored or owner-final",
+    "sha256_normalized": "15634386b50b7cf850340ee7c2d62d47655f87695d91f1980fedf98cfe4d2906",
+    "pangram_4_1": 1.0,
+    "window_grades": [
+      [
+        "Human Written",
+        "High",
+        399
+      ]
+    ],
+    "report": "https://www.pangram.com/history/98944c1b-50f6-4073-914a-04f5bac6aa41",
+    "training_status": "candidate evidence only; await independent owner readability calibration; keep family intact across any later split"
+  },
+  {
+    "candidate": "map-final.txt",
+    "source_family": "town-map-20261221",
+    "source_file": "map-source.txt",
+    "provenance": "model-authored hypothetical formal text; not owner-authored or owner-final",
+    "sha256_normalized": "abfb669a3d2594e21c715ddbcb71b97be3930a5a16916a4d0044bfb3c17cbea5",
+    "pangram_4_1": 1.0,
+    "window_grades": [
+      [
+        "Human Written",
+        "High",
+        206
+      ],
+      [
+        "Human Written",
+        "Medium",
+        13
+      ],
+      [
+        "Human Written",
+        "High",
+        28
+      ],
+      [
+        "Human Written",
+        "Medium",
+        23
+      ],
+      [
+        "Human Written",
+        "High",
+        84
+      ]
+    ],
+    "report": "https://www.pangram.com/history/89832e46-6b5f-4839-9530-a5ae2f89df6d",
+    "training_status": "candidate evidence only; await independent owner readability calibration; keep family intact across any later split"
+  },
+  {
+    "candidate": "coalition-final.txt",
+    "source_family": "voting-20261221",
+    "source_file": "coalition-source.txt",
+    "provenance": "model-authored hypothetical formal text; not owner-authored or owner-final",
+    "sha256_normalized": "347f63ad352b38193c36f18e6db5e1f03bf7ff3ec28746b53167b53a5ef57119",
+    "pangram_4_1": 1.6998993789834778e-18,
+    "window_grades": [
+      [
+        "AI-Generated",
+        "High",
+        442
+      ]
+    ],
+    "report": "https://www.pangram.com/history/0b3141c4-4cff-4e39-9b7f-990251b71bf9",
+    "training_status": "candidate evidence only; await independent owner readability calibration; keep family intact across any later split"
+  },
+  {
+    "candidate": "coalition-alt-final.txt",
+    "source_family": "voting-20261221",
+    "source_file": "coalition-source.txt",
+    "provenance": "model-authored hypothetical formal text; not owner-authored or owner-final",
+    "sha256_normalized": "a94008207ffc6ec0e03aae9d059f6b310556a5da35d5922939ca60374a1ab3f5",
+    "pangram_4_1": 1.0,
+    "window_grades": [
+      [
+        "Human Written",
+        "High",
+        461
+      ]
+    ],
+    "report": "https://www.pangram.com/history/9ca16600-82ed-499e-aafc-21b575fecc53",
+    "training_status": "candidate evidence only; await independent owner readability calibration; keep family intact across any later split"
+  },
+  {
+    "candidate": "support-final.txt",
+    "source_family": "hypothesis-odds-20261221",
+    "source_file": "support-source.txt",
+    "provenance": "model-authored hypothetical formal text; not owner-authored or owner-final",
+    "sha256_normalized": "03a8ca9eccfc20feca0a2a5e4729ee58345c4e3e595021e0916ce0a8604400f2",
+    "pangram_4_1": 1.0,
+    "window_grades": [
+      [
+        "Human Written",
+        "High",
+        432
+      ]
+    ],
+    "report": "https://www.pangram.com/history/dbd38a0d-a622-41c1-afef-750526efc86e",
+    "training_status": "candidate evidence only; await independent owner readability calibration; keep family intact across any later split"
+  }
+]

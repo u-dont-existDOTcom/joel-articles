@@ -1,0 +1,11 @@
+Evidence in favor of a hypothesis
+
+When a new observation increases one's confidence in a hypothesis, it may seem natural to say that the observation is evidence in favor of that hypothesis. Suppose that someone who accepts this usage subsequently claims that the observation favors one hypothesis over another. Would it be enough to show that the observation has increased the probability of the first hypothesis?
+
+The distinction is easier to see if there are three possible explanations of an event. Call them A, B and C, with the understanding that exactly one of them is correct. Before the observation, let the estimated probabilities of A and B be 10% each and that of C be 80%. Suppose that in light of the observation the probabilities are revised to 20%, 30% and 50%, respectively.
+
+If we considered A alone, we would see that it is now twice as probable as we had initially thought. The same observation, however, has tripled the probability of B. Both increases have been possible because of the fall in the probability of C. Had there been just two mutually exclusive explanations, one could only have gained in probability at the expense of the other.
+
+To determine how the observation bears on the choice between A and B, we can consider the ratio of their probabilities. Before obtaining the new information there was no reason, in terms of the assigned probabilities, to prefer A to B; the odds were 1 to 1. After the observation the odds of A to B are 2 to 3. In a comparison between these two hypotheses, it is B that has gained support relative to A, even though the observation has increased A's probability from 10% to 20%.
+
+Of course, it is the change in the odds that tells us in which direction the evidence has shifted our judgment. The fact that B has a probability of 30% and A a probability of 20% afterwards would by itself tell us very little about the significance of the observation. If the odds had been 2 to 3 to begin with, for instance, this later ratio would indicate no shift at all towards either hypothesis in relation to the other.
