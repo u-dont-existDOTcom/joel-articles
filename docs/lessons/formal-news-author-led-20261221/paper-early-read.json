@@ -1,0 +1,72 @@
+{
+  "schema": "early-read-v2",
+  "sha256": "4db185756c6be16131fa23202ba28c7bb817c6f870ab36fb54111e815a8eb672",
+  "status": "PASS",
+  "links": [
+    [
+      "The photocopy paper used in our trial",
+      "The measurement establishes reference thickness using micrometer; at this opening, the formal reader knows what was measured, and the next short setup question gives the relevance."
+    ],
+    [
+      "With callipers graduated in tenths of a millimetre",
+      "The reference is just over a calliper graduation; asks if per-sheet estimate improves by stacking, not accuracy of two incomparable thicknesses."
+    ],
+    [
+      "Each of 18 students",
+      "Answers how to compare the two methods; says what is measured and division by ten before reporting the result."
+    ],
+    [
+      "Nine students started",
+      "Order can affect a comparison; explains allocation of order to the two methods without extra procedural detail."
+    ],
+    [
+      "The mean absolute error",
+      "Returns to the question of accuracy with the two errors, against the already stated reference; supplies result once."
+    ],
+    [
+      "We tested no other stack sizes",
+      "The result only compares these two sizes for one paper type, so optimal stack size for tested or other grade is unknown; real limit not repeated result."
+    ]
+  ],
+  "cuts": "Actual comparison and explanation, no redundant endpoint line, answer immediately after method. Formal small numbers spelled naturally; negative limitation answers what the comparison does not determine; not needless boilerplate. Second fresh reader found no material issue. No generic punchline or recap. Reference 112 µm by micrometer, calliper graduation 0.1 mm, 18 paired students, one versus ten and division, 9/9 order, errors 27/9 µm mean absolute, one grade and stack size and no optimal size determined: preserved. The closing limitation now expressly applies to original grade too (logical implication of frozen design).",
+  "sentence_quotes": [
+    "The photocopy paper used in our trial was 112 µm thick, as determined by a micrometer.",
+    "With callipers graduated in tenths of a millimetre, could we get a more accurate measurement of the thickness of a sheet by measuring a stack of sheets instead?",
+    "Each of 18 students measured a single sheet and also the thickness of a stack of ten sheets, dividing the latter reading by ten.",
+    "Nine students started with the single sheet and the other nine with the stack.",
+    "The mean absolute error in the estimates from the single sheets was 27 µm versus 9 µm when the students used the stacks.",
+    "We tested no other stack sizes or grades of paper, so we do not know how many sheets to stack to get the most accurate measurement of this or another grade of paper."
+  ],
+  "findings": [
+    {
+      "id": "paper-1",
+      "kind": "other",
+      "prefix": "The photocopy paper used in our trial was 112 µm thick, as determined by a micrometer. With callipers whose graduations were a tenth of a millimetre apart, would it be more accurate to measure a stack of this paper than a single sheet?",
+      "quote": "With callipers whose graduations were a tenth of a millimetre apart, would it be more accurate to measure a stack of this paper than a single sheet?",
+      "objection": "Would it be more accurate to measure a stack than a single sheet? They are different quantities; per-sheet estimate was not explicit until result."
+    },
+    {
+      "id": "paper-2",
+      "kind": "other",
+      "prefix": "The photocopy paper used in our trial was 112 µm thick, as determined by a micrometer. With callipers whose graduations were a tenth of a millimetre apart, would it be more accurate to measure a stack of this paper than a single sheet?\n\nWe had 18 students measure the thickness of a single sheet and also that of a stack of ten sheets, nine students beginning with the single sheet and the other nine with the stack.\n\nThe mean absolute error was 27 µm when the students measured a single sheet and 9 µm when they measured the stack and divided the reading by ten. No other sizes of stack or grades of paper were tested, so the results cannot tell us the most suitable number of sheets to use when measuring paper of a different thickness.",
+      "quote": "No other sizes of stack or grades of paper were tested, so the results cannot tell us the most suitable number of sheets to use when measuring paper of a different thickness.",
+      "objection": "Limitation also applies to the grade tested; one and ten sheets do not establish optimum."
+    }
+  ],
+  "resolutions": [
+    {
+      "id": "paper-1",
+      "decision": "fixed",
+      "sentence": "With callipers graduated in tenths of a millimetre, could we get a more accurate measurement of the thickness of a sheet by measuring a stack of sheets instead?",
+      "evidence": "could we get a more accurate measurement of the thickness of a sheet",
+      "reason": "The question now specifies estimating sheet thickness and the procedure explicitly divides the stack reading before comparison."
+    },
+    {
+      "id": "paper-2",
+      "decision": "fixed",
+      "sentence": "We tested no other stack sizes or grades of paper, so we do not know how many sheets to stack to get the most accurate measurement of this or another grade of paper.",
+      "evidence": "this or another grade of paper",
+      "reason": "States untested stack sizes and grades, with limit for the grade tested and other paper."
+    }
+  ]
+}

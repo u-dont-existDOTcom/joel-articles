@@ -1,0 +1,58 @@
+{
+  "schema": "early-read-v2",
+  "sha256": "be97d499e88c45d7e29ec8dca906b022423ca641522e1de18fbb66b0aec03a31",
+  "status": "PASS",
+  "links": [
+    [
+      "The town council voted",
+      "Authority, timing and policy together; the actual change (shorter closure) is known before reading the changed times. No repeated announcement."
+    ],
+    [
+      "Local traders had asked",
+      "Answers why shorten, then specifies the actual before/after hours and effective date. Two extra hours each end are directly recoverable without an additional restatement."
+    ],
+    [
+      "The bridge will still be open",
+      "Readers know which trips are unaffected at the stated closure times; source categories distinct."
+    ],
+    [
+      "Sunday buses, however",
+      "Contrast with permitted users, bus diversion and seven-minute cost as a coherent single fact."
+    ],
+    [
+      "Of the 240 responses",
+      "Context for the vote now that reader knows the decision and access implications; does not claim binding vote or causal equivalence."
+    ],
+    [
+      "The council will review",
+      "Answers how long shorter arrangements will last before review. No recap."
+    ]
+  ],
+  "cuts": "Earlier scan showed first paragraph AI High, but local delivery-reason paragraph Human Low. Rather than chasing outcome windows, removed actual repeated announcement and placed old/new hours with their cause; separated exemptions from bus-specific detour. No new fixture facts, official vote/notice and consultation preserved. Six versus ten hours and extra two each side directly encoded by hours, no redundant recap. Final fresh reader saw no remaining issue. Spelled small numbers ordinary news register, explicit source dates/times, real contrasts and timed past request; linter hints evaluated on actual roles.",
+  "sentence_quotes": [
+    "The town council voted 6–3 on Tuesday to continue closing Old Mill Bridge to motor traffic on Sundays after the six-month trial ends on September 1, but to shorten the hours.",
+    "Local traders had asked the council for more time for deliveries across the bridge to their shops, so from September 8 the hours of closure will be 10am to 4pm instead of 8am to 6pm.",
+    "The bridge will still be open to pedestrians, cyclists and emergency vehicles during these hours.",
+    "Sunday buses, however, will continue to be diverted via North Road Bridge, adding seven minutes to their journeys.",
+    "Of the 240 responses to the council's consultation, 158 were in favour of retaining the Sunday closure and 82 were against.",
+    "The council will review the new hours in six months."
+  ],
+  "findings": [
+    {
+      "id": "bridge-1",
+      "kind": "other",
+      "prefix": "The Sunday closure of Old Mill Bridge to motor traffic is to continue after the current six-month trial ends on September 1. The town council voted 6–3 on Tuesday to keep the closure but reduce its hours from 8am–6pm to 10am–4pm, starting September 8. Of the 240 responses to the council's consultation, 158 were in favour of retaining the Sunday closure and 82 against.\n\nLocal traders had asked for more time to get deliveries to their shops and will now have an extra two hours of access in the morning and two in the evening.",
+      "quote": "Local traders had asked for more time to get deliveries to their shops and will now have an extra two hours of access in the morning and two in the evening.",
+      "objection": "'Access' vague: how bridge closure affects shop deliveries and access across bridge."
+    }
+  ],
+  "resolutions": [
+    {
+      "id": "bridge-1",
+      "decision": "fixed",
+      "sentence": "Local traders had asked the council for more time for deliveries across the bridge to their shops, so from September 8 the hours of closure will be 10am to 4pm instead of 8am to 6pm.",
+      "evidence": "Local traders had asked the council for more time for deliveries across the bridge to their shops",
+      "reason": "Explicitly connects requested change to delivery vehicles crossing, specifies practical two-hours effect without a new delivery arrangement. Preserved or made explicit in the rearranged alternative."
+    }
+  ]
+}

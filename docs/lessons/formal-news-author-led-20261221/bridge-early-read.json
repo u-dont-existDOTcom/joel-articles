@@ -1,0 +1,58 @@
+{
+  "schema": "early-read-v2",
+  "sha256": "35061b4184cd4f3afb7153cfb4a66a0e684565c82e3ee7128d4f413934fa8801",
+  "status": "PASS",
+  "links": [
+    [
+      "The Sunday closure of Old Mill Bridge",
+      "Readers who travel across the bridge know the decision is retention after trial."
+    ],
+    [
+      "The town council voted",
+      "Gives decision/source, hours and start date, old hours provide comparison; no need to infer change from dates."
+    ],
+    [
+      "Of the 240 responses",
+      "Why council considered retention; consultation result relevant to decision, no claim that poll caused vote."
+    ],
+    [
+      "Local traders had asked",
+      "Why shorten hours? Traders' delivery access across bridge explains and two extra hours at both ends is practical result."
+    ],
+    [
+      "Emergency vehicles, pedestrians and cyclists",
+      "Which travels are still possible and buses' specific diversion cost; list is factual permitted classes, contrast actually matters."
+    ],
+    [
+      "The council will review",
+      "Whether shorter hours are indefinite; explicit next review timing."
+    ]
+  ],
+  "cuts": "Weekdays and exact times are material frozen fictional source facts. The past perfect marks requests before vote, numbers in ordinary news register; list is actual exemptions/users, not a generic three-beat list. No repeated summary. Independent final reader saw no remaining problem. Sunday motor closure, six-month trial ends September 1, vote Tuesday 6–3, hours 8–6 to 10–4 September 8, all consultation counts, delivery reason, two hours each end, all permitted classes, bus detour and 7 minutes, review six months. All source preserved.",
+  "sentence_quotes": [
+    "The Sunday closure of Old Mill Bridge to motor traffic is to continue after the current six-month trial ends on September 1.",
+    "The town council voted 6–3 on Tuesday to keep the closure but reduce its hours from 8am–6pm to 10am–4pm, starting September 8.",
+    "Of the 240 responses to the council's consultation, 158 were in favour of retaining the Sunday closure and 82 against.",
+    "Local traders had asked for longer periods for delivery vehicles to cross the bridge to their shops, and they will now have two more hours for deliveries both in the morning and in the evening.",
+    "Emergency vehicles, pedestrians and cyclists can still cross the bridge during the closure, though the Sunday buses will continue to be diverted via North Road Bridge, a detour that adds seven minutes to the journey.",
+    "The council will review the shorter hours in six months."
+  ],
+  "findings": [
+    {
+      "id": "bridge-1",
+      "kind": "other",
+      "prefix": "The Sunday closure of Old Mill Bridge to motor traffic is to continue after the current six-month trial ends on September 1. The town council voted 6–3 on Tuesday to keep the closure but reduce its hours from 8am–6pm to 10am–4pm, starting September 8. Of the 240 responses to the council's consultation, 158 were in favour of retaining the Sunday closure and 82 against.\n\nLocal traders had asked for more time to get deliveries to their shops and will now have an extra two hours of access in the morning and two in the evening.",
+      "quote": "Local traders had asked for more time to get deliveries to their shops and will now have an extra two hours of access in the morning and two in the evening.",
+      "objection": "'Access' vague: how bridge closure affects shop deliveries and access across bridge."
+    }
+  ],
+  "resolutions": [
+    {
+      "id": "bridge-1",
+      "decision": "fixed",
+      "sentence": "Local traders had asked for longer periods for delivery vehicles to cross the bridge to their shops, and they will now have two more hours for deliveries both in the morning and in the evening.",
+      "evidence": "delivery vehicles to cross the bridge to their shops",
+      "reason": "Explicitly connects requested change to delivery vehicles crossing, specifies practical two-hours effect without a new delivery arrangement."
+    }
+  ]
+}
