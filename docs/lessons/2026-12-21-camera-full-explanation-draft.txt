@@ -1,0 +1,13 @@
+A camera may take a photograph that is never saved. The mechanism to address this is to have a separate recorder copy the image the camera doesn't have room to store, before the next exposure ends and the new image replaces it.
+
+In a test of this arrangement, the recorder saved five files between 14:00 and 14:01, numbered 410, 411, 411, 414 and 415. Had the camera failed to take pictures 412 and 413, or had the pictures been lost?
+
+The evidence that the camera took both photographs lies in the number 414. When the recorder copies a photograph, it also copies the number the camera assigned to it. The camera adds one to its count at the end of each exposure, so to get from 411 to 414 it must have taken pictures 412 and 413.
+
+Why were there two files numbered 411? Both must have come from the same exposure, since the camera did not reuse any number during the test. The camera retains only the most recent photograph, and copying it does not remove it from memory. The recorder was thus able to copy 411 twice before 412 replaced it. By the time the recorder saved its next file, 413 had replaced 412 and 414 had replaced 413. Neither of the missing photographs can be recovered.
+
+Did the recorder attempt to copy the two missing photographs while they were still in the camera? There is no way to tell from the archive, since no file is created if an attempt fails. The five files give us no more precise time for either loss than the one-minute interval in which they occurred.
+
+Whatever the reason for the missed copies, the camera's controller could prevent such losses by delaying each new exposure until the recorder confirms that it has saved the photograph already in memory. If copying fails, the recorder can try again while the picture is still there. Once it has succeeded and sent the confirmation, it should wait for the next exposure to finish before copying again, so as not to save the same picture twice.
+
+The difficulty with requiring confirmation is that the controller must be prepared to wait indefinitely. There is no guaranteed upper limit on the time the recorder needs to save a photograph, so putting a time limit on the wait would bring back the possibility of an unsaved photograph being overwritten.
