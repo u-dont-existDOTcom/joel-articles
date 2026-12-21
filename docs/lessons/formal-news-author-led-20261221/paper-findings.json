@@ -1,0 +1,16 @@
+[
+  {
+    "id": "paper-1",
+    "kind": "other",
+    "prefix": "The photocopy paper used in our trial was 112 µm thick, as determined by a micrometer. With callipers whose graduations were a tenth of a millimetre apart, would it be more accurate to measure a stack of this paper than a single sheet?",
+    "quote": "With callipers whose graduations were a tenth of a millimetre apart, would it be more accurate to measure a stack of this paper than a single sheet?",
+    "objection": "Would it be more accurate to measure a stack than a single sheet? They are different quantities; per-sheet estimate was not explicit until result."
+  },
+  {
+    "id": "paper-2",
+    "kind": "other",
+    "prefix": "The photocopy paper used in our trial was 112 µm thick, as determined by a micrometer. With callipers whose graduations were a tenth of a millimetre apart, would it be more accurate to measure a stack of this paper than a single sheet?\n\nWe had 18 students measure the thickness of a single sheet and also that of a stack of ten sheets, nine students beginning with the single sheet and the other nine with the stack.\n\nThe mean absolute error was 27 µm when the students measured a single sheet and 9 µm when they measured the stack and divided the reading by ten. No other sizes of stack or grades of paper were tested, so the results cannot tell us the most suitable number of sheets to use when measuring paper of a different thickness.",
+    "quote": "No other sizes of stack or grades of paper were tested, so the results cannot tell us the most suitable number of sheets to use when measuring paper of a different thickness.",
+    "objection": "Limitation also applies to the grade tested; one and ten sheets do not establish optimum."
+  }
+]

@@ -1,0 +1,100 @@
+{
+  "schema": "early-read-v2",
+  "sha256": "0f9c613bb4fd5bb574f4365f05713f0339b20431184f46444e3957ab2e87ab89",
+  "status": "PASS",
+  "links": [
+    [
+      "Seventeen issues of the Darnham Chronicle",
+      "Lead tells why discovery is news: missing archive issues found."
+    ],
+    [
+      "A volunteer clearing the room",
+      "Reader needs where/how they turned up, total find and donation timing; 17 vs 52 makes sense because some are duplicates (later stated)."
+    ],
+    [
+      "The newspaper's own files were damaged",
+      "Explains why readers' copies were needed to fill the town archive's gaps; gives relevant historical event and relation."
+    ],
+    [
+      "The bindings of some of the volumes",
+      "Why archive cannot immediately copy papers; condition check for mould reaching newspapers before scanning."
+    ],
+    [
+      "The archive intends",
+      "What access public can have after conservation; no schedule asserted."
+    ],
+    [
+      "If conservation staff judge the 35 duplicate issues",
+      "Unlike the missing items, duplicates offer additional educational access if their physical condition permits; no repeated paragraph opener."
+    ]
+  ],
+  "cuts": "Friday is actual stipulated fictional date, not invented detail. '1938 and 1939 and donated' conjunctions serve coordinated date pair and actual action, not an artificial rhetorical list. Removed third repeated paragraph opener by joining access to scans with access to duplicate copies; conditional sentence now identifies actual conservation decision. Final fresh reader's only concern addressed; exact joins rechecked. 17 missing of 52, date range 1938/39, back room former stationery shop, volunteer clearing for renovations, Friday donation (sourceDelta clarifies accepted/reception), 1968 flood newspaper own files, readers' copies archive seeks, mildewed bindings examination before scans, free online scans no date, 35 newly discovered duplicates for supervised school research conditional on condition. SourceDelta explicitly records fictional rationale/acceptance; no real source assertions.",
+  "sentence_quotes": [
+    "Seventeen issues of the Darnham Chronicle missing from the town archive have turned up in the back room of a former stationery shop.",
+    "A volunteer clearing the room ahead of building work found bound copies of 52 issues from 1938 and 1939 and donated them to the archive last Friday.",
+    "The newspaper's own files were damaged by flooding in 1968, so to complete its collection of the Chronicle the archive has been looking for copies that readers had kept.",
+    "The bindings of some of the volumes are mildewed, and conservation staff will need to see whether the mould has reached the newspapers before scanning can begin.",
+    "The archive intends to make the scans available online free of charge, but has not yet set a date.",
+    "If conservation staff judge the 35 duplicate issues fit to handle, the archive may also make them available to local school pupils for supervised history research."
+  ],
+  "findings": [
+    {
+      "id": "archive-1",
+      "kind": "other",
+      "prefix": "Seventeen issues of the Darnham Chronicle missing from the town archive have turned up in the back room of a former stationery shop. A volunteer clearing the room ahead of building work found bound copies of 52 issues of the newspaper dating from 1938 and 1939 and offered them to the archive last Friday.\n\nSince a flood damaged the newspaper's own files in 1968, the archive has been trying to fill the gaps in its collection with copies kept by readers.",
+      "quote": "Since a flood damaged the newspaper's own files in 1968, the archive has been trying to fill the gaps in its collection with copies kept by readers.",
+      "objection": "Flood damaged paper's files, not necessarily town archive's holdings; why relation?"
+    },
+    {
+      "id": "archive-2",
+      "kind": "other",
+      "prefix": "Seventeen issues of the Darnham Chronicle missing from the town archive have turned up in the back room of a former stationery shop. A volunteer clearing the room ahead of building work found bound copies of 52 issues of the newspaper dating from 1938 and 1939 and offered them to the archive last Friday.",
+      "quote": "A volunteer clearing the room ahead of building work found bound copies of 52 issues of the newspaper dating from 1938 and 1939 and offered them to the archive last Friday.",
+      "objection": "Offered them does not establish archive accepted/received; conservation plans unclear."
+    },
+    {
+      "id": "archive-3",
+      "kind": "other",
+      "prefix": "Seventeen issues of the Darnham Chronicle missing from the town archive have turned up in the back room of a former stationery shop. A volunteer clearing the room ahead of building work found bound copies of 52 issues of the newspaper dating from 1938 and 1939 and offered them to the archive last Friday.\n\nSince a flood damaged the newspaper's own files in 1968, the archive has been trying to fill the gaps in its collection with copies kept by readers.\n\nSome of the newly discovered volumes have mildewed bindings, so conservation staff will have to examine them before they are scanned. The archive intends to make the scans available online free of charge, but has not yet set a date.\n\nThe 35 issues the archive already has copies of may also be used by local school pupils doing supervised history research, provided they are safe to handle.",
+      "quote": "The 35 issues the archive already has copies of may also be used by local school pupils doing supervised history research, provided they are safe to handle.",
+      "objection": "Which physical copies pupils may handle, existing or discoveries?"
+    },
+    {
+      "id": "archive-4",
+      "kind": "other",
+      "prefix": "Seventeen issues of the Darnham Chronicle missing from the town archive have turned up in the back room of a former stationery shop. A volunteer clearing the room ahead of building work found bound copies of 52 issues from 1938 and 1939 and donated them to the archive last Friday.\n\nThe newspaper's own files were damaged by flooding in 1968, so to complete its collection of the Chronicle the archive has been looking for copies that readers had kept.\n\nSince some of the bindings are mildewed, conservation staff will have to examine the volumes for mould before scanning them.",
+      "quote": "Since some of the bindings are mildewed, conservation staff will have to examine the volumes for mould before scanning them.",
+      "objection": "Mould presence already established; does examination determine whether it reached pages?"
+    }
+  ],
+  "resolutions": [
+    {
+      "id": "archive-1",
+      "decision": "fixed",
+      "sentence": "The newspaper's own files were damaged by flooding in 1968, so to complete its collection of the Chronicle the archive has been looking for copies that readers had kept.",
+      "evidence": "so to complete its collection of the Chronicle",
+      "reason": "Clarifies why archive seeks readers' copies given damage to newspaper's own files. SourceDelta makes explicit underlying fictional causal link."
+    },
+    {
+      "id": "archive-2",
+      "decision": "fixed",
+      "sentence": "A volunteer clearing the room ahead of building work found bound copies of 52 issues from 1938 and 1939 and donated them to the archive last Friday.",
+      "evidence": "donated them to the archive last Friday",
+      "reason": "Explicit fictional clarification of acceptance and receipt rather than invent a real donation."
+    },
+    {
+      "id": "archive-3",
+      "decision": "fixed",
+      "sentence": "If conservation staff judge the 35 duplicate issues fit to handle, the archive may also make them available to local school pupils for supervised history research.",
+      "evidence": "the 35 duplicate issues",
+      "reason": "Newly found duplicate volumes are the subject; conditioning on conservation staff's judgment and access introduced after newly discovered copies."
+    },
+    {
+      "id": "archive-4",
+      "decision": "fixed",
+      "sentence": "The bindings of some of the volumes are mildewed, and conservation staff will need to see whether the mould has reached the newspapers before scanning can begin.",
+      "evidence": "whether the mould has reached the newspapers",
+      "reason": "Makes purpose explicit, rather than stating examine for known mildew."
+    }
+  ]
+}

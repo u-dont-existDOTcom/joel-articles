@@ -1,0 +1,114 @@
+{
+  "schema": "early-read-v2",
+  "sha256": "af2d6e0943b899160c21c6c5bf1471092d9033426b335a602b1508d779a91eb4",
+  "status": "PASS",
+  "links": [
+    [
+      "A volunteer clearing the back room",
+      "Opening gives event, discovery circumstances, total and donation; reader wants to know what makes the find valuable."
+    ],
+    [
+      "The papers date from 1938 and 1939",
+      "Explains 17 of 52 fill identifiable missing issues and period; fulfills purpose of discovery before leaving paragraph."
+    ],
+    [
+      "The archive has been looking for copies kept by readers",
+      "Why readers' copies solve its collection gaps: missing issues cannot be obtained from damaged newspaper files, explicitly states source relationship."
+    ],
+    [
+      "The archive is planning to scan",
+      "What availability means; open question of timing because no date yet."
+    ],
+    [
+      "Some of the bindings are mildewed",
+      "Answers why scanning must wait; examination determines whether mould reached papers, not whether bindings already known mildewed."
+    ],
+    [
+      "If the 35 duplicate issues are fit to handle",
+      "Distinct use for physical duplicates, subject and condition explicit, reader learns why other 35 also matter."
+    ]
+  ],
+  "cuts": "Reconstructed around discovery of all 52 and what 17 mean, rather than initially stating 17 then postponing subset relationship. Opens access-plans paragraph on what readers want (free scans and timing) and then the condition that explains the delay. One genuine independent-reader objection remained about link between two collections; actual reason spelled out, not inferred by reviewer. Existing sourceDelta authorizes causal explanation; no new fixture changes on alternate. Weekday stipulated and matters to news timing. No artificial quote, no forced personality.",
+  "sentence_quotes": [
+    "A volunteer clearing the back room of a former stationery shop in Darnham ahead of building work came across bound copies of 52 issues of the Darnham Chronicle and donated them to the town archive last Friday.",
+    "The papers date from 1938 and 1939, and 17 of them were missing from the archive's collection.",
+    "The archive has been looking for copies kept by readers because it cannot obtain the missing issues from the newspaper's own files, which were damaged in a flood in 1968.",
+    "The archive is planning to scan the papers and make them available online free of charge, but has not set a date.",
+    "Some of the bindings are mildewed and conservation staff will have to see whether the mould has spread to the newspapers before they can be scanned.",
+    "If the 35 duplicate issues are fit to handle, local school pupils may also be allowed to use them for supervised history research."
+  ],
+  "findings": [
+    {
+      "id": "archive-1",
+      "kind": "other",
+      "prefix": "Seventeen issues of the Darnham Chronicle missing from the town archive have turned up in the back room of a former stationery shop. A volunteer clearing the room ahead of building work found bound copies of 52 issues of the newspaper dating from 1938 and 1939 and offered them to the archive last Friday.\n\nSince a flood damaged the newspaper's own files in 1968, the archive has been trying to fill the gaps in its collection with copies kept by readers.",
+      "quote": "Since a flood damaged the newspaper's own files in 1968, the archive has been trying to fill the gaps in its collection with copies kept by readers.",
+      "objection": "Flood damaged paper's files, not necessarily town archive's holdings; why relation?"
+    },
+    {
+      "id": "archive-2",
+      "kind": "other",
+      "prefix": "Seventeen issues of the Darnham Chronicle missing from the town archive have turned up in the back room of a former stationery shop. A volunteer clearing the room ahead of building work found bound copies of 52 issues of the newspaper dating from 1938 and 1939 and offered them to the archive last Friday.",
+      "quote": "A volunteer clearing the room ahead of building work found bound copies of 52 issues of the newspaper dating from 1938 and 1939 and offered them to the archive last Friday.",
+      "objection": "Offered them does not establish archive accepted/received; conservation plans unclear."
+    },
+    {
+      "id": "archive-3",
+      "kind": "other",
+      "prefix": "Seventeen issues of the Darnham Chronicle missing from the town archive have turned up in the back room of a former stationery shop. A volunteer clearing the room ahead of building work found bound copies of 52 issues of the newspaper dating from 1938 and 1939 and offered them to the archive last Friday.\n\nSince a flood damaged the newspaper's own files in 1968, the archive has been trying to fill the gaps in its collection with copies kept by readers.\n\nSome of the newly discovered volumes have mildewed bindings, so conservation staff will have to examine them before they are scanned. The archive intends to make the scans available online free of charge, but has not yet set a date.\n\nThe 35 issues the archive already has copies of may also be used by local school pupils doing supervised history research, provided they are safe to handle.",
+      "quote": "The 35 issues the archive already has copies of may also be used by local school pupils doing supervised history research, provided they are safe to handle.",
+      "objection": "Which physical copies pupils may handle, existing or discoveries?"
+    },
+    {
+      "id": "archive-4",
+      "kind": "other",
+      "prefix": "Seventeen issues of the Darnham Chronicle missing from the town archive have turned up in the back room of a former stationery shop. A volunteer clearing the room ahead of building work found bound copies of 52 issues from 1938 and 1939 and donated them to the archive last Friday.\n\nThe newspaper's own files were damaged by flooding in 1968, so to complete its collection of the Chronicle the archive has been looking for copies that readers had kept.\n\nSince some of the bindings are mildewed, conservation staff will have to examine the volumes for mould before scanning them.",
+      "quote": "Since some of the bindings are mildewed, conservation staff will have to examine the volumes for mould before scanning them.",
+      "objection": "Mould presence already established; does examination determine whether it reached pages?"
+    },
+    {
+      "id": "archive-alt-1",
+      "kind": "other",
+      "prefix": "A volunteer clearing the back room of a former stationery shop in Darnham ahead of building work came across bound copies of 52 issues of the Darnham Chronicle and donated them to the town archive last Friday. The papers date from 1938 and 1939, and 17 of them were missing from the archive's collection.\n\nThe newspaper's own files were damaged in a flood in 1968, and the archive has been trying to fill the gaps in its collection since then by finding copies kept by readers.",
+      "quote": "The newspaper's own files were damaged in a flood in 1968, and the archive has been trying to fill the gaps in its collection since then by finding copies kept by readers.",
+      "objection": "Reviewer paused because the two collections relationship was still unstated in alternate: were newspaper's damaged files acquired by archive?"
+    }
+  ],
+  "resolutions": [
+    {
+      "id": "archive-1",
+      "decision": "fixed",
+      "sentence": "The archive has been looking for copies kept by readers because it cannot obtain the missing issues from the newspaper's own files, which were damaged in a flood in 1968.",
+      "evidence": "cannot obtain the missing issues",
+      "reason": "Clarifies why archive seeks readers' copies given damage to newspaper's own files. SourceDelta makes explicit underlying fictional causal link. Preserved or made explicit in the rearranged alternative."
+    },
+    {
+      "id": "archive-2",
+      "decision": "fixed",
+      "sentence": "A volunteer clearing the back room of a former stationery shop in Darnham ahead of building work came across bound copies of 52 issues of the Darnham Chronicle and donated them to the town archive last Friday.",
+      "evidence": "donated them to the town archive last Friday",
+      "reason": "Explicit fictional clarification of acceptance and receipt rather than invent a real donation. Preserved or made explicit in the rearranged alternative."
+    },
+    {
+      "id": "archive-3",
+      "decision": "fixed",
+      "sentence": "If the 35 duplicate issues are fit to handle, local school pupils may also be allowed to use them for supervised history research.",
+      "evidence": "35 duplicate issues",
+      "reason": "Newly found duplicate volumes are the subject; conditioning on conservation staff's judgment and access introduced after newly discovered copies. Preserved or made explicit in the rearranged alternative."
+    },
+    {
+      "id": "archive-4",
+      "decision": "fixed",
+      "sentence": "Some of the bindings are mildewed and conservation staff will have to see whether the mould has spread to the newspapers before they can be scanned.",
+      "evidence": "whether the mould has spread to the newspapers",
+      "reason": "Makes purpose explicit, rather than stating examine for known mildew. Preserved or made explicit in the rearranged alternative."
+    },
+    {
+      "id": "archive-alt-1",
+      "decision": "fixed",
+      "sentence": "The archive has been looking for copies kept by readers because it cannot obtain the missing issues from the newspaper's own files, which were damaged in a flood in 1968.",
+      "evidence": "cannot obtain the missing issues from the newspaper's own files",
+      "reason": "Explicit relation of source of replacement copies, no claim of transfer; existing synthetic sourceDelta stipulated this reason."
+    }
+  ]
+}

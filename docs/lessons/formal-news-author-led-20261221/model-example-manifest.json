@@ -1,0 +1,115 @@
+{
+  "format": "fictional genre transfer observations",
+  "date": "2026-12-21",
+  "provenance": "All model-authored synthetic cases, not owner prose or natural human authorship. Both academic final candidates have successful detector-and-editorial observations but do not establish broad transfer. All variants from same source family kept together in any held-out split. Source amendments explicitly named.",
+  "examples": [
+    {
+      "source_family": "formal-news-author-led-paper",
+      "variant": "first_checked",
+      "source": "paper-source.txt",
+      "source_amendment": null,
+      "earlier_draft": "paper-first.txt",
+      "exact_test_text": "paper-final.txt",
+      "sha256_no_terminal_newline": "4db185756c6be16131fa23202ba28c7bb817c6f870ab36fb54111e815a8eb672",
+      "detector": {
+        "human_fraction": 1.0,
+        "headline": "Human Written",
+        "version": "4.1",
+        "window_word_count": 138,
+        "high_human_words": 138,
+        "link": "https://www.pangram.com/history/6e5c0936-977f-4213-908b-e29ae0a136fd"
+      },
+      "training_status": "observed editor/readability and detector transfer success, model provenance"
+    },
+    {
+      "source_family": "formal-news-author-led-wage",
+      "variant": "first_checked",
+      "source": "wage-source.txt",
+      "source_amendment": "wage-sourceDelta.txt",
+      "earlier_draft": "wage-first.txt",
+      "exact_test_text": "wage-final.txt",
+      "sha256_no_terminal_newline": "529f28ffe0f13b54aa33aaed2165cc9868de7b44d51b17d1a4d68c998da082ff",
+      "detector": {
+        "human_fraction": 1.0,
+        "headline": "Human Written",
+        "version": "4.1",
+        "window_word_count": 168,
+        "high_human_words": 168,
+        "link": "https://www.pangram.com/history/2c1679a5-f609-4f41-8a4c-4b9ee1bf735e"
+      },
+      "training_status": "observed editor/readability and detector transfer success, model provenance"
+    },
+    {
+      "source_family": "formal-news-author-led-bridge",
+      "variant": "first_checked",
+      "source": "bridge-source.txt",
+      "source_amendment": null,
+      "earlier_draft": "bridge-first.txt",
+      "exact_test_text": "bridge-final.txt",
+      "sha256_no_terminal_newline": "35061b4184cd4f3afb7153cfb4a66a0e684565c82e3ee7128d4f413934fa8801",
+      "detector": {
+        "human_fraction": 0.24611204862594604,
+        "headline": "AI Detected",
+        "version": "4.1",
+        "window_word_count": 149,
+        "high_human_words": 0,
+        "link": "https://www.pangram.com/history/d481f228-f1ab-4501-ba02-7af303950948"
+      },
+      "training_status": "negative observation, keep in evaluation and contrast archive; no automatic positive target"
+    },
+    {
+      "source_family": "formal-news-author-led-archive",
+      "variant": "first_checked",
+      "source": "archive-source.txt",
+      "source_amendment": "archive-sourceDelta.txt",
+      "earlier_draft": "archive-first.txt",
+      "exact_test_text": "archive-final.txt",
+      "sha256_no_terminal_newline": "0f9c613bb4fd5bb574f4365f05713f0339b20431184f46444e3957ab2e87ab89",
+      "detector": {
+        "human_fraction": 4.854811308518947e-08,
+        "headline": "AI Generated",
+        "version": "4.1",
+        "window_word_count": 152,
+        "high_human_words": 0,
+        "link": "https://www.pangram.com/history/58cfa5a4-d860-42a5-b8fd-f63784f857b7"
+      },
+      "training_status": "negative observation, keep in evaluation and contrast archive; no automatic positive target"
+    },
+    {
+      "source_family": "formal-news-author-led-bridge",
+      "variant": "alternate",
+      "source": "bridge-source.txt",
+      "source_amendment": null,
+      "earlier_draft": "bridge-alt-first.txt",
+      "exact_test_text": "bridge-alt-final.txt",
+      "sha256_no_terminal_newline": "be97d499e88c45d7e29ec8dca906b022423ca641522e1de18fbb66b0aec03a31",
+      "detector": {
+        "human_fraction": 9.27151510716594e-18,
+        "headline": "AI Generated",
+        "version": "4.1",
+        "window_word_count": 133,
+        "high_human_words": 0,
+        "link": "https://www.pangram.com/history/16872261-fcb2-443b-a8df-c1d7a6f5dc81"
+      },
+      "training_status": "negative observation, keep in evaluation and contrast archive; no automatic positive target"
+    },
+    {
+      "source_family": "formal-news-author-led-archive",
+      "variant": "alternate",
+      "source": "archive-source.txt",
+      "source_amendment": "archive-sourceDelta.txt",
+      "earlier_draft": "archive-alt-first.txt",
+      "exact_test_text": "archive-alt-final.txt",
+      "sha256_no_terminal_newline": "af2d6e0943b899160c21c6c5bf1471092d9033426b335a602b1508d779a91eb4",
+      "detector": {
+        "human_fraction": 5.6352844482812636e-14,
+        "headline": "AI Generated",
+        "version": "4.1",
+        "window_word_count": 157,
+        "high_human_words": 0,
+        "link": "https://www.pangram.com/history/27a8297f-1b8e-4e3d-a8a6-52e179372b52"
+      },
+      "training_status": "negative observation, keep in evaluation and contrast archive; no automatic positive target"
+    }
+  ]
+}

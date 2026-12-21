@@ -1,0 +1,95 @@
+{
+  "bridge": {
+    "p": 0.57,
+    "links": [
+      [
+        "The town council voted",
+        "Authority, timing and policy together; the actual change (shorter closure) is known before reading the changed times. No repeated announcement."
+      ],
+      [
+        "Local traders had asked",
+        "Answers why shorten, then specifies the actual before/after hours and effective date. Two extra hours each end are directly recoverable without an additional restatement."
+      ],
+      [
+        "The bridge will still be open",
+        "Readers know which trips are unaffected at the stated closure times; source categories distinct."
+      ],
+      [
+        "Sunday buses, however",
+        "Contrast with permitted users, bus diversion and seven-minute cost as a coherent single fact."
+      ],
+      [
+        "Of the 240 responses",
+        "Context for the vote now that reader knows the decision and access implications; does not claim binding vote or causal equivalence."
+      ],
+      [
+        "The council will review",
+        "Answers how long shorter arrangements will last before review. No recap."
+      ]
+    ],
+    "old": [
+      [
+        "delivery vehicles",
+        "Local traders had asked the council for more time for deliveries across the bridge to their shops"
+      ]
+    ],
+    "new": [],
+    "audit": "Earlier scan showed first paragraph AI High, but local delivery-reason paragraph Human Low. Rather than chasing outcome windows, removed actual repeated announcement and placed old/new hours with their cause; separated exemptions from bus-specific detour. No new fixture facts, official vote/notice and consultation preserved. Six versus ten hours and extra two each side directly encoded by hours, no redundant recap. Final fresh reader saw no remaining issue. Spelled small numbers ordinary news register, explicit source dates/times, real contrasts and timed past request; linter hints evaluated on actual roles."
+  },
+  "archive": {
+    "p": 0.58,
+    "links": [
+      [
+        "A volunteer clearing the back room",
+        "Opening gives event, discovery circumstances, total and donation; reader wants to know what makes the find valuable."
+      ],
+      [
+        "The papers date from 1938 and 1939",
+        "Explains 17 of 52 fill identifiable missing issues and period; fulfills purpose of discovery before leaving paragraph."
+      ],
+      [
+        "The archive has been looking for copies kept by readers",
+        "Why readers' copies solve its collection gaps: missing issues cannot be obtained from damaged newspaper files, explicitly states source relationship."
+      ],
+      [
+        "The archive is planning to scan",
+        "What availability means; open question of timing because no date yet."
+      ],
+      [
+        "Some of the bindings are mildewed",
+        "Answers why scanning must wait; examination determines whether mould reached papers, not whether bindings already known mildewed."
+      ],
+      [
+        "If the 35 duplicate issues are fit to handle",
+        "Distinct use for physical duplicates, subject and condition explicit, reader learns why other 35 also matter."
+      ]
+    ],
+    "old": [
+      [
+        "cannot obtain the missing issues",
+        "The archive has been looking for copies kept by readers"
+      ],
+      [
+        "donated them to the town archive last Friday",
+        "A volunteer clearing the back room"
+      ],
+      [
+        "35 duplicate issues",
+        "If the 35 duplicate issues"
+      ],
+      [
+        "whether the mould has spread to the newspapers",
+        "Some of the bindings are mildewed"
+      ]
+    ],
+    "new": [
+      [
+        "The newspaper's own files were damaged in a flood",
+        "Reviewer paused because the two collections relationship was still unstated in alternate: were newspaper's damaged files acquired by archive?",
+        "cannot obtain the missing issues from the newspaper's own files",
+        "Explicit relation of source of replacement copies, no claim of transfer; existing synthetic sourceDelta stipulated this reason."
+      ]
+    ],
+    "audit": "Reconstructed around discovery of all 52 and what 17 mean, rather than initially stating 17 then postponing subset relationship. Opens access-plans paragraph on what readers want (free scans and timing) and then the condition that explains the delay. One genuine independent-reader objection remained about link between two collections; actual reason spelled out, not inferred by reviewer. Existing sourceDelta authorizes causal explanation; no new fixture changes on alternate. Weekday stipulated and matters to news timing. No artificial quote, no forced personality."
+  }
+}
