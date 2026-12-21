@@ -1,0 +1,48 @@
+{
+ "about": "Each turn's mailbox check (tools/humanization/lane_mailbox.py; AGENTS.md, \"Suggested fixes from other projects\"). Newest last.",
+ "places": {
+  "uda-lane": "this repository's lane in universal-dev-architecture (suggested-fixes/joel-articles/), against docs/suggested-fixes-ledger.md",
+  "repo": "new issues and pull requests here, and new comments and reviews on any of them, replies on our own included",
+  "notes": "edits others made to the lane's handoff notes and owner questions pages since its last turn",
+  "runtime": "the messages the session's runtime queued for it"
+ },
+ "checks": [
+  {
+   "turn": "2026-12-21T12:31Z",
+   "lines_of_work": [
+    "formal-writing",
+    "humanization"
+   ],
+   "places": [
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "Read canonical project docs, latest main and follow-up #910 merged; abstract transfer only adds evidence."
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "No additional user answer required; prior exact owner correction recorded on main."
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "Independent reader audit and API result logged; no more paid checks without concrete reason."
+    },
+    {
+     "place": "uda-lane",
+     "status": "unreachable",
+     "failed": "No writable UDA lane in this checkout; canonical UDA instructions read via GitHub",
+     "retry": "Canonical project handoff"
+    }
+   ],
+   "items": [
+    {
+     "item": "abstract-payoff",
+     "outcome": "New purely abstract full page 100% Human, 186 High 32 Medium; original failing abstract case still unresolved."
+    }
+   ],
+   "recorded_utc": "2026-12-21T12:44Z"
+  }
+ ]
+}
