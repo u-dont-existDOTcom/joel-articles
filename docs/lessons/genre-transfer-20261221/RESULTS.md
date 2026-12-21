@@ -44,4 +44,4 @@ Table and manifest generated below from the recorded exact API results. All dete
 
 ## 21 December owner follow-up
 
-Joel supplied both unresolved corrections, each reported Human High. The historical results above are unchanged. See [literal correction pairs, blind replay and fresh-topic transfer](../2026-12-21-2059-genre-owner-corrections.md). The abstract is same-thought; the news text changes fixture facts. Two new independent-topic tests still returned AI; the method is not validated.
+Joel supplied both unresolved corrections, each reported Human High. The historical results above are unchanged. See [literal correction pairs, blind replay and fresh-topic transfer](../2026-12-21-2059-genre-owner-corrections.md). Both are eligible aligned writing examples by direct owner correction; the news text varies incidental fictional facts, which are recorded separately. Two new independent-topic tests still returned AI; the method is not validated.
