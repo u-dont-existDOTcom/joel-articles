@@ -1,0 +1,23 @@
+[
+  {
+    "id": "proof-other-premises",
+    "kind": "other",
+    "prefix": "What an objection to a proof establishes\n\nA proof may be faulty even when the proposition it purports to establish is true. Since the point of finding a fault in a proof is to determine what has actually been established, it matters whether the fault lies in one of the premises or in the reasoning from them.\n\nSuppose that the conclusion follows necessarily from the premises but that one of the premises is false.",
+    "quote": "Suppose that the conclusion follows necessarily from the premises but that one of the premises is false.",
+    "objection": "Other premises are not necessarily true under stated supposition."
+  },
+  {
+    "id": "proof-amended-set",
+    "kind": "other",
+    "prefix": "What an objection to a proof establishes\n\nA proof may be faulty even when the proposition it purports to establish is true. Since the point of finding a fault in a proof is to determine what has actually been established, it matters whether the fault lies in one of the premises or in the reasoning from them.\n\nSuppose that the conclusion follows necessarily from the premises but that one of the premises is false. We no longer have grounds for accepting the conclusion on the strength of this proof. The error is of some use to us, however, in that if we are able to replace the false premise with a true one from which the conclusion still follows, we will have a proof of the original proposition.",
+    "quote": "The error is of some use to us, however, in that if we are able to replace the false premise with a true one from which the conclusion still follows, we will have a proof of the original proposition.",
+    "objection": "From the replacement alone could be read as entailment from this one premise."
+  },
+  {
+    "id": "proof-premise-referent",
+    "kind": "other",
+    "prefix": "What an objection to a proof establishes\n\nA proof may be faulty even when the proposition it purports to establish is true. Since the point of finding a fault in a proof is to determine what has actually been established, it matters whether the fault lies in one of the premises or in the reasoning from them.\n\nSuppose that the conclusion follows necessarily from the premises but that one of the premises is false. We no longer have grounds for accepting the conclusion on the strength of this proof. The error is of some use to us, however, in that if we are able to replace the false premise with a true one from which the conclusion still follows, we will have a proof of the original proposition. We have not had to give up the proposition.\n\nIf, on the other hand, the conclusion does not follow from the premises, demonstrating that all the premises are true would be of no help in establishing it by that inference. What we need is an argument that shows the conclusion could not be false if the premises are true.",
+    "quote": "What we need is an argument that shows the conclusion could not be false if the premises are true.",
+    "objection": "The premises may refer to original non-entailing set, already ruled out."
+  }
+]
