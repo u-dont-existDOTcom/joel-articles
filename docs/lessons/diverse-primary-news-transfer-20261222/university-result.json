@@ -1,0 +1,30 @@
+{
+  "name": "university",
+  "task_id": "afe2cb43-4d46-4f63-a666-74f156467a12",
+  "sha256": "9bff596bb426330a62922174901693cb3c1422cd4d450706f6bda14de424cfec",
+  "summary": {
+    "name": "university",
+    "sha256": "9bff596bb426330a62922174901693cb3c1422cd4d450706f6bda14de424cfec",
+    "words": 192,
+    "headline": "Human Written",
+    "prediction_short": "Human",
+    "fraction_ai": 0,
+    "fraction_ai_assisted": 0,
+    "fraction_human": 1,
+    "version": "4.1",
+    "source": "new",
+    "dashboard_link": "https://www.pangram.com/history/2d9dd4d6-e512-4f48-9244-d254cfef5e41",
+    "utc": "2026-12-22T00:12:57Z",
+    "key": 2
+  },
+  "windows": [
+    {
+      "label": "Human Written",
+      "confidence": "High",
+      "word_count": 204,
+      "start_index": 0,
+      "end_index": 1158,
+      "text": "An in-state undergraduate taking 15 credits at Oregon State University’s Corvallis campus will pay $2,905 a term in base tuition in 2016-17, an increase of $60. At OSU-Cascades the corresponding charge will go up by $90 to $2,800. The bigger increase at Cascades is intended to narrow the gap in tuition rates between the campuses as Cascades moves to four-year programs.\nThe new rates were approved by university trustees on March 31 in an 11-1 vote. Base tuition for out-of-state undergraduates will stay at this year’s level, although mandatory fees for students are going up by 5 percent at Corvallis and by 9.5 percent at Cascades.\nSeveral students spoke to the board before the vote. Graduate student Alex Riccio said he had been able to avoid going into debt by working while studying, but was so tired that it was affecting his studies. Samantha Christensen told the trustees rising tuition costs were putting her ability to stay at Oregon State in jeopardy.\nUniversity president Ed Ray said the proposed tuition increases were the smallest in ten years. Budget director Sherm Bloomer told the board the proposal also provided for more financial aid."
+    }
+  ]
+}
