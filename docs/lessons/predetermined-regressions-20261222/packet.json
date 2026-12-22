@@ -1,0 +1,697 @@
+{
+  "cases": {
+    "bus": {
+      "fixture": "FICTIONAL test fixture; nothing is a claim about a real place or interview. Town: Ternwick. Tuesday council transport committee voted to retain one Saturday bus run to Hill End after 12-week trial ending March 30. During trial there were two runs: departure from Hill End at 9.10am (to Ternwick market) and 1.40pm (to Ternwick). Both had return trips. Records presented to committee: average 12 passengers on morning outward trip, three on afternoon outward trip. From April 6 only morning run and its 12.15pm return from market square will continue. Councillor Helen Croft, committee chair, says funds for driver hours cover only one run after trial; if retain both must cut another local service. Hill End shopkeeper Nora Pike uses afternoon run to do her banking in town after shutting shop at noon; she says the change means she will have to arrange a lift. Hill End village has no bank. Committee agreed to ask the weekday operator whether a later Saturday journey could be added under existing contract; no agreement yet.",
+      "prior": "Hill End will lose its Saturday afternoon bus into Ternwick when the 12-week trial of the service ends on March 30. The council's transport committee voted on Tuesday to retain the 9.10am bus and its 12.15pm return from the market square when the new timetable comes into effect on April 6.\n\nFigures put before the committee showed that the morning bus into town had been carrying an average of 12 passengers, compared with three on the 1.40pm bus. Helen Croft, who chairs the committee, said the money available would cover the driver hours for just one run. Keeping both would mean cutting another service.\n\nNora Pike, who keeps a shop in Hill End, closes at noon on Saturdays and uses the afternoon bus to do her banking. There is no bank in the village and she said she would now have to arrange a lift into town.\n\nThe committee is to ask the operator of the weekday service whether a later Saturday journey could be added to its existing contract.",
+      "prior_result": "0% Human High AI, https://www.pangram.com/history/67d12c5e-d2f3-4b40-9f95-736dcabec031",
+      "source": "docs/lessons/pre-ai-local-news-transfer-20261221/packet.json (sources.bus, final.bus)",
+      "units": [
+        "Hill End–Ternwick Saturday 12-week trial ends March 30; council transport committee vote Tuesday retain only one run from April 6.",
+        "During trial two return runs, outbound 9.10am (market) and 1.40pm; morning return 12.15pm from market square.",
+        "Committee records average 12 morning outward, 3 afternoon outward.",
+        "Councillor Helen Croft chair: available driver-hours funds cover one run after trial; keeping both requires cutting another local service.",
+        "Nora Pike Hill End shopkeeper, shuts noon Saturdays, uses afternoon bus to bank in Ternwick; no bank in village; says she will need lift.",
+        "Committee agreed to ask weekday operator about later Saturday journey under existing contract, no agreement yet."
+      ],
+      "why": "Prior version has institutional event summary, counts and financial cause before affected passenger; Nora's real limitation matters but is an isolated vignette inserted after decision. New reporter-style organize around actual pre-existing rider schedule and then explain vote, tradeoff and unresolved action. Do not add quote, emotion, frequency of her banking beyond source, or manufacture another detail."
+    },
+    "bridge": {
+      "fixture": "FICTIONAL local news practice. Town council voted 6–3 Tuesday: continue Sunday motor traffic closure of Old Mill Bridge after six-month trial ends September 1, but shorten hours from 8am–6pm to 10am–4pm starting September 8. Local traders requested more time at both ends of day for deliveries; shorter hours give two extra hours each end. Pedestrians, cyclists, emergency vehicles still permitted. Sunday buses must continue detouring by North Road Bridge during closure, adding seven minutes to journeys. Consultation received 240 responses, 158 supported keeping Sunday closure and 82 opposed. Review shorter hours in six months. No exact year needed, no real entity, no quote.\n",
+      "prior": "The Sunday closure of Old Mill Bridge to motor traffic is to continue after the current six-month trial ends on September 1. The town council voted 6–3 on Tuesday to keep the closure but reduce its hours from 8am–6pm to 10am–4pm, starting September 8. Of the 240 responses to the council's consultation, 158 were in favour of retaining the Sunday closure and 82 against.\n\nLocal traders had asked for longer periods for delivery vehicles to cross the bridge to their shops, and they will now have two more hours for deliveries both in the morning and in the evening.\n\nEmergency vehicles, pedestrians and cyclists can still cross the bridge during the closure, though the Sunday buses will continue to be diverted via North Road Bridge, a detour that adds seven minutes to the journey.\n\nThe council will review the shorter hours in six months.\n",
+      "prior_result": "24.6% Human then 0% Human, https://www.pangram.com/history/d481f228-f1ab-4501-ba02-7af303950948 and https://www.pangram.com/history/16872261-fcb2-443b-a8df-c1d7a6f5dc81",
+      "source": "docs/lessons/formal-news-author-led-20261221/bridge-source.txt and bridge-final.txt; later result in RESULTS.md",
+      "units": [
+        "Old Mill Bridge Sunday motor-traffic closure six-month trial ends Sept 1; town council vote 6–3 Tuesday to continue closure with shorter hours.",
+        "8am–6pm before, 10am–4pm from Sept 8.",
+        "Traders requested more delivery time both ends; two extra hours in morning and evening.",
+        "Pedestrians, cyclists, emergency vehicles remain permitted.",
+        "Sunday buses detour North Road Bridge during closure, adds seven minutes.",
+        "Consultation had 240 responses, 158 support keeping and 82 opposed.",
+        "Review shorter hours in six months."
+      ],
+      "why": "Earlier versions state decision and then re-explain the retention and revised delivery-hours consequences. Start directly with new ordinary access timing and bundle old hours/reason where useful; distinguish the bus effect, consultation and review without recapitating the announcement. No new service or inferred vote motive."
+    },
+    "archive": {
+      "fixture": "FICTIONAL local news practice. Volunteer clearing back room of former stationery shop in fictional Darnham ahead of renovation found bound copies of 52 issues of Darnham Chronicle dating 1938–39 and offered them to town archive last Friday. Archive confirmed 17 were gaps in collection; 35 are duplicates. Archive has been seeking copies kept by readers to fill gaps since flood damaged newspaper's own files in 1968. Some bindings mildewed; conservation staff must examine for mould before scanning. Archive intends to put scans online free once safe; no date set. Duplicate issues may be used by local school pupils for supervised history research if safe to handle. No quote or named real entity.\n\nSynthetic fixture clarification, NOT a real donation: town archive accepted the volunteer's offer and received the 52 issues last Friday. Its planned conservation and digitisation concern the donated copies. Original fixture said they were offered and archive confirmed contents, but left acceptance ambiguous; cold reader flagged this. The newspaper's damaged files are the reason the town archive seeks readers' copies to fill its gaps. This is an explicit source clarification of the fictional situation, not a model invention about a real archive.\n",
+      "prior": "Seventeen issues of the Darnham Chronicle missing from the town archive have turned up in the back room of a former stationery shop. A volunteer clearing the room ahead of building work found bound copies of 52 issues from 1938 and 1939 and donated them to the archive last Friday.\n\nThe newspaper's own files were damaged by flooding in 1968, so to complete its collection of the Chronicle the archive has been looking for copies that readers had kept.\n\nThe bindings of some of the volumes are mildewed, and conservation staff will need to see whether the mould has reached the newspapers before scanning can begin. The archive intends to make the scans available online free of charge, but has not yet set a date. If conservation staff judge the 35 duplicate issues fit to handle, the archive may also make them available to local school pupils for supervised history research.\n",
+      "prior_result": "0% Human first and alternate, https://www.pangram.com/history/58cfa5a4-d860-42a5-b8fd-f63784f857b7 and https://www.pangram.com/history/27a8297f-1b8e-4e3d-a8a6-52e179372b52",
+      "source": "docs/lessons/formal-news-author-led-20261221/archive-source.txt, archive-sourceDelta.txt, archive-final.txt",
+      "units": [
+        "Volunteer clearing back room of former Darnham stationery shop ahead of renovation found bound 52 Darnham Chronicle issues 1938–39; archive accepted offer and received copies last Friday.",
+        "Archive confirmed 17 fill gaps, other 35 duplicate.",
+        "Since flood damaged newspaper's files in 1968, archive seeks readers' copies to fill gaps.",
+        "Some bindings mildewed, conservation staff must examine for mould before scanning.",
+        "Plans free online scans once safe; no date set.",
+        "Duplicates may be used by local pupils for supervised history research if safe to handle."
+      ],
+      "why": "Previously opened on missing subset then whole, and archive's search/preservation detail followed separately. The actual find is the primary event; identify the total and subset directly, then actual historical reason and handling constraints as reader question changes. Do not imply someone found the material because archive was searching."
+    },
+    "abstract": {
+      "fixture": "Synthetic cluster-randomized comparison; question whether larger shelf labels help patrons locate books correctly; 12 branch libraries, six each, larger labels versus usual labels, one week. 650 versus 600 book-location requests; 585 versus 510 correct shelves without staff help. Primary outcome proportion successful requests without staff help. Count requests, not people (repeat possible). Pooled results obscure branch variation; branch randomization demands branch-level successful/total counts to estimate uncertainty; no counts, intervals, significance tests supplied. No general causal claim.\n",
+      "prior": "Does enlarging the print on library shelf labels help patrons locate books more accurately? Consider a simulated cluster-randomized trial in which six of 12 branch libraries were assigned to use large-print shelf labels for one week and the other six to keep their usual labels.\n\nFor the primary outcome, patrons at the branches using larger print identified the correct shelf without staff assistance in 585 of 650 book-location requests (90%), compared with 510 of 600 (85%) at the other branches. The units counted are requests rather than patrons, since a patron could make more than one request.\n\nBut the proportions for the two groups as a whole don't tell us how much the results vary among branches. Since it was the branches that were randomly assigned, we would need the numbers of successful and total requests at each branch to estimate the uncertainty of the comparison. Those figures are not provided, nor are any confidence intervals or tests of significance.\n",
+      "prior_result": "100% AI, https://www.pangram.com/history/2676092f-a294-4d31-bf43-5e8f48a57e52",
+      "source": "docs/lessons/genre-transfer-20261221/abstract-literal-source.txt, abstract-literal-final.txt, owner's matched academic correction indexed separately",
+      "units": [
+        "Simulated cluster-randomized trial: query whether enlarging shelf-label print helps locate books correctly; 12 libraries, six per arm, large vs usual label one week.",
+        "Primary outcome proportion correct shelf location requests without staff assistance; count requests, not patrons, repeat requests possible.",
+        "650/585 and 600/510 requests/successes, paired proportions 90% and 85% exact.",
+        "Pooled results obscure branch variation; because branches randomized, branch-level success/total needed to estimate uncertainty; no branch counts, intervals or tests supplied; no stronger causal claim."
+      ],
+      "why": "Prior version introduces primary outcome as an isolated label after initial question, then repeats the relationship in the limitation. Use the correct quantity and outcome inside the comparison, distinguish request unit from randomization unit and make uncertainty arise directly from pooling. Avoid restating numerical difference or general inference."
+    }
+  },
+  "initial_drafts": {
+    "bus": "In Hill End, which has no bank, shopkeeper Nora Pike uses the 1.40pm bus to Ternwick to do her banking on Saturdays after closing her shop at noon. She says she will now have to arrange a lift into town as the afternoon bus is to be withdrawn.\n\nOn Tuesday the council's transport committee voted to keep just the morning service out of the two Saturday return services that have been running on a 12-week trial due to end on March 30. From April 6 the bus into Ternwick will leave Hill End at 9.10am and come back from the market square at 12.15pm.\n\nFigures presented to the committee showed an average of 12 passengers travelling into town on the morning bus against three on the afternoon bus. Councillor Helen Croft, the committee's chair, said there was enough money for the driver hours on one run only after the trial. Keeping both would mean cutting another local service.\n\nThe committee agreed to ask the company that runs the weekday service whether it could add a later journey on Saturdays under its existing contract. No agreement has yet been reached with the operator.",
+    "bridge": "From September 8 motorists will be able to cross Old Mill Bridge on a Sunday until 10am and again after 4pm, following a 6–3 vote by the town council on Tuesday to shorten the hours of the closure.\n\nUnder the six-month trial, which ends on September 1, the bridge has been closed to motor traffic from 8am to 6pm on Sundays. Local traders had asked for more time for deliveries at both ends of the day and will now have an extra two hours in the morning and two in the evening.\n\nPedestrians, cyclists and emergency vehicles can still cross the bridge at any time on Sundays. While the bridge is closed to other traffic the Sunday buses will continue to be diverted over North Road Bridge, adding seven minutes to journeys.\n\nThe consultation on the Sunday closure drew 240 responses, of which 158 were in favour of keeping it and 82 were against. The council is to review the new hours in six months.",
+    "archive": "Bound copies of 52 issues of the Darnham Chronicle dating from 1938 and 1939 have been found by a volunteer clearing the back room of a former stationery shop in Darnham in preparation for renovations.\n\nThe volunteer offered them to the town archive last Friday, and the archive took them in. Staff have established that 17 of the issues were missing from the archive's collection. It has been trying to fill gaps in its run of the Chronicle with copies kept by readers since a flood damaged the newspaper's own files in 1968.\n\nSome of the bindings are mildewed, so conservation staff must check whether the mould has reached the papers before they can be scanned. The intention is to make the scans available to readers online free of charge, but the archive has not set a date.\n\nThe 35 duplicate issues may be used by local school pupils for supervised history research, provided they are safe to handle.",
+    "abstract": "Does enlarging the print on library shelf labels help patrons locate books more accurately? In a simulated trial, six of 12 branch libraries were randomly assigned to use large-print shelf labels for a week, with the other six keeping their usual labels.\n\nOf 650 book-location requests at branches using the enlarged labels, patrons found the correct shelf without staff help in 585 cases (90%), versus 510 of 600 requests (85%) at the other branches. We are counting successful requests rather than successful patrons for the primary outcome, since a patron could make more than one request.\n\nThese proportions pool the results across libraries and obscure any variation in success rates from branch to branch. Since it was the libraries that were randomly assigned, we would need to know the number of requests made and the number completed successfully at each branch to estimate the uncertainty of the comparison. The branch-level counts, confidence intervals and tests of significance are not supplied."
+  },
+  "reader1_input": {
+    "bus": "In Hill End, which has no bank, shopkeeper Nora Pike uses the 1.40pm bus to Ternwick to do her banking on Saturdays after closing her shop at noon. She says she will now have to arrange a lift into town as the afternoon bus is to be withdrawn.\n\nTwo buses into Ternwick, each with a return trip, have been running on Saturdays in a 12-week trial which ends on March 30. The council's transport committee voted on Tuesday to keep only the morning service. From April 6 the bus to Ternwick market will leave Hill End at 9.10am and come back from the market square at 12.15pm.\n\nFigures presented to the committee showed an average of 12 passengers travelling into town on the morning bus against three on the afternoon bus. Councillor Helen Croft, the committee's chair, said there was enough money to pay for the driver hours on just one run after the trial. Keeping both would mean cutting another local service.\n\nThe committee agreed to ask the operator of the weekday service whether it could add a later journey on Saturdays under its existing contract. No agreement has yet been reached with the operator.",
+    "bridge": "Motorists will be able to cross Old Mill Bridge on Sundays until 10am and again from 4pm starting September 8, following a 6–3 vote by the town council on Tuesday to shorten the hours of the closure.\n\nUnder the six-month trial, which ends on September 1, the bridge has been closed to motor traffic from 8am to 6pm on Sundays. Local traders had asked for more time for deliveries at both ends of the day and will now have an extra two hours in the morning and two in the evening.\n\nPedestrians, cyclists and emergency vehicles can still cross the bridge at any time on Sundays. While the bridge is closed to other traffic the Sunday buses will continue to be diverted over North Road Bridge, adding seven minutes to journeys.\n\nThe consultation on the Sunday closure drew 240 responses, of which 158 were in favour of keeping it and 82 were against. The council is to review the new hours in six months.",
+    "archive": "Bound copies of 52 issues of the Darnham Chronicle dating from 1938 and 1939 have been found by a volunteer clearing the back room of a former stationery shop in Darnham in preparation for renovations.\n\nThe volunteer offered the volumes to the town archive last Friday and it accepted them. Staff confirmed that 17 of the issues were missing from the collection. Since a flood damaged the newspaper's own files in 1968 the archive has been trying to fill the gaps in its run of the Chronicle with copies kept by readers.\n\nSome of the bindings are mildewed, so conservation staff must check whether the mould has reached the papers before they can be scanned. The intention is to make the scans available to readers online free of charge, but the archive has not set a date.\n\nThe 35 duplicate issues may be used by local school pupils for supervised history research, provided they are safe to handle.",
+    "abstract": "Does enlarging the print on library shelf labels help patrons locate books more accurately? In a simulated trial, six of 12 branch libraries were randomly assigned to use large-print shelf labels for a week, with the other six keeping their usual labels.\n\nOf 650 book-location requests at branches using the enlarged labels, patrons found the correct shelf without staff help in 585 cases (90%), versus 510 of 600 requests (85%) at the other branches. This primary outcome is measured per request rather than per patron, since a patron could make more than one request.\n\nThe two percentages are for the groups as a whole and don't tell us how much the success rate varies from branch to branch. Since it was the libraries that were randomly assigned, we would need to know the number of requests made and the number completed successfully at each branch to estimate the uncertainty of the comparison. No branch-level counts are supplied, nor are any confidence intervals or tests of significance."
+  },
+  "reader2_input": {
+    "bus": "In Hill End, which has no bank, shopkeeper Nora Pike uses the 1.40pm bus to Ternwick to do her banking on Saturdays after closing her shop at noon. She says she will now have to arrange a lift into town as the afternoon bus is to be withdrawn.\n\nThere have been two journeys into Ternwick, each with a return trip, on Saturdays during the 12-week trial which ends on March 30. The council's transport committee voted on Tuesday to keep only the morning service. From April 6 the bus to Ternwick market will leave Hill End at 9.10am and come back from the market square at 12.15pm.\n\nFigures presented to the committee showed an average of 12 passengers travelling into town on the morning bus against three on the afternoon bus. Councillor Helen Croft, the committee's chair, said there was enough money to pay for the driver hours on just one run after the trial. Keeping both, she said, would mean cutting another local service.\n\nThe committee agreed to ask the operator of the weekday service whether it could add a later journey on Saturdays under its existing contract. No agreement has yet been reached.",
+    "bridge": "Motorists will be able to cross Old Mill Bridge on Sundays until 10am and again from 4pm starting September 8, following a 6–3 vote by the town council on Tuesday to retain the Sunday closure but shorten its hours.\n\nUnder the six-month trial, which ends on September 1, the bridge has been closed to motor traffic from 8am to 6pm on Sundays. Local traders had asked for more time for deliveries at both ends of the day and will now have an extra two hours in the morning and two in the evening.\n\nPedestrians, cyclists and emergency vehicles can still cross the bridge at any time on Sundays. While the bridge is closed to other traffic the Sunday buses will continue to be diverted over North Road Bridge, adding seven minutes to journeys.\n\nThe consultation on the Sunday closure drew 240 responses, of which 158 were in favour of keeping it and 82 were against. The council is to review the new hours in six months.",
+    "archive": "Bound copies of 52 issues of the Darnham Chronicle dating from 1938 and 1939 have been found by a volunteer clearing the back room of a former stationery shop in Darnham in preparation for renovations.\n\nThe volunteer offered the volumes to the town archive last Friday, and the archive accepted them and took delivery that day. Staff confirmed that 17 of the issues were missing from the collection. Since a flood damaged the newspaper's own files in 1968 the archive has been trying to fill the gaps in its run of the Chronicle with copies kept by readers.\n\nSome of the bindings are mildewed, so conservation staff must check whether the mould has reached the papers before they can be scanned. The intention is to make the scans available to readers online free of charge, but the archive has not set a date.\n\nThe 35 duplicate issues may be used by local school pupils for supervised history research, provided they are safe to handle.",
+    "abstract": "Does enlarging the print on library shelf labels help patrons locate books more accurately? In a simulated trial, six of 12 branch libraries were randomly assigned to use large-print shelf labels for a week, with the other six keeping their usual labels.\n\nOf 650 book-location requests at branches using the enlarged labels, patrons found the correct shelf without staff help in 585 cases (90%), versus 510 of 600 requests (85%) at the other branches. This primary outcome is measured per request rather than per patron, since a patron could make more than one request.\n\nThe two percentages are for the groups as a whole and don't tell us how much the success rate varies from branch to branch. Since it was the libraries that were randomly assigned, we would need to know the number of requests made and the number completed successfully at each branch to estimate the uncertainty of the comparison. No branch-level counts are supplied, nor are any confidence intervals or tests of significance."
+  },
+  "final": {
+    "bus": "In Hill End, which has no bank, shopkeeper Nora Pike uses the 1.40pm bus to Ternwick to do her banking on Saturdays after closing her shop at noon. She says she will now have to arrange a lift into town as the afternoon bus is to be withdrawn.\n\nThere have been two journeys into Ternwick, each with a return trip, on Saturdays during the 12-week trial which ends on March 30. The council's transport committee voted on Tuesday to keep only the morning service. From April 6 the bus to Ternwick market will leave Hill End at 9.10am and come back from the market square at 12.15pm.\n\nFigures presented to the committee showed an average of 12 passengers travelling into town on the morning bus against three on the afternoon bus. Councillor Helen Croft, the committee's chair, said there was enough money to pay for the driver hours on just one run after the trial. Keeping both, she said, would mean cutting another local service.\n\nThe committee agreed to ask the operator of the weekday service whether it could add a later journey on Saturdays under its existing contract. No agreement has yet been reached.",
+    "bridge": "Motorists will be able to cross Old Mill Bridge on Sundays until 10am and again from 4pm starting September 8, following a 6–3 vote by the town council on Tuesday to retain the Sunday closure but shorten its hours.\n\nUnder the six-month trial, which ends on September 1, the bridge has been closed to motor traffic from 8am to 6pm on Sundays. Local traders had asked for more time for deliveries at both ends of the day and will now have an extra two hours in the morning and two in the evening.\n\nPedestrians, cyclists and emergency vehicles can still cross the bridge at any time on Sundays. While the bridge is closed to other traffic the Sunday buses will continue to be diverted over North Road Bridge, adding seven minutes to journeys.\n\nThe consultation on the Sunday closure drew 240 responses, of which 158 were in favour of keeping it and 82 were against. The council is to review the new hours in six months.",
+    "archive": "Bound copies of 52 issues of the Darnham Chronicle dating from 1938 and 1939 have been found by a volunteer clearing the back room of a former stationery shop in Darnham in preparation for renovations.\n\nThe volunteer offered the volumes to the town archive last Friday, and the archive accepted them and took delivery that day. Staff confirmed that 17 of the issues were missing from the collection. Since a flood damaged the newspaper's own files in 1968 the archive has been trying to fill the gaps in its run of the Chronicle with copies kept by readers.\n\nSome of the bindings are mildewed, so conservation staff will have to examine the volumes for mould before scanning can begin. The archive intends to scan the volumes once it is safe to do so and put the scans online free of charge, but has not set a date.\n\nThe 35 duplicate issues may be used by local school pupils for supervised history research, provided they are safe to handle.",
+    "abstract": "Does enlarging the print on library shelf labels help patrons locate books more accurately? In a simulated trial, six of 12 branch libraries were randomly assigned to use large-print shelf labels for a week, with the other six keeping their usual labels.\n\nOf 650 book-location requests at branches using the enlarged labels, patrons found the correct shelf without staff help in 585 cases (90%), versus 510 of 600 requests (85%) at the other branches. This primary outcome is measured per request rather than per patron, since a patron could make more than one request.\n\nThe two percentages are for the groups as a whole and don't tell us how much the success rate varies from branch to branch. Since it was the libraries that were randomly assigned, we would need to know the number of requests made and the number completed successfully at each branch to estimate the uncertainty of the comparison. No branch-level counts are supplied, nor are any confidence intervals or tests of significance."
+  },
+  "judgments": {
+    "bus": {
+      "links": [
+        [
+          "In Hill End, which has no bank",
+          "Establishes real reader-relevant rider, why she travels, and why morning bus won't serve her shop hours."
+        ],
+        [
+          "She says she will now have to arrange a lift",
+          "Immediate effect of withdrawal on already established travel pattern."
+        ],
+        [
+          "There have been two journeys into Ternwick",
+          "Answers what is being withdrawn and when trial ends."
+        ],
+        [
+          "transport committee voted on Tuesday",
+          "Specifies public decision and who made it."
+        ],
+        [
+          "From April 6",
+          "The date and exact retained outbound/return schedule clarify how rider is affected."
+        ],
+        [
+          "Figures presented to the committee",
+          "After vote, data show actual difference in usage, not an invented reason."
+        ],
+        [
+          "Councillor Helen Croft",
+          "Funding constraint explains why only one can continue."
+        ],
+        [
+          "Keeping both, she said",
+          "Actual tradeoff in the decision, stated as Croft's rather than reporter's conclusion."
+        ],
+        [
+          "The committee agreed to ask",
+          "Next practical possibility for rider and other passengers."
+        ],
+        [
+          "No agreement",
+          "Prevents the proposal being mistaken for a secured replacement."
+        ]
+      ],
+      "map": {
+        "1": [
+          3,
+          4,
+          5
+        ],
+        "2": [
+          1,
+          3,
+          5
+        ],
+        "3": [
+          6
+        ],
+        "4": [
+          7,
+          8
+        ],
+        "5": [
+          1,
+          2
+        ],
+        "6": [
+          9,
+          10
+        ]
+      },
+      "review": [
+        [
+          3,
+          3,
+          "Two buses could be read as two physical vehicles rather than scheduled runs.",
+          "two journeys into Ternwick, each with a return trip",
+          "Makes schedule rather than vehicle count explicit."
+        ],
+        [
+          8,
+          8,
+          "Independent declarative sentence could momentarily sound like reporter's claim; source says Croft.",
+          "Keeping both, she said",
+          "Attribution preserved in exact sentence."
+        ]
+      ],
+      "cuts": "Changed rhetorical order from government-decision summary to actual affected passenger's existing schedule, then trial/decision, actual figures and budget, pending alternative. No protected fact cut. Removed repeated operator referent only; no substantive change.",
+      "chance": 0.58,
+      "call": "Human",
+      "diagnosis": "Known difficult exact-fact bus regression; new reader-facing lead around Nora's schedule rather than a detached vignette after council figures. No new person or event. Clear structure but prior failure warns uncertainty."
+    },
+    "bridge": {
+      "links": [
+        [
+          "Motorists will be able to cross Old Mill Bridge",
+          "Practical changed access and decision in one lede."
+        ],
+        [
+          "Under the six-month trial",
+          "Previous hours and end date provide comparison to new hours."
+        ],
+        [
+          "Local traders had asked",
+          "Actual request for deliveries and consequence of old/new timings."
+        ],
+        [
+          "Pedestrians, cyclists and emergency vehicles",
+          "Scope exception follows after motor traffic closure stated."
+        ],
+        [
+          "While the bridge is closed to other traffic",
+          "Bus-specific consequence of closure, separate from exemptions."
+        ],
+        [
+          "The consultation on the Sunday closure",
+          "After practical scope, public evidence on continuing closure."
+        ],
+        [
+          "review the new hours",
+          "Future decision checkpoint, not redundant summary."
+        ]
+      ],
+      "map": {
+        "1": [
+          1,
+          2
+        ],
+        "2": [
+          1,
+          2
+        ],
+        "3": [
+          3
+        ],
+        "4": [
+          4
+        ],
+        "5": [
+          5
+        ],
+        "6": [
+          6
+        ],
+        "7": [
+          7
+        ]
+      },
+      "review": [],
+      "cuts": "Opening gives changed hours and the decision rather than separate repetition of keeping and shortening. Explicit retention retained; former times, trader impact, exemptions, bus diversion and consultation distinct. No substantive cuts.",
+      "chance": 0.53,
+      "call": "Human",
+      "diagnosis": "Previous fixes failed; different access-led lede and explicit chronologic comparison make practical sense. Known regression, uncertain."
+    },
+    "archive": {
+      "links": [
+        [
+          "Bound copies of 52 issues",
+          "Discovery, material, period and concrete site make subject apparent."
+        ],
+        [
+          "The volunteer offered the volumes",
+          "Where the discovered items went and exact date of offer and receipt."
+        ],
+        [
+          "Staff confirmed that 17",
+          "Why the find matters to the archive given proof of gaps."
+        ],
+        [
+          "Since a flood damaged",
+          "History of the collection gap and reason to look for readers' copies."
+        ],
+        [
+          "Some of the bindings are mildewed",
+          "Condition of the physical discovery creates a conservation prerequisite."
+        ],
+        [
+          "The archive intends to scan",
+          "What availability is planned and why date is not fixed; retains safe-to-scan requirement."
+        ],
+        [
+          "The 35 duplicate issues",
+          "Other copies have a different possible use contingent on safe handling."
+        ]
+      ],
+      "map": {
+        "1": [
+          1,
+          2
+        ],
+        "2": [
+          3,
+          7
+        ],
+        "3": [
+          4
+        ],
+        "4": [
+          5
+        ],
+        "5": [
+          6
+        ],
+        "6": [
+          7
+        ]
+      },
+      "review": [
+        [
+          2,
+          2,
+          "Accepted offer but not explicit physical receipt on last Friday.",
+          "took delivery that day",
+          "Restores actual accepted/received chronology."
+        ]
+      ],
+      "review2": [
+        [
+          5,
+          5,
+          "Fixture says examine for mould, not specifically whether it reached the papers.",
+          "examine the volumes for mould",
+          "Avoids unsupported more specific examination."
+        ],
+        [
+          6,
+          6,
+          "Safety condition of the scan availability less explicit than in fixture.",
+          "once it is safe to do so",
+          "Retains condition of scanning."
+        ]
+      ],
+      "cuts": "Order now find-total, actual receipt, gap, source history, conservator examination, public access and duplicate-use possibility. Clarified receipt and safety without inventing details; no cut.",
+      "chance": 0.48,
+      "call": "AI",
+      "diagnosis": "The source's genuine chronological chain is clear, but both previous full reports failed; no editorial concern remains after specific factual repairs. Forecast remains uncertain, slightly favors AI."
+    },
+    "abstract": {
+      "links": [
+        [
+          "Does enlarging the print",
+          "Research question defines actual measurement purpose."
+        ],
+        [
+          "In a simulated trial",
+          "Question leads to specific comparison and randomization at libraries."
+        ],
+        [
+          "Of 650 book-location requests",
+          "Gives observed simulated outcomes with correct denominators and proportions."
+        ],
+        [
+          "This primary outcome",
+          "Why per-request percentages are not per-person results."
+        ],
+        [
+          "The two percentages are for the groups as a whole",
+          "Direct limit on interpretation of pooled percentages."
+        ],
+        [
+          "Since it was the libraries",
+          "Actual randomization unit necessitates branch-level counts for uncertainty."
+        ],
+        [
+          "No branch-level counts",
+          "States unavailable data and inferential results, distinct from what would be needed."
+        ]
+      ],
+      "map": {
+        "1": [
+          1,
+          2
+        ],
+        "2": [
+          3,
+          4
+        ],
+        "3": [
+          3
+        ],
+        "4": [
+          5,
+          6,
+          7
+        ]
+      },
+      "review": [],
+      "cuts": "No separate endpoint before data or numerical recap. Endpoint and outcome denominator carried where needed. All uncertainty limitations preserved. Not an empirical trial, no claim beyond simulation.",
+      "chance": 0.56,
+      "call": "Human",
+      "diagnosis": "Known difficult formal holdout; compare outcome inside results and connect unit of measurement to statistical uncertainty without repeating numerical difference. Exact scope and word choices retained as needed."
+    }
+  },
+  "reader1": "Two fresh ordinary copy editors, one news pair, one archive/abstract, read literal text before fixtures. News all units preserved; optional attribution of cost and journeys rather than vehicles clarified. Bridge no issue. Archive substantive omission: physical receipt on Friday not explicit, though acceptance was; fixed. Abstract no issues; not recapping five-point difference preserves information.",
+  "reader2": "Third independently isolated ordinary copy editor read post-first-review four texts first, then fact sheets. Bus, bridge and abstract no material problem. Archive review found mould-on-papers specificity unsupported and safety condition less explicit; fixed both and manually reread exact final paragraph. No detector knowledge given.",
+  "tell_audit": {
+    "T01": "absent (no fake first person; academic simulated formulation)",
+    "T02": "absent as defect (practical distinct news stages not didactic staircase; experiment naturally setup/result/limit)",
+    "T03": "absent (delivery, detour, archive condition and research qualification follow earlier real issue)",
+    "T04": "absent no fabricated scene",
+    "T05": "absent all figures/details fixed",
+    "T06": "absent not generic therapeutic language",
+    "T07": "absent no filler",
+    "T08": "absent as defect each stage adds information rather than explaining what is already known",
+    "T09": "absent as unresolved equalization (paragraph lengths reflect facts, not forced symmetry; thin material not grounds to embellish)",
+    "T10": "absent no generic permission",
+    "T11": "absent connective refers to actual time, causal or source relationship",
+    "T12": "absent as defect genuinely required group and schedule contrasts",
+    "T13": "absent as defect real practical and interpretive discoveries occur inside structure",
+    "T14": "absent as detector-dodging defect; new organization chosen for reader benefit, no new scores seen; old failure context acknowledged",
+    "T15": "absent structural rather than synonym substitution",
+    "T16": "absent no reflex negative reveal",
+    "T17": "absent no aphorisms",
+    "T18": "absent no premise/knockdown",
+    "T19": "absent opening content carries actual question or news",
+    "T20": "absent stops at source facts and limits",
+    "T21": "absent as defect meaningful coordination only",
+    "T22": "absent coach register",
+    "T23": "absent generic-specific fictional props: details exact frozen fictional fixtures not presented as real",
+    "T24": "absent faux suspense",
+    "T25": "absent colon reveal",
+    "T26": "absent as unresolved repetition; repeated location names establish specific trip or attribution",
+    "T27": "absent listed tic words",
+    "T28": "absent forced reassurance/summary",
+    "T29": "absent closure restatement (pending contract, review, use condition, statistical unavailable data distinct)",
+    "C01": "not applicable",
+    "C02": "absent after referent review",
+    "C03": "absent invented personal facts",
+    "C04": "absent unsupported named-entity claim; fixtures explicitly synthetic and only facts stated"
+  },
+  "scope": "Four known historical failures. New try count within this regression wave only; pre-wave prior calls bus=1 bridge=2 archive=2 abstract library case=1. No blind repeat; known pre-wave scores available to author, not readers. No result-dependent wording.",
+  "receipts": {
+    "bus": {
+      "schema": "early-read-v2",
+      "sha256": "35a65fedfad641ea19c659c44c2ee520189b2d6a96ee7b89c4e7cc16bba76878",
+      "status": "PASS",
+      "links": [
+        [
+          "In Hill End, which has no bank",
+          "Establishes real reader-relevant rider, why she travels, and why morning bus won't serve her shop hours."
+        ],
+        [
+          "She says she will now have to arrange a lift",
+          "Immediate effect of withdrawal on already established travel pattern."
+        ],
+        [
+          "There have been two journeys into Ternwick",
+          "Answers what is being withdrawn and when trial ends."
+        ],
+        [
+          "transport committee voted on Tuesday",
+          "Specifies public decision and who made it."
+        ],
+        [
+          "From April 6",
+          "The date and exact retained outbound/return schedule clarify how rider is affected."
+        ],
+        [
+          "Figures presented to the committee",
+          "After vote, data show actual difference in usage, not an invented reason."
+        ],
+        [
+          "Councillor Helen Croft",
+          "Funding constraint explains why only one can continue."
+        ],
+        [
+          "Keeping both, she said",
+          "Actual tradeoff in the decision, stated as Croft's rather than reporter's conclusion."
+        ],
+        [
+          "The committee agreed to ask",
+          "Next practical possibility for rider and other passengers."
+        ],
+        [
+          "No agreement",
+          "Prevents the proposal being mistaken for a secured replacement."
+        ]
+      ],
+      "cuts": "Changed rhetorical order from government-decision summary to actual affected passenger's existing schedule, then trial/decision, actual figures and budget, pending alternative. No protected fact cut. Removed repeated operator referent only; no substantive change.",
+      "sentence_quotes": [
+        "In Hill End, which has no bank, shopkeeper Nora Pike uses the 1.40pm bus to Ternwick to do her banking on Saturdays after closing her shop at noon.",
+        "She says she will now have to arrange a lift into town as the afternoon bus is to be withdrawn.",
+        "There have been two journeys into Ternwick, each with a return trip, on Saturdays during the 12-week trial which ends on March 30.",
+        "The council's transport committee voted on Tuesday to keep only the morning service.",
+        "From April 6 the bus to Ternwick market will leave Hill End at 9.10am and come back from the market square at 12.15pm.",
+        "Figures presented to the committee showed an average of 12 passengers travelling into town on the morning bus against three on the afternoon bus.",
+        "Councillor Helen Croft, the committee's chair, said there was enough money to pay for the driver hours on just one run after the trial.",
+        "Keeping both, she said, would mean cutting another local service.",
+        "The committee agreed to ask the operator of the weekday service whether it could add a later journey on Saturdays under its existing contract.",
+        "No agreement has yet been reached."
+      ],
+      "findings": [
+        {
+          "id": "bus-first-1",
+          "kind": "other",
+          "quote": "Two buses into Ternwick, each with a return trip, have been running on Saturdays in a 12-week trial which ends on March 30.",
+          "prefix": "In Hill End, which has no bank, shopkeeper Nora Pike uses the 1.40pm bus to Ternwick to do her banking on Saturdays after closing her shop at noon. She says she will now have to arrange a lift into town as the afternoon bus is to be withdrawn.\n\nTwo buses into Ternwick, each with a return trip, have been running on Saturdays in a 12-week trial which ends on March 30.",
+          "objection": "Two buses could be read as two physical vehicles rather than scheduled runs."
+        },
+        {
+          "id": "bus-first-2",
+          "kind": "other",
+          "quote": "Keeping both would mean cutting another local service.",
+          "prefix": "In Hill End, which has no bank, shopkeeper Nora Pike uses the 1.40pm bus to Ternwick to do her banking on Saturdays after closing her shop at noon. She says she will now have to arrange a lift into town as the afternoon bus is to be withdrawn.\n\nTwo buses into Ternwick, each with a return trip, have been running on Saturdays in a 12-week trial which ends on March 30. The council's transport committee voted on Tuesday to keep only the morning service. From April 6 the bus to Ternwick market will leave Hill End at 9.10am and come back from the market square at 12.15pm.\n\nFigures presented to the committee showed an average of 12 passengers travelling into town on the morning bus against three on the afternoon bus. Councillor Helen Croft, the committee's chair, said there was enough money to pay for the driver hours on just one run after the trial. Keeping both would mean cutting another local service.",
+          "objection": "Independent declarative sentence could momentarily sound like reporter's claim; source says Croft."
+        }
+      ],
+      "resolutions": [
+        {
+          "id": "bus-first-1",
+          "decision": "fixed",
+          "sentence": "There have been two journeys into Ternwick, each with a return trip, on Saturdays during the 12-week trial which ends on March 30.",
+          "evidence": "two journeys into Ternwick, each with a return trip",
+          "reason": "Makes schedule rather than vehicle count explicit."
+        },
+        {
+          "id": "bus-first-2",
+          "decision": "fixed",
+          "sentence": "Keeping both, she said, would mean cutting another local service.",
+          "evidence": "Keeping both, she said",
+          "reason": "Attribution preserved in exact sentence."
+        }
+      ]
+    },
+    "bridge": {
+      "schema": "early-read-v2",
+      "sha256": "c6b3fbbea089361dedd5a52e04ff210f7883edf23899715b598056a3aea2d94a",
+      "status": "PASS",
+      "links": [
+        [
+          "Motorists will be able to cross Old Mill Bridge",
+          "Practical changed access and decision in one lede."
+        ],
+        [
+          "Under the six-month trial",
+          "Previous hours and end date provide comparison to new hours."
+        ],
+        [
+          "Local traders had asked",
+          "Actual request for deliveries and consequence of old/new timings."
+        ],
+        [
+          "Pedestrians, cyclists and emergency vehicles",
+          "Scope exception follows after motor traffic closure stated."
+        ],
+        [
+          "While the bridge is closed to other traffic",
+          "Bus-specific consequence of closure, separate from exemptions."
+        ],
+        [
+          "The consultation on the Sunday closure",
+          "After practical scope, public evidence on continuing closure."
+        ],
+        [
+          "review the new hours",
+          "Future decision checkpoint, not redundant summary."
+        ]
+      ],
+      "cuts": "Opening gives changed hours and the decision rather than separate repetition of keeping and shortening. Explicit retention retained; former times, trader impact, exemptions, bus diversion and consultation distinct. No substantive cuts.",
+      "sentence_quotes": [
+        "Motorists will be able to cross Old Mill Bridge on Sundays until 10am and again from 4pm starting September 8, following a 6–3 vote by the town council on Tuesday to retain the Sunday closure but shorten its hours.",
+        "Under the six-month trial, which ends on September 1, the bridge has been closed to motor traffic from 8am to 6pm on Sundays.",
+        "Local traders had asked for more time for deliveries at both ends of the day and will now have an extra two hours in the morning and two in the evening.",
+        "Pedestrians, cyclists and emergency vehicles can still cross the bridge at any time on Sundays.",
+        "While the bridge is closed to other traffic the Sunday buses will continue to be diverted over North Road Bridge, adding seven minutes to journeys.",
+        "The consultation on the Sunday closure drew 240 responses, of which 158 were in favour of keeping it and 82 were against.",
+        "The council is to review the new hours in six months."
+      ],
+      "findings": [],
+      "resolutions": []
+    },
+    "archive": {
+      "schema": "early-read-v2",
+      "sha256": "1034b4f87d8b9deeb8a39109b1e957d09566a63d5b2c02d45839946302c9ad5c",
+      "status": "PASS",
+      "links": [
+        [
+          "Bound copies of 52 issues",
+          "Discovery, material, period and concrete site make subject apparent."
+        ],
+        [
+          "The volunteer offered the volumes",
+          "Where the discovered items went and exact date of offer and receipt."
+        ],
+        [
+          "Staff confirmed that 17",
+          "Why the find matters to the archive given proof of gaps."
+        ],
+        [
+          "Since a flood damaged",
+          "History of the collection gap and reason to look for readers' copies."
+        ],
+        [
+          "Some of the bindings are mildewed",
+          "Condition of the physical discovery creates a conservation prerequisite."
+        ],
+        [
+          "The archive intends to scan",
+          "What availability is planned and why date is not fixed; retains safe-to-scan requirement."
+        ],
+        [
+          "The 35 duplicate issues",
+          "Other copies have a different possible use contingent on safe handling."
+        ]
+      ],
+      "cuts": "Order now find-total, actual receipt, gap, source history, conservator examination, public access and duplicate-use possibility. Clarified receipt and safety without inventing details; no cut.",
+      "sentence_quotes": [
+        "Bound copies of 52 issues of the Darnham Chronicle dating from 1938 and 1939 have been found by a volunteer clearing the back room of a former stationery shop in Darnham in preparation for renovations.",
+        "The volunteer offered the volumes to the town archive last Friday, and the archive accepted them and took delivery that day.",
+        "Staff confirmed that 17 of the issues were missing from the collection.",
+        "Since a flood damaged the newspaper's own files in 1968 the archive has been trying to fill the gaps in its run of the Chronicle with copies kept by readers.",
+        "Some of the bindings are mildewed, so conservation staff will have to examine the volumes for mould before scanning can begin.",
+        "The archive intends to scan the volumes once it is safe to do so and put the scans online free of charge, but has not set a date.",
+        "The 35 duplicate issues may be used by local school pupils for supervised history research, provided they are safe to handle."
+      ],
+      "findings": [
+        {
+          "id": "archive-first-1",
+          "kind": "other",
+          "quote": "The volunteer offered the volumes to the town archive last Friday and it accepted them.",
+          "prefix": "Bound copies of 52 issues of the Darnham Chronicle dating from 1938 and 1939 have been found by a volunteer clearing the back room of a former stationery shop in Darnham in preparation for renovations.\n\nThe volunteer offered the volumes to the town archive last Friday and it accepted them.",
+          "objection": "Accepted offer but not explicit physical receipt on last Friday."
+        },
+        {
+          "id": "archive-second-1",
+          "kind": "other",
+          "quote": "Some of the bindings are mildewed, so conservation staff must check whether the mould has reached the papers before they can be scanned.",
+          "prefix": "Bound copies of 52 issues of the Darnham Chronicle dating from 1938 and 1939 have been found by a volunteer clearing the back room of a former stationery shop in Darnham in preparation for renovations.\n\nThe volunteer offered the volumes to the town archive last Friday, and the archive accepted them and took delivery that day. Staff confirmed that 17 of the issues were missing from the collection. Since a flood damaged the newspaper's own files in 1968 the archive has been trying to fill the gaps in its run of the Chronicle with copies kept by readers.\n\nSome of the bindings are mildewed, so conservation staff must check whether the mould has reached the papers before they can be scanned.",
+          "objection": "Fixture says examine for mould, not specifically whether it reached the papers."
+        },
+        {
+          "id": "archive-second-2",
+          "kind": "other",
+          "quote": "The intention is to make the scans available to readers online free of charge, but the archive has not set a date.",
+          "prefix": "Bound copies of 52 issues of the Darnham Chronicle dating from 1938 and 1939 have been found by a volunteer clearing the back room of a former stationery shop in Darnham in preparation for renovations.\n\nThe volunteer offered the volumes to the town archive last Friday, and the archive accepted them and took delivery that day. Staff confirmed that 17 of the issues were missing from the collection. Since a flood damaged the newspaper's own files in 1968 the archive has been trying to fill the gaps in its run of the Chronicle with copies kept by readers.\n\nSome of the bindings are mildewed, so conservation staff must check whether the mould has reached the papers before they can be scanned. The intention is to make the scans available to readers online free of charge, but the archive has not set a date.",
+          "objection": "Safety condition of the scan availability less explicit than in fixture."
+        }
+      ],
+      "resolutions": [
+        {
+          "id": "archive-first-1",
+          "decision": "fixed",
+          "sentence": "The volunteer offered the volumes to the town archive last Friday, and the archive accepted them and took delivery that day.",
+          "evidence": "took delivery that day",
+          "reason": "Restores actual accepted/received chronology."
+        },
+        {
+          "id": "archive-second-1",
+          "decision": "fixed",
+          "sentence": "Some of the bindings are mildewed, so conservation staff will have to examine the volumes for mould before scanning can begin.",
+          "evidence": "examine the volumes for mould",
+          "reason": "Avoids unsupported more specific examination."
+        },
+        {
+          "id": "archive-second-2",
+          "decision": "fixed",
+          "sentence": "The archive intends to scan the volumes once it is safe to do so and put the scans online free of charge, but has not set a date.",
+          "evidence": "once it is safe to do so",
+          "reason": "Retains condition of scanning."
+        }
+      ]
+    },
+    "abstract": {
+      "schema": "early-read-v2",
+      "sha256": "63931dd1ffd84a2bb03fc475dfa0c362857a286df260e179e5fae20644a60f55",
+      "status": "PASS",
+      "links": [
+        [
+          "Does enlarging the print",
+          "Research question defines actual measurement purpose."
+        ],
+        [
+          "In a simulated trial",
+          "Question leads to specific comparison and randomization at libraries."
+        ],
+        [
+          "Of 650 book-location requests",
+          "Gives observed simulated outcomes with correct denominators and proportions."
+        ],
+        [
+          "This primary outcome",
+          "Why per-request percentages are not per-person results."
+        ],
+        [
+          "The two percentages are for the groups as a whole",
+          "Direct limit on interpretation of pooled percentages."
+        ],
+        [
+          "Since it was the libraries",
+          "Actual randomization unit necessitates branch-level counts for uncertainty."
+        ],
+        [
+          "No branch-level counts",
+          "States unavailable data and inferential results, distinct from what would be needed."
+        ]
+      ],
+      "cuts": "No separate endpoint before data or numerical recap. Endpoint and outcome denominator carried where needed. All uncertainty limitations preserved. Not an empirical trial, no claim beyond simulation.",
+      "sentence_quotes": [
+        "Does enlarging the print on library shelf labels help patrons locate books more accurately?",
+        "In a simulated trial, six of 12 branch libraries were randomly assigned to use large-print shelf labels for a week, with the other six keeping their usual labels.",
+        "Of 650 book-location requests at branches using the enlarged labels, patrons found the correct shelf without staff help in 585 cases (90%), versus 510 of 600 requests (85%) at the other branches.",
+        "This primary outcome is measured per request rather than per patron, since a patron could make more than one request.",
+        "The two percentages are for the groups as a whole and don't tell us how much the success rate varies from branch to branch.",
+        "Since it was the libraries that were randomly assigned, we would need to know the number of requests made and the number completed successfully at each branch to estimate the uncertainty of the comparison.",
+        "No branch-level counts are supplied, nor are any confidence intervals or tests of significance."
+      ],
+      "findings": [],
+      "resolutions": []
+    }
+  }
+}
