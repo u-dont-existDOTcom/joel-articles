@@ -28,6 +28,8 @@
 | CANDIDATE-M1.md | M1: July's claim on ZEGG and Tamera back in G037, with two links (Hearthwork-Claude-1222.md, 5ebb0dd4) | d92a2ecf |
 | CANDIDATE-WF1.md | Astra's fix round 1 for the whole check (Hearthwork-Whole-Fix1.md, 2801d312) | 944f1070 |
 | CANDIDATE-WF1b.md | G572: Menakem's book "on trauma and race", as July says (Hearthwork-Claude-1222b.md, 0b606397) | 3fd18398 |
-| CANDIDATE.md | G272 back to its wording before round 1, which read High alone (Hearthwork-Claude-1222c.md, b5c08a4e) | 9c636209 |
+| CANDIDATE-WF1c.md | G272 back to its wording before round 1, which read High alone (Hearthwork-Claude-1222c.md, b5c08a4e) | 9c636209 |
+| CANDIDATE-WF2.md | Astra's fix round 2 for the whole check (Hearthwork-Whole-Fix2.md, b0fe74d0) | 7160cb1f |
+| CANDIDATE.md | G564 and G567 back to round 1, G613 back to the wording his whole check read (Hearthwork-Claude-1222d.md, ae31a39f) | 519c6a9d |
 
 Every round's checks and results are in `checks/LEDGER.jsonl` and `checks/restore/R-*.json` / `RES-*.json`; the reason for each round is its brief, `manuals/ASTRA-BRIEF-*.md`.

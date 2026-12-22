@@ -2043,20 +2043,12 @@ A warmline is a number you can call when you’d like a peer to talk to. Look fo
 #### Addiction and help for people close to you[§](#addiction-and-help-for-people-close-to-you)
 
 <!-- G564 -->
-**Twelve-step meetings** are free, run by your peers and available just about anywhere. You’ll hear about a higher power as you understand it.
-
-- [Alcoholics Anonymous](https://aa-intergroup.org/) (AA) · for your own drinking
-- [Narcotics Anonymous](https://na.org/meetingsearch/) (NA) · for your own drug use
-- [Al-Anon](https://al-anon.org/) · when somebody else’s drinking is getting to you
-- [ACA](https://acawso.org/) · if you grew up with alcoholism or other trouble in your family
-
-**Other approaches to recovery**
-
-- [SMART Recovery](https://smartrecovery.org/about-us/frequently-asked-questions) · free secular meetings online and in person. Methods from cognitive behavioral therapy (CBT) for handling urges, finding your own reasons to change and getting some balance in your life. No higher power or lifelong disease label required.
-- [LifeRing Secular Recovery](https://lifering.org/) · peer-led secular groups for people who want to abstain
-- [Women for Sobriety](https://www.womenforsobriety.org/) · getting sober in the company of other women
-- [Moderation Management](https://moderation.org/) · for people whose drinking’s a problem and who don’t need to give it up altogether
-- [HAMS](https://hams.cc/) (Harm Reduction, Abstinence, and Moderation Support) · you choose what to do about your drinking
+- Just about anywhere you go you can find a **twelve-step meeting** run by your peers where there are no dues and you’ll hear about a higher power as you understand it. Try [Alcoholics Anonymous](https://aa-intergroup.org/) (AA) or [Narcotics Anonymous](https://na.org/meetingsearch/) (NA) for yourself, [Al-Anon](https://al-anon.org/) if somebody else’s drinking is getting to you or [ACA](https://acawso.org/) if you grew up with alcoholism or other trouble in your family.
+- What if you’d like help with the urge to use again and you’d rather leave religion out of it? At [SMART Recovery](https://smartrecovery.org/about-us/frequently-asked-questions) you learn how to handle those urges using methods drawn from cognitive behavioral therapy (CBT). You work out for yourself why you want to change and how to get some balance in your life. You don’t need a higher power or have to think of yourself as having a disease for the rest of your life. The meetings are free, online and in person.
+- [LifeRing Secular Recovery](https://lifering.org/) is for people who want to abstain and would like a secular group run by their peers.
+- [Women for Sobriety](https://www.womenforsobriety.org/) has groups where you can work on getting sober in the company of other women.
+- [Moderation Management](https://moderation.org/) is for people whose drinking’s a problem and who don’t need to give it up altogether.
+- With [HAMS](https://hams.cc/) you choose what you’d like to do about your drinking. The letters stand for Harm Reduction, Abstinence, and Moderation Support.
 
 <!-- G565 -->
 If you’re interested in what the Buddha’s Four Noble Truths and meditation have to do with addiction, you can go to peer meetings of either [Recovery Dharma](https://recoverydharma.org/) or [Refuge Recovery](https://www.refugerecovery.org/). When they [went their separate ways in 2019](https://recoverydharma.org/joint-statement-july-2019/) the people starting Recovery Dharma decided to have their peers run the whole organization. I’d also want to know about [Spirit Rock’s decision](https://tricycle.org/wp-content/uploads/2019/02/Spirit-Rock-EAR-Council-Statement-regarding-Noah-Levine.pdf) that year to withdraw its authorization for Refuge Recovery’s founder Noah Levine to teach, after looking into allegations of sexual misconduct [which he denied](https://tricycle.org/article/against-the-stream-closes-doors/).
@@ -2065,14 +2057,14 @@ If you’re interested in what the Buddha’s Four Noble Truths and meditation h
 #### What you can try on your own[§](#what-you-can-try-on-your-own)
 
 <!-- G567 -->
-Even if you can’t afford to see an IFS therapist or a Somatic Experiencing practitioner, some of their exercises are free to try on your own.
+Even if you can’t afford to see an IFS therapist or a Somatic Experiencing practitioner, you can try some of the exercises yourself.
 
-- [IFS Institute](https://ifs-institute.com/getting-started) · free material on working with the different parts of yourself. For exercises to do on your own, search for “IFS self-led” or “Internal Family Systems self-therapy.”
-- [Somatic Experiencing International](https://traumahealing.org/scope/) · free SCOPE exercises for working with your body
-- [YouTube](https://www.youtube.com/) · search for “inner child work,” “IFS” or “somatic practice” to see the exercises done. Be choosy about whose example you follow since the quality varies a great deal.
-- [Loving-kindness](https://www.tarabrach.com/guided-meditation-metta-lovingkindness/) and [mindfulness](https://www.tarabrach.com/guided-meditations/) · free recordings of guided meditations
-- [Further Reading](#appendix-f-further-reading) · books by established practitioners on IFS, Somatic Experiencing and trauma-informed care
-- [Session 4](#session-4-titration-discharge-and-the-window-of-tolerance) · how Stephen Porges’s polyvagal theory figures in Hearthwork
+- To work with the different parts of yourself, start with the free material from [the IFS Institute](https://ifs-institute.com/getting-started). To find exercises you can do on your own, search for “IFS self-led” or “Internal Family Systems self-therapy.”
+- If you’d rather start with your body, try the free [SCOPE exercises](https://traumahealing.org/scope/) from Somatic Experiencing International.
+- Would it help to have somebody talk you through a meditation? You can listen to these free recordings of [loving-kindness](https://www.tarabrach.com/guided-meditation-metta-lovingkindness/) and [mindfulness meditations](https://www.tarabrach.com/guided-meditations/).
+- If you’d like to see somebody doing the exercises, search YouTube for “inner child work,” “IFS” or “somatic practice.” Be choosy about whose example you follow there since the quality varies a great deal.
+
+For books on IFS, Somatic Experiencing and trauma-informed care by established practitioners, see [Further Reading](#appendix-f-further-reading). For the part Stephen Porges’s polyvagal theory plays in this work, go back to [Session 4](#session-4-titration-discharge-and-the-window-of-tolerance).
 
 <!-- G568 -->
 ### Appendix F: Further Reading[§](#appendix-f-further-reading)
@@ -2401,7 +2393,7 @@ If there are just a few of you meeting in somebody’s living room and the first
 >
 > You might well wonder why the coordinator of [class name] is asking you such personal questions when you haven’t even decided to join. Say you’re in the middle of a crisis and need more help than the people in the class can give each other. You’d both want to find that out before the first meeting.
 >
-> The coordinator will keep your answers confidential and use them only to work out with you whether the class is right for you now and what you’d need to take part. Before you answer, check [when the coordinator might have to share what you tell them](#legal-frame-and-participant-agreement).
+> The coordinator will use your answers only to work out with you whether the class is right for you now and what you’d need to take part. They’ll keep what you write confidential, but have a look at [how far that promise goes](#legal-frame-and-participant-agreement) before you decide how much to say.
 
 <!-- G613e -->
 > **You and Your Emergency Contact**
