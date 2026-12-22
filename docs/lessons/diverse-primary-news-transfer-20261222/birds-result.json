@@ -1,0 +1,30 @@
+{
+  "name": "birds",
+  "task_id": "2f45d531-2095-4ab4-9e10-77ac7b25f57e",
+  "sha256": "033a32eaa14ef28e22f8e4e89b922e39106f78ab1e97938440dce163415c5184",
+  "summary": {
+    "name": "birds",
+    "sha256": "033a32eaa14ef28e22f8e4e89b922e39106f78ab1e97938440dce163415c5184",
+    "words": 179,
+    "headline": "Human Written",
+    "prediction_short": "Human",
+    "fraction_ai": 0,
+    "fraction_ai_assisted": 0,
+    "fraction_human": 1,
+    "version": "4.1",
+    "source": "new",
+    "dashboard_link": "https://www.pangram.com/history/2940ed4d-a84a-4932-888d-bc8f14e99258",
+    "utc": "2026-12-22T00:13:06Z",
+    "key": 2
+  },
+  "windows": [
+    {
+      "label": "Human Written",
+      "confidence": "High",
+      "word_count": 180,
+      "start_index": 0,
+      "end_index": 1003,
+      "text": "Common murres may have nested off the coast of Maine in 2015 for the first time since the 1880s. Wildlife crews on Matinicus Rock saw the birds carrying fish into burrows during the summer, according to the Maine Coastal Islands National Wildlife Refuge’s report on the nesting season.\nIt was a good season for the terns, too. The colony on Ship Island in Blue Hill Bay numbered 680 pairs, up 68 percent from the 2014 count, and the number of pairs on Metinic Island increased by a quarter.\nThe refuge sends crews out to the islands each summer to count nesting birds and follow the progress of their chicks, even taking note of what kinds of fish the parents bring them. It attributes the successful 2015 breeding season to good weather and an abundance of fish.\nIn other recent years many chicks have died of starvation. The refuge is concerned that changes in the productivity of the Gulf of Maine, which may be linked to its warming waters, could mean fewer of the small fish on which seabirds feed."
+    }
+  ]
+}
