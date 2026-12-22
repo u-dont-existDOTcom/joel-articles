@@ -1,0 +1,62 @@
+{
+  "name": "abstract",
+  "task_id": "793be409-c8d1-4e8d-82ae-0e8835abcec1",
+  "sha256": "63931dd1ffd84a2bb03fc475dfa0c362857a286df260e179e5fae20644a60f55",
+  "summary": {
+    "name": "abstract",
+    "sha256": "63931dd1ffd84a2bb03fc475dfa0c362857a286df260e179e5fae20644a60f55",
+    "words": 166,
+    "headline": "Human Written",
+    "prediction_short": "Human",
+    "fraction_ai": 0.0000031034196581458673,
+    "fraction_ai_assisted": 1.4153114489680652e-43,
+    "fraction_human": 0.9999969005584717,
+    "version": "4.1",
+    "source": "new",
+    "dashboard_link": "https://www.pangram.com/history/1f18f025-0a7c-4d9c-9764-cc6049348049",
+    "utc": "2026-12-22T05:18:39Z",
+    "key": 2
+  },
+  "windows": [
+    {
+      "label": "Human Written",
+      "confidence": "Medium",
+      "word_count": 43,
+      "start_index": 0,
+      "end_index": 254,
+      "text": "Does enlarging the print on library shelf labels help patrons locate books more accurately? In a simulated trial, six of 12 branch libraries were randomly assigned to use large-print shelf labels for a week, with the other six keeping their usual labels."
+    },
+    {
+      "label": "Human Written",
+      "confidence": "Low",
+      "word_count": 33,
+      "start_index": 254,
+      "end_index": 450,
+      "text": "\nOf 650 book-location requests at branches using the enlarged labels, patrons found the correct shelf without staff help in 585 cases (90%), versus 510 of 600 requests (85%) at the other branches."
+    },
+    {
+      "label": "Human Written",
+      "confidence": "Medium",
+      "word_count": 20,
+      "start_index": 450,
+      "end_index": 568,
+      "text": " This primary outcome is measured per request rather than per patron, since a patron could make more than one request."
+    },
+    {
+      "label": "Human Written",
+      "confidence": "High",
+      "word_count": 59,
+      "start_index": 568,
+      "end_index": 898,
+      "text": "\nThe two percentages are for the groups as a whole and don't tell us how much the success rate varies from branch to branch. Since it was the libraries that were randomly assigned, we would need to know the number of requests made and the number completed successfully at each branch to estimate the uncertainty of the comparison."
+    },
+    {
+      "label": "Human Written",
+      "confidence": "Low",
+      "word_count": 15,
+      "start_index": 898,
+      "end_index": 994,
+      "text": " No branch-level counts are supplied, nor are any confidence intervals or tests of significance."
+    }
+  ]
+}
