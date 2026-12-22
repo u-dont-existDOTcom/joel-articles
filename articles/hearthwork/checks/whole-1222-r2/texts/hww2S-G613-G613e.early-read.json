@@ -1,0 +1,97 @@
+{
+ "schema": "early-read-v2",
+ "sha256": "c9908c819869e6efcdcdef556598bab74c86f9c130a36548d44313fb9a99e52c",
+ "status": "PASS",
+ "links": [
+  [
+   "While You’re Still Deciding",
+   "Places the questions before any commitment to join."
+  ],
+  [
+   "why the coordinator",
+   "The applicant has reason to ask what justifies a personal inquiry this early."
+  ],
+  [
+   "middle of a crisis",
+   "Shows a situation where the class could fall short of what the applicant needs."
+  ],
+  [
+   "before the first meeting",
+   "Explains why both people would want to recognize that mismatch now."
+  ],
+  [
+   "keep your answers confidential",
+   "The applicant needs to know how the coordinator will protect and use sensitive information about suitability and support."
+  ],
+  [
+   "Before you answer",
+   "This is the time to learn which exceptions could let information reach someone else, while the choice of what to disclose is still open."
+  ],
+  [
+   "You and Your Emergency Contact",
+   "The applicant can now see whose details the first part of the form asks for."
+  ],
+  [
+   "name and where will you be joining from",
+   "Asks for the applicant’s identity and general location first."
+  ],
+  [
+   "city or region",
+   "The blank shows what level of detail is wanted for location on this form."
+  ],
+  [
+   "need emergency services",
+   "Explains why knowing where the participant is could make a difference."
+  ],
+  [
+   "beginning of every remote session",
+   "The general location written here cannot settle where to send help on a later call."
+  ],
+  [
+   "get in touch with you",
+   "Moves from the person’s whereabouts to the best way to contact them directly."
+  ],
+  [
+   "talk the class over",
+   "Gives the applicant a reason to provide contact information before making a commitment."
+  ],
+  [
+   "a question about something you’ve written",
+   "The coordinator may also need a way to follow up about the answers."
+  ],
+  [
+   "in a genuine emergency",
+   "Distinguishes a person to call in an emergency from the applicant’s preferred contact method."
+  ],
+  [
+   "relationship to you",
+   "The fields identify the chosen person, how they know the applicant and how to reach them."
+  ],
+  [
+   "permission to call",
+   "Supplying someone’s details still leaves the applicant to decide whether the coordinator may use them."
+  ]
+ ],
+ "cuts": "the joins to the blocks before and after were read again on the final wording",
+ "sentence_quotes": [
+  "While You’re Still Deciding",
+  "You might well wonder why the coordinator of [class name] is asking you such personal questions when you haven’t even decided to join.",
+  "Say you’re in the middle of a crisis and need more help than the people in the class can give each other.",
+  "You’d both want to find that out before the first meeting.",
+  "The coordinator will keep your answers confidential and use them only to work out with you whether the class is right for you now and what you’d need to take part.",
+  "Before you answer, check when the coordinator might have to share what you tell them.",
+  "You and Your Emergency Contact",
+  "What’s your name and where will you be joining from?",
+  "[name], [city or region]",
+  "If you ever need emergency services, the coordinator has to know where to send them.",
+  "That’s why they’ll ask where you are at the beginning of every remote session.",
+  "How would you like the coordinator to get in touch with you? [preferred contact]",
+  "You might like a chance to talk the class over on the phone before you make up your mind.",
+  "Or the coordinator might have a question about something you’ve written here.",
+  "And in a genuine emergency, who would you want called?",
+  "[name], [relationship to you], [phone number]",
+  "If that happens, do you give the coordinator permission to call the person you’ve named here? [yes or no]"
+ ],
+ "findings": [],
+ "resolutions": []
+}
