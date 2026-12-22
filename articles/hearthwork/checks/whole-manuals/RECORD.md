@@ -1,6 +1,21 @@
 # Free whole check of the Hearthwork manuals, 2026-12-19
 
-Pangram's web credits are spent (they ran out during the third round of checks on his answers, on 2026-12-19 in the evening: the web app says "Upgrade to keep scanning"), so both manuals go the free way (R-free-route-for-big-checks): temporary Substack drafts whose secret preview links (paid view) he opens and runs his extension on. The extension reads at most 99,999 characters, so each manual is split at h2 or h3 headings ([make_payloads.py](make_payloads.py)); pasted with [paste_payload_manuals.js](paste_payload_manuals.js) after clearing the draft's body; each draft's rendered text checked against DRAFT-TEXT-<part>.txt with substack_rendered_check.js.
+## Third paste: parts 1 and 3 of the group manual, after four fix rounds (2026-12-22, about 17:15 UTC)
+
+GROUPS-HUMANIZED.md, sha256 d921f71e…; payloads from the lane's branch at 65cae2cb. New drafts, since he published the five earlier ones for their check. His extension reads a post only once it's published, which he does himself without emailing anyone (R-free-route-for-big-checks).
+
+| Part | Starts at | Words | Draft (editor) | Preview | Rendered text |
+|---|---|---|---|---|---|
+| G1 | "Hearthwork for Groups and Communities" | 15,368 | https://ibogaqueen.substack.com/publish/post/230486256 | https://ibogaqueen.substack.com/p/11eef3c5-349f-4aa7-a7d6-c65dade018e6?postPreview=paid&updated=hwm-g1-20261222&audience=only_paid&free_preview=false&freemail= | 202 lines, match |
+| G3 | "Immediate Safety Protocol" | 16,823 | https://ibogaqueen.substack.com/publish/post/230486414 | https://ibogaqueen.substack.com/p/48e5ccb5-01d3-4681-9a6f-b3f789d92fe4?postPreview=paid&updated=hwm-g3-20261222&audience=only_paid&free_preview=false&freemail= | 464 lines, match |
+
+Not asked for: part 2 of the group manual, where his first check found no AI and only four paragraphs changed (G338, G431, G439, G440), each Human High on its own check; and the pairs manual, whose text two cards on its marking page may still change.
+
+What the web app said of this round's changes (209 credits, 2,264 left): `R-whole-1.json` to `R-whole-4.json`, `R-m1.json`, `R-cards-*.json` and `R-compare-1.json` with their results in `RES-*.json`. Below High still, in the web app: G082's four outcomes (Medium), G590's last line (Medium), P242 to P244a in context (Low and Medium, no AI), P472 to P473b in context (AI Low), three short windows in G565 and G567, G272 (High alone before; Medium in his check).
+
+## The first two pastes (2026-12-19)
+
+Pangram's web credits were spent then (they ran out during the third round of checks on his answers, on 2026-12-19 in the evening: the web app says "Upgrade to keep scanning"), so both manuals go the free way (R-free-route-for-big-checks): temporary Substack drafts whose secret preview links (paid view) he opens and runs his extension on. The extension reads at most 99,999 characters, so each manual is split at h2 or h3 headings ([make_payloads.py](make_payloads.py)); pasted with [paste_payload_manuals.js](paste_payload_manuals.js) after clearing the draft's body; each draft's rendered text checked against DRAFT-TEXT-<part>.txt with substack_rendered_check.js; the texts of 2026-12-19 are in [paste-20261219/](paste-20261219/).
 
 ## His results (sent 2026-12-22 15:12 UTC; checks made 2026-12-20 00:56 to 01:03 UTC, Pangram 4.1)
 

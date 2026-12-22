@@ -1,0 +1,47 @@
+{
+ "schema": "early-read-v2",
+ "sha256": "cb7bbbd41c89067b13158821b00cef623ac1e83a2a301c713abb994fadbc5500",
+ "status": "PASS",
+ "links": [
+  [
+   "An Anonymous Form",
+   "The heading names the next way to leave a note after the shared document."
+  ],
+  [
+   "Google Form",
+   "What it is and where people find it."
+  ],
+  [
+   "reads them aloud on group calls",
+   "What happens to what they write, as with the other ways."
+  ],
+  [
+   "about the keeper",
+   "The keeper is the one who gets the answers, which is the case that tests the form."
+  ],
+  [
+   "What will they see",
+   "The question the test below answers."
+  ],
+  [
+   "nothing that could identify the writer",
+   "What a form has to do for the answer to be that they see nothing."
+  ],
+  [
+   "try filling it in yourselves",
+   "How to be sure of it before anybody depends on it."
+  ]
+ ],
+ "cuts": "the joins to the blocks before and after were read again on the final wording",
+ "sentence_quotes": [
+  "An Anonymous Form",
+  "You can set up a Google Form for anonymous responses and put the link in the group chat.",
+  "The keeper gets the responses and reads them aloud on group calls.",
+  "Suppose the complaint’s about the keeper.",
+  "What will they see when your message comes in?",
+  "Before you settle on a form, make sure it collects nothing that could identify the writer.",
+  "Then try filling it in yourselves and see whether the keeper or anybody else can tell who sent it."
+ ],
+ "findings": [],
+ "resolutions": []
+}

@@ -1,0 +1,47 @@
+{
+ "schema": "early-read-v2",
+ "sha256": "8d33416107f6a0717870d08777c98606d30c949726f5d2fb811458feac1ef083",
+ "status": "PASS",
+ "links": [
+  [
+   "all the feedback read aloud",
+   "Explains how a critical note reaches the group even when it concerns the person doing the reading."
+  ],
+  [
+   "leaves out names",
+   "Distinguishes the keeper’s duty to protect identities from the power to select which notes get read."
+  ],
+  [
+   "A Shared Document",
+   "Introduces the first way to send the feedback promised above."
+  ],
+  [
+   "Try leaving an unsigned note",
+   "A trial lets participants see what the software discloses before using it for a complaint."
+  ],
+  [
+   "who added it",
+   "Identifies precisely what the others should check about the trial note."
+  ],
+  [
+   "leaving your name off",
+   "Explains why omitting a signature may still fail the test."
+  ],
+  [
+   "Once everybody can add a note anonymously",
+   "The successful test lets the group use the document for the reading on the call."
+  ]
+ ],
+ "cuts": "the joins to the blocks before and after were read again on the final wording",
+ "sentence_quotes": [
+  "On the group call you’ll hear all the feedback read aloud, even a criticism of the keeper.",
+  "The keeper leaves out names and anything else that would give people away but doesn’t get to pick and choose which notes to read.",
+  "A Shared Document",
+  "Try leaving an unsigned note in a document you share on Google Docs, Etherpad or whatever you’re thinking of using.",
+  "Can the others see who added it?",
+  "If they can, leaving your name off the note hasn’t done you much good.",
+  "Once everybody can add a note anonymously, the keeper goes through the document and reads it aloud on the group call."
+ ],
+ "findings": [],
+ "resolutions": []
+}

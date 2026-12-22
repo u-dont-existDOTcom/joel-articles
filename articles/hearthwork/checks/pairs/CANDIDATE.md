@@ -704,10 +704,10 @@ If the answer you get is “You start these practices and disappear,” how many
 Take a good look at a picture of yourself as a baby or a small child. If you don’t have one, imagine yourself at that age or picture any small child for now. That’s how you came into the world, with your own hopes and needs and as vulnerable as could be. You had no say in anything that happened to you then.
 
 <!-- P237 | G162 -->
-Imagine somebody’s just put that baby in your arms. How would you hold them? Feel how heavy they are, how warm they feel against you and how they’re breathing. That baby was you, and now you’re the one who gets to take care of them. What do you say to them, what do you promise them and how will you protect them?
+Imagine somebody’s just put that baby in your arms. How would you hold them? Feel the weight of the baby against you, the warmth and the way they’re breathing. That baby was you, and now you’re the one who gets to take care of them. What would you like to say to them? What can you promise them, and how will you go about protecting them?
 
 <!-- P238 -->
-For most people, looking at that baby brings out a parent’s warmth more reliably than practicing self-love in the abstract. You can think your way out of feeling much of anything when self-love’s still a theory. The sight of an actual baby, your baby, the one you were, gets right past all that. Try it with your partner, on your own or both.
+You can spend a good deal of time thinking about how to love yourself and think your way right out of feeling anything. When you picture yourself as a baby you may want to pick that baby up and hold them before you’ve even had time to think about it. For most people, picturing the baby they were brings out a parent’s warmth more reliably than working on self-love in the abstract. Try it with your partner, on your own or both.
 
 <!-- P239 -->
 ### Calling on something larger[§](#calling-on-something-larger)
@@ -719,16 +719,20 @@ Who would you actually trust to take care of that baby? If you aren’t feeling 
 It would be a funny thing to ask God for help because you can’t come up with the love you need all by yourself and then explain that what you’re really doing is talking to yourself. Most religious and spiritual traditions have spent thousands of years developing ways of receiving help from beyond the small self. Psychologically, being on the receiving end of that love is a lot closer to what happens in reparenting than repeating affirmations to yourself.
 
 <!-- P242 -->
-If you’re a Christian, a Muslim, a Jew, a Hindu or a Buddhist, how would you go about asking for that help in your own tradition? You’ll find ways of doing it in indigenous and traditional African religions and in secular spiritual practice as well. Go by what fits your own path. If none of this fits you, for now you may find it a lot easier to start with the baby.
+How would you ask for that help in your own tradition? Christians, Muslims, Jews, Hindus and Buddhists all have ways of doing it, as do people in indigenous and traditional African religions. You can ask for help in a secular spiritual practice too. Use whatever fits your own path, and if none of it fits you may find it easier for now to start with the baby.
 
 <!-- P243 -->
-Does it make much difference to that baby what you think the inner adult ultimately is? Hearthwork leaves that up to you. Even a Theravada Buddhist and a Mahayana Buddhist may go about developing that adult differently. You might take refuge in a spiritual community or cultivate the *brahmavihārā*, loving-kindness, compassion, sympathetic joy and equanimity. As an animist you might call on your ancestors. You can turn to the divine or keep up a psychological practice.
+You might draw on your connection to the divine to develop your inner adult, or as an animist you might call on your ancestors. Even a Theravada Buddhist and a Mahayana Buddhist may go about it differently. You might take refuge in a spiritual community or cultivate the *brahmavihārā*, loving-kindness, compassion, sympathetic joy and equanimity. You can also develop your inner adult simply by keeping up a psychological practice.
 
-<!-- P244 -->
-What does matter to your little one is whether they can count on you for steady love and wisdom. Any of those ways of going about it can give them that kind of parent.
+Hearthwork leaves it up to you what you think the inner adult ultimately is. How much difference do you suppose it makes to the baby in your arms?
 
-<!-- P244a | G115 -->
-You need time alone with your little one and you need people in your life who can show you ways of taking care of them your family never knew. With a steady peer counseling partner you get to practice *borrowed adulthood* week after week, learning little by little to do for yourself what your partner’s been doing to help you settle down. And when it’s your turn to listen, they’re learning from you. When you trust each other enough to take turns like that, you’re each helping the other grow into that parent even when neither of you is working on it directly.
+<!-- P244 | G115 -->
+Any of those practices can help you grow into the kind of parent that baby needs.
+
+You need time alone with your little one and you need people in your life who can show you ways of taking care of them your family never knew. With a steady peer counseling partner you get to practice *borrowed adulthood* week after week, learning little by little to do for yourself what your partner’s been doing to help you settle down. When you trust each other enough to trade places, your partner learns the same thing from you, even in sessions where neither of you is working directly on the inner adult.
+
+<!-- P244a -->
+What matters to that baby is whether they can count on you for steady love and wisdom.
 
 <!-- P245 | G210 -->
 ### Meeting the child[§](#meeting-the-child)
@@ -1144,36 +1148,45 @@ Watch what people actually do, whether you’re seeing a licensed therapist with
 <!-- P447 | G558 -->
 What would you tell your partner if they’d found a therapist in one of these directories and asked you whether to go? **Listing somebody here doesn’t mean they come recommended.** Ask your partner the [questions](#questions-to-ask-in-co-discernment) above and go over the [warning signs](#red-flags-regardless-of-credential) together. Having a license doesn’t make somebody safe to go to any more than the lack of one makes them dangerous. What tells you is how they behave.
 
-<!-- P448 | G560 -->
-**What could you afford to pay each time you go?** At Open Path Psychotherapy Collective ([openpathcollective.org](https://openpathcollective.org/)) in the US and Canada, figure in the one-time membership fee and the reduced session fees. That’s only one of the directories where you can look for a therapist who charges on a sliding scale.
+<!-- P448 | G559 -->
+**If you’d like a peer to talk to tonight**, look up the number for a warmline in your area and check the hours you can call. In the US you can use [this directory](https://helplinefaqs.nami.org/article/577-nami-national-warmline-directory). If you’re in crisis you’ll need more help than a warmline can give you.
 
-Ask at your community mental health center about fees on a sliding scale. What does the training clinic at the nearest graduate program charge? It’s often cheaper to see a therapist in a group than individually.
+<!-- P448a | G561 -->
+**What if it’s somebody else’s drinking you’d like to talk about?** You can go to an [Al-Anon](https://al-anon.org/) meeting yourself. There’s also [ACA](https://acawso.org/) if you grew up with alcoholism or other trouble in your family.
 
-<!-- P448a | G560 -->
-If you’d just like to talk to a peer, look for a warmline in your area and check the hours they’re there. Here’s a [US directory](https://helplinefaqs.nami.org/article/577-nami-national-warmline-directory). For a crisis you need other help.
+For your own drinking or drug use there’s [Alcoholics Anonymous](https://aa-intergroup.org/) (AA) or [Narcotics Anonymous](https://na.org/meetingsearch/) (NA). All four are **twelve-step groups** and you can find a meeting just about anywhere. Your peers run the meetings and there are no dues. You’ll hear about a higher power as you understand it.
 
-<!-- P448b | G562 -->
-**What do you need help with that’s beyond the two of you?**
+If you’d rather leave religion out of it, [SMART Recovery](https://smartrecovery.org/about-us/frequently-asked-questions) draws on cognitive behavioral therapy (CBT) to teach you how to handle the urge to use again. You work out for yourself why you want to change and how to get some balance in your life. You don’t need a higher power or have to think of yourself as having a disease for the rest of your life. The meetings are free, online and in person.
 
-For somebody to work with you on **trauma**, look into [Somatic Experiencing](https://traumahealing.org/scope/), [EMDR](https://www.emdria.org/), [Internal Family Systems](https://ifs-institute.com/getting-started) (IFS) and [Brainspotting](https://brainspotting.com/). **When you’ve been hurt in a relationship** you might also look into IFS, [AEDP](https://aedpinstitute.org/) or a therapist who works with attachment.
+[LifeRing Secular Recovery](https://lifering.org/) is for people who want to abstain and would like a secular group run by their peers. [Women for Sobriety](https://www.womenforsobriety.org/) has groups where you can work on getting sober in the company of other women.
 
-If you and your romantic partner are looking for **couples counseling**, there’s [Emotionally Focused Therapy](https://iceeft.com/) (EFT), [Imago](https://imagorelationships.org/couples-individuals/) and the [Gottman Method](https://www.gottman.com/).
+If your drinking’s a problem and you don’t need to give it up altogether, there’s [Moderation Management](https://moderation.org/). With [HAMS](https://hams.cc/) you choose what you’d like to do about your drinking. The letters stand for Harm Reduction, Abstinence, and Moderation Support.
 
-In a **spiritual emergency**, where would you find somebody who knew what you were talking about? There’s the [Spiritual Emergence Network](https://www.spiritualemergence.org/) and if you’ve gotten into trouble meditating there’s [Cheetah House](https://www.cheetahhouse.org/cheetah-house-resources).
+If you’re interested in what the Buddha’s Four Noble Truths and meditation have to do with addiction, you can go to peer meetings of either [Recovery Dharma](https://recoverydharma.org/) or [Refuge Recovery](https://www.refugerecovery.org/). When they [went their separate ways in 2019](https://recoverydharma.org/joint-statement-july-2019/) the people starting Recovery Dharma decided to have their peers run the whole organization. I’d also want to know about [Spirit Rock’s decision](https://tricycle.org/wp-content/uploads/2019/02/Spirit-Rock-EAR-Council-Statement-regarding-Noah-Levine.pdf) that year to withdraw its authorization for Refuge Recovery’s founder Noah Levine to teach, after looking into allegations of sexual misconduct [which he denied](https://tricycle.org/article/against-the-stream-closes-doors/).
 
-<!-- P448c | G567 -->
-**What can you try on your own?** Even if you can’t afford to see an IFS therapist or a Somatic Experiencing practitioner, you can try some of the exercises yourself. For free IFS material try [the IFS Institute](https://ifs-institute.com/getting-started) or search for “IFS self-led” or “Internal Family Systems self-therapy.” You can get the [SCOPE exercises](https://traumahealing.org/scope/) free from Somatic Experiencing International.
+<!-- P448b | G563 -->
+When you need more help than your peers can give you, **where do you start looking?**
 
-Search YouTube for “inner child work,” “IFS” or “somatic practice” and be choosy about what you find there since the quality varies a great deal. You can also find free [loving-kindness](https://www.tarabrach.com/guided-meditation-metta-lovingkindness/) and [mindfulness meditations](https://www.tarabrach.com/guided-meditations/) online.
+- **Trauma** · Look into [Somatic Experiencing](https://traumahealing.org/scope/), [EMDR](https://www.emdria.org/), [Internal Family Systems](https://ifs-institute.com/getting-started) (IFS) and [Brainspotting](https://brainspotting.com/).
+- **Spiritual emergency** · There’s the [Spiritual Emergence Network](https://www.spiritualemergence.org/) and if you’ve gotten into trouble meditating there’s [Cheetah House](https://www.cheetahhouse.org/cheetah-house-resources).
+- **When you’ve been hurt in a relationship** you might also look into IFS, [AEDP](https://aedpinstitute.org/) or a therapist who works with attachment.
+- **For couples** there’s [Emotionally Focused Therapy](https://iceeft.com/) (EFT), [Imago](https://imagorelationships.org/couples-individuals/) and the [Gottman Method](https://www.gottman.com/).
 
-<!-- P449 | G564 G565 -->
-**For trouble with addiction**
+<!-- P448c | G565 -->
+Say you’ve found just the kind of therapist you’re looking for and you can’t afford what they charge. **How much could you pay and still afford to go back?** If you’d be willing to see a therapist in a group, that’s often cheaper than going individually.
 
-- For a twelve-step meeting try Alcoholics Anonymous (AA) or Narcotics Anonymous (NA).
-- SMART Recovery’s secular approach draws on cognitive behavioral therapy (CBT). LifeRing is for people who want to abstain and would like a secular group run by their peers.
-- Recovery Dharma has peer meetings based on Buddhist teachings and meditation.
-- With Women for Sobriety you can work on getting sober in the company of other women.
-- There’s also Moderation Management and, for harm reduction, HAMS.
+But maybe you’d rather see somebody one on one. When you call your community mental health center to ask whether they have a sliding scale, even a yes won’t tell you whether you can afford to go. What would a session cost *you*? That’s the figure to compare with the fee at a nearby clinic where graduate students train to be therapists.
+
+In the US and Canada you can also look for a therapist through Open Path Psychotherapy Collective ([openpathcollective.org](https://openpathcollective.org/)). Suppose the reduced fee for a session there is lower than what you’ve found in another sliding-scale directory. With Open Path there’s a one-time membership fee as well. Would you go enough times to save more on the sessions than you’d pay to join?
+
+<!-- P449 | G567 -->
+Maybe even the lowest fee is more than you can manage. Or you’ve found an IFS therapist or a Somatic Experiencing practitioner you can afford to see and you can’t get an appointment. In either case **you can try some of the exercises on your own.**
+
+There’s free material from [the IFS Institute](https://ifs-institute.com/getting-started) on working with the different parts of yourself. You can read all about what an IFS therapist does and still wonder how to go about it when it’s just you. That’s why it helps to search for “IFS self-led” or “Internal Family Systems self-therapy.”
+
+If you’d rather start with your body, Somatic Experiencing International has the free [SCOPE exercises](https://traumahealing.org/scope/). Sometimes it’s hard to picture how to do an exercise till you’ve seen somebody do it. You can find demonstrations on YouTube by searching for “inner child work,” “IFS” or “somatic practice.” Be choosy about whose example you follow there since the quality varies a great deal.
+
+If you keep having to stop in the middle of a meditation to read what comes next, you might like to have somebody talk you through it. These recordings of [loving-kindness](https://www.tarabrach.com/guided-meditation-metta-lovingkindness/) and [mindfulness meditations](https://www.tarabrach.com/guided-meditations/) are free.
 
 <!-- P450 -->
 ---
@@ -1254,22 +1267,21 @@ Who’ll see to the **anonymous messages**? Everybody in the group needs a way t
 How much say does the person you’d be criticizing have over what happens to you afterward? Even if you aren’t afraid they’ll get back at you it can cost you a lot with the others. Speak to them directly when you can. For the things you can’t say to them yet, agree on a way to do it anonymously **from the day you start**.
 
 <!-- P473 | G471 -->
-- You might write in a shared document where you can stay anonymous and don’t have to sign anything. You can also use an online form with no identifying metadata or take turns collecting anonymous messages and bringing them to the group with whatever might identify people left out.
-- What you wrote gets read out loud on the group call and the keeper doesn’t get to filter what’s read.
+On the group call you’ll hear all the feedback read aloud, even a criticism of the keeper. The keeper leaves out names and anything else that would give people away but doesn’t get to pick and choose which notes to read.
 
 <!-- P473a | G624a -->
 **A Shared Document**
 
-Before you settle on [Google Docs](https://support.google.com/docs/answer/2494888?hl=en), [Etherpad](https://etherpad.org/) or any other shared document, try writing a few words in it yourselves. If the document tells the others which of you wrote what, you haven’t got an anonymous way of leaving notes yet.
+Try leaving an unsigned note in a document you share on [Google Docs](https://support.google.com/docs/answer/2494888?hl=en), [Etherpad](https://etherpad.org/) or whatever you’re thinking of using. Can the others see who added it? If they can, leaving your name off the note hasn’t done you much good.
 
 Once everybody can add a note anonymously, the keeper goes through the document and reads it aloud on the group call.
 
 <!-- P473b -->
 **An Anonymous Form or Message Service**
 
-How anonymous is a complaint about the keeper if the first thing the keeper sees is who sent it? Before you settle on a form or a message service, try sending a few words yourselves and see whether the keeper or anybody else can tell which of you wrote what.
+You can set up a **Google Form** for anonymous responses and put the link in the group chat. The keeper gets the responses and reads them aloud on group calls. For **texts or email** the keeper checks a separate service such as Google Voice or an anonymous email account.
 
-You can put a link to a **Google Form** in the group chat and have it set up for anonymous responses. The keeper gets the responses and reads them aloud on group calls. For **texts or email** the keeper checks a separate service such as Google Voice or an anonymous email account.
+Suppose the complaint’s about the keeper. What will they see when your message comes in? Before you settle on a service or a form, try sending a message yourselves and see whether the keeper or anybody else can tell who sent it. If you use an online form, make sure it collects no information that could identify the writer.
 
 <!-- P473c | G624b -->
 **Taking Turns as Keeper**
@@ -1470,7 +1482,7 @@ There’s no discharging a feeling you can’t even let yourself feel. How much 
 If you’re a man, how about pairing up with another man? If you’re a woman, consider working with another woman. Who would you feel free to cry or get angry with? If you don’t fit either category, go by what works for you, whether that’s a mixed pair, a queer or trans group of your own or doing the work by yourself.
 
 <!-- P525 | G056 -->
-You aren’t going backwards by choosing to work with somebody of your own gender. Often the only way to get at something you’ve been taught to keep to yourself is to name it in the company of people who’ve had to keep it to themselves too. Re-evaluation Counseling (RC) has had liberation groups organized around gender, race and class for decades. Hearthwork follows RC in this wherever it helps.
+You aren’t going backwards by choosing a partner of your own gender. Often the only way you can talk about something you’ve been brought up to hide is with somebody who’s had to hide it too. Re-evaluation Counseling (RC) has had liberation groups organized around gender, race and class for decades. Hearthwork follows RC in this wherever it helps.
 
 <!-- P526 | G057 -->
 ### On possession, oppression, and what reparenting reaches[§](#on-possession-oppression-and-what-reparenting-reaches)
@@ -1481,7 +1493,7 @@ If the caste you were born into is running your whole life, how much good does i
 In many cultures people recognize oppression, possession, witchcraft attacks and entities that have come down through a family as major causes of suffering. That’s how they’re understood in Hearthwork too, though you’ll seldom hear them spoken of that way in mainstream Western therapy. Reparenting’s as much at the center of how we work with them as it is of the rest of Hearthwork, and what it does is different in each case.
 
 <!-- P528 | G066 G067 -->
-**How long does a cleansing last?** People often get real relief on the spot from an exorcism, a ritual or a recitation from a sacred text. Often the relief wears off again. How come the door’s still open once the healer’s dealt with the entity? Your unparented little one’s so hungry for somebody to attach to they’ll even attach to an entity that doesn’t give a damn about them.
+**How long does a cleansing last?** People often get real relief on the spot from an exorcism, a ritual or a recitation from a sacred text. What we’ve noticed in Hearthwork is how often the effect wears off. How come the door’s still open once the healer’s dealt with the entity? Your unparented little one’s so hungry for somebody to attach to they’ll even attach to an entity that doesn’t give a damn about them.
 
 <!-- P529 | G067 -->
 By all means get the help that’s available in your own tradition and go right on reparenting your little one. You’re giving them somebody safer to attach to, your own inner adult, and in the process you’re developing the love that eventually closes the door. Something hostile can’t go on being hostile in the presence of that love.

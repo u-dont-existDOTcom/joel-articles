@@ -1,0 +1,43 @@
+{
+ "batch": "whole-1222-r3b",
+ "tries": [
+  {
+   "key": "hww3b-G613",
+   "lineage": "hww3-G613",
+   "text": "**While You’re Still Deciding**\nYou might well wonder why the coordinator of [class name] is asking you such personal questions when you haven’t even decided to join. Say you’re in the middle of a crisis and need more help than the people in the class can give each other. You’d both want to find that out before the first meeting.\nThe coordinator will use your answers only to work out with you whether the class is right for you now and what you’d need to take part. They’ll keep your answers confidential, with [some exceptions](#legal-frame-and-participant-agreement) you’ll want to know about before you decide how much to say.",
+   "early_links": [
+    [
+     "While You’re Still Deciding",
+     "The person filling in the form has yet to commit to the class."
+    ],
+    [
+     "why the coordinator",
+     "The applicant has a reason to question being asked for personal information so early."
+    ],
+    [
+     "middle of a crisis",
+     "The class may be unable to offer enough help, which gives both people a reason to ask about current circumstances."
+    ],
+    [
+     "before the first meeting",
+     "Explains what the applicant and coordinator would want to find out while there is still time to decide."
+    ],
+    [
+     "use your answers only",
+     "Limits use of the answers to deciding together whether to join now and what support the applicant would need."
+    ],
+    [
+     "keep your answers confidential",
+     "The applicant can read the exceptions to confidentiality while they still have a choice about how much to disclose."
+    ]
+   ],
+   "call": "Human",
+   "chance": 0.55,
+   "humanized": "GPT 6.3 Astra, fix round 3 of his whole check (2026-12-22)",
+   "short_ok": "the heading, which isn't a sentence",
+   "reader": "read against July, the brief and the blocks before",
+   "diag": "G613 alone, quote marks off",
+   "fix": "back to Astra, or the whole check decides"
+  }
+ ]
+}
