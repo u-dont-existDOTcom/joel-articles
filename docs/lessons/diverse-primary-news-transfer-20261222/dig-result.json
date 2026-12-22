@@ -1,0 +1,30 @@
+{
+  "name": "dig",
+  "task_id": "03a7183b-f8bd-4392-905b-a5f30cec4125",
+  "sha256": "79fdcfd89ea4fbb295d0826ac093ce105f5e57d477a1e3ba0b8b252785887b64",
+  "summary": {
+    "name": "dig",
+    "sha256": "79fdcfd89ea4fbb295d0826ac093ce105f5e57d477a1e3ba0b8b252785887b64",
+    "words": 177,
+    "headline": "Human Written",
+    "prediction_short": "Human",
+    "fraction_ai": 0,
+    "fraction_ai_assisted": 0,
+    "fraction_human": 1,
+    "version": "4.1",
+    "source": "new",
+    "dashboard_link": "https://www.pangram.com/history/aa85a4bf-c80c-4976-bd7b-28e6bbf45fae",
+    "utc": "2026-12-22T00:13:16Z",
+    "key": 2
+  },
+  "windows": [
+    {
+      "label": "Human Written",
+      "confidence": "High",
+      "word_count": 180,
+      "start_index": 0,
+      "end_index": 1019,
+      "text": "Pupils on the St John’s College archaeology summer school in Cambridge have dug up the remains of what seems to have been a late Victorian household’s clear-out of crockery and glassware.\nMore than a thousand pieces of pottery and glass were found in one of five small pits dug in July behind the houses in Lower Park Street, which Jesus College built for its servants in the early 1800s. The finds came from the area of the garden of what is now No 23. The archaeologists believe the fragments were dumped between 1870 and 1900, possibly to help drainage in a planting hole.\nAmong the finds were pieces of three pottery figurines, Willow pattern tableware and the remains of a punch bowl which may date from the 18th century and have been a family heirloom.\nThere were also fragments of at least three glass infant feeding bottles. Craig Cessford of the Cambridge Archaeological Unit suggests in his report that the presence of a baby may help identify in documentary records the household that threw these things out."
+    }
+  ]
+}
