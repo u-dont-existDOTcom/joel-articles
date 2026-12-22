@@ -1,0 +1,30 @@
+{
+  "name": "consultation",
+  "task_id": "f62d4fbd-eef1-4be6-9c6f-a4a66a8b92c0",
+  "sha256": "6552494aa8a31d9ea7c88c86e11d6198e523e351207f1e7b0dc9887f84139901",
+  "summary": {
+    "name": "consultation",
+    "sha256": "6552494aa8a31d9ea7c88c86e11d6198e523e351207f1e7b0dc9887f84139901",
+    "words": 114,
+    "headline": "Human Written",
+    "prediction_short": "Human",
+    "fraction_ai": 4.830058376415109e-23,
+    "fraction_ai_assisted": 6.734259423269349e-22,
+    "fraction_human": 1,
+    "version": "4.1",
+    "source": "new",
+    "dashboard_link": "https://www.pangram.com/history/a4c38181-43ad-409d-b13a-e17c97265322",
+    "utc": "2026-12-22T04:44:43Z",
+    "key": 2
+  },
+  "windows": [
+    {
+      "label": "Human Written",
+      "confidence": "High",
+      "word_count": 121,
+      "start_index": 0,
+      "end_index": 730,
+      "text": "Olney Town Council has published the draft Olney Neighbourhood Plan for a six-week formal public consultation beginning on Monday 4 April.\nPeople can read the draft online or go to the town council offices or Olney Library, where copies are available. Further information is on the Neighbourhood Plan website.\nComments must reach the council by 5pm on Monday 16 May. The town clerk, Liam Costello, says the responses cannot be confidential, as all comments will be made public.\nPeople can send their comments by email to consultation@olneytowncouncil.gov.uk or write to FREEPOST RTHY-ZXGT-TKKA, Olney Town Council, The Olney Centre, High Street, Olney, MK46 4EF. The telephone number given in the council's notice is 01234 711679."
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "name": "registrars",
+  "task_id": "00ce5b57-526a-4b64-9dd0-09b52b7cf285",
+  "sha256": "15b216db331ba84ab499cc7cb9db02ebbe40c3704cd457a73af4283cc4c24b60",
+  "summary": {
+    "name": "registrars",
+    "sha256": "15b216db331ba84ab499cc7cb9db02ebbe40c3704cd457a73af4283cc4c24b60",
+    "words": 325,
+    "headline": "Human Written",
+    "prediction_short": "Human",
+    "fraction_ai": 1.1013343570454026e-9,
+    "fraction_ai_assisted": 1.2965034533712206e-17,
+    "fraction_human": 1,
+    "version": "4.1",
+    "source": "new",
+    "dashboard_link": "https://www.pangram.com/history/80c0e17d-cd89-4c30-9b74-52020a7932cf",
+    "utc": "2026-12-22T04:44:34Z",
+    "key": 2
+  },
+  "windows": [
+    {
+      "label": "Human Written",
+      "confidence": "High",
+      "word_count": 38,
+      "start_index": 0,
+      "end_index": 230,
+      "text": "Shropshire Council has announced changes to its registration service in four market towns. The office in Oswestry will move from Castle View to Oswestry Library and Hub next door, in Arthur Street (SY11 1JN), on Thursday 24 March."
+    },
+    {
+      "label": "Human Written",
+      "confidence": "Medium",
+      "word_count": 11,
+      "start_index": 230,
+      "end_index": 296,
+      "text": " The council expects the move to make the service more accessible."
+    },
+    {
+      "label": "Human Written",
+      "confidence": "High",
+      "word_count": 128,
+      "start_index": 296,
+      "end_index": 1028,
+      "text": " The office will shut at 4.30pm on Tuesday 22 March and open again on Tuesday 29 March, after Easter.\nThe registration service in Church Stretton is to move too, from the Visitor Information Centre and Church Stretton Library in Church Street to the Sylvester Horne Institute in High Street (SY6 6BY). The new hours for seeing the registrar there are 2pm to 4pm on Tuesdays, by appointment only.\nThe office in Bishop's Castle will remain at Enterprise House on Station Street (SY9 5AO), but from 1 April the registrar will see people between 10am and 12.30pm on Tuesdays, by appointment only. The Wem office, which is staying at Edinburgh House, New Street (SY4 5DB), is changing to the same appointment-only hours but on Thursdays."
+    },
+    {
+      "label": "Human Written",
+      "confidence": "Low",
+      "word_count": 16,
+      "start_index": 1028,
+      "end_index": 1115,
+      "text": " The council did not say when the changes in Church Stretton and Wem would take effect."
+    },
+    {
+      "label": "Human Written",
+      "confidence": "High",
+      "word_count": 143,
+      "start_index": 1115,
+      "end_index": 1938,
+      "text": "\nTo make an appointment to register a birth or death, or to give notice of a marriage or civil partnership, people can still call 0345 678 9016 or go to shropshire.gov.uk/registrar.nsf. Full opening times for all the registration offices can be found on the council's website.\nKaren Calder, the council's cabinet member for registration services, welcomed the retention of the service in Church Stretton, Wem and Bishop's Castle, where its future had been in doubt. She hoped the new premises in Oswestry and Church Stretton would be more convenient for customers.\nMs Calder decided on the changes to opening hours at a session on 27 January, following a consultation on the registrars service review held in May and June 2015. The two office moves were neither part of that consultation nor decided at the January session."
+    }
+  ]
+}
