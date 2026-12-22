@@ -23,11 +23,14 @@ def blocks_of(kind):
 
 
 def main(date):
+    # maps against the candidates as they stand now: run it before the next fix goes in, and never again for an older date
     R = os.path.join(W, "results-" + date); rows = []
     for part in ("G1", "G2", "G3", "P1", "P2"):
+        if not os.path.exists(os.path.join(R, "RESULT-%s.json" % part)):
+            continue  # since 2026-12-22 a round may check only the parts that changed
         res = json.load(open(os.path.join(R, "RESULT-%s.json" % part)))
         alt = os.path.join(R, "TEXT-%s-as-read.txt" % part)
-        text = open(alt if os.path.exists(alt) else os.path.join(W, "DRAFT-TEXT-%s.txt" % part), encoding="utf-8").read()
+        text = open(alt if os.path.exists(alt) else next(f for f in (os.path.join(W, "paste-" + sys.argv[1], "DRAFT-TEXT-%s.txt" % part), os.path.join(W, "DRAFT-TEXT-%s.txt" % part)) if os.path.exists(f)), encoding="utf-8").read()
         assert len(text) == res["chars"], part
         bl = [(b, norm(x)) for b, x in blocks_of(part[0])]
         lines, pos, cur = [], 0, 0

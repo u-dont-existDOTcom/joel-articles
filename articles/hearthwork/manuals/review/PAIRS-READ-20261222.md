@@ -1,6 +1,6 @@
 # The pairs manual read start to finish against July (2026-12-22)
 
-I read `PAIRS-ORIGINAL-20260722.md` (lines 112–1274) and the working manual (`checks/pairs/CANDIDATE.md`, sha256 e18a5e11, after Astra's Whole-Fix1) side by side, part by part, looking for claims and instructions that changed, went missing or came from nowhere.
+I read `PAIRS-ORIGINAL-20260722.md` (lines 112–1274) and the working manual (`checks/pairs/CANDIDATE.md`, sha256 e18a5e11, after Astra's Whole-Fix1; the four resource blocks and P243 to P244a were read again after Whole-Fix4) side by side, part by part, looking for claims and instructions that changed, went missing or came from nowhere.
 
 **Changes of rule, all his:** recordings by everybody's written agreement instead of never (M14); what to do if staying puts you in danger or the call drops, and whom to call then (his page 7 answer R7); who keeps a recording and until when (R6); the private word with the person a note is about, just before the call (R10).
 
