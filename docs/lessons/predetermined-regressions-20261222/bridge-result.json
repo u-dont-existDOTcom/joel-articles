@@ -1,0 +1,54 @@
+{
+  "name": "bridge",
+  "task_id": "68720b6d-c90c-4a6d-8d39-14306ec6a9b4",
+  "sha256": "c6b3fbbea089361dedd5a52e04ff210f7883edf23899715b598056a3aea2d94a",
+  "summary": {
+    "name": "bridge",
+    "sha256": "c6b3fbbea089361dedd5a52e04ff210f7883edf23899715b598056a3aea2d94a",
+    "words": 166,
+    "headline": "AI Generated",
+    "prediction_short": "AI",
+    "fraction_ai": 0.9999983906745911,
+    "fraction_ai_assisted": 4.276314497610758e-36,
+    "fraction_human": 0.0000015916941720206523,
+    "version": "4.1",
+    "source": "new",
+    "dashboard_link": "https://www.pangram.com/history/e248594d-7bea-4e42-95f3-04d6c60d0009",
+    "utc": "2026-12-22T05:18:19Z",
+    "key": 2
+  },
+  "windows": [
+    {
+      "label": "AI-Generated",
+      "confidence": "Medium",
+      "word_count": 95,
+      "start_index": 0,
+      "end_index": 493,
+      "text": "Motorists will be able to cross Old Mill Bridge on Sundays until 10am and again from 4pm starting September 8, following a 6–3 vote by the town council on Tuesday to retain the Sunday closure but shorten its hours.\nUnder the six-month trial, which ends on September 1, the bridge has been closed to motor traffic from 8am to 6pm on Sundays. Local traders had asked for more time for deliveries at both ends of the day and will now have an extra two hours in the morning and two in the evening."
+    },
+    {
+      "label": "AI-Generated",
+      "confidence": "Low",
+      "word_count": 40,
+      "start_index": 493,
+      "end_index": 737,
+      "text": "\nPedestrians, cyclists and emergency vehicles can still cross the bridge at any time on Sundays. While the bridge is closed to other traffic the Sunday buses will continue to be diverted over North Road Bridge, adding seven minutes to journeys."
+    },
+    {
+      "label": "AI-Generated",
+      "confidence": "High",
+      "word_count": 22,
+      "start_index": 737,
+      "end_index": 859,
+      "text": "\nThe consultation on the Sunday closure drew 240 responses, of which 158 were in favour of keeping it and 82 were against."
+    },
+    {
+      "label": "AI-Generated",
+      "confidence": "Medium",
+      "word_count": 11,
+      "start_index": 859,
+      "end_index": 913,
+      "text": " The council is to review the new hours in six months."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "archive",
+  "task_id": "9cd9ecf8-993f-41b7-80ef-9ced0262e7ee",
+  "sha256": "1034b4f87d8b9deeb8a39109b1e957d09566a63d5b2c02d45839946302c9ad5c",
+  "summary": {
+    "name": "archive",
+    "sha256": "1034b4f87d8b9deeb8a39109b1e957d09566a63d5b2c02d45839946302c9ad5c",
+    "words": 168,
+    "headline": "AI Generated",
+    "prediction_short": "AI",
+    "fraction_ai": 1,
+    "fraction_ai_assisted": 1.401298464324817e-43,
+    "fraction_human": 5.778692131340653e-28,
+    "version": "4.1",
+    "source": "new",
+    "dashboard_link": "https://www.pangram.com/history/cfeb9723-b519-4faf-aca2-79ea89147d4b",
+    "utc": "2026-12-22T05:18:29Z",
+    "key": 2
+  },
+  "windows": [
+    {
+      "label": "AI-Generated",
+      "confidence": "High",
+      "word_count": 169,
+      "start_index": 0,
+      "end_index": 939,
+      "text": "Bound copies of 52 issues of the Darnham Chronicle dating from 1938 and 1939 have been found by a volunteer clearing the back room of a former stationery shop in Darnham in preparation for renovations.\nThe volunteer offered the volumes to the town archive last Friday, and the archive accepted them and took delivery that day. Staff confirmed that 17 of the issues were missing from the collection. Since a flood damaged the newspaper's own files in 1968 the archive has been trying to fill the gaps in its run of the Chronicle with copies kept by readers.\nSome of the bindings are mildewed, so conservation staff will have to examine the volumes for mould before scanning can begin. The archive intends to scan the volumes once it is safe to do so and put the scans online free of charge, but has not set a date.\nThe 35 duplicate issues may be used by local school pupils for supervised history research, provided they are safe to handle."
+    }
+  ]
+}
