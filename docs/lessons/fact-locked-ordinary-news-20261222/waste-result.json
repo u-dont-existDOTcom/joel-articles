@@ -1,0 +1,30 @@
+{
+  "name": "waste",
+  "task_id": "3db7cc83-a45a-44a6-9b05-af65141d5b6a",
+  "sha256": "66814fee39822d7c93c8ac05e1c2c4c33148950e091e9156e4ddaae3b30b88a0",
+  "summary": {
+    "name": "waste",
+    "sha256": "66814fee39822d7c93c8ac05e1c2c4c33148950e091e9156e4ddaae3b30b88a0",
+    "words": 199,
+    "headline": "Human Written",
+    "prediction_short": "Human",
+    "fraction_ai": 4.850102778499376e-39,
+    "fraction_ai_assisted": 1.1792469696004938e-32,
+    "fraction_human": 1,
+    "version": "4.1",
+    "source": "new",
+    "dashboard_link": "https://www.pangram.com/history/2cc48a87-2991-4255-8cb9-7ed7083abb1c",
+    "utc": "2026-12-22T04:44:00Z",
+    "key": 2
+  },
+  "windows": [
+    {
+      "label": "Human Written",
+      "confidence": "High",
+      "word_count": 205,
+      "start_index": 0,
+      "end_index": 1182,
+      "text": "Household rubbish and recycling due for collection in Shropshire on Easter Monday, 28 March, will be picked up on Tuesday instead. Because of the bank holiday the crews will be a day behind all week, so Friday's collections will take place on Saturday.\nCrews will be out on Good Friday as usual, and from Monday 4 April they will be back on their regular rounds. Shropshire Council is asking anyone who is unsure when to put out their bins, boxes or bags to look at the collection calendar delivered to their home or check the date using the council's online collection finder at shropshire.gov.uk/binday.\nCat Slaytor, communications manager at Veolia, said she expected a lot of rubbish from homes and gardens over the Easter bank holiday weekend. She urged people to recycle or compost as much of it as possible rather than put it in the dustbin.\nAll five of the county's household recycling centres will be open every day over the Easter weekend between 9am and 5pm. They are at Faraday Drive in Bridgnorth, Battlefield Enterprise Park in Shrewsbury, Long Lane Industrial Estate in Craven Arms, Mile Oak Industrial Estate in Oswestry and Waymills Industrial Estate in Whitchurch."
+    }
+  ]
+}
