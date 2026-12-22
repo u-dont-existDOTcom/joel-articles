@@ -23,6 +23,20 @@ def opt(name, d=""):
     return sys.argv[sys.argv.index(name) + 1] if name in sys.argv else d
 
 
+def aligned(text, pairs):
+    """The pairs matched to the sentences the ledger will split the plain text into: pairs that fall in one of its
+    sentences are joined (first cue, notes one after the other); a sentence no pair is about comes back as None."""
+    from round import plain
+    ss, out, k = sentences(plain(text)), [], 0
+    pairs = [[plain(c), n] for c, n in pairs]
+    for s in ss:
+        got = []
+        while k < len(pairs) and pairs[k][0].strip() and pairs[k][0] in s and (not got or s.index(pairs[k][0]) >= s.index(got[-1][0])):
+            got.append(pairs[k]); k += 1
+        out.append([got[0][0], " ".join(n for _, n in got)] if got else None)
+    return ss, out, k == len(pairs)
+
+
 def tries_for(blocks, changed, pfx, reads, bad, who, alone_only):
     def make(run, key, lineage, diag, **kw):
         links = []

@@ -726,11 +726,13 @@ You might draw on your connection to the divine to develop your inner adult, or 
 
 Hearthwork leaves it up to you what you think the inner adult ultimately is. How much difference do you suppose it makes to the baby in your arms?
 
-<!-- P244 -->
-What does matter to that baby is whether they can count on you for steady love and wisdom. You can grow into that kind of parent through any of those practices.
+<!-- P244 | G115 -->
+Any of those practices can help you grow into the kind of parent that baby needs.
 
-<!-- P244a | G115 -->
-You need time alone with your little one and you need people in your life who can show you ways of taking care of them your family never knew. With a steady peer counseling partner you get to practice *borrowed adulthood* week after week, learning little by little to do for yourself what your partner’s been doing to help you settle down. And when it’s your turn to listen, they’re learning from you. When you trust each other enough to take turns like that, you’re each helping the other grow into that parent even when neither of you is working on it directly.
+You need time alone with your little one and you need people in your life who can show you ways of taking care of them your family never knew. With a steady peer counseling partner you get to practice *borrowed adulthood* week after week, learning little by little to do for yourself what your partner’s been doing to help you settle down. When you trust each other enough to trade places, your partner learns the same thing from you, even in sessions where neither of you is working directly on the inner adult.
+
+<!-- P244a -->
+What matters to that baby is whether they can count on you for steady love and wisdom.
 
 <!-- P245 | G210 -->
 ### Meeting the child[§](#meeting-the-child)
@@ -1146,41 +1148,42 @@ Watch what people actually do, whether you’re seeing a licensed therapist with
 <!-- P447 | G558 -->
 What would you tell your partner if they’d found a therapist in one of these directories and asked you whether to go? **Listing somebody here doesn’t mean they come recommended.** Ask your partner the [questions](#questions-to-ask-in-co-discernment) above and go over the [warning signs](#red-flags-regardless-of-credential) together. Having a license doesn’t make somebody safe to go to any more than the lack of one makes them dangerous. What tells you is how they behave.
 
-<!-- P448 | G560 -->
-**What could you afford to pay each time you go?** Ask at your community mental health center whether they have a sliding scale and what you’d pay for a session. Compare that with the fee at a nearby clinic where graduate students train to be therapists. If you’d be willing to see a therapist in a group, that’s often cheaper than going individually.
+<!-- P448 | G559 -->
+**If you’d like a peer to talk to tonight**, look up the number for a warmline in your area and check the hours you can call. In the US you can use [this directory](https://helplinefaqs.nami.org/article/577-nami-national-warmline-directory). If you’re in crisis you’ll need more help than a warmline can give you.
 
-In the US and Canada you can look for a therapist through Open Path Psychotherapy Collective ([openpathcollective.org](https://openpathcollective.org/)). When you compare the cost with what therapists in other sliding-scale directories charge, count the one-time membership fee along with Open Path’s reduced fee for each session.
+<!-- P448a | G561 -->
+**What if it’s somebody else’s drinking you’d like to talk about?** You can go to an [Al-Anon](https://al-anon.org/) meeting yourself. There’s also [ACA](https://acawso.org/) if you grew up with alcoholism or other trouble in your family.
 
-<!-- P448a | G560 -->
-A warmline is a number you can call when you’d like a peer to talk to. Look for one in your area and check the hours you can call, using [this directory](https://helplinefaqs.nami.org/article/577-nami-national-warmline-directory) if you’re in the US. If you’re in crisis you’ll need more help than a warmline can give you.
+For your own drinking or drug use there’s [Alcoholics Anonymous](https://aa-intergroup.org/) (AA) or [Narcotics Anonymous](https://na.org/meetingsearch/) (NA). All four are **twelve-step groups** and you can find a meeting just about anywhere. Your peers run the meetings and there are no dues. You’ll hear about a higher power as you understand it.
 
-<!-- P448b | G562 -->
-**What do you need help with that’s beyond the two of you?**
+If you’d rather leave religion out of it, [SMART Recovery](https://smartrecovery.org/about-us/frequently-asked-questions) draws on cognitive behavioral therapy (CBT) to teach you how to handle the urge to use again. You work out for yourself why you want to change and how to get some balance in your life. You don’t need a higher power or have to think of yourself as having a disease for the rest of your life. The meetings are free, online and in person.
+
+[LifeRing Secular Recovery](https://lifering.org/) is for people who want to abstain and would like a secular group run by their peers. [Women for Sobriety](https://www.womenforsobriety.org/) has groups where you can work on getting sober in the company of other women.
+
+If your drinking’s a problem and you don’t need to give it up altogether, there’s [Moderation Management](https://moderation.org/). With [HAMS](https://hams.cc/) you choose what you’d like to do about your drinking. The letters stand for Harm Reduction, Abstinence, and Moderation Support.
+
+If you’re interested in what the Buddha’s Four Noble Truths and meditation have to do with addiction, you can go to peer meetings of either [Recovery Dharma](https://recoverydharma.org/) or [Refuge Recovery](https://www.refugerecovery.org/). When they [went their separate ways in 2019](https://recoverydharma.org/joint-statement-july-2019/) the people starting Recovery Dharma decided to have their peers run the whole organization. I’d also want to know about [Spirit Rock’s decision](https://tricycle.org/wp-content/uploads/2019/02/Spirit-Rock-EAR-Council-Statement-regarding-Noah-Levine.pdf) that year to withdraw its authorization for Refuge Recovery’s founder Noah Levine to teach, after looking into allegations of sexual misconduct [which he denied](https://tricycle.org/article/against-the-stream-closes-doors/).
+
+<!-- P448b | G563 -->
+When you need more help than your peers can give you, **where do you start looking?**
 
 - **Trauma** · Look into [Somatic Experiencing](https://traumahealing.org/scope/), [EMDR](https://www.emdria.org/), [Internal Family Systems](https://ifs-institute.com/getting-started) (IFS) and [Brainspotting](https://brainspotting.com/).
 - **Spiritual emergency** · There’s the [Spiritual Emergence Network](https://www.spiritualemergence.org/) and if you’ve gotten into trouble meditating there’s [Cheetah House](https://www.cheetahhouse.org/cheetah-house-resources).
 - **When you’ve been hurt in a relationship** you might also look into IFS, [AEDP](https://aedpinstitute.org/) or a therapist who works with attachment.
 - **For couples** there’s [Emotionally Focused Therapy](https://iceeft.com/) (EFT), [Imago](https://imagorelationships.org/couples-individuals/) and the [Gottman Method](https://www.gottman.com/).
 
-<!-- P448c | G567 -->
-**What can you try on your own?** Even if you can’t afford to see an IFS therapist or a Somatic Experiencing practitioner, you can try some of the exercises yourself.
+<!-- P448c | G565 -->
+**What could you afford to pay each time you go?** Ask at your community mental health center whether they have a sliding scale and what you’d pay for a session. Compare that with the fee at a nearby clinic where graduate students train to be therapists. If you’d be willing to see a therapist in a group, that’s often cheaper than going individually.
+
+In the US and Canada you can look for a therapist through Open Path Psychotherapy Collective ([openpathcollective.org](https://openpathcollective.org/)). When you compare the cost with what therapists in other sliding-scale directories charge, count the one-time membership fee along with Open Path’s reduced fee for each session.
+
+<!-- P449 | G567 -->
+Even if you can’t afford to see an IFS therapist or a Somatic Experiencing practitioner, **you can try some of the exercises yourself.**
 
 - To work with the different parts of yourself, start with the free material from [the IFS Institute](https://ifs-institute.com/getting-started). To find exercises you can do on your own, search for “IFS self-led” or “Internal Family Systems self-therapy.”
 - If you’d rather start with your body, try the free [SCOPE exercises](https://traumahealing.org/scope/) from Somatic Experiencing International.
 - Would it help to have somebody talk you through a meditation? You can listen to these free recordings of [loving-kindness](https://www.tarabrach.com/guided-meditation-metta-lovingkindness/) and [mindfulness meditations](https://www.tarabrach.com/guided-meditations/).
 - If you’d like to see somebody doing the exercises, search YouTube for “inner child work,” “IFS” or “somatic practice.” Be choosy about whose example you follow there since the quality varies a great deal.
-
-<!-- P449 | G564 G565 -->
-**For trouble with addiction**
-
-- Just about anywhere you go you can find a **twelve-step meeting** run by your peers where there are no dues and you’ll hear about a higher power as you understand it. Try [Alcoholics Anonymous](https://aa-intergroup.org/) (AA) or [Narcotics Anonymous](https://na.org/meetingsearch/) (NA) for yourself, [Al-Anon](https://al-anon.org/) if somebody else’s drinking is getting to you or [ACA](https://acawso.org/) if you grew up with alcoholism or other trouble in your family.
-- What if you’d like help with the urge to use again and you’d rather leave religion out of it? At [SMART Recovery](https://smartrecovery.org/about-us/frequently-asked-questions) you learn how to handle those urges using methods drawn from cognitive behavioral therapy (CBT). You work out for yourself why you want to change and how to get some balance in your life. You don’t need a higher power or have to think of yourself as having a disease for the rest of your life. The meetings are free, online and in person.
-- [LifeRing Secular Recovery](https://lifering.org/) is for people who want to abstain and would like a secular group run by their peers.
-- [Women for Sobriety](https://www.womenforsobriety.org/) has groups where you can work on getting sober in the company of other women.
-- [Moderation Management](https://moderation.org/) is for people whose drinking’s a problem and who don’t need to give it up altogether.
-- With [HAMS](https://hams.cc/) you choose what you’d like to do about your drinking. The letters stand for Harm Reduction, Abstinence, and Moderation Support.
-
-If you’re interested in what the Buddha’s Four Noble Truths and meditation have to do with addiction, you can go to peer meetings of either [Recovery Dharma](https://recoverydharma.org/) or [Refuge Recovery](https://www.refugerecovery.org/). When they [went their separate ways in 2019](https://recoverydharma.org/joint-statement-july-2019/) the people starting Recovery Dharma decided to have their peers run the whole organization. I’d also want to know about [Spirit Rock’s decision](https://tricycle.org/wp-content/uploads/2019/02/Spirit-Rock-EAR-Council-Statement-regarding-Noah-Levine.pdf) that year to withdraw its authorization for Refuge Recovery’s founder Noah Levine to teach, after looking into allegations of sexual misconduct [which he denied](https://tricycle.org/article/against-the-stream-closes-doors/).
 
 <!-- P450 -->
 ---

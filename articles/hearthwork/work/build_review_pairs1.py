@@ -43,7 +43,7 @@ b1 = sr.block_text(bl, i1)
 add = CARDS["P432"].split("\n\n")[-1]
 cards.append({"id": "P1", "type": "meaning", "title": "On the phone, do you each say where you are?", "advice": "approve",
               "approve_label": "add it", "spans": [sp1],
-              "edits": [{"block": i1, "before": b1, "after": b1.rstrip() + " " + add}],
+              "inserts": [{"before": i1 + 1, "kind": "p", "text": add}],
               "what": quoted("July's pairs manual, in full (lines 874–884)", july(874, 884)) + "\n\n" +
                       quoted("The passage now, in full", NOW["P432"]),
               "why": "Your R7 answer has partners agree ahead of time whether they'd want emergency services called where "
@@ -61,9 +61,16 @@ old = "For **texts or email** the keeper checks a separate service such as Googl
 i2, sp2 = span("the keeper checks a separate service such as Google Voice or an anonymous email account")
 b2 = sr.block_text(bl, i2)
 assert old in b2, b2
+new = CARDS["P473b"].split("\n\n")
+edits2 = [{"block": i2, "before": b2, "after": b2.replace(" " + old, "")}]
+for q, n in (("An Anonymous Form or Message Service", new[0]), ("Suppose the complaint’s about the keeper.", new[2])):
+    k, _ = span(q)
+    edits2.append({"block": k, "before": sr.block_text(bl, k), "after": n})
+assert edits2[0]["after"] == new[1], (edits2[0]["after"], new[1])
+edits2.sort(key=lambda e: e["block"])
 cards.append({"id": "P2", "type": "meaning", "title": "Do Google Voice and email keep a note anonymous?", "advice": "approve",
               "approve_label": "cut the sentence", "spans": [sp2],
-              "edits": [{"block": i2, "before": b2, "after": b2.replace(" " + old, "").replace(old, "").strip()}],
+              "edits": edits2,
               "what": quoted("July's pairs manual, in full (lines 990–994)", july(990, 994)) + "\n\n" +
                       quoted("The passage now, in full", NOW["P473b"]) + "\n\n" +
                       quoted("If you approve, the whole passage reads", CARDS["P473b"]),
@@ -97,6 +104,15 @@ R = {"format": "joel-suggestion-review-v1", "review_id": "hearthwork-manuals-pai
      "links": {"review": "https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/hearthwork/manuals/review/REVIEW-PAIRS1.md"},
      "types": {"meaning": {"label": "Meaning", "about": "where I'd change what the manual tells people to do"}},
      "suggestions": cards}
+import early_read  # noqa: E402  (the final reading each changed passage needs, R-payoff-first)
+READS = json.load(open(A + "checks/whole-manuals/CARDS-PAIRS1-READ.json", encoding="utf-8"))
+for c in cards:
+    t = sr.early_read_text(c, bl)
+    if "--show" in sys.argv:
+        print(c["id"], json.dumps(early_read.template(t)["sentence_quotes"], ensure_ascii=False, indent=1)); continue
+    c["early_read"] = dict(early_read.template(t), status="PASS", links=READS[c["id"]]["links"], cuts=READS[c["id"]]["cuts"])
+if "--show" in sys.argv:
+    sys.exit()
 probs = sr.check(R, bl)
 assert not probs, probs
 json.dump(R, open(M + "review/REVIEW-PAIRS1.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
@@ -104,7 +120,7 @@ out = ["# " + R["title"] + " (2026-12-22)", "",
        "Interactive page: the artifact linked in the chat. Text: [PAGE-PAIRS1.md](PAGE-PAIRS1.md). July original: "
        "[PAIRS-ORIGINAL-20260722.md](../PAIRS-ORIGINAL-20260722.md).", ""] + R["intro"] + [""]
 for c in cards:
-    out += ["## %s: %s" % (c["id"], c["title"]), "", "- **If you approve, it reads:** " + c["edits"][0]["after"], "", c["what"],
+    out += ["## %s: %s" % (c["id"], c["title"]), "", "- **If you approve, it reads:** " + (c.get("inserts") or [{}])[0].get("text", "\n\n".join(e["after"] for e in c.get("edits", []))), "", c["what"],
             "", "- **Why:** " + c["why"], "- **My advice:** " + c["advice_note"], ""]
 open(M + "review/REVIEW-PAIRS1.md", "w", encoding="utf-8").write("\n".join(out) + "\n")
 print("ok", len(cards), len(bl))
