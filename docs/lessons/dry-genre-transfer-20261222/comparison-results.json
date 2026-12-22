@@ -1,0 +1,84 @@
+[
+  {
+    "name": "C2",
+    "task_id": "6fb60f97-7b80-41d1-b4e6-4fd9088c2303",
+    "sha256": "55d51b1faea707654c9aacac0c9eab1f1f1ca8272c0df5445024a59bc1b0eda4",
+    "summary": {
+      "name": "C2",
+      "sha256": "55d51b1faea707654c9aacac0c9eab1f1f1ca8272c0df5445024a59bc1b0eda4",
+      "words": 87,
+      "headline": "Human Written",
+      "prediction_short": "Human",
+      "fraction_ai": 5.639253039215188e-24,
+      "fraction_ai_assisted": 1.5124722668911563e-28,
+      "fraction_human": 1,
+      "version": "4.1",
+      "source": "new",
+      "dashboard_link": "https://www.pangram.com/history/59178a7f-8972-4a54-9a06-14a718b0ba24",
+      "utc": "2026-12-22T05:41:20Z",
+      "key": 2
+    },
+    "windows": [
+      {
+        "text": "The study of freight traffic through the port of Arnswick in the years 1882–1891 is based on the surviving freight ledgers. Two ledgers for 1886 are missing. Whether these would have shown much the same pattern of freight traffic is not known.\nOf the 1,746 freight entries in the surviving ledgers, 312 list timber as the principal cargo. Weights are given in imperial tons. Some 14 per cent of the entries give no weight and have therefore been omitted in calculating the total recorded weight of freight.",
+        "label": "Human Written",
+        "ai_assistance_score": 5.639328375431637e-24,
+        "confidence": "High",
+        "start_index": 0,
+        "end_index": 506,
+        "word_count": 89,
+        "token_length": 123,
+        "is_humanized": false,
+        "humanizer_score": 0,
+        "class_probabilities": [
+          1,
+          1.5124722668911563e-28,
+          5.639253039215188e-24
+        ],
+        "calibrated_confidence": 0.9978705060449917
+      }
+    ],
+    "public_link_http": 200
+  },
+  {
+    "name": "B2",
+    "task_id": "4042ec00-2f68-4475-a458-947c18967d37",
+    "sha256": "e01311dedd9e5c63a4c0f7c82d3f3f16c6d9a878ca113ad6e4602743f8727778",
+    "summary": {
+      "name": "B2",
+      "sha256": "e01311dedd9e5c63a4c0f7c82d3f3f16c6d9a878ca113ad6e4602743f8727778",
+      "words": 107,
+      "headline": "AI Generated",
+      "prediction_short": "AI",
+      "fraction_ai": 1,
+      "fraction_ai_assisted": 0,
+      "fraction_human": 5.5016284273200885e-27,
+      "version": "4.1",
+      "source": "new",
+      "dashboard_link": "https://www.pangram.com/history/e8b613f5-70ae-471d-9fd0-4bf170345f21",
+      "utc": "2026-12-22T05:41:11Z",
+      "key": 2
+    },
+    "windows": [
+      {
+        "text": "Norwick Distribution Centre — Receiving\nA software update is scheduled for September 18 on Station 2, one of the three barcode-scanning stations in Receiving. The maintenance window is 90 minutes, though no start time has been specified. You must close all open receiving transactions on Station 2 before the work begins. Stations 1 and 3 will remain in operation throughout the maintenance.\nOnce the update has been installed, inventory reports exported from Station 2 will be in CSV format instead of XLS. You will still be able to access reports exported before the update in their original format. There are no changes scheduled for the handheld scanners.",
+        "label": "AI-Generated",
+        "ai_assistance_score": 1,
+        "confidence": "High",
+        "start_index": 0,
+        "end_index": 659,
+        "word_count": 107,
+        "token_length": 131,
+        "is_humanized": false,
+        "humanizer_score": 0.007474909536540508,
+        "class_probabilities": [
+          5.5016284273200885e-27,
+          0,
+          1
+        ],
+        "calibrated_confidence": 0.9982959865857165
+      }
+    ],
+    "public_link_http": 200
+  }
+]
