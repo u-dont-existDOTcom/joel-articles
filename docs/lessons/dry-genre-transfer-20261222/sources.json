@@ -1,0 +1,49 @@
+{
+  "status": "DEVELOPMENT not blind holdout",
+  "selector": "fresh separate no-history context; no access to existing episodes/score/draft; synthetic not genuine news",
+  "source": {
+    "A": {
+      "genre": "local report",
+      "facts": [
+        "Bellmere municipal council has seven members",
+        "May 12 council meeting approved revised building-permit application form",
+        "vote 6–1",
+        "revised form eliminates two fields requesting information already supplied on another municipal form",
+        "July 1 effective",
+        "application fees unchanged",
+        "town processed 418 building-permit applications previous calendar year",
+        "paper applications remain available at municipal office",
+        "meeting record does not identify dissenting councillor or reason"
+      ]
+    },
+    "B": {
+      "genre": "employee maintenance notice",
+      "facts": [
+        "Norwick Distribution Centre receiving area has three barcode-scanning stations",
+        "station 2 software update September 18",
+        "90-minute maintenance window",
+        "stations 1 and 3 remain operational",
+        "employees must close all open receiving transactions on station 2 before maintenance begins",
+        "exported inventory report format XLS to CSV",
+        "reports exported earlier remain accessible in original format",
+        "no changes to handheld scanners scheduled",
+        "start time not specified"
+      ]
+    },
+    "C": {
+      "genre": "archival research report",
+      "facts": [
+        "researchers examined surviving freight ledgers from Arnswick port",
+        "study years 1882–1891 inclusive",
+        "surviving 1,746 freight entries",
+        "312 identify timber as principal cargo",
+        "two ledgers from 1886 missing",
+        "entries specifying weight use imperial tons",
+        "approx 14 percent do not specify cargo weight",
+        "those entries excluded from calculations of total recorded freight weight",
+        "unknown whether missing ledger patterns similar to surviving records"
+      ]
+    }
+  },
+  "contract": "Preserve every listed unit; no unsupported material; prose may reorganize or reword only; no detector until no remaining believed defect; retain raw checks and comparison results."
+}
