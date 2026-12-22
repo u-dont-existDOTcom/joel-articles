@@ -1,6 +1,6 @@
 {
- "built": "2026-12-21 21:17 UTC",
- "source_sha256": "6b6681907b12f1094b8182d6056e9cd11857bb0d59de281154eb5ae83414fb6b",
+ "built": "2026-12-22 15:20 UTC",
+ "source_sha256": "bb4cada461be7da6c0ea6d6a587e55d4fda6528c5ca3ddab8e3e8171ffb2d48e",
  "stages": [
   {
    "id": "start",
@@ -4608,15 +4608,15 @@
        "id": "R-free-route-for-big-checks",
        "title": "A whole or half article is checked the free way",
        "fields": {
-        "Rule": "A whole article, or half of one, is checked through a temporary Substack draft that he runs his Pangram extension on. The paid routes take sections of about five or six paragraphs at most.",
-        "Why": "Joel, saved preference: \"that should be done the free way to not waste my pangram credits\" and \"we don't do whole article checks with pangram GUI ... you can do a section check in the GUI tho, like 5-6 paragraphs or so\"",
+        "Rule": "A whole article, or half of one, is checked through a temporary Substack draft that he runs his Pangram extension on. The paid routes take sections of about five or six paragraphs at most. Since about 2026-12-20 his extension reads only a post that's published, so for each free check he publishes the temporary posts himself, without emailing anyone; a lane never publishes one. Each whole check costs him that work, so ask for one only when the round's fixes have passed their own checks, all parts at once.",
+        "Why": "Joel, 2026-12-22 15:12 UTC, with five results: \"btw substack changed pangram interface policy so now you have to actually publish the drafts to get a free pangram read. so i publish them (without emailing anyone).\" Joel, saved preference: \"that should be done the free way to not waste my pangram credits\" and \"we don't do whole article checks with pangram GUI ... you can do a section check in the GUI tho, like 5-6 paragraphs or so\"",
         "Also": "In the other direction, the web app agreed with a free check that read the guide Human 100% (draft C). The 41 sections never checked whole, about 13,100 words and 131 credits, each read Human Written, 0% AI, by itself. Their few Medium windows were list numbers, headings and three sentences (lesson bad-trips-2026-12-09e).",
         "Checked by": "the record of Pangram checks warns just over that size and blocks half an article or more.",
         "Stages": "check",
         "Links": "goes with R-preview-link; goes with R-run-own-checks",
         "Replaces": "audit card C07; gate E218; his saved preferences; the 1,200-word refusal",
         "Status": "active",
-        "Record": "2026-11-28, audit card C07, approved. 2026-12-08, lesson bad-trips-2026-12-08o. 2026-12-08, lesson bad-trips-2026-12-08v (a free whole check finds, it does not clear)."
+        "Record": "2026-11-28, audit card C07, approved. 2026-12-08, lesson bad-trips-2026-12-08o. 2026-12-08, lesson bad-trips-2026-12-08v (a free whole check finds, it does not clear). 2026-12-22, lesson hearthwork-2026-12-22a (he has to publish the drafts now)."
        },
        "stages": [
         "check"
@@ -4638,7 +4638,7 @@
        "id": "R-preview-link",
        "title": "For a Substack check, he gets a link he only has to open",
        "fields": {
-        "Rule": "The lane makes the temporary draft's secret preview link itself and gives it to him with whatever he needs to use it, so all he does is open it and run the check. Once the results are recorded, the lane deletes the drafts it made and says so.",
+        "Rule": "The lane makes the temporary draft's secret preview link itself and gives it to him with whatever he needs to use it, so all he does is open it and run the check. The extension now needs the post published (R-free-route-for-big-checks), so he gets each draft's editor link as well, to publish it without emailing. Once the results are recorded, the lane deletes the drafts it made and says so; a post he has published is his to delete, and the lane tells him it's done with it.",
         "Why": "Joel, 2026-10-26: \"why is it that you know how to make the preview, while inner child lane only makews a draft without making a preview of it? make sure that's a durable instruction to save me some steps\" Joel, 2026-10-21: \"and yes delete the drafts once definitely done with them add taht to the rules.\"",
         "Checked by": "judgment.",
         "Stages": "check, show, record",

@@ -2,6 +2,18 @@
 
 Pangram's web credits are spent (they ran out during the third round of checks on his answers, on 2026-12-19 in the evening: the web app says "Upgrade to keep scanning"), so both manuals go the free way (R-free-route-for-big-checks): temporary Substack drafts whose secret preview links (paid view) he opens and runs his extension on. The extension reads at most 99,999 characters, so each manual is split at h2 or h3 headings ([make_payloads.py](make_payloads.py)); pasted with [paste_payload_manuals.js](paste_payload_manuals.js) after clearing the draft's body; each draft's rendered text checked against DRAFT-TEXT-<part>.txt with substack_rendered_check.js.
 
+## His results (sent 2026-12-22 15:12 UTC; checks made 2026-12-20 00:56 to 01:03 UTC, Pangram 4.1)
+
+| Part | Result | Reads | AI windows | Human Low | Human Medium |
+|---|---|---|---|---|---|
+| G1 | https://www.pangram.com/feed/b4e475d1-f9e1-414f-8003-26f7f76f5d27 | Human Written, 99.6% Human | 2 (Low 35, Low 31) | 3 | 12 |
+| G2 | https://www.pangram.com/feed/23729ff2-68dd-4091-84e7-bd0c4b2fb0ea | Human Written, 100% Human | 0 | 3 | 11 |
+| G3 | https://www.pangram.com/feed/830d0724-fcd1-4a1a-b1d9-04d9544c0189 | Mostly Human Written, 96.5% Human | 15 (2 High, 3 Medium, 10 Low) | 18 | 37 |
+| P1 | https://www.pangram.com/feed/b3907ded-1ffc-42eb-87ac-5a9901b24d63 | Mostly Human Written, 98.8% Human | 6 (1 High, 1 Medium, 4 Low) | 13 | 26 |
+| P2 | https://www.pangram.com/feed/b9e89e7f-17ea-4ad3-a3a0-f014c4057282 | Human Written, 100% Human | 0 | 4 | 25 |
+
+The text read is the text pasted, by SHA-256, in four parts; in P1 one placeholder differs ("[agreed total time]" read as "agreedtotaltime": a published post takes the Markdown's escaped brackets for math, fixed in make_payloads.py). Every window is in [results-20261219/](results-20261219/) (RESULT-*.json) and each one below High is mapped to its block in [BELOW-HIGH.json](results-20261219/BELOW-HIGH.json) by `work/map_feed.py`. The stretch that opens the Immediate Safety Protocol (G442 to G446), AI by itself in the web app, reads Human in the whole. He published the five posts himself for this, without emailing anyone; the results are saved, so they're his to delete.
+
 ## Second paste: after his answers of 19 December (re-pasted into the same five drafts)
 
 The group manual: GROUPS-HUMANIZED.md, sha256 c06a850d…. The pairs manual: from checks/pairs/CANDIDATE.md, sha256 a0e9416f…. Payloads from main at d04b64b1.
