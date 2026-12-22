@@ -202495,7 +202495,7 @@
         },
         {
           "path": "articles/hearthwork/checks/LEDGER.jsonl",
-          "sha256": "d92b89a12eb00758007957783cf1ae0c6273c66c7a5f3356162b3a31de8115c2",
+          "sha256": "45dd5342230d359615cd271e03fc487d06a944f529711f60dd1e9153bd8fb20e",
           "role": "humanization_working_record"
         },
         {
@@ -207280,7 +207280,7 @@
         },
         {
           "path": "articles/hearthwork/checks/restore/CANDIDATE.md",
-          "sha256": "3fd18398e1ec518d6da626437e3686cce1daab3c08bcbeedb806326da94746bc",
+          "sha256": "9c6362098fd3337a9e75a3e763f4635408746d7a6a18be9f48d0a89fc1d4c553",
           "role": "humanization_working_record"
         },
         {
@@ -212610,7 +212610,7 @@
         },
         {
           "path": "articles/hearthwork/checks/restore/CHAIN.md",
-          "sha256": "847ccf8b280a253deeb072e6e16ed7dc746181f57906e63d3b5abf3726cb0cf3",
+          "sha256": "2ff02884cdf9c4b9bca082600632d60facfdda3f756e484bae5fcba688fb8b0e",
           "role": "humanization_working_record"
         },
         {
@@ -214705,7 +214705,7 @@
         },
         {
           "path": "articles/hearthwork/checks/pairs/CANDIDATE.md",
-          "sha256": "e18a5e118a7de1baa7b253c79fc8cb5306a6f990d23c0da59ea72a4e9e91085f",
+          "sha256": "0438c917b8dd7af12849e4843290455ebc23f97228c6e92a40eb9b43bc47876a",
           "role": "humanization_working_record"
         },
         {
@@ -217406,6 +217406,51 @@
         {
           "path": "articles/hearthwork/work/whole_checks.py",
           "sha256": "1633727a3df9eb5f10dbc78570606c453324485d17691aa87c7b568d952c281d",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/pairs/CANDIDATE-Pairs-Claude-1222c-before.md",
+          "sha256": "e18a5e118a7de1baa7b253c79fc8cb5306a6f990d23c0da59ea72a4e9e91085f",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/restore/CANDIDATE-WF1b.md",
+          "sha256": "3fd18398e1ec518d6da626437e3686cce1daab3c08bcbeedb806326da94746bc",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-1222-r1/RESULTS.json",
+          "sha256": "0e01951d99ed4aefb89edca243c9efc3b8e95f8a350637a65c80c9ebea8a418c",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-manuals/RES-whole-1.json",
+          "sha256": "0e01951d99ed4aefb89edca243c9efc3b8e95f8a350637a65c80c9ebea8a418c",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/manuals/ASTRA-BRIEF-WHOLE-FIX2.md",
+          "sha256": "4f225895e32cce61c18a3c01a77a643fea33cef4af5de13dd3b5ad99ab408277",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/manuals/astra/Hearthwork-Claude-1222c.md",
+          "sha256": "b5c08a4e65330842864193fff0098c61333e0907260cc0dc4747611eedc51e4a",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/manuals/astra/Pairs-Claude-1222c.md",
+          "sha256": "f964eb2ae7f9a259a30b84a1f4ad6fada9257557a904526466f419c119a9af80",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/manuals/review/PAIRS-READ-20261222.md",
+          "sha256": "e128f8b4aed1e508a7746f195d53e06e61a8a66bb784d41629ad71314187768e",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/work/build_review_pairs1.py",
+          "sha256": "d7ed10b9b571deb9392e08f363264973ba5e169fdea797effb6caa98a9198e9b",
           "role": "humanization_working_record"
         }
       ]
