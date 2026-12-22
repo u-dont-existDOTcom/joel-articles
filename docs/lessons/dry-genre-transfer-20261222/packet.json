@@ -1,0 +1,100 @@
+{
+  "sources": {
+    "A": {
+      "genre": "local report",
+      "facts": [
+        "Bellmere municipal council has seven members",
+        "May 12 council meeting approved revised building-permit application form",
+        "vote 6–1",
+        "revised form eliminates two fields requesting information already supplied on another municipal form",
+        "July 1 effective",
+        "application fees unchanged",
+        "town processed 418 building-permit applications previous calendar year",
+        "paper applications remain available at municipal office",
+        "meeting record does not identify dissenting councillor or reason"
+      ]
+    },
+    "B": {
+      "genre": "employee maintenance notice",
+      "facts": [
+        "Norwick Distribution Centre receiving area has three barcode-scanning stations",
+        "station 2 software update September 18",
+        "90-minute maintenance window",
+        "stations 1 and 3 remain operational",
+        "employees must close all open receiving transactions on station 2 before maintenance begins",
+        "exported inventory report format XLS to CSV",
+        "reports exported earlier remain accessible in original format",
+        "no changes to handheld scanners scheduled",
+        "start time not specified"
+      ]
+    },
+    "C": {
+      "genre": "archival research report",
+      "facts": [
+        "researchers examined surviving freight ledgers from Arnswick port",
+        "study years 1882–1891 inclusive",
+        "surviving 1,746 freight entries",
+        "312 identify timber as principal cargo",
+        "two ledgers from 1886 missing",
+        "entries specifying weight use imperial tons",
+        "approx 14 percent do not specify cargo weight",
+        "those entries excluded from calculations of total recorded freight weight",
+        "unknown whether missing ledger patterns similar to surviving records"
+      ]
+    }
+  },
+  "drafts": {
+    "A": "From July 1, people applying for a building permit in Bellmere will have two fewer fields to fill in. Both ask for information already supplied on another municipal form. Six of Bellmere's seven councillors voted for the change at their May 12 meeting. The meeting record gives neither the name of the councillor who voted against it nor the reason for the dissent.\n\nThe town, which processed 418 building-permit applications last year, is leaving the fees as they are. Paper copies of the application form will still be available at the municipal office.",
+    "B": "Norwick Distribution Centre — Receiving\n\nEmployees must close all open receiving transactions on barcode-scanning Station 2 before its scheduled software update on September 18.\n\nMaintenance is scheduled to last 90 minutes. The start time has not been specified. The other two barcode-scanning stations, Stations 1 and 3, will remain operational.\n\nInventory reports exported from Station 2 after the update will be in CSV rather than XLS format. Reports exported before the update will remain accessible in their original format. No changes to handheld scanners are scheduled.",
+    "C": "Of the 1,746 freight entries in the surviving Arnswick port ledgers for 1882–1891, 312 identify timber as the principal cargo. Two ledgers from 1886 are missing, and it is not known whether they recorded patterns of freight traffic similar to those in the surviving ledgers.\n\nThe researchers excluded entries that gave no cargo weight (roughly 14 percent of all entries) from their calculations of total recorded freight weight. Where a weight was given, it was in imperial tons."
+  },
+  "first_comparison": {
+    "A": "From July 1, people applying for a building permit in Bellmere will have two fewer fields to fill in. Both ask for information already supplied on another municipal form. Six of Bellmere's seven councillors voted for the change at their May 12 meeting. The meeting record gives neither the name of the councillor who voted against it nor the reason for the dissent.\n\nThe town, which processed 418 building-permit applications last year, is leaving the fees as they are. Paper copies of the application form will still be available at the municipal office.",
+    "B": "Norwick Distribution Centre — Receiving\n\nEmployees must close all open receiving transactions on barcode-scanning Station 2 before its scheduled software update on September 18.\n\nMaintenance is scheduled to last 90 minutes. The start time has not been specified. The other two receiving stations, Stations 1 and 3, will remain operational.\n\nAfter the update, inventory reports will be exported in CSV rather than XLS format. Reports exported before the update will remain accessible in their original format. No changes to handheld scanners are scheduled.",
+    "C": "Of the 1,746 freight entries in the surviving Arnswick port ledgers for 1882–1891, 312 identify timber as the principal cargo. Two ledgers from 1886 are missing, and it is not known whether they documented much the same pattern of freight as the surviving ledgers.\n\nFor calculations of total recorded freight weight, the researchers excluded the roughly 14 percent of entries which gave no cargo weight. Where a weight was given it was in imperial tons."
+  },
+  "comparisons": {
+    "A": "Independent decision-first draft led with vote, then separate isolated prior-year count and dissent. Selected applicant effect lead; connected annual activity with fee decision as two facts, without claiming causation. Reviewer accepted once 6–1 is confirmed.",
+    "B": "Coordinator first draft led with update; separate independent genre-native writer led with employee mandatory action. Chose independent version and clarified barcode stations and scope of report exports. Reviewer noticed unknown start leaves deadline unusable; intentionally not filled, note start unknown. No credible fix without unsupported fact.",
+    "C": "Coordinator first draft: reader flagged unspecified freight similarity dimension and total-weight scope. Retained broad freight traffic patterns (source does not specify narrower comparison) and explicitly recorded total recorded weight. Second reader suggested exclusion criterion before proportion and comma; adopted."
+  },
+  "forward_fact_maps": {
+    "A": [
+      "S3 seven councillors; explicit vote for change",
+      "S3 May 12 change approved, S1 identifies form",
+      "S3 six yes and S4 one dissent",
+      "S1 two fields; S2 duplicate another municipal form",
+      "S1 July 1",
+      "S5 fees unchanged",
+      "S5 418 previous year",
+      "S6 paper copies municipal office",
+      "S4 no name/reason"
+    ],
+    "B": [
+      "Heading, S2 and S5 three barcode stations receiving",
+      "S2 station 2 software update September 18",
+      "S3 90 minutes",
+      "S5 stations 1 and 3 operational",
+      "S2 all open receiving transactions close before update",
+      "S6 XLS to CSV",
+      "S7 past reports accessible original format",
+      "S8 no changes scheduled handheld scanners",
+      "S4 start time unspecified"
+    ],
+    "C": [
+      "S1 source surviving Arnswick port ledgers, S3 researchers",
+      "S1 1882–1891 inclusive conventional date range",
+      "S1 1746 freight entries",
+      "S1 312 principal cargo timber",
+      "S2 two ledgers 1886 missing",
+      "S4 imperial tons",
+      "S3 approximately 14 percent no cargo weight",
+      "S3 those entries excluded from total recorded freight weight",
+      "S2 unknown missing patterns similar"
+    ]
+  },
+  "reverse": "No new claim; all listed facts retained. A request processing volume not asserted as reason for unchanged fees. B unknown time explicitly noted; no promise of future notice. C pattern similarity remains unknown and weight units and exclusion restricted to surviving ledger records.",
+  "method": "Fresh fixture selector no existing history; writers saw different context (not randomized causal A/B). Fresh independent copy editor plus second fresh reader; independent writer for A/B. No individual detector score used for selection. Synthetic development not held-out real news; no claim of blind authorship.",
+  "first_reader": "A no necessary edit; verify actual dissent, explicitly confirmed source 6–1. B missing usable time, source not supplied; no invention. C incomplete specification, total recorded weight vs actual weight; revised. Final reader no A/B issues, C exclusion presentation and comma adopted.",
+  "provisional_tells": "Manual post-generation review: numbered inventory T01–T29 C01–C04, no unresolved credible editorial defect. Genre-specific dense administrative data are not in themselves T09. In A a vote report does require vote, date, effects; no obligation to create human-interest hook. B short notice action, duration, alternatives, format and past files are necessary; ordered function not artificial tutorial. C direct denominator, missing ledger limitation and differing weight sample are scholarly content rather than canned symmetry. No independent global detector/authorship prediction from critics."
+}
