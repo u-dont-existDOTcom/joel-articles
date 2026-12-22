@@ -740,6 +740,11 @@ that still reads the first way.
    then general crisis lines as the fallback), and each group opens on who it is for and when ("For more general mental
    health crises or if you can't reach the above services:"). He cut a saying after a colon and a sentence that
    reassured past what was asked. My 988 paragraph, AI Low 56 in a pair, reads High unchanged in his order.
+   Again on 2026-12-22, in both Hearthwork manuals' lists of outside help: every entry read High alone and the run read
+   AI, as sentences and as plain entries. In the reader's order, each group picking up where the last one didn't fit, and
+   with a need or an obstacle leading to each instruction (way 62), the run read High 937 in one window
+   (https://www.pangram.com/history/7c5f5d32-53a8-44bd-8404-e9dd9d854cbb; lesson hearthwork-2026-12-22b). Check such a
+   list as one text.
 
 65. **A condition whose main clause doesn't answer it.** My card's opening for his lion's mane warning (2026-12-09), "If
    you take lion's mane or ashwagandha for focus or stress, or you're thinking about it, I'm not advising either herb

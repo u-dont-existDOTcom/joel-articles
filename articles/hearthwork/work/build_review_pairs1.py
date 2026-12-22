@@ -19,9 +19,19 @@ NOW = {p: b for p, _, b in blocks}
 PAGE = M + "review/PAGE-PAIRS1.md"
 page = re.sub(r"<!-- P\d{3}[a-z]{0,2}[^>]*-->\n", "", open(A + "checks/pairs/CANDIDATE.md", encoding="utf-8").read())
 page = re.sub(r'\n<a name="[^"]*"></a>', "", page).lstrip("\n")
+
+
+def shown(t):
+    """The page shows Markdown's stars as stars, so bold and italics are left out of what he reads."""
+    t = re.sub(r"\*\*(?=\S)(.+?)(?<=\S)\*\*", r"\1", t, flags=re.S)
+    return re.sub(r"(?<![\w*])\*(?=[^\s*])([^*\n]+?)(?<=[^\s*])\*(?![\w*])", r"\1", t)
+
+
+page = shown(page)
 open(PAGE, "w", encoding="utf-8").write(page)
 bl = sr.blocks(page, whole=True)
 CARDS = json.load(open(A + "checks/whole-manuals/CARDS-PAIRS1.json", encoding="utf-8"))  # the wording that was checked
+CARDS = {k: shown(v) for k, v in CARDS.items()}
 
 
 def july(a, b):
@@ -29,7 +39,7 @@ def july(a, b):
 
 
 def quoted(label, text):
-    return "%s:\n\n%s" % (label, "\n".join("> " + l if l.strip() else ">" for l in text.split("\n")))
+    return "%s:\n\n%s" % (label, shown(re.sub(r"(?m)^(\d+\.) ", r"\1 ", text)))
 
 
 def span(q):
@@ -57,7 +67,7 @@ cards.append({"id": "P1", "type": "meaning", "title": "On the phone, do you each
               "ask_because": "July's pairs manual doesn't ask for it, and it's a rule for people to follow",
               "found_by": "comparing the pairs manual with your page 7 answers"})
 
-old = "For **texts or email** the keeper checks a separate service such as Google Voice or an anonymous email account."
+old = "For texts or email the keeper checks a separate service such as Google Voice or an anonymous email account."
 i2, sp2 = span("the keeper checks a separate service such as Google Voice or an anonymous email account")
 b2 = sr.block_text(bl, i2)
 assert old in b2, b2
@@ -96,7 +106,7 @@ R = {"format": "joel-suggestion-review-v1", "review_id": "hearthwork-manuals-pai
                "It's about twice as long as July's, as the group manual is, mostly because the short lists became "
                "sentences that say when and why.",
                "The two cards are places where I'd change what the manual tells people to do. You can also mark "
-               "anything else in the text."],
+               "anything else in the text. Bold and italics are left out on this page; the manual keeps them."],
      "git_file": "articles/hearthwork/manuals/review/REVIEW-PAIRS1.md",
      "article": {"file": PAGE, "sha256": hashlib.sha256(page.encode()).hexdigest()},
      "whole": {"file": PAGE, "sha256": hashlib.sha256(page.encode()).hexdigest()},
