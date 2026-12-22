@@ -1,0 +1,52 @@
+{
+ "schema": "early-read-v2",
+ "sha256": "82d44a2ab953eea775820543ca813aea97c8e56d0a8b311e9d30769aff931c49",
+ "status": "PASS",
+ "links": [
+  [
+   "Form or Message Service",
+   "Offers alternatives to writing directly in a shared document."
+  ],
+  [
+   "set up a Google Form",
+   "Shows how to invite anonymous responses through the existing group chat."
+  ],
+  [
+   "keeper gets the responses",
+   "Completes the route from the form to the group listening on the call."
+  ],
+  [
+   "texts or email",
+   "For a message sent outside the form, the keeper needs a separate place to check."
+  ],
+  [
+   "complaint’s about the keeper",
+   "A complaint about the recipient makes the privacy of the route particularly important."
+  ],
+  [
+   "What will they see",
+   "Focuses the test on what reaches the keeper along with the words of the complaint."
+  ],
+  [
+   "try sending a message yourselves",
+   "A trial can reveal who can identify the sender before anyone uses it for a real grievance."
+  ],
+  [
+   "collects no information",
+   "The form’s collection of identifying data matters even if that information is absent from the text of the note."
+  ]
+ ],
+ "cuts": "the joins to the blocks before and after were read again on the final wording",
+ "sentence_quotes": [
+  "An Anonymous Form or Message Service",
+  "You can set up a Google Form for anonymous responses and put the link in the group chat.",
+  "The keeper gets the responses and reads them aloud on group calls.",
+  "For texts or email the keeper checks a separate service such as Google Voice or an anonymous email account.",
+  "Suppose the complaint’s about the keeper.",
+  "What will they see when your message comes in?",
+  "Before you settle on a service or a form, try sending a message yourselves and see whether the keeper or anybody else can tell who sent it.",
+  "If you use an online form, make sure it collects no information that could identify the writer."
+ ],
+ "findings": [],
+ "resolutions": []
+}

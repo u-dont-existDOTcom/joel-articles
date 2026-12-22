@@ -14,7 +14,7 @@ import sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", ".."))
 LEDGER = "articles/hearthwork/checks/LEDGER.jsonl"
-DET = "web app, built-in browser (Joel account)"
+DET = os.environ.get("HW_DETECTOR", "web app, Claude in Chrome in his Brave (Joel account)")
 
 
 rc_full = True
@@ -57,6 +57,14 @@ def predict(path):
         for k in ("short_ok", "unchanged", "his", "humanized", "trail", "reader", "narrowed", "after_fix"):
             if t.get(k):
                 extra += ["--" + k.replace("_", "-"), t[k]]
+        if t.get("early_links"):  # the final reading R-payoff-first asks for (since 2026-12-20), made into early_read.py's form
+            sys.path.insert(0, os.path.join(ROOT, "tools/humanization"))
+            import early_read
+            form = early_read.template(t["text"])
+            form.update(status="PASS", links=t["early_links"], cuts=t.get("early_cuts", "the joins to the blocks before and after were read again on the final wording"))
+            ef = os.path.join(d, "texts", t["key"] + ".early-read.json")
+            json.dump(form, open(ef, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+            extra += ["--early-read", ef]
         rc, last = run(["predict", LEDGER, "--lineage", t["lineage"], "--scope", t.get("scope", "paragraph"), "--text", tf,
                         "--call", t.get("call", "AI"),
                         "--chance", str(t.get("chance", 0.45 if t.get("call", "AI") == "AI" else 0.55)),

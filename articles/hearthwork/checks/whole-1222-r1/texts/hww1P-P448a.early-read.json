@@ -1,0 +1,27 @@
+{
+ "schema": "early-read-v2",
+ "sha256": "8c9431a38defbebbf689b25d6ff9b797030a5c1a5c79e0b30e3ce092f6d5e9da",
+ "status": "PASS",
+ "links": [
+  [
+   "a peer to talk to",
+   "Someone looking for a listener may be able to use a warmline instead of paying for a session."
+  ],
+  [
+   "one in your area",
+   "The hours and the directory help the reader find someone available to talk."
+  ],
+  [
+   "in crisis",
+   "This limits what the reader can count on a warmline for."
+  ]
+ ],
+ "cuts": "the joins to the blocks before and after were read again on the final wording",
+ "sentence_quotes": [
+  "A warmline is a number you can call when you’d like a peer to talk to.",
+  "Look for one in your area and check the hours you can call, using this directory if you’re in the US.",
+  "If you’re in crisis you’ll need more help than a warmline can give you."
+ ],
+ "findings": [],
+ "resolutions": []
+}

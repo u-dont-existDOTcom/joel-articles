@@ -360,9 +360,9 @@ I don’t think the elites are entirely paranoid about real democracy either. Mo
 I’m not saying that once enough of us heal, every last one of those arrangements will disappear. I’m saying the changes in those arrangements will follow the changes we’ve made in ourselves. Sometimes an injustice is so acute we have to fight it head on. The trouble is how often the fight makes matters worse in the long run by aggravating the very problem that gave rise to the system. Leave that problem alone and all we’ve done is give it a new shape.
 
 <!-- G082 -->
-Suppose I’m counseling somebody whose whole clan gets to decide who they marry. I can hardly dismiss that as “just social context” when it’s running their whole life. And if every time they feel like leaving or fighting I tell them that’s just what they ought to do, how many people have they got now making up their mind for them?
+Suppose I’m counseling somebody whose whole clan gets to decide who they marry. How am I going to put that down to “just social context” when it’s running their whole life? And if every time they feel like leaving or fighting I tell them that’s just what they ought to do, how many people have they got now making up their mind for them?
 
-Whether it’s patriarchy, caste, somebody forcing a religion on them or any other kind of oppression, my part is to help them reparent themselves and trust them to decide. As their inner adult gets steadier they get back the ability to make a real choice instead of just reacting. They may be right to leave, or to stay on quite different terms inside themselves. They may get together with other people to fight it, or do what they can to get through it with some dignity, or do all of those things at different times.
+My part in it is to help them reparent themselves and trust them to decide, whether it’s their clan they’re up against, patriarchy, caste, somebody forcing a religion on them or any other kind of oppression. As their inner adult gets steadier they get back the ability to make a real choice instead of just reacting. Say they decide to stay. From the outside nothing much may seem to have changed and yet inside themselves they’re staying on quite different terms. At another point it may be all they can do to get through it with some dignity. It might be right for them to leave, or to join forces with other people to fight the very rule they’ve been living under. Over the years one person might do all four.
 
 Our Hearthwork group could be where my partner becomes capable of organizing a revolution, for that matter. They’ll have to plan it elsewhere with the other people involved. They could also learn in our group to do the slower work that eventually makes the whole arrangement unnecessary.
 
@@ -522,7 +522,7 @@ There’s only so much you can do for somebody as a peer. When you get to the en
 ### Legal Frame and Participant Agreement[§](#legal-frame-and-participant-agreement)
 
 <!-- G133 -->
-You’ll notice you’re the *client* and a little while later you’re the *counselor* to the very same person. Those are the jobs you trade as two adults agreeing to help each other psychologically and spiritually through the attention you give each other. There’s no fee for the counseling even if you’re paying the coordinator to teach the class. The difference between peer counseling and therapy matters legally, ethically and in practice, since however deep you go together you aren’t entering into a clinical relationship and nobody in the class gets to diagnose anybody else.
+You’ll notice you’re the *client* and a little while later you’re the *counselor* to the very same person. Those are the jobs you trade as two adults agreeing to help each other psychologically and spiritually through the attention you give each other. There’s no fee for the counseling even if you’re paying the coordinator to teach the class. However deep you go with your partner, calling each other client and counselor doesn’t put you in a clinical relationship. The difference between peer counseling and therapy matters legally and ethically as well as in practice. For one thing, nobody in the class gets to diagnose anybody else.
 
 <!-- G134 -->
 You may find this very therapeutic. In fact I think a lot of what’s therapeutic about it comes from being equals. Make sure everybody knows what credentials you do and don’t have and that peer counseling isn’t therapy, psychiatric treatment, licensed health care or a substitute for professional mental health care.
@@ -718,7 +718,7 @@ Say it’s your turn as client and you’re grieving and you don’t want to say
 When you’re at ease with somebody and available to them right here and now, that’s *social engagement*, the ventral vagal state. Most of what’s in this manual assumes you can get there, since that’s the state in which pair counseling, reparenting and discharge actually work. What if your sympathetic nervous system’s all stirred up and you’re feeling the anxiety, anger and urgency of *fight or flight*? You can work with that too as long as you’re inside your window, but once you’re above it you’re flooded.
 
 <!-- G192 -->
-In *shutdown*, the dorsal vagal state, you can get numb or foggy, dissociate, collapse or feel like nothing matters anymore. There are all kinds of reasons for feeling that way, including what’s going on in your life, your health and any medication you’re on. From shutdown the techniques don’t reach you. Trying to feel love in that state is like trying to taste your food when you’re frozen.
+In *shutdown*, the dorsal vagal state, you can get numb or foggy, dissociate, collapse or feel like nothing matters anymore. There are all kinds of reasons for feeling that way, including what’s going on in your life, your health and any medication you’re on. When you’re shut down like that, the exercises for getting in touch with your feelings don’t reach you. Trying to feel love in that state is like trying to taste your food when you’re frozen.
 
 <!-- G193 -->
 **When you’re in shutdown much of the time**, start with your body. How little would it take for you to get enough of your adult back to choose what you want to do next? A bit of movement or a look around the room may do it. There’s daylight, a change of temperature, a little pressure, your breathing or the company of an animal. Use the least that helps and don’t pile one intense practice on top of another.
@@ -977,7 +977,7 @@ You can get in trouble trying to forgive somebody too soon and you can skip a st
 What would it mean to your little one to have you believe them for a change? You can tell the whole story of how nobody picked you up and held you as a baby and still have a ways to go before you feel it in your body that somebody should have. Nobody had any business crushing your curiosity at four or coming down on you at thirteen for having some ideas of your own. Letting yourself feel just how wrong it was, without making any less of it, is part of how your little one comes to feel believed.
 
 <!-- G272 -->
-Don’t cultivate anger as a stage of healing. Making your anger at the people who hurt you into your whole identity does you harm. What sometimes gets mistaken for anger is the grief that comes with seeing the harm clearly. That grief deserves your full attention. Usually when you let yourself see it that clearly, instead of going on being angry you find yourself grieving over what never happened.
+Don’t cultivate anger as a stage of healing. Making your anger at the people who hurt you into your whole identity does you harm. When you let yourself see clearly just how much harm they did, what comes up usually turns out to be grief over what never happened. Sometimes it’s that very grief you’ve mistaken for anger, and it deserves your full attention.
 
 <!-- G273 -->
 You can scream into a pillow and it sometimes helps, but often you still haven’t gotten to the part where you cry for the child you were, for the mother or father who wasn’t there for you, for the love that never came the way you needed it, for all those years of childhood you can’t go back and do over. This is the grief the heart practice in Session 2 is meant to get you in touch with. It’s a lot quieter and you may cry for a long time, over a good many sessions. Your nervous system softens afterward in a way it doesn’t soften after anger.
@@ -1183,7 +1183,7 @@ You can get an introduction to Restorative Circles in one session. Learning to f
 Neither of you gets to decide this for the two of you. The facilitator needs to hear from each of you separately about what happened and what came of it. Does either of you feel you were harmed, over and above being upset or disappointed? Where it’s safe to meet and you both want to, use a Restorative Circle for harm. For competing needs, a misunderstanding, trouble communicating or a difference in values where nobody’s harmed, use mediation. When you’ve got both, often you need to repair the harm first and mediate the disagreement afterward.
 
 <!-- G338 -->
-**Before you agree to mediate**, go over these four questions in light of what you’ve heard from each person separately. The same rules apply if you’re partway through mediating and only then find out what’s going on. Even if they both want to come, check [what rules out either kind of meeting](#mediation-restorative-work-and-coercive-control) before you bring them together.
+**Before you agree to mediate**, go over these four questions in light of what you’ve heard from each person separately. If you’re halfway through mediating when you learn something that changes one of the answers, go back over the questions then and there. Even two people who want to meet may have good reason to stay apart, so before you bring them together check [what rules out both mediation and a Restorative Circle](#mediation-restorative-work-and-coercive-control).
 
 <!-- G339 -->
 - Has one of them been harming the other and is it still going on? If it is you can’t mediate between them.
@@ -1530,7 +1530,7 @@ How long before a session do you need to leave alcohol, cannabis and other recre
 If you’re coordinating the class there are no exceptions to that rule, and for everybody taking the class it’s a strong expectation. You’re very welcome here if you’re in recovery. If you’re still using those substances during the weeks the class meets, though, doing this work together is unsafe for you and your partner.
 
 <!-- G431 -->
-**What do you do when somebody asks you straight out, “Should I stop taking my SSRI?”** The person on the medication makes that decision with the prescriber. As peer counselor or coordinator, don’t so much as hint in passing that they ought to take more or less of it or stop taking it, even when they’re the one who brought it up. You can say, “That’s something to talk over with your prescriber. What’s coming up for you about it?”
+**“Should I stop taking my SSRI?”** Even when somebody asks you straight out, that’s for them to decide with their prescriber. As their peer counselor or the coordinator you can say, “That’s something to talk over with your prescriber. What’s coming up for you about it?” Don’t so much as hint in passing that they ought to take more or less of it or stop taking it.
 
 <!-- G432 -->
 What if you’ve been taking psychedelics on your own with no particular structure to it and you’d like to go on doing that during the class? You’ll have to choose between the two. **Neither the coordinator nor anybody you’re counseling with gives you psychedelics** or advises you what to take, how much to take or what to take it for.
@@ -1559,10 +1559,10 @@ Your partner and the circle can listen to you but they can’t get you stable ag
 In any of those situations you do the survivor harm by trying to mediate. Giving the two of them equal time, having them say back what they heard and getting them to agree on something assumes an equality between them that the abuse or coercive control has taken away. The survivor can’t speak freely with the very person who’s been hurting them sitting there. The person who did the harm may even get an apology out of the survivor and another chance to do the same thing. Just being put through that meeting can traumatize the survivor all over again.
 
 <!-- G439 -->
-Help the survivor find the specialized help they want through co-discernment, whether it’s a domestic violence advocate, a sexual assault counselor, somebody who knows about coercive control or sometimes a legal advocate. Whoever did the harm needs specialist help too, to take responsibility for what they did, and that work has to be done separately, away from the survivor.
+Help the survivor find the specialized help they want through co-discernment, whether it’s a domestic violence advocate, a sexual assault counselor, somebody who knows about coercive control or sometimes a legal advocate. Whoever did the harm needs specialized help taking responsibility for it. They have to do that work separately, away from the survivor.
 
 <!-- G440 -->
-**Talk to each person separately before you agree to mediate.** Coercive control is often the hardest thing to recognize. Nobody need ever have hit anybody and even the person who’s being controlled may not realize it at first. Are they scared, watching out all the time for how their partner might react, withdrawn till you get off the subject of their partner and then noticeably brighter, or unable to speak freely about the relationship? Don’t mediate if you see any of that, whatever either of them tells you they want.
+**Talk to each person separately before you agree to mediate.** Of all the reasons to rule out a joint meeting, coercive control is often the hardest to recognize. Nobody need ever have hit anybody and even the person who’s being controlled may not realize it at first. Are they scared, watching out all the time for how their partner might react, withdrawn till you get off the subject of their partner and then noticeably brighter, or unable to speak freely about the relationship? Don’t mediate if you see any of that, whatever either of them tells you they want.
 
 <!-- G441 -->
 ### Immediate Safety Protocol[§](#immediate-safety-protocol)
@@ -1699,9 +1699,9 @@ What if the person you’d usually go to for help with something that’s gone w
 #### Giving anonymous feedback[§](#giving-anonymous-feedback)
 
 <!-- G471 -->
-- **From the day you start** you get to ask a question, make a complaint or suggest something anonymously.
-- You might put a folded note in a box or write in a shared document where you can stay anonymous and don’t have to sign anything. You can also use an online form with no identifying metadata or take turns collecting anonymous messages and bringing them to the group with whatever might identify people left out.
-- What you wrote gets read out loud in circle and the coordinator doesn’t get to filter what’s read.
+**From the day you start** you can ask a question, make a complaint or suggest something anonymously. Agree on [how you’ll get your notes to the circle](#anonymous-feedback-protocol-template). You can slip a folded note in a box, write anonymously in a shared document or send an unsigned message to whoever’s taking a turn as keeper. If you use an online form, make sure it collects no information that could identify the writer.
+
+The keeper leaves out whatever would give people away and reads the feedback aloud in circle. The coordinator has no say in which notes get read.
 
 <!-- G472 -->
 #### What the keeper reads aloud[§](#what-the-keeper-reads-aloud)
@@ -2010,7 +2010,7 @@ What’s your little one been waiting to hear from you? You can start right ther
 - Make it clear how to leave. You can leave any time without explaining yourself and who you go on seeing is up to you and them.
 
 <!-- G556 -->
-If you’re drifting apart or hardly speaking to each other, bring up just that in the circle. How long has it been since anybody asked whether the keeper still wants the job or how well they’re doing it? Choose somebody else if you need to. Sometimes you’ve outgrown the way you’ve been meeting and you can change it before you lose the group. You can call on the coordinator for a consultation while you’re sorting it out.
+If you’ve been drifting apart or hardly speaking to each other, bring that up the next time you’re in circle together. Find out whether the keeper still wants the job and how well they’re doing it, and choose somebody else if you need to. You may have outgrown the way you’ve been meeting and still want very much to go on seeing each other. You can call on the coordinator for a consultation while you work out what to change.
 
 <!-- G557 -->
 ### Appendix E: Resources for Co-Discernment[§](#appendix-e-resources-for-co-discernment)
@@ -2022,11 +2022,11 @@ If you’re drifting apart or hardly speaking to each other, bring up just that 
 #### When money’s a problem[§](#when-moneys-a-problem)
 
 <!-- G560 -->
-- At Open Path Psychotherapy Collective ([openpathcollective.org](https://openpathcollective.org/)) in the US and Canada, figure in the one-time membership fee and the reduced session fees.
-- Ask at your community mental health center about fees on a sliding scale.
-- What does the training clinic at the nearest graduate program charge?
-- It’s often cheaper to see a therapist in a group than individually.
-- If you’d just like to talk to a peer, look for a warmline in your area and check the hours they’re there. Here’s a [US directory](https://helplinefaqs.nami.org/article/577-nami-national-warmline-directory). For a crisis you need other help.
+**What could you afford to pay each time you go?** Ask at your community mental health center whether they have a sliding scale and what you’d pay for a session. Compare that with what the training clinic at the nearest graduate program charges. If you’d be willing to see a therapist in a group, that’s often cheaper than going individually.
+
+In the US and Canada you can look for a therapist through Open Path Psychotherapy Collective ([openpathcollective.org](https://openpathcollective.org/)). When you compare the cost with what therapists in other sliding-scale directories charge, count the one-time membership fee along with Open Path’s reduced fee for each session.
+
+A warmline is a number you can call when you’d like a peer to talk to. Look for one in your area and check the hours you can call, using [this directory](https://helplinefaqs.nami.org/article/577-nami-national-warmline-directory) if you’re in the US. If you’re in crisis you’ll need more help than a warmline can give you.
 
 <!-- G561 -->
 #### Names to look up when you want specialized help[§](#names-to-look-up-when-you-want-specialized-help)
@@ -2041,8 +2041,8 @@ If you’re drifting apart or hardly speaking to each other, bring up just that 
 #### Addiction and help for people close to you[§](#addiction-and-help-for-people-close-to-you)
 
 <!-- G564 -->
-- Just about anywhere you go you can find a **twelve-step meeting** run by your peers where there are no dues and you’ll hear about a higher power as you understand it. Try [Alcoholics Anonymous](https://aa-intergroup.org/) or [Narcotics Anonymous](https://na.org/meetingsearch/) for yourself, [Al-Anon](https://al-anon.org/) if somebody else’s drinking is getting to you or [ACA](https://acawso.org/) if you grew up with alcoholism or other trouble in your family.
-- What if you’d like some help with those urges to use again and you’d rather leave religion out of it? [SMART Recovery](https://smartrecovery.org/about-us/frequently-asked-questions) has free meetings online and in person. They use cognitive behavioral methods to help you deal with urges, find your own reasons to change and get some balance in your life. You don’t need a higher power or have to think of yourself as having a disease for the rest of your life.
+- Just about anywhere you go you can find a **twelve-step meeting** run by your peers where there are no dues and you’ll hear about a higher power as you understand it. Try [Alcoholics Anonymous](https://aa-intergroup.org/) (AA) or [Narcotics Anonymous](https://na.org/meetingsearch/) (NA) for yourself, [Al-Anon](https://al-anon.org/) if somebody else’s drinking is getting to you or [ACA](https://acawso.org/) if you grew up with alcoholism or other trouble in your family.
+- What if you’d like help with the urge to use again and you’d rather leave religion out of it? At [SMART Recovery](https://smartrecovery.org/about-us/frequently-asked-questions) you learn how to handle those urges using methods drawn from cognitive behavioral therapy (CBT). You work out for yourself why you want to change and how to get some balance in your life. You don’t need a higher power or have to think of yourself as having a disease for the rest of your life. The meetings are free, online and in person.
 - [LifeRing Secular Recovery](https://lifering.org/) is for people who want to abstain and would like a secular group run by their peers.
 - [Women for Sobriety](https://www.womenforsobriety.org/) has groups where you can work on getting sober in the company of other women.
 - [Moderation Management](https://moderation.org/) is for people whose drinking’s a problem and who don’t need to give it up altogether.
@@ -2055,11 +2055,14 @@ If you’re interested in what the Buddha’s Four Noble Truths and meditation h
 #### What you can try on your own[§](#what-you-can-try-on-your-own)
 
 <!-- G567 -->
-- For free IFS material try [the IFS Institute](https://ifs-institute.com/getting-started) or search for “IFS self-led” or “Internal Family Systems self-therapy.”
-- You can get the [SCOPE exercises](https://traumahealing.org/scope/) free from Somatic Experiencing International.
-- Search YouTube for “inner child work,” “IFS” or “somatic practice” and be choosy about what you find there since the quality varies a great deal.
-- You can also find free [loving-kindness](https://www.tarabrach.com/guided-meditation-metta-lovingkindness/) and [mindfulness meditations](https://www.tarabrach.com/guided-meditations/) online.
-- In the reading list below you’ll find some of the established practitioners to look for if you’re interested in books on IFS, Somatic Experiencing, trauma-informed care or polyvagal theory.
+Even if you can’t afford to see an IFS therapist or a Somatic Experiencing practitioner, you can try some of the exercises yourself.
+
+- To work with the different parts of yourself, start with the free material from [the IFS Institute](https://ifs-institute.com/getting-started). To find exercises you can do on your own, search for “IFS self-led” or “Internal Family Systems self-therapy.”
+- If you’d rather start with your body, try the free [SCOPE exercises](https://traumahealing.org/scope/) from Somatic Experiencing International.
+- Would it help to have somebody talk you through a meditation? You can listen to these free recordings of [loving-kindness](https://www.tarabrach.com/guided-meditation-metta-lovingkindness/) and [mindfulness meditations](https://www.tarabrach.com/guided-meditations/).
+- If you’d like to see somebody doing the exercises, search YouTube for “inner child work,” “IFS” or “somatic practice.” Be choosy about whose example you follow there since the quality varies a great deal.
+
+For books on IFS, Somatic Experiencing and trauma-informed care by established practitioners, see [Further Reading](#appendix-f-further-reading). For the part Stephen Porges’s polyvagal theory plays in this work, go back to [Session 4](#session-4-titration-discharge-and-the-window-of-tolerance).
 
 <!-- G568 -->
 ### Appendix F: Further Reading[§](#appendix-f-further-reading)
@@ -2068,31 +2071,34 @@ If you’re interested in what the Buddha’s Four Noble Truths and meditation h
 #### Peer counseling and reparenting[§](#peer-counseling-and-reparenting)
 
 <!-- G570 -->
-- Read the [Fundamentals of Co-Counseling Manual](https://www.rc.org/publication/books/fm/contents) and [The Human Side of Human Beings](https://www.rc.org/publication/books/hshb/index) with your eyes open about how much power ended up in the hands of so few people in Re-evaluation Counseling.
-- How much of RC do you recognize in the [Co-Counseling International guidelines](https://co-counselling.info/en/ref/co-counselling-international-guidelines)? It was the peer counselors themselves who ran things when they split off from RC, with less power concentrated at the top.
-- Among the books on IFS there’s Richard Schwartz and Martha Sweezy’s [*Internal Family Systems Therapy*](https://www.guilford.com/books/Internal-Family-Systems-Therapy/Schwartz-Sweezy/9781462541461).
-- Some of the popular books and videos on reparenting and the inner child are so much better than others that it pays to be choosy.
-- For a way into self-compassion through meditation have a look at [Tara Brach’s work](https://www.tarabrach.com/rain/).
+- Re-evaluation Counseling (RC), [*Fundamentals of Co-Counseling Manual*](https://www.rc.org/publication/books/fm/contents) and [*The Human Side of Human Beings*](https://www.rc.org/publication/books/hshb/index). Read both critically in light of how much power ended up in so few hands in RC.
+- The [Co-Counseling International guidelines](https://co-counselling.info/en/ref/co-counselling-international-guidelines). When these peer counselors split off from RC they ran things themselves, with less power concentrated at the top.
+- Richard Schwartz and Martha Sweezy, [*Internal Family Systems Therapy*](https://www.guilford.com/books/Internal-Family-Systems-Therapy/Schwartz-Sweezy/9781462541461)
+- [Tara Brach](https://www.tarabrach.com/rain/), meditation and self-compassion
+
+There’s a great deal of difference in quality among the popular books and videos on reparenting and the inner child, so it pays to be choosy.
 
 <!-- G571 -->
 #### Focusing and working with the body[§](#focusing-and-working-with-the-body)
 
 <!-- G572 -->
-- Eugene Gendlin’s own book is called [*Focusing*](https://store.focusing.org/products/focusing).
-- If you’d like somebody to take you through it a little more slowly there’s Ann Weiser Cornell’s [*The Power of Focusing*](https://focusingresources.com/learning/the-power-of-focusing-a-practical-guide-to-emotional-self-healing).
-- Peter Levine wrote [*Waking the Tiger*](https://ci.nii.ac.jp/ncid/BA69201502) with Ann Frederick and [*In an Unspoken Voice*](https://www.northatlanticbooks.com/shop/in-an-unspoken-voice/) on his own.
-- Bessel van der Kolk’s book is [*The Body Keeps the Score*](https://www.penguinrandomhouse.com/books/313183/the-body-keeps-the-score-by-bessel-van-der-kolk-md/).
-- For what race has to do with it see Resmaa Menakem’s [*My Grandmother’s Hands*](https://resmaa.com/about-resmaa-menakem/).
+- Eugene Gendlin’s original [*Focusing*](https://store.focusing.org/products/focusing)
+- Ann Weiser Cornell, [*The Power of Focusing*](https://focusingresources.com/learning/the-power-of-focusing-a-practical-guide-to-emotional-self-healing), an easier way into Gendlin’s work
+- Peter Levine with Ann Frederick, [*Waking the Tiger*](https://ci.nii.ac.jp/ncid/BA69201502)
+- Peter Levine, [*In an Unspoken Voice*](https://www.northatlanticbooks.com/shop/in-an-unspoken-voice/)
+- Bessel van der Kolk, [*The Body Keeps the Score*](https://www.penguinrandomhouse.com/books/313183/the-body-keeps-the-score-by-bessel-van-der-kolk-md/)
+- Resmaa Menakem, [*My Grandmother’s Hands*](https://resmaa.com/about-resmaa-menakem/), on trauma and race
 
 <!-- G573 -->
 #### Meeting in circles and living together[§](#meeting-in-circles-and-living-together)
 
 <!-- G574 -->
-- If you’re going to be hosting, read Christina Baldwin and Ann Linnea’s [*The Circle Way*](https://www.thecircleway.net/books) and Parker Palmer’s [*A Hidden Wholeness*](https://couragerenewal.org/library/a-hidden-wholeness-the-journey-toward-an-undivided-life/).
-- See how the people at [Kufunda in Zimbabwe](https://www.kufunda.org/aoh) have used the Art of Hosting alongside their own ways of meeting.
-- For [Clearness Committees](https://www.fgcquaker.org/fgcresources/spiritual-practices/clearness-committees/) go to the Quakers themselves, including Patricia Loring’s pamphlet [*Spiritual Discernment*](https://pendlehill.org/product/spiritual-discernment-the-context-and-goal-of-clearness-committees/).
-- You can read about Forum at both [ZEGG](https://www.zegg-forum.org/images/PDF/Texte-Englisch/Forum_EVL2.pdf) and [Tamera](https://www.tamera.org/forum/).
-- For [Restorative Circles](https://www.restorativecircles.org/) start with Dominic Barter’s own materials.
+- Christina Baldwin and Ann Linnea, [*The Circle Way*](https://www.thecircleway.net/books)
+- Parker Palmer, [*A Hidden Wholeness*](https://couragerenewal.org/library/a-hidden-wholeness-the-journey-toward-an-undivided-life/)
+- [Kufunda in Zimbabwe](https://www.kufunda.org/aoh), how the people there use the Art of Hosting alongside their own ways of meeting
+- Quaker resources on [Clearness Committees](https://www.fgcquaker.org/fgcresources/spiritual-practices/clearness-committees/), including Patricia Loring’s pamphlet [*Spiritual Discernment*](https://pendlehill.org/product/spiritual-discernment-the-context-and-goal-of-clearness-committees/)
+- Forum at [ZEGG](https://www.zegg-forum.org/images/PDF/Texte-Englisch/Forum_EVL2.pdf) and [Tamera](https://www.tamera.org/forum/)
+- Dominic Barter’s materials on [Restorative Circles](https://www.restorativecircles.org/)
 
 <!-- G575 -->
 For the clearest account of why it’s dangerous to suppress a conflict and what distinguishes a restorative act from a reparative one, read Mikhail Lyubansky and Dominic Barter’s [*A Restorative Approach to Interpersonal Racial Conflict*](https://www.iirp.edu/images/conf_downloads/yepHFO_A_Restorative_Approach_to_Interpersonal_Racial_Conflict.pdf) in *Peace Review*, volume 23, number 1, 2011, pages 37–44. You’ll find both ideas in [Session 9](#session-9-restorative-circles-and-mediation).
@@ -2144,17 +2150,17 @@ For the clearest account of why it’s dangerous to suppress a conflict and what
 #### When you need some help[§](#when-you-need-some-help)
 
 <!-- G588 -->
-- **Tier 3** is where you ask the coordinator or the group for help.
-- **In Tier 4** look for outside help together and go on being there for each other as peers. For immediate danger of serious harm to yourself or anybody else go straight to the [Immediate Safety Protocol](#immediate-safety-protocol).
-- Go over the [co-discernment questions and warning signs](#co-discernment-for-outside-helpers) with whoever’s looking for help. They choose who to see.
+- Ask the coordinator or the group for help in **Tier 3**.
+- In **Tier 4** go on being there for each other as peers while you look for outside help together. Use the [co-discernment questions and warning signs](#co-discernment-for-outside-helpers) to help the person who’s looking decide for themselves who to see.
+- For immediate danger of serious harm to yourself or anybody else go straight to the [Immediate Safety Protocol](#immediate-safety-protocol).
 
 <!-- G589 -->
 #### When you’ve had a falling out[§](#when-youve-had-a-falling-out)
 
 <!-- G590 -->
-- In your pair, [name what happened, own your part, listen and see if you both want to reconnect](#the-rupture-and-repair-protocol).
-- Check [what rules out a joint meeting](#mediation-restorative-work-and-coercive-control) before bringing anybody together. If it’s a disagreement in the group with no harm involved you can consider mediation.
-- For harm see the [last card in Appendix J](#restorative-or-mediation) about when you can consider a Restorative Circle.
+- With your partner, [say what happened, own your part in it and hear each other out](#the-rupture-and-repair-protocol) before you decide whether you both want to reconnect.
+- Before you bring two people from the group together, [check what rules out a joint meeting](#mediation-restorative-work-and-coercive-control) even if they both want one.
+- If it’s a disagreement and nobody’s been harmed, consider mediation. If somebody’s been hurt, use [the last card in Appendix J](#restorative-or-mediation) to see whether you can hold a Restorative Circle.
 
 <!-- G591 -->
 #### Keeping it going[§](#keeping-it-going)
@@ -2305,9 +2311,9 @@ Adapt these forms to the people in your class and what’s required where you li
 >
 > I want to recognize my own words when I hear the keeper read my note in circle. I don’t particularly want the rest of the circle to recognize it as mine.
 >
-> I can use [channel] to give feedback anonymously whenever I like. The keeper leaves out all the names and anything else that would give me away. Anybody I’ve written about gets the same protection.
+> I can use [channel] to give feedback anonymously whenever I like. The keeper leaves out all the names and anything else that would give me away. They do the same for the people I’ve written about.
 >
-> I might be ready to write down what I think of the way the coordinator’s running the class long before I’m ready to say it in front of everybody. If the coordinator had a say in which notes got read, how could I count on mine ever being read? Nobody gets to pick and choose. The keeper reads every note of feedback aloud in circle, word for word or as near as possible.
+> I might be ready to write down what I think of the way the coordinator’s running the class long before I’m ready to say it in front of everybody. If the coordinator had a say in which notes got read, how could I count on mine ever being read? Nobody gets to pick and choose which notes the circle hears. The keeper reads every note of feedback aloud in circle, word for word or as near as possible.
 >
 > A coordinator who retaliates against anybody for giving feedback is disqualified.
 >
@@ -2324,9 +2330,9 @@ If there are just a few of you meeting in somebody’s living room and the first
 <!-- G611 -->
 > **What Stays Here**
 >
-> We’ll keep what we share here to ourselves. That goes for our names and for our stories even with the names left out.
+> We’ll keep each other’s names and whatever we share here to ourselves. We won’t go telling each other’s stories outside the group even if we leave the names out.
 >
-> Before anybody gets started there’s a limit to that promise we all ought to know about. If there’s a real danger of serious harm to one of us or anybody else, or a child or a vulnerable person is being abused and it’s still going on, we may have to break confidence to get help.
+> Before we go any further, when might we have to break that promise? We may have to tell somebody to get help if there’s a real danger of serious harm to one of us or anybody else, or if a child or a vulnerable person is being abused and it’s still going on.
 
 <!-- G611a -->
 > **Taking a Turn**
@@ -2383,7 +2389,7 @@ If there are just a few of you meeting in somebody’s living room and the first
 >
 > You might well wonder why the coordinator of [class name] is asking you such personal questions when you haven’t even decided to join. Say you’re in the middle of a crisis and need more help than the people in the class can give each other. You’d both want to find that out before the first meeting.
 >
-> The coordinator will use your answers only to work out with you whether the class is right for you now and what you’d need to take part. They’ll keep what you write confidential, but have a look at [how far that promise goes](#legal-frame-and-participant-agreement) before you decide how much to say.
+> The coordinator will use your answers only to work out with you whether the class is right for you now and what you’d need to take part. They’ll keep your answers confidential. Before you put anything personal down, make sure you understand [when they might have to break confidence](#legal-frame-and-participant-agreement).
 
 <!-- G613e -->
 > **You and Your Emergency Contact**
@@ -2535,25 +2541,27 @@ The participants take turns collecting unsigned messages, a month apiece. Anybod
 ##### Whichever way you choose[§](#whichever-way-you-choose)
 
 <!-- G626 -->
-When you hear your own anonymous note read out loud in circle you ought to recognize just about every word of it. The keeper [takes out the names and anything else that would give people away](#what-the-keeper-reads-aloud). How nicely to put a criticism of the coordinator, for instance, is still up to you. However uncomfortable it is to hear, the keeper reads every note aloud in circle word for word or as near as possible, making sure the whole point of it comes through.
+When you hear your own anonymous note read out loud in circle you ought to recognize just about every word of it. The keeper [takes out the names and anything else that would give people away](#what-the-keeper-reads-aloud). How nicely to put a criticism of the coordinator, for instance, is still up to you. Neither the coordinator nor the keeper gets to choose which notes to read. However uncomfortable it is to hear, the keeper reads every note aloud in circle word for word or as near as possible, making sure the whole point of it comes through.
 
 You know who you meant, but with their name left out how are they to know? If the keeper asked them in front of the whole circle whether they’d like to answer, everybody would know who the note was about.
 
 So just before the circle starts, the keeper lets them know in private that the note’s about them. That goes for each person you wrote about, the coordinator included. They’ve got time then to decide whether to answer in their own words when it’s read aloud in that same circle. They don’t owe anybody an answer.
 
-Suppose it’s the coordinator you wrote about and they do answer you. Have you heard back from the group yet? So far you’ve heard one person speak for themselves. The group works out its own answer in circle and that’s where you hear it. The coordinator and the keeper don’t get to settle that between them in private.
+If it’s the coordinator you wrote about and they do answer you, they’re speaking for themselves. You’ll hear the group’s answer in circle, where you all work it out together. The coordinator and the keeper can’t settle that between them in private.
 
-Neither of them gets to pick and choose which notes to read, either. Change keepers often so what you write doesn’t always have to go through the same person.
+Change keepers often so you don’t always have to go through the same person to be heard.
 
 <!-- G627 -->
-Could you reasonably settle this with the person concerned or work on it in your pair? If you can, do that first. If you’re not ready to speak directly you can still get a grievance, suggestion, observation, question or concern heard and bring it up yourself later if you like. Leave out gossip and attacks on people that you aren’t willing to answer for. If another participant’s done you serious harm, use [the grievance procedure for that](#serious-harm-by-another-participant-template) and keep it out of the anonymous notes.
+Before you write a note, could you reasonably settle the matter with the person concerned or work on it in your pair? If you can, do that first. When you aren’t ready to speak directly, you can still get a grievance, suggestion, observation, question or concern heard this way and bring it up yourself later if you like.
+
+Leave out gossip and attacks on people that you aren’t willing to answer for. If another participant’s done you serious harm, leave that out of the anonymous notes too. You’re entitled to have somebody look into what happened, so use [the grievance procedure for serious harm](#serious-harm-by-another-participant-template).
 
 <!-- G628 -->
 #### Grievance Protocol for Coordinator Conduct (Template)[§](#grievance-protocol-for-coordinator-conduct-template)
 
 <!-- G629 -->
-1. **If it’s safe and you feel able to**, take your concern directly to the coordinator. Often you can settle it right there between you by going through [the steps for repairing a rupture](#the-rupture-and-repair-protocol) together.
-2. **If you can’t do that safely or it hasn’t worked**, contact any member of the rotating grievance committee. As a group you name three participants at the beginning of class for an agreed period, say one term. They have no more standing than anybody else in the class.
+1. **If you feel able to talk to the coordinator and it’s safe to do so**, tell them what’s bothering you. Often the two of you can settle it right there by [going through the steps for repairing a rupture](#the-rupture-and-repair-protocol).
+2. **If that hasn’t worked or you can’t go to the coordinator safely**, you can go to any one of the three participants on the rotating grievance committee. At the beginning of class you all decide who’ll serve and for how long, say for one term. Being on the committee gives them no more standing than anybody else in the class.
 3. **At any point** any participant can ask [names and contact details of outside peers given at the start of class] for an outside opinion. You have that right even if you haven’t taken either of the first two steps.
 4. **If the committee can’t resolve it**, give the coordinator and the participants advance notice and bring it to the full circle. The circle decides what to do next, including whether to reorganize the class, have the coordinator step back, end the class or go on with additional arrangements in place.
 
@@ -2561,8 +2569,7 @@ Could you reasonably settle this with the person concerned or work on it in your
 ##### What the committee does in step 2[§](#what-the-committee-does-in-step-2)
 
 <!-- G631 -->
-- Hear the person out without judging them.
-- Talk it over among yourselves and leave the coordinator out of that discussion.
+- Hear the person out without judging them. Then the three of you discuss the complaint among yourselves, without the coordinator.
 - Can you deal with it yourselves or do you need a facilitated conversation with the coordinator, the attention of the whole circle or a consultation outside the class?
 - You have the authority to call a special circle if you need one.
 - If the matter warrants it you can recommend that the coordinator step back from leading for a while or permanently.
@@ -2680,7 +2687,7 @@ If staying would put you in danger, get yourself somewhere safe first. If you ge
 **After the Crisis**
 
 6. Within hours get back in touch with the person to see how they’re doing and let the coordinator know what happened.
-7. Once they’re stable again, get their permission before you discuss what happened publicly. The group doesn’t get to pick it all apart. If they’re going on with the class, work out with them in private how to come back.
+7. Once the person’s stable again **you need their consent to discuss what happened publicly** and the circle doesn’t get to pick it all apart. How they’ll come back if they’re going on with the class is for the two of you to work out in private.
 
 <!-- G648 -->
 Being there when somebody’s in that much distress stirs you up too. Get some consultation for yourself and if you’re coordinating, go over what happened with your peer consultant. The aftercare’s for everybody who was there. Only with the person’s permission can you have a brief structured conversation in the group about everybody else’s reactions, separate from that person’s work.
