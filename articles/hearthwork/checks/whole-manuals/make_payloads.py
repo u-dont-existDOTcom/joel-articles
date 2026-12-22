@@ -39,7 +39,8 @@ def lines_of(md, first):
             ln = re.sub(r'^\s*(?:[-*]|\d+\.)\s+', '', ln).rstrip('\\').strip()
             if not ln or re.match(r'^<a name=', ln):
                 continue
-            out.append(('p', 0, curl(plain(ln))))
+            # Markdown's escaped brackets lose their backslashes: a published post reads \[ ... \] as math (2026-12-22)
+            out.append(('p', 0, curl(plain(re.sub(r'\\([\[\]()*_#.])', r'\1', ln)))))
     return out
 
 

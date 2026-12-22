@@ -24,6 +24,7 @@
 | CANDIDATE-A1C.md | G618 back to its wording and G624's box opened just before the session (Hearthwork-Claude-1219.md, dc50fe47) | 2322a704 |
 | CANDIDATE-A2.md | Astra's fix round 1 for the answers (Hearthwork-Answers-1219-Fix1.md, 6dee8d34) | d67266c6 |
 | CANDIDATE-A2b.md | G626 no longer repeats G473b's "might as well have left their name in" (Hearthwork-Claude-1219b.md, 3278826f) | 0bda234d |
-| CANDIDATE.md (= GROUPS-HUMANIZED.md from 2026-12-19 22:15) | G402 back to its wording plus the recording sentence, the captions exception as its own bullet G402a; G444 and G445 back to their A1 wording (fix round 1's read AI alone); the protocol card's G647aa back to its wording, the dropped-call lines in a unit of their own, G647ab (Hearthwork-Claude-1219c.md, f944bf29) | c06a850d |
+| CANDIDATE-A3.md (= GROUPS-HUMANIZED.md from 2026-12-19 22:15; the version his whole check read) | G402 back to its wording plus the recording sentence, the captions exception as its own bullet G402a; G444 and G445 back to their A1 wording (fix round 1's read AI alone); the protocol card's G647aa back to its wording, the dropped-call lines in a unit of their own, G647ab (Hearthwork-Claude-1219c.md, f944bf29) | c06a850d |
+| CANDIDATE.md | M1: July's claim on ZEGG and Tamera back in G037, with two links (Hearthwork-Claude-1222.md, 5ebb0dd4) | d92a2ecf |
 
 Every round's checks and results are in `checks/LEDGER.jsonl` and `checks/restore/R-*.json` / `RES-*.json`; the reason for each round is its brief, `manuals/ASTRA-BRIEF-*.md`.
