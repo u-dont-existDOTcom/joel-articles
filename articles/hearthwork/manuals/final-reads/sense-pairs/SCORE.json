@@ -1,0 +1,57 @@
+{
+ "parts": [
+  {
+   "part": 1,
+   "blocks": [
+    0,
+    190
+   ],
+   "expected": 191,
+   "read": 191,
+   "missing": [],
+   "missing_ranges": [],
+   "outside": [],
+   "planted": 3,
+   "found": 3,
+   "missed": [],
+   "findings": 5
+  },
+  {
+   "part": 2,
+   "blocks": [
+    191,
+    359
+   ],
+   "expected": 169,
+   "read": 169,
+   "missing": [],
+   "missing_ranges": [],
+   "outside": [],
+   "planted": 3,
+   "found": 3,
+   "missed": [],
+   "findings": 4
+  },
+  {
+   "part": 3,
+   "blocks": [
+    360,
+    565
+   ],
+   "expected": 206,
+   "read": 206,
+   "missing": [],
+   "missing_ranges": [],
+   "outside": [],
+   "planted": 3,
+   "found": 3,
+   "missed": [],
+   "findings": 5
+  }
+ ],
+ "planted": 9,
+ "found": 9,
+ "recall": 1.0,
+ "reads_complete": true,
+ "trusted": true
+}

@@ -1,0 +1,102 @@
+[
+ {
+  "block": 89,
+  "text": "A minute of silence in a session feels a lot longer. Five minutes",
+  "kind": "broken",
+  "what": "\"feels a lot longer\" has nothing it is longer than.",
+  "fix": "A minute of silence in a session feels a lot longer than a minute. Five minutes",
+  "confidence": "likely",
+  "readers": [
+   1
+  ],
+  "reports": [
+   {
+    "reader": 1,
+    "kind": "broken",
+    "what": "\"feels a lot longer\" has nothing it is longer than.",
+    "fix": "A minute of silence in a session feels a lot longer than a minute. Five minutes",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 189,
+  "text": "is the first they hear from the parent you inherited.",
+  "kind": "broken",
+  "what": "The sentence changes person halfway, from \"a lot of people ... they\" to \"the parent you inherited\".",
+  "fix": "is the first they hear from the parent they inherited.",
+  "confidence": "likely",
+  "readers": [
+   1
+  ],
+  "reports": [
+   {
+    "reader": 1,
+    "kind": "broken",
+    "what": "The sentence changes person halfway, from \"a lot of people ... they\" to \"the parent you inherited\".",
+    "fix": "is the first they hear from the parent they inherited.",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 219,
+  "text": "cultivate the brahmavihārā, loving-kindness",
+  "kind": "slip",
+  "what": "Four qualities are listed, so the term needs to be plural.",
+  "fix": "cultivate the brahmavihārās, loving-kindness",
+  "confidence": "likely",
+  "readers": [
+   2
+  ],
+  "reports": [
+   {
+    "reader": 2,
+    "kind": "slip",
+    "what": "Four qualities are listed, so the term needs to be plural.",
+    "fix": "cultivate the brahmavihārās, loving-kindness",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 450,
+  "text": "from how much they get touched by their sweethearts. Touch from friends or relatives doesn’t give you that same prediction.",
+  "kind": "meaningless",
+  "what": "Touch doesn't \"give you a prediction\"; what is meant is that touch from friends or relatives doesn't predict the same thing.",
+  "fix": "from how much they get touched by their sweethearts. Touch from friends or relatives doesn’t predict it the same way.",
+  "confidence": "likely",
+  "readers": [
+   3
+  ],
+  "reports": [
+   {
+    "reader": 3,
+    "kind": "meaningless",
+    "what": "Touch doesn't \"give you a prediction\"; what is meant is that touch from friends or relatives doesn't predict the same thing.",
+    "fix": "from how much they get touched by their sweethearts. Touch from friends or relatives doesn’t predict it the same way.",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 549,
+  "text": "have gotten directed at you",
+  "kind": "broken",
+  "what": "\"have gotten directed\" is an awkward, garbled verb form for \"have gotten redirected\" or \"have been directed\".",
+  "fix": "have gotten redirected at you",
+  "confidence": "likely",
+  "readers": [
+   3
+  ],
+  "reports": [
+   {
+    "reader": 3,
+    "kind": "broken",
+    "what": "\"have gotten directed\" is an awkward, garbled verb form for \"have gotten redirected\" or \"have been directed\".",
+    "fix": "have gotten redirected at you",
+    "confidence": "likely"
+   }
+  ]
+ }
+]

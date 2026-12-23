@@ -1329,21 +1329,25 @@ Pass along a practice, a book or an article that’s helped you. If it’s someb
 ### What digital groups struggle with[§](#what-digital-groups-struggle-with)
 
 <!-- P459 | G404 G114 -->
-Sit with somebody in the same room for 30 seconds without saying anything and you can both be quite comfortable with the silence. Where are you going to find that silence in a group chat? Your nervous systems help each other settle down just by your being there together. Video helps and text barely does.
+You can sit in a circle for 30 seconds without anybody saying a word and be quite comfortable in the silence. Your nervous systems help each other settle down just by your being in the same room. Video helps and text barely does.
 
 <!-- P460 -->
-How would you feel having just told everybody in a chat something very raw about yourself? You’re a lot more exposed than you’d feel with those same people sitting there in a circle giving you their attention.
+Say you’ve just written something very raw about yourself in the group chat. Half a minute goes by and nobody’s answered. In a circle you could have everybody’s full attention all that time and know it. In the chat you can’t even be sure anybody’s there. You’re a good deal more exposed that way.
 
 <!-- P461 | G403 -->
-By the time you find out you’ve misread what somebody wrote, how many more messages have gone back and forth and how much more upset are the two of you? By then the group may have split up into little private chats about it. To work it out well you need to be there with each other and hear each other’s voices. Going on with it in writing usually makes matters worse.
+When somebody does write back you can misread their answer. By the time you find that out you may have gone back and forth getting more and more upset with each other. Going on with it in writing usually makes matters worse. To work it out well you need to be there with each other and hear each other’s voices.
 
-Let the agreements go in a group chat and pretty soon much of what goes on there is gossip, people competing for attention and one drama after another.
+Meanwhile the group may have split up into little private chats about the two of you.
 
 <!-- P462 | G400 -->
 ### Container agreements for the digital space[§](#container-agreements-for-the-digital-space)
 
 <!-- P463 | G401 -->
-You haven’t agreed to keep much of anything in the group if you’re free to tell the whole story on WhatsApp afterward. Most peer groups these days do at least some of their business on WhatsApp or Signal, on Zoom or in a document they work on together. Some people use AI to take notes or think things over. How much of what you’ve told them have they passed along to the AI? **Make the following agreements as soon as you start the group.**
+You can be quite willing to tell the whole group something personal and still mind very much having a few of them talk it over without you. Unless you agree on how you’ll treat each other and hold each other to it, a group chat soon fills up with gossip, people competing for attention and one drama after another.
+
+Once somebody’s forwarded your message it’s a little late to be deciding what stays in the group. Your agreement about privacy has to cover all the ways you get together. Most peer groups these days do at least some of their business on WhatsApp or Signal, on Zoom or in a document they work on together. Some people use AI to take notes or think things over. Even if they’d never dream of forwarding your message, how much of what you’ve told them have they passed along to the AI?
+
+**Make the following agreements as soon as you start the group.**
 
 <!-- P464 | G403 -->
 - Keep the same agreements about confidentiality, consent and how you talk to each other in the group chat as you do in your pair. What’s said in the group stays there. Don’t take screenshots or forward messages.
@@ -1784,16 +1788,18 @@ You’re asking about things they could use to hurt themselves or somebody else.
 If staying would put you in danger, get yourself somewhere safe first. If you get cut off, call right back or try to reach them another way. A call can drop when nobody’s in any danger. If you’ve had to leave or you can’t get back in touch, call only the people or services they agreed to ahead of time.
 
 <!-- P561 | G647b -->
-**Making the call together**
+**Making the Call Together**
 
-5. “Who would you like to call right now?” Work it out together and offer to make the call with them instead of just giving them a number. It might be somebody they trust or a crisis line. **If the danger really is imminent and there’s no safer alternative, call emergency services.**
+5. While you’re with them, ask, “Who would you like to call right now?” Decide together whether to call somebody they trust, a crisis line or a mobile crisis team if there’s one locally. Offer to make the call with them.
 
-<!-- P562 | G647c G648 -->
+   Most of the time you can do without emergency services once you’ve helped them get in touch with somebody they trust. If you can keep everybody safe more than one way, choose the one that calls for the least coercion. **If the danger really is imminent and there’s no safer alternative, call emergency services.**
+
+<!-- P562 | G647c -->
 **After the Crisis**
 
 6. Within hours get back in touch with your partner privately to see how they’re doing.
 
-Being there when somebody’s in that much distress stirs you up too. Get some consultation for yourself afterward. The aftercare’s for everybody who was there.
+It’s been hard on you too. Being there when somebody’s in that much distress stirs you up even if all you did was keep them company, so once you’ve seen to your partner get some consultation for yourself.
 
 <!-- P563 -->
 ---

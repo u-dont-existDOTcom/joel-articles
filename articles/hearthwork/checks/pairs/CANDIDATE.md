@@ -1683,12 +1683,12 @@ If staying would put you in danger, get yourself somewhere safe first. If you ge
 
    Most of the time you can do without emergency services once you’ve helped them get in touch with somebody they trust. If you can keep everybody safe more than one way, choose the one that calls for the least coercion. **If the danger really is imminent and there’s no safer alternative, call emergency services.**
 
-<!-- P562 | G647c G648 -->
+<!-- P562 | G647c -->
 **After the Crisis**
 
 6. Within hours get back in touch with your partner privately to see how they’re doing.
 
-Your partner isn’t the only one who needs looking after. Being there when somebody’s in that much distress stirs you up too, so get some consultation for yourself afterward.
+It’s been hard on you too. Being there when somebody’s in that much distress stirs you up even if all you did was keep them company, so once you’ve seen to your partner get some consultation for yourself.
 
 <!-- P563 -->
 ---

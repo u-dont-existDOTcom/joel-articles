@@ -1,0 +1,102 @@
+[
+ {
+  "block": 52,
+  "text": "already helped you feel a little at a time of something that might otherwise",
+  "kind": "broken",
+  "what": "\"feel a little at a time of something\" is garbled, with \"a little at a time\" splitting the verb from its object by way of a stray \"of\".",
+  "fix": "already helped you feel, a little at a time, something that might otherwise",
+  "confidence": "likely",
+  "readers": [
+   1
+  ],
+  "reports": [
+   {
+    "reader": 1,
+    "kind": "broken",
+    "what": "\"feel a little at a time of something\" is garbled, with \"a little at a time\" splitting the verb from its object by way of a stray \"of\".",
+    "fix": "already helped you feel, a little at a time, something that might otherwise",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 334,
+  "text": "**don’t have the joined circle**",
+  "kind": "wrong-word",
+  "what": "The meeting of both sides is a 'joint' circle; 'joined' reads as a circle that someone has joined.",
+  "fix": "**don’t have the joint circle**",
+  "confidence": "likely",
+  "readers": [
+   3
+  ],
+  "reports": [
+   {
+    "reader": 3,
+    "kind": "wrong-word",
+    "what": "The meeting of both sides is a 'joint' circle; 'joined' reads as a circle that someone has joined.",
+    "fix": "**don’t have the joint circle**",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 336,
+  "text": "**For the joined circle** bring",
+  "kind": "wrong-word",
+  "what": "Same as block 334: 'joined' for 'joint'.",
+  "fix": "**For the joint circle** bring",
+  "confidence": "likely",
+  "readers": [
+   3
+  ],
+  "reports": [
+   {
+    "reader": 3,
+    "kind": "wrong-word",
+    "what": "Same as block 334: 'joined' for 'joint'.",
+    "fix": "**For the joint circle** bring",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 388,
+  "text": "give up the possibility of a love affair to put a clean end to the counseling partnership first",
+  "kind": "broken",
+  "what": "The sentence says you needn't give up the affair in order to end the partnership, where the meaning is that you keep the possibility as long as you end the partnership first.",
+  "fix": "give up the possibility of a love affair as long as you put a clean end to the counseling partnership first",
+  "confidence": "likely",
+  "readers": [
+   3
+  ],
+  "reports": [
+   {
+    "reader": 3,
+    "kind": "broken",
+    "what": "The sentence says you needn't give up the affair in order to end the partnership, where the meaning is that you keep the possibility as long as you end the partnership first.",
+    "fix": "give up the possibility of a love affair as long as you put a clean end to the counseling partnership first",
+    "confidence": "likely"
+   }
+  ]
+ },
+ {
+  "block": 464,
+  "text": "Call emergency services or anybody else for them only if that’s what they agreed to ahead of time.",
+  "kind": "contradiction",
+  "what": "This bars calling emergency services without advance agreement, while block 456 lets you break confidence to protect life and step 6 in block 472 says to call them if danger is imminent and there is no safer alternative.",
+  "fix": "Call emergency services or anybody else for them only if that’s what they agreed to ahead of time or if their life is in imminent danger and there’s no safer alternative.",
+  "confidence": "likely",
+  "readers": [
+   4
+  ],
+  "reports": [
+   {
+    "reader": 4,
+    "kind": "contradiction",
+    "what": "This bars calling emergency services without advance agreement, while block 456 lets you break confidence to protect life and step 6 in block 472 says to call them if danger is imminent and there is no safer alternative.",
+    "fix": "Call emergency services or anybody else for them only if that’s what they agreed to ahead of time or if their life is in imminent danger and there’s no safer alternative.",
+    "confidence": "likely"
+   }
+  ]
+ }
+]
