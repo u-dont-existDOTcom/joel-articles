@@ -1686,7 +1686,7 @@ If staying would put you in danger, get yourself somewhere safe first. If you ge
 
 6. Within hours get back in touch with your partner privately to see how they’re doing.
 
-Being there when somebody’s in that much distress stirs you up too. Get some consultation for yourself afterward. The aftercare’s for everybody who was there.
+Your partner isn’t the only one who needs looking after. Being there when somebody’s in that much distress stirs you up too, so get some consultation for yourself afterward.
 
 <!-- P563 -->
 ---

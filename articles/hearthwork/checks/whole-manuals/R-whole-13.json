@@ -1,0 +1,155 @@
+{
+ "batch": "whole-1223-r13",
+ "tries": [
+  {
+   "key": "hww13P-P561+P562",
+   "lineage": "hww13P-P562",
+   "text": "**Making the call together**\n“Who would you like to call right now?” Work it out together and offer to make the call with them instead of just giving them a number. It might be somebody they trust or a crisis line. **If the danger really is imminent and there’s no safer alternative, call emergency services.**\n**After the Crisis**\nWithin hours get back in touch with your partner privately to see how they’re doing.\nYour partner isn’t the only one who needs looking after. Being there when somebody’s in that much distress stirs you up too, so get some consultation for yourself afterward.",
+   "early_links": [
+    [
+     "Making the call together",
+     "Now that they're steady enough to choose."
+    ],
+    [
+     "Who would you like to call",
+     "The words for it."
+    ],
+    [
+     "Work it out together",
+     "They needn't face the call alone."
+    ],
+    [
+     "somebody they trust or a crisis line",
+     "Who it could be."
+    ],
+    [
+     "danger really is imminent",
+     "When it can't wait for their choice."
+    ],
+    [
+     "After the Crisis",
+     "The danger's past and the card turns to the hours after it."
+    ],
+    [
+     "Within hours get back in touch",
+     "My partner was in danger today, so I don't wait for our next session."
+    ],
+    [
+     "isn’t the only one",
+     "That's them seen to, and there's one more person in this pair."
+    ],
+    [
+     "stirs you up too",
+     "It's me, and here's why and what to do."
+    ]
+   ],
+   "call": "Human",
+   "chance": 0.65,
+   "humanized": "Claude's line in place of the aftercare one (2026-12-23)",
+   "short_ok": "headings, item numbers and blanks, which aren't sentences",
+   "reader": "The old last line said the aftercare is for everybody who was there, with no aftercare named and nobody else in a pair. This one goes from my partner to me and says what to do about it.",
+   "diag": "the pairs manual's crisis card, its ending made plain",
+   "fix": "if it reads below High: back to Astra",
+   "scope": "paragraph"
+  },
+  {
+   "key": "hww13PS-P560-P562",
+   "lineage": "hww13PS-P560",
+   "text": "**What’s Within Reach?**\nWhether they’re alone or there’s somebody with them, go on to ask just as calmly, “Do you have means with you?”\nYou’re asking about things they could use to hurt themselves or somebody else. If those things are within reach, even over the phone you may be able to do something about that together. “Can we move those away while we talk?”\nDon’t leave anybody alone in immediate danger. Stay in the room or on the call till you’re sure they’re stable enough for you to go or somebody else is there with them.\n**If You Have to Leave or You Get Cut Off**\nIf staying would put you in danger, get yourself somewhere safe first. If you get cut off, call right back or try to reach them another way. A call can drop when nobody’s in any danger. If you’ve had to leave or you can’t get back in touch, call only the people or services they agreed to ahead of time.\n**Making the call together**\n“Who would you like to call right now?” Work it out together and offer to make the call with them instead of just giving them a number. It might be somebody they trust or a crisis line. **If the danger really is imminent and there’s no safer alternative, call emergency services.**\n**After the Crisis**\nWithin hours get back in touch with your partner privately to see how they’re doing.\nYour partner isn’t the only one who needs looking after. Being there when somebody’s in that much distress stirs you up too, so get some consultation for yourself afterward.",
+   "early_links": [
+    [
+     "What’s Within Reach?",
+     "The next question."
+    ],
+    [
+     "Do you have means with you?",
+     "I ask it in the same calm voice."
+    ],
+    [
+     "things they could use",
+     "What the word means here."
+    ],
+    [
+     "even over the phone",
+     "It's worth asking since we can do something about the answer."
+    ],
+    [
+     "Can we move those away",
+     "How to put it."
+    ],
+    [
+     "alone in immediate danger",
+     "Having found out how bad it is, I don't go."
+    ],
+    [
+     "Stay in the room or on the call",
+     "Till when."
+    ],
+    [
+     "If You Have to Leave",
+     "What could still take me away from them."
+    ],
+    [
+     "get yourself somewhere safe first",
+     "The one good reason to go."
+    ],
+    [
+     "If you get cut off",
+     "The other way I could lose them."
+    ],
+    [
+     "A call can drop",
+     "So I don't jump to the worst."
+    ],
+    [
+     "call only the people or services",
+     "Who I may call when I can't reach them."
+    ],
+    [
+     "Making the call together",
+     "Now that they're steady enough to choose."
+    ],
+    [
+     "Who would you like to call",
+     "The words for it."
+    ],
+    [
+     "Work it out together",
+     "They needn't face the call alone."
+    ],
+    [
+     "somebody they trust or a crisis line",
+     "Who it could be."
+    ],
+    [
+     "danger really is imminent",
+     "When it can't wait for their choice."
+    ],
+    [
+     "After the Crisis",
+     "The danger's past and the card turns to the hours after it."
+    ],
+    [
+     "Within hours get back in touch",
+     "My partner was in danger today, so I don't wait for our next session."
+    ],
+    [
+     "isn’t the only one",
+     "That's them seen to, and there's one more person in this pair."
+    ],
+    [
+     "stirs you up too",
+     "It's me, and here's why and what to do."
+    ]
+   ],
+   "call": "Human",
+   "chance": 0.65,
+   "humanized": "Claude's line in place of the aftercare one (2026-12-23)",
+   "short_ok": "headings, item numbers and blanks, which aren't sentences",
+   "reader": "The old last line said the aftercare is for everybody who was there, with no aftercare named and nobody else in a pair. This one goes from my partner to me and says what to do about it.",
+   "diag": "the pairs manual's crisis card, its ending made plain",
+   "fix": "if it reads below High: back to Astra",
+   "scope": "section"
+  }
+ ]
+}
