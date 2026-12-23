@@ -1064,6 +1064,8 @@ Getting professional help is no reason for your partner to lose you just when th
 
 Agree with your partner ahead of time on who to call for them, if anybody. What if you had to leave for your own safety, or the call dropped while they were in danger and you couldn’t reach them again? Would they want you to call emergency services where they are, the person they’ve named or neither? Not everybody trusts the police to make things safer, and often they can make things more dangerous.
 
+If you’re meeting by phone or video, **start every session by telling each other where you actually are that day and how much privacy there is in the space**.
+
 <!-- P433 | G446 -->
 **If your partner’s in immediate danger of serious harm to themselves or others**, here’s what to do in order, during a session or outside it. In the second step you’re asking whether they have the means to hurt themselves or somebody else right there with them.
 
@@ -1277,11 +1279,11 @@ Try leaving an unsigned note in a document you share on [Google Docs](https://su
 Once everybody can add a note anonymously, the keeper goes through the document and reads it aloud on the group call.
 
 <!-- P473b -->
-**An Anonymous Form or Message Service**
+**An Anonymous Form**
 
-You can set up a **Google Form** for anonymous responses and put the link in the group chat. The keeper gets the responses and reads them aloud on group calls. For **texts or email** the keeper checks a separate service such as Google Voice or an anonymous email account.
+You can set up a **Google Form** for anonymous responses and put the link in the group chat. The keeper gets the responses and reads them aloud on group calls.
 
-Suppose the complaint’s about the keeper. What will they see when your message comes in? Before you settle on a service or a form, try sending a message yourselves and see whether the keeper or anybody else can tell who sent it. If you use an online form, make sure it collects no information that could identify the writer.
+Suppose the complaint’s about the keeper. What will they see when your message comes in? Before you settle on a form, try filling it in yourselves and see whether the keeper or anybody else can tell who sent it. Make sure it collects no information that could identify the writer.
 
 <!-- P473c | G624b -->
 **Taking Turns as Keeper**
