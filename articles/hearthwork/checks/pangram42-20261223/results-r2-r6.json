@@ -1,0 +1,663 @@
+{
+ "detector": "Pangram 4.2, web app",
+ "at": "2026-12-23, 22:29 to 22:53 UTC",
+ "results": [
+  {
+   "id": "HW2",
+   "reading": "34% AI",
+   "words": 933,
+   "link": "https://www.pangram.com/history/88af542a-6f40-400b-a9f4-8726c3186e4d",
+   "windows": "H 210, M 139, L 262; AI L 322",
+   "batch": 2,
+   "sha256": "6d887ca3465b70d1552feb4329836eceb7bd56d97b339167b4ca796ef769c720"
+  },
+  {
+   "id": "HW3",
+   "reading": "73% AI",
+   "words": 948,
+   "link": "https://www.pangram.com/history/3c796514-cf19-445a-8277-6efe882ad5ec",
+   "windows": "M 27, L 219; AI H 351, M 115, L 236",
+   "batch": 2,
+   "sha256": "03db9f1509f7c6d9413578e922be8b617fa2ca0f3f4dff0d8c9eb329984bb8c5"
+  },
+  {
+   "id": "NE2",
+   "reading": "7% AI",
+   "words": 822,
+   "link": "https://www.pangram.com/history/c1b59c12-9259-4613-a5da-b23d72bc3eb4",
+   "windows": "H 59, M 90, L 611; AI L 62",
+   "batch": 2,
+   "sha256": "221563fb6566169d3d6b4c1b5d856e1e80d979e4a10fff377987f963ca9b59da"
+  },
+  {
+   "id": "NE3",
+   "reading": "15% AI",
+   "words": 619,
+   "link": "https://www.pangram.com/history/33798c6b-9e14-4db8-8e03-82e4036590ae",
+   "windows": "H 196, M 220, L 106; AI L 97",
+   "batch": 2,
+   "sha256": "d5496fc8d12c2c1dfe748222b442eda8c833e8c3bb2e1597499535343d442d97"
+  },
+  {
+   "id": "P01M",
+   "reading": "100% AI",
+   "words": 85,
+   "link": "https://www.pangram.com/history/2f117dcd-bc9c-4599-9f2e-e559c3af97d1",
+   "windows": "",
+   "batch": 2,
+   "sha256": "f34aca7b4276e3b9a71a9513eb2c74ebce045ca5825429ccf22c155367d07a69"
+  },
+  {
+   "id": "P01J",
+   "reading": "Human",
+   "words": 127,
+   "link": "https://www.pangram.com/history/84bf13ae-a0b3-4235-ae71-75239466860b",
+   "windows": "H 121, L 6",
+   "batch": 2,
+   "sha256": "cf457313e2942027d993e94a64cbd71472fc1ca8d61a33accc65cb267bff1242"
+  },
+  {
+   "id": "P02M",
+   "reading": "100% AI",
+   "words": 145,
+   "link": "https://www.pangram.com/history/128f788a-6763-4399-aec1-391344c5c580",
+   "windows": "",
+   "batch": 2,
+   "sha256": "ae8e7e55510330307c918508049f0d6ef4094520dba1c6814117083afaa91f80"
+  },
+  {
+   "id": "P02J",
+   "reading": "Human",
+   "words": 95,
+   "link": "https://www.pangram.com/history/70e3f40f-041b-498f-8d4a-e6100f1f3a37",
+   "windows": "H 73, M 15, L 7",
+   "batch": 2,
+   "sha256": "555e87dfe59e9f41320b489fbb07c7b918dd306ac50a3a5674aabf20691db403"
+  },
+  {
+   "id": "P03M",
+   "reading": "100% AI",
+   "words": 93,
+   "link": "https://www.pangram.com/history/1a0fe0f1-d719-42f2-9867-cf6d2c05314d",
+   "windows": "",
+   "batch": 2,
+   "sha256": "b64e2fc84f27784bbfcdc05bfda40f06a678bf78ceaa552585ac004f0eeb5ca3"
+  },
+  {
+   "id": "P03J",
+   "reading": "Human",
+   "words": 101,
+   "link": "https://www.pangram.com/history/34c6d49b-6c21-4a20-9ea0-fd1dfe522ac6",
+   "windows": "H 101",
+   "batch": 2,
+   "sha256": "c9ed71b5486dfa81537e727f18e3a5ab13dab44500e321002bcfceffe5653c3e"
+  },
+  {
+   "id": "P04M",
+   "reading": "100% AI",
+   "words": 103,
+   "link": "https://www.pangram.com/history/fd27ce3a-f93e-44b2-a780-9a50311e7186",
+   "windows": "",
+   "batch": 2,
+   "sha256": "638b37dd6e63f376495ee96aa0f4b2b0398fc6cf92a6a63a3ca605204b08ade1"
+  },
+  {
+   "id": "P04J",
+   "reading": "Human",
+   "words": 118,
+   "link": "https://www.pangram.com/history/0d4f2901-f8d0-4f12-8c93-023dc5342f19",
+   "windows": "H 105, L 13",
+   "batch": 2,
+   "sha256": "0c701ef9e10c2e0a564b1c9e27f9542cd7d036be81d0667753dcd5c6fc549a3c"
+  },
+  {
+   "id": "P05M",
+   "reading": "100% AI",
+   "words": 107,
+   "link": "https://www.pangram.com/history/4235033a-c400-487d-a361-5a6c02dd16bd",
+   "windows": "",
+   "batch": 2,
+   "sha256": "47c1b146a312f583fddacf7cbe92d1802c02d9ffb3dec06dac9e5d75736cd387"
+  },
+  {
+   "id": "P05J",
+   "reading": "Human",
+   "words": 124,
+   "link": "https://www.pangram.com/history/5d5427cc-5660-4de4-938e-d6739523b2ee",
+   "windows": "H 124",
+   "batch": 2,
+   "sha256": "f0231aa900c6861faeaa6030877720956c7532f11ab4ccc53e0f811cc2431c08"
+  },
+  {
+   "id": "P06M",
+   "reading": "100% AI",
+   "words": 108,
+   "link": "https://www.pangram.com/history/713e5c81-e8f6-47c2-877e-9b65fe2765a6",
+   "windows": "",
+   "batch": 2,
+   "sha256": "23f9ae6f6f1e8ccdebfe334122db3be2ae365b9c84206d2448c020a5bbb9c5ad"
+  },
+  {
+   "id": "P06J",
+   "reading": "Human",
+   "words": 116,
+   "link": "https://www.pangram.com/history/12f2c91b-d951-442a-bc3d-8f8b87775a53",
+   "windows": "H 116",
+   "batch": 2,
+   "sha256": "d2784060e96fc32bcad363a6293dd04d464d07ae9b83517866c5d59caa7962c7"
+  },
+  {
+   "id": "P07M",
+   "reading": "100% AI",
+   "words": 102,
+   "link": "https://www.pangram.com/history/cc11b97d-274b-4dbb-95c4-22191623cf2b",
+   "windows": "",
+   "batch": 2,
+   "sha256": "af81a2a55cb3c7a160fa9fe22415c231240df711449a23f5b4fd6d69876ea24b"
+  },
+  {
+   "id": "P07J",
+   "reading": "Human",
+   "words": 103,
+   "link": "https://www.pangram.com/history/1ba08e53-058f-47c6-bdd9-e76fc040d18b",
+   "windows": "H 65, M 38",
+   "batch": 2,
+   "sha256": "1a8c368ad010e5a88cc564f9cdefaf6fca12de06b034624adbdab127e4331df4"
+  },
+  {
+   "id": "P08M",
+   "reading": "100% AI",
+   "words": 100,
+   "link": "https://www.pangram.com/history/bc9e82a6-9128-4b31-aa09-af7b7c492e00",
+   "windows": "",
+   "batch": 2,
+   "sha256": "bace82d2d2a3358548cbba3582c8278e8ecda1836d0619e755c219f7eaf0c8fd"
+  },
+  {
+   "id": "P08J",
+   "reading": "100% AI",
+   "words": 121,
+   "link": "https://www.pangram.com/history/55c57bb5-3eaa-489e-ace9-a5f057767302",
+   "windows": "AI M 65, L 56",
+   "batch": 2,
+   "sha256": "1a8efa3670020f91f0538a1d55e127e8911bbb9cfa3e61569ac18b0ced4a6e59"
+  },
+  {
+   "id": "P09M",
+   "reading": "82% AI",
+   "words": 89,
+   "link": "https://www.pangram.com/history/2752f1bc-2696-41e1-a134-b9da2a00ef02",
+   "windows": "",
+   "batch": 2,
+   "sha256": "b0606379d672494f674b70a57827ac7c255ec1e22da6b358f1140d1b093cf061"
+  },
+  {
+   "id": "P09J",
+   "reading": "Human",
+   "words": 155,
+   "link": "https://www.pangram.com/history/66bb7567-7c56-4345-bc7f-1f6385d060dd",
+   "windows": "H 38, M 53, L 64",
+   "batch": 2,
+   "sha256": "697567f197935832220b7de0c5216f731b6d0fb47a6a13d59f5d62a16d060bc3"
+  },
+  {
+   "id": "P10M",
+   "reading": "100% AI",
+   "words": 73,
+   "link": "https://www.pangram.com/history/a42963af-38c4-4974-892a-6e88df650a43",
+   "windows": "",
+   "batch": 2,
+   "sha256": "9b14ef27c1d7d945c7fa19e1c8cf2b2d21143e3230b1bd3cb8cee2b1871c4f18"
+  },
+  {
+   "id": "P10J",
+   "reading": "Human",
+   "words": 131,
+   "link": "https://www.pangram.com/history/12573e03-cbee-4188-bec8-927cef870f80",
+   "windows": "H 115, M 16",
+   "batch": 2,
+   "sha256": "d5315dde1b68717ce813c90eb6f7f3ee152ca5fa94251aada7457d2f02771da7"
+  },
+  {
+   "id": "P11M",
+   "reading": "Human",
+   "words": 75,
+   "link": "https://www.pangram.com/history/4969278b-58c0-4d1d-8b06-d829f13abb6a",
+   "windows": "H 68, M 7",
+   "batch": 2,
+   "sha256": "085e261b721803501939ebf4cd39dcc78b85994b7c14a5626c7a0e40fa2135c2"
+  },
+  {
+   "id": "P11J",
+   "reading": "Human",
+   "words": 103,
+   "link": "https://www.pangram.com/history/889abd57-2626-43c7-b434-c8792b8a71f9",
+   "windows": "H 83, M 20",
+   "batch": 2,
+   "sha256": "9b88a227bd1c08512926b8711cf6ce3a595fd217213306ac8c6a9e168a99357f"
+  },
+  {
+   "id": "P12M",
+   "reading": "100% AI",
+   "words": 134,
+   "link": "https://www.pangram.com/history/1bfe92fb-431b-4c93-b2b2-640daa48771e",
+   "windows": "",
+   "batch": 2,
+   "sha256": "9c7229e5309e95927e7ba12ad2afe37673e573bf07d84a6a625d11ff63e32ba4"
+  },
+  {
+   "id": "P12J",
+   "reading": "Human",
+   "words": 177,
+   "link": "https://www.pangram.com/history/1b150c1e-5a92-47a0-b1f6-c857d69d750d",
+   "windows": "H 173, M 4",
+   "batch": 2,
+   "sha256": "c52fbbbf867debcaec5a3a02fe65662c0835999caff45f4808f6553083dbfd5c"
+  },
+  {
+   "id": "B025",
+   "reading": "Human",
+   "words": 83,
+   "link": "https://www.pangram.com/history/08e3a926-6fcc-44d6-88b5-d59d1aa8fe19",
+   "windows": "L 83",
+   "batch": 3,
+   "sha256": "6a29eb8dc62f00d1243f43718a5881d97d280040673070bf28af97a88ac3e52d"
+  },
+  {
+   "id": "B028",
+   "reading": "100% AI",
+   "words": 70,
+   "link": "https://www.pangram.com/history/7d72b314-fdff-453c-acbe-55b379a97b5c",
+   "windows": "AI L 70",
+   "batch": 3,
+   "sha256": "ddd16cce23437b567d2edc91a1927a2d7c9b916bdd0f806ea5ffc58a0b65c72b"
+  },
+  {
+   "id": "B057+B058",
+   "reading": "100% AI",
+   "words": 139,
+   "link": "https://www.pangram.com/history/580e11fb-dd61-4ff6-b9ae-286b1f14086c",
+   "windows": "AI M 14, L 125",
+   "batch": 3,
+   "sha256": "2325276a1bf144602bac288be21ef014d173a835f7c1a88a54e7bbcdf91b31e9"
+  },
+  {
+   "id": "B060",
+   "reading": "100% AI",
+   "words": 104,
+   "link": "https://www.pangram.com/history/30800366-cb39-4811-a7d1-2bb54254871c",
+   "windows": "AI H 90, L 14",
+   "batch": 3,
+   "sha256": "e70b5b603edadf60fac7b13d35268ea8f261319ba851ca7229749a0898767480"
+  },
+  {
+   "id": "B070",
+   "reading": "Human",
+   "words": 91,
+   "link": "https://www.pangram.com/history/62892a2f-db0f-4768-b16d-eb8358665656",
+   "windows": "H 91",
+   "batch": 3,
+   "sha256": "e4cec1b516710520bf60f4308cc8fd18d37a545c3b57dd07fb23bc180ebee503"
+  },
+  {
+   "id": "B071+B072",
+   "reading": "100% AI",
+   "words": 158,
+   "link": "https://www.pangram.com/history/4dea1035-4c8f-407b-b429-5f7628daca8c",
+   "windows": "AI H 85, M 21, L 52",
+   "batch": 3,
+   "sha256": "50ac22b55be39e4a5150998833fc36ea3c3b52c0efdbd72dbacfe71ef0b9e5ec"
+  },
+  {
+   "id": "B074+B075",
+   "reading": "100% AI",
+   "words": 157,
+   "link": "https://www.pangram.com/history/3b64dd5f-8bb5-4fc5-b8cf-20f6fb15df43",
+   "windows": "AI H 120, M 37",
+   "batch": 3,
+   "sha256": "b56debbc3b082148823fcb76a87cf3d2122740368a29bb0429cef7b6175fcda3"
+  },
+  {
+   "id": "B077",
+   "reading": "100% AI",
+   "words": 69,
+   "link": "https://www.pangram.com/history/868b0daa-a8cf-44d0-9c4e-26f431599dd2",
+   "windows": "AI L 69",
+   "batch": 3,
+   "sha256": "b44b4d1b48aecd8f1d73c71c7d462c46d3a0617e1fe9957917ea179dc9a70bb2"
+  },
+  {
+   "id": "B078",
+   "reading": "Human",
+   "words": 102,
+   "link": "https://www.pangram.com/history/90e9a165-b933-452d-9921-52a2a440c9df",
+   "windows": "H 38, M 64",
+   "batch": 3,
+   "sha256": "3cd224ceaab0b6b48673d0265546ed3febae29ee1b2bb0ed481c366ddc5e2525"
+  },
+  {
+   "id": "B079",
+   "reading": "Human",
+   "words": 60,
+   "link": "https://www.pangram.com/history/2c194377-8ab4-4813-877d-022f43aad095",
+   "windows": "H 60",
+   "batch": 3,
+   "sha256": "e30a4335ce8cff7a2ba88f28416a23d7acc299cc0bcd79557904b34f7023f13d"
+  },
+  {
+   "id": "B080",
+   "reading": "Human",
+   "words": 113,
+   "link": "https://www.pangram.com/history/d6da465f-52ce-428b-bbd5-e0eb72bfb17a",
+   "windows": "H 60, M 53",
+   "batch": 3,
+   "sha256": "0b2cdc13b3194ff038a576cf3b243ca9acafc3c730875fa184a41e0be493033a"
+  },
+  {
+   "id": "HW4",
+   "reading": "53% AI",
+   "words": 991,
+   "link": "https://www.pangram.com/history/4c44e823-9cdc-4bde-853d-d00447204424",
+   "windows": "L 398; AI H 33, M 42, L 518",
+   "batch": 3,
+   "sha256": "93c0cb13374d5c1edbaa55826fe2c83d63f4958d223424bab3179edbdfefcabf"
+  },
+  {
+   "id": "LOCK",
+   "reading": "Human",
+   "words": 80,
+   "link": "https://www.pangram.com/history/7f578984-4b8f-497d-afa1-05934ecd2186",
+   "windows": "H 57, M 23",
+   "batch": 3,
+   "sha256": "61bcf18ec75a3e0134b1c18ea4cf47de0a5567212750cdbd34baf69416b1b484"
+  },
+  {
+   "id": "NAC",
+   "reading": "Human",
+   "words": 96,
+   "link": "https://www.pangram.com/history/a826934d-09b0-479d-b190-84cac7f4e966",
+   "windows": "H 34, L 62",
+   "batch": 3,
+   "sha256": "923079932a07046ce62f9a80e64e1ef83c110e1ff8b2b00ce635084ce5996bf6"
+  },
+  {
+   "id": "PSDOSE",
+   "reading": "Human",
+   "words": 189,
+   "link": "https://www.pangram.com/history/791a9dc7-0c6e-4421-865d-0e5f5449d944",
+   "windows": "M 27, L 162",
+   "batch": 3,
+   "sha256": "f1a2662aec212c6eb3a43b66e8ba2543386be3aceb78dc37e5c8e4ae72ba4a74"
+  },
+  {
+   "id": "TARGET",
+   "reading": "100% AI",
+   "words": 97,
+   "link": "https://www.pangram.com/history/edcc1827-cc69-40cc-9437-2a130a30a1f4",
+   "windows": "AI L 97",
+   "batch": 3,
+   "sha256": "4bdc2200009ce7168b12a402406ec0e5ac43b7f2da8e4111d9ccf58ebfd3b0e1"
+  },
+  {
+   "id": "B083",
+   "reading": "100% AI",
+   "words": 140,
+   "link": "https://www.pangram.com/history/40dc03d9-a084-4550-8a83-3225c6cf395e",
+   "windows": "AI H 50, M 25, L 65",
+   "batch": 4,
+   "sha256": "d44b927652ab5d20aaf7509ed899bd0a629484334b4ec15ef832d1d2d8e70be1"
+  },
+  {
+   "id": "B084",
+   "reading": "100% AI",
+   "words": 111,
+   "link": "https://www.pangram.com/history/05d812df-d197-462d-8078-d5e2bb8a718d",
+   "windows": "AI M 23, L 88",
+   "batch": 4,
+   "sha256": "e8008b023e1d10bef306e62d2aad4fe2ec5565f3033dab7a6b1ee0095d469004"
+  },
+  {
+   "id": "B088+B089",
+   "reading": "Human",
+   "words": 157,
+   "link": "https://www.pangram.com/history/d0ad29f8-d97d-479e-9d72-c466390e4da2",
+   "windows": "H 86, M 11, L 60",
+   "batch": 4,
+   "sha256": "2862c5d3af430a41ab4609487822582f4a0698528999491738deba585dafb5b5"
+  },
+  {
+   "id": "B092",
+   "reading": "Human",
+   "words": 179,
+   "link": "https://www.pangram.com/history/2f58aaa9-33e0-4d64-a999-99abf05a35a7",
+   "windows": "H 103, M 31, L 45",
+   "batch": 4,
+   "sha256": "89db7afa305e8cba7e04a14c7c8aa642be86ad317d1b7ef7fe1e16f2f54a0b1e"
+  },
+  {
+   "id": "B094",
+   "reading": "100% AI",
+   "words": 96,
+   "link": "https://www.pangram.com/history/564ed370-0fc5-48f0-a84e-3e70bcee18eb",
+   "windows": "AI M 26, L 70",
+   "batch": 4,
+   "sha256": "e5de2ba62e8e4136088ca29f4834187406e73f2e2dbbc70001b8e896ec640025"
+  },
+  {
+   "id": "A03_J_no_extra",
+   "reading": "Human",
+   "words": 88,
+   "link": "https://www.pangram.com/history/1d630813-e2cd-47e5-b111-1c6519f15237",
+   "windows": "H 67, M 21",
+   "batch": 5,
+   "sha256": "5505fd1df0fa9cffc447727e05c1177e3c936ca9e3bf686ef50bf30a97fba432"
+  },
+  {
+   "id": "A03_J_plus_M5",
+   "reading": "Human",
+   "words": 118,
+   "link": "https://www.pangram.com/history/813ba4e7-6ee6-46aa-94a8-d15f26fb1a3a",
+   "windows": "H 101, L 17",
+   "batch": 5,
+   "sha256": "46fb37e87e5fb4a35dcd9de1cf9742fa77ccd060717357acef3372fe302491d3"
+  },
+  {
+   "id": "A03_M_connectors",
+   "reading": "100% AI",
+   "words": 100,
+   "link": "https://www.pangram.com/history/9f2f69f0-2e6f-4b5c-ae22-8891debf30ef",
+   "windows": "",
+   "batch": 5,
+   "sha256": "e0175813c11fab845ae097a5237e1ca02c8829168b81a038432e12b27c356a65"
+  },
+  {
+   "id": "A03_M_plus_extra",
+   "reading": "100% AI",
+   "words": 106,
+   "link": "https://www.pangram.com/history/42fc5559-2e44-4747-9a34-79ee986c9a95",
+   "windows": "",
+   "batch": 5,
+   "sha256": "1cc5ad61c15c7237baa7e48c8997989d072c340fff32df9019322e69202d9642"
+  },
+  {
+   "id": "A05_order",
+   "reading": "100% AI",
+   "words": 104,
+   "link": "https://www.pangram.com/history/ef685d5e-3b46-44aa-a4b4-7acd9e7e5fe0",
+   "windows": "",
+   "batch": 5,
+   "sha256": "c591f2937a36708378de5c4b751babbe1269db33e64fb90f5e21b5d840273bd7"
+  },
+  {
+   "id": "A05_words",
+   "reading": "Human",
+   "words": 110,
+   "link": "https://www.pangram.com/history/b8bdcc0d-f733-4f7f-a3cd-14b0621b1e9f",
+   "windows": "H 95, M 15",
+   "batch": 5,
+   "sha256": "cb62e913e81f419c77a9d70a4b6cd9517fc728e2d7c613b7975a8f1ab3b87569"
+  },
+  {
+   "id": "A07_J1only",
+   "reading": "100% AI",
+   "words": 93,
+   "link": "https://www.pangram.com/history/e78f1d29-b572-415b-b534-054f9853a9a3",
+   "windows": "",
+   "batch": 5,
+   "sha256": "58b01a7dc50b88b0bfbe00bc3aa42a497c21d6d0bf833c92db7e8e7c5c03fe85"
+  },
+  {
+   "id": "A07_M1only",
+   "reading": "100% AI",
+   "words": 112,
+   "link": "https://www.pangram.com/history/5f08542a-ed61-4094-9691-4ba628848310",
+   "windows": "",
+   "batch": 5,
+   "sha256": "7b31a888b839380ec95325895ff025c5558c0bf6cbd6326a71a3043b323af2cf"
+  },
+  {
+   "id": "A07_order",
+   "reading": "100% AI",
+   "words": 102,
+   "link": "https://www.pangram.com/history/1f715b03-80dd-49f4-873f-e32c73b2ad5a",
+   "windows": "",
+   "batch": 5,
+   "sha256": "174e9cc8bbcf177748d3dacbc98bd320395dd7b2514866f46231617a195a8ddb"
+  },
+  {
+   "id": "A07_words",
+   "reading": "Human",
+   "words": 103,
+   "link": "https://www.pangram.com/history/b91b3c9b-8ac4-4bd7-a298-83bd7065bb88",
+   "windows": "M 65, L 38",
+   "batch": 5,
+   "sha256": "ea9117f1f005fecd3d42c59c52eaa7ba2ea912c12d66f289faa0e211a4200b47"
+  },
+  {
+   "id": "A12_J_no_extras",
+   "reading": "Human",
+   "words": 147,
+   "link": "https://www.pangram.com/history/06c8101c-d3f6-4c87-bba1-7e19f127c4eb",
+   "windows": "H 147",
+   "batch": 5,
+   "sha256": "42f119b18363bebac7ed3af3a06c2b393c4d08e8f78fc952e1fb16b6087d7cf3"
+  },
+  {
+   "id": "A12_Jthen_M",
+   "reading": "37% AI",
+   "words": 190,
+   "link": "https://www.pangram.com/history/bc5c65b0-e3c2-48a1-8428-17310387c09b",
+   "windows": "his half Human, mine AI",
+   "batch": 5,
+   "sha256": "7bf5d73c4a980aa57ea5d5138c0a2f185bdaa611d649b3c293243c7cbf4444ad"
+  },
+  {
+   "id": "A12_M_plus_extras",
+   "reading": "70% AI",
+   "words": 168,
+   "link": "https://www.pangram.com/history/8e6dae12-9106-4b9d-a00d-2770ce9321a4",
+   "windows": "",
+   "batch": 5,
+   "sha256": "2a116d70ba5f8115727356f9d89d58991d333eaed0e5c6d8465a963ad4bc707a"
+  },
+  {
+   "id": "A12_Mthen_J",
+   "reading": "49% AI",
+   "words": 121,
+   "link": "https://www.pangram.com/history/57373736-4211-4a66-a205-9a4fc15fcc79",
+   "windows": "my half AI, his Human",
+   "batch": 5,
+   "sha256": "c9cff27a31adcb8f38adf9d878854c4c9b0841ea63cbd47186b9d67bb31832a8"
+  },
+  {
+   "id": "B03_J_my_list",
+   "reading": "69% AI",
+   "words": 108,
+   "link": "https://www.pangram.com/history/c600cb6e-9391-4ee7-9c76-e97e1bdadd7b",
+   "windows": "AI H 42, L 32; L 34",
+   "batch": 6,
+   "sha256": "74b99f47601aa7bfc6716416661bb0181200b7e65bc8ac4084d2bbabc28f62d8"
+  },
+  {
+   "id": "B03_J_my_nouns",
+   "reading": "Human",
+   "words": 99,
+   "link": "https://www.pangram.com/history/d9e5dd74-40e4-4d09-bf84-d4b50e52d509",
+   "windows": "H 99",
+   "batch": 6,
+   "sha256": "42be6d69c0daa7e5b3d912a01258729bc3386fe4d9b03b4e50308295ea1b67db"
+  },
+  {
+   "id": "B03_M_plain_words",
+   "reading": "100% AI",
+   "words": 93,
+   "link": "https://www.pangram.com/history/ec7bbd90-b0f3-4048-b2d2-edb2e752166f",
+   "windows": "",
+   "batch": 6,
+   "sha256": "b83000c52a93db40fafd55c0893d80fd634e2519ce97b0fdbd451d26df728fbe"
+  },
+  {
+   "id": "B03_M_short_list",
+   "reading": "100% AI",
+   "words": 81,
+   "link": "https://www.pangram.com/history/4b251a01-3d75-45e4-95e5-c65404eaee8d",
+   "windows": "",
+   "batch": 6,
+   "sha256": "38689f8b5c2a74b66dc3fc4c04a20133021e55c825b2e2e9b7baa40f666ed191"
+  },
+  {
+   "id": "B05_M_his_evidence",
+   "reading": "Human",
+   "words": 103,
+   "link": "https://www.pangram.com/history/87be16b4-5d82-4e13-b45b-8b772b1829e9",
+   "windows": "L 103",
+   "batch": 6,
+   "sha256": "7680d55ed44b440e476d6ad04c3e838469d5085eeeda78f5813ec43f3e2932a4"
+  },
+  {
+   "id": "B07_J_my_source",
+   "reading": "100% AI",
+   "words": 103,
+   "link": "https://www.pangram.com/history/6cff1cb0-8520-40f6-8a92-80944187b362",
+   "windows": "AI H 38, L 65",
+   "batch": 6,
+   "sha256": "a26ce11ca3b3ba8073e7357510273dce47be139c28fc90dd7e7e11332bc49cf4"
+  },
+  {
+   "id": "B07_J_my_three",
+   "reading": "Human",
+   "words": 112,
+   "link": "https://www.pangram.com/history/56beebb0-f4c9-4be5-8045-5150c8ef7ffb",
+   "windows": "L 112",
+   "batch": 6,
+   "sha256": "ca9f536af2d3cec24b52dd721af80564fe418481be813210ebd3561a770a69bc"
+  },
+  {
+   "id": "B07_J_my_warning",
+   "reading": "57% AI",
+   "words": 94,
+   "link": "https://www.pangram.com/history/8542541d-59a7-4c5f-9886-9dfb18f35d92",
+   "windows": "L 41; AI L 53",
+   "batch": 6,
+   "sha256": "20b9cb39ba22a3a3a475936117ffd25b73f2e1d2d97abd7ef546b05a1b0b8fc1"
+  },
+  {
+   "id": "B07_M_no_dashes",
+   "reading": "100% AI",
+   "words": 103,
+   "link": "https://www.pangram.com/history/64c69a32-d139-4be9-80fc-b1d9f16aacd4",
+   "windows": "",
+   "batch": 6,
+   "sha256": "1d003deeec9116009945b9bd89e4bb59cecb2ab7922a2ea50beca8d3e6d4e662"
+  },
+  {
+   "id": "B07_M_no_dashes_no_three",
+   "reading": "100% AI",
+   "words": 94,
+   "link": "https://www.pangram.com/history/56b79867-091f-445a-9f86-3550bfbf8708",
+   "windows": "",
+   "batch": 6,
+   "sha256": "bab6df5ae87fe5e79867cac631127b4bcecc87e58b65c763e23bda6f379d0fc9"
+  }
+ ]
+}

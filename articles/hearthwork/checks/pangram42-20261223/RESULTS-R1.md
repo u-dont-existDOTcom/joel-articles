@@ -10,4 +10,6 @@ GPT 6.3 Astra wrote both, from the two briefs. Three checks, 15 credits. Nothing
 
 **What it shows.** Version B is almost entirely his sentences; the order did it. Astra's new Hearthwork sentences made that stretch read worse, though they keep every point and read well. The same evening twenty whole texts by general models read 100% AI on 4.2 ([lab, wave 28](https://github.com/u-dont-existDOTcom/pangram-humanization-lab/blob/main/state/generation/writer-wave28-20261223/RESULTS.md)). So on 4.2: move and join his sentences first, and write new ones only where nothing of his fits.
 
-**Next for Hearthwork.** Its marked paragraphs (B057, B058, B060) are model text. By R-stuck-paragraph and R-one-paragraph-for-strategy: one of them, B060, goes to Joel to say in his own words, since that is the test that decides whether his sentences pass there.
+**Next for Hearthwork.** Its marked paragraphs (B057, B058, B060) are model text, B058 with a light edit of his (corrected in [RESULTS-R2](RESULTS-R2.md)). By R-stuck-paragraph and R-one-paragraph-for-strategy: one of them, B060, goes to Joel to say in his own words, since that is the test that decides whether his sentences pass there.
+
+**His answer (23 December, 22:22 UTC):** "no you can save your edits without publishing them to substack, i would like to update the whole articles all at once rather than little bits here and there, once we figure out how phrasly is able to beat pangram 4.2 so well". Version B is saved in `articles/nibbana/humanize/NEXT-UPDATE.md`. What came next: [RESULTS-R2](RESULTS-R2.md).

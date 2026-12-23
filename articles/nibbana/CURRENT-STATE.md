@@ -10,6 +10,8 @@ Working master: `articles/nibbana/master.html`, SHA-256 `5e42c5a85ef8dfd20ed1386
 The exact supplied editor body is imported without prose changes. The pre-registration lineage remains under `archive/nibbana-pre-registration-2026-08/`. Registration includes owner/provenance boundaries, source inventory, architecture map, citation state, detector state, and editorial state. Joel's current statement that all current prose passes Pangram is recorded as owner-reported detector evidence rather than reconstructed as independent run history.
 
 ## Current checkpoint
+**2026-12-23:** one edited section is saved for the next whole update in `humanize/NEXT-UPDATE.md`. Joel wants whole articles updated at once, not bits, after the Pangram 4.2 work (`articles/hearthwork/checks/pangram42-20261223/RESULTS-R2.md`).
+
 Nibbāna is a registered **working** article. `master.html` controls current article wording and native-object placement. Historical files called `final`, `owner-green`, `AI/hybrid`, or similar do not compete with this master.
 
 ## Remaining
