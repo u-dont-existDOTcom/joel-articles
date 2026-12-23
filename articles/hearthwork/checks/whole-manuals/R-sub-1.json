@@ -1,0 +1,646 @@
+{
+ "batch": "whole-1223-sub",
+ "tries": [
+  {
+   "key": "hwsub-G429",
+   "lineage": "hwsub-G429",
+   "text": "What I’ve got for you here is general advice. **Each group decides what to do with it before the class starts**, so everybody knows what they’re agreeing to. Whatever you decide about the rest, the coordinator’s always sober.\nI wouldn’t welcome **alcohol, street drugs or [ketamine](http://mdmaket.u-dont-exist.com/)** at a session. I know ketamine’s used for therapy and I still strongly discourage it because of how many people I know whom it’s harmed. If you have a glass of wine on your day off, that’s up to you. But if you can’t get to a session without drinking or using, this isn’t the time to take the class. You’re very welcome here if you’re in recovery.\nIf you’re dependent on alcohol, please don’t quit overnight just to get into a class. [Stopping suddenly can be dangerous](https://www.nhs.uk/conditions/alcohol-misuse/), so get medical help first.",
+   "early_links": [
+    [
+     "general advice",
+     "I expected a list of rules under this heading."
+    ],
+    [
+     "Each group decides",
+     "So it's ours to settle, and when."
+    ],
+    [
+     "the coordinator’s always sober",
+     "The one thing that isn't."
+    ],
+    [
+     "alcohol, street drugs or ketamine",
+     "Where he'd start if he were in our group."
+    ],
+    [
+     "ketamine’s used for therapy",
+     "He knows the case for it, and why he's against it all the same."
+    ],
+    [
+     "glass of wine on your day off",
+     "I do drink a little, and this isn't about me."
+    ],
+    [
+     "can’t get to a session without",
+     "Who it is about."
+    ],
+    [
+     "in recovery",
+     "And who it isn't, though they might think so."
+    ],
+    [
+     "quit overnight",
+     "If I'm the one it's about, I might try to stop tonight."
+    ],
+    [
+     "Stopping suddenly can be dangerous",
+     "Why not to, and who to ask."
+    ]
+   ],
+   "scope": "paragraph",
+   "call": "Human",
+   "chance": 0.6,
+   "humanized": "Joel's comment on card F2, GPT 6.3 Astra's draft and Claude's revision (2026-12-23)",
+   "short_ok": "headings and list items",
+   "reader": "GPT's draft opened on a rule and had both people sober whenever they switch halfway, which left nobody who could come on weed. This one opens on whose decision it is, answers the reader who drinks, the one who smokes, the one who listens and the one on medication in turn, and moves the listening to another day.",
+   "diag": "the new passage on substances",
+   "fix": "to Astra with the windows"
+  },
+  {
+   "key": "hwsub-G430",
+   "lineage": "hwsub-G430",
+   "text": "**What about weed or a microdose of mushrooms?** Somebody microdosing may even get more out of a session. With weed it goes both ways. People on it often get deeper insights and then they forget them or drift off into a daydream. I wouldn’t necessarily exclude you if you have to use weed or a low dose of psychedelics to get anywhere in a session. I’d ask you to come sober **at least half the time** so that what you find gets integrated. Find out what the law says where you meet, too.\nTell your partner before your turn starts. It’s their session as well and they can say they’d rather not. Before you go home write down what came up or ask your partner what they heard, and start your next sober turn from there.",
+   "early_links": [
+    [
+     "weed or a microdose",
+     "He left those off the list, so what about them?"
+    ],
+    [
+     "get more out of a session",
+     "One of them might even help."
+    ],
+    [
+     "goes both ways",
+     "The other's harder to call."
+    ],
+    [
+     "then they forget them",
+     "What it gives and what it takes away."
+    ],
+    [
+     "wouldn’t necessarily exclude you",
+     "So am I in or out?"
+    ],
+    [
+     "at least half the time",
+     "In, on this condition, and why."
+    ],
+    [
+     "what the law says",
+     "And one more thing before we settle it."
+    ],
+    [
+     "Tell your partner",
+     "What I do on the day."
+    ],
+    [
+     "rather not",
+     "Why they get a say."
+    ],
+    [
+     "write down what came up",
+     "And afterward, so it isn't forgotten."
+    ]
+   ],
+   "scope": "paragraph",
+   "call": "Human",
+   "chance": 0.6,
+   "humanized": "Joel's comment on card F2, GPT 6.3 Astra's draft and Claude's revision (2026-12-23)",
+   "short_ok": "headings and list items",
+   "reader": "GPT's draft opened on a rule and had both people sober whenever they switch halfway, which left nobody who could come on weed. This one opens on whose decision it is, answers the reader who drinks, the one who smokes, the one who listens and the one on medication in turn, and moves the listening to another day.",
+   "diag": "the new passage on substances",
+   "fix": "to Astra with the windows"
+  },
+  {
+   "key": "hwsub-G430a",
+   "lineage": "hwsub-G430a",
+   "text": "**When it’s your turn to listen you need to be sober.** What your partner’s counting on for that half hour is your attention and [that’s just what weed interferes with](https://pubmed.ncbi.nlm.nih.gov/26858214/). So on a day when you’ve had some, take your turn as client and listen to your partner on another day. You’re sober when nothing you’ve taken is still affecting your thinking, however long ago you took it.",
+   "early_links": [
+    [
+     "When it’s your turn to listen",
+     "That was about my turn. What about theirs?"
+    ],
+    [
+     "what weed interferes with",
+     "Why it's different when I'm the one listening."
+    ],
+    [
+     "on another day",
+     "So how do we both get a turn?"
+    ],
+    [
+     "You’re sober when",
+     "And how do I know I am?"
+    ]
+   ],
+   "scope": "paragraph",
+   "call": "Human",
+   "chance": 0.6,
+   "humanized": "Joel's comment on card F2, GPT 6.3 Astra's draft and Claude's revision (2026-12-23)",
+   "short_ok": "headings and list items",
+   "reader": "GPT's draft opened on a rule and had both people sober whenever they switch halfway, which left nobody who could come on weed. This one opens on whose decision it is, answers the reader who drinks, the one who smokes, the one who listens and the one on medication in turn, and moves the listening to another day.",
+   "diag": "the new passage on substances",
+   "fix": "to Astra with the windows"
+  },
+  {
+   "key": "hwsub-G430b",
+   "lineage": "hwsub-G430b",
+   "text": "**If you’re on a psychiatric drug** and you have a hard time crying or finding your little one, you may think you’re doing something wrong. Nearly half the people in one study of antidepressants [said their feelings were blunted](https://www.psych.ox.ac.uk/publication/702415). Many psychiatric drugs can make it harder to get at your emotions and your inner child and to make changes that last. That’s good to know and it’s no reason to stop all of a sudden, which can be dangerous. [Make a plan with your prescriber](https://www.rcpsych.ac.uk/mental-health/treatments-and-wellbeing/stopping-antidepressants) first.",
+   "early_links": [
+    [
+     "you may think you’re doing something wrong",
+     "That's me, and I did think so."
+    ],
+    [
+     "said their feelings were blunted",
+     "I'm not the only one."
+    ],
+    [
+     "harder to get at your emotions",
+     "And it goes further than crying."
+    ],
+    [
+     "no reason to stop all of a sudden",
+     "My first thought would be to quit."
+    ],
+    [
+     "Make a plan with your prescriber",
+     "What to do with that thought."
+    ]
+   ],
+   "scope": "paragraph",
+   "call": "Human",
+   "chance": 0.6,
+   "humanized": "Joel's comment on card F2, GPT 6.3 Astra's draft and Claude's revision (2026-12-23)",
+   "short_ok": "headings and list items",
+   "reader": "GPT's draft opened on a rule and had both people sober whenever they switch halfway, which left nobody who could come on weed. This one opens on whose decision it is, answers the reader who drinks, the one who smokes, the one who listens and the one on medication in turn, and moves the listening to another day.",
+   "diag": "the new passage on substances",
+   "fix": "to Astra with the windows"
+  },
+  {
+   "key": "hwsub-G432",
+   "lineage": "hwsub-G432",
+   "text": "**Leave psychedelics alone, even a low dose**, if you take lithium or if you or anybody in your family has had psychosis or bipolar disorder. When researchers went through what people had written online about taking them with lithium, [nearly half the reports had a seizure in them](https://pubmed.ncbi.nlm.nih.gov/34348413/).\nWhat if you’ve been taking full doses of psychedelics on your own with no particular structure to it and you’d like to go on doing that during the class? You’ll have to choose between the two. **Neither the coordinator nor anybody you’re counseling with gives you psychedelics** or advises you what to take, how much to take or what to take it for.",
+   "early_links": [
+    [
+     "Leave psychedelics alone",
+     "Low doses were all right a moment ago, and here's who they aren't all right for."
+    ],
+    [
+     "nearly half the reports had a seizure",
+     "Why it's as firm as that."
+    ],
+    [
+     "full doses of psychedelics",
+     "What about more than a low dose?"
+    ],
+    [
+     "choose between the two",
+     "Not while the class is on."
+    ],
+    [
+     "Neither the coordinator nor anybody",
+     "And nobody here is going to hand them out either."
+    ]
+   ],
+   "scope": "paragraph",
+   "call": "Human",
+   "chance": 0.6,
+   "humanized": "Joel's comment on card F2, GPT 6.3 Astra's draft and Claude's revision (2026-12-23)",
+   "short_ok": "headings and list items",
+   "reader": "GPT's draft opened on a rule and had both people sober whenever they switch halfway, which left nobody who could come on weed. This one opens on whose decision it is, answers the reader who drinks, the one who smokes, the one who listens and the one on medication in turn, and moves the listening to another day.",
+   "diag": "the new passage on substances",
+   "fix": "to Astra with the windows"
+  },
+  {
+   "key": "hwsub-G434",
+   "lineage": "hwsub-G434",
+   "text": "Your partner and the circle can listen to you but they can’t get you stable again. **Getting stable comes first.** Get some sleep, eat, get grounded and leave off taking any more recreational drugs, alcohol or psychedelics and stop any intensive practice. If you’re dependent on alcohol, get medical help before you stop. Keep any decisions about prescribed medication between you and your prescriber. Use [co-discernment](#co-discernment-for-outside-helpers) with your partner to find somebody who specializes in this.",
+   "early_links": [
+    [
+     "can’t get you stable again",
+     "I've had more than they can help with."
+    ],
+    [
+     "Getting stable comes first",
+     "Before anything I'd like to understand about it."
+    ],
+    [
+     "Get some sleep",
+     "What that takes."
+    ],
+    [
+     "dependent on alcohol",
+     "One of those isn't safe to do on my own."
+    ],
+    [
+     "prescribed medication",
+     "And one isn't mine to change alone either."
+    ],
+    [
+     "co-discernment",
+     "Who to go to once I can."
+    ]
+   ],
+   "scope": "paragraph",
+   "call": "Human",
+   "chance": 0.6,
+   "humanized": "Joel's comment on card F2, GPT 6.3 Astra's draft and Claude's revision (2026-12-23)",
+   "short_ok": "headings and list items",
+   "reader": "GPT's draft opened on a rule and had both people sober whenever they switch halfway, which left nobody who could come on weed. This one opens on whose decision it is, answers the reader who drinks, the one who smokes, the one who listens and the one on medication in turn, and moves the listening to another day.",
+   "diag": "the new passage on substances",
+   "fix": "to Astra with the windows"
+  },
+  {
+   "key": "hwsub-G516",
+   "lineage": "hwsub-G516",
+   "text": "**Don’t make treating your partner’s addiction the main work of your pair.** That’s more than peers can do for each other. Use co-discernment together to look into a twelve-step group, [SMART Recovery](https://smartrecovery.org/), [Refuge Recovery](https://www.refugerecovery.org/), therapy, medication with a prescriber or a community where your partner could get the support they need. Help them get that additional support and go on being there for them yourself, keeping to [what your group’s agreed about coming sober](#substance-medication-and-psychedelic-guardrails).",
+   "early_links": [
+    [
+     "main work of your pair",
+     "I want to help them with it, and how far should I go?"
+    ],
+    [
+     "more than peers can do",
+     "Why not further."
+    ],
+    [
+     "twelve-step group",
+     "Where that help is."
+    ],
+    [
+     "get that additional support",
+     "What I go on doing, and on what terms."
+    ]
+   ],
+   "scope": "paragraph",
+   "call": "Human",
+   "chance": 0.6,
+   "humanized": "Joel's comment on card F2, GPT 6.3 Astra's draft and Claude's revision (2026-12-23)",
+   "short_ok": "headings and list items",
+   "reader": "GPT's draft opened on a rule and had both people sober whenever they switch halfway, which left nobody who could come on weed. This one opens on whose decision it is, answers the reader who drinks, the one who smokes, the one who listens and the one on medication in turn, and moves the listening to another day.",
+   "diag": "the new passage on substances",
+   "fix": "to Astra with the windows"
+  },
+  {
+   "key": "hwsub-G611a",
+   "lineage": "hwsub-G611a",
+   "text": "**Taking a Turn**\nWe’ll keep to [what we’ve agreed about coming sober](#substance-medication-and-psychedelic-guardrails). We’ll take turns counseling each other as peers. We aren’t doing therapy and nobody’s acting as a clinician, diagnosing anybody or prescribing anything.\n“I’d rather not” is answer enough to any question or prompt. That’s all it takes to pass up an exercise or practice too. We’re free to leave a session, a pair or the whole group at any time without having to explain.",
+   "early_links": [
+    [
+     "Taking a Turn",
+     "What we're agreeing to do."
+    ],
+    [
+     "coming sober",
+     "How we come to it."
+    ],
+    [
+     "take turns counseling each other",
+     "What we do then."
+    ],
+    [
+     "We aren’t doing therapy",
+     "And what we aren't."
+    ],
+    [
+     "I’d rather not",
+     "How I say no to any of it."
+    ],
+    [
+     "pass up an exercise",
+     "It works for all of it."
+    ],
+    [
+     "free to leave",
+     "Up to leaving altogether."
+    ]
+   ],
+   "scope": "paragraph",
+   "call": "Human",
+   "chance": 0.6,
+   "humanized": "Joel's comment on card F2, GPT 6.3 Astra's draft and Claude's revision (2026-12-23)",
+   "short_ok": "headings and list items",
+   "reader": "GPT's draft opened on a rule and had both people sober whenever they switch halfway, which left nobody who could come on weed. This one opens on whose decision it is, answers the reader who drinks, the one who smokes, the one who listens and the one on medication in turn, and moves the listening to another day.",
+   "diag": "the new passage on substances",
+   "fix": "to Astra with the windows"
+  },
+  {
+   "key": "hwsub-P066",
+   "lineage": "hwsub-P066",
+   "text": "Here are a few more promises to make each other.\nI’ll come to our sessions without alcohol or street drugs in me and I’ll be sober when it’s my turn to listen.\nIn a crisis I’ll let my partner know and we’ll figure out what’s possible. I won’t expect my partner to drop everything or be on call for me.\nI’m responsible for my own life and pair counseling’s only one part of how I take care of myself.\nI’ll be honest with my partner about how this is going. If something’s wrong I’ll speak up before we have a falling out.\nWhat if one of you uses weed or a low dose of psychedelics? Decide together before you begin whether that’s all right with both of you. Whoever’s had some says so before their turn, and the other one can still say they’d rather not. Come sober at least half the time so that what you find gets integrated, and on a day when you’ve had some, take your turn as client and listen to your partner another day. Leave psychedelics alone, even a low dose, if you take [lithium](https://pubmed.ncbi.nlm.nih.gov/34348413/) or if you or anybody in your family has had psychosis or bipolar disorder.",
+   "early_links": [
+    [
+     "a few more promises",
+     "There's more to agree on."
+    ],
+    [
+     "without alcohol or street drugs in me",
+     "How I'll come."
+    ],
+    [
+     "figure out what’s possible",
+     "What if I'm in trouble between sessions?"
+    ],
+    [
+     "drop everything",
+     "And what I won't ask of them."
+    ],
+    [
+     "responsible for my own life",
+     "Because this isn't all I've got."
+    ],
+    [
+     "honest with my partner",
+     "How we keep it good."
+    ],
+    [
+     "speak up before",
+     "Early enough to matter."
+    ],
+    [
+     "uses weed or a low dose",
+     "The first promise left those two out."
+    ],
+    [
+     "Decide together",
+     "So it's ours to settle."
+    ],
+    [
+     "Whoever’s had some says so",
+     "And on the day itself."
+    ],
+    [
+     "at least half the time",
+     "What it takes for it to do any good, and how we both still get a turn."
+    ],
+    [
+     "Leave psychedelics alone",
+     "Who it isn't for, whatever we decide."
+    ]
+   ],
+   "scope": "paragraph",
+   "call": "Human",
+   "chance": 0.6,
+   "humanized": "Joel's comment on card F2, GPT 6.3 Astra's draft and Claude's revision (2026-12-23)",
+   "short_ok": "headings and list items",
+   "reader": "GPT's draft opened on a rule and had both people sober whenever they switch halfway, which left nobody who could come on weed. This one opens on whose decision it is, answers the reader who drinks, the one who smokes, the one who listens and the one on medication in turn, and moves the listening to another day.",
+   "diag": "the new passage on substances",
+   "fix": "to Astra with the windows"
+  },
+  {
+   "key": "hwsub-P575",
+   "lineage": "hwsub-P575",
+   "text": "**When something’s gone wrong between you**\nName what happened, own your part, listen to each other and reconnect or part cleanly.\n**Always**\nShow up when you said you would and be sober when you’re listening.\nKeep what your partner tells you private.\nRespect the limits of what you can do as peers.\nMake sure you each get as good a turn as you give.",
+   "early_links": [
+    [
+     "gone wrong between you",
+     "The next thing that could come up."
+    ],
+    [
+     "Name what happened",
+     "All of it in a line."
+    ],
+    [
+     "Always",
+     "What holds every time."
+    ],
+    [
+     "be sober when you’re listening",
+     "How I come."
+    ],
+    [
+     "private",
+     "What I do with what I hear."
+    ],
+    [
+     "what you can do as peers",
+     "Where I stop."
+    ],
+    [
+     "as good a turn as you give",
+     "And that it's even."
+    ]
+   ],
+   "scope": "paragraph",
+   "call": "Human",
+   "chance": 0.6,
+   "humanized": "Joel's comment on card F2, GPT 6.3 Astra's draft and Claude's revision (2026-12-23)",
+   "short_ok": "headings and list items",
+   "reader": "GPT's draft opened on a rule and had both people sober whenever they switch halfway, which left nobody who could come on weed. This one opens on whose decision it is, answers the reader who drinks, the one who smokes, the one who listens and the one on medication in turn, and moves the listening to another day.",
+   "diag": "the new passage on substances",
+   "fix": "to Astra with the windows"
+  },
+  {
+   "key": "hwsub-G429-G434",
+   "lineage": "hwsub-G429-G434",
+   "text": "What I’ve got for you here is general advice. **Each group decides what to do with it before the class starts**, so everybody knows what they’re agreeing to. Whatever you decide about the rest, the coordinator’s always sober.\nI wouldn’t welcome **alcohol, street drugs or [ketamine](http://mdmaket.u-dont-exist.com/)** at a session. I know ketamine’s used for therapy and I still strongly discourage it because of how many people I know whom it’s harmed. If you have a glass of wine on your day off, that’s up to you. But if you can’t get to a session without drinking or using, this isn’t the time to take the class. You’re very welcome here if you’re in recovery.\nIf you’re dependent on alcohol, please don’t quit overnight just to get into a class. [Stopping suddenly can be dangerous](https://www.nhs.uk/conditions/alcohol-misuse/), so get medical help first.\n**What about weed or a microdose of mushrooms?** Somebody microdosing may even get more out of a session. With weed it goes both ways. People on it often get deeper insights and then they forget them or drift off into a daydream. I wouldn’t necessarily exclude you if you have to use weed or a low dose of psychedelics to get anywhere in a session. I’d ask you to come sober **at least half the time** so that what you find gets integrated. Find out what the law says where you meet, too.\nTell your partner before your turn starts. It’s their session as well and they can say they’d rather not. Before you go home write down what came up or ask your partner what they heard, and start your next sober turn from there.\n**When it’s your turn to listen you need to be sober.** What your partner’s counting on for that half hour is your attention and [that’s just what weed interferes with](https://pubmed.ncbi.nlm.nih.gov/26858214/). So on a day when you’ve had some, take your turn as client and listen to your partner on another day. You’re sober when nothing you’ve taken is still affecting your thinking, however long ago you took it.\n**If you’re on a psychiatric drug** and you have a hard time crying or finding your little one, you may think you’re doing something wrong. Nearly half the people in one study of antidepressants [said their feelings were blunted](https://www.psych.ox.ac.uk/publication/702415). Many psychiatric drugs can make it harder to get at your emotions and your inner child and to make changes that last. That’s good to know and it’s no reason to stop all of a sudden, which can be dangerous. [Make a plan with your prescriber](https://www.rcpsych.ac.uk/mental-health/treatments-and-wellbeing/stopping-antidepressants) first.\n**“Should I stop taking my SSRI?”** Even when somebody asks you straight out, that’s for them to decide with their prescriber. As their peer counselor or the coordinator you can say, “That’s something to talk over with your prescriber. What’s coming up for you about it?” Don’t so much as hint in passing that they ought to take more or less of it or stop taking it.\n**Leave psychedelics alone, even a low dose**, if you take lithium or if you or anybody in your family has had psychosis or bipolar disorder. When researchers went through what people had written online about taking them with lithium, [nearly half the reports had a seizure in them](https://pubmed.ncbi.nlm.nih.gov/34348413/).\nWhat if you’ve been taking full doses of psychedelics on your own with no particular structure to it and you’d like to go on doing that during the class? You’ll have to choose between the two. **Neither the coordinator nor anybody you’re counseling with gives you psychedelics** or advises you what to take, how much to take or what to take it for.\nYou’re welcome to spend your turn making sense of a psychedelic experience you had somewhere else. That’s called psychedelic *integration*. What comes up can be unusually destabilizing and you may need more help than your partner knows how to give you. **If you’ve recently gotten destabilized by psychedelics or you’re in a spiritual emergency, go to Tier 4.**\nYour partner and the circle can listen to you but they can’t get you stable again. **Getting stable comes first.** Get some sleep, eat, get grounded and leave off taking any more recreational drugs, alcohol or psychedelics and stop any intensive practice. If you’re dependent on alcohol, get medical help before you stop. Keep any decisions about prescribed medication between you and your prescriber. Use [co-discernment](#co-discernment-for-outside-helpers) with your partner to find somebody who specializes in this.",
+   "early_links": [
+    [
+     "general advice",
+     "I expected a list of rules under this heading."
+    ],
+    [
+     "Each group decides",
+     "So it's ours to settle, and when."
+    ],
+    [
+     "the coordinator’s always sober",
+     "The one thing that isn't."
+    ],
+    [
+     "alcohol, street drugs or ketamine",
+     "Where he'd start if he were in our group."
+    ],
+    [
+     "ketamine’s used for therapy",
+     "He knows the case for it, and why he's against it all the same."
+    ],
+    [
+     "glass of wine on your day off",
+     "I do drink a little, and this isn't about me."
+    ],
+    [
+     "can’t get to a session without",
+     "Who it is about."
+    ],
+    [
+     "in recovery",
+     "And who it isn't, though they might think so."
+    ],
+    [
+     "quit overnight",
+     "If I'm the one it's about, I might try to stop tonight."
+    ],
+    [
+     "Stopping suddenly can be dangerous",
+     "Why not to, and who to ask."
+    ],
+    [
+     "weed or a microdose",
+     "He left those off the list, so what about them?"
+    ],
+    [
+     "get more out of a session",
+     "One of them might even help."
+    ],
+    [
+     "goes both ways",
+     "The other's harder to call."
+    ],
+    [
+     "then they forget them",
+     "What it gives and what it takes away."
+    ],
+    [
+     "wouldn’t necessarily exclude you",
+     "So am I in or out?"
+    ],
+    [
+     "at least half the time",
+     "In, on this condition, and why."
+    ],
+    [
+     "what the law says",
+     "And one more thing before we settle it."
+    ],
+    [
+     "Tell your partner",
+     "What I do on the day."
+    ],
+    [
+     "rather not",
+     "Why they get a say."
+    ],
+    [
+     "write down what came up",
+     "And afterward, so it isn't forgotten."
+    ],
+    [
+     "When it’s your turn to listen",
+     "That was about my turn. What about theirs?"
+    ],
+    [
+     "what weed interferes with",
+     "Why it's different when I'm the one listening."
+    ],
+    [
+     "on another day",
+     "So how do we both get a turn?"
+    ],
+    [
+     "You’re sober when",
+     "And how do I know I am?"
+    ],
+    [
+     "you may think you’re doing something wrong",
+     "That's me, and I did think so."
+    ],
+    [
+     "said their feelings were blunted",
+     "I'm not the only one."
+    ],
+    [
+     "harder to get at your emotions",
+     "And it goes further than crying."
+    ],
+    [
+     "no reason to stop all of a sudden",
+     "My first thought would be to quit."
+    ],
+    [
+     "Make a plan with your prescriber",
+     "What to do with that thought."
+    ],
+    [
+     "Should I stop taking my SSRI",
+     "So I might ask my partner."
+    ],
+    [
+     "for them to decide with their prescriber",
+     "Not theirs to answer."
+    ],
+    [
+     "something to talk over with your prescriber",
+     "The words for it when I'm the one asked."
+    ],
+    [
+     "coming up for you about it",
+     "And what I can do instead."
+    ],
+    [
+     "hint in passing",
+     "Not even sideways."
+    ],
+    [
+     "Leave psychedelics alone",
+     "Low doses were all right a moment ago, and here's who they aren't all right for."
+    ],
+    [
+     "nearly half the reports had a seizure",
+     "Why it's as firm as that."
+    ],
+    [
+     "full doses of psychedelics",
+     "What about more than a low dose?"
+    ],
+    [
+     "choose between the two",
+     "Not while the class is on."
+    ],
+    [
+     "Neither the coordinator nor anybody",
+     "And nobody here is going to hand them out either."
+    ],
+    [
+     "making sense of a psychedelic experience",
+     "What about one I had before?"
+    ],
+    [
+     "psychedelic integration",
+     "The name for it."
+    ],
+    [
+     "unusually destabilizing",
+     "What to watch for."
+    ],
+    [
+     "go to Tier 4",
+     "And where to go if it's more than that."
+    ],
+    [
+     "can’t get you stable again",
+     "I've had more than they can help with."
+    ],
+    [
+     "Getting stable comes first",
+     "Before anything I'd like to understand about it."
+    ],
+    [
+     "Get some sleep",
+     "What that takes."
+    ],
+    [
+     "dependent on alcohol",
+     "One of those isn't safe to do on my own."
+    ],
+    [
+     "prescribed medication",
+     "And one isn't mine to change alone either."
+    ],
+    [
+     "co-discernment",
+     "Who to go to once I can."
+    ]
+   ],
+   "scope": "section",
+   "call": "Human",
+   "chance": 0.6,
+   "humanized": "Joel's comment on card F2, GPT 6.3 Astra's draft and Claude's revision (2026-12-23)",
+   "short_ok": "headings and list items",
+   "reader": "GPT's draft opened on a rule and had both people sober whenever they switch halfway, which left nobody who could come on weed. This one opens on whose decision it is, answers the reader who drinks, the one who smokes, the one who listens and the one on medication in turn, and moves the listening to another day.",
+   "diag": "the new passage on substances",
+   "fix": "to Astra with the windows"
+  }
+ ]
+}

@@ -1,0 +1,770 @@
+{
+ "format": "joel-suggestion-review-v1",
+ "review_id": "hearthwork-manuals-subst1",
+ "title": "Hearthwork group manual: drugs, and one thing about recordings",
+ "intro": [
+  "You wrote that you'd rather give general advice on drugs that each group can use as they see fit, and that I could brainstorm it. Here it is, in place. Each card says which points came from you and which I added, so you can turn down mine one by one.",
+  "The last card is about recordings. The rule you approved this morning has a side effect that I didn't see when I put it to you.",
+  "What you approve goes into the pairs manual too, and into the shared agreements that mention it. Bold, italics and links are left out on this page, or shown as plain web addresses; the manual keeps them."
+ ],
+ "git_file": "articles/hearthwork/manuals/review/REVIEW-SUBST1.md",
+ "article": {
+  "file": "articles/hearthwork/manuals/review/PAGE-SUBST1.md",
+  "sha256": "668744743e7a89e291a07d13cc1a8801f5ca79fc69b9f11ca987410d0bb2f586"
+ },
+ "whole": {
+  "file": "articles/hearthwork/manuals/review/PAGE-SUBST1.md",
+  "sha256": "668744743e7a89e291a07d13cc1a8801f5ca79fc69b9f11ca987410d0bb2f586"
+ },
+ "built": "2026-12-23",
+ "links": {
+  "review": "https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/hearthwork/manuals/review/REVIEW-SUBST1.md"
+ },
+ "types": {
+  "meaning": {
+   "label": "Meaning",
+   "about": "a rule or a piece of advice that only you can settle"
+  }
+ },
+ "suggestions": [
+  {
+   "id": "D1",
+   "type": "meaning",
+   "title": "Drugs and alcohol: advice each group decides on",
+   "advice": "approve",
+   "approve_label": "use this",
+   "spans": [
+    {
+     "block": 433,
+     "start": 0,
+     "end": 463
+    },
+    {
+     "block": 434,
+     "start": 0,
+     "end": 322
+    }
+   ],
+   "edits": [
+    {
+     "block": 433,
+     "before": "How long before a session do you need to leave alcohol, cannabis and other recreational drugs alone? Nobody does a session drunk or high, and “before” includes all the hours they’d still be affecting your thinking. When you know ahead of time what you’re going to work on, leave them alone in the days leading up to it too. You need your prefrontal cortex working for this and taking any of those substances interferes with the work and puts your partner at risk.",
+     "after": "What I’ve got for you here is general advice. Each group decides what to do with it before the class starts, so everybody knows what they’re agreeing to. Whatever you decide about the rest, the coordinator’s always sober."
+    },
+    {
+     "block": 434,
+     "before": "If you’re coordinating the class there are no exceptions to that rule, and for everybody taking the class it’s a strong expectation. You’re very welcome here if you’re in recovery. If you’re still using those substances during the weeks the class meets, though, doing this work together is unsafe for you and your partner.",
+     "after": "What about weed or a microdose of mushrooms? Somebody microdosing may even get more out of a session. With weed it goes both ways. People on it often get deeper insights and then they forget them or drift off into a daydream. So I wouldn’t necessarily exclude you if you have to use weed or a low dose of psychedelics to get anywhere, and I’d ask you to come sober at least half the time to integrate what you’ve found. Your partner will probably remember what you said better than you do, so ask them before you go home and write it down for next time."
+    }
+   ],
+   "inserts": [
+    {
+     "before": 434,
+     "kind": "p",
+     "text": "I wouldn’t welcome alcohol, street drugs or ketamine at a session. I know ketamine’s used for therapy and I still strongly discourage it because of how many people I know whom it’s harmed. If you have a glass of wine on your day off, that’s up to you. But if you can’t get to a session without drinking or using, this isn’t the time to take the class. You’re very welcome here if you’re in recovery.",
+     "seq": 0
+    },
+    {
+     "before": 434,
+     "kind": "p",
+     "text": "If you’re dependent on alcohol, please don’t quit overnight just to get into a class. Stopping suddenly can be dangerous, so get medical help first.",
+     "seq": 1
+    },
+    {
+     "before": 435,
+     "kind": "p",
+     "text": "It’s your partner’s session too. What if they only find out you’re high when you’re halfway through your turn? Tell them before you start and it’s all right for them to say they’d rather not. Weed and mushrooms are illegal in a lot of places, too, so find out what the law says where you meet.",
+     "seq": 0
+    }
+   ],
+   "what": "From your comment: no blanket rule, general advice that each group uses as they see fit; no alcohol, street drugs or ketamine, and why you discourage ketamine; a microdose can help and weed goes both ways; come sober at least half the time so it gets integrated.\n\nAlready in the manual: the coordinator's always sober, and people in recovery are very welcome.\n\nWhat I added: a glass of wine on a day off is up to you; don't quit drinking overnight to get into the class if you're dependent; ask your partner what they heard and write it down; tell your partner before you start, and they can say they'd rather not; find out what the law says where you meet.",
+   "why": "The manual says nobody does a session drunk or high and that anybody still using during the class is out. You said you want it more nuanced than that. Two other places change with it: the shared agreement that says “we're all coming to our sessions sober”, and the passage on addiction that points to “the rules”.",
+   "stays": "the rule as it is now, with nobody high in a session and nobody using during the weeks of the class",
+   "deciding": "what the manual tells groups about coming to a session on weed or a low dose of psychedelics",
+   "advice_note": "I'd use it. “May even get more out of a session” is worded as your experience, since the controlled studies of microdosing are mixed: https://pmc.ncbi.nlm.nih.gov/articles/PMC11311906",
+   "ask_because": "it changes who can take the class and how, and some of the points are mine",
+   "found_by": "your comment on the card about drinking and using (2026-12-23)",
+   "card_after": 434,
+   "reads_label": "How it would read, in place of the two paragraphs above",
+   "reads": [
+    {
+     "text": "What I’ve got for you here is general advice. Each group decides what to do with it before the class starts, so everybody knows what they’re agreeing to. Whatever you decide about the rest, the coordinator’s always sober."
+    },
+    {
+     "text": "I wouldn’t welcome alcohol, street drugs or ketamine at a session. I know ketamine’s used for therapy and I still strongly discourage it because of how many people I know whom it’s harmed. If you have a glass of wine on your day off, that’s up to you. But if you can’t get to a session without drinking or using, this isn’t the time to take the class. You’re very welcome here if you’re in recovery."
+    },
+    {
+     "text": "If you’re dependent on alcohol, please don’t quit overnight just to get into a class. Stopping suddenly can be dangerous, so get medical help first."
+    },
+    {
+     "text": "What about weed or a microdose of mushrooms? Somebody microdosing may even get more out of a session. With weed it goes both ways. People on it often get deeper insights and then they forget them or drift off into a daydream. So I wouldn’t necessarily exclude you if you have to use weed or a low dose of psychedelics to get anywhere, and I’d ask you to come sober at least half the time to integrate what you’ve found. Your partner will probably remember what you said better than you do, so ask them before you go home and write it down for next time."
+    },
+    {
+     "text": "It’s your partner’s session too. What if they only find out you’re high when you’re halfway through your turn? Tell them before you start and it’s all right for them to say they’d rather not. Weed and mushrooms are illegal in a lot of places, too, so find out what the law says where you meet."
+    }
+   ],
+   "tested": "Human High in one window with cards D2 to D5 approved too, 814 words: https://www.pangram.com/history/45142a79-6212-4dc6-ba54-65cff0f20017",
+   "early_read": {
+    "schema": "early-read-v2",
+    "sha256": "21f8a23c4137a41e606ce244507b17858e553fc0568b4462679c13765ba5c47f",
+    "status": "PASS",
+    "links": [
+     [
+      "Guardrails§",
+      "What this part is about."
+     ],
+     [
+      "general advice",
+      "I expected a list of rules under this heading."
+     ],
+     [
+      "Each group decides",
+      "So it's ours to settle, and when."
+     ],
+     [
+      "the coordinator’s always sober",
+      "The one thing that isn't."
+     ],
+     [
+      "alcohol, street drugs or ketamine",
+      "Where he'd start if he were in our group."
+     ],
+     [
+      "ketamine’s used for therapy",
+      "He knows the case for it, and why he's against it all the same."
+     ],
+     [
+      "glass of wine on your day off",
+      "I do drink a little, and this isn't about me."
+     ],
+     [
+      "can’t get to a session without",
+      "Who it is about."
+     ],
+     [
+      "in recovery",
+      "And who it isn't, though they might think so."
+     ],
+     [
+      "please don’t quit overnight",
+      "If I'm the one who has to wait, quitting tonight is what I'd be tempted to do."
+     ],
+     [
+      "Stopping suddenly can be dangerous",
+      "Why not to, and who to ask."
+     ],
+     [
+      "weed or a microdose",
+      "He left those off the list, so what about them?"
+     ],
+     [
+      "get more out of a session",
+      "One of them might even help."
+     ],
+     [
+      "goes both ways",
+      "The other's harder to call."
+     ],
+     [
+      "then they forget them",
+      "What it gives and what it takes away."
+     ],
+     [
+      "I’d ask you to come sober",
+      "So am I in? I am, and this is what makes up for the forgetting."
+     ],
+     [
+      "remember what you said better than you do",
+      "If I'm the one who forgets, they're the one who was listening."
+     ],
+     [
+      "your partner’s session too",
+      "I'd been thinking of my own turn."
+     ],
+     [
+      "only find out you’re high",
+      "What it would be like for them."
+     ],
+     [
+      "Tell them before you start",
+      "So this is what I do, and what they can answer."
+     ],
+     [
+      "illegal in a lot of places",
+      "My partner isn’t the only one it could get in trouble."
+     ],
+     [
+      "Should I stop taking my SSRI",
+      "So I might ask my partner."
+     ],
+     [
+      "for them to decide with their prescriber",
+      "Not theirs to answer."
+     ],
+     [
+      "something to talk over with your prescriber",
+      "The words for it when I'm the one asked."
+     ],
+     [
+      "coming up for you about it",
+      "And what I can do instead."
+     ],
+     [
+      "hint in passing",
+      "Not even sideways."
+     ]
+    ],
+    "cuts": "read in place, with the unchanged paragraphs on each side; what's left out is in the card's own words",
+    "sentence_quotes": [
+     "Substance, Medication, and Psychedelic Guardrails§",
+     "What I’ve got for you here is general advice.",
+     "Each group decides what to do with it before the class starts, so everybody knows what they’re agreeing to.",
+     "Whatever you decide about the rest, the coordinator’s always sober.",
+     "I wouldn’t welcome alcohol, street drugs or ketamine at a session.",
+     "I know ketamine’s used for therapy and I still strongly discourage it because of how many people I know whom it’s harmed.",
+     "If you have a glass of wine on your day off, that’s up to you.",
+     "But if you can’t get to a session without drinking or using, this isn’t the time to take the class.",
+     "You’re very welcome here if you’re in recovery.",
+     "If you’re dependent on alcohol, please don’t quit overnight just to get into a class.",
+     "Stopping suddenly can be dangerous, so get medical help first.",
+     "What about weed or a microdose of mushrooms?",
+     "Somebody microdosing may even get more out of a session.",
+     "With weed it goes both ways.",
+     "People on it often get deeper insights and then they forget them or drift off into a daydream.",
+     "So I wouldn’t necessarily exclude you if you have to use weed or a low dose of psychedelics to get anywhere, and I’d ask you to come sober at least half the time to integrate what you’ve found.",
+     "Your partner will probably remember what you said better than you do, so ask them before you go home and write it down for next time.",
+     "It’s your partner’s session too.",
+     "What if they only find out you’re high when you’re halfway through your turn?",
+     "Tell them before you start and it’s all right for them to say they’d rather not.",
+     "Weed and mushrooms are illegal in a lot of places, too, so find out what the law says where you meet.",
+     "“Should I stop taking my SSRI?”",
+     "Even when somebody asks you straight out, that’s for them to decide with their prescriber.",
+     "As their peer counselor or the coordinator you can say, “That’s something to talk over with your prescriber.",
+     "What’s coming up for you about it?”",
+     "Don’t so much as hint in passing that they ought to take more or less of it or stop taking it."
+    ],
+    "findings": [],
+    "resolutions": []
+   }
+  },
+  {
+   "id": "D2",
+   "type": "meaning",
+   "title": "The one who's listening is sober",
+   "advice": "approve",
+   "approve_label": "add it",
+   "spans": [],
+   "inserts": [
+    {
+     "before": 435,
+     "kind": "p",
+     "text": "When it’s your turn to listen you need to be sober. What your partner’s counting on for that half hour is your attention and that’s just what weed interferes with. So on a day when you’ve had some, take your turn as client and listen to your partner on another day. You’re sober when nothing you’ve taken is still affecting your thinking, however long ago you took it.",
+     "seq": 0
+    }
+   ],
+   "what": "This one's mine. In a session you both take a turn, so somebody who's high for theirs would still be high when it's time to listen. Here they take their turn as client that day and listen on another day.",
+   "why": "You wrote that people on weed tend to forget things and daydream. That matters most to the person who's counting on them to listen. Without this, the manual would let somebody counsel while high.",
+   "stays": "nothing about it, and each pair works it out",
+   "deciding": "whether being sober to listen is part of the advice",
+   "advice_note": "I'd add it. If you turn it down, the agreements and the pairs manual won't mention listening sober either.",
+   "ask_because": "you didn't say it, and it limits what a pair can do on the same day",
+   "found_by": "your comment on the card about drinking and using (2026-12-23)",
+   "early_read": {
+    "schema": "early-read-v2",
+    "sha256": "1518eea49a33a6208183d1f9c80356dda7ec04bd442454054020501b103df322",
+    "status": "PASS",
+    "links": [
+     [
+      "there are no exceptions to that rule",
+      "Who it holds for."
+     ],
+     [
+      "in recovery",
+      "And who it isn't, though they might think so."
+     ],
+     [
+      "If you’re still using those substances",
+      "The rule as it is now, about who can come."
+     ],
+     [
+      "When it’s your turn to listen",
+      "That was about my turn. What about theirs?"
+     ],
+     [
+      "what weed interferes with",
+      "Why it's different when I'm the one listening."
+     ],
+     [
+      "on another day",
+      "So how do we both get a turn?"
+     ],
+     [
+      "You’re sober when",
+      "And how do I know I am?"
+     ],
+     [
+      "Should I stop taking my SSRI",
+      "So I might ask my partner."
+     ],
+     [
+      "for them to decide with their prescriber",
+      "Not theirs to answer."
+     ],
+     [
+      "something to talk over with your prescriber",
+      "The words for it when I'm the one asked."
+     ],
+     [
+      "coming up for you about it",
+      "And what I can do instead."
+     ],
+     [
+      "hint in passing",
+      "Not even sideways."
+     ]
+    ],
+    "cuts": "read in place, with the unchanged paragraphs on each side; what's left out is in the card's own words",
+    "sentence_quotes": [
+     "If you’re coordinating the class there are no exceptions to that rule, and for everybody taking the class it’s a strong expectation.",
+     "You’re very welcome here if you’re in recovery.",
+     "If you’re still using those substances during the weeks the class meets, though, doing this work together is unsafe for you and your partner.",
+     "When it’s your turn to listen you need to be sober.",
+     "What your partner’s counting on for that half hour is your attention and that’s just what weed interferes with.",
+     "So on a day when you’ve had some, take your turn as client and listen to your partner on another day.",
+     "You’re sober when nothing you’ve taken is still affecting your thinking, however long ago you took it.",
+     "“Should I stop taking my SSRI?”",
+     "Even when somebody asks you straight out, that’s for them to decide with their prescriber.",
+     "As their peer counselor or the coordinator you can say, “That’s something to talk over with your prescriber.",
+     "What’s coming up for you about it?”",
+     "Don’t so much as hint in passing that they ought to take more or less of it or stop taking it."
+    ],
+    "findings": [],
+    "resolutions": []
+   }
+  },
+  {
+   "id": "D3",
+   "type": "meaning",
+   "title": "Psychiatric drugs can make feelings harder to get at",
+   "advice": "approve",
+   "approve_label": "add it",
+   "spans": [],
+   "inserts": [
+    {
+     "before": 435,
+     "kind": "p",
+     "text": "If you’re on a psychiatric drug and you have a hard time crying or finding your little one, you may think you’re doing something wrong. Nearly half the people in one study of antidepressants said their feelings were blunted. Many psychiatric drugs can make it harder to get at your emotions and your inner child and to make changes that last. That’s good to know and it’s no reason to stop all of a sudden, which can be dangerous. Make a plan with your prescriber first.",
+     "seq": 1
+    }
+   ],
+   "what": "From your comment: many psychiatric drugs can make it harder to reach your emotions and your inner child and to make lasting changes; stopping suddenly can be dangerous, so it takes a medical plan.\n\nWhat I added: the opening, about somebody who can't cry and thinks it's their fault, and the study: 46% of 669 people on antidepressants said their feelings were blunted (https://www.psych.ox.ac.uk/publication/702415).",
+   "why": "The manual only says not to advise anybody about their prescriptions. Somebody whose medication makes it hard to feel wouldn't find out from it that this could be why.\n\nYou asked whether RC changed its rule. It did, in 2024: members now decide for themselves about psychiatric drugs, and people who teach RC still can't use them (https://www.rc.org/publication/guidelines_2022/n01). I left RC out of the text.",
+   "stays": "only the advice not to tell anybody what to do about their medication",
+   "deciding": "whether the manual tells people that psychiatric drugs can make this work harder",
+   "advice_note": "I'd add it. The study covers antidepressants and blunted feelings. The part about the inner child and lasting changes rests on what you've seen.",
+   "ask_because": "it's a claim about people's medication that will stand in your name",
+   "found_by": "your comment on the card about drinking and using (2026-12-23)",
+   "early_read": {
+    "schema": "early-read-v2",
+    "sha256": "cd44163f15822ed173659787b4e1c28a78630183d2c27d66dc703b8ca6d91db1",
+    "status": "PASS",
+    "links": [
+     [
+      "there are no exceptions to that rule",
+      "Who it holds for."
+     ],
+     [
+      "in recovery",
+      "And who it isn't, though they might think so."
+     ],
+     [
+      "If you’re still using those substances",
+      "The rule as it is now, about who can come."
+     ],
+     [
+      "you may think you’re doing something wrong",
+      "That's me, and I did think so."
+     ],
+     [
+      "said their feelings were blunted",
+      "I'm not the only one."
+     ],
+     [
+      "harder to get at your emotions",
+      "And it goes further than crying."
+     ],
+     [
+      "no reason to stop all of a sudden",
+      "My first thought would be to quit."
+     ],
+     [
+      "Make a plan with your prescriber",
+      "What to do with that thought."
+     ],
+     [
+      "Should I stop taking my SSRI",
+      "So I might ask my partner."
+     ],
+     [
+      "for them to decide with their prescriber",
+      "Not theirs to answer."
+     ],
+     [
+      "something to talk over with your prescriber",
+      "The words for it when I'm the one asked."
+     ],
+     [
+      "coming up for you about it",
+      "And what I can do instead."
+     ],
+     [
+      "hint in passing",
+      "Not even sideways."
+     ]
+    ],
+    "cuts": "read in place, with the unchanged paragraphs on each side; what's left out is in the card's own words",
+    "sentence_quotes": [
+     "If you’re coordinating the class there are no exceptions to that rule, and for everybody taking the class it’s a strong expectation.",
+     "You’re very welcome here if you’re in recovery.",
+     "If you’re still using those substances during the weeks the class meets, though, doing this work together is unsafe for you and your partner.",
+     "If you’re on a psychiatric drug and you have a hard time crying or finding your little one, you may think you’re doing something wrong.",
+     "Nearly half the people in one study of antidepressants said their feelings were blunted.",
+     "Many psychiatric drugs can make it harder to get at your emotions and your inner child and to make changes that last.",
+     "That’s good to know and it’s no reason to stop all of a sudden, which can be dangerous.",
+     "Make a plan with your prescriber first.",
+     "“Should I stop taking my SSRI?”",
+     "Even when somebody asks you straight out, that’s for them to decide with their prescriber.",
+     "As their peer counselor or the coordinator you can say, “That’s something to talk over with your prescriber.",
+     "What’s coming up for you about it?”",
+     "Don’t so much as hint in passing that they ought to take more or less of it or stop taking it."
+    ],
+    "findings": [],
+    "resolutions": []
+   }
+  },
+  {
+   "id": "D4",
+   "type": "meaning",
+   "title": "Who shouldn't take psychedelics at all",
+   "advice": "approve",
+   "approve_label": "use this",
+   "spans": [
+    {
+     "block": 436,
+     "start": 0,
+     "end": 330
+    }
+   ],
+   "edits": [
+    {
+     "block": 436,
+     "before": "What if you’ve been taking psychedelics on your own with no particular structure to it and you’d like to go on doing that during the class? You’ll have to choose between the two. Neither the coordinator nor anybody you’re counseling with gives you psychedelics or advises you what to take, how much to take or what to take it for.",
+     "after": "What if you’ve been taking full doses of psychedelics on your own with no particular structure to it and you’d like to go on doing that during the class? You’ll have to choose between the two. Neither the coordinator nor anybody you’re counseling with gives you psychedelics or advises you what to take, how much to take or what to take it for."
+    }
+   ],
+   "inserts": [
+    {
+     "before": 436,
+     "kind": "p",
+     "text": "Leave psychedelics alone, even a low dose, if you take lithium or if you or anybody in your family has had psychosis or bipolar disorder. When researchers went through what people had written online about taking them with lithium, nearly half the reports had a seizure in them.",
+     "seq": 0
+    }
+   ],
+   "what": "The new paragraph is mine: no psychedelics, even a low dose, for anybody who takes lithium or has psychosis or bipolar disorder in their history or their family's. In the paragraph after it I only added “full doses of”, since low doses are allowed above.",
+   "why": "Once the manual says a microdose can be all right, somebody at risk could take that as a yes. In a study of 62 online reports of people who took psychedelics with lithium, 47% had a seizure (https://pubmed.ncbi.nlm.nih.gov/34348413/). Studies of psychedelics routinely leave out people with psychosis or mania in their own history or their family's (https://psychiatryonline.org/doi/10.1176/appi.ajp.20230902). For a family history alone, it's still disputed how big the risk is.",
+   "stays": "no warning about lithium, psychosis or bipolar disorder",
+   "deciding": "whether the manual says who shouldn't take them at all",
+   "advice_note": "I'd put it in whatever you decide about the rest, if low doses are allowed. If it's too wide for you, the family part is the one to take out.",
+   "ask_because": "it's a firm rule, and you said you don't want blanket ones",
+   "found_by": "your comment on the card about drinking and using (2026-12-23)",
+   "early_read": {
+    "schema": "early-read-v2",
+    "sha256": "9b82f4bbc633a9f8623ca35f739e1b7aa4ab4d655dcf69a43614957f733da987",
+    "status": "PASS",
+    "links": [
+     [
+      "Should I stop taking my SSRI",
+      "So I might ask my partner."
+     ],
+     [
+      "for them to decide with their prescriber",
+      "Not theirs to answer."
+     ],
+     [
+      "something to talk over with your prescriber",
+      "The words for it when I'm the one asked."
+     ],
+     [
+      "coming up for you about it",
+      "And what I can do instead."
+     ],
+     [
+      "hint in passing",
+      "Not even sideways."
+     ],
+     [
+      "Leave psychedelics alone",
+      "Low doses were all right a moment ago, and here's who they aren't all right for."
+     ],
+     [
+      "nearly half the reports had a seizure",
+      "Why it's as firm as that."
+     ],
+     [
+      "full doses of psychedelics",
+      "What about more than a low dose?"
+     ],
+     [
+      "choose between the two",
+      "Not while the class is on."
+     ],
+     [
+      "Neither the coordinator nor anybody",
+      "And nobody here is going to hand them out either."
+     ],
+     [
+      "making sense of a psychedelic experience",
+      "What about one I had before?"
+     ],
+     [
+      "psychedelic integration",
+      "The name for it."
+     ],
+     [
+      "unusually destabilizing",
+      "What to watch for."
+     ],
+     [
+      "go to Tier 4",
+      "And where to go if it's more than that."
+     ]
+    ],
+    "cuts": "read in place, with the unchanged paragraphs on each side; what's left out is in the card's own words",
+    "sentence_quotes": [
+     "“Should I stop taking my SSRI?”",
+     "Even when somebody asks you straight out, that’s for them to decide with their prescriber.",
+     "As their peer counselor or the coordinator you can say, “That’s something to talk over with your prescriber.",
+     "What’s coming up for you about it?”",
+     "Don’t so much as hint in passing that they ought to take more or less of it or stop taking it.",
+     "Leave psychedelics alone, even a low dose, if you take lithium or if you or anybody in your family has had psychosis or bipolar disorder.",
+     "When researchers went through what people had written online about taking them with lithium, nearly half the reports had a seizure in them.",
+     "What if you’ve been taking full doses of psychedelics on your own with no particular structure to it and you’d like to go on doing that during the class?",
+     "You’ll have to choose between the two.",
+     "Neither the coordinator nor anybody you’re counseling with gives you psychedelics or advises you what to take, how much to take or what to take it for.",
+     "You’re welcome to spend your turn making sense of a psychedelic experience you had somewhere else.",
+     "That’s called psychedelic integration.",
+     "What comes up can be unusually destabilizing and you may need more help than your partner knows how to give you.",
+     "If you’ve recently gotten destabilized by psychedelics or you’re in a spiritual emergency, go to Tier 4."
+    ],
+    "findings": [],
+    "resolutions": []
+   }
+  },
+  {
+   "id": "D5",
+   "type": "meaning",
+   "title": "Quitting alcohol in a crisis",
+   "advice": "approve",
+   "approve_label": "add the sentence",
+   "spans": [
+    {
+     "block": 438,
+     "start": 0,
+     "end": 410
+    }
+   ],
+   "edits": [
+    {
+     "block": 438,
+     "before": "Your partner and the circle can listen to you but they can’t get you stable again. Getting stable comes first. Get some sleep, eat, get grounded and leave off taking any more recreational drugs, alcohol or psychedelics and stop any intensive practice. Keep any decisions about prescribed medication between you and your prescriber. Use co-discernment with your partner to find somebody who specializes in this.",
+     "after": "Your partner and the circle can listen to you but they can’t get you stable again. Getting stable comes first. Get some sleep, eat, get grounded and leave off taking any more recreational drugs, alcohol or psychedelics and stop any intensive practice. If you’re dependent on alcohol, get medical help before you stop. Keep any decisions about prescribed medication between you and your prescriber. Use co-discernment with your partner to find somebody who specializes in this."
+    }
+   ],
+   "what": "One sentence of mine is new: “If you’re dependent on alcohol, get medical help before you stop.”",
+   "why": "This passage tells somebody in a crisis to stop taking alcohol, along with everything else. You wrote that with alcohol addiction stopping abruptly can be dangerous, and the NHS says the same (https://www.nhs.uk/conditions/alcohol-misuse/).",
+   "stays": "the advice to stop everything, with no warning",
+   "deciding": "whether the warning goes here too",
+   "advice_note": "I'd add it.",
+   "ask_because": "it's safety advice in your name",
+   "found_by": "your comment on the card about drinking and using (2026-12-23)",
+   "early_read": {
+    "schema": "early-read-v2",
+    "sha256": "552667e82aa5c9fec23cc4e0fdf5f833fb7b89d3bdea4ad0e2478866ce645011",
+    "status": "PASS",
+    "links": [
+     [
+      "making sense of a psychedelic experience",
+      "What about one I had before?"
+     ],
+     [
+      "psychedelic integration",
+      "The name for it."
+     ],
+     [
+      "unusually destabilizing",
+      "What to watch for."
+     ],
+     [
+      "go to Tier 4",
+      "And where to go if it's more than that."
+     ],
+     [
+      "can’t get you stable again",
+      "I've had more than they can help with."
+     ],
+     [
+      "Getting stable comes first",
+      "Before anything I'd like to understand about it."
+     ],
+     [
+      "Get some sleep",
+      "What that takes."
+     ],
+     [
+      "dependent on alcohol",
+      "One of those isn't safe to do on my own."
+     ],
+     [
+      "prescribed medication",
+      "And one isn't mine to change alone either."
+     ],
+     [
+      "co-discernment",
+      "Who to go to once I can."
+     ],
+     [
+      "Mediation, Restorative Work",
+      "The next part starts."
+     ]
+    ],
+    "cuts": "read in place, with the unchanged paragraphs on each side; what's left out is in the card's own words",
+    "sentence_quotes": [
+     "You’re welcome to spend your turn making sense of a psychedelic experience you had somewhere else.",
+     "That’s called psychedelic integration.",
+     "What comes up can be unusually destabilizing and you may need more help than your partner knows how to give you.",
+     "If you’ve recently gotten destabilized by psychedelics or you’re in a spiritual emergency, go to Tier 4.",
+     "Your partner and the circle can listen to you but they can’t get you stable again.",
+     "Getting stable comes first.",
+     "Get some sleep, eat, get grounded and leave off taking any more recreational drugs, alcohol or psychedelics and stop any intensive practice.",
+     "If you’re dependent on alcohol, get medical help before you stop.",
+     "Keep any decisions about prescribed medication between you and your prescriber.",
+     "Use co-discernment with your partner to find somebody who specializes in this.",
+     "Mediation, Restorative Work, and Coercive Control§"
+    ],
+    "findings": [],
+    "resolutions": []
+   }
+  },
+  {
+   "id": "D6",
+   "type": "meaning",
+   "title": "Recordings: what if the one who won't give permission is the one who hurt you?",
+   "advice": "approve",
+   "approve_label": "add the exception",
+   "spans": [
+    {
+     "block": 405,
+     "start": 0,
+     "end": 1375
+    }
+   ],
+   "edits": [
+    {
+     "block": 405,
+     "before": "Even if you’re the only one who’s ever going to see it or hear it you have to get an explicit yes in writing from everybody in the session before you record sound or video or take a screenshot. You all have to agree beforehand on who’ll keep the recording and when they’ll delete it. You can learn quite a bit about how you counsel from hearing yourself do it, and some people actually feel safer with a recording since it can be awfully hard to find out afterward what went on if somebody’s been abused. Before you share a recording outside the group you have to get permission from everybody in it, and anonymize it too if any of them ask you to. - As for screenshots in general, if you wouldn’t read it out loud in circle with the person there, don’t take one. - Agreeing to a recording doesn’t give an AI permission to sit in on your session taking notes or making a transcript. Before you start make sure you’ve turned off whatever you use for that, whether it’s Otter or Fireflies or Copilot or even just the AI summary on Zoom, and if you find a bot on the call stop till you’ve got it out of there. - If you want to go home and talk to ChatGPT or Claude or Gemini about your problems that’s up to you. You can’t give an AI anybody else’s part of the session and even with your own you leave out anything that identifies anybody when you ask for advice or an analysis.",
+     "after": "Even if you’re the only one who’s ever going to see it or hear it you have to get an explicit yes in writing from everybody in the session before you record sound or video or take a screenshot. You all have to agree beforehand on who’ll keep the recording and when they’ll delete it. You can learn quite a bit about how you counsel from hearing yourself do it, and some people actually feel safer with a recording since it can be awfully hard to find out afterward what went on if somebody’s been abused. Before you share a recording outside the group you have to get permission from everybody in it, and anonymize it too if any of them ask you to. If you’ve been abused in a session, though, you can show the recording to whoever you’re asking for help without anybody’s permission. - As for screenshots in general, if you wouldn’t read it out loud in circle with the person there, don’t take one. - Agreeing to a recording doesn’t give an AI permission to sit in on your session taking notes or making a transcript. Before you start make sure you’ve turned off whatever you use for that, whether it’s Otter or Fireflies or Copilot or even just the AI summary on Zoom, and if you find a bot on the call stop till you’ve got it out of there. - If you want to go home and talk to ChatGPT or Claude or Gemini about your problems that’s up to you. You can’t give an AI anybody else’s part of the session and even with your own you leave out anything that identifies anybody when you ask for advice or an analysis."
+    }
+   ],
+   "what": "One sentence of mine is new, after the rule you approved this morning: “If you’ve been abused in a session, though, you can show the recording to whoever you’re asking for help without anybody’s permission.” It would go into the five other places that have the rule, in both manuals.",
+   "why": "The passage says people can feel safer with a recording because it's hard to find out afterward what went on if somebody's been abused. With permission always needed, the person who did it can say no and the recording's no use.",
+   "stays": "permission from everybody, every time",
+   "deciding": "whether somebody who's been abused needs permission to show the recording to someone who's helping them",
+   "advice_note": "I'd add it. What a recording can be used for in court depends on the country, so the sentence only talks about asking for help.",
+   "ask_because": "it's an exception to a rule you set this morning",
+   "found_by": "reading your answer on recordings against the reason the passage gives for having them",
+   "tested": "Human High: https://www.pangram.com/history/ba97092f-9336-4b34-bd5e-65b57d381888",
+   "early_read": {
+    "schema": "early-read-v2",
+    "sha256": "5feca217b7fd203423a4af7f7aeef86fdb970fddd286762add6bfbfa6b22ca4b",
+    "status": "PASS",
+    "links": [
+     [
+      "on WhatsApp afterward",
+      "What could undo everything we agreed in the circle?"
+     ],
+     [
+      "Most peer groups these days",
+      "It's how we all do things now."
+     ],
+     [
+      "Some people use AI",
+      "And that's one more place it goes."
+     ],
+     [
+      "passed along to the AI",
+      "I hadn't thought about what they've told it about me."
+     ],
+     [
+      "Make the following agreements",
+      "So we settle it before we start."
+     ],
+     [
+      "explicit yes in writing",
+      "Recording is the first thing I'd do without asking, so the rule comes before the uses."
+     ],
+     [
+      "who’ll keep the recording",
+      "What else we settle before pressing the button."
+     ],
+     [
+      "You can learn quite a bit",
+      "Why anybody would want a recording at all, and one reason is finding out what happened."
+     ],
+     [
+      "Before you share a recording outside",
+      "Who has to say yes before it goes any further."
+     ],
+     [
+      "If you’ve been abused in a session, though",
+      "But the one who has to say yes could be the one who hurt me, so what then?"
+     ],
+     [
+      "Before you start make sure you’ve turned off",
+      "So here's what to look for before we start."
+     ],
+     [
+      "anybody else’s part of the session",
+      "The one line I can't cross there."
+     ],
+     [
+      "live captions",
+      "What if somebody can't follow without them?"
+     ],
+     [
+      "don’t save a transcript",
+      "And what keeps that from turning into a recording."
+     ]
+    ],
+    "cuts": "read in place, with the unchanged paragraphs on each side; what's left out is in the card's own words",
+    "sentence_quotes": [
+     "You haven’t agreed to keep much of anything in the circle if you’re free to tell the whole story on WhatsApp afterward.",
+     "Most peer groups these days do at least some of their business on WhatsApp or Signal, on Zoom or in a document they work on together.",
+     "Some people use AI to take notes or think things over.",
+     "How much of what you’ve told them have they passed along to the AI?",
+     "Make the following agreements at the start of every class or circle.",
+     "Even if you’re the only one who’s ever going to see it or hear it you have to get an explicit yes in writing from everybody in the session before you record sound or video or take a screenshot.",
+     "You all have to agree beforehand on who’ll keep the recording and when they’ll delete it.",
+     "You can learn quite a bit about how you counsel from hearing yourself do it, and some people actually feel safer with a recording since it can be awfully hard to find out afterward what went on if somebody’s been abused.",
+     "Before you share a recording outside the group you have to get permission from everybody in it, and anonymize it too if any of them ask you to.",
+     "If you’ve been abused in a session, though, you can show the recording to whoever you’re asking for help without anybody’s permission. - As for screenshots in general, if you wouldn’t read it out loud in circle with the person there, don’t take one. - Agreeing to a recording doesn’t give an AI permission to sit in on your session taking notes or making a transcript.",
+     "Before you start make sure you’ve turned off whatever you use for that, whether it’s Otter or Fireflies or Copilot or even just the AI summary on Zoom, and if you find a bot on the call stop till you’ve got it out of there. - If you want to go home and talk to ChatGPT or Claude or Gemini about your problems that’s up to you.",
+     "You can’t give an AI anybody else’s part of the session and even with your own you leave out anything that identifies anybody when you ask for advice or an analysis.",
+     "If somebody needs live captions to follow what’s being said, you can use them with the group’s agreement.",
+     "Tell everybody before the session and don’t save a transcript."
+    ],
+    "findings": [],
+    "resolutions": []
+   }
+  }
+ ]
+}

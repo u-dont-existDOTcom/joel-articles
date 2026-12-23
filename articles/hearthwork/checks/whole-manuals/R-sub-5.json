@@ -1,0 +1,72 @@
+{
+ "batch": "whole-1223-sub5",
+ "tries": [
+  {
+   "key": "hwsub5-G429",
+   "lineage": "hwsub-G429",
+   "text": "I don’t want to make blanket rules, so what I’ve got for you here is general advice. **Each group decides what to do with it before the class starts**, so everybody knows what they’re agreeing to. Find out what the law says where you meet, too. Whatever you decide about the rest, the coordinator’s always sober.\nI wouldn’t welcome **alcohol, street drugs or [ketamine](http://mdmaket.u-dont-exist.com/)** at a session. I know ketamine’s used for therapy and I still strongly discourage it because of how many people I know whom it’s harmed.\nWould you have to give up your glass of wine on your day off to take the class? The day that matters here is the day you sit down with your partner. **Can you come to the session without a drink?**\nMaybe there was a time when you couldn’t, and if you’re in recovery you’re very welcome here. If you can’t do that yet, let the class wait. Please don’t take that to mean you ought to quit drinking overnight to get in. If you’re dependent on alcohol, [stopping suddenly can be very dangerous](https://www.nhs.uk/conditions/alcohol-misuse/), so get medical help first.",
+   "early_links": [
+    [
+     "general advice",
+     "He isn't going to hand us a list of rules."
+    ],
+    [
+     "Each group decides what to do with it",
+     "So it's ours to settle, and when."
+    ],
+    [
+     "what the law says",
+     "One thing we don't get to decide."
+    ],
+    [
+     "coordinator’s always sober",
+     "And one more that's settled already."
+    ],
+    [
+     "alcohol, street drugs or ketamine",
+     "So what would he say if he were in our group?"
+    ],
+    [
+     "ketamine’s used for therapy",
+     "That last one surprised me, so here's why."
+    ],
+    [
+     "glass of wine on your day off",
+     "If I drink away from class, I want to know whether I have to give that up to join."
+    ],
+    [
+     "the day you sit down with your partner",
+     "I can put the day off aside and picture the occasion when my drinking would make a difference to somebody else."
+    ],
+    [
+     "without a drink",
+     "Now I know what to ask myself about getting to that session."
+    ],
+    [
+     "there was a time when you couldn’t",
+     "My answer might have been different in the past. If I’m in recovery I know I’m welcome now."
+    ],
+    [
+     "can’t do that yet",
+     "If I can’t do that now, it’s the start of class that can be put off."
+    ],
+    [
+     "Please don’t take that to mean",
+     "Wanting to start right away could tempt me to quit overnight. The advice to wait might otherwise send me in that direction."
+    ],
+    [
+     "dependent on alcohol",
+     "The risk of stopping suddenly explains why getting medical help has to come first."
+    ]
+   ],
+   "scope": "paragraph",
+   "call": "Human",
+   "chance": 0.6,
+   "humanized": "Joel's comment on card F2, GPT 6.3 Astra's draft and Claude's revision (2026-12-23)",
+   "short_ok": "headings and list items",
+   "reader": "Somebody setting up a group reads who decides and what's already settled, then what Joel himself wouldn't welcome. A person who drinks a glass of wine on a day off would ask about it right there, and the next paragraph asks the one question they need to answer and says what to do with either answer.",
+   "diag": "version 1's opening, which read Human, with GPT's glass of wine after it",
+   "fix": "to Astra with the windows"
+  }
+ ]
+}
