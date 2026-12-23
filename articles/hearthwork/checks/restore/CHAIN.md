@@ -1,6 +1,6 @@
-# How the humanized group manual was built after the restoration (2026-12-18 to 2026-12-22)
+# How the humanized group manual was built after the restoration (2026-12-18 to 2026-12-23)
 
-`manuals/GROUPS-HUMANIZED.md` is `checks/restore/CANDIDATE.md` as of 2026-12-22 17:15 UTC (sha256 d921f71e…); from 2026-12-19 22:15 it was c06a850d… (CANDIDATE-A3.md); from 09:35 to 22:15 it was 3b49557a… (CANDIDATE-FINAL1.md). It was built from `manuals/GROUPS-BEFORE-RESTORE.md` (sha256 00ae593c…, what `work/integrate_groups.py` builds: July with GPT 6.3 Astra's G1–G6 and my reader fixes) by applying Astra's files in `manuals/astra/` with `work/apply_restore.py SHA_PREFIX --base IN --restore FILE --out OUT`, and putting units back with `work/revert_units.py` where a round made a whole read worse. Each state was saved before the next step; each file below is the state at that point.
+`manuals/GROUPS-HUMANIZED.md` is `checks/restore/CANDIDATE.md` as of 2026-12-23 01:20 UTC (sha256 b2254bab…); before that d921f71e… (CANDIDATE-WF4.md) from 2026-12-22 17:15 and, from 2026-12-19 22:15, c06a850d… (CANDIDATE-A3.md); from 09:35 to 22:15 it was 3b49557a… (CANDIDATE-FINAL1.md). It was built from `manuals/GROUPS-BEFORE-RESTORE.md` (sha256 00ae593c…, what `work/integrate_groups.py` builds: July with GPT 6.3 Astra's G1–G6 and my reader fixes) by applying Astra's files in `manuals/astra/` with `work/apply_restore.py SHA_PREFIX --base IN --restore FILE --out OUT`, and putting units back with `work/revert_units.py` where a round made a whole read worse. Each state was saved before the next step; each file below is the state at that point.
 
 | State saved | What came before it | sha256 |
 |---|---|---|
@@ -32,6 +32,8 @@
 | CANDIDATE-WF2.md | Astra's fix round 2 for the whole check (Hearthwork-Whole-Fix2.md, b0fe74d0) | 7160cb1f |
 | CANDIDATE-WF2d.md | G564 and G567 back to round 1, G613 back to the wording his whole check read (Hearthwork-Claude-1222d.md, ae31a39f) | 519c6a9d |
 | CANDIDATE-WF3.md | Astra's fix round 3: the resource section in the reader's order, G471 cut to a pointer, G613's last sentence (Hearthwork-Whole-Fix3.md, 036f96b5) | 54a4b1ca |
-| CANDIDATE.md (= GROUPS-HUMANIZED.md from 2026-12-22 17:15) | Astra's fix round 4: the money part and the exercises (Hearthwork-Whole-Fix4.md, eed77a36) | d921f71e |
+| CANDIDATE-WF4.md (= GROUPS-HUMANIZED.md from 2026-12-22 17:15; the version his check of parts 1 and 3 read) | Astra's fix round 4: the money part and the exercises (Hearthwork-Whole-Fix4.md, eed77a36) | d921f71e |
+| CANDIDATE-WF5.md | Astra's fix round 5: G082, G590, G608f, G618b, G618c, G620, G647b (Hearthwork-Whole-Fix5.md, f627adf6) | f9342dcc |
+| CANDIDATE.md (= GROUPS-HUMANIZED.md from 2026-12-23 01:20) | G590 back to round 2, G618b cut to July's item with a pointer to G400 to G405, G618c cut (Hearthwork-Claude-1223.md, f36206db) | b2254bab |
 
 Every round's checks and results are in `checks/LEDGER.jsonl` and `checks/restore/R-*.json` / `RES-*.json`; the reason for each round is its brief, `manuals/ASTRA-BRIEF-*.md`.

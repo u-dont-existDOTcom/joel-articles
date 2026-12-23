@@ -1,0 +1,52 @@
+{
+ "schema": "early-read-v2",
+ "sha256": "81eeaab26a3f06ffae15107dd83154aa550ca1b7547f1db71709b9cd77750187",
+ "status": "PASS",
+ "links": [
+  [
+   "Taking Turns as Keeper",
+   "The remaining arrangement gives participants turns receiving notes themselves."
+  ],
+  [
+   "neither the document nor the form",
+   "The reader still needs a way to give feedback if both tools expose the writer."
+  ],
+  [
+   "take turns collecting unsigned messages",
+   "Taking turns lets the participants receive notes directly instead of relying on a shared tool."
+  ],
+  [
+   "an encrypted message",
+   "An encrypted message is one possible delivery method, and the writer may use another way to reach the keeper."
+  ],
+  [
+   "a few words first",
+   "A trial lets the writer see what accompanies the message before sending the complaint."
+  ],
+  [
+   "use another way",
+   "If delivery identifies the sender to the keeper, the writer can change the delivery method before sending the real note."
+  ],
+  [
+   "can they leave your note out",
+   "A writer who has protected their identity still needs to know whether the subject of the complaint can suppress it."
+  ],
+  [
+   "all three arrangements",
+   "The keeper reads every note on the group call, including criticism of the keeper, while protecting the identities involved. The next block sets out what belongs in those notes."
+  ]
+ ],
+ "cuts": "the joins to the blocks before and after were read again on the final wording",
+ "sentence_quotes": [
+  "Taking Turns as Keeper",
+  "What if neither the document nor the form lets you write anonymously?",
+  "The participants can take turns collecting unsigned messages.",
+  "You can send the keeper an encrypted message or get your note to them any other way you like.",
+  "Try sending a few words first.",
+  "If the keeper can tell who sent them, use another way to send the actual note.",
+  "And if it’s the keeper you’ve complained about, can they leave your note out?",
+  "With all three arrangements the keeper reads every note aloud on the group call, even the ones about the keeper, leaving out names and anything else that would give people away."
+ ],
+ "findings": [],
+ "resolutions": []
+}

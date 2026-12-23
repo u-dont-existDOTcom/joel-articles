@@ -1,0 +1,51 @@
+{
+ "batch": "whole-1223-joel",
+ "tries": [
+  {
+   "key": "hwj1-P432",
+   "lineage": "hwp1-P432",
+   "text": "**Go over the limits of confidentiality the first time you talk about your agreements**, before either of you shares anything. Don’t ever promise to keep an imminent risk a secret. Let your partner know, “If you’re in immediate danger I’ll help you find help, even if that means telling somebody something I’d otherwise keep private.”\n\nAgree with your partner ahead of time on who to call for them, if anybody. What if you had to leave for your own safety, or the call dropped while they were in danger and you couldn’t reach them again? Would they want you to call emergency services where they are, the person they’ve named or neither? Not everybody trusts the police to make things safer, and often they can make things more dangerous.\n\nIf you’re meeting by phone or video, **start every session by telling each other where you actually are that day and how much privacy there is in the space**.",
+   "early_links": [
+    [
+     "the first time you talk about your agreements",
+     "The crisis protocol opens with what has to be said before there is a crisis."
+    ],
+    [
+     "Don’t ever promise",
+     "Names the promise a partner would be tempted to make and why the limits come first."
+    ],
+    [
+     "Let your partner know",
+     "Gives the words for saying so."
+    ],
+    [
+     "ahead of time on who to call",
+     "Breaking confidence means calling somebody, so this settles who."
+    ],
+    [
+     "the call dropped",
+     "The case where the partner can’t be asked any more is why it has to be settled now."
+    ],
+    [
+     "Would they want you to call",
+     "The question that case leaves them to answer."
+    ],
+    [
+     "Not everybody trusts the police",
+     "Says why the answer may be no."
+    ],
+    [
+     "how much privacy there is in the space",
+     "'Where they are' in the question above only helps if you know the place, and privacy decides what either of you can say out loud there; this is his own sentence."
+    ]
+   ],
+   "call": "Human",
+   "chance": 0.85,
+   "humanized": "Joel's own sentence of 2026-12-23 at the end",
+   "short_ok": "none",
+   "reader": "The last try gave the place and then spent a second sentence on why last week's answer won't do, which 'every session' already says. His version says the place and the privacy in one sentence, so the reader learns both things to say and nothing twice.",
+   "diag": "P432 with his wording, alone",
+   "fix": "his sentence stays; only the sentences around it could change"
+  }
+ ]
+}

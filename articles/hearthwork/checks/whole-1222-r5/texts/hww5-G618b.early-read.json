@@ -1,0 +1,82 @@
+{
+ "schema": "early-read-v2",
+ "sha256": "98b0852eeae4cd59784e896e1c0f939a68121c826af9269d2072a82c25d3ad3b",
+ "status": "PASS",
+ "links": [
+  [
+   "Where’s Everybody Calling From",
+   "For a remote meeting the coordinator also needs to know where people are joining from."
+  ],
+  [
+   "get help to somebody",
+   "The need to reach one person makes their physical location matter even on a group call."
+  ],
+  [
+   "where to send it",
+   "Knowing how to get somebody on the call may still leave the coordinator unable to direct help to them."
+  ],
+  [
+   "Last week’s address",
+   "A person can move between calls, which explains checking everyone’s actual location at the start of every remote session."
+  ],
+  [
+   "see something quite different on their face",
+   "Hearing somebody speak may leave the coordinator unaware of how they are doing."
+  ],
+  [
+   "miss enough as it is",
+   "A remote session already loses some of what people notice in person. Keeping every camera on preserves facial cues."
+  ],
+  [
+   "roommate",
+   "The camera still cannot show the coordinator everyone who might overhear the session."
+  ],
+  [
+   "somewhere private",
+   "Each caller must choose a place that protects the other participants too."
+  ],
+  [
+   "AI is taking notes",
+   "An app could also be receiving the conversation without anyone having chosen to share it."
+  ],
+  [
+   "delete the notes",
+   "Deleting notes afterward cannot undo the disclosure that went into making them."
+  ],
+  [
+   "all AI tools are off",
+   "That risk calls for checking before the session and keeping the tools off for its duration."
+  ],
+  [
+   "live captions",
+   "The need to follow the conversation gives the group one specific exception it may agree to."
+  ],
+  [
+   "know before the session",
+   "Even with that agreement, everyone needs advance notice when captions will be used."
+  ],
+  [
+   "Nobody saves a transcript",
+   "The group’s permission covers live captions only. Nobody may save the transcript."
+  ]
+ ],
+ "cuts": "the joins to the blocks before and after were read again on the final wording",
+ "sentence_quotes": [
+  "Where’s Everybody Calling From?",
+  "Say you had to get help to somebody on the call.",
+  "Would you know where to send it?",
+  "Last week’s address might not do you much good today, so start every remote session by finding out where each person actually is.",
+  "You can hear somebody say they’re all right and see something quite different on their face.",
+  "You miss enough as it is when you aren’t in the room together, so everybody has to keep their video on.",
+  "But how would you know somebody’s roommate was sitting just out of sight of the camera listening to every word?",
+  "That’s why everybody has to call from somewhere private.",
+  "What if the app’s AI is taking notes without anybody having asked it to?",
+  "By the time you delete the notes you’ve already given the AI the whole conversation.",
+  "Before the session starts, make sure all AI tools are off and stay off throughout the session.",
+  "If somebody needs live captions to follow what’s being said, that’s the one exception the group can agree to.",
+  "Let everybody know before the session if you’ll be using captions.",
+  "Nobody saves a transcript."
+ ],
+ "findings": [],
+ "resolutions": []
+}

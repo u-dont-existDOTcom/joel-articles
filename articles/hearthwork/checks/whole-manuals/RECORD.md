@@ -1,5 +1,28 @@
 # Free whole check of the Hearthwork manuals, 2026-12-19
 
+## Fourth paste: part 3 of the group manual and both parts of the pairs manual (2026-12-23, about 01:35 UTC)
+
+GROUPS-HUMANIZED.md sha256 b2254bab…, PAIRS-HUMANIZED.md from checks/pairs/CANDIDATE.md 4a412399…; payloads from the lane's branch at 64cdc7bd.
+
+| Part | Starts at | Words | Draft (editor) | Preview | Rendered text |
+|---|---|---|---|---|---|
+| G3 | "Immediate Safety Protocol" | 16,846 | https://ibogaqueen.substack.com/publish/post/230541805 | https://ibogaqueen.substack.com/p/a541c25d-429f-45db-8554-820d36222f8c?postPreview=paid&updated=hwm-g3-20261223&audience=only_paid&free_preview=false&freemail= | 462 lines, match |
+| P1 | "Hearthwork for Pairs" | 17,403 | https://ibogaqueen.substack.com/publish/post/230541826 | https://ibogaqueen.substack.com/p/07eaf140-a617-4743-914b-5cfef65ca4ad?postPreview=paid&updated=hwm-p1-20261223&audience=only_paid&free_preview=false&freemail= | 402 lines, match |
+| P2 | "What digital groups struggle with" | 7,390 | https://ibogaqueen.substack.com/publish/post/230541846 | https://ibogaqueen.substack.com/p/4adf9004-9797-430a-b7a5-8c5a111865ba?postPreview=paid&updated=hwm-p2-20261223&audience=only_paid&free_preview=false&freemail= | 200 lines, match |
+
+Not asked for: part 1 of the group manual (no AI in his check; one paragraph changed since, G082, High 258 alone and High 436 with its neighbours) and part 2 (no AI on 2026-12-20; the four paragraphs changed since read High).
+
+## His results on the third paste (sent 2026-12-23 00:26 UTC)
+
+Pangram 4.1, checked 2026-12-23 00:26 UTC; both texts match what was pasted by SHA-256. Saved in `results-20261223/`, every window below High with its block in `BELOW-HIGH.json`.
+
+| Part | Human | AI windows | Low | Medium | Link |
+|---|---|---|---|---|---|
+| G1 | 100% (99.6% on 2026-12-20) | 0 (2) | 2 (3) | 6 (12) | https://www.pangram.com/feed/a529ed2b-315a-4382-9a4a-c766d049270c |
+| G3 | 98.6% (96.5%) | 3 (15) | 4 (18) | 30 (37) | https://www.pangram.com/feed/98f5bd33-70da-4588-9b34-1bf5d6020b26 |
+
+The three AI windows ran together from G618b to G620 (the coordinator's rules for remote calls). Both lists of outside help read High. Fix rounds 5 and 6 (96 credits, 2,168 left): `manuals/ASTRA-BRIEF-WHOLE-FIX5.md`, `R-whole-5.json`, `R-whole-6.json`, `R-joel-1223.json`; G616 to G620 now reads High 703 in one window (lesson hearthwork-2026-12-23a). Still below High in the web app: short Mediums in the forms, G590's last line, G608e and G608f as a run (AI Low there, Low and Medium in his check), and in the pairs manual one Low 45 and short Mediums in P470 to P473c.
+
 ## Third paste: parts 1 and 3 of the group manual, after four fix rounds (2026-12-22, about 17:15 UTC)
 
 GROUPS-HUMANIZED.md, sha256 d921f71e…; payloads from the lane's branch at 65cae2cb. New drafts, since he published the five earlier ones for their check. His extension reads a post only once it's published, which he does himself without emailing anyone (R-free-route-for-big-checks).

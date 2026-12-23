@@ -830,20 +830,18 @@ Who would you actually trust to take care of that baby? If you aren’t feeling 
 It would be a funny thing to ask God for help because you can’t come up with the love you need all by yourself and then explain that what you’re really doing is talking to yourself. Most religious and spiritual traditions have spent thousands of years developing ways of receiving help from beyond the small self. Psychologically, being on the receiving end of that love is a lot closer to what happens in reparenting than repeating affirmations to yourself.
 
 <!-- P242 -->
-How would you ask for that help in your own tradition? Christians, Muslims, Jews, Hindus and Buddhists all have ways of doing it, as do people in indigenous and traditional African religions. You can ask for help in a secular spiritual practice too. Use whatever fits your own path, and if none of it fits you may find it easier for now to start with the baby.
+How would you ask for that help in your own tradition? Christians, Muslims, Jews, Hindus and Buddhists all have ways of doing it, as do people in indigenous and traditional African religions. You can ask for help in a secular spiritual practice too.
 
 <!-- P243 -->
-You might draw on your connection to the divine to develop your inner adult, or as an animist you might call on your ancestors. Even a Theravada Buddhist and a Mahayana Buddhist may go about it differently. You might take refuge in a spiritual community or cultivate the *brahmavihārā*, loving-kindness, compassion, sympathetic joy and equanimity. You can also develop your inner adult simply by keeping up a psychological practice.
+If you turn to the divine for help, you can draw on that same connection to develop your inner adult. As an animist you might call on your ancestors. Even a Theravada Buddhist and a Mahayana Buddhist may go about it differently. You might take refuge in a spiritual community or cultivate the *brahmavihārā*, loving-kindness, compassion, sympathetic joy and equanimity.
 
-Hearthwork leaves it up to you what you think the inner adult ultimately is. How much difference do you suppose it makes to the baby in your arms?
+Use whatever fits your own path. If none of that fits, you may find it easier for now to start with the baby. You can develop your inner adult simply by keeping up a psychological practice. Any of those practices can help you grow into the kind of parent that baby needs.
 
 <!-- P244 | G115 -->
-Any of those practices can help you grow into the kind of parent that baby needs.
-
 You need time alone with your little one and you need people in your life who can show you ways of taking care of them your family never knew. With a steady peer counseling partner you get to practice *borrowed adulthood* week after week, learning little by little to do for yourself what your partner’s been doing to help you settle down. When you trust each other enough to trade places, your partner learns the same thing from you, even in sessions where neither of you is working directly on the inner adult.
 
 <!-- P244a -->
-What matters to that baby is whether they can count on you for steady love and wisdom.
+Hearthwork leaves it up to you what you think the inner adult ultimately is. How much difference do you suppose it makes to the baby in your arms? What matters to that baby is whether they can count on you for steady love and wisdom.
 
 <!-- P245 | G210 -->
 ### Meeting the child[§](#meeting-the-child)
@@ -1175,6 +1173,8 @@ Getting professional help is no reason for your partner to lose you just when th
 
 Agree with your partner ahead of time on who to call for them, if anybody. What if you had to leave for your own safety, or the call dropped while they were in danger and you couldn’t reach them again? Would they want you to call emergency services where they are, the person they’ve named or neither? Not everybody trusts the police to make things safer, and often they can make things more dangerous.
 
+If you’re meeting by phone or video, **start every session by telling each other where you actually are that day and how much privacy there is in the space**.
+
 <!-- P433 | G446 -->
 **If your partner’s in immediate danger of serious harm to themselves or others**, here’s what to do in order, during a session or outside it. In the second step you’re asking whether they have the means to hurt themselves or somebody else right there with them.
 
@@ -1378,26 +1378,28 @@ Who’ll see to the **anonymous messages**? Everybody in the group needs a way t
 How much say does the person you’d be criticizing have over what happens to you afterward? Even if you aren’t afraid they’ll get back at you it can cost you a lot with the others. Speak to them directly when you can. For the things you can’t say to them yet, agree on a way to do it anonymously **from the day you start**.
 
 <!-- P473 | G471 -->
-On the group call you’ll hear all the feedback read aloud, even a criticism of the keeper. The keeper leaves out names and anything else that would give people away but doesn’t get to pick and choose which notes to read.
+Suppose it’s the keeper you want to complain about. How are you going to get a note to the very person you’re complaining about without letting them know who wrote it?
 
 <!-- P473a | G624a -->
 **A Shared Document**
 
-Try leaving an unsigned note in a document you share on [Google Docs](https://support.google.com/docs/answer/2494888?hl=en), [Etherpad](https://etherpad.org/) or whatever you’re thinking of using. Can the others see who added it? If they can, leaving your name off the note hasn’t done you much good.
+Before you settle on [Google Docs](https://support.google.com/docs/answer/2494888?hl=en), [Etherpad](https://etherpad.org/) or any other shared document, try writing a few words in it yourselves. If the document tells the others which of you wrote what, you haven’t got an anonymous way of leaving notes yet.
 
-Once everybody can add a note anonymously, the keeper goes through the document and reads it aloud on the group call.
+Once everybody can add a note anonymously, the keeper goes through the document and reads the notes aloud on the group call.
 
 <!-- P473b -->
-**An Anonymous Form or Message Service**
+**An Anonymous Form**
 
-You can set up a **Google Form** for anonymous responses and put the link in the group chat. The keeper gets the responses and reads them aloud on group calls. For **texts or email** the keeper checks a separate service such as Google Voice or an anonymous email account.
+If the document gives you away, you can set up a **Google Form** for anonymous responses. The link to the form goes in the group chat. Your answers go to the keeper.
 
-Suppose the complaint’s about the keeper. What will they see when your message comes in? Before you settle on a service or a form, try sending a message yourselves and see whether the keeper or anybody else can tell who sent it. If you use an online form, make sure it collects no information that could identify the writer.
+Try filling out the form yourselves before you settle on it. What can the keeper see at the other end? Make sure the form collects nothing that could tell the keeper or anybody else who sent the note.
 
 <!-- P473c | G624b -->
 **Taking Turns as Keeper**
 
-The participants take turns collecting unsigned messages. Anybody can send the keeper an encrypted message or get it to them any other way they like. The keeper reads the messages aloud on the group call without saying who sent them.
+What if neither the document nor the form lets you write anonymously? The participants can take turns collecting unsigned messages. You can send the keeper an encrypted message or get your note to them any other way you like. Try sending a few words first. If the keeper can tell who sent them, use another way to send the actual note.
+
+And if it’s the keeper you’ve complained about, can they leave your note out? With **all three arrangements** the keeper reads every note aloud on the group call, even the ones about the keeper, leaving out names and anything else that would give people away.
 
 <!-- P474 | G473 G473a G626 -->
 **What the keeper reads aloud**
