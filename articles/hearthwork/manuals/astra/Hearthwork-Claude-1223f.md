@@ -1,0 +1,2 @@
+<!-- G352 -->
+**Give the participants time to settle who they’re going on with**, exchange contact information and find a time each week that works for the two of them. You’ll find the whole schedule in [Appendix D](#appendix-d-maintenance-structure). Plan on getting the circle together once a month, meeting for a refresher every three months and spending a day going deeper twice a year. As coordinator let people know when and how they can get in touch with you for help.

@@ -1,0 +1,321 @@
+{
+ "format": "joel-suggestion-review-v1",
+ "review_id": "hearthwork-manuals-final1",
+ "title": "Hearthwork group manual: three things the manuals say two ways",
+ "intro": [
+  "Both manuals now read 100% human in every part. Before they go up I had fresh readers go through both, one set for wrong words and one for places where the text says two things that can't both hold.",
+  "What had one obvious answer is fixed: the rewriting had turned July's “cry without saying why” into crying a whole turn, which clashed with your warning about long sobbing; the pairs manual's group chat rule on AI now matches the pair's own; “bring it to the group tomorrow” lost its “tomorrow”; Session 10 no longer chooses partners the class already has; and both contents lists have the names the sections have now.",
+  "These three only you can settle. Your answer goes into both manuals wherever the sentence appears. Bold and italics are left out on this page; the manual keeps them."
+ ],
+ "git_file": "articles/hearthwork/manuals/review/REVIEW-FINAL1.md",
+ "article": {
+  "file": "articles/hearthwork/manuals/review/PAGE-FINAL1.md",
+  "sha256": "0e15f54904c2eb992698d98341457772bfe42b55ab868b026731fb2b0202abc9"
+ },
+ "whole": {
+  "file": "articles/hearthwork/manuals/review/PAGE-FINAL1.md",
+  "sha256": "0e15f54904c2eb992698d98341457772bfe42b55ab868b026731fb2b0202abc9"
+ },
+ "built": "2026-12-23",
+ "links": {
+  "review": "https://github.com/u-dont-existDOTcom/joel-articles/blob/main/articles/hearthwork/manuals/review/REVIEW-FINAL1.md"
+ },
+ "types": {
+  "meaning": {
+   "label": "Meaning",
+   "about": "where the manual says two things and only you can say which holds"
+  }
+ },
+ "suggestions": [
+  {
+   "id": "F3",
+   "type": "meaning",
+   "title": "Does your body know which kind of touch it is?",
+   "advice": "approve",
+   "approve_label": "leave out “your body usually knows”",
+   "spans": [
+    {
+     "block": 102,
+     "start": 343,
+     "end": 431
+    }
+   ],
+   "edits": [
+    {
+     "block": 102,
+     "before": "A handshake, a quick hug hello, a kiss on the cheek where that’s how you greet each other or a hand on the shoulder when somebody’s having a hard time are all fine if you both want that. - Leave out the long hugs, the prolonged hand-holding and sitting pressed up against each other when what you’re feeding is a romantic or sexual craving. - Be honest with yourself about which it is, since your body usually knows the difference. - If you’re getting the touch you’ve been longing for from a lover this way, admit it to yourself or bring it up in supervision. Deal with it outside the pair and don’t act on it with your peer.",
+     "after": "A handshake, a quick hug hello, a kiss on the cheek where that’s how you greet each other or a hand on the shoulder when somebody’s having a hard time are all fine if you both want that. - Leave out the long hugs, the prolonged hand-holding and sitting pressed up against each other when what you’re feeding is a romantic or sexual craving. - Be honest with yourself about which it is. - If you’re getting the touch you’ve been longing for from a lover this way, admit it to yourself or bring it up in supervision. Deal with it outside the pair and don’t act on it with your peer."
+    }
+   ],
+   "what": "July says both (lines 331 and 341):\n\nthe body doesn't reliably distinguish \"we're holding hands during reparenting work\" from \"we're holding hands as partners,\" and the transference dynamics in pair work are already strong enough without adding embodied attachment.\n\n- The body usually knows the difference. The practitioner's responsibility is honesty with themselves about what's happening\n\nJust before, about holding hands while your partner reparents:\n\nYour body can’t reliably tell the difference between that and holding hands with somebody you’re falling in love with.",
+   "why": "A few lines apart the manual says your body can't reliably tell holding hands with your partner from holding hands with somebody you're falling in love with, and that your body usually knows the difference. Being honest with yourself works with either.",
+   "stays": "both sentences, as July has them",
+   "deciding": "whether the manual tells people they can rely on their body to know friendly touch from romantic touch",
+   "advice_note": "I'd leave the second one out. The pairs manual doesn't have the first, so nothing changes there.",
+   "ask_because": "July says both, and only you know which you meant",
+   "found_by": "the contradictions read of both manuals",
+   "early_read": {
+    "schema": "early-read-v2",
+    "sha256": "8574808e91d3a7c8173ef69f69ad797a63e435ecf105b9ff26e850129862da50",
+    "status": "PASS",
+    "links": [
+     [
+      "never to touch your partner",
+      "After the warning about holding hands, my first objection is that it can't mean no touch at all."
+     ],
+     [
+      "what kind of touch it is",
+      "It doesn't; it's about which kind, so I want to know which."
+     ],
+     [
+      "all fine if you both want that",
+      "Here's what's fine, where it stops, that I'm the one who has to say which it is, and what to do if it's the second kind."
+     ],
+     [
+      "Deal with it outside the pair",
+      "And where to take it."
+     ],
+     [
+      "every week who gives you the kind of attention",
+      "How I might come to want the second kind from this person."
+     ],
+     [
+      "quit counseling each other six months ago",
+      "A way to tell if it's them I want or the attention."
+     ],
+     [
+      "still that attached",
+      "Why I can't tell yet."
+     ],
+     [
+      "cooling-off period",
+      "So that's what the six months are for."
+     ],
+     [
+      "date or have sex",
+      "And the rule it comes down to."
+     ]
+    ],
+    "cuts": "only the changed sentence differs from the text on the page; the ones on each side were read with it",
+    "sentence_quotes": [
+     "I can imagine how funny it would sound to say you’re never to touch your partner in a place where men walk down the street hand in hand or everybody kisses everybody on the cheek.",
+     "What I’d ask you both to pay attention to is what kind of touch it is and what you’re getting out of it.",
+     "A handshake, a quick hug hello, a kiss on the cheek where that’s how you greet each other or a hand on the shoulder when somebody’s having a hard time are all fine if you both want that. - Leave out the long hugs, the prolonged hand-holding and sitting pressed up against each other when what you’re feeding is a romantic or sexual craving. - Be honest with yourself about which it is. - If you’re getting the touch you’ve been longing for from a lover this way, admit it to yourself or bring it up in supervision.",
+     "Deal with it outside the pair and don’t act on it with your peer.",
+     "You’ve been sitting down with somebody every week who gives you the kind of attention you may have wanted all your life.",
+     "How much of what you feel for them now would you still feel if you’d quit counseling each other six months ago?",
+     "While you’re still that attached to each other from the counseling you can’t make a clear decision about getting involved.",
+     "That’s why Hearthwork has a cooling-off period and follows RC’s blue pages about keeping peer counseling from turning into a dating service.",
+     "You can’t date or have sex with the person you’re doing pair work with."
+    ],
+    "findings": [],
+    "resolutions": []
+   }
+  },
+  {
+   "id": "F1",
+   "type": "meaning",
+   "title": "Can a recording go outside once it's anonymized?",
+   "advice": "approve",
+   "approve_label": "permission always",
+   "spans": [
+    {
+     "block": 405,
+     "start": 505,
+     "end": 617
+    }
+   ],
+   "edits": [
+    {
+     "block": 405,
+     "before": "Even if you’re the only one who’s ever going to see it or hear it you have to get an explicit yes in writing from everybody in the session before you record sound or video or take a screenshot. You all have to agree beforehand on who’ll keep the recording and when they’ll delete it. You can learn quite a bit about how you counsel from hearing yourself do it, and some people actually feel safer with a recording since it can be awfully hard to find out afterward what went on if somebody’s been abused. Before you share a recording outside the group you have to anonymize it, get the members’ permission or do both. - As for screenshots in general, if you wouldn’t read it out loud in circle with the person there, don’t take one. - Agreeing to a recording doesn’t give an AI permission to sit in on your session taking notes or making a transcript. Before you start make sure you’ve turned off whatever you use for that, whether it’s Otter or Fireflies or Copilot or even just the AI summary on Zoom, and if you find a bot on the call stop till you’ve got it out of there. - If you want to go home and talk to ChatGPT or Claude or Gemini about your problems that’s up to you. You can’t give an AI anybody else’s part of the session and even with your own you leave out anything that identifies anybody when you ask for advice or an analysis.",
+     "after": "Even if you’re the only one who’s ever going to see it or hear it you have to get an explicit yes in writing from everybody in the session before you record sound or video or take a screenshot. You all have to agree beforehand on who’ll keep the recording and when they’ll delete it. You can learn quite a bit about how you counsel from hearing yourself do it, and some people actually feel safer with a recording since it can be awfully hard to find out afterward what went on if somebody’s been abused. Before you share a recording outside the group you have to get permission from everybody in it, and anonymize it too if any of them ask you to. - As for screenshots in general, if you wouldn’t read it out loud in circle with the person there, don’t take one. - Agreeing to a recording doesn’t give an AI permission to sit in on your session taking notes or making a transcript. Before you start make sure you’ve turned off whatever you use for that, whether it’s Otter or Fireflies or Copilot or even just the AI summary on Zoom, and if you find a bot on the call stop till you’ve got it out of there. - If you want to go home and talk to ChatGPT or Claude or Gemini about your problems that’s up to you. You can’t give an AI anybody else’s part of the session and even with your own you leave out anything that identifies anybody when you ask for advice or an analysis."
+    }
+   ],
+   "what": "Your answer on page M14:\n\n“...obviously the recordings should not be shared outside the group without anonymization and/or permission of the memebrs”\n\nThe agreement about stories, in July (line 1884):\n\nWhat's shared here stays here. We don't repeat names or specific stories outside the group.\n\nand now:\n\nWe won’t go telling each other’s stories outside the group even if we leave the names out.",
+   "why": "The agreements promise not to tell anybody's story outside the group even with the names left out. The recording rule lets a whole session go outside once it's anonymized, without asking the people in it. A member who read the first promise wouldn't expect the second.",
+   "stays": "“anonymize it, get the members’ permission or do both”, as you answered in December",
+   "deciding": "whether somebody can share an anonymized recording of a session without asking the people in it",
+   "advice_note": "I'd always ask first. If you approve, the same sentence changes in the five other places that have it, in both manuals.",
+   "ask_because": "it changes the rule you gave on page M14",
+   "found_by": "the contradictions read of both manuals",
+   "early_read": {
+    "schema": "early-read-v2",
+    "sha256": "520e89de4c6ef333bcfc7a20d7a3e3ed872c2d09e24012e23c23ac5e8da9d616",
+    "status": "PASS",
+    "links": [
+     [
+      "tell the whole story on WhatsApp",
+      "I've promised to keep things in the circle, and here's how I'd break it without noticing."
+     ],
+     [
+      "at least some of their business",
+      "It's not only the chat."
+     ],
+     [
+      "AI to take notes",
+      "And there's somebody else in the room now."
+     ],
+     [
+      "passed along to the AI",
+      "So I'd want to know what they've told it."
+     ],
+     [
+      "the following agreements",
+      "That's what these are for."
+     ],
+     [
+      "explicit yes in writing",
+      "Recording is the first thing I'd do without asking, so the rule comes before the uses."
+     ],
+     [
+      "who’ll keep the recording",
+      "What else we settle before pressing the button."
+     ],
+     [
+      "learn quite a bit about how you counsel",
+      "Why anybody would want one at all after those conditions."
+     ],
+     [
+      "get permission from everybody in it",
+      "If it's to leave the group the people in it decide, as they do about their stories; then the other ways a private thing gets copied."
+     ],
+     [
+      "turned off whatever you use for that",
+      "A yes to recording isn't a yes to an AI, so here's what to look for, and what I may do at home."
+     ],
+     [
+      "anybody else’s part of the session",
+      "The one line I can't cross there."
+     ],
+     [
+      "live captions",
+      "Somebody may need the machine to follow at all."
+     ],
+     [
+      "don’t save a transcript",
+      "How they get it without breaking the rule."
+     ]
+    ],
+    "cuts": "only the changed sentence differs from the text on the page; the ones on each side were read with it",
+    "sentence_quotes": [
+     "You haven’t agreed to keep much of anything in the circle if you’re free to tell the whole story on WhatsApp afterward.",
+     "Most peer groups these days do at least some of their business on WhatsApp or Signal, on Zoom or in a document they work on together.",
+     "Some people use AI to take notes or think things over.",
+     "How much of what you’ve told them have they passed along to the AI?",
+     "Make the following agreements at the start of every class or circle.",
+     "Even if you’re the only one who’s ever going to see it or hear it you have to get an explicit yes in writing from everybody in the session before you record sound or video or take a screenshot.",
+     "You all have to agree beforehand on who’ll keep the recording and when they’ll delete it.",
+     "You can learn quite a bit about how you counsel from hearing yourself do it, and some people actually feel safer with a recording since it can be awfully hard to find out afterward what went on if somebody’s been abused.",
+     "Before you share a recording outside the group you have to get permission from everybody in it, and anonymize it too if any of them ask you to. - As for screenshots in general, if you wouldn’t read it out loud in circle with the person there, don’t take one. - Agreeing to a recording doesn’t give an AI permission to sit in on your session taking notes or making a transcript.",
+     "Before you start make sure you’ve turned off whatever you use for that, whether it’s Otter or Fireflies or Copilot or even just the AI summary on Zoom, and if you find a bot on the call stop till you’ve got it out of there. - If you want to go home and talk to ChatGPT or Claude or Gemini about your problems that’s up to you.",
+     "You can’t give an AI anybody else’s part of the session and even with your own you leave out anything that identifies anybody when you ask for advice or an analysis.",
+     "If somebody needs live captions to follow what’s being said, you can use them with the group’s agreement.",
+     "Tell everybody before the session and don’t save a transcript."
+    ],
+    "findings": [],
+    "resolutions": []
+   }
+  },
+  {
+   "id": "F2",
+   "type": "meaning",
+   "title": "Can somebody who still drinks or uses take the class?",
+   "advice": "approve",
+   "approve_label": "only if they can't come sober",
+   "spans": [
+    {
+     "block": 434,
+     "start": 181,
+     "end": 322
+    }
+   ],
+   "edits": [
+    {
+     "block": 434,
+     "before": "If you’re coordinating the class there are no exceptions to that rule, and for everybody taking the class it’s a strong expectation. You’re very welcome here if you’re in recovery. If you’re still using those substances during the weeks the class meets, though, doing this work together is unsafe for you and your partner.",
+     "after": "If you’re coordinating the class there are no exceptions to that rule, and for everybody taking the class it’s a strong expectation. You’re very welcome here if you’re in recovery. If you’re using so much during the weeks the class meets that you can’t come to a session sober, though, doing this work together is unsafe for you and your partner."
+    }
+   ],
+   "what": "July says both (lines 1273 and 1490 to 1497):\n\nThis rule applies to coordinators absolutely. It applies to participants as a strong norm with the understanding that \"before sessions\" includes the hours during which substances meaningfully affect cognition. People in recovery are welcome; people who are currently using substances during the class period are not in a state where peer work is safe.\n\nMany participants arrive with addictive or compulsive patterns — food, screens, substances, sex, work, relationships, spiritual practice itself.\n\nPeer scope:\n\n- Recognize the pattern; don't collude with it in session\n\n- Help the person see it without shaming\n\n- Support co-discernment about additional structure (12-step, SMART Recovery, Refuge Recovery, therapy, medication, community)\n\n- Notice when addiction is active crisis (Tier 4) vs. chronic pattern (Tier 2–3)\n\nThe two passages now:\n\nIf you’re coordinating the class there are no exceptions to that rule, and for everybody taking the class it’s a strong expectation. You’re very welcome here if you’re in recovery. If you’re still using those substances during the weeks the class meets, though, doing this work together is unsafe for you and your partner.\n\nA lot of people come to class with an addiction or a compulsion about food, screens, alcohol or other drugs, sex, work, relationships or even their spiritual practice. Part of your job as counselor is to recognize the pattern when it shows up and make sure you don’t go along with it yourself in the session.\n\nHelp your partner recognize the pattern without shaming them for it. With an ongoing pattern outside of a crisis you may be able to do quite a bit together in Tier 2 or with help from the group in Tier 3. As soon as somebody’s in a crisis with an active addiction that’s Tier 4.",
+   "why": "Taken as it stands, the rule shuts out anybody who has a glass of wine on a day off during the ten weeks. The part on addictive patterns expects people with an ongoing alcohol or drug pattern in class and says a pair can do quite a bit with it.",
+   "stays": "the rule that anybody still using during the weeks of the class is out",
+   "deciding": "who can't take the class because of alcohol or drugs",
+   "advice_note": "I'd go by whether they can come sober, which is the rule just before it. If you meant that nobody drinks or uses at all while the class runs, reject this and I'll change the part on addictive patterns to match.",
+   "ask_because": "it's a rule about who can take part",
+   "found_by": "the contradictions read of both manuals",
+   "early_read": {
+    "schema": "early-read-v2",
+    "sha256": "3fbcb9fd7eced7fa030c5ab4fd0365a2b4d7d5993195e3cb9d96e4522364868a",
+    "status": "PASS",
+    "links": [
+     [
+      "How long before a session",
+      "I know not to come drunk, but what about last night?"
+     ],
+     [
+      "Nobody does a session drunk or high",
+      "The rule, and how far back it reaches."
+     ],
+     [
+      "leave them alone in the days leading up",
+      "When it reaches back further still."
+     ],
+     [
+      "prefrontal cortex",
+      "Why it matters to me and to the person listening."
+     ],
+     [
+      "coordinating the class",
+      "Who it's strictest for."
+     ],
+     [
+      "in recovery",
+      "Who might wrongly think it shuts them out."
+     ],
+     [
+      "can’t come to a session sober",
+      "Who it does shut out for now, by the same rule as above."
+     ],
+     [
+      "stop taking my SSRI",
+      "Then what about the drugs a doctor gave me?"
+     ],
+     [
+      "with their prescriber",
+      "That's not ours to say."
+     ],
+     [
+      "something to talk over with your prescriber",
+      "The words for it when I'm asked."
+     ],
+     [
+      "coming up for you about it",
+      "And what I can do instead."
+     ],
+     [
+      "hint in passing",
+      "Not even sideways."
+     ]
+    ],
+    "cuts": "only the changed sentence differs from the text on the page; the ones on each side were read with it",
+    "sentence_quotes": [
+     "How long before a session do you need to leave alcohol, cannabis and other recreational drugs alone?",
+     "Nobody does a session drunk or high, and “before” includes all the hours they’d still be affecting your thinking.",
+     "When you know ahead of time what you’re going to work on, leave them alone in the days leading up to it too.",
+     "You need your prefrontal cortex working for this and taking any of those substances interferes with the work and puts your partner at risk.",
+     "If you’re coordinating the class there are no exceptions to that rule, and for everybody taking the class it’s a strong expectation.",
+     "You’re very welcome here if you’re in recovery.",
+     "If you’re using so much during the weeks the class meets that you can’t come to a session sober, though, doing this work together is unsafe for you and your partner.",
+     "“Should I stop taking my SSRI?”",
+     "Even when somebody asks you straight out, that’s for them to decide with their prescriber.",
+     "As their peer counselor or the coordinator you can say, “That’s something to talk over with your prescriber.",
+     "What’s coming up for you about it?”",
+     "Don’t so much as hint in passing that they ought to take more or less of it or stop taking it."
+    ],
+    "findings": [],
+    "resolutions": []
+   }
+  }
+ ]
+}

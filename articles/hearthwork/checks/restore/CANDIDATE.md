@@ -57,7 +57,7 @@ A manual for groups and communities
 - [Identity Can Grow Alongside Reparenting](#identity-can-grow-alongside-reparenting)
 - [From Survival to Experimental Play](#from-survival-to-experimental-play)
 - [Self-differentiation: disentangling from belonging programs](#self-differentiation-disentangling-from-belonging-programs)
-- [The Leader, Guide, or Guru: the third inner adult archetype](#the-leader-guide-or-guru-the-third-inner-adult-archetype)
+- [The Guide: the third inner adult archetype](#the-leader-guide-or-guru-the-third-inner-adult-archetype)
 - [Let the Child Be Bad at Things](#let-the-child-be-bad-at-things)
 - [Play, joy, and the reparenting that isn't heavy](#play-joy-and-the-reparenting-that-isnt-heavy)
 - [Grief for what didn't happen — clear-seeing of harm](#grief-for-what-didnt-happen-clear-seeing-of-harm)
@@ -1240,7 +1240,7 @@ Change partners often at first, so you get to practice with different people. On
 **Before you turn the group over to its members**, get out the [Quick Reference in Appendix G](#appendix-g-quick-reference-the-toolkit) and see what everybody remembers how to do. Go back over the [four tiers](#the-tiered-response-model) and what to do when it’s time to look for help outside the group. Hand out the [resource list](#appendix-e-resources-for-co-discernment) and review how to help somebody decide for themselves who to go to.
 
 <!-- G352 -->
-**Give the participants time to choose their partners**, exchange contact information and find a time each week that works for the two of them. You’ll find the whole schedule in [Appendix D](#appendix-d-maintenance-structure). Plan on getting the circle together once a month, meeting for a refresher every three months and spending a day going deeper twice a year. As coordinator let people know when and how they can get in touch with you for help.
+**Give the participants time to settle who they’re going on with**, exchange contact information and find a time each week that works for the two of them. You’ll find the whole schedule in [Appendix D](#appendix-d-maintenance-structure). Plan on getting the circle together once a month, meeting for a refresher every three months and spending a day going deeper twice a year. As coordinator let people know when and how they can get in touch with you for help.
 
 <!-- G353 -->
 How do you want to run your meetings from now on? Go back over the jobs of [host, guardian and keeper](#host-guardian-keeper-roles-that-sustain-circle) and decide who’s going to host the first meeting, who’ll be the first guardians and who’ll keep track of what you’ve agreed to and when and where you’re getting together.
