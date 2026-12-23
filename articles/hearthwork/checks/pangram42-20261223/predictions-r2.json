@@ -1,0 +1,145 @@
+{
+ "madeAt": "2026-12-23T22:26:07Z",
+ "detector": "Pangram 4.2 (web app)",
+ "about": "Four more stretches of his guides, and twelve pairs from his answers since 30 October: M is the text of mine he was shown, J is what he wrote instead. The question: do his own rewrites still read Human on 4.2, and does what they replaced read AI? If so, the pairs already here can teach the rules.",
+ "HW2": {
+  "chance_human_100": 0.35,
+  "call": "AI in part",
+  "why": "the same mix as the stretch that read 28% AI"
+ },
+ "HW3": {
+  "chance_human_100": 0.35,
+  "call": "AI in part",
+  "why": "the same mix as the stretch that read 28% AI"
+ },
+ "NE2": {
+  "chance_human_100": 0.8,
+  "call": "Human, with Medium and Low windows",
+  "why": "its first two stretches did that"
+ },
+ "NE3": {
+  "chance_human_100": 0.8,
+  "call": "Human, with Medium and Low windows",
+  "why": "its first two stretches did that"
+ },
+ "P01M": {
+  "chance_human_100": 0.25,
+  "call": "AI",
+  "why": "a general model wrote it"
+ },
+ "P01J": {
+  "chance_human_100": 0.65,
+  "call": "Human",
+  "why": "he wrote it by hand; two of the twelve read AI on 4.1 too"
+ },
+ "P02M": {
+  "chance_human_100": 0.25,
+  "call": "AI",
+  "why": "a general model wrote it"
+ },
+ "P02J": {
+  "chance_human_100": 0.65,
+  "call": "Human",
+  "why": "he wrote it by hand; two of the twelve read AI on 4.1 too"
+ },
+ "P03M": {
+  "chance_human_100": 0.25,
+  "call": "AI",
+  "why": "a general model wrote it"
+ },
+ "P03J": {
+  "chance_human_100": 0.65,
+  "call": "Human",
+  "why": "he wrote it by hand; two of the twelve read AI on 4.1 too"
+ },
+ "P04M": {
+  "chance_human_100": 0.25,
+  "call": "AI",
+  "why": "a general model wrote it"
+ },
+ "P04J": {
+  "chance_human_100": 0.65,
+  "call": "Human",
+  "why": "he wrote it by hand; two of the twelve read AI on 4.1 too"
+ },
+ "P05M": {
+  "chance_human_100": 0.25,
+  "call": "AI",
+  "why": "a general model wrote it"
+ },
+ "P05J": {
+  "chance_human_100": 0.65,
+  "call": "Human",
+  "why": "he wrote it by hand; two of the twelve read AI on 4.1 too"
+ },
+ "P06M": {
+  "chance_human_100": 0.25,
+  "call": "AI",
+  "why": "a general model wrote it"
+ },
+ "P06J": {
+  "chance_human_100": 0.65,
+  "call": "Human",
+  "why": "he wrote it by hand; two of the twelve read AI on 4.1 too"
+ },
+ "P07M": {
+  "chance_human_100": 0.25,
+  "call": "AI",
+  "why": "a general model wrote it"
+ },
+ "P07J": {
+  "chance_human_100": 0.65,
+  "call": "Human",
+  "why": "he wrote it by hand; two of the twelve read AI on 4.1 too"
+ },
+ "P08M": {
+  "chance_human_100": 0.25,
+  "call": "AI",
+  "why": "a general model wrote it"
+ },
+ "P08J": {
+  "chance_human_100": 0.65,
+  "call": "Human",
+  "why": "he wrote it by hand; two of the twelve read AI on 4.1 too"
+ },
+ "P09M": {
+  "chance_human_100": 0.25,
+  "call": "AI",
+  "why": "a general model wrote it"
+ },
+ "P09J": {
+  "chance_human_100": 0.65,
+  "call": "Human",
+  "why": "he wrote it by hand; two of the twelve read AI on 4.1 too"
+ },
+ "P10M": {
+  "chance_human_100": 0.25,
+  "call": "AI",
+  "why": "a general model wrote it"
+ },
+ "P10J": {
+  "chance_human_100": 0.65,
+  "call": "Human",
+  "why": "he wrote it by hand; two of the twelve read AI on 4.1 too"
+ },
+ "P11M": {
+  "chance_human_100": 0.25,
+  "call": "AI",
+  "why": "a general model wrote it"
+ },
+ "P11J": {
+  "chance_human_100": 0.65,
+  "call": "Human",
+  "why": "he wrote it by hand; two of the twelve read AI on 4.1 too"
+ },
+ "P12M": {
+  "chance_human_100": 0.25,
+  "call": "AI",
+  "why": "a general model wrote it"
+ },
+ "P12J": {
+  "chance_human_100": 0.65,
+  "call": "Human",
+  "why": "he wrote it by hand; two of the twelve read AI on 4.1 too"
+ }
+}
