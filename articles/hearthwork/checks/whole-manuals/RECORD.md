@@ -1,5 +1,17 @@
 # Free whole check of the Hearthwork manuals, 2026-12-19
 
+## His results on the fourth paste (sent 2026-12-23 01:37 UTC)
+
+Pangram 4.1, checked 2026-12-23 01:36 UTC; all three texts match what was pasted by SHA-256. Saved in `results-20261223b/`, every window below High with its block in `BELOW-HIGH.json`.
+
+| Part | Human | AI windows | Low | Medium | Link |
+|---|---|---|---|---|---|
+| G3 | 100% (98.6% on the third paste, 96.5% on 2026-12-20) | 0 (3, 15) | 2 (4, 18) | 25 (30, 37) | https://www.pangram.com/feed/b5aaefef-44b1-4d7d-930e-2b3949030cd6 |
+| P1 | 100% (98.8%) | 0 (6) | 1 (13) | 18 (26) | https://www.pangram.com/feed/a6f73c52-6ef7-439d-9cb6-b2dfc45f923f |
+| P2 | 93.8% (100%) | 5, one run of 470 words, P459 to P465 (0) | 0 (4) | 20 (25) | https://www.pangram.com/feed/fe9e2226-a948-4e80-86fc-8d54d94bc021 |
+
+P459 to P465 hadn't changed since the first paste, where they read Human. The cut between the parts moved: part 2 used to open at P462 and now opens at P458, so the run that sat across the cut opens a text. Four checks of the same words in the web app (25 credits, `R-diag-7.json`): P459 to P461 alone Human High 196, P463 to P465 alone Human with two short Mediums, P459 to P466 as part 2 opens AI High, and with the 520 words before it Human in short Medium and Low pieces. Pangram gets no headings, so the troubles run straight into the agreements there, and that join is weak: brief of round 6, `manuals/ASTRA-BRIEF-WHOLE-FIX6.md`.
+
 ## Fourth paste: part 3 of the group manual and both parts of the pairs manual (2026-12-23, about 01:00 UTC)
 
 GROUPS-HUMANIZED.md sha256 b2254bab…, PAIRS-HUMANIZED.md from checks/pairs/CANDIDATE.md 4a412399…; payloads from the lane's branch at 64cdc7bd.

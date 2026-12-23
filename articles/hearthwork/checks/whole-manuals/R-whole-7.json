@@ -1,0 +1,477 @@
+{
+ "batch": "whole-1223-r7",
+ "tries": [
+  {
+   "key": "hww7-G647b",
+   "lineage": "hww7-G647b",
+   "text": "Making the Call Together\nWhile you’re with them, ask, “Who would you like to call right now?” Decide together whether to call somebody they trust, a crisis line or a mobile crisis team if there’s one locally. Offer to make the call with them.\nMost of the time you can do without emergency services once you’ve helped them get in touch with somebody they trust. If you can keep everybody safe more than one way, choose the one that calls for the least coercion. If the danger really is imminent and there’s no safer alternative, call emergency services.",
+   "early_links": [
+    [
+     "Making the Call Together",
+     "A joint call is possible when the two of us are in contact."
+    ],
+    [
+     "While you’re with them",
+     "I’m with the person now and can ask them directly whom they’d like to reach. The card gives me the words."
+    ],
+    [
+     "Decide together",
+     "We can weigh a person they trust, a crisis line and, where available, a mobile team as we decide whom to call."
+    ],
+    [
+     "Offer to make the call with them",
+     "Deciding whom to reach can still leave them facing the call alone. I can offer to be in on it."
+    ],
+    [
+     "once you’ve helped them get in touch",
+     "Reaching somebody they trust often answers the question of whether we need emergency services."
+    ],
+    [
+     "more than one way",
+     "If several choices keep everyone safe, how much coercion each involves tells us which to choose."
+    ],
+    [
+     "danger really is imminent",
+     "The instruction to call emergency services requires both imminent danger and the absence of a safer alternative."
+    ]
+   ],
+   "call": "Human",
+   "chance": 0.6,
+   "humanized": "GPT 6.3 Astra, fixes of his whole check (2026-12-22)",
+   "short_ok": "headings, item numbers and blanks, which aren't sentences",
+   "reader": "read against July, the brief and the blocks before",
+   "diag": "G647b alone",
+   "fix": "if it reads below High: back to Astra"
+  },
+  {
+   "key": "hww7S-G647ab-G648",
+   "lineage": "hww7S-G647ab",
+   "text": "If You Have to Leave or You Get Cut Off\nIf staying would put you in danger, get yourself somewhere safe first. If you get cut off, call right back or try to reach them another way. A call can drop when nobody’s in any danger. If you’ve had to leave or you can’t get back in touch, call only the people or services they agreed to ahead of time.\nMaking the Call Together\nWhile you’re with them, ask, “Who would you like to call right now?” Decide together whether to call somebody they trust, a crisis line or a mobile crisis team if there’s one locally. Offer to make the call with them.\nMost of the time you can do without emergency services once you’ve helped them get in touch with somebody they trust. If you can keep everybody safe more than one way, choose the one that calls for the least coercion. If the danger really is imminent and there’s no safer alternative, call emergency services.\nAfter the Crisis\nWithin hours get back in touch with the person to see how they’re doing and let the coordinator know what happened.\nOnce the person’s stable again you need their consent to discuss what happened publicly and the circle doesn’t get to pick it all apart. How they’ll come back if they’re going on with the class is for the two of you to work out in private.\nBeing there when somebody’s in that much distress stirs you up too. Get some consultation for yourself and if you’re coordinating, go over what happened with your peer consultant. The aftercare’s for everybody who was there. Only with the person’s permission can you have a brief structured conversation in the group about everybody else’s reactions, separate from that person’s work.",
+   "early_links": [
+    [
+     "If You Have to Leave",
+     "I’ve been told to stay with the person. What if I’m in danger myself or we lose the connection?"
+    ],
+    [
+     "put you in danger",
+     "The helper who has to leave needs to know that getting to safety comes first."
+    ],
+    [
+     "If you get cut off",
+     "For an interrupted call there’s something I can try immediately to be with the person again."
+    ],
+    [
+     "A call can drop",
+     "Losing contact by itself tells me very little about the person’s safety."
+    ],
+    [
+     "can’t get back in touch",
+     "If I can’t reach them again or I’ve had to leave, what we agreed ahead of time limits whom I can call."
+    ],
+    [
+     "Making the Call Together",
+     "A joint call is possible when the two of us are in contact."
+    ],
+    [
+     "While you’re with them",
+     "I’m with the person now and can ask them directly whom they’d like to reach. The card gives me the words."
+    ],
+    [
+     "Decide together",
+     "We can weigh a person they trust, a crisis line and, where available, a mobile team as we decide whom to call."
+    ],
+    [
+     "Offer to make the call with them",
+     "Deciding whom to reach can still leave them facing the call alone. I can offer to be in on it."
+    ],
+    [
+     "once you’ve helped them get in touch",
+     "Reaching somebody they trust often answers the question of whether we need emergency services."
+    ],
+    [
+     "more than one way",
+     "If several choices keep everyone safe, how much coercion each involves tells us which to choose."
+    ],
+    [
+     "danger really is imminent",
+     "The instruction to call emergency services requires both imminent danger and the absence of a safer alternative."
+    ],
+    [
+     "After the Crisis",
+     "Once the immediate danger is past I need to know what follow-up the person can count on."
+    ],
+    [
+     "Within hours",
+     "The card specifies how soon to check back and who else needs to hear what happened."
+    ],
+    [
+     "Once the person’s stable again",
+     "Telling the coordinator leaves open whether the circle can discuss it. Stability, consent and limits on discussion all matter here."
+    ],
+    [
+     "How they’ll come back",
+     "If the person continues, the plan for their return is still for us to work out privately."
+    ],
+    [
+     "stirs you up too",
+     "I’ve been attending to the person and their return to the class. I may still be feeling the effects of being there myself."
+    ],
+    [
+     "consultation for yourself",
+     "I know where to take my own reaction and whom to consult if I’m the coordinator."
+    ],
+    [
+     "everybody who was there",
+     "Others in the room or on the call may also need care afterward."
+    ],
+    [
+     "Only with the person’s permission",
+     "The need to look after others doesn’t undo the limit on group discussion. With permission we can talk briefly about our reactions and keep the person’s work separate."
+    ]
+   ],
+   "call": "Human",
+   "chance": 0.55,
+   "humanized": "GPT 6.3 Astra, fixes of his whole check (2026-12-22)",
+   "short_ok": "headings, item numbers and blanks, which aren't sentences",
+   "reader": "read against July, the brief and the blocks before",
+   "diag": "G647ab to G648 in context, paragraphs only",
+   "fix": "if it reads below High: back to Astra",
+   "scope": "section"
+  },
+  {
+   "key": "hww7P-P459+P460",
+   "lineage": "hww7P-P459",
+   "text": "You can sit in a circle for 30 seconds without anybody saying a word and be quite comfortable in the silence. Your nervous systems help each other settle down just by your being in the same room. Video helps and text barely does.\nSay you’ve just written something very raw about yourself in the group chat. Half a minute goes by and nobody’s answered. In a circle you could have everybody’s full attention all that time and know it. In the chat you can’t even be sure anybody’s there. You’re a good deal more exposed that way.",
+   "early_links": [
+    [
+     "sit in a circle for 30 seconds",
+     "The reader who has just been invited to start a circle in silence can picture a stretch of it that feels perfectly comfortable."
+    ],
+    [
+     "Your nervous systems help each other settle down",
+     "There’s something the people in the room can do for one another even while nobody’s speaking."
+    ],
+    [
+     "Video helps",
+     "How much of that help can I count on in the monthly video circle or in the chat between meetings?"
+    ],
+    [
+     "something very raw about yourself",
+     "Here’s a time I’d particularly want the company that text does so little to give me."
+    ],
+    [
+     "Half a minute goes by",
+     "I’ve waited just as long as the people sitting together in silence."
+    ],
+    [
+     "everybody’s full attention",
+     "In the room I could know they were attending to me the whole time without any of them having to answer."
+    ],
+    [
+     "In the chat",
+     "The very same wait leaves open whether anybody’s even there to give me that attention."
+    ],
+    [
+     "more exposed",
+     "I’ve already told them something raw before I can tell whether I have anybody with me."
+    ]
+   ],
+   "call": "Human",
+   "chance": 0.6,
+   "humanized": "GPT 6.3 Astra, fixes of his whole check (2026-12-22)",
+   "short_ok": "headings, item numbers and blanks, which aren't sentences",
+   "reader": "read against July, the brief and the blocks before",
+   "diag": "P459 alone",
+   "fix": "if it reads below High: back to Astra"
+  },
+  {
+   "key": "hww7P-P460",
+   "lineage": "hww7P-P460",
+   "text": "Say you’ve just written something very raw about yourself in the group chat. Half a minute goes by and nobody’s answered. In a circle you could have everybody’s full attention all that time and know it. In the chat you can’t even be sure anybody’s there. You’re a good deal more exposed that way.",
+   "early_links": [
+    [
+     "something very raw about yourself",
+     "Here’s a time I’d particularly want the company that text does so little to give me."
+    ],
+    [
+     "Half a minute goes by",
+     "I’ve waited just as long as the people sitting together in silence."
+    ],
+    [
+     "everybody’s full attention",
+     "In the room I could know they were attending to me the whole time without any of them having to answer."
+    ],
+    [
+     "In the chat",
+     "The very same wait leaves open whether anybody’s even there to give me that attention."
+    ],
+    [
+     "more exposed",
+     "I’ve already told them something raw before I can tell whether I have anybody with me."
+    ]
+   ],
+   "call": "Human",
+   "chance": 0.6,
+   "humanized": "GPT 6.3 Astra, fixes of his whole check (2026-12-22)",
+   "short_ok": "headings, item numbers and blanks, which aren't sentences",
+   "reader": "read against July, the brief and the blocks before",
+   "diag": "P460 alone",
+   "fix": "if it reads below High: back to Astra"
+  },
+  {
+   "key": "hww7P-P461",
+   "lineage": "hww7P-P461",
+   "text": "When somebody does write back you can misread their answer. By the time you find that out you may have gone back and forth getting more and more upset with each other. Going on with it in writing usually makes matters worse. To work it out well you need to be there with each other and hear each other’s voices.\nMeanwhile the group may have split up into little private chats about the two of you.",
+   "early_links": [
+    [
+     "When somebody does write back",
+     "A reply settles whether anybody’s there and still leaves room to mistake what they mean."
+    ],
+    [
+     "By the time you find that out",
+     "The misunderstanding can last through a whole exchange in which each of us gets more upset."
+    ],
+    [
+     "Going on with it in writing",
+     "If I try to clear up the quarrel by sending yet another message I’m likely to add to it."
+    ],
+    [
+     "To work it out well",
+     "Hearing each other and being there with each other give us what we were missing in the exchange."
+    ],
+    [
+     "Meanwhile the group",
+     "While the two of us are busy with each other, the others can be discussing us in separate chats."
+    ]
+   ],
+   "call": "Human",
+   "chance": 0.6,
+   "humanized": "GPT 6.3 Astra, fixes of his whole check (2026-12-22)",
+   "short_ok": "headings, item numbers and blanks, which aren't sentences",
+   "reader": "read against July, the brief and the blocks before",
+   "diag": "P461 alone",
+   "fix": "if it reads below High: back to Astra"
+  },
+  {
+   "key": "hww7P-P463",
+   "lineage": "hww7P-P463",
+   "text": "You can be quite willing to tell the whole group something personal and still mind very much having a few of them talk it over without you. Unless you agree on how you’ll treat each other and hold each other to it, a group chat soon fills up with gossip, people competing for attention and one drama after another.\nOnce somebody’s forwarded your message it’s a little late to be deciding what stays in the group. Your agreement about privacy has to cover all the ways you get together. Most peer groups these days do at least some of their business on WhatsApp or Signal, on Zoom or in a document they work on together. Some people use AI to take notes or think things over. Even if they’d never dream of forwarding your message, how much of what you’ve told them have they passed along to the AI?\nMake the following agreements as soon as you start the group.",
+   "early_links": [
+    [
+     "willing to tell the whole group",
+     "I chose to tell these very people something personal. I can still mind being left out of their conversation about it."
+    ],
+    [
+     "Unless you agree on how you’ll treat each other",
+     "The private talk gives me a stake in deciding how we’ll treat each other and holding to it before gossip and competition for attention take over."
+    ],
+    [
+     "Once somebody’s forwarded your message",
+     "I can see exactly when we’ve waited too long to settle who else may read what I wrote."
+    ],
+    [
+     "all the ways you get together",
+     "If we only settle what happens to messages, I still don’t know what becomes of things I tell the same people elsewhere."
+    ],
+    [
+     "Most peer groups",
+     "The group may be talking by video or working in a shared document as well as exchanging messages. The privacy question follows us there."
+    ],
+    [
+     "AI to take notes or think things over",
+     "Making notes or thinking about what was said can bring an AI into this without anyone forwarding a message."
+    ],
+    [
+     "never dream of forwarding your message",
+     "I may trust the people handling my message and still want to know precisely what they’ve given the AI."
+    ],
+    [
+     "as soon as you start the group",
+     "Making these decisions at the outset protects the first thing I confide as much as anything I might say later."
+    ]
+   ],
+   "call": "Human",
+   "chance": 0.6,
+   "humanized": "GPT 6.3 Astra, fixes of his whole check (2026-12-22)",
+   "short_ok": "headings, item numbers and blanks, which aren't sentences",
+   "reader": "read against July, the brief and the blocks before",
+   "diag": "P463 alone",
+   "fix": "if it reads below High: back to Astra"
+  },
+  {
+   "key": "hww7PS-P459-P466",
+   "lineage": "hwd7P-P459-P466",
+   "text": "You can sit in a circle for 30 seconds without anybody saying a word and be quite comfortable in the silence. Your nervous systems help each other settle down just by your being in the same room. Video helps and text barely does.\nSay you’ve just written something very raw about yourself in the group chat. Half a minute goes by and nobody’s answered. In a circle you could have everybody’s full attention all that time and know it. In the chat you can’t even be sure anybody’s there. You’re a good deal more exposed that way.\nWhen somebody does write back you can misread their answer. By the time you find that out you may have gone back and forth getting more and more upset with each other. Going on with it in writing usually makes matters worse. To work it out well you need to be there with each other and hear each other’s voices.\nMeanwhile the group may have split up into little private chats about the two of you.\nYou can be quite willing to tell the whole group something personal and still mind very much having a few of them talk it over without you. Unless you agree on how you’ll treat each other and hold each other to it, a group chat soon fills up with gossip, people competing for attention and one drama after another.\nOnce somebody’s forwarded your message it’s a little late to be deciding what stays in the group. Your agreement about privacy has to cover all the ways you get together. Most peer groups these days do at least some of their business on WhatsApp or Signal, on Zoom or in a document they work on together. Some people use AI to take notes or think things over. Even if they’d never dream of forwarding your message, how much of what you’ve told them have they passed along to the AI?\n**Make the following agreements as soon as you start the group.**\nKeep the same agreements about confidentiality, consent and how you talk to each other in the group chat as you do in your pair. What’s said in the group stays there. Don’t take screenshots or forward messages.\nWhat you and your pair partner say to each other in your own chat is private and there’s no bringing what comes up in a pair into the group chat.\nEven if you’re the only one who’s ever going to see it or hear it you have to get **an explicit yes in writing from everybody in the session** before you record sound or video. You all have to agree beforehand on who’ll keep the recording and when they’ll delete it. You can learn quite a bit about how you counsel from hearing yourself do it, and some people actually feel safer with a recording since it can be awfully hard to find out afterward what went on if somebody’s been abused. Before you share a recording outside the group you have to anonymize it, get the members’ permission or do both.\nAgreeing to a recording doesn’t give an AI permission to sit in on your session taking notes or making a transcript. Before you start each call make sure you’ve turned off whatever you use for that, whether it’s Otter or Fireflies or Copilot or even just the AI summary on Zoom, and if you find a bot on the call **stop till you’ve got it out of there**. Keep AI out of the group chat too.\nIf you want to go home and talk to ChatGPT or Claude or Gemini about your problems that’s up to you. Don’t give an AI anything shared in a session.\nOne common way a group loses people’s trust is for a few people to start another chat among themselves to go over the trouble they’re having with the others. If three of you are off discussing what’s happening between people in the group, take it back to the group.\n**When things get tense in writing**, switch to voice or video. If it’s between two of you, schedule a call and leave off texting about it.\n**You can leave the group any time.** Whether you go on counseling each other is up to the two of you.",
+   "early_links": [
+    [
+     "sit in a circle for 30 seconds",
+     "The reader who has just been invited to start a circle in silence can picture a stretch of it that feels perfectly comfortable."
+    ],
+    [
+     "Your nervous systems help each other settle down",
+     "There’s something the people in the room can do for one another even while nobody’s speaking."
+    ],
+    [
+     "Video helps",
+     "How much of that help can I count on in the monthly video circle or in the chat between meetings?"
+    ],
+    [
+     "something very raw about yourself",
+     "Here’s a time I’d particularly want the company that text does so little to give me."
+    ],
+    [
+     "Half a minute goes by",
+     "I’ve waited just as long as the people sitting together in silence."
+    ],
+    [
+     "everybody’s full attention",
+     "In the room I could know they were attending to me the whole time without any of them having to answer."
+    ],
+    [
+     "In the chat",
+     "The very same wait leaves open whether anybody’s even there to give me that attention."
+    ],
+    [
+     "more exposed",
+     "I’ve already told them something raw before I can tell whether I have anybody with me."
+    ],
+    [
+     "When somebody does write back",
+     "A reply settles whether anybody’s there and still leaves room to mistake what they mean."
+    ],
+    [
+     "By the time you find that out",
+     "The misunderstanding can last through a whole exchange in which each of us gets more upset."
+    ],
+    [
+     "Going on with it in writing",
+     "If I try to clear up the quarrel by sending yet another message I’m likely to add to it."
+    ],
+    [
+     "To work it out well",
+     "Hearing each other and being there with each other give us what we were missing in the exchange."
+    ],
+    [
+     "Meanwhile the group",
+     "While the two of us are busy with each other, the others can be discussing us in separate chats."
+    ],
+    [
+     "willing to tell the whole group",
+     "I chose to tell these very people something personal. I can still mind being left out of their conversation about it."
+    ],
+    [
+     "Unless you agree on how you’ll treat each other",
+     "The private talk gives me a stake in deciding how we’ll treat each other and holding to it before gossip and competition for attention take over."
+    ],
+    [
+     "Once somebody’s forwarded your message",
+     "I can see exactly when we’ve waited too long to settle who else may read what I wrote."
+    ],
+    [
+     "all the ways you get together",
+     "If we only settle what happens to messages, I still don’t know what becomes of things I tell the same people elsewhere."
+    ],
+    [
+     "Most peer groups",
+     "The group may be talking by video or working in a shared document as well as exchanging messages. The privacy question follows us there."
+    ],
+    [
+     "AI to take notes or think things over",
+     "Making notes or thinking about what was said can bring an AI into this without anyone forwarding a message."
+    ],
+    [
+     "never dream of forwarding your message",
+     "I may trust the people handling my message and still want to know precisely what they’ve given the AI."
+    ],
+    [
+     "as soon as you start the group",
+     "Making these decisions at the outset protects the first thing I confide as much as anything I might say later."
+    ],
+    [
+     "same agreements",
+     "My pair already has a way of handling consent, confidentiality and how we speak to each other. Now I know what to carry into the group."
+    ],
+    [
+     "stays there",
+     "The first decision is how far something I tell the group can go."
+    ],
+    [
+     "screenshots or forward messages",
+     "This settles what anyone with a copy of my words on their screen can do with it."
+    ],
+    [
+     "your pair partner",
+     "Even if the group keeps confidences, it doesn’t get to hear what my partner and I have kept between us."
+    ],
+    [
+     "Even if you’re the only one",
+     "Keeping a recording to myself still leaves everyone in the session a say. I need an explicit written yes from each of them before recording."
+    ],
+    [
+     "who’ll keep the recording",
+     "After agreeing to make a copy we still have to decide in advance who will have it and when it will be deleted."
+    ],
+    [
+     "learn quite a bit about how you counsel",
+     "Why go to that trouble? I can hear how I counsel, and a record can help establish what happened if somebody was abused."
+    ],
+    [
+     "share a recording outside the group",
+     "Having a use for the recording at home leaves a separate decision about sharing it. The sentence gives the alternatives of anonymizing it, getting permission or doing both."
+    ],
+    [
+     "doesn’t give an AI permission",
+     "Even a recording everyone has agreed to leaves the question of who or what may sit in and take notes."
+    ],
+    [
+     "Before you start each call",
+     "The names help me recognize what to turn off, and I know to stop if a bot has joined anyway."
+    ],
+    [
+     "group chat too",
+     "Taking the bot off the call would leave another way in if we allowed AI in the chat."
+    ],
+    [
+     "your problems",
+     "I may well use one of these tools on my own. Here I find out how far the group has a say in that."
+    ],
+    [
+     "anything shared in a session",
+     "The limit on my private use is clear even when what I want to think over came up in my own session."
+    ],
+    [
+     "a few people to start another chat",
+     "People can lose trust even if nothing goes to an AI. The private conversations about the quarrel show how it happens among members."
+    ],
+    [
+     "If three of you",
+     "I can recognize that I’m in one of those conversations and bring the trouble back to the people it concerns."
+    ],
+    [
+     "When things get tense in writing",
+     "Bringing it back to the group could start the same argument in writing. Voice or video gives us a way to hear one another."
+    ],
+    [
+     "between two of you",
+     "For the quarrel that began with one reply I know whom to call and what to stop doing while we wait."
+    ],
+    [
+     "leave the group any time",
+     "If I’ve had enough of this group, I don’t owe it another conversation before I leave."
+    ],
+    [
+     "go on counseling each other",
+     "Leaving settles my place in the group. My partner and I still get to decide what happens to the pair."
+    ]
+   ],
+   "call": "Human",
+   "chance": 0.6,
+   "humanized": "GPT 6.3 Astra, fixes of his whole check (2026-12-22)",
+   "short_ok": "headings, item numbers and blanks, which aren't sentences",
+   "reader": "The last version listed four troubles with a new scene for each and then opened the agreements on a privacy nobody had mentioned. This one stays with one message in one chat: nobody answers, an answer gets misread, a few people talk it over apart, somebody forwards it. By then I want the agreements, so they come where I'd ask for them.",
+   "diag": "P459 to P466 as part 2 opens, headings left out: the run that read AI in his check",
+   "fix": "back to Astra with the windows",
+   "scope": "section"
+  }
+ ]
+}
