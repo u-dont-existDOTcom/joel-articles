@@ -220527,6 +220527,16 @@
           "path": "articles/hearthwork/checks/pangram42-20261223/predictions-r2.json",
           "sha256": "13f9fe562f5e14ccaeb911a707ff6f04957f6ff96bf69dc9ae19d50c33863a6f",
           "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/pangram42-20261223/batch-r3.json",
+          "sha256": "80854cf62ec34a016e6a8181af791b9333bd26f80049df394d2f29e8e8bb410f",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/pangram42-20261223/predictions-r3.json",
+          "sha256": "f8f2451b1e835b8b8828c9e326cd0caf002b89b21cd0bbc67795146aad467aaa",
+          "role": "humanization_working_record"
         }
       ]
     }
