@@ -202495,7 +202495,7 @@
         },
         {
           "path": "articles/hearthwork/checks/LEDGER.jsonl",
-          "sha256": "a31fadc6c3823cd09abee7986a8e3b28ace1c5b8eefb16cdc8fb68304b5458e3",
+          "sha256": "eb3e7b2556d475a3f1308799811109a0065bb707fb9891e23c18a41d95561637",
           "role": "humanization_working_record"
         },
         {
@@ -218770,7 +218770,7 @@
         },
         {
           "path": "articles/hearthwork/checks/whole-manuals/R-whole-7.json",
-          "sha256": "6a94c5e2058da85b61b26af020f8f43f1e3742d287bd955d719c7ed9fc713d5d",
+          "sha256": "2747be84254aaf86bf497beb1838c1217bd117a103d90d0c0f93442e1e474be6",
           "role": "humanization_working_record"
         },
         {
@@ -218821,6 +218821,16 @@
         {
           "path": "articles/hearthwork/checks/whole-manuals/paste-20261223b/TEXT-P2.txt",
           "sha256": "298eaa5a98cc7846cdf5748718cd5be266cfe1900f027e4ba6bdb96268211434",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-1223-r7/RESULTS.json",
+          "sha256": "dc9366becc46a1f37bc1421921a00cb89967eaff4ab8eb264538c379e39bd763",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-manuals/RES-whole-7.json",
+          "sha256": "dc9366becc46a1f37bc1421921a00cb89967eaff4ab8eb264538c379e39bd763",
           "role": "humanization_working_record"
         }
       ]
