@@ -16,19 +16,19 @@ What you approve goes into the pairs manual too, and into the shared agreements 
 
 **Now:** If you’re coordinating the class there are no exceptions to that rule, and for everybody taking the class it’s a strong expectation. You’re very welcome here if you’re in recovery. If you’re still using those substances during the weeks the class meets, though, doing this work together is unsafe for you and your partner.
 
-**If you approve, it reads:** What about weed or a microdose of mushrooms? Somebody microdosing may even get more out of a session. With weed it goes both ways. People on it often get deeper insights and then they forget them or drift off into a daydream. So I wouldn’t necessarily exclude you if you have to use weed or a low dose of psychedelics to get anywhere, and I’d ask you to come sober at least half the time to integrate what you’ve found. If you’d write it down before you go home, or ask your partner what they heard, you’d have something to start your next sober turn with.
+**If you approve, it reads:** What about weed or a microdose of mushrooms? Somebody microdosing may even get more out of a session. With weed it goes both ways. People on it often get deeper insights and then they forget them or drift off into a daydream. So I wouldn’t necessarily exclude you if you have to use weed or a low dose of psychedelics to get anywhere, and I’d ask you to come sober at least half the time to integrate what you’ve found. Your partner will probably remember what you said better than you do, so ask them before you go home and write it down for next time.
 
 **New paragraph:** I wouldn’t welcome alcohol, street drugs or ketamine at a session. I know ketamine’s used for therapy and I still strongly discourage it because of how many people I know whom it’s harmed. If you have a glass of wine on your day off, that’s up to you. But if you can’t get to a session without drinking or using, this isn’t the time to take the class. You’re very welcome here if you’re in recovery.
 
 **New paragraph:** If you’re dependent on alcohol, please don’t quit overnight just to get into a class. Stopping suddenly can be dangerous, so get medical help first.
 
-**New paragraph:** It’s your partner’s session too. What if they only find out you’re high when you’re halfway through your turn? Tell them before you start and it’s all right for them to say they’d rather not. Both are illegal in a lot of places, too, so find out what the law says where you meet.
+**New paragraph:** It’s your partner’s session too. What if they only find out you’re high when you’re halfway through your turn? Tell them before you start and it’s all right for them to say they’d rather not. Weed and mushrooms are illegal in a lot of places, too, so find out what the law says where you meet.
 
 From your comment: no blanket rule, general advice that each group uses as they see fit; no alcohol, street drugs or ketamine, and why you discourage ketamine; a microdose can help and weed goes both ways; come sober at least half the time so it gets integrated.
 
 Already in the manual: the coordinator's always sober, and people in recovery are very welcome.
 
-What I added: a glass of wine on a day off is up to you; don't quit drinking overnight to get into the class if you're dependent; write down what you found or ask your partner what they heard; tell your partner before you start, and they can say they'd rather not; find out what the law says where you meet.
+What I added: a glass of wine on a day off is up to you; don't quit drinking overnight to get into the class if you're dependent; ask your partner what they heard and write it down; tell your partner before you start, and they can say they'd rather not; find out what the law says where you meet.
 
 - **Why:** The manual says nobody does a session drunk or high and that anybody still using during the class is out. You said you want it more nuanced than that. Two other places change with it: the shared agreement that says “we're all coming to our sessions sober”, and the passage on addiction that points to “the rules”.
 - **My advice:** I'd use it. “May even get more out of a session” is worded as your experience, since the controlled studies of microdosing are mixed: https://pmc.ncbi.nlm.nih.gov/articles/PMC11311906
@@ -65,7 +65,7 @@ You asked whether RC changed its rule. It did, in 2024: members now decide for t
 
 The new paragraph is mine: no psychedelics, even a low dose, for anybody who takes lithium or has psychosis or bipolar disorder in their history or their family's. In the paragraph after it I only added “full doses of”, since low doses are allowed above.
 
-- **Why:** Once the manual says a microdose can be all right, somebody at risk could take that as a yes. In a study of 62 online reports of people who took psychedelics with lithium, 47% had a seizure (https://pubmed.ncbi.nlm.nih.gov/34348413/). Studies of psychedelics routinely leave out people with psychosis or mania in their own history or their family's (https://psychiatryonline.org/doi/10.1176/appi.ajp.20230902). For a family history alone, how big the risk is is still disputed.
+- **Why:** Once the manual says a microdose can be all right, somebody at risk could take that as a yes. In a study of 62 online reports of people who took psychedelics with lithium, 47% had a seizure (https://pubmed.ncbi.nlm.nih.gov/34348413/). Studies of psychedelics routinely leave out people with psychosis or mania in their own history or their family's (https://psychiatryonline.org/doi/10.1176/appi.ajp.20230902). For a family history alone, it's still disputed how big the risk is.
 - **My advice:** I'd put it in whatever you decide about the rest, if low doses are allowed. If it's too wide for you, the family part is the one to take out.
 
 ## D5: Quitting alcohol in a crisis

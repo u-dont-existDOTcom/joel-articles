@@ -1,5 +1,9 @@
 # Free whole check of the Hearthwork manuals, 2026-12-19
 
+## After his answers of 2026-12-23 04:02 UTC
+
+F1 and F3 are in both manuals, each changed paragraph High alone (`RES-whole-18.json`). The passage on drugs (G429 to G434, G516, G611a, P066, P575) is rewritten from his comment and waits on his page (cards D1 to D5); nothing of it is in the candidates. As the page has it, the section reads **Human High 814 in one window** ([result](https://www.pangram.com/history/45142a79-6212-4dc6-ba54-65cff0f20017)). Alone: G430 High 171 ([result](https://www.pangram.com/history/58719030-68e0-4f07-810a-2bee7d51c2e9)), the listener 74, psychiatric drugs 90, G432 115, G434 79, G516 80, P066 221, P575 66 all High; G611a High 70 with a Medium 33; **G429 Human with Medium 53, High 40, Medium 32, Low 27** ([result](https://www.pangram.com/history/34746186-dc76-4ba5-ae89-85b637d30905)), the only one still below High. Four other openings for G429 did worse, one of them GPT's (`R-sub-2.json` to `R-sub-5.json` and their results). GPT's glass-of-wine opening read Human High 61 alone and turned AI when joined to the opening that had passed: one passage was for somebody setting up a group and the other for somebody who drinks. The recordings exception (D6) reads High in G402 and G608b (`CARDS-SUBST-REC.json`). 95 credits this turn, 1,715 left at 05:26 UTC.
+
 ## His results on the fourth paste (sent 2026-12-23 01:37 UTC)
 
 Pangram 4.1, checked 2026-12-23 01:36 UTC; all three texts match what was pasted by SHA-256. Saved in `results-20261223b/`, every window below High with its block in `BELOW-HIGH.json`.

@@ -26,3 +26,7 @@ What it has to say, all of it:
 Make it two blocks if that's what it needs (`<!-- G429 -->` and `<!-- after G429 -->`), in whatever order a reader would want them. The next block opens "What about weed or a microdose of mushrooms?", so leave those to it.
 
 Send branch `astra/hearthwork-substances-fix1` with `Hearthwork-Substances-Fix1.md` and `Substances-Fix1-READ.json` in `articles/hearthwork/manuals/astra/`, then a short note here with the SHA-256. No Pangram checks; I run them.
+
+## What came of it
+
+Astra's opening (`astra/Hearthwork-Substances-Fix1.md`): its first half read Human High 61 with a Medium and a Low, its second half AI. Joined to version 1's opening it read mixed. Version 1 went on the page unchanged, and the whole passage reads High in one window.
