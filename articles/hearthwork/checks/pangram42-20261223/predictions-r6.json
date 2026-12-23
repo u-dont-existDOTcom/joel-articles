@@ -1,0 +1,55 @@
+{
+ "madeAt": "2026-12-23T22:50:12Z",
+ "detector": "Pangram 4.2 (web app)",
+ "about": "One change at a time inside the sentences: one phrase of mine put into his version, or one tell taken out of mine.",
+ "B07_J_my_source": {
+  "chance_human_100": 0.55,
+  "call": "Human",
+  "why": "single phrases move windows, single fixes to a model text do not"
+ },
+ "B07_J_my_three": {
+  "chance_human_100": 0.6,
+  "call": "Human",
+  "why": "single phrases move windows, single fixes to a model text do not"
+ },
+ "B07_J_my_warning": {
+  "chance_human_100": 0.45,
+  "call": "mixed",
+  "why": "single phrases move windows, single fixes to a model text do not"
+ },
+ "B07_M_no_dashes": {
+  "chance_human_100": 0.05,
+  "call": "AI",
+  "why": "single phrases move windows, single fixes to a model text do not"
+ },
+ "B07_M_no_dashes_no_three": {
+  "chance_human_100": 0.1,
+  "call": "AI",
+  "why": "single phrases move windows, single fixes to a model text do not"
+ },
+ "B03_J_my_list": {
+  "chance_human_100": 0.5,
+  "call": "Human",
+  "why": "single phrases move windows, single fixes to a model text do not"
+ },
+ "B03_J_my_nouns": {
+  "chance_human_100": 0.5,
+  "call": "Human",
+  "why": "single phrases move windows, single fixes to a model text do not"
+ },
+ "B03_M_short_list": {
+  "chance_human_100": 0.1,
+  "call": "AI",
+  "why": "single phrases move windows, single fixes to a model text do not"
+ },
+ "B03_M_plain_words": {
+  "chance_human_100": 0.15,
+  "call": "AI",
+  "why": "single phrases move windows, single fixes to a model text do not"
+ },
+ "B05_M_his_evidence": {
+  "chance_human_100": 0.2,
+  "call": "AI",
+  "why": "single phrases move windows, single fixes to a model text do not"
+ }
+}

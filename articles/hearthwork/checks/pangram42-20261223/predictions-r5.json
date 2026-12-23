@@ -1,0 +1,75 @@
+{
+ "madeAt": "2026-12-23T22:45:10Z",
+ "detector": "Pangram 4.2 (web app)",
+ "about": "Four of his old pairs taken apart: only his order, only his words, only his additions, only his connecting words, and halves. Which part of a rewrite turns it Human?",
+ "A07_order": {
+  "chance_human_100": 0.12,
+  "call": "AI",
+  "why": "his sentences pass and mine fail, wherever they stand; order, additions and connectors alone will not do it"
+ },
+ "A07_words": {
+  "chance_human_100": 0.8,
+  "call": "Human",
+  "why": "his sentences pass and mine fail, wherever they stand; order, additions and connectors alone will not do it"
+ },
+ "A07_J1only": {
+  "chance_human_100": 0.25,
+  "call": "mixed",
+  "why": "his sentences pass and mine fail, wherever they stand; order, additions and connectors alone will not do it"
+ },
+ "A07_M1only": {
+  "chance_human_100": 0.4,
+  "call": "mixed",
+  "why": "his sentences pass and mine fail, wherever they stand; order, additions and connectors alone will not do it"
+ },
+ "A12_Jthen_M": {
+  "chance_human_100": 0.25,
+  "call": "mixed",
+  "why": "his sentences pass and mine fail, wherever they stand; order, additions and connectors alone will not do it"
+ },
+ "A12_Mthen_J": {
+  "chance_human_100": 0.3,
+  "call": "mixed",
+  "why": "his sentences pass and mine fail, wherever they stand; order, additions and connectors alone will not do it"
+ },
+ "A12_J_no_extras": {
+  "chance_human_100": 0.75,
+  "call": "Human",
+  "why": "his sentences pass and mine fail, wherever they stand; order, additions and connectors alone will not do it"
+ },
+ "A12_M_plus_extras": {
+  "chance_human_100": 0.12,
+  "call": "AI",
+  "why": "his sentences pass and mine fail, wherever they stand; order, additions and connectors alone will not do it"
+ },
+ "A03_J_no_extra": {
+  "chance_human_100": 0.8,
+  "call": "Human",
+  "why": "his sentences pass and mine fail, wherever they stand; order, additions and connectors alone will not do it"
+ },
+ "A03_J_plus_M5": {
+  "chance_human_100": 0.4,
+  "call": "mixed",
+  "why": "his sentences pass and mine fail, wherever they stand; order, additions and connectors alone will not do it"
+ },
+ "A03_M_connectors": {
+  "chance_human_100": 0.12,
+  "call": "AI",
+  "why": "his sentences pass and mine fail, wherever they stand; order, additions and connectors alone will not do it"
+ },
+ "A03_M_plus_extra": {
+  "chance_human_100": 0.12,
+  "call": "AI",
+  "why": "his sentences pass and mine fail, wherever they stand; order, additions and connectors alone will not do it"
+ },
+ "A05_order": {
+  "chance_human_100": 0.12,
+  "call": "AI",
+  "why": "his sentences pass and mine fail, wherever they stand; order, additions and connectors alone will not do it"
+ },
+ "A05_words": {
+  "chance_human_100": 0.75,
+  "call": "Human",
+  "why": "his sentences pass and mine fail, wherever they stand; order, additions and connectors alone will not do it"
+ }
+}

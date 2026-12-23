@@ -79391,7 +79391,7 @@
         },
         "current_state": {
           "path": "articles/nibbana/CURRENT-STATE.md",
-          "sha256": "6856d3d885865f347f70ea9aae338fc92c72156d3b24964538aeb779f1a62e25"
+          "sha256": "0cdcc1fdecba07b3373b05f2f278a663bf6fb06f613c0f431d56335b8c86d97c"
         }
       },
       "review": {
@@ -81931,6 +81931,21 @@
         {
           "path": "articles/nibbana/LIVE-SECTIONS.json",
           "sha256": "41cdd6c4e2bacb943b9fe706b54aac12ca27a83919ee4d5b34a719d5d5298b3e",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/nibbana/humanize/fix-20261223-pangram42/ASTRA-BRIEF.md",
+          "sha256": "92300198072ae3cb4398f4d9116578ecc57039e02bb773c097539fc08aedca82",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/nibbana/humanize/fix-20261223-pangram42/ASTRA-R1.md",
+          "sha256": "4a1cabfe1560971fb618bde8c7d8aae16a68bf86d323e23b553855e5b1d039ac",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/nibbana/humanize/NEXT-UPDATE.md",
+          "sha256": "0bebd7895e0354eaf6b498d8febb3c6727e0f478a67d971d7809a535a5a876fe",
           "role": "humanization_working_record"
         }
       ]
@@ -202461,7 +202476,7 @@
         },
         "current_state": {
           "path": "articles/hearthwork/CURRENT-STATE.md",
-          "sha256": "a2b9abca64f5545fa8aa308edf37386e1e689cef699fe12202aedbce7cd5151f"
+          "sha256": "18e3a27d153edf30d35781425940799adec3d5f72f96f8ef28b8ca4dc70638c7"
         }
       },
       "review": {
@@ -220480,12 +220495,112 @@
         },
         {
           "path": "articles/hearthwork/checks/pangram42-20261223/JOEL-MESSAGES-20261223.md",
-          "sha256": "e773469e3621e3b86125d4d2cae9f25cac0a0bc47665e3e7f9ce96e3bb7de689",
+          "sha256": "6770e6302351af574e56baa062eaa40deb42c180574934c447747e54948c2bab",
           "role": "humanization_working_record"
         },
         {
           "path": "articles/hearthwork/checks/pangram42-20261223/STRETCHES-20261223.md",
           "sha256": "d04fe44fff78ef6b2438226074207a81970ed39fbef816fb6b3e412aa35c2315",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/pangram42-20261223/ASTRA-R1.md",
+          "sha256": "7492b2bfa176c7e4861274f425bc6983ff6198c89e685deeade1e6353404cc72",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/pangram42-20261223/batch-r1.json",
+          "sha256": "7dbb97e2e3630be67b1543b21e13b311290c3d0592755b5e3de747a9eab8e8b1",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/pangram42-20261223/predictions-r1.json",
+          "sha256": "0c4a91a9f94063c7a9f1c1ac902bc7585b1698dc303aff0ad909655bffec267f",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/pangram42-20261223/RESULTS-R1.md",
+          "sha256": "3c9c44e7ca5ec0d55d74b00a22f7edf3bfa6ae36695ff7b88fcbdf6c09c8ceb0",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/pangram42-20261223/batch-r2.json",
+          "sha256": "8d490b2c498f7538fb0c3f67a1836efdf7943c30a5963e7e3f3d43588bca5952",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/pangram42-20261223/predictions-r2.json",
+          "sha256": "13f9fe562f5e14ccaeb911a707ff6f04957f6ff96bf69dc9ae19d50c33863a6f",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/pangram42-20261223/batch-r3.json",
+          "sha256": "80854cf62ec34a016e6a8181af791b9333bd26f80049df394d2f29e8e8bb410f",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/pangram42-20261223/predictions-r3.json",
+          "sha256": "f8f2451b1e835b8b8828c9e326cd0caf002b89b21cd0bbc67795146aad467aaa",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/pangram42-20261223/batch-r4.json",
+          "sha256": "0aa1d95fb622374b9b044860207519f6b55b8536c09c3fa5e2e1621d5efe85e7",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/pangram42-20261223/predictions-r4.json",
+          "sha256": "f3577ad8cfa6cfe02313821b702b029d7caa021da562cbb5fdc7bf2998e795c3",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/pangram42-20261223/batch-r5.json",
+          "sha256": "d1b209325a15284e2f5b202d04ddebb6b7fc40254fd5009f6651ce7b877e6a33",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/pangram42-20261223/predictions-r5.json",
+          "sha256": "38fbe5c418b110fad52aae6d71a5dad29ff24007462125ade3c146e81acb0b6d",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/review/REVIEW-20261223.html",
+          "sha256": "e16750c6548505c86386abd2dea2a68dfe0016a7b6d2f872131c3fd9ed93e9e7",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/review/REVIEW-20261223.json",
+          "sha256": "ec9f3bdf0472544914c2c2b727bc063d9ed3420e892d5a3cef807de37e979df1",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/review/REVIEW-20261223.md",
+          "sha256": "b75ba9feb342396e23813a1c0bea019250e708aaf898691c285283c38a8747c2",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/work/build_review_20261223.py",
+          "sha256": "6702fba3da083286765e9d005cc1343498409591740844c5ccbe59c07a8551fc",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/pangram42-20261223/batch-r6.json",
+          "sha256": "fc73d365749be1794bbb44468ea84dc288026079d7bb21d87cad12e65a1204d8",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/pangram42-20261223/predictions-r6.json",
+          "sha256": "bdb97b0be12a4f5babfe1ab8aadb2c7122d47a384341416dc73496b34a7566d4",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/pangram42-20261223/RESULTS-R2.md",
+          "sha256": "9b7d2759f8d871bb9409f784e1d44d3da5d593963699d214b156eaad85f68782",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/pangram42-20261223/results-r2-r6.json",
+          "sha256": "15a2167a578d47874032d11d7b90ef51c1ad2e4e9ad3568dcb52eb439e426c54",
           "role": "humanization_working_record"
         }
       ]
