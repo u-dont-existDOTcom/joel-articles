@@ -207280,7 +207280,7 @@
         },
         {
           "path": "articles/hearthwork/checks/restore/CANDIDATE.md",
-          "sha256": "8f81fc92f37ab02f06b793948a9816f4d810d13cc7c6e1179d8ac4163c79bf75",
+          "sha256": "2269dab200e75c56c2ae84b555907f59fb92080ada01386eeb313379776d7bf8",
           "role": "humanization_working_record"
         },
         {
@@ -214705,7 +214705,7 @@
         },
         {
           "path": "articles/hearthwork/checks/pairs/CANDIDATE.md",
-          "sha256": "0556c06272a6b59b4bb19876f853f369450bfed2c329b12a444ee2c3a2e3f829",
+          "sha256": "19f83dcfe02af9c0961e31c662c920d9a9138c8c8807f7b91b80a17611737e4f",
           "role": "humanization_working_record"
         },
         {
@@ -219696,6 +219696,41 @@
         {
           "path": "articles/hearthwork/work/build_review_final1.py",
           "sha256": "fc0dadfcd493d9ddb90b28ab25c96d507f6c730c2c0750a4448facb7c662df2f",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/pairs/CANDIDATE-Pairs-Joel-1223g-before.md",
+          "sha256": "0556c06272a6b59b4bb19876f853f369450bfed2c329b12a444ee2c3a2e3f829",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/restore/CANDIDATE-1223f.md",
+          "sha256": "8f81fc92f37ab02f06b793948a9816f4d810d13cc7c6e1179d8ac4163c79bf75",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/manuals/ASTRA-BRIEF-SUBSTANCES.md",
+          "sha256": "6a5eb52d8162a463aac104b9ae5d73d94043485ddacec126ba18dcae0cb8bbf5",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/manuals/astra/Hearthwork-Joel-1223g.md",
+          "sha256": "4c91f7c7088a7a1c3caec61321fbf8ced4b5bbfddc0f5f02eccc8e5ec2bc249b",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/manuals/astra/Pairs-Joel-1223g.md",
+          "sha256": "829704b425460de377b72a67a3d25c9af18fb178a78e0b1960de725f2244ab1c",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/manuals/review/ANSWERS-20261223-0402.json",
+          "sha256": "1f78bf339e6024332a764899053d78c2d398562fe0868921d124a24d29095cc8",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/manuals/review/ANSWERS-20261223-0402.md",
+          "sha256": "e659826be70a775af47d96a2fa48ac3aae9ffeb6a83ad9ce806d395dc2edd826",
           "role": "humanization_working_record"
         }
       ]
