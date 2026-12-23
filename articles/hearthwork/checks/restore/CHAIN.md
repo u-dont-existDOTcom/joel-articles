@@ -38,6 +38,8 @@
 | CANDIDATE-WF6.md | Astra's fix round 6: G647b (Hearthwork-Whole-Fix6.md, e94b95fb) | b8fbe265 |
 | CANDIDATE-1223b.md | G647c and G648 without the two rules G450 and G451 give in full (Hearthwork-Claude-1223b.md) | bea6315f |
 | CANDIDATE-1223c.md | G648 joined into step 7 of G647c (Hearthwork-Claude-1223c.md) | 89d2cdc2 |
-| CANDIDATE.md (= GROUPS-HUMANIZED.md from 2026-12-23 02:57) | step 7 says whose consent it is (Hearthwork-Claude-1223d.md) | f7051880 |
+| CANDIDATE-1223d.md (= GROUPS-HUMANIZED.md from 2026-12-23 02:57 to 03:20; the version the two final reads read) | step 7 says whose consent it is (Hearthwork-Claude-1223d.md) | f7051880 |
+| CANDIDATE-1223e.md | six small fixes after the final reads: G044, G048, G208, G376, G416, G542 (Hearthwork-Claude-1223e.md) | 5f84ac2d |
+| CANDIDATE.md (= GROUPS-HUMANIZED.md from 2026-12-23 03:20) | G352 (Hearthwork-Claude-1223f.md), and the contents list's name for the Guide | 8f81fc92 |
 
 Every round's checks and results are in `checks/LEDGER.jsonl` and `checks/restore/R-*.json` / `RES-*.json`; the reason for each round is its brief, `manuals/ASTRA-BRIEF-*.md`.

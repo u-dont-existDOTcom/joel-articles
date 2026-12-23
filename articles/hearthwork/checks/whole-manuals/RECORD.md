@@ -22,7 +22,9 @@ P459 to P465 hadn't changed since the first paste, where they read Human. The cu
 
 So every part of both manuals reads 100% human: part 2 of the group manual on 2026-12-20, part 1 on 2026-12-23 at 00:26, part 3 and the pairs manual's part 1 at 01:36, and the pairs manual's part 2 with its opening and its crisis card checked again here. No new free check is asked for: nothing but these blocks changed since his. What's left below High are Medium windows, nearly all one-line rules, questions somebody says aloud and form lines; the longest (G643, P573 to P575, P457, P030, P062, P220) were read again and stay.
 
-The payloads and DRAFT-TEXT files here are from the manuals as they stand now; the ones he checked at 01:36 are in `paste-20261223b/`.
+After the two final reads (`../../manuals/final-reads/FINDINGS.md`) eleven more paragraphs changed by a few words, each High alone, and P459 to P466 again as a run: 100% Human, no Low ([result](https://www.pangram.com/history/5cb1f9dc-07a7-4d34-b17c-b85378391e16)). That and the three cards' wordings cost 31 credits.
+
+The payloads and DRAFT-TEXT files here are from the manuals as they stood at 02:57 UTC; the ones he checked at 01:36 are in `paste-20261223b/`.
 
 ## Fourth paste: part 3 of the group manual and both parts of the pairs manual (2026-12-23, about 01:00 UTC)
 

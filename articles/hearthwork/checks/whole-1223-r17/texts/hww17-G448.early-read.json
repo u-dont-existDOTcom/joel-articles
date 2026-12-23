@@ -1,0 +1,72 @@
+{
+ "schema": "early-read-v2",
+ "sha256": "8c8d402a29abd19c1984dfcfb6466e6f65e55a3839ac54b2e9abdae6942417fc",
+ "status": "PASS",
+ "links": [
+  [
+   "Interrupt a Turn",
+   "The first thing to do when a turn turns into a crisis."
+  ],
+  [
+   "Pause the session",
+   "So I stop."
+  ],
+  [
+   "halfway through",
+   "Even though it feels rude to."
+  ],
+  [
+   "leave anybody alone",
+   "Now that I've stopped, I stay."
+  ],
+  [
+   "Stay in the room",
+   "What staying means in each case."
+  ],
+  [
+   "get yourself somewhere safe first",
+   "The one good reason to go."
+  ],
+  [
+   "If you get cut off",
+   "The other way I could lose them."
+  ],
+  [
+   "A call can drop",
+   "So I don't jump to the worst."
+  ],
+  [
+   "can’t get back in touch",
+   "What if none of that works?"
+  ],
+  [
+   "did they want you to call",
+   "We asked them ahead of time, so I go by that."
+  ],
+  [
+   "only if that’s what they agreed",
+   "How far that goes."
+  ],
+  [
+   "already know the danger’s imminent",
+   "And the one case where I don't have to wonder: they told me before the line went."
+  ]
+ ],
+ "cuts": "the joins to the blocks before and after were read again on the final wording",
+ "sentence_quotes": [
+  "When You Have to Interrupt a Turn",
+  "Pause the session or circle right away.",
+  "Even if you’re only halfway through somebody’s turn, what you were working on can wait.",
+  "Don’t leave anybody alone in immediate danger.",
+  "Stay in the room with them or, if you’re counseling each other by phone or video, stay on the call.",
+  "If staying would put you in danger, get yourself somewhere safe first.",
+  "If you get cut off, call right back or try to reach them another way.",
+  "A call can drop when nobody’s in any danger.",
+  "Suppose you can’t get back in touch, or you’ve had to leave for your own safety.",
+  "Who, if anybody, did they want you to call?",
+  "Call emergency services or anybody else for them only if that’s what they agreed to ahead of time.",
+  "If you already know the danger’s imminent, go by step 6."
+ ],
+ "findings": [],
+ "resolutions": []
+}

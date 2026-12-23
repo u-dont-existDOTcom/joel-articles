@@ -7,10 +7,17 @@ Pairs-Fix4, ...); each state before a fix is kept as checks/pairs/CANDIDATE-<fix
 
   python3 articles/hearthwork/work/integrate_pairs.py CANDIDATE_SHA_PREFIX
 """
-import hashlib, os, sys
+import hashlib, os, re, sys
 
 H = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 D = os.path.join(H, "manuals")
+
+
+def contents(head, body):
+    """July's contents list with each entry named as its heading is now; the addresses stay (2026-12-23: four still had
+    July's names, one of them calling the Guide "the third inner adult" where the section says "third job")."""
+    names = {i: re.sub(r"[*]", "", h.strip()) for h, i in re.findall(r"(?m)^#{1,6}\s+(.*?)\[§\]\(#([^)]+)\)", body)}
+    return re.sub(r"(?m)^(\s*[-*]\s+)\[[^\]]*\]\(#([^)]+)\)[ \t]*$", lambda m: "%s[%s](#%s)" % (m.group(1), names[m.group(2)], m.group(2)) if m.group(2) in names else m.group(0), head)
 
 
 def main():
@@ -18,7 +25,7 @@ def main():
     assert orig[111] == "# Hearthwork for Pairs"
     cand = open(os.path.join(H, "checks/pairs/CANDIDATE.md"), encoding="utf-8").read()
     assert hashlib.sha256(cand.encode()).hexdigest().startswith(sys.argv[1]), "the candidate changed"
-    out = "\n".join(orig[:111]) + "\n" + cand.strip("\n") + "\n"
+    out = contents("\n".join(orig[:111]), cand) + "\n" + cand.strip("\n") + "\n"
     open(os.path.join(D, "PAIRS-HUMANIZED.md"), "w", encoding="utf-8").write(out)
     print(hashlib.sha256(out.encode()).hexdigest(), len(out.split()))
 
