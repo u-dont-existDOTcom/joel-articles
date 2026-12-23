@@ -1264,7 +1264,7 @@ Who’ll see to the **anonymous messages**? Everybody in the group needs a way t
 ### Anonymous feedback specifically[§](#anonymous-feedback-specifically)
 
 <!-- P472 | G475 G627 G471 -->
-When you can take a complaint straight to the person it’s about, that’s still the way to do it. But how much say does that person have over what happens to you afterward? Even if you’re sure they won’t get back at you, speaking up can cost you the good opinion of other people in the group. So **from the day you start**, agree on a way to leave an anonymous note about anything you can’t bring yourself to say directly yet.
+How much say does the person you’d be criticizing have over what happens to you afterward? Even if you aren’t afraid they’ll get back at you it can cost you a lot with the others. Speak to them directly when you can. For the things you can’t say to them yet, agree on a way to do it anonymously **from the day you start**.
 
 <!-- P473 | G471 -->
 Suppose it’s the keeper you want to complain about. How are you going to get a note to the very person you’re complaining about without letting them know who wrote it?

@@ -2168,7 +2168,7 @@ For the clearest account of why it’s dangerous to suppress a conflict and what
 - **If it’s a disagreement in the group** and nobody’s been harmed, consider mediation.
 - **If somebody’s been harmed**, see [the last card in Appendix J](#restorative-or-mediation) to decide whether a Restorative Circle is possible.
 
-Even if both people want to meet, check [what rules out mediation or a Restorative Circle](#mediation-restorative-work-and-coercive-control) before you bring them together.
+Before you bring people together for either kind of meeting, [check what rules it out](#mediation-restorative-work-and-coercive-control) even if they both want to come.
 
 <!-- G591 -->
 #### Keeping it going[§](#keeping-it-going)
@@ -2504,22 +2504,7 @@ And while you’re asking people what they need, how about the pace of the meeti
 <!-- G618b -->
 **Where’s Everybody Calling From?**
 
-Say you had to get help to somebody on the call. Would you know where to send it? Last week’s address might not do you much good today, so **start every remote session by finding out where each person actually is**.
-
-You can hear somebody say they’re all right and see something quite different on their face. You miss enough as it is when you aren’t in the room together, so everybody has to keep their video on. But how would you know somebody’s roommate was sitting just out of sight of the camera listening to every word? That’s why everybody has to call from somewhere private.
-
-What if the app’s AI is taking notes without anybody having asked it to? By the time you delete the notes you’ve already given the AI the whole conversation. Before the session starts, make sure **all AI tools are off** and stay off throughout the session.
-
-If somebody needs live captions to follow what’s being said, that’s the one exception the group can agree to. Let everybody know before the session if you’ll be using captions. Nobody saves a transcript.
-
-<!-- G618c -->
-**Recording and Sharing**
-
-Suppose you’d like to play back a session to hear how you did as counselor. If you spent most of your turn listening, whose voice would you be recording?
-
-Even for your own use, you need **an explicit yes in writing from everybody in the session** before you record sound or video or take a screenshot. Your partner may still need the recording long after you’ve finished with it, so you all have to agree beforehand who’ll keep it and when they’ll delete it.
-
-What if you want to share it outside the group? Under both the [participant agreement](#participant-agreement-template) and the [short version](#informal-participant-agreement-short-version) you first have to anonymize it, get the members’ permission or do both.
+Say you had to get help to somebody on the call. Would you know where to send it? You could easily have last week’s address. At the beginning of every remote session **check where each person actually is that day**. They need to be somewhere private, too, with their video on and all their AI tools off. You’ll have agreed on that as a group in [digital hygiene](#digital-hygiene-and-the-container), along with what to do about captions and recording.
 
 <!-- G619 -->
 ##### Before people go and between meetings[§](#before-people-go-and-between-meetings)

@@ -202495,7 +202495,7 @@
         },
         {
           "path": "articles/hearthwork/checks/LEDGER.jsonl",
-          "sha256": "87b35fb187666056ae5a6e910d6a880c0e3c0bc24434444a97cfc17b79d725e9",
+          "sha256": "9484adf44b4606f4b956b21784df189426e894b97668c1810c43ea838989f298",
           "role": "humanization_working_record"
         },
         {
@@ -207280,7 +207280,7 @@
         },
         {
           "path": "articles/hearthwork/checks/restore/CANDIDATE.md",
-          "sha256": "f9342dcce781ec954f893b3c16026dddbc98a4ab888452490b583f81aa5c1fce",
+          "sha256": "b2254babb7c41486ada4dd0a6098d7c5d6c3c1521a7c39a4437c5a166d414186",
           "role": "humanization_working_record"
         },
         {
@@ -214705,7 +214705,7 @@
         },
         {
           "path": "articles/hearthwork/checks/pairs/CANDIDATE.md",
-          "sha256": "b83e9b03d2231e698dec547efb397ad67857ea3f7fcedbe767ec36818e6d367c",
+          "sha256": "4a4123997d0e3ad1e8375b86061d41c8e0d98067849b3192ce9c04d012125341",
           "role": "humanization_working_record"
         },
         {
@@ -218465,12 +218465,102 @@
         },
         {
           "path": "articles/hearthwork/manuals/astra/Whole-Fix5-READ-C.json",
-          "sha256": "7b1d8c749221679cd4086e155b473072013cc963b7f0820c751a45146b58c105",
+          "sha256": "111b9c528a57e3c850591614dfe5c4d3f76d0750a370e6fc816c776ad3f21f43",
           "role": "humanization_working_record"
         },
         {
           "path": "articles/hearthwork/manuals/astra/Whole-Fix5-READ.json",
           "sha256": "4ee7dbc8c7121255807565e401038e20b6fd8b2ed7258f33421e2281b539d577",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/pairs/CANDIDATE-Pairs-Claude-1223b-before.md",
+          "sha256": "b83e9b03d2231e698dec547efb397ad67857ea3f7fcedbe767ec36818e6d367c",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/restore/CANDIDATE-WF5.md",
+          "sha256": "f9342dcce781ec954f893b3c16026dddbc98a4ab888452490b583f81aa5c1fce",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-1222-r5/RESULTS.json",
+          "sha256": "0d985949332decd4d29da97d13841aad4f1fba0b97a58850cc40eb98d45a0d84",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-1222-r6/TEXTS-BATCH.json",
+          "sha256": "2ca36d8a64ae35b00e368db6397d07642a4879b7abc4303fe071716c413cc608",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-1222-r6/texts/hww6-G618b.early-read.json",
+          "sha256": "34403e5f0e3b630f05a8b86f268ee40c402d163aa56175955cbfe778812471e1",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-1222-r6/texts/hww6-G618b.txt",
+          "sha256": "a2b7fd736c89d182f8956303d3aeef890ddb012f84fbbccd1fcbfffa0b02fb4d",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-1222-r6/texts/hww6PS-P470-P475.early-read.json",
+          "sha256": "d3b30ceb7089c6e60737c5a1134a9c8232a6a6adc55e9e294229e47e1a5c4b11",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-1222-r6/texts/hww6PS-P470-P475.txt",
+          "sha256": "a4e38e63be04d330ff2f6ff131ebe462572c59406f6330395cfc7999d980df1f",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-1222-r6/texts/hww6S-G616-G620.early-read.json",
+          "sha256": "da06aa6e19ecddcc6e0207b76570d0be8cdb152673668d62dfe0d688d43630f9",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-1222-r6/texts/hww6S-G616-G620.txt",
+          "sha256": "f44355d5580c4fd67b4c51352529b0cf57f5e33c9d72c279be25f69cbeaff825",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-1222-r6/texts/hww6S-G616-G620o.early-read.json",
+          "sha256": "6391bcf9b99bfbcaffcea629dc21f98ebcdf25676f15a8eb622aa0ef2da9a5dc",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-1222-r6/texts/hww6S-G616-G620o.txt",
+          "sha256": "8c4547ff38e843586f6a7a0f8a9fe31475953bd1b4bf3f9f1fabceb1deeb7edd",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-1223-joel/RESULTS.json",
+          "sha256": "7a3a2c8923f1df862850a94fcf185bd1f479b0de9e5d7897c2a07ba4b743220a",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-manuals/R-whole-6.json",
+          "sha256": "2c3aa97291ea8e15651307c625eb55cec320b43d23b77e84f77c84e8d4e36663",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-manuals/RES-joel-1223.json",
+          "sha256": "7a3a2c8923f1df862850a94fcf185bd1f479b0de9e5d7897c2a07ba4b743220a",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-manuals/RES-whole-5.json",
+          "sha256": "0d985949332decd4d29da97d13841aad4f1fba0b97a58850cc40eb98d45a0d84",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/manuals/astra/Hearthwork-Claude-1223.md",
+          "sha256": "f36206dbb946572801fbe7c58da9ccf35377e8be0587347a5f19e50b318cc25d",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/manuals/astra/Pairs-Claude-1223b.md",
+          "sha256": "cf19371fe26169ede46fba64de7561b8eb445df76db5cfe1e41f88bfdcbe9177",
           "role": "humanization_working_record"
         }
       ]
