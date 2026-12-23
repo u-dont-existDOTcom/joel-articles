@@ -202495,7 +202495,7 @@
         },
         {
           "path": "articles/hearthwork/checks/LEDGER.jsonl",
-          "sha256": "49bb96b385db45351851b6fc7d4a06907c46ed7e316850a231e80d33dd79457a",
+          "sha256": "4f98bee7fdff116af7ae9901feee20cd3281863713088146ae8dcf57e8710190",
           "role": "humanization_working_record"
         },
         {
@@ -220096,6 +220096,21 @@
         {
           "path": "articles/hearthwork/checks/whole-manuals/RES-sub-2.json",
           "sha256": "8d2b5ec9a1b8f4cd76f73d66db3206e2c0a0b4c7f96f4c138b43d2eb871458ba",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-1223-sub3/RESULTS.json",
+          "sha256": "270eb85be4181608bd5d67698df01054c137025ce1f88d2f2e0379e1bf76035b",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-manuals/RES-sub-3.json",
+          "sha256": "270eb85be4181608bd5d67698df01054c137025ce1f88d2f2e0379e1bf76035b",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/manuals/ASTRA-BRIEF-SUBSTANCES-FIX1.md",
+          "sha256": "220f7151678ec683132d2a02e0e2623ddfacafb452139bfbbe3738bef9728225",
           "role": "humanization_working_record"
         }
       ]
