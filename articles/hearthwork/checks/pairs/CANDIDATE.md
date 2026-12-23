@@ -1677,9 +1677,11 @@ You’re asking about things they could use to hurt themselves or somebody else.
 If staying would put you in danger, get yourself somewhere safe first. If you get cut off, call right back or try to reach them another way. A call can drop when nobody’s in any danger. If you’ve had to leave or you can’t get back in touch, call only the people or services they agreed to ahead of time.
 
 <!-- P561 | G647b -->
-**Making the call together**
+**Making the Call Together**
 
-5. “Who would you like to call right now?” Work it out together and offer to make the call with them instead of just giving them a number. It might be somebody they trust or a crisis line. **If the danger really is imminent and there’s no safer alternative, call emergency services.**
+5. While you’re with them, ask, “Who would you like to call right now?” Decide together whether to call somebody they trust, a crisis line or a mobile crisis team if there’s one locally. Offer to make the call with them.
+
+   Most of the time you can do without emergency services once you’ve helped them get in touch with somebody they trust. If you can keep everybody safe more than one way, choose the one that calls for the least coercion. **If the danger really is imminent and there’s no safer alternative, call emergency services.**
 
 <!-- P562 | G647c G648 -->
 **After the Crisis**
