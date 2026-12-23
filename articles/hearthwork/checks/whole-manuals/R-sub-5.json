@@ -2,10 +2,34 @@
  "batch": "whole-1223-sub5",
  "tries": [
   {
-   "key": "hwsub4-G429-G434",
-   "lineage": "hwsub-G429-G434",
-   "text": "Would you have to give up your glass of wine on your day off to take the class? The day that matters here is the day you sit down with your partner. **Can you come to the session without a drink?**\nMaybe there was a time when you couldn’t, and if you’re in recovery you’re very welcome here. If you can’t do that yet, let the class wait. Please don’t take that to mean you ought to quit drinking overnight to get in. If you’re dependent on alcohol, [stopping suddenly can be very dangerous](https://www.nhs.uk/conditions/alcohol-misuse/), so get medical help first.\nWhen you’re deciding whether to join a group you’ll probably want to know who else you can count on to be sober. **The coordinator’s always sober.** You shouldn’t have to wait till you’re sitting across from your partner to find out whether they’ve agreed to come sober too.\nThat’s for each group to work out, taking into account what the law says about drinking and drugs where you meet. **Settle it before the class starts** so everybody knows what they’re agreeing to.\nI don’t want to make blanket rules, so what I’ve got to offer is general advice. I wouldn’t welcome **alcohol, street drugs or [ketamine](http://mdmaket.u-dont-exist.com/)** at a session. I know ketamine’s used for therapy but I know so many people it’s harmed that I strongly discourage it.\n**What about weed or a microdose of mushrooms?** Somebody microdosing may even get more out of a session. With weed it goes both ways. People on it often get deeper insights and then they forget them or drift off into a daydream. So I wouldn’t necessarily exclude you if you have to use weed or a low dose of psychedelics to get anywhere, and I’d ask you to come sober **at least half the time** to integrate what you’ve found. If you’d write it down before you go home, or ask your partner what they heard, you’d have something to start your next sober turn with.\nIt’s your partner’s session too. What if they only find out you’re high when you’re halfway through your turn? Tell them before you start and it’s all right for them to say they’d rather not.\n**When it’s your turn to listen you need to be sober.** What your partner’s counting on for that half hour is your attention and [that’s just what weed interferes with](https://pubmed.ncbi.nlm.nih.gov/26858214/). So on a day when you’ve had some, take your turn as client and listen to your partner on another day. You’re sober when nothing you’ve taken is still affecting your thinking, however long ago you took it.\n**If you’re on a psychiatric drug** and you have a hard time crying or finding your little one, you may think you’re doing something wrong. Nearly half the people in one study of antidepressants [said their feelings were blunted](https://www.psych.ox.ac.uk/publication/702415). Many psychiatric drugs can make it harder to get at your emotions and your inner child and to make changes that last. That’s good to know and it’s no reason to stop all of a sudden, which can be dangerous. [Make a plan with your prescriber](https://www.rcpsych.ac.uk/mental-health/treatments-and-wellbeing/stopping-antidepressants) first.\n**“Should I stop taking my SSRI?”** Even when somebody asks you straight out, that’s for them to decide with their prescriber. As their peer counselor or the coordinator you can say, “That’s something to talk over with your prescriber. What’s coming up for you about it?” Don’t so much as hint in passing that they ought to take more or less of it or stop taking it.\n**Leave psychedelics alone, even a low dose**, if you take lithium or if you or anybody in your family has had psychosis or bipolar disorder. When researchers went through what people had written online about taking them with lithium, [nearly half the reports had a seizure in them](https://pubmed.ncbi.nlm.nih.gov/34348413/).\nWhat if you’ve been taking full doses of psychedelics on your own with no particular structure to it and you’d like to go on doing that during the class? You’ll have to choose between the two. **Neither the coordinator nor anybody you’re counseling with gives you psychedelics** or advises you what to take, how much to take or what to take it for.\nYou’re welcome to spend your turn making sense of a psychedelic experience you had somewhere else. That’s called psychedelic *integration*. What comes up can be unusually destabilizing and you may need more help than your partner knows how to give you. **If you’ve recently gotten destabilized by psychedelics or you’re in a spiritual emergency, go to Tier 4.**\nYour partner and the circle can listen to you but they can’t get you stable again. **Getting stable comes first.** Get some sleep, eat, get grounded and leave off taking any more recreational drugs, alcohol or psychedelics and stop any intensive practice. If you’re dependent on alcohol, get medical help before you stop. Keep any decisions about prescribed medication between you and your prescriber. Use [co-discernment](#co-discernment-for-outside-helpers) with your partner to find somebody who specializes in this.",
+   "key": "hwsub5-G429",
+   "lineage": "hwsub-G429",
+   "text": "I don’t want to make blanket rules, so what I’ve got for you here is general advice. **Each group decides what to do with it before the class starts**, so everybody knows what they’re agreeing to. Find out what the law says where you meet, too. Whatever you decide about the rest, the coordinator’s always sober.\nI wouldn’t welcome **alcohol, street drugs or [ketamine](http://mdmaket.u-dont-exist.com/)** at a session. I know ketamine’s used for therapy and I still strongly discourage it because of how many people I know whom it’s harmed.\nWould you have to give up your glass of wine on your day off to take the class? The day that matters here is the day you sit down with your partner. **Can you come to the session without a drink?**\nMaybe there was a time when you couldn’t, and if you’re in recovery you’re very welcome here. If you can’t do that yet, let the class wait. Please don’t take that to mean you ought to quit drinking overnight to get in. If you’re dependent on alcohol, [stopping suddenly can be very dangerous](https://www.nhs.uk/conditions/alcohol-misuse/), so get medical help first.",
    "early_links": [
+    [
+     "general advice",
+     "He isn't going to hand us a list of rules."
+    ],
+    [
+     "Each group decides what to do with it",
+     "So it's ours to settle, and when."
+    ],
+    [
+     "what the law says",
+     "One thing we don't get to decide."
+    ],
+    [
+     "coordinator’s always sober",
+     "And one more that's settled already."
+    ],
+    [
+     "alcohol, street drugs or ketamine",
+     "So what would he say if he were in our group?"
+    ],
+    [
+     "ketamine’s used for therapy",
+     "That last one surprised me, so here's why."
+    ],
     [
      "glass of wine on your day off",
      "If I drink away from class, I want to know whether I have to give that up to join."
@@ -33,38 +57,73 @@
     [
      "dependent on alcohol",
      "The risk of stopping suddenly explains why getting medical help has to come first."
+    ]
+   ],
+   "scope": "paragraph",
+   "call": "Human",
+   "chance": 0.6,
+   "humanized": "Joel's comment on card F2, GPT 6.3 Astra's draft and Claude's revision (2026-12-23)",
+   "short_ok": "headings and list items",
+   "reader": "Somebody setting up a group reads who decides and what's already settled, then what Joel himself wouldn't welcome. A person who drinks a glass of wine on a day off would ask about it right there, and the next paragraph asks the one question they need to answer and says what to do with either answer.",
+   "diag": "version 1's opening, which read Human, with GPT's glass of wine after it",
+   "fix": "to Astra with the windows"
+  },
+  {
+   "key": "hwsub5-G429-G434",
+   "lineage": "hwsub-G429-G434",
+   "text": "I don’t want to make blanket rules, so what I’ve got for you here is general advice. **Each group decides what to do with it before the class starts**, so everybody knows what they’re agreeing to. Find out what the law says where you meet, too. Whatever you decide about the rest, the coordinator’s always sober.\nI wouldn’t welcome **alcohol, street drugs or [ketamine](http://mdmaket.u-dont-exist.com/)** at a session. I know ketamine’s used for therapy and I still strongly discourage it because of how many people I know whom it’s harmed.\nWould you have to give up your glass of wine on your day off to take the class? The day that matters here is the day you sit down with your partner. **Can you come to the session without a drink?**\nMaybe there was a time when you couldn’t, and if you’re in recovery you’re very welcome here. If you can’t do that yet, let the class wait. Please don’t take that to mean you ought to quit drinking overnight to get in. If you’re dependent on alcohol, [stopping suddenly can be very dangerous](https://www.nhs.uk/conditions/alcohol-misuse/), so get medical help first.\n**What about weed or a microdose of mushrooms?** Somebody microdosing may even get more out of a session. With weed it goes both ways. People on it often get deeper insights and then they forget them or drift off into a daydream. So I wouldn’t necessarily exclude you if you have to use weed or a low dose of psychedelics to get anywhere, and I’d ask you to come sober **at least half the time** to integrate what you’ve found. If you’d write it down before you go home, or ask your partner what they heard, you’d have something to start your next sober turn with.\nIt’s your partner’s session too. What if they only find out you’re high when you’re halfway through your turn? Tell them before you start and it’s all right for them to say they’d rather not.\n**When it’s your turn to listen you need to be sober.** What your partner’s counting on for that half hour is your attention and [that’s just what weed interferes with](https://pubmed.ncbi.nlm.nih.gov/26858214/). So on a day when you’ve had some, take your turn as client and listen to your partner on another day. You’re sober when nothing you’ve taken is still affecting your thinking, however long ago you took it.\n**If you’re on a psychiatric drug** and you have a hard time crying or finding your little one, you may think you’re doing something wrong. Nearly half the people in one study of antidepressants [said their feelings were blunted](https://www.psych.ox.ac.uk/publication/702415). Many psychiatric drugs can make it harder to get at your emotions and your inner child and to make changes that last. That’s good to know and it’s no reason to stop all of a sudden, which can be dangerous. [Make a plan with your prescriber](https://www.rcpsych.ac.uk/mental-health/treatments-and-wellbeing/stopping-antidepressants) first.\n**“Should I stop taking my SSRI?”** Even when somebody asks you straight out, that’s for them to decide with their prescriber. As their peer counselor or the coordinator you can say, “That’s something to talk over with your prescriber. What’s coming up for you about it?” Don’t so much as hint in passing that they ought to take more or less of it or stop taking it.\n**Leave psychedelics alone, even a low dose**, if you take lithium or if you or anybody in your family has had psychosis or bipolar disorder. When researchers went through what people had written online about taking them with lithium, [nearly half the reports had a seizure in them](https://pubmed.ncbi.nlm.nih.gov/34348413/).\nWhat if you’ve been taking full doses of psychedelics on your own with no particular structure to it and you’d like to go on doing that during the class? You’ll have to choose between the two. **Neither the coordinator nor anybody you’re counseling with gives you psychedelics** or advises you what to take, how much to take or what to take it for.\nYou’re welcome to spend your turn making sense of a psychedelic experience you had somewhere else. That’s called psychedelic *integration*. What comes up can be unusually destabilizing and you may need more help than your partner knows how to give you. **If you’ve recently gotten destabilized by psychedelics or you’re in a spiritual emergency, go to Tier 4.**\nYour partner and the circle can listen to you but they can’t get you stable again. **Getting stable comes first.** Get some sleep, eat, get grounded and leave off taking any more recreational drugs, alcohol or psychedelics and stop any intensive practice. If you’re dependent on alcohol, get medical help before you stop. Keep any decisions about prescribed medication between you and your prescriber. Use [co-discernment](#co-discernment-for-outside-helpers) with your partner to find somebody who specializes in this.",
+   "early_links": [
+    [
+     "general advice",
+     "He isn't going to hand us a list of rules."
     ],
     [
-     "who else you can count on",
-     "Once I’ve considered whether I can come sober, I want to know what I can expect of the others when I get there."
+     "Each group decides what to do with it",
+     "So it's ours to settle, and when."
+    ],
+    [
+     "what the law says",
+     "One thing we don't get to decide."
     ],
     [
      "coordinator’s always sober",
-     "Here’s one person I can count on every time, whichever group I join."
+     "And one more that's settled already."
     ],
     [
-     "sitting across from your partner",
-     "That leaves the person I’ll actually counsel with. I want to know what they’ve agreed to while I can still decide about joining."
-    ],
-    [
-     "for each group to work out",
-     "Now I know who decides what partners can expect of each other and why the law where we meet matters to that decision."
-    ],
-    [
-     "before the class starts",
-     "This gives everybody the chance to know the terms before sitting down for that first session."
-    ],
-    [
-     "general advice",
-     "The group has a decision to make. I can read what follows as Joel’s suggestions for making it."
-    ],
-    [
-     "wouldn’t welcome",
-     "I know where Joel himself would draw the line at a session, including where he puts ketamine."
+     "alcohol, street drugs or ketamine",
+     "So what would he say if he were in our group?"
     ],
     [
      "ketamine’s used for therapy",
-     "Someone familiar with that use might wonder why he includes ketamine. Joel explains his strong objection in terms of people he knows who’ve been harmed."
+     "That last one surprised me, so here's why."
+    ],
+    [
+     "glass of wine on your day off",
+     "If I drink away from class, I want to know whether I have to give that up to join."
+    ],
+    [
+     "the day you sit down with your partner",
+     "I can put the day off aside and picture the occasion when my drinking would make a difference to somebody else."
+    ],
+    [
+     "without a drink",
+     "Now I know what to ask myself about getting to that session."
+    ],
+    [
+     "there was a time when you couldn’t",
+     "My answer might have been different in the past. If I’m in recovery I know I’m welcome now."
+    ],
+    [
+     "can’t do that yet",
+     "If I can’t do that now, it’s the start of class that can be put off."
+    ],
+    [
+     "Please don’t take that to mean",
+     "Wanting to start right away could tempt me to quit overnight. The advice to wait might otherwise send me in that direction."
+    ],
+    [
+     "dependent on alcohol",
+     "The risk of stopping suddenly explains why getting medical help has to come first."
     ],
     [
      "weed or a microdose",
@@ -224,9 +283,10 @@
    "chance": 0.6,
    "humanized": "Joel's comment on card F2, GPT 6.3 Astra's draft and Claude's revision (2026-12-23)",
    "short_ok": "headings and list items",
-   "reader": "Joel's reader is deciding whether they can take the class. The first paragraph asks the one thing they need to answer, the next says what to do with either answer, then what they can count on from the others and who settles that, and only then what Joel would and wouldn't welcome.",
+   "reader": "Somebody setting up a group reads who decides and what's already settled, then what Joel himself wouldn't welcome. A person who drinks a glass of wine on a day off would ask about it right there, and the next paragraph asks the one question they need to answer and says what to do with either answer.",
    "diag": "the whole passage with the new opening",
-   "fix": "to Astra with the windows"
+   "fix": "to Astra with the windows",
+   "narrowed": "hwsub-G429, hwsub-G430, hwsub-G611a, hwsub-astra-G429a, hwsub-astra-G429b"
   }
  ]
 }
