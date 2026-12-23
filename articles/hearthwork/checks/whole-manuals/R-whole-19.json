@@ -1,0 +1,348 @@
+{
+ "batch": "whole-1223-r19",
+ "tries": [
+  {
+   "key": "hww19-P058",
+   "lineage": "hww19-P058",
+   "text": "**If We Want to Record**\nIf somebody’s been abused in a session it can be awfully hard to find out afterwards what went on. Either of us might actually feel safer having a recording. Before either of us records sound or video, even for our own use, both of us have to give an explicit yes in writing.\nHow much good will that recording do us if somebody’s deleted it by the time we need it? Before we record, we’ll both agree on who’ll keep it and when they’ll delete it.\nWe might be quite happy for our partner to play back a session to hear how they did as counselor. Would we be as happy to have somebody outside the pair hear it? Before either of us shares a recording outside our pair we’ll get permission from the other, and anonymize it too if they ask. If one of us has been abused in a session, though, they can show the recording to whoever they’re asking for help without the other’s permission.",
+   "early_links": [
+    [
+     "Want to Record",
+     "The thing to settle before either of us does it."
+    ],
+    [
+     "what went on",
+     "Why we might want to."
+    ],
+    [
+     "feel safer",
+     "And who for."
+    ],
+    [
+     "both of us have to give",
+     "What it takes, my own use included."
+    ],
+    [
+     "if somebody’s deleted it",
+     "It's no help if it's gone."
+    ],
+    [
+     "who’ll keep it",
+     "So we settle that too."
+    ],
+    [
+     "play back a session",
+     "One use we'd both be happy with."
+    ],
+    [
+     "outside the pair hear it",
+     "And one we might not be."
+    ],
+    [
+     "get permission from the other",
+     "So the other one decides."
+    ],
+    [
+     "one of us has been abused",
+     "But the one who has to say yes could be the one who hurt me, so this lets me get help."
+    ]
+   ],
+   "scope": "paragraph",
+   "call": "Human",
+   "chance": 0.75,
+   "humanized": "GPT 6.3 Astra, with the sentence Joel approved on card D6 (2026-12-23)",
+   "short_ok": "headings and list items",
+   "reader": "The exception he approved comes right after the rule it's an exception to, in the person the passage already speaks in, and what follows doesn't depend on it.",
+   "diag": "D6 in place",
+   "fix": "the new sentence, his approved meaning stays"
+  },
+  {
+   "key": "hww19-P066+P066a",
+   "lineage": "hww19-P066+P066a",
+   "text": "Here are a few more promises to make each other.\nI’ll come to our sessions without alcohol, street drugs or ketamine in me and I’ll be sober when it’s my turn to listen.\nIn a crisis I’ll let my partner know and we’ll figure out what’s possible. I won’t expect my partner to drop everything or be on call for me.\nI’m responsible for my own life and pair counseling’s only one part of how I take care of myself.\nI’ll be honest with my partner about how this is going. If something’s wrong I’ll speak up before we have a falling out.\nWhat if one of you uses weed or a low dose of psychedelics? Decide together before you begin whether that’s all right with both of you. Whoever’s had some says so before their turn, and the other one can still say they’d rather not. Come sober at least half the time so that what you find gets integrated, and on a day when you’ve had some, take your turn as client and listen to your partner another day. Leave psychedelics alone, even a low dose, if you take [lithium](https://pubmed.ncbi.nlm.nih.gov/34348413/) or if you or anybody in your family has had psychosis or bipolar disorder.\nIf you’re dependent on alcohol, please don’t quit overnight just to keep that first promise. [Stopping suddenly can be dangerous](https://www.nhs.uk/conditions/alcohol-misuse/), so get medical help first.\n**If you’re on a psychiatric drug** and you have a hard time crying or finding your little one, you may think you’re doing something wrong. Nearly half the people in one study of antidepressants [said their feelings were blunted](https://www.psych.ox.ac.uk/publication/702415). Many psychiatric drugs can make it harder to get at your emotions and your inner child and to make changes that last. That’s good to know and it’s no reason to stop all of a sudden, which can be dangerous. [Make a plan with your prescriber](https://www.rcpsych.ac.uk/mental-health/treatments-and-wellbeing/stopping-antidepressants) first.",
+   "early_links": [
+    [
+     "a few more promises",
+     "There's more to agree on."
+    ],
+    [
+     "without alcohol, street drugs or ketamine in me",
+     "How I'll come."
+    ],
+    [
+     "figure out what’s possible",
+     "What if I'm in trouble between sessions?"
+    ],
+    [
+     "drop everything",
+     "And what I won't ask of them."
+    ],
+    [
+     "responsible for my own life",
+     "Because this isn't all I've got."
+    ],
+    [
+     "honest with my partner",
+     "How we keep it good."
+    ],
+    [
+     "speak up before",
+     "Early enough to matter."
+    ],
+    [
+     "uses weed or a low dose",
+     "The first promise left those two out."
+    ],
+    [
+     "Decide together",
+     "So it's ours to settle."
+    ],
+    [
+     "Whoever’s had some says so",
+     "And on the day itself."
+    ],
+    [
+     "at least half the time",
+     "What it takes for it to do any good, and how we both still get a turn."
+    ],
+    [
+     "Leave psychedelics alone",
+     "Who it isn't for, whatever we decide."
+    ],
+    [
+     "please don’t quit overnight",
+     "The first promise could make me want to stop tonight."
+    ],
+    [
+     "Stopping suddenly can be dangerous",
+     "Why not, and what to do first."
+    ],
+    [
+     "you may think you’re doing something wrong",
+     "That's me, and I did think so."
+    ],
+    [
+     "said their feelings were blunted",
+     "I'm not the only one."
+    ],
+    [
+     "harder to get at your emotions",
+     "And it goes further than crying."
+    ],
+    [
+     "no reason to stop all of a sudden",
+     "My first thought would be to quit."
+    ],
+    [
+     "Make a plan with your prescriber",
+     "What to do with that thought."
+    ]
+   ],
+   "scope": "paragraph",
+   "call": "Human",
+   "chance": 0.75,
+   "humanized": "Joel's comment on card F2 and his approvals of D1 to D5 (2026-12-23), GPT 6.3 Astra's draft and Claude's revision",
+   "short_ok": "headings and list items",
+   "reader": "The promises come first, then the questions they raise: weed and low doses, somebody who drinks every day and wants to keep the first promise, and somebody whose medication makes it hard to feel.",
+   "diag": "D1 to D3 in the pairs manual",
+   "fix": "the new sentence, his approved meaning stays"
+  },
+  {
+   "key": "hww19-G135",
+   "lineage": "hww19-G135",
+   "text": "As coordinator, when you tell somebody how therapeutic peer counseling can be, are you sure they haven’t just heard you offer them therapy? A misunderstanding about just what people are signing up for is the commonest cause of trouble later on. **Put the agreement in writing** so everybody knows what to expect and you’re protected too if there’s any question later about what you offered. Laws vary, so if you teach an ongoing class or charge for teaching, ask a local lawyer what’s regulated and how to adapt your agreement. Have everybody sign at the start of class or at the very least agree out loud with the group there to witness it. For a recording it takes more than a spoken yes. You need an explicit yes in writing from everybody in the session before you record sound or video or take a screenshot, even for your own use. You all have to agree beforehand on who’ll keep the recording and when they’ll delete it. Before sharing a recording outside the group you have to get permission from everybody in it, and anonymize it too if any of them ask you to. The exception is somebody who’s been abused in a session, who can show the recording to whoever they’re asking for help without anybody’s permission. Keep other identifying details in the group and get consent for any commercial use of the class material.",
+   "early_links": [
+    [
+     "heard you offer them therapy",
+     "I'm glad about how well this works, and here's what somebody may have heard."
+    ],
+    [
+     "commonest cause of trouble",
+     "Why it matters now and not later."
+    ],
+    [
+     "Put the agreement in writing",
+     "So this is what to do about it, and it protects me too."
+    ],
+    [
+     "Laws vary",
+     "Where my own writing isn't enough."
+    ],
+    [
+     "Have everybody sign",
+     "How it gets agreed."
+    ],
+    [
+     "more than a spoken yes",
+     "The one thing where saying it aloud won't do."
+    ],
+    [
+     "explicit yes in writing",
+     "What it takes, and that my own use counts."
+    ],
+    [
+     "who’ll keep the recording",
+     "What we settle before anybody presses the button."
+    ],
+    [
+     "get permission from everybody in it",
+     "And if it's to leave the group, the people in it decide."
+    ],
+    [
+     "been abused in a session, who can show",
+     "But the one who has to say yes could be the one who hurt me, so this lets me get help."
+    ],
+    [
+     "Keep other identifying details",
+     "The same goes for whatever else could give them away."
+    ]
+   ],
+   "scope": "paragraph",
+   "call": "Human",
+   "chance": 0.75,
+   "humanized": "GPT 6.3 Astra, with the sentence Joel approved on card D6 (2026-12-23)",
+   "short_ok": "headings and list items",
+   "reader": "The exception he approved comes right after the rule it's an exception to, in the person the passage already speaks in, and what follows doesn't depend on it.",
+   "diag": "D6 in place",
+   "fix": "the new sentence, his approved meaning stays"
+  },
+  {
+   "key": "hww19-G611b",
+   "lineage": "hww19-G611b",
+   "text": "**If We Want to Record**\nIf somebody’s been abused in a session it can be awfully hard to find out afterwards what went on. Some of us might actually feel safer having a recording. Before any of us records sound or video or takes so much as a screenshot, even for our own use, everybody in the session or on the call has to give an explicit yes in writing.\nHow much good will that recording do us if somebody’s deleted it by the time we need it? Before we record, we’ll all agree on who’ll keep it and when they’ll delete it.\nWe might be quite happy for our partner to play back a session to hear how they did as counselor. Would we be as happy to have somebody outside the group hear it? Before we share a recording outside our group we’ll get permission from everybody in it, and anonymize it too if any of them ask us to. If one of us has been abused in a session, though, they can show the recording to whoever they’re asking for help without anybody’s permission.\nEven when we’ve all agreed to record, we’ll keep AI notetakers and transcribers off during our sessions and calls. That includes the AI that offers to sum up the meeting for us.\nIf one of us needs live captions to follow the conversation, we can agree as a group to use them. Everybody has to know before the session and nobody saves a transcript.\n**In the Group Chat**\nWhat we say in a pair is still between the two of us when we get on WhatsApp with the whole group. All the agreements we’ve made here go for our group chat too, right down to how we talk to each other.",
+   "early_links": [
+    [
+     "Want to Record",
+     "The thing to settle before anybody does it."
+    ],
+    [
+     "what went on",
+     "Why we might want to."
+    ],
+    [
+     "feel safer",
+     "And who for."
+    ],
+    [
+     "takes so much as a screenshot",
+     "What it takes, however small it seems."
+    ],
+    [
+     "if somebody’s deleted it",
+     "It's no help if it's gone."
+    ],
+    [
+     "who’ll keep it",
+     "So we settle that too."
+    ],
+    [
+     "play back a session",
+     "One use we'd all be happy with."
+    ],
+    [
+     "outside the group hear it",
+     "And one we might not be."
+    ],
+    [
+     "get permission from everybody in it",
+     "So whoever's in it decides."
+    ],
+    [
+     "one of us has been abused",
+     "But the one who has to say yes could be the one who hurt me, so this lets me get help."
+    ],
+    [
+     "AI notetakers and transcribers off",
+     "A yes to recording isn't a yes to those."
+    ],
+    [
+     "sum up the meeting",
+     "The one that turns itself on."
+    ],
+    [
+     "live captions",
+     "Somebody may need the machine to follow at all."
+    ],
+    [
+     "nobody saves a transcript",
+     "How they get it without breaking the rule."
+    ],
+    [
+     "In the Group Chat",
+     "The other place our words get kept."
+    ],
+    [
+     "still between the two of us",
+     "What was said in the pair stays there."
+    ],
+    [
+     "go for our group chat too",
+     "And everything else we've agreed holds there as well."
+    ]
+   ],
+   "scope": "paragraph",
+   "call": "Human",
+   "chance": 0.75,
+   "humanized": "GPT 6.3 Astra, with the sentence Joel approved on card D6 (2026-12-23)",
+   "short_ok": "headings and list items",
+   "reader": "The exception he approved comes right after the rule it's an exception to, in the person the passage already speaks in, and what follows doesn't depend on it.",
+   "diag": "D6 in place",
+   "fix": "the new sentence, his approved meaning stays"
+  },
+  {
+   "key": "hww19-P465",
+   "lineage": "hww19-P465",
+   "text": "Even if you’re the only one who’s ever going to see it or hear it you have to get **an explicit yes in writing from everybody in the session** before you record sound or video. You all have to agree beforehand on who’ll keep the recording and when they’ll delete it. You can learn quite a bit about how you counsel from hearing yourself do it, and some people actually feel safer with a recording since it can be awfully hard to find out afterward what went on if somebody’s been abused. Before you share a recording outside the group you have to get permission from everybody in it, and anonymize it too if any of them ask you to. If you’ve been abused in a session, though, you can show the recording to whoever you’re asking for help without anybody’s permission.\nAgreeing to a recording doesn’t give an AI permission to sit in on your session taking notes or making a transcript. Before you start each call make sure you’ve turned off whatever you use for that, whether it’s Otter or Fireflies or Copilot or even just the AI summary on Zoom, and if you find a bot on the call **stop till you’ve got it out of there**. Keep AI out of the group chat too.\nIf you want to go home and talk to ChatGPT or Claude or Gemini about your problems that’s up to you. You can’t give an AI anybody else’s part of the session and even with your own you leave out anything that identifies anybody when you ask for advice or an analysis.",
+   "early_links": [
+    [
+     "Even if you’re the only one",
+     "Keeping a recording to myself still leaves everyone in the session a say. I need an explicit written yes from each of them before recording."
+    ],
+    [
+     "who’ll keep the recording",
+     "After agreeing to make a copy we still have to decide in advance who will have it and when it will be deleted."
+    ],
+    [
+     "learn quite a bit about how you counsel",
+     "Why go to that trouble? I can hear how I counsel, and a record can help establish what happened if somebody was abused."
+    ],
+    [
+     "get permission from everybody in it",
+     "If it's to leave the group, the people in it decide, as they do about their stories."
+    ],
+    [
+     "If you’ve been abused in a session",
+     "But the one who has to say yes could be the one who hurt me, so this lets me get help."
+    ],
+    [
+     "doesn’t give an AI permission",
+     "Even a recording everyone has agreed to leaves the question of who or what may sit in and take notes."
+    ],
+    [
+     "Before you start each call",
+     "The names help me recognize what to turn off, and I know to stop if a bot has joined anyway."
+    ],
+    [
+     "group chat too",
+     "Taking the bot off the call would leave another way in if we allowed AI in the chat."
+    ],
+    [
+     "your problems",
+     "I may well use one of these tools on my own. Here I find out how far the group has a say in that."
+    ],
+    [
+     "anybody else’s part of the session",
+     "What I'm free to do at home and the one line I can't cross, the same as in our own pair."
+    ]
+   ],
+   "scope": "paragraph",
+   "call": "Human",
+   "chance": 0.75,
+   "humanized": "GPT 6.3 Astra, with the sentence Joel approved on card D6 (2026-12-23)",
+   "short_ok": "headings and list items",
+   "reader": "The exception he approved comes right after the rule it's an exception to, in the person the passage already speaks in, and what follows doesn't depend on it.",
+   "diag": "D6 in place",
+   "fix": "the new sentence, his approved meaning stays"
+  }
+ ]
+}

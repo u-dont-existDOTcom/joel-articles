@@ -41,6 +41,7 @@
 | CANDIDATE-1223d.md (= GROUPS-HUMANIZED.md from 2026-12-23 02:57 to 03:20; the version the two final reads read) | step 7 says whose consent it is (Hearthwork-Claude-1223d.md) | f7051880 |
 | CANDIDATE-1223e.md | six small fixes after the final reads: G044, G048, G208, G376, G416, G542 (Hearthwork-Claude-1223e.md) | 5f84ac2d |
 | CANDIDATE-1223f.md (= GROUPS-HUMANIZED.md from 2026-12-23 03:20 to 04:20; the version page REVIEW-FINAL1 shows) | G352 (Hearthwork-Claude-1223f.md), and the contents list's name for the Guide | 8f81fc92 |
-| CANDIDATE.md (= GROUPS-HUMANIZED.md from 2026-12-23 04:20) | his answers F1 and F3: G101, G135, G402, G608b, G611b (Hearthwork-Joel-1223g.md) | 2269dab2 |
+| CANDIDATE-1223g.md (= GROUPS-HUMANIZED.md from 2026-12-23 04:20 to 06:50) | his answers F1 and F3: G101, G135, G402, G608b, G611b (Hearthwork-Joel-1223g.md) | 2269dab2 |
+| CANDIDATE.md (= GROUPS-HUMANIZED.md from 2026-12-23 06:50; the text built for innerself.love) | his six approvals D1 to D6 (Hearthwork-Joel-1223h.md, 8b40bde9) | 13eaf3ee |
 
 Every round's checks and results are in `checks/LEDGER.jsonl` and `checks/restore/R-*.json` / `RES-*.json`; the reason for each round is its brief, `manuals/ASTRA-BRIEF-*.md`.

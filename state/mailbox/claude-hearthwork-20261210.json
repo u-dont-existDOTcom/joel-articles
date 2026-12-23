@@ -1329,6 +1329,45 @@
     }
    ],
    "recorded_utc": "2026-12-23T04:04Z"
+  },
+  {
+   "turn": "2026-12-23T05:56Z",
+   "lines_of_work": [
+    "hearthwork"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "suggested-fixes/joel-articles: same 6 files, nothing new for this lane"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "open issues and PRs: none new for this lane since 04:02"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "his answers to REVIEW-SUBST1 (all six approved) and 'Yes replace' for innerself.love, saved as ANSWERS-20261223-0556.json"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "13 GitHub notices on pull request 933: checks passed, merged"
+    }
+   ],
+   "items": [
+    {
+     "item": "his answers on the drugs and recordings page",
+     "outcome": "applied to both manuals this turn"
+    },
+    {
+     "item": "'Yes replace'",
+     "outcome": "both manuals go on innerself.love this turn"
+    }
+   ],
+   "recorded_utc": "2026-12-23T05:57Z"
   }
  ]
 }
