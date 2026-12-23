@@ -1,0 +1,64 @@
+{
+ "parts": [
+  {
+   "part": "G1",
+   "title": "Hearthwork group manual, part 1 (temp, delete after)",
+   "source": "articles/hearthwork/manuals/GROUPS-HUMANIZED.md",
+   "source_sha256": "d921f71ea16ddca332fb9e4a1fe4fe7681d28e2ac5937df32b9e5e9827478a7e",
+   "chars": 84548,
+   "words": 15368,
+   "first": "Hearthwork for Groups and Communities",
+   "last": "Practice in threes, one client, one counselor and one person",
+   "payload_sha256": "97fa994454e88ea9168af896028f59ee10fae3f38a92c0d3d2a4c25e5ba31fc6",
+   "words_sha256": "29daaf76bfabbd61da2f0d4d563d9cf0a08d4eef9e6db8db8708bdbc2edc3d28"
+  },
+  {
+   "part": "G2",
+   "title": "Hearthwork group manual, part 2 (temp, delete after)",
+   "source": "articles/hearthwork/manuals/GROUPS-HUMANIZED.md",
+   "source_sha256": "d921f71ea16ddca332fb9e4a1fe4fe7681d28e2ac5937df32b9e5e9827478a7e",
+   "chars": 88549,
+   "words": 16170,
+   "first": "Session 6: Meeting the Child — Inner Child Work and Reparent",
+   "last": "Talk to each person separately before you agree to mediate. ",
+   "payload_sha256": "6b2a6925394d81c8008d00d49e114f8b7962bd1f36af0e94800d77cf2b12f82c",
+   "words_sha256": "483bd292526641964927bdab8d7df6bbc147f603affc0ee24e4ce9bd94148416"
+  },
+  {
+   "part": "G3",
+   "title": "Hearthwork group manual, part 3 (temp, delete after)",
+   "source": "articles/hearthwork/manuals/GROUPS-HUMANIZED.md",
+   "source_sha256": "d921f71ea16ddca332fb9e4a1fe4fe7681d28e2ac5937df32b9e5e9827478a7e",
+   "chars": 92989,
+   "words": 16823,
+   "first": "Immediate Safety Protocol",
+   "last": "You show up when you said you would and listen till it’s tim",
+   "payload_sha256": "e03b0b7f9d8e69e0c6eadc03dc83e5789f6aa238d4f4c04096c08957e613cbfb",
+   "words_sha256": "8a445c687943853dcf67c68bb22dda33e8fec04f0c742a6b58aa4abc58ba0d29"
+  },
+  {
+   "part": "P1",
+   "title": "Hearthwork pairs manual, part 1 (temp, delete after)",
+   "source": "articles/hearthwork/checks/pairs/CANDIDATE.md",
+   "source_sha256": "8358ad640bb2e33c3c810c35cd9251be9acce9131d9450ab789e2d587e464a82",
+   "chars": 94477,
+   "words": 17371,
+   "first": "Hearthwork for Pairs",
+   "last": "Once a month you can get the whole group together for a vide",
+   "payload_sha256": "ce8433970e841dc58eba6826f5d99c5fcdde3650d0c8ca79865772852475bc4e",
+   "words_sha256": "462c59e950ad7ed1dca1454b1ff51fc939de5c6dcfbc03966d168f9acf510746"
+  },
+  {
+   "part": "P2",
+   "title": "Hearthwork pairs manual, part 2 (temp, delete after)",
+   "source": "articles/hearthwork/checks/pairs/CANDIDATE.md",
+   "source_sha256": "8358ad640bb2e33c3c810c35cd9251be9acce9131d9450ab789e2d587e464a82",
+   "chars": 40099,
+   "words": 7374,
+   "first": "What digital groups struggle with",
+   "last": "Make sure you each get as good a turn as you give.",
+   "payload_sha256": "265d4ec509815bab7b25a783b35a14e37c236599eb541ccc23be13dd6f133c9d",
+   "words_sha256": "2d121d57f8dd78fe7e9fe69428ec1cecac69d5cd7fd5d29697738dd54ae26133"
+  }
+ ]
+}
