@@ -1,0 +1,57 @@
+{
+ "schema": "early-read-v2",
+ "sha256": "14671db206ff630c0027bbfe9a73e8f08f9f834e46fa5aef6efca28bcaa7bd61",
+ "status": "PASS",
+ "links": [
+  [
+   "Even if you’re the only one",
+   "Keeping a recording to myself still leaves everyone in the session a say. I need an explicit written yes from each of them before recording."
+  ],
+  [
+   "who’ll keep the recording",
+   "After agreeing to make a copy we still have to decide in advance who will have it and when it will be deleted."
+  ],
+  [
+   "learn quite a bit about how you counsel",
+   "Why go to that trouble? I can hear how I counsel, and a record can help establish what happened if somebody was abused."
+  ],
+  [
+   "get permission from everybody in it",
+   "If it's to leave the group, the people in it decide, as they do about their stories."
+  ],
+  [
+   "doesn’t give an AI permission",
+   "Even a recording everyone has agreed to leaves the question of who or what may sit in and take notes."
+  ],
+  [
+   "Before you start each call",
+   "The names help me recognize what to turn off, and I know to stop if a bot has joined anyway."
+  ],
+  [
+   "group chat too",
+   "Taking the bot off the call would leave another way in if we allowed AI in the chat."
+  ],
+  [
+   "your problems",
+   "I may well use one of these tools on my own. Here I find out how far the group has a say in that."
+  ],
+  [
+   "anybody else’s part of the session",
+   "What I'm free to do at home and the one line I can't cross, the same as in our own pair."
+  ]
+ ],
+ "cuts": "the joins to the blocks before and after were read again on the final wording",
+ "sentence_quotes": [
+  "Even if you’re the only one who’s ever going to see it or hear it you have to get an explicit yes in writing from everybody in the session before you record sound or video.",
+  "You all have to agree beforehand on who’ll keep the recording and when they’ll delete it.",
+  "You can learn quite a bit about how you counsel from hearing yourself do it, and some people actually feel safer with a recording since it can be awfully hard to find out afterward what went on if somebody’s been abused.",
+  "Before you share a recording outside the group you have to get permission from everybody in it, and anonymize it too if any of them ask you to.",
+  "Agreeing to a recording doesn’t give an AI permission to sit in on your session taking notes or making a transcript.",
+  "Before you start each call make sure you’ve turned off whatever you use for that, whether it’s Otter or Fireflies or Copilot or even just the AI summary on Zoom, and if you find a bot on the call stop till you’ve got it out of there.",
+  "Keep AI out of the group chat too.",
+  "If you want to go home and talk to ChatGPT or Claude or Gemini about your problems that’s up to you.",
+  "You can’t give an AI anybody else’s part of the session and even with your own you leave out anything that identifies anybody when you ask for advice or an analysis."
+ ],
+ "findings": [],
+ "resolutions": []
+}
