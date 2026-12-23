@@ -1,0 +1,59 @@
+{
+  "full_x": {
+    "mapping": "3A,1A,4A,2A",
+    "initial": [
+      "OK — assign shipments to the applicable tariff regime; liability depends on customs release.",
+      "ISSUE — identify evidence of descent from a common intermediate manuscript; 'differ in several details' doesn't establish shared omissions' particular relevance.",
+      "ISSUE — distinguish planet from stellar companion via spectral evidence; the competing explanations and relevance of spectral shifts emerge later.",
+      "OK — detect recent juvenile settlement independently of adult abundance; adult persistence without settlement establishes the need."
+    ],
+    "prefix_responses_sent": [
+      "Grouping by release date aligns the cost comparison with the date determining duty liability, since liability “depends on when goods are released from customs.” Whether the importer intends to isolate the tariff’s effect on acquisition costs is inferred.",
+      "The cataloguer identifies uncommon features shared by otherwise differing texts, specifically “unusual omissions that occur in both copies.” Their potential significance as evidence of common textual ancestry is inferred.",
+      "Measuring spectral features “over successive cycles” connects those observations to the periodic brightness changes. Whether the astronomers seek correlated wavelength shifts to distinguish possible causes of the dimming is inferred.",
+      "The close inspection plausibly seeks evidence of settlement that adult counts could miss, since “Adults may persist at a site even when no new mussels are settling there.” Whether the biologists specifically seek newly settled juvenile mussels is unstated."
+    ],
+    "reconciled": [
+      "OK — the reader recovered the actual purpose: aligning shipments with applicable duty liability.",
+      "OK — the inferred common ancestry recovers the specific genealogical question; the intermediate manuscript and inherited error explain the mechanism.",
+      "ISSUE — investigating the cause of dimming is recoverable, but the particular distinction between a planet and a stellar companion emerges only later.",
+      "OK — the reader recovered the aim of detecting settlement missed by adult counts; the juvenile mussels' small size explains the magnification."
+    ]
+  },
+  "full_y": {
+    "mapping": "4B,2B,3B,1B",
+    "initial": [
+      "ISSUE — distinguish a massive stellar companion from a planet using periodic spectral shifts. The preceding sentences establish the ambiguity but do not connect absorption-line positions to orbital motion or companion mass.",
+      "ISSUE — detect recent settlement that adult counts could miss. Neither juvenile recruitment nor the juveniles’ small size has yet been introduced.",
+      "OK — classify shipments according to the applicable tariff. “Around the date of a tariff change” already establishes why selecting the relevant shipment date matters.",
+      "OK — identify shared copying errors as evidence of common manuscript ancestry. “Descend from a common intermediate manuscript” makes distinctive shared omissions relevant without further explanation."
+    ],
+    "prefix_responses_sent": [
+      "Measuring absorption-line positions “over successive cycles” appears intended to help distinguish the two proposed causes of periodic dimming, “either a planet or a companion star.” I infer that the astronomers are looking for spectral shifts caused by stellar motion; the expected differences and decision criterion are not given.",
+      "The step extends the survey from counting “adult mussels” to examining rock at a scale requiring “magnification.” I cannot tell whether the purpose is to detect juvenile mussels, examine settlement conditions, or investigate something else.",
+      "Grouping shipments by “release date rather than their invoice date” appears intended to align the cost comparison with the tariff change. I infer that release date better identifies which tariff applies, but the actual tariff rule is not stated.",
+      "Marking omissions that “occur in both copies” provides potential evidence for whether they “descend from a common intermediate manuscript.” I infer that the omissions may be inherited from that manuscript, but the text does not establish whether the matching omissions could have arisen independently."
+    ],
+    "reconciled": [
+      "OK — The reader recovered both the diagnostic goal and the connection to stellar motion; only the decision criterion remains unexplained.",
+      "ISSUE — The reader could not identify recent juvenile settlement as the particular question being investigated.",
+      "OK — The reader recovered tariff classification as the purpose; the later rule explains why release date is appropriate.",
+      "OK — The reader recovered shared manuscript ancestry as the purpose; independent omissions concern the strength of the evidence."
+    ]
+  },
+  "score": {
+    "ordinary": {
+      "TP": 3,
+      "FN": 1,
+      "TN": 3,
+      "FP": 1
+    },
+    "reconciled": {
+      "TP": 2,
+      "FN": 2,
+      "TN": 4,
+      "FP": 0
+    }
+  },
+  "disposition": "The added purpose-recovery stage did not pass the preregistered improvement criterion. It corrected a false alarm on 4B (confusing purpose with mechanism), but converted 1A to a miss. Both stages missed 3B. Neither the original prefix-only method nor the two-view reconciliation demonstrated improvement over a single focused full-passage review. Labels are synthetic intended manipulations, not owner judgments; reasonable alternative readings are recorded."
+}
