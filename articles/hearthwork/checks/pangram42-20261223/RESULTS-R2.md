@@ -1,6 +1,6 @@
 # His rewrites on Pangram 4.2, and which change does it (23 December 2026, evening)
 
-Joel, 22:22 UTC: "why don't you give me the top 10 sections you want me to humanize and then you can extract the rules from the humanizations?" Predictions were written before each batch (`predictions-r2.json` to `-r6.json`); texts are in `batch-r2.json` to `-r6.json`, every reading in `results-r2-r6.json`. 73 checks, about 158 credits. Each text was checked once, so what follows are leads, not rules yet.
+Joel, 22:22 UTC: "why don't you give me the top 10 sections you want me to humanize and then you can extract the rules from the humanizations?" Predictions were written before each batch (`predictions-r2.json` to `-r6.json`); texts are in `batch-r2.json` to `-r6.json`, every reading in `results-r2-r6.json`. 73 checks, 141 credits (808 to 667 left). Each text was checked once, so what follows are leads, not rules yet.
 
 ## 1. He passes 4.2 by hand; what he replaced doesn't
 
