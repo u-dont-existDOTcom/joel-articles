@@ -1,0 +1,47 @@
+{
+ "schema": "early-read-v2",
+ "sha256": "847d520d80f07d3ed37073d2a4908f698ab67398bedf50e586c85d17abcf407b",
+ "status": "PASS",
+ "links": [
+  [
+   "glass of wine on your day off",
+   "If I drink away from class, I want to know whether I have to give that up to join."
+  ],
+  [
+   "the day you sit down with your partner",
+   "I can put the day off aside and picture the occasion when my drinking would make a difference to somebody else."
+  ],
+  [
+   "without a drink",
+   "Now I know what to ask myself about getting to that session."
+  ],
+  [
+   "there was a time when you couldn’t",
+   "My answer might have been different in the past. If I’m in recovery I know I’m welcome now."
+  ],
+  [
+   "can’t do that yet",
+   "If I can’t do that now, it’s the start of class that can be put off."
+  ],
+  [
+   "Please don’t take that to mean",
+   "Wanting to start right away could tempt me to quit overnight. The advice to wait might otherwise send me in that direction."
+  ],
+  [
+   "dependent on alcohol",
+   "The risk of stopping suddenly explains why getting medical help has to come first."
+  ]
+ ],
+ "cuts": "the joins to the blocks before and after were read again on the final wording",
+ "sentence_quotes": [
+  "Would you have to give up your glass of wine on your day off to take the class?",
+  "The day that matters here is the day you sit down with your partner.",
+  "Can you come to the session without a drink?",
+  "Maybe there was a time when you couldn’t, and if you’re in recovery you’re very welcome here.",
+  "If you can’t do that yet, let the class wait.",
+  "Please don’t take that to mean you ought to quit drinking overnight to get in.",
+  "If you’re dependent on alcohol, stopping suddenly can be very dangerous, so get medical help first."
+ ],
+ "findings": [],
+ "resolutions": []
+}

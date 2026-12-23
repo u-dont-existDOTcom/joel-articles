@@ -1,0 +1,95 @@
+{
+ "batch": "whole-1223-sub4",
+ "tries": [
+  {
+   "key": "hwsub4-G429a",
+   "lineage": "hwsub-astra-G429a",
+   "text": "Would you have to give up your glass of wine on your day off to take the class? The day that matters here is the day you sit down with your partner. **Can you come to the session without a drink?**\nMaybe there was a time when you couldn’t, and if you’re in recovery you’re very welcome here. If you can’t do that yet, let the class wait. Please don’t take that to mean you ought to quit drinking overnight to get in. If you’re dependent on alcohol, [stopping suddenly can be very dangerous](https://www.nhs.uk/conditions/alcohol-misuse/), so get medical help first.",
+   "early_links": [
+    [
+     "glass of wine on your day off",
+     "If I drink away from class, I want to know whether I have to give that up to join."
+    ],
+    [
+     "the day you sit down with your partner",
+     "I can put the day off aside and picture the occasion when my drinking would make a difference to somebody else."
+    ],
+    [
+     "without a drink",
+     "Now I know what to ask myself about getting to that session."
+    ],
+    [
+     "there was a time when you couldn’t",
+     "My answer might have been different in the past. If I’m in recovery I know I’m welcome now."
+    ],
+    [
+     "can’t do that yet",
+     "If I can’t do that now, it’s the start of class that can be put off."
+    ],
+    [
+     "Please don’t take that to mean",
+     "Wanting to start right away could tempt me to quit overnight. The advice to wait might otherwise send me in that direction."
+    ],
+    [
+     "dependent on alcohol",
+     "The risk of stopping suddenly explains why getting medical help has to come first."
+    ]
+   ],
+   "scope": "paragraph",
+   "call": "Human",
+   "chance": 0.6,
+   "humanized": "Joel's comment on card F2, GPT 6.3 Astra's draft and Claude's revision (2026-12-23)",
+   "short_ok": "headings and list items",
+   "reader": "Joel's reader is deciding whether they can take the class. The first paragraph asks the one thing they need to answer, the next says what to do with either answer, then what they can count on from the others and who settles that, and only then what Joel would and wouldn't welcome.",
+   "diag": "GPT 6.3 Astra: starts with the reader deciding whether to take the class",
+   "fix": "to Astra with the windows"
+  },
+  {
+   "key": "hwsub4-G429b",
+   "lineage": "hwsub-astra-G429b",
+   "text": "When you’re deciding whether to join a group you’ll probably want to know who else you can count on to be sober. **The coordinator’s always sober.** You shouldn’t have to wait till you’re sitting across from your partner to find out whether they’ve agreed to come sober too.\nThat’s for each group to work out, taking into account what the law says about drinking and drugs where you meet. **Settle it before the class starts** so everybody knows what they’re agreeing to.\nI don’t want to make blanket rules, so what I’ve got to offer is general advice. I wouldn’t welcome **alcohol, street drugs or [ketamine](http://mdmaket.u-dont-exist.com/)** at a session. I know ketamine’s used for therapy but I know so many people it’s harmed that I strongly discourage it.",
+   "early_links": [
+    [
+     "who else you can count on",
+     "Once I’ve considered whether I can come sober, I want to know what I can expect of the others when I get there."
+    ],
+    [
+     "coordinator’s always sober",
+     "Here’s one person I can count on every time, whichever group I join."
+    ],
+    [
+     "sitting across from your partner",
+     "That leaves the person I’ll actually counsel with. I want to know what they’ve agreed to while I can still decide about joining."
+    ],
+    [
+     "for each group to work out",
+     "Now I know who decides what partners can expect of each other and why the law where we meet matters to that decision."
+    ],
+    [
+     "before the class starts",
+     "This gives everybody the chance to know the terms before sitting down for that first session."
+    ],
+    [
+     "general advice",
+     "The group has a decision to make. I can read what follows as Joel’s suggestions for making it."
+    ],
+    [
+     "wouldn’t welcome",
+     "I know where Joel himself would draw the line at a session, including where he puts ketamine."
+    ],
+    [
+     "ketamine’s used for therapy",
+     "Someone familiar with that use might wonder why he includes ketamine. Joel explains his strong objection in terms of people he knows who’ve been harmed."
+    ]
+   ],
+   "scope": "paragraph",
+   "call": "Human",
+   "chance": 0.6,
+   "humanized": "Joel's comment on card F2, GPT 6.3 Astra's draft and Claude's revision (2026-12-23)",
+   "short_ok": "headings and list items",
+   "reader": "Joel's reader is deciding whether they can take the class. The first paragraph asks the one thing they need to answer, the next says what to do with either answer, then what they can count on from the others and who settles that, and only then what Joel would and wouldn't welcome.",
+   "diag": "GPT 6.3 Astra: starts with the reader deciding whether to take the class",
+   "fix": "to Astra with the windows"
+  }
+ ]
+}
