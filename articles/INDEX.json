@@ -220547,6 +220547,36 @@
           "path": "articles/hearthwork/checks/pangram42-20261223/predictions-r4.json",
           "sha256": "f3577ad8cfa6cfe02313821b702b029d7caa021da562cbb5fdc7bf2998e795c3",
           "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/pangram42-20261223/batch-r5.json",
+          "sha256": "d1b209325a15284e2f5b202d04ddebb6b7fc40254fd5009f6651ce7b877e6a33",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/pangram42-20261223/predictions-r5.json",
+          "sha256": "38fbe5c418b110fad52aae6d71a5dad29ff24007462125ade3c146e81acb0b6d",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/review/REVIEW-20261223.html",
+          "sha256": "e16750c6548505c86386abd2dea2a68dfe0016a7b6d2f872131c3fd9ed93e9e7",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/review/REVIEW-20261223.json",
+          "sha256": "ec9f3bdf0472544914c2c2b727bc063d9ed3420e892d5a3cef807de37e979df1",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/review/REVIEW-20261223.md",
+          "sha256": "b75ba9feb342396e23813a1c0bea019250e708aaf898691c285283c38a8747c2",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/work/build_review_20261223.py",
+          "sha256": "6702fba3da083286765e9d005cc1343498409591740844c5ccbe59c07a8551fc",
+          "role": "humanization_working_record"
         }
       ]
     }
