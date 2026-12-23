@@ -1,0 +1,81 @@
+{
+ "batch": "whole-1223-r11",
+ "tries": [
+  {
+   "key": "hww11-G647c-A",
+   "lineage": "hww9-G647c",
+   "text": "**After the Crisis**\nWithin hours get back in touch with the person to see how they’re doing and let the coordinator know what happened.\nBeing there when somebody’s in that much distress stirs you up too, so get some consultation for yourself. The others who were there may be just as shaken and want to [talk about it in the group](#calling-for-help-and-planning-a-return). It’s the person who went through it who gets to say whether that’s all right, so **wait till they’re stable again and get their consent first**. The circle doesn’t get to pick apart what happened to them.",
+   "early_links": [
+    [
+     "After the Crisis",
+     "The danger's past and the card turns to the hours after it."
+    ],
+    [
+     "Within hours get back in touch",
+     "The person was in danger today, so I don't wait for next week's class, and the coordinator hears of it from me."
+    ],
+    [
+     "stirs you up too",
+     "With them seen to, here's something about me I might not have noticed, and what to do."
+    ],
+    [
+     "just as shaken",
+     "The others saw it too, and talking is what they'd want."
+    ],
+    [
+     "person who went through it",
+     "It's this person's story, so the yes has to come from them and not from the group."
+    ],
+    [
+     "pick apart what happened",
+     "What the talk is not for, even with a yes."
+    ]
+   ],
+   "call": "Human",
+   "chance": 0.6,
+   "humanized": "Claude's joined step 7 (2026-12-23)",
+   "short_ok": "heading and list items",
+   "reader": "The last wording said the others would like to talk and then told me to get 'their' consent, which could be the others' as easily as the person's. This one says whose it is and why it's theirs to give before it says to wait for it.",
+   "diag": "steps 6 and 7 alone, whose consent it is made plain",
+   "fix": "to Astra with both results"
+  },
+  {
+   "key": "hww11-G647c-B",
+   "lineage": "hww11-G647c-B",
+   "text": "**After the Crisis**\nWithin hours get back in touch with the person to see how they’re doing and let the coordinator know what happened.\nBeing there when somebody’s in that much distress stirs you up too, so get some consultation for yourself. It stirs up the others who were there as well, even if all they did was watch, and they may want to [talk about it in the group](#calling-for-help-and-planning-a-return). Whether they can is up to the person who went through it, so **wait till that person’s stable again and get their consent first**. The circle doesn’t get to pick apart what happened to them.",
+   "early_links": [
+    [
+     "After the Crisis",
+     "The danger's past and the card turns to the hours after it."
+    ],
+    [
+     "Within hours get back in touch",
+     "The person was in danger today, so I don't wait for next week's class, and the coordinator hears of it from me."
+    ],
+    [
+     "stirs you up too",
+     "With them seen to, here's something about me I might not have noticed, and what to do."
+    ],
+    [
+     "even if all they did was watch",
+     "It isn't only the ones who helped who are shaken, and talking is what they'd want."
+    ],
+    [
+     "up to the person who went through it",
+     "It's this person's story, so the yes has to come from them."
+    ],
+    [
+     "pick apart what happened",
+     "What the talk is not for, even with a yes."
+    ]
+   ],
+   "call": "Human",
+   "chance": 0.6,
+   "humanized": "Claude's joined step 7 (2026-12-23)",
+   "short_ok": "heading and list items",
+   "reader": "The last wording said the others would like to talk and then told me to get 'their' consent, which could be the others' as easily as the person's. This one says whose it is and why it's theirs to give before it says to wait for it.",
+   "diag": "steps 6 and 7 alone, whose consent it is made plain",
+   "fix": "to Astra with both results"
+  }
+ ]
+}
