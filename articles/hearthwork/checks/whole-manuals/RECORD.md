@@ -1,6 +1,6 @@
 # Free whole check of the Hearthwork manuals, 2026-12-19
 
-## Fourth paste: part 3 of the group manual and both parts of the pairs manual (2026-12-23, about 01:35 UTC)
+## Fourth paste: part 3 of the group manual and both parts of the pairs manual (2026-12-23, about 01:00 UTC)
 
 GROUPS-HUMANIZED.md sha256 b2254bab…, PAIRS-HUMANIZED.md from checks/pairs/CANDIDATE.md 4a412399…; payloads from the lane's branch at 64cdc7bd.
 
