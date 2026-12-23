@@ -2,6 +2,8 @@
 
 Joel, 22:22 UTC: "why don't you give me the top 10 sections you want me to humanize and then you can extract the rules from the humanizations?" Predictions were written before each batch (`predictions-r2.json` to `-r6.json`); texts are in `batch-r2.json` to `-r6.json`, every reading in `results-r2-r6.json`. 73 checks, 141 credits (808 to 667 left). Each text was checked once, so what follows are leads, not rules yet.
 
+**Tested the same evening on ten sections they weren't found on: the leads below don't carry over, 1 of 10 ([RESULTS-R3](RESULTS-R3.md)).** Joel isn't asked for the ten sections any more (22:58 UTC).
+
 ## 1. He passes 4.2 by hand; what he replaced doesn't
 
 The answers he has sent since 30 October hold 174 of his rewrites (50 words or more) beside the text they replaced, 100 of them heavily rewritten. Twelve from six guides, chosen for variety before any check:
