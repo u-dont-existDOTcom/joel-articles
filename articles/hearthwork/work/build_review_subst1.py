@@ -80,7 +80,7 @@ cards = [
     card("D3", "Psychiatric drugs can make feelings harder to get at", "add it", inserts=D["new2"], **SRC["D3"]),
     card("D4", "Who shouldn't take psychedelics at all", "use this", spans=[s4], edits=[e4], inserts=n4, **SRC["D4"]),
     card("D5", "Quitting alcohol in a crisis", "add the sentence", spans=[s5], edits=[e5], inserts=n5, **SRC["D5"]),
-    card("D6", "Recordings: what if the one who won't give permission is the one who hurt you?", "add the exception", spans=[s6], edits=[e6], **SRC["D6"]),
+    card("D6", "Recordings: what if the one who won't give permission is the one who hurt you?", "add the exception", spans=[s6], edits=[e6], found_by="reading your answer on recordings against the reason the passage gives for having them", **SRC["D6"]),
 ]
 R = {"format": "joel-suggestion-review-v1", "review_id": "hearthwork-manuals-subst1", "title": "Hearthwork group manual: drugs, and one thing about recordings",
      "intro": SRC["intro"], "git_file": M + "review/REVIEW-SUBST1.md",

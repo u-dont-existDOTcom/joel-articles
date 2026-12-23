@@ -12,25 +12,23 @@ What you approve goes into the pairs manual too, and into the shared agreements 
 
 **Now:** How long before a session do you need to leave alcohol, cannabis and other recreational drugs alone? Nobody does a session drunk or high, and “before” includes all the hours they’d still be affecting your thinking. When you know ahead of time what you’re going to work on, leave them alone in the days leading up to it too. You need your prefrontal cortex working for this and taking any of those substances interferes with the work and puts your partner at risk.
 
-**If you approve, it reads:** Can you have a drink before a session or smoke some weed? I don’t want to make a blanket rule about it. Each group decides for itself before the class starts, so everybody knows what they’re agreeing to, and what the law says where you meet comes into it too. All I can tell you is what I’d suggest. If you’re coordinating the class, though, you’re always sober.
+**If you approve, it reads:** What I’ve got for you here is general advice. Each group decides what to do with it before the class starts, so everybody knows what they’re agreeing to. Whatever you decide about the rest, the coordinator’s always sober.
 
 **Now:** If you’re coordinating the class there are no exceptions to that rule, and for everybody taking the class it’s a strong expectation. You’re very welcome here if you’re in recovery. If you’re still using those substances during the weeks the class meets, though, doing this work together is unsafe for you and your partner.
 
 **If you approve, it reads:** What about weed or a microdose of mushrooms? Somebody microdosing may even get more out of a session. With weed it goes both ways. People on it often get deeper insights and then they forget them or drift off into a daydream. So I wouldn’t necessarily exclude you if you have to use weed or a low dose of psychedelics to get anywhere, and I’d ask you to come sober at least half the time to integrate what you’ve found. If you’d write it down before you go home, or ask your partner what they heard, you’d have something to start your next sober turn with.
 
-**New paragraph:** I wouldn’t welcome alcohol, street drugs or ketamine at a session. I know people use ketamine for therapy and I strongly discourage it because of how many people I know whom it’s harmed.
+**New paragraph:** I wouldn’t welcome alcohol, street drugs or ketamine at a session. I know ketamine’s used for therapy and I still strongly discourage it because of how many people I know whom it’s harmed. If you have a glass of wine on your day off, that’s up to you. But if you can’t get to a session without drinking or using, this isn’t the time to take the class. You’re very welcome here if you’re in recovery.
 
-**New paragraph:** What you drink on your day off is up to you. What counts is whether you can come to a session without it. If you can’t right now, wait and take the class when you can. You’re very welcome here if you’re in recovery.
+**New paragraph:** If you’re dependent on alcohol, please don’t quit overnight just to get into a class. Stopping suddenly can be dangerous, so get medical help first.
 
-**New paragraph:** If you’re dependent on alcohol, you might be tempted to quit tonight so you can start the class next week. Stopping suddenly can be very dangerous. Get medical help first and let the class wait.
+**New paragraph:** It’s your partner’s session too. What if they only find out you’re high when you’re halfway through your turn? Tell them before you start and it’s all right for them to say they’d rather not. Both are illegal in a lot of places, too, so find out what the law says where you meet.
 
-**New paragraph:** It’s your partner’s session too. What if they only find out you’re high when you’re halfway through your turn? Tell them before you start and it’s all right for them to say they’d rather not.
-
-From your comment: no blanket rule, each group decides; no alcohol, street drugs or ketamine, and why you discourage ketamine; a microdose can help and weed goes both ways; come sober at least half the time so it gets integrated.
+From your comment: no blanket rule, general advice that each group uses as they see fit; no alcohol, street drugs or ketamine, and why you discourage ketamine; a microdose can help and weed goes both ways; come sober at least half the time so it gets integrated.
 
 Already in the manual: the coordinator's always sober, and people in recovery are very welcome.
 
-What I added: find out what the law says where you meet; a glass of wine on a day off is up to you; don't stop drinking suddenly to get into the class if you're dependent; write down what you found or ask your partner what they heard; tell your partner before you start, and they can say they'd rather not.
+What I added: a glass of wine on a day off is up to you; don't quit drinking overnight to get into the class if you're dependent; write down what you found or ask your partner what they heard; tell your partner before you start, and they can say they'd rather not; find out what the law says where you meet.
 
 - **Why:** The manual says nobody does a session drunk or high and that anybody still using during the class is out. You said you want it more nuanced than that. Two other places change with it: the shared agreement that says “we're all coming to our sessions sober”, and the passage on addiction that points to “the rules”.
 - **My advice:** I'd use it. “May even get more out of a session” is worded as your experience, since the controlled studies of microdosing are mixed: https://pmc.ncbi.nlm.nih.gov/articles/PMC11311906

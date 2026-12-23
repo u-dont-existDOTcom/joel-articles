@@ -8,7 +8,7 @@ If you’re dependent on alcohol, please don’t quit overnight just to get into
 <!-- G430 -->
 **What about weed or a microdose of mushrooms?** Somebody microdosing may even get more out of a session. With weed it goes both ways. People on it often get deeper insights and then they forget them or drift off into a daydream. So I wouldn’t necessarily exclude you if you have to use weed or a low dose of psychedelics to get anywhere, and I’d ask you to come sober **at least half the time** to integrate what you’ve found. If you’d write it down before you go home, or ask your partner what they heard, you’d have something to start your next sober turn with.
 
-It’s your partner’s session too. What if they only find out you’re high when you’re halfway through your turn? Tell them before you start and it’s all right for them to say they’d rather not. Both are illegal in a lot of places, too, so find out what the law says where you meet.
+It’s your partner’s session too. What if they only find out you’re high when you’re halfway through your turn? Tell them before you start and it’s all right for them to say they’d rather not. Weed and mushrooms are illegal in a lot of places, too, so find out what the law says where you meet.
 
 <!-- after G430 -->
 **When it’s your turn to listen you need to be sober.** What your partner’s counting on for that half hour is your attention and [that’s just what weed interferes with](https://pubmed.ncbi.nlm.nih.gov/26858214/). So on a day when you’ve had some, take your turn as client and listen to your partner on another day. You’re sober when nothing you’ve taken is still affecting your thinking, however long ago you took it.
