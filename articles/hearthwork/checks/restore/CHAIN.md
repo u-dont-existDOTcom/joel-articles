@@ -34,6 +34,10 @@
 | CANDIDATE-WF3.md | Astra's fix round 3: the resource section in the reader's order, G471 cut to a pointer, G613's last sentence (Hearthwork-Whole-Fix3.md, 036f96b5) | 54a4b1ca |
 | CANDIDATE-WF4.md (= GROUPS-HUMANIZED.md from 2026-12-22 17:15; the version his check of parts 1 and 3 read) | Astra's fix round 4: the money part and the exercises (Hearthwork-Whole-Fix4.md, eed77a36) | d921f71e |
 | CANDIDATE-WF5.md | Astra's fix round 5: G082, G590, G608f, G618b, G618c, G620, G647b (Hearthwork-Whole-Fix5.md, f627adf6) | f9342dcc |
-| CANDIDATE.md (= GROUPS-HUMANIZED.md from 2026-12-23 00:55) | G590 back to round 2, G618b cut to July's item with a pointer to G400 to G405, G618c cut (Hearthwork-Claude-1223.md, f36206db) | b2254bab |
+| CANDIDATE-1223.md (= GROUPS-HUMANIZED.md from 2026-12-23 00:55 to 02:57; the version his third check of part 3 read) | G590 back to round 2, G618b cut to July's item with a pointer to G400 to G405, G618c cut (Hearthwork-Claude-1223.md, f36206db) | b2254bab |
+| CANDIDATE-WF6.md | Astra's fix round 6: G647b (Hearthwork-Whole-Fix6.md, e94b95fb) | b8fbe265 |
+| CANDIDATE-1223b.md | G647c and G648 without the two rules G450 and G451 give in full (Hearthwork-Claude-1223b.md) | bea6315f |
+| CANDIDATE-1223c.md | G648 joined into step 7 of G647c (Hearthwork-Claude-1223c.md) | 89d2cdc2 |
+| CANDIDATE.md (= GROUPS-HUMANIZED.md from 2026-12-23 02:57) | step 7 says whose consent it is (Hearthwork-Claude-1223d.md) | f7051880 |
 
 Every round's checks and results are in `checks/LEDGER.jsonl` and `checks/restore/R-*.json` / `RES-*.json`; the reason for each round is its brief, `manuals/ASTRA-BRIEF-*.md`.

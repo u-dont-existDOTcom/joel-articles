@@ -1,5 +1,29 @@
 # Free whole check of the Hearthwork manuals, 2026-12-19
 
+## His results on the fourth paste (sent 2026-12-23 01:37 UTC)
+
+Pangram 4.1, checked 2026-12-23 01:36 UTC; all three texts match what was pasted by SHA-256. Saved in `results-20261223b/`, every window below High with its block in `BELOW-HIGH.json`.
+
+| Part | Human | AI windows | Low | Medium | Link |
+|---|---|---|---|---|---|
+| G3 | 100% (98.6% on the third paste, 96.5% on 2026-12-20) | 0 (3, 15) | 2 (4, 18) | 25 (30, 37) | https://www.pangram.com/feed/b5aaefef-44b1-4d7d-930e-2b3949030cd6 |
+| P1 | 100% (98.8%) | 0 (6) | 1 (13) | 18 (26) | https://www.pangram.com/feed/a6f73c52-6ef7-439d-9cb6-b2dfc45f923f |
+| P2 | 93.8% (100%) | 5, one run of 470 words, P459 to P465 (0) | 0 (4) | 20 (25) | https://www.pangram.com/feed/fe9e2226-a948-4e80-86fc-8d54d94bc021 |
+
+P459 to P465 hadn't changed since the first paste, where they read Human. The cut between the parts moved: part 2 used to open at P462 and now opens at P458, so the run that sat across the cut opens a text. Four checks of the same words in the web app (25 credits, `R-diag-7.json`): P459 to P461 alone Human High 196, P463 to P465 alone Human with two short Mediums, P459 to P466 as part 2 opens AI High, and with the 520 words before it Human in short Medium and Low pieces. Pangram gets no headings, so the troubles run straight into the agreements there, and that join is weak: brief of round 6, `manuals/ASTRA-BRIEF-WHOLE-FIX6.md`.
+
+**Fixed the same turn** (97 credits with those four checks; results in `RES-diag-7.json` and `RES-whole-7.json` to `RES-whole-15.json`):
+
+| What | Alone | In its section |
+|---|---|---|
+| Pairs P459, P460, P461, P463, Astra's round 6 | High 103 (P459 with P460), High 77, High 165; P460 alone High with two short Mediums | P459 to P466 as part 2 opens: 100% Human, no Low ([result](https://www.pangram.com/history/d407dc4c-3446-4089-a151-4212172d4cd7)) |
+| Group G647b, Astra's round 6; G647c with G648 joined in, mine | High 102; High 109 | the whole crisis card: High 539 in one window ([result](https://www.pangram.com/history/68bfd575-cf72-4b60-a01d-334713b7c989)) |
+| Pairs P561, the group's step 5 word for word; P562, its last line mine | High 162 together | the whole crisis card: 100% Human, two short Mediums ([result](https://www.pangram.com/history/3c4c3e7a-59af-4cfd-aaf8-c59bbdb04e41)) |
+
+So every part of both manuals reads 100% human: part 2 of the group manual on 2026-12-20, part 1 on 2026-12-23 at 00:26, part 3 and the pairs manual's part 1 at 01:36, and the pairs manual's part 2 with its opening and its crisis card checked again here. No new free check is asked for: nothing but these blocks changed since his. What's left below High are Medium windows, nearly all one-line rules, questions somebody says aloud and form lines; the longest (G643, P573 to P575, P457, P030, P062, P220) were read again and stay.
+
+The payloads and DRAFT-TEXT files here are from the manuals as they stand now; the ones he checked at 01:36 are in `paste-20261223b/`.
+
 ## Fourth paste: part 3 of the group manual and both parts of the pairs manual (2026-12-23, about 01:00 UTC)
 
 GROUPS-HUMANIZED.md sha256 b2254bab…, PAIRS-HUMANIZED.md from checks/pairs/CANDIDATE.md 4a412399…; payloads from the lane's branch at 64cdc7bd.

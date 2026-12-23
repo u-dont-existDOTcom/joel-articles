@@ -2684,7 +2684,7 @@ If staying would put you in danger, get yourself somewhere safe first. If you ge
 <!-- G647b -->
 **Making the Call Together**
 
-5. Ask them, “Who would you like to call right now?” and work it out between the two of you. It might be somebody they trust, a crisis line or a mobile crisis team if there’s one locally. They can have the number right in front of them and still find it awfully hard to make the call alone. Ask if they’d like you to call with them. If they would, make it together.
+5. While you’re with them, ask, “Who would you like to call right now?” Decide together whether to call somebody they trust, a crisis line or a mobile crisis team if there’s one locally. Offer to make the call with them.
 
    Most of the time you can do without emergency services once you’ve helped them get in touch with somebody they trust. If you can keep everybody safe more than one way, choose the one that calls for the least coercion. **If the danger really is imminent and there’s no safer alternative, call emergency services.**
 
@@ -2692,10 +2692,7 @@ If staying would put you in danger, get yourself somewhere safe first. If you ge
 **After the Crisis**
 
 6. Within hours get back in touch with the person to see how they’re doing and let the coordinator know what happened.
-7. Once the person’s stable again **you need their consent to discuss what happened publicly** and the circle doesn’t get to pick it all apart. How they’ll come back if they’re going on with the class is for the two of you to work out in private.
-
-<!-- G648 -->
-Being there when somebody’s in that much distress stirs you up too. Get some consultation for yourself and if you’re coordinating, go over what happened with your peer consultant. The aftercare’s for everybody who was there. Only with the person’s permission can you have a brief structured conversation in the group about everybody else’s reactions, separate from that person’s work.
+7. Being there when somebody’s in that much distress stirs you up too, so get some consultation for yourself. It stirs up the others who were there as well, even if all they did was watch, and they may want to [talk about it in the group](#calling-for-help-and-planning-a-return). Whether they can is up to the person who went through it, so **wait till that person’s stable again and get their consent first**. The circle doesn’t get to pick apart what happened to them.
 
 <!-- G649 -->
 #### The Vow[§](#the-vow)

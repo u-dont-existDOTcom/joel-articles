@@ -1,0 +1,89 @@
+{
+ "parts": [
+  {
+   "part": 1,
+   "blocks": [
+    0,
+    131
+   ],
+   "expected": 132,
+   "read": 132,
+   "missing": [],
+   "missing_ranges": [],
+   "outside": [],
+   "planted": 3,
+   "found": 3,
+   "missed": [],
+   "findings": 4
+  },
+  {
+   "part": 2,
+   "blocks": [
+    132,
+    267
+   ],
+   "expected": 136,
+   "read": 136,
+   "missing": [],
+   "missing_ranges": [],
+   "outside": [],
+   "planted": 3,
+   "found": 3,
+   "missed": [],
+   "findings": 3
+  },
+  {
+   "part": 3,
+   "blocks": [
+    268,
+    418
+   ],
+   "expected": 151,
+   "read": 151,
+   "missing": [],
+   "missing_ranges": [],
+   "outside": [],
+   "planted": 3,
+   "found": 3,
+   "missed": [],
+   "findings": 6
+  },
+  {
+   "part": 4,
+   "blocks": [
+    419,
+    583
+   ],
+   "expected": 165,
+   "read": 165,
+   "missing": [],
+   "missing_ranges": [],
+   "outside": [],
+   "planted": 3,
+   "found": 3,
+   "missed": [],
+   "findings": 4
+  },
+  {
+   "part": 5,
+   "blocks": [
+    584,
+    759
+   ],
+   "expected": 176,
+   "read": 176,
+   "missing": [],
+   "missing_ranges": [],
+   "outside": [],
+   "planted": 3,
+   "found": 3,
+   "missed": [],
+   "findings": 3
+  }
+ ],
+ "planted": 15,
+ "found": 15,
+ "recall": 1.0,
+ "reads_complete": true,
+ "trusted": true
+}

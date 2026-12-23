@@ -1,0 +1,35 @@
+[
+ {
+  "part": 1,
+  "blocks": [
+   0,
+   190
+  ],
+  "words": 8485,
+  "part_file": "articles/hearthwork/manuals/final-reads/sense-pairs/parts/PART-1.md",
+  "read_file": "articles/hearthwork/manuals/final-reads/sense-pairs/reads/READ-1.json",
+  "task": "Read articles/hearthwork/manuals/final-reads/sense-pairs/BRIEF.md, then articles/hearthwork/manuals/final-reads/sense-pairs/parts/PART-1.md, and write articles/hearthwork/manuals/final-reads/sense-pairs/reads/READ-1.json as the brief says."
+ },
+ {
+  "part": 2,
+  "blocks": [
+   191,
+   359
+  ],
+  "words": 8453,
+  "part_file": "articles/hearthwork/manuals/final-reads/sense-pairs/parts/PART-2.md",
+  "read_file": "articles/hearthwork/manuals/final-reads/sense-pairs/reads/READ-2.json",
+  "task": "Read articles/hearthwork/manuals/final-reads/sense-pairs/BRIEF.md, then articles/hearthwork/manuals/final-reads/sense-pairs/parts/PART-2.md, and write articles/hearthwork/manuals/final-reads/sense-pairs/reads/READ-2.json as the brief says."
+ },
+ {
+  "part": 3,
+  "blocks": [
+   360,
+   565
+  ],
+  "words": 8762,
+  "part_file": "articles/hearthwork/manuals/final-reads/sense-pairs/parts/PART-3.md",
+  "read_file": "articles/hearthwork/manuals/final-reads/sense-pairs/reads/READ-3.json",
+  "task": "Read articles/hearthwork/manuals/final-reads/sense-pairs/BRIEF.md, then articles/hearthwork/manuals/final-reads/sense-pairs/parts/PART-3.md, and write articles/hearthwork/manuals/final-reads/sense-pairs/reads/READ-3.json as the brief says."
+ }
+]

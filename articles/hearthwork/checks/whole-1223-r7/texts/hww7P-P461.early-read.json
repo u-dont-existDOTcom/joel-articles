@@ -1,0 +1,37 @@
+{
+ "schema": "early-read-v2",
+ "sha256": "8a2de52f16e7c60627b4872c37af59066927929e1b850bdaad3086a927fb2f01",
+ "status": "PASS",
+ "links": [
+  [
+   "When somebody does write back",
+   "A reply settles whether anybody’s there and still leaves room to mistake what they mean."
+  ],
+  [
+   "By the time you find that out",
+   "The misunderstanding can last through a whole exchange in which each of us gets more upset."
+  ],
+  [
+   "Going on with it in writing",
+   "If I try to clear up the quarrel by sending yet another message I’m likely to add to it."
+  ],
+  [
+   "To work it out well",
+   "Hearing each other and being there with each other give us what we were missing in the exchange."
+  ],
+  [
+   "Meanwhile the group",
+   "While the two of us are busy with each other, the others can be discussing us in separate chats."
+  ]
+ ],
+ "cuts": "the joins to the blocks before and after were read again on the final wording",
+ "sentence_quotes": [
+  "When somebody does write back you can misread their answer.",
+  "By the time you find that out you may have gone back and forth getting more and more upset with each other.",
+  "Going on with it in writing usually makes matters worse.",
+  "To work it out well you need to be there with each other and hear each other’s voices.",
+  "Meanwhile the group may have split up into little private chats about the two of you."
+ ],
+ "findings": [],
+ "resolutions": []
+}
