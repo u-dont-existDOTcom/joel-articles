@@ -1,0 +1,19 @@
+{
+ "madeAt": "2026-12-23T22:04:29Z",
+ "detector": "Pangram 4.2 (web app)",
+ "HW_R1": {
+  "chance_human_100": 0.2,
+  "call": "AI in part",
+  "why": "Astra wrote the six blocks, and ten whole texts of its own read 100% AI an hour earlier; his paragraphs around them read High."
+ },
+ "NB_A": {
+  "chance_human_100": 0.7,
+  "call": "Human",
+  "why": "Nearly every sentence is still his; two added questions."
+ },
+ "NB_B": {
+  "chance_human_100": 0.75,
+  "call": "Human",
+  "why": "The same sentences, with his experience first."
+ }
+}

@@ -220492,6 +220492,21 @@
           "path": "articles/hearthwork/checks/pangram42-20261223/STRETCHES-20261223.md",
           "sha256": "d04fe44fff78ef6b2438226074207a81970ed39fbef816fb6b3e412aa35c2315",
           "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/pangram42-20261223/ASTRA-R1.md",
+          "sha256": "7492b2bfa176c7e4861274f425bc6983ff6198c89e685deeade1e6353404cc72",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/pangram42-20261223/batch-r1.json",
+          "sha256": "7dbb97e2e3630be67b1543b21e13b311290c3d0592755b5e3de747a9eab8e8b1",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/pangram42-20261223/predictions-r1.json",
+          "sha256": "0c4a91a9f94063c7a9f1c1ac902bc7585b1698dc303aff0ad909655bffec267f",
+          "role": "humanization_working_record"
         }
       ]
     }
