@@ -9,7 +9,7 @@ don't fit its sentences is listed, and nothing is written until it's fixed.
 
   python3 articles/hearthwork/work/whole_checks.py ROUND --group G082,G471 --pairs P449 --read A.json,B.json [--alone] [--only KEY,KEY]
 """
-import json, os, sys
+import re, json, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.join(HERE, "../../../tools/humanization"))
 import apply_restore as a
@@ -41,12 +41,14 @@ def tries_for(blocks, changed, pfx, reads, bad, who, alone_only):
     def make(run, key, lineage, diag, **kw):
         links = []
         for b, t in run:
-            pairs, ss = reads.get(b), sentences(t)
-            if not pairs or len(pairs) != len(ss) or any(p[0] not in s or not p[0].strip() for p, s in zip(pairs, ss)):
-                n = next((i for i, (p, s) in enumerate(zip(pairs or [], ss)) if p[0] not in s), None)
-                bad[b] = "%d pairs for %d sentences%s" % (len(pairs or []), len(ss), "" if n is None else ", cue %d isn't in %r" % (n + 1, ss[n][:80]))
+            if not reads.get(b):
+                bad[b] = "no reading"
                 continue
-            links += pairs
+            ss, got, used = aligned(t, reads[b])
+            if None in got or not used:
+                bad[b] = "no pair for %r%s" % ([x[:60] for x, g in zip(ss, got) if g is None], "" if used else ", and a cue matches no sentence")
+                continue
+            links += got
         return dict({"key": key, "lineage": lineage, "text": "\n".join(t for _, t in run), "early_links": links, "call": "Human",
                      "chance": 0.6, "humanized": who, "short_ok": "headings, item numbers and blanks, which aren't sentences",
                      "reader": "read against July, the brief and the blocks before", "diag": diag,
@@ -89,6 +91,8 @@ def main():
     for f in filter(None, opt("--read").split(",")):
         reads.update(json.load(open(os.path.join(H, "manuals/astra", f), encoding="utf-8")))
     _, g = a.parse_blocks(open(os.path.join(H, "checks/restore/CANDIDATE.md"), encoding="utf-8").read())
+    # the page shows a quoted form without its ">" marks, and an empty quoted line isn't a sentence
+    g = [(b, "\n".join(l for l in (re.sub(r"^>\s?", "", x) for x in t.split("\n")) if l.strip()) if t.startswith(">") else t) for b, t in g]
     p = [(pid, body) for pid, _, body in pc.parse(open(os.path.join(H, "checks/pairs/CANDIDATE.md"), encoding="utf-8").read())]
     who = opt("--who", "GPT 6.3 Astra, fixes of his whole check (2026-12-22)")
     tries = tries_for(g, set(filter(None, opt("--group").split(","))), "hww%s" % rnd, reads, bad, who, "--alone" in sys.argv) \

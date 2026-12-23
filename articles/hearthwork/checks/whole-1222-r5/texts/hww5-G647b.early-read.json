@@ -1,0 +1,57 @@
+{
+ "schema": "early-read-v2",
+ "sha256": "bff7ea133bb761f95699bacecbe1a5179f4fcb08d3afd99b7b57f448e4567be8",
+ "status": "PASS",
+ "links": [
+  [
+   "Making the Call Together",
+   "This step is for two people in contact who can decide together whom else to involve."
+  ],
+  [
+   "Who would you like to call",
+   "The person in distress gets to say whom they would like to reach, and both people work it out together."
+  ],
+  [
+   "somebody they trust",
+   "The options include a familiar person, a crisis line and a local mobile team where available."
+  ],
+  [
+   "number right in front of them",
+   "Finding a number can leave the person facing the hardest part of reaching someone alone."
+  ],
+  [
+   "like you to call with them",
+   "The helper offers company and lets the other person decide whether they want it."
+  ],
+  [
+   "make it together",
+   "If the person wants help placing the call, the offer needs to be followed through."
+  ],
+  [
+   "in touch with somebody they trust",
+   "Reaching that person often settles the immediate need for help without involving emergency services."
+  ],
+  [
+   "more than one way",
+   "Where several options keep everyone safe, the reader can choose the one involving the least coercion."
+  ],
+  [
+   "danger really is imminent",
+   "The emergency instruction requires both imminent danger and the absence of a safer alternative."
+  ]
+ ],
+ "cuts": "the joins to the blocks before and after were read again on the final wording",
+ "sentence_quotes": [
+  "Making the Call Together",
+  "Ask them, “Who would you like to call right now?” and work it out between the two of you.",
+  "It might be somebody they trust, a crisis line or a mobile crisis team if there’s one locally.",
+  "They can have the number right in front of them and still find it awfully hard to make the call alone.",
+  "Ask if they’d like you to call with them.",
+  "If they would, make it together.",
+  "Most of the time you can do without emergency services once you’ve helped them get in touch with somebody they trust.",
+  "If you can keep everybody safe more than one way, choose the one that calls for the least coercion.",
+  "If the danger really is imminent and there’s no safer alternative, call emergency services."
+ ],
+ "findings": [],
+ "resolutions": []
+}
