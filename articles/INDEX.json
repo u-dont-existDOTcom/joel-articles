@@ -202495,7 +202495,7 @@
         },
         {
           "path": "articles/hearthwork/checks/LEDGER.jsonl",
-          "sha256": "5355ca4f9f1e8359af741fa8aeedc70206b6241e9778c96f2a14763218d23cf2",
+          "sha256": "9e50665cf23fb909ef1fc2a0a8ade6a96be68d9e54450631b7455db6424bc76e",
           "role": "humanization_working_record"
         },
         {
@@ -207280,7 +207280,7 @@
         },
         {
           "path": "articles/hearthwork/checks/restore/CANDIDATE.md",
-          "sha256": "b8fbe265bb4653bd4d23da07528f1e47840b56897da843e7a976ce7aa7584b78",
+          "sha256": "bea6315ff526fcd73786fe169228a20e498a9df02a7849d39422cc85d0fb27cc",
           "role": "humanization_working_record"
         },
         {
@@ -218856,6 +218856,71 @@
         {
           "path": "articles/hearthwork/checks/whole-manuals/R-whole-8.json",
           "sha256": "fed9ae8e9990338dfd4fb8d1008d65194c275ac370f442449a668bdb42b51f05",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/restore/CANDIDATE-WF6.md",
+          "sha256": "b8fbe265bb4653bd4d23da07528f1e47840b56897da843e7a976ce7aa7584b78",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-1223-r8/RESULTS.json",
+          "sha256": "a522cdbead2b7120b5114fcc0f9ccdf7544cb4bb17c74f8573fe61ea409be005",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-1223-r9/TEXTS-BATCH.json",
+          "sha256": "01a2c13e70449c2b50740ad04b1a6296764421c8e3ed4420266895bcc68f7169",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-1223-r9/texts/hww9-G647c+G648.early-read.json",
+          "sha256": "32586ad9fab89602bd21e220d567a46d3a80400a296ae684fe8a810e910db775",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-1223-r9/texts/hww9-G647c+G648.txt",
+          "sha256": "c4dbe142331863d5f7a9d39e52e4e36acdea5e5db241b62a23bec9802d9a790d",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-1223-r9/texts/hww9S-G647-G648.early-read.json",
+          "sha256": "a6043dd1016687852494fcf31b47fd98d27054a010df3d88fd4b954592772cd6",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-1223-r9/texts/hww9S-G647-G648.txt",
+          "sha256": "dbee47b5d4851b0e07ffab91a6c64fcab3463fa2558bc21a6419c4ebf4c89389",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-1223-r9/texts/hww9S-G647ab-G648.early-read.json",
+          "sha256": "bb5fc91f8dce06b557a370c4cf39c3b9a3e85c7a5ef1c96dce9b5c6cf68008f0",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-1223-r9/texts/hww9S-G647ab-G648.txt",
+          "sha256": "5f05da64f28b512e286f018211a7878c577cb3935c96f4d93a917fd736aad6e1",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-manuals/R-whole-9.json",
+          "sha256": "fff02bef0e167ffab7c49e4e1b409285fb136a8eab9540675b34bbd1328afe3c",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-manuals/RES-whole-8.json",
+          "sha256": "a522cdbead2b7120b5114fcc0f9ccdf7544cb4bb17c74f8573fe61ea409be005",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/manuals/astra/Hearthwork-Claude-1223b.md",
+          "sha256": "11dc90b39d59e21bb33a55238d4e3bd68d549a3c0942914bdfab68e854007629",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/manuals/astra/Whole-Fix6-READ-C.json",
+          "sha256": "636f9cf4cc643edfcd8b60bad5b461d3b1b22802ebc256b40c1650d841dca364",
           "role": "humanization_working_record"
         }
       ]

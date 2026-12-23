@@ -2692,10 +2692,10 @@ If staying would put you in danger, get yourself somewhere safe first. If you ge
 **After the Crisis**
 
 6. Within hours get back in touch with the person to see how they’re doing and let the coordinator know what happened.
-7. Once the person’s stable again **you need their consent to discuss what happened publicly** and the circle doesn’t get to pick it all apart. How they’ll come back if they’re going on with the class is for the two of you to work out in private.
+7. Once the person’s stable again **you need their consent to discuss what happened publicly** and the circle doesn’t get to pick it all apart.
 
 <!-- G648 -->
-Being there when somebody’s in that much distress stirs you up too. Get some consultation for yourself and if you’re coordinating, go over what happened with your peer consultant. The aftercare’s for everybody who was there. Only with the person’s permission can you have a brief structured conversation in the group about everybody else’s reactions, separate from that person’s work.
+Being there when somebody’s in that much distress stirs you up too, so get some consultation for yourself. The aftercare’s for everybody who was there. [The safety protocol](#calling-for-help-and-planning-a-return) tells you how to go about it in the group and how the person comes back to the class.
 
 <!-- G649 -->
 #### The Vow[§](#the-vow)
