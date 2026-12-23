@@ -202495,7 +202495,7 @@
         },
         {
           "path": "articles/hearthwork/checks/LEDGER.jsonl",
-          "sha256": "2fd8560879e72ef42669388e239390a6d5f4fc6588f03dd2f04ac85b431b7a3b",
+          "sha256": "b32c5c1f4ba79d07f61e736b68bda9b3da83453d4f532de55c96ae2c85b4d05b",
           "role": "humanization_working_record"
         },
         {
@@ -219945,12 +219945,12 @@
         },
         {
           "path": "articles/hearthwork/checks/whole-manuals/CARDS-SUBST-READ.json",
-          "sha256": "8d114229350c1c4bbd00a1f86827d3268db3bd446fe66e3b6339778252169de6",
+          "sha256": "9c8b3eaaa668799e4c9ba6ea9484a4bf52b6d0966c80e2701faeb4070d46f27b",
           "role": "humanization_working_record"
         },
         {
           "path": "articles/hearthwork/checks/whole-manuals/CARDS-SUBST.json",
-          "sha256": "a77a541722e2eb32b2d15aa2df65b4d61e8c47f115b65aaca3ce5ddb1b682c20",
+          "sha256": "5eeb97ecac6ec872f4363552141e92999b40d5ad41178faea3e6ac121613f579",
           "role": "humanization_working_record"
         },
         {
@@ -219965,7 +219965,7 @@
         },
         {
           "path": "articles/hearthwork/manuals/astra/Hearthwork-Substances-Claude.md",
-          "sha256": "5b1cefb65baebb1cf7f2495d113d580e1219b66d94e9d64b1f57d70d8bd6b784",
+          "sha256": "fa29e08d59fcb75be963c33e6675a225b65836e379f100c67a4e3ea5d38ff9d2",
           "role": "humanization_working_record"
         },
         {
@@ -220165,7 +220165,7 @@
         },
         {
           "path": "articles/hearthwork/checks/whole-manuals/R-sub-5.json",
-          "sha256": "7c6208854d0341e86228665df9c7c83b6dd05125ee3897c934dd20b3a11fc766",
+          "sha256": "4fcff405d148b47f333cc7cb737219c1ebc568d1dc2ae16133eecba1003c3958",
           "role": "humanization_working_record"
         },
         {
@@ -220236,6 +220236,46 @@
         {
           "path": "articles/hearthwork/checks/whole-manuals/RES-sub-4.json",
           "sha256": "0e5b297ccd962db4ed07af897fa751c9c5be85fcf07425c921df21e61d30ccaa",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-1223-sub5/RESULTS.json",
+          "sha256": "a063c409f6cc72ade448fee196ac1f26ea97b54a9ac15944cb246a6dd4e68a59",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-1223-sub6/TEXTS-BATCH.json",
+          "sha256": "f75b959153a4347b262d2e89d0b7d0fdf3414e781d8f5b6a5eb78d2ebf2cd817",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-1223-sub6/texts/hwsub6-G429-G434.early-read.json",
+          "sha256": "c6caaee5a8a06f27800ee687c8780aceb8f4225d6c8823ba6603d8842128ab60",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-1223-sub6/texts/hwsub6-G429-G434.txt",
+          "sha256": "5cd5d46b4a05a5b0fc867827ee587ec58bc8ecab4677281f654e274281e48a38",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-1223-sub6/texts/hwsub6-G430.early-read.json",
+          "sha256": "131e13c4de7e7426ea3a5954bf05e65e308f4bec320e48294b68d15421ad89ba",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-1223-sub6/texts/hwsub6-G430.txt",
+          "sha256": "4333b88aa21c15f22f687541502f516b1d278ed7c9baea27884f9e0b90c6c108",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-manuals/R-sub-6.json",
+          "sha256": "0a5e316c2c4c227b09e1d757e833712f3924ce39fd9c6c84ae0a5a2400e1e1f6",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/hearthwork/checks/whole-manuals/RES-sub-5.json",
+          "sha256": "a063c409f6cc72ade448fee196ac1f26ea97b54a9ac15944cb246a6dd4e68a59",
           "role": "humanization_working_record"
         }
       ]
