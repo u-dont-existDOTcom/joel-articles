@@ -6,7 +6,7 @@ I wouldn’t welcome **alcohol, street drugs or [ketamine](http://mdmaket.u-dont
 If you’re dependent on alcohol, please don’t quit overnight just to get into a class. [Stopping suddenly can be dangerous](https://www.nhs.uk/conditions/alcohol-misuse/), so get medical help first.
 
 <!-- G430 -->
-**What about weed or a microdose of mushrooms?** Somebody microdosing may even get more out of a session. With weed it goes both ways. People on it often get deeper insights and then they forget them or drift off into a daydream. So I wouldn’t necessarily exclude you if you have to use weed or a low dose of psychedelics to get anywhere, and I’d ask you to come sober **at least half the time** to integrate what you’ve found. If you’d write it down before you go home, or ask your partner what they heard, you’d have something to start your next sober turn with.
+**What about weed or a microdose of mushrooms?** Somebody microdosing may even get more out of a session. With weed it goes both ways. People on it often get deeper insights and then they forget them or drift off into a daydream. So I wouldn’t necessarily exclude you if you have to use weed or a low dose of psychedelics to get anywhere, and I’d ask you to come sober **at least half the time** to integrate what you’ve found. Your partner will probably remember what you said better than you do, so ask them before you go home and write it down for next time.
 
 It’s your partner’s session too. What if they only find out you’re high when you’re halfway through your turn? Tell them before you start and it’s all right for them to say they’d rather not. Weed and mushrooms are illegal in a lot of places, too, so find out what the law says where you meet.
 
