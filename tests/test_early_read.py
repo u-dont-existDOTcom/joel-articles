@@ -36,6 +36,17 @@ class EarlyRead(unittest.TestCase):
         self.assertTrue(E.problems(TEXT.replace('twice', 'again'), good))
         self.assertTrue(E.problems(TEXT.replace('. ', '.\n\n'), good))
 
+    def test_line_with_no_word_is_quoted_whole(self):
+        text = 'The command prints a separator.\n--\nThe second match follows.'
+        rows = [['separator', 'Says what comes between the matches'], ['--', 'The separator itself'],
+                ['second match', 'What the separator sets apart']]
+        good = dict(E.template(text), status='PASS', cuts='The separator stays between the two matches.', links=rows)
+        self.assertEqual(E.problems(text, good), [])
+        for cue in ('', '-'):
+            with self.subTest(cue=cue):
+                self.assertTrue(E.problems(text, dict(good, links=[rows[0], [cue, rows[1][1]], rows[2]])))
+        self.assertTrue(E.problems(TEXT, dict(checked(), links=[['.', 'Identifies the object weighed'], checked()['links'][1]])))
+
     def test_blind_view_hides_the_answer_and_the_review(self):
         self.assertEqual(E.through(TEXT, checked(), 2), 'The tray was weighed twice. The difference')
         with self.assertRaises(ValueError):

@@ -70,7 +70,8 @@ def _is_pair(pair):
 
 
 def _has_cue(sentence, cue):
-    return cue in sentence and bool(re.search(r'\w', cue))
+    # A line with no word in it, such as the "--" a command prints, can only be quoted whole.
+    return cue in sentence and bool(re.search(r'\w', cue) or (cue == sentence and not re.search(r'\w', sentence)))
 
 
 def finding_problems(text, form, expected=None):
