@@ -246,7 +246,7 @@ As far as I know, no traditional community worked out reparenting as a therapy, 
 A lot of traditional cultures were pretty hard on children and had no practice of reparenting to undo the damage. How do you go back and make up for the beatings, all the times nobody paid attention to how you felt, or having to grow up and take on adult responsibilities way too young? Even if you had pretty good parents there’ll probably be all kinds of little things you needed from them day after day that you didn’t get.
 
 <!-- G044 -->
-In some traditional rituals what you did with your body already helped you feel a little at a time of something that might otherwise have been too much for you. What people hadn’t worked out was how to teach you to do that deliberately with a hard feeling so it doesn’t flood you. That’s *titration*, and how much you can feel and still be here with your partner is your *window of tolerance*. People have always needed a way to get at what they know in their bodies before they’ve got words for it, too. There’s no traditional equivalent of Gendlin’s Focusing as a practice two peers learn to do together.
+In some traditional rituals what you did with your body already helped you feel a little at a time what might otherwise have been too much for you. What people hadn’t worked out was how to teach you to do that deliberately with a hard feeling so it doesn’t flood you. That’s *titration*, and how much you can feel and still be here with your partner is your *window of tolerance*. People have always needed a way to get at what they know in their bodies before they’ve got words for it, too. There’s no traditional equivalent of Gendlin’s Focusing as a practice two peers learn to do together.
 
 <!-- G045 -->
 There’s also the knack of asking whether your partner’s speaking as the child, as the adult or as something in between (the locator question), of leaving off telling the story long enough to feel it and of making things right with your partner when something goes wrong between you. You’ll get to practice all three. These are things the traditional ways of meeting take care of poorly if at all. Hearthwork travels well from one culture to another, but you’re best off with both kinds of help available and a good idea which to turn to for what. It’s up to people in your community who know both to work out how they fit together.
@@ -258,7 +258,7 @@ There’s also the knack of asking whether your partner’s speaking as the chil
 “People won’t tell their secrets,” a Ugandan friend told me. She’s right, and a promise of confidentiality between two peers doesn’t protect them as well as I sometimes imply in this manual, especially when they know each other’s families. In a place where going to church, working and getting married bring the same people together over and over, a secret can get around both families and their clans and cost somebody their marriage, their job or their place in the church.
 
 <!-- G048 -->
-You can keep your secret even if you cry from the beginning of your turn to the end of it with your partner giving you their full attention. Crying, trembling, breathing, laughing and shaking release the feelings stored in your body whether you tell the story or keep it to yourself. You discharge through your body, not by telling the story. You can sit in silence and stay with a felt sense, look at a baby picture of yourself and talk to your little one in your head, or write back and forth with both hands, your clumsier one writing for your little one and the other answering. Your partner doesn’t have to read a word of it.
+You can keep your secret and still cry with your partner giving you their full attention. Crying, trembling, breathing, laughing and shaking release the feelings stored in your body whether you tell the story or keep it to yourself. You discharge through your body, not by telling the story. You can sit in silence and stay with a felt sense, look at a baby picture of yourself and talk to your little one in your head, or write back and forth with both hands, your clumsier one writing for your little one and the other answering. Your partner doesn’t have to read a word of it.
 
 <!-- G049 -->
 What parts of Hearthwork would be hardest to do together if you didn’t tell anybody what happened? Just the ones you’re most likely to have a good way of doing already. Take a big decision to the family council, a quarrel to the elders or something you’re ashamed of to confession, wherever those work for you. When somebody dies you may have a whole community to grieve with who knew them as well as you did.
@@ -766,7 +766,7 @@ What’s going on in you while you listen? If you’re arguing with your partner
 **Let your partner know when you’ve reached your limit** and tell them what you can still offer them. “I’ve tried a few things and nothing seems to be helping. I feel like we’re going around in circles. Would you like to leave the story out altogether and let your body discharge whatever wants to come out without words, or would you rather we asked the group or the coordinator for help?”
 
 <!-- G208 -->
-**If neither works for them you can close early.** You haven’t failed as a counselor when you know it’s time to stop. You could say “I don’t think I can be much help to you doing more of this right now. Can we close early and bring it to the group tomorrow?”
+**If neither works for them you can close early.** You haven’t failed as a counselor when you know it’s time to stop. You could say “I don’t think I can be much help to you doing more of this right now. Can we close early and bring it to the group?”
 
 <!-- G209 -->
 **Practice in threes**, one client, one counselor and one person watching for when they might have tried the locator or offered to drop the story. Take turns till you’ve each had a chance to do all three jobs. For the **closing**, tell each other what you noticed going on in yourself when you were the counselor, then end in silence.
@@ -1317,7 +1317,7 @@ There are no exceptions to that rule and it’s up to you as coordinator to talk
 **If there’s any attraction, sexual excitement about each other or romantic interest between counseling partners, stop pairing**, even if it’s all on one side. Name what’s happening and go to the coordinator or keeper to find other partners. Give yourselves [at least six months](#touch-pair-bond-need-and-the-limits-of-hearthwork) apart from counseling each other before you decide outside the class whether you want to get involved. You can’t go back to being a pair during those six months.
 
 <!-- G376 -->
-You’re already making yourself pretty vulnerable with your pair partner. Get sexually involved with them and the vulnerability of each relationship adds to the vulnerability of the other. Trying to do both at once tends to hurt both. You don’t have to give up the possibility of a love affair to put a clean end to the counseling partnership first.
+You’re already making yourself pretty vulnerable with your pair partner. Get sexually involved with them and the vulnerability of each relationship adds to the vulnerability of the other. Trying to do both at once tends to hurt both. You don’t have to give up the possibility of a love affair, but put a clean end to the counseling partnership first.
 
 <!-- G377 -->
 **You can talk about anything to do with sex in your session**, including your sexual history, desire, confusion, shame or sexual trauma. As counselor be prepared to listen to all of it. There’s no acting it out, exploring it through touch or comforting the person physically while they talk about it.
@@ -1478,7 +1478,7 @@ Once you’ve interrupted, see how much your partner’s back here with you. Are
 3. “What would you say about it at a time when you were feeling really well grounded?”
 4. “Would it help to drop the story for a while and just feel what you’re feeling?”
 5. “I think we’re going around in circles here. Would you like to leave off telling me about it and see what’s happening in your body or would you rather we brought this to the group?”
-6. “I don’t think I’m going to be much use to you if we go on like this. Let’s stop here for today and ask the group for some help with it tomorrow.”
+6. “I don’t think I’m going to be much use to you if we go on like this. Let’s stop here for today and ask the group for some help with it.”
 
 <!-- G417 -->
 **When your partner’s being persistently irrational and can’t see it**, don’t ever get into an argument with them about it. Try the same invitations in the same order. If none of them helps, tell them you’ve reached your limit and offer the same choices, including closing early. You aren’t responsible for how accurately they see things. You’re responsible for giving them your warm attention and offering them ways back to the present.
@@ -1952,7 +1952,7 @@ You’ll want to have these questions handy right in the middle of a session whe
 - “We’ve been at this for a while now. Would you like to stay with it or try something else?”
 - “You know, I’m having a hard time keeping my attention on you. Can we stop for a minute?”
 - “Would you like to leave out the story and see what you feel in your body or would you rather we took this to the group?”
-- **If you need to stop**, “Can we close early and bring it to the group tomorrow?”
+- **If you need to stop**, “Can we close early and bring it to the group?”
 
 <!-- G543 -->
 ### Appendix B: The Vow (Template)[§](#appendix-b-the-vow-template)
