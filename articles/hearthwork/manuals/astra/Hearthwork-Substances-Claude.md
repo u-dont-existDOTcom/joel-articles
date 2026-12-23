@@ -1,9 +1,11 @@
 <!-- G429 -->
-I don’t want to make a blanket rule about drugs, so here’s what I’d suggest and **each group decides what to do with it**. Settle that before the class starts so everybody knows what they’re agreeing to, and find out what the law says where you meet while you’re at it. The one thing I wouldn’t leave open is the coordinator, who’s always sober.
+Can you have a drink before a session or smoke some weed? I don’t want to make a blanket rule about it. **Each group decides for itself before the class starts**, so everybody knows what they’re agreeing to, and what the law says where you meet comes into it too. All I can tell you is what I’d suggest. If you’re coordinating the class, though, you’re always sober.
 
-I wouldn’t welcome **alcohol, street drugs or [ketamine](http://mdmaket.u-dont-exist.com/)** at a session. I know ketamine’s used for therapy and I still strongly discourage it because of how many people I know whom it’s harmed. If you have a glass of wine on your day off, that’s up to you. If you can’t get to a session without drinking or using, though, wait and take the class when you can. And if you’re in recovery you’re very welcome here.
+I wouldn’t welcome **alcohol, street drugs or [ketamine](http://mdmaket.u-dont-exist.com/)** at a session. I know people use ketamine for therapy and I strongly discourage it because of how many people I know whom it’s harmed.
 
-Say you’re dependent on alcohol and you want to get into the class so much that you’re ready to quit tonight. Please don’t try that on your own. [Stopping suddenly can be dangerous](https://www.nhs.uk/conditions/alcohol-misuse/), so get medical help first.
+What you drink on your day off is up to you. What counts is whether you can come to a session without it. If you can’t right now, wait and take the class when you can. You’re very welcome here if you’re in recovery.
+
+If you’re dependent on alcohol, you might be tempted to quit tonight so you can start the class next week. [Stopping suddenly can be very dangerous](https://www.nhs.uk/conditions/alcohol-misuse/). Get medical help first and let the class wait.
 
 <!-- G430 -->
 **What about weed or a microdose of mushrooms?** Somebody microdosing may even get more out of a session. With weed it goes both ways. People on it often get deeper insights and then they forget them or drift off into a daydream. So I wouldn’t necessarily exclude you if you have to use weed or a low dose of psychedelics to get anywhere, and I’d ask you to come sober **at least half the time** to integrate what you’ve found. If you’d write it down before you go home, or ask your partner what they heard, you’d have something to start your next sober turn with.
