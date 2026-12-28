@@ -1,0 +1,55 @@
+{
+ "about": "Each turn's mailbox check (tools/humanization/lane_mailbox.py; AGENTS.md, \"Suggested fixes from other projects\"). Newest last.",
+ "places": {
+  "uda-lane": "this repository's lane in universal-dev-architecture (suggested-fixes/joel-articles/), against docs/suggested-fixes-ledger.md",
+  "repo": "new issues and pull requests here, and new comments and reviews on any of them, replies on our own included",
+  "notes": "edits others made to the lane's handoff notes and owner questions pages since its last turn",
+  "runtime": "the messages the session's runtime queued for it"
+ },
+ "checks": [
+  {
+   "turn": "2026-12-28T21:40Z",
+   "lines_of_work": [
+    "article prose context lesson",
+    "paragraph closing contradictions"
+   ],
+   "places": [
+    {
+     "place": "uda-lane",
+     "status": "read",
+     "found": "six items checked against ledger; all already have outcomes, two deferred to article lane"
+    },
+    {
+     "place": "repo",
+     "status": "read",
+     "found": "Latest issues, PRs, issue comments and PR review comments checked; #942 relevant; #899 awaits live-post lane; no comment addressed to this lane; open PRs checked for overlap by lane push"
+    },
+    {
+     "place": "notes",
+     "status": "read",
+     "found": "New lane has no prior handoff/owner questions; tracked rule replies log empty; live artifact replies not accessible via this session (retry next turn)"
+    },
+    {
+     "place": "runtime",
+     "status": "read",
+     "found": "Owner task and parent and fresh-reader notifications checked"
+    }
+   ],
+   "items": [
+    {
+     "item": "#942",
+     "outcome": "Adapted in existing R-contradictions-check and new lesson; close upon verified main integration"
+    },
+    {
+     "item": "#899",
+     "outcome": "Other registered article lanes to reread live post changes; no changes in this rules-only pass"
+    },
+    {
+     "item": "Owner current correction",
+     "outcome": "Adopted section-context lesson in existing R-no-hiding-paragraphs with counts and limitations; no raw private text or report links"
+    }
+   ],
+   "recorded_utc": "2026-12-28T21:49Z"
+  }
+ ]
+}
