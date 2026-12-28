@@ -1,6 +1,6 @@
 {
- "built": "2026-12-23 04:04 UTC",
- "source_sha256": "1b9d015cd9ab496d512fc47f34b68b3663fc7ba22ec89bab499638ba7e7e8b22",
+ "built": "2026-12-28 21:48 UTC",
+ "source_sha256": "276d7019fb5f8bf078a76771abe2cc881e7a89b9a9a053216c0f865cd12c6d89",
  "stages": [
   {
    "id": "start",
@@ -479,14 +479,14 @@
        "id": "R-contradictions-check",
        "title": "Every article is checked for statements that can't both hold",
        "fields": {
-        "Rule": "In every article a fresh reader lists the statements that contradict each other. Each one the text doesn't explain goes to Joel as a question.",
+        "Rule": "In every article a fresh reader lists the statements that contradict each other. Each one the text doesn't explain goes to Joel as a question. Before paraphrasing a flagged closing sentence, check its actual claim and practical implication against what the paragraph already says. If the model-added sentence undercuts or overstates the position, test whether ending at the preceding sentence completes the thought. A cut must preserve every needed claim, caution, qualification and protected wording; make and record it only where the existing editorial authority permits. Otherwise repair or ask. A personal preference can coexist with uncertainty.",
         "Why": "Joel, 2026-11-20: \"let's make the contradictions check a standard step in joel-articles (especially for clearly contradictory statements that aren't explained)\"",
         "Checked by": "a fresh reader, then judgment.",
         "Stages": "sense",
         "Links": "goes with R-ask-when-needed",
         "Replaces": "gate neuro-2026-11-20a; FIXING-AN-ARTICLE.md section 5 item 5",
         "Status": "active",
-        "Record": "unchanged."
+        "Record": "[The owner-authorized closing-sentence cut and its limits](../docs/lessons/2026-12-28-2140-context.md) (2026-12-28; lesson context-2026-12-28b)."
        },
        "stages": [
         "sense"
@@ -3994,7 +3994,7 @@
        "id": "R-no-hiding-paragraphs",
        "title": "A paragraph that reads AI alone isn't hidden inside a section that passes",
        "fields": {
-        "Rule": "A paragraph that fails Pangram by itself doesn't count as passed because the section around it passes. Nor is a fix checked only beside text that carries it: when a sentence reads below High beside one neighbour and High beside another, its fix is checked beside the neighbour it read weak with, then in its section.",
+        "Rule": "A paragraph that fails Pangram by itself doesn't count as passed because the section around it passes. Nor is a fix checked only beside text that carries it: when a sentence reads below High beside one neighbour and High beside another, its fix is checked beside the neighbour it read weak with, then in its section. Once a paragraph reads High alone, check the actual section, preserving the natural neighbouring paragraphs and order where available; keep the whole-delivery reading separate. A matched window made of unrelated excerpts is not an actual section. Where that context is missing, label the limitation rather than claiming the section passed.",
         "Why": "Joel, saved preference: \"i think we already have a rule that you can't hide AI paras inside other stuff to get it to pass right?\" The second half, where a fix is checked, is the editor's own reading of its record (lesson bad-trips-2026-11-28i), not his words; it adds no check, it says which neighbour the fix's check has.",
         "Example": "The bad trips guide's B176 line read High beside the paragraph after it in four checks of four, whatever its wording, and below High beside the paragraph before it in three of three; a fix checked beside the first was called done and read Medium again in the section; checked after the second and in the section, the next fix read High in both, one check each so far; a later check that reads it below High reopens it (lesson bad-trips-2026-11-28i).",
         "Checked by": "the record of Pangram checks, which holds each paragraph's own check, and which neighbours each check had.",
