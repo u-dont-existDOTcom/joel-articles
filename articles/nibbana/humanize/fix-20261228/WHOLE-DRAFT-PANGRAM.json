@@ -1,0 +1,1325 @@
+{
+  "model": "Pangram 4.2",
+  "method": "Connected GUI upload of entire TXT, report paginated 12 parts. Each confidence window counted by whitespace words after matching output. Some window boundaries split across paragraphs/pages, including owner jhana section split between parts 7 and 8.",
+  "input_sha256": "8f58be82ec4cfefa0d546f336176110191f87faf6b629e2a6200d68bb8a64be9",
+  "input_words": 16615,
+  "report_words": 17236,
+  "classification": "Mostly Human",
+  "human_percent": 99,
+  "report": "https://www.pangram.com/history/bf3f5aae-90ba-4edc-b73e-b8f595e84dd1",
+  "confidence_counts": {
+    "High": 13375,
+    "Medium": 1723,
+    "Low": 1517
+  },
+  "confidence_high_pct": 80.49954860066205,
+  "remaining_windows": 144,
+  "parts": [
+    {
+      "part": 1,
+      "counts": {
+        "High": 109,
+        "Medium": 1,
+        "Low": 3
+      },
+      "windows": 3,
+      "remaining": [
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Hello Lovey Bunny!!",
+          "words": 3
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Why?",
+          "words": 1
+        }
+      ],
+      "first": "Hello Lovey Bunny!!",
+      "last": "Why?"
+    },
+    {
+      "part": 2,
+      "counts": {
+        "High": 1755,
+        "Medium": 0,
+        "Low": 0
+      },
+      "windows": 1,
+      "remaining": []
+    },
+    {
+      "part": 3,
+      "counts": {
+        "High": 1582,
+        "Medium": 29,
+        "Low": 86
+      },
+      "windows": 10,
+      "remaining": [
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "I had found the One. Why was this guy taking everything apart?",
+          "words": 12
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Take Pācittiya 8. A monk could write a whole book telling me how to get into a meditative absorption. But if he’s actually been in one and tells me so, he has to confess it, because I’m not fully ordained! He couldn’t even tell a novice.",
+          "words": 46
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "I’m a doctor.” Eventually I did find somebody willing to tell me what he was experiencing.",
+          "words": 16
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "The way I’d put it, if a sound could hear itself, what did it need me for?",
+          "words": 17
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "I could finally imagine what it’d be like to go about my business without a hidden observer.",
+          "words": 17
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "That gave me something to practice toward.",
+          "words": 7
+        }
+      ],
+      "first": "\"At some point I decided to do a further test: if this experience was really real, I shouldn’t need to take a drug to have it. So I meditate",
+      "last": "That gave me something to practice toward."
+    },
+    {
+      "part": 4,
+      "counts": {
+        "High": 1644,
+        "Medium": 27,
+        "Low": 26
+      },
+      "first": "Soh also called what I describe as my nibbāna experience “mind-body drop,” since he didn’t consider nibbāna an experience. But when you read",
+      "last": "I was gone.",
+      "windows": 8,
+      "remaining": [
+        {
+          "confidence": "Medium",
+          "words": 19,
+          "text": "His teachers figured those states were enlightenment. The Buddha got into them himself and found he still wasn’t free.",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100
+        },
+        {
+          "confidence": "Medium",
+          "words": 8,
+          "text": "First you let go of diversity thru unification.",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100
+        },
+        {
+          "confidence": "Low",
+          "words": 23,
+          "text": "I figured if he could find love in a place like that, maybe I could stop using my own hell as an excuse.",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100
+        },
+        {
+          "confidence": "Low",
+          "words": 3,
+          "text": "I was gone.",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100
+        }
+      ]
+    },
+    {
+      "part": 5,
+      "counts": {
+        "High": 1487,
+        "Medium": 95,
+        "Low": 67
+      },
+      "windows": 21,
+      "remaining": [
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "The colors didn’t add up to one experience, one scene with somebody watching it. There was no cosmic knower behind them congratulating himself on his achievement. There was no black void either.",
+          "words": 32
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Those flows were infinitely more intimate, beautiful and alive than anything I ordinarily perceive, and none of them belonged to anybody.",
+          "words": 21
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "I wasn’t floating around noticing details like some of those folks.",
+          "words": 11
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Neither one liberated me the way nibbāna did. I can imagine being everything or nothing right now.",
+          "words": 17
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "No cosmic orgasms, no screaming.",
+          "words": 5
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "I couldn’t tell you. Time belonged to the unified world that was absent. Eventually there was a room again in the ordinary sense, with a body in it and a witness with a life story.",
+          "words": 35
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "It was parked, don’t worry!",
+          "words": 5
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Each finger was a whole flow of experience unto itself.",
+          "words": 10
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "It came completely undone both times.",
+          "words": 6
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "I’ll get into what fruition and stream entry mean below.",
+          "words": 10
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "This question of rebirth became personal after my father died.",
+          "words": 10
+        }
+      ],
+      "first": "What remained were the room’s flows of colored light, all experiencing themselves in indescribable perfection. Though disjoint, they were no",
+      "last": "This question of rebirth became personal after my father died."
+    },
+    {
+      "part": 6,
+      "counts": {
+        "High": 946,
+        "Medium": 147,
+        "Low": 273
+      },
+      "windows": 17,
+      "remaining": [
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "“Free will”?",
+          "words": 2
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "A color colors the coloring book with nobody holding the crayon.",
+          "words": 11
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "By the time somebody comes along to claim the experience it’s already complete. To explain what I think I saw in that room I have to correct something first.",
+          "words": 29
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "The fire depends on its fuel.",
+          "words": 6
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "And the Pāli word for fuel, upādāna, also means clinging or sustenance. When the fire’s no longer bound to the fuel, it’s free.",
+          "words": 23
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "And the suttas were full of tangles, knots and nets long before Buddhaghosa came along.",
+          "words": 15
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "In SN 1.23 there’s a “tangle within” and a “tangle without,” and it’s the arahants (fully enlightened ones) who’ve disentangled the tangle. The word in Dhammapada 90 is gantha (knot, tie or bond), and the liberated person’s gotten rid of every last one of them. Dhammapada 180 calls craving jālinī, net-like or ensnaring.",
+          "words": 53
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "So I was wrong about the etymology, but when I try to tell you what happened in my room, “unweaving” is about as literal as I can get. Ordinarily when I’m sitting here in my room, there’s one of me and one whole world for me to live in. That’s how well all those flows from the senses are woven together into one settled consciousness. And that’s the kind of existence that keeps getting renewed from one birth to the next. That time in my room the flows came untied from each other. I doubt it’s a coincidence the suttas keep talking about unbinding and disentangling. How much comes unwoven and how much territory it covers are two different questions. I’m describing my own experiences of nibbāna here. You won’t find it spelled out that way in the suttas.",
+          "words": 139
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "In AN 11.12 a noble disciple can get quite happy and at ease just by recollecting the Buddha, Dhamma or Saṅgha (the community of realized disciples).",
+          "words": 26
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Or you can recollect your ethical conduct, your generosity, or the good qualities you have in common with heavenly beings. Besides that ease and joy from recollection, I find there can also be a physical loosening of unification. My senses ordinarily hang together so well that I take it for granted I’m having one solid experience. Sometimes I can feel them letting go of each other a little bit. Just for fun let’s say I’m 1% untied. I can still do everything just fine.",
+          "words": 84
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "At 5% I can hardly do anything, and you can get a lot further than that and still be only partially untied.",
+          "words": 22
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Being two birds instead of one hardly qualifies as unbinding!",
+          "words": 10
+        }
+      ],
+      "first": "\"In the video below, I tell the story of an experience in which I met him in his mid-life transition, and helped him understand why he was h",
+      "last": "Being two birds instead of one hardly qualifies as unbinding!"
+    },
+    {
+      "part": 7,
+      "counts": {
+        "High": 696,
+        "Medium": 344,
+        "Low": 460
+      },
+      "windows": 30,
+      "remaining": [
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Reassembly: my body and the scene come back together. I remember who I am and I can go about my business again.",
+          "words": 22
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "no rebirth.",
+          "words": 2
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "It’s by experiencing nibbāna while we’re alive that we can know where all this is headed. Iti 44 makes that distinction between nibbāna and parinibbāna too. A living arahant has lost the craving for existence that would’ve gotten them reborn. But as you can see in Iti 44, they still have their preferences and still feel pleasure and pain. Outside of the actual nibbāna meditation, everything that got put together to let them function and feel those things is still working.",
+          "words": 81
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "I don’t see how you can read the suttas that way.",
+          "words": 11
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "In AN 10.7, for instance, Sāriputta isn’t perceiving earth, water or any of the usual objects of perception.",
+          "words": 18
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "See also AN 11.7 and AN 3.32. (Bhikkhu Brahmāli thinks what they’re perceiving is an idea about nibbāna. His paper is here and I get into it in the research report.)",
+          "words": 31
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Then there’s all this business of touching.",
+          "words": 7
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "In AN 6.46 monastics touch the “deathless element” with the body.",
+          "words": 11
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "I don’t see how you “touch” and “enter” a sphere that’s just a philosophical abstraction.",
+          "words": 15
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Anyway, back to my fingers.",
+          "words": 5
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "As long as there were just those 10 blissful flows of light, each one was doing fine on its own, the way the colors were in my room. Then suddenly, “Oh, those are just my fingers!” Where did the guy whose fingers they were come from?",
+          "words": 46
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "I think the whole process of assembling a “world” starts with these appearances, or awareness flows, getting together locally, kind of like a MeetUp group.",
+          "words": 25
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "(MeetUp actually banned me for trying to organize a study group about this, which may be why I’m a Substack author instead of the next Jim Jones.)",
+          "words": 27
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "I call those little MeetUps “initial contact.” I’m using contact a bit more broadly here than the Buddha uses the Pāli word phassa. Look where SN 12.44 starts. You’ve already got an eye and forms, and depending on the two of them you get eye-consciousness. When the three meet, that’s contact. But how’d we get an eye (a sense door that lets the light in) and eye-consciousness (the seeing of that light) to begin with? I think the flows were already meeting up locally to help form both the eye and eye-consciousness.",
+          "words": 92
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Getting back to the sutta, contact gives rise to feeling and from there you get craving and clinging.",
+          "words": 18
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "When blue is just blue, I call that awareness. When blue reflects back on itself (“I’m blue!”), I call that consciousness. Pāli doesn’t give me separate nouns for those two things.",
+          "words": 31
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "In DN 11 and MN 49 you find viññāṇaṃ anidassanaṃ anantaṃ sabbato pabhaṃ, which I understand as non-manifesting awareness, without end and luminous all around.",
+          "words": 25
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Neither the elements nor mind-and-body (nāmarūpa, often mistranslated as name-and-form) find any footing there. But the very same word, viññāṇaṃ, ordinarily refers to “sense consciousness,” which gets established when one thing perceives another. And as weird as “nonmanifesting awarenesses” sounds in English, I think it should’ve been plural. In The Mind Like Fire Unbound and The Wings to Awakening Ṭhānissaro Bhikkhu starts out explaining, quite rightly, how the mind fabricates the whole cosmos we experience, including time and even the present moment. Then you run into this same copy-pasted line in both books, “consciousness without feature, without end, luminous all around,” and we’re back to what sounds like one single consciousness. Since the suttas say there’s no “differentiation” in nibbāna, he can’t imagine all those flows going on in parallel. Well, I agree there was nobody in my room differentiating one light flow from another, much less counting them. But did blue have to wait for me to tell it apart from red before it was any different from red? I go into this more in the research report. I’m making such a big deal out of that missing plural because to me that’s ultimately what separates Buddhism from what came before it, as well as from New Age spirituality. As soon as you get everything unified you’ve given suffering somewhere to land. Then why would these already-perfect flows keep getting themselves tied up into an ever-expanding ball of suffering yarn? For a long time I’d have told you the root of saṃsāra was multisensory binding. I got that idea from Amaro’s translation of the Bāhiya Sutta, even though it wasn’t what I’d realized in my room.",
+          "words": 277
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "As far as I can see now, the flows get tangled up and come untangled again quite naturally and at random.",
+          "words": 21
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "It’s when they keep getting tangled up that we get the ball of yarn.",
+          "words": 14
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "So what about all those atoms of mine that fell in love with each other in first jhāna?",
+          "words": 18
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Compared to ordinary life, that was bliss!",
+          "words": 7
+        }
+      ],
+      "first": "\"It reminds me of Ud 5.10 where the monastics split into a thousand bodies to get the rooms cleaned faster. Somebody touches one of them and",
+      "last": "Compared to ordinary life, that was bliss!"
+    },
+    {
+      "part": 8,
+      "counts": {
+        "High": 1447,
+        "Medium": 129,
+        "Low": 115
+      },
+      "windows": 25,
+      "remaining": [
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "He gets pretty specific about that ignorance in SN 12.2 and MN 9.",
+          "words": 13
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "I’m not gonna make the free-love analogy you might expect, because that gets messy.",
+          "words": 14
+        },
+        {
+          "confidence": "Low",
+          "AI": 98,
+          "assisted": 0,
+          "human": 2,
+          "text": "😘 Here’s a little kid who’s perfectly happy without a cent to his name.",
+          "words": 14
+        },
+        {
+          "confidence": "Low",
+          "AI": 100,
+          "assisted": 0,
+          "human": 0,
+          "text": "Give him some spending money and hey, he likes having a little power in his pocket! When he’s spent his last nickel he’s got exactly as much money as he had when he was happy. So how come he isn’t happy again? He wants another nickel!",
+          "words": 46
+        },
+        {
+          "confidence": "Medium",
+          "AI": 100,
+          "assisted": 0,
+          "human": 0,
+          "text": "By the time he’s grown up he’s working like hell for more and more money and getting less and less happy.",
+          "words": 21
+        },
+        {
+          "confidence": "Low",
+          "AI": 100,
+          "assisted": 0,
+          "human": 0,
+          "text": "He never knew where the happiness came from, so he keeps going after the wrong condition.",
+          "words": 16
+        },
+        {
+          "confidence": "Low",
+          "AI": 21,
+          "assisted": 0,
+          "human": 79,
+          "text": "It’s not like any of us decided to be ignorant.",
+          "words": 10
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Logically we all have to start there.",
+          "words": 7
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "What he feels as pleasure is the very same burning he’d feel if he were well.",
+          "words": 16
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "He says we keep picking it up because of craving.",
+          "words": 10
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "So almost all that weight comes from the binding. Light weighs nothing.",
+          "words": 12
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "The “me” it seems to happen to is just an overpaid and underly humble assembly spokesperson.",
+          "words": 16
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Well, you’ve still got the pain! It’s like a plane that needs somewhere solid to land.",
+          "words": 16
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Even that one channel gives it a runway.",
+          "words": 8
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Well, why would you need a sun to light up light?",
+          "words": 11
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "For the very same reason there’s nowhere for suffering to land (or sprout from).",
+          "words": 14
+        }
+      ],
+      "first": "But compared to the peaceful bliss of coming untied in nibbāna, I’d call it euphoria, as it was more energized and ecstatic, born of increas",
+      "last": "For the very same reason there’s nowhere for suffering to land (or sprout from)."
+    },
+    {
+      "part": 9,
+      "counts": {
+        "High": 1283,
+        "Medium": 163,
+        "Low": 266
+      },
+      "windows": 25,
+      "remaining": [
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "They even say their masters’ bodies dissolve into rainbow lights when they die. There are a few accounts of this from the 20th century!",
+          "words": 24
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "I go into the comparison with Dzogchen in the research report.",
+          "words": 11
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Light depends on conditions.",
+          "words": 4
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Take the a- off asaṅkhata and you’re left with saṅkhata. With saṁ- (together, completely) and kṛ (make, do, build) you’ve got something made by putting parts together.",
+          "words": 27
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Which one’s holding the other one up? Pull either one out and down goes the other. Jenga!",
+          "words": 17
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "😛 One thing I did learn from all those books was that everything depends on conditions.",
+          "words": 16
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Remember how my boss Oliver told me to rewrite this article? That was one of the conditions for my deciding to do it. And if I’d decided to leave the one-page version alone, you wouldn’t be reading version 2.0! That’s how I understand AN 3.61. What I choose matters a hell of a lot because my choice in turn becomes a condition for what happens next. I just couldn’t figure out who or what was doing the choosing.",
+          "words": 78
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Most of the Buddhists I talked to didn’t even understand the question.",
+          "words": 12
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "It reminds me of the blind men in Ud 6.4, each one feeling a different part of an elephant and arguing with the others about what an elephant is like.",
+          "words": 30
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "The Buddha compares them to sectarian teachers quarreling when each has only gotten hold of part of what’s real.",
+          "words": 19
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Actually you can see it starting while the Buddha was still alive. In SN 16.13 Mahā Kassapa asks the Buddha how come they’ve got more and more training rules and fewer and fewer monks reaching final knowledge. The Buddha tells him how counterfeit Dhamma gradually makes the real Dhamma disappear.",
+          "words": 50
+        },
+        {
+          "confidence": "Low",
+          "AI": 7,
+          "assisted": 0,
+          "human": 93,
+          "text": "Funny thing is, the words themselves seem to have survived remarkably well. For centuries people got together and recited the suttas. And since several early collections have come down to us separately we can actually check one against another. The wording varies, things got moved around and stuff got added later, but I’m amazed at how much they agree on.",
+          "words": 60
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "How do you put words in the Buddha’s mouth without changing a single word of a sutta?",
+          "words": 17
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "I’ve read and repeated that sutta hundreds of times. For about 15 years if you’d asked me where the Buddha said that I’d have pointed you right to that passage! We may very well have gotten most of the pieces of the puzzle.",
+          "words": 43
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "I’m not so sure we got the picture on the box. And here I am trying to show you the picture.",
+          "words": 21
+        }
+      ],
+      "first": "You’ve probably heard “go into the light” in connection with near-death experiences. Some Christian gnostic traditions and the Tibetan Book ",
+      "last": "ibbāna does nothing lasting. You can pull the trigger all you want, but if you forgot to put any bullets in the gun all you get is a click.\""
+    },
+    {
+      "part": 10,
+      "counts": {
+        "High": 881,
+        "Medium": 470,
+        "Low": 170
+      },
+      "windows": 46,
+      "remaining": [
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "You’ve got one more cool experience to tell your friends about and you’re right back to seeing things the way you always did.",
+          "words": 23
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "The trouble with a really detailed map is you’ve got the answer key before you’re ready to take the test.",
+          "words": 20
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Remember those three words I used when I told you what happened in my room? “I was gone.” Well, didn’t I tell you practically the same thing about my first ayahuasca trip? “There was no more little me, and no more body.” So if I wanted to make a case for having reached stream entry way back then, all I’d have to do is leave out the very next sentence.",
+          "words": 70
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "The more details I give you to compare your experience with, the more honest you’ve gotta be with yourself about what actually happened. I don’t think it’d help to keep the whole thing a secret either. If I’m gonna tell you what stream entry’s like, tho, I’d better tell you how to prepare for it and how easily you can mistake something else for it. You have to verify it yourself, including taking a good look at how you’re behaving and what’s happening in your relationships.",
+          "words": 86
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "AtR’s map saved me, but I can’t recommend the way they go about “authenticating” people.",
+          "words": 15
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Soh organized years of John’s journals and chats into something the rest of us could search and learn to apply to ourselves.",
+          "words": 22
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Pretty smart arrangement.",
+          "words": 3
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "That’s worth a lot, but it isn’t stream entry.",
+          "words": 9
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "He didn’t understand conditions either.",
+          "words": 5
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "It’s the first one I want to talk about here. Even after stream entry you’ve still got most of the fetters.",
+          "words": 21
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Once you’ve seen that for yourself you can never go back to fundamentally doubting the path.",
+          "words": 16
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "I think my Dhamma-eye opened in my room.",
+          "words": 8
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Could you keep investigating what happened the first time and come to that same irreversible realization without having to experience nibbāna a second time?",
+          "words": 24
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Maybe.",
+          "words": 1
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Usually in the suttas, tho, you do the preparation first and then you see. I go into this in detail in the research report.",
+          "words": 24
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "AN 3.87 tells us which fetters you’ve gotten rid of. We’ve already gone into two of the three, identity view and doubt about the path.",
+          "words": 25
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "The third is clinging to some habit or practice as if all you had to do to get enlightened was keep doing it. That’s gone too, and now you’re safe from the states of woe and certain to reach awakening.",
+          "words": 40
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "As you go through the later stages, passion, aversion and delusion keep getting weaker till the rest of the fetters are gone too.",
+          "words": 23
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "And what if you die having only understood the theory?",
+          "words": 10
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "In AN 4.191 a monk in that situation can get reborn among heavenly beings even if he wasn’t mindful when he died.",
+          "words": 22
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "SN 25.1 gives an even stronger guarantee.",
+          "words": 7
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "And you’re incapable of doing anything so evil it would get you reborn in a lower realm.",
+          "words": 17
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "After the whole AtR debacle I’m not too crazy about having somebody else authenticate my awakening.",
+          "words": 16
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "How much can I trust myself to authenticate it, tho?",
+          "words": 10
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "We know from DN 16 that you could do that in the Buddha’s time. It’s still possible to be wrong about yourself or lack the self-awareness to tell, especially nowadays when the teachings aren’t nearly as well explained.",
+          "words": 38
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Would the people who know you say you’ve gotten less selfish and stayed that way? How much less could you get by on and still be content?",
+          "words": 27
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "(See MN 89.)",
+          "words": 3
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "So much for flipping the bliss switch!",
+          "words": 7
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "When some old trauma comes up, can you recognize it without floating off above it? I ask that last one because even if you really are a stream-enterer, you’ve still got most of your fetters and you still need to do your reparenting like the rest of us.",
+          "words": 48
+        }
+      ],
+      "first": "You’ve got one more cool experience to tell your friends about and you’re right back to seeing things the way you always did.",
+      "last": "ven if you really are a stream-enterer, you’ve still got most of your fetters and you still need to do your reparenting like the rest of us."
+    },
+    {
+      "part": 11,
+      "counts": {
+        "High": 1471,
+        "Medium": 277,
+        "Low": 38
+      },
+      "windows": 38,
+      "remaining": [
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "I couldn’t undo what I’d seen.",
+          "words": 6
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Take note, young grasshopper. This might work even better walking.",
+          "words": 10
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Either way, see if that sense of being somebody loosens up at all. The more the senses come untied, the harder it gets to do ordinary things.",
+          "words": 27
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Sometimes I just get a taste of it, sometimes quite a bit more. If you’re still the Watcher looking at one body, nothing’s come untied yet.",
+          "words": 26
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "So far I’ve always come back.",
+          "words": 6
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Usually.",
+          "words": 1
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Try it somewhere safe.",
+          "words": 4
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Any more loving?",
+          "words": 3
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Then comes that lovely formula about nibbāna being directly visible, unlimited by time, inviting you to come and see, leading inward and personally realized by the wise. Consider how long you’d have to wait for your mind to change.",
+          "words": 39
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "He won’t even try to give you a simile!",
+          "words": 9
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "To me that fits pretty well with the way the flows tangle up, get heavy (remember how much binding weighs?)",
+          "words": 20
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "and let go again.",
+          "words": 4
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "I invite you to come and see for yourself!",
+          "words": 9
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Ehipassiko!",
+          "words": 1
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "For about 15 years now I’ve been having these semi-random little moments when the felt “I” disappears. Along with that I get some bliss and a high-pitched inner sound like nāda.",
+          "words": 31
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Sometimes I get a lot more of one than the other.",
+          "words": 11
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Nāda’s Sanskrit for sound.",
+          "words": 4
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Some Hindu meditation traditions use the word for a sound you hear internally.",
+          "words": 13
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "That’s the closest traditional comparison I’ve found for this sound.",
+          "words": 10
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Sometimes it’s mostly the sound I notice, other times it’s the bliss & the disappearing. Often it starts on just one side of my head. If I relax and tune in I can sometimes get the other side to join in.",
+          "words": 41
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "😂 A bit of practice advice from Dzogchen, a branch of Tibetan Buddhism, fits these little disappearances pretty well.",
+          "words": 19
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Short moments, many times.",
+          "words": 4
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "So each little disappearance has become part of a huge gratitude practice for me.",
+          "words": 14
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "My buddy E.",
+          "words": 3
+        }
+      ],
+      "first": "\"Experiencing nibbāna doesn’t qualify you to be anybody’s therapist, much less a saint. The best thing about stream entry is you get a “rele",
+      "last": "My buddy E."
+    },
+    {
+      "part": 12,
+      "counts": {
+        "High": 74,
+        "Medium": 41,
+        "Low": 13
+      },
+      "windows": 6,
+      "remaining": [
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "told me his were a lot stronger.",
+          "words": 7
+        },
+        {
+          "confidence": "Low",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Somehow he never had an accident either. God knows how he managed that!",
+          "words": 13
+        },
+        {
+          "confidence": "Medium",
+          "AI": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "That sounded pretty extreme to me, and I’m definitely not convinced it’s safe. I’m pretty sure I’d have pulled over myself, and if it ever happens to you I’d recommend you pull over too!",
+          "words": 34
+        }
+      ],
+      "first": "told me his were a lot stronger.",
+      "last": "It’s definitely not helping spread the dhamma if people get hit on the road by Buddhist drivers who meditated too hard."
+    }
+  ],
+  "interpretation": "Whole context showed only AI-classified child/nickel stretch (part 8; Pangram overview one AI segment); neighboring jhana section crossed page boundary: high on second half, several lower windows on first half (part 7). Full-draft test is 80.50% High, worse than previously recorded Control8 93.41% High but NOT a matched pipeline/version/rendering comparison; do not attribute regression to the local changes or prefer this candidate as proven superior. Return to previously validated Control8 while preserving exact owner correction. Avoid rewriting owner-final lines for detector score. Ask Joel how he would tell the child analogy before more repair."
+}

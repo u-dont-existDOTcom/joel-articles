@@ -1,0 +1,13 @@
+# Handoff — 28 December 2026
+
+The matched 388/371-word jhāna ablation is in the lab. Both variants were 100% Human; the analogy improves 13 otherwise unchanged words from Medium to High. Keep the exact owner's rewrite, including the comparison. Do not use the lower-scoring variant as article authority.
+
+The strongest local jhāna repair is 375/382 High, no Low; the remaining 7 words at Medium are the owner's own wording. The strongest photon repair is 107/292 High (versus 52/292 baseline), down to 4 Low from 98. The two new nickel rewrites failed, including a structural reordering using the father's real story. The full-draft check of the provisional Focused10 turns out to be 99% Human, 80.50% High, 144 below-High windows; only the child-money stretch is classified AI in the overview. See WHOLE-DRAFT-PANGRAM.json. This upload had 12 pages and split the jhāna passage at the seven-word sentence, unlike the extracted test. It is not a controlled comparison to the prior 93.41%-High Control8 report; do not promote the full Focused10 candidate or edit the published/master article.
+
+## Next
+
+1. Use exact previous validated Control8 (`pass8/Control.txt`, SHA-256 `ecd2a456a704f252cd3415e0f6f8bf610c9135a58df00b8f6f350566b4acf147`) rather than treating Focused10 as a new accepted baseline. The exact owner correction from CONTEXT-REPAIR-EVIDENCE.json matches once in Control8. Applying only that correction produces locally verified `Control-8-plus-owner-jhana.txt`, SHA-256 `869ac96df417af0a47132679877060cce17fbbb41b0a3be59aa56c9d68fff879` (16,532 whitespace words); **not checked yet**, not canonical. Preserve owner's words; reconcile any future work against current repository authority.
+2. Ask Joel to tell the child example his way; it is the only actually AI-classified stretch in the full Focused10 report. Preserve the real father anecdote and all claims. The failures of surface rewrite and structural reordering make more same-method rewrites unhelpful until a new structural hypothesis or owner wording is available.
+3. Recheck the exact owner-updated Control8 through the same full-draft rendering/route used for the chosen baseline before selecting further lower confidence windows. Prior 93.41% versus GUI 80.50% is not a causal comparison. For context tests, include the surrounding larger conceptual sequence and don't assume the paragraph score carries over across part boundaries.
+
+No canonical master or live publication edited. No owner-final words changed. Candidate only; not accepted/promoted. Source of article wording is the working drafts, not canonical authority. All links and confidence counts concern the recorded checks alone.
