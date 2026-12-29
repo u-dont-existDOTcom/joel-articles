@@ -1,0 +1,80 @@
+{
+  "before": "One thing I did get out of all those books was that everything arises from conditions. When my boss Oliver told me to rewrite this article, that was one of the conditions for my decision to do it. And my decision in turn was a condition for there being a version 2.0 for you to read! So the way I read AN 3.61, it matters a hell of a lot what I choose.\nWhat I couldn’t figure out was who or what was doing the choosing. Most of the Buddhists I talked to didn’t even understand the question.",
+  "after": "One thing I did get out of all those books was that everything arises from conditions. When my boss Oliver told me to rewrite the original version of this article, his command was one of the conditions for my decision to do it. And my decision in turn was a condition for you to sit here and read this second version of the article! So the way I read AN 3.61, it matters a heck of a lot what I choose.\nBut what I couldn’t figure out was who or what was doing the choosing. And it didn't help that most of the Buddhists I talked to didn’t even understand the question.",
+  "report": "https://www.pangram.com/history/43abdfb0-9d09-4a5c-9f79-2bf3830242bf",
+  "model": "4.2",
+  "provider_words": 116,
+  "window": "Human High 100%",
+  "overall": "Possibly human (short text)",
+  "status": "direct owner correction; exact text and line break verified from report DOM; not full-document certification",
+  "credits_observed": 2410,
+  "candidate_sha256": "9c2f25441bc015be62bcba289e1d93b7b65972493348749f071a45fe999fa542",
+  "prior_candidate_sha256": "41bf5d462e6d84e690483eb252c518e01ed120e12dc22955b2481e413d107f98",
+  "preservation": "Exact replacement of one unique two-paragraph passage from prior candidate; all other bytes identical; prior 8 repairs remain provisional; no master or live post change.",
+  "lesson": "Owner makes the chain concrete: original version, Oliver's command, decision, you sitting here reading second version; the last two sentences link the unresolved question to conversations that did not help. The report demonstrates outcome only, not causal isolation.",
+  "scopes": [
+    {
+      "section": "Free will",
+      "st": 211,
+      "en": 215,
+      "text": "DN 15 fills in more of the story of dependent origination, and MN 140 takes us through the formless states of unity and beyond unity. I put the puzzle pieces back in the box in the research report. 😛\nOne thing I did get out of all those books was that everything arises from conditions. When my boss Oliver told me to rewrite the original version of this article, his command was one of the conditions for my decision to do it. And my decision in turn was a condition for you to sit here and read this second version of the article! So the way I read AN 3.61, it matters a heck of a lot what I choose.\nBut what I couldn’t figure out was who or what was doing the choosing. And it didn't help that most of the Buddhists I talked to didn’t even understand the question.\nYou’ve probably heard of the Buddha’s famous teaching of anattā, or non-self. But many people remain confused about whether he denied a self or merely denied that conditioned experience is the true self. In one of the most quoted suttas, SN 44.10, he refuses to answer the question directly because either answer would confuse an already confused person further. But in many other suttas he specifically states that self-view itself is the problem, and the self is just composed of changing aggregates.",
+      "prediction": "Human throughout with fewer substantive lower-confidence windows; unchanged neighbors are included to catch context regression.",
+      "status": "planned, not submitted",
+      "sha256": "b757ffc7f8ccbefffe8ce24efcb941f9d4a3f743c56133541fe1853dfc4af85d"
+    },
+    {
+      "section": "Literal unweaving + Recollection list",
+      "st": 137,
+      "en": 141,
+      "text": "Long before Buddhaghosa came along, SN 1.23 described the arahants (fully enlightened ones) as the ones who’ve disentangled the “tangle within” and the “tangle without.” In Dhammapada 90 the liberated person has gotten rid of every last gantha (knot, tie or bond), and in Dhammapada 180 craving itself is called jālinī (net-like or ensnaring).\nSo I got the etymology wrong. But think of what happened to the colors in my room. Normally all those sensory flows are woven together into one settled consciousness, and I perceive a room around me, a world to live in. That’s the kind of existence that keeps getting renewed with each new birth. On that other occasion the flows actually came unfastened from each other. So when the suttas talk about unbinding and disentangling I doubt it’s a coincidence, and I can’t think of a more literal way to describe what happened than “unweaving.”\nEven in recollection meditation I’ve experienced a little bit of that unfastening. In AN 11.12 a noble disciple can get quite happy and at ease just by recollecting the Buddha, Dhamma or Saṅgha (the community of realized disciples), or by remembering their own ethical conduct, their generosity, or the good qualities they have in common with heavenly beings. Along with the ease and joy of recollection I sometimes physically feel my senses letting go of each other a little bit, instead of hanging together so well that I take it for granted I’m having one solid experience.\nJust for fun let’s say I’m 1% untied. I can still do everything just fine. At 5% I can hardly do anything, and you can get a lot further than that and still be only partially untied.",
+      "prediction": "Human throughout with fewer substantive lower-confidence windows; unchanged neighbors are included to catch context regression.",
+      "status": "planned, not submitted",
+      "sha256": "489961a5e7b74fbc371448806fa4f209ea7c416e33c4db91966c991bb7687b01"
+    },
+    {
+      "section": "Initial contact",
+      "st": 159,
+      "en": 162,
+      "text": "I think the whole process of assembling a “world” starts with these appearances, or awareness flows, getting together locally, kind of like a MeetUp group. (MeetUp actually banned me for trying to organize a study group about this, which may be why I’m a Substack author instead of the next Jim Jones.)\nIn SN 12.44 the Buddha calls the meeting of the eye, forms and eye-consciousness contact (phassa). Eye-consciousness arises depending on the first two. But how’d we get an eye (a sense door that lets the light in) and eye-consciousness (the seeing of that light) to begin with? I think those little local meetings of the flows helped form both. That’s why I call those little MeetUps “initial contact.”\nGetting back to the sutta, contact gives rise to feeling and from there you get craving and clinging. You start out clinging to experiences and end up clinging to life itself, which leads to becoming and birth and “the whole mass of suffering.” The Buddha calls this “the origination of the world.” That’s sutta-speak for saṃsāra.",
+      "prediction": "Human throughout with fewer substantive lower-confidence windows; unchanged neighbors are included to catch context regression.",
+      "status": "planned, not submitted",
+      "sha256": "8560fa0ecdbb1dedc03e7a02a688836fda9ce6b6ee7e5e20adebd47932514ab4"
+    },
+    {
+      "section": "Map warning verification",
+      "st": 232,
+      "en": 236,
+      "text": "“I became the entire universe, seeing everything, being everything, knowing and loving everything!”\nYou can fool yourself that way with a psychedelic ego death, with depersonalization or derealization, with trauma or any temporary loss of the sense of self. And the more detail I give you about my experience, the more honest you’ve gotta be with yourself about what actually happened to you.\nI don’t think the solution is to keep the whole thing a secret. If I’m gonna describe what it’s like to get to stream entry, I’d better talk about what you need to do before you get there, and what other experiences you could mistake for it. And when you try to verify it for yourself, take a good look at how you’re behaving and what’s going on in your relationships.\nAtR’s map saved me, but I can’t recommend the way they go about “authenticating” people.",
+      "prediction": "Human throughout with fewer substantive lower-confidence windows; unchanged neighbors are included to catch context regression.",
+      "status": "planned, not submitted",
+      "sha256": "df236dbd4106f20e2feb52d99e78cf82801958f77ca74c12d0a591dda00d4d0e"
+    },
+    {
+      "section": "Dhamma-eye criterion and later realization + Three fetters",
+      "st": 245,
+      "en": 251,
+      "text": "When your practice of the Eightfold Path comes to fruition in the experience of nibbāna, the “Dhamma-eye” opens. You see through the idea of being a self and the Dhamma makes intuitive sense. Once you’ve seen that for yourself you can never go back to fundamentally doubting the path.\nI think I had that irreversible realization in my room. Now if I’d had to wait till my experience of nibbāna in my fingers months later to have that realization, I’d only have reached the fruition of stream entry then. That’s because the way I read the suttas, the opening of the Dhamma-eye & that fruition are one event. The full unweaving in my room alone wouldn’t have qualified.\nI don’t rule out the possibility that you could get to that point of no return by investigating an experience of nibbāna you’ve already had, without experiencing it again. But usually in the suttas people have done their preparation by the time they see. I go into this in detail in the research report.\nBesides having experienced that fruition, a stream-enterer as described in AN 10.92 has confidence in the Buddha, Dhamma and Saṅgha, practices ethical restraint and understands causality directly.\nTwo of the fetters that AN 3.87 says you’ve gotten rid of at stream entry we’ve already talked about: identity view and doubt about the path. The third one is clinging to habits or practices on the assumption that just doing them will get you enlightened. Having lost those three fetters, you’re now safe from the states of woe and certain to reach awakening. As you go through the later stages, passion, aversion and delusion keep getting weaker till the rest of the fetters are gone too.\nAnd what if you die having only understood the theory? In AN 4.191 a monk in that situation can get reborn among heavenly beings even if he wasn’t mindful when he died. It might take him a while to remember the Dhamma up there, but once he does he can get to “the destination” (stream entry) pretty quickly.",
+      "prediction": "Human throughout with fewer substantive lower-confidence windows; unchanged neighbors are included to catch context regression.",
+      "status": "planned, not submitted",
+      "sha256": "6cff7b7945888c8326dacc6ea765ef38d33d84948d3bde182d97aa10436d85fd"
+    },
+    {
+      "section": "Differentiation versus difference",
+      "st": 164,
+      "en": 167,
+      "text": "And as weird as “nonmanifesting awarenesses” sounds in English, I think it should’ve been plural. In The Mind Like Fire Unbound and The Wings to Awakening Ṭhānissaro Bhikkhu starts out explaining, quite rightly, how the mind fabricates the whole cosmos we experience, including time and even the present moment. Then you run into this same copy-pasted line in both books, “consciousness without feature, without end, luminous all around,” and we’re back to what sounds like one single consciousness.\nSince the suttas say there’s no “differentiation” in nibbāna, he can’t imagine all those flows going on in parallel. Well, it’s true there was nobody in my room differentiating one light flow from another, much less counting them. But it didn’t take somebody there to make them different! I go into this more in the research report.\nI’m making such a big deal out of that missing plural because to me that’s ultimately what separates Buddhism from what came before it, as well as from New Age spirituality. As soon as you get everything unified you’ve given suffering somewhere to land.",
+      "prediction": "Human throughout with fewer substantive lower-confidence windows; unchanged neighbors are included to catch context regression.",
+      "status": "planned, not submitted",
+      "sha256": "2e6d79c1598d77afb26f2a3356e8d7f2d1f503b6f395a7f736f80c78aed7a20e"
+    },
+    {
+      "section": "Monastic disclosure",
+      "st": 58,
+      "en": 61,
+      "text": "Most Buddhist books I read challenged my oneness, but they still gave me lists (4 noble truths, 5 precepts, 3 refuges, 8-fold path… and a partridge and a pear tree!), when I’d have traded the whole lot for one paragraph by somebody who knew what it felt like for awareness to quit being one thing. That seemed ironically opaque for a religion that’s supposedly uniquely open to investigation and debate, as in the Kalama Sutta, AN 3.65.\nLater I found that some of the uselessness was built-in due to the monastic rules. The Vinaya is the code of conduct for Theravāda Buddhist monastics, in the oldest surviving Buddhist sect. Under Pācittiya 8 a monk could write a whole book telling me how to get into a meditative absorption, but if he tells me he’s actually been in one himself, he has to confess having told me because I’m not fully ordained! He can’t even tell a novice.\nThat goes for any genuine “superior human state,” including psychic knowledge or attaining a path or fruit of awakening (a stage of enlightenment). And if he knowingly makes a false attainment claim, he’s out of the order for good (Pārājika 4).",
+      "prediction": "Human throughout with fewer substantive lower-confidence windows; unchanged neighbors are included to catch context regression.",
+      "status": "planned, not submitted",
+      "sha256": "e419c7cd8b55a9cd9feac4349694ed8ce9aa83c000b80c05a1a043c1397dd91c"
+    }
+  ]
+}
