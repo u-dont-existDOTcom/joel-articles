@@ -17,5 +17,26 @@
     "reverse": "PASS: no independent claim added or removed; ordering changes, causal connections made explicit.",
     "architecture": "PASS: causal answer to previous DN 27 craving paragraph, definition before label; concrete illustration after money/father unchanged.",
     "whitelist": "Only the two Low-bearing paragraphs; no content changes."
+  },
+  "paragraph_result": {
+    "text": "We keep getting tangled up over and over again because we’re ignorant of dukkha itself, how we get ourselves into it by craving, how it ends and how to go about ending it. That’s the avijjā (ignorance) the Buddha starts his explanation of dependent origination with (SN 12.2 and MN 9).",
+    "text_verified": true,
+    "url": "https://www.pangram.com/history/797c0471-c9c0-47d4-88a4-d488737c7314",
+    "provider_words": 54,
+    "model": "Pangram 4.2",
+    "overview": "Possibly human (short text)",
+    "windows": [
+      {
+        "confidence": "High",
+        "human": 100,
+        "AI": 0,
+        "assisted": 0,
+        "text": "We keep getting tangled up over and over again because we’re ignorant of dukkha itself, how we get ourselves into it by craving, how it ends and how to go about ending it. That’s the avijjā (ignorance) the Buddha starts his explanation of dependent origination with (SN 12.2 and MN 9)."
+      }
+    ],
+    "credits_quoted": 1,
+    "credits_balance_before": 338,
+    "credits_balance_after": 137,
+    "note": "Balance fell 201 against one quoted credit; cannot attribute change to this scan; stop paid calls."
   }
 }
