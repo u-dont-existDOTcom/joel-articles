@@ -557,5 +557,16 @@
     "placement": "Exact single replacement of the photon analogy paragraph in CANDIDATE.txt; neighbouring paragraphs unchanged.",
     "lesson": "The owner makes the purpose of taking apart the chariot explicit before moving to the photon, contrasts the two questions directly, and states that the photon has no constituent parts rather than asking the reader to infer the conclusion. This is an aligned owner correction, not a controlled test of any single wording feature.",
     "whole_document_status": "Not rescanned after this change. Previous detector receipts are preserved as evidence of previous text only."
+  },
+  "subsequent_context_checkpoint": {
+    "current_candidate_sha256": "24f2fd1518f88432060197a8efac0651dba3692b854a3e7a39f7a4d5a2d2577a",
+    "candidate_words": 16529,
+    "candidate_bytes": 96883,
+    "receipt": "PHOTON-CONTEXT.json",
+    "scope": "Photon section verified all-High; previous fields above refer to historical prior candidate bytes.",
+    "provisional_next_candidate": "NEXT-PREVIEW.txt",
+    "provisional_next_sha256": "a5cb5774eb9e64295a9ec39fcd29ba02d8ab8d4530c535a2a3c30821b5beff47",
+    "provisional_next_receipt": "NEXT-PREVIEW.json",
+    "status": "Not promoted; whole contextual result outstanding."
   }
 }
