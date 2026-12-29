@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-29",
+  "url": "https://www.pangram.com/feed/a0c21132-20d3-416d-9db4-b97142c84a74",
+  "source": "Joel sent link; 12 pages read in connected browser, three stale page renders recovered from settled pages.",
+  "model": "Pangram 4.2",
+  "overall": "Mostly Human",
+  "human_percent": 99,
+  "provider_words": 17141,
+  "matched_sha256": "ea9334109b560ee8365fc33423313074273079f1f3fb5fd9fe639eaa712c3b13",
+  "exact_scope": "NEXT-REPAIR.txt preview, four apostrophes normalized by Substack and whitespace collapsed",
+  "text_verified": true,
+  "counts": {
+    "High": 13443,
+    "Medium": 1875,
+    "Low": 1218
+  },
+  "whitespace_words": 16536,
+  "high_percent": 81.29535558780842,
+  "prior_report": {
+    "url": "https://www.pangram.com/feed/3244613b-a412-4c6b-a7fd-7e757b77e293",
+    "human_percent": 97,
+    "high_percent": 80.6763869562587,
+    "counts": {
+      "High": 13335,
+      "Medium": 1581,
+      "Low": 1613
+    }
+  },
+  "ai_windows": [
+    {
+      "part": 9,
+      "confidence": "Low",
+      "ai": 100,
+      "assisted": 0,
+      "human": 0,
+      "text": "😛 One thing I did get out of all those books was that everything arises from conditions. When my boss Oliver told me to rewrite this article, that was one of the conditions for my decision to do it. And my decision in turn was a condition for there being a version 2.0 for you to read!",
+      "words": 57
+    },
+    {
+      "part": 9,
+      "confidence": "Medium",
+      "ai": 100,
+      "assisted": 0,
+      "human": 0,
+      "text": "So the way I read AN 3.61, it matters a hell of a lot what I choose.",
+      "words": 17
+    },
+    {
+      "part": 9,
+      "confidence": "Low",
+      "ai": 100,
+      "assisted": 0,
+      "human": 0,
+      "text": "What I couldn’t figure out was who or what was doing the choosing.",
+      "words": 13
+    },
+    {
+      "part": 9,
+      "confidence": "Low",
+      "ai": 95,
+      "assisted": 0,
+      "human": 5,
+      "text": "Most of the Buddhists I talked to didn’t even understand the question.",
+      "words": 12
+    }
+  ],
+  "ai_scope": "One contiguous segment (conditions and choice), 99 whitespace words across 4 windows, provider reports 99% human overall.",
+  "decisions": {
+    "map_example": "All High within a contiguous 415-word High window; preserve exact.",
+    "unweaving": "No AI, opening 84 Low, recollection list 20 Low; degree-versus-scope High except nine-word Medium.",
+    "dhamma_eye": "No AI, criterion High but personal room/fingers and later investigation remain below High.",
+    "initial_contact": "Restored second sentence moved from Low to Medium; definition still Low. One new structural repair staged.",
+    "conditions": "Previous 71-word 100% AI window and current 99-word segment persisted despite causal-chain reconstruction; ask owner for his rewrite, do not repeat same technique.",
+    "other": "No new detector result for subsequent staged edits."
+  },
+  "part_files": [
+    "REPORT-2-PARTS-01-04.json",
+    "REPORT-2-PARTS-05-08.json",
+    "REPORT-2-PARTS-09-12.json"
+  ]
+}
