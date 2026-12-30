@@ -214,7 +214,7 @@
       "credit_after": 248
     }
   },
-  "candidate": "CONTEXT-REPAIR-10.txt",
+  "candidate": "CONTEXT-REPAIR-11.txt",
   "yarnTarget": {
     "before": "For a long time I’d have told you the root of saṃsāra was multisensory binding. I got that idea from Amaro’s translation of the Bāhiya Sutta, even though it wasn’t what I’d realized in my room. As far as I can see now, the flows get tangled up and come untangled again quite naturally and at random. It’s when they keep getting tangled up that we get the ball of yarn.",
     "after": "If two flows get tangled up but then come untangled again, the ball of yarn hasn't gotten any bigger. As far as I can see now, both the tangling and the untangling happen quite naturally and at random. For a long time I’d have told you the root of saṃsāra was multisensory binding. I got that idea from Amaro’s translation of the Bāhiya Sutta, even though it wasn’t what I’d realized in my room. The ball of yarn is what we get when the flows keep getting tangled up.",
@@ -222,8 +222,53 @@
     "preservation": "Same earlier belief from Amaro translation despite room realization; current speculation local tangling and untangling naturally and at random; accumulation arises with repeated tangling. Opening hypothetical makes the yarn metaphor concrete, no new experiential fact. Same-context review; reader needs to know why repeated binding is different from a local knot. Prior p168 50 Medium, 21 Low in full scan; context differs.",
     "method": "Show an individual reversible entanglement in concrete terms before contrasting it with cumulative tangling; distinguish the former explanation and where it came from. Not a synonym substitution.",
     "prediction": "Human and context High for target anticipated",
-    "status": "reserved for single contextual scan",
+    "status": "Provisionally accept: mixed confidence but all Human, 0 Low; target from 0H/50M/21L to 53H/36M/0L on different boundaries; preceding question remains Medium, following analogy High. Not a whole-document pass.",
     "expected_cost": 2,
-    "preflight": "Cold same-context reread spotted compressed provenance, restored original two separate sentences. The opening hypothetical is a direct answer to the previous question and the prior interpretation explains why the distinction matters; yarn growth then leads to the next wise/lucky flows comparison."
+    "preflight": "Cold same-context reread spotted compressed provenance, restored original two separate sentences. The opening hypothetical is a direct answer to the previous question and the prior interpretation explains why the distinction matters; yarn growth then leads to the next wise/lucky flows comparison.",
+    "actual": {
+      "url": "https://www.pangram.com/history/db9589bf-3b75-4094-9cbe-654ae6e41a44",
+      "model": "Pangram 4.2",
+      "provider_words": 151,
+      "exact": true,
+      "confidence_counts": {
+        "High": 90,
+        "Medium": 54,
+        "Low": 0
+      },
+      "target_counts": {
+        "High": 53,
+        "Medium": 36,
+        "Low": 0
+      },
+      "windows": [
+        {
+          "confidence": "Medium",
+          "text": "Then why would these already-perfect flows keep getting themselves tied up into an ever-expanding ball of suffering yarn?"
+        },
+        {
+          "confidence": "High",
+          "text": "If two flows get tangled up but then come untangled again, the ball of yarn hasn't gotten any bigger. As far as I can see now, both the tangling and the untangling happen quite naturally and at random. For a long time I’d have told you the root of saṃsāra was multisensory binding."
+        },
+        {
+          "confidence": "Medium",
+          "text": "I got that idea from Amaro’s translation of the Bāhiya Sutta, even though it wasn’t what I’d realized in my room. The ball of yarn is what we get when the flows keep getting tangled up."
+        },
+        {
+          "confidence": "High",
+          "text": "“Wise” (or lucky) flows are free to tangle and let go again, a little like fields, or the energy strings in String Theory, binding into quantum particles which then annihilate each other back into stringy energy flows."
+        }
+      ],
+      "human": 100,
+      "assisted": 0,
+      "ai": 0,
+      "credit_before": 248,
+      "credit_after": 246
+    }
+  },
+  "next": "Request Joel's exact Awarenesses wording for p164–165: two unsuccessful architectures, first AI assisted and second Human but regresses the five-paragraph confidence distribution. Keep baseline two paragraphs for now. Then check resulting draft via same whole extension route; no paid full scan.",
+  "preservation_final": {
+    "only_two_authorized_model_replacements": true,
+    "owner_council_exact_preserved": true,
+    "no_canonical_or_live_change": true
   }
 }
