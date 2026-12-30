@@ -43,6 +43,11 @@
       "evidence": "Compare p251 prior attempt in CONTEXT-CHECKS-9 against p250–251 in this report",
       "finding": "Reformulating the timing contrast across paragraphs made a clearer editorial candidate but still produced AI-assisted across the entire local scope. A more explicit conditional is not a reliable detector fix; reject and stop repeated paid paraphrases. Full-scan baseline remains 100% Human.",
       "scope": "One pair, previous and new controlled scopes differ; not a causal conclusion."
+    },
+    {
+      "evidence": "10/23 Joel's raw correction (n1_nde_t3, n1_driving_t3) vs 11/23 live body vs Draft 15",
+      "finding": "When a familiar paragraph repeatedly falls below High, search exact current and historical owner fixes before devising another paraphrase. Here later rewrite made the NDE claim more assertive and the driving anecdote’s antecedent vague ('his'); the recorded owner wording avoids both.",
+      "scope": "Good source-restoration candidate, no new Pangram evidence. Source wording may have later owner modifications; use latest verified live wording, not older wording blindly."
     }
   ],
   "cases": [
@@ -69,7 +74,7 @@
       ],
       "diagnosis": "The paragraph buries the specific commonality after evidence and a difference; first state what is comparable, then tell what was verified. No new source claim.",
       "whitelist": "Reorder and clarify causal/explanatory progression in this exact model-touched prose; retain cited source anchor text, uncertainty, lived experience, distinctive phrasing where possible; never touch owner-final text or context.",
-      "status": "reserved",
+      "status": "provider-refused-no-result",
       "after": "The closest comparison that’s worth mentioning is the out-of-body perception in some near-death experiences (which, btw, are even more interesting than reading “trip reports.”). Some of those folks report seeing things from angles that would’ve been impossible from where their bodies were. That seems to be what we had in common, although I wasn’t floating around noticing details like some of them. Some of what they reported seeing was actually verified by others in the room (for more detail on that, see this systematic analysis of near-death reports, the AWARE-II cardiac-arrest study, and a recent veridical-NDE evidence scale).",
       "context": "The light flows were each presenting every other flow from every corner and angle, with no overall background experience containing them. What appeared may still have been conditioned by the room my body had just perceived. I’m hardly claiming all of reality everywhere was on display, nor did it need to be.\nThe closest comparison that’s worth mentioning is the out-of-body perception in some near-death experiences (which, btw, are even more interesting than reading “trip reports.”). Some of those folks report seeing things from angles that would’ve been impossible from where their bodies were. That seems to be what we had in common, although I wasn’t floating around noticing details like some of them. Some of what they reported seeing was actually verified by others in the room (for more detail on that, see this systematic analysis of near-death reports, the AWARE-II cardiac-arrest study, and a recent veridical-NDE evidence scale).",
       "cost_estimate": 2,
@@ -211,7 +216,15 @@
         "try": 1,
         "type": "prediction",
         "words": 150
-      }
+      },
+      "result": {
+        "credit_quote": 2,
+        "visible_balance_before": 2,
+        "provider_status": "You're out of trial credits. Start your plan to keep scanning.",
+        "result_id": null,
+        "paid_status": "Attempted once; blocked by plan dialog, no detector receipt; do not retry automatically."
+      },
+      "decision": "Do not use as current candidate. Subsequent source recovery found exact 11/23 live wording of the owner’s earlier revision; restore source-backed version in untested extension proposal instead."
     },
     {
       "key": "stream-entry-guarantees",
@@ -474,7 +487,7 @@
       ],
       "diagnosis": "Double interrupted list hides what struck Joel as perversely backward. Give the reader the definition and list in a normal clause before he expresses surprise; keep the two exact author-like closing sentences unless no other legitimate change exists.",
       "whitelist": "Reorder and clarify causal/explanatory progression in this exact model-touched prose; retain cited source anchor text, uncertainty, lived experience, distinctive phrasing where possible; never touch owner-final text or context.",
-      "status": "reserved",
+      "status": "untested-credit-limited",
       "after": "So, I started branching off into Buddhist books to see if I could challenge myself & go further. Here I’d finally found the One and the Buddha kept breaking experience down into five aggregates (the changing components of a person): form, sensation, perception, mind, and consciousness. This seemed almost perversely backward to me. Why was this guy taking everything apart?",
       "context": "Many people get stuck at that stage, because it’s a nice one. But I’m a curious cat with less than 9 lives left, and I wanted to know about this guy called Buddha who was strangely absent from Buddha at the Gas Pump interviews!\nSo, I started branching off into Buddhist books to see if I could challenge myself & go further. Here I’d finally found the One and the Buddha kept breaking experience down into five aggregates (the changing components of a person): form, sensation, perception, mind, and consciousness. This seemed almost perversely backward to me. Why was this guy taking everything apart?\n🫶🏿 May All Beings Be Loving, Peaceful & Free 🫶🏿",
       "cost_estimate": 2,
@@ -1725,5 +1738,171 @@
       "type": "prediction",
       "words": 150
     }
-  ]
+  ],
+  "proposed": {
+    "file": "CONTEXT-REPAIR-16-PROPOSED.txt",
+    "status": "untested whole-scan proposal, do not promote over Draft 15 without exact result",
+    "cases": [
+      {
+        "key": "restore-owner-nde",
+        "indices": [
+          95
+        ],
+        "before": "The closest comparison that’s worth mentioning is the out-of-body perception in some near-death experiences (which, btw, are even more interesting than reading “trip reports.”). You’ll see reports where people are seeing things from impossible angles, and some of these were actually verified by others in the room (for more detail on that, see this systematic analysis of near-death reports, the AWARE-II cardiac-arrest study, and a recent veridical-NDE evidence scale). I wasn’t floating around noticing details like some of those folks. What we seem to have in common is that the view was no longer limited to where the body was.",
+        "after": "The closest comparison that’s worth mentioning is the out-of-body perception in some near-death experiences (which, btw, are even more interesting than reading “trip reports.”). You’ll see reports where people are seeing things from impossible angles, and some of these were actually verified by others in the room (for more detail on that, see this systematic analysis of near-death reports, the AWARE-II cardiac-arrest study, and a recent veridical-NDE evidence scale). Unlike those reports, though, I wasn’t floating around noticing specific details. They might still help explain what I mean by an experience that wasn’t limited by the body’s vantage point anymore.",
+        "diagnosis": "Recovered October owner revision and November live exact body; later working candidate rephrased its final two sentences. Prefer the newest recorded live wording rather than an untested AI rephrasing.",
+        "units": "Preserves comparison, personal difference, narrower epistemic purpose, claims and all 3 link anchors. November wording differs from October owner version by later removal of explicit provability clause; do not resurrect that historical deletion.",
+        "baseline": [
+          {
+            "i": 95,
+            "High": 69,
+            "Medium": 11,
+            "Low": 20
+          }
+        ],
+        "status": "untested-proposal-only",
+        "source": "articles/nibbana/experiments/toc-20261123/LIVE-BODY-20261123.html; owner source articles/nibbana/humanize/fix-20261023/joel-20261023-1230-message.txt at claude/community-joel-1018",
+        "approval": "Older live authority for wording, not new detector verification.",
+        "review": "Same-context read for meaning, curious-reader ordering and fidelity, including both neighbors; no blind or independent evidence. Candidate is not detector-confirmed."
+      },
+      {
+        "key": "restore-owner-driving",
+        "indices": [
+          297,
+          298
+        ],
+        "before": "My buddy E. told me his were a lot stronger. He’d be going down the highway and for long stretches his own car and all the traffic around him would seem to disappear. Somehow he never had an accident either. God only knows why. Some might say it was luck, good karma, a misunderstanding of what was happening at some very basic level of reality we can’t yet understand, or some mix of those.\nThat sounded pretty extreme to me, and I’m definitely not convinced it’s safe. I’m pretty sure I’d have pulled over myself, and if it ever happens to you I’d recommend you pull over too! It’s definitely not helping spread the dhamma if people get hit on the road by Buddhist drivers who meditated too hard.",
+        "after": "My buddy E. told me he had much stronger episodes while driving. He’d be going down the highway for long stretches while his own car and the traffic outside it seemed to disappear. Surprisingly, he never had an accident, either. God only knows why. Some might say it was luck, good karma, a misunderstanding of what was happening at some very basic level of reality we can’t yet understand, or some mix of those.\nEither way, that sounded pretty extreme to me, and I’m definitely not convinced it’s something safe to do. I would have pulled over myself, I’m pretty sure! And I’d recommend the same for anyone else. It’s definitely not helping spread the dhamma if people get hit on the road by Buddhist drivers who meditated too hard.",
+        "diagnosis": "Restores Joel’s directly recorded October correction, as published in the November live body. Names what 'his' refers to and driving in the opening, makes the recommendation explicit.",
+        "units": "Every anecdote, uncertainty, condition, pull-over warning and humor retained.",
+        "baseline": [
+          {
+            "i": 297,
+            "High": 53,
+            "Medium": 7,
+            "Low": 14
+          },
+          {
+            "i": 298,
+            "High": 42,
+            "Medium": 13,
+            "Low": 0
+          }
+        ],
+        "status": "untested-proposal-only",
+        "source": "same 2026-11-23 live body plus 2026-10-23 owner message",
+        "approval": "Historical owner-authored correction and later live wording; not certified for Pangram 4.2 as a new boundary.",
+        "review": "Same-context read for meaning, curious-reader ordering and fidelity, including both neighbors; no blind or independent evidence. Candidate is not detector-confirmed."
+      },
+      {
+        "key": "jhāna-whole-route",
+        "indices": [
+          69
+        ],
+        "before": "I used to think John’s experience was mostly a modern map due to starting from more confusion, even though I already knew from DN 1, MN 26, and MN 36 that the Buddha learned mind-unification meditations (jhānas, where the mind gathers into one) from teachers before Buddhism, so that kind of unity as an initial practice stage is actually not new at all. His teachers mistook those states for enlightenment. The Buddha found them useful for steadying and purifying the mind before developing penetrative insight (vipassanā), but the states themselves didn’t liberate him. And no, vipassanā doesn’t mean Goenka-style body-scanning as many now believe.",
+        "after": "I used to think John’s stage map was mostly a modern thing, given that we start out from more confusion these days. Yet I already knew from DN 1, MN 26, and MN 36 that the Buddha himself had learned meditations for gathering the mind into one (the jhānas) from teachers before Buddhism. They mistook those states for enlightenment. The Buddha got into those states himself and found they didn’t liberate him. The jhānas did help him steady and purify his mind before he went on to develop penetrative insight (vipassanā). And no, vipassanā doesn’t mean Goenka-style body-scanning as many now believe.",
+        "diagnosis": "Prior local rearrangement of final sentences failed. Recover the author’s actual contradiction between his idea of a modern map and knowing of its ancient lineage; unpack the very long opening sentence, making the subsequent teacher/Buddha difference part of the narrative.",
+        "units": "Previous interpretation, modern greater confusion, existing awareness of three suttas, historical teachers and jhāna definition, unity as initial practice not new, teachers’ mistake, no liberation, steadying/purifying before insight, definition caveat. No new source fact.",
+        "baseline": [
+          {
+            "i": 69,
+            "High": 74,
+            "Medium": 0,
+            "Low": 30
+          }
+        ],
+        "status": "untested-proposal-only",
+        "review": "Same-context read for meaning, curious-reader ordering and fidelity, including both neighbors; no blind or independent evidence. Candidate is not detector-confirmed."
+      },
+      {
+        "key": "uncontained-observation-first",
+        "indices": [
+          93,
+          94
+        ],
+        "before": "I call this body-uncontained nibbāna now. It was a full unweaving because unified consciousness and the functioning body-world were gone, but unlike the fingers event I’ll tell you about below, which stayed inside the body’s sensations, its scope wasn’t limited to the body anymore. Even saying I saw the room from everywhere would leave an “I” in there seeing it. There was no “I,” or any one place the room was seen from.\nThe light flows were each presenting every other flow from every corner and angle, with no overall background experience containing them. What appeared may still have been conditioned by the room my body had just perceived. I’m hardly claiming all of reality everywhere was on display, nor did it need to be.",
+        "after": "The light flows were each presenting every other flow from every corner and angle, with no overall background experience containing them. Even saying I saw the room from everywhere would leave an “I” in there seeing it. There was no “I,” or any one place the room was seen from. Unified consciousness and the functioning body-world were gone, just as in the fingers event I’ll tell you about below. Both were full unweavings, but the fingers event stayed within the body’s sensations. That’s why I call the room event body-uncontained nibbāna.\nWhat appeared may still have been conditioned by the room my body had just perceived. I’m hardly claiming all of reality everywhere was on display, nor did it need to be.",
+        "diagnosis": "Prior perspective probe preserved abstract definition first then rearranged negatives; try a different order, preserve concrete percept exactly before the label and compare the two lived events afterward.",
+        "units": "Every original phenomenological and epistemic unit is retained. No addition about personal experience or attribution. Adjacent restored NDE paragraph will confound causal attribution in a single whole scan.",
+        "baseline": [
+          {
+            "i": 93,
+            "High": 44,
+            "Medium": 0,
+            "Low": 29
+          },
+          {
+            "i": 94,
+            "High": 37,
+            "Medium": 15,
+            "Low": 0
+          }
+        ],
+        "status": "untested-proposal-only",
+        "review": "Same-context read for meaning, curious-reader ordering and fidelity, including both neighbors; no blind or independent evidence. Candidate is not detector-confirmed."
+      },
+      {
+        "key": "living-arahant",
+        "indices": [
+          153
+        ],
+        "before": "Iti 44 makes that distinction between nibbāna and parinibbāna too. A living arahant has lost the craving for existence that would’ve gotten them reborn. But as you can see in Iti 44, they still have their preferences and still feel pleasure and pain. Outside of the actual nibbāna meditation, everything that got put together to let them function and feel those things is still working. That’s what I mean by “saṃsāric” in this article: the constructed functioning that’s capable of dukkha (suffering or unsatisfactoriness).",
+        "after": "Iti 44 makes that distinction too. We’re told that a living arahant still has preferences and still feels pleasure and pain, even though they’ve lost the craving for existence that would’ve gotten them reborn. Outside of the actual nibbāna meditation, everything that got put together to let them function and feel those things is still working. That’s what I mean by “saṃsāric” in this article: the constructed functioning that’s capable of dukkha (suffering or unsatisfactoriness).",
+        "diagnosis": "The current paragraph names the same source twice without telling the reader what distinction its details illustrate. Specify the source’s function once before the details and preserve the final term definition.",
+        "units": "Iti 44 distinction and living arahant not reborn due to loss of craving; preferences, pleasure and pain; constructed functioning outside of meditation; same exact 'saṃsāric' and dukkha definition.",
+        "baseline": [
+          {
+            "i": 153,
+            "High": 19,
+            "Medium": 65,
+            "Low": 0
+          }
+        ],
+        "status": "untested-proposal-only",
+        "review": "Same-context read for meaning, curious-reader ordering and fidelity, including both neighbors; no blind or independent evidence. Candidate is not detector-confirmed."
+      },
+      {
+        "key": "aggregates",
+        "indices": [
+          31
+        ],
+        "before": "So, I started branching off into Buddhist books to see if I could challenge myself & go further. The Buddha’s habit of breaking experience into aggregates – the five changing components of a person – form, sensation, perception, mind, and consciousness, seemed almost perversely backward. Here I’d finally found the One. Why was this guy taking everything apart?",
+        "after": "So, I started branching off into Buddhist books to see if I could challenge myself & go further. Here I’d finally found the One, and the Buddha kept breaking experience down into five aggregates (the changing components of a person): form, sensation, perception, mind, and consciousness. This seemed almost perversely backward to me. Why was this guy taking everything apart?",
+        "diagnosis": "Double interrupted list hides what struck Joel as perversely backward. Give the reader the definition and list in a normal clause before he expresses surprise; keep the two exact author-like closing sentences unless no other legitimate change exists.",
+        "units": [
+          "Starts branching out from unity to Buddhist books to challenge self and go further.",
+          "Buddha breaks experience into aggregates, five changing components of a person, form, sensation, perception, mind, consciousness.",
+          "This seemed perversely backward given having found the One; rhetorical question why taking everything apart."
+        ],
+        "baseline": [
+          {
+            "i": 31,
+            "High": 45,
+            "Medium": 7,
+            "Low": 6
+          }
+        ],
+        "status": "untested-proposal-only",
+        "review": "Same-context read for meaning, curious-reader ordering and fidelity, including both neighbors; no blind or independent evidence. Candidate is not detector-confirmed."
+      }
+    ],
+    "reverse_verified": true,
+    "scope_note": "Six bounded changes selected for reader improvements or recovery of prior owner wording. The single rejected tested guarantee pair is absent. The NDE test that was refused is absent; source restoration used instead.",
+    "baseline_target_counts": {
+      "High": 383,
+      "Medium": 118,
+      "Low": 99
+    },
+    "admission_status": "Experimental extension scan candidate, no independent reviewer/owner-delivery proof and no publication readiness claim. Exact current certified draft remains 15."
+  },
+  "credit_summary": {
+    "start_visible": 8,
+    "checked": 1,
+    "quoted_cost": 3,
+    "result_balance": 2,
+    "additional_attempt": "Provider out-of-trial-credits dialog, no receipt, no retry",
+    "remaining": "Cannot verify remaining spendable credits; displayed 2 contradicted by provider refusal."
+  },
+  "current_verified": "CONTEXT-REPAIR-15.txt",
+  "next": "Use the extension for the exact proposed candidate (free full check) or replenish the authorized Pangram account. Compare every actual window, restore 15 wherever regression, preserve direct owner edits, and seek a teaching question for repeatedly stuck p250–251 rather than another local rewrite."
 }
