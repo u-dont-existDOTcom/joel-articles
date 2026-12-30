@@ -1,0 +1,1393 @@
+{
+  "date": "2026-12-30",
+  "source": "CONTEXT-REPAIR-15.txt",
+  "source_blob": "d7f38a848201811e9d88396dd82d7781cc7f7e94",
+  "source_commit": "ac20b2e33c4370719fdbff2ff3c1dca1670601a6",
+  "user_scan": {
+    "id": "008b7729-6e1f-44a0-b340-71743a1ce648",
+    "model": "Pangram 4.2",
+    "provider_words": 17319,
+    "classification": "Human Written",
+    "human": 100,
+    "ai": 0,
+    "assisted": 0,
+    "alignment": "Exact after normalization of curly/straight quote characters and whitespace, 16,696 whitespace words from 12 verified parts",
+    "counts": {
+      "High": {
+        "windows": 68,
+        "words": 15406
+      },
+      "Medium": {
+        "windows": 66,
+        "words": 1046
+      },
+      "Low": {
+        "windows": 23,
+        "words": 244
+      }
+    },
+    "credits_visible": 8
+  },
+  "authority": "Owner explicitly requests repair of this exact scanned working candidate, not replacement of registered master or publication. Article-local current-state states master is behind live post. Registry retrieval failed twice via connector, branch file and local state read; no new claim of registered master authority. Exact owner-final passages unchanged.",
+  "lessons": [
+    {
+      "evidence": "Draft 15 full report vs prior residual checks",
+      "finding": "Short context High can revert to Low in exact whole scan: contact p160 (previous local 200 words all High, now 15 Low/34 Medium). Thus do not declare final confidence from local scans; conversely p216 entire paragraph High on full.",
+      "scope": "Specific contextual instability; not a universal detector cause."
+    },
+    {
+      "evidence": "p212-213 and owner awareness mostly High; p210 1-word Low on Jenga, p0 greeting and p292 Ehipassiko",
+      "finding": "Do not rewrite distinctive owner language or single-word jokes purely for label. Preserve near-miss useful improvements and inspect where substantive windows recur."
+    }
+  ],
+  "cases": [
+    {
+      "key": "nde-comparison",
+      "indices": [
+        95
+      ],
+      "before": "The closest comparison that’s worth mentioning is the out-of-body perception in some near-death experiences (which, btw, are even more interesting than reading “trip reports.”). You’ll see reports where people are seeing things from impossible angles, and some of these were actually verified by others in the room (for more detail on that, see this systematic analysis of near-death reports, the AWARE-II cardiac-arrest study, and a recent veridical-NDE evidence scale). I wasn’t floating around noticing details like some of those folks. What we seem to have in common is that the view was no longer limited to where the body was.",
+      "prev": "The light flows were each presenting every other flow from every corner and angle, with no overall background experience containing them. What appeared may still have been conditioned by the room my body had just perceived. I’m hardly claiming all of reality everywhere was on display, nor did it need to be.",
+      "next": "I had already gone thru the formless absorption of nothingness before the room event, and I had also experienced being everything as cosmic consciousness. Neither one liberated me the way nibbāna did. And I can imagine either one. Take everything away and you’ve got nothing, or expand the one experience you’re having now till it includes the whole universe.",
+      "counts": [
+        {
+          "i": 95,
+          "High": 69,
+          "Medium": 11,
+          "Low": 20
+        }
+      ],
+      "units": [
+        "Closest comparison is out-of-body perception reported in some NDEs; retain aside about trip reports.",
+        "Some reports from impossible angles, others present verified some; three source anchors exactly.",
+        "Joel was not floating around noticing details; only apparent commonality is view not limited to bodily location."
+      ],
+      "diagnosis": "The paragraph buries the specific commonality after evidence and a difference; first state what is comparable, then tell what was verified. No new source claim.",
+      "whitelist": "Reorder and clarify causal/explanatory progression in this exact model-touched prose; retain cited source anchor text, uncertainty, lived experience, distinctive phrasing where possible; never touch owner-final text or context.",
+      "status": "reserved",
+      "after": "The closest comparison that’s worth mentioning is the out-of-body perception in some near-death experiences (which, btw, are even more interesting than reading “trip reports.”). Some of those folks report seeing things from angles that would’ve been impossible from where their bodies were. That seems to be what we had in common, although I wasn’t floating around noticing details like some of them. Some of what they reported seeing was actually verified by others in the room (for more detail on that, see this systematic analysis of near-death reports, the AWARE-II cardiac-arrest study, and a recent veridical-NDE evidence scale).",
+      "context": "The light flows were each presenting every other flow from every corner and angle, with no overall background experience containing them. What appeared may still have been conditioned by the room my body had just perceived. I’m hardly claiming all of reality everywhere was on display, nor did it need to be.\nThe closest comparison that’s worth mentioning is the out-of-body perception in some near-death experiences (which, btw, are even more interesting than reading “trip reports.”). Some of those folks report seeing things from angles that would’ve been impossible from where their bodies were. That seems to be what we had in common, although I wasn’t floating around noticing details like some of them. Some of what they reported seeing was actually verified by others in the room (for more detail on that, see this systematic analysis of near-death reports, the AWARE-II cardiac-arrest study, and a recent veridical-NDE evidence scale).\nI had already gone thru the formless absorption of nothingness before the room event, and I had also experienced being everything as cosmic consciousness. Neither one liberated me the way nibbāna did. And I can imagine either one. Take everything away and you’ve got nothing, or expand the one experience you’re having now till it includes the whole universe.",
+      "cost_estimate": 3,
+      "prediction": "100% Human; target Low eliminated or materially reduced, no substantive neighboring regression. Isolated tiny jokes/emoji not worth changing.",
+      "preflight": "Read against source and neighbors: exact context preserved; all enumerated units retained. Source anchors and quotations unchanged; no added specific facts/experiences. Same-context two editorial reads, not independent. Use exact reviewed candidate; likely but not guaranteed local improvement."
+    },
+    {
+      "key": "stream-entry-guarantees",
+      "indices": [
+        250,
+        251
+      ],
+      "before": "And what if you die having only understood the theory? In AN 4.191 a monk in that situation can get reborn among heavenly beings even if he wasn’t mindful when he died. It might take him a while to remember the Dhamma up there, but once he does he can get to “the destination” (stream entry) pretty quickly.\nSN 25.1 gives an even stronger guarantee. If you’ve fully accepted the Dhamma, whether on faith or because you’ve thought it through, you’re irreversibly on your way to stream entry by the time you die. And you’re incapable of doing anything so evil it would get you reborn in a lower realm.",
+      "prev": "Two of the fetters that AN 3.87 says you’ve gotten rid of at stream entry we’ve already talked about: identity view and doubt about the path. The third one is clinging to habits or practices on the assumption that just doing them will get you enlightened. Having lost those three fetters, you’re now safe from the states of woe and certain to reach awakening. As you go through the later stages, passion, aversion and delusion keep getting weaker till the rest of the fetters are gone too.",
+      "next": "I know a few people who seem to have had several genuine openings into nibbāna and kept going back and forth afterward between interpreting it as Advaita-style Unity and Buddhist Untying. One of them, Jackson Peterson, who’s something of a guru himself, would swing back and forth like a ridiculous pendulum practically every day in public on the AtR Facebook group.",
+      "counts": [
+        {
+          "i": 250,
+          "High": 0,
+          "Medium": 48,
+          "Low": 10
+        },
+        {
+          "i": 251,
+          "High": 0,
+          "Medium": 28,
+          "Low": 24
+        }
+      ],
+      "units": [
+        "Question: dying with theoretical understanding only.",
+        "AN 4.191 allows heavenly rebirth for a monk not mindful when dying; delay remembering Dhamma, then quickly reach “the destination” (stream entry).",
+        "SN 25.1 gives stronger guarantee if Dhamma fully accepted on faith or reflection; irreversible stream entry by death; incapable of acts sufficiently evil for lower realm rebirth."
+      ],
+      "diagnosis": "Prior attempt moved condition ahead of same generic stronger-guarantee formula and failed. Compare different approach: tell precise timing contrast between rebirth before realization and guarantee of realization before death, then explain the ethical guarantee in that timing.",
+      "whitelist": "Reorder and clarify causal/explanatory progression in this exact model-touched prose; retain cited source anchor text, uncertainty, lived experience, distinctive phrasing where possible; never touch owner-final text or context.",
+      "status": "reserved",
+      "after": "Can you still get to stream entry if you die having only understood the theory? In AN 4.191 a monk in that situation can get reborn among heavenly beings even if he wasn’t mindful when he died. It might take him a while to remember the Dhamma up there, but once he does he can get to “the destination” (stream entry) pretty quickly.\nBut if you’ve fully accepted the Dhamma, whether on faith or because you’ve thought it through, SN 25.1 says you’re bound to get to stream entry before you can die. And even before you get there you’re incapable of doing anything so evil it would get you reborn in a lower realm.",
+      "context": "Two of the fetters that AN 3.87 says you’ve gotten rid of at stream entry we’ve already talked about: identity view and doubt about the path. The third one is clinging to habits or practices on the assumption that just doing them will get you enlightened. Having lost those three fetters, you’re now safe from the states of woe and certain to reach awakening. As you go through the later stages, passion, aversion and delusion keep getting weaker till the rest of the fetters are gone too.\nCan you still get to stream entry if you die having only understood the theory? In AN 4.191 a monk in that situation can get reborn among heavenly beings even if he wasn’t mindful when he died. It might take him a while to remember the Dhamma up there, but once he does he can get to “the destination” (stream entry) pretty quickly.\nBut if you’ve fully accepted the Dhamma, whether on faith or because you’ve thought it through, SN 25.1 says you’re bound to get to stream entry before you can die. And even before you get there you’re incapable of doing anything so evil it would get you reborn in a lower realm.\nI know a few people who seem to have had several genuine openings into nibbāna and kept going back and forth afterward between interpreting it as Advaita-style Unity and Buddhist Untying. One of them, Jackson Peterson, who’s something of a guru himself, would swing back and forth like a ridiculous pendulum practically every day in public on the AtR Facebook group.",
+      "cost_estimate": 3,
+      "prediction": "100% Human; target Low eliminated or materially reduced, no substantive neighboring regression. Isolated tiny jokes/emoji not worth changing.",
+      "preflight": "Read against source and neighbors: exact context preserved; all enumerated units retained. Source anchors and quotations unchanged; no added specific facts/experiences. Same-context two editorial reads, not independent. Use exact reviewed candidate; likely but not guaranteed local improvement.",
+      "admission": {
+        "schema": "joel-reviewed-browser-v1",
+        "items": [
+          [
+            "stream-entry-guarantees",
+            "Two of the fetters that AN 3.87 says you’ve gotten rid of at stream entry we’ve already talked about: identity view and doubt about the path. The third one is clinging to habits or practices on the assumption that just doing them will get you enlightened. Having lost those three fetters, you’re now safe from the states of woe and certain to reach awakening. As you go through the later stages, passion, aversion and delusion keep getting weaker till the rest of the fetters are gone too.\nCan you still get to stream entry if you die having only understood the theory? In AN 4.191 a monk in that situation can get reborn among heavenly beings even if he wasn’t mindful when he died. It might take him a while to remember the Dhamma up there, but once he does he can get to “the destination” (stream entry) pretty quickly.\nBut if you’ve fully accepted the Dhamma, whether on faith or because you’ve thought it through, SN 25.1 says you’re bound to get to stream entry before you can die. And even before you get there you’re incapable of doing anything so evil it would get you reborn in a lower realm.\nI know a few people who seem to have had several genuine openings into nibbāna and kept going back and forth afterward between interpreting it as Advaita-style Unity and Buddhist Untying. One of them, Jackson Peterson, who’s something of a guru himself, would swing back and forth like a ridiculous pendulum practically every day in public on the AtR Facebook group.",
+            "9f4c6cc02c503c574092f2ef733db28842ec3f94aa515ed7c410c61d43a77142",
+            "nibbana-stream-entry-guarantees-p250-251#1"
+          ]
+        ]
+      },
+      "early_read": {
+        "schema": "early-read-v2",
+        "sha256": "9f4c6cc02c503c574092f2ef733db28842ec3f94aa515ed7c410c61d43a77142",
+        "status": "PASS",
+        "links": [
+          [
+            "Two of the fetters",
+            "Connects to the earlier explanation of the characteristics of stream entry and reminds the reader of the two already discussed."
+          ],
+          [
+            "The third one",
+            "Completes the immediately announced group with the specific form of clinging."
+          ],
+          [
+            "Having lost those three fetters",
+            "Specifies the consequence of the three named losses."
+          ],
+          [
+            "As you go through the later stages",
+            "Answers what remains after stream entry rather than implying all fetters already vanished."
+          ],
+          [
+            "Can you still get to stream entry",
+            "Immediately makes the unresolved case clear: death before fruition despite theoretical understanding."
+          ],
+          [
+            "In AN 4.191",
+            "The citation is wanted because the previous sentence posed exactly the case this source addresses."
+          ],
+          [
+            "It might take him a while",
+            "Explains why rebirth among heavenly beings matters: remembering Dhamma leads to the stated destination."
+          ],
+          [
+            "But if you’ve fully accepted the Dhamma",
+            "Contrasts acceptance with merely theoretical understanding; specific timing before death shows how the second guarantee is stronger."
+          ],
+          [
+            "And even before you get there",
+            "Retains the additional moral guarantee and explicitly places it before the attainment named immediately before."
+          ],
+          [
+            "I know a few people",
+            "Turns from what theory/acceptance guarantees to the next question of how people discern openings and their interpretations."
+          ],
+          [
+            "One of them, Jackson Peterson",
+            "Gives the particular example behind the immediately preceding claim, preserving Joel's humor and degree of frequency."
+          ]
+        ],
+        "cuts": "Changed the question to explicitly name stream entry and replaced a generic stronger-guarantee lead with the exact distinction in timing. Both sources and consequences retain their original claims; the shift to authentication remains unchanged.",
+        "sentence_quotes": [
+          "Two of the fetters that AN 3.87 says you’ve gotten rid of at stream entry we’ve already talked about: identity view and doubt about the path.",
+          "The third one is clinging to habits or practices on the assumption that just doing them will get you enlightened.",
+          "Having lost those three fetters, you’re now safe from the states of woe and certain to reach awakening.",
+          "As you go through the later stages, passion, aversion and delusion keep getting weaker till the rest of the fetters are gone too.",
+          "Can you still get to stream entry if you die having only understood the theory?",
+          "In AN 4.191 a monk in that situation can get reborn among heavenly beings even if he wasn’t mindful when he died.",
+          "It might take him a while to remember the Dhamma up there, but once he does he can get to “the destination” (stream entry) pretty quickly.",
+          "But if you’ve fully accepted the Dhamma, whether on faith or because you’ve thought it through, SN 25.1 says you’re bound to get to stream entry before you can die.",
+          "And even before you get there you’re incapable of doing anything so evil it would get you reborn in a lower realm.",
+          "I know a few people who seem to have had several genuine openings into nibbāna and kept going back and forth afterward between interpreting it as Advaita-style Unity and Buddhist Untying.",
+          "One of them, Jackson Peterson, who’s something of a guru himself, would swing back and forth like a ridiculous pendulum practically every day in public on the AtR Facebook group."
+        ],
+        "findings": [],
+        "resolutions": [],
+        "sentences_for_reference": [
+          "Two of the fetters that AN 3.87 says you’ve gotten rid of at stream entry we’ve already talked about: identity view and doubt about the path.",
+          "The third one is clinging to habits or practices on the assumption that just doing them will get you enlightened.",
+          "Having lost those three fetters, you’re now safe from the states of woe and certain to reach awakening.",
+          "As you go through the later stages, passion, aversion and delusion keep getting weaker till the rest of the fetters are gone too.",
+          "Can you still get to stream entry if you die having only understood the theory?",
+          "In AN 4.191 a monk in that situation can get reborn among heavenly beings even if he wasn’t mindful when he died.",
+          "It might take him a while to remember the Dhamma up there, but once he does he can get to “the destination” (stream entry) pretty quickly.",
+          "But if you’ve fully accepted the Dhamma, whether on faith or because you’ve thought it through, SN 25.1 says you’re bound to get to stream entry before you can die.",
+          "And even before you get there you’re incapable of doing anything so evil it would get you reborn in a lower realm.",
+          "I know a few people who seem to have had several genuine openings into nibbāna and kept going back and forth afterward between interpreting it as Advaita-style Unity and Buddhist Untying.",
+          "One of them, Jackson Peterson, who’s something of a guru himself, would swing back and forth like a ridiculous pendulum practically every day in public on the AtR Facebook group."
+        ]
+      },
+      "prediction_record": {
+        "at": "2026-12-30T14:25:30Z",
+        "call": "Human",
+        "chance": 0.9,
+        "detector": "Pangram 4.2 (web app)",
+        "diagnosis": "Prior exact p251 try moved the condition before the generic guarantee, but failed; compare the timing distinction across both paragraphs: theoretical understanding and later rebirth versus fully accepting the Dhamma and attainment before death.",
+        "early_read": {
+          "cuts": "Changed the question to explicitly name stream entry and replaced a generic stronger-guarantee lead with the exact distinction in timing. Both sources and consequences retain their original claims; the shift to authentication remains unchanged.",
+          "findings": [],
+          "links": [
+            [
+              "Two of the fetters",
+              "Connects to the earlier explanation of the characteristics of stream entry and reminds the reader of the two already discussed."
+            ],
+            [
+              "The third one",
+              "Completes the immediately announced group with the specific form of clinging."
+            ],
+            [
+              "Having lost those three fetters",
+              "Specifies the consequence of the three named losses."
+            ],
+            [
+              "As you go through the later stages",
+              "Answers what remains after stream entry rather than implying all fetters already vanished."
+            ],
+            [
+              "Can you still get to stream entry",
+              "Immediately makes the unresolved case clear: death before fruition despite theoretical understanding."
+            ],
+            [
+              "In AN 4.191",
+              "The citation is wanted because the previous sentence posed exactly the case this source addresses."
+            ],
+            [
+              "It might take him a while",
+              "Explains why rebirth among heavenly beings matters: remembering Dhamma leads to the stated destination."
+            ],
+            [
+              "But if you’ve fully accepted the Dhamma",
+              "Contrasts acceptance with merely theoretical understanding; specific timing before death shows how the second guarantee is stronger."
+            ],
+            [
+              "And even before you get there",
+              "Retains the additional moral guarantee and explicitly places it before the attainment named immediately before."
+            ],
+            [
+              "I know a few people",
+              "Turns from what theory/acceptance guarantees to the next question of how people discern openings and their interpretations."
+            ],
+            [
+              "One of them, Jackson Peterson",
+              "Gives the particular example behind the immediately preceding claim, preserving Joel's humor and degree of frequency."
+            ]
+          ],
+          "resolutions": [],
+          "schema": "early-read-v2",
+          "sentence_quotes": [
+            "Two of the fetters that AN 3.87 says you’ve gotten rid of at stream entry we’ve already talked about: identity view and doubt about the path.",
+            "The third one is clinging to habits or practices on the assumption that just doing them will get you enlightened.",
+            "Having lost those three fetters, you’re now safe from the states of woe and certain to reach awakening.",
+            "As you go through the later stages, passion, aversion and delusion keep getting weaker till the rest of the fetters are gone too.",
+            "Can you still get to stream entry if you die having only understood the theory?",
+            "In AN 4.191 a monk in that situation can get reborn among heavenly beings even if he wasn’t mindful when he died.",
+            "It might take him a while to remember the Dhamma up there, but once he does he can get to “the destination” (stream entry) pretty quickly.",
+            "But if you’ve fully accepted the Dhamma, whether on faith or because you’ve thought it through, SN 25.1 says you’re bound to get to stream entry before you can die.",
+            "And even before you get there you’re incapable of doing anything so evil it would get you reborn in a lower realm.",
+            "I know a few people who seem to have had several genuine openings into nibbāna and kept going back and forth afterward between interpreting it as Advaita-style Unity and Buddhist Untying.",
+            "One of them, Jackson Peterson, who’s something of a guru himself, would swing back and forth like a ridiculous pendulum practically every day in public on the AtR Facebook group."
+          ],
+          "sha256": "9f4c6cc02c503c574092f2ef733db28842ec3f94aa515ed7c410c61d43a77142",
+          "status": "PASS"
+        },
+        "first_fix": "Previous attempts were assessed in CONTEXT-CHECKS-9.json; this repair changes the relationship between two paragraphs.",
+        "humanized": "Reordered timing and separated the consequences; preserved all source references and scope, unchanged neighboring paragraphs",
+        "id": "nibbana-stream-entry-guarantees-p250-251#1",
+        "key": "stream-entry-guarantees",
+        "lineage": "nibbana-stream-entry-guarantees-p250-251",
+        "reader": "The previous p251 candidate kept the vague stronger guarantee and buried its actual timing in a long sentence. In the new pair, ask explicitly about stream entry after dying and express the second source as attaining before dying, then separately place the ethical guarantee before attainment.",
+        "scope": "pair",
+        "sha256": "9f4c6cc02c503c574092f2ef733db28842ec3f94aa515ed7c410c61d43a77142",
+        "shading_expected": "Target Low windows eliminated or materially reduced, substantive adjoining windows not worsened",
+        "tells": [
+          "Prior 'SN 25.1 gives an even stronger guarantee' delays the substantive contrast; 'by the time you die' buries timing behind the abstract 'irreversibly on your way'. In the pair the question did not name stream entry."
+        ],
+        "text": "Two of the fetters that AN 3.87 says you’ve gotten rid of at stream entry we’ve already talked about: identity view and doubt about the path. The third one is clinging to habits or practices on the assumption that just doing them will get you enlightened. Having lost those three fetters, you’re now safe from the states of woe and certain to reach awakening. As you go through the later stages, passion, aversion and delusion keep getting weaker till the rest of the fetters are gone too.\nCan you still get to stream entry if you die having only understood the theory? In AN 4.191 a monk in that situation can get reborn among heavenly beings even if he wasn’t mindful when he died. It might take him a while to remember the Dhamma up there, but once he does he can get to “the destination” (stream entry) pretty quickly.\nBut if you’ve fully accepted the Dhamma, whether on faith or because you’ve thought it through, SN 25.1 says you’re bound to get to stream entry before you can die. And even before you get there you’re incapable of doing anything so evil it would get you reborn in a lower realm.\nI know a few people who seem to have had several genuine openings into nibbāna and kept going back and forth afterward between interpreting it as Advaita-style Unity and Buddhist Untying. One of them, Jackson Peterson, who’s something of a guru himself, would swing back and forth like a ridiculous pendulum practically every day in public on the AtR Facebook group.",
+        "try": 1,
+        "type": "prediction",
+        "words": 263
+      }
+    },
+    {
+      "key": "aggregates",
+      "indices": [
+        31
+      ],
+      "before": "So, I started branching off into Buddhist books to see if I could challenge myself & go further. The Buddha’s habit of breaking experience into aggregates – the five changing components of a person – form, sensation, perception, mind, and consciousness, seemed almost perversely backward. Here I’d finally found the One. Why was this guy taking everything apart?",
+      "prev": "Many people get stuck at that stage, because it’s a nice one. But I’m a curious cat with less than 9 lives left, and I wanted to know about this guy called Buddha who was strangely absent from Buddha at the Gas Pump interviews!",
+      "next": "🫶🏿 May All Beings Be Loving, Peaceful & Free 🫶🏿",
+      "counts": [
+        {
+          "i": 31,
+          "High": 45,
+          "Medium": 7,
+          "Low": 6
+        }
+      ],
+      "units": [
+        "Starts branching out from unity to Buddhist books to challenge self and go further.",
+        "Buddha breaks experience into aggregates, five changing components of a person, form, sensation, perception, mind, consciousness.",
+        "This seemed perversely backward given having found the One; rhetorical question why taking everything apart."
+      ],
+      "diagnosis": "Double interrupted list hides what struck Joel as perversely backward. Give the reader the definition and list in a normal clause before he expresses surprise; keep the two exact author-like closing sentences unless no other legitimate change exists.",
+      "whitelist": "Reorder and clarify causal/explanatory progression in this exact model-touched prose; retain cited source anchor text, uncertainty, lived experience, distinctive phrasing where possible; never touch owner-final text or context.",
+      "status": "reserved",
+      "after": "So, I started branching off into Buddhist books to see if I could challenge myself & go further. Here I’d finally found the One and the Buddha kept breaking experience down into five aggregates (the changing components of a person): form, sensation, perception, mind, and consciousness. This seemed almost perversely backward to me. Why was this guy taking everything apart?",
+      "context": "Many people get stuck at that stage, because it’s a nice one. But I’m a curious cat with less than 9 lives left, and I wanted to know about this guy called Buddha who was strangely absent from Buddha at the Gas Pump interviews!\nSo, I started branching off into Buddhist books to see if I could challenge myself & go further. Here I’d finally found the One and the Buddha kept breaking experience down into five aggregates (the changing components of a person): form, sensation, perception, mind, and consciousness. This seemed almost perversely backward to me. Why was this guy taking everything apart?\n🫶🏿 May All Beings Be Loving, Peaceful & Free 🫶🏿",
+      "cost_estimate": 2,
+      "prediction": "100% Human; target Low eliminated or materially reduced, no substantive neighboring regression. Isolated tiny jokes/emoji not worth changing.",
+      "preflight": "Read against source and neighbors: exact context preserved; all enumerated units retained. Source anchors and quotations unchanged; no added specific facts/experiences. Same-context two editorial reads, not independent. Use exact reviewed candidate; likely but not guaranteed local improvement."
+    }
+  ],
+  "remaining": [
+    {
+      "i": 0,
+      "counts": {
+        "High": 96,
+        "Medium": 0,
+        "Low": 3
+      },
+      "spans": [
+        {
+          "k": "Low",
+          "text": "Hello Lovey Bunny!!"
+        }
+      ]
+    },
+    {
+      "i": 2,
+      "counts": {
+        "High": 28,
+        "Medium": 1,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "Why?"
+        }
+      ]
+    },
+    {
+      "i": 31,
+      "counts": {
+        "High": 45,
+        "Medium": 7,
+        "Low": 6
+      },
+      "spans": [
+        {
+          "k": "Low",
+          "text": "Here I’d finally found the One."
+        },
+        {
+          "k": "Medium",
+          "text": "Why was this guy taking everything apart?"
+        }
+      ]
+    },
+    {
+      "i": 59,
+      "counts": {
+        "High": 87,
+        "Medium": 6,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "He couldn’t even tell a novice."
+        }
+      ]
+    },
+    {
+      "i": 63,
+      "counts": {
+        "High": 34,
+        "Medium": 7,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "That gave me something to practice toward."
+        }
+      ]
+    },
+    {
+      "i": 69,
+      "counts": {
+        "High": 74,
+        "Medium": 0,
+        "Low": 30
+      },
+      "spans": [
+        {
+          "k": "Low",
+          "text": "His teachers mistook those states for enlightenment. The Buddha found them useful for steadying and purifying the mind before developing penetrative insight (vipassanā), but the states themselves didn’t liberate him."
+        }
+      ]
+    },
+    {
+      "i": 71,
+      "counts": {
+        "High": 24,
+        "Medium": 26,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "First you use unification to let go of diversity. I’d explain that as gathering your scattered mental processes so your attention’s all going in one direction."
+        }
+      ]
+    },
+    {
+      "i": 92,
+      "counts": {
+        "High": 40,
+        "Medium": 38,
+        "Low": 18
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "I was gone."
+        },
+        {
+          "k": "Medium",
+          "text": "The colors didn’t add up to one experience, one scene with somebody watching it."
+        },
+        {
+          "k": "Low",
+          "text": "There was no cosmic knower behind them congratulating himself on his achievement. There was no black void either."
+        },
+        {
+          "k": "Medium",
+          "text": "Those flows were infinitely more intimate, beautiful and alive than anything I ordinarily perceive, and none of them belonged to anybody."
+        }
+      ]
+    },
+    {
+      "i": 93,
+      "counts": {
+        "High": 44,
+        "Medium": 0,
+        "Low": 29
+      },
+      "spans": [
+        {
+          "k": "Low",
+          "text": "Even saying I saw the room from everywhere would leave an “I” in there seeing it. There was no “I,” or any one place the room was seen from."
+        }
+      ]
+    },
+    {
+      "i": 94,
+      "counts": {
+        "High": 37,
+        "Medium": 15,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "What appeared may still have been conditioned by the room my body had just perceived."
+        }
+      ]
+    },
+    {
+      "i": 95,
+      "counts": {
+        "High": 69,
+        "Medium": 11,
+        "Low": 20
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "I wasn’t floating around noticing details like some of those folks."
+        },
+        {
+          "k": "Low",
+          "text": "What we seem to have in common is that the view was no longer limited to where the body was."
+        }
+      ]
+    },
+    {
+      "i": 96,
+      "counts": {
+        "High": 24,
+        "Medium": 21,
+        "Low": 14
+      },
+      "spans": [
+        {
+          "k": "Low",
+          "text": "Neither one liberated me the way nibbāna did. And I can imagine either one."
+        },
+        {
+          "k": "Medium",
+          "text": "Take everything away and you’ve got nothing, or expand the one experience you’re having now till it includes the whole universe."
+        }
+      ]
+    },
+    {
+      "i": 97,
+      "counts": {
+        "High": 47,
+        "Medium": 27,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "You could explain to a fish exactly how air moves and what it’s like to breathe it and he still couldn’t imagine being out of the water."
+        }
+      ]
+    },
+    {
+      "i": 98,
+      "counts": {
+        "High": 44,
+        "Medium": 5,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "No cosmic orgasms, no screaming."
+        }
+      ]
+    },
+    {
+      "i": 99,
+      "counts": {
+        "High": 5,
+        "Medium": 17,
+        "Low": 24
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "I have no idea, since the unified world in which I’d experience time going by wasn’t there."
+        },
+        {
+          "k": "Low",
+          "text": "Eventually there was a room and a body in it again, and there I was experiencing it all as somebody with a life story."
+        }
+      ]
+    },
+    {
+      "i": 101,
+      "counts": {
+        "High": 17,
+        "Medium": 14,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "It was parked, don’t worry! Although I later found out it wasn’t my car."
+        }
+      ]
+    },
+    {
+      "i": 102,
+      "counts": {
+        "High": 53,
+        "Medium": 10,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "Each finger was a whole flow of experience unto itself."
+        }
+      ]
+    },
+    {
+      "i": 106,
+      "counts": {
+        "High": 48,
+        "Medium": 26,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "So “body-limited” doesn’t mean the unification only came partly undone. It came completely undone both times."
+        },
+        {
+          "k": "Medium",
+          "text": "I’ll get into what fruition and stream entry mean below."
+        }
+      ]
+    },
+    {
+      "i": 122,
+      "counts": {
+        "High": 51,
+        "Medium": 10,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "This question of rebirth became personal after my father died."
+        }
+      ]
+    },
+    {
+      "i": 132,
+      "counts": {
+        "High": 34,
+        "Medium": 2,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "“Free will”?"
+        }
+      ]
+    },
+    {
+      "i": 133,
+      "counts": {
+        "High": 25,
+        "Medium": 24,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "A color colors the coloring book with nobody holding the crayon. By the time somebody comes along to claim the experience it’s already complete."
+        }
+      ]
+    },
+    {
+      "i": 134,
+      "counts": {
+        "High": 56,
+        "Medium": 16,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "To explain what I think I saw in that room I have to correct something first."
+        }
+      ]
+    },
+    {
+      "i": 135,
+      "counts": {
+        "High": 23,
+        "Medium": 6,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "The fire depends on its fuel."
+        }
+      ]
+    },
+    {
+      "i": 140,
+      "counts": {
+        "High": 30,
+        "Medium": 7,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "I can still do everything just fine."
+        }
+      ]
+    },
+    {
+      "i": 141,
+      "counts": {
+        "High": 58,
+        "Medium": 18,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "So which bird got untied?"
+        },
+        {
+          "k": "Medium",
+          "text": "Somebody touches one of them and they all go back to being one."
+        }
+      ]
+    },
+    {
+      "i": 142,
+      "counts": {
+        "High": 93,
+        "Medium": 9,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "You won’t find that spelled out in the suttas."
+        }
+      ]
+    },
+    {
+      "i": 151,
+      "counts": {
+        "High": 0,
+        "Medium": 22,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "Reassembly: my body and the scene come back together. I remember who I am and I can go about my business again."
+        }
+      ]
+    },
+    {
+      "i": 152,
+      "counts": {
+        "High": 15,
+        "Medium": 16,
+        "Low": 2
+      },
+      "spans": [
+        {
+          "k": "Low",
+          "text": "no rebirth."
+        },
+        {
+          "k": "Medium",
+          "text": "It’s by experiencing nibbāna while we’re alive that we can know where all this is headed."
+        }
+      ]
+    },
+    {
+      "i": 153,
+      "counts": {
+        "High": 19,
+        "Medium": 65,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "Iti 44 makes that distinction between nibbāna and parinibbāna too. A living arahant has lost the craving for existence that would’ve gotten them reborn. But as you can see in Iti 44, they still have their preferences and still feel pleasure and pain. Outside of the actual nibbāna meditation, everything that got put together to let them function and feel those things is still working."
+        }
+      ]
+    },
+    {
+      "i": 154,
+      "counts": {
+        "High": 73,
+        "Medium": 4,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "The suttas disagree, tho."
+        }
+      ]
+    },
+    {
+      "i": 155,
+      "counts": {
+        "High": 66,
+        "Medium": 13,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "His paper is here and I get into it in the research report.)"
+        }
+      ]
+    },
+    {
+      "i": 156,
+      "counts": {
+        "High": 66,
+        "Medium": 7,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "Then there’s all this business of touching."
+        }
+      ]
+    },
+    {
+      "i": 158,
+      "counts": {
+        "High": 28,
+        "Medium": 18,
+        "Low": 5
+      },
+      "spans": [
+        {
+          "k": "Low",
+          "text": "Anyway, back to my fingers."
+        },
+        {
+          "k": "Medium",
+          "text": "Then suddenly, “Oh, those are just my fingers!” Where did the guy whose fingers they were come from?"
+        }
+      ]
+    },
+    {
+      "i": 159,
+      "counts": {
+        "High": 27,
+        "Medium": 25,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "I think the whole process of assembling a “world” starts with these appearances, or awareness flows, getting together locally, kind of like a MeetUp group."
+        }
+      ]
+    },
+    {
+      "i": 160,
+      "counts": {
+        "High": 33,
+        "Medium": 34,
+        "Low": 15
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "When the Buddha talks about contact (phassa) in SN 12.44 he’s starting with the eye and forms."
+        },
+        {
+          "k": "Low",
+          "text": "Eye-consciousness arises depending on those two, and he calls the meeting of all three contact."
+        },
+        {
+          "k": "Medium",
+          "text": "I think those little local meetings of the flows helped form the eye as well as eye-consciousness."
+        }
+      ]
+    },
+    {
+      "i": 162,
+      "counts": {
+        "High": 12,
+        "Medium": 9,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "When blue is just blue, I call that awareness."
+        }
+      ]
+    },
+    {
+      "i": 163,
+      "counts": {
+        "High": 54,
+        "Medium": 10,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "Pāli doesn’t give me separate nouns for those two things."
+        }
+      ]
+    },
+    {
+      "i": 164,
+      "counts": {
+        "High": 41,
+        "Medium": 10,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "But it didn’t take somebody there to make them different!"
+        }
+      ]
+    },
+    {
+      "i": 170,
+      "counts": {
+        "High": 76,
+        "Medium": 7,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "Compared to ordinary life, that was bliss!"
+        }
+      ]
+    },
+    {
+      "i": 179,
+      "counts": {
+        "High": 126,
+        "Medium": 3,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "Light weighs nothing."
+        }
+      ]
+    },
+    {
+      "i": 185,
+      "counts": {
+        "High": 78,
+        "Medium": 27,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "You could still suffer."
+        },
+        {
+          "k": "Medium",
+          "text": "With the capacity for suffering gone, you might expect what remains to be neutral. But what seems to be left is supreme bliss."
+        }
+      ]
+    },
+    {
+      "i": 196,
+      "counts": {
+        "High": 17,
+        "Medium": 54,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "Well, why would you need a sun to light up light? The light I’m talking about doesn’t come from objects in the material world."
+        },
+        {
+          "k": "Medium",
+          "text": "Until you’ve assembled a body and a world for that body to stand on, nothing can find any footing, including suffering. It hasn’t got anywhere to land (or sprout from)."
+        }
+      ]
+    },
+    {
+      "i": 210,
+      "counts": {
+        "High": 114,
+        "Medium": 9,
+        "Low": 1
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "Remove either one and down goes the other one."
+        },
+        {
+          "k": "Low",
+          "text": "Jenga!"
+        }
+      ]
+    },
+    {
+      "i": 237,
+      "counts": {
+        "High": 23,
+        "Medium": 0,
+        "Low": 3
+      },
+      "spans": [
+        {
+          "k": "Low",
+          "text": "Pretty smart arrangement."
+        }
+      ]
+    },
+    {
+      "i": 249,
+      "counts": {
+        "High": 46,
+        "Medium": 41,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "Having lost those three fetters, you’re now safe from the states of woe and certain to reach awakening. As you go through the later stages, passion, aversion and delusion keep getting weaker till the rest of the fetters are gone too."
+        }
+      ]
+    },
+    {
+      "i": 250,
+      "counts": {
+        "High": 0,
+        "Medium": 48,
+        "Low": 10
+      },
+      "spans": [
+        {
+          "k": "Low",
+          "text": "And what if you die having only understood the theory?"
+        },
+        {
+          "k": "Medium",
+          "text": "In AN 4.191 a monk in that situation can get reborn among heavenly beings even if he wasn’t mindful when he died. It might take him a while to remember the Dhamma up there, but once he does he can get to “the destination” (stream entry) pretty quickly."
+        }
+      ]
+    },
+    {
+      "i": 251,
+      "counts": {
+        "High": 0,
+        "Medium": 28,
+        "Low": 24
+      },
+      "spans": [
+        {
+          "k": "Low",
+          "text": "SN 25.1 gives an even stronger guarantee."
+        },
+        {
+          "k": "Medium",
+          "text": "If you’ve fully accepted the Dhamma, whether on faith or because you’ve thought it through, you’re irreversibly on your way to stream entry by the time you die."
+        },
+        {
+          "k": "Low",
+          "text": "And you’re incapable of doing anything so evil it would get you reborn in a lower realm."
+        }
+      ]
+    },
+    {
+      "i": 252,
+      "counts": {
+        "High": 30,
+        "Medium": 31,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "I know a few people who seem to have had several genuine openings into nibbāna and kept going back and forth afterward between interpreting it as Advaita-style Unity and Buddhist Untying."
+        }
+      ]
+    },
+    {
+      "i": 253,
+      "counts": {
+        "High": 53,
+        "Medium": 14,
+        "Low": 10
+      },
+      "spans": [
+        {
+          "k": "Low",
+          "text": "But then how reliable am I at authenticating it myself?"
+        },
+        {
+          "k": "Medium",
+          "text": "We know from DN 16 that you could do that in the Buddha’s time."
+        }
+      ]
+    },
+    {
+      "i": 256,
+      "counts": {
+        "High": 24,
+        "Medium": 12,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "How much less could you get by on and still be content?"
+        }
+      ]
+    },
+    {
+      "i": 265,
+      "counts": {
+        "High": 35,
+        "Medium": 6,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "I couldn’t undo what I’d seen."
+        }
+      ]
+    },
+    {
+      "i": 272,
+      "counts": {
+        "High": 81,
+        "Medium": 17,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "For the full nerdy tour of those studies see the research report."
+        },
+        {
+          "k": "Medium",
+          "text": "For that you’ve gotta meditate."
+        }
+      ]
+    },
+    {
+      "i": 274,
+      "counts": {
+        "High": 15,
+        "Medium": 4,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "Take note, young grasshopper."
+        }
+      ]
+    },
+    {
+      "i": 275,
+      "counts": {
+        "High": 57,
+        "Medium": 19,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "This might work even better walking."
+        },
+        {
+          "k": "Medium",
+          "text": "Either way, see if that sense of being somebody loosens up at all."
+        }
+      ]
+    },
+    {
+      "i": 276,
+      "counts": {
+        "High": 32,
+        "Medium": 14,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "The more the senses come untied, the harder it gets to do ordinary things."
+        }
+      ]
+    },
+    {
+      "i": 278,
+      "counts": {
+        "High": 40,
+        "Medium": 13,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "Sometimes I just get a taste of it, sometimes quite a bit more."
+        }
+      ]
+    },
+    {
+      "i": 279,
+      "counts": {
+        "High": 13,
+        "Medium": 13,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "If you’re still the Watcher looking at one body, nothing’s come untied yet."
+        }
+      ]
+    },
+    {
+      "i": 281,
+      "counts": {
+        "High": 0,
+        "Medium": 14,
+        "Low": 1
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "So far I’ve always come back. Most of the unification comes back with me."
+        },
+        {
+          "k": "Low",
+          "text": "Usually."
+        }
+      ]
+    },
+    {
+      "i": 282,
+      "counts": {
+        "High": 54,
+        "Medium": 18,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "That’s a release valve I never had before. I need more than a quiet moment to go deeper."
+        }
+      ]
+    },
+    {
+      "i": 283,
+      "counts": {
+        "High": 25,
+        "Medium": 7,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "Try it somewhere safe."
+        },
+        {
+          "k": "Medium",
+          "text": "Any more loving?"
+        }
+      ]
+    },
+    {
+      "i": 290,
+      "counts": {
+        "High": 97,
+        "Medium": 9,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "He won’t even try to give you a simile!"
+        }
+      ]
+    },
+    {
+      "i": 291,
+      "counts": {
+        "High": 49,
+        "Medium": 0,
+        "Low": 4
+      },
+      "spans": [
+        {
+          "k": "Low",
+          "text": "and let go again."
+        }
+      ]
+    },
+    {
+      "i": 292,
+      "counts": {
+        "High": 0,
+        "Medium": 9,
+        "Low": 1
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "I invite you to come and see for yourself!"
+        },
+        {
+          "k": "Low",
+          "text": "Ehipassiko!"
+        }
+      ]
+    },
+    {
+      "i": 293,
+      "counts": {
+        "High": 62,
+        "Medium": 29,
+        "Low": 10
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "Sometimes I get a lot more of one than the other."
+        },
+        {
+          "k": "Medium",
+          "text": "Nāda means sound in Sanskrit. Some Hindu meditation traditions use the word for a sound you hear internally."
+        },
+        {
+          "k": "Low",
+          "text": "That’s the closest traditional comparison I’ve found for this sound."
+        }
+      ]
+    },
+    {
+      "i": 294,
+      "counts": {
+        "High": 63,
+        "Medium": 10,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "Often it starts on just one side of my head."
+        }
+      ]
+    },
+    {
+      "i": 296,
+      "counts": {
+        "High": 62,
+        "Medium": 14,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "So each little disappearance has become part of a huge gratitude practice for me."
+        }
+      ]
+    },
+    {
+      "i": 297,
+      "counts": {
+        "High": 53,
+        "Medium": 7,
+        "Low": 14
+      },
+      "spans": [
+        {
+          "k": "Low",
+          "text": "My buddy E."
+        },
+        {
+          "k": "Medium",
+          "text": "told me his were a lot stronger."
+        },
+        {
+          "k": "Low",
+          "text": "Somehow he never had an accident either. God only knows why."
+        }
+      ]
+    },
+    {
+      "i": 298,
+      "counts": {
+        "High": 42,
+        "Medium": 13,
+        "Low": 0
+      },
+      "spans": [
+        {
+          "k": "Medium",
+          "text": "That sounded pretty extreme to me, and I’m definitely not convinced it’s safe."
+        }
+      ]
+    }
+  ]
+}
