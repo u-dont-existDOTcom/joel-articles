@@ -103,7 +103,7 @@ def rows_for(drafts, label, heading, more, pn, date, prediction):
     return rows
 
 
-def run(groups, rnd, out_prefix, predictions, date):
+def run(groups, rnd, out_prefix, predictions, date, ledger=None):
     """Build every group's checks into one batch, run pangram_gate.py on it (each record linted against its own
     group's article) and, if the gate writes the batch, add the prediction rows. GROUPS: dicts with article, heading,
     section_march, cands [[DRAFT, MARCH]], and optionally outer [[HEADING, MARCH]], label, note, prediction."""
@@ -132,6 +132,8 @@ def run(groups, rnd, out_prefix, predictions, date):
     cmd = [sys.executable, str(ROOT / 'tools/humanization/pangram_gate.py'), str(out.with_name(out.name + '-drafts.json')),
            str(out.with_name(out.name + '-gate.json')), str(out.with_name(out.name + '.js')), '--name', rnd,
            '--lint-article', str(groups[0]['article'])] + list(drafts)
+    if ledger:
+        cmd.extend(['--ledger', str(ledger)])
     rc = subprocess.run(cmd).returncode
     if rc == 0:  # the prediction rows go in only for a batch the gate wrote
         p = pathlib.Path(predictions)
@@ -145,6 +147,7 @@ def main(argv=None):
                     'for paragraphs of several sections in one batch (each group as the options below)')
     for a in ('--article', '--heading', '--round', '--out-prefix', '--predictions', '--date', '--section-march'):
         ap.add_argument(a)
+    ap.add_argument('--ledger', help='exact open prediction ledger for the generated texts')
     ap.add_argument('--label', default='the new paragraph')
     ap.add_argument('--note', default='')
     ap.add_argument('--prediction', default='Human, low (my call)')
@@ -154,14 +157,14 @@ def main(argv=None):
     a = ap.parse_args(argv)
     if a.spec:
         s = json.loads(pathlib.Path(a.spec).read_text(encoding='utf-8'))
-        return run(s['groups'], s['round'], s['out_prefix'], s['predictions'], s['date'])
+        return run(s['groups'], s['round'], s['out_prefix'], s['predictions'], s['date'], a.ledger or s.get('ledger'))
     need = [o for o in ('article', 'heading', 'round', 'out_prefix', 'predictions', 'date', 'section_march') if not getattr(a, o)]
     if need or not a.cands:
         ap.error('without --spec, these are needed: ' + ', '.join(['--' + o.replace('_', '-') for o in need] + ([] if a.cands else ['DRAFT.txt:MARCH'])))
     group = {'article': a.article, 'heading': a.heading, 'section_march': a.section_march, 'label': a.label,
              'note': a.note or a.round, 'prediction': a.prediction, 'outer': [o.split('::', 1) for o in a.outer],
              'cands': [c.rsplit(':', 1) for c in a.cands]}
-    return run([group], a.round, a.out_prefix, a.predictions, a.date)
+    return run([group], a.round, a.out_prefix, a.predictions, a.date, a.ledger)
 
 
 if __name__ == '__main__':

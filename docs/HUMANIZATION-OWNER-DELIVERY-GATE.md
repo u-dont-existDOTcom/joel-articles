@@ -66,6 +66,8 @@ python3 tools/humanization/owner_delivery_gate.py deliver \
   --out work/for-joel.txt --proof work/for-joel.proof.json
 ```
 
+For a later chat/paste or reuse of a saved output, run the same `--draft/--context/--source/--manifest/--out/--proof` command with `verify --show` instead of `deliver`. It reruns the existing checks, compares the saved proof to current evidence, and emits only the verified candidate on stdout; a failure emits no draft. In the handoff identify the emitted proof and exact SHA-256. Merely naming a check is not evidence that it ran.
+
 On a block the program exits **2** and produces **no owner-facing file**. It refuses to overwrite nonidentical existing files. A PASS proof records candidate/context/source/inventory identities, current linter result and report digests. Changed bytes or stale checks cannot be reused; generate fresh evidence instead.
 
 ## Validation and scope

@@ -52,7 +52,7 @@ class OwnerDeliveryGateTests(unittest.TestCase):
         self.assertEqual(r.returncode, 0, r.stderr)
         return json.loads(self.manifest.read_text(encoding="utf-8"))
 
-    def call(self, action):
+    def call(self, action, *extra):
         args = [
             sys.executable,
             str(SCRIPT),
@@ -62,9 +62,9 @@ class OwnerDeliveryGateTests(unittest.TestCase):
             "--source", str(self.source),
             "--manifest", str(self.manifest),
         ]
-        if action == "deliver":
+        if action in ("deliver", "verify"):
             args += ["--out", str(self.output), "--proof", str(self.proof)]
-        return subprocess.run(args, capture_output=True, text=True, timeout=45)
+        return subprocess.run(args + list(extra), capture_output=True, text=True, timeout=45)
 
     def save_manifest(self, data):
         self.manifest.write_text(
@@ -169,6 +169,30 @@ class OwnerDeliveryGateTests(unittest.TestCase):
             self.manifest.read_text())["lint"]["findings"]).lower())
         self.assertEqual(proof["candidate_sha256"], gate.sha(self.draft.read_bytes()))
         self.assertEqual(set(proof["reviews"]), set(gate.ROLES))
+
+    def test_verify_show_only_emits_exact_admitted_bytes(self):
+        self.ready()
+        self.assertEqual(self.call("deliver").returncode, 0)
+        good = self.call("verify", "--show")
+        self.assertEqual(good.returncode, 0, good.stderr)
+        self.assertEqual(good.stdout, self.draft.read_text())
+        self.assertIn("VERIFIED", good.stderr)
+        self.output.write_text(POSITIVE + " Changed after review.")
+        bad = self.call("verify", "--show")
+        self.assertEqual(bad.returncode, 2)
+        self.assertEqual(bad.stdout, "")
+        self.assertIn("delivered bytes differ", bad.stderr)
+
+    def test_verify_show_rejects_forged_or_stale_receipt(self):
+        self.ready()
+        self.assertEqual(self.call("deliver").returncode, 0)
+        saved = json.loads(self.proof.read_text())
+        saved["early_read_sha256"] = "0" * 64
+        self.proof.write_text(json.dumps(saved))
+        bad = self.call("verify", "--show")
+        self.assertEqual(bad.returncode, 2)
+        self.assertEqual(bad.stdout, "")
+        self.assertIn("stale or incomplete delivery proof", bad.stderr)
 
     def test_genuine_contrast_tell_can_be_explicitly_justified(self):
         manifest = self.ready()

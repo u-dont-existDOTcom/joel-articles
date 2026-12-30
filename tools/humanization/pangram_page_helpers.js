@@ -1,18 +1,47 @@
 // Pangram web-app page helpers (2026-10-18). Paste into the dashboard tab (https://www.pangram.com/dashboard) after any
-// reload or navigation, which clears them. window.__run(name, items) types each item's text into the check box, checks its
+// reload or navigation, which clears them. window.__run(name, payload) types each item's text into the check box, checks its
 // SHA-256, clicks "Check for AI" and logs to window[name]; window.__readC(items, maxPages) reads the results back from the
 // history by SHA-256 in the compact form the lane's fill_preds.py takes:
 //   [headline, ai likelihood (2 decimals), words, "label, confidence, words; ...", "HH:MM:SS" UTC, "/uuid", [flagged windows]]
-// items: [[key, text, sha256], ...]. __run is the source the page held on 2026-10-17 (read back from the page); __readC is
+// For submission, generate a reviewed payload with pangram_ledger.py prepare; raw arrays are refused.
+// The read-only history helpers still accept arrays. __run is based on the source the page held on 2026-10-17; __readC is
 // rebuilt from bNNN-read.js and checked against batch 427g's saved results.
 // The page runs its timers only while a script call is waiting on it (2026-12-06: a batch left alone had clicked two of
 // five texts minutes later). Start __run without awaiting it, then poll window[name] with calls that wait, e.g.
 // `await new Promise(r => setTimeout(r, 30000)); JSON.stringify(window[name])`, until it ends with 'end'.
 // The web app takes no text under 50 words ("Minimum 50 words required for accurate detection."): its button stays
 // disabled and __run logs 'button not ready' (2026-12-07: texts of 43 and 40 words). Count the words before predicting.
-window.__run = async function(name, items) {
+// Validate the whole admitted batch before touching the page. A hash only binds
+// the bytes; the Python ledger gate checks the editorial evidence. This is an
+// accidental-bypass guard, not a signature or a browser-wide permission system.
+window.__admittedItems = async function(payload) {
+  if (!payload || payload.schema !== 'joel-reviewed-browser-v1' ||
+      !Array.isArray(payload.items) || !payload.items.length) {
+    throw new Error('run pangram_ledger.py prepare; raw/unchecked browser inputs are refused');
+  }
+  const seen = new Set();
+  const items = [];
+  for (const row of payload.items) {
+    if (!Array.isArray(row) || row.length !== 4 ||
+        row.some(v => typeof v !== 'string' || !v.trim()) ||
+        !/^[a-f0-9]{64}$/.test(row[2]) || seen.has(row[0])) {
+      throw new Error('invalid reviewed payload row');
+    }
+    const [key, text, hash, prediction] = row;
+    const actual = Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',
+      new TextEncoder().encode(text)))).map(b => b.toString(16).padStart(2, '0')).join('');
+    if (actual !== hash) throw new Error('reviewed payload hash mismatch: ' + key);
+    seen.add(key);
+    items.push([key, text, hash, prediction]);
+  }
+  return items;
+};
+window.__run = async function(name, payload) {
   window[name] = [];
   const log = m => window[name].push(m);
+  let items;
+  try { items = await window.__admittedItems(payload); }
+  catch (e) { log('REFUSED: ' + e.message); log('end'); return; }
   const setter = Object.getOwnPropertyDescriptor(HTMLTextAreaElement.prototype, 'value').set;
   const sha = async t => Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t)))).map(b => b.toString(16).padStart(2, '0')).join('');
   const button = () => [...document.querySelectorAll('button[type=submit]')].find(b => /check for ai/i.test(b.innerText));
@@ -98,9 +127,12 @@ window.__sleepNet = async (ms) => {
   const t = Date.now();
   while (Date.now() - t < ms) { try { await fetch('https://www.pangram.com/favicon.ico?x=' + Math.random(), {cache: 'no-store'}); } catch (e) { await null; } }
 };
-window.__runNet = async function(name, items) {
+window.__runNet = async function(name, payload) {
   window[name] = [];
   const log = m => window[name].push(m);
+  let items;
+  try { items = await window.__admittedItems(payload); }
+  catch (e) { log('REFUSED: ' + e.message); log('end'); return; }
   const setter = Object.getOwnPropertyDescriptor(HTMLTextAreaElement.prototype, 'value').set;
   const sha = async t => Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t)))).map(b => b.toString(16).padStart(2, '0')).join('');
   const button = () => [...document.querySelectorAll('button[type=submit]')].find(b => /check for ai/i.test(b.innerText));

@@ -45,6 +45,8 @@ def main():
     ap.add_argument('--dry-run', action='store_true', help='fetch and list the texts without checking')
     ap.add_argument('--wait', type=int, default=240, help='seconds to poll each task (default 240)')
     a = ap.parse_args()
+    if not a.dry_run:
+        sys.exit('REFUSED: retired ungated sender; use pangram_api.py check with the exact prediction ledger')
     texts = get(RAW % (a.sha, a.run))
     keys = a.keys or list(texts)
     missing = [k for k in keys if k not in texts]
