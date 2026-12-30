@@ -4,6 +4,8 @@ Joel, 30 December 2026, 13:22 UTC: "i have finished editing the last part of the
 
 The numbers are those of the Word file he works in (`claude-wording-to-rewrite.docx`, 27 December). **That file held the versions of his review pages, and the live post (https://ibogaqueen.substack.com/p/trauma-and-addiction-why-neurological) has been changed since in some places.** Compared with the live post on 30 December, 13:30 UTC: a paragraph marked *goes in* stands in the post in the version he rewrote; one marked *the post is newer* has the live text under it, and what was added there since has to be kept when his wording goes in.
 
+**Where the two differ in a fact, a dose, a time or a source, the live text is right.** Joel, 30 December, 13:50 UTC: "live guide is accurate i was just humanzing text here" and "i didn't do any research when humanizing this stuff so it doesn't replace the live research".
+
 Paragraphs: 11 go in, 3 where the post is newer or has no such place, 1 on hold.
 
 ## 125. W-SCEN-C
@@ -66,7 +68,7 @@ The post now:
 
 ## 134. Y-93
 
-**Not in as it stands.** The live guide has replaced this passage: it gives waiting times for ayahuasca and iboga and says mushrooms and LSD don't raise serotonin, while this one says to avoid 5-HTP on every psychedelic day. The case is real, but it isn't on MedlinePlus: Patel & Marzella, Am J Case Rep 2017, https://pmc.ncbi.nlm.nih.gov/articles/PMC5580516 (28-year-old man, sertraline and 5-HTP before a workout, both lower legs and a forearm operated on, full recovery). If the story comes back in, it goes beside the live advice with that link.
+**Not in: the live text stays** (Joel, 30 December, 13:50 UTC: "again, i didn't do any research when humanizing this stuff so it doesn't replace the live research"). The live guide gives waiting times for ayahuasca and iboga; this older version says to avoid 5-HTP on every psychedelic day. For the record, the case in it isn't on MedlinePlus: Patel & Marzella, Am J Case Rep 2017, https://pmc.ncbi.nlm.nih.gov/articles/PMC5580516.
 
 **on hold**
 
@@ -112,7 +114,7 @@ Links to carry over: [Perry, 2023](https://issuu.com/familyjusticegroup/docs/202
 
 ## 145. W-SLIP-WHETHER
 
-Note: The live paragraph ends with "I wouldn't use it unless a trip gets too stormy, but you can try the combination to see if it's worthwhile for you." His version doesn't have it. Asked whether he meant to cut it.
+Note: The live paragraph's last sentence ("I wouldn't use it unless a trip gets too stormy, but you can try the combination to see if it's worthwhile for you.") goes: he cut it on purpose (30 December, 13:50 UTC: "yes i meant to cut that because it can also make trips more intense").
 
 **goes in under "The Glutamate Shield"**
 

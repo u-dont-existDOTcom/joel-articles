@@ -4,6 +4,8 @@ Joel, 30 December 2026, 13:22 UTC: "i have finished editing the last part of the
 
 The numbers are those of the Word file he works in (`claude-wording-to-rewrite.docx`, 27 December). **That file held the versions of his review pages, and the live post (https://ibogaqueen.substack.com/p/somatic-modalities-strategic-sequencing) has been changed since in some places.** Compared with the live post on 30 December, 13:30 UTC: a paragraph marked *goes in* stands in the post in the version he rewrote; one marked *the post is newer* has the live text under it, and what was added there since has to be kept when his wording goes in.
 
+**Where the two differ in a fact, a dose, a time or a source, the live text is right.** Joel, 30 December, 13:50 UTC: "live guide is accurate i was just humanzing text here" and "i didn't do any research when humanizing this stuff so it doesn't replace the live research".
+
 Paragraphs: 5 go in, 1 where the post is newer or has no such place, 0 on hold.
 
 ## 127. A3-TEACH

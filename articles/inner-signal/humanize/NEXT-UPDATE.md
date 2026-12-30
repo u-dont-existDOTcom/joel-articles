@@ -4,6 +4,8 @@ Joel, 30 December 2026, 13:22 UTC: "i have finished editing the last part of the
 
 The numbers are those of the Word file he works in (`claude-wording-to-rewrite.docx`, 27 December). **That file held the versions of his review pages, and the live post (https://ibogaqueen.substack.com/p/guide-to-self-hypnosis-and-app-including) has been changed since in some places.** Compared with the live post on 30 December, 13:30 UTC: a paragraph marked *goes in* stands in the post in the version he rewrote; one marked *the post is newer* has the live text under it, and what was added there since has to be kept when his wording goes in.
 
+**Where the two differ in a fact, a dose, a time or a source, the live text is right.** Joel, 30 December, 13:50 UTC: "live guide is accurate i was just humanzing text here" and "i didn't do any research when humanizing this stuff so it doesn't replace the live research".
+
 Paragraphs: 29 go in, 33 where the post is newer or has no such place, 1 on hold.
 
 ## 128. E-119
@@ -406,7 +408,7 @@ The post now:
 
 ## 144. CV-8.9
 
-Note: As typed, the title runs into the sentence, and the study didn't measure how much inner speech people have: it compared people who report a lot of it with people who report hardly any (https://journals.sagepub.com/doi/10.1177/09567976241243004). Needs the title in quotes with its link and that one correction.
+Note: As typed, the title runs into the sentence, and the study didn't measure how much inner speech people have: it compared people who report a lot of it with people who report hardly any (https://journals.sagepub.com/doi/10.1177/09567976241243004). The live text has it right, so its meaning stays, in his wording, with the title in quotes and its link.
 
 **goes in under "Inner Speech"**
 

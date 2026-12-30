@@ -4,11 +4,13 @@ Joel, 30 December 2026, 13:22 UTC: "i have finished editing the last part of the
 
 The numbers are those of the Word file he works in (`claude-wording-to-rewrite.docx`, 27 December). **That file held the versions of his review pages, and the live post (https://ibogaqueen.substack.com/p/shadow-work-and-tripsitting-yourself) has been changed since in some places.** Compared with the live post on 30 December, 13:30 UTC: a paragraph marked *goes in* stands in the post in the version he rewrote; one marked *the post is newer* has the live text under it, and what was added there since has to be kept when his wording goes in.
 
+**Where the two differ in a fact, a dose, a time or a source, the live text is right.** Joel, 30 December, 13:50 UTC: "live guide is accurate i was just humanzing text here" and "i didn't do any research when humanizing this stuff so it doesn't replace the live research".
+
 Paragraphs: 1 go in, 0 where the post is newer or has no such place, 1 on hold.
 
 ## 126. SS-STEP8
 
-**Not in, unless Joel says so.** The live guide has since been changed in "Act Now on SS": it now says to use DMSO while waiting (at any sign of an overdose, smelled or rubbed on), and that only niacin is unsafe. This passage was rewritten from the older version and says to leave both alone, so it would contradict the live text in an emergency section.
+**Not in: the live text stays** (Joel, 30 December, 13:50 UTC: "live guide is accurate i was just humanzing text here"). "Act Now on SS" says to use DMSO while waiting and that niacin is unsafe; this passage, rewritten from the older version, says to leave both alone.
 
 **on hold**
 
