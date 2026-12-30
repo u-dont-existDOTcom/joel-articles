@@ -181,6 +181,38 @@
     "hypothesis": "The original offers advice in telegraphic disconnected chunks, with the causal reason arriving after the directive. Make the reason immediately explain why not prolong the moment.",
     "prediction": "Human; High on target anticipated, no guarantee",
     "expected_cost": 2,
-    "status": "reserved for single contextual scan"
-  }
+    "status": "Accepted as provisionally context-tested; all target words High, no Low context; outside scope unchanged",
+    "actual": {
+      "url": "https://www.pangram.com/history/d7037b48-3e6a-4a54-a114-2006b2cbfb9e",
+      "model": "Pangram 4.2",
+      "provider_words": 201,
+      "exact": true,
+      "confidence_counts": {
+        "High": 172,
+        "Medium": 24,
+        "Low": 0
+      },
+      "windows": [
+        {
+          "confidence": "Medium",
+          "text": "Often it starts on just one side of my head."
+        },
+        {
+          "confidence": "High",
+          "text": "If I relax and tune in I can sometimes get the other side to join in. As it deepens, the bodily sense of the head or brain area can also dissolve along with “me.” I’ve never been able to scrounge up enough money for an MRI to check if my brain is really still there, and some would argue it’s completely gone! 😂 I’d apply some practice advice from Dzogchen (a branch of Tibetan Buddhism) to these little disappearances: “Short moments, many times.” The point is to relax the sense of owner/doer, so if it takes effort to make one of those moments last, why try to keep it going? When this first started happening I wondered if I should quit riding my bike to work. What if “I” vanished in the midst of a left turn and the bicycle didn’t know what to do? But so far, everything’s turned out fine, Alhamdulillah! And better than fine, I feel infinitely blessed each time, and I really do thank the universe each time."
+        },
+        {
+          "confidence": "Medium",
+          "text": "So each little disappearance has become part of a huge gratitude practice for me."
+        }
+      ],
+      "target_entirely_high": true,
+      "human": 100,
+      "assisted": 0,
+      "ai": 0,
+      "credit_before": 250,
+      "credit_after": 248
+    }
+  },
+  "candidate": "CONTEXT-REPAIR-10.txt"
 }
