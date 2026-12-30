@@ -38,6 +38,11 @@
     {
       "evidence": "p212-213 and owner awareness mostly High; p210 1-word Low on Jenga, p0 greeting and p292 Ehipassiko",
       "finding": "Do not rewrite distinctive owner language or single-word jokes purely for label. Preserve near-miss useful improvements and inspect where substantive windows recur."
+    },
+    {
+      "evidence": "Compare p251 prior attempt in CONTEXT-CHECKS-9 against p250–251 in this report",
+      "finding": "Reformulating the timing contrast across paragraphs made a clearer editorial candidate but still produced AI-assisted across the entire local scope. A more explicit conditional is not a reliable detector fix; reject and stop repeated paid paraphrases. Full-scan baseline remains 100% Human.",
+      "scope": "One pair, previous and new controlled scopes differ; not a causal conclusion."
     }
   ],
   "cases": [
@@ -66,10 +71,147 @@
       "whitelist": "Reorder and clarify causal/explanatory progression in this exact model-touched prose; retain cited source anchor text, uncertainty, lived experience, distinctive phrasing where possible; never touch owner-final text or context.",
       "status": "reserved",
       "after": "The closest comparison that’s worth mentioning is the out-of-body perception in some near-death experiences (which, btw, are even more interesting than reading “trip reports.”). Some of those folks report seeing things from angles that would’ve been impossible from where their bodies were. That seems to be what we had in common, although I wasn’t floating around noticing details like some of them. Some of what they reported seeing was actually verified by others in the room (for more detail on that, see this systematic analysis of near-death reports, the AWARE-II cardiac-arrest study, and a recent veridical-NDE evidence scale).",
-      "context": "The light flows were each presenting every other flow from every corner and angle, with no overall background experience containing them. What appeared may still have been conditioned by the room my body had just perceived. I’m hardly claiming all of reality everywhere was on display, nor did it need to be.\nThe closest comparison that’s worth mentioning is the out-of-body perception in some near-death experiences (which, btw, are even more interesting than reading “trip reports.”). Some of those folks report seeing things from angles that would’ve been impossible from where their bodies were. That seems to be what we had in common, although I wasn’t floating around noticing details like some of them. Some of what they reported seeing was actually verified by others in the room (for more detail on that, see this systematic analysis of near-death reports, the AWARE-II cardiac-arrest study, and a recent veridical-NDE evidence scale).\nI had already gone thru the formless absorption of nothingness before the room event, and I had also experienced being everything as cosmic consciousness. Neither one liberated me the way nibbāna did. And I can imagine either one. Take everything away and you’ve got nothing, or expand the one experience you’re having now till it includes the whole universe.",
-      "cost_estimate": 3,
+      "context": "The light flows were each presenting every other flow from every corner and angle, with no overall background experience containing them. What appeared may still have been conditioned by the room my body had just perceived. I’m hardly claiming all of reality everywhere was on display, nor did it need to be.\nThe closest comparison that’s worth mentioning is the out-of-body perception in some near-death experiences (which, btw, are even more interesting than reading “trip reports.”). Some of those folks report seeing things from angles that would’ve been impossible from where their bodies were. That seems to be what we had in common, although I wasn’t floating around noticing details like some of them. Some of what they reported seeing was actually verified by others in the room (for more detail on that, see this systematic analysis of near-death reports, the AWARE-II cardiac-arrest study, and a recent veridical-NDE evidence scale).",
+      "cost_estimate": 2,
       "prediction": "100% Human; target Low eliminated or materially reduced, no substantive neighboring regression. Isolated tiny jokes/emoji not worth changing.",
-      "preflight": "Read against source and neighbors: exact context preserved; all enumerated units retained. Source anchors and quotations unchanged; no added specific facts/experiences. Same-context two editorial reads, not independent. Use exact reviewed candidate; likely but not guaranteed local improvement."
+      "preflight": "Read against source and neighbors: exact context preserved; all enumerated units retained. Source anchors and quotations unchanged; no added specific facts/experiences. Same-context two editorial reads, not independent. Use exact reviewed candidate; likely but not guaranteed local improvement.",
+      "full_editorial_context": "The light flows were each presenting every other flow from every corner and angle, with no overall background experience containing them. What appeared may still have been conditioned by the room my body had just perceived. I’m hardly claiming all of reality everywhere was on display, nor did it need to be.\nThe closest comparison that’s worth mentioning is the out-of-body perception in some near-death experiences (which, btw, are even more interesting than reading “trip reports.”). Some of those folks report seeing things from angles that would’ve been impossible from where their bodies were. That seems to be what we had in common, although I wasn’t floating around noticing details like some of them. Some of what they reported seeing was actually verified by others in the room (for more detail on that, see this systematic analysis of near-death reports, the AWARE-II cardiac-arrest study, and a recent veridical-NDE evidence scale).\nI had already gone thru the formless absorption of nothingness before the room event, and I had also experienced being everything as cosmic consciousness. Neither one liberated me the way nibbāna did. And I can imagine either one. Take everything away and you’ve got nothing, or expand the one experience you’re having now till it includes the whole universe.",
+      "scope_note": "Two contiguous paragraphs; full following paragraph also read for meaning but omitted from paid scope to fit 2 credits. Do not infer following-window result.",
+      "admission": {
+        "schema": "joel-reviewed-browser-v1",
+        "items": [
+          [
+            "nde-comparison",
+            "The light flows were each presenting every other flow from every corner and angle, with no overall background experience containing them. What appeared may still have been conditioned by the room my body had just perceived. I’m hardly claiming all of reality everywhere was on display, nor did it need to be.\nThe closest comparison that’s worth mentioning is the out-of-body perception in some near-death experiences (which, btw, are even more interesting than reading “trip reports.”). Some of those folks report seeing things from angles that would’ve been impossible from where their bodies were. That seems to be what we had in common, although I wasn’t floating around noticing details like some of them. Some of what they reported seeing was actually verified by others in the room (for more detail on that, see this systematic analysis of near-death reports, the AWARE-II cardiac-arrest study, and a recent veridical-NDE evidence scale).",
+            "6483086306f0763b5ff362be7f993923727ce43c6ef2636129323183b83b866f",
+            "nibbana-nde-p95#2"
+          ]
+        ]
+      },
+      "early_read": {
+        "schema": "early-read-v2",
+        "sha256": "6483086306f0763b5ff362be7f993923727ce43c6ef2636129323183b83b866f",
+        "status": "PASS",
+        "links": [
+          [
+            "The light flows",
+            "Continues the preceding description of the room event and supplies the point of the angle comparison which follows."
+          ],
+          [
+            "What appeared",
+            "Qualifies the scope of the preceding perception with the room the body had perceived."
+          ],
+          [
+            "I’m hardly claiming",
+            "Restricts the claim just made, so the reader does not infer universal access from every angle in the room."
+          ],
+          [
+            "The closest comparison",
+            "The reader now has the concrete phenomenon and can ask whether anyone has reported anything comparable."
+          ],
+          [
+            "Some of those folks report",
+            "Specifies exactly what about out-of-body perception bears on the otherwise unfamiliar description."
+          ],
+          [
+            "That seems to be what we had in common",
+            "The comparison is the impossible-from-body angles just given; the floating/detail distinction prevents equating the experiences."
+          ],
+          [
+            "Some of what they reported seeing",
+            "Addresses the reader's question about evidence for such reported perception, retaining the three exact source anchors."
+          ]
+        ],
+        "cuts": "Moved the actual comparable feature ahead of the corroboration and kept the distinction between Joel’s experience and these reports; the next autobiographical paragraph is unchanged.",
+        "sentence_quotes": [
+          "The light flows were each presenting every other flow from every corner and angle, with no overall background experience containing them.",
+          "What appeared may still have been conditioned by the room my body had just perceived.",
+          "I’m hardly claiming all of reality everywhere was on display, nor did it need to be.",
+          "The closest comparison that’s worth mentioning is the out-of-body perception in some near-death experiences (which, btw, are even more interesting than reading “trip reports.”).",
+          "Some of those folks report seeing things from angles that would’ve been impossible from where their bodies were.",
+          "That seems to be what we had in common, although I wasn’t floating around noticing details like some of them.",
+          "Some of what they reported seeing was actually verified by others in the room (for more detail on that, see this systematic analysis of near-death reports, the AWARE-II cardiac-arrest study, and a recent veridical-NDE evidence scale)."
+        ],
+        "findings": [],
+        "resolutions": [],
+        "sentences_for_reference": [
+          "The light flows were each presenting every other flow from every corner and angle, with no overall background experience containing them.",
+          "What appeared may still have been conditioned by the room my body had just perceived.",
+          "I’m hardly claiming all of reality everywhere was on display, nor did it need to be.",
+          "The closest comparison that’s worth mentioning is the out-of-body perception in some near-death experiences (which, btw, are even more interesting than reading “trip reports.”).",
+          "Some of those folks report seeing things from angles that would’ve been impossible from where their bodies were.",
+          "That seems to be what we had in common, although I wasn’t floating around noticing details like some of them.",
+          "Some of what they reported seeing was actually verified by others in the room (for more detail on that, see this systematic analysis of near-death reports, the AWARE-II cardiac-arrest study, and a recent veridical-NDE evidence scale)."
+        ]
+      },
+      "prediction_record": {
+        "at": "2026-12-30T14:27:49Z",
+        "call": "Human",
+        "chance": 0.9,
+        "detector": "Pangram 4.2 (web app)",
+        "diagnosis": "Make the possible commonality clear before corroboration, then distinguish the actual experience; maintain the precise narrow claim and three source anchors.",
+        "early_read": {
+          "cuts": "Moved the actual comparable feature ahead of the corroboration and kept the distinction between Joel’s experience and these reports; the next autobiographical paragraph is unchanged.",
+          "findings": [],
+          "links": [
+            [
+              "The light flows",
+              "Continues the preceding description of the room event and supplies the point of the angle comparison which follows."
+            ],
+            [
+              "What appeared",
+              "Qualifies the scope of the preceding perception with the room the body had perceived."
+            ],
+            [
+              "I’m hardly claiming",
+              "Restricts the claim just made, so the reader does not infer universal access from every angle in the room."
+            ],
+            [
+              "The closest comparison",
+              "The reader now has the concrete phenomenon and can ask whether anyone has reported anything comparable."
+            ],
+            [
+              "Some of those folks report",
+              "Specifies exactly what about out-of-body perception bears on the otherwise unfamiliar description."
+            ],
+            [
+              "That seems to be what we had in common",
+              "The comparison is the impossible-from-body angles just given; the floating/detail distinction prevents equating the experiences."
+            ],
+            [
+              "Some of what they reported seeing",
+              "Addresses the reader's question about evidence for such reported perception, retaining the three exact source anchors."
+            ]
+          ],
+          "resolutions": [],
+          "schema": "early-read-v2",
+          "sentence_quotes": [
+            "The light flows were each presenting every other flow from every corner and angle, with no overall background experience containing them.",
+            "What appeared may still have been conditioned by the room my body had just perceived.",
+            "I’m hardly claiming all of reality everywhere was on display, nor did it need to be.",
+            "The closest comparison that’s worth mentioning is the out-of-body perception in some near-death experiences (which, btw, are even more interesting than reading “trip reports.”).",
+            "Some of those folks report seeing things from angles that would’ve been impossible from where their bodies were.",
+            "That seems to be what we had in common, although I wasn’t floating around noticing details like some of them.",
+            "Some of what they reported seeing was actually verified by others in the room (for more detail on that, see this systematic analysis of near-death reports, the AWARE-II cardiac-arrest study, and a recent veridical-NDE evidence scale)."
+          ],
+          "sha256": "6483086306f0763b5ff362be7f993923727ce43c6ef2636129323183b83b866f",
+          "status": "PASS"
+        },
+        "humanized": "Moved the point of comparison before the cited verification; retained prior paragraph and all claims, no new circumstance",
+        "id": "nibbana-nde-p95#2",
+        "key": "nde-comparison",
+        "lineage": "nibbana-nde-p95",
+        "scope": "paragraph",
+        "sha256": "6483086306f0763b5ff362be7f993923727ce43c6ef2636129323183b83b866f",
+        "shading_expected": "No substantive Low in the changed paragraph; retain or improve the prior paragraph's Low/Medium status",
+        "tells": [
+          "The initial comparison doesn't tell the reader what is comparable until the final sentence. Evidence and disclaimer intervene before the point."
+        ],
+        "text": "The light flows were each presenting every other flow from every corner and angle, with no overall background experience containing them. What appeared may still have been conditioned by the room my body had just perceived. I’m hardly claiming all of reality everywhere was on display, nor did it need to be.\nThe closest comparison that’s worth mentioning is the out-of-body perception in some near-death experiences (which, btw, are even more interesting than reading “trip reports.”). Some of those folks report seeing things from angles that would’ve been impossible from where their bodies were. That seems to be what we had in common, although I wasn’t floating around noticing details like some of them. Some of what they reported seeing was actually verified by others in the room (for more detail on that, see this systematic analysis of near-death reports, the AWARE-II cardiac-arrest study, and a recent veridical-NDE evidence scale).",
+        "try": 1,
+        "type": "prediction",
+        "words": 150
+      }
     },
     {
       "key": "stream-entry-guarantees",
@@ -101,7 +243,7 @@
       ],
       "diagnosis": "Prior attempt moved condition ahead of same generic stronger-guarantee formula and failed. Compare different approach: tell precise timing contrast between rebirth before realization and guarantee of realization before death, then explain the ethical guarantee in that timing.",
       "whitelist": "Reorder and clarify causal/explanatory progression in this exact model-touched prose; retain cited source anchor text, uncertainty, lived experience, distinctive phrasing where possible; never touch owner-final text or context.",
-      "status": "reserved",
+      "status": "rejected",
       "after": "Can you still get to stream entry if you die having only understood the theory? In AN 4.191 a monk in that situation can get reborn among heavenly beings even if he wasn’t mindful when he died. It might take him a while to remember the Dhamma up there, but once he does he can get to “the destination” (stream entry) pretty quickly.\nBut if you’ve fully accepted the Dhamma, whether on faith or because you’ve thought it through, SN 25.1 says you’re bound to get to stream entry before you can die. And even before you get there you’re incapable of doing anything so evil it would get you reborn in a lower realm.",
       "context": "Two of the fetters that AN 3.87 says you’ve gotten rid of at stream entry we’ve already talked about: identity view and doubt about the path. The third one is clinging to habits or practices on the assumption that just doing them will get you enlightened. Having lost those three fetters, you’re now safe from the states of woe and certain to reach awakening. As you go through the later stages, passion, aversion and delusion keep getting weaker till the rest of the fetters are gone too.\nCan you still get to stream entry if you die having only understood the theory? In AN 4.191 a monk in that situation can get reborn among heavenly beings even if he wasn’t mindful when he died. It might take him a while to remember the Dhamma up there, but once he does he can get to “the destination” (stream entry) pretty quickly.\nBut if you’ve fully accepted the Dhamma, whether on faith or because you’ve thought it through, SN 25.1 says you’re bound to get to stream entry before you can die. And even before you get there you’re incapable of doing anything so evil it would get you reborn in a lower realm.\nI know a few people who seem to have had several genuine openings into nibbāna and kept going back and forth afterward between interpreting it as Advaita-style Unity and Buddhist Untying. One of them, Jackson Peterson, who’s something of a guru himself, would swing back and forth like a ridiculous pendulum practically every day in public on the AtR Facebook group.",
       "cost_estimate": 3,
@@ -287,7 +429,27 @@
         "try": 1,
         "type": "prediction",
         "words": 263
-      }
+      },
+      "result": {
+        "id": "c04fde9a-a947-4926-a325-d95195f1cc29",
+        "classification": "AI Assisted",
+        "human": 0,
+        "ai": 0,
+        "assisted": 100,
+        "provider_words": 276,
+        "credit_quote": 3,
+        "balance_before": 8,
+        "balance_after": 2,
+        "exact": true,
+        "windows": [
+          {
+            "confidence": "Low",
+            "classification": "- generic: \"Low confidence · AI 0% · AI-assisted 100% · Human 0%:\"",
+            "text": "Two of the fetters that AN 3.87 says you’ve gotten rid of at stream entry we’ve already talked about: identity view and doubt about the path. The third one is clinging to habits or practices on the assumption that just doing them will get you enlightened. Having lost those three fetters, you’re now safe from the states of woe and certain to reach awakening. As you go through the later stages, passion, aversion and delusion keep getting weaker till the rest of the fetters are gone too. Can you still get to stream entry if you die having only understood the theory? In AN 4.191 a monk in that situation can get reborn among heavenly beings even if he wasn’t mindful when he died. It might take him a while to remember the Dhamma up there, but once he does he can get to “the destination” (stream entry) pretty quickly. But if you’ve fully accepted the Dhamma, whether on faith or because you’ve thought it through, SN 25.1 says you’re bound to get to stream entry before you can die. And even before you get there you’re incapable of doing anything so evil it would get you reborn in a lower realm. I know a few people who seem to have had several genuine openings into nibbāna and kept going back and forth afterward between interpreting it as Advaita-style Unity and Buddhist Untying. One of them, Jackson Peterson, who’s something of a guru himself, would swing back and forth like a ridiculous pendulum practically every day in public on the AtR Facebook group."
+          }
+        ]
+      },
+      "decision": "Second structurally differentiated attempt also failed, whole neighborhood AI-assisted. Retain current full-scan Human version; no further blind paraphrase. If later revisited, recover actual original author wording or ask a narrowly scoped teaching question."
     },
     {
       "key": "aggregates",
@@ -1388,6 +1550,180 @@
           "text": "That sounded pretty extreme to me, and I’m definitely not convinced it’s safe."
         }
       ]
+    }
+  ],
+  "tool_ledger": [
+    {
+      "at": "2026-12-30T14:25:30Z",
+      "call": "Human",
+      "chance": 0.9,
+      "detector": "Pangram 4.2 (web app)",
+      "diagnosis": "Prior exact p251 try moved the condition before the generic guarantee, but failed; compare the timing distinction across both paragraphs: theoretical understanding and later rebirth versus fully accepting the Dhamma and attainment before death.",
+      "early_read": {
+        "cuts": "Changed the question to explicitly name stream entry and replaced a generic stronger-guarantee lead with the exact distinction in timing. Both sources and consequences retain their original claims; the shift to authentication remains unchanged.",
+        "findings": [],
+        "links": [
+          [
+            "Two of the fetters",
+            "Connects to the earlier explanation of the characteristics of stream entry and reminds the reader of the two already discussed."
+          ],
+          [
+            "The third one",
+            "Completes the immediately announced group with the specific form of clinging."
+          ],
+          [
+            "Having lost those three fetters",
+            "Specifies the consequence of the three named losses."
+          ],
+          [
+            "As you go through the later stages",
+            "Answers what remains after stream entry rather than implying all fetters already vanished."
+          ],
+          [
+            "Can you still get to stream entry",
+            "Immediately makes the unresolved case clear: death before fruition despite theoretical understanding."
+          ],
+          [
+            "In AN 4.191",
+            "The citation is wanted because the previous sentence posed exactly the case this source addresses."
+          ],
+          [
+            "It might take him a while",
+            "Explains why rebirth among heavenly beings matters: remembering Dhamma leads to the stated destination."
+          ],
+          [
+            "But if you’ve fully accepted the Dhamma",
+            "Contrasts acceptance with merely theoretical understanding; specific timing before death shows how the second guarantee is stronger."
+          ],
+          [
+            "And even before you get there",
+            "Retains the additional moral guarantee and explicitly places it before the attainment named immediately before."
+          ],
+          [
+            "I know a few people",
+            "Turns from what theory/acceptance guarantees to the next question of how people discern openings and their interpretations."
+          ],
+          [
+            "One of them, Jackson Peterson",
+            "Gives the particular example behind the immediately preceding claim, preserving Joel's humor and degree of frequency."
+          ]
+        ],
+        "resolutions": [],
+        "schema": "early-read-v2",
+        "sentence_quotes": [
+          "Two of the fetters that AN 3.87 says you’ve gotten rid of at stream entry we’ve already talked about: identity view and doubt about the path.",
+          "The third one is clinging to habits or practices on the assumption that just doing them will get you enlightened.",
+          "Having lost those three fetters, you’re now safe from the states of woe and certain to reach awakening.",
+          "As you go through the later stages, passion, aversion and delusion keep getting weaker till the rest of the fetters are gone too.",
+          "Can you still get to stream entry if you die having only understood the theory?",
+          "In AN 4.191 a monk in that situation can get reborn among heavenly beings even if he wasn’t mindful when he died.",
+          "It might take him a while to remember the Dhamma up there, but once he does he can get to “the destination” (stream entry) pretty quickly.",
+          "But if you’ve fully accepted the Dhamma, whether on faith or because you’ve thought it through, SN 25.1 says you’re bound to get to stream entry before you can die.",
+          "And even before you get there you’re incapable of doing anything so evil it would get you reborn in a lower realm.",
+          "I know a few people who seem to have had several genuine openings into nibbāna and kept going back and forth afterward between interpreting it as Advaita-style Unity and Buddhist Untying.",
+          "One of them, Jackson Peterson, who’s something of a guru himself, would swing back and forth like a ridiculous pendulum practically every day in public on the AtR Facebook group."
+        ],
+        "sha256": "9f4c6cc02c503c574092f2ef733db28842ec3f94aa515ed7c410c61d43a77142",
+        "status": "PASS"
+      },
+      "first_fix": "Previous attempts were assessed in CONTEXT-CHECKS-9.json; this repair changes the relationship between two paragraphs.",
+      "humanized": "Reordered timing and separated the consequences; preserved all source references and scope, unchanged neighboring paragraphs",
+      "id": "nibbana-stream-entry-guarantees-p250-251#1",
+      "key": "stream-entry-guarantees",
+      "lineage": "nibbana-stream-entry-guarantees-p250-251",
+      "reader": "The previous p251 candidate kept the vague stronger guarantee and buried its actual timing in a long sentence. In the new pair, ask explicitly about stream entry after dying and express the second source as attaining before dying, then separately place the ethical guarantee before attainment.",
+      "scope": "pair",
+      "sha256": "9f4c6cc02c503c574092f2ef733db28842ec3f94aa515ed7c410c61d43a77142",
+      "shading_expected": "Target Low windows eliminated or materially reduced, substantive adjoining windows not worsened",
+      "tells": [
+        "Prior 'SN 25.1 gives an even stronger guarantee' delays the substantive contrast; 'by the time you die' buries timing behind the abstract 'irreversibly on your way'. In the pair the question did not name stream entry."
+      ],
+      "text": "Two of the fetters that AN 3.87 says you’ve gotten rid of at stream entry we’ve already talked about: identity view and doubt about the path. The third one is clinging to habits or practices on the assumption that just doing them will get you enlightened. Having lost those three fetters, you’re now safe from the states of woe and certain to reach awakening. As you go through the later stages, passion, aversion and delusion keep getting weaker till the rest of the fetters are gone too.\nCan you still get to stream entry if you die having only understood the theory? In AN 4.191 a monk in that situation can get reborn among heavenly beings even if he wasn’t mindful when he died. It might take him a while to remember the Dhamma up there, but once he does he can get to “the destination” (stream entry) pretty quickly.\nBut if you’ve fully accepted the Dhamma, whether on faith or because you’ve thought it through, SN 25.1 says you’re bound to get to stream entry before you can die. And even before you get there you’re incapable of doing anything so evil it would get you reborn in a lower realm.\nI know a few people who seem to have had several genuine openings into nibbāna and kept going back and forth afterward between interpreting it as Advaita-style Unity and Buddhist Untying. One of them, Jackson Peterson, who’s something of a guru himself, would swing back and forth like a ridiculous pendulum practically every day in public on the AtR Facebook group.",
+      "try": 1,
+      "type": "prediction",
+      "words": 263
+    },
+    {
+      "ai_fraction": 1,
+      "at": "2026-12-30T14:27:48Z",
+      "detector": "Pangram 4.2 (web app)",
+      "headline": "AI Assisted",
+      "link": "https://www.pangram.com/history/c04fde9a-a947-4926-a325-d95195f1cc29",
+      "prediction": "nibbana-stream-entry-guarantees-p250-251#1",
+      "right": false,
+      "sha256": "9f4c6cc02c503c574092f2ef733db28842ec3f94aa515ed7c410c61d43a77142",
+      "shading": "entire local context AI-assisted Low, 0% AI-generated, 100% assisted",
+      "type": "result",
+      "verdict": "AI",
+      "words_read": 276
+    },
+    {
+      "at": "2026-12-30T14:27:49Z",
+      "call": "Human",
+      "chance": 0.9,
+      "detector": "Pangram 4.2 (web app)",
+      "diagnosis": "Make the possible commonality clear before corroboration, then distinguish the actual experience; maintain the precise narrow claim and three source anchors.",
+      "early_read": {
+        "cuts": "Moved the actual comparable feature ahead of the corroboration and kept the distinction between Joel’s experience and these reports; the next autobiographical paragraph is unchanged.",
+        "findings": [],
+        "links": [
+          [
+            "The light flows",
+            "Continues the preceding description of the room event and supplies the point of the angle comparison which follows."
+          ],
+          [
+            "What appeared",
+            "Qualifies the scope of the preceding perception with the room the body had perceived."
+          ],
+          [
+            "I’m hardly claiming",
+            "Restricts the claim just made, so the reader does not infer universal access from every angle in the room."
+          ],
+          [
+            "The closest comparison",
+            "The reader now has the concrete phenomenon and can ask whether anyone has reported anything comparable."
+          ],
+          [
+            "Some of those folks report",
+            "Specifies exactly what about out-of-body perception bears on the otherwise unfamiliar description."
+          ],
+          [
+            "That seems to be what we had in common",
+            "The comparison is the impossible-from-body angles just given; the floating/detail distinction prevents equating the experiences."
+          ],
+          [
+            "Some of what they reported seeing",
+            "Addresses the reader's question about evidence for such reported perception, retaining the three exact source anchors."
+          ]
+        ],
+        "resolutions": [],
+        "schema": "early-read-v2",
+        "sentence_quotes": [
+          "The light flows were each presenting every other flow from every corner and angle, with no overall background experience containing them.",
+          "What appeared may still have been conditioned by the room my body had just perceived.",
+          "I’m hardly claiming all of reality everywhere was on display, nor did it need to be.",
+          "The closest comparison that’s worth mentioning is the out-of-body perception in some near-death experiences (which, btw, are even more interesting than reading “trip reports.”).",
+          "Some of those folks report seeing things from angles that would’ve been impossible from where their bodies were.",
+          "That seems to be what we had in common, although I wasn’t floating around noticing details like some of them.",
+          "Some of what they reported seeing was actually verified by others in the room (for more detail on that, see this systematic analysis of near-death reports, the AWARE-II cardiac-arrest study, and a recent veridical-NDE evidence scale)."
+        ],
+        "sha256": "6483086306f0763b5ff362be7f993923727ce43c6ef2636129323183b83b866f",
+        "status": "PASS"
+      },
+      "humanized": "Moved the point of comparison before the cited verification; retained prior paragraph and all claims, no new circumstance",
+      "id": "nibbana-nde-p95#2",
+      "key": "nde-comparison",
+      "lineage": "nibbana-nde-p95",
+      "scope": "paragraph",
+      "sha256": "6483086306f0763b5ff362be7f993923727ce43c6ef2636129323183b83b866f",
+      "shading_expected": "No substantive Low in the changed paragraph; retain or improve the prior paragraph's Low/Medium status",
+      "tells": [
+        "The initial comparison doesn't tell the reader what is comparable until the final sentence. Evidence and disclaimer intervene before the point."
+      ],
+      "text": "The light flows were each presenting every other flow from every corner and angle, with no overall background experience containing them. What appeared may still have been conditioned by the room my body had just perceived. I’m hardly claiming all of reality everywhere was on display, nor did it need to be.\nThe closest comparison that’s worth mentioning is the out-of-body perception in some near-death experiences (which, btw, are even more interesting than reading “trip reports.”). Some of those folks report seeing things from angles that would’ve been impossible from where their bodies were. That seems to be what we had in common, although I wasn’t floating around noticing details like some of them. Some of what they reported seeing was actually verified by others in the room (for more detail on that, see this systematic analysis of near-death reports, the AWARE-II cardiac-arrest study, and a recent veridical-NDE evidence scale).",
+      "try": 1,
+      "type": "prediction",
+      "words": 150
     }
   ]
 }
