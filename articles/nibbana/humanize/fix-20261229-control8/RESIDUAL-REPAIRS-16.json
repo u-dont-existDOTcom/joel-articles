@@ -261,27 +261,69 @@
       },
       "diagnosis": "Cross-reference list gives locations before showing reader why one source answers a question left by the other; join each with its specific contribution, keep all references, analogies and humor.",
       "preflight": "Retains puzzle metaphor, direct sensations/gateway, chain of origination, two reeds, mutual dependence, Jenga, materialist/Advaita contrast. No new experiential claim; context checked against exact draft.",
-      "status": "reserved",
-      "cost": 3
+      "status": "accepted-partial-improvement",
+      "cost": 3,
+      "result": {
+        "id": "0d263c49-4777-4321-9662-1297230d12a2",
+        "provider_words": 279,
+        "exact": true,
+        "whole": {
+          "High": 256,
+          "Medium": 10,
+          "Low": 1
+        },
+        "target": {
+          "High": 114,
+          "Medium": 10,
+          "Low": 0
+        },
+        "windows": [
+          {
+            "confidence": "High",
+            "classification": "- generic: \"High confidence · AI 0% · AI-assisted 0% · Human 100%:\"",
+            "text": "After 15 years of reading popular & obscure Buddhist books, plus countless hours on forums like SuttaCentral.net, I never once found a positive definition of what nibbāna actually is. Everyone says what nibbāna does (liberates), what it ends (rebirth, consciousness, defilements), what it isn’t (anything), and then gives me the aggregates, sense bases, dependent origination, and no-self again. Ok, but what does it actually feel like to get there? Why is it that no Theravāda monk ever seems to be clear despite devoting a life to this? In the Buddha’s time, it was common even for laypeople to become stream-enterers and beyond (DN 16). Part of the problem is that the Buddha (or the people writing his words down) stored the pieces of the puzzle in different drawers. In Ud 1.10 he gives us direct sensations as the gateway, but to understand what that’s a way out of you’ve got to go to SN 12.44, where he explains how contact creates “the world” in a chain. Then for the relationship between consciousness and mind-and-body you’ve got to go to yet another sutta (SN 12.67), where they’re holding each other up like two bundles of reeds leaning against each other."
+          },
+          {
+            "confidence": "Medium",
+            "classification": "- generic: \"Medium confidence · AI 0% · AI-assisted 0% · Human 100%:\"",
+            "text": "Remove either one and down goes the other one. Jenga!"
+          },
+          {
+            "confidence": "High",
+            "classification": "- generic: \"High confidence · AI 0% · AI-assisted 0% · Human 100%:\"",
+            "text": "So much for starting out with just consciousness like the Advaitans do, or just matter like the materialists do. DN 15 fills in more of the story of dependent origination, and MN 140 takes us through the formless states of unity and beyond unity. I put the puzzle pieces back in the box in the research report."
+          },
+          {
+            "confidence": "Low",
+            "classification": "- generic: \"Low confidence · AI 0% · AI-assisted 0% · Human 100%:\"",
+            "text": "😛"
+          }
+        ],
+        "classification": "Human Written",
+        "credits_left": 18
+      },
+      "acceptance": "All substantive Low removed in tested stretch; only existing emoji Low and unchanged joke/preceding sentence Medium. Keep the joke, do not call fully High."
     }
   ],
-  "next": "One structurally motivated check reserved: puzzle pieces in separate suttas. Then refresh the whole-article report before further local revision.",
+  "next": "Request the current whole-article extension report for CONTEXT-REPAIR-15.txt. With owner-approved edits and five repair experiments, the old whole report no longer identifies reliable residual windows; 18 credits left in dashboard. Keep exact owner wording and avoid repeatedly optimizing unchanged jokes or single punctuation/emoji windows. Re-evaluate remaining self-authentication and nāda windows only against current context.",
   "outcome": {
     "accepted": [
       "initial-contact",
-      "blind-men"
+      "blind-men",
+      "sutta-puzzle-relations"
     ],
     "rejected": [
       "self-authentication",
       "nada"
     ],
     "reverse_verified": true,
-    "final_balance_visible": 30,
-    "credit_note": "Four submitted checks each quoted 2 credits; balance unexpectedly fell from 42 to 30 on final result (a 10-credit discrepancy with quoted charges). No explanation established.",
+    "final_balance_visible": 18,
+    "credit_note": "Five submitted checks quoted 2+2+2+2+3=11 credits; visible balance 48→18 (30-credit decrease). Last two receipts showed unexplained additional decreases of 10 and 9 respectively beyond the quoted costs; no attribution established. Stop testing pending refreshed full context and account balance.",
     "lessons": [
       "Concrete order of explanation solved the contact paragraph; start with the sutta’s actual given conditions, then ask the unresolved question.",
       "Connect the analogy explicitly to its referent; this fixed the blind-men passage even in its surrounding paragraph context.",
-      "Shortening the self-authentication and nada paragraphs did not help: both produced larger Low windows, including neighboring text. Reject rather than add anti-pattern bans; context labels cannot be inferred from an old report."
+      "Shortening the self-authentication and nada paragraphs did not help: both produced larger Low windows, including neighboring text. Reject rather than add anti-pattern bans; context labels cannot be inferred from an old report.",
+      "Connect the drawers of sutta evidence by explaining the role each sutta plays in the reader's question, rather than simply listing sources. Substantive Low disappeared and only the unchanged Jenga joke sentence remained Medium; isolated emoji Low is non-substantive."
     ]
   }
 }
