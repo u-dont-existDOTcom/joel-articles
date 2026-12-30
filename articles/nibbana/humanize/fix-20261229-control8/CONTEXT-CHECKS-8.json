@@ -1,0 +1,309 @@
+{
+  "date": "2026-12-30",
+  "source": "CONTEXT-REPAIR-7.txt",
+  "latest_full_report": "REPORT-5.json",
+  "candidate": "CONTEXT-REPAIR-8.txt",
+  "status": "Provisional eighth draft, awaiting Joel's free extension scan; no master promotion or publication.",
+  "repairs": [
+    {
+      "name": "End of room experience",
+      "i": 99,
+      "before": "How long did it last? I have no idea. Time belonged to the unified world that was absent. Eventually there was a room again in the ordinary sense, with a body in it and a witness with a life story.",
+      "after": "How long did it last? I have no idea, since the unified world in which I’d experience time going by wasn’t there. Eventually there was a room and a body in it again, and there I was experiencing it all as somebody with a life story.",
+      "scope": "It felt entirely different from my ayahuasca ego deaths. No cosmic orgasms, no screaming. The bliss went so much deeper and was so much subtler and more peaceful. I think the Dhammapada got it right in calling unbinding the foremost ease, usually translated as “nibbāna is the highest happiness.”\nHow long did it last? I have no idea, since the unified world in which I’d experience time going by wasn’t there. Eventually there was a room and a body in it again, and there I was experiencing it all as somebody with a life story.",
+      "context": "You could explain to a fish exactly how air moves and what it’s like to breathe it and he still couldn’t imagine being out of the water. If nibbāna were imaginable, many people would have already imagined and written this account, and the Buddha would be one more person who imagined something and talked about it. Heck, a whole lot of psychedelic trips would qualify as nibbāna if all it took was becoming One.\nIt felt entirely different from my ayahuasca ego deaths. No cosmic orgasms, no screaming. The bliss went so much deeper and was so much subtler and more peaceful. I think the Dhammapada got it right in calling unbinding the foremost ease, usually translated as “nibbāna is the highest happiness.”\nHow long did it last? I have no idea, since the unified world in which I’d experience time going by wasn’t there. Eventually there was a room and a body in it again, and there I was experiencing it all as somebody with a life story.\nYour fingers are already enlightened, but your hand is deluded.",
+      "prior": {
+        "High": 5,
+        "Medium": 0,
+        "Low": 35
+      },
+      "proof": "Preserves unknown duration, absence of unified world that time belonged to, ordinary room, body and witness with life story returning. The ordinary 'I' experiencing the room gives a concrete continuation of the preceding first-person account, and the owner's exact later clarification of a world one is in. No new detail of the memory; no isolated audit claimed.",
+      "method": "Source-led use of the owner-supplied clarification on ordinary unified perception, making the absence of time and the ordinary reassembled experience the two stages of one narrative rather than a list of abstract categories.",
+      "decisionRule": "Only keep if local scope Human, improvement in target or strong contextual reading; otherwise restore and request own account.",
+      "unit": {
+        "snapshot": "  - generic: 775 left\n    - paragraph: Get a small label on images that are AI-generated.\n    - generic: 775 left\n  - generic: \"Low confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n  - generic: \"Medium confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n  - generic: \"High confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n  - generic: \"Medium confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n  - generic: \"Low confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n    - heading \"Possibly human\" [level=2]\n    - generic: 97 words scanned\n    - 'generic \"Detection model: Pangram 4.2\"':\n    - paragraph: This text is too short to classify with certainty, but we believe it may be human written.\n      - generic: possibly human\n      - /url: /contact-us/incorrect-result?result=%2Fhistory%2F7595f85a-dea8-4d6d-9005-ed8ef9ce7502&from=https%3A%2F%2Fwww.pangram.com%2Fdashboard",
+        "windows": [
+          {
+            "label": "Low confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+            "text": "It felt entirely different from my ayahuasca ego deaths."
+          },
+          {
+            "label": "Medium confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+            "text": " No cosmic orgasms, no screaming."
+          },
+          {
+            "label": "High confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+            "text": " The bliss went so much deeper and was so much subtler and more peaceful. I think the Dhammapada got it right in calling unbinding the foremost ease, usually translated as “nibbāna is the highest happiness.”\nHow long did it last?"
+          },
+          {
+            "label": "Medium confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+            "text": " I have no idea, since the unified world in which I’d experience time going by wasn’t there."
+          },
+          {
+            "label": "Low confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+            "text": " Eventually there was a room and a body in it again, and there I was experiencing it all as somebody with a life story."
+          }
+        ]
+      },
+      "contextReceipt": {
+        "snapshot": "  - generic: 765 left\n    - paragraph: Get a small label on images that are AI-generated.\n    - generic: 765 left\n  - generic: \"Low confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n  - generic: \"High confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n  - generic: \"Medium confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n  - generic: \"High confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n  - generic: \"Medium confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n    - heading \"Human Written\" [level=2]\n    - generic: 183 words scanned\n    - 'generic \"Detection model: Pangram 4.2\"':\n    - generic: Human Written\n      - /url: /contact-us/incorrect-result?result=%2Fhistory%2Fbbd106c1-6ff2-4cb0-abcf-0d22e88475e1&from=https%3A%2F%2Fwww.pangram.com%2Fdashboard",
+        "windows": [
+          {
+            "label": "Low confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+            "text": "You could explain to a fish exactly how air moves and what it’s like to breathe it and he still couldn’t imagine being out of the water."
+          },
+          {
+            "label": "High confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+            "text": " If nibbāna were imaginable, many people would have already imagined and written this account, and the Buddha would be one more person who imagined something and talked about it. Heck, a whole lot of psychedelic trips would qualify as nibbāna if all it took was becoming One."
+          },
+          {
+            "label": "Medium confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+            "text": "\nIt felt entirely different from my ayahuasca ego deaths. No cosmic orgasms, no screaming."
+          },
+          {
+            "label": "High confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+            "text": " The bliss went so much deeper and was so much subtler and more peaceful. I think the Dhammapada got it right in calling unbinding the foremost ease, usually translated as “nibbāna is the highest happiness.”\nHow long did it last? I have no idea, since the unified world in which I’d experience time going by wasn’t there."
+          },
+          {
+            "label": "Medium confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+            "text": " Eventually there was a room and a body in it again, and there I was experiencing it all as somebody with a life story.\nYour fingers are already enlightened, but your hand is deluded."
+          }
+        ]
+      },
+      "unitCounts": {
+        "High": 40,
+        "Medium": 22,
+        "Low": 33
+      },
+      "contextCounts": {
+        "High": 104,
+        "Medium": 48,
+        "Low": 27
+      },
+      "targetCountsInContext": {
+        "High": 22,
+        "Medium": 24,
+        "Low": 0
+      },
+      "exactInputMatch": true,
+      "disposition": "Retain provisionally for free full scan; different detector scope than whole report, not independently confirmed."
+    },
+    {
+      "name": "Light and footing",
+      "i": 196,
+      "before": "Well, why would you need a sun to light up light? The light I’m talking about doesn’t come from objects in the material world. It can be perceived as that world without being one of the objects in it. And until you’ve assembled a body and a world for it to stand on, nothing can find any footing. For the very same reason there’s nowhere for suffering to land (or sprout from).",
+      "after": "Well, why would you need a sun to light up light? The light I’m talking about doesn’t come from objects in the material world. The light itself can be what you perceive as that world, without being one of its objects. Until you’ve assembled a body and a world for that body to stand on, nothing can find any footing, including suffering. It hasn’t got anywhere to land (or sprout from).",
+      "scope": "Well, why would you need a sun to light up light? The light I’m talking about doesn’t come from objects in the material world. The light itself can be what you perceive as that world, without being one of its objects. Until you’ve assembled a body and a world for that body to stand on, nothing can find any footing, including suffering. It hasn’t got anywhere to land (or sprout from).",
+      "context": "And in the very last verse of the Bāhiya Sutta (Ud 1.10) there’s that same “no footing” business again. The stars don’t shine there, the sun and moon don’t give any light and yet there’s no darkness either!\nWell, why would you need a sun to light up light? The light I’m talking about doesn’t come from objects in the material world. The light itself can be what you perceive as that world, without being one of its objects. Until you’ve assembled a body and a world for that body to stand on, nothing can find any footing, including suffering. It hasn’t got anywhere to land (or sprout from).\nYou’ve probably heard “go into the light” in connection with near-death experiences. Some Christian gnostic traditions and the Tibetan Book of the Dead even get into which light to enter and what to say to avoid being reborn.",
+      "prior": {
+        "High": 0,
+        "Medium": 39,
+        "Low": 33
+      },
+      "proof": "Preserves question and object-source claim exactly; light can be perceived as material world without being one of its objects; body and world for body to stand on required for footing; same reason suffering has nowhere to land/sprout. Explicit repeated nouns resolve ambiguous 'it' and include suffering in the preceding claim before the landing image. No substantive change or new fact. Same-context editorial check, not independent.",
+      "method": "Antecedent-specific repair of what the light is and what body would stand on; combine duplicated causal setup instead of rewriting the neighboring Dzogchen section.",
+      "decisionRule": "Keep provisionally only if target improves and surrounding text Human. Otherwise stop.",
+      "unit": {
+        "snapshot": "  - generic: 749 left\n    - paragraph: Get a small label on images that are AI-generated.\n    - generic: 749 left\n  - generic: \"Medium confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n  - generic: \"High confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n  - generic: \"Medium confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n  - generic: \"Low confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n    - heading \"Possibly human\" [level=2]\n    - generic: 75 words scanned\n    - 'generic \"Detection model: Pangram 4.2\"':\n    - paragraph: This text is too short to classify with certainty, but we believe it may be human written.\n      - generic: possibly human\n      - /url: /contact-us/incorrect-result?result=%2Fhistory%2Fd617d162-da4f-4962-94d3-85f4c557609f&from=https%3A%2F%2Fwww.pangram.com%2Fdashboard",
+        "windows": [
+          {
+            "label": "Medium confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+            "text": "Well, why would you need a sun to light up light?"
+          },
+          {
+            "label": "High confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+            "text": " The light I’m talking about doesn’t come from objects in the material world. The light itself can be what you perceive as that world, without being one of its objects."
+          },
+          {
+            "label": "Medium confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+            "text": " Until you’ve assembled a body and a world for that body to stand on, nothing can find any footing, including suffering."
+          },
+          {
+            "label": "Low confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+            "text": " It hasn’t got anywhere to land (or sprout from)."
+          }
+        ]
+      },
+      "contextReceipt": {
+        "snapshot": "  - generic: 747 left\n    - paragraph: Get a small label on images that are AI-generated.\n    - generic: 747 left\n  - generic: \"High confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n  - generic: \"Medium confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n  - generic: \"High confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n  - generic: \"Medium confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n    - heading \"Human Written\" [level=2]\n    - generic: 158 words scanned\n    - 'generic \"Detection model: Pangram 4.2\"':\n    - generic: Human Written\n      - /url: /contact-us/incorrect-result?result=%2Fhistory%2Fb6d4690d-680c-4df4-816c-a3833e94442e&from=https%3A%2F%2Fwww.pangram.com%2Fdashboard",
+        "windows": [
+          {
+            "label": "High confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+            "text": "And in the very last verse of the Bāhiya Sutta (Ud 1.10) there’s that same “no footing” business again. The stars don’t shine there, the sun and moon don’t give any light and yet there’s no darkness either!"
+          },
+          {
+            "label": "Medium confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+            "text": "\nWell, why would you need a sun to light up light? The light I’m talking about doesn’t come from objects in the material world."
+          },
+          {
+            "label": "High confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+            "text": " The light itself can be what you perceive as that world, without being one of its objects. Until you’ve assembled a body and a world for that body to stand on, nothing can find any footing, including suffering."
+          },
+          {
+            "label": "Medium confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+            "text": " It hasn’t got anywhere to land (or sprout from).\nYou’ve probably heard “go into the light” in connection with near-death experiences. Some Christian gnostic traditions and the Tibetan Book of the Dead even get into which light to enter and what to say to avoid being reborn."
+          }
+        ]
+      },
+      "unitCounts": {
+        "High": 30,
+        "Medium": 32,
+        "Low": 9
+      },
+      "contextCounts": {
+        "High": 76,
+        "Medium": 71,
+        "Low": 0
+      },
+      "targetCountsInContext": {
+        "High": 38,
+        "Medium": 33,
+        "Low": 0
+      },
+      "exactInputMatch": true,
+      "disposition": "Retain provisionally for free full scan; different detector scope than whole report, not independently confirmed."
+    },
+    {
+      "name": "Trauma question and reparenting",
+      "i": 262,
+      "before": "I ask that last one because even if you really are a stream-enterer, you’ve still got most of your fetters and you still need to do your reparenting like the rest of us. Experiencing nibbāna doesn’t qualify you to be anybody’s therapist, much less a saint.",
+      "after": "Even if you really are a stream-enterer, you’ve still got most of your fetters. So when that old stuff comes up you still need to do your reparenting like the rest of us. Experiencing nibbāna doesn’t qualify you to be anybody’s therapist, much less a saint.",
+      "scope": "When some old trauma comes up, can you recognize it without floating off above it?\nEven if you really are a stream-enterer, you’ve still got most of your fetters. So when that old stuff comes up you still need to do your reparenting like the rest of us. Experiencing nibbāna doesn’t qualify you to be anybody’s therapist, much less a saint.",
+      "context": "Does the whole Dhamma hang together for you intuitively now, beyond just knowing what all the concepts mean?\nAre you as sure that rebirth is on the way out as you are that you’re gonna die?\nWhen some old trauma comes up, can you recognize it without floating off above it?\nEven if you really are a stream-enterer, you’ve still got most of your fetters. So when that old stuff comes up you still need to do your reparenting like the rest of us. Experiencing nibbāna doesn’t qualify you to be anybody’s therapist, much less a saint.",
+      "prior": {
+        "High": 13,
+        "Medium": 0,
+        "Low": 33
+      },
+      "proof": "Retains even actual stream entry leaves most fetters and need for reparenting like everyone else; preserves exact warning that experiencing nibbāna qualifies nobody as therapist or saint. Direct reference to the trauma in the previous question replaces announcement 'I ask that last one because'. No new treatment advice or new fact, no independent audit.",
+      "method": "Make the questioned condition and its implication continuous, not generic advice following a meta-comment.",
+      "decisionRule": "One unit then context if Human; restore if worse or no meaningful improvement.",
+      "unit": {
+        "snapshot": "  - generic: 746 left\n    - paragraph: Get a small label on images that are AI-generated.\n    - generic: 746 left\n  - generic: \"High confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n    - heading \"Possibly human\" [level=2]\n    - generic: 65 words scanned\n    - 'generic \"Detection model: Pangram 4.2\"':\n    - paragraph: This text is too short to classify with certainty, but we believe it may be human written.\n      - generic: possibly human\n      - /url: /contact-us/incorrect-result?result=%2Fhistory%2Fb6130696-1577-409e-978a-d4660a64a7e3&from=https%3A%2F%2Fwww.pangram.com%2Fdashboard",
+        "windows": [
+          {
+            "label": "High confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+            "text": "When some old trauma comes up, can you recognize it without floating off above it?\nEven if you really are a stream-enterer, you’ve still got most of your fetters. So when that old stuff comes up you still need to do your reparenting like the rest of us. Experiencing nibbāna doesn’t qualify you to be anybody’s therapist, much less a saint."
+          }
+        ]
+      },
+      "contextReceipt": {
+        "snapshot": "  - generic: 745 left\n    - paragraph: Get a small label on images that are AI-generated.\n    - generic: 745 left\n  - generic: \"High confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n  - generic: \"Medium confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n    - heading \"Possibly human\" [level=2]\n    - generic: 102 words scanned\n    - 'generic \"Detection model: Pangram 4.2\"':\n    - paragraph: This text is too short to classify with certainty, but we believe it may be human written.\n      - generic: possibly human\n      - /url: /contact-us/incorrect-result?result=%2Fhistory%2F863588ed-ecc1-4327-b373-bd8cb14e6fc8&from=https%3A%2F%2Fwww.pangram.com%2Fdashboard",
+        "windows": [
+          {
+            "label": "High confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+            "text": "Does the whole Dhamma hang together for you intuitively now, beyond just knowing what all the concepts mean?\nAre you as sure that rebirth is on the way out as you are that you’re gonna die?\nWhen some old trauma comes up, can you recognize it without floating off above it?\nEven if you really are a stream-enterer, you’ve still got most of your fetters. So when that old stuff comes up you still need to do your reparenting like the rest of us."
+          },
+          {
+            "label": "Medium confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+            "text": " Experiencing nibbāna doesn’t qualify you to be anybody’s therapist, much less a saint."
+          }
+        ]
+      },
+      "unitCounts": {
+        "High": 61,
+        "Medium": 0,
+        "Low": 0
+      },
+      "contextCounts": {
+        "High": 84,
+        "Medium": 13,
+        "Low": 0
+      },
+      "targetCountsInContext": {
+        "High": 33,
+        "Medium": 13,
+        "Low": 0
+      },
+      "exactInputMatch": true,
+      "disposition": "Retain provisionally for free full scan; different detector scope than whole report, not independently confirmed."
+    }
+  ],
+  "all_exact_owner_locks_preserved": true,
+  "total_words": 16598,
+  "preview": {
+    "paragraphs": 299,
+    "expected": 95377,
+    "actual": 95377,
+    "deltas": [
+      {
+        "i": 46028,
+        "from": "\"",
+        "to": "“"
+      },
+      {
+        "i": 46037,
+        "from": "\"",
+        "to": "”"
+      },
+      {
+        "i": 46043,
+        "from": "\"",
+        "to": "“"
+      },
+      {
+        "i": 46053,
+        "from": "\"",
+        "to": "”"
+      },
+      {
+        "i": 46070,
+        "from": "'",
+        "to": "’"
+      },
+      {
+        "i": 46107,
+        "from": "\"",
+        "to": "“"
+      },
+      {
+        "i": 46109,
+        "from": "\"",
+        "to": "”"
+      },
+      {
+        "i": 46114,
+        "from": "\"",
+        "to": "“"
+      },
+      {
+        "i": 46117,
+        "from": "\"",
+        "to": "”"
+      },
+      {
+        "i": 46128,
+        "from": "'",
+        "to": "’"
+      },
+      {
+        "i": 56500,
+        "from": "'",
+        "to": "’"
+      },
+      {
+        "i": 56661,
+        "from": "'",
+        "to": "’"
+      },
+      {
+        "i": 58238,
+        "from": "'",
+        "to": "’"
+      },
+      {
+        "i": 58573,
+        "from": "'",
+        "to": "’"
+      },
+      {
+        "i": 72060,
+        "from": "'",
+        "to": "’"
+      }
+    ],
+    "matched": true
+  },
+  "note": "All three exact changed target paragraphs have zero Low and zero non-Human words in local contextual checks. Room context shifts unchanged fish comparison to Low, so the next whole report should verify no unacceptable contextual regression. Local receipts differ in scope from prior whole report and are not controlled matched confidence deltas. Preserve owner-final wording. Local unit plus context targeted costs estimated 1+2+1+2+1+1 credits; observed account decline not attributed solely to this lane.",
+  "next": "Joel scan unpublished eighth draft via free extension; reconcile against REPORT-5.json. Continue with actual remaining windows and protect owner-authority paragraphs. Do not repeat same-method iteration on earlier persistent awareness/ignorance after a structural pass; request owner help if substantial semantic clarification is needed."
+}
