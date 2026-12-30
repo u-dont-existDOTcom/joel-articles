@@ -2,6 +2,8 @@
 
 Registered 2026-11-02 from the hypnosis guide's lane, at Joel's message of 18:16 UTC: "then we can start on the next one we had queued". It is #3 in his queue of 2026-09-28 (`articles/inner-child-therapy/experiments/emulate-20260929/ARTICLES.md`), with its rule: "Supplement protocol. Every compound, dose, unit, timing and warning must come out exactly as it went in."
 
+**2026-12-30:** Joel's own rewrites of passages that still had Claude's wording (numbers 125 to 145 of his Word file) are saved for the next whole update in `humanize/NEXT-UPDATE.md`: 11 paragraphs go in as they are, 3 stand where the post has changed since, 1 is on hold (5-HTP). Not in the live post, not in the master.
+
 ## Now (2026-11-02)
 
 `master.md` is his post (https://ibogaqueen.substack.com/p/trauma-and-addiction-why-neurological, post 181671197, "Bottom-up Healing for Trauma & Addiction: "Neurological De-Armoring" + Brainstem Relaxation v5.1 (Sept 10, 2026)") as it stands: the API's copy of 2 November (`source/POST-20261102.json`) matches the editor copy of 28 September (`source/substack-editor-20260928.html`) word for word but for the video's placeholder text (`IMPORT-RECEIPT-20261102.md`). The humanization lane is `humanize/` (HANDOFF-neuro-de-armoring.md, STATUS.md, OWNER-QUESTIONS.md). Nothing has been changed in his post.

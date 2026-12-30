@@ -4,6 +4,8 @@ Updated: 2026-12-09 (turn 132: six post pictures updated through ChatGPT and liv
 ("start working on humanizing my badtrips guide at badtrips.u-dont-exist.com";
 `experiments/t01-answers/JOEL-MESSAGE-20261103-1545.md`).
 
+**2026-12-30:** Joel's own rewrites of passages that still had Claude's wording (numbers 125 to 145 of his Word file) are saved for the next whole update in `humanize/NEXT-UPDATE.md`: 1 paragraph goes in, 1 is on hold because it contradicts the live serotonin syndrome section (DMSO). Not in the live post, not in the master.
+
 ## Goal
 
 A guide with a quick version and a long version that says each thing once, with the call-for-help lines in one place
