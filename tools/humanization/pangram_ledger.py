@@ -1213,41 +1213,109 @@ def cmd_status(a):
     return 0
 
 
-def review_gaps(recs, pairs):
-    """Revalidate against what the client is about to submit, including an older pending batch."""
+ADMISSION_SCHEMA = 'joel-reviewed-browser-v1'
+
+
+def submission_reviews(recs, pairs):
+    """Return exact, open predictions and refusals, using the existing review rules.
+
+    Recheck at the boundary, not just when predict was called. In particular an
+    old pending row or hand-edited ledger must not lose a prior reader concern
+    or the retry's existing --reader requirement. This checks evidence, not
+    the truth of the reader's judgment.
+    """
     sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
     import early_read
-    missing = []
+    missing, admitted = [], []
+    predictions = state(recs)
     for key, item in pairs:
-        text = item if isinstance(item, str) else item.get('text', '')
+        text = item if isinstance(item, str) else item.get('text', '') if isinstance(item, dict) else ''
+        if not isinstance(text, str) or not text.strip():
+            missing.append(str(key) + ' (empty or invalid text)')
+            continue
         row = find(recs, sha=sha256(text), open_only=True)
         if not row:
-            missing.append(str(key))
-        elif not row.get('his') and not row.get('unchanged') and early_read.problems(text, row.get('early_read')):
-            missing.append(str(key) + ' (R-payoff-first: missing or stale final review)')
-    return missing
+            missing.append(str(key) + ' (no exact open prediction)')
+            continue
+        if not row.get('his') and not row.get('unchanged'):
+            form = row.get('early_read')
+            if early_read.problems(text, form):
+                missing.append(str(key) + ' (R-payoff-first: missing or stale final review)')
+                continue
+            lineage = row.get('lineage')
+            others = list(predictions.values())
+            earlier = others[:next(i for i, p in enumerate(others) if p['id'] == row['id'])]
+            if lineage:
+                prior = [p for p in earlier if p.get('lineage') == lineage]
+                if any(p.get('result') and not p.get('void') for p in prior):
+                    reader = row.get('reader')
+                    if not isinstance(reader, str) or len(reader.strip()) < READER_MIN:
+                        missing.append(str(key) + ' (R-start-from-near-miss: missing retry reader diagnosis)')
+                        continue
+                prior_findings = [f for p in prior for f in (p.get('early_read') or {}).get('findings', [])]
+                if any(f not in form.get('findings', []) for f in prior_findings):
+                    missing.append(str(key) + ' (R-payoff-first: prior reader finding omitted)')
+                    continue
+        admitted.append((key, text, row))
+    return admitted, missing
+
+
+def review_gaps(recs, pairs):
+    return submission_reviews(recs, pairs)[1]
 
 
 def require_reviews(texts, ledger, source):
-    """Check all texts before the first new charge. Only established source exceptions carry through."""
+    """Check all texts before the first new charge or browser payload export."""
     if not texts:
-        return
+        return []
     path = pathlib.Path(ledger) if ledger else pathlib.Path(source).with_name('pangram-ledger.jsonl')
-    missing = review_gaps(read(path), texts.items())
+    admitted, missing = submission_reviews(read(path), texts.items())
     if missing:
         raise SystemExit('REFUSED, nothing sent: use pangram_ledger.py predict on the final wording '
                          'and give --ledger FILE for ' + ', '.join(missing))
+    return admitted
 
 
 def cmd_check(a):
     recs = read(a.ledger)
     items = json.loads(pathlib.Path(a.items).read_text(encoding='utf-8'))
-    pairs = items.items() if isinstance(items, dict) else [(i[0], i[1]) for i in items]
+    pairs = list(items.items()) if isinstance(items, dict) else [(i[0], i[1]) for i in items]
     missing = review_gaps(recs, pairs)
     if missing:
         print('no open prediction in the ledger for: ' + ', '.join(missing), file=sys.stderr)
         return 1
     print('every text has its open prediction (%d)' % len(pairs))
+    return 0
+
+
+def cmd_prepare(a):
+    """Produce the only input accepted by the current page helper; no network or paid calls."""
+    from owner_delivery_gate import deliver_pair, GateError, save_file
+    items = json.loads(pathlib.Path(a.items).read_text(encoding='utf-8'))
+    if not isinstance(items, dict) or not items:
+        raise SystemExit('REFUSED: supply a nonempty JSON map of keys to exact texts')
+    if a.text_out and len(items) != 1:
+        raise SystemExit('REFUSED: --text-out needs exactly one item')
+    paths = [pathlib.Path(p).resolve() for p in (a.ledger, a.items, a.out) +
+             ((a.text_out,) if a.text_out else ())]
+    if len(set(paths)) != len(paths):
+        raise SystemExit('REFUSED: ledger, inputs and output paths must differ')
+    output = pathlib.Path(a.out)
+    if output.exists() or (a.text_out and pathlib.Path(a.text_out).exists()):
+        raise SystemExit('REFUSED: use new output paths; an earlier admission is not a fresh one')
+    admitted = require_reviews(items, a.ledger, a.items)
+    payload = {'schema': ADMISSION_SCHEMA, 'items': [
+        [key, text, row['sha256'], row['id']] for key, text, row in admitted]}
+    data = (json.dumps(payload, ensure_ascii=False, indent=2) + '\n').encode('utf-8')
+    try:
+        if a.text_out:
+            deliver_pair(pathlib.Path(a.text_out), admitted[0][1].encode('utf-8'), output, data)
+        else:
+            save_file(output, data)
+    except (GateError, OSError) as exc:
+        raise SystemExit('REFUSED: ' + str(exc)) from exc
+    for key, _, row in admitted:
+        print('ADMITTED %s prediction=%s sha256=%s' % (key, row['id'], row['sha256']))
     return 0
 
 
@@ -1384,6 +1452,12 @@ def main(argv=None):
     p.add_argument('ledger')
     p.add_argument('items')
     p.set_defaults(fn=cmd_check)
+    p = sub.add_parser('prepare', help='check the exact open predictions and export a reviewed browser payload')
+    p.add_argument('ledger')
+    p.add_argument('items', help='JSON map of names to exact text')
+    p.add_argument('--out', required=True, help='new reviewed JSON payload for the page helper')
+    p.add_argument('--text-out', help='optional new exact text file for single-text manual browser paste')
+    p.set_defaults(fn=cmd_prepare)
     p = sub.add_parser('build')
     p.add_argument('--lanes', default=str(LANES))
     p.add_argument('--lane')

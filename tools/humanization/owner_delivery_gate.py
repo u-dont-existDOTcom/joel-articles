@@ -436,15 +436,18 @@ def deliver_pair(out: pathlib.Path, payload: bytes,
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     sub = ap.add_subparsers(dest="action", required=True)
-    for name in ("init", "check", "deliver"):
+    for name in ("init", "check", "deliver", "verify"):
         p = sub.add_parser(name)
         p.add_argument("--draft", type=pathlib.Path, required=True)
         p.add_argument("--context", type=pathlib.Path, required=True)
         p.add_argument("--source", type=pathlib.Path, required=True)
         p.add_argument("--manifest", type=pathlib.Path, required=True)
-        if name == "deliver":
+        if name in ("deliver", "verify"):
             p.add_argument("--out", type=pathlib.Path, required=True)
             p.add_argument("--proof", type=pathlib.Path, required=True)
+        if name == "verify":
+            p.add_argument("--show", action="store_true",
+                           help="emit exact verified text to stdout; receipt goes to stderr")
     args = ap.parse_args(argv)
     try:
         if args.action == "init":
@@ -464,6 +467,21 @@ def main(argv: list[str] | None = None) -> int:
                 f"ADMITTED candidate={report['candidate_sha256']} "
                 f"reviews={','.join(report['reviews'])}"
             )
+            return 0
+        if args.action == "verify":
+            saved = json_file(args.proof)
+            expected = {k: v for k, v in report.items() if k != "verified_at_utc"}
+            if not saved.get("verified_at_utc") or {k: v for k, v in saved.items()
+                                                     if k != "verified_at_utc"} != expected:
+                raise GateError("stale or incomplete delivery proof; rerun deliver for the current evidence")
+            if args.out.read_bytes() != payload:
+                raise GateError("delivered bytes differ from the reviewed candidate")
+            message = f"VERIFIED {args.out} proof={args.proof} sha256={report['candidate_sha256']}"
+            if args.show:
+                print(message, file=sys.stderr)
+                sys.stdout.buffer.write(payload)
+            else:
+                print(message)
             return 0
         receipt = (json.dumps(report, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
         sources = {args.draft.resolve(), args.context.resolve(), args.source.resolve(),

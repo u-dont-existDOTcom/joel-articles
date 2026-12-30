@@ -421,6 +421,7 @@ def main(argv=None):
     ap.add_argument('--name', required=True, help='window.__NAME keeps the batch progress')
     ap.add_argument('--lint-article', help='the installed article: the linter runs on every screen, draft and edit '
                     'here, and its verdict, not the one typed in GATE.json, decides (E179)')
+    ap.add_argument('--ledger', help='open predictions with exact editorial reviews (default beside drafts)')
     ap.add_argument('keys', nargs='+')
     a = ap.parse_args(argv)
     drafts = json.loads(pathlib.Path(a.drafts).read_text(encoding='utf-8'))
@@ -459,12 +460,18 @@ def main(argv=None):
     if bad:
         print('No batch written: the gate comes before Pangram (docs/HUMANIZATION-GATE.md).', file=sys.stderr)
         return 2
+    import pangram_ledger
+    admitted = pangram_ledger.require_reviews({k: drafts[k] for k in a.keys}, a.ledger, a.drafts)
     if verdicts:  # the record keeps the linter's verdict, not the one typed or guessed (turn 65)
         pathlib.Path(a.gate).write_text(json.dumps(gate, indent=1, ensure_ascii=False) + '\n', encoding='utf-8')
     items = [(k, drafts[k]) for k in a.keys]
     out = pathlib.Path(a.out)
-    out.write_text(batch_js(a.name, items), encoding='utf-8')
+    program = batch_js(a.name, items)
+    out.write_text(program, encoding='utf-8')
     out.with_name(out.stem + '-read.js').write_text(reader_js(items), encoding='utf-8')
+    receipt = {'schema': 'joel-gated-batch-v1', 'name': a.name, 'script_sha256': sha(program),
+               'predictions': [[key, row['sha256'], row['id']] for key, _, row in admitted]}
+    out.with_name(out.stem + '-admission.json').write_text(json.dumps(receipt, indent=2) + '\n', encoding='utf-8')
     for k, e in items:
         t = e if isinstance(e, str) else e['text']
         print('%s %s %d words' % (k, sha(t), len(t.split())))

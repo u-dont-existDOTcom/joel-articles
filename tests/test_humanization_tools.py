@@ -1196,6 +1196,16 @@ class PangramBatchNeedsTheGate(unittest.TestCase):
             d = pathlib.Path(d)
             (d / 'drafts.json').write_text(json.dumps(drafts), encoding='utf-8')
             (d / 'gate.json').write_text(json.dumps(gate), encoding='utf-8')
+            import early_read
+            import pangram_ledger as ledger
+            for key, value in drafts.items():
+                body = value if isinstance(value, str) else value['text']
+                form = early_read.template(body)
+                form.update(status='PASS', cuts='Synthetic test fixture: the sequence is unchanged.',
+                            links=[[line, 'Synthetic fixture connection for sentence %d' % n]
+                                   for n, line in enumerate(early_read.sentences(body), 1)])
+                ledger.append(d / 'pangram-ledger.jsonl',
+                              dict(type='prediction', id=key, sha256=ledger.sha256(body), early_read=form))
             r = subprocess.run([sys.executable, str(TOOLS / 'pangram_gate.py'), str(d / 'drafts.json'), str(d / 'gate.json'),
                                 str(d / 'b.js'), '--name', 'tx'] + keys, capture_output=True, text=True)
             js = (d / 'b.js').read_text(encoding='utf-8') if (d / 'b.js').exists() else None
