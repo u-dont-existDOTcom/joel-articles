@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-30",
+  "source": "CONTEXT-REPAIR-6.txt",
+  "candidate": "CONTEXT-REPAIR-7.txt",
+  "status": "Exact owner-final replacement in provisional working transformation; sixth draft was never whole-scanned, by owner statement. Seventh incorporates sixth's checked awarenesses rewrite and this exact owner correction. No whole report yet, no master promotion or publication.",
+  "before": "You can fool yourself that way with a psychedelic ego death, with depersonalization or derealization, with trauma or any temporary loss of the sense of self. So the more I tell you about my own experience, the more honest you’ve gotta be with yourself about what actually happened in yours.\nI don’t think keeping the whole thing a secret would help either. I just think that along with telling you what stream entry’s like, I need to tell you how to prepare for it and what you might mistake for it. You’ll still have to verify it yourself, including taking a good look at how you’re behaving and what’s happening in your relationships.\nAtR’s map saved me, but I can’t recommend the way they go about “authenticating” people.",
+  "after": "You can fool yourself that way with a psychedelic ego death, which has some things in common with depersonalization or derealization, with trauma or any temporary loss of the sense of self. And me priming you with my experience means you have to be all the more careful and honest with yourself about what actually happened in yours.\nBut I don’t think keeping my experience a secret would be any solution. I just think that along with telling you what stream entry’s like, I need to tell you how to prepare for it and what you might mistake for it. You’ll still have to verify it yourself, including taking a good look at how you’re behaving and what’s happening in your relationships.\nAtR’s map saved me, but I can’t recommend the way they go about “authenticating” people.",
+  "owner_authority": "Joel supplied exact three paragraphs in chat and his own result. The third paragraph is unchanged; first and second changed. No edits to supplied wording.",
+  "report": {
+    "url": "https://www.pangram.com/history/03fb2fad-5272-4aae-b55e-9c77055dfebb",
+    "model": "Pangram 4.2",
+    "provider_words": 144,
+    "overall": "Possibly human (short-text advisory), entirely Human High confidence in highlighted text",
+    "whitespace_words": 137,
+    "exactInputMatch": true,
+    "receipt": {
+      "snapshot": "  - generic: 964 left\n  - generic: \"High confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n    - heading \"Possibly human\" [level=2]\n    - generic: 144 words scanned\n    - 'generic \"Detection model: Pangram 4.2\"':\n    - paragraph: This text is too short to classify with certainty, but we believe it may be human written.\n      - generic: possibly human\n    - text: Pangram found that 0% of the text is likely AI-generated, and the highlighted passages show where.\n      - text: The percentage is a share of the text, not a confidence level. A 99% AI result means Pangram labeled 99% of the text, by character, as AI-generated. It does not mean Pangram is 99% sure.\n    - generic \"Why is confidence limited on short text?\":\n      - text: Why is confidence limited on short text?",
+      "windows": [
+        {
+          "label": "High confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+          "text": "You can fool yourself that way with a psychedelic ego death, which has some things in common with depersonalization or derealization, with trauma or any temporary loss of the sense of self. And me priming you with my experience means you have to be all the more careful and honest with yourself about what actually happened in yours.\nBut I don’t think keeping my experience a secret would be any solution. I just think that along with telling you what stream entry’s like, I need to tell you how to prepare for it and what you might mistake for it. You’ll still have to verify it yourself, including taking a good look at how you’re behaving and what’s happening in your relationships.\nAtR’s map saved me, but I can’t recommend the way they go about “authenticating” people."
+        }
+      ]
+    }
+  },
+  "lesson": {
+    "classification": "OWNER_REAUTHORING (causal and semantic precision, not a clean minimal style pair)",
+    "difference": "The owner clarifies that psychedelic ego death shares some things with the listed experiences, rather than placing them in an undifferentiated list; he explicitly identifies his sharing an experience as priming the reader and hence the reason the reader must be more careful and honest. He makes the secrecy question concrete by identifying his own experience as what might be kept secret. Keeps preparation, mistakes, personal verification, conduct and relationships, and the AtR contrast. Same-context observation; not an independent authorship claim."
+  },
+  "preservation": {
+    "exactUniqueReplacement": true,
+    "otherOwnerFinalLocksPreserved": true,
+    "totalWords": 16593,
+    "latestFull": "REPORT-4.json",
+    "latestFullHigh": 86.23288910329856
+  },
+  "preview": {
+    "paragraphs": 299,
+    "expected": 95332,
+    "actual": 95332,
+    "deltas": [
+      {
+        "i": 45993,
+        "from": "\"",
+        "to": "“"
+      },
+      {
+        "i": 46002,
+        "from": "\"",
+        "to": "”"
+      },
+      {
+        "i": 46008,
+        "from": "\"",
+        "to": "“"
+      },
+      {
+        "i": 46018,
+        "from": "\"",
+        "to": "”"
+      },
+      {
+        "i": 46035,
+        "from": "'",
+        "to": "’"
+      },
+      {
+        "i": 46072,
+        "from": "\"",
+        "to": "“"
+      },
+      {
+        "i": 46074,
+        "from": "\"",
+        "to": "”"
+      },
+      {
+        "i": 46079,
+        "from": "\"",
+        "to": "“"
+      },
+      {
+        "i": 46082,
+        "from": "\"",
+        "to": "”"
+      },
+      {
+        "i": 46093,
+        "from": "'",
+        "to": "’"
+      },
+      {
+        "i": 56465,
+        "from": "'",
+        "to": "’"
+      },
+      {
+        "i": 56626,
+        "from": "'",
+        "to": "’"
+      },
+      {
+        "i": 58203,
+        "from": "'",
+        "to": "’"
+      },
+      {
+        "i": 58538,
+        "from": "'",
+        "to": "’"
+      },
+      {
+        "i": 72016,
+        "from": "'",
+        "to": "’"
+      }
+    ],
+    "matched": true,
+    "ownerExact": true,
+    "description": "Verified unpublished Substack full subscriber preview; secret draft link furnished only to Joel."
+  },
+  "next": "Joel: use the seventh draft's free extension scan and send result. Sixth draft is superseded for scanning. Compare the latest verified full report against seventh. Preserve all owner rewrites exactly."
+}
