@@ -2,7 +2,7 @@
 
 Registered 2026-11-02 from the hypnosis guide's lane, at Joel's message of 18:16 UTC: "then we can start on the next one we had queued". It is #3 in his queue of 2026-09-28 (`articles/inner-child-therapy/experiments/emulate-20260929/ARTICLES.md`), with its rule: "Supplement protocol. Every compound, dose, unit, timing and warning must come out exactly as it went in."
 
-**2026-12-30:** Joel's own rewrites of passages that still had Claude's wording (numbers 125 to 145 of his Word file) are saved for the next whole update in `humanize/NEXT-UPDATE.md`: 11 paragraphs go in as they are, 3 stand where the post has changed since, 1 is on hold (5-HTP). Not in the live post, not in the master.
+**2026-12-30:** Joel's own rewrites of passages that still had Claude's wording (numbers 125 to 145 of his Word file) are saved for the next whole update in `humanize/NEXT-UPDATE.md`: 11 as he wrote them, 3 combined with the live facts; 134 (5-HTP) stays out, the live text is right; every place reads 100% Human among its neighbours. Not in the live post, not in the master.
 
 ## Now (2026-11-02)
 

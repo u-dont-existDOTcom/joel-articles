@@ -9928,7 +9928,7 @@
         },
         "current_state": {
           "path": "articles/somatic-therapies/CURRENT-STATE.md",
-          "sha256": "9b529f84799f559a4b0a7d8c080644e948755b0fc72ae2d6d5e5e5a59fb0fb9a"
+          "sha256": "863144ded4c66e1b554a07b7218d84bf97a3c79fa33428865cad5b76b1864c7f"
         }
       },
       "review": {
@@ -12647,7 +12647,12 @@
         },
         {
           "path": "articles/somatic-therapies/humanize/NEXT-UPDATE.md",
-          "sha256": "ba8180d772385d35fa9fa4e19dceb846e496eb71c198415797e06d994807d918",
+          "sha256": "18faa07ca77e1286d4a6c8eb405d34d67416e371ecfc991c05467c72d9989226",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/somatic-therapies/humanize/RESULTS-NEXT-UPDATE-20261230.json",
+          "sha256": "41bf8d9abff27296cfc75d87a8407ce763e759efe61d76f6753e06e9160d3712",
           "role": "humanization_working_record"
         }
       ]
@@ -12675,7 +12680,7 @@
         },
         "current_state": {
           "path": "articles/inner-child-therapy/CURRENT-STATE.md",
-          "sha256": "a8be763933e78eb9aac387dd66dcba2f054954732af3cf975a709fbea1351f05"
+          "sha256": "1066604c61bf9b8962aceec8c56622a44d489d4bca82a38675c4f6df35ebdd43"
         }
       },
       "review": {
@@ -47214,7 +47219,12 @@
         },
         {
           "path": "articles/inner-child-therapy/NEXT-UPDATE.md",
-          "sha256": "2156353c4bce343dbb44aa2870cbfb79c1c317b05d7fd25a784ca5482c8a88ef",
+          "sha256": "3d0b73556937961fbc30ba6bbecf1eea04744ff7e3eea725c2b214c8ba5fe6c0",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/inner-child-therapy/RESULTS-NEXT-UPDATE-20261230.json",
+          "sha256": "31dccadcff7fbea49344d650ecfd32f0f7ee5b132aa842e6cf4fc8bc8e41e2bf",
           "role": "humanization_working_record"
         }
       ]
@@ -47242,7 +47252,7 @@
         },
         "current_state": {
           "path": "articles/inner-signal/CURRENT-STATE.md",
-          "sha256": "c31e0e08ba8eff9c09a86aed3346d373e85c162c94007f5c29fd185981086fdc"
+          "sha256": "fbcb398993b85eb8f53aac06271f6ab10d8305f4eb5a9d5c2dfff25b108550f6"
         }
       },
       "review": {
@@ -79378,7 +79388,12 @@
         },
         {
           "path": "articles/inner-signal/humanize/NEXT-UPDATE.md",
-          "sha256": "b46a65e5264309d2545ff31f0ac2425566bf47bb1fd76f5e56825a2886220d0b",
+          "sha256": "1201cf5639b144cf12ecb6bf159939aaa75acaf7250ca8fdd8e6524aef663aaa",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/inner-signal/humanize/RESULTS-NEXT-UPDATE-20261230.json",
+          "sha256": "d358d6fb61dc4a2a9464d2406c721adde6ce132b9a533a8ea901524ce1b2bfb6",
           "role": "humanization_working_record"
         }
       ]
@@ -123575,7 +123590,7 @@
         },
         "current_state": {
           "path": "articles/neuro-de-armoring/CURRENT-STATE.md",
-          "sha256": "c00aea3f6feaf7576411e2fb5744272cecfb0614a7feeed0eee43c61f92ce8f3"
+          "sha256": "82d6069ec7bd574e266dfbca7e2cc5804718aa236571c5a4fb389882309d77bd"
         }
       },
       "review": {
@@ -160199,7 +160214,12 @@
         },
         {
           "path": "articles/neuro-de-armoring/humanize/NEXT-UPDATE.md",
-          "sha256": "da183e5fc6be04f04237ed75e68d44e80bb3faa100f4515ebbd49e653ad25460",
+          "sha256": "32c5ac49a4ee7698b6cab917caf35b609107c01fc5656c312153f35fa63fc921",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/neuro-de-armoring/humanize/RESULTS-NEXT-UPDATE-20261230.json",
+          "sha256": "1d584998d6b83791cfed920c0ccb0893159631788549b0f43ebd4bf4de3676ec",
           "role": "humanization_working_record"
         }
       ]
@@ -160227,7 +160247,7 @@
         },
         "current_state": {
           "path": "articles/bad-trips/CURRENT-STATE.md",
-          "sha256": "d28e91872169e349939a92613ab885e8fb2be72e7f72374d7b8ee579e9395124"
+          "sha256": "c11257a6a1eaf5ad251b0a85f6f736adcaab5a3b8c9585d79829d04285fea941"
         }
       },
       "review": {
@@ -195736,7 +195756,12 @@
         },
         {
           "path": "articles/bad-trips/humanize/NEXT-UPDATE.md",
-          "sha256": "d7edab4cfe0317b362171b39e131892983d7d5dd590d1452bee9872792e0b245",
+          "sha256": "c45aed3e0d91a6015edc378bf3b23241c9f8d2deb94c28751175e3be4b2c9f8d",
+          "role": "humanization_working_record"
+        },
+        {
+          "path": "articles/bad-trips/humanize/RESULTS-NEXT-UPDATE-20261230.json",
+          "sha256": "0d6c03442eb863e3ad363cd9a6f6a651cf1e10a39b198ea71d601a7dc6d45eb4",
           "role": "humanization_working_record"
         }
       ]
