@@ -1,0 +1,371 @@
+{
+  "date": "2026-12-30",
+  "base": "CONTEXT-REPAIR-8.txt",
+  "full_report": "REPORT-6.json",
+  "candidate_changed": false,
+  "tests": [
+    {
+      "key": "jhana",
+      "name": "Why pre-Buddhist jhānas didn't liberate",
+      "indices": [
+        69
+      ],
+      "before": "I used to think John’s experience was mostly a modern map due to starting from more confusion, even though I already knew from DN 1, MN 26, and MN 36 that the Buddha learned mind-unification meditations (jhānas, where the mind gathers into one) from teachers before Buddhism, so that kind of unity as an initial practice stage is actually not new at all. His teachers mistook those states for enlightenment. The Buddha found them useful for steadying and purifying the mind before developing penetrative insight (vipassanā), but the states themselves didn’t liberate him. And no, vipassanā doesn’t mean Goenka-style body-scanning as many now believe.",
+      "after": "I used to think John’s experience was mostly a modern map due to starting from more confusion, even though I already knew from DN 1, MN 26, and MN 36 that the Buddha learned mind-unification meditations (jhānas, where the mind gathers into one) from teachers before Buddhism, so that kind of unity as an initial practice stage is actually not new at all. His teachers mistook those states for enlightenment, but the Buddha got into them himself and found that they didn’t liberate him. They did help him steady and purify his mind before he developed penetrative insight (vipassanā). And no, vipassanā doesn’t mean Goenka-style body-scanning as many now believe.",
+      "scope": "I used to think John’s experience was mostly a modern map due to starting from more confusion, even though I already knew from DN 1, MN 26, and MN 36 that the Buddha learned mind-unification meditations (jhānas, where the mind gathers into one) from teachers before Buddhism, so that kind of unity as an initial practice stage is actually not new at all. His teachers mistook those states for enlightenment, but the Buddha got into them himself and found that they didn’t liberate him. They did help him steady and purify his mind before he developed penetrative insight (vipassanā). And no, vipassanā doesn’t mean Goenka-style body-scanning as many now believe.",
+      "context": "John Tan’s stage map was another major help. His public stages post says it is “nothing authoritative, merely for sharing purposes.”\nI used to think John’s experience was mostly a modern map due to starting from more confusion, even though I already knew from DN 1, MN 26, and MN 36 that the Buddha learned mind-unification meditations (jhānas, where the mind gathers into one) from teachers before Buddhism, so that kind of unity as an initial practice stage is actually not new at all. His teachers mistook those states for enlightenment, but the Buddha got into them himself and found that they didn’t liberate him. They did help him steady and purify his mind before he developed penetrative insight (vipassanā). And no, vipassanā doesn’t mean Goenka-style body-scanning as many now believe.\nBut why would anybody want to let go of oneness in the first place? In MN 121, at each depth of unification the meditator checks to see what’s still disturbing the peace. Eventually all that’s left is “just this much – that which depends on oneness.”",
+      "proof": "First High sentence and final definition warning exact; source says Buddha learned meditations and developed insight, teachers mistook those states for enlightenment, states not liberating in themselves but useful for mind steadying and purifying before vipassanā. Reorder according to November source: first consequence he discovered, then positive specific function. 'Got into them himself' is already given by the preceding sentence and later personal example; no new facts or sutta interpretation.",
+      "prior": [
+        {
+          "i": 69,
+          "counts": {
+            "High": 74,
+            "Medium": 0,
+            "Low": 30
+          }
+        }
+      ],
+      "preflight": "Same-context source-to-draft comparison and cold read, no claim of fresh isolated review. No prior owner-final span touched; source claims and citation preserved. One targeted changed unit and one context check only if promising.",
+      "tests": [
+        {
+          "kind": "unit",
+          "scope": "I used to think John’s experience was mostly a modern map due to starting from more confusion, even though I already knew from DN 1, MN 26, and MN 36 that the Buddha learned mind-unification meditations (jhānas, where the mind gathers into one) from teachers before Buddhism, so that kind of unity as an initial practice stage is actually not new at all. His teachers mistook those states for enlightenment, but the Buddha got into them himself and found that they didn’t liberate him. They did help him steady and purify his mind before he developed penetrative insight (vipassanā). And no, vipassanā doesn’t mean Goenka-style body-scanning as many now believe.",
+          "cost": 2,
+          "receipt": {
+            "snapshot": "  - generic: 555 left\n    - paragraph: Get a small label on images that are AI-generated.\n    - generic: 555 left\n  - generic: \"Low confidence · AI 0% · AI-assisted 100% · Human 0%:\"\n  - generic: \"Low confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n    - heading \"Possibly AI-assisted\" [level=2]\n    - generic: 116 words scanned\n    - 'generic \"Detection model: Pangram 4.2\"':\n    - paragraph: This text is too short to classify with certainty, but we believe it may be AI-assisted.\n      - generic: possibly AI-assisted\n    - heading \"AI-assisted content appears in the earlier part\" [level=3]:\n      - button \"AI-assisted content appears in the earlier part\":\n        - generic: AI-assisted content appears in the earlier part\n      - /url: /contact-us/incorrect-result?result=%2Fhistory%2F89bae0eb-9cfa-4ddf-ae46-facd0e34eb8d&from=https%3A%2F%2Fwww.pangram.com%2Fdashboard",
+            "windows": [
+              {
+                "label": "Low confidence · AI 0% · AI-assisted 100% · Human 0%: ",
+                "text": "I used to think John’s experience was mostly a modern map due to starting from more confusion, even though I already knew from DN 1, MN 26, and MN 36 that the Buddha learned mind-unification meditations (jhānas, where the mind gathers into one) from teachers before Buddhism, so that kind of unity as an initial practice stage is actually not new at all."
+              },
+              {
+                "label": "Low confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+                "text": " His teachers mistook those states for enlightenment, but the Buddha got into them himself and found that they didn’t liberate him. They did help him steady and purify his mind before he developed penetrative insight (vipassanā). And no, vipassanā doesn’t mean Goenka-style body-scanning as many now believe."
+              }
+            ]
+          },
+          "exact": true,
+          "counts": {
+            "High": 0,
+            "Medium": 0,
+            "Low": 110
+          }
+        }
+      ],
+      "disposition": "Reject: AI-assisted window on unchanged first part; no contextual paid repeat."
+    },
+    {
+      "key": "perspective",
+      "name": "Body-uncontained perspective",
+      "indices": [
+        93,
+        94
+      ],
+      "before": "I call this body-uncontained nibbāna now. It was a full unweaving because unified consciousness and the functioning body-world were gone, but unlike the fingers event I’ll tell you about below, which stayed inside the body’s sensations, its scope wasn’t limited to the body anymore. Even saying I saw the room from everywhere would leave an “I” in there seeing it. There was no “I,” or any one place the room was seen from.\nThe light flows were each presenting every other flow from every corner and angle, with no overall background experience containing them. What appeared may still have been conditioned by the room my body had just perceived. I’m hardly claiming all of reality everywhere was on display, nor did it need to be.",
+      "after": "I call this body-uncontained nibbāna now. It was a full unweaving because unified consciousness and the functioning body-world were gone, but unlike the fingers event I’ll tell you about below, which stayed inside the body’s sensations, its scope wasn’t limited to the body anymore.\nEven saying I saw the room from everywhere would leave an “I” in there seeing it, when there wasn’t one. The light flows were each presenting every other flow from every corner and angle. There was no overall background experience containing them and no one place from which the room was seen. What appeared may still have been conditioned by the room my body had just perceived. I’m hardly claiming all of reality everywhere was on display, nor did it need to be.",
+      "scope": "I call this body-uncontained nibbāna now. It was a full unweaving because unified consciousness and the functioning body-world were gone, but unlike the fingers event I’ll tell you about below, which stayed inside the body’s sensations, its scope wasn’t limited to the body anymore.\nEven saying I saw the room from everywhere would leave an “I” in there seeing it, when there wasn’t one. The light flows were each presenting every other flow from every corner and angle. There was no overall background experience containing them and no one place from which the room was seen. What appeared may still have been conditioned by the room my body had just perceived. I’m hardly claiming all of reality everywhere was on display, nor did it need to be.",
+      "context": "Awareness as one thing was gone. I was gone. What remained were the room’s flows of colored light, all experiencing themselves in indescribable perfection. Though disjoint, they were not isolated; the flows ran into and through each other, and they were connected everywhere. The colors didn’t add up to one experience, one scene with somebody watching it. There was no cosmic knower behind them congratulating himself on his achievement. There was no black void either. Those flows were infinitely more intimate, beautiful and alive than anything I ordinarily perceive, and none of them belonged to anybody.\nI call this body-uncontained nibbāna now. It was a full unweaving because unified consciousness and the functioning body-world were gone, but unlike the fingers event I’ll tell you about below, which stayed inside the body’s sensations, its scope wasn’t limited to the body anymore.\nEven saying I saw the room from everywhere would leave an “I” in there seeing it, when there wasn’t one. The light flows were each presenting every other flow from every corner and angle. There was no overall background experience containing them and no one place from which the room was seen. What appeared may still have been conditioned by the room my body had just perceived. I’m hardly claiming all of reality everywhere was on display, nor did it need to be.\nThe closest comparison that’s worth mentioning is the out-of-body perception in some near-death experiences (which, btw, are even more interesting than reading “trip reports.”). You’ll see reports where people are seeing things from impossible angles, and some of these were actually verified by others in the room (for more detail on that, see this systematic analysis of near-death reports, the AWARE-II cardiac-arrest study, and a recent veridical-NDE evidence scale). I wasn’t floating around noticing details like some of those folks. What we seem to have in common is that the view was no longer limited to where the body was.",
+      "proof": "Body-uncontained label, full unweaving, unified consciousness and functioning body-world gone, fingers contrast, no I, no single viewpoint, every flow presenting every other from every corner/angle, no overall background, conditional uncertainty about previous room perception, no claim to all reality, note no need to be. Exact first part and final qualifications retained; relocate correction and positive description together. No new autobiographical detail.",
+      "prior": [
+        {
+          "i": 93,
+          "counts": {
+            "High": 44,
+            "Medium": 0,
+            "Low": 29
+          }
+        },
+        {
+          "i": 94,
+          "counts": {
+            "High": 37,
+            "Medium": 15,
+            "Low": 0
+          }
+        }
+      ],
+      "preflight": "Same-context source-to-draft comparison and cold read, no claim of fresh isolated review. No prior owner-final span touched; source claims and citation preserved. One targeted changed unit and one context check only if promising.",
+      "tests": [
+        {
+          "kind": "unit",
+          "scope": "I call this body-uncontained nibbāna now. It was a full unweaving because unified consciousness and the functioning body-world were gone, but unlike the fingers event I’ll tell you about below, which stayed inside the body’s sensations, its scope wasn’t limited to the body anymore.\nEven saying I saw the room from everywhere would leave an “I” in there seeing it, when there wasn’t one. The light flows were each presenting every other flow from every corner and angle. There was no overall background experience containing them and no one place from which the room was seen. What appeared may still have been conditioned by the room my body had just perceived. I’m hardly claiming all of reality everywhere was on display, nor did it need to be.",
+          "cost": 1,
+          "receipt": {
+            "snapshot": "  - generic: 553 left\n    - paragraph: Get a small label on images that are AI-generated.\n    - generic: 553 left\n  - generic: \"Low confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n  - generic: \"Medium confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n  - generic: \"Low confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n  - generic: \"Medium confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n  - generic: \"Low confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n    - heading \"Possibly human\" [level=2]\n    - generic: 134 words scanned\n    - 'generic \"Detection model: Pangram 4.2\"':\n    - paragraph: This text is too short to classify with certainty, but we believe it may be human written.\n      - generic: possibly human\n      - /url: /contact-us/incorrect-result?result=%2Fhistory%2Fd0d9363e-65b0-4488-9ea0-d21a616dcf6a&from=https%3A%2F%2Fwww.pangram.com%2Fdashboard",
+            "windows": [
+              {
+                "label": "Low confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+                "text": "I call this body-uncontained nibbāna now."
+              },
+              {
+                "label": "Medium confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+                "text": " It was a full unweaving because unified consciousness and the functioning body-world were gone, but unlike the fingers event I’ll tell you about below, which stayed inside the body’s sensations, its scope wasn’t limited to the body anymore.\nEven saying I saw the room from everywhere would leave an “I” in there seeing it, when there wasn’t one."
+              },
+              {
+                "label": "Low confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+                "text": " The light flows were each presenting every other flow from every corner and angle."
+              },
+              {
+                "label": "Medium confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+                "text": " There was no overall background experience containing them and no one place from which the room was seen. What appeared may still have been conditioned by the room my body had just perceived."
+              },
+              {
+                "label": "Low confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+                "text": " I’m hardly claiming all of reality everywhere was on display, nor did it need to be."
+              }
+            ]
+          },
+          "exact": true,
+          "counts": {
+            "High": 0,
+            "Medium": 91,
+            "Low": 36
+          }
+        },
+        {
+          "kind": "context",
+          "scope": "Awareness as one thing was gone. I was gone. What remained were the room’s flows of colored light, all experiencing themselves in indescribable perfection. Though disjoint, they were not isolated; the flows ran into and through each other, and they were connected everywhere. The colors didn’t add up to one experience, one scene with somebody watching it. There was no cosmic knower behind them congratulating himself on his achievement. There was no black void either. Those flows were infinitely more intimate, beautiful and alive than anything I ordinarily perceive, and none of them belonged to anybody.\nI call this body-uncontained nibbāna now. It was a full unweaving because unified consciousness and the functioning body-world were gone, but unlike the fingers event I’ll tell you about below, which stayed inside the body’s sensations, its scope wasn’t limited to the body anymore.\nEven saying I saw the room from everywhere would leave an “I” in there seeing it, when there wasn’t one. The light flows were each presenting every other flow from every corner and angle. There was no overall background experience containing them and no one place from which the room was seen. What appeared may still have been conditioned by the room my body had just perceived. I’m hardly claiming all of reality everywhere was on display, nor did it need to be.\nThe closest comparison that’s worth mentioning is the out-of-body perception in some near-death experiences (which, btw, are even more interesting than reading “trip reports.”). You’ll see reports where people are seeing things from impossible angles, and some of these were actually verified by others in the room (for more detail on that, see this systematic analysis of near-death reports, the AWARE-II cardiac-arrest study, and a recent veridical-NDE evidence scale). I wasn’t floating around noticing details like some of those folks. What we seem to have in common is that the view was no longer limited to where the body was.",
+          "cost": 1,
+          "receipt": {
+            "snapshot": "  - generic: 549 left\n    - paragraph: Get a small label on images that are AI-generated.\n    - generic: 549 left\n  - generic: \"Low confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n  - generic: \"High confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n  - generic: \"Low confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n  - generic: \"Medium confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n  - generic: \"Low confidence · AI 16% · AI-assisted 0% · Human 84%:\"\n  - generic: \"Low confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n  - generic: \"Medium confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n  - generic: \"High confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n  - generic: \"Medium confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n  - generic: \"Low confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n    - generic: 342 words scanned\n    - 'generic \"Detection model: Pangram 4.2\"':\n    - generic: Human Written\n      - /url: /contact-us/incorrect-result?result=%2Fhistory%2F76802c4a-7c1c-4532-ab76-2eecc479ee54&from=https%3A%2F%2Fwww.pangram.com%2Fdashboard",
+            "windows": [
+              {
+                "label": "Low confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+                "text": "Awareness as one thing was gone. I was gone."
+              },
+              {
+                "label": "High confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+                "text": " What remained were the room’s flows of colored light, all experiencing themselves in indescribable perfection. Though disjoint, they were not isolated; the flows ran into and through each other, and they were connected everywhere."
+              },
+              {
+                "label": "Low confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+                "text": " The colors didn’t add up to one experience, one scene with somebody watching it. There was no cosmic knower behind them congratulating himself on his achievement. There was no black void either."
+              },
+              {
+                "label": "Medium confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+                "text": " Those flows were infinitely more intimate, beautiful and alive than anything I ordinarily perceive, and none of them belonged to anybody.\nI call this body-uncontained nibbāna now. It was a full unweaving because unified consciousness and the functioning body-world were gone, but unlike the fingers event I’ll tell you about below, which stayed inside the body’s sensations, its scope wasn’t limited to the body anymore."
+              },
+              {
+                "label": "Low confidence · AI 16% · AI-assisted 0% · Human 84%: ",
+                "text": "\nEven saying I saw the room from everywhere would leave an “I” in there seeing it, when there wasn’t one."
+              },
+              {
+                "label": "Low confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+                "text": " The light flows were each presenting every other flow from every corner and angle. There was no overall background experience containing them and no one place from which the room was seen. What appeared may still have been conditioned by the room my body had just perceived."
+              },
+              {
+                "label": "Medium confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+                "text": " I’m hardly claiming all of reality everywhere was on display, nor did it need to be."
+              },
+              {
+                "label": "High confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+                "text": "\nThe closest comparison that’s worth mentioning is the out-of-body perception in some near-death experiences (which, btw, are even more interesting than reading “trip reports.”). You’ll see reports where people are seeing things from impossible angles, and some of these were actually verified by others in the room (for more detail on that, see this systematic analysis of near-death reports, the AWARE-II cardiac-arrest study, and a recent veridical-NDE evidence scale)."
+              },
+              {
+                "label": "Medium confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+                "text": " I wasn’t floating around noticing details like some of those folks."
+              },
+              {
+                "label": "Low confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+                "text": " What we seem to have in common is that the view was no longer limited to where the body was."
+              }
+            ]
+          },
+          "exact": true,
+          "counts": {
+            "High": 103,
+            "Medium": 92,
+            "Low": 128
+          }
+        }
+      ],
+      "disposition": "Reject: no High in unit; mixed AI in context and insufficient High."
+    },
+    {
+      "key": "guarantee",
+      "name": "SN 25.1 guarantee",
+      "indices": [
+        251
+      ],
+      "before": "SN 25.1 gives an even stronger guarantee. If you’ve fully accepted the Dhamma, whether on faith or because you’ve thought it through, you’re irreversibly on your way to stream entry by the time you die. And you’re incapable of doing anything so evil it would get you reborn in a lower realm.",
+      "after": "Now let’s say you’ve fully accepted the Dhamma, whether on faith or because you’ve thought it through. SN 25.1 gives you an even stronger guarantee: you’re irreversibly on your way to stream entry by the time you die, and you’re incapable of doing anything so evil it would get you reborn in a lower realm.",
+      "scope": "Now let’s say you’ve fully accepted the Dhamma, whether on faith or because you’ve thought it through. SN 25.1 gives you an even stronger guarantee: you’re irreversibly on your way to stream entry by the time you die, and you’re incapable of doing anything so evil it would get you reborn in a lower realm.",
+      "context": "And what if you die having only understood the theory? In AN 4.191 a monk in that situation can get reborn among heavenly beings even if he wasn’t mindful when he died. It might take him a while to remember the Dhamma up there, but once he does he can get to “the destination” (stream entry) pretty quickly.\nNow let’s say you’ve fully accepted the Dhamma, whether on faith or because you’ve thought it through. SN 25.1 gives you an even stronger guarantee: you’re irreversibly on your way to stream entry by the time you die, and you’re incapable of doing anything so evil it would get you reborn in a lower realm.\nI know a few people who seem to have had several genuine openings into nibbāna and kept going back and forth afterward between interpreting it as Advaita-style Unity and Buddhist Untying. One of them, Jackson Peterson, who’s something of a guru himself, would swing back and forth like a ridiculous pendulum practically every day in public on the AtR Facebook group.",
+      "proof": "Exact scope of prior faith/reflection acceptance, named sutta, stronger guarantee, irreversible path by time of death and no action so evil that lower realm rebirth follows. Put actual condition before naming guarantee; no assertion about sutta beyond source wording or new claim. Keep neighboring paragraph unchanged.",
+      "prior": [
+        {
+          "i": 251,
+          "counts": {
+            "High": 0,
+            "Medium": 28,
+            "Low": 24
+          }
+        }
+      ],
+      "preflight": "Same-context source-to-draft comparison and cold read, no claim of fresh isolated review. No prior owner-final span touched; source claims and citation preserved. One targeted changed unit and one context check only if promising.",
+      "tests": [
+        {
+          "kind": "unit",
+          "scope": "Now let’s say you’ve fully accepted the Dhamma, whether on faith or because you’ve thought it through. SN 25.1 gives you an even stronger guarantee: you’re irreversibly on your way to stream entry by the time you die, and you’re incapable of doing anything so evil it would get you reborn in a lower realm.",
+          "cost": 1,
+          "receipt": {
+            "snapshot": "  - generic: 548 left\n    - paragraph: Get a small label on images that are AI-generated.\n    - generic: 548 left\n  - generic: \"Low confidence · AI 0% · AI-assisted 100% · Human 0%:\"\n    - heading \"Possibly AI-assisted\" [level=2]\n    - generic: 61 words scanned\n    - 'generic \"Detection model: Pangram 4.2\"':\n      - generic: possibly AI-assisted\n      - /url: /contact-us/incorrect-result?result=%2Fhistory%2F26d5a627-8961-4443-a1a0-8e2fa7ac2436&from=https%3A%2F%2Fwww.pangram.com%2Fdashboard",
+            "windows": [
+              {
+                "label": "Low confidence · AI 0% · AI-assisted 100% · Human 0%: ",
+                "text": "Now let’s say you’ve fully accepted the Dhamma, whether on faith or because you’ve thought it through. SN 25.1 gives you an even stronger guarantee: you’re irreversibly on your way to stream entry by the time you die, and you’re incapable of doing anything so evil it would get you reborn in a lower realm."
+              }
+            ]
+          },
+          "exact": true,
+          "counts": {
+            "High": 0,
+            "Medium": 0,
+            "Low": 55
+          }
+        }
+      ],
+      "disposition": "Reject: unit possibly AI-assisted, entire text; do not pay for context."
+    }
+  ],
+  "comparison": {
+    "method": "Look for measured earlier exact alternate wording in tracked earlier candidate snapshots instead of repeating paraphrases.",
+    "snapshots": [
+      "CANDIDATE.txt",
+      "NEXT-REPAIR.txt",
+      "NEXT-LOW-MEDIUM-REPAIR.txt",
+      "CONTEXT-REPAIR-3.txt",
+      "CONTEXT-REPAIR-4.txt"
+    ],
+    "results": [
+      {
+        "paragraph": 69,
+        "exact_same_in": [
+          "CANDIDATE.txt",
+          "NEXT-REPAIR.txt",
+          "NEXT-LOW-MEDIUM-REPAIR.txt",
+          "CONTEXT-REPAIR-3.txt",
+          "CONTEXT-REPAIR-4.txt"
+        ]
+      },
+      {
+        "paragraph": 93,
+        "exact_same_in": [
+          "CANDIDATE.txt",
+          "NEXT-REPAIR.txt",
+          "NEXT-LOW-MEDIUM-REPAIR.txt",
+          "CONTEXT-REPAIR-3.txt",
+          "CONTEXT-REPAIR-4.txt"
+        ]
+      },
+      {
+        "paragraph": 94,
+        "exact_same_in": [
+          "CANDIDATE.txt",
+          "NEXT-REPAIR.txt",
+          "NEXT-LOW-MEDIUM-REPAIR.txt",
+          "CONTEXT-REPAIR-3.txt",
+          "CONTEXT-REPAIR-4.txt"
+        ]
+      },
+      {
+        "paragraph": 218,
+        "exact_same_in": [
+          "CANDIDATE.txt",
+          "NEXT-REPAIR.txt",
+          "NEXT-LOW-MEDIUM-REPAIR.txt",
+          "CONTEXT-REPAIR-3.txt",
+          "CONTEXT-REPAIR-4.txt"
+        ]
+      },
+      {
+        "paragraph": 219,
+        "exact_same_in": [
+          "CANDIDATE.txt",
+          "NEXT-REPAIR.txt",
+          "NEXT-LOW-MEDIUM-REPAIR.txt",
+          "CONTEXT-REPAIR-3.txt",
+          "CONTEXT-REPAIR-4.txt"
+        ]
+      },
+      {
+        "paragraph": 251,
+        "exact_same_in": [
+          "CANDIDATE.txt",
+          "NEXT-REPAIR.txt",
+          "NEXT-LOW-MEDIUM-REPAIR.txt",
+          "CONTEXT-REPAIR-3.txt",
+          "CONTEXT-REPAIR-4.txt"
+        ]
+      }
+    ],
+    "conclusion": "No alternate wording in these tracked candidate snapshots available to restore. Unchanged council paragraphs shifted from 46 High / 38 Medium / 24 Low to 0 High / 46 Medium / 62 Low across whole scans; changed segmentation/context, not proof of a stylistic deterioration."
+  },
+  "owner_request": {
+    "paragraphs": [
+      {
+        "paragraph": 217,
+        "role": "preceding",
+        "text": "And the degeneration is even visible in that first council of 500 arahants, because they excluded the female arahants and shamed Ananda for asking the Buddha to admit women to the sangha.",
+        "counts": {
+          "High": 32,
+          "Medium": 0,
+          "Low": 0
+        },
+        "prior": {
+          "High": 32,
+          "Medium": 0,
+          "Low": 0
+        }
+      },
+      {
+        "paragraph": 218,
+        "role": "target",
+        "text": "Actually you can see it starting while the Buddha was still alive. In SN 16.13 Mahā Kassapa asks the Buddha how come they’ve got more and more training rules and fewer and fewer monks reaching final knowledge. The Buddha tells him how counterfeit Dhamma gradually makes the real Dhamma disappear.",
+        "counts": {
+          "High": 0,
+          "Medium": 25,
+          "Low": 25
+        },
+        "prior": {
+          "High": 25,
+          "Medium": 13,
+          "Low": 12
+        }
+      },
+      {
+        "paragraph": 219,
+        "role": "target",
+        "text": "Funny thing is, the words themselves seem to have survived remarkably well. People recited the suttas together for centuries and we’ve got several early collections that came down to us separately, so we can actually compare them. The wording varies, things got moved around and stuff got added later, but I’m amazed at how much they agree on.",
+        "counts": {
+          "High": 0,
+          "Medium": 21,
+          "Low": 37
+        },
+        "prior": {
+          "High": 21,
+          "Medium": 25,
+          "Low": 12
+        }
+      },
+      {
+        "paragraph": 220,
+        "role": "following",
+        "text": "How do you put words in the Buddha’s mouth without changing a single word of a sutta?",
+        "counts": {
+          "High": 17,
+          "Medium": 0,
+          "Low": 0
+        },
+        "prior": {
+          "High": 17,
+          "Medium": 0,
+          "Low": 0
+        }
+      }
+    ],
+    "earlier_live_wording": "The canon says this degradation had begun in the Buddha’s lifetime. In SN 16.13, Mahā Kassapa asks why training rules are multiplying while fewer monks reach final knowledge. The Buddha says counterfeit Dhamma gradually makes the true Dhamma disappear.\n\nThe funny part is that the words may have survived surprisingly well. They were transmitted communally for many centuries. Several early collections, preserved separately, agree to a large degree, though of course there are variants, rearrangements, and later additions. But just because the pieces of the puzzle come down to us well doesn’t mean that the picture on the box has. That leads to a practical problem.",
+    "earlier_live_wording_status": "From retrieved earlier live article HTML, not represented as an owner-final correction or a validated detector alternative."
+  },
+  "next": "Ask Joel for a rewrite of the council/early collection passage. Keep current exact candidate; no request for another whole scan of unchanged text. Goal still open. Registry read unavailable; no change to canonical/main or publication."
+}
