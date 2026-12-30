@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-30",
+  "base": "CONTEXT-REPAIR-9.txt",
+  "target": "Awarenesses 164–165",
+  "first": {
+    "url": "https://www.pangram.com/history/5517ff6f-66bf-4396-a994-7ce3724fe96a?ucc=dqz4QHyJS8w&utm_source=pangram_share&utm_medium=copy_link",
+    "model": "Pangram 4.2",
+    "provider_words": 150,
+    "exact_match": true,
+    "actual": {
+      "ai": 0,
+      "assisted": 60,
+      "human": 40,
+      "confidence": "Low"
+    },
+    "windows": [
+      {
+        "classification": "- generic: \"Low confidence · AI 0% · AI-assisted 98% · Human 2%:\"",
+        "text": "In The Mind Like Fire Unbound and The Wings to Awakening Ṭhānissaro Bhikkhu starts out explaining, quite rightly, how the mind fabricates the whole cosmos we experience, including time and even the present moment. Then you run into this same copy-pasted line in both books, “consciousness without feature, without end, luminous all around,” and we’re back to what sounds like one single consciousness. Since the suttas say there’s no “differentiation” in nibbāna, he can’t imagine all those flows going on in parallel."
+      },
+      {
+        "classification": "- generic: \"Low confidence · AI 0% · AI-assisted 29% · Human 71%:\"",
+        "text": "But how do you get from nobody differentiating the flows to there being just one?"
+      },
+      {
+        "classification": "- generic: \"Low confidence · AI 0% · AI-assisted 0% · Human 100%:\"",
+        "text": "In my room there was nobody differentiating one light flow from another, much less counting them, but they were different anyway. That’s why I think it should’ve been plural, “nonmanifesting awarenesses,” as weird as that sounds in English. I go into this more in the research report."
+      }
+    ],
+    "verdict": "rejected; former mostly-High translator paragraph becomes AI-assisted at this boundary; rhetorical question also Low, rest Human Low"
+  },
+  "browser_credit_observation": {
+    "previous_cloud_dashboard": 0,
+    "connected_local_dashboard_stale_open": 257,
+    "report_fresh": 255,
+    "owner_reported": 237,
+    "conclusion": "connected local browser available; use that browser for next scans; no account-identification equivalence asserted"
+  },
+  "second": {
+    "before": "Think back to what happened in my room. There was nobody there differentiating one light flow from another, much less counting them. But it didn’t take somebody there to make them different! That’s why I think it should’ve been plural, “nonmanifesting awarenesses,” as weird as that sounds in English.\nIn The Mind Like Fire Unbound and The Wings to Awakening Ṭhānissaro Bhikkhu starts out explaining, quite rightly, how the mind fabricates the whole cosmos we experience, including time and even the present moment. Then you run into this same copy-pasted line in both books, “consciousness without feature, without end, luminous all around,” and we’re back to what sounds like one single consciousness. Since the suttas say there’s no “differentiation” in nibbāna, he can’t imagine all those flows going on in parallel. I go into this more in the research report.",
+    "after": "Read this translation of the Pāli: “consciousness without feature, without end, luminous all around.” Does that sound like one consciousness to you? That’s the line Ṭhānissaro Bhikkhu has copy-pasted in both The Mind Like Fire Unbound and The Wings to Awakening. At the beginning of both books he explains, quite rightly, how the mind fabricates the whole cosmos we experience, including time and even the present moment. It’s the lack of “differentiation” the suttas describe in nibbāna that he can’t reconcile with all those flows going on in parallel.\nWell, think back to what happened in my room. There was nobody there differentiating one light flow from another, much less counting them. But it didn’t take somebody there to make them different! That’s why I think it should’ve been plural, “nonmanifesting awarenesses,” as weird as that sounds in English. I go into this more in the research report.",
+    "method": "Quote-led translation criticism: restore the underlying question (what does the actual translated phrase make the reader imagine); introduce the two books as evidence for that phrase, acknowledge agreement with their starting point, and isolate the disputed interpretation. Keep most of experiential paragraph unchanged. Distinct from merely moving unchanged paragraphs and adding a bridge.",
+    "preservation": {
+      "units": [
+        "translator's two books and fabricating experienced cosmos including time and present; verbatim quote; inference about single consciousness; sutta's lack of differentiation and implications for parallel flows",
+        "room: nobody differentiating or counting flows; they were different regardless; conclusion plural in English; unusual English; research report"
+      ],
+      "source_delta": "Translation quote exact; two book titles, copy-pasted line; fabricates cosmos incl. time and present; author agrees; apparent singular; sutta 'differentiation' and parallel flows; room nobody distinguishes/counts but different; plural, odd English; report pointer. No content loss.",
+      "unexplained": 0
+    },
+    "preflight": "A reader of the immediately preceding Pāli paragraph is now shown the actual translation before the book names. The question is concrete; the role of both books is the origin and repetition of the quote. The teacher's initial agreement is a complication, not a verdict. Next sentence explains the specific issue and owner experience responds to it. Same-context cold reread, no independent audit. Prediction Human, High anticipated but no confidence guarantee.",
+    "planned_scope": "exact two paragraphs, same boundary as owner scan",
+    "expected_cost": 2,
+    "status": "reserved for one targeted test; no result yet"
+  }
+}
