@@ -100,6 +100,87 @@
     "method": "Natural five-paragraph stretch including preceding definitions and following payoff; compare baseline same paragraphs in original whole report, acknowledging boundary differences. No further wording edits between tests.",
     "prediction": "Human in context, may still show Medium and Low",
     "expected_cost": 3,
-    "status": "reserved for single contextual test"
+    "status": "reserved for single contextual test",
+    "actual": {
+      "url": "https://www.pangram.com/history/e6b7a9f0-3962-4884-b3f5-cd57d4a90ba9",
+      "model": "Pangram 4.2",
+      "provider_words": 294,
+      "exact": true,
+      "confidence_counts": {
+        "High": 65,
+        "Medium": 55,
+        "Low": 157
+      },
+      "windows": [
+        {
+          "confidence": "Low",
+          "text": "When blue is just blue, I call that awareness. When blue reflects back on itself (“I’m blue!”), I call that consciousness. Pāli doesn’t give me separate nouns for those two things."
+        },
+        {
+          "confidence": "Medium",
+          "text": "Normally viññāṇaṃ refers to “sense consciousness,” which gets established when one thing perceives another."
+        },
+        {
+          "confidence": "High",
+          "text": "But in DN 11 and MN 49 you find viññāṇaṃ anidassanaṃ anantaṃ sabbato pabhaṃ, which I understand as non-manifesting awareness, without end and luminous all around."
+        },
+        {
+          "confidence": "Low",
+          "text": "Neither the elements nor mind-and-body (nāmarūpa, often mistranslated as name-and-form) find any footing there."
+        },
+        {
+          "confidence": "High",
+          "text": "Read this translation of the Pāli: “consciousness without feature, without end, luminous all around.” Does that sound like one consciousness to you?"
+        },
+        {
+          "confidence": "Medium",
+          "text": "That’s the line Ṭhānissaro Bhikkhu has copy-pasted in both The Mind Like Fire Unbound and The Wings to Awakening."
+        },
+        {
+          "confidence": "Low",
+          "text": "At the beginning of both books he explains, quite rightly, how the mind fabricates the whole cosmos we experience, including time and even the present moment."
+        },
+        {
+          "confidence": "Medium",
+          "text": "It’s the lack of “differentiation” the suttas describe in nibbāna that he can’t reconcile with all those flows going on in parallel."
+        },
+        {
+          "confidence": "Low",
+          "text": "Well, think back to what happened in my room. There was nobody there differentiating one light flow from another, much less counting them. But it didn’t take somebody there to make them different!"
+        },
+        {
+          "confidence": "High",
+          "text": "That’s why I think it should’ve been plural, “nonmanifesting awarenesses,” as weird as that sounds in English."
+        },
+        {
+          "confidence": "Low",
+          "text": "I go into this more in the research report. I’m making such a big deal out of that missing plural because to me that’s ultimately what separates Buddhism from what came before it, as well as from New Age spirituality. As soon as you get everything unified you’ve given suffering somewhere to land."
+        }
+      ],
+      "human": 100,
+      "assisted": 0,
+      "ai": 0,
+      "credit_before": 253,
+      "credit_after": 250
+    },
+    "prior_full_counts": {
+      "High": 156,
+      "Medium": 37,
+      "Low": 76
+    }
+  },
+  "disposition": "Reject as working-draft replacement: Human only, confidence in the natural stretch much lower than prior full scan (not controlled same-boundary comparison); no new proposal for this stretch until owner input or credible new diagnosis. Keep original in CONTEXT-REPAIR-9. No whole-draft scan needed yet.",
+  "nextTarget": {
+    "target": "Dzogchen practice advice; previously p295, 23 H and 22 L (full report)",
+    "before": "A bit of practice advice from Dzogchen, a branch of Tibetan Buddhism, fits these little disappearances pretty well. Short moments, many times. No need to try to keep the moment going if it’s effortful, since the whole point is to relax the sense of owner/doer.",
+    "after": "I’d apply some practice advice from Dzogchen (a branch of Tibetan Buddhism) to these little disappearances: “Short moments, many times.” The point is to relax the sense of owner/doer, so if it takes effort to make one of those moments last, why try to keep it going?",
+    "context": "Often it starts on just one side of my head. If I relax and tune in I can sometimes get the other side to join in. As it deepens, the bodily sense of the head or brain area can also dissolve along with “me.” I’ve never been able to scrounge up enough money for an MRI to check if my brain is really still there, and some would argue it’s completely gone! 😂\nI’d apply some practice advice from Dzogchen (a branch of Tibetan Buddhism) to these little disappearances: “Short moments, many times.” The point is to relax the sense of owner/doer, so if it takes effort to make one of those moments last, why try to keep it going?\nWhen this first started happening I wondered if I should quit riding my bike to work. What if “I” vanished in the midst of a left turn and the bicycle didn’t know what to do? But so far, everything’s turned out fine, Alhamdulillah! And better than fine, I feel infinitely blessed each time, and I really do thank the universe each time. So each little disappearance has become part of a huge gratitude practice for me.",
+    "beforeOccurs": 1,
+    "scope": "one short passage bracketed by two adjoining paragraphs; no isolated sub-50-word repeat",
+    "preservation": "Retain Dzogchen as a branch of Tibetan Buddhism, applicability to brief disappearances, exact Short moments many times advice, not prolonging effortfully, and reason to relax sense of owner/doer. Explicitly connect reason with particular advice rather than generic closing. No owner lock changed or new memory. Same-context review, no independence.",
+    "hypothesis": "The original offers advice in telegraphic disconnected chunks, with the causal reason arriving after the directive. Make the reason immediately explain why not prolong the moment.",
+    "prediction": "Human; High on target anticipated, no guarantee",
+    "expected_cost": 2,
+    "status": "reserved for single contextual scan"
   }
 }
