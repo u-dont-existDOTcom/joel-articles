@@ -247,9 +247,25 @@
         "classification": "Human Written",
         "credits_left": 30
       }
+    },
+    {
+      "key": "sutta-puzzle-relations",
+      "i": 210,
+      "before": "Part of the problem is that the Buddha (or the people writing his words down) stored the pieces of the puzzle in different drawers. For instance, he talks about direct sensations as the gateway in Ud 1.10, but explains how contact creates “the world” in a chain in SN 12.44. Then over in SN 12.67, consciousness and mind-and-body are holding each other up like two bundles of reeds leaning against each other. Remove either one and down goes the other one. Jenga! So much for starting out with just consciousness like the Advaitans do, or just matter like the materialists do.",
+      "after": "Part of the problem is that the Buddha (or the people writing his words down) stored the pieces of the puzzle in different drawers. In Ud 1.10 he gives us direct sensations as the gateway, but to understand what that’s a way out of you’ve got to go to SN 12.44, where he explains how contact creates “the world” in a chain. Then for the relationship between consciousness and mind-and-body you’ve got to go to yet another sutta (SN 12.67), where they’re holding each other up like two bundles of reeds leaning against each other. Remove either one and down goes the other one. Jenga! So much for starting out with just consciousness like the Advaitans do, or just matter like the materialists do.",
+      "context": "After 15 years of reading popular & obscure Buddhist books, plus countless hours on forums like SuttaCentral.net, I never once found a positive definition of what nibbāna actually is. Everyone says what nibbāna does (liberates), what it ends (rebirth, consciousness, defilements), what it isn’t (anything), and then gives me the aggregates, sense bases, dependent origination, and no-self again. Ok, but what does it actually feel like to get there? Why is it that no Theravāda monk ever seems to be clear despite devoting a life to this? In the Buddha’s time, it was common even for laypeople to become stream-enterers and beyond (DN 16).\nPart of the problem is that the Buddha (or the people writing his words down) stored the pieces of the puzzle in different drawers. In Ud 1.10 he gives us direct sensations as the gateway, but to understand what that’s a way out of you’ve got to go to SN 12.44, where he explains how contact creates “the world” in a chain. Then for the relationship between consciousness and mind-and-body you’ve got to go to yet another sutta (SN 12.67), where they’re holding each other up like two bundles of reeds leaning against each other. Remove either one and down goes the other one. Jenga! So much for starting out with just consciousness like the Advaitans do, or just matter like the materialists do.\nDN 15 fills in more of the story of dependent origination, and MN 140 takes us through the formless states of unity and beyond unity. I put the puzzle pieces back in the box in the research report. 😛",
+      "old_counts": {
+        "High": 50,
+        "Medium": 41,
+        "Low": 10
+      },
+      "diagnosis": "Cross-reference list gives locations before showing reader why one source answers a question left by the other; join each with its specific contribution, keep all references, analogies and humor.",
+      "preflight": "Retains puzzle metaphor, direct sensations/gateway, chain of origination, two reeds, mutual dependence, Jenga, materialist/Advaita contrast. No new experiential claim; context checked against exact draft.",
+      "status": "reserved",
+      "cost": 3
     }
   ],
-  "next": "Use a fresh full-article check on the updated candidate to locate actual residual windows; avoid repeated local rewrites of passages with unstable context scores. Do not edit owner-final wording apart from the specifically authorized typo.",
+  "next": "One structurally motivated check reserved: puzzle pieces in separate suttas. Then refresh the whole-article report before further local revision.",
   "outcome": {
     "accepted": [
       "initial-contact",
