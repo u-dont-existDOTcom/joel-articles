@@ -51,6 +51,55 @@
     "preflight": "A reader of the immediately preceding Pāli paragraph is now shown the actual translation before the book names. The question is concrete; the role of both books is the origin and repetition of the quote. The teacher's initial agreement is a complication, not a verdict. Next sentence explains the specific issue and owner experience responds to it. Same-context cold reread, no independent audit. Prediction Human, High anticipated but no confidence guarantee.",
     "planned_scope": "exact two paragraphs, same boundary as owner scan",
     "expected_cost": 2,
-    "status": "reserved for one targeted test; no result yet"
+    "status": "Human, mixed confidence; context needed to compare to earlier whole-draft reading",
+    "actual": {
+      "url": "https://www.pangram.com/history/d70b1191-ad7b-4e16-8731-dc06d07e879a",
+      "model": "Pangram 4.2",
+      "provider_words": 155,
+      "confidence_counts": {
+        "High": 39,
+        "Medium": 91,
+        "Low": 18
+      },
+      "exact": true,
+      "windows": [
+        {
+          "confidence": "High",
+          "text": "Read this translation of the Pāli: “consciousness without feature, without end, luminous all around.” Does that sound like one consciousness to you?"
+        },
+        {
+          "confidence": "Medium",
+          "text": "That’s the line Ṭhānissaro Bhikkhu has copy-pasted in both The Mind Like Fire Unbound and The Wings to Awakening. At the beginning of both books he explains, quite rightly, how the mind fabricates the whole cosmos we experience, including time and even the present moment. It’s the lack of “differentiation” the suttas describe in nibbāna that he can’t reconcile with all those flows going on in parallel."
+        },
+        {
+          "confidence": "Low",
+          "text": "Well, think back to what happened in my room."
+        },
+        {
+          "confidence": "Medium",
+          "text": "There was nobody there differentiating one light flow from another, much less counting them. But it didn’t take somebody there to make them different!"
+        },
+        {
+          "confidence": "High",
+          "text": "That’s why I think it should’ve been plural, “nonmanifesting awarenesses,” as weird as that sounds in English."
+        },
+        {
+          "confidence": "Low",
+          "text": "I go into this more in the research report."
+        }
+      ],
+      "human": 100,
+      "assisted": 0,
+      "ai": 0,
+      "credit_before": 255,
+      "credit_after": 253
+    }
+  },
+  "context": {
+    "planned_scope": "When blue is just blue, I call that awareness. When blue reflects back on itself (“I’m blue!”), I call that consciousness.\nPāli doesn’t give me separate nouns for those two things. Normally viññāṇaṃ refers to “sense consciousness,” which gets established when one thing perceives another. But in DN 11 and MN 49 you find viññāṇaṃ anidassanaṃ anantaṃ sabbato pabhaṃ, which I understand as non-manifesting awareness, without end and luminous all around. Neither the elements nor mind-and-body (nāmarūpa, often mistranslated as name-and-form) find any footing there.\nRead this translation of the Pāli: “consciousness without feature, without end, luminous all around.” Does that sound like one consciousness to you? That’s the line Ṭhānissaro Bhikkhu has copy-pasted in both The Mind Like Fire Unbound and The Wings to Awakening. At the beginning of both books he explains, quite rightly, how the mind fabricates the whole cosmos we experience, including time and even the present moment. It’s the lack of “differentiation” the suttas describe in nibbāna that he can’t reconcile with all those flows going on in parallel.\nWell, think back to what happened in my room. There was nobody there differentiating one light flow from another, much less counting them. But it didn’t take somebody there to make them different! That’s why I think it should’ve been plural, “nonmanifesting awarenesses,” as weird as that sounds in English. I go into this more in the research report.\nI’m making such a big deal out of that missing plural because to me that’s ultimately what separates Buddhism from what came before it, as well as from New Age spirituality. As soon as you get everything unified you’ve given suffering somewhere to land.",
+    "method": "Natural five-paragraph stretch including preceding definitions and following payoff; compare baseline same paragraphs in original whole report, acknowledging boundary differences. No further wording edits between tests.",
+    "prediction": "Human in context, may still show Medium and Low",
+    "expected_cost": 3,
+    "status": "reserved for single contextual test"
   }
 }
