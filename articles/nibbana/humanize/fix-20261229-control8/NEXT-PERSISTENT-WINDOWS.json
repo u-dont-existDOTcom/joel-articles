@@ -1,0 +1,163 @@
+{
+  "source_sha256": "26120de349787cd3a8a79ac15827fc0e6115824cec60a0071b60b1f6f75a3d55",
+  "source": "CONTEXT-REPAIR-4.txt",
+  "next_sha256": "d7e35eea148f2596c096caa02313887f816f0ee5a44fe4b19340beed96a53629",
+  "status": "Provisional next candidate; no new Pangram call; 0 credits shown. Awaiting Joel's unweaving rewrite before next free whole preview.",
+  "changes": [
+    {
+      "section": "Preservation of the Dhamma (council and oral transmission)",
+      "start": 218,
+      "end": 219,
+      "before": "Actually you can see it starting while the Buddha was still alive. In SN 16.13 Mahā Kassapa asks the Buddha how come they’ve got more and more training rules and fewer and fewer monks reaching final knowledge. The Buddha tells him how counterfeit Dhamma gradually makes the real Dhamma disappear.\nFunny thing is, the words themselves seem to have survived remarkably well. People recited the suttas together for centuries and we’ve got several early collections that came down to us separately, so we can actually compare them. The wording varies, things got moved around and stuff got added later, but I’m amazed at how much they agree on.",
+      "after": "The problem predates even that first council. In SN 16.13 Mahā Kassapa asks the Buddha why they’ve got more training rules than they used to and yet fewer monks are reaching final knowledge. In his reply the Buddha talks about how counterfeit Dhamma gradually displaces the real Dhamma.\nFor all that, I’m amazed at how well the words themselves have survived. People recited the suttas together for centuries, and we can actually compare several early collections that came down to us separately. The wording varies, things got moved around and stuff got added later, but just look at how much they agree on!",
+      "why": "The paragraphs move from the first council backward in time to degeneration, then from degeneration to the surprising preservation of the words. Put the contrast between the corruption of understanding and the survival of the actual text at the opening of the second paragraph, where it sets up the next question about putting words in the Buddha's mouth. Avoid two successive stock openings and a repeated conclusion.",
+      "units": "Degeneration during Buddha's lifetime; SN16.13 Mahā Kassapa asks about increase in training rules and decrease in attainment of final knowledge; counterfeit Dhamma gradually displaces true Dhamma; communal recitation for centuries; early traditions independently transmitted and comparable; variation, rearrangement, later additions; author surprised by agreement despite that.",
+      "prior_comparison": [
+        {
+          "i": 219,
+          "old": {
+            "High": 0,
+            "Medium": 21,
+            "Low": 37
+          },
+          "now": {
+            "High": 0,
+            "Medium": 0,
+            "Low": 58
+          }
+        },
+        {
+          "i": 218,
+          "old": {
+            "High": 0,
+            "Medium": 25,
+            "Low": 25
+          },
+          "now": {
+            "High": 0,
+            "Medium": 0,
+            "Low": 50
+          }
+        }
+      ],
+      "preservation": "Manual forward/reverse check against source: same concrete claims, references, qualifications and protected functions. No new fact or anecdote. Same context self-review only; no independent cold audit claimed."
+    },
+    {
+      "section": "Pain without anguish and what qualifies as arahantship",
+      "start": 184,
+      "end": 185,
+      "before": "But don’t get it twisted: zombie-like functioning on autopilot, split-brain dissociation, and even a true no-self realization can all occur without making anyone an arahant. Pain without anguish is a symptom of enlightenment, not the definition. An arahant is defined by the complete release of even the subtlest unconscious belief in or craving for unified existence – the full loss of the fetters – which is what ends rebirth.\nBtw, even if you managed to separate all the senses, you could still suffer. Suppose you were down to one single channel and all you could feel was pleasure and pain. Pain would still be in there, because pain is like a plane: it can only land if there’s somewhere solid to land, and even one channel gives it that. During full unweaving, no assembled system remains that could suffer, lack, desire, gain, lose, recognize, or do anything. You might expect neutrality when the capacity for suffering is released, but what seems to be left is supreme bliss. As Sāriputta put it in AN 9.34, “nibbāna is pleasant precisely where nothing is felt.”",
+      "after": "Somebody could be functioning like a zombie on autopilot, have split-brain dissociation or even have a genuine no-self realization, and still have fetters that’ll get them reborn. To be an arahant and put an end to rebirth you’ve gotta lose all the fetters, right down to the subtlest unconscious belief in or craving for unified existence. So while feeling pain without anguish is a symptom of enlightenment, you can’t tell an arahant just by how they react to pain.\nBtw, suppose you managed to separate all the senses, and you were left with one single channel for pleasure and pain. You could still suffer. Pain is like a plane, and even that one channel gives it somewhere solid to land! When the unweaving is complete there’s nothing assembled that could suffer or lack anything, desire anything or gain or lose it, recognize anything or do anything. With the capacity for suffering gone, you might expect what remains to be neutral. But what seems to be left is supreme bliss. As Sāriputta put it in AN 9.34, “nibbāna is pleasant precisely where nothing is felt.”",
+      "why": "The existing paragraph announces three non-criteria, then gives a nominal definition; let the contrast be the actual decisive issue, continued rebirth. The next paragraph's lead and hypothetical say the same thing twice ('even if ... suffer' then pain would still be in there). Present the single channel directly and let the plane example explain why mere separation isn't enough. Avoid implying that the absence of anguish equals final liberation. Preserve the quote exact.",
+      "units": "Zombie-like autopilot, split-brain dissociation and genuine no-self realization aren't sufficient; pain without anguish a symptom not definition; complete loss of fetters including subtlest unconscious belief/craving for unified existence, ending rebirth; separating all senses with one pleasure/pain channel can leave suffering; pain/plane solid landing metaphor; complete unweaving leaves no assembled system capable of listed experiences/actions; expected neutrality vs apparent supreme bliss; exact AN9.34 quotation.",
+      "prior_comparison": [
+        {
+          "i": 185,
+          "old": {
+            "High": 15,
+            "Medium": 52,
+            "Low": 46
+          },
+          "now": {
+            "High": 15,
+            "Medium": 52,
+            "Low": 46
+          }
+        },
+        {
+          "i": 184,
+          "old": {
+            "High": 0,
+            "Medium": 33,
+            "Low": 36
+          },
+          "now": {
+            "High": 0,
+            "Medium": 0,
+            "Low": 69
+          }
+        }
+      ],
+      "preservation": "Manual forward/reverse check against source: same concrete claims, references, qualifications and protected functions. No new fact or anecdote. Same context self-review only; no independent cold audit claimed."
+    },
+    {
+      "section": "Light, death and Dzogchen",
+      "start": 197,
+      "end": 198,
+      "before": "You’ve probably heard “go into the light” in connection with near-death experiences. Some Christian gnostic traditions and the Tibetan Book of the Dead even get into which light to enter and what to say to avoid being reborn.\nTibetan Dzogchen Buddhism takes a more unified view of ultimate reality than I do, but we agree that the elements are essentially light and matter is just that light condensed. They even claim that when their masters die their bodies dissolve into rainbow lights! There are accounts of this from as recently as the 20th century. A Catholic priest went and investigated one of them and in another case we’ve got an account from the dying master’s own nephew, Namkhai Norbu Rinpoche. I go into the comparison with Dzogchen in the research report.",
+      "after": "You’ve probably heard “go into the light” in connection with near-death experiences. Some Christian gnostic traditions and the Tibetan Book of the Dead even get into which light to enter and what to say to avoid being reborn.\nThe way Tibetan Dzogchen Buddhism understands light and matter is pretty close to the way I understand them. The elements are essentially light and matter is just that light condensed, though they see ultimate reality as more unified than I do. There are even accounts of Dzogchen masters’ bodies dissolving into rainbow lights when they died, as recently as the 20th century! A Catholic priest investigated one such case, and we’ve got an account of another from the dying master’s own nephew, Namkhai Norbu Rinpoche. I go into the comparison with Dzogchen in the research report.",
+      "why": "The existing two paragraphs juxtapose light-at-death references, then break the evidence into vague 'there are accounts' followed by specific examples. Bring the reported dates into the attributed rainbow-body claim and connect the two sources directly to it, with no change to evidence level or claim. Keep the author’s difference about unity.",
+      "units": "Phrase associated with near-death experiences; some Christian gnostic traditions and Tibetan Book of the Dead specify which light and words to avoid rebirth; Dzogchen more unified than author; shared elements essentially light and matter condensed; reported body dissolution into rainbow lights on death, reports as recently as 20th century; Catholic priest investigated one; nephew Namkhai Norbu Rinpoche account another; report referral.",
+      "prior_comparison": [
+        {
+          "i": 198,
+          "old": {
+            "High": 0,
+            "Medium": 93,
+            "Low": 0
+          },
+          "now": {
+            "High": 0,
+            "Medium": 93,
+            "Low": 0
+          }
+        },
+        {
+          "i": 197,
+          "old": {
+            "High": 0,
+            "Medium": 38,
+            "Low": 0
+          },
+          "now": {
+            "High": 0,
+            "Medium": 38,
+            "Low": 0
+          }
+        }
+      ],
+      "preservation": "Manual forward/reverse check against source: same concrete claims, references, qualifications and protected functions. No new fact or anecdote. Same context self-review only; no independent cold audit claimed."
+    },
+    {
+      "section": "Living arahant and constructed functioning",
+      "start": 153,
+      "end": 153,
+      "before": "Iti 44 makes that distinction between nibbāna and parinibbāna too. A living arahant has lost the craving for existence that would’ve gotten them reborn. But as you can see in Iti 44, they still have their preferences and still feel pleasure and pain. Outside of the actual nibbāna meditation, everything that got put together to let them function and feel those things is still working. That’s what I mean by “saṃsāric” in this article: the constructed functioning that’s capable of dukkha (suffering or unsatisfactoriness).",
+      "after": "You can see that distinction in Iti 44 in the description of an arahant who’s still alive. They’ve lost the craving for existence that would’ve gotten them reborn, yet they’ve still got preferences and feel pleasure and pain. Outside the actual nibbāna meditation, everything that had to be assembled for them to function and feel those things is still working. So that kind of constructed functioning, in which dukkha (suffering or unsatisfactoriness) is still possible, is what I mean by “saṃsāric” in this article.",
+      "why": "The second reference to Iti 44 restates the first and postpones the reason for citing it. Carry the source reference once into the living example; explain why that example counts as constructed functioning rather than treating the closing terminology as a separate summary claim.",
+      "units": "Iti44's distinction nibbāna/parinibbāna; living arahant no longer craves existence that would lead to rebirth; preferences and pleasure/pain continue; assembled capacities function outside actual nibbāna meditation; author's local definition of saṃsāric as constructed functioning capable of dukkha with gloss.",
+      "prior_comparison": [
+        {
+          "i": 153,
+          "old": {
+            "High": 19,
+            "Medium": 65,
+            "Low": 0
+          },
+          "now": {
+            "High": 19,
+            "Medium": 55,
+            "Low": 10
+          }
+        }
+      ],
+      "preservation": "Manual forward/reverse check against source: same concrete claims, references, qualifications and protected functions. No new fact or anecdote. Same context self-review only; no independent cold audit claimed."
+    }
+  ],
+  "owner_request": {
+    "section": "Literal unweaving",
+    "context_before": "In the fifth-century Visuddhimagga, Buddhaghosa explained nibbāna by way of vāna, “binding” or “fastening.” Craving is what laces one becoming to the next. Ṭhānissaro Bhikkhu finds that derivation less academically strict but more illuminating, which is why he translates nibbāna as “unbinding.” I find that way of looking at it a lot more useful too.\nLong before Buddhaghosa came along, SN 1.23 described the arahants (fully enlightened ones) as the ones who’ve disentangled the “tangle within” and the “tangle without.” In Dhammapada 90 the liberated person has gotten rid of every last gantha (knot, tie or bond), and in Dhammapada 180 craving itself is called jālinī (net-like or ensnaring).",
+    "current": "So I got the etymology wrong. But think of what happened to the colors in my room. Normally all those sensory flows are woven together into one settled consciousness, and I perceive a room around me, a world to live in. That’s the kind of existence that keeps getting renewed with each new birth. On that other occasion the flows actually came unfastened from each other. So when the suttas talk about unbinding and disentangling I doubt it’s a coincidence, and I can’t think of a more literal way to describe what happened than “unweaving.”",
+    "context_after": "Even in recollection meditation I’ve experienced a little bit of that unfastening. In AN 11.12 a noble disciple can get quite happy and at ease just by recollecting the Buddha, Dhamma or Saṅgha (the community of realized disciples), or by remembering their own ethical conduct, their generosity, or the good qualities they have in common with heavenly beings. Along with the ease and joy of recollection I sometimes physically feel my senses letting go of each other a little bit, instead of hanging together so well that I take it for granted I’m having one solid experience.",
+    "prior_version": "I got the etymology wrong, but “unweaving” is about as literal a description of what happened in my room as I can give you. Ordinarily when I’m sitting in my room, all those sensory flows have been woven together into one settled consciousness, and here I am with a whole world to live in. That’s the kind of existence that keeps getting renewed with each new birth. What happened that other time in my room was that the flows came unfastened from each other. So I doubt all this talk of unbinding and disentangling in the suttas is a coincidence.",
+    "current_window": {
+      "part": 7,
+      "confidence": "Low",
+      "words": 66,
+      "text": "So I got the etymology wrong. But think of what happened to the colors in my room. Normally all those sensory flows are woven together into one settled consciousness, and I perceive a room around me, a world to live in. That’s the kind of existence that keeps getting renewed with each new birth. On that other occasion the flows actually came unfastened from each other."
+    },
+    "reason": "Persistent below High after multiple justified methods, including a second structural repair that regressed in adjacent recollection. Ask Joel for a same-meaning rewrite, retain his wording exactly. Preserve prior prospective correction separately."
+  },
+  "preservation": "Unique exact replacements in 4 boundaries; actual article/master unchanged. Exact free-will, photon, jhāna and money corrections verified present before and after. Do not claim new full report on this candidate.",
+  "next": "After owner correction, combine and prepare verified free preview; compare only exact input."
+}
