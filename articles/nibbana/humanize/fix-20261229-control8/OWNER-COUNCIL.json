@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-30",
+  "status": "owner-final correction for unpublished working candidate; not canonical master or live publication",
+  "base": "CONTEXT-REPAIR-8.txt",
+  "candidate": "CONTEXT-REPAIR-9.txt",
+  "before": "And the degeneration is even visible in that first council of 500 arahants, because they excluded the female arahants and shamed Ananda for asking the Buddha to admit women to the sangha.\nActually you can see it starting while the Buddha was still alive. In SN 16.13 Mahā Kassapa asks the Buddha how come they’ve got more and more training rules and fewer and fewer monks reaching final knowledge. The Buddha tells him how counterfeit Dhamma gradually makes the real Dhamma disappear.\nFunny thing is, the words themselves seem to have survived remarkably well. People recited the suttas together for centuries and we’ve got several early collections that came down to us separately, so we can actually compare them. The wording varies, things got moved around and stuff got added later, but I’m amazed at how much they agree on.",
+  "after": "And the degeneration is even visible in that first council of 500 arahants, because they excluded the female arahants and shamed Ananda for asking the Buddha to admit women to the sangha.\nActually you can see it starting even while the Buddha was still alive. In SN 16.13, Mahā Kassapa asks the Buddha how come they’ve got more and more training rules and fewer and fewer monks reaching final knowledge? Well, the Buddha explains, counterfeit Dhamma gradually makes the real Dhamma disappear.\nAnd what is \"counterfeit\" about it? I'd say mainly that's about how it's interpreted rather than how it's said and written. People recited the suttas together for centuries and we’ve got several early collections that came down to us separately, so we can actually compare them. The wording varies, things got moved around and stuff got added later, but I’m amazed at how much they agree on.",
+  "source": "Joel supplied exact correction in conversation",
+  "verification": {
+    "before_occurrences": 1,
+    "reverse_replace_restores_base": true,
+    "only_changed_scope": "paragraphs 217–219 (217 unchanged); paragraph boundaries preserved",
+    "unexplained_deltas": 0
+  },
+  "pangram": {
+    "url": "https://www.pangram.com/history/c55e78f2-770c-4325-af4f-a5ddd2238bc0?ucc=dqz4QHyJS8w&utm_source=pangram_share&utm_medium=copy_link",
+    "model": "Pangram 4.2",
+    "provider_words": 157,
+    "verdict": "Human Written",
+    "confidence": "High",
+    "human_percent": 100,
+    "ai_percent": 0,
+    "assisted_percent": 0,
+    "windows": [
+      {
+        "confidence": "High",
+        "human_percent": 100,
+        "text": "And the degeneration is even visible in that first council of 500 arahants, because they excluded the female arahants and shamed Ananda for asking the Buddha to admit women to the sangha.\nActually you can see it starting even while the Buddha was still alive. In SN 16.13, Mahā Kassapa asks the Buddha how come they’ve got more and more training rules and fewer and fewer monks reaching final knowledge? Well, the Buddha explains, counterfeit Dhamma gradually makes the real Dhamma disappear.\nAnd what is \"counterfeit\" about it? I'd say mainly that's about how it's interpreted rather than how it's said and written. People recited the suttas together for centuries and we’ve got several early collections that came down to us separately, so we can actually compare them. The wording varies, things got moved around and stuff got added later, but I’m amazed at how much they agree on."
+      }
+    ],
+    "observed": "2026-12-30 03:40 as shown by report",
+    "scope": "exact three owner paragraphs, not adjacent or assembled whole-draft validation"
+  },
+  "teaching": {
+    "classification": "owner re-authoring with explicit interpretation bridge; not clean same-thought realization ablation",
+    "lesson": "The old transition merely contrasted degeneration with textual preservation. Joel makes the specific unanswered question (what is counterfeit?) the governing question and states interpretation rather than textual corruption as the answer; evidence for preserved words follows as support. Dialogue and spoken question punctuation are secondary to that argumentative movement. No isolated causal claim from detector result."
+  },
+  "next": "Apply the exact correction and keep prior owner locks. Whole-draft context remains unchecked. The next severe unresolved passage in previous report is the awareness/consciousness and plural-awareness explanation; a new section candidate or owner explanation is needed."
+}
