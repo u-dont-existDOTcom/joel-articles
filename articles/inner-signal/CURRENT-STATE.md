@@ -1,5 +1,7 @@
 # Inner Signal hypnosis guide — r03 candidate
 
+**2026-12-30:** Joel's own rewrites of passages that still had Claude's wording (numbers 125 to 145 of his Word file) are saved for the next whole update in `humanize/NEXT-UPDATE.md`: 29 paragraphs go in as they are, 33 stand where the post has changed since, 1 has no place now. Not in the live post, not in the master.
+
 ## Goal
 Synchronize the current owner hypnosis editor HTML with the current inner-child method, repair its graph representation, and supply the canonical Substack copy helper.
 
