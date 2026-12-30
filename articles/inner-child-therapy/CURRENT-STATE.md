@@ -2,7 +2,7 @@
 
 Updated: 2026-11-21 (turn 141). The checkpoint below is current; the sections after "History" are the 2026-09-21 state, kept as a record.
 
-**2026-12-30:** Joel's own rewrites of passages that still had Claude's wording (numbers 125 to 145 of his Word file) are saved for the next whole update in `NEXT-UPDATE.md`: 5 paragraphs go in, 2 stand where the post has changed since. Not in the live post, not in the master.
+**2026-12-30:** Joel's own rewrites of passages that still had Claude's wording (numbers 125 to 145 of his Word file) are saved for the next whole update in `NEXT-UPDATE.md`: 5 as he wrote them, 2 combined with the live text; every place reads 100% Human among its neighbours. Not in the live post, not in the master.
 
 ## Current checkpoint (2026-11-21, turn 141)
 

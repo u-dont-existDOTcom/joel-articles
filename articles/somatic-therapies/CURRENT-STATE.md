@@ -2,7 +2,7 @@
 
 Updated: 2026-08-23
 
-**2026-12-30:** Joel's own rewrites of passages that still had Claude's wording (numbers 125 to 145 of his Word file) are saved for the next whole update in `humanize/NEXT-UPDATE.md`: 5 paragraphs go in, 1 stands where the post has changed since. Not in the live post, not in the master.
+**2026-12-30:** Joel's own rewrites of passages that still had Claude's wording (numbers 125 to 145 of his Word file) are saved for the next whole update in `humanize/NEXT-UPDATE.md`: 5 as he wrote them, 1 combined with the live text; the place reads 100% Human among its neighbours. Not in the live post, not in the master.
 
 ## Goal
 
