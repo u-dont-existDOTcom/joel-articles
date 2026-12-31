@@ -1,0 +1,347 @@
+{
+  "date": "2026-12-31",
+  "base": "CONTEXT-REPAIR-20-OWNER-PROPOSED.txt",
+  "base_commit": "fe4d6217e320d4d9deca0d9dbac0725d8e41eb71",
+  "new": "CONTEXT-REPAIR-21-PROPOSED.txt",
+  "full_source": "https://www.pangram.com/feed/509ed5ba-0017-4c2a-bfd7-12307a015dd9",
+  "exact_match_normalized": true,
+  "changes": [
+    106
+  ],
+  "cases": [
+    {
+      "key": "body-limited-distinction",
+      "indices": [
+        106
+      ],
+      "a": 105,
+      "b": 107,
+      "after": [
+        "I call the fingers event body-limited nibbāna and the room event body-uncontained nibbāna. “Body-limited” doesn’t mean a partial unweaving; the unification came completely undone both times. Nibbāna matters so much to me because the room event became the fruition that I believe launched me into stream entry—the first irreversible stage of Buddhist awakening, where rebirth is now on its way out. I’ll explain fruition and stream entry further down."
+      ],
+      "diagnosis": "The short standalone Medium sentence repeats what the preceding negative definition is trying to distinguish. State the two labels then contrast partial with full directly, preserving the absolute 'both times' and the author’s belief about fruition. The forward pointer stays, since readers need to know a fuller explanation follows.",
+      "units": [
+        "Names fingers/room distinction with both terms",
+        "Both events full unweaving, no partial unification",
+        "Room event fruition believed to have launched stream entry, first irreversible stage, rebirth on way out",
+        "Forward pointer"
+      ],
+      "prediction": "Human 100%, revised distinction High, remaining pointer may be Medium; no claim about full article.",
+      "chance": 0.87,
+      "before": [
+        "I call the fingers event body-limited nibbāna and the room event body-uncontained nibbāna. So “body-limited” doesn’t mean the unification only came partly undone. It came completely undone both times. Nibbāna matters so much to me because the room event became the fruition that I believe launched me into stream entry—the first irreversible stage of Buddhist awakening, where rebirth is now on its way out. I’ll get into what fruition and stream entry mean below."
+      ],
+      "context": "The finger episode was a small flashback of my full first nibbāna experience of the room itself unweaving, which I analyze further down. Nibbāna is the word the Buddha used to refer to the deathless, perfect reality that’s misapprehended as saṃsāra, the beginningless cycle of birth, death, joy & suffering.\n\nI call the fingers event body-limited nibbāna and the room event body-uncontained nibbāna. “Body-limited” doesn’t mean a partial unweaving; the unification came completely undone both times. Nibbāna matters so much to me because the room event became the fruition that I believe launched me into stream entry—the first irreversible stage of Buddhist awakening, where rebirth is now on its way out. I’ll explain fruition and stream entry further down.\n\nSince that first nibbāna room experience, life has never felt like a Chinese finger trap the way it did before. The self and “my story” lost most of their authority; the Dhamma stopped being a mystery, and I began looking for a book that explained it as well as I could so I wouldn’t have to write this article. I got a lot less selfish and suffered a lot less. I never wanted to kill myself again, felt angry and sad less often – even after my first wife tried to kill my family and stole my son – felt less trapped, behaved somewhat less foolishly, and became less inclined to hide things or leave them unsaid.",
+      "wordCount": 236,
+      "historicalCounts": [
+        [
+          106,
+          {
+            "High": 58,
+            "Medium": 16,
+            "Low": 0
+          }
+        ]
+      ],
+      "priorHistory": "No preceding local attempt on this target identified in active repair history; full scan windows historic only.",
+      "result": {
+        "key": "body-limited-distinction",
+        "id": "88ad396c-bc46-4f51-9945-747d2dc6d587",
+        "providerWords": 241,
+        "balance": 2885,
+        "creditQuote": 3,
+        "exact": true,
+        "verdict": "Human",
+        "aiFraction": 0,
+        "windows": [
+          {
+            "confidence": "High",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "The finger episode was a small flashback of my full first nibbāna experience of the room itself unweaving, which I analyze further down. Nibbāna is the word the Buddha used to refer to the deathless, perfect reality that’s misapprehended as saṃsāra, the beginningless cycle of birth, death, joy & suffering. I call the fingers event body-limited nibbāna and the room event body-uncontained nibbāna. “Body-limited” doesn’t mean a partial unweaving; the unification came completely undone both times. Nibbāna matters so much to me because the room event became the fruition that I believe launched me into stream entry—the first irreversible stage of Buddhist awakening, where rebirth is now on its way out. I’ll explain fruition and stream entry further down. Since that first nibbāna room experience, life has never felt like a Chinese finger trap the way it did before. The self and “my story” lost most of their authority; the Dhamma stopped being a mystery, and I began looking for a book that explained it as well as I could so I wouldn’t have to write this article. I got a lot less selfish and suffered a lot less. I never wanted to kill myself again, felt angry and sad less often – even after my first wife tried to kill my family and stole my son – felt less trapped, behaved somewhat less foolishly, and became less inclined to hide things or leave them unsaid."
+          }
+        ],
+        "target": {
+          "High": 69,
+          "Medium": 0,
+          "Low": 0
+        },
+        "status": "retain",
+        "rationale": "All High in context, actual Draft20 target still 16 Medium words. Retain."
+      }
+    },
+    {
+      "key": "self-authentication-example-join",
+      "indices": [
+        252,
+        253
+      ],
+      "a": 252,
+      "b": 256,
+      "after": [
+        "I know a few people who seem to have had several genuine openings into nibbāna, only to keep going back and forth afterward between interpreting it as Advaita-style Unity and Buddhist Untying. One of them, Jackson Peterson, who’s something of a guru himself, was swinging like a ridiculous pendulum practically every day in public on the AtR Facebook group.",
+        "After the whole AtR debacle I’m not too crazy about having somebody else authenticate my awakening. But if somebody can be that confused about their own experiences, how reliable is self-authentication? From DN 16 we know you could authenticate your own awakening in the Buddha’s time, when the teachings were much better explained. You might be wrong about yourself and not even have the self-awareness to tell. So here are some questions I’d want to ask myself, though after-effects alone can’t settle it:"
+      ],
+      "diagnosis": "Prior p253-only shuffle of sutta/self-doubt failed. Different contextual approach: keep the actual example leading into the question (p252 explicitly supplies the reason self-authentication can be difficult), remove redundant 'back and forth' twice without losing the daily public pendulum joke, retain the distinction between historical possibility/current less-well-explained teaching and limitations of introspection. Questions follow naturally without 'rubric' abstraction.",
+      "units": [
+        "Several apparently genuine openings, repeated oscillation between Advaita Unity and Buddhist Untying",
+        "Jackson Peterson is a guru of sorts, public nearly daily oscillation on AtR group, pendulum joke",
+        "AtR debacle reduces willingness to seek authentication",
+        "Question of reliability of self-authentication; DN 16 historical possibility; modern explanation weaker and error/lack of self-awareness possible",
+        "Practical questions/rubric, aftermath alone insufficient"
+      ],
+      "prediction": "100% Human, target newly connected question and preceding example High; other windows may not clear.",
+      "chance": 0.8,
+      "before": [
+        "I know a few people who seem to have had several genuine openings into nibbāna and kept going back and forth afterward between interpreting it as Advaita-style Unity and Buddhist Untying. One of them, Jackson Peterson, who’s something of a guru himself, would swing back and forth like a ridiculous pendulum practically every day in public on the AtR Facebook group.",
+        "After the whole AtR debacle I’m not too crazy about having somebody else authenticate my awakening. But then how reliable am I at authenticating it myself? We know from DN 16 that you could do that in the Buddha’s time. It’s still possible to be wrong about yourself or lack the self-awareness to tell, especially nowadays when the teachings aren’t nearly as well explained. We need a rubric something like this, though after-effects alone can’t settle it:"
+      ],
+      "context": "I know a few people who seem to have had several genuine openings into nibbāna, only to keep going back and forth afterward between interpreting it as Advaita-style Unity and Buddhist Untying. One of them, Jackson Peterson, who’s something of a guru himself, was swinging like a ridiculous pendulum practically every day in public on the AtR Facebook group.\n\nAfter the whole AtR debacle I’m not too crazy about having somebody else authenticate my awakening. But if somebody can be that confused about their own experiences, how reliable is self-authentication? From DN 16 we know you could authenticate your own awakening in the Buddha’s time, when the teachings were much better explained. You might be wrong about yourself and not even have the self-awareness to tell. So here are some questions I’d want to ask myself, though after-effects alone can’t settle it:\n\nDo you no longer have enough obsessive greed or ill will to cause you to kill, steal, lie, take mind-numbing intoxicants, or engage in sexual misconduct (SN 55.28)?\n\nWould the people who know you say you’ve gotten less selfish and stayed that way?\n\nHow much less could you get by on and still be content? The Buddha advised monastics to wear corpse-collected robes (Kd 8.11) and use their own fermented urine (Kd 1.64) and feces (Kd 6.2) as medicine.",
+      "wordCount": 221,
+      "historicalCounts": [
+        [
+          252,
+          {
+            "High": 30,
+            "Medium": 31,
+            "Low": 0
+          }
+        ],
+        [
+          253,
+          {
+            "High": 37,
+            "Medium": 30,
+            "Low": 10
+          }
+        ]
+      ],
+      "priorHistory": "p253-only prior failed 2026-12-30: RESIDUAL-REPAIRS-16.json, a0c80452-54de-450d-b5c0-f75f7474c396. Current two-paragraph join is distinct approach; count prior attempt, no repeated blind testing.",
+      "result": {
+        "key": "self-authentication-example-join",
+        "id": "dabd44e0-11ec-47e0-a0bb-c3f1930721f9",
+        "providerWords": 237,
+        "balance": 2882,
+        "creditQuote": 3,
+        "exact": true,
+        "verdict": "Human",
+        "aiFraction": 0,
+        "windows": [
+          {
+            "confidence": "Low",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "I know a few people who seem to have had several genuine openings into nibbāna, only to keep going back and forth afterward between interpreting it as Advaita-style Unity and Buddhist Untying. One of them, Jackson Peterson, who’s something of a guru himself, was swinging like a ridiculous pendulum practically every day in public on the AtR Facebook group."
+          },
+          {
+            "confidence": "Medium",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "After the whole AtR debacle I’m not too crazy about having somebody else authenticate my awakening."
+          },
+          {
+            "confidence": "Low",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "But if somebody can be that confused about their own experiences, how reliable is self-authentication?"
+          },
+          {
+            "confidence": "Medium",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "From DN 16 we know you could authenticate your own awakening in the Buddha’s time, when the teachings were much better explained. You might be wrong about yourself and not even have the self-awareness to tell."
+          },
+          {
+            "confidence": "High",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "So here are some questions I’d want to ask myself, though after-effects alone can’t settle it: Do you no longer have enough obsessive greed or ill will to cause you to kill, steal, lie, take mind-numbing intoxicants, or engage in sexual misconduct (SN 55.28)?"
+          },
+          {
+            "confidence": "Low",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "Would the people who know you say you’ve gotten less selfish and stayed that way? How much less could you get by on and still be content?"
+          },
+          {
+            "confidence": "High",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "The Buddha advised monastics to wear corpse-collected robes (Kd 8.11) and use their own fermented urine (Kd 1.64) and feces (Kd 6.2) as medicine."
+          }
+        ],
+        "target": {
+          "High": 16,
+          "Medium": 52,
+          "Low": 74
+        },
+        "status": "reject",
+        "rationale": "Actual Draft20 p252 now all High; p253 has only 10 Medium words. Candidate instead all Low p252, other M/L, worse. Revert, stop repeated model rewrites; one Medium question is owner-help only if needed."
+      }
+    },
+    {
+      "key": "nada-retain-experience-order",
+      "indices": [
+        293
+      ],
+      "a": 292,
+      "b": 295,
+      "after": [
+        "For about 15 years now I’ve been having these semi-random little moments when the felt “I” disappears. Along with that I get some bliss and a high-pitched inner sound. How much of each I get varies: sometimes it’s mostly the sound I notice, other times it’s the bliss & the disappearing. Still not unweaving, but a potential gate into it, as with any sensation that goes direct. Some Hindu meditation traditions call an inwardly heard sound nāda (Sanskrit for “sound”), and that’s the closest traditional comparison I’ve found."
+      ],
+      "diagnosis": "The prior rejected attempt interrupted the actual episode report to define nāda and moved the gateway conclusion to the end. Here keep the original experiential sequence and gateway caveat; merge the two overlapping variation descriptions without conflating what appears with what is noticed, then introduce the term once with the narrow comparative claim. The substance is already present; no new mystical claim.",
+      "units": [
+        "15 years of semi-random disappearance of felt I",
+        "Bliss and high-pitched inner sound accompany it, variable proportions/what noticed",
+        "Not unweaving, potential gate as any direct sensation",
+        "Nāda Sanskrit sound, certain Hindu meditation traditions internal sound, closest traditional comparison"
+      ],
+      "prediction": "Human 100%, fewer low windows than historical p293; no guarantee on short unchanged greeting.",
+      "chance": 0.8,
+      "before": [
+        "For about 15 years now I’ve been having these semi-random little moments when the felt “I” disappears. Along with that I get some bliss and a high-pitched inner sound like nāda. Sometimes I get a lot more of one than the other. Still not unweaving, but a potential gate into it, as with any sensation that goes direct. Nāda means sound in Sanskrit. Some Hindu meditation traditions use the word for a sound you hear internally. That’s the closest traditional comparison I’ve found for this sound. Sometimes it’s mostly the sound I notice, other times it’s the bliss & the disappearing."
+      ],
+      "context": "I invite you to come and see for yourself! Ehipassiko!\n\nFor about 15 years now I’ve been having these semi-random little moments when the felt “I” disappears. Along with that I get some bliss and a high-pitched inner sound. How much of each I get varies: sometimes it’s mostly the sound I notice, other times it’s the bliss & the disappearing. Still not unweaving, but a potential gate into it, as with any sensation that goes direct. Some Hindu meditation traditions call an inwardly heard sound nāda (Sanskrit for “sound”), and that’s the closest traditional comparison I’ve found.\n\nOften it starts on just one side of my head. If I relax and tune in I can sometimes get the other side to join in. As it deepens, the bodily sense of the head or brain area can also dissolve along with “me.” I’ve never been able to scrounge up enough money for an MRI to check if my brain is really still there, and some would argue it’s completely gone! 😂\n\nI’d apply some practice advice from Dzogchen (a branch of Tibetan Buddhism) to these little disappearances: “Short moments, many times.” The point is to relax the sense of owner/doer, so if it takes effort to make one of those moments last, why try to keep it going?",
+      "wordCount": 218,
+      "historicalCounts": [
+        [
+          293,
+          {
+            "High": 62,
+            "Medium": 29,
+            "Low": 10
+          }
+        ]
+      ],
+      "priorHistory": "p293 prior failed 2026-12-30: RESIDUAL-REPAIRS-16.json, 9021719f-9817-49d3-8bd7-4c699d1a60bd; new source-preserving order instead of moving term first. Count prior attempt.",
+      "result": {
+        "key": "nada-retain-experience-order",
+        "id": "39203997-8dba-4e52-b754-a5d949e39416",
+        "providerWords": 227,
+        "balance": 2879,
+        "creditQuote": 3,
+        "exact": true,
+        "verdict": "Mixed",
+        "aiFraction": 0.34,
+        "windows": [
+          {
+            "confidence": "Low",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "I invite you to come and see for yourself! Ehipassiko! For about 15 years now I’ve been having these semi-random little moments when the felt “I” disappears."
+          },
+          {
+            "confidence": "Low",
+            "ai": 13,
+            "assisted": 0,
+            "human": 87,
+            "text": "Along with that I get some bliss and a high-pitched inner sound."
+          },
+          {
+            "confidence": "Low",
+            "ai": 100,
+            "assisted": 0,
+            "human": 0,
+            "text": "How much of each I get varies: sometimes it’s mostly the sound I notice, other times it’s the bliss & the disappearing."
+          },
+          {
+            "confidence": "Low",
+            "ai": 2,
+            "assisted": 0,
+            "human": 98,
+            "text": "Still not unweaving, but a potential gate into it, as with any sensation that goes direct."
+          },
+          {
+            "confidence": "Low",
+            "ai": 3,
+            "assisted": 0,
+            "human": 97,
+            "text": "Some Hindu meditation traditions call an inwardly heard sound nāda (Sanskrit for “sound”), and that’s the closest traditional comparison I’ve found. Often it starts on just one side of my head. If I relax and tune in I can sometimes get the other side to join in."
+          },
+          {
+            "confidence": "Low",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "As it deepens, the bodily sense of the head or brain area can also dissolve along with “me.” I’ve never been able to scrounge up enough money for an MRI to check if my brain is really still there, and some would argue it’s completely gone!"
+          },
+          {
+            "confidence": "Low",
+            "ai": 100,
+            "assisted": 0,
+            "human": 0,
+            "text": "😂 I’d apply some practice advice from Dzogchen (a branch of Tibetan Buddhism) to these little disappearances: “Short moments, many times.” The point is to relax the sense of owner/doer, so if it takes effort to make one of those moments last, why try to keep it going?"
+          }
+        ],
+        "target": {
+          "High": 0,
+          "Medium": 0,
+          "Low": 88
+        },
+        "status": "reject",
+        "rationale": "34% AI in local context, all Low, including unchanged next practice paragraph. New variation sentence itself AI 100% window. Revert; request Joel help after two failed approaches."
+      }
+    },
+    {
+      "key": "gratitude-join",
+      "indices": [
+        296
+      ],
+      "a": 295,
+      "b": 298,
+      "after": [
+        "When this first started happening I wondered if I should quit riding my bike to work. What if “I” vanished in the midst of a left turn and the bicycle didn’t know what to do? But so far, everything’s turned out fine, Alhamdulillah! And better than fine, I feel infinitely blessed by these little disappearances and I really do thank the universe every time one happens. It’s become a huge gratitude practice."
+      ],
+      "diagnosis": "The final sentence restates the preceding repeated 'each time', with no need to re-name the disappearances again. Retain safety question and lived details; consolidate gratitude as the consequence, restoring exact live-source last sentence 'It’s become a huge gratitude practice.' No alterations to p297–298 owner's driving account or safety warning.",
+      "units": [
+        "Initial concern about biking to work and left-turn disappearance thought",
+        "So far fine, Alhamdulillah, infinitely blessed",
+        "Thanks universe every time disappearing occurs; gratitude practice"
+      ],
+      "prediction": "Human 100%, target gratitude sentence High; adjacent source-owner driving paragraph may retain Medium/Low.",
+      "chance": 0.87,
+      "before": [
+        "When this first started happening I wondered if I should quit riding my bike to work. What if “I” vanished in the midst of a left turn and the bicycle didn’t know what to do? But so far, everything’s turned out fine, Alhamdulillah! And better than fine, I feel infinitely blessed each time, and I really do thank the universe each time. So each little disappearance has become part of a huge gratitude practice for me."
+      ],
+      "context": "I’d apply some practice advice from Dzogchen (a branch of Tibetan Buddhism) to these little disappearances: “Short moments, many times.” The point is to relax the sense of owner/doer, so if it takes effort to make one of those moments last, why try to keep it going?\n\nWhen this first started happening I wondered if I should quit riding my bike to work. What if “I” vanished in the midst of a left turn and the bicycle didn’t know what to do? But so far, everything’s turned out fine, Alhamdulillah! And better than fine, I feel infinitely blessed by these little disappearances and I really do thank the universe every time one happens. It’s become a huge gratitude practice.\n\nMy buddy E. told me he had much stronger episodes while driving. He’d be going down the highway for long stretches while his own car and the traffic outside it seemed to disappear. Surprisingly, he never had an accident, either. God only knows why. Some might say it was luck, good karma, a misunderstanding of what was happening at some very basic level of reality we can’t yet understand, or some mix of those.\n\nEither way, that sounded pretty extreme to me, and I’m definitely not convinced it’s something safe to do. I would have pulled over myself, I’m pretty sure! And I’d recommend the same for anyone else. It’s definitely not helping spread the dhamma if people get hit on the road by Buddhist drivers who meditated too hard.",
+      "wordCount": 249,
+      "historicalCounts": [
+        [
+          296,
+          {
+            "High": 62,
+            "Medium": 14,
+            "Low": 0
+          }
+        ]
+      ],
+      "priorHistory": "No preceding local attempt on this target identified in active repair history; full scan windows historic only.",
+      "result": {
+        "key": "gratitude-join",
+        "status": "cancelled before submission",
+        "rationale": "User-provided exact Draft20 scan p296 all High; no detector or editorial justification to change. Cancelled reservation; consumed zero credits."
+      }
+    }
+  ],
+  "ledger": "{\"at\": \"2026-12-31T01:03:36Z\", \"call\": \"Human\", \"chance\": 0.87, \"decides\": \"Whether to retain the exact editorial revision in Draft21 or keep Draft20 wording; localized test only.\", \"detector\": \"Pangram 4.2 (web app)\", \"diagnosis\": \"The short standalone Medium sentence repeats what the preceding negative definition is trying to distinguish. State the two labels then contrast partial with full directly, preserving the absolute 'both times' and the author’s belief about fruition. The forward pointer stays, since readers need to know a fuller explanation follows.\", \"early_read\": {\"cuts\": \"Exact changed words checked in contiguous source context. All protected content units, author/joke, scope and caveats retained; named redundant thought or weak join repaired. No independent reader was consulted; same-context editorial review only.\", \"findings\": [], \"links\": [[\"The finger episode\", \"Connects the scene just recounted to the earlier room event and promises further analysis.\"], [\"Nibbāna is the word\", \"The previous statement calls the event nibbāna; this defines the doctrinal term for the reader.\"], [\"I call the fingers event\", \"Distinguishes the two named experiences introduced in the previous paragraph.\"], [\"“Body-limited” doesn’t mean\", \"Readers could misunderstand the first label as partial, so specifies both were complete.\"], [\"Nibbāna matters so much to me\", \"Moves from what happened to why the particular room experience mattered, with exact uncertainty.\"], [\"I’ll explain fruition\", \"Names the two technical terms that will be expanded later, not a new assertion.\"], [\"Since that first nibbāna room experience\", \"Begins concrete long-term consequences of the prior assertion about stream entry.\"], [\"The self and “my story”\", \"Gives specific changes in self, doctrinal understanding and reason for writing.\"], [\"I got a lot less selfish\", \"Adds behavior and suffering rather than relying only on the abstraction of lost authority.\"], [\"I never wanted to kill myself again\", \"Concrete personal effects supply grounds for the preceding statement; the difficult context shows they persisted.\"]], \"resolutions\": [], \"schema\": \"early-read-v2\", \"sentence_quotes\": [\"The finger episode was a small flashback of my full first nibbāna experience of the room itself unweaving, which I analyze further down.\", \"Nibbāna is the word the Buddha used to refer to the deathless, perfect reality that’s misapprehended as saṃsāra, the beginningless cycle of birth, death, joy & suffering.\", \"I call the fingers event body-limited nibbāna and the room event body-uncontained nibbāna.\", \"“Body-limited” doesn’t mean a partial unweaving; the unification came completely undone both times.\", \"Nibbāna matters so much to me because the room event became the fruition that I believe launched me into stream entry—the first irreversible stage of Buddhist awakening, where rebirth is now on its way out.\", \"I’ll explain fruition and stream entry further down.\", \"Since that first nibbāna room experience, life has never felt like a Chinese finger trap the way it did before.\", \"The self and “my story” lost most of their authority; the Dhamma stopped being a mystery, and I began looking for a book that explained it as well as I could so I wouldn’t have to write this article.\", \"I got a lot less selfish and suffered a lot less.\", \"I never wanted to kill myself again, felt angry and sad less often – even after my first wife tried to kill my family and stole my son – felt less trapped, behaved somewhat less foolishly, and became less inclined to hide things or leave them unsaid.\"], \"sha256\": \"eabe87104d5d11dcbc952c382e1fb2e706b682a66b0b127414bb7d56e2a49696\", \"status\": \"PASS\"}, \"first_fix\": \"The short standalone Medium sentence repeats what the preceding negative definition is trying to distinguish. State the two labels then contrast partial with full directly, preserving the absolute 'both times' and the author’s belief about fruition. The forward pointer stays, since readers need to know a fuller explanation follows.\", \"humanized\": \"Same-context editorial repair: preserve source, remove duplicate thought and connect specific reader-facing facts. No independent authorship claim.\", \"id\": \"NB21-body-limited-distinction#1\", \"key\": \"body-limited-distinction\", \"lineage\": \"NB21-body-limited-distinction\", \"reader\": \"The short standalone Medium sentence repeats what the preceding negative definition is trying to distinguish. State the two labels then contrast partial with full directly, preserving the absolute 'both times' and the author’s belief about fruition. The forward pointer stays, since readers need to know a fuller explanation follows.\", \"scope\": \"paragraph\", \"sha256\": \"eabe87104d5d11dcbc952c382e1fb2e706b682a66b0b127414bb7d56e2a49696\", \"shading_expected\": \"Human 100%, revised distinction High, remaining pointer may be Medium; no claim about full article.\", \"tells\": [\"The short standalone Medium sentence repeats what the preceding negative definition is trying to distinguish. State the two labels then contrast partial with full directly, preserving the absolute 'both times' and the author’s belief about fruition. The forward pointer stays, since readers need to know a fuller explanation follows.\"], \"text\": \"The finger episode was a small flashback of my full first nibbāna experience of the room itself unweaving, which I analyze further down. Nibbāna is the word the Buddha used to refer to the deathless, perfect reality that’s misapprehended as saṃsāra, the beginningless cycle of birth, death, joy & suffering.\\n\\nI call the fingers event body-limited nibbāna and the room event body-uncontained nibbāna. “Body-limited” doesn’t mean a partial unweaving; the unification came completely undone both times. Nibbāna matters so much to me because the room event became the fruition that I believe launched me into stream entry—the first irreversible stage of Buddhist awakening, where rebirth is now on its way out. I’ll explain fruition and stream entry further down.\\n\\nSince that first nibbāna room experience, life has never felt like a Chinese finger trap the way it did before. The self and “my story” lost most of their authority; the Dhamma stopped being a mystery, and I began looking for a book that explained it as well as I could so I wouldn’t have to write this article. I got a lot less selfish and suffered a lot less. I never wanted to kill myself again, felt angry and sad less often – even after my first wife tried to kill my family and stole my son – felt less trapped, behaved somewhat less foolishly, and became less inclined to hide things or leave them unsaid.\", \"try\": 1, \"type\": \"prediction\", \"words\": 236}\n{\"at\": \"2026-12-31T01:03:36Z\", \"call\": \"Human\", \"chance\": 0.8, \"decides\": \"Whether to retain the exact editorial revision in Draft21 or keep Draft20 wording; localized test only.\", \"detector\": \"Pangram 4.2 (web app)\", \"diagnosis\": \"Prior p253-only shuffle of sutta/self-doubt failed. Different contextual approach: keep the actual example leading into the question (p252 explicitly supplies the reason self-authentication can be difficult), remove redundant 'back and forth' twice without losing the daily public pendulum joke, retain the distinction between historical possibility/current less-well-explained teaching and limitations of introspection. Questions follow naturally without 'rubric' abstraction.\", \"early_read\": {\"cuts\": \"Exact changed words checked in contiguous source context. All protected content units, author/joke, scope and caveats retained; named redundant thought or weak join repaired. No independent reader was consulted; same-context editorial review only.\", \"findings\": [], \"links\": [[\"I know a few people\", \"Establishes the practical issue: having an opening needn't guarantee a settled interpretation.\"], [\"One of them\", \"Names the existing example and displays the public recurrent oscillation, not another general claim.\"], [\"After the whole AtR debacle\", \"Carries the concrete example from the preceding paragraph into the author's personal aversion to external certification.\"], [\"But if somebody can be that confused\", \"The demonstrated oscillation gives the actual reason to doubt one's own authentication.\"], [\"From DN 16\", \"Supplies historical textual basis and changed explanatory conditions for the reliability question.\"], [\"You might be wrong about yourself\", \"Names the particular limitation that means knowledge of historical possibility is insufficient.\"], [\"So here are some questions\", \"Turns the limitation into practical checks without claiming they settle attainment.\"], [\"Do you no longer\", \"The first check deals with outward ethical consequences, as announced.\"], [\"Would the people who know you\", \"Asks for external observations of durable behavior, not self-description alone.\"], [\"How much less\", \"Tests contentment with less as a separate practical consequence.\"], [\"The Buddha advised monastics\", \"Provides the specific historical benchmark for the preceding question.\"]], \"resolutions\": [], \"schema\": \"early-read-v2\", \"sentence_quotes\": [\"I know a few people who seem to have had several genuine openings into nibbāna, only to keep going back and forth afterward between interpreting it as Advaita-style Unity and Buddhist Untying.\", \"One of them, Jackson Peterson, who’s something of a guru himself, was swinging like a ridiculous pendulum practically every day in public on the AtR Facebook group.\", \"After the whole AtR debacle I’m not too crazy about having somebody else authenticate my awakening.\", \"But if somebody can be that confused about their own experiences, how reliable is self-authentication?\", \"From DN 16 we know you could authenticate your own awakening in the Buddha’s time, when the teachings were much better explained.\", \"You might be wrong about yourself and not even have the self-awareness to tell.\", \"So here are some questions I’d want to ask myself, though after-effects alone can’t settle it:\", \"Do you no longer have enough obsessive greed or ill will to cause you to kill, steal, lie, take mind-numbing intoxicants, or engage in sexual misconduct (SN 55.28)?\", \"Would the people who know you say you’ve gotten less selfish and stayed that way?\", \"How much less could you get by on and still be content?\", \"The Buddha advised monastics to wear corpse-collected robes (Kd 8.11) and use their own fermented urine (Kd 1.64) and feces (Kd 6.2) as medicine.\"], \"sha256\": \"d67b52b8d35420686a41890a07099c0ae562e121993479876f00274aa97a84f7\", \"status\": \"PASS\"}, \"first_fix\": \"Prior p253-only shuffle of sutta/self-doubt failed. Different contextual approach: keep the actual example leading into the question (p252 explicitly supplies the reason self-authentication can be difficult), remove redundant 'back and forth' twice without losing the daily public pendulum joke, retain the distinction between historical possibility/current less-well-explained teaching and limitations of introspection. Questions follow naturally without 'rubric' abstraction.\", \"humanized\": \"Same-context editorial repair: preserve source, remove duplicate thought and connect specific reader-facing facts. No independent authorship claim.\", \"id\": \"NB21-self-authentication-example-join#2\", \"key\": \"self-authentication-example-join\", \"lineage\": \"NB21-self-authentication-example-join\", \"reader\": \"Prior p253-only shuffle of sutta/self-doubt failed. Different contextual approach: keep the actual example leading into the question (p252 explicitly supplies the reason self-authentication can be difficult), remove redundant 'back and forth' twice without losing the daily public pendulum joke, retain the distinction between historical possibility/current less-well-explained teaching and limitations of introspection. Questions follow naturally without 'rubric' abstraction.\", \"scope\": \"pair\", \"sha256\": \"d67b52b8d35420686a41890a07099c0ae562e121993479876f00274aa97a84f7\", \"shading_expected\": \"100% Human, target newly connected question and preceding example High; other windows may not clear.\", \"tells\": [\"Prior p253-only shuffle of sutta/self-doubt failed. Different contextual approach: keep the actual example leading into the question (p252 explicitly supplies the reason self-authentication can be difficult), remove redundant 'back and forth' twice without losing the daily public pendulum joke, retain the distinction between historical possibility/current less-well-explained teaching and limitations of introspection. Questions follow naturally without 'rubric' abstraction.\"], \"text\": \"I know a few people who seem to have had several genuine openings into nibbāna, only to keep going back and forth afterward between interpreting it as Advaita-style Unity and Buddhist Untying. One of them, Jackson Peterson, who’s something of a guru himself, was swinging like a ridiculous pendulum practically every day in public on the AtR Facebook group.\\n\\nAfter the whole AtR debacle I’m not too crazy about having somebody else authenticate my awakening. But if somebody can be that confused about their own experiences, how reliable is self-authentication? From DN 16 we know you could authenticate your own awakening in the Buddha’s time, when the teachings were much better explained. You might be wrong about yourself and not even have the self-awareness to tell. So here are some questions I’d want to ask myself, though after-effects alone can’t settle it:\\n\\nDo you no longer have enough obsessive greed or ill will to cause you to kill, steal, lie, take mind-numbing intoxicants, or engage in sexual misconduct (SN 55.28)?\\n\\nWould the people who know you say you’ve gotten less selfish and stayed that way?\\n\\nHow much less could you get by on and still be content? The Buddha advised monastics to wear corpse-collected robes (Kd 8.11) and use their own fermented urine (Kd 1.64) and feces (Kd 6.2) as medicine.\", \"try\": 1, \"type\": \"prediction\", \"words\": 221}\n{\"at\": \"2026-12-31T01:03:36Z\", \"call\": \"Human\", \"chance\": 0.8, \"decides\": \"Whether to retain the exact editorial revision in Draft21 or keep Draft20 wording; localized test only.\", \"detector\": \"Pangram 4.2 (web app)\", \"diagnosis\": \"The prior rejected attempt interrupted the actual episode report to define nāda and moved the gateway conclusion to the end. Here keep the original experiential sequence and gateway caveat; merge the two overlapping variation descriptions without conflating what appears with what is noticed, then introduce the term once with the narrow comparative claim. The substance is already present; no new mystical claim.\", \"early_read\": {\"cuts\": \"Exact changed words checked in contiguous source context. All protected content units, author/joke, scope and caveats retained; named redundant thought or weak join repaired. No independent reader was consulted; same-context editorial review only.\", \"findings\": [], \"links\": [[\"I invite you\", \"Prior section's invitation to firsthand practice closes its thought.\"], [\"Ehipassiko!\", \"Original short Pāli invitation preserved as a deliberate isolated emphatic word.\"], [\"For about 15 years now\", \"Opens the next personal account of brief recurring disappearance, giving the phenomenon and duration.\"], [\"Along with that\", \"The disappearance just named provides the referent; adds accompanying sensations.\"], [\"How much of each\", \"The two sensations just described are variable; specifies what is noticed in those episodes.\"], [\"Still not unweaving\", \"Qualifies the status of the episode against the article's distinction and names the potential gateway.\"], [\"Some Hindu meditation traditions\", \"Identifies the closest traditional comparison specifically for the internal sound just described.\"], [\"Often it starts\", \"Returns from comparison to the bodily phenomenology of the recurring episode.\"], [\"If I relax and tune in\", \"The initial one-sided experience explains which other side can join.\"], [\"As it deepens\", \"Explains how the same episode can extend into loss of bodily sense.\"], [\"I’ve never been able\", \"Joke about the previous disappearance of head/brain area, not a claim of literal absence.\"], [\"I’d apply some practice advice\", \"The recurring brief episodes motivate the Dzogchen advice.\"], [\"The point is to relax\", \"Explains why the advice belongs to the episodes: effortful prolongation would oppose relaxing ownership.\"]], \"resolutions\": [], \"schema\": \"early-read-v2\", \"sentence_quotes\": [\"I invite you to come and see for yourself!\", \"Ehipassiko!\", \"For about 15 years now I’ve been having these semi-random little moments when the felt “I” disappears.\", \"Along with that I get some bliss and a high-pitched inner sound.\", \"How much of each I get varies: sometimes it’s mostly the sound I notice, other times it’s the bliss & the disappearing.\", \"Still not unweaving, but a potential gate into it, as with any sensation that goes direct.\", \"Some Hindu meditation traditions call an inwardly heard sound nāda (Sanskrit for “sound”), and that’s the closest traditional comparison I’ve found.\", \"Often it starts on just one side of my head.\", \"If I relax and tune in I can sometimes get the other side to join in.\", \"As it deepens, the bodily sense of the head or brain area can also dissolve along with “me.”\", \"I’ve never been able to scrounge up enough money for an MRI to check if my brain is really still there, and some would argue it’s completely gone! 😂\", \"I’d apply some practice advice from Dzogchen (a branch of Tibetan Buddhism) to these little disappearances: “Short moments, many times.”\", \"The point is to relax the sense of owner/doer, so if it takes effort to make one of those moments last, why try to keep it going?\"], \"sha256\": \"be432596358e1adb32df2c5c004c1783d920a298813986274319c8cf3b8cf3f9\", \"status\": \"PASS\"}, \"first_fix\": \"The prior rejected attempt interrupted the actual episode report to define nāda and moved the gateway conclusion to the end. Here keep the original experiential sequence and gateway caveat; merge the two overlapping variation descriptions without conflating what appears with what is noticed, then introduce the term once with the narrow comparative claim. The substance is already present; no new mystical claim.\", \"humanized\": \"Same-context editorial repair: preserve source, remove duplicate thought and connect specific reader-facing facts. No independent authorship claim.\", \"id\": \"NB21-nada-retain-experience-order#3\", \"key\": \"nada-retain-experience-order\", \"lineage\": \"NB21-nada-retain-experience-order\", \"reader\": \"The prior rejected attempt interrupted the actual episode report to define nāda and moved the gateway conclusion to the end. Here keep the original experiential sequence and gateway caveat; merge the two overlapping variation descriptions without conflating what appears with what is noticed, then introduce the term once with the narrow comparative claim. The substance is already present; no new mystical claim.\", \"scope\": \"paragraph\", \"sha256\": \"be432596358e1adb32df2c5c004c1783d920a298813986274319c8cf3b8cf3f9\", \"shading_expected\": \"Human 100%, fewer low windows than historical p293; no guarantee on short unchanged greeting.\", \"tells\": [\"The prior rejected attempt interrupted the actual episode report to define nāda and moved the gateway conclusion to the end. Here keep the original experiential sequence and gateway caveat; merge the two overlapping variation descriptions without conflating what appears with what is noticed, then introduce the term once with the narrow comparative claim. The substance is already present; no new mystical claim.\"], \"text\": \"I invite you to come and see for yourself! Ehipassiko!\\n\\nFor about 15 years now I’ve been having these semi-random little moments when the felt “I” disappears. Along with that I get some bliss and a high-pitched inner sound. How much of each I get varies: sometimes it’s mostly the sound I notice, other times it’s the bliss & the disappearing. Still not unweaving, but a potential gate into it, as with any sensation that goes direct. Some Hindu meditation traditions call an inwardly heard sound nāda (Sanskrit for “sound”), and that’s the closest traditional comparison I’ve found.\\n\\nOften it starts on just one side of my head. If I relax and tune in I can sometimes get the other side to join in. As it deepens, the bodily sense of the head or brain area can also dissolve along with “me.” I’ve never been able to scrounge up enough money for an MRI to check if my brain is really still there, and some would argue it’s completely gone! 😂\\n\\nI’d apply some practice advice from Dzogchen (a branch of Tibetan Buddhism) to these little disappearances: “Short moments, many times.” The point is to relax the sense of owner/doer, so if it takes effort to make one of those moments last, why try to keep it going?\", \"try\": 1, \"type\": \"prediction\", \"words\": 218}\n{\"at\": \"2026-12-31T01:03:36Z\", \"call\": \"Human\", \"chance\": 0.87, \"decides\": \"Whether to retain the exact editorial revision in Draft21 or keep Draft20 wording; localized test only.\", \"detector\": \"Pangram 4.2 (web app)\", \"diagnosis\": \"The final sentence restates the preceding repeated 'each time', with no need to re-name the disappearances again. Retain safety question and lived details; consolidate gratitude as the consequence, restoring exact live-source last sentence 'It’s become a huge gratitude practice.' No alterations to p297–298 owner's driving account or safety warning.\", \"early_read\": {\"cuts\": \"Exact changed words checked in contiguous source context. All protected content units, author/joke, scope and caveats retained; named redundant thought or weak join repaired. No independent reader was consulted; same-context editorial review only.\", \"findings\": [], \"links\": [[\"I’d apply some practice advice\", \"Names a practice maxim for the brief episodes already described in the section.\"], [\"The point is to relax\", \"Gives the reason not to prolong them effortfully, consistent with the maxim.\"], [\"When this first started happening\", \"Introduces the practical safety concern posed by these disappearances.\"], [\"What if “I” vanished\", \"Names the concrete biking scenario that explains the concern rather than generalizing.\"], [\"But so far\", \"Gives the author's reported outcome, not general safety evidence.\"], [\"And better than fine\", \"Explains what blessing and gratitude add beyond merely avoiding harm.\"], [\"It’s become\", \"The repeated act of thanking is what developed into a practice; the exact live-source ending completes it.\"], [\"My buddy E.\", \"Introduces a second person's more intense case in contrast to bike concern.\"], [\"He’d be going down the highway\", \"Makes specific what stronger episodes involved.\"], [\"Surprisingly\", \"Reports the outcome with surprise, not safety assurance.\"], [\"God only knows why\", \"Keeps explicit uncertainty about the unexpected lack of accident.\"], [\"Some might say\", \"Gives the uncertain possible explanations that follow the admission of not knowing.\"], [\"Either way\", \"Separates speculative explanations from the author's actual safety judgment.\"], [\"I would have pulled over\", \"Names the author's concrete precaution resulting from that judgment.\"], [\"And I’d recommend\", \"Makes the recommendation apply to others without implying safety.\"], [\"It’s definitely not helping\", \"Retains the source author's humorous but explicit practical safety reason.\"]], \"resolutions\": [], \"schema\": \"early-read-v2\", \"sentence_quotes\": [\"I’d apply some practice advice from Dzogchen (a branch of Tibetan Buddhism) to these little disappearances: “Short moments, many times.”\", \"The point is to relax the sense of owner/doer, so if it takes effort to make one of those moments last, why try to keep it going?\", \"When this first started happening I wondered if I should quit riding my bike to work.\", \"What if “I” vanished in the midst of a left turn and the bicycle didn’t know what to do?\", \"But so far, everything’s turned out fine, Alhamdulillah!\", \"And better than fine, I feel infinitely blessed by these little disappearances and I really do thank the universe every time one happens.\", \"It’s become a huge gratitude practice.\", \"My buddy E. told me he had much stronger episodes while driving.\", \"He’d be going down the highway for long stretches while his own car and the traffic outside it seemed to disappear.\", \"Surprisingly, he never had an accident, either.\", \"God only knows why.\", \"Some might say it was luck, good karma, a misunderstanding of what was happening at some very basic level of reality we can’t yet understand, or some mix of those.\", \"Either way, that sounded pretty extreme to me, and I’m definitely not convinced it’s something safe to do.\", \"I would have pulled over myself, I’m pretty sure!\", \"And I’d recommend the same for anyone else.\", \"It’s definitely not helping spread the dhamma if people get hit on the road by Buddhist drivers who meditated too hard.\"], \"sha256\": \"c24277a669bcf6fbc3bdbfe8fc39038e8c3c3ebba6262cb7e9b97c4ac53d5bf5\", \"status\": \"PASS\"}, \"first_fix\": \"The final sentence restates the preceding repeated 'each time', with no need to re-name the disappearances again. Retain safety question and lived details; consolidate gratitude as the consequence, restoring exact live-source last sentence 'It’s become a huge gratitude practice.' No alterations to p297–298 owner's driving account or safety warning.\", \"humanized\": \"Same-context editorial repair: preserve source, remove duplicate thought and connect specific reader-facing facts. No independent authorship claim.\", \"id\": \"NB21-gratitude-join#4\", \"key\": \"gratitude-join\", \"lineage\": \"NB21-gratitude-join\", \"reader\": \"The final sentence restates the preceding repeated 'each time', with no need to re-name the disappearances again. Retain safety question and lived details; consolidate gratitude as the consequence, restoring exact live-source last sentence 'It’s become a huge gratitude practice.' No alterations to p297–298 owner's driving account or safety warning.\", \"scope\": \"paragraph\", \"sha256\": \"c24277a669bcf6fbc3bdbfe8fc39038e8c3c3ebba6262cb7e9b97c4ac53d5bf5\", \"shading_expected\": \"Human 100%, target gratitude sentence High; adjacent source-owner driving paragraph may retain Medium/Low.\", \"tells\": [\"The final sentence restates the preceding repeated 'each time', with no need to re-name the disappearances again. Retain safety question and lived details; consolidate gratitude as the consequence, restoring exact live-source last sentence 'It’s become a huge gratitude practice.' No alterations to p297–298 owner's driving account or safety warning.\"], \"text\": \"I’d apply some practice advice from Dzogchen (a branch of Tibetan Buddhism) to these little disappearances: “Short moments, many times.” The point is to relax the sense of owner/doer, so if it takes effort to make one of those moments last, why try to keep it going?\\n\\nWhen this first started happening I wondered if I should quit riding my bike to work. What if “I” vanished in the midst of a left turn and the bicycle didn’t know what to do? But so far, everything’s turned out fine, Alhamdulillah! And better than fine, I feel infinitely blessed by these little disappearances and I really do thank the universe every time one happens. It’s become a huge gratitude practice.\\n\\nMy buddy E. told me he had much stronger episodes while driving. He’d be going down the highway for long stretches while his own car and the traffic outside it seemed to disappear. Surprisingly, he never had an accident, either. God only knows why. Some might say it was luck, good karma, a misunderstanding of what was happening at some very basic level of reality we can’t yet understand, or some mix of those.\\n\\nEither way, that sounded pretty extreme to me, and I’m definitely not convinced it’s something safe to do. I would have pulled over myself, I’m pretty sure! And I’d recommend the same for anyone else. It’s definitely not helping spread the dhamma if people get hit on the road by Buddhist drivers who meditated too hard.\", \"try\": 1, \"type\": \"prediction\", \"words\": 249}\n{\"ai_fraction\": 0.0, \"at\": \"2026-12-31T01:08:43Z\", \"detector\": \"Pangram 4.2 (web app)\", \"link\": \"https://www.pangram.com/history/88ad396c-bc46-4f51-9945-747d2dc6d587\", \"prediction\": \"NB21-body-limited-distinction#1\", \"right\": true, \"sha256\": \"eabe87104d5d11dcbc952c382e1fb2e706b682a66b0b127414bb7d56e2a49696\", \"shading\": \"{'High': 69, 'Medium': 0, 'Low': 0}\", \"type\": \"result\", \"verdict\": \"Human\", \"words_read\": 241}\n{\"ai_fraction\": 0.0, \"at\": \"2026-12-31T01:08:43Z\", \"detector\": \"Pangram 4.2 (web app)\", \"link\": \"https://www.pangram.com/history/dabd44e0-11ec-47e0-a0bb-c3f1930721f9\", \"prediction\": \"NB21-self-authentication-example-join#2\", \"right\": true, \"sha256\": \"d67b52b8d35420686a41890a07099c0ae562e121993479876f00274aa97a84f7\", \"shading\": \"{'High': 16, 'Medium': 52, 'Low': 74}\", \"type\": \"result\", \"verdict\": \"Human\", \"words_read\": 237}\n{\"ai_fraction\": 0.34, \"at\": \"2026-12-31T01:08:43Z\", \"detector\": \"Pangram 4.2 (web app)\", \"link\": \"https://www.pangram.com/history/39203997-8dba-4e52-b754-a5d949e39416\", \"prediction\": \"NB21-nada-retain-experience-order#3\", \"right\": false, \"sha256\": \"be432596358e1adb32df2c5c004c1783d920a298813986274319c8cf3b8cf3f9\", \"shading\": \"{'High': 0, 'Medium': 0, 'Low': 88}\", \"type\": \"result\", \"verdict\": \"Mixed\", \"words_read\": 227}\n{\"at\": \"2026-12-31T01:08:43Z\", \"prediction\": \"NB21-gratitude-join#4\", \"reason\": \"User-provided exact Draft20 scan p296 all High; no detector or editorial justification to change. Cancelled reservation; consumed zero credits.\", \"type\": \"void\"}\n",
+  "credit": {
+    "quoted": 9,
+    "observed_balance_before": 2888,
+    "observed_balance_after": 2879,
+    "delta": 9
+  },
+  "owner_questions": [
+    "p293 direct description of recurring nāda episode; prior two approaches rejected",
+    "p153 living arahant vs parinibbāna; multiple prior failed approaches"
+  ],
+  "limits": "No complete Draft21 scan, not master or publication."
+}
