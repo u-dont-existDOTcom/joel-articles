@@ -1,0 +1,32 @@
+# Draft 26 proposed, 2026-12-31
+
+Base: exact Draft 25 SHA-256 `39c8b7b602c2c8f350424eefd3b983398a161e5735ec5dcbb15249227159f7d8`. [Full scan](https://www.pangram.com/feed/61c0ab57-4362-4bae-b0e4-cfc8e34035e8): Human Written 100%, Pangram 4.2. All thirteen parts matched normalized Draft 25 text (whitespace and curly quotes only). 130 windows; whitespace count H 15,837 / M 762 / L 121, 883 non-High, vs Draft 23's 531. Provider word count 17,353 differs from whitespace count. This is not a measure of author quality. See REPORT-11.json, precise per-window disposition in RESIDUAL-REPAIRS-26.json.
+
+Seven reserved local, source-led boundaries; 23 credits spent (2994→2971). No full Draft 26 scan. Word counts below are whitespace counts of displayed windows, not Pangram provider tokenization. Context differs from full scan; never subtract local improvements from full totals. Each candidate text and each exact returned window verified; exact test did not include later selected subset where indicated.
+
+| Candidate | Label | High / Medium / Low | Result | Decision |
+|---|---|---:|---|---|
+| nde-compare-observerless | Human | 181/39/0 | [e615ed68-6740-4cc7-834c-4065f2d6c4dd](https://www.pangram.com/history/e615ed68-6740-4cc7-834c-4065f2d6c4dd) | Keep 96, comparison states purpose and removes double denial; old low final sentence is medium, not all High. |
+| contact-purpose | Human | 171/20/0 | [85a57b71-902d-4f89-a804-a638098f4120](https://www.pangram.com/history/85a57b71-902d-4f89-a804-a638098f4120) | Keep 161, technical contact clearly distinguished from proposed initial meetings; one residual medium. |
+| light-translation-argument | Human | 272/84/72 | [dcef1b7a-3818-470f-a5dc-3e8cd281c6c1](https://www.pangram.com/history/dcef1b7a-3818-470f-a5dc-3e8cd281c6c1) | Keep only 200 and 204 for clearly stronger causal/argument joins. Restore 198,199,201,202. Tested combined boundary 100% Human but multiple new Lows; exact retained subset has not been scored. |
+| choice-understanding-thread | Human | 172/23/0 | [4d5c4c6e-3dca-4950-9c91-ce7f33ac4bc3](https://www.pangram.com/history/4d5c4c6e-3dca-4950-9c91-ce7f33ac4bc3) | Keep 213–214; one new Medium sentence (Oliver example), old Low and two Medium windows replaced in local test. |
+| self-assessment-real-question | Human | 78/28/144 | [f157f038-dfa5-41a3-8f3d-5d16cbea06c1](https://www.pangram.com/history/f157f038-dfa5-41a3-8f3d-5d16cbea06c1) | Revert 254 and 257. Earlier variations also worsened, and the new callback generated major new Low passages. Request author input for wording of 254 if continuing. Preserve original contentment question and sutta references. |
+| dream-illustration-compact | AI | 0/0/87 | [3afeefc5-c861-4891-94e3-c62c6a8a1a06](https://www.pangram.com/history/3afeefc5-c861-4891-94e3-c62c6a8a1a06) | Revert 265. AI Low on 87 words for compressed two-analogy version; the explanatory setup of the theater scene is doing useful work, not expendable padding. |
+| practice-question-answer-order | Human | 334/206/74 | [6b42a88d-0731-4484-b86a-8d9e7d7204f5](https://www.pangram.com/history/6b42a88d-0731-4484-b86a-8d9e7d7204f5) | Keep the editorially necessary repositioning of 277 after 280, revise its lead, and clarify 283's antecedent. Restore original 273 and 274 (their new wording did not improve the opening). Full local tested boundary 100% Human but more low-confidence words, so retained subset is editorial-only and needs exact whole-article verification. Safety/grounding kept intact. |
+
+## Exact retained edits
+
+Base line numbers 96, 161, 200, 204, 213, 214, 277, 283; original 277 moved to follow original 280. Protected owner wording unchanged (including photon paragraph, folk etymology, evaluation of experiences, no feeler/flows, boundary distinction, and safety). No owner-final or published authority changed. Draft 26 SHA-256 `e78740857286d91650963bf0372ecee2caadf7b3ff0d6a6094f12cc9f51aa11e`.
+
+## Editorial audit and limits
+
+Source-only reviewer identified missing purpose at the opening of the NDE comparison, technical versus hypothetical contact, translation objection before etymology, connection to conservation following photon absorption, and the interrupted exercise question/answer. These were decisions based on reader comprehension first. Kept simplification of choice while preserving causal example. Rejected the self-assessment rewrite and dream/movie compression after repeated failures; neither is a basis for endless synonym repair. The retained partial translation and exercise changes improve clear local joins; their exact retained combined boundaries still require verification. The local exercise result is worse in confidence; preserve the sensible sequence rather than make the reader wait for the answer. No medical/physics/sutta fact-check claimed. Short genuine author quips, the greeting and isolated punctuation/name/reference seams were not gratuitously rewritten. The larger unresolved stretches: original 198–202, 253–258, 265–266; exact retained practice sequence still to check. If author help is available, start with 254 (self-assessment) and 265 (dream/movie). The new full extension scan must be of exact Draft 26 before claiming remaining windows fixed.
+
+## Learned
+
+- Full-article confidence can change in untouched or previously all-High boundaries after revisions; author improvements and short authentic expressions can score lower. A genuine human point does not guarantee High.
+- Identify whether each apparent repetition has a different job in the argument. A dream and movie analogy may not be interchangeable; compression removed part of the movie setup. Third local attempt produced AI Low over otherwise unchanged author prose as well. Do not promote the compression.
+- A new concrete callback (Jackson) can clarify the intended risk yet make a wide previously High region Low. Do not chase it as a synonym problem; preserve the original and seek a genuinely new author-led organization.
+- Scope of local result matters: the etymology rewrite introduced Low on the new bridge and the NDE opener, despite sound editorial intentions, and touched paragraphs that were not the problem. Keep only clear joins, explicitly mark the resulting subset untested.
+- For instructions, place the diagnostic answer immediately after the question; then alternatives and grounding. A low local result does not license making sequence worse. Maintain all cautions.
+- Preserve owner-final jokes and facts. No lessons are asserted as universal detector laws from one context-dependent trial.
