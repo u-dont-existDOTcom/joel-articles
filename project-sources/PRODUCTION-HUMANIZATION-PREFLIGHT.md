@@ -20,7 +20,7 @@ A detector window remains localization evidence, not causal edit authority.
 
 ## 2. Diagnose the whole natural boundary before editing
 
-After locating the relevant natural section/transition, make one **AI-shape diagnosis sweep** across the entire boundary.
+After locating the relevant natural section/transition, follow the adverse whole-thought read in R-reads-well-first before making a replacement: read the unedited paragraph in context, test overlapping spans by omission or relocation, and recover a sequence that answers the reader's questions without losing claims. If the same local review method has missed defects repeatedly, compare the structurally different approach in that rule before another submission. Then make one **AI-shape diagnosis sweep** across the entire boundary.
 
 Identify every model-shaped feature you actually believe is present, including where relevant:
 
