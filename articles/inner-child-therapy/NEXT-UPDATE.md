@@ -150,7 +150,7 @@ That love you feel for a dog is a real form of love. For some people there’s a
 
 # Live paragraphs beside his that read AI, worded anew (31 December 2026)
 
-**My wording, not Joel's, and he has not seen it yet:** these stood next to his rewrites in the live post and read AI there. Same facts, same places. They go in only with his yes.
+**My wording, approved by Joel** (31 December 2026, 11:41 UTC: "yes i want the reworded paragraphs to go into the guide updates once we start working on those articles"): these stood next to his rewrites in the live post and read AI there. Same facts, same places. They go in with the next whole update.
 
 ### Under "Physical Pain?"
 

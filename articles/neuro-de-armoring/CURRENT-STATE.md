@@ -6,6 +6,8 @@ Registered 2026-11-02 from the hypnosis guide's lane, at Joel's message of 18:16
 
 **2026-12-31:** Joel's own rewrites of numbers 1 to 124 of his Word file (his corrected file of 02:36 UTC) are saved for the next whole update in `humanize/NEXT-UPDATE.md`, under "Numbers 1 to 124": 17 paragraphs as he wrote them, 16 combined with newer live facts, each read on Pangram 4.2 among its live neighbours (`RESULTS-NEXT-UPDATE-20261231.json` beside it). Not in the live post, not in the master.
 
+**2026-12-31, 11:41 UTC:** Joel wrote the potassium warning himself (100% Human among its neighbours) and said yes to the two reworded paragraphs (fish, 4,700mg target); all in `humanize/NEXT-UPDATE.md` for the next whole update. Waits on him: potassium-sparing water pills aren't named in the warning.
+
 ## Now (2026-11-02)
 
 `master.md` is his post (https://ibogaqueen.substack.com/p/trauma-and-addiction-why-neurological, post 181671197, "Bottom-up Healing for Trauma & Addiction: "Neurological De-Armoring" + Brainstem Relaxation v5.1 (Sept 10, 2026)") as it stands: the API's copy of 2 November (`source/POST-20261102.json`) matches the editor copy of 28 September (`source/substack-editor-20260928.html`) word for word but for the video's placeholder text (`IMPORT-RECEIPT-20261102.md`). The humanization lane is `humanize/` (HANDOFF-neuro-de-armoring.md, STATUS.md, OWNER-QUESTIONS.md). Nothing has been changed in his post.

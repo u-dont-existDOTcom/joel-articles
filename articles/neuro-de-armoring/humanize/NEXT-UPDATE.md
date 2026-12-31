@@ -120,7 +120,7 @@ Joel's own rewrites of passages that still had Claude's wording, numbers 1 to 12
 
 In this neural de-armoring protocol we’re trying to cut down drastically on “Phasic” Dopamine, which works in the brain to produce learning and excitement when chasing novelty. The easiest way for most folks to take a break from all that stimulation is to go be a hermit. Just don’t isolate completely (the isolation trap), because that actually spikes cortisol, the hormone that goes up when you’re chronically stressed. And cortisol makes the brain more sensitive to glutamate, thus locking the old neural armor in place that we’re trying to gently remove. Calm company, like nature walk buddies, goes the other way, anchoring you via oxytocin, the bonding hormone. Good friends are ultimately more vital than any brain repair protocol.
 
-Note: The excerpt read 95% because of the live paragraph right before this one ("You’ll also be eating a lot more potassium …"), which read AI Low there. His own paragraphs are Human.
+Note: The excerpt read 95% because of the live paragraph right before this one ("You’ll also be eating a lot more potassium …"), which read AI Low there. With Joel's own wording of that paragraph (at the end of this file) the place reads 100% Human, High.
 
 Links to carry over: [“Phasic” Dopamine](https://www.sciencedirect.com/science/article/pii/S0959438825001059)
 
@@ -357,7 +357,7 @@ The Hardening: Chronic cycles lead to the accumulation of DeltaFosB, a protein t
 
 # Live paragraphs beside his that read AI, worded anew (31 December 2026)
 
-**My wording, not Joel's, and he has not seen it yet:** these stood next to his rewrites in the live post and read AI there. Same facts, same places. They go in only with his yes.
+**My wording, approved by Joel** (31 December 2026, 11:41 UTC: "yes i want the reworded paragraphs to go into the guide updates once we start working on those articles"). They stood next to his rewrites in the live post and read AI there. Same facts, same places. They go in with the next whole update.
 
 ### Under "Part 2: Reducing Anxiety & Depression"
 
@@ -373,8 +373,16 @@ The Target: Aim for 4,700mg of potassium a day. That’s what the official recom
 
 Links to carry over: [NIH, 2022](https://ods.od.nih.gov/factsheets/Potassium-HealthProfessional/); [Cruz, et al, 2001](https://pubmed.ncbi.nlm.nih.gov/11168953/)
 
-### Under "A Complete Guide to Bio-De-Armoring": not solved
+### Under "A Complete Guide to Bio-De-Armoring"
 
-"You’ll also be eating a lot more potassium than most people get …" still reads AI after four wordings ([1](https://www.pangram.com/history/42f1befa-4184-4f26-a4ca-8caf5f305ee0), [2](https://www.pangram.com/history/f082e77a-be81-43af-9ce6-e68cfdb2ad30), [3](https://www.pangram.com/history/5a560698-c9d6-4ec0-94e3-b81eed3219d6), [4](https://www.pangram.com/history/c534f0e0-7c67-4212-a7eb-71e692d2d2da)). The fourth is the nearest (only this paragraph is left, Low and Medium); it is tied to the paragraph before it, which tells the reader to ask an AI about their medication. For Joel:
+*in place of "You’ll also be eating a lot more potassium than most people get …"*, **Joel's own wording** (31 December 2026, 11:41 UTC, "fixed the potassium warning"; a double space taken out), [check](https://www.pangram.com/history/e3519f31-36b6-4c61-bc76-97cc2c377378), 100% Human, High, with the live paragraph before it and his no. 38 after it
 
-If one of your meds is for blood pressure, find out whether it’s an ACE inhibitor or an ARB too, because those make your body hold on to potassium, and this protocol has you eating a lot more of that than most people do. Weak kidneys hang on to it as well, and either way it can build up in your blood. So if that’s you, or you’ve got kidney disease or a heart condition, this time it’s a doctor you need to ask first, not an AI.
+This protocol has you eating a lot more potassium than most people do, which is normally safe. But it’s potentially risky if you take ACE inhibitors or ARB drugs for blood pressure, or if you have weak kidneys or heart issues. In that case, you should consult your doctor (not AI) about whether it’s safe to increase your dietary intake.
+
+Links to carry over: "a lot more potassium" goes to the section Electrolytes (`#§electrolytes`), as in the live post.
+
+Held against the live warning: ACE inhibitors, ARBs, weak kidneys, heart conditions and the doctor are all there. The live sentence that says why (potassium can build up in the blood) isn't; no condition hangs on it.
+
+**A gap in both versions, for Joel to decide:** potassium-sparing water pills (spironolactone, amiloride) make the body hold on to potassium too ([NIH](https://ods.od.nih.gov/factsheets/Potassium-HealthProfessional/)), and further down, under Electrolytes, the guide tells people on "a water pill that flushes it out" to eat more. His text with that added, only with his yes ([check](https://www.pangram.com/history/a37ddd5a-ae27-4869-bf80-b75a2ee8fe85), 100% Human, High):
+
+… if you take ACE inhibitors or ARB drugs for blood pressure, or a water pill that holds on to potassium, like spironolactone, or if you have weak kidneys or heart issues. …
