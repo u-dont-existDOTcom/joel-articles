@@ -6,6 +6,8 @@ Updated: 2026-12-09 (turn 132: six post pictures updated through ChatGPT and liv
 
 **2026-12-30:** Joel's own rewrites of passages that still had Claude's wording (numbers 125 to 145 of his Word file) are saved for the next whole update in `humanize/NEXT-UPDATE.md`: 1 as he wrote it, 100% Human among its neighbours; 126 stays out, the live serotonin syndrome section is right. Not in the live post, not in the master.
 
+**2026-12-31:** Joel's own rewrites of numbers 1 to 124 of his Word file (his corrected file of 02:36 UTC) are saved for the next whole update in `humanize/NEXT-UPDATE.md`, under "Numbers 1 to 124": 13 paragraphs as he wrote them, 8 combined with newer live facts, each read on Pangram 4.2 among its live neighbours (`RESULTS-NEXT-UPDATE-20261231.json` beside it). Not in the live post, not in the master.
+
 ## Goal
 
 A guide with a quick version and a long version that says each thing once, with the call-for-help lines in one place

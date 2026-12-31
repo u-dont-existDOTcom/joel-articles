@@ -4,6 +4,8 @@ Updated: 2026-11-21 (turn 141). The checkpoint below is current; the sections af
 
 **2026-12-30:** Joel's own rewrites of passages that still had Claude's wording (numbers 125 to 145 of his Word file) are saved for the next whole update in `NEXT-UPDATE.md`: 5 as he wrote them, 2 combined with the live text; every place reads 100% Human among its neighbours. Not in the live post, not in the master.
 
+**2026-12-31:** Joel's own rewrites of numbers 1 to 124 of his Word file (his corrected file of 02:36 UTC) are saved for the next whole update in `NEXT-UPDATE.md`, under "Numbers 1 to 124": 12 paragraphs as he wrote them, 0 combined with newer live facts, each read on Pangram 4.2 among its live neighbours (`RESULTS-NEXT-UPDATE-20261231.json` beside it). Not in the live post, not in the master.
+
 ## Current checkpoint (2026-11-21, turn 141)
 
 - **Work:** humanizing the guide section by section into `HUMANIZED-ARTICLE-SO-FAR.md`, through the gate in `docs/HUMANIZATION-GATE.md` (every paragraph, h3, h2 and h1 reads Human in Pangram's web app; meaning kept; nothing about Joel's life he didn't say, E159; and, his goal since 2026-10-24, reading as engagingly as a good public self-help book: "my goal is i want something that reads engagingly like i assume Lucia's book does").
