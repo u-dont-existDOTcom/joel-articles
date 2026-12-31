@@ -354,3 +354,27 @@ The Hardening: Chronic cycles lead to the accumulation of DeltaFosB, a protein t
 - 73: "if your have" is "if you have"
 - 83: "Failed You If" is "Failed You: If"
 - 118: "SSRIs and finasteride users" is "SSRI and finasteride users"
+
+# Live paragraphs beside his that read AI, worded anew (31 December 2026)
+
+**My wording, not Joel's, and he has not seen it yet:** these stood next to his rewrites in the live post and read AI there. Same facts, same places. They go in only with his yes.
+
+### Under "Part 2: Reducing Anxiety & Depression"
+
+*in place of "Food instead of capsules: If you’d rather not take capsules …"*, [check](https://www.pangram.com/history/a7987a03-1a22-4745-ab3d-6516c18dbeb3), 100% Human with its neighbours
+
+Food instead of capsules: If you hate swallowing capsules, there’s fish. Most supplements you could never get enough of that way, but about 170g of Atlantic mackerel gives you the whole 800mg, since it has more PS than any of the others (~480mg/100g). Herring has ~360mg, so you’d have to eat more of it. Tuna only has ~194mg, and with all the mercury in it, it’s not one to eat every day anyway. The studies did all use capsules though, not fish.
+
+### Under "Electrolytes"
+
+*in place of "The Target: Aim for 4,700mg …"*, [check](https://www.pangram.com/history/5b761a3a-0dfd-4ba4-ab14-34a4d2bbaace), 100% Human with its neighbours
+
+The Target: Aim for 4,700mg of potassium a day. That’s what the official recommendation used to be, before they came down to the Adequate Intake above, and it’s still far less than people were eating in the Stone Age. You’ve probably seen the old number without knowing it: when a food label in the US says 10% of your Daily Value of potassium, it means 10% of 4,700mg. If you’re losing potassium, you’ll need even more than that, like when you have diarrhea, or you’re on a water pill that flushes it out, or you were born with kidneys that pass too much of it (NIH, 2022; Cruz, et al, 2001).
+
+Links to carry over: [NIH, 2022](https://ods.od.nih.gov/factsheets/Potassium-HealthProfessional/); [Cruz, et al, 2001](https://pubmed.ncbi.nlm.nih.gov/11168953/)
+
+### Under "A Complete Guide to Bio-De-Armoring": not solved
+
+"You’ll also be eating a lot more potassium than most people get …" still reads AI after four wordings ([1](https://www.pangram.com/history/42f1befa-4184-4f26-a4ca-8caf5f305ee0), [2](https://www.pangram.com/history/f082e77a-be81-43af-9ce6-e68cfdb2ad30), [3](https://www.pangram.com/history/5a560698-c9d6-4ec0-94e3-b81eed3219d6), [4](https://www.pangram.com/history/c534f0e0-7c67-4212-a7eb-71e692d2d2da)). The fourth is the nearest (only this paragraph is left, Low and Medium); it is tied to the paragraph before it, which tells the reader to ask an AI about their medication. For Joel:
+
+If one of your meds is for blood pressure, find out whether it’s an ACE inhibitor or an ARB too, because those make your body hold on to potassium, and this protocol has you eating a lot more of that than most people do. Weak kidneys hang on to it as well, and either way it can build up in your blood. So if that’s you, or you’ve got kidney disease or a heart condition, this time it’s a doctor you need to ask first, not an AI.
