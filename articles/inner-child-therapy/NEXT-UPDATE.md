@@ -147,3 +147,15 @@ That love you feel for a dog is a real form of love. For some people there’s a
 ## Typos fixed in his text
 
 - 90: "it has become to carry" is "it has come to carry"
+
+# Live paragraphs beside his that read AI, worded anew (31 December 2026)
+
+**My wording, not Joel's, and he has not seen it yet:** these stood next to his rewrites in the live post and read AI there. Same facts, same places. They go in only with his yes.
+
+### Under "Physical Pain?"
+
+*in place of the paragraphs "And when the symptoms come and go randomly …" (only its end changes) and "I’d ask for a chronic pain specialist …"*, [check](https://www.pangram.com/history/dd68d755-0ae8-4e0d-8b4c-789ec76b938b), 100% Human with his no. 112 after them. His own words in them stay ("right at the actual time of the crisis", "amelioration of symptoms").
+
+And when the symptoms come and go randomly, the best time to get diagnostics done could be right at the actual time of the crisis, rather than waiting until you feel well enough to make an appointment, and they may be able to treat it while it’s happening. Of course, if you’re getting attacks almost every day, you can’t just move into the ER.
+
+In that case I’d ask to see a chronic pain specialist, and get them to write down a plan with you for the flare-ups you already know are coming, including which new or severe signs mean you go to the ER right away. And if your tests come back normal, that doesn’t mean you’re imagining the pain. If something finally helps, great, but that doesn’t tell you what’s been causing it, so don’t let amelioration of symptoms be the end of the investigation.
