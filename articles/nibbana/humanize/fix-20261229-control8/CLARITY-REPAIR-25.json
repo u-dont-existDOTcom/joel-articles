@@ -1,0 +1,265 @@
+{
+  "baseCommit": "d6012f3d512f431e5fa3c54b0c75b67410c76c17",
+  "baseSHA256": "b7bc9f2a050cf9535533e4bfb919e60ade78cce8f8c7d0ab6ff3a1559e72619f",
+  "draftSHA256": "39c8b7b602c2c8f350424eefd3b983398a161e5735ec5dcbb15249227159f7d8",
+  "lineIndex": "1-based Draft 24; moved line 277 to before 274",
+  "authorInput": "OWNER-CLARIFICATIONS-25.md",
+  "dispositions": [
+    {
+      "lines": [
+        85,
+        88
+      ],
+      "authority": "urgency clarification; permitted safety framing",
+      "detail": "Preserve crisis account and sutta references; distinguish urgency for rapid progress from a crisis that readers should cultivate, and slower progress."
+    },
+    {
+      "lines": [
+        94,
+        96,
+        106,
+        143,
+        150,
+        151
+      ],
+      "authority": "owner 3",
+      "detail": "Body-limited and body-uncontained equally full; neither has any body notion or observer vantage, scope (fingers versus room) only. Preserve room content limitation, NDE studies, full bliss and why capacity beyond body boundary matters for death. Glossary carries distinction; first appearance and theory have different jobs."
+    },
+    {
+      "lines": [
+        166
+      ],
+      "authority": "prior identified ambiguity; source 165 already states the distinction",
+      "detail": "No differentiation need not deny distinct flows; point back rather than repeating."
+    },
+    {
+      "lines": [
+        173,
+        174
+      ],
+      "authority": "owner 2",
+      "detail": "Ignorance beginningless with an end; untied flows ignorant of suffering unification causes, find out upon unification, can't readily undo because original state not remembered. Preserve DN 27 account, euphoria and four-truths/avijjā discussion."
+    },
+    {
+      "lines": [
+        186,
+        187
+      ],
+      "authority": "owner 1",
+      "detail": "Preserve AN 9.34 quote as quoted previously; identify meaning as Joel's reading, not source's exact explanatory proposition. No feeler, intrinsically blissful flows, all ordinary senses disappear."
+    },
+    {
+      "lines": [
+        188,
+        189,
+        208
+      ],
+      "authority": "owner 4",
+      "detail": "Separate experience from literal-light hypothesis and analogy, preserve jokes, sutta quotes, prior physics examples and literal theory; physics proof not claimed. Prior claim 'all matter is actually just electromagnetic interactions' flagged by reviewer as a possible factual overstatement; no factual audit requested, unchanged substantive assertion for later source check."
+    },
+    {
+      "lines": [
+        213
+      ],
+      "authority": "owner redundancy removal",
+      "detail": "Keep Oliver joke at 133 and causal choice/consequence chain at 213; shortened callback only."
+    },
+    {
+      "lines": [
+        223
+      ],
+      "authority": "owner redundancy removal",
+      "detail": "Preserve amount of repetition and 15 years earlier at 76/81, while callback at 222–223 illustrates interpretive drift."
+    },
+    {
+      "lines": [
+        228
+      ],
+      "authority": "owner 5",
+      "detail": "Stable realization, not isolated experience, is the relevant enduring change; no necessary lasting effect, observed weak change in others. Preserve preparation, metaphoric trigger/click as conditional illustration, not categorical guarantee, AtR independent discussion at 239, and later investigative possibility 247–248."
+    },
+    {
+      "lines": [
+        265
+      ],
+      "authority": "owner redundancy removal",
+      "detail": "Seven-life claim and citation retained at 264 only; 265 invokes limit and lucid dream/movie examples without restating ceiling."
+    },
+    {
+      "lines": [
+        276,
+        277,
+        299
+      ],
+      "authority": "owner authorized safety move",
+      "detail": "Move exact original warning 277 before exercise 274; walking conditioned on safe stopping and familiarizing while lying down; final warning specific to driving/cycling, preserve personal report/humor."
+    },
+    {
+      "lines": [
+        286
+      ],
+      "authority": "prior clarity/safety review and owner urgency correction",
+      "detail": "Clarify end of renewed existence by liberation before physical death; retain Bāhiya story and parinibbāna."
+    },
+    {
+      "lines": [
+        292
+      ],
+      "authority": "owner redundancy removal",
+      "detail": "Keep SN 12.61 quote at 291, physics parallel at 292, no duplicate quote."
+    }
+  ],
+  "edits": [
+    {
+      "line": 85,
+      "before": "Interestingly, both Bāhiya and I were really desperate for an end to suffering right now. That seems to have been key for us, although we did have a bunch of preparation as well.",
+      "after": "Interestingly, both Bāhiya and I were really desperate for an end to suffering right now. That seems to have been key for us, although we did have a bunch of preparation as well. I think that sense of urgency can be necessary for very rapid progress, but you can also practice and make slower progress without it. You don’t need to put yourself through a crisis!",
+      "authority": "urgency clarification; permitted safety framing"
+    },
+    {
+      "line": 88,
+      "before": "I would have killed myself if I had not believed that suicide would simply lead to a worse rebirth. I suppose this is what Buddha meant when he said you should “practice like your head is on fire” in SN 56.34, SN 2.16, AN 6.20…",
+      "after": "I would have killed myself if I had not believed that suicide would simply lead to a worse rebirth. I suppose the urgency I felt is what Buddha meant when he said you should “practice like your head is on fire” in SN 56.34, SN 2.16, AN 6.20…",
+      "authority": "urgency clarification; permitted safety framing"
+    },
+    {
+      "line": 94,
+      "before": "I call this body-uncontained nibbāna now. It was a full unweaving because unified consciousness and the functioning body-world were gone, but unlike the fingers event I’ll tell you about below, which stayed inside the body’s sensations, its scope wasn’t limited to the body anymore. I can’t even say that I saw the room from everywhere, because there wasn’t an “I” doing the seeing or any one place the room was seen from.",
+      "after": "I call this body-uncontained nibbāna now. It was a full unweaving because unified consciousness and the functioning body-world were gone. Those flows extended beyond the boundaries of the body, unlike in the fingers event I’ll tell you about below. I can’t even say that I saw the room from everywhere, because there wasn’t an “I” doing the seeing or any one place the room was seen from.",
+      "authority": "owner 3"
+    },
+    {
+      "line": 96,
+      "before": "The closest comparison I can give you is the out-of-body perception in some near-death experiences (which, btw, are even more interesting than reading “trip reports.”). You’ll see reports where people are seeing things from impossible angles, and some of these were actually verified by others in the room (for more detail on that, see this systematic analysis of near-death reports, the AWARE-II cardiac-arrest study, and a recent veridical-NDE evidence scale). I wasn’t floating around noticing specific details the way people in those reports were, but the experience wasn’t limited by the body’s vantage point anymore.",
+      "after": "The closest comparison I can give you is the out-of-body perception in some near-death experiences (which, btw, are even more interesting than reading “trip reports.”). You’ll see reports where people are seeing things from impossible angles, and some of these were actually verified by others in the room (for more detail on that, see this systematic analysis of near-death reports, the AWARE-II cardiac-arrest study, and a recent veridical-NDE evidence scale). I wasn’t floating around noticing specific details the way people in those reports were, and there wasn’t anybody seeing from any vantage point.",
+      "authority": "owner 3"
+    },
+    {
+      "line": 106,
+      "before": "The finger episode was a small flashback of my full first nibbāna experience of the room itself unweaving, which I analyze further down. Nibbāna is the word the Buddha used to refer to the deathless, perfect reality that’s misapprehended as saṃsāra, the beginningless cycle of birth, death, joy & suffering.",
+      "after": "The finger episode was like a flashback of my first full nibbāna experience of the room itself unweaving, which I analyze further down. Nibbāna is the word the Buddha used to refer to the deathless, perfect reality that’s misapprehended as saṃsāra, the beginningless cycle of birth, death, joy & suffering.",
+      "authority": "owner 3"
+    },
+    {
+      "line": 143,
+      "before": "From my own experiences of nibbāna I’ve found that how fully the flows come untied and how much territory this happens in are two different things. You won’t find that spelled out in the suttas. I only play around with percentages like that for partial unweavings. The fingers and room events were both full (100%) unweavings. The difference between those two was one was limited to the body, one was limited to the room, but neither one had anything that could identify or suffer, and both were the full infinite bliss and release (unlike the 2 birds version which was lacking there).",
+      "after": "Those percentages refer to how fully the flows come untied, not how much territory this happens in. You won’t find that distinction spelled out in the suttas. The fingers and room events were both full (100%) unweavings, with nothing that could identify or suffer, and the full infinite bliss and release that was missing in the two-birds experience. There wasn’t even any notion of a body in either experience. But one was limited to the finger flows and the other extended to the whole room. If nibbāna were always limited to the boundaries of the body, you might imagine the capacity for nibbāna would die with the body.",
+      "authority": "owner 3"
+    },
+    {
+      "line": 150,
+      "before": "Body-limited nibbāna: a full unweaving limited by what the living body has made available, as in the fingers experience.",
+      "after": "Body-limited nibbāna: a full unweaving in which the flows are limited to the extent of the body, as in the fingers experience.",
+      "authority": "owner 3"
+    },
+    {
+      "line": 151,
+      "before": "Body-uncontained nibbāna: a full unweaving no longer organized around the body’s viewpoint or sensory aperture, as in the room experience.",
+      "after": "Body-uncontained nibbāna: a full unweaving in which the flows extend beyond the boundaries of the body, as in the room experience.",
+      "authority": "owner 3"
+    },
+    {
+      "line": 166,
+      "before": "In The Mind Like Fire Unbound and The Wings to Awakening, Ṭhānissaro Bhikkhu starts out explaining, quite rightly I think, how the mind fabricates the whole cosmos we experience, including time (yes, Eckhart, even the present moment). But strangely, he then moves on to highlight the same sutta quote in both books, which sounds like it's equating nibbana with a unified consciousness: “consciousness without feature, without end, luminous all around.\" There doesn't need to be a contradiction there if we remember that the suttas say there’s no “differentiation” in nibbāna, but Ṭhānissaro can’t imagine all those flows going on in parallel. For the curious reader, I go into this more in-depth in the linked research report.",
+      "after": "In The Mind Like Fire Unbound and The Wings to Awakening, Ṭhānissaro Bhikkhu starts out explaining, quite rightly I think, how the mind fabricates the whole cosmos we experience, including time (yes, Eckhart, even the present moment). But strangely, he then moves on to highlight the same sutta quote in both books, which sounds like it's equating nibbana with a unified consciousness: “consciousness without feature, without end, luminous all around.\" The lack of “differentiation” the suttas describe in nibbāna needn’t rule out what I just described, but Ṭhānissaro can’t imagine all those flows going on in parallel. For the curious reader, I go into this more in-depth in the linked research report.",
+      "authority": "prior identified ambiguity; source 165 already states the distinction"
+    },
+    {
+      "line": 173,
+      "before": "Now, if the flows were to forget how good it feels to come untied, of course they’re gonna get all tangled up again for another hit of that euphoria! DN 27 says that at some point we emerge as rapture-fed, self-luminous beings, but craving for more leads us to start munching on that yummy dark earth and become solid ourselves. Then we start hoarding food and having sex and eventually develop existentialist philosophy, and now you have anti-natalists blaming their parents for bringing them into the world!",
+      "after": "I think the untied flows don’t know how much suffering unification can cause. Once they’ve unified and found out, it’s hard to come untied because they don’t remember their original state. So they go looking for another hit of that euphoria! DN 27 says that at some point we emerge as rapture-fed, self-luminous beings, but craving for more leads us to start munching on that yummy dark earth and become solid ourselves. Then we start hoarding food and having sex and eventually develop existentialist philosophy, and now you have anti-natalists blaming their parents for bringing them into the world!",
+      "authority": "owner 2"
+    },
+    {
+      "line": 174,
+      "before": "We keep getting tangled up over and over again because we’re ignorant of dukkha itself, how we get ourselves into it by craving, how it ends and how to go about ending it. That’s the avijjā (ignorance) the Buddha starts his explanation of dependent origination with (SN 12.2 and MN 9).",
+      "after": "That’s how I understand the Buddha’s teaching that ignorance is beginningless but has an end. We keep getting tangled up over and over again because we’re ignorant of dukkha itself, how we get ourselves into it by craving, how it ends and how to go about ending it. That’s the avijjā (ignorance) the Buddha starts his explanation of dependent origination with (SN 12.2 and MN 9).",
+      "authority": "owner 2"
+    },
+    {
+      "line": 186,
+      "before": "Btw, suppose you managed to separate all the senses, and you were left with one single channel for pleasure and pain. You could still suffer. Pain is like a plane, and even that one channel gives it somewhere solid to land! When the unweaving is complete there’s nothing assembled that could suffer or lack anything, desire anything or gain or lose it, recognize anything or do anything. You might expect what remains to be neutral, but what seems to be left is supreme bliss. As Sāriputta put it in AN 9.34, “nibbāna is pleasant precisely where nothing is felt.”",
+      "after": "Btw, suppose you managed to separate all the senses, and you were left with one single channel for pleasure and pain. You could still suffer. Pain is like a plane, and even that one channel gives it somewhere solid to land! When the unweaving is complete there’s nothing assembled that could suffer or lack anything, desire anything or gain or lose it, recognize anything or do anything. You might expect what remains to be neutral, but what seems to be left is supreme bliss. As Sāriputta put it in AN 9.34, “nibbāna is pleasant precisely where nothing is felt.” I take that to mean there’s no feeler feeling something. The light flows are themselves blissful.",
+      "authority": "owner 1"
+    },
+    {
+      "line": 187,
+      "before": "In my experience, per the Bāhiya instructions, any sensation can be a gateway into nibbāna: one apparent sound can break apart into the many waves composing it before hearing disappears entirely. As the room unweaving experience deepened, all senses disappeared, except for luminous bliss flows.",
+      "after": "In my experience, per the Bāhiya instructions, any sensation can be a gateway into nibbāna: one apparent sound can break apart into the many waves composing it before hearing disappears entirely. As the room unweaving experience deepened, the senses all disappeared, leaving the luminous bliss flows.",
+      "authority": "owner 1"
+    },
+    {
+      "line": 188,
+      "before": "The order of disappearance of the other sensations makes sense to me. Thought goes first, since nothing is referencing anything to anything anymore. Sound, touch, taste and smell all require solid molecular interactions, but all the solidity had been unwoven. Maybe this is why they call it “enlightenment” instead of “in smelly mint”? 😄",
+      "after": "The order of disappearance of the other sensations makes sense to me. Thought goes first, since nothing is referencing anything to anything anymore. Sound, touch, taste and smell all require solid molecular interactions, but the very solidity of the world I’d been perceiving had come unwoven. Maybe this is why they call it “enlightenment” instead of “in smelly mint”? 😄",
+      "authority": "owner 4"
+    },
+    {
+      "line": 189,
+      "before": "Ultimately, in Physics 101 we learned that nothing is really solid when you look close enough, all matter is actually just electromagnetic interactions. But even before modern physics, in SN 22.95, the Buddha was already deconstructing the idea of “solid matter” (rūpa):",
+      "after": "My theory is that the awareness flows are literally light flows. I don’t know how we’d prove that, but even if you take it as an analogy, remember what we learned in Physics 101: nothing is really solid when you look close enough. All matter is actually just electromagnetic interactions. Even before modern physics, in SN 22.95, the Buddha was already deconstructing the idea of “solid matter” (rūpa):",
+      "authority": "owner 4"
+    },
+    {
+      "line": 208,
+      "before": "Physics can’t show this from the outside, but meditation can show it from the inside: light sees itself. Suppose light buys a mirror from the local mirror shop, and starts admiring its own beauty. That’s like consciousness turning back on itself, and that turning-back is what begins to set up a mind (a “me” doing the watching). Reminds me of Narcissus in the Greek myth, so taken with his own beautiful reflection in a pond he sat there looking at it till he starved to death.",
+      "after": "Physics can’t show what I’ve experienced in meditation, which I’d describe as light seeing itself. Suppose light buys a mirror from the local mirror shop, and starts admiring its own beauty. That’s like consciousness turning back on itself, and that turning-back is what begins to set up a mind (a “me” doing the watching). Reminds me of Narcissus in the Greek myth, so taken with his own beautiful reflection in a pond he sat there looking at it till he starved to death.",
+      "authority": "owner 4"
+    },
+    {
+      "line": 213,
+      "before": "One thing I did get out of all those books was that everything arises from conditions. When my boss Oliver told me to rewrite the original version of this article, his command was one of the conditions for my decision to do it. And my decision in turn was a condition for you to sit here and read this second version of the article! So the way I read AN 3.61, it matters a heck of a lot what I choose.",
+      "after": "One thing I did get out of all those books was that everything arises from conditions. My decision to rewrite this article was conditioned by Oliver’s instruction, and that decision in turn was a condition for you to be sitting here reading it! So the way I read AN 3.61, it matters a heck of a lot what I choose.",
+      "authority": "owner redundancy removal"
+    },
+    {
+      "line": 223,
+      "before": "I’ve read and repeated that sutta hundreds of times. For about 15 years if you’d asked me where the Buddha said that I’d have pointed you right to that passage!",
+      "after": "I’d have pointed you straight to that passage!",
+      "authority": "owner redundancy removal"
+    },
+    {
+      "line": 228,
+      "before": "Nibbāna is genuinely needed as the trigger for stream entry: otherwise, what was recognized, and where did intuitive certainty about the Dhamma come from? MN 56 describes what opens up at stream entry as the “stainless, immaculate vision of the Dhamma.” But if you don’t have the preparation (wanting to be done with rebirth and with clinging to a self-view, real practice, and readiness), experiencing nibbāna does nothing lasting. You can pull the trigger all you want, but if you forgot to put any bullets in the gun all you get is a click. You’ve got one more cool experience to tell your friends about and you’re right back to seeing things the way you always did. That’s why the Buddha also taught loving-kindness and the Noble Eightfold Path: ethics, meditation, and wisdom are the prereqs for practice.",
+      "after": "Nibbāna is genuinely needed as the trigger for stream entry: otherwise, what was recognized, and where did intuitive certainty about the Dhamma come from? MN 56 describes what opens up at stream entry as the “stainless, immaculate vision of the Dhamma.” But if you don’t have the preparation (wanting to be done with rebirth and with clinging to a self-view, real practice, and readiness), there’s no guarantee the experience will do anything lasting. It can be like pulling the trigger when you forgot to put any bullets in the gun: all you get is a click. I’ve seen people have the experience but change very little because they hadn’t arrived at a stable realization. That’s why the Buddha also taught loving-kindness and the Noble Eightfold Path: ethics, meditation, and wisdom are the prereqs for practice.",
+      "authority": "owner 5"
+    },
+    {
+      "line": 265,
+      "before": "To follow up on the lucid dreaming analogy I made earlier, there’s the idea that the stream-enterer has only seven more lives at most, and that analogy shapes how I understand it: once you know you’re in a dream, it’s hard to stay stuck in the dream. It’s like being so absorbed in a movie you forget you’re sitting in a theater. It’s a lot harder to do that once somebody’s turned the lights on. If you’ve ever had a lucid dream, you know what I’m talking about.",
+      "after": "I make sense of that seven-life limit with the lucid dreaming analogy I made earlier: once you know you’re in a dream, it’s hard to stay stuck in it. It’s like being so absorbed in a movie you forget you’re sitting in a theater. It’s a lot harder to do that once somebody’s turned the lights on.",
+      "authority": "owner redundancy removal"
+    },
+    {
+      "line": 276,
+      "before": "This might work even better walking. I let my arms and legs do their own thing and what little sense I still have of a torso disappears. You can also give your fingers a little autonomy and see if they automatic-write the next Pulitzer Prize novel. Sounds & colors have worked less well for me than bodily sensations, but maybe I’m just kinesthetic. Either way, see if that sense of being somebody loosens up at all.",
+      "after": "This might work even better walking, but get used to what happens when you’re lying down first and make sure you’re somewhere you can safely stop. I let my arms and legs do their own thing and what little sense I still have of a torso disappears. You can also give your fingers a little autonomy and see if they automatic-write the next Pulitzer Prize novel. Sounds & colors have worked less well for me than bodily sensations, but maybe I’m just kinesthetic. Either way, see if that sense of being somebody loosens up at all.",
+      "authority": "owner authorized safety move"
+    },
+    {
+      "line": 286,
+      "before": "You might think Buddhism didn’t work out too well for poor ol’ Bāhiya. But the goal is to end existence itself, and since he wouldn’t be reborn, he’d done it! He’d untied the whole tangle and was released into parinibbāna.",
+      "after": "You might think Buddhism didn’t work out too well for poor ol’ Bāhiya. But the goal is to end the continual renewal of existence, and he’d already untied the whole tangle by the time the cow came along! So when his body died he was released into parinibbāna instead of being reborn.",
+      "authority": "prior clarity/safety review and owner urgency correction"
+    },
+    {
+      "line": 292,
+      "before": "Physics has the same pattern: things that look permanent are patterns built out of nature’s constant change, like a mind that arises as one thing and ceases as another. To me that fits pretty well with the way the flows tangle up, get heavy (remember how much binding weighs?) and let go again.",
+      "after": "You see the same pattern in physics: things that look permanent are built out of nature’s constant change. To me that fits pretty well with the way the flows tangle up, get heavy (remember how much binding weighs?) and let go again.",
+      "authority": "owner redundancy removal"
+    },
+    {
+      "line": 299,
+      "before": "Either way, that sounded pretty extreme to me, and I’m definitely not convinced it’s something safe to do. I would have pulled over myself, I’m pretty sure! And I’d recommend the same for anyone else. It’s definitely not helping spread the dhamma if people get hit on the road by Buddhist drivers who meditated too hard.",
+      "after": "Either way, that sounded pretty extreme to me, and I’m definitely not convinced it’s something safe to do. I would have pulled over myself, I’m pretty sure! And if something like that starts happening when you’re driving or cycling, get off the road and stop as soon as you safely can. It’s definitely not helping spread the dhamma if people get hit on the road by Buddhist drivers who meditated too hard.",
+      "authority": "owner authorized safety move"
+    }
+  ],
+  "movement": {
+    "from": 277,
+    "before": 274,
+    "text": "The more the senses come untied, the harder it gets to do ordinary things. That’s why I’d suggest starting this practice while lying down… certainly not while driving, cycling, swimming, cooking over fire, crossing traffic, working near heights, operating machinery, skydiving, or flying your pet dragon."
+  },
+  "certification": "untested; full scan pending",
+  "sourceOnlyReview": "completed; findings with dispositions in CLARITY-REPAIR-25.md"
+}
