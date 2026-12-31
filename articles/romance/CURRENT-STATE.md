@@ -2,6 +2,8 @@
 
 Updated: 2026-11-29
 
+**2026-12-31:** Joel's own rewrites of numbers 1 to 124 of his Word file (his corrected file of 02:36 UTC) are saved for the next whole update in `humanize/NEXT-UPDATE.md`: 18 paragraphs as he wrote them, 6 combined with newer live facts, each read on Pangram 4.2 among its live neighbours (`RESULTS-NEXT-UPDATE-20261231.json` beside it). Not in the live post, not in the master.
+
 ## Goal
 
 Joel, 2026-11-07 13:13 UTC: "start working on fixing the romance article, pangram 4.1 found some ai spans". The live post

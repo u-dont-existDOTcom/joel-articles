@@ -1,5 +1,7 @@
 # Healing the Gut: current state
 
+**2026-12-31:** Joel's own rewrites of numbers 1 to 124 of his Word file (his corrected file of 02:36 UTC) are saved for the next whole update in `humanize/NEXT-UPDATE.md`: 4 paragraphs as he wrote them, 8 combined with newer live facts, each read on Pangram 4.2 among its live neighbours (`RESULTS-NEXT-UPDATE-20261231.json` beside it). Not in the live post, not in the master.
+
 ## Goal
 
 Joel, 2026-11-03 16:15 UTC (`experiments/t01-answers/joel-20261103-1615-messages.txt`): humanize his gut article ("Healing the Gut Naturally"), and line up its two parts better: the first part includes research he and his friends did themselves, the second is a recipe based on books.

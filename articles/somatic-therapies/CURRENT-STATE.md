@@ -4,6 +4,8 @@ Updated: 2026-08-23
 
 **2026-12-30:** Joel's own rewrites of passages that still had Claude's wording (numbers 125 to 145 of his Word file) are saved for the next whole update in `humanize/NEXT-UPDATE.md`: 5 as he wrote them, 1 combined with the live text; the place reads 100% Human among its neighbours. Not in the live post, not in the master.
 
+**2026-12-31:** Joel's own rewrites of numbers 1 to 124 of his Word file (his corrected file of 02:36 UTC) are saved for the next whole update in `humanize/NEXT-UPDATE.md`, under "Numbers 1 to 124": 7 paragraphs as he wrote them, 0 combined with newer live facts, each read on Pangram 4.2 among its live neighbours (`RESULTS-NEXT-UPDATE-20261231.json` beside it). Not in the live post, not in the master.
+
 ## Goal
 
 Humanize the owner-supplied Somatic Therapies Substack article while preserving its arguments, recommendations, links, native media, personal material, safety warnings, and evidence distinctions; use Pangram only as secondary localization evidence and never sacrifice fidelity to improve a detector result.

@@ -2,6 +2,8 @@
 
 Registered 2026-10-13 from the community humanization lane (branch `claude/emulate-lessons-20260930`, commit `6775ed15`), at Joel's answer to question 20: "yes register the article but i don't want to separate it from the rules co-developed in inner child lane... so don't register if it would cause that to fork..."
 
+**2026-12-31:** Joel's own rewrites of numbers 1 to 124 of his Word file (his corrected file of 02:36 UTC) are saved for the next whole update in `NEXT-UPDATE.md`: 2 paragraphs as he wrote them, 0 combined with newer live facts, each read on Pangram 4.2 among its live neighbours (`RESULTS-NEXT-UPDATE-20261231.json` beside it). Not in the live post, not in the master.
+
 ## Now (2026-11-02)
 
 `master.md` is his post as of 2 November: the master of 1 November with the six edits of his answers to Community Article Cards, 1 November, and his own fix of the anomie sentence (question 67, his message of 17:40 UTC), each made in his post through its editor and read back from the public post (`articles/intentional-communities/candidate/fullread-20261030/review/joel-20261101-2026/sections/review/LIVE-CHECK-20261102.json`, `articles/intentional-communities/candidate/fullread-20261030/review/joel-20261101-2026/sections/review/q67/LIVE-CHECK-Q67.json`). Both sections those edits touched read Human Written by themselves; his check of Communes Are Hot Again with his fix reads Human (High) throughout (https://www.pangram.com/history/7813bbfe-30db-4f31-a17f-2937f4e465bf). Nothing is waiting in this lane. The sections below are the history of how the article got here.
