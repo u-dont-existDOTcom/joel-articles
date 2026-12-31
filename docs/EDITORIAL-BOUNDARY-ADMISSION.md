@@ -4,7 +4,7 @@
 
 ## Before sending text to the detector
 
-1. Freeze the literal candidate (and read it in its real neighboring section). Use `early_read.py init` and complete its sentence cues/connections and changed joins based on the actual words. Preserve any prior reader concerns and their literal dispositions. A pending form is not a pass.
+1. Apply R-reads-well-first before drafting: read the unedited paragraph and its neighbors, identify the literal spans doing the same job, try omitting or moving them, and establish what each remaining idea contributes in order. If repeated self-review missed the problem, use the alternative source-only read described in that rule before another repair. Once the text has been revised, read it as a continuous paragraph and test its apparent repeats and joins again. Freeze the literal candidate; only now use `early_read.py init` and complete the existing sentence cues/connections and cuts note using specific evidence from this read. Name the actual span(s) tested, and what would be lost or preserved by removing/moving them; a boilerplate statement that joins were reviewed does not demonstrate this work. Preserve prior material reader concerns and their literal dispositions. A pending form is not a pass; a mechanically valid form is not a substitute for the read.
 2. Use `pangram_ledger.py predict` on that exact text with `--early-read FORM.json`. Following a checked try, use the same lineage and the existing `--reader` diagnosis/repair record. Do not create new lineages merely to evade the retry check. Owner/unchanged exceptions are the existing provenance exceptions, not a shortcut for an edited draft.
 3. For a browser check, make a JSON map of names to the exact texts, then run:
 
