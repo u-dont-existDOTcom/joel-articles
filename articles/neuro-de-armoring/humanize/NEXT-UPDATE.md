@@ -375,14 +375,12 @@ Links to carry over: [NIH, 2022](https://ods.od.nih.gov/factsheets/Potassium-Hea
 
 ### Under "A Complete Guide to Bio-De-Armoring"
 
-*in place of "You’ll also be eating a lot more potassium than most people get …"*, **Joel's own wording** (31 December 2026, 11:41 UTC, "fixed the potassium warning"; a double space taken out), [check](https://www.pangram.com/history/e3519f31-36b6-4c61-bc76-97cc2c377378), 100% Human, High, with the live paragraph before it and his no. 38 after it
+*in place of "You’ll also be eating a lot more potassium than most people get …"*, **Joel's own wording** (31 December 2026, 11:41 UTC, "fixed the potassium warning"; a double space taken out), with the water pills added on his yes (12:27 UTC: "yes add the spironolactgone warning"), [check](https://www.pangram.com/history/a37ddd5a-ae27-4869-bf80-b75a2ee8fe85), 100% Human, High, with the live paragraph before it and his no. 38 after it
 
-This protocol has you eating a lot more potassium than most people do, which is normally safe. But it’s potentially risky if you take ACE inhibitors or ARB drugs for blood pressure, or if you have weak kidneys or heart issues. In that case, you should consult your doctor (not AI) about whether it’s safe to increase your dietary intake.
+This protocol has you eating a lot more potassium than most people do, which is normally safe. But it’s potentially risky if you take ACE inhibitors or ARB drugs for blood pressure, or a water pill that holds on to potassium, like spironolactone, or if you have weak kidneys or heart issues. In that case, you should consult your doctor (not AI) about whether it’s safe to increase your dietary intake.
 
 Links to carry over: "a lot more potassium" goes to the section Electrolytes (`#§electrolytes`), as in the live post.
 
 Held against the live warning: ACE inhibitors, ARBs, weak kidneys, heart conditions and the doctor are all there. The live sentence that says why (potassium can build up in the blood) isn't; no condition hangs on it.
 
-**A gap in both versions, for Joel to decide:** potassium-sparing water pills (spironolactone, amiloride) make the body hold on to potassium too ([NIH](https://ods.od.nih.gov/factsheets/Potassium-HealthProfessional/)), and further down, under Electrolytes, the guide tells people on "a water pill that flushes it out" to eat more. His text with that added, only with his yes ([check](https://www.pangram.com/history/a37ddd5a-ae27-4869-bf80-b75a2ee8fe85), 100% Human, High):
-
-… if you take ACE inhibitors or ARB drugs for blood pressure, or a water pill that holds on to potassium, like spironolactone, or if you have weak kidneys or heart issues. …
+The water pills are new against the live post: potassium-sparing ones (spironolactone, amiloride) make the body hold on to potassium too ([NIH](https://ods.od.nih.gov/factsheets/Potassium-HealthProfessional/)), and under Electrolytes the guide tells people on "a water pill that flushes it out" to eat more. His wording without them read 100% Human as well ([check](https://www.pangram.com/history/e3519f31-36b6-4c61-bc76-97cc2c377378)).
