@@ -1,0 +1,371 @@
+{
+  "base": 26,
+  "baseCommit": "55f150227431b5f98c97711cd0a69b884dc92b78",
+  "fullScan": "https://www.pangram.com/feed/f827fa9a-3011-4488-a2de-239b1054b12c",
+  "owner": [
+    {
+      "line": 254,
+      "old": "After the whole AtR debacle I’m not too crazy about having somebody else authenticate my awakening. But then how reliable am I at authenticating it myself? We know from DN 16 that you could do that in the Buddha’s time. It’s still possible to be wrong about yourself or lack the self-awareness to tell, especially nowadays when the teachings aren’t nearly as well explained. We need a rubric something like this, though after-effects alone can’t settle it:",
+      "new": "After the whole AtR debacle, I’m not too crazy about having somebody else authenticate my awakening, since I'm not sure who authenticated theirs or how. But then how reliable am I at authenticating it myself? We know from DN 16 that in the Buddha's time, practitioners were able to self-authenticate their awakening (as the Buddha did himself), but it also helped to be in a community of people who had been authenticated to different degrees by the Buddha. And it is actually considered to be one of the special powers that only a Buddha possesses to look into another's mind and determine their level of awakening. But the Buddha didn't believe this was essential, as he didn't believe that the path would close upon his death. These days, the teachings are rarely well-understood, and the quick-fix mentality is becoming dominant, as is spiritual bypassing which goes along with that, so it's more often than not that people can delude themselves about what level they are at.",
+      "result": "https://www.pangram.com/history/cc304561-b71e-4be9-bb95-ee0484ba6bb7",
+      "verdict": "Human High local",
+      "preservedFollowing": "We need a rubric something like this, though after-effects alone can’t settle it:",
+      "reason": "Exact owner correction; prior rubric introduction preserved as separate sentence for the list and after-effects qualification."
+    },
+    {
+      "line": 265,
+      "old": "I make sense of that seven-life limit with the lucid dreaming analogy I made earlier: once you know you’re in a dream, it’s hard to stay stuck in it. It’s like being so absorbed in a movie you forget you’re sitting in a theater. It’s a lot harder to do that once somebody’s turned the lights on.",
+      "oldResult": "https://www.pangram.com/history/dedd7026-dfed-4e6e-b94e-d10bf0cc3511",
+      "new": "I make sense of that seven-life limit with the lucid dreaming analogy I made earlier: once you know you’re in a dream, it’s hard to stay stuck in it. Another analogy some teachers (like Ñāṇananda) use is a movie theater. With the lights off, it's much easier to get absorbed in the movie and forget about everything else in your real life. But at the end, the projectionist turns the lights on so that you're no longer identified with the characters in the film.",
+      "result": "https://www.pangram.com/history/3d0fc030-c76f-4624-9138-1ecb429f6410",
+      "verdict": "All High local, provider summary Possibly Human due short text",
+      "ownerReason": "Specific teacher Ñāṇananda and projectionist; earlier dream analogy at lines 109 and 112."
+    }
+  ],
+  "cases": [
+    {
+      "key": "contact-and-terms",
+      "context": [
+        159,
+        165
+      ],
+      "repl": {
+        "161": "In SN 12.44 the Buddha starts with an eye and something visible (a form). He says that eye-consciousness arises in dependence on those two, and he calls the meeting of all three phassa (contact). But how did we ever get an eye that lets light in, and a consciousness that can see that light? I think both came about through the little local gatherings of awareness flows I described above. That’s why I call those little MeetUps “initial contact.”",
+        "163": "I use the word awareness for something simply appearing, with no reflection on itself (blue is just blue). When awareness reflects back on itself (“I’m blue!”), I call that consciousness.",
+        "164": "Unfortunately I have the same Pāli noun, viññāṇaṃ, for both. Normally it refers to “sense consciousness,” which gets established when one thing perceives another. But in DN 11 and MN 49 you find viññāṇaṃ anidassanaṃ anantaṃ sabbato pabhaṃ, which I understand as non-manifesting awareness, without end and luminous all around. Neither the elements nor mind-and-body (nāmarūpa, often mistranslated as name-and-form) find any footing there."
+      },
+      "why": "Distinguish what the Buddha already presupposes from Joel's speculation about how eye/eye-consciousness ever formed. Names the speaker and objects of contact; keeps the MeetUp callback. Terms are explicitly stipulated by Joel before relating to the Pāli noun.",
+      "preserve": "SN 12.44 sequence, conditionality, three-member contact, proposed local meetings and eye and eye-consciousness, no stronger causal claim, sense terminology and Pāli passage, neighboring no-observer/plural distinction.",
+      "prediction": "Human; aim to remove Medium from new actor and attribution sentences; uncertain due to prior full-scan divergence.",
+      "before": [
+        [
+          161,
+          "When the Buddha describes contact (phassa) in SN 12.44, he starts with the eye and forms. Depending on those two, eye-consciousness arises, and the meeting of all three is contact. But how did we even get the eye (a sense door that lets light in) and eye-consciousness (the seeing of that light) in the first place? I think those little local meetings of the flows I described just above helped form both the eye and eye-consciousness. That’s what I mean by “initial contact.”"
+        ],
+        [
+          163,
+          "I use awareness to mean bare, non-reflective appearance: blue is just blue. Consciousness is awareness reflecting back on itself: “I’m blue!”"
+        ],
+        [
+          164,
+          "Pāli doesn’t give me separate nouns for this distinction. Normally viññāṇaṃ refers to “sense consciousness,” which gets established when one thing perceives another. But in DN 11 and MN 49 you find viññāṇaṃ anidassanaṃ anantaṃ sabbato pabhaṃ, which I understand as non-manifesting awareness, without end and luminous all around. Neither the elements nor mind-and-body (nāmarūpa, often mistranslated as name-and-form) find any footing there."
+        ]
+      ],
+      "boundary": "I think the whole process of assembling a “world” starts with these appearances, or awareness flows, getting together locally, kind of like a MeetUp group. (MeetUp actually banned me for trying to organize a study group about this, which may be why I’m a Substack author instead of the next Jim Jones.)\n\nIn SN 12.44 the Buddha starts with an eye and something visible (a form). He says that eye-consciousness arises in dependence on those two, and he calls the meeting of all three phassa (contact). But how did we ever get an eye that lets light in, and a consciousness that can see that light? I think both came about through the little local gatherings of awareness flows I described above. That’s why I call those little MeetUps “initial contact.”\n\nGetting back to the sutta, contact gives rise to feeling and from there you get craving and clinging. You start out clinging to experiences and end up clinging to life itself, which leads to becoming and birth and “the whole mass of suffering.” The Buddha calls this “the origination of the world.” That’s sutta-speak for saṃsāra.\n\nI use the word awareness for something simply appearing, with no reflection on itself (blue is just blue). When awareness reflects back on itself (“I’m blue!”), I call that consciousness.\n\nUnfortunately I have the same Pāli noun, viññāṇaṃ, for both. Normally it refers to “sense consciousness,” which gets established when one thing perceives another. But in DN 11 and MN 49 you find viññāṇaṃ anidassanaṃ anantaṃ sabbato pabhaṃ, which I understand as non-manifesting awareness, without end and luminous all around. Neither the elements nor mind-and-body (nāmarūpa, often mistranslated as name-and-form) find any footing there.\n\nWhen I look back at my room experience, there was nobody there, no observer differentiating one light flow from another, much less counting them. But it didn’t take somebody there to make them different! That’s why I think it should’ve been plural, “nonmanifesting awarenesses,” as weird as that sounds in English.",
+      "oldWindows": [
+        {
+          "confidence": "Medium",
+          "text": "Depending on those two, eye-consciousness arises, and the meeting of all three is contact. But how did we even get the eye (a sense door that lets light in) and eye-consciousness (the seeing of that light) in the first place? I think those little local meetings of the flows I described just above helped form both the eye and eye-consciousness.",
+          "words": 60
+        },
+        {
+          "confidence": "Medium",
+          "text": "I use awareness to mean bare, non-reflective appearance: blue is just blue. Consciousness is awareness reflecting back on itself: “I’m blue!” Pāli doesn’t give me separate nouns for this distinction.",
+          "words": 30
+        },
+        {
+          "confidence": "Medium",
+          "text": "But it didn’t take somebody there to make them different!",
+          "words": 10
+        }
+      ],
+      "testContext": [
+        160,
+        165
+      ],
+      "chance": 0.8
+    },
+    {
+      "key": "light-traditions-translation",
+      "context": [
+        197,
+        204
+      ],
+      "repl": {
+        "198": "You’ve probably heard people say “go into the light” when they talk about near-death experiences. Some Christian gnostics even give you instructions on which light to enter and what to say to avoid being reborn, and you’ll find instructions like that in the Tibetan Book of the Dead.",
+        "199": "Practitioners of Tibetan Dzogchen Buddhism take a more unified view of ultimate reality than I do, but they agree with me that the elements are essentially light and matter is just that light condensed. They even claim that when their masters die their bodies dissolve into rainbow lights! We’ve got accounts of this from as recently as the 20th century. A Catholic priest went and investigated one case, and for another we can read what the dying master’s own nephew, Namkhai Norbu Rinpoche, had to say. I go into the comparison with Dzogchen in the research report.",
+        "200": "If you read Ud 8.3 in the usual translations by Bhikkhus Sujato and Bodhi, you can pretty much trash my whole theory right here. The Buddha calls nibbāna asaṅkhata, which they translate as “unconditioned/independent,” and light depends on conditions.",
+        "202": "The Buddha’s description of things that are saṅkhata in AN 3.47 fits that reading: they come into being and disappear, and even while they’re around they’re deteriorating. In SN 22.79 he goes into how we manufacture our experience, and in DN 16 he gives us the imagery of decay. Remember Vajirā’s chariot in SN 5.10?"
+      },
+      "why": "Give tradition-specific actors, distinguish individual translations, identify Buddha as speaker rather than anonymous doctrinal statements, and connect the cited marks to the preceding etymological reading. Preserve photon paragraph and etymology unchanged; don't add independent factual claims or promise physics verifies ontology.",
+      "preserve": "Near-death expression, Gnostic/Tibetan guidance, Dzogchen contrast and claims, priest and nephew testimony, research link, sutta/translator names and original citations/interpretation, all three saṅkhata marks, photon-owner paragraph and energy argument.",
+      "prediction": "Human; medium/low may persist, focus attribution and argumentative join rather than a score.",
+      "before": [
+        [
+          198,
+          "You’ve probably heard “go into the light” in connection with near-death experiences. Some Christian gnostic traditions and the Tibetan Book of the Dead even get into which light to enter and what to say to avoid being reborn."
+        ],
+        [
+          199,
+          "Tibetan Dzogchen Buddhism takes a more unified view of ultimate reality than I do, but we agree that the elements are essentially light and matter is just that light condensed. They even claim that when their masters die their bodies dissolve into rainbow lights! There are accounts of this from as recently as the 20th century. A Catholic priest went and investigated one of them and in another case we’ve got an account from the dying master’s own nephew, Namkhai Norbu Rinpoche. I go into the comparison with Dzogchen in the research report."
+        ],
+        [
+          200,
+          "If you read Ud 8.3 in the usual translation by Bhikkhus Sujato and Bodhi, you can pretty much trash my whole theory right here. Nibbāna is called asaṅkhata, which they translate as “unconditioned/independent,” and light depends on conditions."
+        ],
+        [
+          202,
+          "In AN 3.47 whatever’s saṅkhata comes into being and disappears, and even while it’s still around it’s deteriorating. SN 22.79 goes into how we manufacture our experience, and you get the imagery of decay in DN 16. Remember Vajirā’s chariot in SN 5.10?"
+        ]
+      ],
+      "boundary": "You’ve probably heard people say “go into the light” when they talk about near-death experiences. Some Christian gnostics even give you instructions on which light to enter and what to say to avoid being reborn, and you’ll find instructions like that in the Tibetan Book of the Dead.\n\nPractitioners of Tibetan Dzogchen Buddhism take a more unified view of ultimate reality than I do, but they agree with me that the elements are essentially light and matter is just that light condensed. They even claim that when their masters die their bodies dissolve into rainbow lights! We’ve got accounts of this from as recently as the 20th century. A Catholic priest went and investigated one case, and for another we can read what the dying master’s own nephew, Namkhai Norbu Rinpoche, had to say. I go into the comparison with Dzogchen in the research report.\n\nIf you read Ud 8.3 in the usual translations by Bhikkhus Sujato and Bodhi, you can pretty much trash my whole theory right here. The Buddha calls nibbāna asaṅkhata, which they translate as “unconditioned/independent,” and light depends on conditions.\n\nLucky for us I think that’s a pretty obvious mistranslation, one that Ṭhānissaro Bhikkhu avoids. Take the a- off asaṅkhata and you’re left with saṅkhata. With saṁ- (together, completely) and kṛ (make, do, build) you’ve got something made by putting parts together. “Compounded,” “assembled” or “fabricated” makes a lot more sense to me than “conditioned” in the abstract.\n\nThe Buddha’s description of things that are saṅkhata in AN 3.47 fits that reading: they come into being and disappear, and even while they’re around they’re deteriorating. In SN 22.79 he goes into how we manufacture our experience, and in DN 16 he gives us the imagery of decay. Remember Vajirā’s chariot in SN 5.10?\n\nYou could take the chariot apart and show me all its pieces to prove it is fabricated, or you could do the same with the light bulb in your room. But what if I asked you to take apart a photon of the light from the bulb? Photons can be emitted and absorbed all right, there are no parts inside a photon that can cause it to decay or come apart. That’s why I’d call the bulb fabricated and not the light.",
+      "oldWindows": [
+        {
+          "confidence": "Medium",
+          "text": "Well, why would you need a sun to light up light?",
+          "words": 11
+        },
+        {
+          "confidence": "Medium",
+          "text": "You’ve probably heard “go into the light” in connection with near-death experiences.",
+          "words": 12
+        },
+        {
+          "confidence": "Medium",
+          "text": "They even claim that when their masters die their bodies dissolve into rainbow lights! There are accounts of this from as recently as the 20th century.",
+          "words": 26
+        },
+        {
+          "confidence": "Medium",
+          "text": "I go into the comparison with Dzogchen in the research report.",
+          "words": 11
+        },
+        {
+          "confidence": "Medium",
+          "text": "Take the a- off asaṅkhata and you’re left with saṅkhata.",
+          "words": 10
+        },
+        {
+          "confidence": "Medium",
+          "text": "In AN 3.47 whatever’s saṅkhata comes into being and disappears, and even while it’s still around it’s deteriorating. SN 22.79 goes into how we manufacture our experience, and you get the imagery of decay in DN 16. Remember Vajirā’s chariot in SN 5.10?",
+          "words": 43
+        }
+      ],
+      "testContext": [
+        198,
+        203
+      ],
+      "chance": 0.72
+    },
+    {
+      "key": "conditions-choice",
+      "context": [
+        210,
+        215
+      ],
+      "repl": {
+        "213": "I’d understood from those books that everything arises from conditions. And the way I read AN 3.61, my own choices are among those conditions. You wouldn’t be reading this version of the article, for instance, if I’d ignored Oliver’s instructions! But who or what was doing the choosing? I couldn’t find an answer in those books, and most of the Buddhists I talked to didn’t even understand the question.",
+        "214": null
+      },
+      "why": "Earlier paragraphs already explain conditioned choice and Oliver's instruction. Use the existing example's new consequence (the reader reading the result) without re-teaching the whole causal chain. Keep the speaker and actor explicit; end on the question leading to anattā.",
+      "preserve": "Books taught conditionality, AN 3.61 as Joel's interpretation that choices still matter, Oliver instruction and actual author's choice causing article, unresolved chooser question and conversations. Retain adjacent humor/citations.",
+      "prediction": "Human; reduced redundant retelling, whole natural section may still shade.",
+      "before": [
+        [
+          213,
+          "I had understood from all those books that everything arises from conditions, and the way I read AN 3.61, my choices still mattered. Oliver’s instruction was one of the reasons I decided to rewrite this article, and without that decision you wouldn’t be reading this version."
+        ],
+        [
+          214,
+          "But the part I couldn’t figure out was who or what was actually doing the choosing. Most of the Buddhists I talked to didn’t even understand the question."
+        ]
+      ],
+      "boundary": "DN 15 fills in more of the story of dependent origination, and MN 140 takes us through the formless states of unity and beyond unity. I put the puzzle pieces back in the box in the research report. 😛\n\nI’d understood from those books that everything arises from conditions. And the way I read AN 3.61, my own choices are among those conditions. You wouldn’t be reading this version of the article, for instance, if I’d ignored Oliver’s instructions! But who or what was doing the choosing? I couldn’t find an answer in those books, and most of the Buddhists I talked to didn’t even understand the question.\n\nYou’ve probably heard of the Buddha’s famous teaching of anattā, or non-self. But many people remain confused about whether he denied a self or merely denied that conditioned experience is the true self. In one of the most quoted suttas, SN 44.10, he refuses to answer the question directly because either answer would confuse an already confused person further. But in many other suttas he specifically states that self-view itself is the problem, and the self is just composed of changing aggregates.",
+      "oldWindows": [
+        {
+          "confidence": "Low",
+          "text": "Remove either one and down goes the other one. Jenga!",
+          "words": 10
+        },
+        {
+          "confidence": "Medium",
+          "text": "😛 I had understood from all those books that everything arises from conditions, and the way I read AN 3.61, my choices still mattered. Oliver’s instruction was one of the reasons I decided to rewrite this article, and without that decision you wouldn’t be reading this version.",
+          "words": 47
+        },
+        {
+          "confidence": "Low",
+          "text": "But the part I couldn’t figure out was who or what was actually doing the choosing.",
+          "words": 16
+        },
+        {
+          "confidence": "Medium",
+          "text": "Most of the Buddhists I talked to didn’t even understand the question.",
+          "words": 12
+        }
+      ],
+      "testContext": [
+        212,
+        215
+      ],
+      "chance": 0.8
+    },
+    {
+      "key": "practice-diagnose-before-variations",
+      "context": [
+        274,
+        284
+      ],
+      "repl": {
+        "275": "I don’t expect most of you to go POOF straight into nibbāna, but try this and see if anything funny happens. Feel your head and your feet at the same time without letting the middle get in the way. Can you feel them as two simultaneous, independent experiences instead of automatically adding them up to “my body, my choice”? Or is your attention just bouncing back and forth? Take note, young grasshopper.",
+        "276": null,
+        "277": "When it works for me, my happy head and my happy feet are both vividly there at the same time, each going along in its own independent flow of experience. I can do this with several sensations at once too. It gets a little hard to find the guy who’s supposed to be witnessing all this, and I get this unusually deep sense of relief or bliss. Sometimes just a taste, sometimes quite a bit more.",
+        "278": null,
+        "279": "If my attention's still bouncing back and forth, I know I’m in reg mode, so I might keep trying the untying, but maybe a bit less trying and more relaxx-maxxing. If you’re still the Watcher looking at one body, the sensations haven’t come untied yet. If you just feel numb, dull or foggy, it might be nap time.",
+        "280": "If the exercise feels comfortable, you can try other sensations and see which ones loosen that sense of being somebody. Sounds & colors have worked less well for me than bodily sensations, but maybe I’m just kinesthetic. This might work even better walking, but get used to what happens when you’re lying down first and make sure you’re somewhere you can safely stop. I let my arms and legs do their own thing and what little sense I still have of a torso disappears. You can also give your fingers a little autonomy and see if they automatic-write the next Pulitzer Prize novel."
+      },
+      "order": [
+        274,
+        275,
+        276,
+        277,
+        278,
+        279,
+        281,
+        280,
+        282,
+        283,
+        284
+      ],
+      "why": "Question, description of success, distinguish false signs including bouncing attention, and grounding if frightened, before further experimentation. Merge repetitive multiple-stream explanations while retaining several sensations beyond head/feet, role of no watcher and relief/bliss. Do not downplay caution.",
+      "preserve": "All previous safety warning 274, head/feet simultaneous vs alternation, original jokes and body ownership, subjective multiple simultaneous sensations & variable bliss, false indicators, shaking out/grounding, all conditional walking advice, examples, afterglow and self-assessment unchanged.",
+      "prediction": "Human; past exercise boundary volatile. Need local context to verify, no guarantee of High.",
+      "before": [
+        [
+          275,
+          "I don’t expect most of you to go POOF straight into nibbāna, but try this and see if anything funny happens. Feel your head and your feet at the same time without letting the middle get in the way. See whether they can become independent experiences instead of automatically combining into “my body, my choice.”"
+        ],
+        [
+          276,
+          "Did they feel like two simultaneous experience streams, or did attention just bounce between them? Take note, young grasshopper."
+        ],
+        [
+          277,
+          "When it works for me, my happy head and my happy feet are both vividly there at the same time, each going along in its own independent flow of experience. If my attention is bouncing back and forth, that’s still reg mode, meaning I might need to keep trying the untying, but maybe a bit less trying and more relaxx-maxxing."
+        ],
+        [
+          278,
+          "I can feel several things at once without them adding up to “my body.” It gets a little hard to find the guy who’s supposed to be witnessing all this, and there’s this unusually deep sense of relief or bliss. Sometimes I just get a taste of it, sometimes quite a bit more."
+        ],
+        [
+          279,
+          "If you’re still the Watcher looking at one body, nothing’s come untied yet. If everything’s gone numb, dull or foggy, it might just be nap time."
+        ],
+        [
+          280,
+          "You can try other sensations and see which ones loosen that sense of being somebody. Sounds & colors have worked less well for me than bodily sensations, but maybe I’m just kinesthetic. This might work even better walking, but get used to what happens when you’re lying down first and make sure you’re somewhere you can safely stop. I let my arms and legs do their own thing and what little sense I still have of a torso disappears. You can also give your fingers a little autonomy and see if they automatic-write the next Pulitzer Prize novel."
+        ]
+      ],
+      "boundary": "The more the senses come untied, the harder it gets to do ordinary things. That’s why I’d suggest starting this practice while lying down… certainly not while driving, cycling, swimming, cooking over fire, crossing traffic, working near heights, operating machinery, skydiving, or flying your pet dragon.\n\nI don’t expect most of you to go POOF straight into nibbāna, but try this and see if anything funny happens. Feel your head and your feet at the same time without letting the middle get in the way. Can you feel them as two simultaneous, independent experiences instead of automatically adding them up to “my body, my choice”? Or is your attention just bouncing back and forth? Take note, young grasshopper.\n\nWhen it works for me, my happy head and my happy feet are both vividly there at the same time, each going along in its own independent flow of experience. I can do this with several sensations at once too. It gets a little hard to find the guy who’s supposed to be witnessing all this, and I get this unusually deep sense of relief or bliss. Sometimes just a taste, sometimes quite a bit more.\n\nIf my attention's still bouncing back and forth, I know I’m in reg mode, so I might keep trying the untying, but maybe a bit less trying and more relaxx-maxxing. If you’re still the Watcher looking at one body, the sensations haven’t come untied yet. If you just feel numb, dull or foggy, it might be nap time.\n\nIf it becomes frightening or chaotic, come back: open your eyes, wiggle your toes, name things in the room, and talk to your cat or pet elephant.\n\nIf the exercise feels comfortable, you can try other sensations and see which ones loosen that sense of being somebody. Sounds & colors have worked less well for me than bodily sensations, but maybe I’m just kinesthetic. This might work even better walking, but get used to what happens when you’re lying down first and make sure you’re somewhere you can safely stop. I let my arms and legs do their own thing and what little sense I still have of a torso disappears. You can also give your fingers a little autonomy and see if they automatic-write the next Pulitzer Prize novel.",
+      "oldWindows": [
+        {
+          "confidence": "Medium",
+          "text": "For that you’ve gotta meditate. The more the senses come untied, the harder it gets to do ordinary things.",
+          "words": 19
+        },
+        {
+          "confidence": "Medium",
+          "text": "Feel your head and your feet at the same time without letting the middle get in the way.",
+          "words": 18
+        },
+        {
+          "confidence": "Low",
+          "text": "Take note, young grasshopper.",
+          "words": 4
+        },
+        {
+          "confidence": "Medium",
+          "text": "I can feel several things at once without them adding up to “my body.” It gets a little hard to find the guy who’s supposed to be witnessing all this, and there’s this unusually deep sense of relief or bliss.",
+          "words": 40
+        },
+        {
+          "confidence": "Low",
+          "text": "Sometimes I just get a taste of it, sometimes quite a bit more. If you’re still the Watcher looking at one body, nothing’s come untied yet.",
+          "words": 26
+        },
+        {
+          "confidence": "Medium",
+          "text": "If everything’s gone numb, dull or foggy, it might just be nap time. You can try other sensations and see which ones loosen that sense of being somebody.",
+          "words": 28
+        },
+        {
+          "confidence": "Medium",
+          "text": "So far I’ve always come back. Most of the unification comes back with me.",
+          "words": 14
+        },
+        {
+          "confidence": "Low",
+          "text": "Usually.",
+          "words": 1
+        },
+        {
+          "confidence": "Medium",
+          "text": "I need more than a quiet moment to go deeper.",
+          "words": 10
+        }
+      ],
+      "testContext": [
+        274,
+        281
+      ],
+      "chance": 0.68
+    },
+    {
+      "key": "closing-mind-physics-connection",
+      "context": [
+        289,
+        293
+      ],
+      "repl": {
+        "291": "Consider how long you’d have to wait for your mind to change. In SN 12.61 the Buddha says that day and night what we call mind arises as one thing and ceases as another. In AN 1.48 he says nothing changes faster than the mind. He won’t even try to give you a simile!",
+        "292": "We’ve learned from physics that even things that look permanent to us are continually changing. That’s how I understand the apparent permanence of the mind too: the flows keep tangling up, getting heavy (remember how much binding weighs?) and letting go again. If that’s what’s happening right now, untangled reality isn’t some faraway Garden of Eden that costs an arm and a leg’s worth of past-life hypnotherapy to reach. As Roaring Silence says, untangled reality shows up in blessed moments as “the sparkling-through of our beginningless enlightenment.”"
+      },
+      "why": "Show premise before conclusion: rapid mental change by itself doesn't imply release; Joel's model identifies transient binding as why unweaving need not lie far away. Move physics comparison ahead of conclusion to supply it, explicitly attribute to Buddha and retain metaphor and quote.",
+      "preserve": "Both sutta claims, speed/simile, physics analogy, flow-weight callback, author's conditional inference and humorous hypnotherapy line, quote and invitation.",
+      "prediction": "Human; clearer reasoning, no added technical source claim.",
+      "before": [
+        [
+          291,
+          "Consider how long you’d have to wait for your mind to change. In SN 12.61, day and night what we call mind arises as one thing and ceases as another. In AN 1.48 the Buddha says nothing changes faster than the mind. He won’t even try to give you a simile! If the mind really is changing that fast, then it never stays fixed in place, so untangled reality isn’t some faraway Garden of Eden that costs an arm and a leg’s worth of past-life hypnotherapy to reach. As Roaring Silence says, untangled reality shows up in blessed moments as “the sparkling-through of our beginningless enlightenment.”"
+        ],
+        [
+          292,
+          "You see the same pattern in physics: things that look permanent are built out of nature’s constant change. To me that fits pretty well with the way the flows tangle up, get heavy (remember how much binding weighs?) and let go again."
+        ]
+      ],
+      "boundary": "In AN 3.55 the Buddha explains that when you give up greed, hatred and delusion, you quit making plans to harm yourself or anybody else, and you get some mental peace and bliss. Then comes that lovely formula about nibbāna being directly visible, unlimited by time, inviting you to come and see, leading inward and personally realized by the wise.\n\nConsider how long you’d have to wait for your mind to change. In SN 12.61 the Buddha says that day and night what we call mind arises as one thing and ceases as another. In AN 1.48 he says nothing changes faster than the mind. He won’t even try to give you a simile!\n\nWe’ve learned from physics that even things that look permanent to us are continually changing. That’s how I understand the apparent permanence of the mind too: the flows keep tangling up, getting heavy (remember how much binding weighs?) and letting go again. If that’s what’s happening right now, untangled reality isn’t some faraway Garden of Eden that costs an arm and a leg’s worth of past-life hypnotherapy to reach. As Roaring Silence says, untangled reality shows up in blessed moments as “the sparkling-through of our beginningless enlightenment.”\n\nI invite you to come and see for yourself! Ehipassiko!",
+      "oldWindows": [
+        {
+          "confidence": "Medium",
+          "text": "He won’t even try to give you a simile! If the mind really is changing that fast, then it never stays fixed in place, so untangled reality isn’t some faraway Garden of Eden that costs an arm and a leg’s worth of past-life hypnotherapy to reach.",
+          "words": 46
+        },
+        {
+          "confidence": "Medium",
+          "text": "To me that fits pretty well with the way the flows tangle up, get heavy (remember how much binding weighs?)",
+          "words": 20
+        },
+        {
+          "confidence": "Low",
+          "text": "and let go again.",
+          "words": 4
+        },
+        {
+          "confidence": "Medium",
+          "text": "I invite you to come and see for yourself!",
+          "words": 9
+        },
+        {
+          "confidence": "Low",
+          "text": "Ehipassiko!",
+          "words": 1
+        }
+      ],
+      "testContext": [
+        290,
+        293
+      ],
+      "chance": 0.8
+    }
+  ],
+  "sourceOnlyRead": "See per-case findings and resolutions; reader given original source, no detector results; separate lesson checker confirmed existing R-doer and R-connect cover owner request, no new rule."
+}

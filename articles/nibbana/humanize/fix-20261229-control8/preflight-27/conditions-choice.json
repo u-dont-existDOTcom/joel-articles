@@ -1,0 +1,128 @@
+{
+  "review": {
+    "schema": "early-read-v2",
+    "sha256": "334c6046f9e3b09337f524d8e48d8fc47a018cddac24fc48e7c17dacdcffe60a",
+    "status": "PASS",
+    "links": [
+      [
+        "DN 15 fills in more of the story",
+        "Two named suttas finish previous explanation of the dispersed puzzle pieces."
+      ],
+      [
+        "I put the puzzle pieces back in the",
+        "Research report holds expanded argument, preserve original joke."
+      ],
+      [
+        "I’d understood from those books that everything arises",
+        "After the discussion of fragmented sources, the author identifies what he did learn from years of reading."
+      ],
+      [
+        "And the way I read AN 3.61, my",
+        "Explicitly gives his reading of cited AN 3.61 and what matters about choices."
+      ],
+      [
+        "You wouldn’t be reading this version of the",
+        "Oliver's instruction was already introduced earlier; counterfactual now shows why the choice makes a difference to reader."
+      ],
+      [
+        "But who or what was doing the choosing?",
+        "The question changes from causal efficacy of choices to identity of chooser, the unresolved issue."
+      ],
+      [
+        "I couldn’t find an answer in those books,",
+        "Author states books and conversations did not settle that question; no assumption that interlocutors agreed."
+      ],
+      [
+        "You’ve probably heard of the Buddha’s famous teaching",
+        "Anattā is relevant because the unresolved question concerns the self who chooses."
+      ],
+      [
+        "But many people remain confused about whether he",
+        "Names the two competing interpretations, so the reader sees why famous doctrine doesn't settle the question."
+      ],
+      [
+        "In one of the most quoted suttas, SN",
+        "Explains Buddha's refusal to answer directly in cited dialogue."
+      ],
+      [
+        "But in many other suttas he specifically states",
+        "Other teachings address self-view, directly responding to the problem."
+      ]
+    ],
+    "cuts": "Compared the earlier Oliver joke and causal-choice explanation at 131/133: remove a retelling of how Oliver instructed the author, retain explicit causal consequence for current reader. Merged previous two paragraphs to make unresolved chooser the next question. No semantic deletion.",
+    "sentence_quotes": [
+      "DN 15 fills in more of the story of dependent origination, and MN 140 takes us through the formless states of unity and beyond unity.",
+      "I put the puzzle pieces back in the box in the research report. 😛",
+      "I’d understood from those books that everything arises from conditions.",
+      "And the way I read AN 3.61, my own choices are among those conditions.",
+      "You wouldn’t be reading this version of the article, for instance, if I’d ignored Oliver’s instructions!",
+      "But who or what was doing the choosing?",
+      "I couldn’t find an answer in those books, and most of the Buddhists I talked to didn’t even understand the question.",
+      "You’ve probably heard of the Buddha’s famous teaching of anattā, or non-self.",
+      "But many people remain confused about whether he denied a self or merely denied that conditioned experience is the true self.",
+      "In one of the most quoted suttas, SN 44.10, he refuses to answer the question directly because either answer would confuse an already confused person further.",
+      "But in many other suttas he specifically states that self-view itself is the problem, and the self is just composed of changing aggregates."
+    ],
+    "findings": [
+      {
+        "id": "oliver",
+        "prefix": "If that’s what the Buddha was getting at, how’d we manage to hang on to his words and lose track of what he was talking about?\n\nAfter 15 years of reading popular & obscure Buddhist books, plus countless hours on forums like SuttaCentral.net, I never once found a positive definition of what nibbāna actually is. Everyone says what nibbāna does (liberates), what it ends (rebirth, consciousness, defilements), what it isn’t (anything), and then gives me the aggregates, sense bases, dependent origination, and no-self again. Ok, but what does it actually feel like to get there? Why is it that no Theravāda monk ever seems to be clear despite devoting a life to this? In the Buddha’s time, it was common even for laypeople to become stream-enterers and beyond (DN 16).\n\nPart of the problem is that the Buddha (or the people writing his words down) stored the pieces of the puzzle in different drawers. In Ud 1.10 he gives us direct sensations as the gateway, but to understand what that’s a way out of you’ve got to go to SN 12.44, where he explains how contact creates “the world” in a chain. Then for the relationship between consciousness and mind-and-body you’ve got to go to yet another sutta (SN 12.67), where they’re holding each other up like two bundles of reeds leaning against each other. Remove either one and down goes the other one. Jenga! So much for starting out with just consciousness like the Advaitans do, or just matter like the materialists do.\n\nDN 15 fills in more of the story of dependent origination, and MN 140 takes us through the formless states of unity and beyond unity. I put the puzzle pieces back in the box in the research report. 😛\n\nI had understood from all those books that everything arises from conditions, and the way I read AN 3.61, my choices still mattered.",
+        "quote": "I had understood from all those books that everything arises from conditions, and the way I read AN 3.61, my choices still mattered.",
+        "objection": "Oliver's role and causal choice appeared already; why repeat?",
+        "kind": "other"
+      },
+      {
+        "id": "chooser",
+        "prefix": "If that’s what the Buddha was getting at, how’d we manage to hang on to his words and lose track of what he was talking about?\n\nAfter 15 years of reading popular & obscure Buddhist books, plus countless hours on forums like SuttaCentral.net, I never once found a positive definition of what nibbāna actually is. Everyone says what nibbāna does (liberates), what it ends (rebirth, consciousness, defilements), what it isn’t (anything), and then gives me the aggregates, sense bases, dependent origination, and no-self again. Ok, but what does it actually feel like to get there? Why is it that no Theravāda monk ever seems to be clear despite devoting a life to this? In the Buddha’s time, it was common even for laypeople to become stream-enterers and beyond (DN 16).\n\nPart of the problem is that the Buddha (or the people writing his words down) stored the pieces of the puzzle in different drawers. In Ud 1.10 he gives us direct sensations as the gateway, but to understand what that’s a way out of you’ve got to go to SN 12.44, where he explains how contact creates “the world” in a chain. Then for the relationship between consciousness and mind-and-body you’ve got to go to yet another sutta (SN 12.67), where they’re holding each other up like two bundles of reeds leaning against each other. Remove either one and down goes the other one. Jenga! So much for starting out with just consciousness like the Advaitans do, or just matter like the materialists do.\n\nDN 15 fills in more of the story of dependent origination, and MN 140 takes us through the formless states of unity and beyond unity. I put the puzzle pieces back in the box in the research report. 😛\n\nI had understood from all those books that everything arises from conditions, and the way I read AN 3.61, my choices still mattered. Oliver’s instruction was one of the reasons I decided to rewrite this article, and without that decision you wouldn’t be reading this version.\n\nBut the part I couldn’t figure out was who or what was actually doing the choosing.",
+        "quote": "But the part I couldn’t figure out was who or what was actually doing the choosing.",
+        "objection": "Show why old teachings matter to unresolved chooser; do not confuse causal choices with independent chooser.",
+        "kind": "other"
+      }
+    ],
+    "resolutions": [
+      {
+        "id": "oliver",
+        "decision": "fixed",
+        "sentence": "You wouldn’t be reading this version of the article, for instance, if I’d ignored Oliver’s instructions!",
+        "evidence": "if I’d ignored Oliver’s instructions",
+        "reason": "Keeps specific consequence for present reader; no repeated full recounting."
+      },
+      {
+        "id": "chooser",
+        "decision": "fixed",
+        "sentence": "But who or what was doing the choosing?",
+        "evidence": "my own choices are among those conditions",
+        "reason": "Moves directly from causal choice to unresolved actor question."
+      }
+    ],
+    "sentences_for_reference": [
+      "DN 15 fills in more of the story of dependent origination, and MN 140 takes us through the formless states of unity and beyond unity.",
+      "I put the puzzle pieces back in the box in the research report. 😛",
+      "I’d understood from those books that everything arises from conditions.",
+      "And the way I read AN 3.61, my own choices are among those conditions.",
+      "You wouldn’t be reading this version of the article, for instance, if I’d ignored Oliver’s instructions!",
+      "But who or what was doing the choosing?",
+      "I couldn’t find an answer in those books, and most of the Buddhists I talked to didn’t even understand the question.",
+      "You’ve probably heard of the Buddha’s famous teaching of anattā, or non-self.",
+      "But many people remain confused about whether he denied a self or merely denied that conditioned experience is the true self.",
+      "In one of the most quoted suttas, SN 44.10, he refuses to answer the question directly because either answer would confuse an already confused person further.",
+      "But in many other suttas he specifically states that self-view itself is the problem, and the self is just composed of changing aggregates."
+    ]
+  },
+  "findings": [
+    {
+      "id": "oliver",
+      "prefix": "If that’s what the Buddha was getting at, how’d we manage to hang on to his words and lose track of what he was talking about?\n\nAfter 15 years of reading popular & obscure Buddhist books, plus countless hours on forums like SuttaCentral.net, I never once found a positive definition of what nibbāna actually is. Everyone says what nibbāna does (liberates), what it ends (rebirth, consciousness, defilements), what it isn’t (anything), and then gives me the aggregates, sense bases, dependent origination, and no-self again. Ok, but what does it actually feel like to get there? Why is it that no Theravāda monk ever seems to be clear despite devoting a life to this? In the Buddha’s time, it was common even for laypeople to become stream-enterers and beyond (DN 16).\n\nPart of the problem is that the Buddha (or the people writing his words down) stored the pieces of the puzzle in different drawers. In Ud 1.10 he gives us direct sensations as the gateway, but to understand what that’s a way out of you’ve got to go to SN 12.44, where he explains how contact creates “the world” in a chain. Then for the relationship between consciousness and mind-and-body you’ve got to go to yet another sutta (SN 12.67), where they’re holding each other up like two bundles of reeds leaning against each other. Remove either one and down goes the other one. Jenga! So much for starting out with just consciousness like the Advaitans do, or just matter like the materialists do.\n\nDN 15 fills in more of the story of dependent origination, and MN 140 takes us through the formless states of unity and beyond unity. I put the puzzle pieces back in the box in the research report. 😛\n\nI had understood from all those books that everything arises from conditions, and the way I read AN 3.61, my choices still mattered.",
+      "quote": "I had understood from all those books that everything arises from conditions, and the way I read AN 3.61, my choices still mattered.",
+      "objection": "Oliver's role and causal choice appeared already; why repeat?",
+      "kind": "other"
+    },
+    {
+      "id": "chooser",
+      "prefix": "If that’s what the Buddha was getting at, how’d we manage to hang on to his words and lose track of what he was talking about?\n\nAfter 15 years of reading popular & obscure Buddhist books, plus countless hours on forums like SuttaCentral.net, I never once found a positive definition of what nibbāna actually is. Everyone says what nibbāna does (liberates), what it ends (rebirth, consciousness, defilements), what it isn’t (anything), and then gives me the aggregates, sense bases, dependent origination, and no-self again. Ok, but what does it actually feel like to get there? Why is it that no Theravāda monk ever seems to be clear despite devoting a life to this? In the Buddha’s time, it was common even for laypeople to become stream-enterers and beyond (DN 16).\n\nPart of the problem is that the Buddha (or the people writing his words down) stored the pieces of the puzzle in different drawers. In Ud 1.10 he gives us direct sensations as the gateway, but to understand what that’s a way out of you’ve got to go to SN 12.44, where he explains how contact creates “the world” in a chain. Then for the relationship between consciousness and mind-and-body you’ve got to go to yet another sutta (SN 12.67), where they’re holding each other up like two bundles of reeds leaning against each other. Remove either one and down goes the other one. Jenga! So much for starting out with just consciousness like the Advaitans do, or just matter like the materialists do.\n\nDN 15 fills in more of the story of dependent origination, and MN 140 takes us through the formless states of unity and beyond unity. I put the puzzle pieces back in the box in the research report. 😛\n\nI had understood from all those books that everything arises from conditions, and the way I read AN 3.61, my choices still mattered. Oliver’s instruction was one of the reasons I decided to rewrite this article, and without that decision you wouldn’t be reading this version.\n\nBut the part I couldn’t figure out was who or what was actually doing the choosing.",
+      "quote": "But the part I couldn’t figure out was who or what was actually doing the choosing.",
+      "objection": "Show why old teachings matter to unresolved chooser; do not confuse causal choices with independent chooser.",
+      "kind": "other"
+    }
+  ]
+}
