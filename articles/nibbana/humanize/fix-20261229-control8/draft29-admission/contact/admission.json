@@ -1,0 +1,348 @@
+{
+  "schema": "JOEL_OWNER_DELIVERY_GATE_V1",
+  "status": "READY_FOR_CHECK",
+  "early_read": {
+    "schema": "early-read-v2",
+    "sha256": "cfd946a24edc94af24629489c0a5b56841693cf62a5f7a1cfddb9d4c77439337",
+    "status": "PASS",
+    "links": [
+      [
+        "I call those local meetings of the flows \"initial contact,\" and I think they hel",
+        "Names the same local meetings just described and their hypothesized role in producing the sense organ and its knowing."
+      ],
+      [
+        "In SN 12.44 the Buddha is describing contact (phassa) when you've already got an",
+        "Defines canonical contact after the hypothesis, explaining why eye and forms are already present in the sutta."
+      ],
+      [
+        "As the Buddha says in SN 12.61, \"When this exists, that comes to be; with the ar",
+        "Cites the conditionality formula underlying the owner's stance about joint development."
+      ],
+      [
+        "When this does not exist, that does not come to be; with the cessation of this, ",
+        "Completes the two-sided fixed quotation with the cessation case."
+      ],
+      [
+        "So I wouldn't say either the eye or eye-consciousness came first.",
+        "Gives the owner's conclusion about chronology arising out of conditionality."
+      ],
+      [
+        "Think of evolution: the eye evolved alongside its function.",
+        "Introduces the owner's evolution analogy for developing both together."
+      ],
+      [
+        "What good would it have done an animal to develop an eye if it couldn't see any ",
+        "Explains exactly why the developing eye needs concomitant visual function."
+      ],
+      [
+        "Getting back to SN 12.44, contact gives rise to feeling and from there you get c",
+        "Returns explicitly to the canonical sutta and continues its causal sequence."
+      ],
+      [
+        "You start out clinging to experiences and end up clinging to life itself, which ",
+        "Elaborates the consequence of contact through clinging and becoming, answering what the sequence builds."
+      ],
+      [
+        "The Buddha calls this \"the origination of the world.\"",
+        "Identifies the chain's endpoint in the Buddha's language."
+      ],
+      [
+        "That's sutta-speak for saṃsāra.",
+        "Glosses that label as saṃsāra for the reader."
+      ]
+    ],
+    "cuts": "Removed the redundant question about how the eye and eye-consciousness got there by answering it up front. Moved the local meetings/initial-contact definition ahead of SN 12.44 so that the two contacts are not conflated. Kept the analogy and actual quotation and named SN 12.44 again at the return. Re-read the previous MeetUp paragraph and the following awareness definition; no material gap.",
+    "sentence_quotes": [
+      "I call those local meetings of the flows \"initial contact,\" and I think they helped form both the eye (a sense door that lets in light) and eye-consciousness (the seeing of that light).",
+      "In SN 12.44 the Buddha is describing contact (phassa) when you've already got an eye and forms: eye-consciousness arises depending on those two, and he calls the meeting of all three contact.",
+      "As the Buddha says in SN 12.61, \"When this exists, that comes to be; with the arising of this, that arises.",
+      "When this does not exist, that does not come to be; with the cessation of this, that ceases.\"",
+      "So I wouldn't say either the eye or eye-consciousness came first.",
+      "Think of evolution: the eye evolved alongside its function.",
+      "What good would it have done an animal to develop an eye if it couldn't see any better?",
+      "Getting back to SN 12.44, contact gives rise to feeling and from there you get craving and clinging.",
+      "You start out clinging to experiences and end up clinging to life itself, which leads to becoming and birth and \"the whole mass of suffering.\"",
+      "The Buddha calls this \"the origination of the world.\"",
+      "That's sutta-speak for saṃsāra."
+    ],
+    "findings": [
+      {
+        "id": "F1",
+        "prefix": "When the Buddha describes contact (phassa) in SN 12.44, he starts with the eye and forms. Depending on those two, eye-consciousness arises, and the meeting of all three is contact. But how did we even get the eye (a sense door that lets light in) and eye-consciousness (the seeing of that light) in the first place?\nAs the Buddha says in SN 12.61, “When this exists, that comes to be; with the arising of this, that arises. When this does not exist, that does not come to be; with the cessation of this, that ceases.” So I wouldn’t say either the eye or eye-consciousness came first. Think of how the eye evolved alongside its function: what advantage would an eye have given an animal if it didn’t help it see? I think those little local meetings of the flows I described above helped form both. That’s what I mean by “initial contact.”\nGetting back to the sutta, contact gives rise to feeling and from there you get craving and clinging.",
+        "quote": "Getting back to the sutta, contact gives rise to feeling and from there you get craving and clinging.",
+        "objection": "Two numbered suttas intervened; the reader needs to know which one gives the subsequent chain.",
+        "kind": "context"
+      }
+    ],
+    "resolutions": [
+      {
+        "id": "F1",
+        "decision": "fixed",
+        "sentence": "Getting back to SN 12.44, contact gives rise to feeling and from there you get craving and clinging.",
+        "evidence": "Getting back to SN 12.44",
+        "reason": "The new sentence explicitly identifies the SN 12.44 contact definition."
+      }
+    ]
+  },
+  "candidate_sha256": "cfd946a24edc94af24629489c0a5b56841693cf62a5f7a1cfddb9d4c77439337",
+  "context_sha256": "1649ab1cbf3ebf6f8df12dcc5a63b1dc001fe1cd79e671ec97aa8fad48b207ff",
+  "source_sha256": "83ecf1de0346539fca0bdc2b0e88198d7514e43b51f262e17949565402cc8bb9",
+  "inventory_sha256": "35ad43c8fbeadc39e54b07f84d893b1db0ec556272e73b2c9a01ac00b2d5c046",
+  "writer": {
+    "name": "ChatGPT",
+    "context_id": "root-draft28-review30"
+  },
+  "lint": {
+    "verdict_at_init": "REVIEW",
+    "linter_sha256": "9eda9825de020442e8ae4da70c49e6a2ca7f4ca0ad7c9b33c43041d08b27c39c",
+    "stdout_sha256": "698a85f9e35dd5f37e2844dfefceb20bdb20e2ac8f6ad17c337fb49dc9be62c3",
+    "findings": [
+      {
+        "label": "B4/E15 list or packed sentence",
+        "examples": [
+          "As the Buddha says in SN 12.61, \"When this exists, that comes to be; with the arising of this, that arises.",
+          "You start out clinging to experiences and end up clinging to life itself, which leads to becoming and birth and \"the whole mass of suffering."
+        ],
+        "disposition": "JUSTIFIED_KEEP",
+        "reason": "The first example is part of an exact owner-supplied canonical quotation; the second preserves the consecutive causal chain, not a packed list of independent jobs."
+      },
+      {
+        "label": "B7 short landing at paragraph end",
+        "examples": [
+          "That's sutta-speak for saṃsāra."
+        ],
+        "disposition": "JUSTIFIED_KEEP",
+        "reason": "This sentence names the unfamiliar saṃsāra term rather than summarizing or landing on a moral."
+      },
+      {
+        "label": "D9 follows the source order",
+        "examples": [
+          "1/1 paragraphs follow the source's points in its order (agreement 1.00); fine if each part notices something; check T13 and T09 in the tell ledger"
+        ],
+        "disposition": "JUSTIFIED_KEEP",
+        "reason": "The order of the contact and conditionality claims follows their source relations. The local-meeting hypothesis has been moved ahead to distinguish the two definitions for the reader."
+      },
+      {
+        "label": "O14 two repeated \"and\"s or \"or\"s in one stretch: fine in speech (\"bread and butter and jam\"), Emulate's trick in a list (Joel 2026-10-07)",
+        "examples": [
+          "You start out clinging to experiences and end up clinging to life itself, which leads to becoming and birth and \"the whole mass of suffering."
+        ],
+        "disposition": "JUSTIFIED_KEEP",
+        "reason": "The repeated conjunctions carry connected causal links in the sutta discussion; changing them would risk telescoping the links."
+      },
+      {
+        "label": "X1 \"X does not Y\" (Joel 2026-11-03: \"let's make sure \"X does not Y\" is changed in general that's super ai, humans don't use that so much\"): change it by default (Joel: \"super ai\"), keep it only where it is the clearest way to say it; say what to do, or what is so",
+        "examples": [
+          "When this does not exist, that does not come to be; with the cessation of this, that ceases."
+        ],
+        "disposition": "JUSTIFIED_KEEP",
+        "reason": "This is the literal cessation half of the owner's SN 12.61 quotation. Editing the words for style would be a misquotation."
+      }
+    ]
+  },
+  "tell_ledger": [
+    {
+      "id": "T01",
+      "status": "ABSENT",
+      "evidence": "The first-person “I call those local meetings” labels the author's own proposal, not pseudo-personal authority.",
+      "resolution": ""
+    },
+    {
+      "id": "T02",
+      "status": "ABSENT",
+      "evidence": "Definitions, quotation and analogy track one question, not a sequence of directives.",
+      "resolution": ""
+    },
+    {
+      "id": "T03",
+      "status": "ABSENT",
+      "evidence": "The preceding local grouping raises exactly how eye and awareness took shape.",
+      "resolution": ""
+    },
+    {
+      "id": "T04",
+      "status": "ABSENT",
+      "evidence": "No invented scene; the proposed gatherings and evolution analogy come from source and owner.",
+      "resolution": ""
+    },
+    {
+      "id": "T05",
+      "status": "ABSENT",
+      "evidence": "The analogy's organ/function dependency is necessary to explain co-development, not a convenient decorative prop.",
+      "resolution": ""
+    },
+    {
+      "id": "T06",
+      "status": "ABSENT",
+      "evidence": "Eye, forms, eye-consciousness and flows are precise argument terms, not therapy abstractions.",
+      "resolution": ""
+    },
+    {
+      "id": "T07",
+      "status": "ABSENT",
+      "evidence": "“Think of evolution” motivates the analogy; no filler merely disguises an engineered transition.",
+      "resolution": ""
+    },
+    {
+      "id": "T08",
+      "status": "ABSENT",
+      "evidence": "The question about seeing better illustrates why function matters rather than translating a prior image into a moral.",
+      "resolution": ""
+    },
+    {
+      "id": "T09",
+      "status": "ABSENT",
+      "evidence": "The SN 12.61 quotation and evolutionary example are given room; the return to contact is a separate causal move of different length.",
+      "resolution": ""
+    },
+    {
+      "id": "T10",
+      "status": "ABSENT",
+      "evidence": "No permission formula; “I wouldn't say either ... came first” is the author's epistemic position.",
+      "resolution": ""
+    },
+    {
+      "id": "T11",
+      "status": "ABSENT",
+      "evidence": "“Getting back to SN 12.44” names exactly the sutta resumed.",
+      "resolution": ""
+    },
+    {
+      "id": "T12",
+      "status": "ABSENT",
+      "evidence": "The eye and eye-consciousness pair is a real relation, not an imposed balanced taxonomy.",
+      "resolution": ""
+    },
+    {
+      "id": "T13",
+      "status": "ABSENT",
+      "evidence": "The reordering notices the collision of two meanings of contact.",
+      "resolution": ""
+    },
+    {
+      "id": "T14",
+      "status": "ABSENT",
+      "evidence": "Initial contact now directly names the local meetings introduced in the prior paragraph; reordering has a reader reason.",
+      "resolution": ""
+    },
+    {
+      "id": "T15",
+      "status": "ABSENT",
+      "evidence": "Moving the author's proposed contact before sutta-defined contact repairs the referent, not just synonyms.",
+      "resolution": ""
+    },
+    {
+      "id": "T16",
+      "status": "ABSENT",
+      "evidence": "The neither-comes-first statement answers the actual chronology question.",
+      "resolution": ""
+    },
+    {
+      "id": "T17",
+      "status": "ABSENT",
+      "evidence": "The conclusion is supported by the quotation and evolutionary analogy, not presented as a stand-alone principle.",
+      "resolution": ""
+    },
+    {
+      "id": "T18",
+      "status": "ABSENT",
+      "evidence": "The matching halves of the conditionality formula are the owner's exact supplied quotation, not invented knockdown.",
+      "resolution": ""
+    },
+    {
+      "id": "T19",
+      "status": "ABSENT",
+      "evidence": "The return to the sutta states the next causal step, not setup alone.",
+      "resolution": ""
+    },
+    {
+      "id": "T20",
+      "status": "ABSENT",
+      "evidence": "“That's sutta-speak for saṃsāra” supplies the actual technical label rather than a clever recap.",
+      "resolution": ""
+    },
+    {
+      "id": "T21",
+      "status": "ABSENT",
+      "evidence": "The contact triad and craving chain are relationships in the source, not coordinated unrelated lessons.",
+      "resolution": ""
+    },
+    {
+      "id": "T22",
+      "status": "ABSENT",
+      "evidence": "No coach treatment or emotional reassurance; the author is explaining his proposed mechanism.",
+      "resolution": ""
+    },
+    {
+      "id": "T23",
+      "status": "ABSENT",
+      "evidence": "No generic reader scenery or invented author particular.",
+      "resolution": ""
+    },
+    {
+      "id": "T24",
+      "status": "ABSENT",
+      "evidence": "The evolutionary question develops the causal claim; it is not suspense for a generic answer.",
+      "resolution": ""
+    },
+    {
+      "id": "T25",
+      "status": "ABSENT",
+      "evidence": "The colons introduce a genuine explanation of canonical contact and a real analogy.",
+      "resolution": ""
+    },
+    {
+      "id": "T26",
+      "status": "ABSENT",
+      "evidence": "Contact recurs for the distinction; eye and eye-consciousness recur because co-development is the question.",
+      "resolution": ""
+    },
+    {
+      "id": "T27",
+      "status": "ABSENT",
+      "evidence": "None of the catalog tic terms newly appears; technical wording is specific.",
+      "resolution": ""
+    },
+    {
+      "id": "T28",
+      "status": "ABSENT",
+      "evidence": "The section ends by giving the reader the doctrinal term, not uplift.",
+      "resolution": ""
+    },
+    {
+      "id": "T29",
+      "status": "ABSENT",
+      "evidence": "The concluding sentences name origination of the world and saṃsāra; they do not restate the local-meeting hypothesis.",
+      "resolution": ""
+    },
+    {
+      "id": "C01",
+      "status": "ABSENT",
+      "evidence": "No inner-child naming in this span.",
+      "resolution": ""
+    },
+    {
+      "id": "C02",
+      "status": "ABSENT",
+      "evidence": "“those local meetings of the flows” denotes the prior gatherings; “SN 12.44” identifies which sutta resumes.",
+      "resolution": ""
+    },
+    {
+      "id": "C03",
+      "status": "ABSENT",
+      "evidence": "No invented life experience; the hypothesis and analogy came from the owner.",
+      "resolution": ""
+    },
+    {
+      "id": "C04",
+      "status": "ABSENT",
+      "evidence": "SN12.44/12.61 and the quote wording are retained, with author interpretation marked “I think”; no new external claim.",
+      "resolution": ""
+    }
+  ],
+  "review_files": {
+    "preservation": "preservation.json",
+    "cold_read_1": "cold_read_1.json",
+    "cold_read_2": "cold_read_2.json"
+  }
+}

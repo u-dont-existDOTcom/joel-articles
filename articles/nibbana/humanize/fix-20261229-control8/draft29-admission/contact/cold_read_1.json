@@ -1,0 +1,48 @@
+{
+  "schema": "JOEL_COLD_REVIEW_V1",
+  "role": "cold_read_1",
+  "candidate_sha256": "cfd946a24edc94af24629489c0a5b56841693cf62a5f7a1cfddb9d4c77439337",
+  "context_sha256": "1649ab1cbf3ebf6f8df12dcc5a63b1dc001fe1cd79e671ec97aa8fad48b207ff",
+  "source_sha256": "83ecf1de0346539fca0bdc2b0e88198d7514e43b51f262e17949565402cc8bb9",
+  "verdict": "PASS",
+  "unresolved": [],
+  "reviewer": {
+    "name": "cold_reader_a30",
+    "context_id": "cold_reader_a30",
+    "origin": "fresh no-context independent initial cold read; same reviewer exact-byte follow-up after initial rejection, not a new isolated read"
+  },
+  "evidence": "Reread the revised target within its actual neighboring text and compared source: the prior paragraph's local meetings now have an explicit name ('I call those local meetings of the flows \"initial contact\"'), and the author's hypothesis is marked as such ('I think they helped form both'). This resolves the earlier possible ambiguity between the local meetings and the eye/consciousness that arise from them. The SN 12.44 threefold meeting is still distinct from that hypothesis, and the SN 12.61 quotation stays literal in words. The evolutionary example supplies a reason for co-development rather than a detached teaching rule, with the question about sight applying it to the case at hand. Returning to SN 12.44 is a real change from the excursus to its next causal step. The concluding 'sutta-speak for saṃsāra' supplies the terminological link needed for the surrounding discussion; it is not simply a final moral. The dependency quotation and craving/clinging/becoming/birth chain justify B4/E15, O14, X1: preserve the causal succession and the source's stated quotation rather than delete the conjunctions or paraphrase scripture. D9 does not establish an editorial problem because the order is governed by distinguishing two meanings of contact then asking how the eye and seeing arose and what follows contact. B7 is justified because the last line names the relation to saṃsāra. No invented experience or stronger named-entity assertion appears.",
+  "resolved_tell_ids": [
+    "T01",
+    "T02",
+    "T03",
+    "T04",
+    "T05",
+    "T07",
+    "T08",
+    "T09",
+    "T11",
+    "T12",
+    "T13",
+    "T14",
+    "T15",
+    "T19",
+    "T20",
+    "T21",
+    "T24",
+    "T25",
+    "T26",
+    "T28",
+    "T29",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "resolved_lint_labels": [
+    "B4/E15 list or packed sentence",
+    "B7 short landing at paragraph end",
+    "D9 follows the source order",
+    "O14 two repeated \"and\"s or \"or\"s in one stretch: fine in speech (\"bread and butter and jam\"), Emulate's trick in a list (Joel 2026-10-07)",
+    "X1 \"X does not Y\" (Joel 2026-11-03: \"let's make sure \"X does not Y\" is changed in general that's super ai, humans don't use that so much\"): change it by default (Joel: \"super ai\"), keep it only where it is the clearest way to say it; say what to do, or what is so"
+  ]
+}

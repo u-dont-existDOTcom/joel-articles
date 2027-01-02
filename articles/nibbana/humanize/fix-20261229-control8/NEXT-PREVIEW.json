@@ -1,0 +1,69 @@
+{
+  "status": "Experimental preview candidate; not promoted and not a whole-document detector result.",
+  "base_candidate_sha256": "24f2fd1518f88432060197a8efac0651dba3692b854a3e7a39f7a4d5a2d2577a",
+  "preview_candidate_sha256": "a5cb5774eb9e64295a9ec39fcd29ba02d8ab8d4530c535a2a3c30821b5beff47",
+  "changes": [
+    {
+      "section": "Ignorance",
+      "before": "What keeps us getting tangled up over and over again is the first link in the Buddha’s explanation of dependent origination: ignorance (avijjā). We don’t understand dukkha itself, how we get ourselves into it by craving, how it ends or how to go about ending it (SN 12.2 and MN 9).",
+      "after": "We keep getting tangled up over and over again because we’re ignorant of dukkha itself, how we get ourselves into it by craving, how it ends and how to go about ending it. That’s the avijjā (ignorance) the Buddha starts his explanation of dependent origination with (SN 12.2 and MN 9).",
+      "preservation": "causal-first opening, fourfold ignorance, named first link and references retained; 54-word standalone result High window but short overview Possibly human."
+    },
+    {
+      "section": "Leper",
+      "before": "In MN 75 the Buddha gives a much grosser example of what we do with sensual pleasure. A leper scorches his itchy sores over hot coals because he gets relief from the itching. If he were well, the very same heat would just hurt.",
+      "after": "In MN 75 the Buddha gives a much grosser example of what we do with sensual pleasure. A leper gets relief from his itching by scorching his sores over hot coals, so what feels pleasurable to him is the very burning that would hurt him if he were well.",
+      "preservation": "MN 75, itching, burning, relief, sensual pleasure and counterfactual if well retained; clearer link between relief and pleasure; not yet checked."
+    },
+    {
+      "section": "Contact",
+      "before": "The contact he’s talking about is between all three of those.",
+      "after": "When the three meet, that’s contact.",
+      "preservation": "restores original concise definition, no new claim."
+    },
+    {
+      "section": "Contact",
+      "before": "I think the flows were already meeting up locally to help form both the eye and eye-consciousness.",
+      "after": "I think it took some of those little local MeetUps among the flows to help form both.",
+      "preservation": "explicit local meetings of flows helped form both previously named things; preserves personal hypothesis, not stronger or weaker."
+    }
+  ],
+  "locks": "Exact owner photon, money, jhana and father text retained; blue awareness/consciousness distinction and all other text unchanged.",
+  "architecture": "PASS: causal-first explanation follows DN 27; leper contrast stated in same sentence as relief; contact wording concretizes meeting of three and ties back to local MeetUps. All direct dependencies unchanged.",
+  "prediction": "Human throughout with repaired photon section still High; reduced Low windows at ignorance opening and leper example and Medium words at contact. Remaining short owner sentences may be lower; exact contextual result needed. Free whole draft test will decide which local candidates are safe to adopt and reveal new residuals.",
+  "method": "Free Substack secret draft preview only. No publication. Pay-per-scan testing stopped because shared account credit balance fell unexpectedly.",
+  "preview": {
+    "status": "Created private paid-subscriber preview; full body verified, no publication, no detector badge visible in connected tab. Joel must use his extension to obtain the free full result. Secret link deliberately excluded from public GitHub.",
+    "draft_title": "Nibbāna, revised draft (temp, delete after)",
+    "paragraphs": 302,
+    "rendered_body_sha256": "a13d828a9cdcae01a975a701da1ce545afe34158aaea11a0608dd561007d39ed",
+    "normalization": "302 paragraphs, joined with LF, no terminal newline; whitespace-collapsed body matches staged candidate except four ASCII apostrophes converted to curly apostrophes by Substack.",
+    "punctuation_deltas": [
+      {
+        "i": 56317,
+        "from": "'",
+        "to": "’",
+        "context": "n of consciousness. It's like the difference"
+      },
+      {
+        "i": 56478,
+        "from": "'",
+        "to": "’",
+        "context": "escribe both, and that's also common in a lo"
+      },
+      {
+        "i": 58055,
+        "from": "'",
+        "to": "’",
+        "context": "pe of fake happiness I'm talking about in a "
+      },
+      {
+        "i": 58390,
+        "from": "'",
+        "to": "’",
+        "context": " they grow older. That's how we all become a"
+      }
+    ],
+    "detector_status": "not run / not observed"
+  }
+}

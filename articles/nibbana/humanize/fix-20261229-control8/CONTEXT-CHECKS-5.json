@@ -1,0 +1,316 @@
+{
+  "date": "2026-12-30",
+  "source": "CONTEXT-REPAIR-4.txt",
+  "candidate": "CONTEXT-REPAIR-5.txt",
+  "status": "provisional transformation candidate awaiting Joel's free whole-article extension scan; not promotion or published",
+  "owner_authority": {
+    "record": "OWNER-UNWEAVING.json",
+    "exact": true,
+    "standalone": "129 provider words, Human High",
+    "in_context": {
+      "scope": "In the fifth-century Visuddhimagga, Buddhaghosa explained nibbāna by way of vāna, “binding” or “fastening.” Craving is what laces one becoming to the next. Ṭhānissaro Bhikkhu finds that derivation less academically strict but more illuminating, which is why he translates nibbāna as “unbinding.” I find that way of looking at it a lot more useful too.\nLong before Buddhaghosa came along, SN 1.23 described the arahants (fully enlightened ones) as the ones who’ve disentangled the “tangle within” and the “tangle without.” In Dhammapada 90 the liberated person has gotten rid of every last gantha (knot, tie or bond), and in Dhammapada 180 craving itself is called jālinī (net-like or ensnaring).\nSo the etymology for nibbana that I learned was a folk version, but “unweaving” is about as literal a description of what happened in my room as I can give you. Ordinarily when I’m sitting in my room, all those sensory flows have been woven together into one settled consciousness, which is what allows me to perceive \"the room\" (or \"the world\") as something I'm in. As long as there is something \"I\" am \"in\" then that's the kind of existence that keeps getting renewed through rebirth. What happened that other time in my room was the opposite, nothing holding on to anything, and thus nothing to exist as such. So I doubt all this talk of unbinding and disentangling in the suttas is a coincidence.\nEven in recollection meditation I’ve experienced a little bit of that unfastening. In AN 11.12 a noble disciple can get quite happy and at ease just by recollecting the Buddha, Dhamma or Saṅgha (the community of realized disciples), or by remembering their own ethical conduct, their generosity, or the good qualities they have in common with heavenly beings. Along with the ease and joy of recollection I sometimes physically feel my senses letting go of each other a little bit, instead of hanging together so well that I take it for granted I’m having one solid experience.",
+      "verified_exact": true,
+      "receipt": {
+        "snapshot": "- link:\n  - /url: \"#main-content\"\n  - text: Skip to main content\n- navigation:\n  - button [expanded]:\n  - link:\n    - /url: /\n  - link:\n    - /url: /dashboard\n    - generic: Text Detection\n  - link:\n    - /url: /image-detection\n    - generic: Image Detection\n  - link:\n    - /url: /video-detection\n    - generic: Video Detection\n    - generic: NEW\n  - heading [level=2]: HISTORY\n  - link:\n    - /url: /history\n    - generic: All Checks\n  - heading [level=2]: MORE FEATURES\n  - link:\n    - /url: /gmail\n    - generic: Gmail Integration\n  - link:\n    - /url: /apikey\n    - generic: API / MCP\n  - button:\n    - generic: See what’s new\n  - button:\n  - button:\n    - generic: More\n  - link:\n    - /url: /enterprise?source=dashboard_sidebar\n    - generic: Pangram for Organizations\n    - generic: LMS, API & custom solutions\n  - button:\n    - generic: View Plans\n    - generic: Currently on Pangram Individual\n- banner:\n  - button:\n  - generic: Credits\n  - progressbar\n  - generic: 1522 left\n  - generic: P\n  - generic: Individual\n  - generic: jim\n- main:\n  - region:\n    - generic: New\n    - paragraph: Spot AI images wherever you browse with the Chrome extension\n    - paragraph: Get a small label on images that are AI-generated.\n    - link:\n      - /url: /chrome/onboarding?flow=image\n      - text: Turn on auto-scan\n    - button: Dismiss\n  - button\n  - link:\n    - /url: /image-detection\n    - generic: 5 Credits/Image\n    - generic: Try image detection\n  - heading [level=1]:\n    - text: Detect AI\n    - emphasis: in text\n    - text: with\n  - tablist:\n    - tab [selected]: Text\n    - tab: Upload\n    - tab: URL\n  - generic: 1 Credit/100 Words\n  - tabpanel:\n    - textbox:\n      - /placeholder: Enter at least 50 words or drop a file or image to check for AI.\n    - status\n    - button:\n    - button: Try a sample text >\n    - text: Check for similarity\n    - generic: 1 credit / 100 words\n    - generic: Check for similarity to online and academic sources. Uses 1 additional credit per 100 words.\n    - checkbox\n    - checkbox\n    - button [disabled]: Check for AI\n  - status: Scan complete\n  - button [expanded]:\n    - generic: In the fifth-century Visuddhimagga, Buddhaghosa explained nibbāna by way of vāna, “binding” or “fastening.” Craving is what laces one becoming to the next. Ṭhānissaro Bhikkhu finds that derivation less academically strict but more illuminating, which is why he translates nibbāna as “unbinding.” I find that way of looking at it a lot more useful too. Long before Buddhaghosa came along, SN 1.23 described the arahants (fully enlightened ones) as the ones who’ve disentangled the “tangle within” and the “tangle without.” In Dhammapada 90 the liberated person has gotten rid of every last gantha (knot, tie or bond), and in Dhammapada 180 craving itself is called jālinī (net-like or ensnaring). So the etymology for nibbana that I learned was a folk version, but “unweaving” is about as literal a description of what happened in my room as I can give you. Ordinarily when I’m sitting in my room, all those sensory flows have been woven together into one settled consciousness, which is what allows me to perceive \"the room\" (or \"the world\") as something I'm in. As long as there is something \"I\" am \"in\" then that's the kind of existence that keeps getting renewed through rebirth. What happened that other time in my room was the opposite, nothing holding on to anything, and thus nothing to exist as such. So I doubt all this talk of unbinding and disentangling in the suttas is a coincidence. Even in recollection meditation I’ve experienced a little bit of that unfastening. In AN 11.12 a noble disciple can get quite happy and at ease just by recollecting the Buddha, Dhamma or Saṅgha (the community of realized disciples), or by remembering their own ethical conduct, their generosity, or the good qualities they have in common with heavenly beings. Along with the ease and joy of recollection I sometimes physically feel my senses letting go of each other a little bit, instead of hanging together so well that I take it for granted I’m having one solid experience.\n    - generic: Human\n    - text: View Results\n- list\n- alert\n- iframe\n- button:\n- dialog \"In the fifth-century\" [active]:\n  - generic: In the fifth-century\n  - banner:\n    - button \"Minimize\":\n    - button \"Fullscreen\":\n    - button \"New check\":\n    - generic: Credits\n    - progressbar \"Credits\"\n    - generic: 1522 left\n    - button \"Share\"\n    - button \"Download Report\":\n    - button \"More options\":\n  - heading \"In the fifth-century\" [level=1]\n  - button \"Edit text\":\n  - generic \"Human\":\n    - generic: Human\n  - generic: Dec 30, 2026 01:20 AM\n  - generic: 342 words\n  - button \"Copy document text\":\n  - button \"Highlight\":\n    - generic: Highlight\n  - generic: \"High confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n  - text: In the fifth-century Visuddhimagga, Buddhaghosa explained nibbāna by way of vāna, “binding” or “fastening.” Craving is what laces one becoming to the next. Ṭhānissaro Bhikkhu finds that derivation less academically strict but more illuminating, which is why he translates nibbāna as “unbinding.” I find that way of looking at it a lot more useful too. Long before Buddhaghosa came along, SN 1.23 described the arahants (fully enlightened ones) as the ones who’ve disentangled the “tangle within” and the “tangle without.” In Dhammapada 90 the liberated person has gotten rid of every last gantha (knot, tie or bond), and in Dhammapada 180 craving itself is called jālinī (net-like or ensnaring). So the etymology for nibbana that I learned was a folk version, but “unweaving” is about as literal a description of what happened in my room as I can give you. Ordinarily when I’m sitting in my room, all those sensory flows have been woven together into one settled consciousness, which is what allows me to perceive \"the room\" (or \"the world\") as something I'm in. As long as there is something \"I\" am \"in\" then that's the kind of existence that keeps getting renewed through rebirth. What happened that other time in my room was the opposite, nothing holding on to anything, and thus nothing to exist as such. So I doubt all this talk of unbinding and disentangling in the suttas is a coincidence. Even in recollection meditation I’ve experienced a little bit of that unfastening. In AN 11.12 a noble disciple can get quite happy and at ease just by recollecting the Buddha, Dhamma or Saṅgha (the community of realized disciples), or by remembering their own ethical conduct, their generosity, or the good qualities they have in common with heavenly beings. Along with the ease and joy of recollection I sometimes physically feel my senses letting go of each other a little bit, instead of hanging together so well that I take it for granted I’m having one solid experience.\n  - tablist:\n    - tab \"Overview\" [selected]:\n      - text: Overview\n    - tab \"Details\":\n      - text: Details\n    - tab \"Notes\":\n      - text: Notes\n  - tabpanel \"Overview\":\n    - heading \"Human Written\" [level=2]\n    - generic: 342 words scanned\n    - 'generic \"Detection model: Pangram 4.2\"':\n      - generic: Pangram\n      - generic: \"4.2\"\n    - generic: We believe that this entire text is human-written.\n    - generic: \"100\"\n    - generic: \"%\"\n    - generic: of this text is\n    - generic: Human Written\n    - generic: Was this result helpful?\n    - button \"Upvote result\":\n    - button \"Downvote result\":\n    - button \"Dismiss feedback\":\n    - link \"Incorrect result? Report it\":\n      - /url: /contact-us/incorrect-result?result=%2Fhistory%2F65711797-6453-4635-82ac-e98dd89884f2&from=https%3A%2F%2Fwww.pangram.com%2Fdashboard\n    - heading \"Similarity Analysis\" [level=2]\n    - button \"Check for Similarity 1 credit / 100 words\":\n      - generic: Check for Similarity\n      - generic: 1 credit / 100 words\n  - tabpanel \"Notes\"\n  - region \"Notifications (F8)\":\n    - list",
+        "windows": [
+          {
+            "label": "High confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+            "text": "In the fifth-century Visuddhimagga, Buddhaghosa explained nibbāna by way of vāna, “binding” or “fastening.” Craving is what laces one becoming to the next. Ṭhānissaro Bhikkhu finds that derivation less academically strict but more illuminating, which is why he translates nibbāna as “unbinding.” I find that way of looking at it a lot more useful too.\nLong before Buddhaghosa came along, SN 1.23 described the arahants (fully enlightened ones) as the ones who’ve disentangled the “tangle within” and the “tangle without.” In Dhammapada 90 the liberated person has gotten rid of every last gantha (knot, tie or bond), and in Dhammapada 180 craving itself is called jālinī (net-like or ensnaring).\nSo the etymology for nibbana that I learned was a folk version, but “unweaving” is about as literal a description of what happened in my room as I can give you. Ordinarily when I’m sitting in my room, all those sensory flows have been woven together into one settled consciousness, which is what allows me to perceive \"the room\" (or \"the world\") as something I'm in. As long as there is something \"I\" am \"in\" then that's the kind of existence that keeps getting renewed through rebirth. What happened that other time in my room was the opposite, nothing holding on to anything, and thus nothing to exist as such. So I doubt all this talk of unbinding and disentangling in the suttas is a coincidence.\nEven in recollection meditation I’ve experienced a little bit of that unfastening. In AN 11.12 a noble disciple can get quite happy and at ease just by recollecting the Buddha, Dhamma or Saṅgha (the community of realized disciples), or by remembering their own ethical conduct, their generosity, or the good qualities they have in common with heavenly beings. Along with the ease and joy of recollection I sometimes physically feel my senses letting go of each other a little bit, instead of hanging together so well that I take it for granted I’m having one solid experience."
+          }
+        ]
+      }
+    }
+  },
+  "checks": {
+    "units": [
+      {
+        "scope": {
+          "name": "Preservation of the Dhamma (council and oral transmission)",
+          "text": "The problem predates even that first council. In SN 16.13 Mahā Kassapa asks the Buddha why they’ve got more training rules than they used to and yet fewer monks are reaching final knowledge. In his reply the Buddha talks about how counterfeit Dhamma gradually displaces the real Dhamma.\nFor all that, I’m amazed at how well the words themselves have survived. People recited the suttas together for centuries, and we can actually compare several early collections that came down to us separately. The wording varies, things got moved around and stuff got added later, but just look at how much they agree on!",
+          "kind": "changed-unit"
+        },
+        "receipt": {
+          "snapshot": "  - generic: 1517 left\n    - paragraph: Get a small label on images that are AI-generated.\n    - generic: 1517 left\n  - generic: \"Low confidence · AI 100% · AI-assisted 0% · Human 0%:\"\n  - generic: \"High confidence · AI 100% · AI-assisted 0% · Human 0%:\"\n    - heading \"Possibly AI\" [level=2]\n    - generic: 106 words scanned\n    - 'generic \"Detection model: Pangram 4.2\"':\n    - paragraph: This text is too short to classify with certainty, but we believe it may be AI generated.\n      - generic: possibly AI\n      - /url: /contact-us/incorrect-result?result=%2Fhistory%2F4ee051c8-66a2-42ac-a90b-553a0038c0cb&from=https%3A%2F%2Fwww.pangram.com%2Fdashboard",
+          "windows": [
+            {
+              "label": "Low confidence · AI 100% · AI-assisted 0% · Human 0%: ",
+              "text": "The problem predates even that first council."
+            },
+            {
+              "label": "High confidence · AI 100% · AI-assisted 0% · Human 0%: ",
+              "text": " In SN 16.13 Mahā Kassapa asks the Buddha why they’ve got more training rules than they used to and yet fewer monks are reaching final knowledge. In his reply the Buddha talks about how counterfeit Dhamma gradually displaces the real Dhamma.\nFor all that, I’m amazed at how well the words themselves have survived. People recited the suttas together for centuries, and we can actually compare several early collections that came down to us separately. The wording varies, things got moved around and stuff got added later, but just look at how much they agree on!"
+            }
+          ]
+        }
+      },
+      {
+        "scope": {
+          "name": "Pain without anguish and what qualifies as arahantship",
+          "text": "Somebody could be functioning like a zombie on autopilot, have split-brain dissociation or even have a genuine no-self realization, and still have fetters that’ll get them reborn. To be an arahant and put an end to rebirth you’ve gotta lose all the fetters, right down to the subtlest unconscious belief in or craving for unified existence. So while feeling pain without anguish is a symptom of enlightenment, you can’t tell an arahant just by how they react to pain.\nBtw, suppose you managed to separate all the senses, and you were left with one single channel for pleasure and pain. You could still suffer. Pain is like a plane, and even that one channel gives it somewhere solid to land! When the unweaving is complete there’s nothing assembled that could suffer or lack anything, desire anything or gain or lose it, recognize anything or do anything. With the capacity for suffering gone, you might expect what remains to be neutral. But what seems to be left is supreme bliss. As Sāriputta put it in AN 9.34, “nibbāna is pleasant precisely where nothing is felt.”",
+          "kind": "changed-unit"
+        },
+        "receipt": {
+          "snapshot": "  - generic: 1515 left\n    - paragraph: Get a small label on images that are AI-generated.\n    - generic: 1515 left\n  - generic: \"High confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n  - generic: \"Medium confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n  - generic: \"Low confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n  - generic: \"Medium confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n  - generic: \"High confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n  - generic: \"Low confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n  - text: With the capacity for suffering gone, you might expect what remains to be neutral. But what seems to be left is supreme bliss.\n  - generic: \"Medium confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n    - heading \"Human Written\" [level=2]\n    - generic: 191 words scanned\n    - 'generic \"Detection model: Pangram 4.2\"':\n    - generic: Human Written\n      - /url: /contact-us/incorrect-result?result=%2Fhistory%2F2c06e97f-428e-44ef-b6cb-eab56dd1417d&from=https%3A%2F%2Fwww.pangram.com%2Fdashboard",
+          "windows": [
+            {
+              "label": "High confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+              "text": "Somebody could be functioning like a zombie on autopilot, have split-brain dissociation or even have a genuine no-self realization, and still have fetters that’ll get them reborn. To be an arahant and put an end to rebirth you’ve gotta lose all the fetters, right down to the subtlest unconscious belief in or craving for unified existence."
+            },
+            {
+              "label": "Medium confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+              "text": " So while feeling pain without anguish is a symptom of enlightenment, you can’t tell an arahant just by how they react to pain.\nBtw, suppose you managed to separate all the senses, and you were left with one single channel for pleasure and pain."
+            },
+            {
+              "label": "Low confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+              "text": " You could still suffer."
+            },
+            {
+              "label": "Medium confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+              "text": " Pain is like a plane, and even that one channel gives it somewhere solid to land!"
+            },
+            {
+              "label": "High confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+              "text": " When the unweaving is complete there’s nothing assembled that could suffer or lack anything, desire anything or gain or lose it, recognize anything or do anything."
+            },
+            {
+              "label": "Low confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+              "text": " With the capacity for suffering gone, you might expect what remains to be neutral. But what seems to be left is supreme bliss."
+            },
+            {
+              "label": "Medium confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+              "text": " As Sāriputta put it in AN 9.34, “nibbāna is pleasant precisely where nothing is felt.”"
+            }
+          ]
+        }
+      },
+      {
+        "scope": {
+          "name": "Light, death and Dzogchen",
+          "text": "The way Tibetan Dzogchen Buddhism understands light and matter is pretty close to the way I understand them. The elements are essentially light and matter is just that light condensed, though they see ultimate reality as more unified than I do. There are even accounts of Dzogchen masters’ bodies dissolving into rainbow lights when they died, as recently as the 20th century! A Catholic priest investigated one such case, and we’ve got an account of another from the dying master’s own nephew, Namkhai Norbu Rinpoche. I go into the comparison with Dzogchen in the research report.",
+          "kind": "changed-unit"
+        },
+        "receipt": {
+          "snapshot": "  - generic: 1514 left\n    - paragraph: Get a small label on images that are AI-generated.\n    - generic: 1514 left\n  - generic: \"Low confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n    - heading \"Possibly human\" [level=2]\n    - generic: 98 words scanned\n    - 'generic \"Detection model: Pangram 4.2\"':\n    - paragraph: This text is too short to classify with certainty, but we believe it may be human written.\n      - generic: possibly human\n      - /url: /contact-us/incorrect-result?result=%2Fhistory%2F82cafbd7-2011-4f40-873b-253f88acb573&from=https%3A%2F%2Fwww.pangram.com%2Fdashboard",
+          "windows": [
+            {
+              "label": "Low confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+              "text": "The way Tibetan Dzogchen Buddhism understands light and matter is pretty close to the way I understand them. The elements are essentially light and matter is just that light condensed, though they see ultimate reality as more unified than I do. There are even accounts of Dzogchen masters’ bodies dissolving into rainbow lights when they died, as recently as the 20th century! A Catholic priest investigated one such case, and we’ve got an account of another from the dying master’s own nephew, Namkhai Norbu Rinpoche. I go into the comparison with Dzogchen in the research report."
+            }
+          ]
+        }
+      },
+      {
+        "scope": {
+          "name": "Living arahant and constructed functioning",
+          "text": "You can see that distinction in Iti 44 in the description of an arahant who’s still alive. They’ve lost the craving for existence that would’ve gotten them reborn, yet they’ve still got preferences and feel pleasure and pain. Outside the actual nibbāna meditation, everything that had to be assembled for them to function and feel those things is still working. So that kind of constructed functioning, in which dukkha (suffering or unsatisfactoriness) is still possible, is what I mean by “saṃsāric” in this article.",
+          "kind": "changed-unit"
+        },
+        "receipt": {
+          "snapshot": "  - generic: 1513 left\n    - paragraph: Get a small label on images that are AI-generated.\n    - generic: 1513 left\n  - generic: \"Low confidence · AI 0% · AI-assisted 100% · Human 0%:\"\n  - generic: \"Medium confidence · AI 0% · AI-assisted 100% · Human 0%:\"\n  - generic: \"Low confidence · AI 0% · AI-assisted 100% · Human 0%:\"\n    - heading \"Possibly AI-assisted\" [level=2]\n    - generic: 88 words scanned\n    - 'generic \"Detection model: Pangram 4.2\"':\n      - generic: possibly AI-assisted\n      - /url: /contact-us/incorrect-result?result=%2Fhistory%2F061d4881-4d5c-4e7c-afa8-28cbb1797af7&from=https%3A%2F%2Fwww.pangram.com%2Fdashboard",
+          "windows": [
+            {
+              "label": "Low confidence · AI 0% · AI-assisted 100% · Human 0%: ",
+              "text": "You can see that distinction in Iti 44 in the description of an arahant who’s still alive."
+            },
+            {
+              "label": "Medium confidence · AI 0% · AI-assisted 100% · Human 0%: ",
+              "text": " They’ve lost the craving for existence that would’ve gotten them reborn, yet they’ve still got preferences and feel pleasure and pain."
+            },
+            {
+              "label": "Low confidence · AI 0% · AI-assisted 100% · Human 0%: ",
+              "text": " Outside the actual nibbāna meditation, everything that had to be assembled for them to function and feel those things is still working. So that kind of constructed functioning, in which dukkha (suffering or unsatisfactoriness) is still possible, is what I mean by “saṃsāric” in this article."
+            }
+          ]
+        }
+      }
+    ],
+    "contexts": [
+      {
+        "scope": {
+          "name": "Pain without anguish and what qualifies as arahantship",
+          "text": "The main question for me and for the Buddha is whether the capacity for suffering (dukkha) remains. Taking a look at studies on automatic action and split-brain patients, it’s clear that people can function without feeling an inner controller, yet they still feel pain. It takes more reflective consciousness to get anguished about the pain than it does just to feel it. SN 36.6 describes two darts, where the ordinary person struck by pain also sorrows, grieves, etc, while the fully liberated person (arahant) feels the bodily dart alone when not in nibbāna.\nSomebody could be functioning like a zombie on autopilot, have split-brain dissociation or even have a genuine no-self realization, and still have fetters that’ll get them reborn. To be an arahant and put an end to rebirth you’ve gotta lose all the fetters, right down to the subtlest unconscious belief in or craving for unified existence. So while feeling pain without anguish is a symptom of enlightenment, you can’t tell an arahant just by how they react to pain.\nBtw, suppose you managed to separate all the senses, and you were left with one single channel for pleasure and pain. You could still suffer. Pain is like a plane, and even that one channel gives it somewhere solid to land! When the unweaving is complete there’s nothing assembled that could suffer or lack anything, desire anything or gain or lose it, recognize anything or do anything. With the capacity for suffering gone, you might expect what remains to be neutral. But what seems to be left is supreme bliss. As Sāriputta put it in AN 9.34, “nibbāna is pleasant precisely where nothing is felt.”\nIn my experience, per the Bāhiya instructions, any sensation can be a gateway into nibbāna: one apparent sound can break apart into the many waves composing it before hearing disappears entirely. As the room unweaving experience deepened, all senses disappeared, except for luminous bliss flows.",
+          "changeIndex": 1
+        },
+        "receipt": {
+          "snapshot": "  - generic: 1509 left\n    - paragraph: Get a small label on images that are AI-generated.\n    - generic: 1509 left\n  - generic: \"High confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n  - generic: \"Medium confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n  - generic: \"High confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n  - generic: \"Medium confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n  - text: But what seems to be left is supreme bliss.\n  - generic: \"High confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n    - heading \"Human Written\" [level=2]\n    - generic: 332 words scanned\n    - 'generic \"Detection model: Pangram 4.2\"':\n    - generic: Human Written\n      - /url: /contact-us/incorrect-result?result=%2Fhistory%2F48c68f8b-fa79-4e7c-b8a5-b2df009c45bc&from=https%3A%2F%2Fwww.pangram.com%2Fdashboard",
+          "windows": [
+            {
+              "label": "High confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+              "text": "The main question for me and for the Buddha is whether the capacity for suffering (dukkha) remains. Taking a look at studies on automatic action and split-brain patients, it’s clear that people can function without feeling an inner controller, yet they still feel pain. It takes more reflective consciousness to get anguished about the pain than it does just to feel it. SN 36.6 describes two darts, where the ordinary person struck by pain also sorrows, grieves, etc, while the fully liberated person (arahant) feels the bodily dart alone when not in nibbāna.\nSomebody could be functioning like a zombie on autopilot, have split-brain dissociation or even have a genuine no-self realization, and still have fetters that’ll get them reborn. To be an arahant and put an end to rebirth you’ve gotta lose all the fetters, right down to the subtlest unconscious belief in or craving for unified existence. So while feeling pain without anguish is a symptom of enlightenment, you can’t tell an arahant just by how they react to pain.\nBtw, suppose you managed to separate all the senses, and you were left with one single channel for pleasure and pain."
+            },
+            {
+              "label": "Medium confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+              "text": " You could still suffer."
+            },
+            {
+              "label": "High confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+              "text": " Pain is like a plane, and even that one channel gives it somewhere solid to land! When the unweaving is complete there’s nothing assembled that could suffer or lack anything, desire anything or gain or lose it, recognize anything or do anything. With the capacity for suffering gone, you might expect what remains to be neutral."
+            },
+            {
+              "label": "Medium confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+              "text": " But what seems to be left is supreme bliss."
+            },
+            {
+              "label": "High confidence · AI 0% · AI-assisted 0% · Human 100%: ",
+              "text": " As Sāriputta put it in AN 9.34, “nibbāna is pleasant precisely where nothing is felt.”\nIn my experience, per the Bāhiya instructions, any sensation can be a gateway into nibbāna: one apparent sound can break apart into the many waves composing it before hearing disappears entirely. As the room unweaving experience deepened, all senses disappeared, except for luminous bliss flows."
+            }
+          ]
+        },
+        "cost": 1
+      },
+      {
+        "scope": {
+          "name": "Light, death and Dzogchen",
+          "text": "Well, why would you need a sun to light up light? The light I’m talking about doesn’t come from objects in the material world. It can be perceived as that world without being one of the objects in it. And until you’ve assembled a body and a world for it to stand on, nothing can find any footing. For the very same reason there’s nowhere for suffering to land (or sprout from).\nYou’ve probably heard “go into the light” in connection with near-death experiences. Some Christian gnostic traditions and the Tibetan Book of the Dead even get into which light to enter and what to say to avoid being reborn.\nThe way Tibetan Dzogchen Buddhism understands light and matter is pretty close to the way I understand them. The elements are essentially light and matter is just that light condensed, though they see ultimate reality as more unified than I do. There are even accounts of Dzogchen masters’ bodies dissolving into rainbow lights when they died, as recently as the 20th century! A Catholic priest investigated one such case, and we’ve got an account of another from the dying master’s own nephew, Namkhai Norbu Rinpoche. I go into the comparison with Dzogchen in the research report.\nNow in Ud 8.3 nibbāna is called asaṅkhata. If you go with the usual translation by Bhikkhus Sujato and Bodhi, “unconditioned/independent,” you can pretty much trash my whole theory, because light depends on conditions.",
+          "changeIndex": 2
+        },
+        "receipt": {
+          "snapshot": "  - generic: 1506 left\n    - paragraph: Get a small label on images that are AI-generated.\n    - generic: 1506 left\n  - generic: \"Low confidence · AI 0% · AI-assisted 100% · Human 0%:\"\n  - generic: \"Medium confidence · AI 0% · AI-assisted 100% · Human 0%:\"\n  - generic: \"Low confidence · AI 0% · AI-assisted 100% · Human 0%:\"\n  - generic: \"Low confidence · AI 0% · AI-assisted 20% · Human 80%:\"\n    - generic: 250 words scanned\n    - 'generic \"Detection model: Pangram 4.2\"':\n      - /url: /contact-us/incorrect-result?result=%2Fhistory%2F08c59bcf-1f7f-425c-9019-2c727534f8b5&from=https%3A%2F%2Fwww.pangram.com%2Fdashboard",
+          "windows": [
+            {
+              "label": "Low confidence · AI 0% · AI-assisted 100% · Human 0%: ",
+              "text": "Well, why would you need a sun to light up light? The light I’m talking about doesn’t come from objects in the material world. It can be perceived as that world without being one of the objects in it. And until you’ve assembled a body and a world for it to stand on, nothing can find any footing. For the very same reason there’s nowhere for suffering to land (or sprout from).\nYou’ve probably heard “go into the light” in connection with near-death experiences. Some Christian gnostic traditions and the Tibetan Book of the Dead even get into which light to enter and what to say to avoid being reborn."
+            },
+            {
+              "label": "Medium confidence · AI 0% · AI-assisted 100% · Human 0%: ",
+              "text": "\nThe way Tibetan Dzogchen Buddhism understands light and matter is pretty close to the way I understand them."
+            },
+            {
+              "label": "Low confidence · AI 0% · AI-assisted 100% · Human 0%: ",
+              "text": " The elements are essentially light and matter is just that light condensed, though they see ultimate reality as more unified than I do. There are even accounts of Dzogchen masters’ bodies dissolving into rainbow lights when they died, as recently as the 20th century! A Catholic priest investigated one such case, and we’ve got an account of another from the dying master’s own nephew, Namkhai Norbu Rinpoche. I go into the comparison with Dzogchen in the research report."
+            },
+            {
+              "label": "Low confidence · AI 0% · AI-assisted 20% · Human 80%: ",
+              "text": "\nNow in Ud 8.3 nibbāna is called asaṅkhata. If you go with the usual translation by Bhikkhus Sujato and Bodhi, “unconditioned/independent,” you can pretty much trash my whole theory, because light depends on conditions."
+            }
+          ]
+        },
+        "cost": 1
+      }
+    ],
+    "exact_input_match_for_all": true,
+    "model": "Pangram 4.2",
+    "note": "Scope results cannot be compared to whole-report windows as a controlled experiment; related passages share context. No independent audit or authorship proof claimed."
+  },
+  "dispositions": [
+    {
+      "section": "Preservation of the Dhamma (council and oral transmission)",
+      "decision": "restore prior Human whole-report wording; rewrite Possibly AI, High AI over most of tested unit"
+    },
+    {
+      "section": "Pain without anguish and what qualifies as arahantship",
+      "decision": "retain provisional rewrite; context 100% Human, 311 High / 15 Medium / 0 Low whitespace words in full contextual scope (window split counts), editorial preservation checked"
+    },
+    {
+      "section": "Light, death and Dzogchen",
+      "decision": "restore prior Human whole-report wording; rewrite contextual AI-assisted regression"
+    },
+    {
+      "section": "Living arahant and constructed functioning",
+      "decision": "restore prior Human whole-report wording; rewrite Possibly AI-assisted"
+    }
+  ],
+  "assembly": {
+    "source": "CONTEXT-REPAIR-4.txt",
+    "exact_unique_replacements": [
+      {
+        "before": "So I got the etymology wrong. But think of what happened to the colors in my room. Normally all those sensory flows are woven together into one settled consciousness, and I perceive a room around me, a world to live in. That’s the kind of existence that keeps getting renewed with each new birth. On that other occasion the flows actually came unfastened from each other. So when the suttas talk about unbinding and disentangling I doubt it’s a coincidence, and I can’t think of a more literal way to describe what happened than “unweaving.”",
+        "after": "So the etymology for nibbana that I learned was a folk version, but “unweaving” is about as literal a description of what happened in my room as I can give you. Ordinarily when I’m sitting in my room, all those sensory flows have been woven together into one settled consciousness, which is what allows me to perceive \"the room\" (or \"the world\") as something I'm in. As long as there is something \"I\" am \"in\" then that's the kind of existence that keeps getting renewed through rebirth. What happened that other time in my room was the opposite, nothing holding on to anything, and thus nothing to exist as such. So I doubt all this talk of unbinding and disentangling in the suttas is a coincidence."
+      },
+      {
+        "before": "But don’t get it twisted: zombie-like functioning on autopilot, split-brain dissociation, and even a true no-self realization can all occur without making anyone an arahant. Pain without anguish is a symptom of enlightenment, not the definition. An arahant is defined by the complete release of even the subtlest unconscious belief in or craving for unified existence – the full loss of the fetters – which is what ends rebirth.\nBtw, even if you managed to separate all the senses, you could still suffer. Suppose you were down to one single channel and all you could feel was pleasure and pain. Pain would still be in there, because pain is like a plane: it can only land if there’s somewhere solid to land, and even one channel gives it that. During full unweaving, no assembled system remains that could suffer, lack, desire, gain, lose, recognize, or do anything. You might expect neutrality when the capacity for suffering is released, but what seems to be left is supreme bliss. As Sāriputta put it in AN 9.34, “nibbāna is pleasant precisely where nothing is felt.”",
+        "after": "Somebody could be functioning like a zombie on autopilot, have split-brain dissociation or even have a genuine no-self realization, and still have fetters that’ll get them reborn. To be an arahant and put an end to rebirth you’ve gotta lose all the fetters, right down to the subtlest unconscious belief in or craving for unified existence. So while feeling pain without anguish is a symptom of enlightenment, you can’t tell an arahant just by how they react to pain.\nBtw, suppose you managed to separate all the senses, and you were left with one single channel for pleasure and pain. You could still suffer. Pain is like a plane, and even that one channel gives it somewhere solid to land! When the unweaving is complete there’s nothing assembled that could suffer or lack anything, desire anything or gain or lose it, recognize anything or do anything. With the capacity for suffering gone, you might expect what remains to be neutral. But what seems to be left is supreme bliss. As Sāriputta put it in AN 9.34, “nibbāna is pleasant precisely where nothing is felt.”"
+      }
+    ],
+    "words": 16583,
+    "retains_other_previous_authority": true,
+    "master_unchanged": true
+  },
+  "preview": {
+    "expected": 95274,
+    "observed": 95274,
+    "paragraphs": 299,
+    "deltas": [
+      {
+        "i": 45993,
+        "from": "\"",
+        "to": "“"
+      },
+      {
+        "i": 46002,
+        "from": "\"",
+        "to": "”"
+      },
+      {
+        "i": 46008,
+        "from": "\"",
+        "to": "“"
+      },
+      {
+        "i": 46018,
+        "from": "\"",
+        "to": "”"
+      },
+      {
+        "i": 46035,
+        "from": "'",
+        "to": "’"
+      },
+      {
+        "i": 46072,
+        "from": "\"",
+        "to": "“"
+      },
+      {
+        "i": 46074,
+        "from": "\"",
+        "to": "”"
+      },
+      {
+        "i": 46079,
+        "from": "\"",
+        "to": "“"
+      },
+      {
+        "i": 46082,
+        "from": "\"",
+        "to": "”"
+      },
+      {
+        "i": 46093,
+        "from": "'",
+        "to": "’"
+      },
+      {
+        "i": 56456,
+        "from": "'",
+        "to": "’"
+      },
+      {
+        "i": 56617,
+        "from": "'",
+        "to": "’"
+      },
+      {
+        "i": 58194,
+        "from": "'",
+        "to": "’"
+      },
+      {
+        "i": 58529,
+        "from": "'",
+        "to": "’"
+      },
+      {
+        "i": 72007,
+        "from": "'",
+        "to": "’"
+      }
+    ],
+    "exactExceptPunctuation": true,
+    "description": "Unpublished Substack paid subscriber view, verified all 299 body paragraphs. Secret preview link delivered to Joel separately; not committed.",
+    "test_status": "No new whole-article result yet"
+  },
+  "next": "Joel: scan verified unpublished preview using free browser extension and send Pangram share link. Reconcile actual window deltas; preserve owner-final rewrites and stop blind local polishing for council, Iti 44 and Dzogchen—the same architecture has not cured the underlying weakness, and all earlier measured versions are Human. Use a structurally different source-led or owner rewrite when a fresh whole result establishes remaining priority.",
+  "remaining": "Latest full report (prior assembly) 100% Human, 85.43% High. No new overall estimate."
+}

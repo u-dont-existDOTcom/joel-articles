@@ -1,0 +1,109 @@
+{
+  "status": "reserved prediction only; no paid submissions yet",
+  "prior_full_report": "REPORT-10.json",
+  "cases": [
+    {
+      "key": "nde-comparison-whole-thought",
+      "i": 95,
+      "after": "The closest comparison I’ve found for seeing from outside the body’s usual vantage point is in reports of near-death experiences (which, btw, are even more interesting than reading “trip reports.”). In some of the out-of-body accounts, people describe seeing things from impossible angles, and some of what they saw was actually verified by others in the room (for more detail on that, see this systematic analysis of near-death reports, the AWARE-II cardiac-arrest study, and a recent veridical-NDE evidence scale). In my case I wasn’t floating around noticing specific details, though.",
+      "read": "The previous p94 just limited the room experience, so reader wants the closest comparison. Old “The closest comparison that’s worth mentioning” and last “They might still help explain what I mean by an experience that wasn’t limited by the body’s vantage point anymore” announce the same comparison twice; remove last only after moving unique criterion to opening. Then evidence explains why NDE parallel worth considering; difference supplies limit, end. No new evidence/claim; citation anchors unchanged. Second read: avoid ‘perception...out-of-body perception’ and the ambiguous 'unlike them' after 'others in the room'; explicitly identify NDE reports, then what was verified, then contrast author's experience.",
+      "prediction": "Human 100%; all High, or short seam only. Previous 32 M words in exact full scan; standalone comparison is not same scope.",
+      "chance": 0.85,
+      "before": "The closest comparison that’s worth mentioning is the out-of-body perception in some near-death experiences (which, btw, are even more interesting than reading “trip reports.”). You’ll see reports where people are seeing things from impossible angles, and some of these were actually verified by others in the room (for more detail on that, see this systematic analysis of near-death reports, the AWARE-II cardiac-arrest study, and a recent veridical-NDE evidence scale). Unlike those reports, though, I wasn’t floating around noticing specific details. They might still help explain what I mean by an experience that wasn’t limited by the body’s vantage point anymore.",
+      "prev": "The light flows were each presenting every other flow from every corner and angle, with no overall background experience containing them. What appeared may still have been conditioned by the room my body had just perceived. I’m hardly claiming all of reality everywhere was on display, nor did it need to be.",
+      "next": "I had already gone thru the formless absorption of nothingness before the room event, and I had also experienced being everything as cosmic consciousness. Neither one liberated me the way nibbāna did. Even if you’ve never been in either of those states, I think you can imagine them: take everything away and you’ve got nothing, or expand the one experience you’re having now till it includes the whole universe.",
+      "boundary": "The closest comparison I’ve found for seeing from outside the body’s usual vantage point is in reports of near-death experiences (which, btw, are even more interesting than reading “trip reports.”). In some of the out-of-body accounts, people describe seeing things from impossible angles, and some of what they saw was actually verified by others in the room (for more detail on that, see this systematic analysis of near-death reports, the AWARE-II cardiac-arrest study, and a recent veridical-NDE evidence scale). In my case I wasn’t floating around noticing specific details, though.",
+      "oldWindows": [
+        {
+          "confidence": "Medium",
+          "text": "Unlike those reports, though, I wasn’t floating around noticing specific details. They might still help explain what I mean by an experience that wasn’t limited by the body’s vantage point anymore."
+        }
+      ]
+    },
+    {
+      "key": "touching-nibbana-connection",
+      "i": 156,
+      "after": "But in AN 6.46 monastics touch the “deathless element” with the body. In AN 9.43-45 even the formless liberations can be touched by a “body-witness.” To qualify as “liberated both ways” you have to have made contact with cessation and gotten rid of the taints. And touching cessation doesn’t mean feeling something: Sāriputta explains in AN 9.34 that the very fact that you don’t feel anything in cessation is what’s pleasant about it.",
+      "read": "Prior p155 presents Brahmāli's idea-only interpretation; the generic topic announcement “Then there’s all this business of touching” gives no reason to delay the first evidence, and can be cut with the contrast 'But' without losing any claim. Keep each distinct textual example and p157’s combined touch/enter inference. AN 9.34 needs its relevance made explicit: if touching and bodily witness, why absence of feeling? Connect that exact objection to quoted pleasantness, from source. Source-only reader identified the last join, not redundant citations.",
+      "prediction": "Human 100%; target High; standalone 'But' requires preceding context, may be Medium if not included.",
+      "chance": 0.84,
+      "before": "Then there’s all this business of touching. In AN 6.46 monastics touch the “deathless element” with the body. In AN 9.43-45 even the formless liberations can be touched by a “body-witness.” To qualify as “liberated both ways” you have to have made contact with cessation and gotten rid of the taints. Sāriputta even explains in AN 9.34 how the very fact that you don’t feel anything in cessation is what’s pleasant about it.",
+      "prev": "Arahants even described their nibbāna samādhis. In AN 10.7, for instance, Sāriputta isn’t perceiving earth, water or any of the usual objects of perception. All he perceives is “the cessation of becoming is nibbāna.” In AN 10.6 it’s “this is peaceful, this is sublime… nibbāna” and nothing else. See also AN 11.7 and AN 3.32. (Bhikkhu Brahmāli thinks what they’re perceiving is an idea about nibbāna. His paper is here and I get into it in the research report.)",
+      "next": "Ud 8.1 calls nibbāna tadāyatanaṃ (“that sphere”), the same word used for the spheres you enter in meditation. I don’t see how you “touch” and “enter” a sphere that’s just a philosophical abstraction.",
+      "boundary": "But in AN 6.46 monastics touch the “deathless element” with the body. In AN 9.43-45 even the formless liberations can be touched by a “body-witness.” To qualify as “liberated both ways” you have to have made contact with cessation and gotten rid of the taints. And touching cessation doesn’t mean feeling something: Sāriputta explains in AN 9.34 that the very fact that you don’t feel anything in cessation is what’s pleasant about it.",
+      "oldWindows": [
+        {
+          "confidence": "Low",
+          "text": "Then there’s all this business of touching."
+        }
+      ]
+    },
+    {
+      "key": "fingers-return-direct",
+      "i": 158,
+      "after": "In that nibbāna episode with my fingers there were just 10 blissful flows of light, each doing fine on its own the way the colors were in my room. Then suddenly, “Oh, those are just my fingers!” Where did the guy whose fingers they were come from?",
+      "read": "Past p102–103 already gave exact finger episode and quote. “Anyway, back to my fingers” announces but doesn't explain where returning, then 'as long as there were just those' forces reader to recover antecedent. Relocate the fingers reference to the remembered event itself, retain ten separate blissful flows, colors-room parallel, sudden ownership and question that motivates p159's speculation. Source-only critic found no lost claim here: the parallel isn't redundancy and should stay. No new metaphysical conclusion. Remove 'those' from standalone since the preceding sentence is a doctrinal citation, not a numerical account; use 'that nibbāna episode' as concrete retrievable referent.",
+      "prediction": "High across changed paragraph in local standalone check; short text caution.",
+      "chance": 0.85,
+      "before": "Anyway, back to my fingers. As long as there were just those 10 blissful flows of light, each one was doing fine on its own, the way the colors were in my room. Then suddenly, “Oh, those are just my fingers!” Where did the guy whose fingers they were come from?",
+      "prev": "Ud 8.1 calls nibbāna tadāyatanaṃ (“that sphere”), the same word used for the spheres you enter in meditation. I don’t see how you “touch” and “enter” a sphere that’s just a philosophical abstraction.",
+      "next": "I think the whole process of assembling a “world” starts with these appearances, or awareness flows, getting together locally, kind of like a MeetUp group. (MeetUp actually banned me for trying to organize a study group about this, which may be why I’m a Substack author instead of the next Jim Jones.)",
+      "boundary": "In that nibbāna episode with my fingers there were just 10 blissful flows of light, each doing fine on its own the way the colors were in my room. Then suddenly, “Oh, those are just my fingers!” Where did the guy whose fingers they were come from?\n\nI think the whole process of assembling a “world” starts with these appearances, or awareness flows, getting together locally, kind of like a MeetUp group. (MeetUp actually banned me for trying to organize a study group about this, which may be why I’m a Substack author instead of the next Jim Jones.)",
+      "oldWindows": [
+        {
+          "confidence": "Low",
+          "text": "Anyway, back to my fingers."
+        },
+        {
+          "confidence": "Medium",
+          "text": "Then suddenly, “Oh, those are just my fingers!” Where did the guy whose fingers they were come from?"
+        }
+      ]
+    },
+    {
+      "key": "bliss-aftercare",
+      "i": 185,
+      "after": "Btw, suppose you managed to separate all the senses, and you were left with one single channel for pleasure and pain. You could still suffer. Pain is like a plane, and even that one channel gives it somewhere solid to land! When the unweaving is complete there’s nothing assembled that could suffer or lack anything, desire anything or gain or lose it, recognize anything or do anything. You might expect what remains to be neutral, but what seems to be left is supreme bliss. As Sāriputta put it in AN 9.34, “nibbāna is pleasant precisely where nothing is felt.”",
+      "read": "Reader needs the distinction between separated but still functioning feeling channel (plane analogy) and full unweaving. The sentence 'With the capacity for suffering gone, you might expect what remains to be neutral' recaps the exact immediate prior 'nothing assembled that could suffer'; omission of the subordinate phrase loses no independent fact because contrast is explicit. Connect expectation and unexpected bliss in one sentence, preserve full list, uncertainty 'seems,' Sāriputta quote, and next sensation-gateway discussion. Do not alter the short 'You could still suffer' which does real payoff work.",
+      "prediction": "Human 100%; final contrast High rather than separated Medium last sentence; short seam 'You could still suffer' may persist.",
+      "chance": 0.86,
+      "before": "Btw, suppose you managed to separate all the senses, and you were left with one single channel for pleasure and pain. You could still suffer. Pain is like a plane, and even that one channel gives it somewhere solid to land! When the unweaving is complete there’s nothing assembled that could suffer or lack anything, desire anything or gain or lose it, recognize anything or do anything. With the capacity for suffering gone, you might expect what remains to be neutral. But what seems to be left is supreme bliss. As Sāriputta put it in AN 9.34, “nibbāna is pleasant precisely where nothing is felt.”",
+      "prev": "Somebody could be functioning like a zombie on autopilot, have split-brain dissociation or even have a genuine no-self realization, and still have fetters that’ll get them reborn. To be an arahant and put an end to rebirth you’ve gotta lose all the fetters, right down to the subtlest unconscious belief in or craving for unified existence. So while feeling pain without anguish is a symptom of enlightenment, you can’t tell an arahant just by how they react to pain.",
+      "next": "In my experience, per the Bāhiya instructions, any sensation can be a gateway into nibbāna: one apparent sound can break apart into the many waves composing it before hearing disappears entirely. As the room unweaving experience deepened, all senses disappeared, except for luminous bliss flows.",
+      "boundary": "Btw, suppose you managed to separate all the senses, and you were left with one single channel for pleasure and pain. You could still suffer. Pain is like a plane, and even that one channel gives it somewhere solid to land! When the unweaving is complete there’s nothing assembled that could suffer or lack anything, desire anything or gain or lose it, recognize anything or do anything. You might expect what remains to be neutral, but what seems to be left is supreme bliss. As Sāriputta put it in AN 9.34, “nibbāna is pleasant precisely where nothing is felt.”",
+      "oldWindows": [
+        {
+          "confidence": "Medium",
+          "text": "You could still suffer."
+        },
+        {
+          "confidence": "Medium",
+          "text": "But what seems to be left is supreme bliss."
+        }
+      ]
+    },
+    {
+      "key": "light-footing",
+      "i": 196,
+      "after": "Well, why would you need a sun to light up light? The light I’m talking about can be what you perceive as the world, rather than coming from objects in that world. Until there’s an assembled body and a world for it to stand on, there’s no footing for anything, no place for suffering to land or sprout from.",
+      "read": "p195 asks why no solar light or darkness; distinguish light flows that are the perceived world, not illumination from objects within it. Old two light sentences divide one contrast into explanation then its reversal. Old 'nothing can find any footing, including suffering' and 'It hasn’t got anywhere to land (or sprout from)' overlap; merge while retaining general absence of footing and both images of suffering landing/sprouting. Do not introduce scientific certainty or remove 'can be'. Opening rhetorical question already supplies payoff and should stay.",
+      "prediction": "High except possible very short opening rhetorical sentence, 100% Human.",
+      "chance": 0.84,
+      "before": "Well, why would you need a sun to light up light? The light I’m talking about doesn’t come from objects in the material world. The light itself can be what you perceive as that world, without being one of its objects. Until you’ve assembled a body and a world for that body to stand on, nothing can find any footing, including suffering. It hasn’t got anywhere to land (or sprout from).",
+      "prev": "And in the very last verse of the Bāhiya Sutta (Ud 1.10) there’s that same “no footing” business again. The stars don’t shine there, the sun and moon don’t give any light and yet there’s no darkness either!",
+      "next": "You’ve probably heard “go into the light” in connection with near-death experiences. Some Christian gnostic traditions and the Tibetan Book of the Dead even get into which light to enter and what to say to avoid being reborn.",
+      "boundary": "Well, why would you need a sun to light up light? The light I’m talking about can be what you perceive as the world, rather than coming from objects in that world. Until there’s an assembled body and a world for it to stand on, there’s no footing for anything, no place for suffering to land or sprout from.",
+      "oldWindows": [
+        {
+          "confidence": "Medium",
+          "text": "Well, why would you need a sun to light up light?"
+        },
+        {
+          "confidence": "Medium",
+          "text": "It hasn’t got anywhere to land (or sprout from)."
+        }
+      ]
+    }
+  ],
+  "notes": "Scope of each candidate alone except p158 under 50 words includes adjacent p159; past p95 refused check (no result), p158 four-para regression, p185 prior question variant local Medium/Low. Prior histories not reset; exact new texts differ. Fresh reader diagnosis on p133 and p156–158: distinct claims/examples not redundant, preserve; clarify touch/no feeling. This reader is source-only independent of this turn's scores, not calibrated authorship gate."
+}

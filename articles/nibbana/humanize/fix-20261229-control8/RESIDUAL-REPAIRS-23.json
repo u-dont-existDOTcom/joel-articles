@@ -1,0 +1,365 @@
+{
+  "date": "2026-12-31",
+  "base": "CONTEXT-REPAIR-21-PROPOSED.txt",
+  "base_commit": "3db577950822467f9d2ae5263a033bc229901a01",
+  "current_full": "REPORT-9.json (exact Draft20)",
+  "new": "CONTEXT-REPAIR-22-PROPOSED.txt",
+  "changed_indices": [
+    93,
+    282,
+    283
+  ],
+  "changed_from_Draft20": [
+    93,
+    106,
+    282,
+    283
+  ],
+  "cases": [
+    {
+      "key": "room-no-vantage",
+      "indices": [
+        93
+      ],
+      "a": 92,
+      "b": 94,
+      "after": [
+        "I call this body-uncontained nibbāna now. It was a full unweaving because unified consciousness and the functioning body-world were gone, but unlike the fingers event I’ll tell you about below, which stayed inside the body’s sensations, its scope wasn’t limited to the body anymore. I can’t even say that I saw the room from everywhere, because there wasn’t an “I” doing the seeing or any one place the room was seen from."
+      ],
+      "diagnosis": "Draft20 p92 and p94 are now wholly High. Preserve both exactly. Previous same-target broad p93/94 rearrangements failed; instead join only the two contiguous Medium sentences explaining why the ordinary grammar of seeing is wrong. 'No one place' is preserved, rather than implying an omniscient point of view.",
+      "units": [
+        "Name body-uncontained nibbāna; full unweaving because unified consciousness and functioning body-world gone.",
+        "Contrast the fingers event limited to body sensations and room experience not limited to body.",
+        "Avoid a persisting I or single place of vision; no claim of access to all reality; unchanged p92 and p94."
+      ],
+      "chance": 0.83,
+      "prediction": "Human 100%; edited two-sentence bundle High while owner paragraph and p94 remain High.",
+      "priorHistory": "CONTEXT-CHECKS-9 rejected prior p93/94 unit/context and Draft16 reordered proposal regressed, then Draft17 restored. New owner p92 solved p92 and p94 full High in exact Draft20. New intervention is strictly local two sentences, not another broad reorder.",
+      "before": [
+        "I call this body-uncontained nibbāna now. It was a full unweaving because unified consciousness and the functioning body-world were gone, but unlike the fingers event I’ll tell you about below, which stayed inside the body’s sensations, its scope wasn’t limited to the body anymore. Even saying I saw the room from everywhere would leave an “I” in there seeing it. There was no “I,” or any one place the room was seen from."
+      ],
+      "context": "Awareness as one thing (and me myself) was gone, poof. What remained was the visual reality of the room, but as flows of colored light, all experiencing themselves in indescribable perfection. They were disjoint, but not truly isolated. It's like they ran into and through each other, and they were connected everywhere. Those flows were infinitely more intimate, beautiful and alive than anything I ordinarily perceive, and none of them belonged to anybody.\n\nI call this body-uncontained nibbāna now. It was a full unweaving because unified consciousness and the functioning body-world were gone, but unlike the fingers event I’ll tell you about below, which stayed inside the body’s sensations, its scope wasn’t limited to the body anymore. I can’t even say that I saw the room from everywhere, because there wasn’t an “I” doing the seeing or any one place the room was seen from.\n\nThe light flows were each presenting every other flow from every corner and angle, with no overall background experience containing them. What appeared may still have been conditioned by the room my body had just perceived. I’m hardly claiming all of reality everywhere was on display, nor did it need to be.",
+      "historicalCounts": [
+        [
+          93,
+          {
+            "High": 44,
+            "Medium": 29,
+            "Low": 0
+          }
+        ]
+      ],
+      "wordCount": 197,
+      "result": {
+        "key": "room-no-vantage",
+        "id": "e5d3f854-299f-40a6-aa9d-551c4084564c",
+        "providerWords": 206,
+        "balance": 2877,
+        "creditQuote": 2,
+        "exact": true,
+        "verdict": "Human",
+        "aiFraction": 0,
+        "target": {
+          "High": 72,
+          "Medium": 0,
+          "Low": 0
+        },
+        "adjacent": [
+          [
+            92,
+            {
+              "High": 73,
+              "Medium": 0,
+              "Low": 0
+            }
+          ],
+          [
+            94,
+            {
+              "High": 36,
+              "Medium": 16,
+              "Low": 0
+            }
+          ]
+        ],
+        "windows": [
+          {
+            "confidence": "High",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "Awareness as one thing (and me myself) was gone, poof. What remained was the visual reality of the room, but as flows of colored light, all experiencing themselves in indescribable perfection. They were disjoint, but not truly isolated. It's like they ran into and through each other, and they were connected everywhere. Those flows were infinitely more intimate, beautiful and alive than anything I ordinarily perceive, and none of them belonged to anybody. I call this body-uncontained nibbāna now. It was a full unweaving because unified consciousness and the functioning body-world were gone, but unlike the fingers event I’ll tell you about below, which stayed inside the body’s sensations, its scope wasn’t limited to the body anymore. I can’t even say that I saw the room from everywhere, because there wasn’t an “I” doing the seeing or any one place the room was seen from. The light flows were each presenting every other flow from every corner and angle, with no overall background experience containing them. What appeared may still have been conditioned by the room my body had just perceived."
+          },
+          {
+            "confidence": "Medium",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "I’m hardly claiming all of reality everywhere was on display, nor did it need to be."
+          }
+        ],
+        "status": "retain",
+        "rationale": "Target all High in context, p92 owner preserved all High; final unchanged qualification of p94 Medium locally. Stronger local target versus 29 M before, carry pending next full check."
+      }
+    },
+    {
+      "key": "lucid-dream-movie",
+      "indices": [
+        264
+      ],
+      "a": 263,
+      "b": 265,
+      "after": [
+        "The lucid dreaming analogy I made earlier is also how I make sense of that seven-life limit. Once you know you’re in a dream, it’s hard to stay stuck in it. It’s like being so absorbed in a movie that you forget you’re sitting in a theater, which is a lot harder to do once somebody’s turned the lights on. If you’ve ever had a lucid dream, you know what I’m talking about."
+      ],
+      "diagnosis": "Previous paragraph already establishes the seven-life limit; the old opening repeats it abstractly before getting to the point. Refer back concretely, retain dream analogy and movie illustration as one thought where the theater lights make forgetting harder; keep reader callback and following first-person contrast.",
+      "units": [
+        "Interpret limit of at most seven lives via previously introduced lucid dreaming analogy",
+        "Knowing it's a dream makes remaining stuck harder",
+        "Movie absorption/theater lights illustrative contrast",
+        "Reader with experience of lucid dream understands analogy; next paragraph personal experience unchanged"
+      ],
+      "chance": 0.87,
+      "prediction": "Human 100%, movie illustration High; no all-article extrapolation.",
+      "priorHistory": "No previous local target p264 check located in active repair history; exact Draft20 full target 60 H/28 M.",
+      "before": [
+        "To follow up on the lucid dreaming analogy I made earlier, there’s the idea that the stream-enterer has only seven more lives at most, and that analogy shapes how I understand it: once you know you’re in a dream, it’s hard to stay stuck in the dream. It’s like being so absorbed in a movie you forget you’re sitting in a theater. It’s a lot harder to do that once somebody’s turned the lights on. If you’ve ever had a lucid dream, you know what I’m talking about."
+      ],
+      "context": "The best thing about stream entry is you get a “release date.” According to AN 3.88 you’ve got at most seven more lives to go before final awakening. There’s actually quite a lot of modern academic evidence for rebirth. But if I’ve just found out I don’t exist as a permanent self, who the heck is getting reborn? Buddhists don’t figure there’s some permanent essence of me, a soul, that leaves one body and moves into another one. Rather, Buddhists see rebirth as a causal process, with continuity (often called a “mind-stream”) but no “thing” moving from one life to the next. Craving and clinging lead to becoming and becoming leads to birth. Kinda like a car that keeps right on going without a driver. The later Buddhist text Milindapañha compared rebirth to one lamp being used to light another.\n\nThe lucid dreaming analogy I made earlier is also how I make sense of that seven-life limit. Once you know you’re in a dream, it’s hard to stay stuck in it. It’s like being so absorbed in a movie that you forget you’re sitting in a theater, which is a lot harder to do once somebody’s turned the lights on. If you’ve ever had a lucid dream, you know what I’m talking about.\n\nFor me, nibbāna really was like waking up from a dream, except nobody woke up! I could’ve reasoned my way into doubting how real the dream was and then changed my mind about my reasoning. I couldn’t undo what I’d seen.",
+      "historicalCounts": [
+        [
+          264,
+          {
+            "High": 60,
+            "Medium": 28,
+            "Low": 0
+          }
+        ]
+      ],
+      "wordCount": 254,
+      "result": {
+        "key": "lucid-dream-movie",
+        "id": "d0e58872-8945-4923-b383-7c91a0c9bc15",
+        "providerWords": 273,
+        "balance": 2874,
+        "creditQuote": 3,
+        "exact": true,
+        "verdict": "Human",
+        "aiFraction": 0,
+        "target": {
+          "High": 17,
+          "Medium": 13,
+          "Low": 43
+        },
+        "adjacent": [
+          [
+            263,
+            {
+              "High": 109,
+              "Medium": 31,
+              "Low": 0
+            }
+          ],
+          [
+            265,
+            {
+              "High": 15,
+              "Medium": 0,
+              "Low": 26
+            }
+          ]
+        ],
+        "windows": [
+          {
+            "confidence": "High",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "The best thing about stream entry is you get a “release date.” According to AN 3.88 you’ve got at most seven more lives to go before final awakening. There’s actually quite a lot of modern academic evidence for rebirth."
+          },
+          {
+            "confidence": "Medium",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "But if I’ve just found out I don’t exist as a permanent self, who the heck is getting reborn?"
+          },
+          {
+            "confidence": "High",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "Buddhists don’t figure there’s some permanent essence of me, a soul, that leaves one body and moves into another one. Rather, Buddhists see rebirth as a causal process, with continuity (often called a “mind-stream”) but no “thing” moving from one life to the next. Craving and clinging lead to becoming and becoming leads to birth."
+          },
+          {
+            "confidence": "Medium",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "Kinda like a car that keeps right on going without a driver."
+          },
+          {
+            "confidence": "High",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "The later Buddhist text Milindapañha compared rebirth to one lamp being used to light another. The lucid dreaming analogy I made earlier is also how I make sense of that seven-life limit."
+          },
+          {
+            "confidence": "Low",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "Once you know you’re in a dream, it’s hard to stay stuck in it. It’s like being so absorbed in a movie that you forget you’re sitting in a theater, which is a lot harder to do once somebody’s turned the lights on."
+          },
+          {
+            "confidence": "Medium",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "If you’ve ever had a lucid dream, you know what I’m talking about."
+          },
+          {
+            "confidence": "High",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "For me, nibbāna really was like waking up from a dream, except nobody woke up!"
+          },
+          {
+            "confidence": "Low",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "I could’ve reasoned my way into doubting how real the dream was and then changed my mind about my reasoning. I couldn’t undo what I’d seen."
+          }
+        ],
+        "status": "reject",
+        "rationale": "Target loses prior High and has Low movie-analogy window, adjacent p265 also Low. The relative 'which' clause has potentially ambiguous attachment to sitting in theater rather than absorption / forgetting. Reject and preserve older more precise version; no new rule against joins."
+      }
+    },
+    {
+      "key": "practice-aftereffect-questions",
+      "indices": [
+        282,
+        283
+      ],
+      "a": 280,
+      "b": 284,
+      "after": [
+        "Depending partly on where I am and who’s yelling at me to feed the sheep, the afterglow can last for hours or days or even longer. In a quiet moment I can still get maybe a 1% taste, which gives me a release valve I never had before. I need more than that to go deeper. And even after the body and the world come back together they still don’t feel primordial.",
+        "Try it somewhere safe, and when the experience is over ask yourself: did I just have an experience or was there some insight or realization? Am I any less selfish or deluded, any more loving?"
+      ],
+      "diagnosis": "The first target separates the little quiet-moment taste from the purpose it serves and repeats 'quiet moment'. Join the taste to the release valve while preserving the need for more to go deeper. The author then offers the reader a separate after-effects test: integrate the existing safety instruction into the time of reflection and phrase the questions as ones the reader asks themself, retaining all criteria. No new instructions for unsafe practice.",
+      "units": [
+        "Variable afterglow duration and sheep example",
+        "Maybe 1% taste in a quiet moment as new release valve; deeper needs more",
+        "Body-world afterward no longer primordial",
+        "Try somewhere safe; after the experience ask whether insight/realization vs mere experience, less selfish, less deluded, more loving",
+        "Unchanged grounding directions, joke, next Bāhiya paragraph."
+      ],
+      "chance": 0.85,
+      "prediction": "Human 100%; revised quiet-moment and reflection target at High, unchanged 'Usually' may remain Low.",
+      "priorHistory": "No earlier direct local test on p282–283 identified. Draft20 full target p282 54H/18M, p283 25H/3M/4L. Keep p281 timing joke.",
+      "before": [
+        "Depending partly on where I am and who’s yelling at me to feed the sheep, the afterglow can last for hours or days or even longer. In a quiet moment I can still get maybe a 1% taste. That’s a release valve I never had before. I need more than a quiet moment to go deeper. And even after the body and the world come back together they still don’t feel primordial.",
+        "Try it somewhere safe. Did you just have an experience or was there some insight or realization? After the experience is over are you any less selfish or deluded? Any more loving?"
+      ],
+      "context": "If it becomes frightening or chaotic, come back: open your eyes, wiggle your toes, name things in the room, and talk to your cat or pet elephant.\n\nSo far I’ve always come back. Most of the unification comes back with me. Usually.\n\nDepending partly on where I am and who’s yelling at me to feed the sheep, the afterglow can last for hours or days or even longer. In a quiet moment I can still get maybe a 1% taste, which gives me a release valve I never had before. I need more than that to go deeper. And even after the body and the world come back together they still don’t feel primordial.\n\nTry it somewhere safe, and when the experience is over ask yourself: did I just have an experience or was there some insight or realization? Am I any less selfish or deluded, any more loving?\n\nRemember that lovely Bāhiya Sutta I told you about? Bāhiya hears one short instruction, becomes fully liberated, and instead of going on a book tour with Oprah he gets killed by a runaway cow. The Buddha declares him totally unbound, never to be born again, and the fastest person ever to grasp the Dhamma.",
+      "historicalCounts": [
+        [
+          282,
+          {
+            "High": 54,
+            "Medium": 18,
+            "Low": 0
+          }
+        ],
+        [
+          283,
+          {
+            "High": 25,
+            "Medium": 3,
+            "Low": 4
+          }
+        ]
+      ],
+      "wordCount": 203,
+      "result": {
+        "key": "practice-aftereffect-questions",
+        "id": "c86deb0f-0116-4633-89a9-2bdd1fe5a98a",
+        "providerWords": 206,
+        "balance": 2871,
+        "creditQuote": 3,
+        "exact": true,
+        "verdict": "Human",
+        "aiFraction": 0,
+        "target": {
+          "High": 107,
+          "Medium": 0,
+          "Low": 0
+        },
+        "adjacent": [
+          [
+            280,
+            {
+              "High": 27,
+              "Medium": 0,
+              "Low": 0
+            }
+          ],
+          [
+            281,
+            {
+              "High": 14,
+              "Medium": 1,
+              "Low": 0
+            }
+          ],
+          [
+            284,
+            {
+              "High": 54,
+              "Medium": 0,
+              "Low": 0
+            }
+          ]
+        ],
+        "windows": [
+          {
+            "confidence": "High",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "If it becomes frightening or chaotic, come back: open your eyes, wiggle your toes, name things in the room, and talk to your cat or pet elephant. So far I’ve always come back. Most of the unification comes back with me."
+          },
+          {
+            "confidence": "Medium",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "Usually."
+          },
+          {
+            "confidence": "High",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "Depending partly on where I am and who’s yelling at me to feed the sheep, the afterglow can last for hours or days or even longer. In a quiet moment I can still get maybe a 1% taste, which gives me a release valve I never had before. I need more than that to go deeper. And even after the body and the world come back together they still don’t feel primordial. Try it somewhere safe, and when the experience is over ask yourself: did I just have an experience or was there some insight or realization? Am I any less selfish or deluded, any more loving? Remember that lovely Bāhiya Sutta I told you about? Bāhiya hears one short instruction, becomes fully liberated, and instead of going on a book tour with Oprah he gets killed by a runaway cow. The Buddha declares him totally unbound, never to be born again, and the fastest person ever to grasp the Dhamma."
+          }
+        ],
+        "status": "retain",
+        "rationale": "p282 and p283 both entirely High, and adjacent p281 alone remains Medium 'Usually.' (intentional original joke); no Low anywhere in scope. Keep exact target."
+      }
+    }
+  ],
+  "ledger": "{\"at\": \"2026-12-31T01:11:19Z\", \"call\": \"Human\", \"chance\": 0.83, \"decides\": \"Retain exact candidate only if target clarity and local windows support it; otherwise preserve base.\", \"detector\": \"Pangram 4.2 (web app)\", \"diagnosis\": \"Draft20 p92 and p94 are now wholly High. Preserve both exactly. Previous same-target broad p93/94 rearrangements failed; instead join only the two contiguous Medium sentences explaining why the ordinary grammar of seeing is wrong. 'No one place' is preserved, rather than implying an omniscient point of view.\", \"early_read\": {\"cuts\": \"Compared exact before/after within the natural scope, kept all protected units and native voice. Joined the named related thought and removed only duplication, retaining the questions, jokes and qualifications. Same-context reread; no independent reader.\", \"findings\": [], \"links\": [[\"Awareness as one thing\", \"Direct owner opening reports loss of unity and personal identity; unchanged.\"], [\"What remained\", \"Answers the question of what was actually presented when unified self disappeared.\"], [\"They were disjoint\", \"The prior colored flows provide the referent; specifies relation without conflating with isolation.\"], [\"It's like they ran\", \"Explains what 'not truly isolated' means experientially.\"], [\"Those flows were infinitely\", \"Adds comparative felt quality and absence of ownership, unchanged owner wording.\"], [\"I call this\", \"Names author's classification for the described event.\"], [\"It was a full unweaving\", \"Defines full and distinguishes scope from the later fingers event.\"], [\"I can’t even say\", \"Explains why body-uncontained is not an observer seeing from some new position; two separate conditions carried.\"], [\"The light flows were each\", \"Answers what was actually experienced instead of a single viewpoint; unchanged source.\"], [\"What appeared may still\", \"Limits spatial scope and conditioning; uncertainty retained.\"], [\"I’m hardly claiming\", \"Clarifies the non-omniscience limit following the room-conditioning qualification.\"]], \"resolutions\": [], \"schema\": \"early-read-v2\", \"sentence_quotes\": [\"Awareness as one thing (and me myself) was gone, poof.\", \"What remained was the visual reality of the room, but as flows of colored light, all experiencing themselves in indescribable perfection.\", \"They were disjoint, but not truly isolated.\", \"It's like they ran into and through each other, and they were connected everywhere.\", \"Those flows were infinitely more intimate, beautiful and alive than anything I ordinarily perceive, and none of them belonged to anybody.\", \"I call this body-uncontained nibbāna now.\", \"It was a full unweaving because unified consciousness and the functioning body-world were gone, but unlike the fingers event I’ll tell you about below, which stayed inside the body’s sensations, its scope wasn’t limited to the body anymore.\", \"I can’t even say that I saw the room from everywhere, because there wasn’t an “I” doing the seeing or any one place the room was seen from.\", \"The light flows were each presenting every other flow from every corner and angle, with no overall background experience containing them.\", \"What appeared may still have been conditioned by the room my body had just perceived.\", \"I’m hardly claiming all of reality everywhere was on display, nor did it need to be.\"], \"sha256\": \"f93c6f237a543529a949bf9d147e3c59423efe9d17dc4459f28782f2c3bef33f\", \"status\": \"PASS\"}, \"first_fix\": \"Draft20 p92 and p94 are now wholly High. Preserve both exactly. Previous same-target broad p93/94 rearrangements failed; instead join only the two contiguous Medium sentences explaining why the ordinary grammar of seeing is wrong. 'No one place' is preserved, rather than implying an omniscient point of view.\", \"humanized\": \"Same-context editorial realization repair; no new source content or independent authorship claim.\", \"id\": \"NB21-room-no-vantage#1\", \"key\": \"room-no-vantage\", \"lineage\": \"NB21-room-no-vantage\", \"reader\": \"Draft20 p92 and p94 are now wholly High. Preserve both exactly. Previous same-target broad p93/94 rearrangements failed; instead join only the two contiguous Medium sentences explaining why the ordinary grammar of seeing is wrong. 'No one place' is preserved, rather than implying an omniscient point of view.\", \"scope\": \"paragraph\", \"sha256\": \"f93c6f237a543529a949bf9d147e3c59423efe9d17dc4459f28782f2c3bef33f\", \"shading_expected\": \"Human 100%; edited two-sentence bundle High while owner paragraph and p94 remain High.\", \"tells\": [\"Draft20 p92 and p94 are now wholly High. Preserve both exactly. Previous same-target broad p93/94 rearrangements failed; instead join only the two contiguous Medium sentences explaining why the ordinary grammar of seeing is wrong. 'No one place' is preserved, rather than implying an omniscient point of view.\"], \"text\": \"Awareness as one thing (and me myself) was gone, poof. What remained was the visual reality of the room, but as flows of colored light, all experiencing themselves in indescribable perfection. They were disjoint, but not truly isolated. It's like they ran into and through each other, and they were connected everywhere. Those flows were infinitely more intimate, beautiful and alive than anything I ordinarily perceive, and none of them belonged to anybody.\\n\\nI call this body-uncontained nibbāna now. It was a full unweaving because unified consciousness and the functioning body-world were gone, but unlike the fingers event I’ll tell you about below, which stayed inside the body’s sensations, its scope wasn’t limited to the body anymore. I can’t even say that I saw the room from everywhere, because there wasn’t an “I” doing the seeing or any one place the room was seen from.\\n\\nThe light flows were each presenting every other flow from every corner and angle, with no overall background experience containing them. What appeared may still have been conditioned by the room my body had just perceived. I’m hardly claiming all of reality everywhere was on display, nor did it need to be.\", \"try\": 1, \"type\": \"prediction\", \"words\": 197}\n{\"at\": \"2026-12-31T01:11:19Z\", \"call\": \"Human\", \"chance\": 0.87, \"decides\": \"Retain exact candidate only if target clarity and local windows support it; otherwise preserve base.\", \"detector\": \"Pangram 4.2 (web app)\", \"diagnosis\": \"Previous paragraph already establishes the seven-life limit; the old opening repeats it abstractly before getting to the point. Refer back concretely, retain dream analogy and movie illustration as one thought where the theater lights make forgetting harder; keep reader callback and following first-person contrast.\", \"early_read\": {\"cuts\": \"Compared exact before/after within the natural scope, kept all protected units and native voice. Joined the named related thought and removed only duplication, retaining the questions, jokes and qualifications. Same-context reread; no independent reader.\", \"findings\": [], \"links\": [[\"The best thing about stream entry\", \"Names personal stake of the following doctrinal limit.\"], [\"According to AN 3.88\", \"Specifies the claimed limit already promised by the opening.\"], [\"There’s actually quite a lot\", \"Adds author’s evidential position about rebirth as basis for subsequent question.\"], [\"But if I’ve just found out\", \"The contradiction between no permanent self and rebirth is the reader's live question.\"], [\"Buddhists don’t figure\", \"Answers by stating what is not alleged to travel between lives.\"], [\"Rather, Buddhists see\", \"Provides positive causal-continuity claim.\"], [\"Craving and clinging\", \"Spells out the process that can continue without a permanent self.\"], [\"Kinda like a car\", \"Uses the previous causal process to explain movement without a driver.\"], [\"The later Buddhist text\", \"Adds a specifically attributed classic comparison in the same explanatory job.\"], [\"The lucid dreaming analogy\", \"Connects the already-named seven-life limit with earlier analogy rather than restating the fact.\"], [\"Once you know\", \"Explains why the analogy would help make sense of a finite remaining duration.\"], [\"It’s like being so absorbed\", \"Uses familiar cinema illustration, and the relative clause states precisely what becomes harder when lights come on.\"], [\"If you’ve ever had\", \"Returns to the reader's possible firsthand acquaintance with the original analogy.\"], [\"For me, nibbāna\", \"Gives the author's personal qualification of the analogy: no one woke up.\"], [\"I could’ve reasoned\", \"Compares reversible intellectual reasoning with the direct experience just named.\"], [\"I couldn’t undo\", \"Concludes the original contrast: the perception couldn't simply be reversed.\"]], \"resolutions\": [], \"schema\": \"early-read-v2\", \"sentence_quotes\": [\"The best thing about stream entry is you get a “release date.”\", \"According to AN 3.88 you’ve got at most seven more lives to go before final awakening.\", \"There’s actually quite a lot of modern academic evidence for rebirth.\", \"But if I’ve just found out I don’t exist as a permanent self, who the heck is getting reborn?\", \"Buddhists don’t figure there’s some permanent essence of me, a soul, that leaves one body and moves into another one.\", \"Rather, Buddhists see rebirth as a causal process, with continuity (often called a “mind-stream”) but no “thing” moving from one life to the next.\", \"Craving and clinging lead to becoming and becoming leads to birth.\", \"Kinda like a car that keeps right on going without a driver.\", \"The later Buddhist text Milindapañha compared rebirth to one lamp being used to light another.\", \"The lucid dreaming analogy I made earlier is also how I make sense of that seven-life limit.\", \"Once you know you’re in a dream, it’s hard to stay stuck in it.\", \"It’s like being so absorbed in a movie that you forget you’re sitting in a theater, which is a lot harder to do once somebody’s turned the lights on.\", \"If you’ve ever had a lucid dream, you know what I’m talking about.\", \"For me, nibbāna really was like waking up from a dream, except nobody woke up!\", \"I could’ve reasoned my way into doubting how real the dream was and then changed my mind about my reasoning.\", \"I couldn’t undo what I’d seen.\"], \"sha256\": \"e4109e878ae973983eee56130f196baf2af033c59745975d330c5a7df3de42b8\", \"status\": \"PASS\"}, \"first_fix\": \"Previous paragraph already establishes the seven-life limit; the old opening repeats it abstractly before getting to the point. Refer back concretely, retain dream analogy and movie illustration as one thought where the theater lights make forgetting harder; keep reader callback and following first-person contrast.\", \"humanized\": \"Same-context editorial realization repair; no new source content or independent authorship claim.\", \"id\": \"NB21-lucid-dream-movie#2\", \"key\": \"lucid-dream-movie\", \"lineage\": \"NB21-lucid-dream-movie\", \"reader\": \"Previous paragraph already establishes the seven-life limit; the old opening repeats it abstractly before getting to the point. Refer back concretely, retain dream analogy and movie illustration as one thought where the theater lights make forgetting harder; keep reader callback and following first-person contrast.\", \"scope\": \"paragraph\", \"sha256\": \"e4109e878ae973983eee56130f196baf2af033c59745975d330c5a7df3de42b8\", \"shading_expected\": \"Human 100%, movie illustration High; no all-article extrapolation.\", \"tells\": [\"Previous paragraph already establishes the seven-life limit; the old opening repeats it abstractly before getting to the point. Refer back concretely, retain dream analogy and movie illustration as one thought where the theater lights make forgetting harder; keep reader callback and following first-person contrast.\"], \"text\": \"The best thing about stream entry is you get a “release date.” According to AN 3.88 you’ve got at most seven more lives to go before final awakening. There’s actually quite a lot of modern academic evidence for rebirth. But if I’ve just found out I don’t exist as a permanent self, who the heck is getting reborn? Buddhists don’t figure there’s some permanent essence of me, a soul, that leaves one body and moves into another one. Rather, Buddhists see rebirth as a causal process, with continuity (often called a “mind-stream”) but no “thing” moving from one life to the next. Craving and clinging lead to becoming and becoming leads to birth. Kinda like a car that keeps right on going without a driver. The later Buddhist text Milindapañha compared rebirth to one lamp being used to light another.\\n\\nThe lucid dreaming analogy I made earlier is also how I make sense of that seven-life limit. Once you know you’re in a dream, it’s hard to stay stuck in it. It’s like being so absorbed in a movie that you forget you’re sitting in a theater, which is a lot harder to do once somebody’s turned the lights on. If you’ve ever had a lucid dream, you know what I’m talking about.\\n\\nFor me, nibbāna really was like waking up from a dream, except nobody woke up! I could’ve reasoned my way into doubting how real the dream was and then changed my mind about my reasoning. I couldn’t undo what I’d seen.\", \"try\": 1, \"type\": \"prediction\", \"words\": 254}\n{\"at\": \"2026-12-31T01:11:19Z\", \"call\": \"Human\", \"chance\": 0.85, \"decides\": \"Retain exact candidate only if target clarity and local windows support it; otherwise preserve base.\", \"detector\": \"Pangram 4.2 (web app)\", \"diagnosis\": \"The first target separates the little quiet-moment taste from the purpose it serves and repeats 'quiet moment'. Join the taste to the release valve while preserving the need for more to go deeper. The author then offers the reader a separate after-effects test: integrate the existing safety instruction into the time of reflection and phrase the questions as ones the reader asks themself, retaining all criteria. No new instructions for unsafe practice.\", \"early_read\": {\"cuts\": \"Compared exact before/after within the natural scope, kept all protected units and native voice. Joined the named related thought and removed only duplication, retaining the questions, jokes and qualifications. Same-context reread; no independent reader.\", \"findings\": [], \"links\": [[\"If it becomes frightening\", \"The actual meditation context warrants grounding and voluntary return; unchanged safety instruction.\"], [\"So far I’ve always come back\", \"Answers the reader's natural concern raised by the preceding instruction.\"], [\"Most of the unification\", \"Explains what is meant by coming back while retaining the qualification.\"], [\"Usually.\", \"Deliberate original rhetorical beat and uncertainty; keep despite shading.\"], [\"Depending partly on where I am\", \"Reports variability and everyday circumstances of what persists after return.\"], [\"In a quiet moment\", \"Explains a concrete practical benefit of the enduring effects, a modest taste gives relief.\"], [\"I need more than that\", \"Qualifies the quiet-moment access; deeper experience still requires more.\"], [\"And even after\", \"A separate enduring change concerns his interpretation of the reassembled world.\"], [\"Try it somewhere safe\", \"Turns the personal account into a controlled reader reflection; first preserves the safety constraint then asks about insight after returning.\"], [\"Am I any less selfish\", \"Distinguishes realization from mere episode by concrete ongoing behavior and concern for others.\"], [\"Remember that lovely Bāhiya Sutta\", \"Recalls earlier story relevant to actual realization and the next section.\"], [\"Bāhiya hears\", \"Reports the already-established example contrasting direct liberation and no further ordinary life.\"], [\"The Buddha declares\", \"Names the reported outcome and reinforces the reason for recounting Bāhiya.\"]], \"resolutions\": [], \"schema\": \"early-read-v2\", \"sentence_quotes\": [\"If it becomes frightening or chaotic, come back: open your eyes, wiggle your toes, name things in the room, and talk to your cat or pet elephant.\", \"So far I’ve always come back.\", \"Most of the unification comes back with me.\", \"Usually.\", \"Depending partly on where I am and who’s yelling at me to feed the sheep, the afterglow can last for hours or days or even longer.\", \"In a quiet moment I can still get maybe a 1% taste, which gives me a release valve I never had before.\", \"I need more than that to go deeper.\", \"And even after the body and the world come back together they still don’t feel primordial.\", \"Try it somewhere safe, and when the experience is over ask yourself: did I just have an experience or was there some insight or realization?\", \"Am I any less selfish or deluded, any more loving?\", \"Remember that lovely Bāhiya Sutta I told you about?\", \"Bāhiya hears one short instruction, becomes fully liberated, and instead of going on a book tour with Oprah he gets killed by a runaway cow.\", \"The Buddha declares him totally unbound, never to be born again, and the fastest person ever to grasp the Dhamma.\"], \"sha256\": \"68953b8681d9039175946ca2e7cedab69b1ca236f22fa86d1c3ee79beb1e4ce3\", \"status\": \"PASS\"}, \"first_fix\": \"The first target separates the little quiet-moment taste from the purpose it serves and repeats 'quiet moment'. Join the taste to the release valve while preserving the need for more to go deeper. The author then offers the reader a separate after-effects test: integrate the existing safety instruction into the time of reflection and phrase the questions as ones the reader asks themself, retaining all criteria. No new instructions for unsafe practice.\", \"humanized\": \"Same-context editorial realization repair; no new source content or independent authorship claim.\", \"id\": \"NB21-practice-aftereffect-questions#3\", \"key\": \"practice-aftereffect-questions\", \"lineage\": \"NB21-practice-aftereffect-questions\", \"reader\": \"The first target separates the little quiet-moment taste from the purpose it serves and repeats 'quiet moment'. Join the taste to the release valve while preserving the need for more to go deeper. The author then offers the reader a separate after-effects test: integrate the existing safety instruction into the time of reflection and phrase the questions as ones the reader asks themself, retaining all criteria. No new instructions for unsafe practice.\", \"scope\": \"pair\", \"sha256\": \"68953b8681d9039175946ca2e7cedab69b1ca236f22fa86d1c3ee79beb1e4ce3\", \"shading_expected\": \"Human 100%; revised quiet-moment and reflection target at High, unchanged 'Usually' may remain Low.\", \"tells\": [\"The first target separates the little quiet-moment taste from the purpose it serves and repeats 'quiet moment'. Join the taste to the release valve while preserving the need for more to go deeper. The author then offers the reader a separate after-effects test: integrate the existing safety instruction into the time of reflection and phrase the questions as ones the reader asks themself, retaining all criteria. No new instructions for unsafe practice.\"], \"text\": \"If it becomes frightening or chaotic, come back: open your eyes, wiggle your toes, name things in the room, and talk to your cat or pet elephant.\\n\\nSo far I’ve always come back. Most of the unification comes back with me. Usually.\\n\\nDepending partly on where I am and who’s yelling at me to feed the sheep, the afterglow can last for hours or days or even longer. In a quiet moment I can still get maybe a 1% taste, which gives me a release valve I never had before. I need more than that to go deeper. And even after the body and the world come back together they still don’t feel primordial.\\n\\nTry it somewhere safe, and when the experience is over ask yourself: did I just have an experience or was there some insight or realization? Am I any less selfish or deluded, any more loving?\\n\\nRemember that lovely Bāhiya Sutta I told you about? Bāhiya hears one short instruction, becomes fully liberated, and instead of going on a book tour with Oprah he gets killed by a runaway cow. The Buddha declares him totally unbound, never to be born again, and the fastest person ever to grasp the Dhamma.\", \"try\": 1, \"type\": \"prediction\", \"words\": 203}\n{\"ai_fraction\": 0.0, \"at\": \"2026-12-31T01:13:24Z\", \"detector\": \"Pangram 4.2 (web app)\", \"link\": \"https://www.pangram.com/history/e5d3f854-299f-40a6-aa9d-551c4084564c\", \"prediction\": \"NB21-room-no-vantage#1\", \"right\": true, \"sha256\": \"f93c6f237a543529a949bf9d147e3c59423efe9d17dc4459f28782f2c3bef33f\", \"shading\": \"{'High': 72, 'Medium': 0, 'Low': 0}\", \"type\": \"result\", \"verdict\": \"Human\", \"words_read\": 206}\n{\"ai_fraction\": 0.0, \"at\": \"2026-12-31T01:13:24Z\", \"detector\": \"Pangram 4.2 (web app)\", \"link\": \"https://www.pangram.com/history/d0e58872-8945-4923-b383-7c91a0c9bc15\", \"prediction\": \"NB21-lucid-dream-movie#2\", \"right\": true, \"sha256\": \"e4109e878ae973983eee56130f196baf2af033c59745975d330c5a7df3de42b8\", \"shading\": \"{'High': 17, 'Medium': 13, 'Low': 43}\", \"type\": \"result\", \"verdict\": \"Human\", \"words_read\": 273}\n{\"ai_fraction\": 0.0, \"at\": \"2026-12-31T01:13:24Z\", \"detector\": \"Pangram 4.2 (web app)\", \"link\": \"https://www.pangram.com/history/c86deb0f-0116-4633-89a9-2bdd1fe5a98a\", \"prediction\": \"NB21-practice-aftereffect-questions#3\", \"right\": true, \"sha256\": \"68953b8681d9039175946ca2e7cedab69b1ca236f22fa86d1c3ee79beb1e4ce3\", \"shading\": \"{'High': 107, 'Medium': 0, 'Low': 0}\", \"type\": \"result\", \"verdict\": \"Human\", \"words_read\": 206}\n",
+  "credit": {
+    "quoted": 8,
+    "balance_before": 2879,
+    "balance_after": 2871,
+    "delta": 8
+  },
+  "owner_questions": "p293 and p153 separate direct owner questions sent. No answer at time of this checkpoint.",
+  "remaining": "Use verified REPORT-9.json; current Draft22 only locally checked, not yet verified whole. No publication or canonical master replacement."
+}

@@ -1,0 +1,255 @@
+{
+  "date": "2026-12-30",
+  "url": "https://www.pangram.com/feed/c52a9a74-ce78-4074-9e0c-5f7358d9b098",
+  "source": "Joel supplied seventh unpublished draft extension report; all 12 parts read",
+  "model": "Pangram 4.2",
+  "overall": "Human Written",
+  "human_percent": 100,
+  "provider_words": 17204,
+  "matched_candidate": "CONTEXT-REPAIR-7.txt",
+  "matched_commit": "a1887f9c28c50c856935ac2b0eccfea84ce5cbd7",
+  "exact_match_except_expected_editor_quotes": true,
+  "quote_deltas": [
+    {
+      "i": 45993,
+      "from": "\"",
+      "to": "“"
+    },
+    {
+      "i": 46002,
+      "from": "\"",
+      "to": "”"
+    },
+    {
+      "i": 46008,
+      "from": "\"",
+      "to": "“"
+    },
+    {
+      "i": 46018,
+      "from": "\"",
+      "to": "”"
+    },
+    {
+      "i": 46035,
+      "from": "'",
+      "to": "’"
+    },
+    {
+      "i": 46072,
+      "from": "\"",
+      "to": "“"
+    },
+    {
+      "i": 46074,
+      "from": "\"",
+      "to": "”"
+    },
+    {
+      "i": 46079,
+      "from": "\"",
+      "to": "“"
+    },
+    {
+      "i": 46082,
+      "from": "\"",
+      "to": "”"
+    },
+    {
+      "i": 46093,
+      "from": "'",
+      "to": "’"
+    },
+    {
+      "i": 56465,
+      "from": "'",
+      "to": "’"
+    },
+    {
+      "i": 56626,
+      "from": "'",
+      "to": "’"
+    },
+    {
+      "i": 58203,
+      "from": "'",
+      "to": "’"
+    },
+    {
+      "i": 58538,
+      "from": "'",
+      "to": "’"
+    },
+    {
+      "i": 72016,
+      "from": "'",
+      "to": "’"
+    }
+  ],
+  "counts": {
+    "High": 14572,
+    "Medium": 1442,
+    "Low": 579
+  },
+  "windows": {
+    "High": 92,
+    "Medium": 87,
+    "Low": 36
+  },
+  "whitespace_words": 16593,
+  "high_percent": 87.82016512987404,
+  "previous": {
+    "report": "REPORT-4.json",
+    "human_percent": 100,
+    "high_percent": 86.23288910329856,
+    "counts": {
+      "High": 14300,
+      "Medium": 1575,
+      "Low": 708
+    }
+  },
+  "targeted": [
+    {
+      "i": 160,
+      "before": {
+        "High": 9,
+        "Medium": 40,
+        "Low": 19
+      },
+      "now": {
+        "High": 49,
+        "Medium": 0,
+        "Low": 19
+      }
+    },
+    {
+      "i": 162,
+      "before": {
+        "High": 0,
+        "Medium": 0,
+        "Low": 21
+      },
+      "now": {
+        "High": 0,
+        "Medium": 0,
+        "Low": 21
+      }
+    },
+    {
+      "i": 163,
+      "before": {
+        "High": 0,
+        "Medium": 25,
+        "Low": 43
+      },
+      "now": {
+        "High": 26,
+        "Medium": 14,
+        "Low": 24
+      }
+    },
+    {
+      "i": 164,
+      "before": {
+        "High": 0,
+        "Medium": 29,
+        "Low": 49
+      },
+      "now": {
+        "High": 0,
+        "Medium": 17,
+        "Low": 32
+      }
+    },
+    {
+      "i": 165,
+      "before": {
+        "High": 0,
+        "Medium": 19,
+        "Low": 38
+      },
+      "now": {
+        "High": 53,
+        "Medium": 38,
+        "Low": 0
+      }
+    },
+    {
+      "i": 166,
+      "before": {
+        "High": 31,
+        "Medium": 0,
+        "Low": 13
+      },
+      "now": {
+        "High": 31,
+        "Medium": 0,
+        "Low": 13
+      }
+    },
+    {
+      "i": 168,
+      "before": {
+        "High": 0,
+        "Medium": 21,
+        "Low": 50
+      },
+      "now": {
+        "High": 0,
+        "Medium": 36,
+        "Low": 35
+      }
+    },
+    {
+      "i": 233,
+      "before": {
+        "High": 26,
+        "Medium": 0,
+        "Low": 24
+      },
+      "now": {
+        "High": 58,
+        "Medium": 0,
+        "Low": 0
+      }
+    },
+    {
+      "i": 234,
+      "before": {
+        "High": 0,
+        "Medium": 0,
+        "Low": 63
+      },
+      "now": {
+        "High": 42,
+        "Medium": 22,
+        "Low": 0
+      }
+    },
+    {
+      "i": 235,
+      "before": {
+        "High": 0,
+        "Medium": 15,
+        "Low": 0
+      },
+      "now": {
+        "High": 15,
+        "Medium": 0,
+        "Low": 0
+      }
+    }
+  ],
+  "report_parts": [
+    "REPORT-5-PARTS-01-04.json",
+    "REPORT-5-PARTS-05-08.json",
+    "REPORT-5-PARTS-09-12.json"
+  ],
+  "notes": [
+    "100% Human does not prove authorship.",
+    "Exact token-level matches across both full reports, 15 Substack straight-to-curly quote normalizations only.",
+    "Owner map-warning three paragraphs: 115 High, 22 Medium, 0 Low versus previous 26 High, 15 Medium, 87 Low. Preserve exact. Registry read failed but authoritative working branch and article-local state verified; no master promotion.",
+    "162–166 awareness section now 110 High, 69 Medium, 90 Low versus 31 High, 73 Medium, 164 Low before; substantial local improvement, not full High; 160 and 168 also changed in confidence without textual edits."
+  ],
+  "next": "Target remaining persistent substantive passages, preserve owner locks, avoid repeated same-method efforts."
+}

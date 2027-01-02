@@ -1,0 +1,559 @@
+{
+  "scan_link": "https://www.pangram.com/feed/f9cf3922-d60c-4038-bee1-8ad070157916",
+  "provider_display_time": "Jan 2, 2027 05:08 AM (timezone not displayed)",
+  "model": "Pangram 4.2",
+  "verdict": "Human Written",
+  "human_pct": 100,
+  "ai_pct": 0,
+  "assisted_pct": 0,
+  "provider_words": 17573,
+  "provider_segments": 108,
+  "parts": 13,
+  "nonhigh_segments": 59,
+  "low": 11,
+  "medium": 48,
+  "high": 49,
+  "nonhigh_provider_words": 749,
+  "high_provider_words": 16824,
+  "working_candidate": {
+    "ref": "58cd3a61aff2ef357537ee371f8114e6d5a2155a",
+    "path": "articles/nibbana/humanize/fix-20261229-control8/CONTEXT-REPAIR-29-PROPOSED.txt",
+    "sha256": "69fb1ff93e54f647f09172adeac8f757c79e351e7a73fe544fce0ea7123eac46",
+    "alignment": "All 59 visible excerpts aligned in order with working draft after quote normalization, one across adjacent lines; full exact extension bytes not extracted."
+  },
+  "rows": [
+    {
+      "part": 1,
+      "confidence": "L",
+      "providerWords": 3,
+      "visibleExcerpt": "Hello Lovey Bunny!!",
+      "matchingDraftLines": [
+        1
+      ]
+    },
+    {
+      "part": 1,
+      "confidence": "M",
+      "providerWords": 1,
+      "visibleExcerpt": "Why?",
+      "matchingDraftLines": [
+        3
+      ]
+    },
+    {
+      "part": 3,
+      "confidence": "M",
+      "providerWords": 7,
+      "visibleExcerpt": "Why was this guy taking everything apart?",
+      "matchingDraftLines": [
+        32
+      ]
+    },
+    {
+      "part": 3,
+      "confidence": "M",
+      "providerWords": 7,
+      "visibleExcerpt": "He couldn’t even tell a novice.",
+      "matchingDraftLines": [
+        60
+      ]
+    },
+    {
+      "part": 3,
+      "confidence": "M",
+      "providerWords": 18,
+      "visibleExcerpt": "The way I’d put it, if a sound could hear itself, what did it need me for?",
+      "matchingDraftLines": [
+        64
+      ]
+    },
+    {
+      "part": 4,
+      "confidence": "M",
+      "providerWords": 6,
+      "visibleExcerpt": "They mistook those states for enlightenment.",
+      "matchingDraftLines": [
+        70
+      ]
+    },
+    {
+      "part": 4,
+      "confidence": "M",
+      "providerWords": 9,
+      "visibleExcerpt": "First you use unification to let go of diversity.",
+      "matchingDraftLines": [
+        72
+      ]
+    },
+    {
+      "part": 5,
+      "confidence": "M",
+      "providerWords": 15,
+      "visibleExcerpt": "What appeared may still have been conditioned by the room my body had just perceived.",
+      "matchingDraftLines": [
+        95
+      ]
+    },
+    {
+      "part": 5,
+      "confidence": "M",
+      "providerWords": 8,
+      "visibleExcerpt": "Neither one liberated me the way nibbāna did.",
+      "matchingDraftLines": [
+        97
+      ]
+    },
+    {
+      "part": 6,
+      "confidence": "M",
+      "providerWords": 7,
+      "visibleExcerpt": "This section gathers most of the instructions.",
+      "matchingDraftLines": [
+        111
+      ]
+    },
+    {
+      "part": 6,
+      "confidence": "M",
+      "providerWords": 10,
+      "visibleExcerpt": "This question of rebirth became personal after my father died.",
+      "matchingDraftLines": [
+        123
+      ]
+    },
+    {
+      "part": 7,
+      "confidence": "M",
+      "providerWords": 2,
+      "visibleExcerpt": "“Free will”?",
+      "matchingDraftLines": [
+        133
+      ]
+    },
+    {
+      "part": 7,
+      "confidence": "M",
+      "providerWords": 6,
+      "visibleExcerpt": "The fire depends on its fuel.",
+      "matchingDraftLines": [
+        136
+      ]
+    },
+    {
+      "part": 7,
+      "confidence": "M",
+      "providerWords": 7,
+      "visibleExcerpt": "I can still do everything just fine.",
+      "matchingDraftLines": [
+        141
+      ]
+    },
+    {
+      "part": 7,
+      "confidence": "M",
+      "providerWords": 5,
+      "visibleExcerpt": "So which bird got untied?",
+      "matchingDraftLines": [
+        142
+      ]
+    },
+    {
+      "part": 7,
+      "confidence": "M",
+      "providerWords": 11,
+      "visibleExcerpt": "You won’t find that distinction spelled out in the suttas.",
+      "matchingDraftLines": [
+        143
+      ]
+    },
+    {
+      "part": 8,
+      "confidence": "M",
+      "providerWords": 2,
+      "visibleExcerpt": "no rebirth.",
+      "matchingDraftLines": [
+        153
+      ]
+    },
+    {
+      "part": 8,
+      "confidence": "M",
+      "providerWords": 4,
+      "visibleExcerpt": "The suttas disagree, tho.",
+      "matchingDraftLines": [
+        155
+      ]
+    },
+    {
+      "part": 8,
+      "confidence": "M",
+      "providerWords": 13,
+      "visibleExcerpt": "His paper is here and I get into it in the research report.)",
+      "matchingDraftLines": [
+        156
+      ]
+    },
+    {
+      "part": 8,
+      "confidence": "M",
+      "providerWords": 18,
+      "visibleExcerpt": "Then suddenly, “Oh, those are just my fingers!” Where did the guy whose fingers they were come from",
+      "matchingDraftLines": [
+        159
+      ]
+    },
+    {
+      "part": 8,
+      "confidence": "L",
+      "providerWords": 25,
+      "visibleExcerpt": "I think the whole process of assembling a “world” starts with these appearances, or awareness flows",
+      "matchingDraftLines": [
+        160
+      ]
+    },
+    {
+      "part": 8,
+      "confidence": "M",
+      "providerWords": 28,
+      "visibleExcerpt": "(MeetUp actually banned me for trying to organize a study group about this, which may be why I’m a",
+      "matchingDraftLines": [
+        160
+      ]
+    },
+    {
+      "part": 8,
+      "confidence": "L",
+      "providerWords": 69,
+      "visibleExcerpt": "I call those local meetings of the flows “initial contact,” and I think they helped form both the e",
+      "matchingDraftLines": [
+        161
+      ]
+    },
+    {
+      "part": 8,
+      "confidence": "L",
+      "providerWords": 28,
+      "visibleExcerpt": "Think of evolution: the eye evolved alongside its function. What good would it have done an animal",
+      "matchingDraftLines": [
+        162
+      ]
+    },
+    {
+      "part": 8,
+      "confidence": "M",
+      "providerWords": 19,
+      "visibleExcerpt": "Getting back to SN 12.44, contact gives rise to feeling and from there you get craving and clinging",
+      "matchingDraftLines": [
+        163
+      ]
+    },
+    {
+      "part": 8,
+      "confidence": "M",
+      "providerWords": 47,
+      "visibleExcerpt": "I use awareness to mean bare, non-reflective appearance: blue is just blue. Consciousness is awaren",
+      "matchingDraftLines": [
+        164
+      ]
+    },
+    {
+      "part": 8,
+      "confidence": "M",
+      "providerWords": 11,
+      "visibleExcerpt": "But it didn’t take somebody there to make them different!",
+      "matchingDraftLines": [
+        166
+      ]
+    },
+    {
+      "part": 8,
+      "confidence": "M",
+      "providerWords": 14,
+      "visibleExcerpt": "As soon as you get everything unified you’ve given suffering somewhere to land.",
+      "matchingDraftLines": [
+        168
+      ]
+    },
+    {
+      "part": 9,
+      "confidence": "M",
+      "providerWords": 3,
+      "visibleExcerpt": "Light weighs nothing.",
+      "matchingDraftLines": [
+        181
+      ]
+    },
+    {
+      "part": 9,
+      "confidence": "M",
+      "providerWords": 4,
+      "visibleExcerpt": "You could still suffer.",
+      "matchingDraftLines": [
+        187
+      ]
+    },
+    {
+      "part": 9,
+      "confidence": "M",
+      "providerWords": 6,
+      "visibleExcerpt": "The light flows are themselves blissful.",
+      "matchingDraftLines": [
+        187
+      ]
+    },
+    {
+      "part": 10,
+      "confidence": "M",
+      "providerWords": 9,
+      "visibleExcerpt": "Remove either one and down goes the other one.",
+      "matchingDraftLines": [
+        212
+      ]
+    },
+    {
+      "part": 10,
+      "confidence": "L",
+      "providerWords": 1,
+      "visibleExcerpt": "Jenga!",
+      "matchingDraftLines": [
+        212
+      ]
+    },
+    {
+      "part": 11,
+      "confidence": "L",
+      "providerWords": 48,
+      "visibleExcerpt": "People recited the suttas together for centuries and we’ve got several early collections that came",
+      "matchingDraftLines": [
+        221
+      ]
+    },
+    {
+      "part": 11,
+      "confidence": "M",
+      "providerWords": 18,
+      "visibleExcerpt": "How do you put words in the Buddha’s mouth without changing a single word of a sutta?",
+      "matchingDraftLines": [
+        222
+      ]
+    },
+    {
+      "part": 11,
+      "confidence": "L",
+      "providerWords": 9,
+      "visibleExcerpt": "I’d have pointed you straight to that passage!",
+      "matchingDraftLines": [
+        224
+      ]
+    },
+    {
+      "part": 11,
+      "confidence": "M",
+      "providerWords": 13,
+      "visibleExcerpt": "We may very well have gotten most of the pieces of the puzzle.",
+      "matchingDraftLines": [
+        225
+      ]
+    },
+    {
+      "part": 11,
+      "confidence": "L",
+      "providerWords": 22,
+      "visibleExcerpt": "I’m not so sure we got the picture on the box. And here I am trying to show you the picture.",
+      "matchingDraftLines": [
+        225,
+        226
+      ]
+    },
+    {
+      "part": 11,
+      "confidence": "L",
+      "providerWords": 3,
+      "visibleExcerpt": "Pretty smart arrangement.",
+      "matchingDraftLines": [
+        239
+      ]
+    },
+    {
+      "part": 11,
+      "confidence": "M",
+      "providerWords": 6,
+      "visibleExcerpt": "He didn’t understand conditions either.",
+      "matchingDraftLines": [
+        244
+      ]
+    },
+    {
+      "part": 11,
+      "confidence": "M",
+      "providerWords": 26,
+      "visibleExcerpt": "But usually in the suttas people have done their preparation by the time they experience nibbāna. I",
+      "matchingDraftLines": [
+        249
+      ]
+    },
+    {
+      "part": 12,
+      "confidence": "M",
+      "providerWords": 20,
+      "visibleExcerpt": "The third one is clinging to habits or practices on the assumption that just doing them will get yo",
+      "matchingDraftLines": [
+        251
+      ]
+    },
+    {
+      "part": 12,
+      "confidence": "M",
+      "providerWords": 5,
+      "visibleExcerpt": "Well, there’s some hope...",
+      "matchingDraftLines": [
+        252
+      ]
+    },
+    {
+      "part": 12,
+      "confidence": "M",
+      "providerWords": 10,
+      "visibleExcerpt": "But then how reliable am I at authenticating it myself?",
+      "matchingDraftLines": [
+        255
+      ]
+    },
+    {
+      "part": 12,
+      "confidence": "M",
+      "providerWords": 6,
+      "visibleExcerpt": "For that you’ve gotta meditate.",
+      "matchingDraftLines": [
+        275
+      ]
+    },
+    {
+      "part": 12,
+      "confidence": "M",
+      "providerWords": 13,
+      "visibleExcerpt": "Or is your attention just bouncing back and forth? Take note, young grasshopper.",
+      "matchingDraftLines": [
+        277
+      ]
+    },
+    {
+      "part": 12,
+      "confidence": "M",
+      "providerWords": 10,
+      "visibleExcerpt": "I can do this with several sensations at once too.",
+      "matchingDraftLines": [
+        278
+      ]
+    },
+    {
+      "part": 12,
+      "confidence": "M",
+      "providerWords": 9,
+      "visibleExcerpt": "Sometimes just a taste, sometimes quite a bit more.",
+      "matchingDraftLines": [
+        278
+      ]
+    },
+    {
+      "part": 12,
+      "confidence": "M",
+      "providerWords": 30,
+      "visibleExcerpt": "If you’re still the Watcher looking at one body, the sensations haven’t come untied yet. If you jus",
+      "matchingDraftLines": [
+        279
+      ]
+    },
+    {
+      "part": 12,
+      "confidence": "M",
+      "providerWords": 20,
+      "visibleExcerpt": "If the exercise feels comfortable, you can try other sensations and see which ones loosen that sens",
+      "matchingDraftLines": [
+        281
+      ]
+    },
+    {
+      "part": 12,
+      "confidence": "M",
+      "providerWords": 20,
+      "visibleExcerpt": "You can also give your fingers a little autonomy and see if they automatic-write the next Pulitzer",
+      "matchingDraftLines": [
+        281
+      ]
+    },
+    {
+      "part": 12,
+      "confidence": "L",
+      "providerWords": 7,
+      "visibleExcerpt": "So far I’ve always come back.",
+      "matchingDraftLines": [
+        282
+      ]
+    },
+    {
+      "part": 12,
+      "confidence": "M",
+      "providerWords": 8,
+      "visibleExcerpt": "Most of the unification comes back with me.",
+      "matchingDraftLines": [
+        282
+      ]
+    },
+    {
+      "part": 12,
+      "confidence": "L",
+      "providerWords": 1,
+      "visibleExcerpt": "Usually.",
+      "matchingDraftLines": [
+        282
+      ]
+    },
+    {
+      "part": 12,
+      "confidence": "M",
+      "providerWords": 10,
+      "visibleExcerpt": "I need more than a quiet moment to go deeper.",
+      "matchingDraftLines": [
+        283
+      ]
+    },
+    {
+      "part": 13,
+      "confidence": "M",
+      "providerWords": 4,
+      "visibleExcerpt": "and letting go again.",
+      "matchingDraftLines": [
+        292
+      ]
+    },
+    {
+      "part": 13,
+      "confidence": "M",
+      "providerWords": 1,
+      "visibleExcerpt": "Ehipassiko!",
+      "matchingDraftLines": [
+        293
+      ]
+    },
+    {
+      "part": 13,
+      "confidence": "M",
+      "providerWords": 3,
+      "visibleExcerpt": "My buddy E.",
+      "matchingDraftLines": [
+        298
+      ]
+    },
+    {
+      "part": 13,
+      "confidence": "M",
+      "providerWords": 4,
+      "visibleExcerpt": "God only knows why.",
+      "matchingDraftLines": [
+        298
+      ]
+    }
+  ],
+  "new_paid_calls": 0
+}

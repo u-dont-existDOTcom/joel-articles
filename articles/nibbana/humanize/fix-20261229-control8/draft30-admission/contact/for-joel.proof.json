@@ -1,0 +1,109 @@
+{
+  "schema": "JOEL_OWNER_DELIVERY_ADMITTED_V1",
+  "early_read_sha256": "dee60cf0718e27611c56c6b3aea5d082b5b6617b8bc0511787bf744bc32664c9",
+  "candidate_sha256": "dee60cf0718e27611c56c6b3aea5d082b5b6617b8bc0511787bf744bc32664c9",
+  "context_sha256": "7edba3c0749079405f68eeac982e7ccc1f42ee247cdadc9de0097ded649835df",
+  "source_sha256": "050586a282a1840911fe6ccbc4f8a92c93026608e30453266e3405696988f7ef",
+  "inventory_sha256": "35ad43c8fbeadc39e54b07f84d893b1db0ec556272e73b2c9a01ac00b2d5c046",
+  "lint_verdict": "REVIEW",
+  "linter_sha256": "9eda9825de020442e8ae4da70c49e6a2ca7f4ca0ad7c9b33c43041d08b27c39c",
+  "lint_stdout_sha256": "b1025347bbd224793516868aaaa23906aa8e0c6ee3cf81960490901e883b157d",
+  "lint_findings": [
+    {
+      "label": "B2 contrast",
+      "examples": [
+        "I call those little gatherings \"initial contact,\" kind of like a MeetUp group. (MeetUp actually banned me for trying to organize a study group about this, which"
+      ],
+      "disposition": "JUSTIFIED_KEEP"
+    },
+    {
+      "label": "B4/E15 list or packed sentence",
+      "examples": [
+        "You start out clinging to experiences and end up clinging to life itself, which leads to becoming and birth and \"the whole mass of suffering.",
+        "As the Buddha says in SN 12.61, \"When this exists, that comes to be; with the arising of this, that arises.",
+        "I think the whole process of assembling a \"world\" starts with the appearances, or awareness flows, getting together locally, and that those meetings helped form"
+      ],
+      "disposition": "JUSTIFIED_KEEP"
+    },
+    {
+      "label": "D9 follows the source order",
+      "examples": [
+        "1/1 paragraphs follow the source's points in its order (agreement 1.00); fine if each part notices something; check T13 and T09 in the tell ledger"
+      ],
+      "disposition": "JUSTIFIED_KEEP"
+    },
+    {
+      "label": "E125 list of three: an AI pattern in general (Joel 2026-10-03: \"lists of 3 in general are an ai pattern\"; 2026-10-07: \"lists in general are overused by AI. try to avoid that unless it's really needed\"). If the meaning doesn't need all three, drop the one that matters least; if it does, split them into sentences, the way he fixed P1 (\"Maybe it just has something to say.\"), or give the items different shapes and end on a catch-all, the way he fixed Borrowed Adulthood P2 (\"Other jobs can go to friends or community, outsource to the tools or pros, whatever works.\"). Joel, 01:06: \"when there's no actual need for 3 items you can remove one of them\". A REVIEW (C22: \"no count fails a draft by itself\"); cut an item only where it overlaps another or is vague, and never something important to pass",
+      "examples": [
+        "or awareness flows, getting together locally, and that those meetings helped"
+      ],
+      "disposition": "JUSTIFIED_KEEP"
+    },
+    {
+      "label": "E41 coach phrase",
+      "examples": [
+        "You can also think of evolution: the eye evolved alongside its function, since there'd have been no advantage to developing an eye if it weren't helping the ani"
+      ],
+      "disposition": "JUSTIFIED_KEEP"
+    },
+    {
+      "label": "O14 two repeated \"and\"s or \"or\"s in one stretch: fine in speech (\"bread and butter and jam\"), Emulate's trick in a list (Joel 2026-10-07)",
+      "examples": [
+        "You start out clinging to experiences and end up clinging to life itself, which leads to becoming and birth and \"the whole mass of suffering."
+      ],
+      "disposition": "JUSTIFIED_KEEP"
+    },
+    {
+      "label": "O25 \"even\" or \"actually\", 1 in my text (TELLS-FROM-PANGRAM-DATA-20261007.md: they go with the failing paragraphs; \"They're words I add to sound casual, and they don't help\"): keep one only where it says something",
+      "examples": [
+        "I call those little gatherings \"initial contact,\" kind of like a MeetUp group. (MeetUp actually banned me for trying to organize a study group about this, which"
+      ],
+      "disposition": "JUSTIFIED_KEEP"
+    },
+    {
+      "label": "X1 \"X does not Y\" (Joel 2026-11-03: \"let's make sure \"X does not Y\" is changed in general that's super ai, humans don't use that so much\"): change it by default (Joel: \"super ai\"), keep it only where it is the clearest way to say it; say what to do, or what is so",
+      "examples": [
+        "When this does not exist, that does not come to be; with the cessation of this, that ceases."
+      ],
+      "disposition": "JUSTIFIED_KEEP"
+    }
+  ],
+  "tell_ledger_counts": {
+    "ABSENT": 33,
+    "PRESENT_JUSTIFIED": 0,
+    "UNCERTAIN": 0,
+    "total": 33
+  },
+  "justified_tells": [],
+  "reviews": {
+    "preservation": {
+      "path": "preservation.json",
+      "sha256": "b5f4461c6e921910115d4ce5ddd54890ac99e10c6de2edf67df71352b3e299cf",
+      "reviewer": {
+        "name": "contact_architecture31",
+        "context_id": "contact_architecture31",
+        "origin": "independent source-only reading then preservation comparison"
+      }
+    },
+    "cold_read_1": {
+      "path": "cold_read_1.json",
+      "sha256": "606b9083005d6a05da58de2ef544e6058442274fb638f67b44823fce8d6dbd1f",
+      "reviewer": {
+        "name": "reader_a31",
+        "context_id": "reader_a31",
+        "origin": "fresh-context initial cold read; exact revision follow-up by the same reviewer"
+      }
+    },
+    "cold_read_2": {
+      "path": "cold_read_2.json",
+      "sha256": "9c44f12879f614e20e74f6aeffe560b7d76f2793e2612d71c02da406ceb4b9b2",
+      "reviewer": {
+        "name": "reader_b31",
+        "context_id": "reader_b31",
+        "origin": "follow-up revision review by original independent cold reader"
+      }
+    }
+  },
+  "manifest_sha256": "679fa178d57e08e43a63134924d7a75991dc583b0c9e7e348b30248907dc1484",
+  "verified_at_utc": "2027-01-02T05:18:18.807968+00:00"
+}

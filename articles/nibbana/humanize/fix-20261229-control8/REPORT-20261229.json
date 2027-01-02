@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-29",
+  "url": "https://www.pangram.com/feed/3244613b-a412-4c6b-a7fd-7e757b77e293",
+  "source": "Joel provided link to free Substack scan; independently read all 12 paginated pages through UI.",
+  "version": "4.2",
+  "overview": "Mostly Human",
+  "human_percent": 97,
+  "ai_percent": 3,
+  "provider_words": 17135,
+  "staged_sha256": "a5cb5774eb9e64295a9ec39fcd29ba02d8ab8d4530c535a2a3c30821b5beff47",
+  "exact_scope": "NEXT-PREVIEW.txt after four straight-to-curly apostrophe substitutions and whitespace normalization",
+  "text_verified": true,
+  "whitespace_words": 16529,
+  "counts": {
+    "High": 13335,
+    "Medium": 1581,
+    "Low": 1613
+  },
+  "high_percent": 80.6763869562587,
+  "windows_nonzero_AI": 8,
+  "windows": 225,
+  "part_files": [
+    "REPORT-20261229-PARTS-01-04.json",
+    "REPORT-20261229-PARTS-05-08.json",
+    "REPORT-20261229-PARTS-09-12.json"
+  ],
+  "local_decisions": {
+    "photon": "Owner paragraph High, causal bridge High; opening and adjacent sutta/etymology paragraphs Medium in full result, no Low.",
+    "ignorance_leper": "Both High within large contextual High window, retain exact staged repairs.",
+    "contact": "Two altered sentences Low; revert to earlier locally Human Medium variant; different boundaries, no causal conclusion.",
+    "jhana": "Owner prose intact; opening regressed in whole report, no change since prior section result."
+  },
+  "limits": "Previous 100% Human / 93.41% High checkpoint different bytes and possibly different boundaries; this is not a clean controlled pair. No detector result establishes authorship."
+}

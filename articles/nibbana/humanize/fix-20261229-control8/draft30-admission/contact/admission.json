@@ -1,0 +1,378 @@
+{
+  "schema": "JOEL_OWNER_DELIVERY_GATE_V1",
+  "status": "READY_FOR_CHECK",
+  "early_read": {
+    "schema": "early-read-v2",
+    "sha256": "dee60cf0718e27611c56c6b3aea5d082b5b6617b8bc0511787bf744bc32664c9",
+    "status": "PASS",
+    "links": [
+      [
+        "The Buddha describes \"the origination of the world\" (saṃsāra) in SN 12.44, start",
+        "Introduces the sutta that can account for the origination of the world raised by the fingers episode."
+      ],
+      [
+        "Eye-consciousness (the seeing of that light) arises depending on those two, and ",
+        "Names the two conditions already introduced and specifies the meeting of the three."
+      ],
+      [
+        "Contact gives rise to feeling and from there you get craving and clinging.",
+        "Continues the causal chain from the contact just defined."
+      ],
+      [
+        "You start out clinging to experiences and end up clinging to life itself, which ",
+        "Shows where craving and clinging lead, completing the account rather than breaking it with evolution."
+      ],
+      [
+        "But how'd we end up with an eye in the first place?",
+        "Raises the question the completed sutta account leaves open: the origin of the eye."
+      ],
+      [
+        "I wouldn't say either the eye or eye-consciousness came first.",
+        "Answers the priority question without positing either as the first cause."
+      ],
+      [
+        "As the Buddha says in SN 12.61, \"When this exists, that comes to be; with the ar",
+        "Gives Joel’s quoted Buddhist basis for the claim of conditionality."
+      ],
+      [
+        "When this does not exist, that does not come to be; with the cessation of this, ",
+        "Completes the same quotation, preserving its cessation half."
+      ],
+      [
+        "You can also think of evolution: the eye evolved alongside its function, since t",
+        "Gives a concrete evolutionary illustration of eye and visual function co-developing."
+      ],
+      [
+        "I think the whole process of assembling a \"world\" starts with the appearances, o",
+        "Marks the transition to Joel’s own hypothesis and retains the claim that gatherings helped form both."
+      ],
+      [
+        "I call those little gatherings \"initial contact,\" kind of like a MeetUp group.",
+        "Names those meetings and gives an accessible analogy for what local contact means."
+      ],
+      [
+        "(MeetUp actually banned me for trying to organize a study group about this, whic",
+        "Retains Joel’s existing joke about the analogy rather than appending a moral."
+      ]
+    ],
+    "cuts": "Moved the sutta’s explanation together; the co-development question and local-contact hypothesis follow it, and the original qualifiers survive.",
+    "sentence_quotes": [
+      "The Buddha describes \"the origination of the world\" (saṃsāra) in SN 12.44, starting with the eye (a sense door that lets in light) and forms.",
+      "Eye-consciousness (the seeing of that light) arises depending on those two, and he calls the meeting of all 3 contact (phassa).",
+      "Contact gives rise to feeling and from there you get craving and clinging.",
+      "You start out clinging to experiences and end up clinging to life itself, which leads to becoming and birth and \"the whole mass of suffering.\"",
+      "But how'd we end up with an eye in the first place?",
+      "I wouldn't say either the eye or eye-consciousness came first.",
+      "As the Buddha says in SN 12.61, \"When this exists, that comes to be; with the arising of this, that arises.",
+      "When this does not exist, that does not come to be; with the cessation of this, that ceases.\"",
+      "You can also think of evolution: the eye evolved alongside its function, since there'd have been no advantage to developing an eye if it weren't helping the animal see.",
+      "I think the whole process of assembling a \"world\" starts with the appearances, or awareness flows, getting together locally, and that those meetings helped form both the eye and eye-consciousness.",
+      "I call those little gatherings \"initial contact,\" kind of like a MeetUp group.",
+      "(MeetUp actually banned me for trying to organize a study group about this, which may be why I'm a Substack author instead of the next Jim Jones.)"
+    ],
+    "findings": [
+      {
+        "id": "J1",
+        "kind": "context",
+        "prefix": "I think the whole process of assembling a “world” starts with these appearances, or awareness flows, getting together locally, kind of like a MeetUp group. (MeetUp actually banned me for trying to organize a study group about this, which may be why I’m a Substack author instead of the next Jim Jones.)\nI call those local meetings of the flows \"initial contact,\" and I think they helped form both the eye (a sense door that lets in light) and eye-consciousness (the seeing of that light). In SN 12.44 the Buddha is describing contact (phassa) when you've already got an eye and forms: eye-consciousness arises depending on those two, and he calls the meeting of all three contact.\nAs the Buddha says in SN 12.61, \"When this exists, that comes to be; with the arising of this, that arises. When this does not exist, that does not come to be; with the cessation of this, that ceases.\" So I wouldn't say either the eye or eye-consciousness came first. Think of evolution: the eye evolved alongside its function. What good would it have done an animal to develop an eye if it couldn't see any better?\nGetting back to SN 12.44, contact gives rise to feeling and from there you get craving and clinging.",
+        "quote": "Getting back to SN 12.44, contact gives rise to feeling and from there you get craving and clinging.",
+        "objection": "The return to SN 12.44 comes after an interruption about evolution, although the chain is needed to understand why the eye’s origin matters."
+      }
+    ],
+    "resolutions": [
+      {
+        "id": "J1",
+        "decision": "fixed",
+        "sentence": "You start out clinging to experiences and end up clinging to life itself, which leads to becoming and birth and \"the whole mass of suffering.\"",
+        "evidence": "Contact gives rise to feeling and from there you get craving and clinging.",
+        "reason": "SN 12.44 now completes the chain before the question about the origin of the eye."
+      }
+    ]
+  },
+  "candidate_sha256": "dee60cf0718e27611c56c6b3aea5d082b5b6617b8bc0511787bf744bc32664c9",
+  "context_sha256": "7edba3c0749079405f68eeac982e7ccc1f42ee247cdadc9de0097ded649835df",
+  "source_sha256": "050586a282a1840911fe6ccbc4f8a92c93026608e30453266e3405696988f7ef",
+  "inventory_sha256": "35ad43c8fbeadc39e54b07f84d893b1db0ec556272e73b2c9a01ac00b2d5c046",
+  "writer": {
+    "name": "ChatGPT",
+    "context_id": "root-draft29-review31"
+  },
+  "lint": {
+    "verdict_at_init": "REVIEW",
+    "linter_sha256": "9eda9825de020442e8ae4da70c49e6a2ca7f4ca0ad7c9b33c43041d08b27c39c",
+    "stdout_sha256": "b1025347bbd224793516868aaaa23906aa8e0c6ee3cf81960490901e883b157d",
+    "findings": [
+      {
+        "label": "B2 contrast",
+        "examples": [
+          "I call those little gatherings \"initial contact,\" kind of like a MeetUp group. (MeetUp actually banned me for trying to organize a study group about this, which"
+        ],
+        "disposition": "JUSTIFIED_KEEP",
+        "reason": "Retained joke contrasts the author’s real ban with his speculative alternative career; it is source-owned."
+      },
+      {
+        "label": "B4/E15 list or packed sentence",
+        "examples": [
+          "You start out clinging to experiences and end up clinging to life itself, which leads to becoming and birth and \"the whole mass of suffering.",
+          "As the Buddha says in SN 12.61, \"When this exists, that comes to be; with the arising of this, that arises.",
+          "I think the whole process of assembling a \"world\" starts with the appearances, or awareness flows, getting together locally, and that those meetings helped form"
+        ],
+        "disposition": "JUSTIFIED_KEEP",
+        "reason": "The causal chain requires its distinct stages of clinging, becoming and birth."
+      },
+      {
+        "label": "D9 follows the source order",
+        "examples": [
+          "1/1 paragraphs follow the source's points in its order (agreement 1.00); fine if each part notices something; check T13 and T09 in the tell ledger"
+        ],
+        "disposition": "JUSTIFIED_KEEP",
+        "reason": "Preserves the source’s causal order within the sutta, but fixes the interrupted explanation by moving the theory later."
+      },
+      {
+        "label": "E125 list of three: an AI pattern in general (Joel 2026-10-03: \"lists of 3 in general are an ai pattern\"; 2026-10-07: \"lists in general are overused by AI. try to avoid that unless it's really needed\"). If the meaning doesn't need all three, drop the one that matters least; if it does, split them into sentences, the way he fixed P1 (\"Maybe it just has something to say.\"), or give the items different shapes and end on a catch-all, the way he fixed Borrowed Adulthood P2 (\"Other jobs can go to friends or community, outsource to the tools or pros, whatever works.\"). Joel, 01:06: \"when there's no actual need for 3 items you can remove one of them\". A REVIEW (C22: \"no count fails a draft by itself\"); cut an item only where it overlaps another or is vague, and never something important to pass",
+        "examples": [
+          "or awareness flows, getting together locally, and that those meetings helped"
+        ],
+        "disposition": "JUSTIFIED_KEEP",
+        "reason": "The apparent list is the meeting of distinct flows plus its proposed consequence; no dispensable third item."
+      },
+      {
+        "label": "E41 coach phrase",
+        "examples": [
+          "You can also think of evolution: the eye evolved alongside its function, since there'd have been no advantage to developing an eye if it weren't helping the ani"
+        ],
+        "disposition": "JUSTIFIED_KEEP",
+        "reason": "Evolution provides the concrete reason the eye and its function cannot usefully be treated separately."
+      },
+      {
+        "label": "O14 two repeated \"and\"s or \"or\"s in one stretch: fine in speech (\"bread and butter and jam\"), Emulate's trick in a list (Joel 2026-10-07)",
+        "examples": [
+          "You start out clinging to experiences and end up clinging to life itself, which leads to becoming and birth and \"the whole mass of suffering."
+        ],
+        "disposition": "JUSTIFIED_KEEP",
+        "reason": "Distinct steps of the causal chain must remain; this is the owner’s original sentence."
+      },
+      {
+        "label": "O25 \"even\" or \"actually\", 1 in my text (TELLS-FROM-PANGRAM-DATA-20261007.md: they go with the failing paragraphs; \"They're words I add to sound casual, and they don't help\"): keep one only where it says something",
+        "examples": [
+          "I call those little gatherings \"initial contact,\" kind of like a MeetUp group. (MeetUp actually banned me for trying to organize a study group about this, which"
+        ],
+        "disposition": "JUSTIFIED_KEEP",
+        "reason": "The author’s original “actually banned me” marks a humorous factual surprise."
+      },
+      {
+        "label": "X1 \"X does not Y\" (Joel 2026-11-03: \"let's make sure \"X does not Y\" is changed in general that's super ai, humans don't use that so much\"): change it by default (Joel: \"super ai\"), keep it only where it is the clearest way to say it; say what to do, or what is so",
+        "examples": [
+          "When this does not exist, that does not come to be; with the cessation of this, that ceases."
+        ],
+        "disposition": "JUSTIFIED_KEEP",
+        "reason": "Verbatim SN 12.61 quotation is retained, including its negation."
+      }
+    ]
+  },
+  "tell_ledger": [
+    {
+      "id": "T01",
+      "status": "ABSENT",
+      "evidence": "The first-person hypothesis and MeetUp experience occur verbatim in substance in the source.",
+      "resolution": ""
+    },
+    {
+      "id": "T02",
+      "status": "ABSENT",
+      "evidence": "The enumerated conditions are doctrinal dependencies, not a procedural checklist.",
+      "resolution": ""
+    },
+    {
+      "id": "T03",
+      "status": "ABSENT",
+      "evidence": "The origin-of-eye question follows the chain that presupposes an eye.",
+      "resolution": ""
+    },
+    {
+      "id": "T04",
+      "status": "ABSENT",
+      "evidence": "No scene or fictional actions: the only anecdote is Joel’s supplied MeetUp joke.",
+      "resolution": ""
+    },
+    {
+      "id": "T05",
+      "status": "ABSENT",
+      "evidence": "The eye and light are the actual objects of the doctrine under discussion.",
+      "resolution": ""
+    },
+    {
+      "id": "T06",
+      "status": "ABSENT",
+      "evidence": "No therapy terminology or abstract advice is used.",
+      "resolution": ""
+    },
+    {
+      "id": "T07",
+      "status": "ABSENT",
+      "evidence": "The function of each sentence is chain, unresolved premise, illustration, theory or joke.",
+      "resolution": ""
+    },
+    {
+      "id": "T08",
+      "status": "ABSENT",
+      "evidence": "The final parenthetical is an existing joke, not generic reassurance.",
+      "resolution": ""
+    },
+    {
+      "id": "T09",
+      "status": "ABSENT",
+      "evidence": "The three uneven paragraphs correspond to sutta, question, and theory.",
+      "resolution": ""
+    },
+    {
+      "id": "T10",
+      "status": "ABSENT",
+      "evidence": "No sentence grants generic permission.",
+      "resolution": ""
+    },
+    {
+      "id": "T11",
+      "status": "ABSENT",
+      "evidence": "“But how’d we end up with an eye” identifies the precise missing premise.",
+      "resolution": ""
+    },
+    {
+      "id": "T12",
+      "status": "ABSENT",
+      "evidence": "The symmetrical SN12.61 quotation is source material, not generated parallelism.",
+      "resolution": ""
+    },
+    {
+      "id": "T13",
+      "status": "ABSENT",
+      "evidence": "The evolution example clarifies the specific role of visual function in eye evolution.",
+      "resolution": ""
+    },
+    {
+      "id": "T14",
+      "status": "ABSENT",
+      "evidence": "The sutta moves intact before evolution to avoid interrupting its causal chain.",
+      "resolution": ""
+    },
+    {
+      "id": "T15",
+      "status": "ABSENT",
+      "evidence": "The two actual quotations and the owner’s causal wording preserve the substance.",
+      "resolution": ""
+    },
+    {
+      "id": "T16",
+      "status": "ABSENT",
+      "evidence": "The negative claim about temporal priority is the owner’s actual thesis, not a formula.",
+      "resolution": ""
+    },
+    {
+      "id": "T17",
+      "status": "ABSENT",
+      "evidence": "The explanation of co-evolution specifies why developing an eye alone confers no advantage.",
+      "resolution": ""
+    },
+    {
+      "id": "T18",
+      "status": "ABSENT",
+      "evidence": "No straw opponent is introduced; the question is about conditional priority.",
+      "resolution": ""
+    },
+    {
+      "id": "T19",
+      "status": "ABSENT",
+      "evidence": "The eye question is answered immediately, followed by its basis.",
+      "resolution": ""
+    },
+    {
+      "id": "T20",
+      "status": "ABSENT",
+      "evidence": "The retained MeetUp joke depends on the analogy named directly before it.",
+      "resolution": ""
+    },
+    {
+      "id": "T21",
+      "status": "ABSENT",
+      "evidence": "The chain’s factors are essential separate dependencies rather than interchangeable items.",
+      "resolution": ""
+    },
+    {
+      "id": "T22",
+      "status": "ABSENT",
+      "evidence": "“You can also think of evolution” introduces a specific reasoned analogy, not coaching advice.",
+      "resolution": ""
+    },
+    {
+      "id": "T23",
+      "status": "ABSENT",
+      "evidence": "No invented scenery; the MeetUp anecdote is already the author’s.",
+      "resolution": ""
+    },
+    {
+      "id": "T24",
+      "status": "ABSENT",
+      "evidence": "The question about the eye opens the next explanatory step and is answered.",
+      "resolution": ""
+    },
+    {
+      "id": "T25",
+      "status": "ABSENT",
+      "evidence": "The evolution colon introduces the particular causal explanation rather than a reveal formula.",
+      "resolution": ""
+    },
+    {
+      "id": "T26",
+      "status": "ABSENT",
+      "evidence": "The recurrence of eye and consciousness connects the sutta, evolution, and the specific hypothesis.",
+      "resolution": ""
+    },
+    {
+      "id": "T27",
+      "status": "ABSENT",
+      "evidence": "“Actually” marks the real ban that gives the previously stated joke its surprise.",
+      "resolution": ""
+    },
+    {
+      "id": "T28",
+      "status": "ABSENT",
+      "evidence": "The final joke is inherited, and the next paragraph defines awareness and consciousness.",
+      "resolution": ""
+    },
+    {
+      "id": "T29",
+      "status": "ABSENT",
+      "evidence": "No recap of the chain follows the joke.",
+      "resolution": ""
+    },
+    {
+      "id": "C01",
+      "status": "ABSENT",
+      "evidence": "No inner-child concepts or renamed actors appear.",
+      "resolution": ""
+    },
+    {
+      "id": "C02",
+      "status": "ABSENT",
+      "evidence": "“Those two” refers to eye and forms; “those meetings” refers to local gatherings.",
+      "resolution": ""
+    },
+    {
+      "id": "C03",
+      "status": "ABSENT",
+      "evidence": "The experience and speculation are preserved from the source, not fabricated.",
+      "resolution": ""
+    },
+    {
+      "id": "C04",
+      "status": "ABSENT",
+      "evidence": "SN12.44 is the conditional chain; SN12.61 is quoted; “I think” labels the separate hypothesis.",
+      "resolution": ""
+    }
+  ],
+  "review_files": {
+    "preservation": "preservation.json",
+    "cold_read_1": "cold_read_1.json",
+    "cold_read_2": "cold_read_2.json"
+  }
+}

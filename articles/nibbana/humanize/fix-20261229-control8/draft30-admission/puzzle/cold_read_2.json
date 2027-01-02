@@ -1,0 +1,41 @@
+{
+  "schema": "JOEL_COLD_REVIEW_V1",
+  "role": "cold_read_2",
+  "candidate_sha256": "40cbe5c6217f2a70e498e519f545638940563aea4356c3356a46cacee1c903a7",
+  "context_sha256": "ae05dd366e8ca2186c0dbb74f174d2909ed62883f40893114fb05ad0cb34ec42",
+  "source_sha256": "8a1851c81260dfcc4046793b9d08673d0874a26a20bb740de0d8c6b15f91ac01",
+  "reviewer": {
+    "name": "reader_b31",
+    "context_id": "reader_b31",
+    "origin": "follow-up revision review by original independent cold reader"
+  },
+  "verdict": "PASS",
+  "unresolved": [],
+  "evidence": "Follow-up revision review of the earlier cold read, not another isolated context. The preceding paragraph distinguishes counterfeit interpretation from alteration of transmitted wording. The opening question carries that distinction forward. The restored challenge \"see if you can find where the Buddha comes right out and says there’s no self between the sensory streams\" makes the absence of express wording available for the reader to verify rather than simply asserting it, so E41 is a specific textual test, not generic instruction. \"For about 15 years I’d have pointed you straight to that passage!\" now preserves the exact approximation and converts the earlier personal claim to an ironic callback: the author himself used to see a statement that the reader will look for in vain. The specific autobiographical reference was verified in GitHub commit 58cd3a61aff2ef357537ee371f8114e6d5a2155a, CONTEXT-REPAIR-29-PROPOSED.txt line 81 (\"For about 15 years I read this as the Buddha literally saying there is no self between the sensory streams\"). Returning to that fact to illustrate the present distinction is not redundant autobiographical re-telling and this wording no longer repeats the earlier sentence. D9’s thought order serves question, test, irony, extrapolation. E186’s two instances are meaningful exceptions: textual words stay the same as the attribution changes; pieces may survive while the unifying understanding fails. The final puzzle image moves from a particular misreading to the larger reconstructive aim and integrates the two former puzzle sentences without a redundant recap. The following paragraph continues into the practical stakes of ready understanding. Source uncertainty and attribution survive; no unresolved local sense problem.",
+  "resolved_lint_labels": [
+    "D9 follows the source order",
+    "E186 \"without ...ing\" (13% of the single-paragraph screens that read AI, 3% of those that read Human, 2026-10-14 to 10-17): say what happens instead, or cut it",
+    "E41 coach phrase"
+  ],
+  "resolved_tell_ids": [
+    "T02",
+    "T03",
+    "T07",
+    "T08",
+    "T09",
+    "T11",
+    "T13",
+    "T14",
+    "T15",
+    "T16",
+    "T18",
+    "T19",
+    "T20",
+    "T22",
+    "T24",
+    "T26",
+    "T29",
+    "C02",
+    "C03"
+  ]
+}

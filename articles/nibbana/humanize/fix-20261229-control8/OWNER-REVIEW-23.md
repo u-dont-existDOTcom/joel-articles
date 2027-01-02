@@ -1,0 +1,5 @@
+# Draft23: two direct owner corrections (2026-12-31)
+
+Joel supplied exact fixes for p293 nāda and p153 Iti 44 and criticized redundancy and flow. Preserve his text verbatim in the working draft, including the comma and capital S in the nāda paragraph. These are owner-final replacements for their paragraphs, not claims of publication authority. Both standalone Pangram 4.2 checks show 100% Human High shading, while the short-text overview says possibly human. No full Draft23 scan and no new paid calls. Only p153 and p293 differ from Draft22. See OWNER-CORRECTIONS-23.json for literals, context and review.
+
+The issue is not an absent rule: R-cut-repeats and R-connect already state it. The prior review method let the editor describe the purpose of each individual sentence without testing the repeated thought and the reason for its sequence as a whole. The ledger proves coverage, not successful editorial judgment. Change the work order to adverse paragraph read before editing, then literal paragraph and changed joins after editing, before any sentence connection receipt. Do not spend credits or submit more same-method probes merely because the form passes.

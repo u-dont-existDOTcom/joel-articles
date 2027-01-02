@@ -1,0 +1,33 @@
+{
+  "schema": "JOEL_COLD_REVIEW_V1",
+  "role": "preservation",
+  "candidate_sha256": "cfd946a24edc94af24629489c0a5b56841693cf62a5f7a1cfddb9d4c77439337",
+  "context_sha256": "1649ab1cbf3ebf6f8df12dcc5a63b1dc001fe1cd79e671ec97aa8fad48b207ff",
+  "source_sha256": "83ecf1de0346539fca0bdc2b0e88198d7514e43b51f262e17949565402cc8bb9",
+  "verdict": "PASS",
+  "unresolved": [],
+  "reviewer": {
+    "name": "fresh_context_read30",
+    "context_id": "fresh_context_read30",
+    "origin": "independent source-only reader then source-bound preservation comparison"
+  },
+  "evidence": "Rechecked the current literal span, the exact unchanged source, and the surrounding paragraphs. “I call those local meetings of the flows ‘initial contact,’ and I think they helped form both...” now names the preceding MeetUp/local gatherings directly rather than relying on a vague antecedent after the aside. It preserves the author's qualification, proposed origin of the eye (light-admitting sense door) and eye-consciousness (seeing), and his own label. SN 12.44 then expressly begins when eye and forms already exist; the dependent arising of eye-consciousness and meeting of all three are intact and distinguished from the author's proposed process. SN 12.61 quotation words/punctuation are preserved, apart from quote typography. The author's inference that neither came first and the evolutionary analogy/question about benefit of sight remain intact. The original question about the origin of the eye is answered up front rather than separately announced, a meaning-driven reorder. The closing SN 12.44 contact→feeling→craving→clinging→becoming→birth→suffering sequence, direct quoted phrases, and the saṃsāra identification are retained exactly in content. The preceding experiential imagery and subsequent definition of awareness vs. consciousness are unchanged. B4/E15 and O14 flag fixed quotation and meaningful causal sequence, not gratuitously packed items. B7 flags a short line actually introducing the terminology saṃsāra rather than repeating a conclusion. D9 is resolved by source order where needed for causality; opening is deliberately reordered to distinguish proposed origin and technical contact, and specific evolutionary reasoning remains. X1 flags fixed quotation's actual negative condition which must not be stylistically rewritten. No first-person event or named-source claim is added. Preservation only; no independent doctrinal verification.",
+  "resolved_tell_ids": [
+    "T03",
+    "T13",
+    "T14",
+    "T20",
+    "T21",
+    "T29",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "resolved_lint_labels": [
+    "B4/E15 list or packed sentence",
+    "B7 short landing at paragraph end",
+    "D9 follows the source order",
+    "O14 two repeated \"and\"s or \"or\"s in one stretch: fine in speech (\"bread and butter and jam\"), Emulate's trick in a list (Joel 2026-10-07)",
+    "X1 \"X does not Y\" (Joel 2026-11-03: \"let's make sure \"X does not Y\" is changed in general that's super ai, humans don't use that so much\"): change it by default (Joel: \"super ai\"), keep it only where it is the clearest way to say it; say what to do, or what is so"
+  ]
+}

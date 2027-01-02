@@ -1,0 +1,229 @@
+{
+  "date": "2026-12-30",
+  "source": "Joel supplied free extension full report",
+  "url": "https://www.pangram.com/feed/4f97c985-78bb-44da-8377-fcb1ce9f6093",
+  "model": "Pangram 4.2",
+  "overall": "Human Written",
+  "human_percent": 100,
+  "provider_words": 17195,
+  "matched_candidate": "CONTEXT-REPAIR-5.txt",
+  "matched_commit": "4681505ddc91e4e18e3ff74d7c234f50754d4135",
+  "exact_match_except_expected_editor_quotes": true,
+  "quote_deltas": [
+    {
+      "i": 45993,
+      "from": "\"",
+      "to": "“"
+    },
+    {
+      "i": 46002,
+      "from": "\"",
+      "to": "”"
+    },
+    {
+      "i": 46008,
+      "from": "\"",
+      "to": "“"
+    },
+    {
+      "i": 46018,
+      "from": "\"",
+      "to": "”"
+    },
+    {
+      "i": 46035,
+      "from": "'",
+      "to": "’"
+    },
+    {
+      "i": 46072,
+      "from": "\"",
+      "to": "“"
+    },
+    {
+      "i": 46074,
+      "from": "\"",
+      "to": "”"
+    },
+    {
+      "i": 46079,
+      "from": "\"",
+      "to": "“"
+    },
+    {
+      "i": 46082,
+      "from": "\"",
+      "to": "”"
+    },
+    {
+      "i": 46093,
+      "from": "'",
+      "to": "’"
+    },
+    {
+      "i": 56456,
+      "from": "'",
+      "to": "’"
+    },
+    {
+      "i": 56617,
+      "from": "'",
+      "to": "’"
+    },
+    {
+      "i": 58194,
+      "from": "'",
+      "to": "’"
+    },
+    {
+      "i": 58529,
+      "from": "'",
+      "to": "’"
+    },
+    {
+      "i": 72007,
+      "from": "'",
+      "to": "’"
+    }
+  ],
+  "counts": {
+    "High": 14300,
+    "Medium": 1575,
+    "Low": 708
+  },
+  "windows": {
+    "High": 87,
+    "Medium": 87,
+    "Low": 39
+  },
+  "whitespace_words": 16583,
+  "high_percent": 86.23288910329856,
+  "previous": {
+    "report": "REPORT-3.json",
+    "human_percent": 100,
+    "high_percent": 85.42598187311178,
+    "counts": {
+      "High": 14138,
+      "Medium": 1474,
+      "Low": 938
+    }
+  },
+  "targeted": [
+    {
+      "i": 138,
+      "before": {
+        "High": 29,
+        "Medium": 0,
+        "Low": 66
+      },
+      "now": {
+        "High": 126,
+        "Medium": 0,
+        "Low": 0
+      }
+    },
+    {
+      "i": 184,
+      "before": {
+        "High": 0,
+        "Medium": 0,
+        "Low": 69
+      },
+      "now": {
+        "High": 79,
+        "Medium": 0,
+        "Low": 0
+      }
+    },
+    {
+      "i": 185,
+      "before": {
+        "High": 15,
+        "Medium": 52,
+        "Low": 46
+      },
+      "now": {
+        "High": 78,
+        "Medium": 27,
+        "Low": 0
+      }
+    },
+    {
+      "i": 153,
+      "before": {
+        "High": 19,
+        "Medium": 55,
+        "Low": 10
+      },
+      "now": {
+        "High": 19,
+        "Medium": 65,
+        "Low": 0
+      }
+    },
+    {
+      "i": 197,
+      "before": {
+        "High": 0,
+        "Medium": 38,
+        "Low": 0
+      },
+      "now": {
+        "High": 0,
+        "Medium": 38,
+        "Low": 0
+      }
+    },
+    {
+      "i": 198,
+      "before": {
+        "High": 0,
+        "Medium": 93,
+        "Low": 0
+      },
+      "now": {
+        "High": 26,
+        "Medium": 67,
+        "Low": 0
+      }
+    },
+    {
+      "i": 218,
+      "before": {
+        "High": 0,
+        "Medium": 0,
+        "Low": 50
+      },
+      "now": {
+        "High": 25,
+        "Medium": 13,
+        "Low": 12
+      }
+    },
+    {
+      "i": 219,
+      "before": {
+        "High": 0,
+        "Medium": 0,
+        "Low": 58
+      },
+      "now": {
+        "High": 21,
+        "Medium": 25,
+        "Low": 12
+      }
+    }
+  ],
+  "report_parts": [
+    "REPORT-4-PARTS-01-04.json",
+    "REPORT-4-PARTS-05-08.json",
+    "REPORT-4-PARTS-09-12.json"
+  ],
+  "notes": [
+    "All text Human; confidence is a detector score, not authorship proof.",
+    "Report text exactly matches candidate except auto-curly quotes and spaces between paragraphs; token-by-token alignment of current and previous reports succeeded.",
+    "Unweaving owner rewrite and pain passage no longer show Low; unweaving entirely High in full report.",
+    "Retained council original improved contextually with no wording change. Dzogchen original slightly improved, Iti 44 no Low now. Other unchanged areas regressed, notably 160 and 163–165, illustrating contextual variation.",
+    "Registered master stale relative to live, no promotion. Registry fetch failed; article-local state and exact working branch verified. Provisional branch only."
+  ]
+}

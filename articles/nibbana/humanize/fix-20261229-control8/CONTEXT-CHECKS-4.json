@@ -1,0 +1,113 @@
+{
+  "prior": "dd68a60725930fa4fdbf081664fc7be088492bf6f85ce72cba1049bc69698f1d",
+  "candidate_sha256": "26120de349787cd3a8a79ac15827fc0e6115824cec60a0071b60b1f6f75a3d55",
+  "results": [
+    {
+      "section": "Literal unweaving",
+      "text": "Long before Buddhaghosa came along, SN 1.23 described the arahants (fully enlightened ones) as the ones who’ve disentangled the “tangle within” and the “tangle without.” In Dhammapada 90 the liberated person has gotten rid of every last gantha (knot, tie or bond), and in Dhammapada 180 craving itself is called jālinī (net-like or ensnaring).\nWhat sort of existence is being renewed with each new birth? The sort of existence I normally have when I sit in my room: all those sensory flows woven together into one settled consciousness, and here I am with a whole world to live in. During that other experience in my room the flows came unfastened from each other. So I did get the etymology wrong, but I can’t think of a more literal description of what happened than “unweaving,” and I doubt all this talk of unbinding and disentangling in the suttas is a coincidence.\nEven in recollection meditation I’ve experienced a little bit of that unfastening. In AN 11.12 a noble disciple can get quite happy and at ease just by recollecting the Buddha, Dhamma or Saṅgha (the community of realized disciples), or by remembering their own ethical conduct, their generosity, or the good qualities they have in common with heavenly beings. Along with the ease and joy of recollection I sometimes physically feel my senses letting go of each other a little bit, instead of hanging together so well that I take it for granted I’m having one solid experience.\nJust for fun let’s say I’m 1% untied. I can still do everything just fine. At 5% I can hardly do anything, and you can get a lot further than that and still be only partially untied.",
+      "prediction": "Entire passage Human, with fewer Medium/Low words in the exact changed paragraph; unchanged neighboring paragraphs remain relevant.",
+      "sha256": "938189219c2ec9607a29c2604a9786576c672fd21e2376231b76331db4e1eba7",
+      "quote": 3,
+      "balance": 2322,
+      "report": "https://www.pangram.com/history/9c58e438-2668-4759-8b95-5800f766e791",
+      "overall": "AI Detected",
+      "windows": [
+        {
+          "confidence": "Low",
+          "ai": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Long before Buddhaghosa came along, SN 1.23 described the arahants (fully enlightened ones) as the ones who’ve disentangled the “tangle within” and the “tangle without.” In Dhammapada 90 the liberated person has gotten rid of every last gantha (knot, tie or bond), and in Dhammapada 180 craving itself is called jālinī (net-like or ensnaring). What sort of existence is being renewed with each new birth? The sort of existence I normally have when I sit in my room: all those sensory flows woven together into one settled consciousness, and here I am with a whole world to live in. During that other experience in my room the flows came unfastened from each other. So I did get the etymology wrong, but I can’t think of a more literal description of what happened than “unweaving,” and I doubt all this talk of unbinding and disentangling in the suttas is a coincidence."
+        },
+        {
+          "confidence": "Low",
+          "ai": 1,
+          "assisted": 0,
+          "human": 99,
+          "text": "Even in recollection meditation I’ve experienced a little bit of that unfastening."
+        },
+        {
+          "confidence": "Low",
+          "ai": 100,
+          "assisted": 0,
+          "human": 0,
+          "text": "In AN 11.12 a noble disciple can get quite happy and at ease just by recollecting the Buddha, Dhamma or Saṅgha (the community of realized disciples), or by remembering their own ethical conduct, their generosity, or the good qualities they have in common with heavenly beings. Along with the ease and joy of recollection I sometimes physically feel my senses letting go of each other a little bit, instead of hanging together so well that I take it for granted I’m having one solid experience."
+        },
+        {
+          "confidence": "Low",
+          "ai": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Just for fun let’s say I’m 1% untied. I can still do everything just fine. At 5% I can hardly do anything, and you can get a lot further than that and still be only partially untied."
+        }
+      ],
+      "match": true,
+      "provider_words": 293,
+      "raw_snapshot": "- dialog \"Long before Buddhaghosa came\" [active]:\n  - generic: Long before Buddhaghosa came\n  - banner:\n    - button \"Minimize\":\n    - button \"Fullscreen\":\n    - button \"New check\":\n    - generic: Credits\n    - progressbar \"Credits\"\n    - generic: 2317 left\n    - button \"Share\"\n    - button \"Download Report\":\n    - button \"More options\":\n  - heading \"Long before Buddhaghosa came\" [level=1]\n  - button \"Edit text\":\n  - generic \"Mixed\":\n    - generic: Mixed\n  - generic: Dec 29, 2026 08:49 AM\n  - generic: 293 words\n  - button \"Copy document text\":\n  - button \"Highlight\":\n    - generic: Highlight\n  - generic: \"Low confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n  - text: \"Long before Buddhaghosa came along, SN 1.23 described the arahants (fully enlightened ones) as the ones who’ve disentangled the “tangle within” and the “tangle without.” In Dhammapada 90 the liberated person has gotten rid of every last gantha (knot, tie or bond), and in Dhammapada 180 craving itself is called jālinī (net-like or ensnaring). What sort of existence is being renewed with each new birth? The sort of existence I normally have when I sit in my room: all those sensory flows woven together into one settled consciousness, and here I am with a whole world to live in. During that other experience in my room the flows came unfastened from each other. So I did get the etymology wrong, but I can’t think of a more literal description of what happened than “unweaving,” and I doubt all this talk of unbinding and disentangling in the suttas is a coincidence.\"\n  - generic: \"Low confidence · AI 1% · AI-assisted 0% · Human 99%:\"\n  - text: Even in recollection meditation I’ve experienced a little bit of that unfastening.\n  - generic: \"Low confidence · AI 100% · AI-assisted 0% · Human 0%:\"\n  - text: In AN 11.12 a noble disciple can get quite happy and at ease just by recollecting the Buddha, Dhamma or Saṅgha (the community of realized disciples), or by remembering their own ethical conduct, their generosity, or the good qualities they have in common with heavenly beings. Along with the ease and joy of recollection I sometimes physically feel my senses letting go of each other a little bit, instead of hanging together so well that I take it for granted I’m having one solid experience.\n  - generic: \"Low confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n  - text: Just for fun let’s say I’m 1% untied. I can still do everything just fine. At 5% I can hardly do anything, and you can get a lot further than that and still be only partially untied.\n  - tablist:\n    - tab \"Overview\" [selected]:\n      - text: Overview\n    - tab \"Details\":\n      - text: Details\n    - tab \"Notes\":\n      - text: Notes\n  - tabpanel \"Overview\":\n    - heading \"AI Detected\" [level=2]\n    - generic: 293 words scanned\n    - 'generic \"Detection model: Pangram 4.2\"':\n      - generic: Pangram\n      - generic: \"4.2\"\n    - generic: We believe that this text is a mix of AI and human-written content.\n    - generic: \"30\"\n    - generic: \"%\"\n    - generic: of this text is AI\n    - button \"AI 30%\":\n      - generic: AI\n      - generic: 30%\n    - button \"Human 70%\":\n      - generic: Human\n      - generic: 70%\n    - heading \"AI-generated content appears in one area\" [level=3]:\n      - button \"AI-generated content appears in one area\":\n        - generic: AI-generated content appears in one area\n    - generic: Was this result helpful?\n    - button \"Upvote result\":\n    - button \"Downvote result\":\n    - button \"Dismiss feedback\":\n    - link \"Incorrect result? Report it\":\n      - /url: /contact-us/incorrect-result?result=%2Fhistory%2F9c58e438-2668-4759-8b95-5800f766e791&from=https%3A%2F%2Fwww.pangram.com%2Fdashboard\n    - heading \"Similarity Analysis\" [level=2]\n    - button \"Check for Similarity 1 credit / 100 words\":\n      - generic: Check for Similarity\n      - generic: 1 credit / 100 words\n  - tabpanel \"Notes\"\n  - region \"Notifications (F8)\":\n    - list"
+    },
+    {
+      "section": "Monastic disclosure",
+      "text": "Most Buddhist books I read challenged my oneness, but they still gave me lists (4 noble truths, 5 precepts, 3 refuges, 8-fold path… and a partridge and a pear tree!), when I’d have traded the whole lot for one paragraph by somebody who knew what it felt like for awareness to quit being one thing. That seemed ironically opaque for a religion that’s supposedly uniquely open to investigation and debate, as in the Kalama Sutta, AN 3.65.\nLater I found that some of the uselessness was built-in due to the monastic rules. The Vinaya is the code of conduct for Theravāda Buddhist monastics, in the oldest surviving Buddhist sect. A monk could write a whole book teaching me how to get into a meditative absorption. And then if I asked him, “Have you actually experienced this yourself?” he couldn’t even say yes. If he did and it was true, he’d have to confess to an offense under Pācittiya 8, since I’m not fully ordained. He couldn’t even tell a novice.\nThat goes for any genuine “superior human state,” including psychic knowledge or attaining a path or fruit of awakening (a stage of enlightenment). And if he knowingly makes a false attainment claim, he’s out of the order for good (Pārājika 4).",
+      "prediction": "Entire passage Human, with fewer Medium/Low words in the exact changed paragraph; unchanged neighboring paragraphs remain relevant.",
+      "sha256": "a7227f30cdb684a4675fe2caf33d369692816572fc1d86e9dc37a6ab45086e34",
+      "quote": 3,
+      "balance": 2317,
+      "report": "https://www.pangram.com/history/23ad88cc-ee19-4158-8a0d-909fcc678651",
+      "overall": "Human Written",
+      "windows": [
+        {
+          "confidence": "High",
+          "ai": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "Most Buddhist books I read challenged my oneness, but they still gave me lists (4 noble truths, 5 precepts, 3 refuges, 8-fold path… and a partridge and a pear tree!), when I’d have traded the whole lot for one paragraph by somebody who knew what it felt like for awareness to quit being one thing. That seemed ironically opaque for a religion that’s supposedly uniquely open to investigation and debate, as in the Kalama Sutta, AN 3.65. Later I found that some of the uselessness was built-in due to the monastic rules. The Vinaya is the code of conduct for Theravāda Buddhist monastics, in the oldest surviving Buddhist sect. A monk could write a whole book teaching me how to get into a meditative absorption. And then if I asked him, “Have you actually experienced this yourself?” he couldn’t even say yes. If he did and it was true, he’d have to confess to an offense under Pācittiya 8, since I’m not fully ordained."
+        },
+        {
+          "confidence": "Medium",
+          "ai": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "He couldn’t even tell a novice."
+        },
+        {
+          "confidence": "High",
+          "ai": 0,
+          "assisted": 0,
+          "human": 100,
+          "text": "That goes for any genuine “superior human state,” including psychic knowledge or attaining a path or fruit of awakening (a stage of enlightenment). And if he knowingly makes a false attainment claim, he’s out of the order for good (Pārājika 4)."
+        }
+      ],
+      "match": true,
+      "provider_words": 221,
+      "raw_snapshot": "- dialog \"Most Buddhist books I read\" [active]:\n  - generic: Most Buddhist books I read\n  - banner:\n    - button \"Minimize\":\n    - button \"Fullscreen\":\n    - button \"New check\":\n    - generic: Credits\n    - progressbar \"Credits\"\n    - generic: 2314 left\n    - button \"Share\"\n    - button \"Download Report\":\n    - button \"More options\":\n  - heading \"Most Buddhist books I read\" [level=1]\n  - button \"Edit text\":\n  - generic \"Human\":\n    - generic: Human\n  - generic: Dec 29, 2026 08:50 AM\n  - generic: 221 words\n  - button \"Copy document text\":\n  - button \"Highlight\":\n    - generic: Highlight\n  - generic: \"High confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n  - text: Most Buddhist books I read challenged my oneness, but they still gave me lists (4 noble truths, 5 precepts, 3 refuges, 8-fold path… and a partridge and a pear tree!), when I’d have traded the whole lot for one paragraph by somebody who knew what it felt like for awareness to quit being one thing. That seemed ironically opaque for a religion that’s supposedly uniquely open to investigation and debate, as in the Kalama Sutta, AN 3.65. Later I found that some of the uselessness was built-in due to the monastic rules. The Vinaya is the code of conduct for Theravāda Buddhist monastics, in the oldest surviving Buddhist sect. A monk could write a whole book teaching me how to get into a meditative absorption. And then if I asked him, “Have you actually experienced this yourself?” he couldn’t even say yes. If he did and it was true, he’d have to confess to an offense under Pācittiya 8, since I’m not fully ordained.\n  - generic: \"Medium confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n  - text: He couldn’t even tell a novice.\n  - generic: \"High confidence · AI 0% · AI-assisted 0% · Human 100%:\"\n  - text: That goes for any genuine “superior human state,” including psychic knowledge or attaining a path or fruit of awakening (a stage of enlightenment). And if he knowingly makes a false attainment claim, he’s out of the order for good (Pārājika 4).\n  - tablist:\n    - tab \"Overview\" [selected]:\n      - text: Overview\n    - tab \"Details\":\n      - text: Details\n    - tab \"Notes\":\n      - text: Notes\n  - tabpanel \"Overview\":\n    - heading \"Human Written\" [level=2]\n    - generic: 221 words scanned\n    - 'generic \"Detection model: Pangram 4.2\"':\n      - generic: Pangram\n      - generic: \"4.2\"\n    - generic: We believe that this entire text is human-written.\n    - generic: \"100\"\n    - generic: \"%\"\n    - generic: of this text is\n    - generic: Human Written\n    - generic: Was this result helpful?\n    - button \"Upvote result\":\n    - button \"Downvote result\":\n    - button \"Dismiss feedback\":\n    - link \"Incorrect result? Report it\":\n      - /url: /contact-us/incorrect-result?result=%2Fhistory%2F23ad88cc-ee19-4158-8a0d-909fcc678651&from=https%3A%2F%2Fwww.pangram.com%2Fdashboard\n    - heading \"Similarity Analysis\" [level=2]\n    - button \"Check for Similarity 1 credit / 100 words\":\n      - generic: Check for Similarity\n      - generic: 1 credit / 100 words\n  - tabpanel \"Notes\"\n  - region \"Notifications (F8)\":\n    - list"
+    }
+  ],
+  "decisions": [
+    {
+      "section": "Literal unweaving",
+      "decision": "Reject second rewrite (30% AI in context; unchanged recollection regress), restore earlier Human variant; same target repeated context failures, no more same-method local iterations, owner assistance requested if whole report confirms below High."
+    },
+    {
+      "section": "Monastic disclosure",
+      "decision": "Retain second rewrite, Human 100%; except six-word Medium sentence, all High."
+    },
+    {
+      "section": "Map warning",
+      "decision": "Restored previous whole-report Human wording; no new scoped result on restored span."
+    }
+  ],
+  "owner": {
+    "before": "One thing I did get out of all those books was that everything arises from conditions. When my boss Oliver told me to rewrite this article, that was one of the conditions for my decision to do it. And my decision in turn was a condition for there being a version 2.0 for you to read! So the way I read AN 3.61, it matters a hell of a lot what I choose.\nWhat I couldn’t figure out was who or what was doing the choosing. Most of the Buddhists I talked to didn’t even understand the question.",
+    "after": "One thing I did get out of all those books was that everything arises from conditions. When my boss Oliver told me to rewrite the original version of this article, his command was one of the conditions for my decision to do it. And my decision in turn was a condition for you to sit here and read this second version of the article! So the way I read AN 3.61, it matters a heck of a lot what I choose.\nBut what I couldn’t figure out was who or what was doing the choosing. And it didn't help that most of the Buddhists I talked to didn’t even understand the question.",
+    "report": "https://www.pangram.com/history/43abdfb0-9d09-4a5c-9f79-2bf3830242bf",
+    "model": "4.2",
+    "provider_words": 116,
+    "window": "Human High 100%",
+    "overall": "Possibly human (short text)",
+    "status": "direct owner correction; exact text and line break verified from report DOM; not full-document certification",
+    "credits_observed": 2410
+  },
+  "total_context_credits": 24,
+  "limited_claim": "No new whole-document score. Tested seven natural context scopes first pass and two targeted second scopes; no synthetic concatenation. Exact candidate not published.",
+  "next": "Free temporary Substack preview; ask Joel to send the extension's whole-document report. No merge, no master change."
+}

@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-31",
+  "base": "articles/nibbana/humanize/fix-20261229-control8/CONTEXT-REPAIR-22-PROPOSED.txt",
+  "base_commit": "d0731fb6f99d729a176cb4e10991a6abc3d1b164",
+  "new": "articles/nibbana/humanize/fix-20261229-control8/CONTEXT-REPAIR-23-OWNER-PROPOSED.txt",
+  "changed_indices": [
+    153,
+    293
+  ],
+  "authority": "Exact user-supplied owner-final paragraphs, read directly from linked Pangram UI. Working draft only; no article master promotion.",
+  "cases": [
+    {
+      "index": 293,
+      "before": "For about 15 years now I’ve been having these semi-random little moments when the felt “I” disappears. Along with that I get some bliss and a high-pitched inner sound like nāda. Sometimes I get a lot more of one than the other. Still not unweaving, but a potential gate into it, as with any sensation that goes direct. Nāda means sound in Sanskrit. Some Hindu meditation traditions use the word for a sound you hear internally. That’s the closest traditional comparison I’ve found for this sound. Sometimes it’s mostly the sound I notice, other times it’s the bliss & the disappearing.",
+      "after": "For about 15 years now I’ve been having these semi-random little moments when the felt sense of self disappears. Along with that I get some bliss and a high-pitched inner sound, Sometimes it's more blissful, sometimes more just sound, sometimes more sense of disappearing. Still not truly unweaving, but a potential gate into it, as with any sensation that goes direct. Some Hindu meditation traditions use the word Nāda for a sound you hear internally. That’s the closest traditional comparison I’ve found for this sound.",
+      "preceding": "I invite you to come and see for yourself! Ehipassiko!",
+      "following": "Often it starts on just one side of my head. If I relax and tune in I can sometimes get the other side to join in. As it deepens, the bodily sense of the head or brain area can also dissolve along with “me.” I’ve never been able to scrounge up enough money for an MRI to check if my brain is really still there, and some would argue it’s completely gone! 😂",
+      "history": "https://www.pangram.com/history/1d56ccaf-017e-439e-a789-3d7713fa37e5",
+      "provider_words": 91,
+      "analysis": "Two separated descriptions of relative intensity repeat each other. The early name 'like nāda', stand-alone dictionary gloss and use in Hindu traditions interrupt the observed experience and repeat the identification. Joel's version describes the three variations together, qualifies unweaving, then introduces the comparison. The Sanskrit etymology is omitted by the owner; don't generalize that omission. The original punctuation in his exact correction is kept.",
+      "model": "Pangram 4.2",
+      "scope": "standalone owner paragraph",
+      "shading": "High confidence · AI 0% · AI-assisted 0% · Human 100%",
+      "overview": "Possibly human; short-text uncertainty",
+      "owner_final": true
+    },
+    {
+      "index": 153,
+      "before": "Iti 44 makes that distinction between nibbāna and parinibbāna too. A living arahant has lost the craving for existence that would’ve gotten them reborn. But as you can see in Iti 44, they still have their preferences and still feel pleasure and pain. Outside of the actual nibbāna meditation, everything that got put together to let them function and feel those things is still working. That’s what I mean by “saṃsāric” in this article: the constructed functioning that’s capable of dukkha (suffering or unsatisfactoriness).",
+      "after": "The sutta, Iti 44, makes that distinction between nibbāna and parinibbāna too. The reason the living arahant isn't reborn is simply because they've lost the craving for existence, and the illusion of identity. But outside of the nibbāna meditation, they still have their preferences and still feel pleasure and pain as a result of their body still being alive. That’s what I mean by “saṃsāric” in this article: the constructed functioning that’s capable of dukkha (suffering or unsatisfactoriness).",
+      "preceding": "Parinibbāna: the same full unweaving, except now the body’s dead and there’s no reassembly, i.e. no rebirth. It’s by experiencing nibbāna while we’re alive that we can know where all this is headed.",
+      "following": "Many Buddhists love to tell me nibbāna isn’t an experience, just an achievement or attainment – the loss of the fetters (Buddhist deadly sins). The suttas disagree, tho. AN 9.47 is literally called the Sandiṭṭhikanibbāna Sutta, “Directly Visible Nibbāna.” In answer to the question “How is nibbāna directly visible?” you’re taken through one stage of meditation after another. When perception and feeling cease and wisdom has destroyed the taints, that’s directly visible nibbāna “in the definitive sense.”",
+      "history": "https://www.pangram.com/history/dca00990-e2c9-4d5c-8b4c-aa120c2ff3fe",
+      "provider_words": 82,
+      "analysis": "Iti 44 is introduced twice, while the pleasure-and-pain statement and the vague explanation of functioning are separated. Joel makes rebirth versus living functioning one causal contrast, joins pleasure and pain directly to the reason (the body still alive), and defines saṃsāric once. Owner also explicitly adds 'the illusion of identity'; not an exactly aligned same-claim rewrite and not authority for a model to invent that claim.",
+      "model": "Pangram 4.2",
+      "scope": "standalone owner paragraph",
+      "shading": "High confidence · AI 0% · AI-assisted 0% · Human 100%",
+      "overview": "Possibly human; short-text uncertainty",
+      "owner_final": true
+    }
+  ],
+  "full_scan": "Last exact full scan Draft20, REPORT-9.json. No Draft23 full scan; no paid submissions this turn."
+}

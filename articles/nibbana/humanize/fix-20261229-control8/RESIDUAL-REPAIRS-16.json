@@ -1,0 +1,329 @@
+{
+  "date": "2026-12-30",
+  "base": "CONTEXT-REPAIR-12.txt",
+  "typo": {
+    "before": "more in -depth",
+    "after": "more in-depth",
+    "owner_authorized": true,
+    "exact_reverse": true,
+    "status": "owner-approved typo only, prior scan unchanged as evidence not exact new text"
+  },
+  "prior_full_report": {
+    "source": "REPORT-6.json",
+    "exact_baseline_alignment": 16598,
+    "remaining_original_unchanged_words": {
+      "Medium": 1402,
+      "Low": 379
+    },
+    "caveat": "Not latest score; contextual labels can change without wording changes."
+  },
+  "lessons": [
+    {
+      "owner": "OWNER-COUNCIL.json",
+      "before": "And the degeneration is even visible in that first council of 500 arahants, because they excluded the female arahants and shamed Ananda for asking the Buddha to admit women to the sangha.\nActually you can see it starting while the Buddha was still alive. In SN 16.13 Mahā Kassapa asks the Buddha how come they’ve got more and more training rules and fewer and fewer monks reaching final knowledge. The Buddha tells him how counterfeit Dhamma gradually makes the real Dhamma disappear.\nFunny thing is, the words themselves seem to have survived remarkably well. People recited the suttas together for centuries and we’ve got several early collections that came down to us separately, so we can actually compare them. The wording varies, things got moved around and stuff got added later, but I’m amazed at how much they agree on.",
+      "after": "And the degeneration is even visible in that first council of 500 arahants, because they excluded the female arahants and shamed Ananda for asking the Buddha to admit women to the sangha.\nActually you can see it starting even while the Buddha was still alive. In SN 16.13, Mahā Kassapa asks the Buddha how come they’ve got more and more training rules and fewer and fewer monks reaching final knowledge? Well, the Buddha explains, counterfeit Dhamma gradually makes the real Dhamma disappear.\nAnd what is \"counterfeit\" about it? I'd say mainly that's about how it's interpreted rather than how it's said and written. People recited the suttas together for centuries and we’ve got several early collections that came down to us separately, so we can actually compare them. The wording varies, things got moved around and stuff got added later, but I’m amazed at how much they agree on.",
+      "lesson": "Don't simply contrast corrupted teaching and preserved text; state how interpretation can diverge despite preserved wording."
+    },
+    {
+      "owner": "OWNER-AWARENESSES.json",
+      "before": "Think back to what happened in my room. There was nobody there differentiating one light flow from another, much less counting them. But it didn’t take somebody there to make them different! That’s why I think it should’ve been plural, “nonmanifesting awarenesses,” as weird as that sounds in English.\nIn The Mind Like Fire Unbound and The Wings to Awakening Ṭhānissaro Bhikkhu starts out explaining, quite rightly, how the mind fabricates the whole cosmos we experience, including time and even the present moment. Then you run into this same copy-pasted line in both books, “consciousness without feature, without end, luminous all around,” and we’re back to what sounds like one single consciousness. Since the suttas say there’s no “differentiation” in nibbāna, he can’t imagine all those flows going on in parallel. I go into this more in the research report.",
+      "after": "When I look back at my room experience, there was nobody there, no observer differentiating one light flow from another, much less counting them. But it didn’t take somebody there to make them different! That’s why I think it should’ve been plural, “nonmanifesting awarenesses,” as weird as that sounds in English.\nIn The Mind Like Fire Unbound and The Wings to Awakening, Ṭhānissaro Bhikkhu starts out explaining, quite rightly I think, how the mind fabricates the whole cosmos we experience, including time (yes, Eckhart, even the present moment). But strangely, he then moves on to highlight the same sutta quote in both books, which sounds like it's equating nibbana with a unified consciousness: “consciousness without feature, without end, luminous all around.\" There doesn't need to be a contradiction there if we remember that the suttas say there’s no “differentiation” in nibbāna, but Ṭhānissaro can’t imagine all those flows going on in parallel. For the curious reader, I go into this more in -depth in the linked research report.",
+      "lesson": "Name the observer in the firsthand experience; explain the specific apparent contradiction in the translator’s reading, including its resolution, instead of shifting paragraphs and adding a generic question."
+    },
+    {
+      "source": "AWARENESSES-CHECKS.json",
+      "lesson": "One source-led example of reversible tangling and one advice/reason connection improved; check entire natural context, reject results worse despite Human verdict. No causal certainty about a rhetorical feature from one scan."
+    }
+  ],
+  "cases": [
+    {
+      "key": "initial-contact",
+      "i": 160,
+      "after": "When the Buddha talks about contact (phassa) in SN 12.44 he’s starting with the eye and forms. Eye-consciousness arises depending on those two, and he calls the meeting of all three contact. But how’d we get an eye (a sense door that lets the light in) and eye-consciousness (the seeing of that light) to begin with? I think those little local meetings of the flows helped form the eye as well as eye-consciousness. That’s why I call those little MeetUps “initial contact.”",
+      "diagnosis": "Bring out the distinction already implicit in the question: the sutta starts with eye and forms, whereas the author's initial contact is meant to account for how the eye and seeing got there in the first place. Keep sutta's dependency and definition exact in meaning.",
+      "before": "In SN 12.44 the Buddha calls the meeting of the eye, forms and eye-consciousness contact (phassa). Eye-consciousness arises depending on the first two. But how’d we get an eye (a sense door that lets the light in) and eye-consciousness (the seeing of that light) to begin with? I think those little local meetings of the flows helped form both. That’s why I call those little MeetUps “initial contact.”",
+      "old_counts": {
+        "High": 49,
+        "Medium": 0,
+        "Low": 19
+      },
+      "context": "I think the whole process of assembling a “world” starts with these appearances, or awareness flows, getting together locally, kind of like a MeetUp group. (MeetUp actually banned me for trying to organize a study group about this, which may be why I’m a Substack author instead of the next Jim Jones.)\nWhen the Buddha talks about contact (phassa) in SN 12.44 he’s starting with the eye and forms. Eye-consciousness arises depending on those two, and he calls the meeting of all three contact. But how’d we get an eye (a sense door that lets the light in) and eye-consciousness (the seeing of that light) to begin with? I think those little local meetings of the flows helped form the eye as well as eye-consciousness. That’s why I call those little MeetUps “initial contact.”\nGetting back to the sutta, contact gives rise to feeling and from there you get craving and clinging. You start out clinging to experiences and end up clinging to life itself, which leads to becoming and birth and “the whole mass of suffering.” The Buddha calls this “the origination of the world.” That’s sutta-speak for saṃsāra.",
+      "match": 1,
+      "preservation": "Exact unchanged surrounding paragraphs; preserve all explicit claims and named sources, no new biographical detail. Manual forward and reverse source review; no independent cold reader. No owner-final paragraph edited.",
+      "status": "accepted",
+      "prediction": "Human, no Low in target anticipated",
+      "cost": 2,
+      "preflight": "Same-context reread of exact paragraph and joins: reason and referent explicit, no new claims, no redundant composition explanation; detected defects corrected before test. No independent reviewer.",
+      "result": {
+        "id": "9dd0714d-799b-4a2e-83b5-01caa4374a4e",
+        "provider_words": 200,
+        "exact": true,
+        "whole": {
+          "High": 190,
+          "Medium": 0,
+          "Low": 0
+        },
+        "target": {
+          "High": 82,
+          "Medium": 0,
+          "Low": 0
+        },
+        "windows": [
+          {
+            "confidence": "High",
+            "classification": "- generic: \"High confidence · AI 0% · AI-assisted 0% · Human 100%:\"",
+            "text": "I think the whole process of assembling a “world” starts with these appearances, or awareness flows, getting together locally, kind of like a MeetUp group. (MeetUp actually banned me for trying to organize a study group about this, which may be why I’m a Substack author instead of the next Jim Jones.) When the Buddha talks about contact (phassa) in SN 12.44 he’s starting with the eye and forms. Eye-consciousness arises depending on those two, and he calls the meeting of all three contact. But how’d we get an eye (a sense door that lets the light in) and eye-consciousness (the seeing of that light) to begin with? I think those little local meetings of the flows helped form the eye as well as eye-consciousness. That’s why I call those little MeetUps “initial contact.” Getting back to the sutta, contact gives rise to feeling and from there you get craving and clinging. You start out clinging to experiences and end up clinging to life itself, which leads to becoming and birth and “the whole mass of suffering.” The Buddha calls this “the origination of the world.” That’s sutta-speak for saṃsāra."
+          }
+        ],
+        "classification": "Human Written",
+        "credits_left": 46
+      }
+    },
+    {
+      "key": "blind-men",
+      "i": 216,
+      "after": "The suttas clearly show that the Buddha succeeded in liberating thousands of people, and the Vinaya says 500 fully enlightened monks took part in the first council after his death. The problem is that as the people who directly understood nibbāna, no-self, and dependent origination became rarer, the words kept getting interpreted by people who were still experiencing one unified consciousness and one world, and the hints stopped landing. In Ud 6.4 the Buddha compares quarreling sectarian teachers to a bunch of blind men. The teachers have each gotten hold of a different part of what’s real, just like the blind men who each felt a different part of the elephant and then argued with one another about what an elephant is like.",
+      "diagnosis": "State the point of the simile and actors before giving its imagery. Retain the already-High account of degeneration; connect fragmentary understanding to the quarrel. No new claim about the council, which is locked.",
+      "before": "The suttas clearly show that the Buddha succeeded in liberating thousands of people, and the Vinaya says 500 fully enlightened monks took part in the first council after his death. The problem is that as the people who directly understood nibbāna, no-self, and dependent origination became rarer, the words kept getting interpreted by people who were still experiencing one unified consciousness and one world, and the hints stopped landing. It reminds me of the blind men in Ud 6.4, each one feeling a different part of an elephant and arguing with the others about what an elephant is like. The Buddha compares them to sectarian teachers quarreling when each has only gotten hold of part of what’s real.",
+      "old_counts": {
+        "High": 69,
+        "Medium": 30,
+        "Low": 19
+      },
+      "context": "Even many senior monks misunderstood his dependent-origination teaching in AN 6.61, and his clarification remained cryptically terse.\nThe suttas clearly show that the Buddha succeeded in liberating thousands of people, and the Vinaya says 500 fully enlightened monks took part in the first council after his death. The problem is that as the people who directly understood nibbāna, no-self, and dependent origination became rarer, the words kept getting interpreted by people who were still experiencing one unified consciousness and one world, and the hints stopped landing. In Ud 6.4 the Buddha compares quarreling sectarian teachers to a bunch of blind men. The teachers have each gotten hold of a different part of what’s real, just like the blind men who each felt a different part of the elephant and then argued with one another about what an elephant is like.\nAnd the degeneration is even visible in that first council of 500 arahants, because they excluded the female arahants and shamed Ananda for asking the Buddha to admit women to the sangha.",
+      "match": 1,
+      "preservation": "Exact unchanged surrounding paragraphs; preserve all explicit claims and named sources, no new biographical detail. Manual forward and reverse source review; no independent cold reader. No owner-final paragraph edited.",
+      "status": "accepted",
+      "prediction": "Human, no Low in target anticipated",
+      "cost": 2,
+      "preflight": "Same-context reread of exact paragraph and joins: reason and referent explicit, no new claims, no redundant composition explanation; detected defects corrected before test. No independent reviewer.",
+      "result": {
+        "id": "7c8cfe51-7124-4c59-9028-d888a821162c",
+        "provider_words": 177,
+        "exact": true,
+        "whole": {
+          "High": 172,
+          "Medium": 0,
+          "Low": 0
+        },
+        "target": {
+          "High": 123,
+          "Medium": 0,
+          "Low": 0
+        },
+        "windows": [
+          {
+            "confidence": "High",
+            "classification": "- generic: \"High confidence · AI 0% · AI-assisted 0% · Human 100%:\"",
+            "text": "Even many senior monks misunderstood his dependent-origination teaching in AN 6.61, and his clarification remained cryptically terse. The suttas clearly show that the Buddha succeeded in liberating thousands of people, and the Vinaya says 500 fully enlightened monks took part in the first council after his death. The problem is that as the people who directly understood nibbāna, no-self, and dependent origination became rarer, the words kept getting interpreted by people who were still experiencing one unified consciousness and one world, and the hints stopped landing. In Ud 6.4 the Buddha compares quarreling sectarian teachers to a bunch of blind men. The teachers have each gotten hold of a different part of what’s real, just like the blind men who each felt a different part of the elephant and then argued with one another about what an elephant is like. And the degeneration is even visible in that first council of 500 arahants, because they excluded the female arahants and shamed Ananda for asking the Buddha to admit women to the sangha."
+          }
+        ],
+        "classification": "Human Written",
+        "credits_left": 44
+      }
+    },
+    {
+      "key": "self-authentication",
+      "i": 253,
+      "after": "After the whole AtR debacle I’m not too crazy about having somebody else authenticate my awakening. From DN 16 we know you could authenticate it yourself in the Buddha’s time. How do you go about doing that nowadays, when the teachings aren’t nearly as well explained? You can still be wrong about yourself and not have the self-awareness to see it. I think we need a rubric something like this, though after-effects alone can’t settle it:",
+      "diagnosis": "Make the real problem explicit: a source authorizes self-assessment, but the self-awareness and the modern explanatory gap can make it unreliable. The rubric follows as a practical response rather than an abstract reliability question.",
+      "before": "After the whole AtR debacle I’m not too crazy about having somebody else authenticate my awakening. But then how reliable am I at authenticating it myself? We know from DN 16 that you could do that in the Buddha’s time. It’s still possible to be wrong about yourself or lack the self-awareness to tell, especially nowadays when the teachings aren’t nearly as well explained. We need a rubric something like this, though after-effects alone can’t settle it:",
+      "old_counts": {
+        "High": 13,
+        "Medium": 54,
+        "Low": 10
+      },
+      "context": "I know a few people who seem to have had several genuine openings into nibbāna and kept going back and forth afterward between interpreting it as Advaita-style Unity and Buddhist Untying. One of them, Jackson Peterson, who’s something of a guru himself, would swing back and forth like a ridiculous pendulum practically every day in public on the AtR Facebook group.\nAfter the whole AtR debacle I’m not too crazy about having somebody else authenticate my awakening. From DN 16 we know you could authenticate it yourself in the Buddha’s time. How do you go about doing that nowadays, when the teachings aren’t nearly as well explained? You can still be wrong about yourself and not have the self-awareness to see it. I think we need a rubric something like this, though after-effects alone can’t settle it:\nDo you no longer have enough obsessive greed or ill will to cause you to kill, steal, lie, take mind-numbing intoxicants, or engage in sexual misconduct (SN 55.28)?",
+      "match": 1,
+      "preservation": "Exact unchanged surrounding paragraphs; preserve all explicit claims and named sources, no new biographical detail. Manual forward and reverse source review; no independent cold reader. No owner-final paragraph edited.",
+      "status": "rejected",
+      "prediction": "Human, no Low in target anticipated",
+      "cost": 2,
+      "preflight": "Same-context reread of exact paragraph and joins: reason and referent explicit, no new claims, no redundant composition explanation; detected defects corrected before test. No independent reviewer.",
+      "result": {
+        "id": "a0c80452-54de-450d-b5c0-f75f7474c396",
+        "provider_words": 175,
+        "exact": true,
+        "whole": {
+          "High": 43,
+          "Medium": 15,
+          "Low": 107
+        },
+        "target": {
+          "High": 15,
+          "Medium": 15,
+          "Low": 46
+        },
+        "windows": [
+          {
+            "confidence": "Low",
+            "classification": "- generic: \"Low confidence · AI 0% · AI-assisted 0% · Human 100%:\"",
+            "text": "I know a few people who seem to have had several genuine openings into nibbāna and kept going back and forth afterward between interpreting it as Advaita-style Unity and Buddhist Untying. One of them, Jackson Peterson, who’s something of a guru himself, would swing back and forth like a ridiculous pendulum practically every day in public on the AtR Facebook group. After the whole AtR debacle I’m not too crazy about having somebody else authenticate my awakening. From DN 16 we know you could authenticate it yourself in the Buddha’s time. How do you go about doing that nowadays, when the teachings aren’t nearly as well explained?"
+          },
+          {
+            "confidence": "Medium",
+            "classification": "- generic: \"Medium confidence · AI 0% · AI-assisted 0% · Human 100%:\"",
+            "text": "You can still be wrong about yourself and not have the self-awareness to see it."
+          },
+          {
+            "confidence": "High",
+            "classification": "- generic: \"High confidence · AI 0% · AI-assisted 0% · Human 100%:\"",
+            "text": "I think we need a rubric something like this, though after-effects alone can’t settle it: Do you no longer have enough obsessive greed or ill will to cause you to kill, steal, lie, take mind-numbing intoxicants, or engage in sexual misconduct (SN 55.28)?"
+          }
+        ],
+        "classification": "Human Written",
+        "credits_left": 42
+      }
+    },
+    {
+      "key": "nada",
+      "i": 293,
+      "after": "For about 15 years now I’ve been having these semi-random little moments when the felt “I” disappears. Along with that I get some bliss and a high-pitched inner sound. Some Hindu meditation traditions talk about an inner sound they call nāda (which just means sound in Sanskrit), and that’s the closest traditional comparison I’ve found. Sometimes there’s a lot more sound than bliss, other times it’s the bliss & the disappearing that I mostly notice. Still not unweaving, but a potential gate into it, as with any sensation that goes direct.",
+      "diagnosis": "Give the observed phenomena first, explain the actual term nāda before repeating its sound association, join the overlapping statements about variation, and end on why the experience matters. Preserve no claim of having attained full unweaving.",
+      "before": "For about 15 years now I’ve been having these semi-random little moments when the felt “I” disappears. Along with that I get some bliss and a high-pitched inner sound like nāda. Sometimes I get a lot more of one than the other. Still not unweaving, but a potential gate into it, as with any sensation that goes direct. Nāda means sound in Sanskrit. Some Hindu meditation traditions use the word for a sound you hear internally. That’s the closest traditional comparison I’ve found for this sound. Sometimes it’s mostly the sound I notice, other times it’s the bliss & the disappearing.",
+      "old_counts": {
+        "High": 31,
+        "Medium": 60,
+        "Low": 10
+      },
+      "context": "I invite you to come and see for yourself! Ehipassiko!\nFor about 15 years now I’ve been having these semi-random little moments when the felt “I” disappears. Along with that I get some bliss and a high-pitched inner sound. Some Hindu meditation traditions talk about an inner sound they call nāda (which just means sound in Sanskrit), and that’s the closest traditional comparison I’ve found. Sometimes there’s a lot more sound than bliss, other times it’s the bliss & the disappearing that I mostly notice. Still not unweaving, but a potential gate into it, as with any sensation that goes direct.\nOften it starts on just one side of my head. If I relax and tune in I can sometimes get the other side to join in. As it deepens, the bodily sense of the head or brain area can also dissolve along with “me.” I’ve never been able to scrounge up enough money for an MRI to check if my brain is really still there, and some would argue it’s completely gone! 😂",
+      "match": 1,
+      "preservation": "Exact unchanged surrounding paragraphs; preserve all explicit claims and named sources, no new biographical detail. Manual forward and reverse source review; no independent cold reader. No owner-final paragraph edited.",
+      "status": "rejected",
+      "prediction": "Human, no Low in target anticipated",
+      "cost": 2,
+      "preflight": "Same-context reread of exact paragraph and joins: reason and referent explicit, no new claims, no redundant composition explanation; detected defects corrected before test. No independent reviewer.",
+      "result": {
+        "id": "9021719f-9817-49d3-8bd7-4c699d1a60bd",
+        "provider_words": 181,
+        "exact": true,
+        "whole": {
+          "High": 62,
+          "Medium": 18,
+          "Low": 94
+        },
+        "target": {
+          "High": 16,
+          "Medium": 17,
+          "Low": 58
+        },
+        "windows": [
+          {
+            "confidence": "Low",
+            "classification": "- generic: \"Low confidence · AI 0% · AI-assisted 0% · Human 100%:\"",
+            "text": "I invite you to come and see for yourself!"
+          },
+          {
+            "confidence": "Medium",
+            "classification": "- generic: \"Medium confidence · AI 0% · AI-assisted 0% · Human 100%:\"",
+            "text": "Ehipassiko! For about 15 years now I’ve been having these semi-random little moments when the felt “I” disappears."
+          },
+          {
+            "confidence": "Low",
+            "classification": "- generic: \"Low confidence · AI 0% · AI-assisted 0% · Human 100%:\"",
+            "text": "Along with that I get some bliss and a high-pitched inner sound. Some Hindu meditation traditions talk about an inner sound they call nāda (which just means sound in Sanskrit), and that’s the closest traditional comparison I’ve found. Sometimes there’s a lot more sound than bliss, other times it’s the bliss & the disappearing that I mostly notice."
+          },
+          {
+            "confidence": "High",
+            "classification": "- generic: \"High confidence · AI 0% · AI-assisted 0% · Human 100%:\"",
+            "text": "Still not unweaving, but a potential gate into it, as with any sensation that goes direct."
+          },
+          {
+            "confidence": "Low",
+            "classification": "- generic: \"Low confidence · AI 0% · AI-assisted 0% · Human 100%:\"",
+            "text": "Often it starts on just one side of my head. If I relax and tune in I can sometimes get the other side to join in."
+          },
+          {
+            "confidence": "High",
+            "classification": "- generic: \"High confidence · AI 0% · AI-assisted 0% · Human 100%:\"",
+            "text": "As it deepens, the bodily sense of the head or brain area can also dissolve along with “me.” I’ve never been able to scrounge up enough money for an MRI to check if my brain is really still there, and some would argue it’s completely gone!"
+          },
+          {
+            "confidence": "Low",
+            "classification": "- generic: \"Low confidence · AI 0% · AI-assisted 0% · Human 100%:\"",
+            "text": "😂"
+          }
+        ],
+        "classification": "Human Written",
+        "credits_left": 30
+      }
+    },
+    {
+      "key": "sutta-puzzle-relations",
+      "i": 210,
+      "before": "Part of the problem is that the Buddha (or the people writing his words down) stored the pieces of the puzzle in different drawers. For instance, he talks about direct sensations as the gateway in Ud 1.10, but explains how contact creates “the world” in a chain in SN 12.44. Then over in SN 12.67, consciousness and mind-and-body are holding each other up like two bundles of reeds leaning against each other. Remove either one and down goes the other one. Jenga! So much for starting out with just consciousness like the Advaitans do, or just matter like the materialists do.",
+      "after": "Part of the problem is that the Buddha (or the people writing his words down) stored the pieces of the puzzle in different drawers. In Ud 1.10 he gives us direct sensations as the gateway, but to understand what that’s a way out of you’ve got to go to SN 12.44, where he explains how contact creates “the world” in a chain. Then for the relationship between consciousness and mind-and-body you’ve got to go to yet another sutta (SN 12.67), where they’re holding each other up like two bundles of reeds leaning against each other. Remove either one and down goes the other one. Jenga! So much for starting out with just consciousness like the Advaitans do, or just matter like the materialists do.",
+      "context": "After 15 years of reading popular & obscure Buddhist books, plus countless hours on forums like SuttaCentral.net, I never once found a positive definition of what nibbāna actually is. Everyone says what nibbāna does (liberates), what it ends (rebirth, consciousness, defilements), what it isn’t (anything), and then gives me the aggregates, sense bases, dependent origination, and no-self again. Ok, but what does it actually feel like to get there? Why is it that no Theravāda monk ever seems to be clear despite devoting a life to this? In the Buddha’s time, it was common even for laypeople to become stream-enterers and beyond (DN 16).\nPart of the problem is that the Buddha (or the people writing his words down) stored the pieces of the puzzle in different drawers. In Ud 1.10 he gives us direct sensations as the gateway, but to understand what that’s a way out of you’ve got to go to SN 12.44, where he explains how contact creates “the world” in a chain. Then for the relationship between consciousness and mind-and-body you’ve got to go to yet another sutta (SN 12.67), where they’re holding each other up like two bundles of reeds leaning against each other. Remove either one and down goes the other one. Jenga! So much for starting out with just consciousness like the Advaitans do, or just matter like the materialists do.\nDN 15 fills in more of the story of dependent origination, and MN 140 takes us through the formless states of unity and beyond unity. I put the puzzle pieces back in the box in the research report. 😛",
+      "old_counts": {
+        "High": 50,
+        "Medium": 41,
+        "Low": 10
+      },
+      "diagnosis": "Cross-reference list gives locations before showing reader why one source answers a question left by the other; join each with its specific contribution, keep all references, analogies and humor.",
+      "preflight": "Retains puzzle metaphor, direct sensations/gateway, chain of origination, two reeds, mutual dependence, Jenga, materialist/Advaita contrast. No new experiential claim; context checked against exact draft.",
+      "status": "accepted-partial-improvement",
+      "cost": 3,
+      "result": {
+        "id": "0d263c49-4777-4321-9662-1297230d12a2",
+        "provider_words": 279,
+        "exact": true,
+        "whole": {
+          "High": 256,
+          "Medium": 10,
+          "Low": 1
+        },
+        "target": {
+          "High": 114,
+          "Medium": 10,
+          "Low": 0
+        },
+        "windows": [
+          {
+            "confidence": "High",
+            "classification": "- generic: \"High confidence · AI 0% · AI-assisted 0% · Human 100%:\"",
+            "text": "After 15 years of reading popular & obscure Buddhist books, plus countless hours on forums like SuttaCentral.net, I never once found a positive definition of what nibbāna actually is. Everyone says what nibbāna does (liberates), what it ends (rebirth, consciousness, defilements), what it isn’t (anything), and then gives me the aggregates, sense bases, dependent origination, and no-self again. Ok, but what does it actually feel like to get there? Why is it that no Theravāda monk ever seems to be clear despite devoting a life to this? In the Buddha’s time, it was common even for laypeople to become stream-enterers and beyond (DN 16). Part of the problem is that the Buddha (or the people writing his words down) stored the pieces of the puzzle in different drawers. In Ud 1.10 he gives us direct sensations as the gateway, but to understand what that’s a way out of you’ve got to go to SN 12.44, where he explains how contact creates “the world” in a chain. Then for the relationship between consciousness and mind-and-body you’ve got to go to yet another sutta (SN 12.67), where they’re holding each other up like two bundles of reeds leaning against each other."
+          },
+          {
+            "confidence": "Medium",
+            "classification": "- generic: \"Medium confidence · AI 0% · AI-assisted 0% · Human 100%:\"",
+            "text": "Remove either one and down goes the other one. Jenga!"
+          },
+          {
+            "confidence": "High",
+            "classification": "- generic: \"High confidence · AI 0% · AI-assisted 0% · Human 100%:\"",
+            "text": "So much for starting out with just consciousness like the Advaitans do, or just matter like the materialists do. DN 15 fills in more of the story of dependent origination, and MN 140 takes us through the formless states of unity and beyond unity. I put the puzzle pieces back in the box in the research report."
+          },
+          {
+            "confidence": "Low",
+            "classification": "- generic: \"Low confidence · AI 0% · AI-assisted 0% · Human 100%:\"",
+            "text": "😛"
+          }
+        ],
+        "classification": "Human Written",
+        "credits_left": 18
+      },
+      "acceptance": "All substantive Low removed in tested stretch; only existing emoji Low and unchanged joke/preceding sentence Medium. Keep the joke, do not call fully High."
+    }
+  ],
+  "next": "Request the current whole-article extension report for CONTEXT-REPAIR-15.txt. With owner-approved edits and five repair experiments, the old whole report no longer identifies reliable residual windows; 18 credits left in dashboard. Keep exact owner wording and avoid repeatedly optimizing unchanged jokes or single punctuation/emoji windows. Re-evaluate remaining self-authentication and nāda windows only against current context.",
+  "outcome": {
+    "accepted": [
+      "initial-contact",
+      "blind-men",
+      "sutta-puzzle-relations"
+    ],
+    "rejected": [
+      "self-authentication",
+      "nada"
+    ],
+    "reverse_verified": true,
+    "final_balance_visible": 18,
+    "credit_note": "Five submitted checks quoted 2+2+2+2+3=11 credits; visible balance 48→18 (30-credit decrease). Last two receipts showed unexplained additional decreases of 10 and 9 respectively beyond the quoted costs; no attribution established. Stop testing pending refreshed full context and account balance.",
+    "lessons": [
+      "Concrete order of explanation solved the contact paragraph; start with the sutta’s actual given conditions, then ask the unresolved question.",
+      "Connect the analogy explicitly to its referent; this fixed the blind-men passage even in its surrounding paragraph context.",
+      "Shortening the self-authentication and nada paragraphs did not help: both produced larger Low windows, including neighboring text. Reject rather than add anti-pattern bans; context labels cannot be inferred from an old report.",
+      "Connect the drawers of sutta evidence by explaining the role each sutta plays in the reader's question, rather than simply listing sources. Substantive Low disappeared and only the unchanged Jenga joke sentence remained Medium; isolated emoji Low is non-substantive."
+    ]
+  }
+}

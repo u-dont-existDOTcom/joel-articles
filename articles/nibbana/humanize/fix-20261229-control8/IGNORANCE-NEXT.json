@@ -1,0 +1,42 @@
+{
+  "scope": "Ignorance opener and leper example; prior two contextual attempts, one less successful; no repeated paid section measurement planned.",
+  "source_candidate_sha256": "24f2fd1518f88432060197a8efac0651dba3692b854a3e7a39f7a4d5a2d2577a",
+  "prior_context_receipts": [
+    "https://www.pangram.com/history/06f83243-580f-46b5-b34c-d0f036015616",
+    "https://www.pangram.com/history/e228b4c4-56ad-4b88-8063-18f21716ef08"
+  ],
+  "plan": {
+    "b": "What keeps us getting tangled up over and over again is the first link in the Buddha’s explanation of dependent origination: ignorance (avijjā). We don’t understand dukkha itself, how we get ourselves into it by craving, how it ends or how to go about ending it (SN 12.2 and MN 9).",
+    "a": "We keep getting tangled up over and over again because we’re ignorant of dukkha itself, how we get ourselves into it by craving, how it ends and how to go about ending it. That’s the avijjā (ignorance) the Buddha starts his explanation of dependent origination with (SN 12.2 and MN 9).",
+    "b2": "In MN 75 the Buddha gives a much grosser example of what we do with sensual pleasure. A leper scorches his itchy sores over hot coals because he gets relief from the itching. If he were well, the very same heat would just hurt.",
+    "a2": "In MN 75 the Buddha gives a much grosser example of what we do with sensual pleasure. A leper gets relief from his itching by scorching his sores over hot coals, so what feels pleasurable to him is the very burning that would hurt him if he were well.",
+    "prediction": "Human, preferably High; prior versions open by equating 'what keeps us tangled' with the abstract category 'the first link', or giving the reader the label before the mechanism. Put the fourfold ignorance in the causal opening after the scene of craving, then identify the named first link and the sources. Leper: link the pleasure to the relief and contrast it with how the same burning would feel without illness in the same sentence. No change to the money or father wording."
+  },
+  "preservation": {
+    "forward": "PASS: repeated entanglement caused by ignorance; four objects of ignorance (dukkha, its origin through craving, cessation and path); avijjā first link; same citations. Leper sores itch; burning hot coals relieves itching and feels pleasurable; same burning would hurt if well; MN 75 attribution. Money and father exact.",
+    "reverse": "PASS: no independent claim added or removed; ordering changes, causal connections made explicit.",
+    "architecture": "PASS: causal answer to previous DN 27 craving paragraph, definition before label; concrete illustration after money/father unchanged.",
+    "whitelist": "Only the two Low-bearing paragraphs; no content changes."
+  },
+  "paragraph_result": {
+    "text": "We keep getting tangled up over and over again because we’re ignorant of dukkha itself, how we get ourselves into it by craving, how it ends and how to go about ending it. That’s the avijjā (ignorance) the Buddha starts his explanation of dependent origination with (SN 12.2 and MN 9).",
+    "text_verified": true,
+    "url": "https://www.pangram.com/history/797c0471-c9c0-47d4-88a4-d488737c7314",
+    "provider_words": 54,
+    "model": "Pangram 4.2",
+    "overview": "Possibly human (short text)",
+    "windows": [
+      {
+        "confidence": "High",
+        "human": 100,
+        "AI": 0,
+        "assisted": 0,
+        "text": "We keep getting tangled up over and over again because we’re ignorant of dukkha itself, how we get ourselves into it by craving, how it ends and how to go about ending it. That’s the avijjā (ignorance) the Buddha starts his explanation of dependent origination with (SN 12.2 and MN 9)."
+      }
+    ],
+    "credits_quoted": 1,
+    "credits_balance_before": 338,
+    "credits_balance_after": 137,
+    "note": "Balance fell 201 against one quoted credit; cannot attribute change to this scan; stop paid calls."
+  }
+}

@@ -1,0 +1,1890 @@
+{
+  "base": 26,
+  "baseCommit": "55f150227431b5f98c97711cd0a69b884dc92b78",
+  "reservation": "9c4573e238273ed86ef67900e358e91fe6c5500e",
+  "cases": [
+    {
+      "key": "contact-and-terms",
+      "context": [
+        159,
+        165
+      ],
+      "repl": {
+        "161": "In SN 12.44 the Buddha starts with an eye and something visible (a form). He says that eye-consciousness arises in dependence on those two, and he calls the meeting of all three phassa (contact). But how did we ever get an eye that lets light in, and a consciousness that can see that light? I think both came about through the little local gatherings of awareness flows I described above. That’s why I call those little MeetUps “initial contact.”",
+        "163": "I use the word awareness for something simply appearing, with no reflection on itself (blue is just blue). When awareness reflects back on itself (“I’m blue!”), I call that consciousness.",
+        "164": "Unfortunately I have the same Pāli noun, viññāṇaṃ, for both. Normally it refers to “sense consciousness,” which gets established when one thing perceives another. But in DN 11 and MN 49 you find viññāṇaṃ anidassanaṃ anantaṃ sabbato pabhaṃ, which I understand as non-manifesting awareness, without end and luminous all around. Neither the elements nor mind-and-body (nāmarūpa, often mistranslated as name-and-form) find any footing there."
+      },
+      "why": "Distinguish what the Buddha already presupposes from Joel's speculation about how eye/eye-consciousness ever formed. Names the speaker and objects of contact; keeps the MeetUp callback. Terms are explicitly stipulated by Joel before relating to the Pāli noun.",
+      "preserve": "SN 12.44 sequence, conditionality, three-member contact, proposed local meetings and eye and eye-consciousness, no stronger causal claim, sense terminology and Pāli passage, neighboring no-observer/plural distinction.",
+      "prediction": "Human; aim to remove Medium from new actor and attribution sentences; uncertain due to prior full-scan divergence.",
+      "before": [
+        [
+          161,
+          "When the Buddha describes contact (phassa) in SN 12.44, he starts with the eye and forms. Depending on those two, eye-consciousness arises, and the meeting of all three is contact. But how did we even get the eye (a sense door that lets light in) and eye-consciousness (the seeing of that light) in the first place? I think those little local meetings of the flows I described just above helped form both the eye and eye-consciousness. That’s what I mean by “initial contact.”"
+        ],
+        [
+          163,
+          "I use awareness to mean bare, non-reflective appearance: blue is just blue. Consciousness is awareness reflecting back on itself: “I’m blue!”"
+        ],
+        [
+          164,
+          "Pāli doesn’t give me separate nouns for this distinction. Normally viññāṇaṃ refers to “sense consciousness,” which gets established when one thing perceives another. But in DN 11 and MN 49 you find viññāṇaṃ anidassanaṃ anantaṃ sabbato pabhaṃ, which I understand as non-manifesting awareness, without end and luminous all around. Neither the elements nor mind-and-body (nāmarūpa, often mistranslated as name-and-form) find any footing there."
+        ]
+      ],
+      "boundary": "I think the whole process of assembling a “world” starts with these appearances, or awareness flows, getting together locally, kind of like a MeetUp group. (MeetUp actually banned me for trying to organize a study group about this, which may be why I’m a Substack author instead of the next Jim Jones.)\n\nIn SN 12.44 the Buddha starts with an eye and something visible (a form). He says that eye-consciousness arises in dependence on those two, and he calls the meeting of all three phassa (contact). But how did we ever get an eye that lets light in, and a consciousness that can see that light? I think both came about through the little local gatherings of awareness flows I described above. That’s why I call those little MeetUps “initial contact.”\n\nGetting back to the sutta, contact gives rise to feeling and from there you get craving and clinging. You start out clinging to experiences and end up clinging to life itself, which leads to becoming and birth and “the whole mass of suffering.” The Buddha calls this “the origination of the world.” That’s sutta-speak for saṃsāra.\n\nI use the word awareness for something simply appearing, with no reflection on itself (blue is just blue). When awareness reflects back on itself (“I’m blue!”), I call that consciousness.\n\nUnfortunately I have the same Pāli noun, viññāṇaṃ, for both. Normally it refers to “sense consciousness,” which gets established when one thing perceives another. But in DN 11 and MN 49 you find viññāṇaṃ anidassanaṃ anantaṃ sabbato pabhaṃ, which I understand as non-manifesting awareness, without end and luminous all around. Neither the elements nor mind-and-body (nāmarūpa, often mistranslated as name-and-form) find any footing there.\n\nWhen I look back at my room experience, there was nobody there, no observer differentiating one light flow from another, much less counting them. But it didn’t take somebody there to make them different! That’s why I think it should’ve been plural, “nonmanifesting awarenesses,” as weird as that sounds in English.",
+      "oldWindows": [
+        {
+          "confidence": "Medium",
+          "text": "Depending on those two, eye-consciousness arises, and the meeting of all three is contact. But how did we even get the eye (a sense door that lets light in) and eye-consciousness (the seeing of that light) in the first place? I think those little local meetings of the flows I described just above helped form both the eye and eye-consciousness.",
+          "words": 60
+        },
+        {
+          "confidence": "Medium",
+          "text": "I use awareness to mean bare, non-reflective appearance: blue is just blue. Consciousness is awareness reflecting back on itself: “I’m blue!” Pāli doesn’t give me separate nouns for this distinction.",
+          "words": 30
+        },
+        {
+          "confidence": "Medium",
+          "text": "But it didn’t take somebody there to make them different!",
+          "words": 10
+        }
+      ],
+      "testContext": [
+        160,
+        165
+      ],
+      "chance": 0.8,
+      "result": {
+        "i": 0,
+        "key": "contact-and-terms",
+        "sha": "421501db0201c999693bff51ab5a0d2a3128c59fed22b04613899f283f1bac3b",
+        "id": "6fa23156-448b-4297-b3bf-80c33047f5c1",
+        "credits": 4,
+        "balance": 2953,
+        "whole": "Human Written",
+        "verdict": "Human",
+        "windows": [
+          {
+            "confidence": "Medium",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "I think the whole process of assembling a “world” starts with these appearances, or awareness flows, getting together locally, kind of like a MeetUp group.",
+            "words": 25
+          },
+          {
+            "confidence": "High",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "(MeetUp actually banned me for trying to organize a study group about this, which may be why I’m a Substack author instead of the next Jim Jones.)",
+            "words": 27
+          },
+          {
+            "confidence": "Medium",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "In SN 12.44 the Buddha starts with an eye and something visible (a form).",
+            "words": 14
+          },
+          {
+            "confidence": "Low",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "He says that eye-consciousness arises in dependence on those two, and he calls the meeting of all three phassa (contact). But how did we ever get an eye that lets light in, and a consciousness that can see that light? I think both came about through the little local gatherings of awareness flows I described above.",
+            "words": 56
+          },
+          {
+            "confidence": "Medium",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "That’s why I call those little MeetUps “initial contact.” Getting back to the sutta, contact gives rise to feeling and from there you get craving and clinging.",
+            "words": 27
+          },
+          {
+            "confidence": "High",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "You start out clinging to experiences and end up clinging to life itself, which leads to becoming and birth and “the whole mass of suffering.” The Buddha calls this “the origination of the world.” That’s sutta-speak for saṃsāra.",
+            "words": 38
+          },
+          {
+            "confidence": "Medium",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "I use the word awareness for something simply appearing, with no reflection on itself (blue is just blue). When awareness reflects back on itself (“I’m blue!”), I call that consciousness. Unfortunately I have the same Pāli noun, viññāṇaṃ, for both.",
+            "words": 40
+          },
+          {
+            "confidence": "Low",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "Normally it refers to “sense consciousness,” which gets established when one thing perceives another.",
+            "words": 14
+          },
+          {
+            "confidence": "High",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "But in DN 11 and MN 49 you find viññāṇaṃ anidassanaṃ anantaṃ sabbato pabhaṃ, which I understand as non-manifesting awareness, without end and luminous all around.",
+            "words": 26
+          },
+          {
+            "confidence": "Medium",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "Neither the elements nor mind-and-body (nāmarūpa, often mistranslated as name-and-form) find any footing there.",
+            "words": 14
+          },
+          {
+            "confidence": "High",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "When I look back at my room experience, there was nobody there, no observer differentiating one light flow from another, much less counting them.",
+            "words": 24
+          },
+          {
+            "confidence": "Medium",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "But it didn’t take somebody there to make them different! That’s why I think it should’ve been plural, “nonmanifesting awarenesses,” as weird as that sounds in English.",
+            "words": 27
+          }
+        ],
+        "counts": {
+          "High": 115,
+          "Medium": 147,
+          "Low": 70
+        },
+        "exact": true
+      },
+      "decision": "Revert all. Local 100% Human but H115/M147/L70; worse confidence and new clumsy technical prose; original distinctions clearer than additional wording. Need author’s sequencing of eye/eye-consciousness assembly rather than another paraphrase."
+    },
+    {
+      "key": "light-traditions-translation",
+      "context": [
+        197,
+        204
+      ],
+      "repl": {
+        "198": "You’ve probably heard people say “go into the light” when they talk about near-death experiences. Some Christian gnostics even give you instructions on which light to enter and what to say to avoid being reborn, and you’ll find instructions like that in the Tibetan Book of the Dead.",
+        "199": "Practitioners of Tibetan Dzogchen Buddhism take a more unified view of ultimate reality than I do, but they agree with me that the elements are essentially light and matter is just that light condensed. They even claim that when their masters die their bodies dissolve into rainbow lights! We’ve got accounts of this from as recently as the 20th century. A Catholic priest went and investigated one case, and for another we can read what the dying master’s own nephew, Namkhai Norbu Rinpoche, had to say. I go into the comparison with Dzogchen in the research report.",
+        "200": "If you read Ud 8.3 in the usual translations by Bhikkhus Sujato and Bodhi, you can pretty much trash my whole theory right here. The Buddha calls nibbāna asaṅkhata, which they translate as “unconditioned/independent,” and light depends on conditions.",
+        "202": "The Buddha’s description of things that are saṅkhata in AN 3.47 fits that reading: they come into being and disappear, and even while they’re around they’re deteriorating. In SN 22.79 he goes into how we manufacture our experience, and in DN 16 he gives us the imagery of decay. Remember Vajirā’s chariot in SN 5.10?"
+      },
+      "why": "Give tradition-specific actors, distinguish individual translations, identify Buddha as speaker rather than anonymous doctrinal statements, and connect the cited marks to the preceding etymological reading. Preserve photon paragraph and etymology unchanged; don't add independent factual claims or promise physics verifies ontology.",
+      "preserve": "Near-death expression, Gnostic/Tibetan guidance, Dzogchen contrast and claims, priest and nephew testimony, research link, sutta/translator names and original citations/interpretation, all three saṅkhata marks, photon-owner paragraph and energy argument.",
+      "prediction": "Human; medium/low may persist, focus attribution and argumentative join rather than a score.",
+      "before": [
+        [
+          198,
+          "You’ve probably heard “go into the light” in connection with near-death experiences. Some Christian gnostic traditions and the Tibetan Book of the Dead even get into which light to enter and what to say to avoid being reborn."
+        ],
+        [
+          199,
+          "Tibetan Dzogchen Buddhism takes a more unified view of ultimate reality than I do, but we agree that the elements are essentially light and matter is just that light condensed. They even claim that when their masters die their bodies dissolve into rainbow lights! There are accounts of this from as recently as the 20th century. A Catholic priest went and investigated one of them and in another case we’ve got an account from the dying master’s own nephew, Namkhai Norbu Rinpoche. I go into the comparison with Dzogchen in the research report."
+        ],
+        [
+          200,
+          "If you read Ud 8.3 in the usual translation by Bhikkhus Sujato and Bodhi, you can pretty much trash my whole theory right here. Nibbāna is called asaṅkhata, which they translate as “unconditioned/independent,” and light depends on conditions."
+        ],
+        [
+          202,
+          "In AN 3.47 whatever’s saṅkhata comes into being and disappears, and even while it’s still around it’s deteriorating. SN 22.79 goes into how we manufacture our experience, and you get the imagery of decay in DN 16. Remember Vajirā’s chariot in SN 5.10?"
+        ]
+      ],
+      "boundary": "You’ve probably heard people say “go into the light” when they talk about near-death experiences. Some Christian gnostics even give you instructions on which light to enter and what to say to avoid being reborn, and you’ll find instructions like that in the Tibetan Book of the Dead.\n\nPractitioners of Tibetan Dzogchen Buddhism take a more unified view of ultimate reality than I do, but they agree with me that the elements are essentially light and matter is just that light condensed. They even claim that when their masters die their bodies dissolve into rainbow lights! We’ve got accounts of this from as recently as the 20th century. A Catholic priest went and investigated one case, and for another we can read what the dying master’s own nephew, Namkhai Norbu Rinpoche, had to say. I go into the comparison with Dzogchen in the research report.\n\nIf you read Ud 8.3 in the usual translations by Bhikkhus Sujato and Bodhi, you can pretty much trash my whole theory right here. The Buddha calls nibbāna asaṅkhata, which they translate as “unconditioned/independent,” and light depends on conditions.\n\nLucky for us I think that’s a pretty obvious mistranslation, one that Ṭhānissaro Bhikkhu avoids. Take the a- off asaṅkhata and you’re left with saṅkhata. With saṁ- (together, completely) and kṛ (make, do, build) you’ve got something made by putting parts together. “Compounded,” “assembled” or “fabricated” makes a lot more sense to me than “conditioned” in the abstract.\n\nThe Buddha’s description of things that are saṅkhata in AN 3.47 fits that reading: they come into being and disappear, and even while they’re around they’re deteriorating. In SN 22.79 he goes into how we manufacture our experience, and in DN 16 he gives us the imagery of decay. Remember Vajirā’s chariot in SN 5.10?\n\nYou could take the chariot apart and show me all its pieces to prove it is fabricated, or you could do the same with the light bulb in your room. But what if I asked you to take apart a photon of the light from the bulb? Photons can be emitted and absorbed all right, there are no parts inside a photon that can cause it to decay or come apart. That’s why I’d call the bulb fabricated and not the light.",
+      "oldWindows": [
+        {
+          "confidence": "Medium",
+          "text": "Well, why would you need a sun to light up light?",
+          "words": 11
+        },
+        {
+          "confidence": "Medium",
+          "text": "You’ve probably heard “go into the light” in connection with near-death experiences.",
+          "words": 12
+        },
+        {
+          "confidence": "Medium",
+          "text": "They even claim that when their masters die their bodies dissolve into rainbow lights! There are accounts of this from as recently as the 20th century.",
+          "words": 26
+        },
+        {
+          "confidence": "Medium",
+          "text": "I go into the comparison with Dzogchen in the research report.",
+          "words": 11
+        },
+        {
+          "confidence": "Medium",
+          "text": "Take the a- off asaṅkhata and you’re left with saṅkhata.",
+          "words": 10
+        },
+        {
+          "confidence": "Medium",
+          "text": "In AN 3.47 whatever’s saṅkhata comes into being and disappears, and even while it’s still around it’s deteriorating. SN 22.79 goes into how we manufacture our experience, and you get the imagery of decay in DN 16. Remember Vajirā’s chariot in SN 5.10?",
+          "words": 43
+        }
+      ],
+      "testContext": [
+        198,
+        203
+      ],
+      "chance": 0.72,
+      "result": {
+        "i": 1,
+        "key": "light-traditions-translation",
+        "sha": "c6006da73403a071d88ec294cee1fab527f8f819c3295c4012267e4ff423d918",
+        "id": "52df2889-384e-4139-b56f-85da05b2188f",
+        "credits": 4,
+        "balance": 2949,
+        "whole": "Human Written",
+        "verdict": "Human",
+        "windows": [
+          {
+            "confidence": "Low",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "You’ve probably heard people say “go into the light” when they talk about near-death experiences.",
+            "words": 15
+          },
+          {
+            "confidence": "Medium",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "Some Christian gnostics even give you instructions on which light to enter and what to say to avoid being reborn, and you’ll find instructions like that in the Tibetan Book of the Dead.",
+            "words": 33
+          },
+          {
+            "confidence": "High",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "Practitioners of Tibetan Dzogchen Buddhism take a more unified view of ultimate reality than I do, but they agree with me that the elements are essentially light and matter is just that light condensed.",
+            "words": 34
+          },
+          {
+            "confidence": "Medium",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "They even claim that when their masters die their bodies dissolve into rainbow lights! We’ve got accounts of this from as recently as the 20th century. A Catholic priest went and investigated one case, and for another we can read what the dying master’s own nephew, Namkhai Norbu Rinpoche, had to say.",
+            "words": 52
+          },
+          {
+            "confidence": "Low",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "I go into the comparison with Dzogchen in the research report.",
+            "words": 11
+          },
+          {
+            "confidence": "High",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "If you read Ud 8.3 in the usual translations by Bhikkhus Sujato and Bodhi, you can pretty much trash my whole theory right here.",
+            "words": 24
+          },
+          {
+            "confidence": "Medium",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "The Buddha calls nibbāna asaṅkhata, which they translate as “unconditioned/independent,” and light depends on conditions. Lucky for us I think that’s a pretty obvious mistranslation, one that Ṭhānissaro Bhikkhu avoids.",
+            "words": 30
+          },
+          {
+            "confidence": "Low",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "Take the a- off asaṅkhata and you’re left with saṅkhata. With saṁ- (together, completely) and kṛ (make, do, build) you’ve got something made by putting parts together.",
+            "words": 27
+          },
+          {
+            "confidence": "Medium",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "“Compounded,” “assembled” or “fabricated” makes a lot more sense to me than “conditioned” in the abstract.",
+            "words": 16
+          },
+          {
+            "confidence": "Low",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "The Buddha’s description of things that are saṅkhata in AN 3.47 fits that reading: they come into being and disappear, and even while they’re around they’re deteriorating. In SN 22.79 he goes into how we manufacture our experience, and in DN 16 he gives us the imagery of decay.",
+            "words": 49
+          },
+          {
+            "confidence": "Medium",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "Remember Vajirā’s chariot in SN 5.10?",
+            "words": 6
+          },
+          {
+            "confidence": "High",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "You could take the chariot apart and show me all its pieces to prove it is fabricated, or you could do the same with the light bulb in your room. But what if I asked you to take apart a photon of the light from the bulb? Photons can be emitted and absorbed all right, there are no parts inside a photon that can cause it to decay or come apart.",
+            "words": 71
+          },
+          {
+            "confidence": "Medium",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "That’s why I’d call the bulb fabricated and not the light.",
+            "words": 11
+          }
+        ],
+        "counts": {
+          "High": 129,
+          "Medium": 148,
+          "Low": 102
+        },
+        "exact": true
+      },
+      "decision": "Revert the broad rewrite (H129/M148/L102), retain only line 200: plural translations and name the Buddha as the one using asaṅkhata. Clear textual referent correction; exact narrower combined text not yet verified. Preserve other cited claims and owner photon example unchanged."
+    },
+    {
+      "key": "conditions-choice",
+      "context": [
+        210,
+        215
+      ],
+      "repl": {
+        "213": "I’d understood from those books that everything arises from conditions. And the way I read AN 3.61, my own choices are among those conditions. You wouldn’t be reading this version of the article, for instance, if I’d ignored Oliver’s instructions! But who or what was doing the choosing? I couldn’t find an answer in those books, and most of the Buddhists I talked to didn’t even understand the question.",
+        "214": null
+      },
+      "why": "Earlier paragraphs already explain conditioned choice and Oliver's instruction. Use the existing example's new consequence (the reader reading the result) without re-teaching the whole causal chain. Keep the speaker and actor explicit; end on the question leading to anattā.",
+      "preserve": "Books taught conditionality, AN 3.61 as Joel's interpretation that choices still matter, Oliver instruction and actual author's choice causing article, unresolved chooser question and conversations. Retain adjacent humor/citations.",
+      "prediction": "Human; reduced redundant retelling, whole natural section may still shade.",
+      "before": [
+        [
+          213,
+          "I had understood from all those books that everything arises from conditions, and the way I read AN 3.61, my choices still mattered. Oliver’s instruction was one of the reasons I decided to rewrite this article, and without that decision you wouldn’t be reading this version."
+        ],
+        [
+          214,
+          "But the part I couldn’t figure out was who or what was actually doing the choosing. Most of the Buddhists I talked to didn’t even understand the question."
+        ]
+      ],
+      "boundary": "DN 15 fills in more of the story of dependent origination, and MN 140 takes us through the formless states of unity and beyond unity. I put the puzzle pieces back in the box in the research report. 😛\n\nI’d understood from those books that everything arises from conditions. And the way I read AN 3.61, my own choices are among those conditions. You wouldn’t be reading this version of the article, for instance, if I’d ignored Oliver’s instructions! But who or what was doing the choosing? I couldn’t find an answer in those books, and most of the Buddhists I talked to didn’t even understand the question.\n\nYou’ve probably heard of the Buddha’s famous teaching of anattā, or non-self. But many people remain confused about whether he denied a self or merely denied that conditioned experience is the true self. In one of the most quoted suttas, SN 44.10, he refuses to answer the question directly because either answer would confuse an already confused person further. But in many other suttas he specifically states that self-view itself is the problem, and the self is just composed of changing aggregates.",
+      "oldWindows": [
+        {
+          "confidence": "Low",
+          "text": "Remove either one and down goes the other one. Jenga!",
+          "words": 10
+        },
+        {
+          "confidence": "Medium",
+          "text": "😛 I had understood from all those books that everything arises from conditions, and the way I read AN 3.61, my choices still mattered. Oliver’s instruction was one of the reasons I decided to rewrite this article, and without that decision you wouldn’t be reading this version.",
+          "words": 47
+        },
+        {
+          "confidence": "Low",
+          "text": "But the part I couldn’t figure out was who or what was actually doing the choosing.",
+          "words": 16
+        },
+        {
+          "confidence": "Medium",
+          "text": "Most of the Buddhists I talked to didn’t even understand the question.",
+          "words": 12
+        }
+      ],
+      "testContext": [
+        212,
+        215
+      ],
+      "chance": 0.8,
+      "result": {
+        "i": 2,
+        "key": "conditions-choice",
+        "sha": "334c6046f9e3b09337f524d8e48d8fc47a018cddac24fc48e7c17dacdcffe60a",
+        "id": "e0365fb3-1e9a-40cb-a2e8-09324472dde2",
+        "credits": 2,
+        "balance": 2947,
+        "whole": "Human Written",
+        "verdict": "Human",
+        "windows": [
+          {
+            "confidence": "High",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "DN 15 fills in more of the story of dependent origination, and MN 140 takes us through the formless states of unity and beyond unity. I put the puzzle pieces back in the box in the research report.",
+            "words": 38
+          },
+          {
+            "confidence": "Low",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "😛 I’d understood from those books that everything arises from conditions. And the way I read AN 3.61, my own choices are among those conditions. You wouldn’t be reading this version of the article, for instance, if I’d ignored Oliver’s instructions! But who or what was doing the choosing?",
+            "words": 49
+          },
+          {
+            "confidence": "Medium",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "I couldn’t find an answer in those books, and most of the Buddhists I talked to didn’t even understand the question.",
+            "words": 21
+          },
+          {
+            "confidence": "High",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "You’ve probably heard of the Buddha’s famous teaching of anattā, or non-self. But many people remain confused about whether he denied a self or merely denied that conditioned experience is the true self. In one of the most quoted suttas, SN 44.10, he refuses to answer the question directly because either answer would confuse an already confused person further. But in many other suttas he specifically states that self-view itself is the problem, and the self is just composed of changing aggregates.",
+            "words": 82
+          }
+        ],
+        "counts": {
+          "High": 120,
+          "Medium": 21,
+          "Low": 49
+        },
+        "exact": true
+      },
+      "decision": "Revert. Still Human but H120/M21/L49, more Low than full source, repeated failures. Existing version preserves the genuine causal illustration; next step is owner choice on removing/replacing redundant Oliver example in this passage, not another synonym pass."
+    },
+    {
+      "key": "practice-diagnose-before-variations",
+      "context": [
+        274,
+        284
+      ],
+      "repl": {
+        "275": "I don’t expect most of you to go POOF straight into nibbāna, but try this and see if anything funny happens. Feel your head and your feet at the same time without letting the middle get in the way. Can you feel them as two simultaneous, independent experiences instead of automatically adding them up to “my body, my choice”? Or is your attention just bouncing back and forth? Take note, young grasshopper.",
+        "276": null,
+        "277": "When it works for me, my happy head and my happy feet are both vividly there at the same time, each going along in its own independent flow of experience. I can do this with several sensations at once too. It gets a little hard to find the guy who’s supposed to be witnessing all this, and I get this unusually deep sense of relief or bliss. Sometimes just a taste, sometimes quite a bit more.",
+        "278": null,
+        "279": "If my attention's still bouncing back and forth, I know I’m in reg mode, so I might keep trying the untying, but maybe a bit less trying and more relaxx-maxxing. If you’re still the Watcher looking at one body, the sensations haven’t come untied yet. If you just feel numb, dull or foggy, it might be nap time.",
+        "280": "If the exercise feels comfortable, you can try other sensations and see which ones loosen that sense of being somebody. Sounds & colors have worked less well for me than bodily sensations, but maybe I’m just kinesthetic. This might work even better walking, but get used to what happens when you’re lying down first and make sure you’re somewhere you can safely stop. I let my arms and legs do their own thing and what little sense I still have of a torso disappears. You can also give your fingers a little autonomy and see if they automatic-write the next Pulitzer Prize novel."
+      },
+      "order": [
+        274,
+        275,
+        276,
+        277,
+        278,
+        279,
+        281,
+        280,
+        282,
+        283,
+        284
+      ],
+      "why": "Question, description of success, distinguish false signs including bouncing attention, and grounding if frightened, before further experimentation. Merge repetitive multiple-stream explanations while retaining several sensations beyond head/feet, role of no watcher and relief/bliss. Do not downplay caution.",
+      "preserve": "All previous safety warning 274, head/feet simultaneous vs alternation, original jokes and body ownership, subjective multiple simultaneous sensations & variable bliss, false indicators, shaking out/grounding, all conditional walking advice, examples, afterglow and self-assessment unchanged.",
+      "prediction": "Human; past exercise boundary volatile. Need local context to verify, no guarantee of High.",
+      "before": [
+        [
+          275,
+          "I don’t expect most of you to go POOF straight into nibbāna, but try this and see if anything funny happens. Feel your head and your feet at the same time without letting the middle get in the way. See whether they can become independent experiences instead of automatically combining into “my body, my choice.”"
+        ],
+        [
+          276,
+          "Did they feel like two simultaneous experience streams, or did attention just bounce between them? Take note, young grasshopper."
+        ],
+        [
+          277,
+          "When it works for me, my happy head and my happy feet are both vividly there at the same time, each going along in its own independent flow of experience. If my attention is bouncing back and forth, that’s still reg mode, meaning I might need to keep trying the untying, but maybe a bit less trying and more relaxx-maxxing."
+        ],
+        [
+          278,
+          "I can feel several things at once without them adding up to “my body.” It gets a little hard to find the guy who’s supposed to be witnessing all this, and there’s this unusually deep sense of relief or bliss. Sometimes I just get a taste of it, sometimes quite a bit more."
+        ],
+        [
+          279,
+          "If you’re still the Watcher looking at one body, nothing’s come untied yet. If everything’s gone numb, dull or foggy, it might just be nap time."
+        ],
+        [
+          280,
+          "You can try other sensations and see which ones loosen that sense of being somebody. Sounds & colors have worked less well for me than bodily sensations, but maybe I’m just kinesthetic. This might work even better walking, but get used to what happens when you’re lying down first and make sure you’re somewhere you can safely stop. I let my arms and legs do their own thing and what little sense I still have of a torso disappears. You can also give your fingers a little autonomy and see if they automatic-write the next Pulitzer Prize novel."
+        ]
+      ],
+      "boundary": "The more the senses come untied, the harder it gets to do ordinary things. That’s why I’d suggest starting this practice while lying down… certainly not while driving, cycling, swimming, cooking over fire, crossing traffic, working near heights, operating machinery, skydiving, or flying your pet dragon.\n\nI don’t expect most of you to go POOF straight into nibbāna, but try this and see if anything funny happens. Feel your head and your feet at the same time without letting the middle get in the way. Can you feel them as two simultaneous, independent experiences instead of automatically adding them up to “my body, my choice”? Or is your attention just bouncing back and forth? Take note, young grasshopper.\n\nWhen it works for me, my happy head and my happy feet are both vividly there at the same time, each going along in its own independent flow of experience. I can do this with several sensations at once too. It gets a little hard to find the guy who’s supposed to be witnessing all this, and I get this unusually deep sense of relief or bliss. Sometimes just a taste, sometimes quite a bit more.\n\nIf my attention's still bouncing back and forth, I know I’m in reg mode, so I might keep trying the untying, but maybe a bit less trying and more relaxx-maxxing. If you’re still the Watcher looking at one body, the sensations haven’t come untied yet. If you just feel numb, dull or foggy, it might be nap time.\n\nIf it becomes frightening or chaotic, come back: open your eyes, wiggle your toes, name things in the room, and talk to your cat or pet elephant.\n\nIf the exercise feels comfortable, you can try other sensations and see which ones loosen that sense of being somebody. Sounds & colors have worked less well for me than bodily sensations, but maybe I’m just kinesthetic. This might work even better walking, but get used to what happens when you’re lying down first and make sure you’re somewhere you can safely stop. I let my arms and legs do their own thing and what little sense I still have of a torso disappears. You can also give your fingers a little autonomy and see if they automatic-write the next Pulitzer Prize novel.",
+      "oldWindows": [
+        {
+          "confidence": "Medium",
+          "text": "For that you’ve gotta meditate. The more the senses come untied, the harder it gets to do ordinary things.",
+          "words": 19
+        },
+        {
+          "confidence": "Medium",
+          "text": "Feel your head and your feet at the same time without letting the middle get in the way.",
+          "words": 18
+        },
+        {
+          "confidence": "Low",
+          "text": "Take note, young grasshopper.",
+          "words": 4
+        },
+        {
+          "confidence": "Medium",
+          "text": "I can feel several things at once without them adding up to “my body.” It gets a little hard to find the guy who’s supposed to be witnessing all this, and there’s this unusually deep sense of relief or bliss.",
+          "words": 40
+        },
+        {
+          "confidence": "Low",
+          "text": "Sometimes I just get a taste of it, sometimes quite a bit more. If you’re still the Watcher looking at one body, nothing’s come untied yet.",
+          "words": 26
+        },
+        {
+          "confidence": "Medium",
+          "text": "If everything’s gone numb, dull or foggy, it might just be nap time. You can try other sensations and see which ones loosen that sense of being somebody.",
+          "words": 28
+        },
+        {
+          "confidence": "Medium",
+          "text": "So far I’ve always come back. Most of the unification comes back with me.",
+          "words": 14
+        },
+        {
+          "confidence": "Low",
+          "text": "Usually.",
+          "words": 1
+        },
+        {
+          "confidence": "Medium",
+          "text": "I need more than a quiet moment to go deeper.",
+          "words": 10
+        }
+      ],
+      "testContext": [
+        274,
+        281
+      ],
+      "chance": 0.68,
+      "result": {
+        "i": 3,
+        "key": "practice-diagnose-before-variations",
+        "sha": "1008f0e698c82eba6980dd01429c18170e7e1304429916a630bb59f522055944",
+        "id": "ec24fc03-e1a9-489a-a8c1-8fdaf701dc3a",
+        "credits": 4,
+        "balance": 2943,
+        "whole": "Human Written",
+        "verdict": "Human",
+        "windows": [
+          {
+            "confidence": "Low",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "The more the senses come untied, the harder it gets to do ordinary things.",
+            "words": 14
+          },
+          {
+            "confidence": "High",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "That’s why I’d suggest starting this practice while lying down… certainly not while driving, cycling, swimming, cooking over fire, crossing traffic, working near heights, operating machinery, skydiving, or flying your pet dragon. I don’t expect most of you to go POOF straight into nibbāna, but try this and see if anything funny happens.",
+            "words": 53
+          },
+          {
+            "confidence": "Medium",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "Feel your head and your feet at the same time without letting the middle get in the way.",
+            "words": 18
+          },
+          {
+            "confidence": "High",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "Can you feel them as two simultaneous, independent experiences instead of automatically adding them up to “my body, my choice”?",
+            "words": 20
+          },
+          {
+            "confidence": "Low",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "Or is your attention just bouncing back and forth?",
+            "words": 9
+          },
+          {
+            "confidence": "Medium",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "Take note, young grasshopper.",
+            "words": 4
+          },
+          {
+            "confidence": "High",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "When it works for me, my happy head and my happy feet are both vividly there at the same time, each going along in its own independent flow of experience.",
+            "words": 30
+          },
+          {
+            "confidence": "Medium",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "I can do this with several sensations at once too. It gets a little hard to find the guy who’s supposed to be witnessing all this, and I get this unusually deep sense of relief or bliss. Sometimes just a taste, sometimes quite a bit more.",
+            "words": 46
+          },
+          {
+            "confidence": "High",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "If my attention's still bouncing back and forth, I know I’m in reg mode, so I might keep trying the untying, but maybe a bit less trying and more relaxx-maxxing.",
+            "words": 30
+          },
+          {
+            "confidence": "Medium",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "If you’re still the Watcher looking at one body, the sensations haven’t come untied yet. If you just feel numb, dull or foggy, it might be nap time.",
+            "words": 28
+          },
+          {
+            "confidence": "High",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "If it becomes frightening or chaotic, come back: open your eyes, wiggle your toes, name things in the room, and talk to your cat or pet elephant.",
+            "words": 27
+          },
+          {
+            "confidence": "Medium",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "If the exercise feels comfortable, you can try other sensations and see which ones loosen that sense of being somebody.",
+            "words": 20
+          },
+          {
+            "confidence": "High",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "Sounds & colors have worked less well for me than bodily sensations, but maybe I’m just kinesthetic. This might work even better walking, but get used to what happens when you’re lying down first and make sure you’re somewhere you can safely stop. I let my arms and legs do their own thing and what little sense I still have of a torso disappears.",
+            "words": 64
+          },
+          {
+            "confidence": "Medium",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "You can also give your fingers a little autonomy and see if they automatic-write the next Pulitzer Prize novel.",
+            "words": 19
+          }
+        ],
+        "counts": {
+          "High": 224,
+          "Medium": 135,
+          "Low": 23
+        },
+        "exact": true
+      },
+      "decision": "Retain exact tested local boundary: more natural diagnostic question and response, fewer repeated descriptions, grounding immediately before optional comfortable variations. Human H224/M135/L23, residual confidence remains, so not a detector success. All cautions, humor, and experiential comparisons preserved."
+    },
+    {
+      "key": "closing-mind-physics-connection",
+      "context": [
+        289,
+        293
+      ],
+      "repl": {
+        "291": "Consider how long you’d have to wait for your mind to change. In SN 12.61 the Buddha says that day and night what we call mind arises as one thing and ceases as another. In AN 1.48 he says nothing changes faster than the mind. He won’t even try to give you a simile!",
+        "292": "We’ve learned from physics that even things that look permanent to us are continually changing. That’s how I understand the apparent permanence of the mind too: the flows keep tangling up, getting heavy (remember how much binding weighs?) and letting go again. If that’s what’s happening right now, untangled reality isn’t some faraway Garden of Eden that costs an arm and a leg’s worth of past-life hypnotherapy to reach. As Roaring Silence says, untangled reality shows up in blessed moments as “the sparkling-through of our beginningless enlightenment.”"
+      },
+      "why": "Show premise before conclusion: rapid mental change by itself doesn't imply release; Joel's model identifies transient binding as why unweaving need not lie far away. Move physics comparison ahead of conclusion to supply it, explicitly attribute to Buddha and retain metaphor and quote.",
+      "preserve": "Both sutta claims, speed/simile, physics analogy, flow-weight callback, author's conditional inference and humorous hypnotherapy line, quote and invitation.",
+      "prediction": "Human; clearer reasoning, no added technical source claim.",
+      "before": [
+        [
+          291,
+          "Consider how long you’d have to wait for your mind to change. In SN 12.61, day and night what we call mind arises as one thing and ceases as another. In AN 1.48 the Buddha says nothing changes faster than the mind. He won’t even try to give you a simile! If the mind really is changing that fast, then it never stays fixed in place, so untangled reality isn’t some faraway Garden of Eden that costs an arm and a leg’s worth of past-life hypnotherapy to reach. As Roaring Silence says, untangled reality shows up in blessed moments as “the sparkling-through of our beginningless enlightenment.”"
+        ],
+        [
+          292,
+          "You see the same pattern in physics: things that look permanent are built out of nature’s constant change. To me that fits pretty well with the way the flows tangle up, get heavy (remember how much binding weighs?) and let go again."
+        ]
+      ],
+      "boundary": "In AN 3.55 the Buddha explains that when you give up greed, hatred and delusion, you quit making plans to harm yourself or anybody else, and you get some mental peace and bliss. Then comes that lovely formula about nibbāna being directly visible, unlimited by time, inviting you to come and see, leading inward and personally realized by the wise.\n\nConsider how long you’d have to wait for your mind to change. In SN 12.61 the Buddha says that day and night what we call mind arises as one thing and ceases as another. In AN 1.48 he says nothing changes faster than the mind. He won’t even try to give you a simile!\n\nWe’ve learned from physics that even things that look permanent to us are continually changing. That’s how I understand the apparent permanence of the mind too: the flows keep tangling up, getting heavy (remember how much binding weighs?) and letting go again. If that’s what’s happening right now, untangled reality isn’t some faraway Garden of Eden that costs an arm and a leg’s worth of past-life hypnotherapy to reach. As Roaring Silence says, untangled reality shows up in blessed moments as “the sparkling-through of our beginningless enlightenment.”\n\nI invite you to come and see for yourself! Ehipassiko!",
+      "oldWindows": [
+        {
+          "confidence": "Medium",
+          "text": "He won’t even try to give you a simile! If the mind really is changing that fast, then it never stays fixed in place, so untangled reality isn’t some faraway Garden of Eden that costs an arm and a leg’s worth of past-life hypnotherapy to reach.",
+          "words": 46
+        },
+        {
+          "confidence": "Medium",
+          "text": "To me that fits pretty well with the way the flows tangle up, get heavy (remember how much binding weighs?)",
+          "words": 20
+        },
+        {
+          "confidence": "Low",
+          "text": "and let go again.",
+          "words": 4
+        },
+        {
+          "confidence": "Medium",
+          "text": "I invite you to come and see for yourself!",
+          "words": 9
+        },
+        {
+          "confidence": "Low",
+          "text": "Ehipassiko!",
+          "words": 1
+        }
+      ],
+      "testContext": [
+        290,
+        293
+      ],
+      "chance": 0.8,
+      "result": {
+        "i": 4,
+        "key": "closing-mind-physics-connection",
+        "sha": "e0420df85a2b42fc9f2bdfc16f68cd4465e5a1b525943c50d008d297f1e0cc89",
+        "id": "3407fa4c-da21-49c0-80f5-160369c069ce",
+        "credits": 3,
+        "balance": 2940,
+        "whole": "Human Written",
+        "verdict": "Human",
+        "windows": [
+          {
+            "confidence": "High",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "In AN 3.55 the Buddha explains that when you give up greed, hatred and delusion, you quit making plans to harm yourself or anybody else, and you get some mental peace and bliss.",
+            "words": 33
+          },
+          {
+            "confidence": "Medium",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "Then comes that lovely formula about nibbāna being directly visible, unlimited by time, inviting you to come and see, leading inward and personally realized by the wise. Consider how long you’d have to wait for your mind to change.",
+            "words": 39
+          },
+          {
+            "confidence": "High",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "In SN 12.61 the Buddha says that day and night what we call mind arises as one thing and ceases as another.",
+            "words": 22
+          },
+          {
+            "confidence": "Medium",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "In AN 1.48 he says nothing changes faster than the mind. He won’t even try to give you a simile! We’ve learned from physics that even things that look permanent to us are continually changing.",
+            "words": 35
+          },
+          {
+            "confidence": "High",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "That’s how I understand the apparent permanence of the mind too: the flows keep tangling up, getting heavy (remember how much binding weighs?)",
+            "words": 23
+          },
+          {
+            "confidence": "Low",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "and letting go again.",
+            "words": 4
+          },
+          {
+            "confidence": "High",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "If that’s what’s happening right now, untangled reality isn’t some faraway Garden of Eden that costs an arm and a leg’s worth of past-life hypnotherapy to reach. As Roaring Silence says, untangled reality shows up in blessed moments as “the sparkling-through of our beginningless enlightenment.” I invite you to come and see for yourself!",
+            "words": 54
+          },
+          {
+            "confidence": "Low",
+            "ai": 0,
+            "assisted": 0,
+            "human": 100,
+            "text": "Ehipassiko!",
+            "words": 1
+          }
+        ],
+        "counts": {
+          "High": 132,
+          "Medium": 74,
+          "Low": 5
+        },
+        "exact": true
+      },
+      "decision": "Retain exact tested local boundary: source attribution, physics analogy before premise-dependent conclusion, no inference that speed by itself proves accessibility. Human H132/M74/L5; target conclusion now High locally, short seam and neighboring Medium remain."
+    }
+  ],
+  "perWindow": [
+    {
+      "part": 1,
+      "confidence": "Low",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "Hello Lovey Bunny!!",
+      "words": 3,
+      "start": 0,
+      "end": 19,
+      "lines": [
+        1
+      ],
+      "disposition": "Reviewed retain: short seam, protected owner thought, no concrete independent defect or no legitimate benefit from rewriting."
+    },
+    {
+      "part": 1,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "Why?",
+      "words": 1,
+      "start": 598,
+      "end": 602,
+      "lines": [
+        3
+      ],
+      "disposition": "Reviewed retain: short seam, protected owner thought, no concrete independent defect or no legitimate benefit from rewriting."
+    },
+    {
+      "part": 3,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "Why was this guy taking everything apart?",
+      "words": 7,
+      "start": 12250,
+      "end": 12291,
+      "lines": [
+        32
+      ],
+      "disposition": "Reviewed retain: short seam, protected owner thought, no concrete independent defect or no legitimate benefit from rewriting."
+    },
+    {
+      "part": 3,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "He couldn’t even tell a novice.",
+      "words": 6,
+      "start": 19224,
+      "end": 19255,
+      "lines": [
+        60
+      ],
+      "disposition": "Reviewed retain: short seam, protected owner thought, no concrete independent defect or no legitimate benefit from rewriting."
+    },
+    {
+      "part": 3,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "The way I’d put it, if a sound could hear itself, what did it need me for?",
+      "words": 17,
+      "start": 19989,
+      "end": 20063,
+      "lines": [
+        64
+      ],
+      "disposition": "Reviewed retain: short seam, protected owner thought, no concrete independent defect or no legitimate benefit from rewriting."
+    },
+    {
+      "part": 4,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "They mistook those states for enlightenment.",
+      "words": 6,
+      "start": 21921,
+      "end": 21965,
+      "lines": [
+        70
+      ],
+      "disposition": "Reviewed retain: short seam, protected owner thought, no concrete independent defect or no legitimate benefit from rewriting."
+    },
+    {
+      "part": 4,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "First you use unification to let go of diversity.",
+      "words": 9,
+      "start": 22518,
+      "end": 22567,
+      "lines": [
+        72
+      ],
+      "disposition": "Reviewed retain: short seam, protected owner thought, no concrete independent defect or no legitimate benefit from rewriting."
+    },
+    {
+      "part": 5,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "What appeared may still have been conditioned by the room my body had just perceived.",
+      "words": 15,
+      "start": 31076,
+      "end": 31161,
+      "lines": [
+        95
+      ],
+      "disposition": "Reviewed retain: short seam, protected owner thought, no concrete independent defect or no legitimate benefit from rewriting."
+    },
+    {
+      "part": 5,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "Neither one liberated me the way nibbāna did.",
+      "words": 8,
+      "start": 32030,
+      "end": 32075,
+      "lines": [
+        97
+      ],
+      "disposition": "Reviewed retain: short seam, protected owner thought, no concrete independent defect or no legitimate benefit from rewriting."
+    },
+    {
+      "part": 6,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "This section gathers most of the instructions.",
+      "words": 7,
+      "start": 36098,
+      "end": 36144,
+      "lines": [
+        111
+      ],
+      "disposition": "Reviewed retain: short seam, protected owner thought, no concrete independent defect or no legitimate benefit from rewriting."
+    },
+    {
+      "part": 6,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "This question of rebirth became personal after my father died.",
+      "words": 10,
+      "start": 39525,
+      "end": 39587,
+      "lines": [
+        123
+      ],
+      "disposition": "Reviewed retain: short seam, protected owner thought, no concrete independent defect or no legitimate benefit from rewriting."
+    },
+    {
+      "part": 7,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "“Free will”?",
+      "words": 2,
+      "start": 44151,
+      "end": 44163,
+      "lines": [
+        133
+      ],
+      "disposition": "Reviewed retain: short seam, protected owner thought, no concrete independent defect or no legitimate benefit from rewriting."
+    },
+    {
+      "part": 7,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "The fire depends on its fuel.",
+      "words": 6,
+      "start": 44866,
+      "end": 44895,
+      "lines": [
+        136
+      ],
+      "disposition": "Reviewed retain: short seam, protected owner thought, no concrete independent defect or no legitimate benefit from rewriting."
+    },
+    {
+      "part": 7,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "I can still do everything just fine.",
+      "words": 7,
+      "start": 47036,
+      "end": 47072,
+      "lines": [
+        141
+      ],
+      "disposition": "Reviewed retain: short seam, protected owner thought, no concrete independent defect or no legitimate benefit from rewriting."
+    },
+    {
+      "part": 7,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "So which bird got untied?",
+      "words": 5,
+      "start": 47395,
+      "end": 47420,
+      "lines": [
+        142
+      ],
+      "disposition": "Reviewed retain: short seam, protected owner thought, no concrete independent defect or no legitimate benefit from rewriting."
+    },
+    {
+      "part": 7,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "You won’t find that distinction spelled out in the suttas.",
+      "words": 10,
+      "start": 47692,
+      "end": 47750,
+      "lines": [
+        143
+      ],
+      "disposition": "Reviewed retain: short seam, protected owner thought, no concrete independent defect or no legitimate benefit from rewriting."
+    },
+    {
+      "part": 8,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "no rebirth.",
+      "words": 2,
+      "start": 50263,
+      "end": 50274,
+      "lines": [
+        153
+      ],
+      "disposition": "Reviewed retain: short seam, protected owner thought, no concrete independent defect or no legitimate benefit from rewriting."
+    },
+    {
+      "part": 8,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "The suttas disagree, tho.",
+      "words": 4,
+      "start": 51008,
+      "end": 51033,
+      "lines": [
+        155
+      ],
+      "disposition": "Reviewed retain: short seam, protected owner thought, no concrete independent defect or no legitimate benefit from rewriting."
+    },
+    {
+      "part": 8,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "Depending on those two, eye-consciousness arises, and the meeting of all three is contact. But how did we even get the eye (a sense door that lets light in) and eye-consciousness (the seeing of that light) in the first place? I think those little local meetings of the flows I described just above helped form both the eye and eye-consciousness.",
+      "words": 60,
+      "start": 53110,
+      "end": 53455,
+      "lines": [
+        161
+      ],
+      "disposition": "Reviewed within listed case; see decisions."
+    },
+    {
+      "part": 8,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "I use awareness to mean bare, non-reflective appearance: blue is just blue. Consciousness is awareness reflecting back on itself: “I’m blue!” Pāli doesn’t give me separate nouns for this distinction.",
+      "words": 30,
+      "start": 53828,
+      "end": 54027,
+      "lines": [
+        163,
+        164
+      ],
+      "disposition": "Reviewed within listed case; see decisions."
+    },
+    {
+      "part": 8,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "But it didn’t take somebody there to make them different!",
+      "words": 10,
+      "start": 54557,
+      "end": 54614,
+      "lines": [
+        165
+      ],
+      "disposition": "Reviewed within listed case; see decisions."
+    },
+    {
+      "part": 9,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "So almost all that weight comes from the binding. Light weighs nothing.",
+      "words": 12,
+      "start": 60378,
+      "end": 60449,
+      "lines": [
+        180
+      ],
+      "disposition": "Reviewed retain: short seam, protected owner thought, no concrete independent defect or no legitimate benefit from rewriting."
+    },
+    {
+      "part": 9,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "You could still suffer.",
+      "words": 4,
+      "start": 62662,
+      "end": 62685,
+      "lines": [
+        186
+      ],
+      "disposition": "Reviewed retain: short seam, protected owner thought, no concrete independent defect or no legitimate benefit from rewriting."
+    },
+    {
+      "part": 9,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "The light flows are themselves blissful.",
+      "words": 6,
+      "start": 63165,
+      "end": 63205,
+      "lines": [
+        186
+      ],
+      "disposition": "Reviewed retain: short seam, protected owner thought, no concrete independent defect or no legitimate benefit from rewriting."
+    },
+    {
+      "part": 9,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "All matter is actually just electromagnetic interactions.",
+      "words": 7,
+      "start": 64111,
+      "end": 64168,
+      "lines": [
+        189
+      ],
+      "disposition": "Reviewed retain: short seam, protected owner thought, no concrete independent defect or no legitimate benefit from rewriting."
+    },
+    {
+      "part": 10,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "Light first, matter later.",
+      "words": 4,
+      "start": 65760,
+      "end": 65786,
+      "lines": [
+        194
+      ],
+      "disposition": "Reviewed retain: short seam, protected owner thought, no concrete independent defect or no legitimate benefit from rewriting."
+    },
+    {
+      "part": 10,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "Well, why would you need a sun to light up light?",
+      "words": 11,
+      "start": 66308,
+      "end": 66357,
+      "lines": [
+        197
+      ],
+      "disposition": "Reviewed within listed case; see decisions."
+    },
+    {
+      "part": 10,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "You’ve probably heard “go into the light” in connection with near-death experiences.",
+      "words": 12,
+      "start": 66616,
+      "end": 66700,
+      "lines": [
+        198
+      ],
+      "disposition": "Reviewed within listed case; see decisions."
+    },
+    {
+      "part": 10,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "They even claim that when their masters die their bodies dissolve into rainbow lights! There are accounts of this from as recently as the 20th century.",
+      "words": 26,
+      "start": 67019,
+      "end": 67170,
+      "lines": [
+        199
+      ],
+      "disposition": "Reviewed within listed case; see decisions."
+    },
+    {
+      "part": 10,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "I go into the comparison with Dzogchen in the research report.",
+      "words": 11,
+      "start": 67324,
+      "end": 67386,
+      "lines": [
+        199
+      ],
+      "disposition": "Reviewed within listed case; see decisions."
+    },
+    {
+      "part": 10,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "Take the a- off asaṅkhata and you’re left with saṅkhata.",
+      "words": 10,
+      "start": 67727,
+      "end": 67783,
+      "lines": [
+        201
+      ],
+      "disposition": "Reviewed within listed case; see decisions."
+    },
+    {
+      "part": 10,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "In AN 3.47 whatever’s saṅkhata comes into being and disappears, and even while it’s still around it’s deteriorating. SN 22.79 goes into how we manufacture our experience, and you get the imagery of decay in DN 16. Remember Vajirā’s chariot in SN 5.10?",
+      "words": 43,
+      "start": 68002,
+      "end": 68253,
+      "lines": [
+        202
+      ],
+      "disposition": "Reviewed within listed case; see decisions."
+    },
+    {
+      "part": 10,
+      "confidence": "Low",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "Remove either one and down goes the other one. Jenga!",
+      "words": 10,
+      "start": 72097,
+      "end": 72150,
+      "lines": [
+        211
+      ],
+      "disposition": "Reviewed within listed case; see decisions."
+    },
+    {
+      "part": 10,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "😛 I had understood from all those books that everything arises from conditions, and the way I read AN 3.61, my choices still mattered. Oliver’s instruction was one of the reasons I decided to rewrite this article, and without that decision you wouldn’t be reading this version.",
+      "words": 47,
+      "start": 72462,
+      "end": 72740,
+      "lines": [
+        212,
+        213
+      ],
+      "disposition": "Reviewed within listed case; see decisions."
+    },
+    {
+      "part": 10,
+      "confidence": "Low",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "But the part I couldn’t figure out was who or what was actually doing the choosing.",
+      "words": 16,
+      "start": 72741,
+      "end": 72824,
+      "lines": [
+        214
+      ],
+      "disposition": "Reviewed within listed case; see decisions."
+    },
+    {
+      "part": 10,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "Most of the Buddhists I talked to didn’t even understand the question.",
+      "words": 12,
+      "start": 72825,
+      "end": 72895,
+      "lines": [
+        214
+      ],
+      "disposition": "Reviewed within listed case; see decisions."
+    },
+    {
+      "part": 11,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "I’d have pointed you straight to that passage!",
+      "words": 8,
+      "start": 75415,
+      "end": 75461,
+      "lines": [
+        223
+      ],
+      "disposition": "Reviewed retain: short seam, protected owner thought, no concrete independent defect or no legitimate benefit from rewriting."
+    },
+    {
+      "part": 11,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "And here I am trying to show you the picture.",
+      "words": 10,
+      "start": 75572,
+      "end": 75617,
+      "lines": [
+        225
+      ],
+      "disposition": "Reviewed retain: short seam, protected owner thought, no concrete independent defect or no legitimate benefit from rewriting."
+    },
+    {
+      "part": 11,
+      "confidence": "Low",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "Pretty smart arrangement.",
+      "words": 3,
+      "start": 78959,
+      "end": 78984,
+      "lines": [
+        238
+      ],
+      "disposition": "Reviewed retain: short seam, protected owner thought, no concrete independent defect or no legitimate benefit from rewriting."
+    },
+    {
+      "part": 11,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "Well, there’s some hope...",
+      "words": 4,
+      "start": 82682,
+      "end": 82708,
+      "lines": [
+        251
+      ],
+      "disposition": "Reviewed retain: short seam, protected owner thought, no concrete independent defect or no legitimate benefit from rewriting."
+    },
+    {
+      "part": 12,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "One of them, Jackson Peterson, who’s something of a guru himself, would swing back and forth like a ridiculous pendulum practically every day in public on the AtR Facebook group. After the whole AtR debacle I’m not too crazy about having somebody else authenticate my awakening.",
+      "words": 46,
+      "start": 83514,
+      "end": 83792,
+      "lines": [
+        253,
+        254
+      ],
+      "disposition": "Owner exact replacements applied; local High, full context awaits scan."
+    },
+    {
+      "part": 12,
+      "confidence": "Low",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "But then how reliable am I at authenticating it myself?",
+      "words": 10,
+      "start": 83793,
+      "end": 83848,
+      "lines": [
+        254
+      ],
+      "disposition": "Owner exact replacements applied; local High, full context awaits scan."
+    },
+    {
+      "part": 12,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "We know from DN 16 that you could do that in the Buddha’s time.",
+      "words": 14,
+      "start": 83849,
+      "end": 83912,
+      "lines": [
+        254
+      ],
+      "disposition": "Owner exact replacements applied; local High, full context awaits scan."
+    },
+    {
+      "part": 12,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "Would the people who know you say you’ve gotten less selfish and stayed that way? How much less could you get by on and still be content?",
+      "words": 27,
+      "start": 84315,
+      "end": 84452,
+      "lines": [
+        256,
+        257
+      ],
+      "disposition": "Reviewed retain: short seam, protected owner thought, no concrete independent defect or no legitimate benefit from rewriting."
+    },
+    {
+      "part": 12,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "(See MN 89.)",
+      "words": 3,
+      "start": 84690,
+      "end": 84702,
+      "lines": [
+        258
+      ],
+      "disposition": "Reviewed retain: short seam, protected owner thought, no concrete independent defect or no legitimate benefit from rewriting."
+    },
+    {
+      "part": 12,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "It’s like being so absorbed in a movie you forget you’re sitting in a theater. It’s a lot harder to do that once somebody’s turned the lights on.",
+      "words": 28,
+      "start": 86579,
+      "end": 86724,
+      "lines": [
+        265
+      ],
+      "disposition": "Owner exact replacements applied; local High, full context awaits scan."
+    },
+    {
+      "part": 12,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "I couldn’t undo what I’d seen.",
+      "words": 6,
+      "start": 86913,
+      "end": 86943,
+      "lines": [
+        266
+      ],
+      "disposition": "Reviewed retain: short seam, protected owner thought, no concrete independent defect or no legitimate benefit from rewriting."
+    },
+    {
+      "part": 12,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "I still love that verse from the Diamond Sutra.",
+      "words": 9,
+      "start": 87610,
+      "end": 87657,
+      "lines": [
+        268
+      ],
+      "disposition": "Reviewed retain: short seam, protected owner thought, no concrete independent defect or no legitimate benefit from rewriting."
+    },
+    {
+      "part": 12,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "For the full nerdy tour of those studies see the research report.",
+      "words": 12,
+      "start": 88186,
+      "end": 88251,
+      "lines": [
+        273
+      ],
+      "disposition": "Reviewed retain: short seam, protected owner thought, no concrete independent defect or no legitimate benefit from rewriting."
+    },
+    {
+      "part": 12,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "For that you’ve gotta meditate. The more the senses come untied, the harder it gets to do ordinary things.",
+      "words": 19,
+      "start": 88433,
+      "end": 88539,
+      "lines": [
+        273,
+        274
+      ],
+      "disposition": "Reviewed within listed case; see decisions."
+    },
+    {
+      "part": 12,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "Feel your head and your feet at the same time without letting the middle get in the way.",
+      "words": 18,
+      "start": 88879,
+      "end": 88967,
+      "lines": [
+        275
+      ],
+      "disposition": "Reviewed within listed case; see decisions."
+    },
+    {
+      "part": 12,
+      "confidence": "Low",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "Take note, young grasshopper.",
+      "words": 4,
+      "start": 89181,
+      "end": 89210,
+      "lines": [
+        276
+      ],
+      "disposition": "Reviewed within listed case; see decisions."
+    },
+    {
+      "part": 12,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "I can feel several things at once without them adding up to “my body.” It gets a little hard to find the guy who’s supposed to be witnessing all this, and there’s this unusually deep sense of relief or bliss.",
+      "words": 40,
+      "start": 89535,
+      "end": 89743,
+      "lines": [
+        278
+      ],
+      "disposition": "Reviewed within listed case; see decisions."
+    },
+    {
+      "part": 12,
+      "confidence": "Low",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "Sometimes I just get a taste of it, sometimes quite a bit more. If you’re still the Watcher looking at one body, nothing’s come untied yet.",
+      "words": 26,
+      "start": 89744,
+      "end": 89883,
+      "lines": [
+        278,
+        279
+      ],
+      "disposition": "Reviewed within listed case; see decisions."
+    },
+    {
+      "part": 12,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "If everything’s gone numb, dull or foggy, it might just be nap time. You can try other sensations and see which ones loosen that sense of being somebody.",
+      "words": 28,
+      "start": 89884,
+      "end": 90037,
+      "lines": [
+        279,
+        280
+      ],
+      "disposition": "Reviewed within listed case; see decisions."
+    },
+    {
+      "part": 12,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "So far I’ve always come back. Most of the unification comes back with me.",
+      "words": 14,
+      "start": 90644,
+      "end": 90717,
+      "lines": [
+        282
+      ],
+      "disposition": "Reviewed within listed case; see decisions."
+    },
+    {
+      "part": 12,
+      "confidence": "Low",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "Usually.",
+      "words": 1,
+      "start": 90718,
+      "end": 90726,
+      "lines": [
+        282
+      ],
+      "disposition": "Reviewed within listed case; see decisions."
+    },
+    {
+      "part": 12,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "I need more than a quiet moment to go deeper.",
+      "words": 10,
+      "start": 90961,
+      "end": 91006,
+      "lines": [
+        283
+      ],
+      "disposition": "Reviewed within listed case; see decisions."
+    },
+    {
+      "part": 13,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "He won’t even try to give you a simile! If the mind really is changing that fast, then it never stays fixed in place, so untangled reality isn’t some faraway Garden of Eden that costs an arm and a leg’s worth of past-life hypnotherapy to reach.",
+      "words": 46,
+      "start": 93211,
+      "end": 93455,
+      "lines": [
+        291
+      ],
+      "disposition": "Reviewed within listed case; see decisions."
+    },
+    {
+      "part": 13,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "To me that fits pretty well with the way the flows tangle up, get heavy (remember how much binding weighs?)",
+      "words": 20,
+      "start": 93697,
+      "end": 93804,
+      "lines": [
+        292
+      ],
+      "disposition": "Reviewed within listed case; see decisions."
+    },
+    {
+      "part": 13,
+      "confidence": "Low",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "and let go again.",
+      "words": 4,
+      "start": 93805,
+      "end": 93822,
+      "lines": [
+        292
+      ],
+      "disposition": "Reviewed within listed case; see decisions."
+    },
+    {
+      "part": 13,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "I invite you to come and see for yourself!",
+      "words": 9,
+      "start": 93823,
+      "end": 93865,
+      "lines": [
+        293
+      ],
+      "disposition": "Reviewed within listed case; see decisions."
+    },
+    {
+      "part": 13,
+      "confidence": "Low",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "Ehipassiko!",
+      "words": 1,
+      "start": 93866,
+      "end": 93877,
+      "lines": [
+        293
+      ],
+      "disposition": "Reviewed within listed case; see decisions."
+    },
+    {
+      "part": 13,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "That’s the closest traditional comparison I’ve found for this sound.",
+      "words": 10,
+      "start": 94332,
+      "end": 94400,
+      "lines": [
+        294
+      ],
+      "disposition": "Reviewed retain: short seam, protected owner thought, no concrete independent defect or no legitimate benefit from rewriting."
+    },
+    {
+      "part": 13,
+      "confidence": "Low",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "My buddy E.",
+      "words": 3,
+      "start": 95445,
+      "end": 95456,
+      "lines": [
+        298
+      ],
+      "disposition": "Reviewed retain: short seam, protected owner thought, no concrete independent defect or no legitimate benefit from rewriting."
+    },
+    {
+      "part": 13,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "told me he had much stronger episodes while driving.",
+      "words": 9,
+      "start": 95457,
+      "end": 95509,
+      "lines": [
+        298
+      ],
+      "disposition": "Reviewed retain: short seam, protected owner thought, no concrete independent defect or no legitimate benefit from rewriting."
+    },
+    {
+      "part": 13,
+      "confidence": "Medium",
+      "ai": 0,
+      "assisted": 0,
+      "human": 100,
+      "text": "God only knows why.",
+      "words": 4,
+      "start": 95674,
+      "end": 95693,
+      "lines": [
+        298
+      ],
+      "disposition": "Reviewed retain: short seam, protected owner thought, no concrete independent defect or no legitimate benefit from rewriting."
+    }
+  ],
+  "owner": [
+    {
+      "line": 254,
+      "old": "After the whole AtR debacle I’m not too crazy about having somebody else authenticate my awakening. But then how reliable am I at authenticating it myself? We know from DN 16 that you could do that in the Buddha’s time. It’s still possible to be wrong about yourself or lack the self-awareness to tell, especially nowadays when the teachings aren’t nearly as well explained. We need a rubric something like this, though after-effects alone can’t settle it:",
+      "new": "After the whole AtR debacle, I’m not too crazy about having somebody else authenticate my awakening, since I'm not sure who authenticated theirs or how. But then how reliable am I at authenticating it myself? We know from DN 16 that in the Buddha's time, practitioners were able to self-authenticate their awakening (as the Buddha did himself), but it also helped to be in a community of people who had been authenticated to different degrees by the Buddha. And it is actually considered to be one of the special powers that only a Buddha possesses to look into another's mind and determine their level of awakening. But the Buddha didn't believe this was essential, as he didn't believe that the path would close upon his death. These days, the teachings are rarely well-understood, and the quick-fix mentality is becoming dominant, as is spiritual bypassing which goes along with that, so it's more often than not that people can delude themselves about what level they are at.",
+      "result": "https://www.pangram.com/history/cc304561-b71e-4be9-bb95-ee0484ba6bb7",
+      "verdict": "Human High local",
+      "preservedFollowing": "We need a rubric something like this, though after-effects alone can’t settle it:",
+      "reason": "Exact owner correction; prior rubric introduction preserved as separate sentence for the list and after-effects qualification."
+    },
+    {
+      "line": 265,
+      "old": "I make sense of that seven-life limit with the lucid dreaming analogy I made earlier: once you know you’re in a dream, it’s hard to stay stuck in it. It’s like being so absorbed in a movie you forget you’re sitting in a theater. It’s a lot harder to do that once somebody’s turned the lights on.",
+      "oldResult": "https://www.pangram.com/history/dedd7026-dfed-4e6e-b94e-d10bf0cc3511",
+      "new": "I make sense of that seven-life limit with the lucid dreaming analogy I made earlier: once you know you’re in a dream, it’s hard to stay stuck in it. Another analogy some teachers (like Ñāṇananda) use is a movie theater. With the lights off, it's much easier to get absorbed in the movie and forget about everything else in your real life. But at the end, the projectionist turns the lights on so that you're no longer identified with the characters in the film.",
+      "result": "https://www.pangram.com/history/3d0fc030-c76f-4624-9138-1ecb429f6410",
+      "verdict": "All High local, provider summary Possibly Human due short text",
+      "ownerReason": "Specific teacher Ñāṇananda and projectionist; earlier dream analogy at lines 109 and 112."
+    }
+  ],
+  "creditsSpent": 17,
+  "exactFullScan": false,
+  "proposedSHA256": "2d4a3c6cff56503e8deac7ff48cb3787dd9bfaa3bd5ff2d6a1676d94d709aa2b"
+}

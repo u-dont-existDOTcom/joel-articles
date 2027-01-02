@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-30",
+  "url": "https://www.pangram.com/feed/5524f2c6-01cf-4ef8-9b09-c1c25a0d467b",
+  "source": "Joel-provided full extension report, all 12 visible pages read through connected browser",
+  "model": "Pangram 4.2",
+  "overall": "Human Written",
+  "human_percent": 100,
+  "provider_words": 17159,
+  "matched_candidate": "CONTEXT-REPAIR-4.txt",
+  "matched_sha256": "26120de349787cd3a8a79ac15827fc0e6115824cec60a0071b60b1f6f75a3d55",
+  "match": "Exact character-level except five straight apostrophes normalized to curly by preview; equal character length.",
+  "apostrophe_deltas": [
+    {
+      "i": 56297,
+      "from": "'",
+      "to": "’"
+    },
+    {
+      "i": 56458,
+      "from": "'",
+      "to": "’"
+    },
+    {
+      "i": 58035,
+      "from": "'",
+      "to": "’"
+    },
+    {
+      "i": 58370,
+      "from": "'",
+      "to": "’"
+    },
+    {
+      "i": 71850,
+      "from": "'",
+      "to": "’"
+    }
+  ],
+  "counts": {
+    "High": 14138,
+    "Medium": 1474,
+    "Low": 938
+  },
+  "windows": {
+    "High": 90,
+    "Medium": 80,
+    "Low": 41
+  },
+  "high_percent": 85.42598187311178,
+  "whitespace_words": 16550,
+  "previous": {
+    "report": "https://www.pangram.com/feed/a0c21132-20d3-416d-9db4-b97142c84a74",
+    "human_percent": 99,
+    "high_percent": 81.29535558780842,
+    "counts": {
+      "High": 13443,
+      "Medium": 1875,
+      "Low": 1218
+    }
+  },
+  "zero_ai_windows": true,
+  "credits_observed": 0,
+  "part_files": [
+    "REPORT-3-PARTS-01-04.json",
+    "REPORT-3-PARTS-05-08.json",
+    "REPORT-3-PARTS-09-12.json"
+  ],
+  "notes": [
+    "All text classified Human; not a statement of authorship.",
+    "Owner free-will correction exact in saved candidate, read High in 241-word local scope yet last part Medium/Low in full report; preserve owner wording.",
+    "Unweaving 66-word Low persists; second structurally distinct repair made neighboring recollection paragraph AI locally. Escalate to Joel, no additional automatic rewrite.",
+    "Map-warning wording was restored after local regression; 87 words Low now. Leave for later focused review, no same-method loop.",
+    "The four changes recorded separately are untested and not accepted article authority."
+  ]
+}
