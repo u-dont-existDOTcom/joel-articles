@@ -1,0 +1,356 @@
+{
+  "schema": "JOEL_OWNER_DELIVERY_GATE_V1",
+  "status": "READY_FOR_CHECK",
+  "early_read": {
+    "schema": "early-read-v2",
+    "sha256": "c16a2cf9f3e5d8b5861861f4ec767c4dbcbe0235adf64f459a93776420cafa76",
+    "status": "PASS",
+    "links": [
+      [
+        "Stream entry is the first of 4 stages of awakening in Theravāda Buddhism, follow",
+        "Sets the stage that matters here first, then supplies the other three stages in chronological order."
+      ],
+      [
+        "Even after stream entry you've still got most of the fetters.",
+        "Explains the immediate implication of being at the first stage rather than the last."
+      ],
+      [
+        "But quite a bit of the craving, aversion and ill will can drop away since you've",
+        "Qualifies remaining fetters with the already possible decrease in aversion and craving."
+      ],
+      [
+        "The way I read the suttas, the fruition of stream entry is the opening of the \"D",
+        "Defines fruition by the Dhamma-eye and states the normal connection to nibbāna and prior practice."
+      ],
+      [
+        "You see through the idea of being a self and the Dhamma makes intuitive sense.",
+        "Explains in experiential terms what the Dhamma-eye's opening means."
+      ],
+      [
+        "Once you've seen that for yourself you can never go back to fundamentally doubti",
+        "Explains the consequence of a realization rather than theoretical understanding: stable certainty."
+      ],
+      [
+        "I think the Dhamma-eye opened during the full unweaving in my room.",
+        "Applies the criterion to the author's own room experience."
+      ],
+      [
+        "That full unweaving alone wouldn't have qualified: if it had taken until the nib",
+        "Separates experience alone from realization by the specific hypothetical timing of the fingers event."
+      ],
+      [
+        "I don't rule out getting to that point of no return by investigating an experien",
+        "Adds the distinct tentative alternative of investigating an earlier experience rather than needing another."
+      ],
+      [
+        "But usually in the suttas people have done their preparation by the time they ex",
+        "Explains why that alternative is not the usual sutta pattern: preparation usually precedes nibbāna."
+      ],
+      [
+        "I go into this in detail in the research report.",
+        "Directs the reader to the existing fuller treatment of that question."
+      ]
+    ],
+    "cuts": "Removed the stand-alone announcement that he wants to discuss the first stage. Put the Dhamma-eye/fruition criterion before the room/fingers counterfactual. Tested deletion of the explicit unweaving-alone qualification; independent reviewers found the distinction too implicit, so restored it as the lead to the hypothetical. Restored the usual Eightfold Path / nibbāna experience relation. Kept the retrospective possibility and preparation distinction.",
+    "sentence_quotes": [
+      "Stream entry is the first of 4 stages of awakening in Theravāda Buddhism, followed by once-returning, non-returning and finally arahantship.",
+      "Even after stream entry you've still got most of the fetters.",
+      "But quite a bit of the craving, aversion and ill will can drop away since you've seen through the self-view behind them.",
+      "The way I read the suttas, the fruition of stream entry is the opening of the \"Dhamma-eye,\" which normally comes when your practice of the Eightfold Path culminates in an experience of nibbāna.",
+      "You see through the idea of being a self and the Dhamma makes intuitive sense.",
+      "Once you've seen that for yourself you can never go back to fundamentally doubting the path.",
+      "I think the Dhamma-eye opened during the full unweaving in my room.",
+      "That full unweaving alone wouldn't have qualified: if it had taken until the nibbāna experience in my fingers months later for me to have the realization, that's when I'd have reached the fruition of stream entry.",
+      "I don't rule out getting to that point of no return by investigating an experience of nibbāna you've already had rather than experiencing it again.",
+      "But usually in the suttas people have done their preparation by the time they experience nibbāna.",
+      "I go into this in detail in the research report."
+    ],
+    "findings": [
+      {
+        "id": "F1",
+        "prefix": "In Theravāda Buddhism you’ve got four stages of awakening, starting with stream entry, then once-returning, non-returning and finally arahantship. It’s the first one I want to talk about here.\nEven after stream entry you’ve still got most of the fetters. But quite a bit of the craving, aversion and ill will can drop away since you’ve seen through the self-view behind them.\nWhen your practice of the Eightfold Path comes to fruition in the experience of nibbāna, the “Dhamma-eye” opens.",
+        "quote": "When your practice of the Eightfold Path comes to fruition in the experience of nibbāna, the “Dhamma-eye” opens.",
+        "objection": "Original definition ties fruition to the experience, but later explicitly permits a possible retrospective realization. Identify the criterion and usual relation.",
+        "kind": "context"
+      }
+    ],
+    "resolutions": [
+      {
+        "id": "F1",
+        "decision": "fixed",
+        "sentence": "The way I read the suttas, the fruition of stream entry is the opening of the \"Dhamma-eye,\" which normally comes when your practice of the Eightfold Path culminates in an experience of nibbāna.",
+        "evidence": "the fruition of stream entry is the opening of the \"Dhamma-eye,\" which normally comes",
+        "reason": "Criterion is the opening of the Dhamma-eye; normally it accompanies the nibbāna experience after practice, leaving source uncertainty intact."
+      }
+    ]
+  },
+  "candidate_sha256": "c16a2cf9f3e5d8b5861861f4ec767c4dbcbe0235adf64f459a93776420cafa76",
+  "context_sha256": "88ec148c0f7dbce864ac7ca184abefa193f86199969190da1b1fa2d870bc89bb",
+  "source_sha256": "c48a9d0bdadd1a34a4d37b1f0d0ef934df08b822859ec3fc0b3a69f1bcf2b315",
+  "inventory_sha256": "35ad43c8fbeadc39e54b07f84d893b1db0ec556272e73b2c9a01ac00b2d5c046",
+  "writer": {
+    "name": "ChatGPT",
+    "context_id": "root-draft28-review30"
+  },
+  "lint": {
+    "verdict_at_init": "REVIEW",
+    "linter_sha256": "9eda9825de020442e8ae4da70c49e6a2ca7f4ca0ad7c9b33c43041d08b27c39c",
+    "stdout_sha256": "5d19532942a1ec23851f2723957eaf84876b2113920c5550f2d6f19b7f5b1c16",
+    "findings": [
+      {
+        "label": "B2 contrast",
+        "examples": [
+          "I don't rule out getting to that point of no return by investigating an experience of nibbāna you've already had rather than experiencing it again."
+        ],
+        "disposition": "JUSTIFIED_KEEP",
+        "reason": "The actual distinction between investigating an earlier experience and having another experience is necessary; this is not a stock contrast."
+      },
+      {
+        "label": "D9 follows the source order",
+        "examples": [
+          "1/1 paragraphs follow the source's points in its order (agreement 1.00); fine if each part notices something; check T13 and T09 in the tell ledger"
+        ],
+        "disposition": "JUSTIFIED_KEEP",
+        "reason": "The fixed order of stages then definition then the author's two experiences is what lets the reader understand the counterfactual."
+      },
+      {
+        "label": "E125 list of three: an AI pattern in general (Joel 2026-10-03: \"lists of 3 in general are an ai pattern\"; 2026-10-07: \"lists in general are overused by AI. try to avoid that unless it's really needed\"). If the meaning doesn't need all three, drop the one that matters least; if it does, split them into sentences, the way he fixed P1 (\"Maybe it just has something to say.\"), or give the items different shapes and end on a catch-all, the way he fixed Borrowed Adulthood P2 (\"Other jobs can go to friends or community, outsource to the tools or pros, whatever works.\"). Joel, 01:06: \"when there's no actual need for 3 items you can remove one of them\". A REVIEW (C22: \"no count fails a draft by itself\"); cut an item only where it overlaps another or is vague, and never something important to pass",
+        "examples": [
+          "followed by once-returning, non-returning and finally arahantship."
+        ],
+        "disposition": "JUSTIFIED_KEEP",
+        "reason": "These are the three other stages in the doctrinal progression; omitting an item would lose a fact."
+      },
+      {
+        "label": "E41 coach phrase",
+        "examples": [
+          "Once you've seen that for yourself you can never go back to fundamentally doubting the path."
+        ],
+        "disposition": "JUSTIFIED_KEEP",
+        "reason": "Seen for yourself means irreversible intuitive certainty in the author's doctrinal point, not generic counseling advice."
+      },
+      {
+        "label": "O30 a phrase said three or more times in one paragraph (gate, 2026-10-07: my \"a commitment they make as adults\" \"gave P22 its fourth \"as adults\"\"; Joel: \"take out second adults that's obvious\"): keep it only where the repeat does a job",
+        "examples": [
+          "\"stream entry\" 3 times: Even after stream entry you've still got most of the fetters. / The way I read the suttas, the fruition of stream entry is the opening o",
+          "\"nibb na\" 4 times: The way I read the suttas, the fruition of stream entry is the opening of the \"Dhamma-eye,\" which normally comes when your practice of the Ei"
+        ],
+        "disposition": "JUSTIFIED_KEEP",
+        "reason": "Repeated technical names distinguish experience, criterion and timing in separate paragraphs; they are not interchangeable with loose synonyms."
+      },
+      {
+        "label": "O75 a past perfect (\"had taken\"; Joel 2026-11-19: \"i changed the perfect past to simple past and it's again back to 100% \"possibly ai assisted\" instead of ai\"): say it in the simple past, unless the order of two past events is the point",
+        "examples": [
+          "That full unweaving alone wouldn't have qualified: if it had taken until the nibbāna experience in my fingers months later for me to have the realization, that'"
+        ],
+        "disposition": "JUSTIFIED_KEEP",
+        "reason": "Past-perfect marks a counterfactual prior experience and a later hypothetical realization, which is precisely the temporal distinction in this example."
+      }
+    ]
+  },
+  "tell_ledger": [
+    {
+      "id": "T01",
+      "status": "ABSENT",
+      "evidence": "“I think the Dhamma-eye opened ... in my room” is the author's source-earned account of the relevant experience.",
+      "resolution": ""
+    },
+    {
+      "id": "T02",
+      "status": "ABSENT",
+      "evidence": "Stages, remaining fetters, criterion and experiential counterfactual follow one inquiry, not compressed directives.",
+      "resolution": ""
+    },
+    {
+      "id": "T03",
+      "status": "ABSENT",
+      "evidence": "The fingers counterfactual answers the immediately preceding distinction between experience and realization.",
+      "resolution": ""
+    },
+    {
+      "id": "T04",
+      "status": "ABSENT",
+      "evidence": "No artificial scene; both episodes are in the author's source.",
+      "resolution": ""
+    },
+    {
+      "id": "T05",
+      "status": "ABSENT",
+      "evidence": "The room and fingers experiences are temporally ordered facts that test the criterion, not interchangeable props.",
+      "resolution": ""
+    },
+    {
+      "id": "T06",
+      "status": "ABSENT",
+      "evidence": "Fetters, self-view, Dhamma-eye and nibbāna are the source's specific terms.",
+      "resolution": ""
+    },
+    {
+      "id": "T07",
+      "status": "ABSENT",
+      "evidence": "“I don't rule out” maintains the source's genuine uncertainty, not filler.",
+      "resolution": ""
+    },
+    {
+      "id": "T08",
+      "status": "ABSENT",
+      "evidence": "Room/fingers comparison tests a real alternative rather than moralizing the scene.",
+      "resolution": ""
+    },
+    {
+      "id": "T09",
+      "status": "ABSENT",
+      "evidence": "The author spends more on the actual counterfactual and retrospective possibility than on listing stages.",
+      "resolution": ""
+    },
+    {
+      "id": "T10",
+      "status": "ABSENT",
+      "evidence": "No generic permission; the author's hypothesis is epistemic.",
+      "resolution": ""
+    },
+    {
+      "id": "T11",
+      "status": "ABSENT",
+      "evidence": "The stages introduce substantive context, followed by why fetters remain.",
+      "resolution": ""
+    },
+    {
+      "id": "T12",
+      "status": "ABSENT",
+      "evidence": "The four stages are a fixed doctrinal progression, not tidy invented symmetry.",
+      "resolution": ""
+    },
+    {
+      "id": "T13",
+      "status": "ABSENT",
+      "evidence": "The counterfactual follows the live question of what qualified as stream entry rather than an outline list.",
+      "resolution": ""
+    },
+    {
+      "id": "T14",
+      "status": "ABSENT",
+      "evidence": "The opening/fruition equivalence is now stated before testing timing; order responds to a concrete reader problem.",
+      "resolution": ""
+    },
+    {
+      "id": "T15",
+      "status": "ABSENT",
+      "evidence": "The revision restores the ordinary experiential relation and explicit insufficiency, not just new words.",
+      "resolution": ""
+    },
+    {
+      "id": "T16",
+      "status": "ABSENT",
+      "evidence": "“That full unweaving alone wouldn't have qualified” responds to the actual confusion about an experience alone.",
+      "resolution": ""
+    },
+    {
+      "id": "T17",
+      "status": "ABSENT",
+      "evidence": "The Dhamma-eye identity is a source-grounded interpretation, not a free-standing motivational principle.",
+      "resolution": ""
+    },
+    {
+      "id": "T18",
+      "status": "ABSENT",
+      "evidence": "No premise-knockdown; the conditional states what would have qualified instead.",
+      "resolution": ""
+    },
+    {
+      "id": "T19",
+      "status": "ABSENT",
+      "evidence": "The stage list conveys information; the setup-only sentence about writing on the first stage was removed.",
+      "resolution": ""
+    },
+    {
+      "id": "T20",
+      "status": "ABSENT",
+      "evidence": "The last sentence carries the source report reference rather than a clever landing.",
+      "resolution": ""
+    },
+    {
+      "id": "T21",
+      "status": "ABSENT",
+      "evidence": "The doctrinal names are a required sequence; the remaining sentences develop a different question.",
+      "resolution": ""
+    },
+    {
+      "id": "T22",
+      "status": "ABSENT",
+      "evidence": "“Once you've seen that for yourself” is the author's explicit irreversible epistemic claim, not coach validation.",
+      "resolution": ""
+    },
+    {
+      "id": "T23",
+      "status": "ABSENT",
+      "evidence": "Room and fingers are sourced first-person experiences, not generic specifics.",
+      "resolution": ""
+    },
+    {
+      "id": "T24",
+      "status": "ABSENT",
+      "evidence": "No faux-insight setup; direct definition precedes the actual application.",
+      "resolution": ""
+    },
+    {
+      "id": "T25",
+      "status": "ABSENT",
+      "evidence": "The colon introduces exactly why unweaving alone would not have qualified.",
+      "resolution": ""
+    },
+    {
+      "id": "T26",
+      "status": "ABSENT",
+      "evidence": "Fruition of stream entry recurs as criterion and actual versus hypothetical timing; nibbāna names the experience itself.",
+      "resolution": ""
+    },
+    {
+      "id": "T27",
+      "status": "ABSENT",
+      "evidence": "No catalog tic words newly inserted; “point of no return” retains the original specific referent.",
+      "resolution": ""
+    },
+    {
+      "id": "T28",
+      "status": "ABSENT",
+      "evidence": "Ends with preparation pattern and research-report pointer rather than reassurance.",
+      "resolution": ""
+    },
+    {
+      "id": "T29",
+      "status": "ABSENT",
+      "evidence": "Retrospective investigation adds a new possibility qualified by ordinary preparation, not recap.",
+      "resolution": ""
+    },
+    {
+      "id": "C01",
+      "status": "ABSENT",
+      "evidence": "No inner-child naming in this passage.",
+      "resolution": ""
+    },
+    {
+      "id": "C02",
+      "status": "ABSENT",
+      "evidence": "“That full unweaving” refers to the immediately prior room event; fingers event explicit months later.",
+      "resolution": ""
+    },
+    {
+      "id": "C03",
+      "status": "ABSENT",
+      "evidence": "No first-person facts added: both memories and belief about timing came from source.",
+      "resolution": ""
+    },
+    {
+      "id": "C04",
+      "status": "ABSENT",
+      "evidence": "Author interpretation marked “The way I read the suttas”; no new external claim or citation.",
+      "resolution": ""
+    }
+  ],
+  "review_files": {
+    "preservation": "preservation.json",
+    "cold_read_1": "cold_read_1.json",
+    "cold_read_2": "cold_read_2.json"
+  }
+}

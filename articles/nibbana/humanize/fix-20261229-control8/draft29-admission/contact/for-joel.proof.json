@@ -1,0 +1,87 @@
+{
+  "schema": "JOEL_OWNER_DELIVERY_ADMITTED_V1",
+  "early_read_sha256": "cfd946a24edc94af24629489c0a5b56841693cf62a5f7a1cfddb9d4c77439337",
+  "candidate_sha256": "cfd946a24edc94af24629489c0a5b56841693cf62a5f7a1cfddb9d4c77439337",
+  "context_sha256": "1649ab1cbf3ebf6f8df12dcc5a63b1dc001fe1cd79e671ec97aa8fad48b207ff",
+  "source_sha256": "83ecf1de0346539fca0bdc2b0e88198d7514e43b51f262e17949565402cc8bb9",
+  "inventory_sha256": "35ad43c8fbeadc39e54b07f84d893b1db0ec556272e73b2c9a01ac00b2d5c046",
+  "lint_verdict": "REVIEW",
+  "linter_sha256": "9eda9825de020442e8ae4da70c49e6a2ca7f4ca0ad7c9b33c43041d08b27c39c",
+  "lint_stdout_sha256": "698a85f9e35dd5f37e2844dfefceb20bdb20e2ac8f6ad17c337fb49dc9be62c3",
+  "lint_findings": [
+    {
+      "label": "B4/E15 list or packed sentence",
+      "examples": [
+        "As the Buddha says in SN 12.61, \"When this exists, that comes to be; with the arising of this, that arises.",
+        "You start out clinging to experiences and end up clinging to life itself, which leads to becoming and birth and \"the whole mass of suffering."
+      ],
+      "disposition": "JUSTIFIED_KEEP"
+    },
+    {
+      "label": "B7 short landing at paragraph end",
+      "examples": [
+        "That's sutta-speak for saṃsāra."
+      ],
+      "disposition": "JUSTIFIED_KEEP"
+    },
+    {
+      "label": "D9 follows the source order",
+      "examples": [
+        "1/1 paragraphs follow the source's points in its order (agreement 1.00); fine if each part notices something; check T13 and T09 in the tell ledger"
+      ],
+      "disposition": "JUSTIFIED_KEEP"
+    },
+    {
+      "label": "O14 two repeated \"and\"s or \"or\"s in one stretch: fine in speech (\"bread and butter and jam\"), Emulate's trick in a list (Joel 2026-10-07)",
+      "examples": [
+        "You start out clinging to experiences and end up clinging to life itself, which leads to becoming and birth and \"the whole mass of suffering."
+      ],
+      "disposition": "JUSTIFIED_KEEP"
+    },
+    {
+      "label": "X1 \"X does not Y\" (Joel 2026-11-03: \"let's make sure \"X does not Y\" is changed in general that's super ai, humans don't use that so much\"): change it by default (Joel: \"super ai\"), keep it only where it is the clearest way to say it; say what to do, or what is so",
+      "examples": [
+        "When this does not exist, that does not come to be; with the cessation of this, that ceases."
+      ],
+      "disposition": "JUSTIFIED_KEEP"
+    }
+  ],
+  "tell_ledger_counts": {
+    "ABSENT": 33,
+    "PRESENT_JUSTIFIED": 0,
+    "UNCERTAIN": 0,
+    "total": 33
+  },
+  "justified_tells": [],
+  "reviews": {
+    "preservation": {
+      "path": "preservation.json",
+      "sha256": "25877942f58306e95396e6f6a362e1e526f4ccbe408805e2d4be743a20f32d88",
+      "reviewer": {
+        "name": "fresh_context_read30",
+        "context_id": "fresh_context_read30",
+        "origin": "independent source-only reader then source-bound preservation comparison"
+      }
+    },
+    "cold_read_1": {
+      "path": "cold_read_1.json",
+      "sha256": "9c984d995a238b9bda47508433d003e61dca6685fcceb4c3b98f036f1f7f00fc",
+      "reviewer": {
+        "name": "cold_reader_a30",
+        "context_id": "cold_reader_a30",
+        "origin": "fresh no-context independent initial cold read; same reviewer exact-byte follow-up after initial rejection, not a new isolated read"
+      }
+    },
+    "cold_read_2": {
+      "path": "cold_read_2.json",
+      "sha256": "e8eec6cc22ffd2b41c7a8eeeb0cdf7afac06156f3e02d04ed64fc36723113563",
+      "reviewer": {
+        "name": "cold_reader_b30",
+        "context_id": "cold_reader_b30",
+        "origin": "fresh independent no-context cold review"
+      }
+    }
+  },
+  "manifest_sha256": "c095227b5a4ee195d647c2d04749ef4e84c5844f9096b4ed0f587fe2e103eed6",
+  "verified_at_utc": "2027-01-02T03:33:56.233483+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "schema": "JOEL_COLD_REVIEW_V1",
+  "role": "preservation",
+  "candidate_sha256": "c16a2cf9f3e5d8b5861861f4ec767c4dbcbe0235adf64f459a93776420cafa76",
+  "context_sha256": "88ec148c0f7dbce864ac7ca184abefa193f86199969190da1b1fa2d870bc89bb",
+  "source_sha256": "c48a9d0bdadd1a34a4d37b1f0d0ef934df08b822859ec3fc0b3a69f1bcf2b315",
+  "verdict": "PASS",
+  "unresolved": [],
+  "reviewer": {
+    "name": "fresh_context_read30",
+    "context_id": "fresh_context_read30",
+    "origin": "independent source-only reader then source-bound preservation comparison"
+  },
+  "evidence": "Rechecked the current literal span, the exact unchanged source, and the surrounding paragraphs. The four stages and focus on stream entry remain; the next paragraph retains the distinction between most fetters remaining and the possible drop in craving, aversion and ill will through loss of self-view. The revised identification now explicitly preserves the author's qualified interpretation that fruition is the opening of the Dhamma-eye, normally when Eightfold Path practice culminates in an experience of nibbāna. This normal-case qualification reconciles the ordinary sequence with his deliberately tentative later-recognition possibility without converting that possibility into a doctrine. The original self-view insight, intuitive Dhamma and irreversible lack of fundamental doubt remain. “I think the Dhamma-eye opened during the full unweaving in my room” retains the tentative autobiographical claim and clarifies the timing. “That full unweaving alone wouldn't have qualified” explicitly restores the source's distinction between merely undergoing the experience and reaching fruition. The counterfactual precisely retains the second experience in the fingers months later and the author's claim that it, rather than the room, would have been the point of fruition if irreversible recognition had only occurred then. The exceptional retrospective investigation is still qualified with “I don't rule out”; the usual prior preparation and research pointer remain, as do contextual transitions to the criteria and fetters. B2 flags the real substantive contrast between investigating a prior experience and undergoing another. D9 preserves the useful sequence of stages, loss of self-view, criterion, personal example/counterfactual and possible exception; the personal case distinguishes mere experience from realization, not just fills an outline slot. E125 flags the other three named Buddhist stages, all explicitly necessary to enumerate four. E41 is a source-retained claim of irreversible loss of doubt, not generic coaching. O30 terms appear in separate actual paragraphs and have specific functions: distinguishing the stage, fruition, ordinary experience, retrospective recognition and ordinary preparation; “nibbāna” in each role must stay precise. O75 flags the counterfactual “had taken,” where the past unrealized condition and the relative timing of two prior experiences are the actual point. It is appropriate grammar and necessary chronology, not extraneous perfect tense. No new life event or citation was introduced. Preservation only; no independent doctrinal verification.",
+  "resolved_tell_ids": [
+    "T03",
+    "T12",
+    "T13",
+    "T14",
+    "T22",
+    "T26",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "resolved_lint_labels": [
+    "B2 contrast",
+    "D9 follows the source order",
+    "E125 list of three: an AI pattern in general (Joel 2026-10-03: \"lists of 3 in general are an ai pattern\"; 2026-10-07: \"lists in general are overused by AI. try to avoid that unless it's really needed\"). If the meaning doesn't need all three, drop the one that matters least; if it does, split them into sentences, the way he fixed P1 (\"Maybe it just has something to say.\"), or give the items different shapes and end on a catch-all, the way he fixed Borrowed Adulthood P2 (\"Other jobs can go to friends or community, outsource to the tools or pros, whatever works.\"). Joel, 01:06: \"when there's no actual need for 3 items you can remove one of them\". A REVIEW (C22: \"no count fails a draft by itself\"); cut an item only where it overlaps another or is vague, and never something important to pass",
+    "E41 coach phrase",
+    "O30 a phrase said three or more times in one paragraph (gate, 2026-10-07: my \"a commitment they make as adults\" \"gave P22 its fourth \"as adults\"\"; Joel: \"take out second adults that's obvious\"): keep it only where the repeat does a job",
+    "O75 a past perfect (\"had taken\"; Joel 2026-11-19: \"i changed the perfect past to simple past and it's again back to 100% \"possibly ai assisted\" instead of ai\"): say it in the simple past, unless the order of two past events is the point"
+  ]
+}
