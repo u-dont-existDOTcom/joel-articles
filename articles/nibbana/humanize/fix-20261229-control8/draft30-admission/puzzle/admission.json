@@ -1,0 +1,297 @@
+{
+  "schema": "JOEL_OWNER_DELIVERY_GATE_V1",
+  "status": "READY_FOR_CHECK",
+  "early_read": {
+    "schema": "early-read-v2",
+    "sha256": "40cbe5c6217f2a70e498e519f545638940563aea4356c3356a46cacee1c903a7",
+    "status": "PASS",
+    "links": [
+      [
+        "How do you put words in the Buddha's mouth without changing a single word of a s",
+        "Asks exactly how counterfeit interpretation can coexist with the preceding paragraph’s agreement between collections."
+      ],
+      [
+        "Go back up to Ajahn Amaro's translation of the Bāhiya Sutta and see if you can f",
+        "Provides the particular earlier translation the reader can inspect, and the specific claim to look for."
+      ],
+      [
+        "For about 15 years I'd have pointed you straight to that passage!",
+        "Answers the challenge by recalling Joel’s own former reading for about fifteen years; the punchline shows how easy it is to mistake inference for words."
+      ],
+      [
+        "We may very well have gotten most of the pieces of the puzzle without getting th",
+        "The inherited puzzle metaphor distinguishes access to pieces from seeing their larger meaning, then states his purpose once."
+      ]
+    ],
+    "cuts": "Preserved the challenge and past mistaken certainty, made its earlier time frame explicit and removed the repeated picture-on-the-box conclusion.",
+    "sentence_quotes": [
+      "How do you put words in the Buddha's mouth without changing a single word of a sutta?",
+      "Go back up to Ajahn Amaro's translation of the Bāhiya Sutta and see if you can find where the Buddha comes right out and says there's no self between the sensory streams.",
+      "For about 15 years I'd have pointed you straight to that passage!",
+      "We may very well have gotten most of the pieces of the puzzle without getting the picture on the box, which is what I've been trying to show you here."
+    ],
+    "findings": [
+      {
+        "id": "J1",
+        "kind": "context",
+        "prefix": "How do you put words in the Buddha’s mouth without changing a single word of a sutta?\nWell, go back up to Ajahn Amaro’s translation of the Bāhiya Sutta and see if you can find where the Buddha comes right out and says there’s no self between the sensory streams.\nI’d have pointed you straight to that passage!",
+        "quote": "I’d have pointed you straight to that passage!",
+        "objection": "The punchline once depended on a reader remembering the earlier account without a time cue; three subsequent sentences repeated the same puzzle image."
+      }
+    ],
+    "resolutions": [
+      {
+        "id": "J1",
+        "decision": "fixed",
+        "sentence": "For about 15 years I'd have pointed you straight to that passage!",
+        "evidence": "For about 15 years",
+        "reason": "The time cue makes this a remembered mistaken reading, not a present claim; the metaphor is condensed in the next sentence."
+      }
+    ]
+  },
+  "candidate_sha256": "40cbe5c6217f2a70e498e519f545638940563aea4356c3356a46cacee1c903a7",
+  "context_sha256": "ae05dd366e8ca2186c0dbb74f174d2909ed62883f40893114fb05ad0cb34ec42",
+  "source_sha256": "8a1851c81260dfcc4046793b9d08673d0874a26a20bb740de0d8c6b15f91ac01",
+  "inventory_sha256": "35ad43c8fbeadc39e54b07f84d893b1db0ec556272e73b2c9a01ac00b2d5c046",
+  "writer": {
+    "name": "ChatGPT",
+    "context_id": "root-draft29-review31"
+  },
+  "lint": {
+    "verdict_at_init": "REVIEW",
+    "linter_sha256": "9eda9825de020442e8ae4da70c49e6a2ca7f4ca0ad7c9b33c43041d08b27c39c",
+    "stdout_sha256": "224551efad401eb7c433ffc31fec09beedc8e600f894ae44eebb2d841c516616",
+    "findings": [
+      {
+        "label": "D9 follows the source order",
+        "examples": [
+          "1/1 paragraphs follow the source's points in its order (agreement 1.00); fine if each part notices something; check T13 and T09 in the tell ledger"
+        ],
+        "disposition": "JUSTIFIED_KEEP",
+        "reason": "The original progression from question to example to metaphor is useful; the explicit duration restores context and the conclusion is shortened."
+      },
+      {
+        "label": "E186 \"without ...ing\" (13% of the single-paragraph screens that read AI, 3% of those that read Human, 2026-10-14 to 10-17): say what happens instead, or cut it",
+        "examples": [
+          "How do you put words in the Buddha's mouth without changing a single word of a sutta?",
+          "We may very well have gotten most of the pieces of the puzzle without getting the picture on the box, which is what I've been trying to show you here."
+        ],
+        "disposition": "JUSTIFIED_KEEP",
+        "reason": "The question precisely expresses the paradox of unchanged wording and changed interpretation."
+      },
+      {
+        "label": "E41 coach phrase",
+        "examples": [
+          "Go back up to Ajahn Amaro's translation of the Bāhiya Sutta and see if you can find where the Buddha comes right out and says there's no self between the sensor"
+        ],
+        "disposition": "JUSTIFIED_KEEP",
+        "reason": "Going back up points to a named earlier passage the reader can actually inspect."
+      }
+    ]
+  },
+  "tell_ledger": [
+    {
+      "id": "T01",
+      "status": "ABSENT",
+      "evidence": "The former reading and about 15 years are in the same article’s earlier Bāhiya account.",
+      "resolution": ""
+    },
+    {
+      "id": "T02",
+      "status": "ABSENT",
+      "evidence": "There is no procedural list, just a challenge to inspect a named passage.",
+      "resolution": ""
+    },
+    {
+      "id": "T03",
+      "status": "ABSENT",
+      "evidence": "The puzzle metaphor follows the concrete example of interpretive error.",
+      "resolution": ""
+    },
+    {
+      "id": "T04",
+      "status": "ABSENT",
+      "evidence": "There is no scene used to conceal a checklist.",
+      "resolution": ""
+    },
+    {
+      "id": "T05",
+      "status": "ABSENT",
+      "evidence": "The puzzle box is the author’s existing metaphor, not invented decoration.",
+      "resolution": ""
+    },
+    {
+      "id": "T06",
+      "status": "ABSENT",
+      "evidence": "No therapy abstractions are present.",
+      "resolution": ""
+    },
+    {
+      "id": "T07",
+      "status": "ABSENT",
+      "evidence": "Each sentence contributes question, example, personal admission, or implication.",
+      "resolution": ""
+    },
+    {
+      "id": "T08",
+      "status": "ABSENT",
+      "evidence": "No reassurance after the example.",
+      "resolution": ""
+    },
+    {
+      "id": "T09",
+      "status": "ABSENT",
+      "evidence": "The challenge and short punchline have deliberately unequal lengths.",
+      "resolution": ""
+    },
+    {
+      "id": "T10",
+      "status": "ABSENT",
+      "evidence": "No permission language.",
+      "resolution": ""
+    },
+    {
+      "id": "T11",
+      "status": "ABSENT",
+      "evidence": "The direct reference to the named Bāhiya translation supplies the bridge.",
+      "resolution": ""
+    },
+    {
+      "id": "T12",
+      "status": "ABSENT",
+      "evidence": "No constructed symmetrical list; the contrast is words versus reading.",
+      "resolution": ""
+    },
+    {
+      "id": "T13",
+      "status": "ABSENT",
+      "evidence": "The callback reveals how Joel himself had made the interpretive error.",
+      "resolution": ""
+    },
+    {
+      "id": "T14",
+      "status": "ABSENT",
+      "evidence": "The order moves from question to evidence, admission, and implication to clarify the point.",
+      "resolution": ""
+    },
+    {
+      "id": "T15",
+      "status": "ABSENT",
+      "evidence": "The author’s original question, challenge, punchline and puzzle imagery remain.",
+      "resolution": ""
+    },
+    {
+      "id": "T16",
+      "status": "ABSENT",
+      "evidence": "The absence of the quoted assertion is the substantive issue, not reflex contrast.",
+      "resolution": ""
+    },
+    {
+      "id": "T17",
+      "status": "ABSENT",
+      "evidence": "The named translation gives a specific test of the prior historical claim.",
+      "resolution": ""
+    },
+    {
+      "id": "T18",
+      "status": "ABSENT",
+      "evidence": "Joel implicates his own reading instead of manufacturing an opponent.",
+      "resolution": ""
+    },
+    {
+      "id": "T19",
+      "status": "ABSENT",
+      "evidence": "The question is answered by a particular inspectable instance.",
+      "resolution": ""
+    },
+    {
+      "id": "T20",
+      "status": "ABSENT",
+      "evidence": "The joke follows the author’s own long-held mistaken reading.",
+      "resolution": ""
+    },
+    {
+      "id": "T21",
+      "status": "ABSENT",
+      "evidence": "No packed list; the example has one claim to test.",
+      "resolution": ""
+    },
+    {
+      "id": "T22",
+      "status": "ABSENT",
+      "evidence": "“Go back up” directs the reader to actual textual evidence, not self-help coaching.",
+      "resolution": ""
+    },
+    {
+      "id": "T23",
+      "status": "ABSENT",
+      "evidence": "The box and pieces are the original metaphor, not scenery.",
+      "resolution": ""
+    },
+    {
+      "id": "T24",
+      "status": "ABSENT",
+      "evidence": "The question asks how interpretation can distort preserved text; the next sentence answers.",
+      "resolution": ""
+    },
+    {
+      "id": "T25",
+      "status": "ABSENT",
+      "evidence": "No colon reveal.",
+      "resolution": ""
+    },
+    {
+      "id": "T26",
+      "status": "ABSENT",
+      "evidence": "The fifteen-year callback illustrates a new issue, the mechanism of distortion.",
+      "resolution": ""
+    },
+    {
+      "id": "T27",
+      "status": "ABSENT",
+      "evidence": "No casual fillers newly added.",
+      "resolution": ""
+    },
+    {
+      "id": "T28",
+      "status": "ABSENT",
+      "evidence": "The concluding image is the original author’s point and leads into the subsequent issue of training order.",
+      "resolution": ""
+    },
+    {
+      "id": "T29",
+      "status": "ABSENT",
+      "evidence": "Three repetitive puzzle/image statements reduced to one without removing the point.",
+      "resolution": ""
+    },
+    {
+      "id": "C01",
+      "status": "ABSENT",
+      "evidence": "No inner-child labels.",
+      "resolution": ""
+    },
+    {
+      "id": "C02",
+      "status": "ABSENT",
+      "evidence": "“That passage” points to the named translation; box is the original picture metaphor.",
+      "resolution": ""
+    },
+    {
+      "id": "C03",
+      "status": "ABSENT",
+      "evidence": "About fifteen years is documented in the article, not invented.",
+      "resolution": ""
+    },
+    {
+      "id": "C04",
+      "status": "ABSENT",
+      "evidence": "The text distinguishes the translation from the inference; no new sutta assertion.",
+      "resolution": ""
+    }
+  ],
+  "review_files": {
+    "preservation": "preservation.json",
+    "cold_read_1": "cold_read_1.json",
+    "cold_read_2": "cold_read_2.json"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "JOEL_COLD_REVIEW_V1",
+  "role": "preservation",
+  "candidate_sha256": "40cbe5c6217f2a70e498e519f545638940563aea4356c3356a46cacee1c903a7",
+  "context_sha256": "ae05dd366e8ca2186c0dbb74f174d2909ed62883f40893114fb05ad0cb34ec42",
+  "source_sha256": "8a1851c81260dfcc4046793b9d08673d0874a26a20bb740de0d8c6b15f91ac01",
+  "verdict": "PASS",
+  "unresolved": [],
+  "reviewer": {
+    "name": "contact_architecture31",
+    "context_id": "contact_architecture31",
+    "origin": "independent source-only reading then preservation comparison"
+  },
+  "evidence": "Rechecked the frozen draft against source.txt and the unchanged surrounding passages and compared the Bāhiya callback with Draft 29 (58cd3a61aff2ef357537ee371f8114e6d5a2155a, lines 79–81). Line 81 says “For about 15 years I read this as the Buddha literally saying there is no self between the sensory streams. He didn’t explicitly say that, though.” The candidate restores “about” and the challenge to search Amaro's translation for the explicit claim, with the author's former certainty in having pointed the reader right to the passage despite the claim not literally appearing there. This preserves the self-implicating irony; it no longer introduces a conditional about what the author would have done had the Buddha actually said it. Both source puzzle/box uncertainty and the author's stated aim to show the picture survive the compression. The previous paragraphs distinguish altered wording from interpretation; the callback supplies an actual example of the latter before the essay moves to the readiness needed before deeper teaching. D9 is appropriate because the question followed by the source challenge, the ironic callback, and the author's larger puzzle-box analogy have a specific logical order. E186 flags the original indispensable paradox about changing no words together with the retained metaphor of gathering pieces without seeing the box picture: neither is rote syntactic packaging. E41 flags the actual, demonstrable invitation to reread a specific translation, which is a necessary rhetorical action, not generic coaching. Both the duration and the former mistaken reading are directly supplied by the earlier article, not invented first-person facts. No unresolved forward loss or unsupported reverse addition; I did not independently verify the translation against a published edition.",
+  "resolved_tell_ids": [
+    "T03",
+    "T09",
+    "T13",
+    "T20",
+    "T22",
+    "T24",
+    "T29",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "resolved_lint_labels": [
+    "D9 follows the source order",
+    "E186 \"without ...ing\" (13% of the single-paragraph screens that read AI, 3% of those that read Human, 2026-10-14 to 10-17): say what happens instead, or cut it",
+    "E41 coach phrase"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schema": "JOEL_COLD_REVIEW_V1",
+  "role": "cold_read_1",
+  "verdict": "PASS",
+  "unresolved": [],
+  "reviewer": {
+    "name": "reader_a31",
+    "context_id": "reader_a31",
+    "origin": "fresh-context initial cold read; exact revision follow-up by the same reviewer"
+  },
+  "candidate_sha256": "dee60cf0718e27611c56c6b3aea5d082b5b6617b8bc0511787bf744bc32664c9",
+  "context_sha256": "7edba3c0749079405f68eeac982e7ccc1f42ee247cdadc9de0097ded649835df",
+  "source_sha256": "050586a282a1840911fe6ccbc4f8a92c93026608e30453266e3405696988f7ef",
+  "resolved_lint_labels": [
+    "B2 contrast",
+    "B4/E15 list or packed sentence",
+    "D9 follows the source order",
+    "E125 list of three: an AI pattern in general (Joel 2026-10-03: \"lists of 3 in general are an ai pattern\"; 2026-10-07: \"lists in general are overused by AI. try to avoid that unless it's really needed\"). If the meaning doesn't need all three, drop the one that matters least; if it does, split them into sentences, the way he fixed P1 (\"Maybe it just has something to say.\"), or give the items different shapes and end on a catch-all, the way he fixed Borrowed Adulthood P2 (\"Other jobs can go to friends or community, outsource to the tools or pros, whatever works.\"). Joel, 01:06: \"when there's no actual need for 3 items you can remove one of them\". A REVIEW (C22: \"no count fails a draft by itself\"); cut an item only where it overlaps another or is vague, and never something important to pass",
+    "E41 coach phrase",
+    "O14 two repeated \"and\"s or \"or\"s in one stretch: fine in speech (\"bread and butter and jam\"), Emulate's trick in a list (Joel 2026-10-07)",
+    "O25 \"even\" or \"actually\", 1 in my text (TELLS-FROM-PANGRAM-DATA-20261007.md: they go with the failing paragraphs; \"They're words I add to sound casual, and they don't help\"): keep one only where it says something",
+    "X1 \"X does not Y\" (Joel 2026-11-03: \"let's make sure \"X does not Y\" is changed in general that's super ai, humans don't use that so much\"): change it by default (Joel: \"super ai\"), keep it only where it is the clearest way to say it; say what to do, or what is so"
+  ],
+  "evidence": "Follow-up review of the literal revised candidate after the initial fresh-context read; this is not a new independent method test. The preceding question about whose fingers they were naturally leads to the Buddha's account of how a world becomes established; presenting SN 12.44 before Joel's speculation makes canonical contact distinct from Joel's “initial contact.” “But how'd we end up with an eye in the first place?” identifies what the canonical sequence presupposes; the conditionality quotation, evolution example, and proposal answer it in order. The proposal remains explicitly marked as Joel's own view. The restoration of “helped form both the eye and eye-consciousness” preserves the explicit causal modesty of the source. The ensuing definition of awareness and consciousness has concrete objects to refer back to. B2 flags a real personal aside about the organization used in the analogy; “actually” (O25) marks the surprising ban. B4/E15 and O14 flag a causal sequence of specific canonical stages; the other flagged sentences develop a causal proposition or quote the sutta. E125 is not a three-item list: “or awareness flows” renames the appearances, with the remaining syntax expressing two linked propositions. E41 introduces an explanatory analogy for co-development rather than instruction or encouragement. X1 is in a direct sutta quotation. D9 does not establish an editorial defect: the text begins from how the canonical sequence leaves a question, not from the author's theory as in the original, and dwells on that question. The source-earned aside introduces a new observation rather than recapitulating an argument.",
+  "resolved_tell_ids": [
+    "T01",
+    "T02",
+    "T03",
+    "T05",
+    "T07",
+    "T09",
+    "T11",
+    "T12",
+    "T13",
+    "T14",
+    "T15",
+    "T16",
+    "T20",
+    "T21",
+    "T22",
+    "T24",
+    "T25",
+    "T26",
+    "T28",
+    "T29",
+    "C02",
+    "C03",
+    "C04"
+  ]
+}

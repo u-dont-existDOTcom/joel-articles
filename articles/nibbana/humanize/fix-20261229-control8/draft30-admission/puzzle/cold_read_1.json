@@ -1,0 +1,44 @@
+{
+  "schema": "JOEL_COLD_REVIEW_V1",
+  "role": "cold_read_1",
+  "verdict": "PASS",
+  "unresolved": [],
+  "reviewer": {
+    "name": "reader_a31",
+    "context_id": "reader_a31",
+    "origin": "fresh-context initial cold read; exact revision follow-up by the same reviewer"
+  },
+  "candidate_sha256": "40cbe5c6217f2a70e498e519f545638940563aea4356c3356a46cacee1c903a7",
+  "context_sha256": "ae05dd366e8ca2186c0dbb74f174d2909ed62883f40893114fb05ad0cb34ec42",
+  "source_sha256": "8a1851c81260dfcc4046793b9d08673d0874a26a20bb740de0d8c6b15f91ac01",
+  "resolved_lint_labels": [
+    "D9 follows the source order",
+    "E186 \"without ...ing\" (13% of the single-paragraph screens that read AI, 3% of those that read Human, 2026-10-14 to 10-17): say what happens instead, or cut it",
+    "E41 coach phrase"
+  ],
+  "evidence": "Follow-up review of the literal revised candidate after the initial fresh-context read; this is not a new independent method test. After the preceding paragraph distinguishes faithful transmission from interpretation, the question about putting words in the Buddha's mouth presents a specific problem, not a generic suspense hook. The direct challenge “see if you can find where” (E41) asks the reader to test the claim against Amaro's Bāhiya translation, not to follow generic coaching. It is restored from the source and makes the conditional joke about pointing to the passage immediately intelligible. The approximate 15-year recollection is likewise preserved, and was verified in Draft29, commit 58cd3a61aff2ef357537ee371f8114e6d5a2155a, lines 79–82: “For about 15 years I read this as the Buddha literally saying there is no self between the sensory streams.” E186's initial “without changing” formulates the actual paradox at issue; the second contrasts the transmitted pieces with an absent interpretive image. D9's source order is the argument's natural one, anchored in a particular mistake the author remembers. The puzzle image is inherited from the source, with the final relative clause attributing the attempt to show the image to this very essay, not restating the metaphor. The next paragraph on when the Buddha taught students gives the image of the missing picture a consequence: what happens if someone reads the answer before being ready. I find no unresolved referent or meaning issue.",
+  "resolved_tell_ids": [
+    "T01",
+    "T02",
+    "T03",
+    "T07",
+    "T08",
+    "T09",
+    "T11",
+    "T13",
+    "T14",
+    "T15",
+    "T16",
+    "T18",
+    "T19",
+    "T20",
+    "T22",
+    "T24",
+    "T26",
+    "T28",
+    "T29",
+    "C02",
+    "C03",
+    "C04"
+  ]
+}
